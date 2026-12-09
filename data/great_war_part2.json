@@ -802,17 +802,22 @@
         },
         {
           "stage": 1,
-          "question": "How many volunteers did War Secretary Lord Kitchener urgently call for in his famous first appeal of August 1914?",
-          "q": "How many volunteers did War Secretary Lord Kitchener urgently call for in his famous first appeal of August 1914?",
-          "options": [
-            "50,000 volunteers",
-            "5 million volunteers",
-            "500,000 volunteers",
-            "10,000 volunteers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "500,000 volunteers",
-          "a": "500,000 volunteers",
-          "explanation": "Realising the war would last years rather than months, Kitchener shocked Britain by calling immediately for 500,000 volunteers."
+          "tier": "schema",
+          "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
+          "q": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
+          "options": [
+            "Britain had no conscription laws and predicted three years of industrial warfare",
+            "German U-boats had already sunk the regular British fleet off Belgium",
+            "Parliament ordered Portsmouth dockyard apprentices to stay home in factories",
+            "Edwardian workers refused regular army wages unless fighting lasted past Christmas"
+          ],
+          "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
+          "a": "Britain had no conscription laws and predicted three years of industrial warfare",
+          "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
         },
         {
           "stage": 2,
@@ -914,17 +919,22 @@
         },
         {
           "stage": 3,
-          "question": "Why did the War Office initially encourage friends and colleagues to enlist side by side in Pals Battalions?",
-          "q": "Why did the War Office initially encourage friends and colleagues to enlist side by side in Pals Battalions?",
-          "options": [
-            "To save railway fares during basic training",
-            "Because Britain had no regular army officers left",
-            "Municipal comradeship boosted recruitment and unit morale",
-            "To keep men from different cities speaking separate dialects"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Municipal comradeship boosted recruitment and unit morale",
-          "a": "Municipal comradeship boosted recruitment and unit morale",
-          "explanation": "Serving alongside childhood friends, teammates, and colleagues powerfully boosted voluntary enlistment and unit cohesion."
+          "tier": "schema",
+          "question": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
+          "q": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
+          "options": [
+            "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+            "Factory owners forced dockyard apprentices to buy their own uniforms before training",
+            "Volunteers received free coastal land grants if they enlisted before autumn 1914",
+            "Municipal councils jailed anyone refusing to sign up at Portsmouth Guildhall"
+          ],
+          "answer": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+          "a": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+          "explanation": "Local comradeship boosted unit morale while military life offered poor labourers reliable pay, hot meals, and sturdy clothing."
         },
         {
           "stage": 4,
@@ -1026,17 +1036,22 @@
         },
         {
           "stage": 5,
-          "question": "Which civilian campaign publicly shamed young men out of uniform by handing them feathers in streets and trams?",
-          "q": "Which civilian campaign publicly shamed young men out of uniform by handing them feathers in streets and trams?",
-          "options": [
-            "The Women's Land Army",
-            "The Shell Crisis League",
-            "The White Feather Movement",
-            "The Conscientious Objectors Fellowship"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The White Feather Movement",
-          "a": "The White Feather Movement",
-          "explanation": "Even wounded soldiers on leave or vital shipyard workers were sometimes humiliated by the coercive White Feather Movement."
+          "tier": "schema",
+          "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
+          "q": "Why did social pressure force even reluctant young men into uniform before conscription began?",
+          "options": [
+            "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+            "Parliament fined employers heavily whenever young clerks boarded morning trams",
+            "Factory managers withheld weekly wages from unmarried men who stayed at work",
+            "Police arrested men out of uniform under emergency Defence of the Realm laws"
+          ],
+          "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+          "a": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+          "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
         }
       ],
       "subtitle": "From the BEF Emergency to the Pompey Pals and the White Feather Campaign",
@@ -1698,10 +1713,22 @@
             "explanation": "Lord Kitchener was appointed Secretary of State for War on 5 August 1914 and immediately launched a massive recruitment campaign."
           },
           {
+            "stage": 1,
+            "question": "Unlike continental empires with huge conscript armies, what military force did Britain rely upon in August 1914?",
+            "answer": "Naval supremacy",
+            "explanation": "Britain maintained no peacetime conscription laws and relied heavily on Royal Navy supremacy while its BEF had just 120,000 regular troops."
+          },
+          {
             "stage": 2,
             "question": "Which 1839 international treaty guaranteed Belgian neutrality, later dismissed by German Chancellor Bethmann Hollweg as 'a scrap of paper'?",
             "answer": "The Treaty of London",
             "explanation": "The 1839 Treaty of London committed Britain to protect the sovereignty and neutrality of Belgium."
+          },
+          {
+            "stage": 2,
+            "question": "What violation of international neutrality prompted Great Britain to declare war on Germany on 4 August 1914?",
+            "answer": "The German invasion of neutral Belgium",
+            "explanation": "Britain issued an ultimatum and declared war after German forces violated Belgian neutrality."
           },
           {
             "stage": 3,
@@ -1723,33 +1750,24 @@
           },
           {
             "stage": 1,
-            "question": "Unlike continental empires with huge conscript armies, what military force did Britain rely upon in August 1914?",
-            "answer": "Naval supremacy",
-            "explanation": "Britain maintained no peacetime conscription laws and relied heavily on Royal Navy supremacy while its BEF had just 120,000 regular troops."
-          },
-          {
-            "stage": 2,
-            "question": "What violation of international neutrality prompted Great Britain to declare war on Germany on 4 August 1914?",
-            "answer": "The German invasion of neutral Belgium",
-            "explanation": "Britain issued an ultimatum and declared war after German forces violated Belgian neutrality."
+            "tier": "schema",
+            "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
+            "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
+            "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
           },
           {
             "stage": 3,
-            "question": "Which Hampshire regiment units were known locally as the 'Pompey Pals'?",
-            "answer": "The 14th and 15th Battalions",
-            "explanation": "The 14th and 15th Battalions of the Hampshire Regiment were popularly known as the Pompey Pals."
-          },
-          {
-            "stage": 4,
-            "question": "What harsh Edwardian working-class conditions made army life appear attractive to many poor labourers in 1914?",
-            "answer": "Low wages, damp tenement housing, and exhausting factory shifts",
-            "explanation": "For labourers trapped in low pay and damp tenements, the army promised regular meals, pay, and outdoor comradeship."
+            "tier": "schema",
+            "question": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
+            "answer": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+            "explanation": "Local comradeship boosted unit morale while military life offered poor labourers reliable pay, hot meals, and sturdy clothing."
           },
           {
             "stage": 5,
-            "question": "Which iconic recruitment poster pointed directly at passers-by demanding they fulfil their duty to King and country?",
-            "answer": "The Kitchener finger poster",
-            "explanation": "Lord Kitchener's stern pointing finger on recruitment hoardings made every civilian man feel personally addressed."
+            "tier": "schema",
+            "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
+            "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+            "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
           }
         ]
       },
@@ -2389,17 +2407,22 @@
         },
         {
           "stage": 1,
-          "question": "Which coastal barrier did rival armies reach during the Race to the Sea, ending mobile warfare?",
-          "q": "Which coastal barrier did rival armies reach during the Race to the Sea, ending mobile warfare?",
-          "options": [
-            "The Baltic Sea coast",
-            "The English Channel coast",
-            "The Mediterranean coast",
-            "The Atlantic coast of Spain"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The English Channel coast",
-          "a": "The English Channel coast",
-          "explanation": "Opposing armies tried to outflank each other in autumn 1914 until hitting the English Channel coast, locking both sides into trenches."
+          "tier": "schema",
+          "question": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
+          "q": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
+          "options": [
+            "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+            "Heavy winter snowstorms buried European railways from Belgium to Switzerland",
+            "General Haig ordered British cavalry to dig deep concrete shelters in Flanders",
+            "French commanders banned forward attacks until Mark I tanks arrived in 1915"
+          ],
+          "answer": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+          "a": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+          "explanation": "Once armies ran out of room to outflank at the coast, deadly machine guns and shelling forced infantry underground into continuous defensive lines."
         },
         {
           "stage": 1,
@@ -2529,17 +2552,22 @@
         },
         {
           "stage": 3,
-          "question": "What physical symptoms afflicted many traumatised soldiers suffering from concussive shell shock?",
-          "q": "What physical symptoms afflicted many traumatised soldiers suffering from concussive shell shock?",
-          "options": [
-            "High fevers and painful red skin rashes across the chest",
-            "Trembling uncontrollably with shattered nerves",
-            "Swollen black glands beneath the arms and in the groin",
-            "Blistered yellow skin caused by handling TNT powder"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Trembling uncontrollably with shattered nerves",
-          "a": "Trembling uncontrollably with shattered nerves",
-          "explanation": "Relentless artillery concussions left thousands of shell-shocked soldiers trembling, mute, or paralysed with psychological trauma."
+          "tier": "schema",
+          "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
+          "q": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
+          "options": [
+            "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+            "Concrete dugouts collapsed under timber duckboards during light autumn showers",
+            "Defective gas masks poisoned healthy infantrymen inside quiet reserve trenches",
+            "Strict bayonet drills prevented exhausted battalions from sleeping between patrols"
+          ],
+          "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+          "a": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+          "explanation": "Standing in icy water triggered trench foot and amputations, while relentless concussive bombardments left thousands suffering severe psychological trauma."
         },
         {
           "stage": 4,
@@ -2571,17 +2599,22 @@
         },
         {
           "stage": 4,
-          "question": "What was the desolate expanse of mud, craters, and barbed wire separating opposing trench lines called?",
-          "q": "What was the desolate expanse of mud, craters, and barbed wire separating opposing trench lines called?",
-          "options": [
-            "The Demilitarised Zone",
-            "The Salient",
-            "No Man's Land",
-            "The Dead Zone"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "No Man's Land",
-          "a": "No Man's Land",
-          "explanation": "No Man's Land was the dangerous area between opposing trenches raked by artillery and machine-gun crossfire."
+          "tier": "schema",
+          "question": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
+          "q": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
+          "options": [
+            "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+            "Commanders doubled seven-day preliminary bombardments while halting all cavalry patrols",
+            "British battalions abandoned artillery support and attacked German dugouts purely at night",
+            "Generals pulled troops back behind thirty-foot concrete shelters to avoid barbed wire"
+          ],
+          "answer": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+          "a": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+          "explanation": "Learning from 1916's catastrophic losses, British forces mastered combined-arms warfare linking accurate counter-battery fire, creeping barrages, tanks, aircraft, and small-unit infantry tactics."
         },
         {
           "stage": 4,
@@ -3323,10 +3356,22 @@
             "explanation": "Working parties strung dense barbed wire belts hundreds of yards deep to trap infantry in machine-gun fire zones."
           },
           {
+            "stage": 2,
+            "question": "Which three successive trench lines formed the Western Front's three-tier defensive system?",
+            "answer": "Front, support, and reserve positions",
+            "explanation": "Three-tier networks linked frontline, support, and reserve trenches via communication trenches."
+          },
+          {
             "stage": 3,
             "question": "What psychological trauma, caused by concussive artillery bombardments, was officially diagnosed during the war?",
             "answer": "Shell shock",
             "explanation": "Shell shock was recognised as acute trauma caused by prolonged exposure to high-explosive concussions."
+          },
+          {
+            "stage": 3,
+            "question": "What drastic surgical operation was frequently required when untreated trench foot caused severe rot in flooded trenches?",
+            "answer": "Medical amputations",
+            "explanation": "Standing for days in freezing, waterlogged clay trenches caused gangrenous rot that frequently required foot or leg amputation."
           },
           {
             "stage": 4,
@@ -3342,33 +3387,24 @@
           },
           {
             "stage": 1,
-            "question": "Which coastal barrier did rival armies reach during the Race to the Sea, ending mobile warfare?",
-            "answer": "The English Channel coast",
-            "explanation": "Opposing armies tried to outflank each other in autumn 1914 until hitting the English Channel coast, locking both sides into trenches."
-          },
-          {
-            "stage": 2,
-            "question": "Which three successive trench lines formed the Western Front's three-tier defensive system?",
-            "answer": "Front, support, and reserve positions",
-            "explanation": "Three-tier networks linked frontline, support, and reserve trenches via communication trenches."
+            "tier": "schema",
+            "question": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
+            "answer": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+            "explanation": "Once armies ran out of room to outflank at the coast, deadly machine guns and shelling forced infantry underground into continuous defensive lines."
           },
           {
             "stage": 3,
-            "question": "What drastic surgical operation was frequently required when untreated trench foot caused severe rot in flooded trenches?",
-            "answer": "Medical amputations",
-            "explanation": "Standing for days in freezing, waterlogged clay trenches caused gangrenous rot that frequently required foot or leg amputation."
+            "tier": "schema",
+            "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
+            "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+            "explanation": "Standing in icy water triggered trench foot and amputations, while relentless concussive bombardments left thousands suffering severe psychological trauma."
           },
           {
             "stage": 4,
-            "question": "Why did the seven-day British artillery bombardment fail to prevent heavy casualties on 1 July 1916?",
-            "answer": "Shrapnel failed to cut wire and defenders sheltered safely underground",
-            "explanation": "Shrapnel shells left German barbed wire uncut while machine-gunners waited safely inside deep reinforced underground shelters."
-          },
-          {
-            "stage": 5,
-            "question": "Which scientific artillery methods helped British crews pinpoint and silence German batteries before assaults?",
-            "answer": "Flash-spotting and sound-ranging",
-            "explanation": "Surveyors used flash-spotting and sound-ranging to calculate enemy gun positions and destroy German batteries accurately."
+            "tier": "schema",
+            "question": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
+            "answer": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+            "explanation": "Learning from 1916's catastrophic losses, British forces mastered combined-arms warfare linking accurate counter-battery fire, creeping barrages, tanks, aircraft, and small-unit infantry tactics."
           }
         ]
       },
@@ -3812,17 +3848,22 @@
         },
         {
           "stage": 5,
-          "question": "How many African porters served in the Carrier Corps during the East African campaign against German forces?",
-          "q": "How many African porters served in the Carrier Corps during the East African campaign against German forces?",
-          "options": [
-            "50,000",
-            "200,000",
-            "Over one million",
-            "5 million"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Over one million",
-          "a": "Over one million",
-          "explanation": "Over 1 million African men served in the Carrier Corps carrying heavy loads through disease-ridden terrain."
+          "tier": "schema",
+          "question": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
+          "q": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
+          "options": [
+            "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+            "Colonial ships were banned from unloading wheat crates at London docks after 1918",
+            "British courts fined Indian families who demanded medals won at First Ypres",
+            "Every Dominion troop unit received free farmland in Palestine instead of cash wages"
+          ],
+          "answer": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+          "a": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+          "explanation": "While white British soldiers received engraved individual headstones, fallen African porters lay unmarked and non-white troops were excluded from the 1919 peace parade."
         },
         {
           "stage": 1,
@@ -3882,17 +3923,22 @@
         },
         {
           "stage": 2,
-          "question": "What thin tropical clothing were Indian soldiers still wearing when fighting in freezing Flanders mud in autumn 1914?",
-          "q": "What thin tropical clothing were Indian soldiers still wearing when fighting in freezing Flanders mud in autumn 1914?",
-          "options": [
-            "Heavy sheepskin winter coats",
-            "Thin khaki cotton uniforms",
-            "Steel breastplates and kilts",
-            "Waterproof rubber waders"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Thin khaki cotton uniforms",
-          "a": "Thin khaki cotton uniforms",
-          "explanation": "Rushed straight from warm climates into a freezing Belgian autumn, Indian soldiers fought bravely in thin khaki cotton uniforms."
+          "tier": "schema",
+          "question": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
+          "q": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
+          "options": [
+            "To reinforce exhausted British regulars and hold the line against German breakthrough",
+            "To guard Mediterranean oil tankers sailing from Alexandria to Portsmouth docks",
+            "To build concrete dugouts behind ANZAC trenches at Gallipoli in winter",
+            "To replace French artillery crews who mutinied along the Swiss border"
+          ],
+          "answer": "To reinforce exhausted British regulars and hold the line against German breakthrough",
+          "a": "To reinforce exhausted British regulars and hold the line against German breakthrough",
+          "explanation": "Sikh and Baluchi battalions arrived at a desperate moment in 1914, holding frozen Flanders trenches in thin uniforms to stop a German advance."
         },
         {
           "stage": 2,
@@ -4008,17 +4054,22 @@
         },
         {
           "stage": 4,
-          "question": "With whom were Chinese Labour Corps workers barred from mixing under strict imperial segregation rules?",
-          "q": "With whom were Chinese Labour Corps workers barred from mixing under strict imperial segregation rules?",
-          "options": [
-            "Local French civilians",
-            "British army quartermasters",
-            "Railway stationmasters",
-            "Medical doctors"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Local French civilians",
-          "a": "Local French civilians",
-          "explanation": "Racial segregation rules forbade Chinese workers from leaving camp freely or socialising with local French civilians."
+          "tier": "schema",
+          "question": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
+          "q": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
+          "options": [
+            "War Office bans kept troops out of combat while workers faced strict curfews",
+            "Colonial regiments received double trench rations while European soldiers dug railways",
+            "British generals promoted Caribbean troops into officer posts across northern France",
+            "French mayors invited Chinese dock crews to share barracks inside coastal towns"
+          ],
+          "answer": "War Office bans kept troops out of combat while workers faced strict curfews",
+          "a": "War Office bans kept troops out of combat while workers faced strict curfews",
+          "explanation": "Even though BWIR soldiers hauled shells on the Somme and 140,000 Chinese workers unloaded munitions under fire, racial bars and curfews restricted them."
         },
         {
           "stage": 5,
@@ -4877,34 +4928,16 @@
             "explanation": "Over 4 million imperial subjects of colour served in military and auxiliary roles across global war theatres."
           },
           {
-            "stage": 2,
-            "question": "Who was the first South Asian soldier awarded the Victoria Cross for heroism at Hollebeke near Ypres in October 1914?",
-            "answer": "Sepoy Khudadad Khan",
-            "explanation": "Sepoy Khudadad Khan of the 129th Baluchis operated his machine gun alone when all others fell, receiving the Victoria Cross."
-          },
-          {
-            "stage": 3,
-            "question": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
-            "answer": "The British West Indies Regiment (BWIR)",
-            "explanation": "Over 15,600 men from Jamaica, Trinidad, Barbados, and British Guiana joined the British West Indies Regiment."
-          },
-          {
-            "stage": 4,
-            "question": "How many Chinese civilian volunteers were recruited into the Chinese Labour Corps (CLC) from 1916 onwards?",
-            "answer": "Roughly 140,000",
-            "explanation": "Around 140,000 Chinese workers handled munitions, cleared battlefields, and repaired railways on the Western Front."
-          },
-          {
-            "stage": 5,
-            "question": "How many African porters served in the Carrier Corps during the East African campaign against German forces?",
-            "answer": "Over one million",
-            "explanation": "Over 1 million African men served in the Carrier Corps carrying heavy loads through disease-ridden terrain."
-          },
-          {
             "stage": 1,
             "question": "Across how many continents did colonial personnel and dominion soldiers mobilise to sustain the British war effort?",
             "answer": "Five continents",
             "explanation": "More than four million colonial and dominion personnel across five continents turned Britain's war effort into a truly global mobilisation."
+          },
+          {
+            "stage": 2,
+            "question": "Who was the first South Asian soldier awarded the Victoria Cross for heroism at Hollebeke near Ypres in October 1914?",
+            "answer": "Sepoy Khudadad Khan",
+            "explanation": "Sepoy Khudadad Khan of the 129th Baluchis operated his machine gun alone when all others fell, receiving the Victoria Cross."
           },
           {
             "stage": 2,
@@ -4914,21 +4947,42 @@
           },
           {
             "stage": 3,
+            "question": "Which regiment was formed by over 15,600 Caribbean volunteers who enlisted to serve the British Empire?",
+            "answer": "The British West Indies Regiment (BWIR)",
+            "explanation": "Over 15,600 men from Jamaica, Trinidad, Barbados, and British Guiana joined the British West Indies Regiment."
+          },
+          {
+            "stage": 3,
             "question": "In which month and year did Allied and ANZAC troops launch their amphibious landing at Gallipoli against the Ottoman Empire?",
             "answer": "April 1915",
             "explanation": "Allied troops landed on the Gallipoli peninsula at dawn in April 1915 hoping to knock Ottoman Turkey out of the war."
           },
           {
             "stage": 4,
-            "question": "What vital logistics and engineering work did the 140,000 workers of the Chinese Labour Corps carry out behind Allied lines?",
-            "answer": "Digging trenches, repairing railways, and unloading shells",
-            "explanation": "Chinese Labour Corps volunteers dug communication trenches, repaired railways and roads, unloaded munitions, and cleared battlefields."
+            "question": "How many Chinese civilian volunteers were recruited into the Chinese Labour Corps (CLC) from 1916 onwards?",
+            "answer": "Roughly 140,000",
+            "explanation": "Around 140,000 Chinese workers handled munitions, cleared battlefields, and repaired railways on the Western Front."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
+            "answer": "To reinforce exhausted British regulars and hold the line against German breakthrough",
+            "explanation": "Sikh and Baluchi battalions arrived at a desperate moment in 1914, holding frozen Flanders trenches in thin uniforms to stop a German advance."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
+            "answer": "War Office bans kept troops out of combat while workers faced strict curfews",
+            "explanation": "Even though BWIR soldiers hauled shells on the Somme and 140,000 Chinese workers unloaded munitions under fire, racial bars and curfews restricted them."
           },
           {
             "stage": 5,
-            "question": "In which campaign did over one million African porters serve, with over 100,000 dying without individual marked graves?",
-            "answer": "East Africa",
-            "explanation": "Over one million African porters served in East Africa and over 100,000 died hauling supplies, yet authorities left no marked African graves."
+            "tier": "schema",
+            "question": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
+            "answer": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+            "explanation": "While white British soldiers received engraved individual headstones, fallen African porters lay unmarked and non-white troops were excluded from the 1919 peace parade."
           }
         ]
       },
@@ -5338,17 +5392,22 @@
         },
         {
           "stage": 2,
-          "question": "Which Liberal Prime Minister was forced into a wartime coalition government by the May 1915 Shell Crisis?",
-          "q": "Which Liberal Prime Minister was forced into a wartime coalition government by the May 1915 Shell Crisis?",
-          "options": [
-            "Neville Chamberlain",
-            "Benjamin Disraeli",
-            "Clement Attlee",
-            "Prime Minister Asquith"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Prime Minister Asquith",
-          "a": "Prime Minister Asquith",
-          "explanation": "The 1915 Shell Crisis forced Prime Minister Asquith to form a national coalition and appoint Lloyd George to lead Munitions."
+          "tier": "schema",
+          "question": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
+          "q": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
+          "options": [
+            "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+            "Parliament ended DORA censorship so newspapers could buy artillery shells abroad",
+            "Ministers closed British factories to buy cheaper brass casings from neutral America",
+            "War Secretary Kitchener handed shell factories back to town councils without supervision"
+          ],
+          "answer": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+          "a": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+          "explanation": "Newspaper outrage over rationed shells toppled single-party Liberal rule and brought direct state control of munitions manufacturing under Lloyd George."
         },
         {
           "stage": 3,
@@ -5380,17 +5439,22 @@
         },
         {
           "stage": 3,
-          "question": "What local bodies were established across Britain to review applications for exemption from compulsory military service?",
-          "q": "What local bodies were established across Britain to review applications for exemption from compulsory military service?",
-          "options": [
-            "Military Service Tribunals",
-            "Courts-martial",
-            "Magistrates Courts",
-            "County Assizes"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Military Service Tribunals",
-          "a": "Military Service Tribunals",
-          "explanation": "Over 2,000 local Military Service Tribunals evaluated appeals based on health, work, or moral conscience."
+          "tier": "schema",
+          "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
+          "q": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
+          "options": [
+            "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "German troops had landed on eastern British beaches after naval convoys failed",
+            "Factory owners demanded conscripts to replace striking miners in Welsh valleys",
+            "Local elders voted to close recruitment offices because DORA banned public rallies"
+          ],
+          "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+          "a": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+          "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
         },
         {
           "stage": 3,
@@ -5436,17 +5500,22 @@
         },
         {
           "stage": 4,
-          "question": "What painful chemical illness turned Canary Girls’ skin bright yellow when filling TNT artillery shells?",
-          "q": "What painful chemical illness turned Canary Girls’ skin bright yellow when filling TNT artillery shells?",
-          "options": [
-            "Toxic jaundice",
-            "Trench foot",
-            "Scarlet fever",
-            "Shell shock"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Toxic jaundice",
-          "a": "Toxic jaundice",
-          "explanation": "Handling poisonous TNT and cordite powder caused toxic jaundice, turning munitions workers’ skin yellow and hair green."
+          "tier": "schema",
+          "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
+          "q": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
+          "options": [
+            "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "Parliament banned male factory workers from handling gunpowder or brass shell casings",
+            "Munitions sheds offered shorter hours and safer wages than peacetime textile mills",
+            "German U-boat blockades stopped all British coal mines from operating after 1916"
+          ],
+          "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+          "a": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+          "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
         },
         {
           "stage": 4,
@@ -6325,6 +6394,12 @@
             "explanation": "The May 1915 Shell Crisis exposed severe munitions shortages, forcing the creation of a coalition government."
           },
           {
+            "stage": 2,
+            "question": "Which minister headed the newly created Ministry of Munitions from May 1915 to overhaul industrial production?",
+            "answer": "David Lloyd George",
+            "explanation": "David Lloyd George took control of British heavy industry as Minister of Munitions, creating national projectile factories."
+          },
+          {
             "stage": 3,
             "question": "Which legislation introduced compulsory military conscription for British men for the first time in modern history in January 1916?",
             "answer": "The Military Service Act",
@@ -6350,27 +6425,24 @@
           },
           {
             "stage": 2,
-            "question": "Which minister headed the newly created Ministry of Munitions from May 1915 to overhaul industrial production?",
-            "answer": "David Lloyd George",
-            "explanation": "David Lloyd George took control of British heavy industry as Minister of Munitions, creating national projectile factories."
+            "tier": "schema",
+            "question": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
+            "answer": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+            "explanation": "Newspaper outrage over rationed shells toppled single-party Liberal rule and brought direct state control of munitions manufacturing under Lloyd George."
           },
           {
             "stage": 3,
-            "question": "Approximately how many British men registered as Conscientious Objectors during the First World War?",
-            "answer": "Approximately 16,000",
-            "explanation": "Around 16,000 men claimed moral, religious, or political exemption from combat under the conscience clause."
+            "tier": "schema",
+            "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
+            "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
           },
           {
             "stage": 4,
-            "question": "Which 1917 London munitions factory explosion killed 73 people and injured over 400 workers?",
-            "answer": "The Silvertown explosion",
-            "explanation": "The Silvertown explosion in East London on 19 January 1917 destroyed surrounding residential streets and killed 73 people."
-          },
-          {
-            "stage": 5,
-            "question": "Down to how many weeks of wheat flour reserves did Britain fall at the height of the 1917 U-boat campaign?",
-            "answer": "Barely six weeks of food reserves",
-            "explanation": "Heavy merchant shipping losses in spring 1917 left island Britain with barely six weeks of wheat flour reserves."
+            "tier": "schema",
+            "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
+            "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
           }
         ]
       },
@@ -6794,17 +6866,22 @@
         },
         {
           "stage": 2,
-          "question": "What new international organisation did US President Woodrow Wilson champion to guarantee collective global peace?",
-          "q": "What new international organisation did US President Woodrow Wilson champion to guarantee collective global peace?",
-          "options": [
-            "The Triple Entente",
-            "The Zollverein",
-            "The United Nations Security Council",
-            "A League of Nations"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "A League of Nations",
-          "a": "A League of Nations",
-          "explanation": "Central to Wilson's Fourteen Points was establishing a League of Nations to settle future disputes peacefully."
+          "tier": "schema",
+          "question": "Why did the Big Three clash sharply over Germany’s future at the 1919 Paris Peace Conference?",
+          "q": "Why did the Big Three clash sharply over Germany’s future at the 1919 Paris Peace Conference?",
+          "options": [
+            "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
+            "Britain demanded total German dismemberment while France backed gentle reconciliation",
+            "America insisted on seizing German colonies while Britain rejected global peace leagues",
+            "All three leaders agreed secretly to restore the Kaiser inside a smaller republic"
+          ],
+          "answer": "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
+          "a": "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
+          "explanation": "Twice-invaded France sought permanent security and reparations, whereas Britain wanted economic recovery and Wilson pushed idealistic peace principles."
         },
         {
           "stage": 2,
@@ -6892,17 +6969,22 @@
         },
         {
           "stage": 4,
-          "question": "What famous historical phrase did John Maynard Keynes use to condemn Versailles as an economically destructive settlement?",
-          "q": "What famous historical phrase did John Maynard Keynes use to condemn Versailles as an economically destructive settlement?",
-          "options": [
-            "A Carthaginian peace",
-            "A Splendid Isolation",
-            "A Middle Way",
-            "A Phoney Peace"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "A Carthaginian peace",
-          "a": "A Carthaginian peace",
-          "explanation": "Comparing Versailles to Rome's total destruction of ancient Carthage, Keynes warned a \"Carthaginian peace\" would ruin Europe."
+          "tier": "schema",
+          "question": "Why did a resigning British peace delegate warn in 1919 that crushing terms would endanger future peace?",
+          "q": "Why did a resigning British peace delegate warn in 1919 that crushing terms would endanger future peace?",
+          "options": [
+            "Impoverishing German workers would wreck European trade and breed extremism across Europe",
+            "Capping the German army at 100,000 troops would encourage instant French invasion",
+            "Returning overseas colonies would let Weimar factories undercut British naval steel",
+            "Rejecting American loans would force European banks to close within twenty months"
+          ],
+          "answer": "Impoverishing German workers would wreck European trade and breed extremism across Europe",
+          "a": "Impoverishing German workers would wreck European trade and breed extremism across Europe",
+          "explanation": "Keynes argued that ruining Germany's economy would collapse wider European trade and radicalise desperate populations across central Europe."
         },
         {
           "stage": 4,
@@ -6948,17 +7030,22 @@
         },
         {
           "stage": 5,
-          "question": "How did French Marshal Ferdinand Foch famously describe the Treaty of Versailles in 1919?",
-          "q": "How did French Marshal Ferdinand Foch famously describe the Treaty of Versailles in 1919?",
-          "options": [
-            "An armistice for twenty years",
-            "A permanent triumph of law",
-            "A fair partnership for Europe",
-            "An unbreakable fifty-year shield"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "An armistice for twenty years",
-          "a": "An armistice for twenty years",
-          "explanation": "Doubting the treaty’s security guarantees, Marshal Foch warned in 1919 that Versailles was not peace but an armistice for twenty years."
+          "tier": "schema",
+          "question": "Why did the Treaty of Versailles leave both defeated Germany and victorious allies deeply uneasy in 1919?",
+          "q": "Why did the Treaty of Versailles leave both defeated Germany and victorious allies deeply uneasy in 1919?",
+          "options": [
+            "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
+            "German sailors mutinied again at Kiel and forced Marshal Foch to rewrite clauses",
+            "Lloyd George joined Berlin protesters outside the Reichstag to cancel war guilt",
+            "Britain and France immediately disarmed their own armies to satisfy Wilson’s Senate"
+          ],
+          "answer": "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
+          "a": "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
+          "explanation": "Germans united in fury at an imposed Diktat, while US rejection of the settlement and French fears of too soft a peace left Europe fragile."
         },
         {
           "stage": 5,

@@ -992,17 +992,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which phrase is used in the updated Edexcel specification for Indigenous nations of the grasslands?",
-          "q": "Which phrase is used in the updated Edexcel specification for Indigenous nations of the grasslands?",
-          "options": [
-            "Indigenous peoples of the Plains",
-            "Eastern woodland colonists",
-            "Pacific coastal settlers",
-            "Federal homesteaders"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Indigenous peoples of the Plains",
-          "a": "Indigenous peoples of the Plains",
-          "explanation": "The official specification uses Indigenous peoples of the Plains (formerly termed Plains Indians on older papers)."
+          "tier": "schema",
+          "question": "How did flexible band structure and sacred land beliefs shape resistance to US treaties?",
+          "q": "How did flexible band structure and sacred land beliefs shape resistance to US treaties?",
+          "options": [
+            "No single chief could force bands to obey treaties when soil was sacred",
+            "Hereditary emperors commanded every warrior society to sign federal treaties peacefully",
+            "Sacred plains soil was leased to eastern ranchers for annual cash payments",
+            "Every band voted by majority ballot to hand over hunting grounds permanently"
+          ],
+          "answer": "No single chief could force bands to obey treaties when soil was sacred",
+          "a": "No single chief could force bands to obey treaties when soil was sacred",
+          "explanation": "Because consensus chiefs could not bind independent families and Mother Earth could not be sold, white treaties collapsed rapidly."
         },
         {
           "stage": 2,
@@ -1048,17 +1053,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What did Plains families burn for fuel on treeless grasslands?",
-          "q": "What did Plains families burn for fuel on treeless grasslands?",
-          "options": [
-            "Dried dung",
-            "Anthracite coal",
-            "Pine railway sleepers",
-            "Whale oil"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Dried dung",
-          "a": "Dried dung",
-          "explanation": "With scarce timber on the open Plains, dried buffalo dung burned cleanly for cooking and warmth."
+          "tier": "schema",
+          "question": "How did Plains reliance on migrating herds require rapid, portable camp life?",
+          "q": "How did Plains reliance on migrating herds require rapid, portable camp life?",
+          "options": [
+            "Tanned hides covered dismantled tipis while lashed poles hauled camp possessions",
+            "Permanent timber cabins stored dried meat beside fenced river fields",
+            "Wooden wagons pulled iron ploughs behind herds along paved mountain roads",
+            "Stone storehouses sheltered elders while hunters walked without horses all summer"
+          ],
+          "answer": "Tanned hides covered dismantled tipis while lashed poles hauled camp possessions",
+          "a": "Tanned hides covered dismantled tipis while lashed poles hauled camp possessions",
+          "explanation": "Following migrating buffalo year-round required lightweight tipis dismantled in ten minutes and A-frame poles lashed to swift horses."
         },
         {
           "stage": 3,
@@ -1216,17 +1226,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Why did Plains warriors sometimes scalp a slain enemy?",
-          "q": "Why did Plains warriors sometimes scalp a slain enemy?",
-          "options": [
-            "To prevent a slain foe fighting in the afterlife",
-            "To claim federal cash bounties at Fort Laramie",
-            "To trade scalps for railroad tickets",
-            "To mark the borders of private farms"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "To prevent a slain foe fighting in the afterlife",
-          "a": "To prevent a slain foe fighting in the afterlife",
-          "explanation": "Plains spiritual belief held that scalping stopped a dead enemy from confronting the warrior again in the spirit world."
+          "tier": "schema",
+          "question": "Why did spiritual kinship with nature clash with white settler ideas of farming and war?",
+          "q": "Why did spiritual kinship with nature clash with white settler ideas of farming and war?",
+          "options": [
+            "Sacred land excluded private ownership while raids prioritised preserving warrior lives",
+            "Plains nations enclosed fertile valleys with fences to wage total winter wars",
+            "Chiefs sold sacred mountains for rifles so bands could conquer rival capitals",
+            "Warriors fought bloody pitched battles to annex eastern timberlands permanently"
+          ],
+          "answer": "Sacred land excluded private ownership while raids prioritised preserving warrior lives",
+          "a": "Sacred land excluded private ownership while raids prioritised preserving warrior lives",
+          "explanation": "Plains spirituality forbade ploughing or fencing sacred earth, while small-scale raiding prized escaping unharmed rather than mass slaughter."
         }
       ],
       "exam_practice": {
@@ -2195,10 +2210,22 @@ export default {
             "explanation": "Small bands of thirty to fifty families could move swiftly and feed everyone on the Great Plains."
           },
           {
+            "stage": 1,
+            "question": "On what qualities did Plains bands choose their chiefs?",
+            "answer": "Wisdom, generosity, and spiritual power",
+            "explanation": "Plains chiefs earned authority through wisdom, generosity, and spiritual power rather than hereditary rule."
+          },
+          {
             "stage": 2,
             "question": "What Lakota word named the buffalo herds on which Plains survival depended?",
             "answer": "Tatanka",
             "explanation": "The Lakota called the buffalo Tatanka and relied on migrating herds for food, shelter, and tools."
+          },
+          {
+            "stage": 2,
+            "question": "Which single part of a hunted buffalo was left behind on the prairie for spiritual renewal?",
+            "answer": "The heart",
+            "explanation": "Leaving the heart on the plain honoured the buffalo spirit and expressed gratitude so the herd would renew."
           },
           {
             "stage": 3,
@@ -2220,33 +2247,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "On what qualities did Plains bands choose their chiefs?",
-            "answer": "Wisdom, generosity, and spiritual power",
-            "explanation": "Plains chiefs earned authority through wisdom, generosity, and spiritual power rather than hereditary rule."
+            "tier": "schema",
+            "question": "How did flexible band structure and sacred land beliefs shape resistance to US treaties?",
+            "answer": "No single chief could force bands to obey treaties when soil was sacred",
+            "explanation": "Because consensus chiefs could not bind independent families and Mother Earth could not be sold, white treaties collapsed rapidly."
           },
           {
             "stage": 2,
-            "question": "Which single part of a hunted buffalo was left behind on the prairie for spiritual renewal?",
-            "answer": "The heart",
-            "explanation": "Leaving the heart on the plain honoured the buffalo spirit and expressed gratitude so the herd would renew."
-          },
-          {
-            "stage": 3,
-            "question": "Why did the conical shape of the tipi suit the Great Plains climate so well?",
-            "answer": "Its circular shape deflected fierce prairie gales",
-            "explanation": "The cone resisted fierce Plains winds while smoke flaps and pinned skirts adjusted to summer heat and winter cold."
-          },
-          {
-            "stage": 4,
-            "question": "How did young Plains people seek personal guidance from a guardian spirit?",
-            "answer": "Fasting alone on a vision quest",
-            "explanation": "Young people undertook a solitary vision quest to receive spiritual guidance."
+            "tier": "schema",
+            "question": "How did Plains reliance on migrating herds require rapid, portable camp life?",
+            "answer": "Tanned hides covered dismantled tipis while lashed poles hauled camp possessions",
+            "explanation": "Following migrating buffalo year-round required lightweight tipis dismantled in ten minutes and A-frame poles lashed to swift horses."
           },
           {
             "stage": 5,
-            "question": "What was the highest battlefield honour for a Plains warrior?",
-            "answer": "Counting coup",
-            "explanation": "Touching a live armed enemy with a wooden coup stick or bare hand and riding away unharmed won supreme honour."
+            "tier": "schema",
+            "question": "Why did spiritual kinship with nature clash with white settler ideas of farming and war?",
+            "answer": "Sacred land excluded private ownership while raids prioritised preserving warrior lives",
+            "explanation": "Plains spirituality forbade ploughing or fencing sacred earth, while small-scale raiding prized escaping unharmed rather than mass slaughter."
           }
         ]
       },
@@ -2393,17 +2411,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Where in Nebraska did Brigham Young prepare and drill Mormon wagon companies over winter 1846–47?",
-          "q": "Where in Nebraska did Brigham Young prepare and drill Mormon wagon companies over winter 1846–47?",
-          "options": [
-            "Winter Quarters",
-            "Fort Laramie",
-            "Sutter’s Mill",
-            "Fort Bridger"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Winter Quarters",
-          "a": "Winter Quarters",
-          "explanation": "At Winter Quarters in Nebraska, Young organised captains of ten, fifty, and a hundred with strict camp rules."
+          "tier": "schema",
+          "question": "Why did disciplined wagon organisation prevent the disaster that struck late-leaving overland parties?",
+          "q": "Why did disciplined wagon organisation prevent the disaster that struck late-leaving overland parties?",
+          "options": [
+            "Strict captains drilled rest stops while pioneer crews built ferries and logged water",
+            "Railroads carried every migrant wagon across desert flats before winter snow fell",
+            "Unverified shortcuts saved a full month and avoided crossing steep mountain passes",
+            "Federal army troops escorted every family wagon directly into Oregon farming valleys"
+          ],
+          "answer": "Strict captains drilled rest stops while pioneer crews built ferries and logged water",
+          "a": "Strict captains drilled rest stops while pioneer crews built ferries and logged water",
+          "explanation": "Meticulous planning under captains of ten, fifty, and a hundred prevented fatal delays like the Donner Party shortcut."
         },
         {
           "stage": 3,
@@ -2421,17 +2444,21 @@ export default {
         },
         {
           "stage": 4,
-          "question": "How did Brigham Young overcome low rainfall to make farming work in the Salt Lake Valley?",
-          "q": "How did Brigham Young overcome low rainfall to make farming work in the Salt Lake Valley?",
-          "options": [
-            "Communal irrigation ditches from mountain streams",
-            "Deep steam-powered artesian wells drilled in sand",
-            "Importing winter grain wagons overland from Oregon",
-            "Planting rice paddies along shallow salt lake mud"
+          "stages": [
+            4
           ],
-          "answer": "Communal irrigation ditches from mountain streams",
-          "a": "Communal irrigation ditches from mountain streams",
-          "explanation": "Young abolished private water monopolies and organised communal irrigation ditches across Salt Lake farms."
+          "tier": "schema",
+          "question": "How did communal religious planning overcome arid soil in the Great Salt Lake Valley?",
+          "q": "How did communal religious planning overcome arid soil in the Great Salt Lake Valley?",
+          "options": [
+            "Abolishing private water rights funded shared irrigation ditches and sized farm plots",
+            "Buying cheap cast-iron ploughs allowed single families to dig deep prairie wells",
+            "Gold strikes paid eastern merchants to ship fresh fruit across Rocky Mountain passes",
+            "Free federal homestead grants turned dry desert flats into lush cotton plantations"
+          ],
+          "answer": "Abolishing private water rights funded shared irrigation ditches and sized farm plots",
+          "a": "Abolishing private water rights funded shared irrigation ditches and sized farm plots",
+          "explanation": "Church control replaced private water monopolies with communal irrigation canals from mountain streams and plots allocated by family size."
         },
         {
           "stage": 4,
@@ -2519,17 +2546,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "How did white wagon migrants treat the Great Plains before 1862?",
-          "q": "How did white wagon migrants treat the Great Plains before 1862?",
-          "options": [
-            "Merely as a corridor to cross rather than a homeland",
-            "As America’s richest black-soil cotton plantation belt",
-            "As a densely populated industrial mill and factory zone",
-            "As fenced pedigree cattle ranches supplying eastern ports"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Merely as a corridor to cross rather than a homeland",
-          "a": "Merely as a corridor to cross rather than a homeland",
-          "explanation": "Environmental barriers meant pre-1862 pioneers crossed the Plains toward Oregon, California, or Utah rather than farming them."
+          "tier": "schema",
+          "question": "Why did mid-century migrants cross the Great Plains toward Pacific valleys instead of settling there?",
+          "q": "Why did mid-century migrants cross the Great Plains toward Pacific valleys instead of settling there?",
+          "options": [
+            "Low rainfall, scarce timber, and tough prairie sod defeated early eastern ploughs",
+            "Hostile eastern banks banned settlers from claiming any public land in Kansas",
+            "Dense mountain forests blocked wooden wagons from reaching open Nebraska grasslands",
+            "Frequent winter hurricanes flooded prairie valleys and destroyed stone farmhouses"
+          ],
+          "answer": "Low rainfall, scarce timber, and tough prairie sod defeated early eastern ploughs",
+          "a": "Low rainfall, scarce timber, and tough prairie sod defeated early eastern ploughs",
+          "explanation": "Without railroads, steel ploughs, or barbed wire, pioneers treated the dry, treeless Plains as a harsh corridor toward Oregon and California."
         }
       ],
       "exam_practice": {
@@ -3566,34 +3598,16 @@ export default {
             "explanation": "Eastern bank collapses and unemployment following the 1837 financial crash pushed families westward."
           },
           {
-            "stage": 2,
-            "question": "From which Missouri town did most Oregon and California wagon trains depart in spring?",
-            "answer": "Independence, Missouri",
-            "explanation": "Migrants gathered at Independence, Missouri in April so oxen had grass while beating winter mountain snows."
-          },
-          {
-            "stage": 3,
-            "question": "Where was Mormon founder Joseph Smith murdered by an Illinois mob in 1844?",
-            "answer": "Nauvoo",
-            "explanation": "Hostility toward Mormon communal practices and polygamy culminated in Joseph Smith’s murder at Nauvoo in 1844."
-          },
-          {
-            "stage": 4,
-            "question": "How did Brigham Young overcome low rainfall to make farming work in the Salt Lake Valley?",
-            "answer": "Communal irrigation ditches from mountain streams",
-            "explanation": "Young abolished private water monopolies and organised communal irrigation ditches across Salt Lake farms."
-          },
-          {
-            "stage": 5,
-            "question": "Why was building houses and fences so difficult for early white settlers on the open Great Plains?",
-            "answer": "Shortage of timber",
-            "explanation": "The treeless Great Plains lacked timber for cabins, livestock fences, and cooking fuel."
-          },
-          {
             "stage": 1,
             "question": "Which wide Rocky Mountain gap allowed wheeled wagons to use the Oregon Trail from 1836?",
             "answer": "South Pass",
             "explanation": "Mountain men mapped South Pass through the Rockies, making wheeled wagon crossings possible from 1836."
+          },
+          {
+            "stage": 2,
+            "question": "From which Missouri town did most Oregon and California wagon trains depart in spring?",
+            "answer": "Independence, Missouri",
+            "explanation": "Migrants gathered at Independence, Missouri in April so oxen had grass while beating winter mountain snows."
           },
           {
             "stage": 2,
@@ -3603,21 +3617,42 @@ export default {
           },
           {
             "stage": 3,
+            "question": "Where was Mormon founder Joseph Smith murdered by an Illinois mob in 1844?",
+            "answer": "Nauvoo",
+            "explanation": "Hostility toward Mormon communal practices and polygamy culminated in Joseph Smith’s murder at Nauvoo in 1844."
+          },
+          {
+            "stage": 3,
             "question": "Who succeeded Joseph Smith and organised the 1846–47 Mormon trek to the Great Salt Lake Valley?",
             "answer": "Brigham Young",
             "explanation": "Brigham Young chose the Great Salt Lake Valley outside US control and drilled disciplined wagon companies."
           },
           {
+            "stage": 5,
+            "question": "Why was building houses and fences so difficult for early white settlers on the open Great Plains?",
+            "answer": "Shortage of timber",
+            "explanation": "The treeless Great Plains lacked timber for cabins, livestock fences, and cooking fuel."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did disciplined wagon organisation prevent the disaster that struck late-leaving overland parties?",
+            "answer": "Strict captains drilled rest stops while pioneer crews built ferries and logged water",
+            "explanation": "Meticulous planning under captains of ten, fifty, and a hundred prevented fatal delays like the Donner Party shortcut."
+          },
+          {
             "stage": 4,
-            "question": "Which Mormon fund helped poor European converts afford travel to Utah?",
-            "answer": "Perpetual Emigrating Fund",
-            "explanation": "The Perpetual Emigrating Fund loaned passage money to thousands of poor converts migrating to Utah."
+            "tier": "schema",
+            "question": "How did communal religious planning overcome arid soil in the Great Salt Lake Valley?",
+            "answer": "Abolishing private water rights funded shared irrigation ditches and sized farm plots",
+            "explanation": "Church control replaced private water monopolies with communal irrigation canals from mountain streams and plots allocated by family size."
           },
           {
             "stage": 5,
-            "question": "Why did eastern cast-iron ploughs repeatedly break on the Great Plains?",
-            "answer": "Tough, tangled prairie sod roots",
-            "explanation": "Thick, matted prairie sod roots snapped fragile eastern cast-iron ploughshares."
+            "tier": "schema",
+            "question": "Why did mid-century migrants cross the Great Plains toward Pacific valleys instead of settling there?",
+            "answer": "Low rainfall, scarce timber, and tough prairie sod defeated early eastern ploughs",
+            "explanation": "Without railroads, steel ploughs, or barbed wire, pioneers treated the dry, treeless Plains as a harsh corridor toward Oregon and California."
           }
         ]
       },
@@ -3778,17 +3813,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Why did miners’ courts rely on banishment, whipping, or hanging rather than prison terms?",
-          "q": "Why did miners’ courts rely on banishment, whipping, or hanging rather than prison terms?",
-          "options": [
-            "No prisons to house convicts",
-            "Federal law required hanging for all offences",
-            "Juries were paid per execution",
-            "Judges refused to fine miners"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "No prisons to house convicts",
-          "a": "No prisons to house convicts",
-          "explanation": "Without jails or salaried guards, camps used instant physical punishments, banishment, or hanging."
+          "tier": "schema",
+          "question": "Why did isolated mining camps turn to harsh, improvised trials instead of waiting for federal courts?",
+          "q": "Why did isolated mining camps turn to harsh, improvised trials instead of waiting for federal courts?",
+          "options": [
+            "Slow horseback circuit judges and zero prisons drove swift banishment or hanging",
+            "Federal marshals banned county sheriffs from arresting thieves inside distant gold camps",
+            "State legislatures ordered miners to settle every claim dispute with pistol duels",
+            "Express companies paid camp judges to hang all suspects without holding trials"
+          ],
+          "answer": "Slow horseback circuit judges and zero prisons drove swift banishment or hanging",
+          "a": "Slow horseback circuit judges and zero prisons drove swift banishment or hanging",
+          "explanation": "Because circuit judges arrived months late over slow mountain trails and camps lacked jails, miners used rapid physical punishments."
         },
         {
           "stage": 4,
@@ -3876,31 +3916,41 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which groups suffered disproportionate lynching from prejudiced miners’ courts and vigilantes?",
-          "q": "Which groups suffered disproportionate lynching from prejudiced miners’ courts and vigilantes?",
-          "options": [
-            "Mexican and Chinese residents",
-            "Wealthy San Francisco merchants",
-            "Federal circuit judges",
-            "Wells Fargo directors"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Mexican and Chinese residents",
-          "a": "Mexican and Chinese residents",
-          "explanation": "Racial prejudice meant Mexican, Chinese, and Indigenous suspects were frequently lynched on thin evidence."
+          "tier": "schema",
+          "question": "How did merchant vigilance committees curb urban gangs while weakening frontier justice?",
+          "q": "How did merchant vigilance committees curb urban gangs while weakening frontier justice?",
+          "options": [
+            "Armed volunteers hanged and expelled criminals yet trampled constitutional rights to fair trials",
+            "Wealthy merchants paid bribed judges to release ex-convict gangs back onto docks",
+            "State militia replaced city police while banning telegraph links across mining counties",
+            "Merchant courts imprisoned hundreds of suspects inside stone federal penitentiaries for years"
+          ],
+          "answer": "Armed volunteers hanged and expelled criminals yet trampled constitutional rights to fair trials",
+          "a": "Armed volunteers hanged and expelled criminals yet trampled constitutional rights to fair trials",
+          "explanation": "Vigilance committees broke notorious gangs like the Sydney Ducks yet acted outside formal courts and fuelled prejudiced lynchings."
         },
         {
           "stage": 5,
-          "question": "What could governors and US Marshals wire instantly after October 1861?",
-          "q": "What could governors and US Marshals wire instantly after October 1861?",
-          "options": [
-            "Wanted descriptions",
-            "Railroad freight trains",
-            "Gold mining claims",
-            "Federal prison guards"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Wanted descriptions",
-          "a": "Wanted descriptions",
-          "explanation": "Completion of the transcontinental telegraph in October 1861 allowed authorities to wire wanted descriptions instantly."
+          "tier": "schema",
+          "question": "How did changing boomtown populations help reduce reliance on private vigilante violence by 1861?",
+          "q": "How did changing boomtown populations help reduce reliance on private vigilante violence by 1861?",
+          "options": [
+            "Growing family towns and instant wire alerts strengthened demand for lawful courts",
+            "Closing all saloons ended gold panning and forced young prospectors back east",
+            "Hiring thousands of federal marshals eliminated every county sheriff across California",
+            "Banning express stagecoaches stopped road agents from robbing isolated mountain trails"
+          ],
+          "answer": "Growing family towns and instant wire alerts strengthened demand for lawful courts",
+          "a": "Growing family towns and instant wire alerts strengthened demand for lawful courts",
+          "explanation": "Settled families, churches, and schools demanded formal courts while instant telegraph alerts cut the isolation that bred vigilantes."
         }
       ],
       "exam_practice": {
@@ -4889,6 +4939,12 @@ export default {
             "explanation": "Claim jumping erupted when surface pan-gold dwindled and armed men seized productive creek claims."
           },
           {
+            "stage": 1,
+            "question": "Where did cheap whisky, card cheats, and pistol arguments turn mining camp disputes into shootings?",
+            "answer": "Saloons",
+            "explanation": "Male-dominated mining camps packed into saloons and gambling halls where every miner carried weapons."
+          },
+          {
             "stage": 2,
             "question": "How many US Marshals and federal judges did the President appoint for an entire western territory?",
             "answer": "Three federal judges and one US Marshal",
@@ -4913,12 +4969,6 @@ export default {
             "explanation": "The October 1861 transcontinental telegraph connected eastern and western authorities almost instantaneously."
           },
           {
-            "stage": 1,
-            "question": "Where did cheap whisky, card cheats, and pistol arguments turn mining camp disputes into shootings?",
-            "answer": "Saloons",
-            "explanation": "Male-dominated mining camps packed into saloons and gambling halls where every miner carried weapons."
-          },
-          {
             "stage": 2,
             "question": "Why were county sheriffs often ineffective at pursuing dangerous frontier gangs?",
             "answer": "Poorly paid, often earning fees by collecting taxes",
@@ -4926,21 +4976,24 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Which express company hired shotgun guards to protect Concord stagecoaches in the West?",
-            "answer": "Wells Fargo",
-            "explanation": "Wells Fargo & Company operated Concord stagecoaches guarded by armed express messengers."
-          },
-          {
-            "stage": 4,
-            "question": "Which gang of Australian ex-convicts was blamed for San Francisco arson and robbery in 1849–51?",
-            "answer": "Sydney Ducks",
-            "explanation": "The Sydney Ducks committed dockside robberies and arson while corrupt courts failed to convict them."
+            "tier": "schema",
+            "question": "Why did isolated mining camps turn to harsh, improvised trials instead of waiting for federal courts?",
+            "answer": "Slow horseback circuit judges and zero prisons drove swift banishment or hanging",
+            "explanation": "Because circuit judges arrived months late over slow mountain trails and camps lacked jails, miners used rapid physical punishments."
           },
           {
             "stage": 5,
-            "question": "What fundamental constitutional right did vigilante hangings deny accused suspects?",
-            "answer": "Due process",
-            "explanation": "Acting as judge, jury, and executioner, vigilance committees denied suspects legal due process and appeal."
+            "tier": "schema",
+            "question": "How did merchant vigilance committees curb urban gangs while weakening frontier justice?",
+            "answer": "Armed volunteers hanged and expelled criminals yet trampled constitutional rights to fair trials",
+            "explanation": "Vigilance committees broke notorious gangs like the Sydney Ducks yet acted outside formal courts and fuelled prejudiced lynchings."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did changing boomtown populations help reduce reliance on private vigilante violence by 1861?",
+            "answer": "Growing family towns and instant wire alerts strengthened demand for lawful courts",
+            "explanation": "Settled families, churches, and schools demanded formal courts while instant telegraph alerts cut the isolation that bred vigilantes."
           }
         ]
       },
@@ -4989,17 +5042,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What did Washington encourage migrants to do across the Great Plains by 1848?",
-          "q": "What did Washington encourage migrants to do across the Great Plains by 1848?",
-          "options": [
-            "Cross right through the Great Plains",
-            "Stay east of the Mississippi River",
-            "Sail only around Cape Horn",
-            "Hand California back to Mexico"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Cross right through the Great Plains",
-          "a": "Cross right through the Great Plains",
-          "explanation": "Instead of keeping white citizens out of Indian Country, Washington encouraged migrants to cross right through the Great Plains."
+          "tier": "schema",
+          "question": "How did territorial expansion between 1846 and 1848 destroy the Permanent Indian Frontier?",
+          "q": "How did territorial expansion between 1846 and 1848 destroy the Permanent Indian Frontier?",
+          "options": [
+            "Acquiring Pacific lands pushed migrant trails straight through Plains hunting grounds",
+            "Selling Texas to Britain forced eastern farmers to retreat behind the 95th meridian",
+            "US Army dragoons abandoned western forts and banned overland wagon trains completely",
+            "Plains nations signed treaties inviting thousands of gold miners across river valleys"
+          ],
+          "answer": "Acquiring Pacific lands pushed migrant trails straight through Plains hunting grounds",
+          "a": "Acquiring Pacific lands pushed migrant trails straight through Plains hunting grounds",
+          "explanation": "Gaining Oregon, Texas, and California placed US citizens on both sides of the Plains, turning protected Indian Country into a transit corridor."
         },
         {
           "stage": 2,
@@ -5045,17 +5103,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What did migrants demand from Washington as resource competition increased along the trails?",
-          "q": "What did migrants demand from Washington as resource competition increased along the trails?",
-          "options": [
-            "US Army protection",
-            "Abolition of the Oregon Trail",
-            "Free steamship tickets",
-            "Transfer of Fort Laramie to Britain"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "US Army protection",
-          "a": "US Army protection",
-          "explanation": "Frightened migrants lobbied Washington to station troops and negotiate safe-passage treaties."
+          "tier": "schema",
+          "question": "Why did rising overland wagon traffic drive Washington from border separation toward reservations in 1851?",
+          "q": "Why did rising overland wagon traffic drive Washington from border separation toward reservations in 1851?",
+          "options": [
+            "Split herds, stripped river grass, and shrinking hunting grounds triggered migrant calls for protection",
+            "Wagon trains built permanent fenced towns along every tributary of the Platte River",
+            "Plains warriors launched coordinated artillery sieges against eastern cities in Missouri",
+            "Congress feared European empires would annex unmapped prairie land without farm colonies"
+          ],
+          "answer": "Split herds, stripped river grass, and shrinking hunting grounds triggered migrant calls for protection",
+          "a": "Split herds, stripped river grass, and shrinking hunting grounds triggered migrant calls for protection",
+          "explanation": "Environmental damage and deadly camp outbreaks along trails stoked clashes, leading officials to confine bands onto mapped reservations."
         },
         {
           "stage": 3,
@@ -5185,17 +5248,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Why did insisting on one supreme \"head chief\" per nation undermine the 1851 treaty?",
-          "q": "Why did insisting on one supreme \"head chief\" per nation undermine the 1851 treaty?",
-          "options": [
-            "Consensus bands and independent warrior societies never obeyed a single ruler",
-            "Plains nations elected a new supreme war president every winter solstice",
-            "Only hereditary medicine men held legal power to sign federal land treaties",
-            "Recognised tribal chiefs lived permanently near government offices in Washington"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Consensus bands and independent warrior societies never obeyed a single ruler",
-          "a": "Consensus bands and independent warrior societies never obeyed a single ruler",
-          "explanation": "Conquering Bear and other appointed head chiefs had no authority to force warrior societies to stop raiding."
+          "tier": "schema",
+          "question": "Why did the 1851 Fort Laramie Treaty fail to protect Plains homelands from conflict?",
+          "q": "Why did the 1851 Fort Laramie Treaty fail to protect Plains homelands from conflict?",
+          "options": [
+            "Senate annuity cuts, single-chief misunderstandings, and gold rushes broke mapped treaty boundaries",
+            "Plains councils sold all hunting grounds voluntarily to buy steamboats and brick schools",
+            "US Army forts closed immediately after 1851 and banned settlers from crossing Colorado",
+            "Native nations unified under one supreme emperor who cancelled every eastern bargain"
+          ],
+          "answer": "Senate annuity cuts, single-chief misunderstandings, and gold rushes broke mapped treaty boundaries",
+          "a": "Senate annuity cuts, single-chief misunderstandings, and gold rushes broke mapped treaty boundaries",
+          "explanation": "Poor translation, ignoring consensus politics, unilateral Senate cuts, and the Pike’s Peak rush fatally undermined the 1851 bargain."
         },
         {
           "stage": 5,
@@ -6306,6 +6374,12 @@ export default {
             "explanation": "The 1834 Indian Trade and Intercourse Act drew a Permanent Indian Frontier along the 95th meridian."
           },
           {
+            "stage": 1,
+            "question": "Which Pacific territory did the United States gain by treaty with Britain in 1846?",
+            "answer": "Oregon Territory",
+            "explanation": "Winning Oregon Territory in 1846 placed American land on the far western side of the Great Plains."
+          },
+          {
             "stage": 2,
             "question": "Along which vital river corridor did Forty-Niner oxen strip grass and scarce winter cottonwood trees?",
             "answer": "Platte River",
@@ -6330,34 +6404,31 @@ export default {
             "explanation": "Drafted solely in English and poorly translated across several languages, its clauses were widely misunderstood."
           },
           {
-            "stage": 1,
-            "question": "Which Pacific territory did the United States gain by treaty with Britain in 1846?",
-            "answer": "Oregon Territory",
-            "explanation": "Winning Oregon Territory in 1846 placed American land on the far western side of the Great Plains."
-          },
-          {
             "stage": 2,
             "question": "How did noisy overland wagon columns disrupt the buffalo on which Plains bands relied?",
             "answer": "Split the migrating buffalo into northern and southern herds",
             "explanation": "Endless trail traffic divided the herds and scared game away from traditional hunting routes."
           },
           {
-            "stage": 3,
-            "question": "In which two regions did the 1851 Indian Appropriations Act fund early reservations?",
-            "answer": "Indian Territory (modern Oklahoma) and Minnesota",
-            "explanation": "The February 1851 Act targeted displaced nations in Indian Territory (Oklahoma) and Minnesota."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did territorial expansion between 1846 and 1848 destroy the Permanent Indian Frontier?",
+            "answer": "Acquiring Pacific lands pushed migrant trails straight through Plains hunting grounds",
+            "explanation": "Gaining Oregon, Texas, and California placed US citizens on both sides of the Plains, turning protected Indian Country into a transit corridor."
           },
           {
-            "stage": 4,
-            "question": "What facilities did Plains nations allow Washington to build under the first Fort Laramie Treaty (1851)?",
-            "answer": "Roads and army forts",
-            "explanation": "Indigenous signatories agreed to safe migrant passage plus roads and military forts along the trails."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did rising overland wagon traffic drive Washington from border separation toward reservations in 1851?",
+            "answer": "Split herds, stripped river grass, and shrinking hunting grounds triggered migrant calls for protection",
+            "explanation": "Environmental damage and deadly camp outbreaks along trails stoked clashes, leading officials to confine bands onto mapped reservations."
           },
           {
             "stage": 5,
-            "question": "Why did insisting on one supreme \"head chief\" per nation undermine the 1851 treaty?",
-            "answer": "Consensus bands and independent warrior societies never obeyed a single ruler",
-            "explanation": "Conquering Bear and other appointed head chiefs had no authority to force warrior societies to stop raiding."
+            "tier": "schema",
+            "question": "Why did the 1851 Fort Laramie Treaty fail to protect Plains homelands from conflict?",
+            "answer": "Senate annuity cuts, single-chief misunderstandings, and gold rushes broke mapped treaty boundaries",
+            "explanation": "Poor translation, ignoring consensus politics, unilateral Senate cuts, and the Pike’s Peak rush fatally undermined the 1851 bargain."
           }
         ]
       },
@@ -6378,17 +6449,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How many Chinese workers blasted tunnels through the Sierra Nevada for the Central Pacific?",
-          "q": "How many Chinese workers blasted tunnels through the Sierra Nevada for the Central Pacific?",
-          "options": [
-            "Up to 12,000 Chinese workers",
-            "Around 500 Chinese workers",
-            "Zero immigrant workers",
-            "50,000 Mexican vaqueros"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Up to 12,000 Chinese workers",
-          "a": "Up to 12,000 Chinese workers",
-          "explanation": "Up to 12,000 Chinese labourers blasted dangerous Sierra Nevada tunnels using nitroglycerine."
+          "tier": "schema",
+          "question": "How did federal railroad charters accelerate white settlement across the Great Plains after 1862?",
+          "q": "How did federal railroad charters accelerate white settlement across the Great Plains after 1862?",
+          "options": [
+            "Loans and chequerboard land grants let companies sell cheap farms beside stations",
+            "Free passenger tickets forced eastern factory workers to farm rocky Utah mountains",
+            "Congress banned private land sales so only federal marshals owned prairie tracks",
+            "Railway crews built free timber cabins for every migrant arriving from Europe"
+          ],
+          "answer": "Loans and chequerboard land grants let companies sell cheap farms beside stations",
+          "a": "Loans and chequerboard land grants let companies sell cheap farms beside stations",
+          "explanation": "Massive federal land grants let railroad bureaus market credit, seed corn, and swift rail access to fertile plots near stations."
         },
         {
           "stage": 1,
@@ -6504,17 +6580,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What environmental problem undermined tree planting under the 1873 Timber Culture Act?",
-          "q": "What environmental problem undermined tree planting under the 1873 Timber Culture Act?",
-          "options": [
-            "Drought killed millions of saplings",
-            "Heavy snow crushed pine forests",
-            "Beavers felled every tree",
-            "Floods washed saplings into Missouri"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Drought killed millions of saplings",
-          "a": "Drought killed millions of saplings",
-          "explanation": "Low Plains rainfall caused millions of newly planted saplings to wither and die."
+          "tier": "schema",
+          "question": "Why did congressional land laws between 1862 and 1873 struggle to ensure thriving Plains farms?",
+          "q": "Why did congressional land laws between 1862 and 1873 struggle to ensure thriving Plains farms?",
+          "options": [
+            "Dry 160-acre plots, drought-killed saplings, and speculators defeated poorly funded families",
+            "Federal laws banned single women and European immigrants from filing public land claims",
+            "Excessive spring floods washed away brick farmhouses across western Nebraska and Kansas",
+            "Railway companies refused to haul eastern grain harvests back toward Chicago markets"
+          ],
+          "answer": "Dry 160-acre plots, drought-killed saplings, and speculators defeated poorly funded families",
+          "a": "Dry 160-acre plots, drought-killed saplings, and speculators defeated poorly funded families",
+          "explanation": "High setup costs, arid 160-acre limits, dummy claims by speculators, and severe droughts caused over half of early claimants to quit."
         },
         {
           "stage": 3,
@@ -6616,17 +6697,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What essential eastern industrial goods did railroads haul west to Plains farmers?",
-          "q": "What essential eastern industrial goods did railroads haul west to Plains farmers?",
-          "options": [
-            "Windmills, barbed wire, and timber",
-            "Whaling harpoons and ship sails",
-            "Cotton gins and slave shackles",
-            "Canal barges"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Windmills, barbed wire, and timber",
-          "a": "Windmills, barbed wire, and timber",
-          "explanation": "Trains delivered factory-made wind pumps, steel ploughs, barbed wire, and lumber to prairie depots."
+          "tier": "schema",
+          "question": "How did eastern factory inventions and rail freight overcome natural Plains farming obstacles?",
+          "q": "How did eastern factory inventions and rail freight overcome natural Plains farming obstacles?",
+          "options": [
+            "Sulky ploughs, seed drills, and dry farming unlocked deep moisture and wheat harvests",
+            "Wooden hand ploughs and open timber fences kept Longhorn cattle off winter crops",
+            "Steam tractors flooded arid prairies using river canals dug across Rocky Mountain ridges",
+            "Local blacksmiths forged cheap iron windmills without needing any eastern rail links"
+          ],
+          "answer": "Sulky ploughs, seed drills, and dry farming unlocked deep moisture and wheat harvests",
+          "a": "Sulky ploughs, seed drills, and dry farming unlocked deep moisture and wheat harvests",
+          "explanation": "Factory machinery, barbed wire, wind pumps, and dry farming turned previously unfarmable prairie sod into productive commercial grain farms."
         },
         {
           "stage": 5,
@@ -7620,10 +7706,22 @@ export default {
             "explanation": "Claimants paid a $10 filing fee for 160 acres and gained ownership after five years of farming."
           },
           {
+            "stage": 2,
+            "question": "Which diverse groups were eligible to claim land under the Homestead Act after 1865?",
+            "answer": "Single women, European immigrants, and formerly enslaved African Americans",
+            "explanation": "Unusually democratic for the 1860s, the Act included single women, intending citizens, and freedpeople."
+          },
+          {
             "stage": 3,
             "question": "From what prairie material did homesteaders build houses when timber was unavailable?",
             "answer": "Sod houses cut from matted grass roots",
             "explanation": "Settlers cut thick prairie sod bricks for insulated walls, though dirt roofs leaked mud and held pests."
+          },
+          {
+            "stage": 3,
+            "question": "How much extra free land did the Timber Culture Act (1873) grant, and on what condition?",
+            "answer": "An extra 160 acres free if they planted 40 acres of trees",
+            "explanation": "Planting 40 acres of trees (later reduced to 10) allowed farmers to double a 160-acre homestead to 320 acres."
           },
           {
             "stage": 4,
@@ -7639,33 +7737,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "How many Chinese workers blasted tunnels through the Sierra Nevada for the Central Pacific?",
-            "answer": "Up to 12,000 Chinese workers",
-            "explanation": "Up to 12,000 Chinese labourers blasted dangerous Sierra Nevada tunnels using nitroglycerine."
-          },
-          {
-            "stage": 2,
-            "question": "Which diverse groups were eligible to claim land under the Homestead Act after 1865?",
-            "answer": "Single women, European immigrants, and formerly enslaved African Americans",
-            "explanation": "Unusually democratic for the 1860s, the Act included single women, intending citizens, and freedpeople."
+            "tier": "schema",
+            "question": "How did federal railroad charters accelerate white settlement across the Great Plains after 1862?",
+            "answer": "Loans and chequerboard land grants let companies sell cheap farms beside stations",
+            "explanation": "Massive federal land grants let railroad bureaus market credit, seed corn, and swift rail access to fertile plots near stations."
           },
           {
             "stage": 3,
-            "question": "How much extra free land did the Timber Culture Act (1873) grant, and on what condition?",
-            "answer": "An extra 160 acres free if they planted 40 acres of trees",
-            "explanation": "Planting 40 acres of trees (later reduced to 10) allowed farmers to double a 160-acre homestead to 320 acres."
-          },
-          {
-            "stage": 4,
-            "question": "Who patented cheap twisted steel barbed wire in November 1874?",
-            "answer": "Joseph Glidden",
-            "explanation": "Joseph Glidden’s November 1874 patent gave treeless Plains farmers an affordable cattle-proof fence."
+            "tier": "schema",
+            "question": "Why did congressional land laws between 1862 and 1873 struggle to ensure thriving Plains farms?",
+            "answer": "Dry 160-acre plots, drought-killed saplings, and speculators defeated poorly funded families",
+            "explanation": "High setup costs, arid 160-acre limits, dummy claims by speculators, and severe droughts caused over half of early claimants to quit."
           },
           {
             "stage": 5,
-            "question": "Did more Plains settlers acquire farms through free Homestead claims or buying railroad land?",
-            "answer": "More settlers actually bought railroad land near stations",
-            "explanation": "Proximity to rail stations for shipping crops made purchased railroad land more viable than isolated free plots."
+            "tier": "schema",
+            "question": "How did eastern factory inventions and rail freight overcome natural Plains farming obstacles?",
+            "answer": "Sulky ploughs, seed drills, and dry farming unlocked deep moisture and wheat harvests",
+            "explanation": "Factory machinery, barbed wire, wind pumps, and dry farming turned previously unfarmable prairie sod into productive commercial grain farms."
           }
         ]
       },
@@ -7770,17 +7859,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "How many cattle were shipped east from Abilene between 1867 and 1872 after riding the Chisholm Trail?",
-          "q": "How many cattle were shipped east from Abilene between 1867 and 1872 after riding the Chisholm Trail?",
-          "options": [
-            "Over 1.5 million cattle",
-            "Around 15,000 cattle",
-            "Just 3,000 cattle",
-            "50 million cattle"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over 1.5 million cattle",
-          "a": "Over 1.5 million cattle",
-          "explanation": "Between 1867 and 1872 more than 1.5 million Texas cattle rode the Chisholm Trail to Abilene stockyards."
+          "tier": "schema",
+          "question": "How did western Kansas railheads solve the tick-disease barrier blocking cattle drives in 1867?",
+          "q": "How did western Kansas railheads solve the tick-disease barrier blocking cattle drives in 1867?",
+          "options": [
+            "Stockyards built west of settled counties let drovers ship herds east safely",
+            "Federal soldiers vaccinated five million Longhorns before crossing into eastern Missouri towns",
+            "Drovers sold every steer locally in Texas because northern cities stopped buying beef",
+            "Ranchers drove cattle exclusively through snowy Montana passes to reach Chicago markets"
+          ],
+          "answer": "Stockyards built west of settled counties let drovers ship herds east safely",
+          "a": "Stockyards built west of settled counties let drovers ship herds east safely",
+          "explanation": "Building stockyards west of the quarantine line let Texas herds reach railroad cars without infecting settled midwestern farm cattle."
         },
         {
           "stage": 3,
@@ -7812,17 +7906,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which three local groups bought beef directly from John Iliff in Colorado and Wyoming?",
-          "q": "Which three local groups bought beef directly from John Iliff in Colorado and Wyoming?",
-          "options": [
-            "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
-            "San Francisco coastal clipper ships, Salt Lake Mormon settlements, and distant Oregon valley farms",
-            "Chicago packing factories, New York luxury hotels, and Atlantic shipping ports",
-            "Mexican ranching haciendas, southern plantations, and Upper Missouri fur trading posts"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
-          "a": "Denver mining camps, Union Pacific railroad construction crews, and Lakota reservation agencies",
-          "explanation": "Iliff sold beef locally to Colorado miners, Union Pacific track crews, and federal Indian agencies."
+          "tier": "schema",
+          "question": "How did breeding cattle directly on northern grassland transform the cowboy’s year-round work?",
+          "q": "How did breeding cattle directly on northern grassland transform the cowboy’s year-round work?",
+          "options": [
+            "Trail drovers became salaried bunkhouse hands branding calves, mowing hay, and mending wire",
+            "Cowboys abandoned horses completely and worked inside Chicago meatpacking factories all winter",
+            "Armed drovers spent all year fighting Missouri mobs along northern railway bridges",
+            "Ranchers dismissed every winter rider and turned prize herds loose across fenced wheat"
+          ],
+          "answer": "Trail drovers became salaried bunkhouse hands branding calves, mowing hay, and mending wire",
+          "a": "Trail drovers became salaried bunkhouse hands branding calves, mowing hay, and mending wire",
+          "explanation": "Shifting from long Texas drives to northern ranches turned seasonal drovers into year-round hands riding line-camps and maintaining fences."
         },
         {
           "stage": 3,
@@ -7924,17 +8023,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "How did homesteaders block open-range herds from trampling crops and spreading Texas fever?",
-          "q": "How did homesteaders block open-range herds from trampling crops and spreading Texas fever?",
-          "options": [
-            "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
-            "Digging deep defensive irrigation moats along every homestead boundary",
-            "Hiring armed Pinkerton detectives to patrol unfenced prairie trails",
-            "Abandoning dry Kansas claims and moving their wagons back east to Missouri"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
-          "a": "Stringing Glidden’s barbed wire and pushing the quarantine line westward",
-          "explanation": "Barbed-wire fences and westward-moving Kansas quarantine laws squeezed open-range cattle trails."
+          "tier": "schema",
+          "question": "Why did open-range cattle barons and prairie homesteaders clash bitterly after 1870?",
+          "q": "Why did open-range cattle barons and prairie homesteaders clash bitterly after 1870?",
+          "options": [
+            "Ranchers monopolised stream water while farmers strung wire across grazing trails",
+            "Homesteaders bought millions of Longhorns to outbid Scottish barons in Denver markets",
+            "Cattle barons invited smallholders to graze sheep freely across fenced public pastures",
+            "Farmers demanded federal subsidies to abolish all quarantine laws across Kansas counties"
+          ],
+          "answer": "Ranchers monopolised stream water while farmers strung wire across grazing trails",
+          "a": "Ranchers monopolised stream water while farmers strung wire across grazing trails",
+          "explanation": "Barons enclosed vital water strips and accused nesters of rustling, while homesteaders fenced trails and pushed quarantine laws west."
         },
         {
           "stage": 5,
@@ -9039,10 +9143,10 @@ export default {
             "explanation": "Roughly 25% of trail cowboys—including Nat Love—were formerly enslaved African Americans alongside Mexican vaqueros."
           },
           {
-            "stage": 5,
-            "question": "How did wealthy cattle barons control vast areas of unfenced public open range?",
-            "answer": "Bought narrow strips of land along streams to monopolise water",
-            "explanation": "Owning river frontage blocked rival livestock from drinking, giving barons control over surrounding dry range."
+            "stage": 4,
+            "question": "How many cowboys typically guided a herd of 2,500 cattle up the Chisholm Trail?",
+            "answer": "Twelve-man crews",
+            "explanation": "A twelve-man crew under a trail boss guided ~2,500 cattle for three months at $25–$30 a month."
           },
           {
             "stage": 1,
@@ -9051,28 +9155,31 @@ export default {
             "explanation": "Worth barely $4 in cash-poor Texas, a steer fetched $40 in booming northern meatpacking cities."
           },
           {
+            "stage": 5,
+            "question": "How did wealthy cattle barons control vast areas of unfenced public open range?",
+            "answer": "Bought narrow strips of land along streams to monopolise water",
+            "explanation": "Owning river frontage blocked rival livestock from drinking, giving barons control over surrounding dry range."
+          },
+          {
             "stage": 2,
-            "question": "What mobile camp vehicle did Charles Goodnight invent in 1866 to feed trail crews?",
-            "answer": "Chuckwagon",
-            "explanation": "Goodnight converted a surplus army wagon into the chuckwagon mobile kitchen and medicine chest."
+            "tier": "schema",
+            "question": "How did western Kansas railheads solve the tick-disease barrier blocking cattle drives in 1867?",
+            "answer": "Stockyards built west of settled counties let drovers ship herds east safely",
+            "explanation": "Building stockyards west of the quarantine line let Texas herds reach railroad cars without infecting settled midwestern farm cattle."
           },
           {
             "stage": 3,
-            "question": "With which meatier bull breed did John Iliff crossbreed hardy Texas Longhorns?",
-            "answer": "Hereford",
-            "explanation": "Crossing tough Longhorns with English Herefords produced heavier, higher-priced beef."
-          },
-          {
-            "stage": 4,
-            "question": "How many cowboys typically guided a herd of 2,500 cattle up the Chisholm Trail?",
-            "answer": "Twelve-man crews",
-            "explanation": "A twelve-man crew under a trail boss guided ~2,500 cattle for three months at $25–$30 a month."
+            "tier": "schema",
+            "question": "How did breeding cattle directly on northern grassland transform the cowboy’s year-round work?",
+            "answer": "Trail drovers became salaried bunkhouse hands branding calves, mowing hay, and mending wire",
+            "explanation": "Shifting from long Texas drives to northern ranches turned seasonal drovers into year-round hands riding line-camps and maintaining fences."
           },
           {
             "stage": 5,
-            "question": "Of what crime did big ranchers frequently accuse nearby smallholders (\"nesters\")?",
-            "answer": "Cattle rustling",
-            "explanation": "Cattle barons accused small ranchers and homesteaders of stealing unbranded calves."
+            "tier": "schema",
+            "question": "Why did open-range cattle barons and prairie homesteaders clash bitterly after 1870?",
+            "answer": "Ranchers monopolised stream water while farmers strung wire across grazing trails",
+            "explanation": "Barons enclosed vital water strips and accused nesters of rustling, while homesteaders fenced trails and pushed quarantine laws west."
           }
         ]
       },
@@ -9177,17 +9284,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Why did Abilene sack Wild Bill Hickok and ban Texas cattle drives by 1872?",
-          "q": "Why did Abilene sack Wild Bill Hickok and ban Texas cattle drives by 1872?",
-          "options": [
-            "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
-            "Hickok resigned his marshal’s badge to join the James-Younger train-robbing gang",
-            "Hickok closed every saloon and outlawed card gambling across Dickinson County",
-            "Chicago beef prices collapsed completely and ended all Texas drives overnight"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
-          "a": "Hickok accidentally shot dead his own deputy Mike Williams while killing Phil Coe",
-          "explanation": "Hickok’s October 1871 shootout convinced taxpaying residents and farmers to end Abilene’s cattle trade."
+          "tier": "schema",
+          "question": "Why did early cow-town leaders replace gunfighter marshals and end Texas cattle drives?",
+          "q": "Why did early cow-town leaders replace gunfighter marshals and end Texas cattle drives?",
+          "options": [
+            "Accidental shooting of a deputy exposed how hired pistol skill worsened saloon disorder",
+            "Federal judges ordered Kansas mayors to abolish all town jails and gun bans",
+            "Texas drovers refused to spend wages in saloons once rail depots opened",
+            "Unarmed policemen demanded higher salaries than wealthy northern meatpacking merchants could pay"
+          ],
+          "answer": "Accidental shooting of a deputy exposed how hired pistol skill worsened saloon disorder",
+          "a": "Accidental shooting of a deputy exposed how hired pistol skill worsened saloon disorder",
+          "explanation": "Gunfighter marshals sometimes escalated deadly shootouts, convincing settled townsfolk to ban cattle drives and build lawful courts."
         },
         {
           "stage": 3,
@@ -9247,17 +9359,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What railway boundary in Dodge City banned firearms on the respectable north side of town?",
-          "q": "What railway boundary in Dodge City banned firearms on the respectable north side of town?",
-          "options": [
-            "Dead Line",
-            "Permanent Indian Frontier",
-            "Quarantine Line",
-            "95th Meridian"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Dead Line",
-          "a": "Dead Line",
-          "explanation": "Dodge City’s \"Dead Line\" kept guns out of northern family/shopping streets while taxing southern saloons."
+          "tier": "schema",
+          "question": "Why could private detectives and federal marshals catch outlaws who defeated local county sheriffs?",
+          "q": "Why could private detectives and federal marshals catch outlaws who defeated local county sheriffs?",
+          "options": [
+            "They pursued fugitives across state borders where local town officers lacked jurisdiction",
+            "County sheriffs lacked horses and could never ride beyond town saloon streets",
+            "Federal marshals paid train-robbing gangs to surrender peacefully at water stops",
+            "Outlaws voluntarily returned stolen express safes whenever telegraph offices opened nearby"
+          ],
+          "answer": "They pursued fugitives across state borders where local town officers lacked jurisdiction",
+          "a": "They pursued fugitives across state borders where local town officers lacked jurisdiction",
+          "explanation": "Because county sheriffs stopped at boundary lines, nationwide detectives using telegraph wires and Judge Parker’s marshals closed outlaw refuges."
         },
         {
           "stage": 4,
@@ -9345,17 +9462,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Into which three western territories did major law-and-order clashes shift after Kansas stabilised in 1876?",
-          "q": "Into which three western territories did major law-and-order clashes shift after Kansas stabilised in 1876?",
-          "options": [
-            "New Mexico, Arizona, and Wyoming",
-            "Oregon, Utah, and Minnesota",
-            "Iowa, Missouri, and Illinois",
-            "California, Washington, and Idaho"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "New Mexico, Arizona, and Wyoming",
-          "a": "New Mexico, Arizona, and Wyoming",
-          "explanation": "Lincoln County (NM), Tombstone (AZ), and Johnson County (WY) became KT 3’s flashpoints."
+          "tier": "schema",
+          "question": "Why did settled Kansas cow towns stabilise faster than isolated range territories by 1876?",
+          "q": "Why did settled Kansas cow towns stabilise faster than isolated range territories by 1876?",
+          "options": [
+            "Taxpaying families elected councils enforcing gun bans while economic feuds divided distant territories",
+            "Every cowboy in Wyoming and Arizona surrendered his revolver to railroad detectives",
+            "Northern towns banned churches and schools to keep seasonal cattle trade profitable",
+            "Vigilante hangings eliminated all corrupt saloon bosses inside isolated mountain counties"
+          ],
+          "answer": "Taxpaying families elected councils enforcing gun bans while economic feuds divided distant territories",
+          "a": "Taxpaying families elected councils enforcing gun bans while economic feuds divided distant territories",
+          "explanation": "Permanent farming families transformed Kansas towns through civic votes, whereas remote territories still suffered partisan sheriff feuds."
         }
       ],
       "exam_practice": {
@@ -10392,34 +10514,16 @@ export default {
             "explanation": "Temporary end-of-track tent towns packed with saloons and gamblers were nicknamed \"Hell on Wheels\"."
           },
           {
-            "stage": 2,
-            "question": "What municipal laws did Abilene pass in 1870 to curb cowboy shootings?",
-            "answer": "Gun-control ordinances banning firearms inside town limits",
-            "explanation": "Abilene required visitors to check pistols at hotels and stables inside city limits."
-          },
-          {
-            "stage": 3,
-            "question": "Which new mobile crime did gangs like the Reno Gang (1866) and James-Younger Gang pioneer?",
-            "answer": "Armed train robbery",
-            "explanation": "Fast trains carrying express safes through lonely stops created lucrative armed train robbery."
-          },
-          {
-            "stage": 4,
-            "question": "What railway boundary in Dodge City banned firearms on the respectable north side of town?",
-            "answer": "Dead Line",
-            "explanation": "Dodge City’s \"Dead Line\" kept guns out of northern family/shopping streets while taxing southern saloons."
-          },
-          {
-            "stage": 5,
-            "question": "Which group ultimately did more than gunfighters to bring lasting order to Kansas cow towns?",
-            "answer": "Homesteader families, shopkeepers, churches, and women’s temperance groups",
-            "explanation": "Once permanent taxpaying families outnumbered drovers, voters banned cattle drives and built courthouses."
-          },
-          {
             "stage": 1,
             "question": "Which two Kansas settlements were the most famous end-of-trail cattle cow towns?",
             "answer": "Abilene and Dodge City",
             "explanation": "Abilene (1867–71) and Dodge City (from 1875) boomed where cattle trails met Kansas railroads."
+          },
+          {
+            "stage": 2,
+            "question": "What municipal laws did Abilene pass in 1870 to curb cowboy shootings?",
+            "answer": "Gun-control ordinances banning firearms inside town limits",
+            "explanation": "Abilene required visitors to check pistols at hotels and stables inside city limits."
           },
           {
             "stage": 2,
@@ -10429,21 +10533,42 @@ export default {
           },
           {
             "stage": 3,
+            "question": "Which new mobile crime did gangs like the Reno Gang (1866) and James-Younger Gang pioneer?",
+            "answer": "Armed train robbery",
+            "explanation": "Fast trains carrying express safes through lonely stops created lucrative armed train robbery."
+          },
+          {
+            "stage": 5,
+            "question": "Which group ultimately did more than gunfighters to bring lasting order to Kansas cow towns?",
+            "answer": "Homesteader families, shopkeepers, churches, and women’s temperance groups",
+            "explanation": "Once permanent taxpaying families outnumbered drovers, voters banned cattle drives and built courthouses."
+          },
+          {
+            "stage": 3,
             "question": "Why could county sheriffs rarely catch mobile train-robbing gangs?",
             "answer": "Local sheriffs had zero legal jurisdiction across county or state borders",
             "explanation": "Once bandits galloped across a county or state boundary, local sheriffs lost legal authority to arrest them."
           },
           {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did early cow-town leaders replace gunfighter marshals and end Texas cattle drives?",
+            "answer": "Accidental shooting of a deputy exposed how hired pistol skill worsened saloon disorder",
+            "explanation": "Gunfighter marshals sometimes escalated deadly shootouts, convincing settled townsfolk to ban cattle drives and build lawful courts."
+          },
+          {
             "stage": 4,
-            "question": "Which federal judge at Fort Smith commissioned 200 US Deputy Marshals from 1875?",
-            "answer": "Federal Judge Isaac Parker",
-            "explanation": "Judge Isaac Parker asserted federal court authority over Indian Territory from Fort Smith, Arkansas."
+            "tier": "schema",
+            "question": "Why could private detectives and federal marshals catch outlaws who defeated local county sheriffs?",
+            "answer": "They pursued fugitives across state borders where local town officers lacked jurisdiction",
+            "explanation": "Because county sheriffs stopped at boundary lines, nationwide detectives using telegraph wires and Judge Parker’s marshals closed outlaw refuges."
           },
           {
             "stage": 5,
-            "question": "What fate befell captured members of the Reno Gang in Indiana in 1868?",
-            "answer": "Lynched by vigilantes",
-            "explanation": "Even after Pinkertons captured Reno Gang members, an armed vigilante mob broke into jail and hanged them."
+            "tier": "schema",
+            "question": "Why did settled Kansas cow towns stabilise faster than isolated range territories by 1876?",
+            "answer": "Taxpaying families elected councils enforcing gun bans while economic feuds divided distant territories",
+            "explanation": "Permanent farming families transformed Kansas towns through civic votes, whereas remote territories still suffered partisan sheriff feuds."
           }
         ]
       },
@@ -10464,17 +10589,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which 1863 gold-rush route cut illegally across Lakota hunting grounds toward Montana?",
-          "q": "Which 1863 gold-rush route cut illegally across Lakota hunting grounds toward Montana?",
-          "options": [
-            "Bozeman Trail",
-            "Chisholm Trail",
-            "Goodnight-Loving Trail",
-            "Mormon Trail"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Bozeman Trail",
-          "a": "Bozeman Trail",
-          "explanation": "John Bozeman blazed the Bozeman Trail to Montana goldfields straight through Lakota 1851 treaty land."
+          "tier": "schema",
+          "question": "How did commercial expansion and broken agency rations spark armed conflict in 1862?",
+          "q": "How did commercial expansion and broken agency rations spark armed conflict in 1862?",
+          "options": [
+            "Railroads scattered buffalo while withheld food annuities pushed starving families into revolt",
+            "Settlers invited Plains hunters onto fertile eastern farms before winter crops failed",
+            "US troops abandoned all Minnesota forts so bands peacefully crossed into Canada",
+            "Gold miners paid generous cash wages to reservation families during crop failures"
+          ],
+          "answer": "Railroads scattered buffalo while withheld food annuities pushed starving families into revolt",
+          "a": "Railroads scattered buffalo while withheld food annuities pushed starving families into revolt",
+          "explanation": "Shrinking hunting lands, corrupt ration delays, and trader refusals of credit left starving bands desperate, triggering the 1862 uprising."
         },
         {
           "stage": 1,
@@ -10604,17 +10734,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which cavalry officer bravely refused Chivington’s orders to fire at Sand Creek and testified against him?",
-          "q": "Which cavalry officer bravely refused Chivington’s orders to fire at Sand Creek and testified against him?",
-          "options": [
-            "Captain Silas Soule",
-            "Allan Pinkerton",
-            "John Bozeman",
-            "Andrew Myrick"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Captain Silas Soule",
-          "a": "Captain Silas Soule",
-          "explanation": "Captain Silas Soule kept his company from firing on kneeling women and children and exposed the atrocity."
+          "tier": "schema",
+          "question": "Why did the 1864 Colorado militia attack harden Plains resistance during later northern wars?",
+          "q": "Why did the 1864 Colorado militia attack harden Plains resistance during later northern wars?",
+          "options": [
+            "Attacking peaceful camps under truce flags convinced warriors white peace promises meant death",
+            "Voluntary cavalry officers paid full damages and returned all Colorado treaty hunting lands",
+            "Cheyenne chiefs dissolved all warrior societies and accepted smaller arid reservations willingly",
+            "News of the battle persuaded Congress to recognise independent Plains sovereignty permanently"
+          ],
+          "answer": "Attacking peaceful camps under truce flags convinced warriors white peace promises meant death",
+          "a": "Attacking peaceful camps under truce flags convinced warriors white peace promises meant death",
+          "explanation": "Militia slaughter of families beneath US and white truce flags destroyed trust in negotiations and rallied Dog Soldiers across the Plains."
         },
         {
           "stage": 4,
@@ -10660,17 +10795,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which two prominent Lakota leaders refused to sign the 1868 Second Fort Laramie Treaty?",
-          "q": "Which two prominent Lakota leaders refused to sign the 1868 Second Fort Laramie Treaty?",
-          "options": [
-            "Sitting Bull and Crazy Horse",
-            "Red Cloud and Spotted Tail",
-            "Black Kettle and Little Crow",
-            "Ten Bears and Ely Parker"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Sitting Bull and Crazy Horse",
-          "a": "Sitting Bull and Crazy Horse",
-          "explanation": "Sitting Bull and Crazy Horse rejected reservation dependency and remained in unceded hunting country."
+          "tier": "schema",
+          "question": "Why did the 1868 Second Fort Laramie peace unravel within six years?",
+          "q": "Why did the 1868 Second Fort Laramie peace unravel within six years?",
+          "options": [
+            "Congress ended treaty recognition and military gold surveys flooded sacred Lakota hills",
+            "Lakota warriors burned their own winter camps and surrendered all Powder River lands",
+            "Quaker agents cancelled every federal annuity payment to buy eastern railroad shares",
+            "President Grant ordered the 7th Cavalry to destroy all private mining camps permanently"
+          ],
+          "answer": "Congress ended treaty recognition and military gold surveys flooded sacred Lakota hills",
+          "a": "Congress ended treaty recognition and military gold surveys flooded sacred Lakota hills",
+          "explanation": "Even after 1868 treaty promises, Congress stripped sovereign treaty status in 1871 and Custer’s 1874 gold expedition sparked a massive rush."
         },
         {
           "stage": 5,
@@ -11835,40 +11975,10 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "How did transcontinental railroads directly harm the buffalo herds on which Plains nations depended?",
-            "answer": "Sliced right through buffalo migration corridors and brought commercial hide hunters",
-            "explanation": "Railroads divided the herds into northern and southern populations and carried commercial hide hunters onto the Plains."
-          },
-          {
             "stage": 2,
             "question": "Which Indigenous group rose in Minnesota in August 1862 after crop failure and late annuities?",
             "answer": "Santee Dakota Sioux",
             "explanation": "Around 7,000 Santee Dakota Sioux faced starvation on narrow Minnesota reservations in summer 1862."
-          },
-          {
-            "stage": 3,
-            "question": "Which 1861 Colorado agreement—rejected by Dog Soldiers—squeezed Cheyenne land down to Sand Creek?",
-            "answer": "1861 Treaty of Fort Wise",
-            "explanation": "Following the Pike’s Peak gold rush, some chiefs signed the 1861 Treaty of Fort Wise, which Dog Soldiers rejected."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Oglala Lakota leader Red Cloud walk out of peace talks and launch war in 1866?",
-            "answer": "The US Army began building forts along the Bozeman Trail even while negotiating",
-            "explanation": "Building Forts Phil Kearny, C. F. Smith, and Reno without Lakota consent triggered Red Cloud’s War (1866–68)."
-          },
-          {
-            "stage": 5,
-            "question": "Who did President Ulysses S. Grant appoint as the first Indigenous Commissioner of Indian Affairs in 1869?",
-            "answer": "Ely Parker",
-            "explanation": "Seneca Union general Ely Parker helped design Grant’s 1869 Peace Policy alongside Quaker reservation agents."
-          },
-          {
-            "stage": 1,
-            "question": "Which 1863 gold-rush route cut illegally across Lakota hunting grounds toward Montana?",
-            "answer": "Bozeman Trail",
-            "explanation": "John Bozeman blazed the Bozeman Trail to Montana goldfields straight through Lakota 1851 treaty land."
           },
           {
             "stage": 2,
@@ -11878,21 +11988,54 @@ export default {
           },
           {
             "stage": 3,
+            "question": "Which 1861 Colorado agreement—rejected by Dog Soldiers—squeezed Cheyenne land down to Sand Creek?",
+            "answer": "1861 Treaty of Fort Wise",
+            "explanation": "Following the Pike’s Peak gold rush, some chiefs signed the 1861 Treaty of Fort Wise, which Dog Soldiers rejected."
+          },
+          {
+            "stage": 3,
             "question": "What two flags did Cheyenne chief Black Kettle fly over his peaceful Sand Creek camp on 29 November 1864?",
             "answer": "A large US Stars and Stripes and a white truce flag",
             "explanation": "Black Kettle flew a US flag and white truce flag to show his camp stood under promised army protection."
           },
           {
-            "stage": 4,
-            "question": "How many US soldiers were wiped out in Fetterman’s Trap on 21 December 1866, and who led the decoys?",
-            "answer": "Eighty-one soldiers lured by Crazy Horse",
-            "explanation": "Young Oglala decoy leader Crazy Horse lured Captain Fetterman’s 81 men over Lodge Trail Ridge into an ambush."
+            "stage": 5,
+            "question": "Who did President Ulysses S. Grant appoint as the first Indigenous Commissioner of Indian Affairs in 1869?",
+            "answer": "Ely Parker",
+            "explanation": "Seneca Union general Ely Parker helped design Grant’s 1869 Peace Policy alongside Quaker reservation agents."
           },
           {
-            "stage": 5,
-            "question": "What major legal change to Indigenous sovereignty did Congress pass in 1871?",
-            "answer": "Ended recognising Indigenous nations as independent treaty-making powers",
-            "explanation": "The 1871 Indian Appropriations Act ended formal treaties so Congress could legislate over Native lands unilaterally."
+            "stage": 1,
+            "question": "How did transcontinental railroads directly harm the buffalo herds on which Plains nations depended?",
+            "answer": "Sliced right through buffalo migration corridors and brought commercial hide hunters",
+            "explanation": "Railroads divided the herds into northern and southern populations and carried commercial hide hunters onto the Plains."
+          },
+          {
+            "stage": 4,
+            "question": "Why did Oglala Lakota leader Red Cloud walk out of peace talks and launch war in 1866?",
+            "answer": "The US Army began building forts along the Bozeman Trail even while negotiating",
+            "explanation": "Building Forts Phil Kearny, C. F. Smith, and Reno without Lakota consent triggered Red Cloud’s War (1866–68)."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did commercial expansion and broken agency rations spark armed conflict in 1862?",
+            "answer": "Railroads scattered buffalo while withheld food annuities pushed starving families into revolt",
+            "explanation": "Shrinking hunting lands, corrupt ration delays, and trader refusals of credit left starving bands desperate, triggering the 1862 uprising."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did the 1864 Colorado militia attack harden Plains resistance during later northern wars?",
+            "answer": "Attacking peaceful camps under truce flags convinced warriors white peace promises meant death",
+            "explanation": "Militia slaughter of families beneath US and white truce flags destroyed trust in negotiations and rallied Dog Soldiers across the Plains."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did the 1868 Second Fort Laramie peace unravel within six years?",
+            "answer": "Congress ended treaty recognition and military gold surveys flooded sacred Lakota hills",
+            "explanation": "Even after 1868 treaty promises, Congress stripped sovereign treaty status in 1871 and Custer’s 1874 gold expedition sparked a massive rush."
           }
         ]
       },
@@ -11927,17 +12070,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How many cheap arid acres did the 1877 Desert Land Act offer settlers who irrigated part of the plot?",
-          "q": "How many cheap arid acres did the 1877 Desert Land Act offer settlers who irrigated part of the plot?",
-          "options": [
-            "640 cheap arid acres",
-            "40 acres",
-            "160 acres",
-            "5,000 acres"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "640 cheap arid acres",
-          "a": "640 cheap arid acres",
-          "explanation": "The 1877 Desert Land Act offered 640 acres in arid western states to encourage irrigation."
+          "tier": "schema",
+          "question": "How did post-1876 factory machinery turn once-struggling prairie homesteads into commercial wheat farms?",
+          "q": "How did post-1876 factory machinery turn once-struggling prairie homesteads into commercial wheat farms?",
+          "options": [
+            "Sulky ploughs, seed drills, and dry farming multiplied how much grain families harvested",
+            "Wooden hand ploughs and hand scythes replaced horse-drawn machines on arid plots",
+            "Railroads banned European migrants from planting winter crops on Dakota grasslands",
+            "Free federal timber grants let farmers enclose every acre with stone walls"
+          ],
+          "answer": "Sulky ploughs, seed drills, and dry farming multiplied how much grain families harvested",
+          "a": "Sulky ploughs, seed drills, and dry farming multiplied how much grain families harvested",
+          "explanation": "Combined with mass-produced wind pumps and barbed wire, new horse-drawn machinery and dry farming transformed Plains cereal yields."
         },
         {
           "stage": 1,
@@ -11969,17 +12117,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What summer weather disaster in 1886 left cattle thin and weak before November blizzards hit?",
-          "q": "What summer weather disaster in 1886 left cattle thin and weak before November blizzards hit?",
-          "options": [
-            "Scorching summer drought in 1886",
-            "Freak snow blizzards in July 1886",
-            "Severe river floods across Montana in 1886",
-            "Dense volcanic ash clouds in summer 1886"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Scorching summer drought in 1886",
-          "a": "Scorching summer drought in 1886",
-          "explanation": "Summer 1886 drought dried streams and parched grass right before winter hit."
+          "tier": "schema",
+          "question": "How did the 1886–87 winter disaster permanently reshape ranching on the northern Plains?",
+          "q": "How did the 1886–87 winter disaster permanently reshape ranching on the northern Plains?",
+          "options": [
+            "Overgrazed frozen herds bankrupted cattle barons and forced enclosed pastures with winter shelter",
+            "Blizzards wiped out barbed wire fences so ranchers returned to huge Texas drives",
+            "Warm winter rains doubled Longhorn numbers and lowered Chicago beef prices permanently",
+            "Surviving cattle barons abandoned selective breeding and turned herds loose on public trails"
+          ],
+          "answer": "Overgrazed frozen herds bankrupted cattle barons and forced enclosed pastures with winter shelter",
+          "a": "Overgrazed frozen herds bankrupted cattle barons and forced enclosed pastures with winter shelter",
+          "explanation": "Catastrophic losses during the Great Die-Up ruined open-range investors and shifted survivors to smaller fenced ranches with stored hay."
         },
         {
           "stage": 2,
@@ -12123,17 +12276,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What name described white lobbyists who pressured Washington to open unassigned Indian Territory lands?",
-          "q": "What name described white lobbyists who pressured Washington to open unassigned Indian Territory lands?",
-          "options": [
-            "Boomers",
-            "Exodusters",
-            "Regulators",
-            "Vigilantes"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Boomers",
-          "a": "Boomers",
-          "explanation": "\"Boomers\" campaigned through the 1880s to open Indigenous surplus land in Oklahoma to white homesteaders."
+          "tier": "schema",
+          "question": "How did federal land policies treat Black Exodusters differently from white Oklahoma settlers?",
+          "q": "How did federal land policies treat Black Exodusters differently from white Oklahoma settlers?",
+          "options": [
+            "Exodusters fled Southern terror onto dry uplands while federal runs opened tribal heartlands",
+            "Congress gave Exodusters free riverfront farms and mules across western Kansas counties",
+            "US Cavalry barred white Boomers from entering unassigned lands inside Indian Territory",
+            "Oklahoma runs reserved eight million Cherokee Outlet acres strictly for Southern freedmen"
+          ],
+          "answer": "Exodusters fled Southern terror onto dry uplands while federal runs opened tribal heartlands",
+          "a": "Exodusters fled Southern terror onto dry uplands while federal runs opened tribal heartlands",
+          "explanation": "Exodusters scraped by on dry plots without promised federal aid, whereas Washington later stripped Indian Territory for mass white runs."
         },
         {
           "stage": 5,
@@ -13144,30 +13302,6 @@ export default {
             "explanation": "All-metal self-oiling steel windmills withstood gales and pumped automatically."
           },
           {
-            "stage": 2,
-            "question": "What mistake by greedy cattle investors between 1880 and 1885 weakened northern grasslands and depressed prices?",
-            "answer": "Overstocked northern pastures",
-            "explanation": "Overstocking eroded prairie grass while flooding Chicago meat markets and driving beef prices down."
-          },
-          {
-            "stage": 3,
-            "question": "How did ranch sizes and boundaries change after the winter of 1886–87?",
-            "answer": "Smaller, privately owned fenced ranches enclosed with barbed wire",
-            "explanation": "The end of the open range replaced vast unfenced grazing with smaller barbed-wire ranches."
-          },
-          {
-            "stage": 4,
-            "question": "What two Southern hardships pushed formerly enslaved African Americans west after Reconstruction ended in 1877?",
-            "answer": "Ku Klux Klan terror and rigged sharecropping debt",
-            "explanation": "Withdrawal of federal troops in 1877 exposed Black Southerners to KKK violence and debt peonage."
-          },
-          {
-            "stage": 5,
-            "question": "What name described white lobbyists who pressured Washington to open unassigned Indian Territory lands?",
-            "answer": "Boomers",
-            "explanation": "\"Boomers\" campaigned through the 1880s to open Indigenous surplus land in Oklahoma to white homesteaders."
-          },
-          {
             "stage": 1,
             "question": "Which Cyrus McCormick harvesting machine cut and tied wheat sheaves at five times hand speed?",
             "answer": "Twine-knotter mechanical reaper-binders",
@@ -13175,9 +13309,9 @@ export default {
           },
           {
             "stage": 2,
-            "question": "What summer weather disaster in 1886 left cattle thin and weak before November blizzards hit?",
-            "answer": "Scorching summer drought in 1886",
-            "explanation": "Summer 1886 drought dried streams and parched grass right before winter hit."
+            "question": "What mistake by greedy cattle investors between 1880 and 1885 weakened northern grasslands and depressed prices?",
+            "answer": "Overstocked northern pastures",
+            "explanation": "Overstocking eroded prairie grass while flooding Chicago meat markets and driving beef prices down."
           },
           {
             "stage": 3,
@@ -13187,15 +13321,42 @@ export default {
           },
           {
             "stage": 4,
+            "question": "What two Southern hardships pushed formerly enslaved African Americans west after Reconstruction ended in 1877?",
+            "answer": "Ku Klux Klan terror and rigged sharecropping debt",
+            "explanation": "Withdrawal of federal troops in 1877 exposed Black Southerners to KKK violence and debt peonage."
+          },
+          {
+            "stage": 4,
             "question": "Who promoted Black Homestead colonies in Kansas and founded Nicodemus in 1877?",
             "answer": "Benjamin \"Pap\" Singleton",
             "explanation": "Former Tennessee cabinetmaker Benjamin \"Pap\" Singleton organised Black land associations in Kansas."
           },
           {
+            "stage": 3,
+            "question": "How did ranch sizes and boundaries change after the winter of 1886–87?",
+            "answer": "Smaller, privately owned fenced ranches enclosed with barbed wire",
+            "explanation": "The end of the open range replaced vast unfenced grazing with smaller barbed-wire ranches."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did post-1876 factory machinery turn once-struggling prairie homesteads into commercial wheat farms?",
+            "answer": "Sulky ploughs, seed drills, and dry farming multiplied how much grain families harvested",
+            "explanation": "Combined with mass-produced wind pumps and barbed wire, new horse-drawn machinery and dry farming transformed Plains cereal yields."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the 1886–87 winter disaster permanently reshape ranching on the northern Plains?",
+            "answer": "Overgrazed frozen herds bankrupted cattle barons and forced enclosed pastures with winter shelter",
+            "explanation": "Catastrophic losses during the Great Die-Up ruined open-range investors and shifted survivors to smaller fenced ranches with stored hay."
+          },
+          {
             "stage": 5,
-            "question": "Who were the \"Sooners\" in the 1889 and 1893 Oklahoma Land Runs?",
-            "answer": "Illegal claimants who sneaked across the starting line early",
-            "explanation": "\"Sooners\" hid inside the territory before the noon cannon to grab the best watered claims illegally."
+            "tier": "schema",
+            "question": "How did federal land policies treat Black Exodusters differently from white Oklahoma settlers?",
+            "answer": "Exodusters fled Southern terror onto dry uplands while federal runs opened tribal heartlands",
+            "explanation": "Exodusters scraped by on dry plots without promised federal aid, whereas Washington later stripped Indian Territory for mass white runs."
           }
         ]
       },
@@ -13230,17 +13391,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which community in New Mexico sheltered Billy the Kid against the Anglo Murphy-Dolan monopoly?",
-          "q": "Which community in New Mexico sheltered Billy the Kid against the Anglo Murphy-Dolan monopoly?",
-          "options": [
-            "Poor Mexican-American families",
-            " Cheyenne railroad executives",
-            "San Francisco merchants",
-            "Pinkerton detectives"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Poor Mexican-American families",
-          "a": "Poor Mexican-American families",
-          "explanation": "Many poor Hispanic New Mexicans viewed Billy the Kid as an ally against the exploitative Anglo \"House\" ring."
+          "tier": "schema",
+          "question": "Why did sheriffs and marshals fail to keep impartial peace in Lincoln County and Tombstone?",
+          "q": "Why did sheriffs and marshals fail to keep impartial peace in Lincoln County and Tombstone?",
+          "options": [
+            "Local lawmen sided with rival merchant or cattle factions instead of enforcing neutral law",
+            "Territory governors banned county sheriffs from carrying revolvers inside booming towns",
+            "Mexican-American ranch hands controlled all silver mines and bribed every federal judge",
+            "Town marshals immediately resigned whenever stagecoach gangs robbed express gold shipments"
+          ],
+          "answer": "Local lawmen sided with rival merchant or cattle factions instead of enforcing neutral law",
+          "a": "Local lawmen sided with rival merchant or cattle factions instead of enforcing neutral law",
+          "explanation": "Because sheriffs owed jobs to monopoly bosses or ranching factions, law enforcement became a weapon in bloody local rivalries."
         },
         {
           "stage": 1,
@@ -13356,17 +13522,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Why had WSGA cattle barons lost faith in Johnson County’s local courts before 1892?",
-          "q": "Why had WSGA cattle barons lost faith in Johnson County’s local courts before 1892?",
-          "options": [
-            "Local juries refused to convict smallholders accused of cattle rustling",
-            "No county courthouse or territorial judge yet existed anywhere in Buffalo",
-            "Wyoming district judges outlawed all barbed wire fencing across ranches",
-            "Johnson County sheriffs allowed trials to be held only in Cheyenne"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Local juries refused to convict smallholders accused of cattle rustling",
-          "a": "Local juries refused to convict smallholders accused of cattle rustling",
-          "explanation": "Sympathetic homestead juries consistently acquitted neighbours accused by wealthy absentee barons."
+          "tier": "schema",
+          "question": "Why did Wyoming cattle barons launch a secret armed invasion in April 1892?",
+          "q": "Why did Wyoming cattle barons launch a secret armed invasion in April 1892?",
+          "options": [
+            "Local juries acquitted smallholders while rival spring roundups threatened their grazing monopoly",
+            "Federal marshals ordered Texas gunmen to protect homesteader fences around Buffalo towns",
+            "Wyoming senators stripped the cattle association of all political seats in Cheyenne",
+            "Small ranchers burned down Union Pacific stations and cut Cheyenne telegraph lines"
+          ],
+          "answer": "Local juries acquitted smallholders while rival spring roundups threatened their grazing monopoly",
+          "a": "Local juries acquitted smallholders while rival spring roundups threatened their grazing monopoly",
+          "explanation": "Frustrated that local juries backed smallholders and threatened by a rival spring roundup, WSGA leaders hired gunmen on a death list."
         },
         {
           "stage": 4,
@@ -13468,17 +13639,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Whose published last diary helped break the Wyoming cattle barons’ moral authority forever?",
-          "q": "Whose published last diary helped break the Wyoming cattle barons’ moral authority forever?",
-          "options": [
-            "Nate Champion",
-            "Johnny Behan",
-            "Lawrence Murphy",
-            "Ike Clanton"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Nate Champion",
-          "a": "Nate Champion",
-          "explanation": "Nationwide outrage over Ella Watson’s lynching and Nate Champion’s heroic last diary broke cattle-baron rule."
+          "tier": "schema",
+          "question": "How could the Johnson County Invaders escape prison yet still lose political power after 1892?",
+          "q": "How could the Johnson County Invaders escape prison yet still lose political power after 1892?",
+          "options": [
+            "Legal delays exhausted county tax funds yet outrage destroyed cattle-baron authority",
+            "Armed vigilantes executed the trapped cattle barons before the US Cavalry arrived",
+            "Wyoming courts fined each hired gunman $100,000 and seized all association ranches",
+            "Small ranchers abandoned Wyoming and moved their herds south into Arizona canyons"
+          ],
+          "answer": "Legal delays exhausted county tax funds yet outrage destroyed cattle-baron authority",
+          "a": "Legal delays exhausted county tax funds yet outrage destroyed cattle-baron authority",
+          "explanation": "Though WSGA lawyers bankrupted Johnson County’s prosecution budget, nationwide fury over lynchings and Champion’s diary broke baron rule."
         }
       ],
       "exam_practice": {
@@ -14482,10 +14658,22 @@ export default {
             "explanation": "English rancher John Tunstall challenged the Murphy-Dolan cattle monopoly and was murdered by a sheriff’s posse."
           },
           {
+            "stage": 1,
+            "question": "What name did Billy the Kid and Tunstall’s armed ranch posse take during the 1878 feud?",
+            "answer": "Regulators",
+            "explanation": "Deputised by a local justice of the peace, the Regulators ambushed corrupt Sheriff William Brady."
+          },
+          {
             "stage": 2,
             "question": "What mineral boom founded Tombstone, Arizona in 1879?",
             "answer": "Silver ore",
             "explanation": "Rich silver ore strikes turned arid Tombstone into a turbulent boomtown."
+          },
+          {
+            "stage": 2,
+            "question": "Which two rival lawmen represented competing political and economic factions in Tombstone in 1881?",
+            "answer": "Town Marshal Virgil Earp and County Sheriff Johnny Behan",
+            "explanation": "Marshal Virgil Earp backed Republican northern mine owners while Sheriff Behan courted rural Democrat ranchers."
           },
           {
             "stage": 3,
@@ -14507,33 +14695,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What name did Billy the Kid and Tunstall’s armed ranch posse take during the 1878 feud?",
-            "answer": "Regulators",
-            "explanation": "Deputised by a local justice of the peace, the Regulators ambushed corrupt Sheriff William Brady."
-          },
-          {
-            "stage": 2,
-            "question": "Which two rival lawmen represented competing political and economic factions in Tombstone in 1881?",
-            "answer": "Town Marshal Virgil Earp and County Sheriff Johnny Behan",
-            "explanation": "Marshal Virgil Earp backed Republican northern mine owners while Sheriff Behan courted rural Democrat ranchers."
+            "tier": "schema",
+            "question": "Why did sheriffs and marshals fail to keep impartial peace in Lincoln County and Tombstone?",
+            "answer": "Local lawmen sided with rival merchant or cattle factions instead of enforcing neutral law",
+            "explanation": "Because sheriffs owed jobs to monopoly bosses or ranching factions, law enforcement became a weapon in bloody local rivalries."
           },
           {
             "stage": 3,
-            "question": "Which two Sweetwater homesteaders were lynched without trial in July 1889 after blocking cattle-baron grazing?",
-            "answer": "Ella \"Cattle Kate\" Watson and partner Jim Averell",
-            "explanation": "Cattle barons smeared Ella Watson as a rustler to hang both homesteaders and seize their watered claims."
-          },
-          {
-            "stage": 4,
-            "question": "Which small rancher held off fifty Invaders all day at the KC Ranch on 9 April 1892 while keeping a diary?",
-            "answer": "Nate Champion",
-            "explanation": "Nate Champion (with Nick Ray) delayed the entire fifty-man force all day until burned out and shot."
+            "tier": "schema",
+            "question": "Why did Wyoming cattle barons launch a secret armed invasion in April 1892?",
+            "answer": "Local juries acquitted smallholders while rival spring roundups threatened their grazing monopoly",
+            "explanation": "Frustrated that local juries backed smallholders and threatened by a rival spring roundup, WSGA leaders hired gunmen on a death list."
           },
           {
             "stage": 5,
-            "question": "How did WSGA lawyers force prosecutors to drop murder charges against the Invaders?",
-            "answer": "Dragged out legal delays until small Johnson County ran out of tax money",
-            "explanation": "Moving the trial to Cheyenne and dragging out legal costs bankrupted small Johnson County’s treasury."
+            "tier": "schema",
+            "question": "How could the Johnson County Invaders escape prison yet still lose political power after 1892?",
+            "answer": "Legal delays exhausted county tax funds yet outrage destroyed cattle-baron authority",
+            "explanation": "Though WSGA lawyers bankrupted Johnson County’s prosecution budget, nationwide fury over lynchings and Champion’s diary broke baron rule."
           }
         ]
       },
@@ -14582,17 +14761,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why had thousands of Lakota and Cheyenne families gathered off-reservation in early 1876?",
-          "q": "Why had thousands of Lakota and Cheyenne families gathered off-reservation in early 1876?",
-          "options": [
-            "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
-            "Invited by Northern Pacific Railroad surveyors to sign right-of-way deeds in June 1876",
-            "Fleeing illegal Oklahoma Land Rush homesteaders entering Wyoming during spring 1876",
-            "Attending a new federal Horse Creek treaty council summoned by Sheridan in May 1876"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
-          "a": "Refused to surrender sacred Pahá Sápa (the Black Hills) by 31 January 1876",
-          "explanation": "Midwinter snows and refusal to sell Pahá Sápa defied Washington’s 31 January 1876 ultimatum."
+          "tier": "schema",
+          "question": "How did Lakota victory at the Rosebud directly contribute to Custer’s defeat eight days later?",
+          "q": "How did Lakota victory at the Rosebud directly contribute to Custer’s defeat eight days later?",
+          "options": [
+            "Halting Crook’s column prevented warning Custer while 2,000 warriors remained united nearby",
+            "Crazy Horse captured Gatling guns at the Rosebud and fired them at Reno",
+            "Crook’s retreat forced Gibbon to abandon Montana and march back to Fort Laramie",
+            "Sitting Bull divided all Lakota hunters into small scattered camps across Wyoming"
+          ],
+          "answer": "Halting Crook’s column prevented warning Custer while 2,000 warriors remained united nearby",
+          "a": "Halting Crook’s column prevented warning Custer while 2,000 warriors remained united nearby",
+          "explanation": "Breaking Sheridan’s converging pincer left Custer attacking an overwhelming, confident camp alone without reinforcements or warning."
         },
         {
           "stage": 2,
@@ -14610,17 +14794,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What heavy rapid-fire weapons and extra troops did Custer refuse before marching to Little Bighorn?",
-          "q": "What heavy rapid-fire weapons and extra troops did Custer refuse before marching to Little Bighorn?",
-          "options": [
-            "Gatling guns and four extra cavalry companies",
-            "Hotchkiss cannon and ironclad boats",
-            "Pinkerton guards and observation balloons",
-            "Winchester rifles and Crow scouts"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Gatling guns and four extra cavalry companies",
-          "a": "Gatling guns and four extra cavalry companies",
-          "explanation": "Custer declined Gatling guns and 2nd Cavalry reinforcements to move fast and keep glory for the 7th Cavalry."
+          "tier": "schema",
+          "question": "Why did the dramatic defeat of the 7th Cavalry accelerate Indigenous dispossession after July 1876?",
+          "q": "Why did the dramatic defeat of the 7th Cavalry accelerate Indigenous dispossession after July 1876?",
+          "options": [
+            "Centenary public outrage ended peace policies and funded relentless winter military campaigns",
+            "Congress handed back all Montana forts to avoid spending extra taxes on cavalry",
+            "Quaker missionaries persuaded Lakota chiefs to sell sacred hills for railway stock",
+            "Repeating Winchester rifles broke down during winter snows across Powder River valleys"
+          ],
+          "answer": "Centenary public outrage ended peace policies and funded relentless winter military campaigns",
+          "a": "Centenary public outrage ended peace policies and funded relentless winter military campaigns",
+          "explanation": "Shock during the 1876 centenary united Washington behind military rule, winter attrition, and the 1877 \"sell or starve\" land seizure."
         },
         {
           "stage": 2,
@@ -14694,17 +14883,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What happened to Crazy Horse in 1877 and Sitting Bull until 1881?",
-          "q": "What happened to Crazy Horse in 1877 and Sitting Bull until 1881?",
-          "options": [
-            "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
-            "Both chiefs signed the Black Hills cession treaty in May 1877",
-            "Both leaders served as salaried reservation judges until 1881",
-            "Both warriors enlisted as 7th Cavalry army scouts after 1877"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
-          "a": "Crazy Horse bayoneted in 1877; Sitting Bull fled into Canada",
-          "explanation": "Crazy Horse was bayoneted during arrest in September 1877, while Sitting Bull fled into Canada until hunger forced his return in 1881."
+          "tier": "schema",
+          "question": "How did reservation starvation after 1889 turn peaceful spiritual renewal into the Wounded Knee tragedy?",
+          "q": "How did reservation starvation after 1889 turn peaceful spiritual renewal into the Wounded Knee tragedy?",
+          "options": [
+            "Fearful agents called troops against dancers and panicked soldiers fired cannon into families",
+            "Lakota Ghost Dancers attacked Pine Ridge Agency forts with stolen Hotchkiss artillery",
+            "Federal officials doubled beef rations to reward peaceful dancers at Standing Rock",
+            "Sitting Bull marched 2,000 armed warriors south to rescue Chief Big Foot in winter"
+          ],
+          "answer": "Fearful agents called troops against dancers and panicked soldiers fired cannon into families",
+          "a": "Fearful agents called troops against dancers and panicked soldiers fired cannon into families",
+          "explanation": "Misreading the peaceful Ghost Dance as rebellion, officials sent the 7th Cavalry to disarm exhausted bands, triggering catastrophic slaughter."
         },
         {
           "stage": 4,
@@ -15789,6 +15983,12 @@ export default {
             "explanation": "Hunkpapa spiritual leader Sitting Bull united non-treaty Lakota and Cheyenne bands in Montana."
           },
           {
+            "stage": 1,
+            "question": "Which US general’s southern column did Crazy Horse halt on 17 June 1876?",
+            "answer": "George Crook",
+            "explanation": "Crazy Horse led 1,000 warriors to stop General Crook at the Battle of the Rosebud."
+          },
+          {
             "stage": 2,
             "question": "What was the Lakota name for the Little Bighorn River where the 25 June 1876 battle took place?",
             "answer": "Greasy Grass",
@@ -15796,9 +15996,9 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Why did news of Custer’s defeat provoke especially fierce white outrage across the USA in July 1876?",
-            "answer": "Arrived during America’s July 1876 centenary celebrations",
-            "explanation": "Shocking the nation during its 100th-anniversary celebrations ended eastern support for peace negotiations."
+            "question": "How many extra cavalrymen did Congress fund after Little Bighorn alongside winter campaigns?",
+            "answer": "2,500 extra cavalrymen",
+            "explanation": "Congress authorised 2,500 additional cavalrymen, two Yellowstone forts, and relentless winter sweeps by General Miles."
           },
           {
             "stage": 4,
@@ -15813,34 +16013,31 @@ export default {
             "explanation": "Suffering severe pneumonia, Spotted Elk flew a white truce flag when intercepted by the 7th Cavalry."
           },
           {
+            "stage": 3,
+            "question": "Why did news of Custer’s defeat provoke especially fierce white outrage across the USA in July 1876?",
+            "answer": "Arrived during America’s July 1876 centenary celebrations",
+            "explanation": "Shocking the nation during its 100th-anniversary celebrations ended eastern support for peace negotiations."
+          },
+          {
             "stage": 1,
-            "question": "Which US general’s southern column did Crazy Horse halt on 17 June 1876?",
-            "answer": "George Crook",
-            "explanation": "Crazy Horse led 1,000 warriors to stop General Crook at the Battle of the Rosebud."
+            "tier": "schema",
+            "question": "How did Lakota victory at the Rosebud directly contribute to Custer’s defeat eight days later?",
+            "answer": "Halting Crook’s column prevented warning Custer while 2,000 warriors remained united nearby",
+            "explanation": "Breaking Sheridan’s converging pincer left Custer attacking an overwhelming, confident camp alone without reinforcements or warning."
           },
           {
             "stage": 2,
-            "question": "What heavy rapid-fire weapons and extra troops did Custer refuse before marching to Little Bighorn?",
-            "answer": "Gatling guns and four extra cavalry companies",
-            "explanation": "Custer declined Gatling guns and 2nd Cavalry reinforcements to move fast and keep glory for the 7th Cavalry."
+            "tier": "schema",
+            "question": "Why did the dramatic defeat of the 7th Cavalry accelerate Indigenous dispossession after July 1876?",
+            "answer": "Centenary public outrage ended peace policies and funded relentless winter military campaigns",
+            "explanation": "Shock during the 1876 centenary united Washington behind military rule, winter attrition, and the 1877 \"sell or starve\" land seizure."
           },
           {
             "stage": 3,
-            "question": "How many extra cavalrymen did Congress fund after Little Bighorn alongside winter campaigns?",
-            "answer": "2,500 extra cavalrymen",
-            "explanation": "Congress authorised 2,500 additional cavalrymen, two Yellowstone forts, and relentless winter sweeps by General Miles."
-          },
-          {
-            "stage": 4,
-            "question": "Which Paiute prophet taught the peaceful Ghost Dance spiritual movement in 1889–90?",
-            "answer": "Wovoka",
-            "explanation": "Paiute holy man Wovoka promised peaceful prayer dancing would restore dead relatives and buffalo herds."
-          },
-          {
-            "stage": 5,
-            "question": "Which rapid-fire artillery guns did the 7th Cavalry position around the camp at Čhaŋkpé Ópi / Wounded Knee?",
-            "answer": "Four rapid-fire Hotchkiss cannon",
-            "explanation": "Four Hotchkiss mountain guns fired exploding shells at nearly fifty rounds a minute into tipis and ravines."
+            "tier": "schema",
+            "question": "How did reservation starvation after 1889 turn peaceful spiritual renewal into the Wounded Knee tragedy?",
+            "answer": "Fearful agents called troops against dancers and panicked soldiers fired cannon into families",
+            "explanation": "Misreading the peaceful Ghost Dance as rebellion, officials sent the 7th Cavalry to disarm exhausted bands, triggering catastrophic slaughter."
           }
         ]
       },
@@ -15889,17 +16086,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why did US Generals Sheridan and Sherman welcome commercial buffalo hunters?",
-          "q": "Why did US Generals Sheridan and Sherman welcome commercial buffalo hunters?",
-          "options": [
-            "Cheered hide hunters for destroying the \"Indians’ commissary\"",
-            "Taxed raw buffalo hides to fund brick reservation day schools",
-            "Shipped frozen buffalo steaks by rail to British city markets",
-            "Protected young buffalo calves inside fenced national reserves"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Cheered hide hunters for destroying the \"Indians’ commissary\"",
-          "a": "Cheered hide hunters for destroying the \"Indians’ commissary\"",
-          "explanation": "Generals recognised that destroying the buffalo food supply forced Plains warriors onto reservations faster than cavalry battles."
+          "tier": "schema",
+          "question": "Why did destroying the buffalo herds allow Indian agents to strip away band chiefs’ authority?",
+          "q": "Why did destroying the buffalo herds allow Indian agents to strip away band chiefs’ authority?",
+          "options": [
+            "Without herds, starving families depended on direct government rations bypassing traditional leaders",
+            "Pennsylvania tanners paid band chiefs cash royalties for every hide shipped east",
+            "Reservation farms produced huge grain surpluses that freed families from federal agents",
+            "Indian Agency Police elected hereditary chiefs to run the 1883 tribal courts"
+          ],
+          "answer": "Without herds, starving families depended on direct government rations bypassing traditional leaders",
+          "a": "Without herds, starving families depended on direct government rations bypassing traditional leaders",
+          "explanation": "Exterminating the buffalo destroyed independent food supplies, letting agents distribute rations straight to individuals and sideline chiefs."
         },
         {
           "stage": 2,
@@ -15959,17 +16161,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which sacred communal ceremony was outlawed under the 1883 Code of Indian Offences?",
-          "q": "Which sacred communal ceremony was outlawed under the 1883 Code of Indian Offences?",
-          "options": [
-            "Sun Dance",
-            "Thanksgiving harvest",
-            "Oklahoma Land Run",
-            "Fourth of July"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Sun Dance",
-          "a": "Sun Dance",
-          "explanation": "Banning the Sun Dance, vision quests, and medicine men attacked Lakota and Cheyenne spiritual unity."
+          "tier": "schema",
+          "question": "How did federal reservation rules and eastern boarding schools target Plains cultural survival?",
+          "q": "How did federal reservation rules and eastern boarding schools target Plains cultural survival?",
+          "options": [
+            "Codes outlawed sacred ceremonies while schools cut braids and punished Indigenous languages",
+            "Agents paid medicine men to teach Sun Dance songs inside Carlisle school classrooms",
+            "Boarding schools allowed pupils to wear traditional robes and speak Lakota freely",
+            "Federal courts protected vision quests from interference by Christian reservation missionaries"
+          ],
+          "answer": "Codes outlawed sacred ceremonies while schools cut braids and punished Indigenous languages",
+          "a": "Codes outlawed sacred ceremonies while schools cut braids and punished Indigenous languages",
+          "explanation": "The 1883 Code banned communal worship on reservations while distant boarding schools forcibly erased children’s outward identity and speech."
         },
         {
           "stage": 3,
@@ -16071,17 +16278,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What condition did Indigenous survivors face on fragmented reservations by 1895?",
-          "q": "What condition did Indigenous survivors face on fragmented reservations by 1895?",
-          "options": [
-            "Deep poverty on fragmented reservations",
-            "Booming wheat export fortunes",
-            "Unfenced buffalo hunting across Kansas",
-            "Complete control over railroad land"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Deep poverty on fragmented reservations",
-          "a": "Deep poverty on fragmented reservations",
-          "explanation": "By 1895 traditional hunting had ended and Indigenous survivors endured deep poverty on fragmented reservations."
+          "tier": "schema",
+          "question": "Why did the 1887 Dawes Act worsen Indigenous poverty instead of creating thriving family farms?",
+          "q": "Why did the 1887 Dawes Act worsen Indigenous poverty instead of creating thriving family farms?",
+          "options": [
+            "Stony 160-acre allotments lacked capital while surplus tribal land sold cheaply to settlers",
+            "Allottees refused US citizenship after twenty-five years and returned plots to railroads",
+            "Federal agents banned families from selling allotted acres even during severe droughts",
+            "Eastern reformers bought every 160-acre plot to build free public irrigation ditches"
+          ],
+          "answer": "Stony 160-acre allotments lacked capital while surplus tribal land sold cheaply to settlers",
+          "a": "Stony 160-acre allotments lacked capital while surplus tribal land sold cheaply to settlers",
+          "explanation": "Dry individual plots could not support poor families without tools or capital, stripping away over half of tribal landholdings by 1900."
         },
         {
           "stage": 5,

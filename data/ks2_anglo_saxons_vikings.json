@@ -657,18 +657,17 @@
         },
         {
           "stage": 2,
-          "question": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in ruined Roman towns?",
-          "q": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in ruined Roman towns?",
+          "question": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in Roman towns?",
+          "q": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in Roman towns?",
           "options": [
-            "Strict Roman frontier laws forbade wooden farm clogs on paved stone streets in towns like London",
-            "They preferred farming by streams and called roofless Roman stone ruins the \"work of giants\"",
-            "Every Roman town had sunk beneath the sea",
-            "Fierce Viking armies had already turned every crumbling stone bathhouse into a winter fort"
+            "They avoided roofless Roman stone ruins called the work of giants",
+            "Roman emperors charged heavy silver taxes inside old stone walls",
+            "Thick coastal floods drowned every paved Roman town near hills",
+            "Pagan priests banned settlers from crossing shallow stream valleys"
           ],
-          "correct": 1,
-          "answer": "They preferred farming by streams and called roofless Roman stone ruins the \"work of giants\"",
-          "a": "They preferred farming by streams and called roofless Roman stone ruins the \"work of giants\"",
-          "explanation": "Farming families needed streams, pasture, and woodland for timber halls rather than crumbling stone ruins."
+          "answer": "They avoided roofless Roman stone ruins called the work of giants",
+          "a": "They avoided roofless Roman stone ruins called the work of giants",
+          "explanation": "Settlers farmed beside streams like West Stow and stayed away from crumbling Roman stone cities, calling them the work of giants."
         },
         {
           "stage": 2,
@@ -717,18 +716,22 @@
         },
         {
           "stage": 2,
-          "question": "In Source B, how did Anglo-Saxon women fasten thick woven woollen dresses without buttons or zips?",
-          "q": "In Source B, how did Anglo-Saxon women fasten thick woven woollen dresses without buttons or zips?",
-          "options": [
-            "With brightly coloured plastic safety pins clipped down the front",
-            "With pairs of gold-coated bronze saucer brooches at the shoulders",
-            "With iron ship rivets",
-            "With knotted river papyrus cords tied tightly around the waist"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "With pairs of gold-coated bronze saucer brooches at the shoulders",
-          "a": "With pairs of gold-coated bronze saucer brooches at the shoulders",
-          "explanation": "Pairs of decorated gilt-bronze saucer brooches pinned woollen dresses at the shoulders and showed family skill."
+          "tier": "schema",
+          "question": "Why did Anglo-Saxon settlers build riverside timber villages instead of moving into Roman towns?",
+          "q": "Why did Anglo-Saxon settlers build riverside timber villages instead of moving into Roman towns?",
+          "options": [
+            "Farming by streams suited free ceorls, who feared stone ruins",
+            "Roman legions guarded city gates with iron warships until AD 600",
+            "Rising sea tides flooded inland stone forts across Wessex",
+            "Pagan gods forbade settlers from baking bread near rivers"
+          ],
+          "answer": "Farming by streams suited free ceorls, who feared stone ruins",
+          "a": "Farming by streams suited free ceorls, who feared stone ruins",
+          "explanation": "Early settlers called roofless Roman ruins the work of giants, preferring wooden halls, sunken craft workshops, and fertile stream valleys like West Stow."
         },
         {
           "stage": 3,
@@ -747,18 +750,17 @@
         },
         {
           "stage": 3,
-          "question": "Which Germanic settling group gave England its Old English name \"Englaland\"?",
-          "q": "Which Germanic settling group gave England its Old English name \"Englaland\"?",
+          "question": "What Old English name for Britain came from the Angles, and what language did settlers speak?",
+          "q": "What Old English name for Britain came from the Angles, and what language did settlers speak?",
           "options": [
-            "The Jutes",
-            "The Romans",
-            "The Vikings",
-            "The Angles"
+            "Englaland, where people spoke Old English",
+            "Jutland, where villagers spoke Latin and Greek",
+            "Saxony, where farmers spoke Roman dialects",
+            "Heptarchy, where kings spoke Danish runes"
           ],
-          "correct": 3,
-          "answer": "The Angles",
-          "a": "The Angles",
-          "explanation": "From the Angles came Englaland — \"land of the Angles\" — which became England!"
+          "answer": "Englaland, where people spoke Old English",
+          "a": "Englaland, where people spoke Old English",
+          "explanation": "From the Angles came the name Englaland (England), and people across the kingdoms spoke Old English, leaving place-name endings still used today."
         },
         {
           "stage": 3,
@@ -792,18 +794,22 @@
         },
         {
           "stage": 3,
-          "question": "Why could drinkers not set down a full Anglo-Saxon glass claw beaker (Source C) on the mead-hall table?",
-          "q": "Why could drinkers not set down a full Anglo-Saxon glass claw beaker (Source C) on the mead-hall table?",
-          "options": [
-            "It was made of melting ice",
-            "It rested on spinning wooden wheels so servants could roll it across the hall",
-            "It had a tiny rounded base so warriors drank their honey mead toast in one go",
-            "It weighed over twenty kilograms of solid iron when filled to the brim"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 2,
-          "answer": "It had a tiny rounded base so warriors drank their honey mead toast in one go",
-          "a": "It had a tiny rounded base so warriors drank their honey mead toast in one go",
-          "explanation": "With its tiny unsteady base, a fragile glass claw beaker had to be drained in a celebratory mead-hall toast!"
+          "tier": "schema",
+          "question": "How can we still spot Anglo-Saxon settlement across England in modern maps and calendars?",
+          "q": "How can we still spot Anglo-Saxon settlement across England in modern maps and calendars?",
+          "options": [
+            "Town endings like -ham and -ton plus four weekday names survive",
+            "Every river valley keeps Roman Latin names for stone bridges",
+            "Seven rival Heptarchy kings still rule separate southern counties today",
+            "Open wooden rowing boats carry grain along flooded North Sea marshes"
+          ],
+          "answer": "Town endings like -ham and -ton plus four weekday names survive",
+          "a": "Town endings like -ham and -ton plus four weekday names survive",
+          "explanation": "Old English left everyday map endings (-ham, -ton, -ford) alongside Tuesday through Friday named after pagan Anglo-Saxon gods."
         }
       ],
       "video": [
@@ -816,7 +822,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:30 | Lesson Phase: Act 2–3 Living History Hook | Follow an Anglo-Saxon family inside their timber village to spot farming jobs, remedies, mead-hall storytelling, and pagan beliefs.",
           "viewing_task": "[00:55] Quick Check: What materials are Anglo-Saxon village homes built from, and what jobs do families do?\n[03:10] Hinge Question: Why was storytelling inside the smoky timber hall so important in Anglo-Saxon communities?",
-          "model_answer": "Quick Check: Rectangular timber posts, woven wattle-and-daub walls, and steep straw thatch, where families farm crops, tend livestock, weave wool, and forge iron.\nHinge Question: Gathering around the mead-hall hearth bound families and warriors to their lord while passing down heroic poems like Beowulf, laws, and shared memories."
+          "model_answer": "Quick Check: Rectangular timber posts, woven wattle-and-daub walls, and steep straw thatch, where families farm crops, tend livestock, weave wool, and forge iron.\nHinge Question: Gathering around the mead-hall hearth bound families and warriors to their lord while passing down heroic poems like Beowulf, laws, and shared memories.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1084,33 +1091,65 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which three peoples crossed the North Sea from Jutland, Angeln, and Saxony to farm in post-Roman Britain?",
-            "answer": "The Angles, Saxons, and Jutes",
-            "explanation": "Flooded North Sea coastal marshes pushed them out, while fertile British farmland pulled them across after AD 410."
+            "question": "Which three seafaring peoples crossed the North Sea after AD 410 to settle in Britain?",
+            "answer": "Angles, Saxons, and Jutes",
+            "explanation": "The Angles, Saxons, and Jutes sailed across the North Sea from Jutland, Angeln, and Saxony."
+          },
+          {
+            "stage": 1,
+            "question": "Where were the coastal homelands of Jutland, Angeln, and Saxony located?",
+            "answer": "Modern Denmark and northern Germany",
+            "explanation": "Jutland, Angeln, and Saxony lay along the low North Sea coasts of modern Denmark and northern Germany."
+          },
+          {
+            "stage": 1,
+            "question": "What was the main \"push reason\" forcing families to leave their low North Sea coastlands?",
+            "answer": "Rising sea tides flooded marshes and ruined crops",
+            "explanation": "Rising North Sea tides soaked coastal marshes and ruined harvests, pushing families to seek drier land."
           },
           {
             "stage": 2,
-            "question": "In an early Anglo-Saxon village like West Stow, what Old English words described a warrior ruler and a free farmer?",
-            "answer": "A cyning (warrior ruler) and a ceorl (free farmer)",
-            "explanation": "Ceorls worked fields and wattle-and-daub workshops, while the cyning hosted loyal fighters in his rectangular timber mead hall."
+            "question": "In an Anglo-Saxon village like West Stow in Suffolk, who were the \"ceorls\"?",
+            "answer": "Ordinary free farmers who ploughed fields and worked village crafts",
+            "explanation": "Ceorls [CHURLZ] were free peasant farmers who grew crops, wove woollen cloth, and forged iron tools."
           },
           {
             "stage": 3,
-            "question": "What collective name do historians give to the seven main territories (Northumbria, Mercia, East Anglia, Essex, Kent, Sussex, and Wessex)?",
+            "question": "What name do historians give to the seven main Anglo-Saxon kingdoms (Northumbria, Mercia, East Anglia, Essex, Kent, Sussex, and Wessex)?",
             "answer": "The Heptarchy",
-            "explanation": "By c. AD 600, small tribal warbands had merged into the seven major territories of the Heptarchy."
+            "explanation": "Heptarchy [HEP-tar-kee] means \"rule of seven\", naming the seven main Anglo-Saxon kingdoms."
           },
           {
             "stage": 3,
-            "question": "What do the Old English place-name endings \"-ham\", \"-ton\", and \"-ford\" mean on a modern British map?",
-            "answer": "\"-ham\" means village/homestead, \"-ton\" means fenced farmstead, and \"-ford\" means shallow river crossing",
-            "explanation": "Names like Birmingham, Brighton, and Oxford preserve everyday Old English spoken by early settlers."
+            "question": "What Old English name for Britain came from the Angles, and what language did settlers speak?",
+            "answer": "Englaland, where people spoke Old English",
+            "explanation": "From the Angles came the name Englaland (England), and people across the kingdoms spoke Old English, leaving place-name endings still used today."
+          },
+          {
+            "stage": 2,
+            "question": "Why did early Anglo-Saxon settlers build riverside timber villages rather than living in Roman towns?",
+            "answer": "They avoided roofless Roman stone ruins called the work of giants",
+            "explanation": "Settlers farmed beside streams like West Stow and stayed away from crumbling Roman stone cities, calling them the work of giants."
+          },
+          {
+            "stage": 2,
+            "question": "How were Anglo-Saxon village craft workshops at West Stow built?",
+            "answer": "As sunken wattle-and-daub workshops topped with steep thatched roofs",
+            "explanation": "Villagers wove twigs daubed with mud (wattle-and-daub) under steep thatched roofs over sunken floors."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Anglo-Saxon settlers build riverside timber villages instead of moving into Roman towns?",
+            "answer": "Farming by streams suited free ceorls, who feared stone ruins",
+            "explanation": "Early settlers called roofless Roman ruins the work of giants, preferring wooden halls, sunken craft workshops, and fertile stream valleys like West Stow."
           },
           {
             "stage": 3,
-            "question": "Which pagan gods gave their names to Wednesday and Thursday before Britons converted?",
-            "answer": "Woden (Wednesday) and Thunor (Thursday)",
-            "explanation": "Along with Tiw (Tuesday) and Frige (Friday), four modern English weekdays still honour pre-Christian gods."
+            "tier": "schema",
+            "question": "How can we still spot Anglo-Saxon settlement across England in modern maps and calendars?",
+            "answer": "Town endings like -ham and -ton plus four weekday names survive",
+            "explanation": "Old English left everyday map endings (-ham, -ton, -ford) alongside Tuesday through Friday named after pagan Anglo-Saxon gods."
           }
         ]
       },
@@ -1600,18 +1639,22 @@
         },
         {
           "stage": 1,
-          "question": "Alongside the famous iron-and-bronze helmet and garnets, what foreign silver and gold items lay inside Mound 1?",
-          "q": "Alongside the famous iron-and-bronze helmet and garnets, what foreign silver and gold items lay inside Mound 1?",
-          "options": [
-            "Byzantine silver spoons and Frankish gold coins",
-            "Ancient Egyptian Canopic jars and blue shabtis",
-            "Printed Roman paper banknotes stamped in London",
-            "Printed Latin Bibles"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Byzantine silver spoons and Frankish gold coins",
-          "a": "Byzantine silver spoons and Frankish gold coins",
-          "explanation": "Byzantine silver spoons from the eastern Mediterranean and Frankish gold coins from France proved wide overseas links."
+          "tier": "schema",
+          "question": "Why does Mound 1 at Sutton Hoo show a mix of old and new beliefs around AD 625?",
+          "q": "Why does Mound 1 at Sutton Hoo show a mix of old and new beliefs around AD 625?",
+          "options": [
+            "Pagan royal weapons lay buried beside Christian silver spoons",
+            "Monks buried stone statues of Pope Gregory inside wooden boats",
+            "Augustine ordered East Anglian kings to burn Frankish gold coins",
+            "Acidic Suffolk soil turned iron rivets into carved oak crosses"
+          ],
+          "answer": "Pagan royal weapons lay buried beside Christian silver spoons",
+          "a": "Pagan royal weapons lay buried beside Christian silver spoons",
+          "explanation": "Buried with a warrior king’s helmet and sword fittings were Byzantine silver spoons, showing Christian faith spreading alongside older pagan traditions."
         },
         {
           "stage": 2,
@@ -1705,18 +1748,22 @@
         },
         {
           "stage": 3,
-          "question": "What did church leaders agree at the AD 664 Synod of Whitby hosted by Abbess Hilda?",
-          "q": "What did church leaders agree at the AD 664 Synod of Whitby hosted by Abbess Hilda?",
-          "options": [
-            "To pay Danegeld silver to Norway",
-            "To stop monks writing painted books in scriptoriums",
-            "To split England along the old Roman Watling Street",
-            "To unite church rules across Anglo-Saxon kingdoms"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 3,
-          "answer": "To unite church rules across Anglo-Saxon kingdoms",
-          "a": "To unite church rules across Anglo-Saxon kingdoms",
-          "explanation": "The AD 664 Synod of Whitby united Roman and northern Celtic church customs across Britain."
+          "tier": "schema",
+          "question": "Why was the AD 664 Synod of Whitby important for England’s two Christian missions?",
+          "q": "Why was the AD 664 Synod of Whitby important for England’s two Christian missions?",
+          "options": [
+            "Church leaders met at Whitby to unite Christian rules",
+            "King Ethelbert ordered monks from Iona to leave Northumbria forever",
+            "Venerable Bede sailed from Rome to build Canterbury Cathedral",
+            "Pope Gregory asked nuns to bury calfskin Gospels under sand"
+          ],
+          "answer": "Church leaders met at Whitby to unite Christian rules",
+          "a": "Church leaders met at Whitby to unite Christian rules",
+          "explanation": "With southern missionaries from Rome and northern missionaries from Iona following different customs, the Synod of Whitby agreed on united church rules."
         },
         {
           "stage": 3,
@@ -1735,18 +1782,17 @@
         },
         {
           "stage": 3,
-          "question": "Around AD 715, which masterpiece Gospel book did monks paint on Holy Island?",
-          "q": "Around AD 715, which masterpiece Gospel book did monks paint on Holy Island?",
+          "question": "Around AD 715, what masterpiece illustrated book did monks paint on Holy Island?",
+          "q": "Around AD 715, what masterpiece illustrated book did monks paint on Holy Island?",
           "options": [
-            "The Book of the Dead",
-            "The Lindisfarne Gospels",
-            "Domesday Book",
-            "The Bayeux Tapestry"
+            "An illuminated Gospel book painted on smooth calfskin vellum",
+            "A stone map carved for Pope Gregory in Canterbury",
+            "A list of gold coins shipped from India and Sri Lanka",
+            "A shipwright guide showing how to build oak warships"
           ],
-          "correct": 1,
-          "answer": "The Lindisfarne Gospels",
-          "a": "The Lindisfarne Gospels",
-          "explanation": "Painted on calfskin vellum around AD 715, the Lindisfarne Gospels wove intricate birds and animal interlace around Latin scripture."
+          "answer": "An illuminated Gospel book painted on smooth calfskin vellum",
+          "a": "An illuminated Gospel book painted on smooth calfskin vellum",
+          "explanation": "In quiet island scriptoriums around AD 715, skilled monks used feather quills to paint the famous Lindisfarne Gospels on calfskin vellum."
         },
         {
           "stage": 3,
@@ -1774,7 +1820,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:45 | Lesson Phase: Act 1 Archaeological Hook | Watch British Museum curator Dr Sue Brunning examine real Sutton Hoo treasures up close to trace 4,000-mile links to Sri Lanka, Byzantium, and Francia.",
           "viewing_task": "[01:15] Quick Check: Which distant lands supplied the red garnets, silver dishes, and gold coins buried in Mound 1?\n[03:30] Hinge Question: How do these treasures change our view of Britain around AD 625?",
-          "model_answer": "Quick Check: Red garnets came from India and Sri Lanka, silver vessels from the eastern Mediterranean Byzantine Empire, and gold coins from Frankish Europe.\nHinge Question: Far from being isolated or backward after Rome left, 7th-century Anglo-Saxon kingdoms were wealthy, artistic, and plugged into long-distance trade networks."
+          "model_answer": "Quick Check: Red garnets came from India and Sri Lanka, silver vessels from the eastern Mediterranean Byzantine Empire, and gold coins from Frankish Europe.\nHinge Question: Far from being isolated or backward after Rome left, 7th-century Anglo-Saxon kingdoms were wealthy, artistic, and plugged into long-distance trade networks.",
+          "channel": "The British Museum"
         }
       ],
       "enquiry": "What do Sutton Hoo and early monasteries tell us about Saxon Britain?",
@@ -2014,33 +2061,65 @@
         "items": [
           {
             "stage": 1,
-            "question": "In Enquiry 1, what pushed Angles, Saxons, and Jutes out of Jutland and Saxony, and what pulled them to Britain?",
-            "answer": "Flooded coastal marshes pushed them out; Britain’s mild weather and fertile farmland pulled them in",
-            "explanation": "Push reasons drive people away from home, while pull reasons attract families to settle somewhere new."
+            "question": "In 1939, which Suffolk landowner asked local archaeologist Basil Brown to dig Mound 1 at Sutton Hoo?",
+            "answer": "Edith Pretty",
+            "explanation": "Landowner Edith Pretty invited keen local archaeologist Basil Brown to excavate the grassy mounds on her Suffolk estate in 1939."
           },
           {
             "stage": 1,
-            "question": "In Enquiry 1, what do the Old English place-name endings \"-ham\", \"-ton\", and \"-ford\" tell us on a map today?",
-            "answer": "Village/homestead (-ham), fenced farmstead (-ton), and shallow river crossing (-ford)",
-            "explanation": "Thousands of English towns still carry the everyday Old English words of early settlers."
+            "question": "Which East Anglian king who died around AD 625 do historians think was likely honoured at Sutton Hoo?",
+            "answer": "King Raedwald",
+            "explanation": "King Raedwald of East Anglia ruled around AD 625 and famously kept both pagan and Christian altars, matching Sutton Hoo’s treasures."
           },
           {
             "stage": 2,
-            "question": "In Enquiry 2, who asked archaeologist Basil Brown to dig Mound 1 at Sutton Hoo in 1939, and which East Anglian ruler was likely honoured there?",
-            "answer": "Landowner Edith Pretty asked Basil Brown; the 27-metre ship burial likely honoured King Raedwald",
-            "explanation": "Rows of iron rivets, the war helmet, Sri Lankan garnets, and Byzantine spoons pointed to King Raedwald around AD 625."
+            "question": "Who sent the missionary monk Augustine from Rome to Canterbury in Kent in AD 597?",
+            "answer": "Pope Gregory",
+            "explanation": "In AD 597, Pope Gregory sent Augustine and a team of monks from Rome to preach Christianity in Kent."
           },
           {
             "stage": 2,
-            "question": "In Enquiry 2, which missionary arrived at Canterbury from Rome in AD 597 to preach to King Ethelbert and Queen Bertha?",
-            "answer": "Augustine",
-            "explanation": "Pope Gregory sent Augustine to Kent in AD 597, founding England’s oldest cathedral seat at Canterbury."
+            "question": "Which Christian Frankish queen already prayed at St Martin’s Church in Canterbury when Augustine met King Ethelbert?",
+            "answer": "Queen Bertha",
+            "explanation": "Christian Queen Bertha already worshipped at ancient St Martin’s Church, helping persuade King Ethelbert to welcome Augustine."
+          },
+          {
+            "stage": 2,
+            "question": "From which Scottish island monastery did monk Aidan sail in AD 635 to preach in Northumbria?",
+            "answer": "Iona",
+            "explanation": "Irish-Scottish monk Aidan sailed from the island monastery of Iona to Northumbria in AD 635."
           },
           {
             "stage": 3,
-            "question": "In Enquiry 2, which scholar-monk at Jarrow completed his famous History of the English People on calfskin vellum in AD 731?",
-            "answer": "Venerable Bede",
-            "explanation": "Writing with feather quills at Jarrow Monastery, Bede earned the title \"Father of English History\"."
+            "question": "Which wise Christian leader ran a double monastery of monks and nuns on the cliffs at Whitby?",
+            "answer": "Abbess Hilda",
+            "explanation": "Abbess Hilda led Whitby’s famous double monastery of monks and nuns and hosted the AD 664 Synod of Whitby."
+          },
+          {
+            "stage": 3,
+            "question": "Inside monastery scriptoriums, what smooth material did monks paint illuminated Gospels onto using feather quills?",
+            "answer": "Smooth calfskin vellum",
+            "explanation": "Monks prepared hundreds of smooth calfskins (vellum) and painted dazzling knotwork with feather quills and mineral paints."
+          },
+          {
+            "stage": 1,
+            "question": "Why could Basil Brown still trace a 27-metre ship in Mound 1 even though acidic sand rotted the oak timbers away?",
+            "answer": "Neat rows of rusted iron rivets still marked the exact shape of the hull",
+            "explanation": "Carefully brushing sand away, Basil Brown uncovered rows of rusted iron ship rivets preserving the ghost outline of a 27-metre vessel."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why does Mound 1 at Sutton Hoo show a mix of old and new beliefs around AD 625?",
+            "answer": "Pagan royal weapons lay buried beside Christian silver spoons",
+            "explanation": "Buried with a warrior king’s helmet and sword fittings were Byzantine silver spoons, showing Christian faith spreading alongside older pagan traditions."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why was the AD 664 Synod of Whitby important for England’s two Christian missions?",
+            "answer": "Church leaders met at Whitby to unite Christian rules",
+            "explanation": "With southern missionaries from Rome and northern missionaries from Iona following different customs, the Synod of Whitby agreed on united church rules."
           }
         ]
       },
@@ -2464,18 +2543,17 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "How did people across Christian Europe react after Viking raiders attacked the monastery at Lindisfarne?",
-          "q": "How did people across Christian Europe react after Viking raiders attacked the monastery at Lindisfarne?",
+          "question": "How did people across Christian Europe react after Viking raiders attacked Lindisfarne?",
+          "q": "How did people across Christian Europe react after Viking raiders attacked Lindisfarne?",
           "options": [
-            "Shockwaves of fear swept across Europe because such terror from the sea had never struck Britain before",
-            "European kings celebrated the arrival of new silver traders",
-            "Most villagers completely ignored the sudden raid because Holy Island abbey held no silver chalices or books",
-            "The unarmed monks kindly invited all the Viking raiders to stay inside the stone abbey for the winter"
+            "Shockwaves of fear swept Europe after terror struck from the sea",
+            "Bishops sailed warships north to conquer Norwegian fjords immediately",
+            "Monks sold golden reliquaries to buy stone fortresses in Mercia",
+            "English kings paid silver bribes to settle raiders in Kent"
           ],
-          "correct": 0,
-          "answer": "Shockwaves of fear swept across Europe because such terror from the sea had never struck Britain before",
-          "a": "Shockwaves of fear swept across Europe because such terror from the sea had never struck Britain before",
-          "explanation": "The sudden Viking attack on Lindisfarne sent shockwaves of fear across Christian Europe, with scholar Alcuin weeping that such terror from the sea had never been seen before."
+          "answer": "Shockwaves of fear swept Europe after terror struck from the sea",
+          "a": "Shockwaves of fear swept Europe after terror struck from the sea",
+          "explanation": "The AD 793 Lindisfarne raid horrified scholars like Alcuin and sent shockwaves of fear across Christian Europe."
         },
         {
           "stage": 1,
@@ -2497,15 +2575,14 @@
           "question": "Why were coastal monasteries like Lindisfarne tempting \"soft targets\" for Viking raiders?",
           "q": "Why were coastal monasteries like Lindisfarne tempting \"soft targets\" for Viking raiders?",
           "options": [
-            "They were guarded by large Roman legions who only defended empty wooden grain barns by the sea",
-            "They were built ten miles underground where stone walls could easily crumble in damp sand",
-            "They stood isolated by the sea holding silver chalices and gold reliquaries with unarmed monks",
-            "They gave away free oak longships"
+            "Isolated monasteries held silver chalices and unarmed monks",
+            "Wooden towers stood open inside crowded inland market towns",
+            "English armies left golden crowns unguarded beside rocky beaches",
+            "Monks invited Scandinavian crews inside to trade woollen sails"
           ],
-          "correct": 2,
-          "answer": "They stood isolated by the sea holding silver chalices and gold reliquaries with unarmed monks",
-          "a": "They stood isolated by the sea holding silver chalices and gold reliquaries with unarmed monks",
-          "explanation": "Island and coastal monasteries held rich church silver and gold reliquaries with no army garrison nearby."
+          "answer": "Isolated monasteries held silver chalices and unarmed monks",
+          "a": "Isolated monasteries held silver chalices and unarmed monks",
+          "explanation": "Coastal priories stood far from royal armies, guarded only by unarmed monks while holding precious silver chalices and gold reliquaries."
         },
         {
           "stage": 1,
@@ -2557,30 +2634,28 @@
           "question": "How did a Viking longship keep moving fast whether the wind blew strongly or dropped calm?",
           "q": "How did a Viking longship keep moving fast whether the wind blew strongly or dropped calm?",
           "options": [
-            "Coal boilers powered paddle wheels",
-            "Teams of strong horses towed every longship steadily along muddy coastal riverbanks",
-            "Crews raised a wide woollen sail at sea and pulled wooden oars when winds dropped",
-            "Spinning bronze submarine propellers pushed the oak hull silently beneath the waves"
+            "Crews raised a wide sail and pulled wooden oars in calm winds",
+            "Double iron anchors dragged ships upstream along shallow riverbanks",
+            "Horses walked along towpaths pulling oak hulls between towns",
+            "Steam paddles turned inside clinker hulls during summer storms"
           ],
-          "correct": 2,
-          "answer": "Crews raised a wide woollen sail at sea and pulled wooden oars when winds dropped",
-          "a": "Crews raised a wide woollen sail at sea and pulled wooden oars when winds dropped",
-          "explanation": "Combining a square woollen sail with long wooden oars gave Viking crews speed in almost any weather."
+          "answer": "Crews raised a wide sail and pulled wooden oars in calm winds",
+          "a": "Crews raised a wide sail and pulled wooden oars in calm winds",
+          "explanation": "Using both a broad woollen sail at sea and wooden oars when winds dropped meant Viking crews never slowed down."
         },
         {
           "stage": 2,
           "question": "Why was a longship’s \"1-metre shallow draught\" such a deadly surprise weapon in Britain?",
           "q": "Why was a longship’s \"1-metre shallow draught\" such a deadly surprise weapon in Britain?",
           "options": [
-            "It let ships fly over castle walls",
-            "It made broad oak hulls sink deep into dark ocean water so enemy lookouts could never see them",
-            "It stopped heavy Viking warriors from carrying round wooden shields or iron axes aboard ship",
-            "Needing barely 1 metre of water let crews beach on sand and row far up shallow English rivers"
+            "Longships rowed far up shallow English rivers",
+            "Heavy keels crushed stone bridges across the River Thames",
+            "Tall masts hid crews completely behind coastal cliffs",
+            "Pointed iron prows melted sea ice along rocky Scottish bays"
           ],
-          "correct": 3,
-          "answer": "Needing barely 1 metre of water let crews beach on sand and row far up shallow English rivers",
-          "a": "Needing barely 1 metre of water let crews beach on sand and row far up shallow English rivers",
-          "explanation": "Flat-bottomed hulls floated in just 1 metre of water, letting raiders row straight up rivers into inland towns!"
+          "answer": "Longships rowed far up shallow English rivers",
+          "a": "Longships rowed far up shallow English rivers",
+          "explanation": "Needing barely one metre of water allowed Viking longships to beach anywhere and row deep inland up shallow rivers."
         },
         {
           "stage": 2,
@@ -2599,18 +2674,22 @@
         },
         {
           "stage": 2,
-          "question": "In Source C, why did iron broadswords belong mainly to rich Viking leaders while axes armed ordinary crewmen?",
-          "q": "In Source C, why did iron broadswords belong mainly to rich Viking leaders while axes armed ordinary crewmen?",
-          "options": [
-            "Axes were made of soft gold",
-            "Forging a strong iron sword took weeks of skilled smithing, making swords costly treasures",
-            "Ordinary Norse crewmen were forbidden by law from touching any iron weapons or boat rivets",
-            "Long iron broadswords could only be forged inside ancient Egyptian royal smithies by pharaohs"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Forging a strong iron sword took weeks of skilled smithing, making swords costly treasures",
-          "a": "Forging a strong iron sword took weeks of skilled smithing, making swords costly treasures",
-          "explanation": "Forging a strong double-edged iron broadsword took weeks of skilled smithing, while sturdy battle-axes armed every raider."
+          "tier": "schema",
+          "question": "Why did clinker-built Viking longships make coastal monasteries like Lindisfarne so easy to ambush?",
+          "q": "Why did clinker-built Viking longships make coastal monasteries like Lindisfarne so easy to ambush?",
+          "options": [
+            "Overlapping oak strakes and twin oars reversed off narrow beaches",
+            "Heavy stone decks blocked English ships from leaving coastal harbours",
+            "Armed monks sailed south to trade silver chalices in Norway",
+            "Wide woollen sails could only travel across deep open oceans"
+          ],
+          "answer": "Overlapping oak strakes and twin oars reversed off narrow beaches",
+          "a": "Overlapping oak strakes and twin oars reversed off narrow beaches",
+          "explanation": "Needing barely one metre of water and fitted with twin steering oars, longships struck isolated coastal priories and reversed quickly off narrow beaches."
         },
         {
           "stage": 3,
@@ -2674,18 +2753,22 @@
         },
         {
           "stage": 3,
-          "question": "After East Anglia and Mercia fell, which single Anglo-Saxon kingdom remained unconquered by AD 877?",
-          "q": "After East Anglia and Mercia fell, which single Anglo-Saxon kingdom remained unconquered by AD 877?",
-          "options": [
-            "Northumbria",
-            "Kent",
-            "Wessex",
-            "Essex"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 2,
-          "answer": "Wessex",
-          "a": "Wessex",
-          "explanation": "By AD 877, Northumbria, East Anglia, and Mercia had fallen — leaving southern Wessex standing alone!"
+          "tier": "schema",
+          "question": "How did Viking aims in England change between AD 793 and AD 865?",
+          "q": "How did Viking aims in England change between AD 793 and AD 865?",
+          "options": [
+            "Summer raids shifted into huge armies conquering land to settle",
+            "Unarmed monks began sailing dragon warships across the North Sea",
+            "Great Heathen armies stopped fighting and built stone churches in York",
+            "Farmland shortages ended in Norway after Wessex surrendered in 866"
+          ],
+          "answer": "Summer raids shifted into huge armies conquering land to settle",
+          "a": "Summer raids shifted into huge armies conquering land to settle",
+          "explanation": "Early fleets raided soft coastal targets in summer and went home, whereas from AD 865 the Great Heathen Army stayed in winter camps to conquer and settle."
         }
       ],
       "video": [
@@ -2698,7 +2781,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:15 | Lesson Phase: Act 1–3 Narrative Reinforcement | Watch how Scandinavian raiders crossed the North Sea in shallow-draught longships, raided monasteries, and stayed to conquer York (Jorvik).",
           "viewing_task": "[00:45] Quick Check: Why did Viking families and warriors decide to sail across the sea from Scandinavia?\n[02:05] Hinge Question: How did Viking aims shift from coastal raiding to settling and ruling parts of Britain?",
-          "model_answer": "Quick Check: Much of Scandinavia was mountainous, icy, or sandy with limited farmland, so crews sailed fast oak longships seeking silver treasure, trade, and fertile land.\nHinge Question: Starting with surprise monastery raids in AD 793, larger Viking armies returned from AD 865 to stay over winter, capture York (Jorvik), and farm permanently."
+          "model_answer": "Quick Check: Much of Scandinavia was mountainous, icy, or sandy with limited farmland, so crews sailed fast oak longships seeking silver treasure, trade, and fertile land.\nHinge Question: Starting with surprise monastery raids in AD 793, larger Viking armies returned from AD 865 to stay over winter, capture York (Jorvik), and farm permanently.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "enquiry": "Why did Vikings raid Britain, and how did they conquer Saxon kingdoms?",
@@ -2951,65 +3035,65 @@
         "items": [
           {
             "stage": 1,
-            "question": "After Roman legions left Britain around AD 410, which three seafaring groups crossed the North Sea from northern Germany and Denmark to settle here?",
-            "answer": "The Angles, Saxons, and Jutes",
-            "explanation": "Across the 5th and 6th centuries, Angles, Saxons, and Jutes sailed across the North Sea to farm and establish early Anglo-Saxon kingdoms."
-          },
-          {
-            "stage": 1,
-            "question": "What rectangular timber-and-thatch buildings stood at the heart of reconstructed Anglo-Saxon villages like West Stow in Suffolk?",
-            "answer": "Wooden halls and sunken-featured weaving houses (grubenhäuser)",
-            "explanation": "Anglo-Saxon families lived and feasted in rectangular timber halls surrounded by smaller sunken-floored craft huts."
-          },
-          {
-            "stage": 2,
-            "question": "What astonishing 7th-century royal burial was excavated on Edith Pretty's Suffolk estate at Sutton Hoo in 1939 — likely honouring King Raedwald?",
-            "answer": "A 27-metre Anglo-Saxon wooden ship burial filled with gold-and-garnet treasures and an iron face-mask helmet",
-            "explanation": "Although acidic sandy soil rotted the ship's planks to dark stains, its iron rivets, warrior helmet, gold belt buckle, and shoulder clasps survived."
-          },
-          {
-            "stage": 2,
-            "question": "Which Northumbrian monk at Jarrow Monastery completed his History of the English Church and People in AD 731?",
-            "answer": "The Venerable Bede",
-            "explanation": "Writing in Latin at St Paul's Monastery in Jarrow, Bede popularised Anno Domini (AD) dating and earned the title \"Father of English History.\""
+            "question": "Which three modern countries made up Scandinavia, the homeland of the Vikings?",
+            "answer": "Norway, Denmark, and Sweden",
+            "explanation": "Viking seafarers sailed across the North Sea from Scandinavia — Norway, Denmark, and Sweden."
           },
           {
             "stage": 3,
-            "question": "Where did Viking raiders strike in AD 793, and how did the \"Great Heathen Army\" of AD 865 behave differently from earlier summer raiders?",
-            "answer": "Lindisfarne Priory (Holy Island) in AD 793; the AD 865 Great Heathen Army stayed over winter to conquer whole kingdoms!",
-            "explanation": "Early raids hit coastal monasteries for silver and captives, whereas the AD 865 army overwintered at camps like Repton and toppled Northumbria, East Anglia, and Mercia."
-          }
-        ],
-        "current_items": [
-          {
-            "stage": 1,
-            "question": "Into which misty Somerset marshland island did King Alfred retreat after Guthrum's surprise Twelfth Night attack in January AD 878?",
-            "answer": "Athelney (in the Somerset Levels marshes)",
-            "explanation": "Surrounded by reed beds and flooded waterways, Athelney gave Alfred a safe hideout to plan Wessex's spring counter-attack."
+            "question": "What \"push reason\" back in mountainous Norway and sandy Denmark drove Vikings to seek land abroad?",
+            "answer": "A shortage of fertile farmland for growing families",
+            "explanation": "Steep Norwegian fjords and sandy Danish soils left a shortage of good farmland as populations grew."
           },
           {
             "stage": 1,
-            "question": "At which May AD 878 battle did King Alfred's shield wall decisively defeat Guthrum's Viking army?",
-            "answer": "The Battle of Edington (Ethandun) in Wiltshire",
-            "explanation": "Rallying the Wessex fyrd at Egbert's Stone, Alfred broke Guthrum's shield wall below Bratton Camp at Edington."
+            "question": "How did people across Christian Europe react after Viking raiders attacked Lindisfarne?",
+            "answer": "Shockwaves of fear swept Europe after terror struck from the sea",
+            "explanation": "The AD 793 Lindisfarne raid horrified scholars like Alcuin and sent shockwaves of fear across Christian Europe."
+          },
+          {
+            "stage": 1,
+            "question": "Why were coastal monasteries like Lindisfarne tempting \"soft targets\" for Viking raiders?",
+            "answer": "Isolated monasteries held silver chalices and unarmed monks",
+            "explanation": "Coastal priories stood far from royal armies, guarded only by unarmed monks while holding precious silver chalices and gold reliquaries."
           },
           {
             "stage": 2,
-            "question": "Along which ancient Roman road did Alfred and Guthrum draw the border separating Anglo-Saxon England from the Viking Danelaw?",
-            "answer": "Watling Street",
-            "explanation": "North and east of Watling Street became the Danelaw under Viking law, while Alfred ruled Wessex, London, and western Mercia."
+            "question": "How were the oak planks (\"strakes\") of a clinker-built Viking longship fastened and sealed watertight?",
+            "answer": "The overlapping oak strakes were held by iron rivets and sealed with tarred wool",
+            "explanation": "Overlapping split oak strakes riveted with iron and stuffed with tarred wool made hulls light, strong, and flexible in big waves."
+          },
+          {
+            "stage": 2,
+            "question": "How did a Viking longship keep moving fast whether the wind blew strongly or dropped calm?",
+            "answer": "Crews raised a wide sail and pulled wooden oars in calm winds",
+            "explanation": "Using both a broad woollen sail at sea and wooden oars when winds dropped meant Viking crews never slowed down."
+          },
+          {
+            "stage": 2,
+            "question": "Why was a longship’s \"1-metre shallow draught\" such a deadly surprise weapon in Britain?",
+            "answer": "Longships rowed far up shallow English rivers",
+            "explanation": "Needing barely one metre of water allowed Viking longships to beach anywhere and row deep inland up shallow rivers."
           },
           {
             "stage": 3,
-            "question": "What was the Old English name for the 33 fortified walled towns King Alfred built so no Wessex family lived over 20 miles from safety?",
-            "answer": "Burhs (which gave us the modern word \"borough\")",
-            "explanation": "Walled burhs like Wareham and Wallingford protected townsfolk, markets, and royal mints against sudden Viking raids."
+            "question": "How did Viking attacks change in AD 865 when the Great Heathen Army landed in eastern England?",
+            "answer": "A huge Viking army built winter camps like Repton to conquer and settle",
+            "explanation": "From AD 865, the Great Heathen Army built fortified winter camps to conquer and settle Anglo-Saxon kingdoms."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did clinker-built Viking longships make coastal monasteries like Lindisfarne so easy to ambush?",
+            "answer": "Overlapping oak strakes and twin oars reversed off narrow beaches",
+            "explanation": "Needing barely one metre of water and fitted with twin steering oars, longships struck isolated coastal priories and reversed quickly off narrow beaches."
           },
           {
             "stage": 3,
-            "question": "What Old English words are inscribed around the gold frame of the Alfred Jewel?",
-            "answer": "\"+ AELFRED MEC HEHT GEWYRCAN\" (\"Alfred ordered me to be made\")",
-            "explanation": "The Alfred Jewel served as the handle of a crystal reading pointer sent with Old English translations to Alfred's bishops."
+            "tier": "schema",
+            "question": "How did Viking aims in England change between AD 793 and AD 865?",
+            "answer": "Summer raids shifted into huge armies conquering land to settle",
+            "explanation": "Early fleets raided soft coastal targets in summer and went home, whereas from AD 865 the Great Heathen Army stayed in winter camps to conquer and settle."
           }
         ]
       },
@@ -3572,8 +3656,8 @@
         },
         {
           "stage": 2,
-          "question": "What name described northern and eastern England where Vikings governed under Danish law and built -by and -thorpe farms?",
-          "q": "What name described northern and eastern England where Vikings governed under Danish law and built -by and -thorpe farms?",
+          "question": "What name described northern and eastern England where Vikings governed under Danish law?",
+          "q": "What name described northern and eastern England where Vikings governed under Danish law?",
           "options": [
             "The Heptarchy",
             "Normandy",
@@ -3602,18 +3686,22 @@
         },
         {
           "stage": 2,
-          "question": "Which two village name endings flourished across the Viking-governed Danelaw?",
-          "q": "Which two village name endings flourished across the Viking-governed Danelaw?",
-          "options": [
-            "-chester and -caster",
-            "-by and -thorpe",
-            "-burgh and -minster",
-            "-mouth and -pool"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "-by and -thorpe",
-          "a": "-by and -thorpe",
-          "explanation": "Danish settlers planted hundreds of -by (farm/village, like Grimsby) and -thorpe (outlying farm) place-names across the Danelaw."
+          "tier": "schema",
+          "question": "How did King Alfred turn military victory at Edington into lasting peace across England?",
+          "q": "How did King Alfred turn military victory at Edington into lasting peace across England?",
+          "options": [
+            "Guthrum became Christian and a treaty divided land along Watling Street",
+            "Alfred marched north to burn every farm inside the Danelaw",
+            "Wessex farmers abandoned Somerset marshes and sailed to Denmark",
+            "Viking leaders crowned Alfred inside walled London without fighting"
+          ],
+          "answer": "Guthrum became Christian and a treaty divided land along Watling Street",
+          "a": "Guthrum became Christian and a treaty divided land along Watling Street",
+          "explanation": "After defeating Guthrum at Edington, Alfred stood godfather at his baptism and signed a treaty dividing England peacefully along Watling Street."
         },
         {
           "stage": 3,
@@ -3662,23 +3750,27 @@
         },
         {
           "stage": 3,
-          "question": "What was the gold and rock-crystal \"Alfred Jewel\" (Source A) inscribed \"Alfred ordered me to be made\"?",
-          "q": "What was the gold and rock-crystal \"Alfred Jewel\" (Source A) inscribed \"Alfred ordered me to be made\"?",
-          "options": [
-            "A heavy silver shoulder brooch worn on Guthrum’s winter cloak at Chippenham",
-            "The handle of a wooden reading pointer sent with Old English books to bishops",
-            "A jewelled royal crown worn by King Alfred inside Westminster Abbey in London",
-            "A sword pommel from Sutton Hoo"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 1,
-          "answer": "The handle of a wooden reading pointer sent with Old English books to bishops",
-          "a": "The handle of a wooden reading pointer sent with Old English books to bishops",
-          "explanation": "The socket on the Alfred Jewel held a slim wooden reading pointer used to follow lines in manuscripts without smudging vellum."
+          "tier": "schema",
+          "question": "Why did Alfred build fortified burhs and translate Latin books into Old English?",
+          "q": "Why did Alfred build fortified burhs and translate Latin books into Old English?",
+          "options": [
+            "Fortified burhs guarded towns while translated books spread learning",
+            "Bishops needed 60-oar warships to reach walled towns in Mercia",
+            "Latin books stopped Vikings from settling farms near Watling Street",
+            "Crystal pointers guided Wessex farmer-warriors across Somerset marshes"
+          ],
+          "answer": "Fortified burhs guarded towns while translated books spread learning",
+          "a": "Fortified burhs guarded towns while translated books spread learning",
+          "explanation": "Alfred protected Wessex with 33 burhs within 20 miles of every home and 60-oar ships, while court schools and translations built lasting learning."
         },
         {
           "stage": 3,
-          "question": "Which famous year-by-year history book in Old English was launched during King Alfred’s reign in the AD 890s?",
-          "q": "Which famous year-by-year history book in Old English was launched during King Alfred’s reign in the AD 890s?",
+          "question": "Which famous year-by-year history book was launched during King Alfred’s reign in the AD 890s?",
+          "q": "Which famous year-by-year history book was launched during King Alfred’s reign in the AD 890s?",
           "options": [
             "The Lindisfarne Gospels",
             "Domesday Book",
@@ -3701,7 +3793,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:30 | Lesson Phase: Act 1–2 Narrative Hook | Watch how Viking armies conquered northern kingdoms before King Alfred rallied Wessex, agreed the Danelaw peace border, and built fortified burhs.",
           "viewing_task": "[01:25] Quick Check: Why was Wessex in such grave danger in early AD 878?\n[03:10] Hinge Question: How did King Alfred use BOTH strong defences (burhs) and peacemaking to protect Wessex?",
-          "model_answer": "Quick Check: Viking armies had already toppled Northumbria, East Anglia, and Mercia, and Guthrum's surprise winter attack forced Alfred into the Somerset marshes.\nHinge Question: After winning at Edington, Alfred made a Christian peace treaty creating the Danelaw border while building walled burhs and warships so Wessex remained ready."
+          "model_answer": "Quick Check: Viking armies had already toppled Northumbria, East Anglia, and Mercia, and Guthrum's surprise winter attack forced Alfred into the Somerset marshes.\nHinge Question: After winning at Edington, Alfred made a Christian peace treaty creating the Danelaw border while building walled burhs and warships so Wessex remained ready.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "enquiry": "How did King Alfred save Wessex from Viking conquest in AD 878?",
@@ -3955,65 +4048,64 @@
         "items": [
           {
             "stage": 1,
-            "question": "Why do historians think King Raedwald of East Anglia was honoured in the famous AD 625 ship burial at Sutton Hoo?",
-            "answer": "He was a mighty East Anglian overlord whose burial combined pagan ship treasures with Christian silver spoons",
-            "explanation": "Bede recorded that Raedwald kept both a Christian altar and a pagan altar, matching the mixed treasures inside Mound 1."
+            "question": "When did Viking leader Guthrum launch his surprise winter attack on Chippenham in Wessex?",
+            "answer": "January AD 878, right after Twelfth Night",
+            "explanation": "Just after Twelfth Night in January AD 878, Guthrum caught Wessex off guard by seizing royal Chippenham."
           },
           {
             "stage": 1,
-            "question": "In AD 597, which Christian missionary sent by Pope Gregory arrived in Kent, where St Martin's Church stood at Canterbury?",
-            "answer": "Augustine (St Augustine of Canterbury)",
-            "explanation": "Welcomed by King Aethelberht and Christian Queen Bertha, Augustine founded Canterbury's Christian mission in AD 597."
-          },
-          {
-            "stage": 2,
-            "question": "What clever hull design allowed clinker-built Viking longships (like the Gokstad ship) to cross stormy seas AND beach straight onto shallow sand or row up rivers?",
-            "answer": "Overlapping oak planks with a wide, shallow-draught hull",
-            "explanation": "Because a longship sat shallowly in the water, raiders needed no deep harbour and could row far inland up English rivers."
-          },
-          {
-            "stage": 2,
-            "question": "Where did King Alfred rally his Wessex fyrd farmer-warriors in spring AD 878 before defeating Guthrum at Edington?",
-            "answer": "Egbert's Stone (after hiding in the Somerset marshes at Athelney)",
-            "explanation": "From Athelney marshes, Alfred summoned men of Somerset, Wiltshire, and Hampshire to Egbert's Stone and won at Edington."
-          },
-          {
-            "stage": 3,
-            "question": "How did the Treaty of Alfred and Guthrum divide England, and what were Alfred's 33 walled towns called?",
-            "answer": "Along Roman Watling Street into Saxon lands and the Viking Danelaw; Alfred's 33 walled towns were called burhs",
-            "explanation": "Every Wessex farm lay within 20 miles of a fortified burh while Viking settlers farmed northern and eastern England."
-          }
-        ],
-        "current_items": [
-          {
-            "stage": 1,
-            "question": "What was the Viking name for York, and what does the street name \"Coppergate\" mean in Old Norse?",
-            "answer": "Jorvik — and Coppergate means \"street of the cup-makers\"",
-            "explanation": "In Old Norse, koppari meant cup-turner/woodworker and gata meant street!"
+            "question": "Where did King Alfred hide safely with a small band of followers in early AD 878?",
+            "answer": "On Athelney deep in the Somerset marshes",
+            "explanation": "Surrounded by misty reed beds and waterways in the Somerset marshes, Athelney sheltered Alfred while he planned his fightback."
           },
           {
             "stage": 1,
-            "question": "Roughly how many everyday objects were dug up from wet, oxygen-free peat beneath Coppergate between 1976 and 1981?",
-            "answer": "Around 40,000 everyday objects",
-            "explanation": "Anaerobic peaty soil preserved timber workshops, leather shoes, bone skates, combs, silk, and coins."
+            "question": "Where did King Alfred rally his loyal Wessex fyrd farmer-warriors in spring AD 878?",
+            "answer": "Egbert’s Stone",
+            "explanation": "Thousands of loyal Wessex fyrd warriors rode to meet Alfred joyfully at Egbert’s Stone in spring AD 878."
+          },
+          {
+            "stage": 1,
+            "question": "At which May AD 878 battle did Alfred’s tightly locked shield wall defeat Guthrum’s Viking army?",
+            "answer": "The Battle of Edington",
+            "explanation": "In May AD 878, Alfred’s locked shield wall smashed Guthrum’s army at the Battle of Edington in Wiltshire."
           },
           {
             "stage": 2,
-            "question": "What silver coins from Baghdad and Samarkand prove that Viking merchants traded far beyond Europe?",
-            "answer": "Islamic Arabic silver dirham coins",
-            "explanation": "Vikings traded northern furs, amber, and walrus ivory along Russian rivers for thousands of silver dirhams."
+            "question": "After surrendering after Edington, what Christian name did Guthrum take when Alfred stood as his godfather?",
+            "answer": "Aethelstan",
+            "explanation": "Rather than executing Guthrum, wise King Alfred became godfather when Guthrum was baptised a Christian named Aethelstan."
+          },
+          {
+            "stage": 2,
+            "question": "Along which old Roman road did the Treaty of Alfred and Guthrum divide England?",
+            "answer": "Watling Street",
+            "explanation": "Their peace treaty drew a clear border along the old Roman road of Watling Street from London towards Chester."
+          },
+          {
+            "stage": 2,
+            "question": "What name described northern and eastern England where Vikings governed under Danish law?",
+            "answer": "The Danelaw",
+            "explanation": "Northern and eastern England became known as the Danelaw [DAYN-law], packed with Danish -by and -thorpe place-names."
           },
           {
             "stage": 3,
-            "question": "What outdoor Viking assembly met at places like Tynwald Hill to pass laws and settle arguments peacefully?",
-            "answer": "A Thing (law-assembly)",
-            "explanation": "Free men and community members gathered outdoors at the Thing to vote on laws and resolve disputes."
+            "question": "What were the 33 fortified Wessex towns — like Wareham and Wallingford — that Alfred built for defence, and how close were they?",
+            "answer": "Burhs spaced so no home lay over 20 miles from safety",
+            "explanation": "Alfred ringed Wessex with 33 earth-walled burhs [BUR-uz] so every village lay within 20 miles of safety!"
           },
           {
             "stage": 3,
-            "question": "Name four everyday modern English words borrowed directly from the Vikings' Old Norse language.",
-            "answer": "Sky, window, egg, knife, husband, and Thursday (\"Thor's day\")",
-            "explanation": "Everyday farming and family contact in the Danelaw wove hundreds of Old Norse words into English."
+            "question": "What huge vessels did King Alfred design to guard England’s southern coasts against Viking raiders?",
+            "answer": "60-oar warships",
+            "explanation": "Alfred ordered fast 60-oar warships built — longer and steadier than Viking raiders — to patrol coastal waters."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Alfred build fortified burhs and translate Latin books into Old English?",
+            "answer": "Fortified burhs guarded towns while translated books spread learning",
+            "explanation": "Alfred protected Wessex with 33 burhs within 20 miles of every home and 60-oar ships, while court schools and translations built lasting learning."
           }
         ]
       },
@@ -4507,8 +4599,8 @@
         },
         {
           "stage": 1,
-          "question": "What winter pastime and evening board game did Jorvik families enjoy beside their timber workshops?",
-          "q": "What winter pastime and evening board game did Jorvik families enjoy beside their timber workshops?",
+          "question": "What winter pastime and evening board game did Jorvik families enjoy after work?",
+          "q": "What winter pastime and evening board game did Jorvik families enjoy after work?",
           "options": [
             "Playing Senet and riding camels",
             "Watching gladiators in amphitheatres",
@@ -4597,18 +4689,22 @@
         },
         {
           "stage": 2,
-          "question": "In Source B, how did two players compete in the Viking strategy game hnefatafl (\"King’s Table\")?",
-          "q": "In Source B, how did two players compete in the Viking strategy game hnefatafl (\"King’s Table\")?",
-          "options": [
-            "One player guarded a central King piece while the other player tried to surround him",
-            "Both players kicked carved wooden drinking bowls down the muddy length of Coppergate",
-            "Players raced horses around Tynwald Hill",
-            "Players raced to translate Arabic words stamped across shiny silver dirham coins"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "One player guarded a central King piece while the other player tried to surround him",
-          "a": "One player guarded a central King piece while the other player tried to surround him",
-          "explanation": "Long before chess arrived, Viking families and traders played tactical hnefatafl (\"King’s Table\") beside the hearth fire."
+          "tier": "schema",
+          "question": "How do objects dug up under Coppergate prove Vikings were far more than fierce raiders?",
+          "q": "How do objects dug up under Coppergate prove Vikings were far more than fierce raiders?",
+          "options": [
+            "Workshops crafted combs and shoes while traders sailed global routes",
+            "Longships carried unpaid thralls to dig peat beneath York’s walls",
+            "Only warrior helmets and iron spears survived in wet mud",
+            "Norse sailors avoided Byzantium and stayed inside northern English villages"
+          ],
+          "answer": "Workshops crafted combs and shoes while traders sailed global routes",
+          "a": "Workshops crafted combs and shoes while traders sailed global routes",
+          "explanation": "Excavated leather shoes, antler combs, silk from Byzantium, and silver dirhams show Jorvik Vikings were skilled craftworkers and far-reaching merchants."
         },
         {
           "stage": 3,
@@ -4672,18 +4768,22 @@
         },
         {
           "stage": 3,
-          "question": "What does the 10th-century Gosforth Cross in Cumbria (Source C) mix together on one monument?",
-          "q": "What does the 10th-century Gosforth Cross in Cumbria (Source C) mix together on one monument?",
-          "options": [
-            "Egyptian hieroglyphs and Greek letters",
-            "Norse myths and the Christian Cross",
-            "Roman eagles and Norman castles",
-            "Ogham lines and Arabic script"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 1,
-          "answer": "Norse myths and the Christian Cross",
-          "a": "Norse myths and the Christian Cross",
-          "explanation": "Carving Norse myths on a Christian churchyard cross shows Viking settlers blending peacefully into Christian communities."
+          "tier": "schema",
+          "question": "How did life in the Danelaw blend Viking traditions with everyday English culture?",
+          "q": "How did life in the Danelaw blend Viking traditions with everyday English culture?",
+          "options": [
+            "Outdoor Thing assemblies made laws while Old Norse shaped English words",
+            "Enslaved thralls banned married women from owning farms or keys",
+            "York’s port closed cargo knarrs to stop silver coins arriving",
+            "Farmers spoke only Latin whenever neighbours met on Tynwald Hill"
+          ],
+          "answer": "Outdoor Thing assemblies made laws while Old Norse shaped English words",
+          "a": "Outdoor Thing assemblies made laws while Old Norse shaped English words",
+          "explanation": "Danelaw communities settled disputes at Thing assemblies and left lasting Old Norse words like sky, window, egg, and knife in English."
         }
       ],
       "video": [
@@ -4696,7 +4796,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:05 | Lesson Phase: Stereotype-Busting Investigation | Explore York (Jorvik) with archaeologist Neil Oliver to see how Viking families farmed, crafted combs and tools, and lived peacefully.",
           "viewing_task": "[01:05] Quick Check: Why do written chronicles from monasteries give an incomplete picture of the Vikings?\n[02:45] Explain: Name three everyday jobs or home activities that archaeological finds from York reveal.",
-          "model_answer": "Quick Check: Monks wrote mainly when their monasteries were raided, leaving out peaceful Viking townspeople and farmers.\nExplain: Wood-turning cups and bowls, carving bone and antler combs, weaving warm woollen clothes, stitching leather shoes, and trading goods along rivers!"
+          "model_answer": "Quick Check: Monks wrote mainly when their monasteries were raided, leaving out peaceful Viking townspeople and farmers.\nExplain: Wood-turning cups and bowls, carving bone and antler combs, weaving warm woollen clothes, stitching leather shoes, and trading goods along rivers!",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "enquiry": "Were the Vikings only fierce raiders, or peaceful traders and settlers too?",
@@ -4947,65 +5048,65 @@
         "items": [
           {
             "stage": 1,
-            "question": "[Enquiry 1] Around what year did Roman rule end in Britain, and which three North Sea peoples migrated here to form early kingdoms like Kent, Mercia, Northumbria, and Wessex?",
-            "answer": "Around AD 410; the Angles, Saxons, and Jutes",
-            "explanation": "After Emperor Honorius's AD 410 reply, Angles, Saxons, and Jutes settled across lowland Britain and gave \"Angle-land\" (England) its name."
+            "question": "Between 1976 and 1981, under which York street did archaeologists uncover over 40,000 Viking objects from Jorvik?",
+            "answer": "Coppergate (\"street of the cup-makers\")",
+            "explanation": "Diggers working beneath Coppergate (\"street of the cup-makers\") in York unearthed timber workshops and 40,000 finds from Viking Jorvik."
           },
           {
             "stage": 1,
-            "question": "[Enquiry 2] How did the AD 625 Sutton Hoo ship burial and the monk Bede at Jarrow (AD 731) show Anglo-Saxon kingdoms changing from paganism to Christianity?",
-            "answer": "Sutton Hoo mixed pagan ship treasures with Christian spoons, while Christian monasteries like Jarrow became centres of Latin books and history",
-            "explanation": "Missionaries from Rome (Augustine in Kent) and Iona (Aidan at Lindisfarne) converted royal courts and founded great monasteries."
+            "question": "Which personal grooming items dug up in hundreds across Jorvik prove Vikings cared about neat hair and hygiene?",
+            "answer": "Carved deer-antler combs, tweezers, and ear-spoons",
+            "explanation": "Fine-toothed deer-antler combs, bronze tweezers, and ear-spoons show Viking settlers groomed carefully every day."
           },
           {
             "stage": 2,
-            "question": "[Enquiry 3] What shock event began the Viking Age in Britain in AD 793, and what changed in AD 865?",
-            "answer": "Vikings raided Lindisfarne Priory in AD 793; in AD 865 the Great Heathen Army arrived to stay over winter and conquer kingdoms",
-            "explanation": "Shallow-draught clinker longships carried raiders first for monastery treasure and later as conquering armies."
+            "question": "Which luxury fabric from Byzantium and warm sea-shell from the Red Sea were dug up in Jorvik’s mud?",
+            "answer": "Shimmering silk from Byzantium and a tropical cowrie shell from the Red Sea",
+            "explanation": "Silk from Byzantium, Baltic amber, German wine jars, and a Red Sea cowrie shell prove Jorvik’s long-distance trade links."
           },
           {
             "stage": 2,
-            "question": "[Enquiry 4] How did King Alfred the Great save Wessex in AD 878 and protect it afterwards?",
-            "answer": "He regrouped at Athelney, beat Guthrum at Edington, agreed the Danelaw peace border, and built 33 walled burhs plus schools",
-            "explanation": "Alfred combined military survival with Christian peacemaking, 33 fortified burhs, 60-oar warships, and Old English books."
+            "question": "What coins from Baghdad and Samarkand did eastern Viking river traders bring back in exchange for furs and walrus ivory?",
+            "answer": "Arabic silver dirham coins",
+            "explanation": "Thousands of Islamic silver dirham coins inscribed in Arabic reached Viking markets along Russian river routes."
+          },
+          {
+            "stage": 2,
+            "question": "What wide-hulled wooden cargo ships did Viking navigators steer west across the stormy North Atlantic?",
+            "answer": "Knarrs",
+            "explanation": "Deep, broad cargo ships called knarrs [kuh-NARZ] carried families, cattle, and timber across open Atlantic waves."
           },
           {
             "stage": 3,
-            "question": "[Enquiry 5] What did 40,000 finds from wet mud under Coppergate in Jorvik (York) prove about everyday Vikings?",
-            "answer": "They were skilled craftworkers, clean comb-users, fair Thing law-makers, and global merchants trading as far as Baghdad and Vinland",
-            "explanation": "Coppergate overturned one-sided stereotypes and showed how Old Norse words like sky, window, and egg entered English."
-          }
-        ],
-        "current_items": [
+            "question": "On Danelaw farms, who were the free farmers (\"karls\") and who did the hardest unpaid labour?",
+            "answer": "Karls were free farmers and enslaved thralls did the hardest work",
+            "explanation": "Free Viking farmers were called karls, while enslaved labourers at the bottom of society were called thralls [THRAWLZ]."
+          },
+          {
+            "stage": 3,
+            "question": "What did married Viking women wear on their belts to show authority, and what rights did they hold?",
+            "answer": "Iron household keys; they ran farms, owned land, and could divorce",
+            "explanation": "Married Viking women wore iron household keys and held strong legal rights to own property, run farms, and divorce."
+          },
           {
             "stage": 1,
-            "question": "Who was the \"Lady of the Mercians\" (AD 911–918), and which nephew of hers became the first true King of All England?",
-            "answer": "Aethelflaed (King Alfred's daughter) and her nephew King Athelstan",
-            "explanation": "Aethelflaed captured Derby and Leicester before Athelstan took York (AD 927) and won at Brunanburh (AD 937)."
+            "question": "Why did buried wood, leather shoes, and cloth survive so well beneath Coppergate in York?",
+            "answer": "Wet, oxygen-free peat stopped bacteria from rotting them away",
+            "explanation": "Deep, waterlogged, oxygen-free peaty mud stopped rot, preserving organic materials for a thousand years!"
           },
           {
             "stage": 2,
-            "question": "What was \"Danegeld,\" and why did paying it fail to protect King Aethelred's kingdom?",
-            "answer": "Huge payments of silver pennies given to Viking fleets — which only tempted raiders to return demanding even more silver!",
-            "explanation": "Instead of stopping attacks permanently, Danegeld proved England was wealthy enough to keep blackmailing."
-          },
-          {
-            "stage": 2,
-            "question": "Which three countries did Danish King Cnut rule peacefully in his \"North Sea Empire\" (AD 1016–1035)?",
-            "answer": "England, Denmark, and Norway (plus part of Sweden)",
-            "explanation": "Married to Queen Emma, Cnut protected English churches and laws across nineteen peaceful years."
+            "tier": "schema",
+            "question": "How do objects dug up under Coppergate prove Vikings were far more than fierce raiders?",
+            "answer": "Workshops crafted combs and shoes while traders sailed global routes",
+            "explanation": "Excavated leather shoes, antler combs, silk from Byzantium, and silver dirhams show Jorvik Vikings were skilled craftworkers and far-reaching merchants."
           },
           {
             "stage": 3,
-            "question": "Why was there a three-way struggle for the English crown in January 1066?",
-            "answer": "King Edward the Confessor died childless, and the Witan crowned Harold Godwinson while Harald Hardrada and Duke William also claimed the throne",
-            "explanation": "Without a son, Edward's death triggered twin invasions from Norway in the north and Normandy in the south."
-          },
-          {
-            "stage": 3,
-            "question": "Name the TWO famous battles King Harold Godwinson fought nineteen days apart in autumn 1066 — winning the first and losing the second!",
-            "answer": "Stamford Bridge (25 September 1066 — won against Hardrada) and Hastings (14 October 1066 — lost against Duke William)",
-            "explanation": "Stamford Bridge ended the Viking Age in England, while Hastings ended Anglo-Saxon rule and began the Norman era."
+            "tier": "schema",
+            "question": "How did life in the Danelaw blend Viking traditions with everyday English culture?",
+            "answer": "Outdoor Thing assemblies made laws while Old Norse shaped English words",
+            "explanation": "Danelaw communities settled disputes at Thing assemblies and left lasting Old Norse words like sky, window, egg, and knife in English."
           }
         ]
       },
@@ -5463,8 +5564,8 @@
         },
         {
           "stage": 1,
-          "question": "Which nephew of Aethelflaed captured Viking York in AD 927 and became the first true \"King of All England\"?",
-          "q": "Which nephew of Aethelflaed captured Viking York in AD 927 and became the first true \"King of All England\"?",
+          "question": "Which bold nephew captured Viking York in AD 927 and became the first true \"King of All England\"?",
+          "q": "Which bold nephew captured Viking York in AD 927 and became the first true \"King of All England\"?",
           "options": [
             "King Aethelred",
             "Harold Godwinson",
@@ -5478,8 +5579,8 @@
         },
         {
           "stage": 1,
-          "question": "At which huge AD 937 battle did King Athelstan defeat a combined northern alliance to secure one Kingdom of England?",
-          "q": "At which huge AD 937 battle did King Athelstan defeat a combined northern alliance to secure one Kingdom of England?",
+          "question": "At which huge AD 937 battle did the first King of All England defeat a northern alliance?",
+          "q": "At which huge AD 937 battle did the first King of All England defeat a northern alliance?",
           "options": [
             "The Battle of Edington",
             "The Battle of Hastings",
@@ -5493,18 +5594,22 @@
         },
         {
           "stage": 1,
-          "question": "What makes the c. AD 934 painted manuscript picture of King Athelstan (Source A) special in British history?",
-          "q": "What makes the c. AD 934 painted manuscript picture of King Athelstan (Source A) special in British history?",
-          "options": [
-            "It is the earliest surviving portrait of an English monarch",
-            "It was painted on Egyptian papyrus",
-            "It shows Athelstan wearing a horned helmet",
-            "It was photographed by Basil Brown"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "It is the earliest surviving portrait of an English monarch",
-          "a": "It is the earliest surviving portrait of an English monarch",
-          "explanation": "Painted during his lifetime around AD 934, Source A is the oldest surviving portrait of a reigning English king!"
+          "tier": "schema",
+          "question": "Why did later Danegeld payments fail where earlier Mercian and English rulers had succeeded?",
+          "q": "Why did later Danegeld payments fail where earlier Mercian and English rulers had succeeded?",
+          "options": [
+            "Raiders returned for bribes while burhs and victories united England",
+            "Danegeld built stronger burhs at Tamworth than Mercian armies",
+            "King Cnut gave away York before Brunanburh could be fought",
+            "Athelstan paid Danish fleets to guard Westminster Abbey from Norway"
+          ],
+          "answer": "Raiders returned for bribes while burhs and victories united England",
+          "a": "Raiders returned for bribes while burhs and victories united England",
+          "explanation": "Aethelflaed and Athelstan pushed north with fortified burhs and decisive battles, whereas paying Danegeld bribes only encouraged Danish fleets to return."
         },
         {
           "stage": 2,
@@ -5538,8 +5643,8 @@
         },
         {
           "stage": 2,
-          "question": "Which three countries did King Cnut unite inside his peaceful 11th-century North Sea Empire?",
-          "q": "Which three countries did King Cnut unite inside his peaceful 11th-century North Sea Empire?",
+          "question": "Which three countries were united inside a peaceful 11th-century North Sea Empire?",
+          "q": "Which three countries were united inside a peaceful 11th-century North Sea Empire?",
           "options": [
             "England, France, and Spain",
             "Scotland, Ireland, and Iceland",
@@ -5568,18 +5673,17 @@
         },
         {
           "stage": 2,
-          "question": "In his AD 1027 letter to England (Source B), what promise did King Cnut make to nobles and ordinary families?",
-          "q": "In his AD 1027 letter to England (Source B), what promise did King Cnut make to nobles and ordinary families?",
+          "question": "How did Danish ruler King Cnut govern England after winning the crown in AD 1016?",
+          "q": "How did Danish ruler King Cnut govern England after winning the crown in AD 1016?",
           "options": [
-            "To move England’s capital to Rome",
-            "To rule his kingdoms justly and keep fair, peaceful laws",
-            "To collect double Danegeld every winter",
-            "To close every church in Winchester"
+            "He married Queen Emma and kept fair, peaceful laws",
+            "He paid endless silver bribes to force fleets away",
+            "He burned Westminster Abbey and ruled from Normandy",
+            "He split Mercia and Wessex among rival Viking earls"
           ],
-          "correct": 1,
-          "answer": "To rule his kingdoms justly and keep fair, peaceful laws",
-          "a": "To rule his kingdoms justly and keep fair, peaceful laws",
-          "explanation": "Writing in AD 1027, King Cnut vowed before God to rule English and Danish subjects fairly and keep peaceful laws."
+          "answer": "He married Queen Emma and kept fair, peaceful laws",
+          "a": "He married Queen Emma and kept fair, peaceful laws",
+          "explanation": "After King Aethelred’s failed Danegeld bribes, King Cnut married Queen Emma and ruled England, Denmark, and Norway with fair, peaceful laws until AD 1035."
         },
         {
           "stage": 3,
@@ -5643,18 +5747,21 @@
         },
         {
           "stage": 3,
-          "question": "On the 70-metre Bayeux Tapestry (Source C), what fiery sight in the 1066 sky do crowds point at as a warning?",
-          "q": "On the 70-metre Bayeux Tapestry (Source C), what fiery sight in the 1066 sky do crowds point at as a warning?",
-          "options": [
-            "An erupting volcano",
-            "Northern lights over York",
-            "Halley’s Comet",
-            "A Roman lighthouse"
+          "stages": [
+            3
           ],
-          "correct": 2,
-          "answer": "Halley’s Comet",
-          "a": "Halley’s Comet",
-          "explanation": "Crowds on the Bayeux Tapestry point anxiously at blazing Halley’s Comet (\"ISTI MIRANT STELLA\") after Harold’s coronation!"
+          "tier": "schema",
+          "question": "Why did winning at Stamford Bridge still leave King Harold vulnerable weeks later at Hastings?",
+          "q": "Why did winning at Stamford Bridge still leave King Harold vulnerable weeks later at Hastings?",
+          "options": [
+            "Marching 185 miles north and 250 miles south tired his army",
+            "Harald Hardrada joined Duke William’s ships on the Sussex coast",
+            "The Witan council crowned Edward the Confessor in October 1066",
+            "Viking fleets burned London before English troops reached York"
+          ],
+          "answer": "Marching 185 miles north and 250 miles south tired his army",
+          "a": "Marching 185 miles north and 250 miles south tired his army",
+          "explanation": "Although Harold crushed Hardrada in Yorkshire, marching 185 miles north and rushing 250 miles back south left his exhausted shield wall vulnerable at Hastings."
         }
       ],
       "video": [
@@ -5667,7 +5774,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:15 | Lesson Phase: Synoptic Finale | Trace how King Harold's lightning march to Stamford Bridge left his shield wall exhausted when facing Duke William's Norman knights and archers on Senlac Hill.",
           "viewing_task": "[01:00] Quick Check: Why were King Harold's soldiers already exhausted before the Battle of Hastings even began?\n[02:55] Hinge Question: How did Duke William finally break the tough Anglo-Saxon shield wall on Senlac Hill?",
-          "model_answer": "Quick Check: Harold's army had marched 185 miles north to defeat Harald Hardrada at Stamford Bridge on 25 September, then marched 250 miles straight back south!\nHinge Question: Norman warriors used feigned retreats (pretending to flee downhill) to tempt Saxon defenders out of their tight hilltop shield wall before surrounding them with cavalry and archers."
+          "model_answer": "Quick Check: Harold's army had marched 185 miles north to defeat Harald Hardrada at Stamford Bridge on 25 September, then marched 250 miles straight back south!\nHinge Question: Norman warriors used feigned retreats (pretending to flee downhill) to tempt Saxon defenders out of their tight hilltop shield wall before surrounding them with cavalry and archers.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "enquiry": "How was one Kingdom of England forged—and why did 1066 change everything?",

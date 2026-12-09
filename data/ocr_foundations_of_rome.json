@@ -1086,18 +1086,23 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which Trojan prince escaped burning Troy carrying his father Anchises and settled in Latium?",
-          "q": "Which Trojan prince escaped burning Troy carrying his father Anchises and settled in Latium?",
-          "options": [
-            "Aeneas",
-            "Amulius",
-            "Faustulus",
-            "Fabius Pictor"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Aeneas",
-          "a": "Aeneas",
-          "explanation": "Aeneas escaped Troy with Anchises and Ascanius and settled in Latium."
+          "tier": "schema",
+          "question": "Why did Rome's twin foundation traditions pair Trojan refugee heritage with Latium's native kingship?",
+          "q": "Why did Rome's twin foundation traditions pair Trojan refugee heritage with Latium's native kingship?",
+          "options": [
+            "To prove Etruscan cities had ruled Latium before Trojan armies landed",
+            "To give Rome both noble Greek-world pedigree and fierce Italian roots",
+            "To explain why Greek sailors built Alba Longa along the Tiber",
+            "To justify expelling every Latin villager from the Alban Hills"
+          ],
+          "correct": 1,
+          "answer": "To give Rome both noble Greek-world pedigree and fierce Italian roots",
+          "a": "To give Rome both noble Greek-world pedigree and fierce Italian roots",
+          "explanation": "Combining eastern Mediterranean Trojan prestige with rugged Italian shepherd legends gave Romans both ancient dignity and martial identity."
         },
         {
           "stage": 1,
@@ -1146,18 +1151,23 @@
         },
         {
           "stage": 2,
-          "question": "Why did usurper Amulius force Numitor's daughter Rhea Silvia to become a Vestal Virgin?",
-          "q": "Why did usurper Amulius force Numitor's daughter Rhea Silvia to become a Vestal Virgin?",
+          "stages": [
+            2,
+            3
+          ],
+          "tier": "schema",
+          "question": "Why did the story of Rome's founding fratricide unsettle historians writing under Augustus?",
+          "q": "Why did the story of Rome's founding fratricide unsettle historians writing under Augustus?",
           "options": [
-            "A celibate Vestal priestess",
-            "To send her away to Greece",
-            "To reward her loyalty",
-            "To command Alba Longa's army"
+            "It raised awkward questions about why Rome began with brother killing brother",
+            "It proved Alban shepherds burned the Forum before Augustus was born",
+            "It forced senators to abandon bird augury during all imperial elections",
+            "It showed Greek cities had defeated Rome in the eighth century"
           ],
           "correct": 0,
-          "answer": "A celibate Vestal priestess",
-          "a": "A celibate Vestal priestess",
-          "explanation": "Amulius used Vestal celibacy to prevent Numitor's bloodline from producing heirs."
+          "answer": "It raised awkward questions about why Rome began with brother killing brother",
+          "a": "It raised awkward questions about why Rome began with brother killing brother",
+          "explanation": "Augustan authors struggled to reconcile Rome's proud moral claims with a foundation myth stained by civil bloodshed."
         },
         {
           "stage": 2,
@@ -1266,18 +1276,23 @@
         },
         {
           "stage": 4,
-          "question": "How early does Forum pottery show small farming communities living on Rome's hills?",
-          "q": "How early does Forum pottery show small farming communities living on Rome's hills?",
-          "options": [
-            "As early as 1200–1000 BC",
-            "Only after 509 BC",
-            "Starting exactly in 753 BC",
-            "Not until 200 BC"
+          "stages": [
+            4,
+            5
           ],
-          "correct": 0,
-          "answer": "As early as 1200–1000 BC",
-          "a": "As early as 1200–1000 BC",
-          "explanation": "Bronze Age pottery shows settlement at Rome centuries before 753 BC."
+          "tier": "schema",
+          "question": "How do Palatine excavations and Rome's Tiber site overturn the myth of a single 753 BC founding day?",
+          "q": "How do Palatine excavations and Rome's Tiber site overturn the myth of a single 753 BC founding day?",
+          "options": [
+            "Etruscan generals walled all seven hills simultaneously inside a single autumn campaign",
+            "Coastal sea pirates built stone docks across the Forum marsh before farming began",
+            "Hilltop villages merged gradually around a strategic river ford and overland trade route",
+            "Trojan warships sailed fifteen miles upriver to found a planned marble colony"
+          ],
+          "correct": 2,
+          "answer": "Hilltop villages merged gradually around a strategic river ford and overland trade route",
+          "a": "Hilltop villages merged gradually around a strategic river ford and overland trade route",
+          "explanation": "Archaeology reveals slow Bronze and Iron Age growth driven by defensible tufa hills, river crossings, and salt commerce."
         },
         {
           "stage": 4,
@@ -1466,36 +1481,6 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which Trojan prince escaped burning Troy carrying his father Anchises and settled in Latium?",
-            "answer": "Aeneas",
-            "explanation": "Aeneas escaped Troy with Anchises and Ascanius and settled in Latium."
-          },
-          {
-            "stage": 2,
-            "question": "Why did usurper Amulius force Numitor's daughter Rhea Silvia to become a Vestal Virgin?",
-            "answer": "A celibate Vestal priestess",
-            "explanation": "Amulius used Vestal celibacy to prevent Numitor's bloodline from producing heirs."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly how many years separated 753 BC from Augustan historians Livy and Dionysius?",
-            "answer": "Around seven hundred years",
-            "explanation": "Both Livy and Dionysius wrote after 30 BC, roughly seven centuries after 753 BC."
-          },
-          {
-            "stage": 4,
-            "question": "How early does Forum pottery show small farming communities living on Rome's hills?",
-            "answer": "As early as 1200–1000 BC",
-            "explanation": "Bronze Age pottery shows settlement at Rome centuries before 753 BC."
-          },
-          {
-            "stage": 5,
-            "question": "What natural feature at Tiber Island made Rome's site strategically vital?",
-            "answer": "It formed the lowest natural shallow ford across the River Tiber",
-            "explanation": "Tiber Island created the lowest easy river crossing between Etruria and Latium."
-          },
-          {
-            "stage": 1,
             "question": "Whose daughter Lavinia did Aeneas marry to unite Trojans and locals as the Latins?",
             "answer": "King Latinus",
             "explanation": "King Latinus made peace with Aeneas and gave him his daughter Lavinia in marriage."
@@ -1505,6 +1490,12 @@
             "question": "Which god did Rhea Silvia claim had fathered her twin sons Romulus and Remus?",
             "answer": "Mars",
             "explanation": "Rhea Silvia named Mars, Roman god of war, as father of the twins."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many years separated 753 BC from Augustan historians Livy and Dionysius?",
+            "answer": "Around seven hundred years",
+            "explanation": "Both Livy and Dionysius wrote after 30 BC, roughly seven centuries after 753 BC."
           },
           {
             "stage": 3,
@@ -1520,9 +1511,36 @@
           },
           {
             "stage": 5,
+            "question": "What natural feature at Tiber Island made Rome's site strategically vital?",
+            "answer": "It formed the lowest natural shallow ford across the River Tiber",
+            "explanation": "Tiber Island created the lowest easy river crossing between Etruria and Latium."
+          },
+          {
+            "stage": 5,
             "question": "Which two neighbouring regions' north-south overland trade had to cross the Tiber at Rome?",
             "answer": "Wealthy Etruscan cities and southern Latin towns",
             "explanation": "Overland routes between Etruria and Latium/Campania converged at Rome's ford."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Rome's twin foundation traditions pair Trojan refugee heritage with Latium's native kingship?",
+            "answer": "To give Rome both noble Greek-world pedigree and fierce Italian roots",
+            "explanation": "Combining eastern Mediterranean Trojan prestige with rugged Italian shepherd legends gave Romans both ancient dignity and martial identity."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did the story of Rome's founding fratricide unsettle historians writing under Augustus?",
+            "answer": "It raised awkward questions about why Rome began with brother killing brother",
+            "explanation": "Augustan authors struggled to reconcile Rome's proud moral claims with a foundation myth stained by civil bloodshed."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How do Palatine excavations and Rome's Tiber site overturn the myth of a single 753 BC founding day?",
+            "answer": "Hilltop villages merged gradually around a strategic river ford and overland trade route",
+            "explanation": "Archaeology reveals slow Bronze and Iron Age growth driven by defensible tufa hills, river crossings, and salt commerce."
           }
         ]
       },
@@ -2281,18 +2299,22 @@
         },
         {
           "stage": 1,
-          "question": "Which historian idealised Romulus' patron-client system as centuries of peaceful class harmony?",
-          "q": "Which historian idealised Romulus' patron-client system as centuries of peaceful class harmony?",
-          "options": [
-            "Dionysius of Halicarnassus",
-            "Quintus Fabius Pictor",
-            "Polybius of Megalopolis",
-            "Cato the Elder (Origines)"
+          "stages": [
+            1
           ],
-          "correct": 0,
-          "answer": "Dionysius of Halicarnassus",
-          "a": "Dionysius of Halicarnassus",
-          "explanation": "Dionysius portrayed early patron-client relations as harmonious Greek-style civic order."
+          "tier": "schema",
+          "question": "Why do Livy and Dionysius present such contrasting pictures of Rome's first Asylum and social order?",
+          "q": "Why do Livy and Dionysius present such contrasting pictures of Rome's first Asylum and social order?",
+          "options": [
+            "Livy praised Greek exiles while Dionysius claimed only Alban kings lived in Rome",
+            "Livy admitted rough outcasts while Dionysius invented noble Greek exiles and harmonious patronage",
+            "Livy argued plebeians ruled the Senate while Dionysius denied any patron-client ties existed",
+            "Livy copied Etruscan temple records while Dionysius rejected every story of early kings"
+          ],
+          "correct": 1,
+          "answer": "Livy admitted rough outcasts while Dionysius invented noble Greek exiles and harmonious patronage",
+          "a": "Livy admitted rough outcasts while Dionysius invented noble Greek exiles and harmonious patronage",
+          "explanation": "Roman Livy acknowledged humble, rough beginnings, whereas Greek Dionysius reshaped institutions to flatter Greek readers with orderly origins."
         },
         {
           "stage": 2,
@@ -2446,18 +2468,23 @@
         },
         {
           "stage": 4,
-          "question": "Which Greek hero's cult did Romulus adopt at Rome's cattle-market Ara Maxima?",
-          "q": "Which Greek hero's cult did Romulus adopt at Rome's cattle-market Ara Maxima?",
-          "options": [
-            "Hercules",
-            "Achilles",
-            "Theseus",
-            "Odysseus"
+          "stages": [
+            3,
+            4
           ],
-          "correct": 0,
-          "answer": "Hercules",
-          "a": "Hercules",
-          "explanation": "Livy 1.7 highlights Romulus adopting Greek rites for Hercules at the Ara Maxima."
+          "tier": "schema",
+          "question": "How did Rome's first king bind military victories tightly to public religion and royal legitimacy?",
+          "q": "How did Rome's first king bind military victories tightly to public religion and royal legitimacy?",
+          "options": [
+            "By abolishing priestly augury whenever legions crossed the River Tiber against Veii",
+            "By allowing only conquered Etruscan priests to vote inside the thirty curiae",
+            "By turning every fallen enemy camp into a permanent shrine for Quirinus",
+            "By dedicating armour at the Capitol shrine and vowing worship to halt flight"
+          ],
+          "correct": 3,
+          "answer": "By dedicating armour at the Capitol shrine and vowing worship to halt flight",
+          "a": "By dedicating armour at the Capitol shrine and vowing worship to halt flight",
+          "explanation": "Tying triumphal spoils and battlefield vows to Capitol sanctuaries presented Roman expansion as divinely approved by Jupiter."
         },
         {
           "stage": 4,
@@ -2491,18 +2518,23 @@
         },
         {
           "stage": 5,
-          "question": "Which respected patrician swore Romulus had descended from heaven as a god?",
-          "q": "Which respected patrician swore Romulus had descended from heaven as a god?",
+          "stages": [
+            1,
+            5
+          ],
+          "tier": "schema",
+          "question": "Why did Romulus' sudden disappearance expose deep political tension between senators and ordinary plebeians?",
+          "q": "Why did Romulus' sudden disappearance expose deep political tension between senators and ordinary plebeians?",
           "options": [
-            "Proculus Julius",
-            "Faustulus",
-            "Mettius Fufetius",
-            "Fabius Pictor"
+            "Crowds feared senatorial murder, then plebeians resented one master becoming a hundred senators",
+            "Senators immediately abolished the assembly and crowned a Sabine king without taking auspices",
+            "Plebeians demanded Etruscan judges while soldiers disbanded the Celeres cavalry guard permanently",
+            "Senators burned the Capitol shrines to hide tribute collected from conquered Fidenae"
           ],
           "correct": 0,
-          "answer": "Proculus Julius",
-          "a": "Proculus Julius",
-          "explanation": "Proculus Julius calmed the crowd by swearing Romulus appeared from heaven."
+          "answer": "Crowds feared senatorial murder, then plebeians resented one master becoming a hundred senators",
+          "a": "Crowds feared senatorial murder, then plebeians resented one master becoming a hundred senators",
+          "explanation": "Rumours of patrician assassination and a year-long senatorial interregnum revealed early mistrust between elite fathers and common citizens."
         },
         {
           "stage": 5,
@@ -2621,6 +2653,12 @@
             "explanation": "Romulus opened his Asylum 'between the two groves' on the Capitoline Hill."
           },
           {
+            "stage": 1,
+            "question": "From which neighbouring culture did Romulus adopt twelve lictors carrying fasces?",
+            "answer": "The Etruscans",
+            "explanation": "Livy credits Etruscan custom as the origin of the king's twelve lictors."
+          },
+          {
             "stage": 2,
             "question": "During which harvest festival for Neptune Equestrian did Romans seize unmarried Sabine women?",
             "answer": "The Consualia",
@@ -2645,34 +2683,31 @@
             "explanation": "Romulus vanished inside a storm cloud at the Goat's Marsh (Caprae Palus)."
           },
           {
-            "stage": 1,
-            "question": "From which neighbouring culture did Romulus adopt twelve lictors carrying fasces?",
-            "answer": "The Etruscans",
-            "explanation": "Livy credits Etruscan custom as the origin of the king's twelve lictors."
-          },
-          {
             "stage": 2,
             "question": "How did Sabine King Titus Tatius capture Rome's Capitoline citadel?",
             "answer": "Tarpeia betrayed a gate for gold arm-rings",
             "explanation": "Tarpeia betrayed the citadel for Sabine gold arm-rings and was crushed under their left-arm shields."
           },
           {
-            "stage": 3,
-            "question": "How many citizen wards called curiae made up the Comitia Curiata across all three tribes?",
-            "answer": "Thirty (ten per tribe)",
-            "explanation": "Each of the three tribes contained ten curiae, making thirty curiae in total."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why do Livy and Dionysius present such contrasting pictures of Rome's first Asylum and social order?",
+            "answer": "Livy admitted rough outcasts while Dionysius invented noble Greek exiles and harmonious patronage",
+            "explanation": "Roman Livy acknowledged humble, rough beginnings, whereas Greek Dionysius reshaped institutions to flatter Greek readers with orderly origins."
           },
           {
             "stage": 4,
-            "question": "Which temple did Romulus vow during the Forum battle to halt panicked Romans fleeing the Sabines?",
-            "answer": "Jupiter Stator ('the Stayer')",
-            "explanation": "Romulus prayed to Jupiter Stator to make retreating Roman troops stand firm."
+            "tier": "schema",
+            "question": "How did Rome's first king bind military victories tightly to public religion and royal legitimacy?",
+            "answer": "By dedicating armour at the Capitol shrine and vowing worship to halt flight",
+            "explanation": "Tying triumphal spoils and battlefield vows to Capitol sanctuaries presented Roman expansion as divinely approved by Jupiter."
           },
           {
             "stage": 5,
-            "question": "Which respected patrician swore Romulus had descended from heaven as a god?",
-            "answer": "Proculus Julius",
-            "explanation": "Proculus Julius calmed the crowd by swearing Romulus appeared from heaven."
+            "tier": "schema",
+            "question": "Why did Romulus' sudden disappearance expose deep political tension between senators and ordinary plebeians?",
+            "answer": "Crowds feared senatorial murder, then plebeians resented one master becoming a hundred senators",
+            "explanation": "Rumours of patrician assassination and a year-long senatorial interregnum revealed early mistrust between elite fathers and common citizens."
           }
         ]
       },
@@ -3372,18 +3407,23 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "From which Sabine town did senators choose Numa Pompilius after the one-year interregnum?",
-          "q": "From which Sabine town did senators choose Numa Pompilius after the one-year interregnum?",
-          "options": [
-            "Cures",
-            "Veii",
-            "Tarquinii",
-            "Ostia"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Cures",
-          "a": "Cures",
-          "explanation": "Numa Pompilius was a respected Sabine nobleman from Cures."
+          "tier": "schema",
+          "question": "Why did Numa Pompilius establish permanent priesthoods and a lunar calendar after the year-long interregnum?",
+          "q": "Why did Numa Pompilius establish permanent priesthoods and a lunar calendar after the year-long interregnum?",
+          "options": [
+            "To prepare Roman troops for immediate surprise wars against Fidenae and Veii",
+            "To instil religious awe and restrain war-hardened Romans through shared farmland and peace",
+            "To abolish bird augury and strip the Senate of all religious authority",
+            "To replace Latin festivals with Etruscan chariot races inside the Forum"
+          ],
+          "correct": 1,
+          "answer": "To instil religious awe and restrain war-hardened Romans through shared farmland and peace",
+          "a": "To instil religious awe and restrain war-hardened Romans through shared farmland and peace",
+          "explanation": "Numa used sacred law, state priesthoods, and land grants to civilise a militarised population and stabilise royal rule."
         },
         {
           "stage": 1,
@@ -3537,18 +3577,23 @@
         },
         {
           "stage": 3,
-          "question": "Why did the Roman citizen assembly ultimately acquit Publius Horatius?",
-          "q": "Why did the Roman citizen assembly ultimately acquit Publius Horatius?",
-          "options": [
-            "Out of admiration for his fresh battlefield valour and pity for his aged father's tears",
-            "Because the Fetial priests ruled that mourning an enemy fiancé broke Roman treaty law",
-            "Because Tullus Hostilius pardoned him unilaterally before the citizen assembly voted",
-            "Because witnesses swore Horatia had accidentally fallen onto her brother’s drawn sword"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Out of admiration for his fresh battlefield valour and pity for his aged father's tears",
-          "a": "Out of admiration for his fresh battlefield valour and pity for his aged father's tears",
-          "explanation": "Livy notes citizens acquitted him more from admiration of his valour and his father's plea than strict justice."
+          "tier": "schema",
+          "question": "Why did Tullus Hostilius avoid passing judgment himself after Rome's victorious triplet killed his sister?",
+          "q": "Why did Tullus Hostilius avoid passing judgment himself after Rome's victorious triplet killed his sister?",
+          "options": [
+            "He wanted Alban nobles on the Caelian Hill to punish the Roman champion",
+            "He believed killing a mourning sister broke no Roman religious or civil rule",
+            "He feared popular blame for executing Rome's saviour, shifting judgment to the people",
+            "He planned to exile the Horatii family permanently beyond the River Tiber"
+          ],
+          "correct": 2,
+          "answer": "He feared popular blame for executing Rome's saviour, shifting judgment to the people",
+          "a": "He feared popular blame for executing Rome's saviour, shifting judgment to the people",
+          "explanation": "By delegating treason judgment and allowing citizen appeal, Tullus protected royal popularity while establishing the precedent of provocatio."
         },
         {
           "stage": 4,
@@ -3567,18 +3612,23 @@
         },
         {
           "stage": 4,
-          "question": "Where did Ancus order the Pontifex Maximus to display Numa's sacred state rituals publicly?",
-          "q": "Where did Ancus order the Pontifex Maximus to display Numa's sacred state rituals publicly?",
+          "stages": [
+            4,
+            5
+          ],
+          "tier": "schema",
+          "question": "How did Ancus Marcius balance religious legitimacy with Rome's expansion down to the Tiber's mouth?",
+          "q": "How did Ancus Marcius balance religious legitimacy with Rome's expansion down to the Tiber's mouth?",
           "options": [
-            "On whitewashed oak boards in the Forum",
-            "Carved on bronze shields in Veii",
-            "Inside Alba Longa's lake",
-            "On gold plates at Pyrgi"
+            "He published sacred rituals and fetial rules while fortifying Rome down to the sea",
+            "He closed the Temple of Janus forever and demolished the wooden river bridge",
+            "He banned fetial envoys from crossing the border before storming Latium's towns",
+            "He abandoned the western riverbank to Etruscan forces to protect Aventine farms"
           ],
           "correct": 0,
-          "answer": "On whitewashed oak boards in the Forum",
-          "a": "On whitewashed oak boards in the Forum",
-          "explanation": "Ancus published Numa's religious commentaries on whitewashed oak boards."
+          "answer": "He published sacred rituals and fetial rules while fortifying Rome down to the sea",
+          "a": "He published sacred rituals and fetial rules while fortifying Rome down to the sea",
+          "explanation": "Ancus combined Numa's formal religious procedure with strategic fortifications and coastal access that prepared Rome for regional trade."
         },
         {
           "stage": 4,
@@ -3752,15 +3802,33 @@
         "items": [
           {
             "stage": 1,
-            "question": "From which Sabine town did senators choose Numa Pompilius after the one-year interregnum?",
-            "answer": "Cures",
-            "explanation": "Numa Pompilius was a respected Sabine nobleman from Cures."
+            "question": "Which water-goddess or nymph did Numa claim advised his sacred laws by night?",
+            "answer": "Egeria",
+            "explanation": "Numa claimed nocturnal counsel from the goddess Egeria."
+          },
+          {
+            "stage": 3,
+            "question": "Which two-man judicial board did Tullus appoint to judge Horatius for treason (perduellio)?",
+            "answer": "The duumviri",
+            "explanation": "Tullus appointed two special judges (duumviri) so he would not bear blame himself."
+          },
+          {
+            "stage": 5,
+            "question": "Which steep hill on the western bank of the Tiber did Ancus fortify against Etruscan attack?",
+            "answer": "The Janiculum Hill",
+            "explanation": "Ancus walled the west-bank Janiculum Hill so enemies could not overlook Rome."
           },
           {
             "stage": 2,
             "question": "How did Tullus Hostilius and Alban dictator Mettius Fufetius agree to settle the war with Alba Longa?",
             "answer": "Through combat between triplet brothers, the Horatii and Curiatii",
             "explanation": "Rome's three Horatii fought Alba Longa's three Curiatii."
+          },
+          {
+            "stage": 2,
+            "question": "How did surviving Roman triplet Publius Horatius defeat all three Curiatii alone?",
+            "answer": "Unhurt Publius Horatius fled to separate the wounded Albans",
+            "explanation": "Feigning flight separated the three wounded Curiatii so Horatius fought them one at a time."
           },
           {
             "stage": 3,
@@ -3775,40 +3843,25 @@
             "explanation": "Ancus Marcius was the grandson of Sabine King Numa Pompilius."
           },
           {
-            "stage": 5,
-            "question": "Which steep hill on the western bank of the Tiber did Ancus fortify against Etruscan attack?",
-            "answer": "The Janiculum Hill",
-            "explanation": "Ancus walled the west-bank Janiculum Hill so enemies could not overlook Rome."
-          },
-          {
             "stage": 1,
-            "question": "Which water-goddess or nymph did Numa claim advised his sacred laws by night?",
-            "answer": "Egeria",
-            "explanation": "Numa claimed nocturnal counsel from the goddess Egeria."
-          },
-          {
-            "stage": 2,
-            "question": "How did surviving Roman triplet Publius Horatius defeat all three Curiatii alone?",
-            "answer": "Unhurt Publius Horatius fled to separate the wounded Albans",
-            "explanation": "Feigning flight separated the three wounded Curiatii so Horatius fought them one at a time."
+            "tier": "schema",
+            "question": "Why did Numa Pompilius establish permanent priesthoods and a lunar calendar after the year-long interregnum?",
+            "answer": "To instil religious awe and restrain war-hardened Romans through shared farmland and peace",
+            "explanation": "Numa used sacred law, state priesthoods, and land grants to civilise a militarised population and stabilise royal rule."
           },
           {
             "stage": 3,
-            "question": "Which two-man judicial board did Tullus appoint to judge Horatius for treason (perduellio)?",
-            "answer": "The duumviri",
-            "explanation": "Tullus appointed two special judges (duumviri) so he would not bear blame himself."
+            "tier": "schema",
+            "question": "Why did Tullus Hostilius avoid passing judgment himself after Rome's victorious triplet killed his sister?",
+            "answer": "He feared popular blame for executing Rome's saviour, shifting judgment to the people",
+            "explanation": "By delegating treason judgment and allowing citizen appeal, Tullus protected royal popularity while establishing the precedent of provocatio."
           },
           {
             "stage": 4,
-            "question": "Where did Ancus order the Pontifex Maximus to display Numa's sacred state rituals publicly?",
-            "answer": "On whitewashed oak boards in the Forum",
-            "explanation": "Ancus published Numa's religious commentaries on whitewashed oak boards."
-          },
-          {
-            "stage": 5,
-            "question": "What was the name of Rome's first wooden pile bridge built by Ancus without iron nails?",
-            "answer": "The Pons Sublicius",
-            "explanation": "The wooden Pons Sublicius linked Rome across the Tiber to the Janiculum."
+            "tier": "schema",
+            "question": "How did Ancus Marcius balance religious legitimacy with Rome's expansion down to the Tiber's mouth?",
+            "answer": "He published sacred rituals and fetial rules while fortifying Rome down to the sea",
+            "explanation": "Ancus combined Numa's formal religious procedure with strategic fortifications and coastal access that prepared Rome for regional trade."
           }
         ]
       },
@@ -4550,18 +4603,23 @@
         },
         {
           "stage": 1,
-          "question": "How did Priscus clear Ancus Marcius' teenage sons out of Rome right before the 616 BC royal election?",
-          "q": "How did Priscus clear Ancus Marcius' teenage sons out of Rome right before the 616 BC royal election?",
-          "options": [
-            "He sent them away on a hunting trip",
-            "He jailed them in the Mamertine prison",
-            "He shipped them to Corinth",
-            "He made them Vestal priests"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "He sent them away on a hunting trip",
-          "a": "He sent them away on a hunting trip",
-          "explanation": "As their guardian, Priscus sent Ancus' sons hunting and canvassed openly (ambitus)."
+          "tier": "schema",
+          "question": "How did a wealthy migrant from Tarquinii secure both the Roman throne and Senate control?",
+          "q": "How did a wealthy migrant from Tarquinii secure both the Roman throne and Senate control?",
+          "options": [
+            "He married King Ancus' daughter and purged every Sabine clan from the city",
+            "He canvassed openly with personal wealth, then packed the Senate with royal supporters",
+            "He bribed Etruscan armies to storm the Capitol and expel old patrician clans",
+            "He abolished royal elections and ruled purely through his father's Corinthian merchants"
+          ],
+          "correct": 1,
+          "answer": "He canvassed openly with personal wealth, then packed the Senate with royal supporters",
+          "a": "He canvassed openly with personal wealth, then packed the Senate with royal supporters",
+          "explanation": "Targeted generosity won popular backing for election, while adding lesser houses diluted old patrician opposition inside the Senate."
         },
         {
           "stage": 2,
@@ -4670,18 +4728,23 @@
         },
         {
           "stage": 3,
-          "question": "From four to how many priestesses did Tarquinius Priscus increase Rome's Vestal Virgins?",
-          "q": "From four to how many priestesses did Tarquinius Priscus increase Rome's Vestal Virgins?",
+          "stages": [
+            3,
+            4
+          ],
+          "tier": "schema",
+          "question": "How did Tarquinius Priscus connect victories in Latium directly to Rome's civic development?",
+          "q": "How did Tarquinius Priscus connect victories in Latium directly to Rome's civic development?",
           "options": [
-            "Six",
-            "Two",
-            "Twelve",
-            "Thirty"
+            "Plunder from captured towns financed Forum drainage, stone foundations, and wooden Games stands",
+            "Defeated Latin cities sent enslaved sculptors to demolish the swampy Forum market",
+            "Silver tributes from Veii abolished all urban craft shops around the Forum",
+            "Latin peace treaties forced Roman citizens to fund Etruscan games abroad"
           ],
           "correct": 0,
-          "answer": "Six",
-          "a": "Six",
-          "explanation": "Priscus raised the college of Vestal Virgins to six."
+          "answer": "Plunder from captured towns financed Forum drainage, stone foundations, and wooden Games stands",
+          "a": "Plunder from captured towns financed Forum drainage, stone foundations, and wooden Games stands",
+          "explanation": "Turning battlefield booty into monumental drainage and public entertainment transformed Rome into a prosperous, awe-inspiring urban centre."
         },
         {
           "stage": 4,
@@ -4730,18 +4793,23 @@
         },
         {
           "stage": 4,
-          "question": "How did Tarquinius Priscus destroy the Sabine escape bridge across the River Anio?",
-          "q": "How did Tarquinius Priscus destroy the Sabine escape bridge across the River Anio?",
-          "options": [
-            "Floating burning rafts downstream",
-            "Sending war elephants across",
-            "Digging a secret tunnel",
-            "Praying to Neptune"
+          "stages": [
+            2,
+            4
           ],
-          "correct": 0,
-          "answer": "Floating burning rafts downstream",
-          "a": "Floating burning rafts downstream",
-          "explanation": "Priscus floated burning rafts downstream to destroy the Sabine bridge and rout their camp."
+          "tier": "schema",
+          "question": "Why did later ancient historians disagree over how Tarquinius Priscus used his wealth in Rome?",
+          "q": "Why did later ancient historians disagree over how Tarquinius Priscus used his wealth in Rome?",
+          "options": [
+            "One claimed he hoarded war booty, while another accused him of freeing enslaved captives",
+            "One denied he held royal insignia, while another claimed he ruled purely by inheritance",
+            "One condemned populist bribery for power, while another praised generosity uniting plebeians and soldiers",
+            "One argued he taxed plebeians heavily, while another claimed Greek merchants paid all expenses"
+          ],
+          "correct": 2,
+          "answer": "One condemned populist bribery for power, while another praised generosity uniting plebeians and soldiers",
+          "a": "One condemned populist bribery for power, while another praised generosity uniting plebeians and soldiers",
+          "explanation": "Livy viewed open electioneering through a suspicious Republican lens, whereas Dionysius admired civic patronage that strengthened royal unity."
         },
         {
           "stage": 5,
@@ -4896,6 +4964,12 @@
             "explanation": "Adding 100 patres minores ('lesser houses') doubled the Senate to 200 and built a royal faction."
           },
           {
+            "stage": 2,
+            "question": "Which Greek-writing historian praised Priscus' generous public spending as noble virtue rather than bribery?",
+            "answer": "Dionysius of Halicarnassus",
+            "explanation": "Dionysius 3.48 admired half-Greek Priscus' civic generosity and cavalry bravery."
+          },
+          {
             "stage": 3,
             "question": "What monumental drainage canal did Priscus begin to turn the swampy valley into the Roman Forum?",
             "answer": "The Cloaca Maxima ('Greatest Sewer')",
@@ -4908,6 +4982,12 @@
             "explanation": "Plunder from storming Latin Apiolae paid for Priscus' lavish Circus Maximus games."
           },
           {
+            "stage": 1,
+            "question": "Why did Tanaquil urge her husband Lucumo to leave Tarquinii and migrate to Rome?",
+            "answer": "He was barred from office in Tarquinii as a foreigner’s son",
+            "explanation": "Barred from high office in Tarquinii as half-Greek, Lucumo sought opportunity in open Rome."
+          },
+          {
             "stage": 5,
             "question": "Why did augur Attus Navius oppose Priscus' plan to create three new cavalry centuries named after himself?",
             "answer": "Romulus’ bird-blessed tribes could not change without fresh auspices",
@@ -4915,33 +4995,24 @@
           },
           {
             "stage": 1,
-            "question": "Why did Tanaquil urge her husband Lucumo to leave Tarquinii and migrate to Rome?",
-            "answer": "He was barred from office in Tarquinii as a foreigner’s son",
-            "explanation": "Barred from high office in Tarquinii as half-Greek, Lucumo sought opportunity in open Rome."
-          },
-          {
-            "stage": 2,
-            "question": "Which Greek-writing historian praised Priscus' generous public spending as noble virtue rather than bribery?",
-            "answer": "Dionysius of Halicarnassus",
-            "explanation": "Dionysius 3.48 admired half-Greek Priscus' civic generosity and cavalry bravery."
+            "tier": "schema",
+            "question": "How did a wealthy migrant from Tarquinii secure both the Roman throne and Senate control?",
+            "answer": "He canvassed openly with personal wealth, then packed the Senate with royal supporters",
+            "explanation": "Targeted generosity won popular backing for election, while adding lesser houses diluted old patrician opposition inside the Senate."
           },
           {
             "stage": 3,
-            "question": "Where in Rome did Priscus lay out the Circus Maximus for the annual Roman Games?",
-            "answer": "In the long valley between the Palatine and Aventine hills",
-            "explanation": "The Circus Maximus occupied the natural valley floor between the Palatine and Aventine."
+            "tier": "schema",
+            "question": "How did Tarquinius Priscus connect victories in Latium directly to Rome's civic development?",
+            "answer": "Plunder from captured towns financed Forum drainage, stone foundations, and wooden Games stands",
+            "explanation": "Turning battlefield booty into monumental drainage and public entertainment transformed Rome into a prosperous, awe-inspiring urban centre."
           },
           {
             "stage": 4,
-            "question": "What river tactic did Priscus use to rout the Sabine army at the River Anio?",
-            "answer": "Floating burning timber rafts downstream to destroy the Sabines' wooden escape bridge",
-            "explanation": "Blazing rafts burned the Anio bridge, trapping panicked Sabine troops."
-          },
-          {
-            "stage": 5,
-            "question": "What miracle was Attus Navius said to have performed when mocked by Tarquinius Priscus?",
-            "answer": "Slicing a stone whetstone clean in half with a razor",
-            "explanation": "Navius reportedly cut a whetstone in two with a razor in the Comitium."
+            "tier": "schema",
+            "question": "Why did later ancient historians disagree over how Tarquinius Priscus used his wealth in Rome?",
+            "answer": "One condemned populist bribery for power, while another praised generosity uniting plebeians and soldiers",
+            "explanation": "Livy viewed open electioneering through a suspicious Republican lens, whereas Dionysius admired civic patronage that strengthened royal unity."
           }
         ]
       },
@@ -5650,18 +5721,23 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which captured Latin town did Livy prefer to identify as the noble birthplace of Servius' mother Ocresia?",
-          "q": "Which captured Latin town did Livy prefer to identify as the noble birthplace of Servius' mother Ocresia?",
+          "stages": [
+            1,
+            5
+          ],
+          "tier": "schema",
+          "question": "Why do Roman accounts and Emperor Claudius preserve two rival backstories for Servius Tullius?",
+          "q": "Why do Roman accounts and Emperor Claudius preserve two rival backstories for Servius Tullius?",
           "options": [
-            "Corniculum",
-            "Apiolae",
-            "Alba Longa",
-            "Ostia"
+            "Palace flames marked him divinely chosen, while Etruscan histories knew a comrade warlord",
+            "Roman writers called him an Alban king, whereas Etruscan tombs named him an augur",
+            "Roman myths claimed he fled Troy, whereas Greek writers made him a Corinthian",
+            "Roman annals denied he ever fought Veii, whereas Claudius praised his naval battles"
           ],
           "correct": 0,
-          "answer": "Corniculum",
-          "a": "Corniculum",
-          "explanation": "Livy 1.39 claimed Ocresia was widow of the chief leader of Corniculum rather than a baseborn slave."
+          "answer": "Palace flames marked him divinely chosen, while Etruscan histories knew a comrade warlord",
+          "a": "Palace flames marked him divinely chosen, while Etruscan histories knew a comrade warlord",
+          "explanation": "Livy's Roman version emphasised divine household destiny, while Etruscan records remembered a military adventurer operating around Rome."
         },
         {
           "stage": 1,
@@ -5740,18 +5816,23 @@
         },
         {
           "stage": 2,
-          "question": "Into how many property classes (below the eighteen equites cavalry centuries) did Servius divide infantry citizens?",
-          "q": "Into how many property classes (below the eighteen equites cavalry centuries) did Servius divide infantry citizens?",
-          "options": [
-            "Five classes",
-            "Two classes",
-            "Twelve classes",
-            "Thirty classes"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Five classes",
-          "a": "Five classes",
-          "explanation": "Infantry citizens were graded into Classes I through V by assessed wealth."
+          "tier": "schema",
+          "question": "How did Servius Tullius' new property grading tie military equipment directly to political voting power?",
+          "q": "How did Servius Tullius' new property grading tie military equipment directly to political voting power?",
+          "options": [
+            "Poorer labourers received free bronze weapons in exchange for extra tribal voting blocks",
+            "Wealthier citizens bought bronze armour and received decisive majority votes in the assembly",
+            "Every soldier regardless of wealth cast one equal vote inside the old curiae",
+            "Elected patrician senators purchased equipment for rural plebeians before each campaign"
+          ],
+          "correct": 1,
+          "answer": "Wealthier citizens bought bronze armour and received decisive majority votes in the assembly",
+          "a": "Wealthier citizens bought bronze armour and received decisive majority votes in the assembly",
+          "explanation": "Linking heavy hoplite costs to the first ninety-eight block votes rewarded rich landowners with peaceful control over war and elections."
         },
         {
           "stage": 2,
@@ -5890,18 +5971,23 @@
         },
         {
           "stage": 5,
-          "question": "Defeating which major Etruscan rival after its 100-year truce expired cemented Servius' authority?",
-          "q": "Defeating which major Etruscan rival after its 100-year truce expired cemented Servius' authority?",
-          "options": [
-            "Veii",
-            "Carthage",
-            "Corinth",
-            "Syracuse"
+          "stages": [
+            4,
+            5
           ],
-          "correct": 0,
-          "answer": "Veii",
-          "a": "Veii",
-          "explanation": "Servius defeated Veii and other Etruscans, confiscating frontier farmland."
+          "tier": "schema",
+          "question": "How did Servius Tullius weaken traditional aristocratic clan power across Rome's political and civic life?",
+          "q": "How did Servius Tullius weaken traditional aristocratic clan power across Rome's political and civic life?",
+          "options": [
+            "He disbanded the cavalry centuries and barred patricians from holding priesthoods",
+            "He abolished the Senate and handed tax collection to Etruscan magistrates",
+            "He exiled noble clans from the Palatine Hill to frontier garrisons in Latium",
+            "He replaced kinship tax rolls with residence districts and relieved plebeian debts"
+          ],
+          "correct": 3,
+          "answer": "He replaced kinship tax rolls with residence districts and relieved plebeian debts",
+          "a": "He replaced kinship tax rolls with residence districts and relieved plebeian debts",
+          "explanation": "Residence-based registration integrated newcomers outside clan patronage, while debt relief and land distribution cemented popular support for his rule."
         },
         {
           "stage": 5,
@@ -6030,15 +6116,21 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which captured Latin town did Livy prefer to identify as the noble birthplace of Servius' mother Ocresia?",
-            "answer": "Corniculum",
-            "explanation": "Livy 1.39 claimed Ocresia was widow of the chief leader of Corniculum rather than a baseborn slave."
+            "question": "What miraculous childhood prodigy occurred while young Servius Tullius slept in the royal palace?",
+            "answer": "Harmless flames blazed round his head and vanished when he woke",
+            "explanation": "Tanaquil interpreted the harmless halo of fire round sleeping Servius as divine destiny."
           },
           {
             "stage": 2,
             "question": "What new compulsory survey of citizen wealth did Servius Tullius introduce?",
             "answer": "The Census",
             "explanation": "The Census registered every citizen's property to grade army equipment, war-tax, and voting."
+          },
+          {
+            "stage": 2,
+            "question": "Into what new heavy infantry formation did Servius reorganise Rome's citizen army?",
+            "answer": "A Greek-style bronze-armoured hoplite phalanx",
+            "explanation": "Citizen landowners bought bronze hoplite armour to fight shoulder-to-shoulder in a phalanx."
           },
           {
             "stage": 3,
@@ -6053,22 +6145,10 @@
             "explanation": "Residence replaced kinship for tribal registration and war-tax (tributum) collection."
           },
           {
-            "stage": 5,
-            "question": "Defeating which major Etruscan rival after its 100-year truce expired cemented Servius' authority?",
-            "answer": "Veii",
-            "explanation": "Servius defeated Veii and other Etruscans, confiscating frontier farmland."
-          },
-          {
-            "stage": 1,
-            "question": "What miraculous childhood prodigy occurred while young Servius Tullius slept in the royal palace?",
-            "answer": "Harmless flames blazed round his head and vanished when he woke",
-            "explanation": "Tanaquil interpreted the harmless halo of fire round sleeping Servius as divine destiny."
-          },
-          {
-            "stage": 2,
-            "question": "Into what new heavy infantry formation did Servius reorganise Rome's citizen army?",
-            "answer": "A Greek-style bronze-armoured hoplite phalanx",
-            "explanation": "Citizen landowners bought bronze hoplite armour to fight shoulder-to-shoulder in a phalanx."
+            "stage": 4,
+            "question": "Which defensive earthwork rampart did Servius build across Rome's exposed eastern plateau?",
+            "answer": "The agger (earth bank and ditch of the 'Servian Wall')",
+            "explanation": "Servius fortified the Quirinal-Viminal-Esquiline plateau with a ditch and earth agger."
           },
           {
             "stage": 3,
@@ -6077,16 +6157,25 @@
             "explanation": "18 + 80 = 98 votes, winning an instant majority whenever rich voters agreed."
           },
           {
-            "stage": 4,
-            "question": "Which defensive earthwork rampart did Servius build across Rome's exposed eastern plateau?",
-            "answer": "The agger (earth bank and ditch of the 'Servian Wall')",
-            "explanation": "Servius fortified the Quirinal-Viminal-Esquiline plateau with a ditch and earth agger."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why do Roman accounts and Emperor Claudius preserve two rival backstories for Servius Tullius?",
+            "answer": "Palace flames marked him divinely chosen, while Etruscan histories knew a comrade warlord",
+            "explanation": "Livy's Roman version emphasised divine household destiny, while Etruscan records remembered a military adventurer operating around Rome."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Servius Tullius' new property grading tie military equipment directly to political voting power?",
+            "answer": "Wealthier citizens bought bronze armour and received decisive majority votes in the assembly",
+            "explanation": "Linking heavy hoplite costs to the first ninety-eight block votes rewarded rich landowners with peaceful control over war and elections."
           },
           {
             "stage": 5,
-            "question": "How did Servius win unanimous retrospective election from the citizens when young Tarquin questioned his title?",
-            "answer": "Confiscating fertile Veientine land for landless new Roman citizens",
-            "explanation": "Sharing confiscated enemy land won huge plebeian gratitude and an overwhelming popular vote."
+            "tier": "schema",
+            "question": "How did Servius Tullius weaken traditional aristocratic clan power across Rome's political and civic life?",
+            "answer": "He replaced kinship tax rolls with residence districts and relieved plebeian debts",
+            "explanation": "Residence-based registration integrated newcomers outside clan patronage, while debt relief and land distribution cemented popular support for his rule."
           }
         ]
       },
@@ -6815,18 +6904,22 @@
         },
         {
           "stage": 1,
-          "question": "What horrified name was given to the Roman street where Tullia drove over her dead father?",
-          "q": "What horrified name was given to the Roman street where Tullia drove over her dead father?",
+          "stages": [
+            1
+          ],
+          "tier": "schema",
+          "question": "Why did Tarquinius Superbus' violent seizure of power leave both patrician senators and plebeians resentful?",
+          "q": "Why did Tarquinius Superbus' violent seizure of power leave both patrician senators and plebeians resentful?",
           "options": [
-            "Vicus Sceleratus ('Street of Crime')",
-            "Via Salaria ('Ancient Salt Roadway')",
-            "Clivus Capitolinus ('Temple Ascent')",
-            "Argiletum ('Shoemakers Quarter Road')"
+            "Senators grew angry over plebeian land grants, yet Tarquin ruled without Senate consent",
+            "He doubled the Senate's size while forcing patrician elders to dig Forum drains",
+            "He immediately held popular elections that stripped wealthy clans of their ancestral estates",
+            "He handed royal lictors to plebeian tribunes to punish senators for treason"
           ],
           "correct": 0,
-          "answer": "Vicus Sceleratus ('Street of Crime')",
-          "a": "Vicus Sceleratus ('Street of Crime')",
-          "explanation": "Vicus Sceleratus means 'Street of Crime' or 'Wicked Street'."
+          "answer": "Senators grew angry over plebeian land grants, yet Tarquin ruled without Senate consent",
+          "a": "Senators grew angry over plebeian land grants, yet Tarquin ruled without Senate consent",
+          "explanation": "Although some nobles welcomed Servius' overthrow, Superbus governed through bodyguards and solo trials, alienating elites and commoners alike."
         },
         {
           "stage": 1,
@@ -6905,18 +6998,24 @@
         },
         {
           "stage": 2,
-          "question": "How many sacred prophetic Sibylline Books survived to be bought by Superbus after the old woman burned the rest?",
-          "q": "How many sacred prophetic Sibylline Books survived to be bought by Superbus after the old woman burned the rest?",
-          "options": [
-            "Three (out of an original nine)",
-            "Six (half of an original twelve)",
-            "Two (saved from an original ten)",
-            "Nine (bought intact from the start)"
+          "stages": [
+            2,
+            3,
+            4
           ],
-          "correct": 0,
-          "answer": "Three (out of an original nine)",
-          "a": "Three (out of an original nine)",
-          "explanation": "After refusing twice as six burned, Superbus paid the nine-book price for the final three."
+          "tier": "schema",
+          "question": "Why did Superbus' ambitious temple and sewer building projects ultimately weaken his royal regime?",
+          "q": "Why did Superbus' ambitious temple and sewer building projects ultimately weaken his royal regime?",
+          "options": [
+            "Volscian raiders burned the unfinished Capitoline foundations before workers vaulted the sewer",
+            "Forced labour alienated exhausted plebeians while heavy building costs drained his royal treasury",
+            "Etruscan sculptors refused payment and persuaded Latin troops to abandon royal service",
+            "Roman senators halted work on the Circus Maximus to pay Greek prophets instead"
+          ],
+          "correct": 1,
+          "answer": "Forced labour alienated exhausted plebeians while heavy building costs drained his royal treasury",
+          "a": "Forced labour alienated exhausted plebeians while heavy building costs drained his royal treasury",
+          "explanation": "Conscripted ditch labour bred deep plebeian hatred, while soaring expenses forced the unpopular siege of Ardea that sparked revolt."
         },
         {
           "stage": 3,
@@ -6950,18 +7049,23 @@
         },
         {
           "stage": 3,
-          "question": "Which boundary god's shrine alone refused bird auspices to move off the Capitol—promising immovable Roman borders?",
-          "q": "Which boundary god's shrine alone refused bird auspices to move off the Capitol—promising immovable Roman borders?",
-          "options": [
-            "Terminus",
-            "Janus",
-            "Quirinus",
-            "Neptune"
+          "stages": [
+            3,
+            5
           ],
-          "correct": 0,
-          "answer": "Terminus",
-          "a": "Terminus",
-          "explanation": "Terminus refused deconsecration and remained enclosed inside Jupiter's temple."
+          "tier": "schema",
+          "question": "How does sixth-century archaeology confirm real Etruscan-era monarchy behind Greek-style tyrant stories?",
+          "q": "How does sixth-century archaeology confirm real Etruscan-era monarchy behind Greek-style tyrant stories?",
+          "options": [
+            "Excavated Greek coins prove Athenian governors designed both the Circus Maximus and Forum",
+            "Sixth-century tombs reveal Rome remained a tiny village without stone temples or trade",
+            "Monumental Capitoline stone foundations and early inscriptions confirm wealthy royal rule at Rome",
+            "Latin chronicles buried at Caere show Tarquin ruled peacefully with annual elections"
+          ],
+          "correct": 2,
+          "answer": "Monumental Capitoline stone foundations and early inscriptions confirm wealthy royal rule at Rome",
+          "a": "Monumental Capitoline stone foundations and early inscriptions confirm wealthy royal rule at Rome",
+          "explanation": "Despite literary borrowings from Herodotus, huge tufa podia, archaic shrines, and contemporary inscriptions verify a powerful sixth-century monarchy."
         },
         {
           "stage": 3,
@@ -7185,16 +7289,16 @@
             "explanation": "Tullia drove her carriage over Servius' bleeding body along the Vicus Sceleratus."
           },
           {
-            "stage": 2,
-            "question": "How did Superbus destroy outspoken Latin critic Turnus Herdonius of Aricia at the Grove of Ferentina?",
-            "answer": "Bribing slaves to hide swords in Turnus’ lodging and drowning him",
-            "explanation": "Planted swords framed Turnus for treason before dawn."
-          },
-          {
             "stage": 3,
             "question": "Storming which wealthy Volscian town yielded forty talents of silver and gold to fund the Capitoline Temple?",
             "answer": "Suessa Pometia",
             "explanation": "Plunder from Volscian Suessa Pometia financed Jupiter's Capitoline Temple."
+          },
+          {
+            "stage": 3,
+            "question": "Which famed Etruscan master sculptor was summoned from Veii to craft Capitoline Jupiter's terracotta cult statue?",
+            "answer": "Vulca of Veii",
+            "explanation": "Vulca of Veii crafted the painted terracotta Jupiter statue and temple roof quadriga."
           },
           {
             "stage": 4,
@@ -7209,10 +7313,10 @@
             "explanation": "Herodotus 5.92 told the identical silent tyrant story about Milesian Thrasybulus knocking off tall grain stalks."
           },
           {
-            "stage": 1,
-            "question": "What horrified name was given to the Roman street where Tullia drove over her dead father?",
-            "answer": "Vicus Sceleratus ('Street of Crime')",
-            "explanation": "Vicus Sceleratus means 'Street of Crime' or 'Wicked Street'."
+            "stage": 2,
+            "question": "How did Superbus destroy outspoken Latin critic Turnus Herdonius of Aricia at the Grove of Ferentina?",
+            "answer": "Bribing slaves to hide swords in Turnus’ lodging and drowning him",
+            "explanation": "Planted swords framed Turnus for treason before dawn."
           },
           {
             "stage": 2,
@@ -7221,22 +7325,25 @@
             "explanation": "Mixed Roman-Latin maniples prevented allied Latin units from mutinying independently."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Tarquinius Superbus' violent seizure of power leave both patrician senators and plebeians resentful?",
+            "answer": "Senators grew angry over plebeian land grants, yet Tarquin ruled without Senate consent",
+            "explanation": "Although some nobles welcomed Servius' overthrow, Superbus governed through bodyguards and solo trials, alienating elites and commoners alike."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Superbus' ambitious temple and sewer building projects ultimately weaken his royal regime?",
+            "answer": "Forced labour alienated exhausted plebeians while heavy building costs drained his royal treasury",
+            "explanation": "Conscripted ditch labour bred deep plebeian hatred, while soaring expenses forced the unpopular siege of Ardea that sparked revolt."
+          },
+          {
             "stage": 3,
-            "question": "Which famed Etruscan master sculptor was summoned from Veii to craft Capitoline Jupiter's terracotta cult statue?",
-            "answer": "Vulca of Veii",
-            "explanation": "Vulca of Veii crafted the painted terracotta Jupiter statue and temple roof quadriga."
-          },
-          {
-            "stage": 4,
-            "question": "How did Superbus silently instruct Sextus' messenger on how to secure Gabii?",
-            "answer": "Silently striking off his garden’s tallest poppy-heads",
-            "explanation": "Striking off the tallest poppies signalled Sextus to purge Gabii's leading citizens."
-          },
-          {
-            "stage": 5,
-            "question": "What genuine archaic artefact inside Rome's Temple of Sancus proved Superbus really made a treaty with Gabii?",
-            "answer": "An oxhide-covered wooden shield in Sancus’ temple",
-            "explanation": "Dionysius 4.58 personally described the archaic oxhide-covered wooden treaty shield."
+            "tier": "schema",
+            "question": "How does sixth-century archaeology confirm real Etruscan-era monarchy behind Greek-style tyrant stories?",
+            "answer": "Monumental Capitoline stone foundations and early inscriptions confirm wealthy royal rule at Rome",
+            "explanation": "Despite literary borrowings from Herodotus, huge tufa podia, archaic shrines, and contemporary inscriptions verify a powerful sixth-century monarchy."
           }
         ]
       },
@@ -8015,18 +8122,23 @@
         },
         {
           "stage": 2,
-          "question": "Who was left in charge of guarding Rome’s barred gates while Brutus rode to the army at Ardea?",
-          "q": "Who was left in charge of guarding Rome’s barred gates while Brutus rode to the army at Ardea?",
-          "options": [
-            "Spurius Lucretius",
-            "Sextus Tarquinius",
-            "Arruns Tarquinius",
-            "Vindicius"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Spurius Lucretius",
-          "a": "Spurius Lucretius",
-          "explanation": "Lucretia’s father Spurius Lucretius held the city while Brutus rode by a side route to win over the camp at Ardea."
+          "tier": "schema",
+          "question": "How did anti-monarchy leaders turn royal palace crime into a swift revolution in 509 BC?",
+          "q": "How did anti-monarchy leaders turn royal palace crime into a swift revolution in 509 BC?",
+          "options": [
+            "Marching Etruscan mercenaries into the Forum to arrest senators loyal to the Tarquins",
+            "Waiting for the king to return from siege warfare before holding a senatorial trial",
+            "Assassinating royal guards inside the Capitol shrine during the annual Consualia festival",
+            "Summoning citizens lawfully to strip royal authority, then winning over the army camp"
+          ],
+          "correct": 3,
+          "answer": "Summoning citizens lawfully to strip royal authority, then winning over the army camp",
+          "a": "Summoning citizens lawfully to strip royal authority, then winning over the army camp",
+          "explanation": "Legal authority to summon the Forum combined with winning over troops at Ardea left the returning king shut out of Rome."
         },
         {
           "stage": 2,
@@ -8075,18 +8187,22 @@
         },
         {
           "stage": 3,
-          "question": "Who served alongside Lucius Junius Brutus as one of Rome’s very first two consuls in 509 BC?",
-          "q": "Who served alongside Lucius Junius Brutus as one of Rome’s very first two consuls in 509 BC?",
+          "stages": [
+            3
+          ],
+          "tier": "schema",
+          "question": "How did Rome's new Republican constitution prevent any single magistrate from seizing unchecked royal power?",
+          "q": "How did Rome's new Republican constitution prevent any single magistrate from seizing unchecked royal power?",
           "options": [
-            "Tarquinius Collatinus",
-            "Appius Claudius Sabinus",
-            "Menenius Agrippa Lanatus",
-            "Volero Publilius Philo"
+            "Two equal annual consuls held mutual vetoes while a separate priest performed sacrifices",
+            "Three hundred senators rotated supreme military command every five days throughout each year",
+            "Plebeian tribunes appointed one permanent king whose religious powers stayed strictly ceremonial",
+            "Consuls were barred from commanding armies or carrying any fasces outside the Forum"
           ],
           "correct": 0,
-          "answer": "Tarquinius Collatinus",
-          "a": "Tarquinius Collatinus",
-          "explanation": "Lucretia’s widower Tarquinius Collatinus was elected alongside Brutus as one of the first two consuls."
+          "answer": "Two equal annual consuls held mutual vetoes while a separate priest performed sacrifices",
+          "a": "Two equal annual consuls held mutual vetoes while a separate priest performed sacrifices",
+          "explanation": "Annual elections, dual collegiality with mutual veto, and stripping priestly duties into the Rex Sacrorum fragmented former royal authority."
         },
         {
           "stage": 3,
@@ -8135,18 +8251,23 @@
         },
         {
           "stage": 4,
-          "question": "Who were Titus and Tiberius among the young royalist conspirators executed in the Forum?",
-          "q": "Who were Titus and Tiberius among the young royalist conspirators executed in the Forum?",
-          "options": [
-            "Lucius Junius Brutus’ own teenage sons",
-            "Publius Valerius’ brothers",
-            "Tarquinius Superbus’ nephews from Veii",
-            "Sons of Lars Porsena"
+          "stages": [
+            4,
+            5
           ],
-          "correct": 0,
-          "answer": "Lucius Junius Brutus’ own teenage sons",
-          "a": "Lucius Junius Brutus’ own teenage sons",
-          "explanation": "Brutus presided sternly as consul while his lictors scourged and beheaded his own sons Titus and Tiberius."
+          "tier": "schema",
+          "question": "Why did Rome's early consuls take drastic public steps to prove their loyalty to the Republic?",
+          "q": "Why did Rome's early consuls take drastic public steps to prove their loyalty to the Republic?",
+          "options": [
+            "Confiscating plebeian farmland and burning the Temple of Saturn ended all aristocratic plots",
+            "Resigning peacefully, executing treasonous sons, and lowering fasces freed citizens from lingering fear",
+            "Banning the Comitia Centuriata prevented Tarquin envoys from bribing young patrician voters",
+            "Handing the consulship to enslaved witnesses demonstrated complete equality across every Roman class"
+          ],
+          "correct": 1,
+          "answer": "Resigning peacefully, executing treasonous sons, and lowering fasces freed citizens from lingering fear",
+          "a": "Resigning peacefully, executing treasonous sons, and lowering fasces freed citizens from lingering fear",
+          "explanation": "Visible self-restraint and harsh punishment of royalist plots persuaded anxious Romans that Republican leaders served public liberty above family ambition."
         },
         {
           "stage": 4,
@@ -8310,10 +8431,22 @@
             "explanation": "The royal princes and Collatinus were encamped outside Rutulian Ardea when they rode back to test their wives."
           },
           {
+            "stage": 1,
+            "question": "What was Lucretia doing late at night at Collatia when the princes arrived unannounced?",
+            "answer": "Spinning wool by lamplight",
+            "explanation": "Unlike the feasting royal princesses in Rome, Lucretia was working wool industriously by lamplight."
+          },
+          {
             "stage": 2,
             "question": "Which royal cavalry office gave Brutus legal authority to summon citizens to the Forum in 509 BC?",
             "answer": "Tribune of the Celeres",
             "explanation": "As Tribune of the Celeres (commander of the king’s horse guard), Brutus could lawfully convene the citizen assembly."
+          },
+          {
+            "stage": 2,
+            "question": "Which hardships under Superbus did Brutus highlight alongside Sextus’ crime when addressing the Forum?",
+            "answer": "Executions of senators and forced labour in the sewer trenches",
+            "explanation": "Brutus reminded plebeians they had been turned from warriors into labourers digging foul sewer trenches."
           },
           {
             "stage": 3,
@@ -8334,34 +8467,25 @@
             "explanation": "Building high above the Forum sparked kingly rumours, so Valerius tore it down and rebuilt at the bottom of the hill."
           },
           {
-            "stage": 1,
-            "question": "What was Lucretia doing late at night at Collatia when the princes arrived unannounced?",
-            "answer": "Spinning wool by lamplight",
-            "explanation": "Unlike the feasting royal princesses in Rome, Lucretia was working wool industriously by lamplight."
-          },
-          {
             "stage": 2,
-            "question": "Which hardships under Superbus did Brutus highlight alongside Sextus’ crime when addressing the Forum?",
-            "answer": "Executions of senators and forced labour in the sewer trenches",
-            "explanation": "Brutus reminded plebeians they had been turned from warriors into labourers digging foul sewer trenches."
+            "tier": "schema",
+            "question": "How did anti-monarchy leaders turn royal palace crime into a swift revolution in 509 BC?",
+            "answer": "Summoning citizens lawfully to strip royal authority, then winning over the army camp",
+            "explanation": "Legal authority to summon the Forum combined with winning over troops at Ardea left the returning king shut out of Rome."
           },
           {
             "stage": 3,
-            "question": "Which wealth-weighted assembly elected Rome’s two annual consuls in the early Republic?",
-            "answer": "Comitia Centuriata",
-            "explanation": "Consuls were elected annually by the Comitia Centuriata established under Servius Tullius’ census."
+            "tier": "schema",
+            "question": "How did Rome's new Republican constitution prevent any single magistrate from seizing unchecked royal power?",
+            "answer": "Two equal annual consuls held mutual vetoes while a separate priest performed sacrifices",
+            "explanation": "Annual elections, dual collegiality with mutual veto, and stripping priestly duties into the Rex Sacrorum fragmented former royal authority."
           },
           {
             "stage": 4,
-            "question": "Which enslaved man overheard young Roman nobles plotting with Tarquin’s envoys and saved the Republic?",
-            "answer": "Vindicius",
-            "explanation": "Enslaved witness Vindicius overheard the treasonous plot, reported it to the consuls, and won freedom and citizenship."
-          },
-          {
-            "stage": 5,
-            "question": "What honorific surname meaning ‘Friend of the People’ did Publius Valerius earn in 509 BC?",
-            "answer": "Publicola",
-            "explanation": "Lowering his fasces and protecting citizen liberties earned Publius Valerius the title Publicola."
+            "tier": "schema",
+            "question": "Why did Rome's early consuls take drastic public steps to prove their loyalty to the Republic?",
+            "answer": "Resigning peacefully, executing treasonous sons, and lowering fasces freed citizens from lingering fear",
+            "explanation": "Visible self-restraint and harsh punishment of royalist plots persuaded anxious Romans that Republican leaders served public liberty above family ambition."
           }
         ]
       },
@@ -9077,18 +9201,23 @@
         },
         {
           "stage": 1,
-          "question": "Which woodland god’s midnight voice allegedly proclaimed that one fewer Roman had died at Silva Arsia?",
-          "q": "Which woodland god’s midnight voice allegedly proclaimed that one fewer Roman had died at Silva Arsia?",
-          "options": [
-            "Silvanus",
-            "Neptune",
-            "Vulcan",
-            "Saturn"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "Silvanus",
-          "a": "Silvanus",
-          "explanation": "Livy records the forest voice of Silvanus booming at midnight that one more Etruscan soldier had fallen."
+          "tier": "schema",
+          "question": "Why did powerful Etruscan cities repeatedly invade Rome immediately after the Tarquins were expelled?",
+          "q": "Why did powerful Etruscan cities repeatedly invade Rome immediately after the Tarquins were expelled?",
+          "options": [
+            "Etruscan merchants wanted Rome to reopen salt pans at Ostia for Greek traders",
+            "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
+            "Latin league cities demanded Rome restore the thirty-city monarchy under Octavius Mamilius",
+            "Veii hoped to reclaim the Capitoline Temple statue crafted by sculptor Vulca"
+          ],
+          "correct": 1,
+          "answer": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
+          "a": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
+          "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own hegemony rather than Tarquin's."
         },
         {
           "stage": 1,
@@ -9137,18 +9266,23 @@
         },
         {
           "stage": 2,
-          "question": "Whom did Gaius Mucius accidentally stab inside Lars Porsena’s camp before burning his right hand?",
-          "q": "Whom did Gaius Mucius accidentally stab inside Lars Porsena’s camp before burning his right hand?",
+          "stages": [
+            2,
+            3
+          ],
+          "tier": "schema",
+          "question": "Why did Clusium's king ultimately drop the Tarquins and leave Rome an independent Republic?",
+          "q": "Why did Clusium's king ultimately drop the Tarquins and leave Rome an independent Republic?",
           "options": [
-            "The royal pay-clerk",
-            "Tarquinius Superbus",
-            "Arruns Porsena",
-            "Octavius Mamilius"
+            "He fought for Clusium's own power before Latins and Greek allies routed his army",
+            "Roman lictors assassinated his pay-clerk and forced Clusium to sign a hundred-year truce",
+            "Child hostages drowned in the Tiber so Clusium lacked leverage over Roman senators",
+            "Volscian raids forced him to surrender the western riverbank back to Brutus and Collatinus"
           ],
           "correct": 0,
-          "answer": "The royal pay-clerk",
-          "a": "The royal pay-clerk",
-          "explanation": "Not knowing Porsena by sight, Mucius killed the royal secretary distributing soldiers’ pay beside him."
+          "answer": "He fought for Clusium's own power before Latins and Greek allies routed his army",
+          "a": "He fought for Clusium's own power before Latins and Greek allies routed his army",
+          "explanation": "Once Clusium secured temporary dominance and iron-ban terms, defeat outside Aricia shattered Etruscan power south of the Tiber."
         },
         {
           "stage": 2,
@@ -9272,18 +9406,23 @@
         },
         {
           "stage": 4,
-          "question": "To which twin horsemen gods did Aulus Postumius vow a Forum temple during Lake Regillus?",
-          "q": "To which twin horsemen gods did Aulus Postumius vow a Forum temple during Lake Regillus?",
-          "options": [
-            "Castor and Pollux",
-            "Romulus and Remus",
-            "Mars and Quirinus",
-            "Apollo and Diana"
+          "stages": [
+            4,
+            5
           ],
-          "correct": 0,
-          "answer": "Castor and Pollux",
-          "a": "Castor and Pollux",
-          "explanation": "Postumius vowed the Temple of Castor and Pollux in the Forum as his dismounted cavalry turned the battle."
+          "tier": "schema",
+          "question": "How did Rome's crisis against the Latin League transform both emergency command and regional diplomacy?",
+          "q": "How did Rome's crisis against the Latin League transform both emergency command and regional diplomacy?",
+          "options": [
+            "Rome abolished both consuls forever and absorbed thirty Latin towns into urban tribes",
+            "Rome hired Cumaean mercenaries to defeat Tusculum before demanding unconditional surrender from Latium",
+            "Rome created a temporary sole magistrate to win, then forged an equal defensive alliance",
+            "Rome surrendered frontier salt-works in exchange for a fifty-year truce against Volscian tribes"
+          ],
+          "correct": 2,
+          "answer": "Rome created a temporary sole magistrate to win, then forged an equal defensive alliance",
+          "a": "Rome created a temporary sole magistrate to win, then forged an equal defensive alliance",
+          "explanation": "Creating the time-limited Dictatorship saved Rome in battle, while treating defeated Latins as equal allies secured Latium against mountain tribes."
         },
         {
           "stage": 5,
@@ -9432,16 +9571,22 @@
             "explanation": "Veii and Tarquinii supplied the Etruscan army that fought Rome at the Battle of Silva Arsia."
           },
           {
+            "stage": 1,
+            "question": "Who killed Consul Lucius Junius Brutus while simultaneously dying on Brutus’ spear at Silva Arsia?",
+            "answer": "Arruns Tarquinius",
+            "explanation": "Brutus and Superbus’ son Arruns Tarquinius charged headlong and speared each other through their shields."
+          },
+          {
             "stage": 2,
             "question": "Which hill overlooking Rome from the west bank of the Tiber did Lars Porsena capture first?",
             "answer": "Janiculum Hill",
             "explanation": "Lars Porsena stormed the Janiculum Hill across the Tiber, threatening the wooden Pons Sublicius."
           },
           {
-            "stage": 3,
-            "question": "How does earlier Greek historian Polybius differ from Livy on what happened to Horatius Cocles?",
-            "answer": "Polybius says Horatius drowned in the Tiber in full armour",
-            "explanation": "Polybius (6.55) writes that Horatius deliberately sacrificed his life and drowned in the river."
+            "stage": 2,
+            "question": "Which wooden bridge did Horatius Cocles defend while Roman soldiers chopped it down behind him?",
+            "answer": "Pons Sublicius",
+            "explanation": "Horatius Cocles held the narrow approach to the wooden Pons Sublicius with Larcius and Herminius."
           },
           {
             "stage": 4,
@@ -9456,34 +9601,31 @@
             "explanation": "Abandoned by Latins and Etruscans, Superbus died in exile at the court of Aristodemus in Cumae in 495 BC."
           },
           {
+            "stage": 3,
+            "question": "How does earlier Greek historian Polybius differ from Livy on what happened to Horatius Cocles?",
+            "answer": "Polybius says Horatius drowned in the Tiber in full armour",
+            "explanation": "Polybius (6.55) writes that Horatius deliberately sacrificed his life and drowned in the river."
+          },
+          {
             "stage": 1,
-            "question": "Who killed Consul Lucius Junius Brutus while simultaneously dying on Brutus’ spear at Silva Arsia?",
-            "answer": "Arruns Tarquinius",
-            "explanation": "Brutus and Superbus’ son Arruns Tarquinius charged headlong and speared each other through their shields."
+            "tier": "schema",
+            "question": "Why did powerful Etruscan cities repeatedly invade Rome immediately after the Tarquins were expelled?",
+            "answer": "Etruscan cities opposed leaving a monarch exiled, while Clusium fought for its own power",
+            "explanation": "Etruscan monarchies saw a new Republic as a contagious threat, though Clusium's intervention soon pursued its own hegemony rather than Tarquin's."
           },
           {
             "stage": 2,
-            "question": "Which wooden bridge did Horatius Cocles defend while Roman soldiers chopped it down behind him?",
-            "answer": "Pons Sublicius",
-            "explanation": "Horatius Cocles held the narrow approach to the wooden Pons Sublicius with Larcius and Herminius."
-          },
-          {
-            "stage": 3,
-            "question": "Which two Roman writers preserve awkward evidence that Rome actually surrendered to Lars Porsena?",
-            "answer": "Tacitus and Pliny the Elder",
-            "explanation": "Tacitus admits the city surrendered to Porsena, and Pliny quotes a treaty banning iron except for farming."
+            "tier": "schema",
+            "question": "Why did Clusium's king ultimately drop the Tarquins and leave Rome an independent Republic?",
+            "answer": "He fought for Clusium's own power before Latins and Greek allies routed his army",
+            "explanation": "Once Clusium secured temporary dominance and iron-ban terms, defeat outside Aricia shattered Etruscan power south of the Tiber."
           },
           {
             "stage": 4,
-            "question": "What strict maximum time limit applied to an emergency Roman Dictator?",
-            "answer": "Six months",
-            "explanation": "To prevent royal tyranny returning, a Roman Dictator had to step down within six months at most."
-          },
-          {
-            "stage": 5,
-            "question": "Which consul negotiated the 493 BC mutual-defence treaty with the Latin League?",
-            "answer": "Spurius Cassius",
-            "explanation": "Consul Spurius Cassius forged the 493 BC Foedus Cassianum alliance with the Latin cities."
+            "tier": "schema",
+            "question": "How did Rome's crisis against the Latin League transform both emergency command and regional diplomacy?",
+            "answer": "Rome created a temporary sole magistrate to win, then forged an equal defensive alliance",
+            "explanation": "Creating the time-limited Dictatorship saved Rome in battle, while treating defeated Latins as equal allies secured Latium against mountain tribes."
           }
         ]
       },
@@ -10319,18 +10461,23 @@
         },
         {
           "stage": 3,
-          "question": "Which neighbouring people marched on Rome during the 495 BC Forum debt riots?",
-          "q": "Which neighbouring people marched on Rome during the 495 BC Forum debt riots?",
-          "options": [
-            "The Volsci",
-            "The Macedonians",
-            "The Carthaginians",
-            "The Spartans"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "The Volsci",
-          "a": "The Volsci",
-          "explanation": "Latin horsemen brought urgent news that Volscian forces were marching to attack Rome."
+          "tier": "schema",
+          "question": "How did unpaid warfare and split patrician leadership worsen the 495 BC debt crisis?",
+          "q": "How did unpaid warfare and split patrician leadership worsen the 495 BC debt crisis?",
+          "options": [
+            "Consuls doubled army wages while patrician lenders forgave all wartime property taxes",
+            "War raids ruined citizen soldiers into bondage before hardline magistrates broke relief promises",
+            "Sabine raiders seized the Aventine Hill and forced patricians to cancel bronze armour",
+            "Plebeian tribunes voted for war taxes while refusing to let veterans enter the Forum"
+          ],
+          "correct": 1,
+          "answer": "War raids ruined citizen soldiers into bondage before hardline magistrates broke relief promises",
+          "a": "War raids ruined citizen soldiers into bondage before hardline magistrates broke relief promises",
+          "explanation": "Serving without pay ruined smallholders while farms burned, and breaking Servilius' temporary debt freeze destroyed plebeian trust in consular promises."
         },
         {
           "stage": 3,
@@ -10394,18 +10541,22 @@
         },
         {
           "stage": 4,
-          "question": "Which two noble families’ rival funeral traditions heavily coloured annalistic villains and heroes?",
-          "q": "Which two noble families’ rival funeral traditions heavily coloured annalistic villains and heroes?",
+          "stages": [
+            4
+          ],
+          "tier": "schema",
+          "question": "Why do historians treat dramatic villain-versus-hero accounts of early Republican class conflict with caution?",
+          "q": "Why do historians treat dramatic villain-versus-hero accounts of early Republican class conflict with caution?",
           "options": [
-            "Valerius and Appius Claudius",
-            "The Ptolemies and Seleucids",
-            "The Fabii and Scipios alone",
-            "The Medes and Persians"
+            "Boastful noble funeral speeches distorted heroes while later writers retrojected land conflicts backward",
+            "Fifth-century bronze inscriptions recorded every speech spoken inside the Forum during 495 BC",
+            "Fabius Pictor copied impartial Carthaginian chronicles written immediately after the Tarquins fled",
+            "Greek historians invented the entire patrician order after Rome conquered southern Italy"
           ],
           "correct": 0,
-          "answer": "Valerius and Appius Claudius",
-          "a": "Valerius and Appius Claudius",
-          "explanation": "Annalists like Valerius Antias systematically glorified every Valerius while vilifying every Appius Claudius."
+          "answer": "Boastful noble funeral speeches distorted heroes while later writers retrojected land conflicts backward",
+          "a": "Boastful noble funeral speeches distorted heroes while later writers retrojected land conflicts backward",
+          "explanation": "Annalists polished family reputations through partisan stereotypes and reshaped fifth-century debt riots to mirror second-century Gracchan unrest."
         },
         {
           "stage": 4,
@@ -10469,18 +10620,23 @@
         },
         {
           "stage": 5,
-          "question": "Who dedicated the Lapis Satricanus to Mamars (Mars) alongside Publius Valerius’ name?",
-          "q": "Who dedicated the Lapis Satricanus to Mamars (Mars) alongside Publius Valerius’ name?",
-          "options": [
-            "His suodales (sworn armed companions)",
-            "The ten Decemvirs of the Twelve Tables",
-            "All three hundred senators of 509 BC",
-            "His six consular lictors and heralds"
+          "stages": [
+            1,
+            5
           ],
-          "correct": 0,
-          "answer": "His suodales (sworn armed companions)",
-          "a": "His suodales (sworn armed companions)",
-          "explanation": "The inscription records the suodales (companions/warband) of Publius Valerius dedicating the stone to Mars."
+          "tier": "schema",
+          "question": "How do early consular lists and the Satricum stone qualify claims of an instant 509 BC monopoly?",
+          "q": "How do early consular lists and the Satricum stone qualify claims of an instant 509 BC monopoly?",
+          "options": [
+            "Pottery imports prove foreign kings still governed Rome until the Aventine temple opened",
+            "Early lists contain zero plebeian names because patricians wrote the Twelve Tables in 509 BC",
+            "Archaic stones confirm plebeian tribunes commanded the earliest private warbands against Satricum",
+            "Inscriptions show aristocratic warbands operated alongside gradual closing of the patrician consular monopoly"
+          ],
+          "correct": 3,
+          "answer": "Inscriptions show aristocratic warbands operated alongside gradual closing of the patrician consular monopoly",
+          "a": "Inscriptions show aristocratic warbands operated alongside gradual closing of the patrician consular monopoly",
+          "explanation": "Plebeian names in early Fasti and Valesios' private armed companions suggest elite fluidity before patricians hardened into a closed caste."
         }
       ],
       "teacher_notes": {
@@ -10569,6 +10725,12 @@
             "explanation": "Patricians claimed aristocratic descent from the original patres appointed to Romulus’ Senate."
           },
           {
+            "stage": 1,
+            "question": "Which wealthy Sabine leader migrated to Rome around 504 BC and joined the patrician order?",
+            "answer": "Appius Claudius Sabinus (Attius Clausus)",
+            "explanation": "Sabine noble Attius Clausus moved to Rome with 5,000 followers and became patrician Appius Claudius Sabinus."
+          },
+          {
             "stage": 2,
             "question": "Whose death in exile at Cumae in 495 BC ended patrician restraint toward ordinary plebeians?",
             "answer": "Tarquinius Superbus",
@@ -10593,12 +10755,6 @@
             "explanation": "Plebeian names in the earliest Fasti suggest the patriciate closed its monopoly gradually over the early fifth century."
           },
           {
-            "stage": 1,
-            "question": "Which wealthy Sabine leader migrated to Rome around 504 BC and joined the patrician order?",
-            "answer": "Appius Claudius Sabinus (Attius Clausus)",
-            "explanation": "Sabine noble Attius Clausus moved to Rome with 5,000 followers and became patrician Appius Claudius Sabinus."
-          },
-          {
             "stage": 2,
             "question": "How were ordinary Roman hoplite soldiers paid and equipped during early Republican wars?",
             "answer": "Unpaid citizen-farmers buying their own bronze armour",
@@ -10606,21 +10762,24 @@
           },
           {
             "stage": 3,
-            "question": "Which neighbouring people marched on Rome during the 495 BC Forum debt riots?",
-            "answer": "The Volsci",
-            "explanation": "Latin horsemen brought urgent news that Volscian forces were marching to attack Rome."
+            "tier": "schema",
+            "question": "How did unpaid warfare and split patrician leadership worsen the 495 BC debt crisis?",
+            "answer": "War raids ruined citizen soldiers into bondage before hardline magistrates broke relief promises",
+            "explanation": "Serving without pay ruined smallholders while farms burned, and breaking Servilius' temporary debt freeze destroyed plebeian trust in consular promises."
           },
           {
             "stage": 4,
-            "question": "Which c. 390 BC disaster did Livy blame for burning most of Rome’s earliest priestly and public records?",
-            "answer": "The Gallic Sack of Rome",
-            "explanation": "Livy 6.1 claims the Gallic fire around 390 BC destroyed most sparse pre-existing written records."
+            "tier": "schema",
+            "question": "Why do historians treat dramatic villain-versus-hero accounts of early Republican class conflict with caution?",
+            "answer": "Boastful noble funeral speeches distorted heroes while later writers retrojected land conflicts backward",
+            "explanation": "Annalists polished family reputations through partisan stereotypes and reshaped fifth-century debt riots to mirror second-century Gracchan unrest."
           },
           {
             "stage": 5,
-            "question": "Which 493 BC temple at the foot of the Aventine Hill became the headquarters of the plebeian movement?",
-            "answer": "Aventine Ceres (493 BC)",
-            "explanation": "Dedicated by Spurius Cassius in 493 BC during grain shortages, the Aventine Temple of Ceres anchored plebeian organisation."
+            "tier": "schema",
+            "question": "How do early consular lists and the Satricum stone qualify claims of an instant 509 BC monopoly?",
+            "answer": "Inscriptions show aristocratic warbands operated alongside gradual closing of the patrician consular monopoly",
+            "explanation": "Plebeian names in early Fasti and Valesios' private armed companions suggest elite fluidity before patricians hardened into a closed caste."
           }
         ]
       },
@@ -11331,18 +11490,23 @@
         },
         {
           "stage": 1,
-          "question": "Why did Dictator Manius Valerius resign his office upon returning victorious to Rome?",
-          "q": "Why did Dictator Manius Valerius resign his office upon returning victorious to Rome?",
+          "stages": [
+            1,
+            2
+          ],
+          "tier": "schema",
+          "question": "How did patrician stubbornness after Rome's 494 BC military victory directly trigger the First Secession?",
+          "q": "How did patrician stubbornness after Rome's 494 BC military victory directly trigger the First Secession?",
           "options": [
-            "Hardline senators led by Appius Claudius voted down his promised debt relief",
-            "His six-month emergency term expired just as Volscian raids threatened Ostia",
-            "Consul Servilius accused him of plotting regnum after distributing Latin land",
-            "Plebeian troops refused to obey his trumpet summons outside the Forum gates"
+            "Hardliners blocked debt help and kept legions outside Rome until angry soldiers marched out",
+            "Disbanding all ten legions inside the Forum allowed urban artisans to storm the Senate",
+            "Granting immediate land to Sabine allies provoked Roman cavalry into murdering both consuls",
+            "Exiling popular Dictator Valerius left Rome without generals during a quiet peacetime winter"
           ],
           "correct": 0,
-          "answer": "Hardline senators led by Appius Claudius voted down his promised debt relief",
-          "a": "Hardline senators led by Appius Claudius voted down his promised debt relief",
-          "explanation": "Refusing to break faith with indebted veterans after the Senate blocked relief, Manius Valerius resigned."
+          "answer": "Hardliners blocked debt help and kept legions outside Rome until angry soldiers marched out",
+          "a": "Hardliners blocked debt help and kept legions outside Rome until angry soldiers marched out",
+          "explanation": "Refusing promised debt relief while keeping angry, armed citizen-soldiers under military oath outside the walls backfired into an organised walkout."
         },
         {
           "stage": 1,
@@ -11436,18 +11600,23 @@
         },
         {
           "stage": 3,
-          "question": "What political story did Menenius Agrippa tell the striking soldiers on Mons Sacer?",
-          "q": "What political story did Menenius Agrippa tell the striking soldiers on Mons Sacer?",
-          "options": [
-            "The Fable of the Belly and the Limbs",
-            "The Riddle of the tallest poppies",
-            "The Prophecy of the Sibylline Books",
-            "The Oath of the Horatii"
+          "stages": [
+            3,
+            4
           ],
-          "correct": 0,
-          "answer": "The Fable of the Belly and the Limbs",
-          "a": "The Fable of the Belly and the Limbs",
-          "explanation": "Menenius compared the Senate to the stomach and plebeian workers/soldiers to the body’s limbs."
+          "tier": "schema",
+          "question": "Why did the 494 BC crisis end in constitutional compromise rather than civil bloodshed?",
+          "q": "Why did the 494 BC crisis end in constitutional compromise rather than civil bloodshed?",
+          "options": [
+            "Hardliners starved the strikers out until weary plebeians surrendered their standards unconditionally",
+            "Moderates persuaded soldiers of mutual civic dependence while granting legal protection against consuls",
+            "Volscian invaders forced both classes to abolish the Senate and share the consulship",
+            "Plebeians agreed to disband their assembly in exchange for free Sicilian grain shipments"
+          ],
+          "correct": 1,
+          "answer": "Moderates persuaded soldiers of mutual civic dependence while granting legal protection against consuls",
+          "a": "Moderates persuaded soldiers of mutual civic dependence while granting legal protection against consuls",
+          "explanation": "Mutual vulnerability—patricians needing defenders and plebeians needing civic stability—enabled Menenius' diplomacy and the creation of Tribunes."
         },
         {
           "stage": 3,
@@ -11511,18 +11680,23 @@
         },
         {
           "stage": 4,
-          "question": "How did the sworn lex sacrata protect Tribunes of the Plebs from patrician violence?",
-          "q": "How did the sworn lex sacrata protect Tribunes of the Plebs from patrician violence?",
-          "options": [
-            "Anyone harming a sacrosanct tribune was cursed to Jupiter and could be killed with impunity",
-            "Twelve heavily armed bodyguards walked day and night ahead of every tribune inside Rome",
-            "Any patrician insulting a tribune was automatically fined ten thousand bronze asses by law",
-            "Offenders lost patrician rank and were handed directly into Carthaginian galley slavery"
+          "stages": [
+            4,
+            5
           ],
-          "correct": 0,
-          "answer": "Anyone harming a sacrosanct tribune was cursed to Jupiter and could be killed with impunity",
-          "a": "Anyone harming a sacrosanct tribune was cursed to Jupiter and could be killed with impunity",
-          "explanation": "Under the lex sacrata, violating a tribune’s sacrosanct body made the attacker sacer (cursed) and forfeit to Ceres."
+          "tier": "schema",
+          "question": "Why did creating plebeian protectors in 494 BC leave deep social inequalities unresolved by 491 BC?",
+          "q": "Why did creating plebeian protectors in 494 BC leave deep social inequalities unresolved by 491 BC?",
+          "options": [
+            "Tribunes commanded ten legions of their own while patricians lost all voting rights",
+            "Famine wiped out Senate wealth and forced patricians to surrender conquered public farmland",
+            "Sacred plebeian officers checked coercion, yet nobles kept every consulship, unwritten law, and land",
+            "New laws abolished debt bondage instantly while opening the consulship to rural farmers"
+          ],
+          "correct": 2,
+          "answer": "Sacred plebeian officers checked coercion, yet nobles kept every consulship, unwritten law, and land",
+          "a": "Sacred plebeian officers checked coercion, yet nobles kept every consulship, unwritten law, and land",
+          "explanation": "Tribunes provided a defensive shield through auxilium and sacrosanctity, but patricians retained executive office, legal monopoly, and public farmland."
         },
         {
           "stage": 4,
@@ -11685,10 +11859,22 @@
             "explanation": "Sabine, Volscian, and Aequian armies threatened Latium together in 494 BC."
           },
           {
+            "stage": 1,
+            "question": "Which popular brother of Publicola was appointed Dictator in 494 BC to win plebeian enlistment?",
+            "answer": "Manius Valerius",
+            "explanation": "Trusting the Valerian family reputation, plebeians enlisted in ten legions under Dictator Manius Valerius."
+          },
+          {
             "stage": 2,
             "question": "Which plebeian soldier-leader persuaded the legions in 494 BC to secede peacefully rather than kill the consuls?",
             "answer": "Lucius Sicinius Vellutus",
             "explanation": "Lucius Sicinius Vellutus organised the disciplined legionary walkout to Mons Sacer."
+          },
+          {
+            "stage": 2,
+            "question": "Across which river three miles northeast of Rome did Mons Sacer (the Sacred Mount) stand?",
+            "answer": "The River Anio",
+            "explanation": "Mons Sacer stood just beyond the River Anio (crossed by the Ponte Nomentano route) three miles from Rome."
           },
           {
             "stage": 3,
@@ -11710,33 +11896,24 @@
           },
           {
             "stage": 1,
-            "question": "Which popular brother of Publicola was appointed Dictator in 494 BC to win plebeian enlistment?",
-            "answer": "Manius Valerius",
-            "explanation": "Trusting the Valerian family reputation, plebeians enlisted in ten legions under Dictator Manius Valerius."
-          },
-          {
-            "stage": 2,
-            "question": "Across which river three miles northeast of Rome did Mons Sacer (the Sacred Mount) stand?",
-            "answer": "The River Anio",
-            "explanation": "Mons Sacer stood just beyond the River Anio (crossed by the Ponte Nomentano route) three miles from Rome."
+            "tier": "schema",
+            "question": "How did patrician stubbornness after Rome's 494 BC military victory directly trigger the First Secession?",
+            "answer": "Hardliners blocked debt help and kept legions outside Rome until angry soldiers marched out",
+            "explanation": "Refusing promised debt relief while keeping angry, armed citizen-soldiers under military oath outside the walls backfired into an organised walkout."
           },
           {
             "stage": 3,
-            "question": "What political story did Menenius Agrippa tell the striking soldiers on Mons Sacer?",
-            "answer": "The Fable of the Belly and the Limbs",
-            "explanation": "Menenius compared the Senate to the stomach and plebeian workers/soldiers to the body’s limbs."
+            "tier": "schema",
+            "question": "Why did the 494 BC crisis end in constitutional compromise rather than civil bloodshed?",
+            "answer": "Moderates persuaded soldiers of mutual civic dependence while granting legal protection against consuls",
+            "explanation": "Mutual vulnerability—patricians needing defenders and plebeians needing civic stability—enabled Menenius' diplomacy and the creation of Tribunes."
           },
           {
             "stage": 4,
-            "question": "What was a Tribune’s power of auxilium?",
-            "answer": "Rescuing threatened citizens from lictors",
-            "explanation": "Auxilium ('help') empowered a tribune to shield an individual citizen personally against consular coercion."
-          },
-          {
-            "stage": 5,
-            "question": "Which proud patrician war hero proposed withholding cheap Sicilian grain unless plebs gave up their tribunes?",
-            "answer": "Gaius Marcius Coriolanus",
-            "explanation": "Coriolanus urged starving the plebeians into surrendering tribunician power, sparking his indictment."
+            "tier": "schema",
+            "question": "Why did creating plebeian protectors in 494 BC leave deep social inequalities unresolved by 491 BC?",
+            "answer": "Sacred plebeian officers checked coercion, yet nobles kept every consulship, unwritten law, and land",
+            "explanation": "Tribunes provided a defensive shield through auxilium and sacrosanctity, but patricians retained executive office, legal monopoly, and public farmland."
           }
         ]
       },
@@ -12581,33 +12758,43 @@
         },
         {
           "stage": 3,
-          "question": "To how many members did the 471 BC reform expand the college of Tribunes of the Plebs (according to Livy/Piso)?",
-          "q": "To how many members did the 471 BC reform expand the college of Tribunes of the Plebs (according to Livy/Piso)?",
-          "options": [
-            "Five Tribunes",
-            "Two Tribunes",
-            "Twelve Tribunes",
-            "One hundred Tribunes"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "Five Tribunes",
-          "a": "Five Tribunes",
-          "explanation": "Livy (citing Piso) records that five Tribunes were elected under the 471 BC tribal reform."
+          "tier": "schema",
+          "question": "How did the 471 BC Lex Publilia end the patrician manipulation that weakened plebeian protection?",
+          "q": "How did the 471 BC Lex Publilia end the patrician manipulation that weakened plebeian protection?",
+          "options": [
+            "Secret Senate ballots forced consuls to appoint two plebeian commanders before every levy",
+            "Local district voting barred patrician patrons from manufacturing tame tribunes through loyal dependents",
+            "Moving elections into the Comitia Centuriata gave propertyless citizens a decisive voting majority",
+            "Executing loyal noble clients barred every patrician family from entering the Roman Forum"
+          ],
+          "correct": 1,
+          "answer": "Local district voting barred patrician patrons from manufacturing tame tribunes through loyal dependents",
+          "a": "Local district voting barred patrician patrons from manufacturing tame tribunes through loyal dependents",
+          "explanation": "Shifting elections to residence-based tribes excluded patrician patrons and auspices, ensuring tribunes answered to ordinary smallholders rather than noble houses."
         },
         {
           "stage": 4,
-          "question": "Whom did hardline senators elect as consul for 471 BC specifically to block Volero’s law?",
-          "q": "Whom did hardline senators elect as consul for 471 BC specifically to block Volero’s law?",
+          "stages": [
+            4,
+            5
+          ],
+          "tier": "schema",
+          "question": "Why did hardline opposition to Volero's 471 BC bill collapse both politically and militarily?",
+          "q": "Why did hardline opposition to Volero's 471 BC bill collapse both politically and militarily?",
           "options": [
-            "Appius Claudius (the younger)",
-            "Publius Servilius Priscus",
-            "Gaius Marcius Coriolanus",
-            "Manius Valerius (ex-Dictator)"
+            "Calm co-consuls persuaded senators to compromise while angry troops threw away battlefield victory",
+            "Aequian invaders captured the Capitol Hill while plebeians staged a second walkout abroad",
+            "Armed tribunes arrested every hardline senator inside the Curia on voting day",
+            "Resentful soldiers marched on Rome to abolish the consulship and crown Volero"
           ],
           "correct": 0,
-          "answer": "Appius Claudius (the younger)",
-          "a": "Appius Claudius (the younger)",
-          "explanation": "Senators chose the younger Appius Claudius, inheriting his father’s fierce anti-plebeian stance."
+          "answer": "Calm co-consuls persuaded senators to compromise while angry troops threw away battlefield victory",
+          "a": "Calm co-consuls persuaded senators to compromise while angry troops threw away battlefield victory",
+          "explanation": "Titus Quinctius defused Forum violence to pass the law, while soldiers humiliated the hardline consul by sabotaging his Volscian campaign."
         },
         {
           "stage": 4,
@@ -12641,18 +12828,23 @@
         },
         {
           "stage": 5,
-          "question": "How did Titus Quinctius’ soldiers fight against the Aequi compared with Appius’ army against the Volsci?",
-          "q": "How did Titus Quinctius’ soldiers fight against the Aequi compared with Appius’ army against the Volsci?",
-          "options": [
-            "Titus Quinctius’ affectionate army beat the Aequi",
-            "Quinctius’ troops deserted before battle began",
-            "Both Roman armies refused to cross the frontier",
-            "Quinctius hired Etruscan allies to fight for him"
+          "stages": [
+            3,
+            5
           ],
-          "correct": 0,
-          "answer": "Titus Quinctius’ affectionate army beat the Aequi",
-          "a": "Titus Quinctius’ affectionate army beat the Aequi",
-          "explanation": "Mutual goodwill between moderate Quinctius and his soldiers produced smooth victory over the Aequi."
+          "tier": "schema",
+          "question": "How did the 471 BC tribal reform transform plebeian officers' ability to challenge patrician generals?",
+          "q": "How did the 471 BC tribal reform transform plebeian officers' ability to challenge patrician generals?",
+          "options": [
+            "Newly armed tribunes led legions outside Rome to execute commanders without public trials",
+            "Tribunes gained power to command cavalry units and distribute Aequian farmland themselves",
+            "Patrician censors stripped ex-consuls of citizenship before any tribal vote could occur",
+            "Independent tribunes freed from wealthy patrons prosecuted ex-consuls before the people over land reform"
+          ],
+          "correct": 3,
+          "answer": "Independent tribunes freed from wealthy patrons prosecuted ex-consuls before the people over land reform",
+          "a": "Independent tribunes freed from wealthy patrons prosecuted ex-consuls before the people over land reform",
+          "explanation": "Because patrician clients could no longer pack elections with compliant vetoers, tribunes could finally hold defiant magistrates accountable before citizens."
         },
         {
           "stage": 5,
@@ -12802,9 +12994,9 @@
           },
           {
             "stage": 2,
-            "question": "Why did Volero Publilius refuse the consuls’ troop levy order in 473 BC?",
-            "answer": "He had served as a centurion and refused unjust demotion to common ranker",
-            "explanation": "Former centurion Volero Publilius refused degrading enlistment as an ordinary foot-soldier."
+            "question": "To whom did Volero Publilius appeal when frightened tribunes failed to stop the lictor?",
+            "answer": "To the people in the Forum crowd",
+            "explanation": "Volero appealed straight to the citizens, who snapped the lictors’ fasces and drove the consuls into the Curia."
           },
           {
             "stage": 3,
@@ -12814,45 +13006,48 @@
           },
           {
             "stage": 4,
-            "question": "Whom did hardline senators elect as consul for 471 BC specifically to block Volero’s law?",
-            "answer": "Appius Claudius (the younger)",
-            "explanation": "Senators chose the younger Appius Claudius, inheriting his father’s fierce anti-plebeian stance."
-          },
-          {
-            "stage": 5,
-            "question": "How did Titus Quinctius’ soldiers fight against the Aequi compared with Appius’ army against the Volsci?",
-            "answer": "Titus Quinctius’ affectionate army beat the Aequi",
-            "explanation": "Mutual goodwill between moderate Quinctius and his soldiers produced smooth victory over the Aequi."
-          },
-          {
-            "stage": 1,
-            "question": "What fatal accusation did senators use to condemn and execute Spurius Cassius in 485 BC?",
-            "answer": "Plotting regnum after proposing Rome’s first agrarian law",
-            "explanation": "Senators exploited anti-royal fear and jealousy of Latin allies to execute Cassius for plotting regnum."
-          },
-          {
-            "stage": 2,
-            "question": "To whom did Volero Publilius appeal when frightened tribunes failed to stop the lictor?",
-            "answer": "To the people in the Forum crowd",
-            "explanation": "Volero appealed straight to the citizens, who snapped the lictors’ fasces and drove the consuls into the Curia."
-          },
-          {
-            "stage": 3,
-            "question": "Why could patricians no longer control votes inside the Concilium Plebis?",
-            "answer": "Voting was by geographic residential tribes of smallholders, with patricians excluded and no auspices needed",
-            "explanation": "Organised by local landholding districts without patricians or auspices, the Tribal Assembly freed plebs from client pressure."
-          },
-          {
-            "stage": 4,
             "question": "What nearly triggered open bloodshed in the Forum on voting day in 471 BC?",
             "answer": "Appius sent a lictor to arrest Tribune Laetorius, who sent attendants to arrest Appius",
             "explanation": "Appius defied tribunician sacrosanctity by ordering his lictor to seize Laetorius."
+          },
+          {
+            "stage": 1,
+            "question": "How did wealthy patricians manipulate tribune elections before 471 BC?",
+            "answer": "Using dependent clientes inside the Comitia Curiata to elect compliant tribunes",
+            "explanation": "Patrician clans marched thousands of loyal clients into the Comitia Curiata to elect friendly tribunes."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Volero Publilius refuse the consuls’ troop levy order in 473 BC?",
+            "answer": "He had served as a centurion and refused unjust demotion to common ranker",
+            "explanation": "Former centurion Volero Publilius refused degrading enlistment as an ordinary foot-soldier."
           },
           {
             "stage": 5,
             "question": "How did Appius Claudius’ resentful soldiers protest during the 471 BC Volscian campaign?",
             "answer": "Passive mutiny: dropping standards, throwing away weapons, and retreating to camp",
             "explanation": "Soldiers hated Appius so fiercely that they deliberately surrendered the battlefield rather than win him glory."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the 471 BC Lex Publilia end the patrician manipulation that weakened plebeian protection?",
+            "answer": "Local district voting barred patrician patrons from manufacturing tame tribunes through loyal dependents",
+            "explanation": "Shifting elections to residence-based tribes excluded patrician patrons and auspices, ensuring tribunes answered to ordinary smallholders rather than noble houses."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did hardline opposition to Volero's 471 BC bill collapse both politically and militarily?",
+            "answer": "Calm co-consuls persuaded senators to compromise while angry troops threw away battlefield victory",
+            "explanation": "Titus Quinctius defused Forum violence to pass the law, while soldiers humiliated the hardline consul by sabotaging his Volscian campaign."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did the 471 BC tribal reform transform plebeian officers' ability to challenge patrician generals?",
+            "answer": "Independent tribunes freed from wealthy patrons prosecuted ex-consuls before the people over land reform",
+            "explanation": "Because patrician clients could no longer pack elections with compliant vetoers, tribunes could finally hold defiant magistrates accountable before citizens."
           }
         ]
       },
@@ -13587,18 +13782,23 @@
         },
         {
           "stage": 1,
-          "question": "Which regular Roman offices were suspended in 451 BC when the First Decemvirate took supreme authority?",
-          "q": "Which regular Roman offices were suspended in 451 BC when the First Decemvirate took supreme authority?",
-          "options": [
-            "Both the Consuls and the Tribunes of the Plebs",
-            "Only the patrician Consuls and Dictators",
-            "The Vestal Virgins and the Pontifex Maximus",
-            "Both the Consuls and the Vestal priesthood"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Both the Consuls and the Tribunes of the Plebs",
-          "a": "Both the Consuls and the Tribunes of the Plebs",
-          "explanation": "Both consuls and plebeian tribunes stepped aside in 451 BC so ten Decemvirs could draft Ten Tables without appeal."
+          "tier": "schema",
+          "question": "Why did Rome's experiment with ten patrician lawgivers collapse into tyranny between 451 and 449 BC?",
+          "q": "Why did Rome's experiment with ten patrician lawgivers collapse into tyranny between 451 and 449 BC?",
+          "options": [
+            "Plebeian tribunes vetoed every published law table before the first year even ended",
+            "Fair patrician lawgivers crushed plebeians without appeal, murdered war heroes, and abused private rulings",
+            "Athenian envoys refused to translate Solon's laws until Rome abolished the consulship permanently",
+            "Armies at Mount Algidus demanded ten new kings instead of written legal statutes"
+          ],
+          "correct": 1,
+          "answer": "Fair patrician lawgivers crushed plebeians without appeal, murdered war heroes, and abused private rulings",
+          "a": "Fair patrician lawgivers crushed plebeians without appeal, murdered war heroes, and abused private rulings",
+          "explanation": "Suspending consuls and tribunes removed constitutional checks, allowing the Second Decemvirate to rule with 120 axes and abuse private justice."
         },
         {
           "stage": 2,
@@ -13782,18 +13982,23 @@
         },
         {
           "stage": 4,
-          "question": "What happened to wealthy equestrian Spurius Maelius after he handed out cheap grain during the 440–439 BC famine?",
-          "q": "What happened to wealthy equestrian Spurius Maelius after he handed out cheap grain during the 440–439 BC famine?",
-          "options": [
-            "Servilius Ahala slew grain-giver Spurius Maelius for alleged regnum",
-            "Grateful plebeians elected Spurius Maelius Rome’s first non-patrician consul",
-            "The Senate rewarded Spurius Maelius with a bronze statue beside Saturn’s temple",
-            "Decemvir Appius Claudius seized Spurius Maelius’ grain fleet at Ostia"
+          "stages": [
+            3,
+            4
           ],
-          "correct": 0,
-          "answer": "Servilius Ahala slew grain-giver Spurius Maelius for alleged regnum",
-          "a": "Servilius Ahala slew grain-giver Spurius Maelius for alleged regnum",
-          "explanation": "Like Spurius Cassius earlier, populist benefactor Spurius Maelius was accused of plotting regnum and slain in 439 BC."
+          "tier": "schema",
+          "question": "How did the 449 BC settlement and 440s compromises widen plebeian rights while guarding patrician power?",
+          "q": "How did the 449 BC settlement and 440s compromises widen plebeian rights while guarding patrician power?",
+          "options": [
+            "Statutes abolished the Senate and opened every patrician priesthood to plebeian farmers",
+            "Consuls lost all military authority while Censors distributed public land equally across Rome",
+            "Laws restored appeal, statutory sacrosanctity, and intermarriage, while patricians kept citizen rolls under Censors",
+            "Famine forced tribunes to surrender sacrosanctity in exchange for regular grain distributions"
+          ],
+          "correct": 2,
+          "answer": "Laws restored appeal, statutory sacrosanctity, and intermarriage, while patricians kept citizen rolls under Censors",
+          "a": "Laws restored appeal, statutory sacrosanctity, and intermarriage, while patricians kept citizen rolls under Censors",
+          "explanation": "While the Second Secession and Lex Canuleia secured legal protections and social equality, patricians shielded high magistracy via the new Censorship."
         },
         {
           "stage": 5,
@@ -13812,18 +14017,22 @@
         },
         {
           "stage": 5,
-          "question": "According to Table III of the Twelve Tables, how many legal days of grace did a judged debtor get before fetters?",
-          "q": "According to Table III of the Twelve Tables, how many legal days of grace did a judged debtor get before fetters?",
+          "stages": [
+            5
+          ],
+          "tier": "schema",
+          "question": "How can historians separate genuine fifth-century statutes in the Twelve Tables from later Augustan drama?",
+          "q": "How can historians separate genuine fifth-century statutes in the Twelve Tables from later Augustan drama?",
           "options": [
-            "Thirty days",
-            "Three hundred days",
-            "Two days",
-            "Seven years"
+            "Terse debt and paterfamilias clauses prove real codification despite dramatic mirrors and retrojected laws",
+            "Original bronze tablets survived the Gallic fire intact inside the Temple of Ceres",
+            "Athenian inscriptions match every speech Livy wrote for Verginius and Horatius word-for-word",
+            "Cicero proved the Decemvirs never existed because fourth-century schoolboys invented every table"
           ],
           "correct": 0,
-          "answer": "Thirty days",
-          "a": "Thirty days",
-          "explanation": "Table III granted thirty legal days to pay a judged debt before a creditor could bind the debtor in 15-pound fetters."
+          "answer": "Terse debt and paterfamilias clauses prove real codification despite dramatic mirrors and retrojected laws",
+          "a": "Terse debt and paterfamilias clauses prove real codification despite dramatic mirrors and retrojected laws",
+          "explanation": "Terse archaic Latin clauses memorised for centuries authenticate real codification, whereas mirrored heroines and unconditional plebiscites reflect later literary shaping."
         },
         {
           "stage": 5,

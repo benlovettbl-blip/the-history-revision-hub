@@ -632,17 +632,22 @@
         },
         {
           "stage": 1,
-          "question": "Which two raw colonial crops did the Navigation Acts compel Caribbean and American colonies to ship to British ports?",
-          "q": "Which two raw colonial crops did the Navigation Acts compel Caribbean and American colonies to ship to British ports?",
-          "options": [
-            "Tea and porcelain",
-            "Silk and indigo",
-            "Rubber and palm oil",
-            "Raw sugar and cotton"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Raw sugar and cotton",
-          "a": "Raw sugar and cotton",
-          "explanation": "Colonies were legally required to export valuable raw sugar and cotton to Britain, where manufacturers turned them into industrial exports."
+          "tier": "schema",
+          "question": "How did trade laws and the 1805 Trafalgar victory work together to build British wealth?",
+          "q": "How did trade laws and the 1805 Trafalgar victory work together to build British wealth?",
+          "options": [
+            "Strict shipping laws and ocean supremacy locked out foreign rivals from colonial trade",
+            "British warships forced French merchants to pay lower tariffs in London ports",
+            "Colonial governors banned Caribbean planters from selling sugar inside Britain",
+            "Admiral Nelson opened every British port to tax-free Dutch and Spanish ships"
+          ],
+          "answer": "Strict shipping laws and ocean supremacy locked out foreign rivals from colonial trade",
+          "a": "Strict shipping laws and ocean supremacy locked out foreign rivals from colonial trade",
+          "explanation": "Parliament's Navigation Acts funneled colonial crops into British ports, while Trafalgar gave the Royal Navy command of global sea lanes to enforce that monopoly."
         },
         {
           "stage": 1,
@@ -716,17 +721,22 @@
         },
         {
           "stage": 3,
-          "question": "Which British naval facility became the largest industrial manufacturing complex on earth between 1800 and 1850?",
-          "q": "Which British naval facility became the largest industrial manufacturing complex on earth between 1800 and 1850?",
-          "options": [
-            "Chatham Victualling Yard",
-            "Portsmouth Royal Dockyard",
-            "Clydebank Shipyard",
-            "Bristol Floating Harbour"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Portsmouth Royal Dockyard",
-          "a": "Portsmouth Royal Dockyard",
-          "explanation": "Portsmouth Royal Dockyard formed the industrial heartbeat of British naval power, employing over ten thousand workers."
+          "tier": "schema",
+          "question": "How did nineteenth-century industrial engineering at home keep Britain’s global fleet unmatched?",
+          "q": "How did nineteenth-century industrial engineering at home keep Britain’s global fleet unmatched?",
+          "options": [
+            "Steam mass production and ironclad armour turned dockyards into unbeatable warship factories",
+            "Spanish shipwrights taught Portsmouth workers how to carve pulleys purely by hand",
+            "Parliament replaced steam engines with tall wooden oak masts across Thames yards",
+            "Private trading companies sold old ironclads to finance colonial cotton mills"
+          ],
+          "answer": "Steam mass production and ironclad armour turned dockyards into unbeatable warship factories",
+          "a": "Steam mass production and ironclad armour turned dockyards into unbeatable warship factories",
+          "explanation": "From Brunel's steam block mills in 1803 to HMS Warrior's iron plating in 1860, industrial machinery made British naval power impossible to match cheaply."
         },
         {
           "stage": 3,
@@ -828,17 +838,22 @@
         },
         {
           "stage": 5,
-          "question": "Which 1889 parliamentary law officially established the Two-Power Standard for the Royal Navy?",
-          "q": "Which 1889 parliamentary law officially established the Two-Power Standard for the Royal Navy?",
-          "options": [
-            "Navigation Act",
-            "Naval Defence Act",
-            "Government of India Act",
-            "Calico Act"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Naval Defence Act",
-          "a": "Naval Defence Act",
-          "explanation": "In 1889, Parliament passed the Naval Defence Act, enshrining the Two-Power Standard as official British defence policy."
+          "tier": "schema",
+          "question": "Why did Parliament pass a massive naval spending law in 1889 despite earlier sea dominance?",
+          "q": "Why did Parliament pass a massive naval spending law in 1889 despite earlier sea dominance?",
+          "options": [
+            "Rival industrial nations built modern steel warships that threatened Britain’s island empire",
+            "Wooden sailing ships had rotted completely in Portsmouth Harbour during winter storms",
+            "Admiralty officers wanted extra funds to explore uncharted islands near Australia",
+            "French blockades cut off colonial sugar shipments entering London after 1885"
+          ],
+          "answer": "Rival industrial nations built modern steel warships that threatened Britain’s island empire",
+          "a": "Rival industrial nations built modern steel warships that threatened Britain’s island empire",
+          "explanation": "As Germany, France, and Russia laid down modern steel fleets, MPs locked the Two-Power Standard into law to deter any rival coalition."
         },
         {
           "stage": 5,
@@ -901,7 +916,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Rapid-fire overview of naval power, chartered companies, and industrial dominance.",
           "viewing_task": "[01:30] Quick Check: What role did the Royal Navy play in protecting British global commerce?\n[03:45] Hinge Question: Was the British Empire built primarily by private commercial traders or by the British state and military?",
-          "model_answer": "Quick Check: The Royal Navy secured global sea routes, eliminated rival fleets, protected merchant convoys, and enforced gunboat diplomacy.\nHinge Question: While the British state provided naval backing, the vanguard of empire was private enterprise: chartered corporations, venture capitalists, and merchant companies conquered territories for commercial profit before the Crown assumed administrative control."
+          "model_answer": "Quick Check: The Royal Navy secured global sea routes, eliminated rival fleets, protected merchant convoys, and enforced gunboat diplomacy.\nHinge Question: While the British state provided naval backing, the vanguard of empire was private enterprise: chartered corporations, venture capitalists, and merchant companies conquered territories for commercial profit before the Crown assumed administrative control.",
+          "channel": "Captain History"
         },
         {
           "id": "fQktE-YKlJg",
@@ -912,18 +928,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 01:00–08:30 | Lesson Phase: Causal Framework | Tone Alert: Dense, informative animated cartography tracing imperial growth across four continents.",
           "viewing_task": "[02:30] Recall: What was the economic doctrine of mercantilism, and how did it govern colonial trade?\n[05:15] Explain: How did Britain pivot from its Atlantic empire to its Second Empire in Asia and Africa following the loss of the Thirteen Colonies?\n[07:45] Challenge: How did telegraph lines, steamships, and railway networks transform imperial administration in the 19th century?",
-          "model_answer": "Recall: Mercantilism dictated that colonies existed solely to provide raw materials to the mother country and purchase British manufactured goods, banning direct trade with rival nations.\nExplain: After losing America in 1783, Britain redirected its imperial focus toward India, Singapore, Australia, and Africa, prioritising territorial extraction and global trade routes.\nChallenge: Steam engines and underwater telegraph cables compressed transit times from months to hours, allowing Whitehall civil servants to exert instant, centralised military and economic control over distant colonies."
-        },
-        {
-          "id": "5Cc4LaSRiSc",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=5Cc4LaSRiSc",
-          "title": "Empire: A Taste for Power (Episode 1) | BBC / Jeremy Paxman",
-          "duration": "59 mins 17 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 30:00–55:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Paxman explores how imperial rule was sustained across diverse cultures.",
-          "viewing_task": "[32:00] Recall: How did a tiny cadre of British district officers govern hundreds of millions of imperial subjects?\n[40:15] Explain: What role did local elites, collaborating princes, and native police forces play in sustaining British authority?\n[49:00] Challenge: To what extent was British imperial rule sustained by the implicit threat of overwhelming military violence rather than consent?",
-          "model_answer": "Recall: Through a combination of indirect rule, divide-and-rule diplomacy, and prestige ceremonies.\nExplain: The British co-opted local rulers by preserving their royal titles and wealth while requiring them to collect taxes and maintain order on behalf of the British Resident.\nChallenge: Although daily administration relied on local collaboration, British power rested on the absolute willingness to deploy Maxim machine guns, gunboats, and public collective punishments whenever defiance arose."
+          "model_answer": "Recall: Mercantilism dictated that colonies existed solely to provide raw materials to the mother country and purchase British manufactured goods, banning direct trade with rival nations.\nExplain: After losing America in 1783, Britain redirected its imperial focus toward India, Singapore, Australia, and Africa, prioritising territorial extraction and global trade routes.\nChallenge: Steam engines and underwater telegraph cables compressed transit times from months to hours, allowing Whitehall civil servants to exert instant, centralised military and economic control over distant colonies.",
+          "channel": "History Matters"
         }
       ],
       "sources": [
@@ -1649,34 +1655,16 @@
             "explanation": "During the eighteenth and nineteenth centuries, Britain built its imperial wealth on a closed mercantilist economic system."
           },
           {
-            "stage": 2,
-            "question": "On 21 October 1805, which naval battle off the Spanish coast secured Britain’s complete supremacy at sea?",
-            "answer": "Battle of Trafalgar",
-            "explanation": "Britain’s victory off Cape Trafalgar on 21 October 1805 established uncontested Royal Navy command of the oceans for over a century."
-          },
-          {
-            "stage": 3,
-            "question": "Which British naval facility became the largest industrial manufacturing complex on earth between 1800 and 1850?",
-            "answer": "Portsmouth Royal Dockyard",
-            "explanation": "Portsmouth Royal Dockyard formed the industrial heartbeat of British naval power, employing over ten thousand workers."
-          },
-          {
-            "stage": 4,
-            "question": "What revolutionary ironclad steam warship did Great Britain launch in 1860, rendering wooden battleships obsolete?",
-            "answer": "HMS Warrior",
-            "explanation": "Launched in 1860 in response to French naval innovations, HMS Warrior made traditional wooden battleships obsolete overnight."
-          },
-          {
-            "stage": 5,
-            "question": "Which 1889 parliamentary law officially established the Two-Power Standard for the Royal Navy?",
-            "answer": "Naval Defence Act",
-            "explanation": "In 1889, Parliament passed the Naval Defence Act, enshrining the Two-Power Standard as official British defence policy."
-          },
-          {
             "stage": 1,
             "question": "Which British laws compelled Caribbean and American colonies to export goods exclusively to British ports on British-built ships?",
             "answer": "Navigation Acts",
             "explanation": "The Navigation Acts legally restricted colonial exports to British-built vessels sailing to British ports."
+          },
+          {
+            "stage": 2,
+            "question": "On 21 October 1805, which naval battle off the Spanish coast secured Britain’s complete supremacy at sea?",
+            "answer": "Battle of Trafalgar",
+            "explanation": "Britain’s victory off Cape Trafalgar on 21 October 1805 established uncontested Royal Navy command of the oceans for over a century."
           },
           {
             "stage": 2,
@@ -1692,15 +1680,36 @@
           },
           {
             "stage": 4,
-            "question": "How thick were the wrought-iron armour plates protecting the hull of HMS Warrior?",
-            "answer": "Four-inch iron armour plates",
-            "explanation": "HMS Warrior abandoned wooden hull design in favour of four-inch iron armour plates."
+            "question": "What revolutionary ironclad steam warship did Great Britain launch in 1860, rendering wooden battleships obsolete?",
+            "answer": "HMS Warrior",
+            "explanation": "Launched in 1860 in response to French naval innovations, HMS Warrior made traditional wooden battleships obsolete overnight."
           },
           {
             "stage": 5,
             "question": "What official policy required the Royal Navy to maintain fighting strength equal to the next two foreign fleets combined?",
             "answer": "Two-Power Standard",
             "explanation": "The Two-Power Standard mandated that the Royal Navy match the combined naval strength of any two rival powers."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did trade laws and the 1805 Trafalgar victory work together to build British wealth?",
+            "answer": "Strict shipping laws and ocean supremacy locked out foreign rivals from colonial trade",
+            "explanation": "Parliament's Navigation Acts funneled colonial crops into British ports, while Trafalgar gave the Royal Navy command of global sea lanes to enforce that monopoly."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did nineteenth-century industrial engineering at home keep Britain’s global fleet unmatched?",
+            "answer": "Steam mass production and ironclad armour turned dockyards into unbeatable warship factories",
+            "explanation": "From Brunel's steam block mills in 1803 to HMS Warrior's iron plating in 1860, industrial machinery made British naval power impossible to match cheaply."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Parliament pass a massive naval spending law in 1889 despite earlier sea dominance?",
+            "answer": "Rival industrial nations built modern steel warships that threatened Britain’s island empire",
+            "explanation": "As Germany, France, and Russia laid down modern steel fleets, MPs locked the Two-Power Standard into law to deter any rival coalition."
           }
         ]
       },
@@ -2000,17 +2009,22 @@
         },
         {
           "stage": 2,
-          "question": "Which domestic British industry were the 1700 and 1721 Calico Acts designed to shield from Asian competition?",
-          "q": "Which domestic British industry were the 1700 and 1721 Calico Acts designed to shield from Asian competition?",
-          "options": [
-            "Shipbuilding timber",
-            "Cornish tin mining",
-            "Staffordshire pottery",
-            "Home wool sales"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Home wool sales",
-          "a": "Home wool sales",
-          "explanation": "The statutory ban on Indian calicoes protected domestic British wool manufacturers from superior Asian cottons."
+          "tier": "schema",
+          "question": "Why did Parliament ban printed Indian cottons in 1700 and 1721 instead of allowing free trade?",
+          "q": "Why did Parliament ban printed Indian cottons in 1700 and 1721 instead of allowing free trade?",
+          "options": [
+            "Colourful Indian cottons undercut domestic wool and silk, sparking angry textile riots",
+            "Mughal emperors refused to accept English silver coins in Bengal ports",
+            "Lancashire steam factories already produced cheaper cloth than village handlooms",
+            "Indian merchants demanded higher customs duties at Calcutta and Bombay"
+          ],
+          "answer": "Colourful Indian cottons undercut domestic wool and silk, sparking angry textile riots",
+          "a": "Colourful Indian cottons undercut domestic wool and silk, sparking angry textile riots",
+          "explanation": "Before Britain industrialised, Indian artisans outcompeted English wool and silk makers, so MPs used protectionist laws to shield home workshops."
         },
         {
           "stage": 2,
@@ -2070,17 +2084,22 @@
         },
         {
           "stage": 3,
-          "question": "What sovereign right empowered the East India Company to collect peasant crop taxes across Bengal after 1765?",
-          "q": "What sovereign right empowered the East India Company to collect peasant crop taxes across Bengal after 1765?",
-          "options": [
-            "The Asiento",
-            "Mercantilism",
-            "The Diwani",
-            "Effective Occupation"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "The Diwani",
-          "a": "The Diwani",
-          "explanation": "The Diwani granted British merchants sovereign authority to collect land and crop taxes from twenty million people in Bengal."
+          "tier": "schema",
+          "question": "How did gaining tax control over twenty million Bengalis in 1765 reverse trade payments?",
+          "q": "How did gaining tax control over twenty million Bengalis in 1765 reverse trade payments?",
+          "options": [
+            "Bengali land revenues bought export cloth, ending silver shipments from London",
+            "Mughal emperors banned European merchants from entering port cities in Gujarat",
+            "British banks sent double gold reserves to pay village weavers higher wages",
+            "Indian princes taxed Lancashire steam mills to fund new royal palaces"
+          ],
+          "answer": "Bengali land revenues bought export cloth, ending silver shipments from London",
+          "a": "Bengali land revenues bought export cloth, ending silver shipments from London",
+          "explanation": "Once the Company collected Bengal's land taxes, it stopped paying with British silver and effectively funded exports using Bengali farmers' own taxes."
         },
         {
           "stage": 3,
@@ -2140,17 +2159,22 @@
         },
         {
           "stage": 4,
-          "question": "Which traditional Indian craft workers were devastated when cheap Lancashire cloth flooded Indian bazaars?",
-          "q": "Which traditional Indian craft workers were devastated when cheap Lancashire cloth flooded Indian bazaars?",
-          "options": [
-            "Village iron smelters and blacksmiths",
-            "Local spinners and handloom weavers",
-            "Coastal shipyard timber carpenters",
-            "Assam hill tea plantation workers"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Local spinners and handloom weavers",
-          "a": "Local spinners and handloom weavers",
-          "explanation": "Cheap machine-produced cloth systematically undercut Indian spinners and handloom weavers across the subcontinent."
+          "tier": "schema",
+          "question": "How did unequal British tariffs turn Mughal India’s textile superpower into an impoverished agricultural colony?",
+          "q": "How did unequal British tariffs turn Mughal India’s textile superpower into an impoverished agricultural colony?",
+          "options": [
+            "Heavy duties blocked Indian exports while untaxed machine cloth ruined local weaving towns",
+            "Village artisans voluntarily closed looms to build railways across northern provinces",
+            "Mughal rulers placed seventy percent duties on raw cotton leaving Bengal ports",
+            "British factories paid Indian spinners high wages to move to northern England"
+          ],
+          "answer": "Heavy duties blocked Indian exports while untaxed machine cloth ruined local weaving towns",
+          "a": "Heavy duties blocked Indian exports while untaxed machine cloth ruined local weaving towns",
+          "explanation": "By shutting Indian cloth out of Britain with steep tariffs while flooding India with duty-free factory cotton, colonial policy destroyed traditional textile cities like Dhaka."
         },
         {
           "stage": 5,
@@ -2227,7 +2251,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:13 | Lesson Phase: Lesson Hook | Tone Alert: Concise overview of how a London merchant company seized Bengal and transformed Indian trade into tax extraction.",
           "viewing_task": "[01:15] Quick Check: Why did European merchants originally sail to Mughal India carrying silver treasure?\n[03:40] Hinge Question: How did seizing the Diwani of Bengal in 1765 reverse the flow of wealth between India and Britain?",
-          "model_answer": "Quick Check: Mughal India produced exquisite cotton calicoes, silks, and spices far superior to European cloth, so British traders had to pay in silver and gold coins.\nHinge Question: After 1765, the East India Company collected Bengal’s land taxes directly and used Indian peasants’ own taxes—rather than British silver—to buy Indian textiles for export to London."
+          "model_answer": "Quick Check: Mughal India produced exquisite cotton calicoes, silks, and spices far superior to European cloth, so British traders had to pay in silver and gold coins.\nHinge Question: After 1765, the East India Company collected Bengal’s land taxes directly and used Indian peasants’ own taxes—rather than British silver—to buy Indian textiles for export to London.",
+          "channel": "timelinesTV"
         },
         {
           "id": "BUnCmpD78Dg",
@@ -2238,7 +2263,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Industrial Cotton & Tariff Asymmetry | Tone Alert: Explores how Lancashire spinning machines multiplied cotton yarn output while undercutting traditional handloom artisans.",
           "viewing_task": "[02:00] Recall: How did mechanised spinning frames and steam mills transform the speed and cost of British cotton cloth?\n[05:15] Explain: Why could traditional village handloom weavers not compete once Britain taxed Indian cloth at 70% while sending Lancashire cloth into India nearly tariff-free?",
-          "model_answer": "Recall: Water- and steam-powered spinning mules allowed a single factory operative to spin hundreds of threads simultaneously, slashing the price of British yarn.\nExplain: Even the finest Dhaka handloom weavers were locked out of British markets by 70% protective tariffs while cheap machine-made Lancashire cotton flooded Indian bazaars without equivalent import duties."
+          "model_answer": "Recall: Water- and steam-powered spinning mules allowed a single factory operative to spin hundreds of threads simultaneously, slashing the price of British yarn.\nExplain: Even the finest Dhaka handloom weavers were locked out of British markets by 70% protective tariffs while cheap machine-made Lancashire cotton flooded Indian bazaars without equivalent import duties.",
+          "channel": "timelinesTV"
         },
         {
           "id": "55vD_-fJ_jI",
@@ -2249,7 +2275,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:15 | Lesson Phase: Colonial Economic Impact | Tone Alert: BBC Bitesize classroom enquiry examining how British trade policies reshaped colonial economies and livelihoods.",
           "viewing_task": "[01:30] Recall: How did British commercial rules turn India from an exporter of finished cloth into an exporter of raw materials?\n[04:00] Challenge: Explain what Governor-General Lord William Bentinck meant in 1834 when he wrote that the misery of Indian cotton weavers had \"hardly a parallel in the history of commerce.\"",
-          "model_answer": "Recall: Colonial tariffs destroyed Indian finished-cloth exports and forced Indian farmers to grow raw cotton, indigo, and jute to feed British factories instead.\nChallenge: Bentinck acknowledged that industrial imports backed by one-sided colonial tariffs had wiped out entire weaving cities like Dhaka, driving skilled artisans into rural destitution."
+          "model_answer": "Recall: Colonial tariffs destroyed Indian finished-cloth exports and forced Indian farmers to grow raw cotton, indigo, and jute to feed British factories instead.\nChallenge: Bentinck acknowledged that industrial imports backed by one-sided colonial tariffs had wiped out entire weaving cities like Dhaka, driving skilled artisans into rural destitution.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "cX9lMDkSM8w",
@@ -2260,7 +2287,8 @@
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 04:00–15:30 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Historian William Dalrymple examines Mughal India’s 25% share of global manufacturing and how East India Company rule drained Bengal.",
           "viewing_task": "[06:30] Recall: Roughly what share of the world’s textile and manufacturing output did Mughal India command around 1700?\n[12:30] Challenge: Why does William Dalrymple describe the East India Company after 1765 as an \"asset-stripping corporation\" rather than a normal trading partner?",
-          "model_answer": "Recall: Around a quarter (approximately 25%) of total global manufacturing and textile output.\nChallenge: Because a private London joint-stock company controlled a standing army and tax-collecting sovereignty over millions of people, prioritising shareholder dividends in London over Bengal’s economic survival."
+          "model_answer": "Recall: Around a quarter (approximately 25%) of total global manufacturing and textile output.\nChallenge: Because a private London joint-stock company controlled a standing army and tax-collecting sovereignty over millions of people, prioritising shareholder dividends in London over Bengal’s economic survival.",
+          "channel": "British Library"
         }
       ],
       "sources": [
@@ -2972,6 +3000,12 @@
             "explanation": "Throughout the seventeenth century, Mughal India was the world’s textile workshop, producing over a quarter of global output."
           },
           {
+            "stage": 1,
+            "question": "Which two Mughal provinces were famous for millions of skilled village weavers crafting luxury fabrics?",
+            "answer": "Bengal and Gujarat",
+            "explanation": "Across flourishing villages in Bengal and Gujarat, millions of skilled weavers produced prized silks, calicoes, and muslins."
+          },
+          {
             "stage": 2,
             "question": "Which protectionist laws did Parliament pass in 1700 and 1721 to ban imported printed cotton cloth in Britain?",
             "answer": "Calico Acts",
@@ -2982,6 +3016,12 @@
             "question": "Following which 1765 treaty did the East India Company acquire the Diwani tax-collecting rights in Bengal?",
             "answer": "Treaty of Allahabad",
             "explanation": "After the 1765 Treaty of Allahabad, the East India Company gained sovereign tax control over Bengal’s revenues."
+          },
+          {
+            "stage": 3,
+            "question": "Which defeated Mughal Emperor granted the Diwani of Bengal to the East India Company in 1765?",
+            "answer": "Emperor Shah Alam II",
+            "explanation": "Defeated Mughal Emperor Shah Alam II granted the Company the Diwani across twenty million inhabitants in 1765."
           },
           {
             "stage": 4,
@@ -2996,34 +3036,25 @@
             "explanation": "Renowned textile centres such as Dhaka saw their handloom workshops deserted as exports collapsed."
           },
           {
-            "stage": 1,
-            "question": "Which two Mughal provinces were famous for millions of skilled village weavers crafting luxury fabrics?",
-            "answer": "Bengal and Gujarat",
-            "explanation": "Across flourishing villages in Bengal and Gujarat, millions of skilled weavers produced prized silks, calicoes, and muslins."
-          },
-          {
             "stage": 2,
-            "question": "Which domestic British industry were the 1700 and 1721 Calico Acts designed to shield from Asian competition?",
-            "answer": "Home wool sales",
-            "explanation": "The statutory ban on Indian calicoes protected domestic British wool manufacturers from superior Asian cottons."
+            "tier": "schema",
+            "question": "Why did Parliament ban printed Indian cottons in 1700 and 1721 instead of allowing free trade?",
+            "answer": "Colourful Indian cottons undercut domestic wool and silk, sparking angry textile riots",
+            "explanation": "Before Britain industrialised, Indian artisans outcompeted English wool and silk makers, so MPs used protectionist laws to shield home workshops."
           },
           {
             "stage": 3,
-            "question": "Which defeated Mughal Emperor granted the Diwani of Bengal to the East India Company in 1765?",
-            "answer": "Emperor Shah Alam II",
-            "explanation": "Defeated Mughal Emperor Shah Alam II granted the Company the Diwani across twenty million inhabitants in 1765."
+            "tier": "schema",
+            "question": "How did gaining tax control over twenty million Bengalis in 1765 reverse trade payments?",
+            "answer": "Bengali land revenues bought export cloth, ending silver shipments from London",
+            "explanation": "Once the Company collected Bengal's land taxes, it stopped paying with British silver and effectively funded exports using Bengali farmers' own taxes."
           },
           {
             "stage": 4,
-            "question": "What heavy border tax percentage did the British government impose on imported Indian cottons to crush competition?",
-            "answer": "Seventy percent",
-            "explanation": "To protect British mills and destroy Asian competition, Britain imposed a seventy percent border tax on imported Indian cottons."
-          },
-          {
-            "stage": 5,
-            "question": "Into what impoverished livelihood were hundreds of thousands of ruined Indian handloom families forced?",
-            "answer": "Agricultural peasants",
-            "explanation": "Deprived of weaving income, hundreds of thousands of starving handloom families were forced into farm labour as impoverished peasants."
+            "tier": "schema",
+            "question": "How did unequal British tariffs turn Mughal India’s textile superpower into an impoverished agricultural colony?",
+            "answer": "Heavy duties blocked Indian exports while untaxed machine cloth ruined local weaving towns",
+            "explanation": "By shutting Indian cloth out of Britain with steep tariffs while flooding India with duty-free factory cotton, colonial policy destroyed traditional textile cities like Dhaka."
           }
         ]
       },
@@ -3403,17 +3434,22 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which East India Company Governor-General introduced the Doctrine of Lapse to annex Indian princely states?",
-          "q": "Which East India Company Governor-General introduced the Doctrine of Lapse to annex Indian princely states?",
-          "options": [
-            "William Bentinck",
-            "Viceroy Lytton",
-            "Robert Clive",
-            "Lord Dalhousie"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Lord Dalhousie",
-          "a": "Lord Dalhousie",
-          "explanation": "Between 1848 and 1856, Governor-General Lord Dalhousie used the Doctrine of Lapse to annex kingdoms lacking a biological male heir."
+          "tier": "schema",
+          "question": "Why did Company land seizures and new rifle cartridges combine to spark sepoy rebellion in 1857?",
+          "q": "Why did Company land seizures and new rifle cartridges combine to spark sepoy rebellion in 1857?",
+          "options": [
+            "Angry recruits lost kingdoms while rumoured animal tallow violated Hindu and Muslim faiths",
+            "British officers halved sepoy wages to pay for telegraph wires in Bengal",
+            "Mughal emperors ordered Hindu regiments to surrender ancient weapons at Meerut",
+            "French merchants distributed faulty gunpowder across northern army garrisons in winter"
+          ],
+          "answer": "Angry recruits lost kingdoms while rumoured animal tallow violated Hindu and Muslim faiths",
+          "a": "Angry recruits lost kingdoms while rumoured animal tallow violated Hindu and Muslim faiths",
+          "explanation": "Annexing recruits' homeland alongside issuing cartridges rumoured to contain cow and pig fat convinced Hindu and Muslim soldiers their status and faiths were under attack."
         },
         {
           "stage": 1,
@@ -3515,17 +3551,21 @@
         },
         {
           "stage": 3,
-          "question": "At which military garrison did sepoys first revolt on 10 May 1857 after breaking open jail cells?",
-          "q": "At which military garrison did sepoys first revolt on 10 May 1857 after breaking open jail cells?",
-          "options": [
-            "Bombay",
-            "Madras",
-            "Surat",
-            "Meerut"
+          "stages": [
+            3
           ],
-          "answer": "Meerut",
-          "a": "Meerut",
-          "explanation": "On 10 May 1857, sepoys at the Meerut garrison rose up after eighty-five comrades were sentenced to hard labour."
+          "tier": "schema",
+          "question": "Why did rebellious regiments ride forty miles overnight to the old Mughal capital in May 1857?",
+          "q": "Why did rebellious regiments ride forty miles overnight to the old Mughal capital in May 1857?",
+          "options": [
+            "To hail the aged emperor as rightful ruler and forge Hindu-Muslim resistance",
+            "To surrender their rifles to British Viceroys inside the Red Fort gates",
+            "To escape yellow fever outbreaks spreading through northern cavalry camps",
+            "To seize silver shipments stored inside East India Company cotton warehouses"
+          ],
+          "answer": "To hail the aged emperor as rightful ruler and forge Hindu-Muslim resistance",
+          "a": "To hail the aged emperor as rightful ruler and forge Hindu-Muslim resistance",
+          "explanation": "Proclaiming Emperor Bahadur Shah II as India's sovereign gave the uprising a unifying national symbol linking Hindu and Muslim troops."
         },
         {
           "stage": 3,
@@ -3571,17 +3611,22 @@
         },
         {
           "stage": 4,
-          "question": "Which twenty-two-year-old warrior queen became the most celebrated military leader of the 1857 uprising in central India?",
-          "q": "Which twenty-two-year-old warrior queen became the most celebrated military leader of the 1857 uprising in central India?",
-          "options": [
-            "Queen Nanny of the Maroons",
-            "General Robert Clive",
-            "Activist Claudia Jones",
-            "Rani Lakshmibai of Jhansi"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Rani Lakshmibai of Jhansi",
-          "a": "Rani Lakshmibai of Jhansi",
-          "explanation": "Twenty-two-year-old Rani Lakshmibai of Jhansi led fierce armed resistance after the British annexed her principality."
+          "tier": "schema",
+          "question": "How did the scale of the 1857 rebellion permanently alter British rule in India by 1858?",
+          "q": "How did the scale of the 1857 rebellion permanently alter British rule in India by 1858?",
+          "options": [
+            "Parliament dissolved Company rule and transferred authority to direct British Crown command",
+            "Britain granted India immediate self-rule under an elected Mughal assembly in Delhi",
+            "The East India Company hired more European mercenaries to annex remaining kingdoms",
+            "Queen Victoria abolished royal viceroys and returned forts to local princes"
+          ],
+          "answer": "Parliament dissolved Company rule and transferred authority to direct British Crown command",
+          "a": "Parliament dissolved Company rule and transferred authority to direct British Crown command",
+          "explanation": "Shocked at nearly losing India, Westminster ended private Company governance, placed India under the Crown, and pledged no further royal land seizures."
         },
         {
           "stage": 4,
@@ -3700,7 +3745,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:15–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Archival paintings and location filming at Meerut and Delhi.",
           "viewing_task": "[01:10] Quick Check: What rumour regarding Enfield rifle cartridges triggered mutiny among Hindu and Muslim sepoys at Meerut in May 1857?\n[03:40] Hinge Question: Was the 1857 uprising merely a religious mutiny over greased cartridges, or a broad national rebellion against decades of economic and cultural control?",
-          "model_answer": "Quick Check: Cartridges were rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), requiring soldiers to bite them open.\nHinge Question: The cartridge crisis was merely the spark: the underlying fuel was deep public fury over corporate land confiscations (Doctrine of Lapse), exorbitant land taxes, cultural arrogance, and Christian missionary interference."
+          "model_answer": "Quick Check: Cartridges were rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), requiring soldiers to bite them open.\nHinge Question: The cartridge crisis was merely the spark: the underlying fuel was deep public fury over corporate land confiscations (Doctrine of Lapse), exorbitant land taxes, cultural arrogance, and Christian missionary interference.",
+          "channel": "timelinesTV"
         },
         {
           "id": "rGoPN3WOBxU",
@@ -3711,7 +3757,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:50 | Lesson Phase: Structural Analysis | Tone Alert: Analytical breakdown of the rebellion's causes and the Crown takeover.",
           "viewing_task": "[01:15] Recall: What was Governor-General Dalhousie's 'Doctrine of Lapse'?\n[02:45] Explain: Why did mutinous sepoys march directly to Delhi to proclaim the elderly Mughal Emperor Bahadur Shah Zafar as leader?\n[04:20] Challenge: How did the 1858 Government of India Act dismantle the East India Company and inaugurate the direct British Raj?",
-          "model_answer": "Recall: A policy allowing the Company to annex any princely state whose ruler died without a direct biological male heir, disinheriting adopted heirs.\nExplain: Sepoys recognised that only the historic Mughal emperor possessed the symbolic, legitimate sovereignty needed to unite both Hindu and Muslim factions across India against British rule.\nChallenge: The rebellion shocked Parliament into recognising that a profit-seeking corporation could no longer be trusted to govern a subcontinent. Parliament dissolved the Company's powers and transferred all sovereignty directly to Queen Victoria, establishing the British Raj."
+          "model_answer": "Recall: A policy allowing the Company to annex any princely state whose ruler died without a direct biological male heir, disinheriting adopted heirs.\nExplain: Sepoys recognised that only the historic Mughal emperor possessed the symbolic, legitimate sovereignty needed to unite both Hindu and Muslim factions across India against British rule.\nChallenge: The rebellion shocked Parliament into recognising that a profit-seeking corporation could no longer be trusted to govern a subcontinent. Parliament dissolved the Company's powers and transferred all sovereignty directly to Queen Victoria, establishing the British Raj.",
+          "channel": "Then & Now"
         },
         {
           "id": "0r18gI2iw1k",
@@ -3722,7 +3769,8 @@
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 10:00–35:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: On-the-ground historical battlefield tour examining the Siege of Delhi, Cawnpore, and Lucknow.",
           "viewing_task": "[14:00] Recall: What occurred during the Siege of Cawnpore (Kanpur) and the Bibighar massacre?\n[24:30] Explain: How did British forces respond to news of atrocities against European women and children with savage collective retribution?\n[38:15] Challenge: How did the racial divide and military restructuring of the Indian Army change after 1858 to prevent another uprising?",
-          "model_answer": "Recall: British troops surrendered under promise of safe passage but were fired upon at Satichaura Ghat; surviving women and children were later killed at the Bibighar.\nExplain: British forces engaged in indiscriminate retaliatory violence: burning entire villages, hanging suspects without trial, and blowing rebel sepoys from the mouths of cannons.\nChallenge: The British permanently altered troop ratios (increasing British soldiers to one-third of the total force), banned Indians from operating heavy artillery, and aggressively recruited from groups deemed 'martial races' (such as Sikhs and Gurkhas) who had remained loyal."
+          "model_answer": "Recall: British troops surrendered under promise of safe passage but were fired upon at Satichaura Ghat; surviving women and children were later killed at the Bibighar.\nExplain: British forces engaged in indiscriminate retaliatory violence: burning entire villages, hanging suspects without trial, and blowing rebel sepoys from the mouths of cannons.\nChallenge: The British permanently altered troop ratios (increasing British soldiers to one-third of the total force), banned Indians from operating heavy artillery, and aggressively recruited from groups deemed 'martial races' (such as Sikhs and Gurkhas) who had remained loyal.",
+          "channel": "Redcoat History"
         }
       ],
       "sources": [
@@ -4469,9 +4517,15 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which East India Company Governor-General introduced the Doctrine of Lapse to annex Indian princely states?",
-            "answer": "Lord Dalhousie",
-            "explanation": "Between 1848 and 1856, Governor-General Lord Dalhousie used the Doctrine of Lapse to annex kingdoms lacking a biological male heir."
+            "question": "What controversial Company policy seized Indian kingdoms whenever a Hindu ruler died without a biological male heir?",
+            "answer": "Doctrine of Lapse",
+            "explanation": "Under the Doctrine of Lapse, the East India Company disinherited adopted sons and annexed heirless princely states."
+          },
+          {
+            "stage": 1,
+            "question": "Which wealthy northern Indian kingdom did Lord Dalhousie annex in 1856, outraging royal sepoy regiments?",
+            "answer": "Awadh",
+            "explanation": "Popular anger peaked in 1856 when Dalhousie deposed the local Nawab and annexed wealthy Awadh, home to thousands of sepoys."
           },
           {
             "stage": 2,
@@ -4481,15 +4535,9 @@
           },
           {
             "stage": 3,
-            "question": "At which military garrison did sepoys first revolt on 10 May 1857 after breaking open jail cells?",
-            "answer": "Meerut",
-            "explanation": "On 10 May 1857, sepoys at the Meerut garrison rose up after eighty-five comrades were sentenced to hard labour."
-          },
-          {
-            "stage": 4,
-            "question": "Which twenty-two-year-old warrior queen became the most celebrated military leader of the 1857 uprising in central India?",
-            "answer": "Rani Lakshmibai of Jhansi",
-            "explanation": "Twenty-two-year-old Rani Lakshmibai of Jhansi led fierce armed resistance after the British annexed her principality."
+            "question": "How many comrades at Meerut were sentenced to hard labour for refusing the Enfield cartridges, sparking the mutiny?",
+            "answer": "Eighty-five comrades",
+            "explanation": "When eighty-five sepoys at Meerut were imprisoned in irons for refusing the cartridges, their regiments revolted on 10 May 1857."
           },
           {
             "stage": 5,
@@ -4498,22 +4546,10 @@
             "explanation": "Parliament passed the Government of India Act 1858, permanently dissolving East India Company rule over India."
           },
           {
-            "stage": 1,
-            "question": "What controversial Company policy seized Indian kingdoms whenever a Hindu ruler died without a biological male heir?",
-            "answer": "Doctrine of Lapse",
-            "explanation": "Under the Doctrine of Lapse, the East India Company disinherited adopted sons and annexed heirless princely states."
-          },
-          {
-            "stage": 2,
-            "question": "What physical action required to load the new Enfield rifle cartridges deeply offended sepoy soldiers in 1857?",
-            "answer": "Biting open greased paper tubes",
-            "explanation": "Loading the Enfield rifle required soldiers to bite open paper tubes coated in animal grease to release the gunpowder."
-          },
-          {
-            "stage": 3,
-            "question": "How many comrades at Meerut were sentenced to hard labour for refusing the Enfield cartridges, sparking the mutiny?",
-            "answer": "Eighty-five comrades",
-            "explanation": "When eighty-five sepoys at Meerut were imprisoned in irons for refusing the cartridges, their regiments revolted on 10 May 1857."
+            "stage": 5,
+            "question": "What royal official governed India directly on behalf of the British monarch following the 1858 Act?",
+            "answer": "Viceroy",
+            "explanation": "After 1858, sovereign Crown authority in India was exercised through a royal Viceroy under direct Crown command."
           },
           {
             "stage": 4,
@@ -4522,10 +4558,25 @@
             "explanation": "When Jhansi’s walls were breached, Rani Lakshmibai rode out at midnight on horseback with her young adopted child strapped to her back."
           },
           {
-            "stage": 5,
-            "question": "What royal official governed India directly on behalf of the British monarch following the 1858 Act?",
-            "answer": "Viceroy",
-            "explanation": "After 1858, sovereign Crown authority in India was exercised through a royal Viceroy under direct Crown command."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Company land seizures and new rifle cartridges combine to spark sepoy rebellion in 1857?",
+            "answer": "Angry recruits lost kingdoms while rumoured animal tallow violated Hindu and Muslim faiths",
+            "explanation": "Annexing recruits' homeland alongside issuing cartridges rumoured to contain cow and pig fat convinced Hindu and Muslim soldiers their status and faiths were under attack."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did rebellious regiments ride forty miles overnight to the old Mughal capital in May 1857?",
+            "answer": "To hail the aged emperor as rightful ruler and forge Hindu-Muslim resistance",
+            "explanation": "Proclaiming Emperor Bahadur Shah II as India's sovereign gave the uprising a unifying national symbol linking Hindu and Muslim troops."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the scale of the 1857 rebellion permanently alter British rule in India by 1858?",
+            "answer": "Parliament dissolved Company rule and transferred authority to direct British Crown command",
+            "explanation": "Shocked at nearly losing India, Westminster ended private Company governance, placed India under the Crown, and pledged no further royal land seizures."
           }
         ]
       },
@@ -4871,17 +4922,22 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "In which European capital did fourteen Western powers meet in 1884–1885 to negotiate the partition of Africa?",
-          "q": "In which European capital did fourteen Western powers meet in 1884–1885 to negotiate the partition of Africa?",
-          "options": [
-            "Vienna",
-            "Versailles",
-            "Berlin",
-            "Geneva"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Berlin",
-          "a": "Berlin",
-          "explanation": "In November 1884, delegates from fourteen Western nations met at the Berlin West Africa Conference to divide African territory."
+          "tier": "schema",
+          "question": "How did European diplomats in 1884–1885 reshape Africa’s political map while excluding African voices?",
+          "q": "How did European diplomats in 1884–1885 reshape Africa’s political map while excluding African voices?",
+          "options": [
+            "Straight ruler borders sliced ancient kingdoms while excluding local kings and elders",
+            "European generals asked coastal elders to draw fair river boundaries together",
+            "Diplomats returned inland trade routes to independent kingdoms across central Africa",
+            "Fourteen empires agreed never to send soldiers beyond coastal trading forts"
+          ],
+          "answer": "Straight ruler borders sliced ancient kingdoms while excluding local kings and elders",
+          "a": "Straight ruler borders sliced ancient kingdoms while excluding local kings and elders",
+          "explanation": "With zero African representation at the Berlin Conference, Western diplomats carved geometric borders across shared languages, kingdoms, and trade networks."
         },
         {
           "stage": 1,
@@ -4927,17 +4983,22 @@
         },
         {
           "stage": 2,
-          "question": "What legal doctrine established at the Berlin Conference required European empires to prove physical control over African land?",
-          "q": "What legal doctrine established at the Berlin Conference required European empires to prove physical control over African land?",
-          "options": [
-            "Charter of Coastal Protectorates",
-            "East India Company Doctrine of Lapse",
-            "Principle of Effective Occupation",
-            "Royal Navy Two-Power Standard"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Principle of Effective Occupation",
-          "a": "Principle of Effective Occupation",
-          "explanation": "The Berlin Conference established the Principle of Effective Occupation to regulate European territorial claims in Africa."
+          "tier": "schema",
+          "question": "Why did European armies suddenly conquer Africa’s interior between 1885 and 1914 after centuries near the coast?",
+          "q": "Why did European armies suddenly conquer Africa’s interior between 1885 and 1914 after centuries near the coast?",
+          "options": [
+            "New treaty rules demanded physical occupation while malaria medicine and machine guns arrived",
+            "African kingdoms disbanded their armies after diplomats promised peaceful free trade",
+            "European explorers discovered inland railways already built across desert trade routes",
+            "Coastal trading forts sank into the ocean after tropical storms hit"
+          ],
+          "answer": "New treaty rules demanded physical occupation while malaria medicine and machine guns arrived",
+          "a": "New treaty rules demanded physical occupation while malaria medicine and machine guns arrived",
+          "explanation": "Berlin's rule requiring troops and administration on the ground coincided with daily quinine doses and Maxim guns that tilted battlefields sharply."
         },
         {
           "stage": 2,
@@ -5039,17 +5100,22 @@
         },
         {
           "stage": 4,
-          "question": "Which British author published the famous pro-imperialist poem \"The White Man’s Burden\" in February 1899?",
-          "q": "Which British author published the famous pro-imperialist poem \"The White Man’s Burden\" in February 1899?",
-          "options": [
-            "Shashi Tharoor",
-            "Thomas Paine",
-            "Rudyard Kipling",
-            "Olaudah Equiano"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Rudyard Kipling",
-          "a": "Rudyard Kipling",
-          "explanation": "In February 1899, Rudyard Kipling published \"The White Man’s Burden\" in The Times to justify Western overseas empire."
+          "tier": "schema",
+          "question": "How did imperial poetry in 1899 disguise the reality of colonial rule in places like the Congo?",
+          "q": "How did imperial poetry in 1899 disguise the reality of colonial rule in places like the Congo?",
+          "options": [
+            "Talk of selfless duty hid violent land seizures, forced labour, and brutal terror",
+            "Newspaper poets demanded immediate independence for every African kingdom before 1900",
+            "Shipping clerks praised rubber companies for building free schools across Antwerp",
+            "Western voters banned all diamond mines after reading poems in The Times"
+          ],
+          "answer": "Talk of selfless duty hid violent land seizures, forced labour, and brutal terror",
+          "a": "Talk of selfless duty hid violent land seizures, forced labour, and brutal terror",
+          "explanation": "While writers framed conquest as a noble civilising mission, shipping ledgers and eyewitnesses exposed forced rubber quotas and mass atrocities."
         },
         {
           "stage": 4,
@@ -5161,7 +5227,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:00 | Lesson Phase: Lesson Hook | Tone Alert: Concise introduction to the 1884–85 Berlin Conference and colonial partition.",
           "viewing_task": "[00:55] Quick Check: What percentage of Africa was under European control in 1870 compared to 1914?\n[02:15] Hinge Question: Why were zero African leaders invited to the 1884 Berlin Conference where their continent was carved up?",
-          "model_answer": "Quick Check: Roughly 10% in 1870 surged to approximately 90% by 1914.\nHinge Question: European imperial powers viewed Africa purely as commercial territory to be divided among themselves; racist imperial ideology dismissed African nations as uncivilised and lacking legitimate sovereign rights."
+          "model_answer": "Quick Check: Roughly 10% in 1870 surged to approximately 90% by 1914.\nHinge Question: European imperial powers viewed Africa purely as commercial territory to be divided among themselves; racist imperial ideology dismissed African nations as uncivilised and lacking legitimate sovereign rights.",
+          "channel": "BBC What’s New / Actu Jeunes"
         },
         {
           "id": "drd_O2kdTtY",
@@ -5172,18 +5239,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:40 | Lesson Phase: Causal Breakdown | Tone Alert: Rigorous analysis of technological catalysts (Maxim gun, quinine, steamships) and raw material extraction.",
           "viewing_task": "[01:10] Recall: What three technological breakthroughs enabled Europeans to penetrate the African interior in the late 19th century?\n[02:30] Explain: How did industrial capitalism drive the search for raw materials (rubber, copper, palm oil, cotton) and captive consumer markets?\n[04:00] Challenge: How did imperial ideologies like 'The Civilising Mission' and Social Darwinism serve to justify ruthless plunder?",
-          "model_answer": "Recall: Quinine (preventing malaria), the steamship (navigating inland rivers), and the Maxim machine gun (delivering overwhelming firepower).\nExplain: European factories required massive supplies of industrial raw materials (copper for electrical wiring, rubber for tyres) while domestic markets were saturated, compelling governments to seize protected imperial trade zones.\nChallenge: Imperialists framed conquest as a noble humanitarian obligation ('The White Man's Burden') to bring Christianity, commerce, and civilization, disguising ruthless resource theft behind moral benevolence."
-        },
-        {
-          "type": "youtube",
-          "id": "JG3uCJGlhZo",
-          "url": "https://www.youtube.com/watch?v=JG3uCJGlhZo",
-          "title": "Empire: Playing the Game (Episode 3) | BBC / Jeremy Paxman",
-          "duration": "58 mins 53 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 02:00–14:00 | Lesson Phase: Imperial Conquest & The Scramble for Africa | Tone Alert: Authoritative BBC documentary analysing Cecil Rhodes, the Maxim gun, and the partition of Africa.",
-          "viewing_task": "[06:20] Technological Superiority: How did the invention of the Maxim machine gun decisively shift power to British forces during the Scramble for Africa?",
-          "model_answer": "The Maxim gun enabled small contingents of British and colonial troops to devastate vastly larger African armies, turning imperial battles into one-sided slaughter and facilitating rapid territorial annexation."
+          "model_answer": "Recall: Quinine (preventing malaria), the steamship (navigating inland rivers), and the Maxim machine gun (delivering overwhelming firepower).\nExplain: European factories required massive supplies of industrial raw materials (copper for electrical wiring, rubber for tyres) while domestic markets were saturated, compelling governments to seize protected imperial trade zones.\nChallenge: Imperialists framed conquest as a noble humanitarian obligation ('The White Man's Burden') to bring Christianity, commerce, and civilization, disguising ruthless resource theft behind moral benevolence.",
+          "channel": "timelinesTV"
         }
       ],
       "sources": [
@@ -5915,36 +5972,6 @@
         "items": [
           {
             "stage": 1,
-            "question": "In which European capital did fourteen Western powers meet in 1884–1885 to negotiate the partition of Africa?",
-            "answer": "Berlin",
-            "explanation": "In November 1884, delegates from fourteen Western nations met at the Berlin West Africa Conference to divide African territory."
-          },
-          {
-            "stage": 2,
-            "question": "What legal doctrine established at the Berlin Conference required European empires to prove physical control over African land?",
-            "answer": "Principle of Effective Occupation",
-            "explanation": "The Berlin Conference established the Principle of Effective Occupation to regulate European territorial claims in Africa."
-          },
-          {
-            "stage": 3,
-            "question": "Which anti-malarial medicine derived from South American cinchona bark enabled European troops to survive tropical fevers?",
-            "answer": "Quinine",
-            "explanation": "Quinine extracted from cinchona bark protected European explorers and colonial soldiers from deadly malaria in African interiors."
-          },
-          {
-            "stage": 4,
-            "question": "Which British author published the famous pro-imperialist poem \"The White Man’s Burden\" in February 1899?",
-            "answer": "Rudyard Kipling",
-            "explanation": "In February 1899, Rudyard Kipling published \"The White Man’s Burden\" in The Times to justify Western overseas empire."
-          },
-          {
-            "stage": 5,
-            "question": "Which European monarch ruled the Congo Free State through forced rubber quotas and systematic terror?",
-            "answer": "King Leopold II",
-            "explanation": "In King Leopold II’s Congo Free State, state-backed terror forced Congolese communities to harvest wild rubber."
-          },
-          {
-            "stage": 1,
             "question": "Which German Chancellor convened the 1884–1885 Berlin Conference to prevent European war over African claims?",
             "answer": "Otto von Bismarck",
             "explanation": "German Chancellor Otto von Bismarck convened the Berlin Conference so European empires could partition Africa diplomatically."
@@ -5954,6 +5981,12 @@
             "question": "Under Effective Occupation, what could European powers no longer rely upon alone to claim vast African interiors?",
             "answer": "Building coastal forts or minor coastal trading settlements",
             "explanation": "Empires could no longer claim interior territories merely by maintaining coastal forts or small trading posts."
+          },
+          {
+            "stage": 3,
+            "question": "Which anti-malarial medicine derived from South American cinchona bark enabled European troops to survive tropical fevers?",
+            "answer": "Quinine",
+            "explanation": "Quinine extracted from cinchona bark protected European explorers and colonial soldiers from deadly malaria in African interiors."
           },
           {
             "stage": 3,
@@ -5969,9 +6002,36 @@
           },
           {
             "stage": 5,
+            "question": "Which European monarch ruled the Congo Free State through forced rubber quotas and systematic terror?",
+            "answer": "King Leopold II",
+            "explanation": "In King Leopold II’s Congo Free State, state-backed terror forced Congolese communities to harvest wild rubber."
+          },
+          {
+            "stage": 5,
             "question": "Alongside copper, diamonds, and ivory, what two major rainforest plant resources were extracted from colonised Africa?",
             "answer": "Rubber and palm oil",
             "explanation": "European colonial regimes seized African land to extract rubber, palm oil, copper, diamonds, and ivory through forced labour."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did European diplomats in 1884–1885 reshape Africa’s political map while excluding African voices?",
+            "answer": "Straight ruler borders sliced ancient kingdoms while excluding local kings and elders",
+            "explanation": "With zero African representation at the Berlin Conference, Western diplomats carved geometric borders across shared languages, kingdoms, and trade networks."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did European armies suddenly conquer Africa’s interior between 1885 and 1914 after centuries near the coast?",
+            "answer": "New treaty rules demanded physical occupation while malaria medicine and machine guns arrived",
+            "explanation": "Berlin's rule requiring troops and administration on the ground coincided with daily quinine doses and Maxim guns that tilted battlefields sharply."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did imperial poetry in 1899 disguise the reality of colonial rule in places like the Congo?",
+            "answer": "Talk of selfless duty hid violent land seizures, forced labour, and brutal terror",
+            "explanation": "While writers framed conquest as a noble civilising mission, shipping ledgers and eyewitnesses exposed forced rubber quotas and mass atrocities."
           }
         ]
       },
@@ -6194,17 +6254,22 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which May 1851 international spectacle in London’s Hyde Park celebrated Britain’s industrial and imperial might?",
-          "q": "Which May 1851 international spectacle in London’s Hyde Park celebrated Britain’s industrial and imperial might?",
-          "options": [
-            "The Berlin Conference",
-            "The Great Exhibition",
-            "The Évian Conference",
-            "The Crystal Carnival"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Great Exhibition",
-          "a": "The Great Exhibition",
-          "explanation": "Queen Victoria opened the Great Exhibition in Hyde Park in May 1851, attracting over six million visitors."
+          "tier": "schema",
+          "question": "What sharp contrast appeared inside the 1851 exhibition and across India’s colonial infrastructure?",
+          "q": "What sharp contrast appeared inside the 1851 exhibition and across India’s colonial infrastructure?",
+          "options": [
+            "British factory invention stood beside looted treasure and railways serving imperial needs",
+            "Indian princes designed steam looms while British workers dug irrigation canals",
+            "Crystal Palace exhibits banned foreign goods to promote homespun village cloth",
+            "Telegraph wires carried free grain to every famine camp across Punjab"
+          ],
+          "answer": "British factory invention stood beside looted treasure and railways serving imperial needs",
+          "a": "British factory invention stood beside looted treasure and railways serving imperial needs",
+          "explanation": "The 1851 display paired British machines with a confiscated Indian diamond, just as Indian railways prioritised moving cotton and troops over local needs."
         },
         {
           "stage": 1,
@@ -6320,17 +6385,22 @@
         },
         {
           "stage": 3,
-          "question": "What rigid economic doctrine did Viceroy Lytton enforce when monsoon rains failed across India in 1876–1878?",
-          "q": "What rigid economic doctrine did Viceroy Lytton enforce when monsoon rains failed across India in 1876–1878?",
-          "options": [
-            "Strict free-market economic theory",
-            "Mercantilist gold and silver hoarding",
-            "Centralised socialist grain rationing",
-            "Traditional village price controls"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Strict free-market economic theory",
-          "a": "Strict free-market economic theory",
-          "explanation": "Lytton fanatically enforced laissez-faire free-market dogma even as millions of peasants faced acute famine."
+          "tier": "schema",
+          "question": "Why did millions starve during India’s 1876–1878 famines even when railways crossed the subcontinent?",
+          "q": "Why did millions starve during India’s 1876–1878 famines even when railways crossed the subcontinent?",
+          "options": [
+            "Trains carried wheat to cargo ships while officials refused to halt grain exports",
+            "Monsoon floods washed away every mile of railway track between Bombay and Delhi",
+            "Indian peasants burned granaries to protest high railway ticket prices in winter",
+            "London warehouses ran completely empty of food after telegraph wires snapped"
+          ],
+          "answer": "Trains carried wheat to cargo ships while officials refused to halt grain exports",
+          "a": "Trains carried wheat to cargo ships while officials refused to halt grain exports",
+          "explanation": "Guided by rigid free-market dogma, Viceroy Lytton kept railways exporting Indian wheat toward Britain while starving families broke stones for tiny rations."
         },
         {
           "stage": 3,
@@ -6362,17 +6432,22 @@
         },
         {
           "stage": 4,
-          "question": "Which pioneering Indian scholar formulated the \"Drain of Wealth\" critique of British colonial rule in 1867?",
-          "q": "Which pioneering Indian scholar formulated the \"Drain of Wealth\" critique of British colonial rule in 1867?",
-          "options": [
-            "Shashi Tharoor",
-            "Dadabhai Naoroji",
-            "Mir Jafar",
-            "Bahadur Shah II"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Dadabhai Naoroji",
-          "a": "Dadabhai Naoroji",
-          "explanation": "Beginning in 1867, Dadabhai Naoroji demonstrated how Britain systematically drained tax wealth from India without return."
+          "tier": "schema",
+          "question": "How did critics expose and challenge British economic rule across India between 1867 and 1914?",
+          "q": "How did critics expose and challenge British economic rule across India between 1867 and 1914?",
+          "options": [
+            "Scholars calculated yearly revenue losses while protesters boycotted and burned British cloth",
+            "Indian MPs voted to double tariffs on homespun village cotton in Calcutta",
+            "Retired civil servants returned their pensions to build free schools in Bombay",
+            "Congress leaders celebrated the 1911 Delhi Durbar by expanding British rail lines"
+          ],
+          "answer": "Scholars calculated yearly revenue losses while protesters boycotted and burned British cloth",
+          "a": "Scholars calculated yearly revenue losses while protesters boycotted and burned British cloth",
+          "explanation": "While Dadabhai Naoroji used official reports to prove wealth was draining to London, the Swadeshi movement rejected imported cotton to demand self-rule."
         },
         {
           "stage": 4,
@@ -6491,7 +6566,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:20–05:30 | Lesson Phase: Historical Debate | Tone Alert: Balanced debate exploring infrastructure, railways, and legal codes vs exploitation and famine.",
           "viewing_task": "[01:30] Quick Check: What infrastructure did the British construct in India, and who primarily paid for it?\n[04:45] Hinge Question: Were imperial railways built primarily to benefit the Indian public or to transport British troops and extract raw materials to ports?",
-          "model_answer": "Quick Check: Over 25,000 miles of railways and irrigation canals, funded entirely through taxes extracted from Indian taxpayers.\nHinge Question: While Indians eventually used railways for travel, their primary strategic purpose was colonial control: rapidly deploying troops to quell uprisings and funnelling raw cotton, coal, and grain straight to coastal ports for export to Britain."
+          "model_answer": "Quick Check: Over 25,000 miles of railways and irrigation canals, funded entirely through taxes extracted from Indian taxpayers.\nHinge Question: While Indians eventually used railways for travel, their primary strategic purpose was colonial control: rapidly deploying troops to quell uprisings and funnelling raw cotton, coal, and grain straight to coastal ports for export to Britain.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "qpHlkfPSo8o",
@@ -6502,18 +6578,8 @@
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Deep Historical Synthesis | Tone Alert: Evaluates the human cost, deindustrialisation of native economies, and unequal power dynamics.",
           "viewing_task": "[01:45] Recall: How did British tariffs destroy the traditional Indian handloom textile industry?\n[03:50] Explain: What role did free-market dogma play in British government inaction during imperial famines in India and Ireland?\n[05:40] Challenge: In evaluating whether the empire was a 'force for good', why must historians examine whose voices and perspectives are being prioritized?",
-          "model_answer": "Recall: Britain slapped heavy import duties on Indian textiles while flooding Indian markets tariff-free with cheap factory cloth from Manchester, wiping out millions of Indian weavers.\nExplain: Colonial administrators adhered to strict laissez-faire economic dogma, refusing to intervene in grain markets or provide price controls even as millions starved.\nChallenge: Pro-empire arguments typically reflect the perspectives of British elites who profited, whereas colonised populations bore the devastating costs of land loss, racial discrimination, deindustrialisation, and loss of sovereignty."
-        },
-        {
-          "type": "youtube",
-          "id": "hSxu58TT6M4",
-          "url": "https://www.youtube.com/watch?v=hSxu58TT6M4",
-          "title": "Empire: Doing Good (Episode 5) | BBC / Jeremy Paxman",
-          "duration": "59 mins 01 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 04:00–15:30 | Lesson Phase: The Moral Balance Sheet of Empire | Tone Alert: Thought-provoking historical evaluation weighing imperial infrastructure (railways, law) against famine, racism, and colonial violence.",
-          "viewing_task": "[09:30] Historical Verdict: How does Paxman evaluate the claim that the British Empire was an unselfish 'civilizing mission'?",
-          "model_answer": "Paxman argues that while Britain built railways, legal systems, and schools, these were primarily engineered to extract wealth, enforce military control, and maintain racial hierarchies, disproving the Victorian myth of purely benevolent rule."
+          "model_answer": "Recall: Britain slapped heavy import duties on Indian textiles while flooding Indian markets tariff-free with cheap factory cloth from Manchester, wiping out millions of Indian weavers.\nExplain: Colonial administrators adhered to strict laissez-faire economic dogma, refusing to intervene in grain markets or provide price controls even as millions starved.\nChallenge: Pro-empire arguments typically reflect the perspectives of British elites who profited, whereas colonised populations bore the devastating costs of land loss, racial discrimination, deindustrialisation, and loss of sovereignty.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "era",
@@ -6523,7 +6589,8 @@
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:00 | Lesson Phase: Synoptic Imperial Balance Sheet | Tone Alert: BBC Two History File using archival film to contrast British imperial pride and trade wealth with the experiences of colonised peoples and the rise of anti-colonial nationalism.",
           "viewing_task": "[02:45] Quick Check: How did schools, Empire Day parades, and advertisements encourage ordinary British people around 1900 to take pride in the Empire?\n[11:30] Hinge Question: Why do historians reach such sharply contrasting verdicts on the British Empire depending on whether they examine British industrial cities or colonised societies in India and Africa?",
-          "model_answer": "Quick Check: Pink-shaded world maps, Empire Day flag ceremonies, and packaging on tea, cocoa, and soap portrayed empire as a civilising family bringing prosperity.\nHinge Question: Britain gained cheap raw materials, captive markets, and global naval prestige, whereas colonised populations experienced land seizure, de-industrialisation, famine, and denial of democratic self-government."
+          "model_answer": "Quick Check: Pink-shaded world maps, Empire Day flag ceremonies, and packaging on tea, cocoa, and soap portrayed empire as a civilising family bringing prosperity.\nHinge Question: Britain gained cheap raw materials, captive markets, and global naval prestige, whereas colonised populations experienced land seizure, de-industrialisation, famine, and denial of democratic self-government.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [

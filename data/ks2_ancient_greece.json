@@ -664,18 +664,21 @@
         },
         {
           "stage": 1,
-          "question": "Which four rival Greek city-states are named in Stage 1 as independent poleis?",
-          "q": "Which four rival Greek city-states are named in Stage 1 as independent poleis?",
-          "options": [
-            "Athens, Sparta, Corinth, and Thebes",
-            "Rome, Carthage, Troy, and Memphis",
-            "London, York, Bath, and Chester",
-            "Babylon, Ur, Susa, and Nineveh"
+          "stages": [
+            1
           ],
-          "correct": 0,
-          "answer": "Athens, Sparta, Corinth, and Thebes",
-          "a": "Athens, Sparta, Corinth, and Thebes",
-          "explanation": "Athens, Sparta, Corinth, and Thebes each ruled as an independent polis with its own laws and citizen army."
+          "tier": "schema",
+          "question": "Why did Ancient Greece develop separate city-states instead of one united kingdom?",
+          "q": "Why did Ancient Greece develop separate city-states instead of one united kingdom?",
+          "options": [
+            "Steep mountains and sea islands kept towns isolated apart",
+            "Minoan kings banned coastal towns from trading olive oil",
+            "Bronze Age fortresses closed every mountain pass to farmers",
+            "Spartan armies forced every village to write separate laws"
+          ],
+          "answer": "Steep mountains and sea islands kept towns isolated apart",
+          "a": "Steep mountains and sea islands kept towns isolated apart",
+          "explanation": "Rugged mountain ranges and over a thousand Aegean islands made travel slow, so communities formed independent poleis with their own laws and coins."
         },
         {
           "stage": 2,
@@ -739,18 +742,22 @@
         },
         {
           "stage": 2,
-          "question": "Look at Source C from Athens. Which bird was stamped onto Athenian silver coins?",
-          "q": "Look at Source C from Athens. Which bird was stamped onto Athenian silver coins?",
-          "options": [
-            "Zeus’s fierce golden eagle",
-            "Athena’s wise little owl",
-            "Poseidon’s white seagull",
-            "Hera’s proud royal peacock"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 1,
-          "answer": "Athena’s wise little owl",
-          "a": "Athena’s wise little owl",
-          "explanation": "Athens stamped its four-drachma silver coins with the wise owl of patron goddess Athena and a tiny olive twig."
+          "tier": "schema",
+          "question": "How did the Acropolis, the Agora, and sea trade keep each Greek polis thriving?",
+          "q": "How did the Acropolis, the Agora, and sea trade keep each Greek polis thriving?",
+          "options": [
+            "High walls protected families while markets traded oil and grain",
+            "Painted clay bowls fed armies inside snow-covered mountain valleys",
+            "Wide wheatfields grew enough bread so ships stayed in harbour",
+            "Marble temples banned farmers from swapping figs and goat cheese"
+          ],
+          "answer": "High walls protected families while markets traded oil and grain",
+          "a": "High walls protected families while markets traded oil and grain",
+          "explanation": "Citizens sheltered on the walled Acropolis in danger, bought local food in the Agora, and exported olive oil and pottery by sea for wheat."
         },
         {
           "stage": 3,
@@ -838,7 +845,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:08 | Lesson Phase: Act 1–2 Living History Hook | Explore why Ancient Greece was split into rival city-states and spot daily jobs, food, homes, and busy marketplaces.",
           "viewing_task": "[00:50] Quick Check: Why did Greek city-states govern themselves separately instead of having one king over all Greece?\n[02:45] Hinge Question: What everyday foods, crafts, and shared customs can you spot inside a Greek polis?",
-          "model_answer": "Quick Check: Steep mountains and scattered sea islands separated Greek towns, so each polis formed its own laws and government.\nHinge Question: Families grew olives, figs, and grapes, crafted painted clay pots, traded in the Agora, and worshipped shared Greek gods."
+          "model_answer": "Quick Check: Steep mountains and scattered sea islands separated Greek towns, so each polis formed its own laws and government.\nHinge Question: Families grew olives, figs, and grapes, crafted painted clay pots, traded in the Agora, and worshipped shared Greek gods.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1095,38 +1103,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which Bronze Age mainland Greek people built giant stone walls guarded by the carved Lion Gate?",
-            "answer": "The Mycenaeans",
-            "explanation": "Around 1250 BC, Bronze Age Mycenaean warrior kings crowned their hilltop fortress entrance with two carved limestone lions."
+            "question": "On which large island did Bronze Age Minoan sailors build painted palaces?",
+            "answer": "Crete",
+            "explanation": "Bronze Age Minoan sailors built colourful palaces on the island of Crete and traded across the sea."
           },
           {
             "stage": 1,
-            "question": "Why did Ancient Greece split into independent city-states (poleis) rather than becoming one united kingdom?",
-            "answer": "Steep rocky mountains and more than 1,000 Aegean islands divided communities from one another",
-            "explanation": "Because overland travel across mountains was difficult, poleis like Athens, Sparta, Corinth, and Thebes ruled themselves."
+            "question": "Which carved stone entrance guarded the Bronze Age mainland fortress of Mycenae?",
+            "answer": "The Lion Gate",
+            "explanation": "Mainland Mycenaean warrior kings guarded their hilltop stone fortress behind the famous carved Lion Gate."
+          },
+          {
+            "stage": 1,
+            "question": "Roughly how many rocky islands dot the Aegean Sea around mainland Greece?",
+            "answer": "Over a thousand islands",
+            "explanation": "Steep mainland mountains and more than a thousand Aegean islands kept early Greek communities separate."
           },
           {
             "stage": 2,
-            "question": "Inside a Greek polis, what Greek name was given to the high fortified hilltop, and what name was given to the open marketplace below?",
-            "answer": "The high hilltop was the Acropolis, and the open marketplace below was the Agora",
-            "explanation": "Citizens sheltered and built temples on the high Acropolis, while shopping and debating news downstairs in the Agora."
+            "question": "What does the Greek name \"Acropolis\" literally mean?",
+            "answer": "High city",
+            "explanation": "Acropolis means \"high city\" — the steep walled hilltop at the centre of a Greek polis."
+          },
+          {
+            "stage": 2,
+            "question": "Which two main purposes did the rocky Acropolis serve inside a Greek polis?",
+            "answer": "Sheltering families in war and housing marble temples",
+            "explanation": "Families climbed behind the Acropolis walls during attacks and built shining temples there for their protective god."
+          },
+          {
+            "stage": 2,
+            "question": "What was the Agora inside an Ancient Greek city-state?",
+            "answer": "A sunny open marketplace and meeting square",
+            "explanation": "Down on flatter ground, the Agora was a busy open-air marketplace where people shopped, swapped news, and debated laws."
           },
           {
             "stage": 3,
-            "question": "Around 800 BC, whose trading letters did Greeks adapt to invent their 24-letter alphabet with vowels?",
+            "question": "What proud shared name did Ancient Greeks use for themselves across rival city-states?",
+            "answer": "Hellenes",
+            "explanation": "Even when rival city-states quarrelled, Greeks called themselves Hellenes because they shared one language and culture."
+          },
+          {
+            "stage": 3,
+            "question": "Around 800 BC, whose trading symbols did Greeks adapt by adding vowels to make their 24-letter alphabet?",
             "answer": "Phoenician sea traders",
-            "explanation": "Adding vowel letters to Phoenician symbols gave all Hellenes an easy-to-read 24-letter alphabet starting with Alpha and Beta."
+            "explanation": "Around 800 BC, Greek traders adapted Phoenician letters and added clear vowels to create a 24-letter alphabet."
           },
           {
-            "stage": 3,
-            "question": "What symbols were stamped onto Athens's silver coins, and why did Greeks trade olive oil and pottery by sea?",
-            "answer": "Athena's wise owl and an olive sprig; Greeks traded olive oil and pottery overseas to buy wheat grain",
-            "explanation": "Thin rocky hillside soil suited olive trees and vines, so Greek ships traded oil and painted cups for grain."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Ancient Greece develop separate city-states instead of one united kingdom?",
+            "answer": "Steep mountains and sea islands kept towns isolated apart",
+            "explanation": "Rugged mountain ranges and over a thousand Aegean islands made travel slow, so communities formed independent poleis with their own laws and coins."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the Acropolis, the Agora, and sea trade keep each Greek polis thriving?",
+            "answer": "High walls protected families while markets traded oil and grain",
+            "explanation": "Citizens sheltered on the walled Acropolis in danger, bought local food in the Agora, and exported olive oil and pottery by sea for wheat."
           }
         ]
       },
@@ -1646,23 +1685,22 @@
         },
         {
           "stage": 1,
-          "question": "Why did Athenians use a slotted marble kleroterion machine with falling balls to choose 500 court jurors?",
-          "q": "Why did Athenians use a slotted marble kleroterion machine with falling balls to choose 500 court jurors?",
+          "question": "Why did Athenians use a marble kleroterion machine with falling balls to choose 500 jurors?",
+          "q": "Why did Athenians use a marble kleroterion machine with falling balls to choose 500 jurors?",
           "options": [
-            "To pick jurors randomly on the morning of a trial so nobody could bribe them",
-            "To weigh silver owl coins paid by merchant ships at Athens’s busy harbour",
-            "To sort olive oil and wine jars brought by hill farmers into the Agora market",
-            "To decide which warships sailed first from Athens to fight Persian triremes"
+            "Falling balls picked five hundred jurors fairly by chance",
+            "Only wealthy nobles could afford to buy bronze name-tickets",
+            "Citizens shouted loudly until the oldest judge chose friends",
+            "Kings appointed loyal soldiers from Sparta to guard courts"
           ],
-          "correct": 0,
-          "answer": "To pick jurors randomly on the morning of a trial so nobody could bribe them",
-          "a": "To pick jurors randomly on the morning of a trial so nobody could bribe them",
-          "explanation": "Picking 500 jurors by pure chance right before a trial stopped wealthy defendants from bribing judges."
+          "answer": "Falling balls picked five hundred jurors fairly by chance",
+          "a": "Falling balls picked five hundred jurors fairly by chance",
+          "explanation": "Slotting bronze name-tickets into the marble kleroterion let falling balls choose 500 jurors fairly by chance without favouritism."
         },
         {
           "stage": 1,
-          "question": "Which three large groups living in Athens were completely shut out from voting in its direct democracy?",
-          "q": "Which three large groups living in Athens were completely shut out from voting in its direct democracy?",
+          "question": "Which three large groups living in Athens were completely shut out from voting on laws?",
+          "q": "Which three large groups living in Athens were completely shut out from voting on laws?",
           "options": [
             "Farmers, potters, and rowers",
             "Women, enslaved people, and foreign-born metics",
@@ -1736,18 +1774,22 @@
         },
         {
           "stage": 2,
-          "question": "According to Source A, which elected Athenian general paid poorer citizens a daily wage so they could serve on juries?",
-          "q": "According to Source A, which elected Athenian general paid poorer citizens a daily wage so they could serve on juries?",
-          "options": [
-            "King Leonidas",
-            "Cimon",
-            "Pericles",
-            "King Darius"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 2,
-          "answer": "Pericles",
-          "a": "Pericles",
-          "explanation": "Pericles championed Athenian democracy and introduced daily jury pay so poorer rowers and cobblers could take part."
+          "tier": "schema",
+          "question": "How did Sparta make sure its adult men could train full-time as disciplined soldiers?",
+          "q": "How did Sparta make sure its adult men could train full-time as disciplined soldiers?",
+          "options": [
+            "Conquered helot farmworkers grew crops while boys entered harsh barracks",
+            "Citizens voted on the Pnyx hill to pay foreign armies",
+            "Wealthy tutors taught Spartan boys music, poetry, and geometry",
+            "Two kings banned farming so warriors lived on olive oil"
+          ],
+          "answer": "Conquered helot farmworkers grew crops while boys entered harsh barracks",
+          "a": "Conquered helot farmworkers grew crops while boys entered harsh barracks",
+          "explanation": "Because conquered helots farmed the land, Spartan boys left home at seven for the tough agoge barracks and men trained full-time for war."
         },
         {
           "stage": 3,
@@ -1769,15 +1811,14 @@
           "question": "How were most girls raised in classical Athens compared with boys?",
           "q": "How were most girls raised in classical Athens compared with boys?",
           "options": [
-            "They stayed mostly indoors learning spinning, weaving, and household skills",
-            "They left home at age seven to sleep on reeds inside strict army barracks",
-            "They climbed the rocky Pnyx hill every few days to debate and vote on city laws",
-            "They trained in shipyards to captain fast bronze-rammed wooden warships"
+            "They rarely went to school, learning spinning, weaving, and housework indoors",
+            "They trained outdoors in wrestling and threw javelins on hillsides",
+            "They climbed the Pnyx hill to debate war and city taxes",
+            "They sailed merchant ships across the Aegean to trade pottery"
           ],
-          "correct": 0,
-          "answer": "They stayed mostly indoors learning spinning, weaving, and household skills",
-          "a": "They stayed mostly indoors learning spinning, weaving, and household skills",
-          "explanation": "Athenian girls rarely attended school, instead learning spinning, weaving, and running a household indoors under male guardians."
+          "answer": "They rarely went to school, learning spinning, weaving, and housework indoors",
+          "a": "They rarely went to school, learning spinning, weaving, and housework indoors",
+          "explanation": "Unlike wealthy Athenian boys who studied with tutors, Athenian girls stayed indoors under male guardians learning spinning, weaving, and housework."
         },
         {
           "stage": 3,
@@ -1811,18 +1852,22 @@
         },
         {
           "stage": 3,
-          "question": "Inspect Source C. What drawback came with wearing a heavy one-piece bronze Corinthian helmet in battle?",
-          "q": "Inspect Source C. What drawback came with wearing a heavy one-piece bronze Corinthian helmet in battle?",
-          "options": [
-            "Thin bronze sheets melted easily whenever soldiers marched in summer sunshine",
-            "Light wooden nose-guards floated right off soldiers’ heads in strong sea winds",
-            "Brittle clay cheek-plates shattered into pieces if dropped onto soft grass",
-            "Narrow eye slits and covered ears made it hot, dark, and hard to hear inside"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 3,
-          "answer": "Narrow eye slits and covered ears made it hot, dark, and hard to hear inside",
-          "a": "Narrow eye slits and covered ears made it hot, dark, and hard to hear inside",
-          "explanation": "Although thick bronze protected the skull and face, tiny eye openings and solid cheek plates restricted vision and hearing."
+          "tier": "schema",
+          "question": "Why did Spartan women have far more independence than women living in Athens?",
+          "q": "Why did Spartan women have far more independence than women living in Athens?",
+          "options": [
+            "Husbands lived in army barracks so women ran farms alone",
+            "Athenian laws allowed Spartan women to vote on the Pnyx",
+            "Girls in Athens spent seven years training inside the agoge",
+            "Spartan kings barred men from owning land or speaking publicly"
+          ],
+          "answer": "Husbands lived in army barracks so women ran farms alone",
+          "a": "Husbands lived in army barracks so women ran farms alone",
+          "explanation": "While Spartan husbands lived in barracks, Spartan women stayed strong outdoors, owned land, ran farms, and spoke openly in public."
         }
       ],
       "video": [
@@ -1835,7 +1880,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:46 | Lesson Phase: Act 1–3 Civic Comparison | Discover how Athenians debated on the Pnyx, used random allotment machines like the kleroterion, and restricted who counted as a citizen.",
           "viewing_task": "[01:15] Quick Check: How did ordinary male Athenian citizens take part in making laws and picking officials?\n[03:30] Hinge Question: Who was excluded from Athenian citizenship, and how did random lotteries stop rich families taking over?",
-          "model_answer": "Quick Check: Male citizens attended the Assembly in person on the Pnyx hill to speak and vote directly on laws.\nHinge Question: Women, enslaved people, and foreign residents (metics) could not vote, while kleroterion lottery machines gave poor and rich citizens an equal chance to serve."
+          "model_answer": "Quick Check: Male citizens attended the Assembly in person on the Pnyx hill to speak and vote directly on laws.\nHinge Question: Women, enslaved people, and foreign residents (metics) could not vote, while kleroterion lottery machines gave poor and rich citizens an equal chance to serve.",
+          "channel": "TED-Ed"
         }
       ],
       "banner": {
@@ -2091,38 +2137,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did Ancient Greece split into independent poleis, and what were the two main town spaces inside a polis?",
-            "answer": "Steep mountains and Aegean islands divided cities; each polis had a high Acropolis and an open Agora marketplace",
-            "explanation": "Even while governing themselves separately, Greek city-states shared similar hill fortresses and bustling marketplaces."
+            "question": "Around 508 BC, what bold new system of government did Athens invent, meaning \"people-power\"?",
+            "answer": "Demokratia (direct democracy)",
+            "explanation": "Combining demos (people) and kratos (power), Athenian demokratia let adult male citizens vote directly on laws."
           },
           {
             "stage": 1,
-            "question": "What united proud Hellenes across rival city-states around 800–500 BC?",
-            "answer": "A shared Greek language, the 24-letter Greek alphabet adapted from Phoenicians, shared gods, and sea trade",
-            "explanation": "Speaking and writing Greek while worshipping the same gods bound distant islanders and mainlanders together."
+            "question": "Which rocky hillside in Athens did thousands of male citizens climb every few days to debate and vote?",
+            "answer": "The Pnyx hill",
+            "explanation": "Adult male Athenian citizens gathered outdoors on the rocky Pnyx hill to debate war, taxes, and laws before voting by hand."
+          },
+          {
+            "stage": 1,
+            "question": "For how many years was an overly bossy Athenian politician banished if citizens voted him out on pottery ostrakon shards?",
+            "answer": "Ten years",
+            "explanation": "Scratching a leader’s name onto enough broken ostrakon pot shards banished him from Athens for ten years to protect democracy."
           },
           {
             "stage": 2,
-            "question": "Where did adult male Athenian citizens gather to debate and vote in their direct democracy, and who was shut out?",
-            "answer": "On the rocky Pnyx hill; women, enslaved people, and foreign-born metics were excluded from voting",
-            "explanation": "Invented around 508 BC, Athenian demokratia gave male citizens direct votes while barring more than half the population."
+            "question": "Who were the \"helots\" in Ancient Sparta?",
+            "answer": "Conquered local farmworkers forced to grow food for Sparta",
+            "explanation": "Conquered helots worked the fields around Sparta so male Spartan citizens could train full-time as soldiers."
           },
           {
             "stage": 2,
-            "question": "In Athens, what was the difference between a pottery 'ostrakon' and a marble 'kleroterion'?",
-            "answer": "An ostrakon potsherd banished bossy leaders for ten years; a kleroterion machine picked 500 jurors fairly by chance",
-            "explanation": "Both clever inventions stopped ambitious or wealthy citizens from seizing unfair control in Athens."
+            "question": "At what young age did Spartan boys leave their families to enter the tough agoge army barracks?",
+            "answer": "Seven years old",
+            "explanation": "At just seven years old, Spartan boys left home to live and train inside the harsh agoge military barracks."
           },
           {
             "stage": 3,
-            "question": "What was Sparta's 'agoge', and how did Spartan women have more freedom than Athenian women?",
-            "answer": "Sparta's harsh military barracks for boys from age 7; Spartan women trained outdoors as girls, owned land, and spoke freely",
-            "explanation": "Because Spartan husbands lived in barracks, Spartan women managed estates and owned property unlike secluded Athenian women."
+            "question": "What subjects did wealthy Athenian boys study with private tutors?",
+            "answer": "Reading, geometry, poetry, music, and athletics",
+            "explanation": "Wealthy Athenian families paid tutors to teach boys reading, geometry, poetry, music, and graceful athletics."
+          },
+          {
+            "stage": 2,
+            "question": "How was inland Sparta’s government led differently from democratic Athens?",
+            "answer": "By two kings alongside a council of older nobles",
+            "explanation": "Two warrior kings led Sparta’s army alongside a strict council of older nobles."
+          },
+          {
+            "stage": 3,
+            "question": "How were most girls raised in classical Athens compared with boys?",
+            "answer": "They rarely went to school, learning spinning, weaving, and housework indoors",
+            "explanation": "Unlike wealthy Athenian boys who studied with tutors, Athenian girls stayed indoors under male guardians learning spinning, weaving, and housework."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Sparta make sure its adult men could train full-time as disciplined soldiers?",
+            "answer": "Conquered helot farmworkers grew crops while boys entered harsh barracks",
+            "explanation": "Because conquered helots farmed the land, Spartan boys left home at seven for the tough agoge barracks and men trained full-time for war."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Spartan women have far more independence than women living in Athens?",
+            "answer": "Husbands lived in army barracks so women ran farms alone",
+            "explanation": "While Spartan husbands lived in barracks, Spartan women stayed strong outdoors, owned land, ran farms, and spoke openly in public."
           }
         ]
       },
@@ -2643,18 +2720,17 @@
         },
         {
           "stage": 2,
-          "question": "Why did Greek kings and generals climb mountain Delphi before starting wars or voyages?",
-          "q": "Why did Greek kings and generals climb mountain Delphi before starting wars or voyages?",
+          "question": "Why did Greek kings and generals climb mountain Delphi before starting wars or sea trips?",
+          "q": "Why did Greek kings and generals climb mountain Delphi before starting wars or sea trips?",
           "options": [
-            "To mine gold for new shields",
-            "To question Apollo’s Oracle for divine guidance",
-            "To watch chariot races at Olympia",
-            "To hide inside Mycenae’s Lion Gate"
+            "To ask Apollo’s Oracle for mysterious clues before marching out",
+            "To buy glossy red-figure vases from temple potters",
+            "To race chariots around snowy Mount Olympus for Zeus",
+            "To swear beside smoky altars never to cheat in wrestling"
           ],
-          "correct": 1,
-          "answer": "To question Apollo’s Oracle for divine guidance",
-          "a": "To question Apollo’s Oracle for divine guidance",
-          "explanation": "Anxious leaders travelled high up to Delphi to ask Apollo’s Oracle for advice before big decisions."
+          "answer": "To ask Apollo’s Oracle for mysterious clues before marching out",
+          "a": "To ask Apollo’s Oracle for mysterious clues before marching out",
+          "explanation": "Leaders travelled to Delphi so the Pythia priestess could speak Apollo’s mysterious riddles, which generals studied carefully before taking action."
         },
         {
           "stage": 2,
@@ -2673,18 +2749,22 @@
         },
         {
           "stage": 2,
-          "question": "In Greek myth, which multi-headed swamp monster did strong hero Heracles battle on Source C?",
-          "q": "In Greek myth, which multi-headed swamp monster did strong hero Heracles battle on Source C?",
-          "options": [
-            "The Minotaur",
-            "Pegasus",
-            "Cerberus",
-            "The Hydra"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 3,
-          "answer": "The Hydra",
-          "a": "The Hydra",
-          "explanation": "Source C shows Heracles fighting the terrifying many-headed Hydra monster painted in black silhouette on a clay jar."
+          "tier": "schema",
+          "question": "How did pottery and mountain shrines help spread Greek beliefs across city-states?",
+          "q": "How did pottery and mountain shrines help spread Greek beliefs across city-states?",
+          "options": [
+            "Painted clay vases told hero myths while Delphi gave riddles",
+            "Marble temples banned storytellers from chanting myths at supper",
+            "Wild olive crowns turned every potter into a temple priest",
+            "Athletes raced barefoot up Mount Olympus carrying wine jars"
+          ],
+          "answer": "Painted clay vases told hero myths while Delphi gave riddles",
+          "a": "Painted clay vases told hero myths while Delphi gave riddles",
+          "explanation": "Black-figure and red-figure jars turned supper tables into storybooks of Heracles and Perseus, while leaders climbed Delphi to consult Apollo’s Oracle."
         },
         {
           "stage": 2,
@@ -2748,18 +2828,22 @@
         },
         {
           "stage": 3,
-          "question": "Which barefoot sprint at Olympia gave English our modern word \"stadium\"?",
-          "q": "Which barefoot sprint at Olympia gave English our modern word \"stadium\"?",
-          "options": [
-            "The stadion sprint",
-            "The marathon march",
-            "The phalanx charge",
-            "The kotinos dash"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "The stadion sprint",
-          "a": "The stadion sprint",
-          "explanation": "Runners raced barefoot down a packed-earth track called the stadion — giving us our modern word \"stadium\"!"
+          "tier": "schema",
+          "question": "How did the Sacred Truce help rival Greek city-states worship Zeus together at Olympia?",
+          "q": "How did the Sacred Truce help rival Greek city-states worship Zeus together at Olympia?",
+          "options": [
+            "Fighting paused across Greece so athletes and crowds travelled safely",
+            "Spartan soldiers locked every mountain pass until autumn harvests ended",
+            "Potters melted gold medals to pay for marble city walls",
+            "Priests stopped chariot racing whenever rival kings argued about laws"
+          ],
+          "answer": "Fighting paused across Greece so athletes and crowds travelled safely",
+          "a": "Fighting paused across Greece so athletes and crowds travelled safely",
+          "explanation": "Even though poleis often fought one another, Ekecheiria paused wars every four summers so athletes and spectators could travel safely to Zeus’s sanctuary."
         },
         {
           "stage": 3,
@@ -2778,8 +2862,8 @@
         },
         {
           "stage": 3,
-          "question": "Alongside the stadion sprint, which other events thrilled crowds at the Ancient Olympics?",
-          "q": "Alongside the stadion sprint, which other events thrilled crowds at the Ancient Olympics?",
+          "question": "Alongside the barefoot sprint, which other events thrilled crowds at the Ancient Olympics?",
+          "q": "Alongside the barefoot sprint, which other events thrilled crowds at the Ancient Olympics?",
           "options": [
             "Jousting on armoured knights’ horses",
             "Football, cricket, and tennis",
@@ -2802,7 +2886,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:32 | Lesson Phase: Act 3 Olympic Hook | Discover how the Ancient Olympic Games began in 776 BC at Olympia as a religious festival for Zeus, protected by a Sacred Truce.",
           "viewing_task": "[00:45] Quick Check: Which chief Greek god were the Ancient Olympic Games held to honour every four years from 776 BC?\n[02:10] Hinge Question: Why was the Sacred Truce essential for athletes and spectators travelling across divided Greece?",
-          "model_answer": "Quick Check: The Ancient Olympic Games were a religious festival at Olympia honouring Zeus, king of the Olympian gods.\nHinge Question: Because Greek city-states often fought wars, the Sacred Truce paused battles so competitors and fans could travel safely to Olympia."
+          "model_answer": "Quick Check: The Ancient Olympic Games were a religious festival at Olympia honouring Zeus, king of the Olympian gods.\nHinge Question: Because Greek city-states often fought wars, the Sacred Truce paused battles so competitors and fans could travel safely to Olympia.",
+          "channel": "TED-Ed"
         }
       ],
       "banner": {
@@ -3059,38 +3144,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "What was a Greek \"polis\", and why did mountains and sea divide Greece into separate city-states?",
-            "answer": "An independent Greek city-state; steep mountains and islands separated communities so each ruled itself",
-            "explanation": "From Enquiry 1: Greece’s rugged mountains and Aegean islands encouraged proud self-governing poleis like Athens and Sparta."
+            "question": "Where did Ancient Greeks believe the twelve immortal Olympian gods and goddesses lived?",
+            "answer": "High on snowy Mount Olympus",
+            "explanation": "Greeks imagined Zeus, Hera, Athena, and the other Olympians ruling from snowy Mount Olympus, Greece’s highest peak."
           },
           {
             "stage": 1,
-            "question": "In ancient Athens, what was the difference between the high rocky Acropolis and the busy Agora below?",
-            "answer": "The Acropolis was the sacred hilltop fortress of temples, while the Agora was the open marketplace and meeting square",
-            "explanation": "From Enquiry 1: Citizens worshipped Athena up on the Acropolis and shopped, chatted, and debated down in the Agora."
+            "question": "Which Greek god shook the seas with his trident, and which wise goddess protected Athens?",
+            "answer": "Poseidon shook the seas; Athena protected Athens",
+            "explanation": "Sea-god Poseidon ruled the waves while wise warrior goddess Athena guarded craftworkers and the city of Athens."
+          },
+          {
+            "stage": 1,
+            "question": "What stood inside the inner hall of Athens’s gleaming marble Parthenon temple?",
+            "answer": "A giant gold-and-ivory statue of goddess Athena",
+            "explanation": "Inside the Parthenon stood sculptor Phidias’s dazzling twelve-metre statue of Athena made with gold plates and carved ivory."
+          },
+          {
+            "stage": 1,
+            "question": "Where did ordinary Greek crowds gather to pour wine and roast offerings for the gods?",
+            "answer": "Outdoors at open-air stone altars",
+            "explanation": "Temples were sacred homes for a god’s statue, so crowds worshipped outside around open-air stone altars where smoke rose skyward."
           },
           {
             "stage": 2,
-            "question": "In Athenian democracy, what were an \"ostrakon\" pottery shard and a stone \"kleroterion\" machine used for?",
-            "answer": "An ostrakon voted to banish a dangerous leader for ten years; a kleroterion picked citizen jurors randomly",
-            "explanation": "From Enquiry 2: Athenians scratched names onto broken ostraka on the Pnyx and used bronze-and-stone kleroteria for fair juries."
-          },
-          {
-            "stage": 2,
-            "question": "What was the tough training school entered by Spartan boys at age seven called?",
-            "answer": "The agoge",
-            "explanation": "From Enquiry 2: Sparta’s strict agoge trained boys in marching, athletics, endurance, and discipline to build a fearless army."
+            "question": "What was the title of the priestess at Delphi who spoke mysterious riddles from Apollo?",
+            "answer": "The Pythia",
+            "explanation": "Seated inside Apollo’s mountain temple at Delphi, the priestess known as the Pythia chanted riddles generals tried to decode."
           },
           {
             "stage": 3,
-            "question": "When did the Ancient Olympic Games begin at Olympia, and what did the Sacred Truce guarantee?",
-            "answer": "776 BC; the Sacred Truce paused wars so athletes and spectators could travel safely to Olympia",
-            "explanation": "From Enquiry 3: Held every four years to honour Zeus, the Olympics united rival Greek city-states under a peaceful truce."
+            "question": "In which year were the earliest recorded Ancient Olympic Games held at Olympia in honour of Zeus?",
+            "answer": "776 BC",
+            "explanation": "Every four summers starting in 776 BC, Greeks gathered at Olympia to honour sky-king Zeus with athletic contests."
+          },
+          {
+            "stage": 3,
+            "question": "What did the Olympic Sacred Truce (Ekecheiria) do before every Olympic festival?",
+            "answer": "Paused wars so athletes and visitors could travel safely",
+            "explanation": "Heralds proclaimed the Sacred Truce (Ekecheiria) across Greece so rival cities paused fighting while travellers journeyed to Olympia."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Greek kings and generals climb mountain Delphi before starting wars or sea trips?",
+            "answer": "To ask Apollo’s Oracle for mysterious clues before marching out",
+            "explanation": "Leaders travelled to Delphi so the Pythia priestess could speak Apollo’s mysterious riddles, which generals studied carefully before taking action."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did pottery and mountain shrines help spread Greek beliefs across city-states?",
+            "answer": "Painted clay vases told hero myths while Delphi gave riddles",
+            "explanation": "Black-figure and red-figure jars turned supper tables into storybooks of Heracles and Perseus, while leaders climbed Delphi to consult Apollo’s Oracle."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the Sacred Truce help rival Greek city-states worship Zeus together at Olympia?",
+            "answer": "Fighting paused across Greece so athletes and crowds travelled safely",
+            "explanation": "Even though poleis often fought one another, Ekecheiria paused wars every four summers so athletes and spectators could travel safely to Zeus’s sanctuary."
           }
         ]
       },
@@ -3560,18 +3676,17 @@
         },
         {
           "stage": 1,
-          "question": "How did Greek hoplites fight together inside a tight \"phalanx\" formation?",
-          "q": "How did Greek hoplites fight together inside a tight \"phalanx\" formation?",
+          "question": "How did Greek citizen-soldiers fight together inside a tight \"phalanx\" formation?",
+          "q": "How did Greek citizen-soldiers fight together inside a tight \"phalanx\" formation?",
           "options": [
-            "By riding fast warhorses in wide circles while throwing bronze javelins",
-            "By locking round shields edge-to-edge with rows of spears pointing forward",
-            "By hiding separately behind rocky olive trees and shooting from afar",
-            "By spreading soldiers widely across rocky fields to duel one-to-one in pairs"
+            "Hoplites locked bronze shields and spears in a tight formation",
+            "Mounted riders fired iron arrows while galloping across flat plains",
+            "Oarsmen rowed sleek warships across flooded marshes near Marathon",
+            "Archers hid behind wooden walls waiting for dark night"
           ],
-          "correct": 1,
-          "answer": "By locking round shields edge-to-edge with rows of spears pointing forward",
-          "a": "By locking round shields edge-to-edge with rows of spears pointing forward",
-          "explanation": "Locking heavy shields shoulder-to-shoulder turned a Greek phalanx into a tough wall of bronze and spears."
+          "answer": "Hoplites locked bronze shields and spears in a tight formation",
+          "a": "Hoplites locked bronze shields and spears in a tight formation",
+          "explanation": "Citizen hoplites stood shoulder-to-shoulder locking bronze shields and spears in a dense phalanx wall that smashed Persian lines at Marathon."
         },
         {
           "stage": 1,
@@ -3605,33 +3720,36 @@
         },
         {
           "stage": 2,
-          "question": "Who led the massive second Persian invasion of Greece in 480 BC, ten years after Marathon?",
-          "q": "Who led the massive second Persian invasion of Greece in 480 BC, ten years after Marathon?",
+          "question": "Which Persian king led the massive second invasion of Greece in 480 BC, ten years after Marathon?",
+          "q": "Which Persian king led the massive second invasion of Greece in 480 BC, ten years after Marathon?",
           "options": [
-            "King Xerxes, son of Darius I",
-            "Alexander the Great",
-            "Julius Caesar",
-            "Hulagu Khan"
+            "King Xerxes",
+            "King Leonidas",
+            "Admiral Themistocles",
+            "Messenger Pheidippides"
           ],
-          "correct": 0,
-          "answer": "King Xerxes, son of Darius I",
-          "a": "King Xerxes, son of Darius I",
-          "explanation": "In 480 BC, Darius’s son King Xerxes marched a huge army south to conquer Greece’s independent city-states."
+          "answer": "King Xerxes",
+          "a": "King Xerxes",
+          "explanation": "Ten years after Marathon, Darius’s son King Xerxes marched huge armies with elite Immortals south to conquer mainland Greece."
         },
         {
           "stage": 2,
-          "question": "Why were Persia’s 10,000 elite royal guards in Source B nicknamed the \"Immortals\"?",
-          "q": "Why were Persia’s 10,000 elite royal guards in Source B nicknamed the \"Immortals\"?",
-          "options": [
-            "Their armourers forged thick bronze helmets that no Greek spear could dent",
-            "Every fallen guard was replaced straight away to keep them at 10,000",
-            "Persian priests blessed them at temples so they never tired on long marches",
-            "They charged down rocky hillsides on swift horses wearing gleaming gold masks"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Every fallen guard was replaced straight away to keep them at 10,000",
-          "a": "Every fallen guard was replaced straight away to keep them at 10,000",
-          "explanation": "Replacing every fallen guard straight away made Persia’s elite 10,000-strong force seem never-ending."
+          "tier": "schema",
+          "question": "Why did Spartan King Leonidas choose to defend Thermopylae instead of an open plain?",
+          "q": "Why did Spartan King Leonidas choose to defend Thermopylae instead of an open plain?",
+          "options": [
+            "Steep cliffs and sea waves blocked huge Persian numbers",
+            "Wide open fields let three hundred hoplites surround Xerxes",
+            "Deep marshes hid two hundred Athenian warships behind rocks",
+            "Snowy mountain trails kept Persian Immortals away from Greece"
+          ],
+          "answer": "Steep cliffs and sea waves blocked huge Persian numbers",
+          "a": "Steep cliffs and sea waves blocked huge Persian numbers",
+          "explanation": "Unlike the wide plain of Marathon, Thermopylae squeezed the path between cliffs and sea so a small Greek force held off huge Persian numbers for three days."
         },
         {
           "stage": 2,
@@ -3695,23 +3813,27 @@
         },
         {
           "stage": 3,
-          "question": "How many oarsmen rowed a Greek trireme, and what weapon sat at its waterline prow?",
-          "q": "How many oarsmen rowed a Greek trireme, and what weapon sat at its waterline prow?",
-          "options": [
-            "20 oarsmen and a stone catapult",
-            "50 oarsmen and Greek fire",
-            "170 oarsmen and a heavy bronze ram",
-            "500 oarsmen and iron cannons"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 2,
-          "answer": "170 oarsmen and a heavy bronze ram",
-          "a": "170 oarsmen and a heavy bronze ram",
-          "explanation": "Powered by 170 rowers, each nimble trireme steered a heavy underwater bronze ram straight into enemy wooden hulls."
+          "tier": "schema",
+          "question": "How did Themistocles turn the defeat at Thermopylae into a decisive Greek victory at Salamis?",
+          "q": "How did Themistocles turn the defeat at Thermopylae into a decisive Greek victory at Salamis?",
+          "options": [
+            "He lured Persian ships into a narrow strait for ramming",
+            "He sent hoplites marching north to capture Persian mountain paths",
+            "He burned Greek warships so families stayed inside marble temples",
+            "He paid King Xerxes olive oil to sail back home"
+          ],
+          "answer": "He lured Persian ships into a narrow strait for ramming",
+          "a": "He lured Persian ships into a narrow strait for ramming",
+          "explanation": "After Athens was evacuated and burned, Themistocles used a trick message to trap Xerxes’s fleet in the narrow Strait of Salamis where bronze rams struck."
         },
         {
           "stage": 3,
-          "question": "Which clever Athenian admiral persuaded citizens to build 200 triremes and set a trap at Salamis?",
-          "q": "Which clever Athenian admiral persuaded citizens to build 200 triremes and set a trap at Salamis?",
+          "question": "Which clever Athenian admiral persuaded citizens to build fast wooden warships and set a trap at Salamis?",
+          "q": "Which clever Athenian admiral persuaded citizens to build fast wooden warships and set a trap at Salamis?",
           "options": [
             "Leonidas",
             "Aristotle",
@@ -3728,15 +3850,14 @@
           "question": "Why did Persia’s much larger fleet lose inside the narrow Strait of Salamis in 480 BC?",
           "q": "Why did Persia’s much larger fleet lose inside the narrow Strait of Salamis in 480 BC?",
           "options": [
-            "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
-            "An undersea volcano erupted suddenly and sank only the tall Persian warships",
-            "Persian rowers dropped their wooden oars and surrendered before any ship moved",
-            "Thick summer icebergs blocked the narrow Aegean strait and trapped Persia’s fleet"
+            "Crowded Persian ships crashed together while nimble Greek ships rammed hulls",
+            "Winter storms froze the sea waves before Persian oarsmen arrived",
+            "Three hundred Spartans blocked the harbour mouth using stone walls",
+            "Persian archers forgot their spears after burning empty Athens"
           ],
-          "correct": 0,
-          "answer": "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
-          "a": "Crowded Persian ships crashed together while nimble Greek triremes rammed them",
-          "explanation": "Lured into the narrow Strait of Salamis by Themistocles’s trick message, Persia’s huge ships collided and could not manoeuvre."
+          "answer": "Crowded Persian ships crashed together while nimble Greek ships rammed hulls",
+          "a": "Crowded Persian ships crashed together while nimble Greek ships rammed hulls",
+          "explanation": "Themistocles lured Xerxes’s vast fleet into the tight Strait of Salamis, where cramped Persian vessels collided and nimble Greek ships rammed them."
         },
         {
           "stage": 3,
@@ -3764,7 +3885,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:28 | Lesson Phase: Act 2 Thermopylae Hook | Explore how Spartan discipline, bronze shields, and phalanx teamwork helped Greek defenders stand firm at narrow Thermopylae.",
           "viewing_task": "[01:15] Quick Check: Why was every hoplite’s round shield vital for protecting the soldier standing next to him?\n[03:20] Hinge Question: How did the narrow mountain pass of Thermopylae help Leonidas’s small force resist Xerxes?",
-          "model_answer": "Quick Check: Each round shield covered the warrior’s left side and overlapped to shield his neighbour’s right side in the phalanx.\nHinge Question: Steep cliffs and the sea funneled Xerxes’s huge army into a tight gap where numbers could not surround the Greeks."
+          "model_answer": "Quick Check: Each round shield covered the warrior’s left side and overlapped to shield his neighbour’s right side in the phalanx.\nHinge Question: Steep cliffs and the sea funneled Xerxes’s huge army into a tight gap where numbers could not surround the Greeks.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -4018,38 +4140,67 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did ancient Greeks build fortified citadels like the Acropolis on steep hilltops inside their poleis?",
-            "answer": "For safety against attack and as a high sacred place for temples honouring patron gods like Athena",
-            "explanation": "From Enquiry 1: Acropolis means \"high city\", offering every polis both strong defence and a proud religious heart."
+            "question": "Which Persian king sent warships across the Aegean Sea in 490 BC to punish Athens at Marathon?",
+            "answer": "King Darius I",
+            "explanation": "In 490 BC, King Darius I of the Persian Empire sent troops to Marathon to punish Athens for aiding rebel Greek towns."
           },
           {
             "stage": 1,
-            "question": "Contrast Athens and Sparta: how did Athenian citizens make laws compared with how Sparta trained boys?",
-            "answer": "Athenian male citizens voted directly on the Pnyx, whereas Sparta trained boys from age seven in the tough military agoge",
-            "explanation": "From Enquiry 2: Athens prized open citizen debate and juries, while Sparta focused on warrior obedience and strength."
+            "question": "What was a Greek citizen-soldier armed with a round bronze shield, helmet, and long spear called?",
+            "answer": "A hoplite",
+            "explanation": "Greek citizen-soldiers were called hoplites, named after their heavy bronze equipment and round shields."
+          },
+          {
+            "stage": 1,
+            "question": "According to Greek legend, who ran 26 miles from Marathon to Athens to announce victory in 490 BC?",
+            "answer": "Pheidippides",
+            "explanation": "Legend tells how runner Pheidippides raced 26 miles from Marathon to Athens shouting \"Joy, we win!\" — inspiring our modern marathon."
+          },
+          {
+            "stage": 1,
+            "question": "What monument still rises on the plain of Marathon to honour the Athenians who fell in 490 BC?",
+            "answer": "A grassy nine-metre burial mound",
+            "explanation": "Athenians heaped a tall grassy burial mound over their fallen citizen-soldiers right on the plain of Marathon."
           },
           {
             "stage": 2,
-            "question": "What prize did Olympic champions win at Olympia in 776 BC, and which chief god did the festival honour?",
-            "answer": "A woven crown of sacred wild olive leaves, won in honour of Zeus",
-            "explanation": "From Enquiry 3: Winning glory for your home polis before Zeus mattered far more to athletes than gold coins!"
+            "question": "Which Persian king led the massive second invasion of Greece in 480 BC, ten years after Marathon?",
+            "answer": "King Xerxes",
+            "explanation": "Ten years after Marathon, Darius’s son King Xerxes marched huge armies with elite Immortals south to conquer mainland Greece."
           },
           {
             "stage": 2,
-            "question": "How did outnumbered Athenian citizen hoplites defeat King Darius I’s Persian army at Marathon in 490 BC?",
-            "answer": "By locking heavy bronze shields and long spears together in a tight phalanx and charging at a run",
-            "explanation": "From Enquiry 4: Phalanx teamwork let Athens win at Marathon, inspiring Pheidippides’s famous twenty-six-mile run."
+            "question": "Which Spartan king led 300 Spartans and Greek allies at the narrow pass of Thermopylae in 480 BC?",
+            "answer": "King Leonidas",
+            "explanation": "Spartan King Leonidas led 300 Spartans alongside brave Greek allies to block the narrow coastal pass of Thermopylae."
           },
           {
             "stage": 3,
-            "question": "How did King Leonidas at Thermopylae and Admiral Themistocles at Salamis work to save Greece in 480 BC?",
-            "answer": "Leonidas delayed Xerxes’s army in a narrow mountain pass, while Themistocles’s 170-oar triremes sank Persia’s fleet in a narrow strait",
-            "explanation": "From Enquiry 4: Both commanders used Greece’s narrow cliffs and sea channels to beat a much larger invading force."
+            "question": "What were Athens’s fast wooden warships with three banks of oars called?",
+            "answer": "Triremes",
+            "explanation": "Sleek Greek warships powered by three tiers of oars were called triremes."
+          },
+          {
+            "stage": 3,
+            "question": "Which clever Athenian admiral persuaded citizens to build fast wooden warships and set a trap at Salamis?",
+            "answer": "Themistocles",
+            "explanation": "Admiral Themistocles convinced Athens to spend silver-mine riches on triremes and lured Xerxes’s fleet into a narrow channel."
+          },
+          {
+            "stage": 2,
+            "question": "Why was the narrow pass of Thermopylae such a clever place for a small Greek force to block a huge army?",
+            "answer": "Steep cliffs and deep sea waves stopped Persia using its huge numbers at once",
+            "explanation": "Squeezed between sheer mountain cliffs and the sea, only a narrow front of Persian troops could fight the Greek shield wall at one time."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Persia’s much larger fleet lose inside the narrow Strait of Salamis in 480 BC?",
+            "answer": "Crowded Persian ships crashed together while nimble Greek ships rammed hulls",
+            "explanation": "Themistocles lured Xerxes’s vast fleet into the tight Strait of Salamis, where cramped Persian vessels collided and nimble Greek ships rammed them."
           }
         ]
       },
@@ -4553,30 +4704,32 @@
           "question": "What was the difference between a Greek \"tragedy\" and a Greek \"comedy\" on stage?",
           "q": "What was the difference between a Greek \"tragedy\" and a Greek \"comedy\" on stage?",
           "options": [
-            "Tragedies were serious plays about pride, while comedies were funny plays",
-            "Tragedies used painted wooden puppets, while comedies used live chariot races",
-            "Tragedies lasted only ten seconds, while comedies continued for three whole weeks",
-            "Tragedies were silent masked dances, while comedies were quiet solo flute songs"
+            "Actors staged sad tragedies and funny comedies at festivals",
+            "Tragedies used stone masks, while comedies banned male actors",
+            "Tragedies took place in markets, while comedies stayed indoors",
+            "Tragedies taught triangle maths, while comedies taught medicine"
           ],
-          "correct": 0,
-          "answer": "Tragedies were serious plays about pride, while comedies were funny plays",
-          "a": "Tragedies were serious plays about pride, while comedies were funny plays",
-          "explanation": "Greek tragedies explored serious moral choices and pride, whereas comedies made audiences laugh by poking fun at powerful politicians."
+          "answer": "Actors staged sad tragedies and funny comedies at festivals",
+          "a": "Actors staged sad tragedies and funny comedies at festivals",
+          "explanation": "At festivals for Dionysus, Greek actors staged moving, serious tragedies alongside lively, funny comedies for open-air audiences."
         },
         {
           "stage": 1,
-          "question": "Why did Greek actors wear bold painted masks like Source A during outdoor performances?",
-          "q": "Why did Greek actors wear bold painted masks like Source A during outdoor performances?",
-          "options": [
-            "To shield performers’ faces from freezing winter blizzards blowing across the hills",
-            "So back-row crowds saw clear expressions and three male actors could swap many roles",
-            "Because Athenian festival laws strictly forbade any performer from speaking on stage",
-            "To hide secret bronze jury tickets and rolled papyrus scrolls inside their helmets"
+          "stages": [
+            1
           ],
-          "correct": 1,
-          "answer": "So back-row crowds saw clear expressions and three male actors could swap many roles",
-          "a": "So back-row crowds saw clear expressions and three male actors could swap many roles",
-          "explanation": "Exaggerated masks let 14,000 distant spectators spot sad or comic faces and allowed three male actors to play both male and female characters."
+          "tier": "schema",
+          "question": "Why did curved stone seats and coin tokens make Greek theatre festivals unusual?",
+          "q": "Why did curved stone seats and coin tokens make Greek theatre festivals unusual?",
+          "options": [
+            "Back rows heard quiet whispers and poor citizens watched free",
+            "Only wealthy philosophers were allowed inside the Epidaurus stadium",
+            "Actors shouted through iron horns because hills blocked all sound",
+            "Soldiers guarded the stage so citizens never debated fairness"
+          ],
+          "answer": "Back rows heard quiet whispers and poor citizens watched free",
+          "a": "Back rows heard quiet whispers and poor citizens watched free",
+          "explanation": "Brilliant acoustics carried whispers up Epidaurus’s curved stone rows, while state coin tokens ensured poor citizens could join civic debates at plays."
         },
         {
           "stage": 1,
@@ -4655,18 +4808,22 @@
         },
         {
           "stage": 2,
-          "question": "Look at Source B. Why did Greek sculptors carve Socrates with a snub nose and tangled beard rather than like a handsome athlete?",
-          "q": "Look at Source B. Why did Greek sculptors carve Socrates with a snub nose and tangled beard rather than like a handsome athlete?",
-          "options": [
-            "The Athenian sculptor accidentally ruined the nose when his heavy iron chisel slipped",
-            "The marble bust was actually carved as a portrait of Persian King Darius I",
-            "Athenian marble was far too rough and crumbly to carve smooth handsome faces",
-            "It matched a humble thinker who cared about truth rather than wealth or appearances"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 3,
-          "answer": "It matched a humble thinker who cared about truth rather than wealth or appearances",
-          "a": "It matched a humble thinker who cared about truth rather than wealth or appearances",
-          "explanation": "Socrates’s honest, unpolished portrait reflected a barefoot philosopher who valued wisdom far above riches or vanity."
+          "tier": "schema",
+          "question": "How did thinkers like Aristotle and Hippocrates change the way people explained the world?",
+          "q": "How did thinkers like Aristotle and Hippocrates change the way people explained the world?",
+          "options": [
+            "They observed real facts and natural symptoms instead of magic",
+            "They banned geometry books so citizens stayed loyal to myths",
+            "They closed garden schools and carved marble statues for Dionysus",
+            "They asked jurors in Athens to vote on new planets"
+          ],
+          "answer": "They observed real facts and natural symptoms instead of magic",
+          "a": "They observed real facts and natural symptoms instead of magic",
+          "explanation": "Aristotle observed and sorted real plants and animals, just as Hippocrates studied natural bedside symptoms rather than relying on magic cures."
         },
         {
           "stage": 3,
@@ -4730,18 +4887,17 @@
         },
         {
           "stage": 3,
-          "question": "Before Hippocrates changed Greek medicine, what did many sick people blame for fevers and illnesses?",
-          "q": "Before Hippocrates changed Greek medicine, what did many sick people blame for fevers and illnesses?",
+          "question": "Before Hippocrates changed Greek medicine, what did many sick people blame for illnesses?",
+          "q": "Before Hippocrates changed Greek medicine, what did many sick people blame for illnesses?",
           "options": [
-            "Angry gods sending punishments or curses",
-            "Microscopic bacteria seen through glass lenses",
-            "Vitamin shortages on long ocean voyages",
-            "Air pollution from coal factories"
+            "Angry gods sending illnesses, so they begged for magic cures",
+            "Cold mountain winds blowing off snowy Mount Olympus",
+            "Stale olive oil sold on wooden stalls in the Agora",
+            "Heavy bronze helmets worn during summer athletic races"
           ],
-          "correct": 0,
-          "answer": "Angry gods sending punishments or curses",
-          "a": "Angry gods sending punishments or curses",
-          "explanation": "For centuries many people blamed sickness on angry gods until Hippocrates taught doctors to look for natural physical symptoms."
+          "answer": "Angry gods sending illnesses, so they begged for magic cures",
+          "a": "Angry gods sending illnesses, so they begged for magic cures",
+          "explanation": "Before Hippocrates studied natural symptoms on Kos, people blamed sickness on angry gods and hoped for magic cures instead of medical care."
         }
       ],
       "video": [
@@ -4754,7 +4910,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:45 | Lesson Phase: Act 1–2 Culture & Ideas Hook | Step inside an open-air Greek theatre with playwright Euripides to spot masked tragedies, comedies, architecture, and Greek thinkers.",
           "viewing_task": "[01:20] Quick Check: How did stone hillside seating and expressive masks help audiences follow Greek plays?\n[03:30] Hinge Question: Why did Greek plays and philosophers encourage citizens to question powerful leaders?",
-          "model_answer": "Quick Check: Curved stone bowls carried voices clearly, while bold masks let 14,000 spectators recognise characters from afar.\nHinge Question: Debating moral choices in plays and in the Agora helped citizens think carefully before voting in their polis."
+          "model_answer": "Quick Check: Curved stone bowls carried voices clearly, while bold masks let 14,000 spectators recognise characters from afar.\nHinge Question: Debating moral choices in plays and in the Agora helped citizens think carefully before voting in their polis.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -5010,38 +5167,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "In ancient Athens, where did male citizens gather outdoors to vote on laws by raising hands?",
-            "answer": "On the rocky hillside of the Pnyx",
-            "explanation": "From Enquiries 1–2: Six thousand citizens met on the Pnyx near the Acropolis to debate and vote directly."
+            "question": "Roughly how many spectators could sit inside the curved stone hillside theatre at Epidaurus?",
+            "answer": "About 14,000 spectators",
+            "explanation": "Carved into a sunny hillside, the semicircular limestone amphitheatre at Epidaurus seated 14,000 spectators with clear acoustics."
           },
           {
             "stage": 1,
-            "question": "Why did rival Greek poleis pause their wars every four years starting in 776 BC?",
-            "answer": "To honour the Olympic Sacred Truce so athletes and visitors could travel safely to Olympia for Zeus’s festival",
-            "explanation": "From Enquiry 3: Shared Greek language, gods, and the Olympic Games linked rival city-states together."
+            "question": "Which Greek god of wine and festivities was honoured by open-air drama festivals in Athens?",
+            "answer": "Dionysus",
+            "explanation": "Greek actors performed tragedies and comedies at lively outdoor religious festivals honouring Dionysus."
+          },
+          {
+            "stage": 1,
+            "question": "What was the difference between a Greek \"tragedy\" and a Greek \"comedy\" on stage?",
+            "answer": "Actors staged sad tragedies and funny comedies at festivals",
+            "explanation": "At festivals for Dionysus, Greek actors staged moving, serious tragedies alongside lively, funny comedies for open-air audiences."
           },
           {
             "stage": 2,
-            "question": "Name one land battle and one sea battle where outnumbered Greeks defeated the Persian Empire.",
-            "answer": "Marathon (490 BC) or Thermopylae (480 BC) on land, and the Strait of Salamis (480 BC) at sea",
-            "explanation": "From Enquiry 4: Hoplite phalanxes and 170-oar wooden triremes saved Greek independence against Darius I and Xerxes."
+            "question": "What does the Ancient Greek word \"philosopher\" literally mean?",
+            "answer": "Lover of wisdom",
+            "explanation": "Combining philos (loving) and sophia (wisdom), Greek philosophers were \"lovers of wisdom\" who questioned how people should live."
           },
           {
             "stage": 2,
-            "question": "How did the hillside stone bowl at Epidaurus and wide-mouthed masks help 14,000 theatre spectators?",
-            "answer": "Curved acoustics carried quiet stage voices to the top row, while bold masks showed tragic or comic faces from afar",
-            "explanation": "From Enquiry 5: Open-air Greek amphitheatres turned tragedies and comedies into shared civic festivals."
+            "question": "Which devoted pupil of Socrates founded a shady garden school in Athens called the Academy?",
+            "answer": "Plato",
+            "explanation": "After Socrates died in 399 BC, his pupil Plato founded the Academy in Athens to continue debating wisdom and justice."
           },
           {
             "stage": 3,
-            "question": "How did Socrates in Athens and Hippocrates on Kos encourage people to search for truth?",
-            "answer": "Socrates asked sharp questions to test beliefs, while Hippocrates observed natural patient symptoms instead of blaming angry gods",
-            "explanation": "From Enquiry 5: Greek philosophers, doctors, and mathematicians championed careful observation, reason, and evidence."
+            "question": "On which Greek island did physician Hippocrates teach doctors to observe natural patient symptoms?",
+            "answer": "Kos",
+            "explanation": "On the Aegean island of Kos, Hippocrates taught doctors that illnesses had natural causes rather than magic curses."
+          },
+          {
+            "stage": 3,
+            "question": "What natural treatments and promise are linked to Hippocrates even in modern medicine?",
+            "answer": "Checking symptoms, clean food, fresh air, rest, and the ethical Hippocratic Oath",
+            "explanation": "Hippocrates urged careful bedside observation, clean diet, fresh air, and rest, inspiring the modern Hippocratic Oath."
+          },
+          {
+            "stage": 2,
+            "question": "How did barefoot Socrates teach and challenge citizens in Athens’s Agora before 399 BC?",
+            "answer": "By asking sharp questions that made people test their own beliefs",
+            "explanation": "Barefoot Socrates strolled through the Agora asking probing questions about justice and courage rather than writing books."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did curved stone seats and coin tokens make Greek theatre festivals unusual?",
+            "answer": "Back rows heard quiet whispers and poor citizens watched free",
+            "explanation": "Brilliant acoustics carried whispers up Epidaurus’s curved stone rows, while state coin tokens ensured poor citizens could join civic debates at plays."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did thinkers like Aristotle and Hippocrates change the way people explained the world?",
+            "answer": "They observed real facts and natural symptoms instead of magic",
+            "explanation": "Aristotle observed and sorted real plants and animals, just as Hippocrates studied natural bedside symptoms rather than relying on magic cures."
           }
         ]
       },
@@ -5496,18 +5684,17 @@
         },
         {
           "stage": 1,
-          "question": "Which famous Greek philosopher tutored young Prince Alexander, and what was Alexander’s warhorse called?",
-          "q": "Which famous Greek philosopher tutored young Prince Alexander, and what was Alexander’s warhorse called?",
+          "question": "Which famous philosopher taught young Prince Alexander, and what was Alexander’s warhorse called?",
+          "q": "Which famous philosopher taught young Prince Alexander, and what was Alexander’s warhorse called?",
           "options": [
-            "Tutored by Socrates; rode Pegasus",
-            "Tutored by Euclid; rode Marathon",
-            "Tutored by Aristotle; rode Bucephalus",
-            "Tutored by Plato; rode Hydra"
+            "Aristotle taught Alexander, and his warhorse was named Bucephalus",
+            "Socrates taught Alexander, and his warhorse was named Marathon",
+            "Plato taught Alexander, and his warhorse was named Pegasus",
+            "Hippocrates taught Alexander, and his warhorse was named Olympus"
           ],
-          "correct": 2,
-          "answer": "Tutored by Aristotle; rode Bucephalus",
-          "a": "Tutored by Aristotle; rode Bucephalus",
-          "explanation": "Aristotle taught young Alexander to love Greek learning, while boyhood Alexander tamed his wild black warhorse Bucephalus."
+          "answer": "Aristotle taught Alexander, and his warhorse was named Bucephalus",
+          "a": "Aristotle taught Alexander, and his warhorse was named Bucephalus",
+          "explanation": "Growing up in Macedon, Prince Alexander learned science and poetry from Aristotle and tamed the wild black warhorse Bucephalus."
         },
         {
           "stage": 1,
@@ -5541,18 +5728,22 @@
         },
         {
           "stage": 1,
-          "question": "Look at Source A. Whose fierce lion-skin hood did Alexander wear on his silver coins?",
-          "q": "Look at Source A. Whose fierce lion-skin hood did Alexander wear on his silver coins?",
-          "options": [
-            "Sky-king Zeus’s stormy thundercloud cloak",
-            "Legendary Greek hero Heracles’s lion skin",
-            "Snake-haired Medusa’s coiled serpent crown",
-            "Messenger god Hermes’s winged golden helmet"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Legendary Greek hero Heracles’s lion skin",
-          "a": "Legendary Greek hero Heracles’s lion skin",
-          "explanation": "Minting silver coins showing Alexander in Heracles’s lion skin advertised fearless strength across his vast empire."
+          "tier": "schema",
+          "question": "How did Alexander’s conquests help create a shared Hellenistic world after 323 BC?",
+          "q": "How did Alexander’s conquests help create a shared Hellenistic world after 323 BC?",
+          "options": [
+            "Cities named Alexandria blended Greek speech with eastern customs",
+            "Macedonian soldiers destroyed every papyrus scroll across Egypt",
+            "Roman legions rebuilt Sparta’s barracks inside north-west India",
+            "Persian kings banned Greek teachers from studying stars and maps"
+          ],
+          "answer": "Cities named Alexandria blended Greek speech with eastern customs",
+          "a": "Cities named Alexandria blended Greek speech with eastern customs",
+          "explanation": "As unbeaten Alexander founded cities like Alexandria from Egypt to India, Greek language and learning mixed with local traditions into Hellenistic culture."
         },
         {
           "stage": 2,
@@ -5574,15 +5765,14 @@
           "question": "What made the Great Library of Alexandria famous across the Mediterranean world?",
           "q": "What made the Great Library of Alexandria famous across the Mediterranean world?",
           "options": [
-            "Egyptian pharaohs banned any Greek scholar from reading mathematics or star maps inside",
-            "Soldiers stored only captured bronze Spartan shields and spears inside its ancient halls",
-            "Workers printed thousands of daily newspapers there using noisy steam-powered iron presses",
-            "Scholars gathered hundreds of thousands of papyrus scrolls on stars, maps, and geometry"
+            "Scholars gathered hundreds of thousands of scrolls on stars and maps",
+            "Athenian jurors used its marble halls to banish bossy politicians",
+            "Spartan warriors trained barefoot inside its sunny garden courtyards",
+            "Roman builders stacked stone blocks there to honour Zeus"
           ],
-          "correct": 3,
-          "answer": "Scholars gathered hundreds of thousands of papyrus scrolls on stars, maps, and geometry",
-          "a": "Scholars gathered hundreds of thousands of papyrus scrolls on stars, maps, and geometry",
-          "explanation": "Thinkers from many lands met inside Alexandria’s Great Library to study Euclid’s geometry and hundreds of thousands of papyrus scrolls."
+          "answer": "Scholars gathered hundreds of thousands of scrolls on stars and maps",
+          "a": "Scholars gathered hundreds of thousands of scrolls on stars and maps",
+          "explanation": "The Great Library collected hundreds of thousands of papyrus scrolls where thinkers studied stars, maps, and Euclid’s geometry in Greek."
         },
         {
           "stage": 2,
@@ -5612,7 +5802,7 @@
           "correct": 1,
           "answer": "They admired Greece deeply, copying marble statues and hiring Greek teachers",
           "a": "They admired Greece deeply, copying marble statues and hiring Greek teachers",
-          "explanation": "Conquering Romans loved Greek art and wisdom — shipping statues like Source C towards Italy, hiring Greek tutors, and matching Roman gods to Olympians."
+          "explanation": "After conquering mainland Greece in 146 BC, wealthy Romans admired Greek art and learning, copying marble statues and hiring Greek tutors."
         },
         {
           "stage": 2,
@@ -5661,18 +5851,22 @@
         },
         {
           "stage": 3,
-          "question": "Look at Source B. How can you spot Doric, Ionic, and Corinthian stone columns on grand buildings today?",
-          "q": "Look at Source B. How can you spot Doric, Ionic, and Corinthian stone columns on grand buildings today?",
-          "options": [
-            "By counting whether each museum entrance has one, two, or three wooden doors",
-            "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
-            "Doric columns are timber, Ionic are baked brick, and Corinthian are dark slate",
-            "Only leafy Corinthian columns are tall enough to hold up heavy stone roofs"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 1,
-          "answer": "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
-          "a": "Plain Doric tops, twin-scrolled Ionic tops, and leafy Corinthian tops",
-          "explanation": "Sturdy plain Doric, twin-scrolled Ionic, and leafy Corinthian column capitals still decorate museums and town halls worldwide."
+          "tier": "schema",
+          "question": "Why can Ancient Greece’s legacy still be seen even after Rome conquered Greece in 146 BC?",
+          "q": "Why can Ancient Greece’s legacy still be seen even after Rome conquered Greece in 146 BC?",
+          "options": [
+            "Romans admired Greek art while modern elections, words, and Olympics endure",
+            "Roman emperors closed every library and replaced Greek with Latin",
+            "Modern cities banned stone columns from museums and town halls",
+            "Athletes stopped meeting in Athens after 1896 because wars returned"
+          ],
+          "answer": "Romans admired Greek art while modern elections, words, and Olympics endure",
+          "a": "Romans admired Greek art while modern elections, words, and Olympics endure",
+          "explanation": "Conquering Romans copied Greek statues and hired Greek teachers, and today Greek democracy, words, column styles, and the Olympics still endure."
         },
         {
           "stage": 3,
@@ -5705,19 +5899,7 @@
           "explanation": "A civilisation’s legacy means the enduring ideas, inventions, and traditions it passes down to later generations."
         }
       ],
-      "video": [
-        {
-          "id": "ks2_ancient_greece_l6_vid_1",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=5P9A7ZI32Wc",
-          "title": "The Legacy of Ancient Greece | Key Stage 2 History | BBC Teach",
-          "duration": "4 mins 36 secs",
-          "pathway": "Enquiry Evidence",
-          "teacher_guidance": "Recommended Watch Window: 00:00–04:36 | Lesson Phase: Act 3 Living Legacy Hook | Count how many Greek gifts appear in our modern world — from democracy, juries, and columns to Greek words, geometry, medicine, and the Olympic Games!",
-          "viewing_task": "[01:10] Quick Check: Name three everyday English words or subjects in school that come straight from Ancient Greek.\n[03:25] Hinge Question: Why do modern democratic parliaments, law courts, and stadiums still echo ancient Athens and Olympia?",
-          "model_answer": "Quick Check: Words and subjects like school, history, music, theatre, planet, dinosaur, and geometry all come from Ancient Greek.\nHinge Question: Athens pioneered citizen voting and large random juries, while Olympia inspired peaceful international athletic competition."
-        }
-      ],
+      "video": [],
       "banner": {
         "image": "/images/upgraded/ks2-world/greece_l6_banner_library_of_celsus_ephesus.jpg",
         "caption": "Two-storey marble facade of the ancient Library of Celsus at Ephesus — showcasing the lasting spread of Greek architecture and scholarship.",

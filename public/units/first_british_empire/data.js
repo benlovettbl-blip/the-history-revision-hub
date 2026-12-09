@@ -1499,17 +1499,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "At which Mughal port did Sir Thomas Roe first secure permission to construct permanent English factories?",
-          "q": "At which Mughal port did Sir Thomas Roe first secure permission to construct permanent English factories?",
-          "options": [
-            "Delhi",
-            "Jhansi",
-            "Meerut",
-            "Surat"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Surat",
-          "a": "Surat",
-          "explanation": "Roe obtained an imperial decree allowing the Company to establish fortified warehouses at the port of Surat, followed by Madras, Calcutta, and Bombay."
+          "tier": "schema",
+          "question": "Why did early English merchants bow politely to Emperor Jahangir in 1615 rather than conquering Indian territory?",
+          "q": "Why did early English merchants bow politely to Emperor Jahangir in 1615 rather than conquering Indian territory?",
+          "options": [
+            "The wealthy Mughal Empire ruled most of India and produced world goods",
+            "Queen Elizabeth I forbade Company ships from carrying iron cannons to Asia",
+            "Local Indian sepoys defeated English galleons when merchants landed at Calcutta",
+            "Portuguese warships forced English ambassadors to surrender coastal spice warehouses"
+          ],
+          "answer": "The wealthy Mughal Empire ruled most of India and produced world goods",
+          "a": "The wealthy Mughal Empire ruled most of India and produced world goods",
+          "explanation": "In 1615, Mughal India was a mighty manufacturing superpower, so English traders depended on imperial permission to open coastal warehouses."
         },
         {
           "stage": 2,
@@ -1569,31 +1574,41 @@ export default {
         },
         {
           "stage": 3,
-          "question": "How long did Nawab Siraj ud-Daulah’s siege of Fort William last before Calcutta fell in 1756?",
-          "q": "How long did Nawab Siraj ud-Daulah’s siege of Fort William last before Calcutta fell in 1756?",
-          "options": [
-            "Six-month siege",
-            "Two-year siege",
-            "Three-day siege",
-            "Thirty-day siege"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Three-day siege",
-          "a": "Three-day siege",
-          "explanation": "Following a swift three-day siege of Fort William, Siraj ud-Daulah’s army overwhelmed the Company garrison."
+          "tier": "schema",
+          "question": "Why did Company writers exaggerate the 1756 guardroom tragedy after Calcutta fell?",
+          "q": "Why did Company writers exaggerate the 1756 guardroom tragedy after Calcutta fell?",
+          "options": [
+            "To hide their own unauthorised cannons and stir demands for conquest",
+            "To persuade Mughal Emperor Jahangir to arrest regional princes in Delhi",
+            "To cover up massive spice losses caused by autumn monsoons at sea",
+            "To force London merchants to pay higher wages to Indian sepoy guards"
+          ],
+          "answer": "To hide their own unauthorised cannons and stir demands for conquest",
+          "a": "To hide their own unauthorised cannons and stir demands for conquest",
+          "explanation": "British traders provoked conflict by fortifying Calcutta without permission, then used distorted accounts back home to justify military retaliation."
         },
         {
           "stage": 4,
-          "question": "Which East India Company military commander arrived in 1757 to retake Calcutta and defeat Siraj ud-Daulah?",
-          "q": "Which East India Company military commander arrived in 1757 to retake Calcutta and defeat Siraj ud-Daulah?",
-          "options": [
-            "James Lancaster",
-            "Robert Clive",
-            "Sir Thomas Roe",
-            "Guy Carleton"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Robert Clive",
-          "a": "Robert Clive",
-          "explanation": "Lieutenant-Colonel Robert Clive led Company forces back into Bengal and engineered victory at Plassey in June 1757."
+          "tier": "schema",
+          "question": "How did winning Plassey in 1757 and Allahabad in 1765 transform a London trading firm?",
+          "q": "How did winning Plassey in 1757 and Allahabad in 1765 transform a London trading firm?",
+          "options": [
+            "Bribery won the battle and land tax powers made merchants military rulers",
+            "Mughal armies hired British ships to protect spice routes to China",
+            "London investors closed Asian forts to focus purely on woollen cloth",
+            "Local Bengali bankers bought Company shares and ended all European trade"
+          ],
+          "answer": "Bribery won the battle and land tax powers made merchants military rulers",
+          "a": "Bribery won the battle and land tax powers made merchants military rulers",
+          "explanation": "Securing Bengal by bribing Siraj's general and gaining tax-collecting powers transformed a private trading company into an armed territorial ruler."
         },
         {
           "stage": 4,
@@ -2519,46 +2534,22 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did 218 London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
-            "answer": "To win an exclusive monopoly and huge profits from Asian spice trade",
-            "explanation": "Queen Elizabeth I's royal monopoly charter allowed London merchants to send armed galleons to Asia, returning with pepper and cotton for profits of over 300%."
-          },
-          {
             "stage": 2,
             "question": "Which diplomat did King James I send in 1615 to negotiate with Mughal Emperor Jahangir?",
             "answer": "Sir Thomas Roe",
             "explanation": "In 1615, King James I dispatched Sir Thomas Roe to Emperor Jahangir’s royal court to secure trading privileges."
           },
           {
-            "stage": 3,
-            "question": "Which twenty-three-year-old Nawab of Bengal marched 50,000 soldiers against Calcutta in 1756?",
-            "answer": "Nawab Siraj ud-Daulah",
-            "explanation": "In 1756, young Nawab Siraj ud-Daulah marched on Calcutta to stop unauthorised British fortifications."
-          },
-          {
-            "stage": 4,
-            "question": "Which East India Company military commander arrived in 1757 to retake Calcutta and defeat Siraj ud-Daulah?",
-            "answer": "Robert Clive",
-            "explanation": "Lieutenant-Colonel Robert Clive led Company forces back into Bengal and engineered victory at Plassey in June 1757."
-          },
-          {
-            "stage": 5,
-            "question": "After further military victory at which battle did Robert Clive force the Mughal Emperor to sign the 1765 Treaty of Allahabad?",
-            "answer": "Buxar",
-            "explanation": "Following British military victory at Buxar, Clive dictated the 1765 Treaty of Allahabad to the defeated Mughal Emperor."
-          },
-          {
-            "stage": 1,
-            "question": "How many London merchants and City financiers pooled £68,000 to establish the East India Company in 1600?",
-            "answer": "218 London merchants",
-            "explanation": "A group of 218 London merchants and financiers pooled £68,000 to outfit the Company’s first fleet."
-          },
-          {
             "stage": 2,
             "question": "What were the permanent fortified coastal warehouses built by the East India Company in India called?",
             "answer": "Factories",
             "explanation": "Emperor Jahangir permitted English merchants to build fortified coastal warehouses known as factories."
+          },
+          {
+            "stage": 3,
+            "question": "Which twenty-three-year-old Nawab of Bengal marched 50,000 soldiers against Calcutta in 1756?",
+            "answer": "Nawab Siraj ud-Daulah",
+            "explanation": "In 1756, young Nawab Siraj ud-Daulah marched on Calcutta to stop unauthorised British fortifications."
           },
           {
             "stage": 3,
@@ -2574,9 +2565,36 @@ export default {
           },
           {
             "stage": 5,
-            "question": "Which defeated Mughal Emperor signed the 1765 Treaty of Allahabad granting tax powers to the East India Company?",
-            "answer": "Emperor Shah Alam II",
-            "explanation": "Mughal Emperor Shah Alam II signed the 1765 Treaty of Allahabad, transferring revenue collection to the Company."
+            "question": "After further military victory at which battle did Robert Clive force the Mughal Emperor to sign the 1765 Treaty of Allahabad?",
+            "answer": "Buxar",
+            "explanation": "Following British military victory at Buxar, Clive dictated the 1765 Treaty of Allahabad to the defeated Mughal Emperor."
+          },
+          {
+            "stage": 1,
+            "question": "Why did 218 London merchants pool £68,000 under Queen Elizabeth I's 1600 royal charter?",
+            "answer": "To win an exclusive monopoly and huge profits from Asian spice trade",
+            "explanation": "Queen Elizabeth I's royal monopoly charter allowed London merchants to send armed galleons to Asia, returning with pepper and cotton for profits of over 300%."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did early English merchants bow politely to Emperor Jahangir in 1615 rather than conquering Indian territory?",
+            "answer": "The wealthy Mughal Empire ruled most of India and produced world goods",
+            "explanation": "In 1615, Mughal India was a mighty manufacturing superpower, so English traders depended on imperial permission to open coastal warehouses."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Company writers exaggerate the 1756 guardroom tragedy after Calcutta fell?",
+            "answer": "To hide their own unauthorised cannons and stir demands for conquest",
+            "explanation": "British traders provoked conflict by fortifying Calcutta without permission, then used distorted accounts back home to justify military retaliation."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did winning Plassey in 1757 and Allahabad in 1765 transform a London trading firm?",
+            "answer": "Bribery won the battle and land tax powers made merchants military rulers",
+            "explanation": "Securing Bengal by bribing Siraj's general and gaining tax-collecting powers transformed a private trading company into an armed territorial ruler."
           }
         ]
       },
@@ -3488,17 +3506,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which two British ports grew wealthy dispatching ships laden with guns, brass pans, and textiles to West Africa?",
-          "q": "Which two British ports grew wealthy dispatching ships laden with guns, brass pans, and textiles to West Africa?",
-          "options": [
-            "Hull and Newcastle",
-            "Dover and Folkestone",
-            "Aberdeen and Dundee",
-            "Liverpool and Bristol"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Liverpool and Bristol",
-          "a": "Liverpool and Bristol",
-          "explanation": "Merchant ships sailed from Liverpool and Bristol carrying manufactured goods to exchange on the West African coast."
+          "tier": "schema",
+          "question": "How did British ports and royal institutions together expand the transatlantic slave trade by 1713?",
+          "q": "How did British ports and royal institutions together expand the transatlantic slave trade by 1713?",
+          "options": [
+            "Merchant ships traded factory goods for captives while royal monopolies protected port fortunes",
+            "West African kings sailed to Bristol to buy cotton mills and ships",
+            "Parliament banned plantation sugar so British captains switched to fishing voyages",
+            "Spanish sailors handed all Caribbean colonies to London merchants without fighting"
+          ],
+          "answer": "Merchant ships traded factory goods for captives while royal monopolies protected port fortunes",
+          "a": "Merchant ships traded factory goods for captives while royal monopolies protected port fortunes",
+          "explanation": "Private triangular-trade voyages enriched ports with slave-grown crops while Crown charters and the 1713 Asiento expanded British ships' captive cargoes."
         },
         {
           "stage": 1,
@@ -3544,17 +3567,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which royal brother of King Charles II headed the Royal African Company founded in 1672?",
-          "q": "Which royal brother of King Charles II headed the Royal African Company founded in 1672?",
-          "options": [
-            "Prince Rupert of Rhine",
-            "Sir Thomas Roe, envoy",
-            "Governor Lord Dunmore",
-            "James, Duke of York"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "James, Duke of York",
-          "a": "James, Duke of York",
-          "explanation": "The Royal African Company was headed by the king’s brother, James, Duke of York."
+          "tier": "schema",
+          "question": "Why did deadly Middle Passage crossings kill so many captives below deck?",
+          "q": "Why did deadly Middle Passage crossings kill so many captives below deck?",
+          "options": [
+            "Cramped shelves, stifling heat, filth, and shipboard sickness killed captives at sea",
+            "Captains sailed ships around South America to avoid coastal forts",
+            "West African merchants refused to supply drinking water for ocean voyages",
+            "Winter icebergs blocked Caribbean ports for eight months every year"
+          ],
+          "answer": "Cramped shelves, stifling heat, filth, and shipboard sickness killed captives at sea",
+          "a": "Cramped shelves, stifling heat, filth, and shipboard sickness killed captives at sea",
+          "explanation": "Packing chained captives onto narrow wooden shelves without sanitation bred deadly outbreaks during the eight-week Atlantic crossing."
         },
         {
           "stage": 2,
@@ -3712,17 +3740,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which survivor and campaigner exposed the March 1783 Zong insurance appeal in Westminster?",
-          "q": "Which survivor and campaigner exposed the March 1783 Zong insurance appeal in Westminster?",
-          "options": [
-            "Olaudah Equiano and Granville Sharp",
-            "General Robert Clive and Mir Jafar",
-            "Governor Edward Trelawny and George III",
-            "Lawyer John Lee and Captain Collingwood"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Olaudah Equiano and Granville Sharp",
-          "a": "Olaudah Equiano and Granville Sharp",
-          "explanation": "Horrified survivor Olaudah Equiano alerted campaigner Granville Sharp when the Gregson slave-trading firm sued insurers in March 1783."
+          "tier": "schema",
+          "question": "What sharp contradiction existed in English law between the 1772 Somerset ruling and the 1783 trial?",
+          "q": "What sharp contradiction existed in English law between the 1772 Somerset ruling and the 1783 trial?",
+          "options": [
+            "Masters could not drag runaways from England, yet drowned captives remained insured property",
+            "London courts jailed planters in England while rewarding captains who freed captives",
+            "British judges abolished plantation slavery in Jamaica while keeping shackles legal in Bristol",
+            "Crown lawyers fined ship insurers heavily while hanging crewmen for murder"
+          ],
+          "answer": "Masters could not drag runaways from England, yet drowned captives remained insured property",
+          "a": "Masters could not drag runaways from England, yet drowned captives remained insured property",
+          "explanation": "While Mansfield ruled captives could not be forced back onto ships from England, the Zong appeal showed maritime law still treated Africans as insured cargo."
         },
         {
           "stage": 5,
@@ -4543,9 +4576,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which two British ports grew wealthy dispatching ships laden with guns, brass pans, and textiles to West Africa?",
-            "answer": "Liverpool and Bristol",
-            "explanation": "Merchant ships sailed from Liverpool and Bristol carrying manufactured goods to exchange on the West African coast."
+            "question": "What manufactured goods did British merchants trade with coastal African elites in exchange for human captives?",
+            "answer": "Guns, brass pans, iron bars, and textiles",
+            "explanation": "British slaving vessels traded manufactured guns, brass pans, iron bars, and textiles for kidnapped African captives."
           },
           {
             "stage": 2,
@@ -4566,22 +4599,16 @@ export default {
             "explanation": "University of Glasgow historians catalogued over eight hundred runaway advertisements across British newspapers between 1700 and 1780."
           },
           {
+            "stage": 4,
+            "question": "Into which British port cities and townhouses did returning planters and sea captains bring enslaved Africans?",
+            "answer": "London, Bristol, Liverpool, and Portsmouth",
+            "explanation": "Returning planters, captains, and merchants held enslaved Africans inside dockyards and townhouses in London, Bristol, Liverpool, and Portsmouth."
+          },
+          {
             "stage": 5,
             "question": "Which London legal campaigner hired shorthand clerks to record and expose the May 1783 Zong insurance appeal?",
             "answer": "Granville Sharp",
             "explanation": "Alerted by Olaudah Equiano, Granville Sharp hired shorthand clerks to publish transcripts of the 1783 Zong appeal."
-          },
-          {
-            "stage": 1,
-            "question": "What manufactured goods did British merchants trade with coastal African elites in exchange for human captives?",
-            "answer": "Guns, brass pans, iron bars, and textiles",
-            "explanation": "British slaving vessels traded manufactured guns, brass pans, iron bars, and textiles for kidnapped African captives."
-          },
-          {
-            "stage": 2,
-            "question": "Which royal brother of King Charles II headed the Royal African Company founded in 1672?",
-            "answer": "James, Duke of York",
-            "explanation": "The Royal African Company was headed by the king’s brother, James, Duke of York."
           },
           {
             "stage": 3,
@@ -4590,16 +4617,25 @@ export default {
             "explanation": "Captives were locked in iron shackles and collars on cramped wooden shelves with less room than a coffin."
           },
           {
-            "stage": 4,
-            "question": "Into which British port cities and townhouses did returning planters and sea captains bring enslaved Africans?",
-            "answer": "London, Bristol, Liverpool, and Portsmouth",
-            "explanation": "Returning planters, captains, and merchants held enslaved Africans inside dockyards and townhouses in London, Bristol, Liverpool, and Portsmouth."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did British ports and royal institutions together expand the transatlantic slave trade by 1713?",
+            "answer": "Merchant ships traded factory goods for captives while royal monopolies protected port fortunes",
+            "explanation": "Private triangular-trade voyages enriched ports with slave-grown crops while Crown charters and the 1713 Asiento expanded British ships' captive cargoes."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did deadly Middle Passage crossings kill so many captives below deck?",
+            "answer": "Cramped shelves, stifling heat, filth, and shipboard sickness killed captives at sea",
+            "explanation": "Packing chained captives onto narrow wooden shelves without sanitation bred deadly outbreaks during the eight-week Atlantic crossing."
           },
           {
             "stage": 5,
-            "question": "Who was the captain of the slave ship Zong who ordered chained captives thrown overboard in November 1781?",
-            "answer": "Captain Luke Collingwood",
-            "explanation": "In November 1781, Captain Luke Collingwood ordered 133 chained captives thrown overboard off the Zong to claim insurance."
+            "tier": "schema",
+            "question": "What sharp contradiction existed in English law between the 1772 Somerset ruling and the 1783 trial?",
+            "answer": "Masters could not drag runaways from England, yet drowned captives remained insured property",
+            "explanation": "While Mansfield ruled captives could not be forced back onto ships from England, the Zong appeal showed maritime law still treated Africans as insured cargo."
           }
         ]
       },
@@ -5410,17 +5446,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What name was given to the self-liberated African communities who escaped into Jamaica’s mountainous interior?",
-          "q": "What name was given to the self-liberated African communities who escaped into Jamaica’s mountainous interior?",
-          "options": [
-            "The Sepoys",
-            "The Maroons",
-            "The Loyalists",
-            "The Chartists"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "The Maroons",
-          "a": "The Maroons",
-          "explanation": "Enslaved Africans who broke free during the 1655 invasion formed autonomous mountain communities known as the Maroons."
+          "tier": "schema",
+          "question": "How did self-liberated communities in Jamaica’s interior survive and defeat British regiments for decades?",
+          "q": "How did self-liberated communities in Jamaica’s interior survive and defeat British regiments for decades?",
+          "options": [
+            "They built hidden forest towns and struck redcoats using fast mountain ambushes",
+            "They bought coastal forts from departing Spanish merchants using plantation sugar",
+            "They hired Dutch warships to blockade Jamaican ports every winter season",
+            "They signed early tax treaties giving British governors half their mountain crops"
+          ],
+          "answer": "They built hidden forest towns and struck redcoats using fast mountain ambushes",
+          "a": "They built hidden forest towns and struck redcoats using fast mountain ambushes",
+          "explanation": "Escaping into steep mountain valleys, Maroon towns grew their own food and routed clumsy British columns with surprise forest ambushes."
         },
         {
           "stage": 1,
@@ -5494,17 +5535,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "In which scorching plantation buildings did enslaved workers labour beside copper cauldrons of boiling sugar?",
-          "q": "In which scorching plantation buildings did enslaved workers labour beside copper cauldrons of boiling sugar?",
-          "options": [
-            "Barracoons",
-            "Custom houses",
-            "Blockhouses",
-            "Boiling houses"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Boiling houses",
-          "a": "Boiling houses",
-          "explanation": "Workers endured perilous shifts in steaming boiling houses tending copper cauldrons of boiling cane juice."
+          "tier": "schema",
+          "question": "How did enslaved workers resist brutal plantation schedules even without firearms?",
+          "q": "How did enslaved workers resist brutal plantation schedules even without firearms?",
+          "options": [
+            "Slow work, broken tools, and preserved West African traditions defied planter control",
+            "Field workers sailed back to Africa aboard empty merchant ships each winter",
+            "Overseers agreed to abolish eighteen-hour harvest shifts after calm negotiations",
+            "British judges fined absentee landlords whenever cane rollers injured workers"
+          ],
+          "answer": "Slow work, broken tools, and preserved West African traditions defied planter control",
+          "a": "Slow work, broken tools, and preserved West African traditions defied planter control",
+          "explanation": "Everyday covert sabotage damaged plantation output while stories, songs, and traditional medicine sustained dignity and resistance inside enslaved cabins."
         },
         {
           "stage": 3,
@@ -5620,17 +5666,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "In what year did the British colonial government sign the landmark peace treaty recognising Maroon freedom?",
-          "q": "In what year did the British colonial government sign the landmark peace treaty recognising Maroon freedom?",
-          "options": [
-            "1655",
-            "1763",
-            "1739",
-            "1807"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1739",
-          "a": "1739",
-          "explanation": "The 1739 peace treaty formally acknowledged Maroon freedom and autonomous self-government in Jamaica."
+          "tier": "schema",
+          "question": "Why did Britain sign a peace treaty granting Maroon freedom in 1739 despite holding greater firepower?",
+          "q": "Why did Britain sign a peace treaty granting Maroon freedom in 1739 despite holding greater firepower?",
+          "options": [
+            "Failed jungle marches and deadly tropical fevers wore down the British army",
+            "King George II ordered Jamaican planters to hand all sugar fields to Spain",
+            "Queen Nanny sailed to London and won a vote in Westminster Parliament",
+            "British redcoats ran out of gunpowder after hurricane floods hit Kingston"
+          ],
+          "answer": "Failed jungle marches and deadly tropical fevers wore down the British army",
+          "a": "Failed jungle marches and deadly tropical fevers wore down the British army",
+          "explanation": "Years of costly mountain defeats and tropical disease forced colonial authorities to recognise Maroon independence and sovereign land in exchange for peace."
         },
         {
           "stage": 5,
@@ -6462,16 +6513,22 @@ export default {
             "explanation": "In 1655, Oliver Cromwell dispatched an English fleet on his Western Design campaign, capturing Jamaica from Spain."
           },
           {
+            "stage": 1,
+            "question": "From which European empire did English forces seize the Caribbean island of Jamaica in 1655?",
+            "answer": "Spanish Empire",
+            "explanation": "Cromwell’s 1655 Western Design expedition captured Jamaica from the Spanish Empire."
+          },
+          {
             "stage": 2,
             "question": "What plantation crop drove the brutal gang-labour economy on colonial Jamaican estates?",
             "answer": "Sugar",
             "explanation": "Jamaican sugar estates operated with relentless industrial discipline to maximise profitable sugar harvests."
           },
           {
-            "stage": 3,
-            "question": "In which scorching plantation buildings did enslaved workers labour beside copper cauldrons of boiling sugar?",
-            "answer": "Boiling houses",
-            "explanation": "Workers endured perilous shifts in steaming boiling houses tending copper cauldrons of boiling cane juice."
+            "stage": 2,
+            "question": "What labour system organised enslaved workers into regimented field groups under overseer whips?",
+            "answer": "Field gangs",
+            "explanation": "Enslaved labourers worked in disciplined field gangs under the constant threat of overseers’ cowhide whips."
           },
           {
             "stage": 4,
@@ -6486,34 +6543,31 @@ export default {
             "explanation": "Exhausted by jungle warfare, Governor Edward Trelawny sued for peace with the Maroons in 1739."
           },
           {
-            "stage": 1,
-            "question": "From which European empire did English forces seize the Caribbean island of Jamaica in 1655?",
-            "answer": "Spanish Empire",
-            "explanation": "Cromwell’s 1655 Western Design expedition captured Jamaica from the Spanish Empire."
-          },
-          {
-            "stage": 2,
-            "question": "What labour system organised enslaved workers into regimented field groups under overseer whips?",
-            "answer": "Field gangs",
-            "explanation": "Enslaved labourers worked in disciplined field gangs under the constant threat of overseers’ cowhide whips."
-          },
-          {
             "stage": 3,
             "question": "How did enslaved field hands use everyday covert sabotage to disrupt sugar estate production?",
             "answer": "Breaking tool handles, working slowly, and feigning sudden sickness",
             "explanation": "Enslaved people resisted daily oppression by breaking tools, damaging copper cauldrons, slowing work, and feigning illness."
           },
           {
-            "stage": 4,
-            "question": "How did Queen Nanny’s fighters disguise themselves in the rainforest to ambush British soldiers?",
-            "answer": "Living branch camouflage",
-            "explanation": "Nanny trained Maroon warriors in living branch camouflage so they blended invisibly into mountain foliage."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did self-liberated communities in Jamaica’s interior survive and defeat British regiments for decades?",
+            "answer": "They built hidden forest towns and struck redcoats using fast mountain ambushes",
+            "explanation": "Escaping into steep mountain valleys, Maroon towns grew their own food and routed clumsy British columns with surprise forest ambushes."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did enslaved workers resist brutal plantation schedules even without firearms?",
+            "answer": "Slow work, broken tools, and preserved West African traditions defied planter control",
+            "explanation": "Everyday covert sabotage damaged plantation output while stories, songs, and traditional medicine sustained dignity and resistance inside enslaved cabins."
           },
           {
             "stage": 5,
-            "question": "In what year did the British colonial government sign the landmark peace treaty recognising Maroon freedom?",
-            "answer": "1739",
-            "explanation": "The 1739 peace treaty formally acknowledged Maroon freedom and autonomous self-government in Jamaica."
+            "tier": "schema",
+            "question": "Why did Britain sign a peace treaty granting Maroon freedom in 1739 despite holding greater firepower?",
+            "answer": "Failed jungle marches and deadly tropical fevers wore down the British army",
+            "explanation": "Years of costly mountain defeats and tropical disease forced colonial authorities to recognise Maroon independence and sovereign land in exchange for peace."
           }
         ]
       },
@@ -7427,17 +7481,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which mountain range formed the western boundary beyond which the 1763 Proclamation forbade colonial settlement?",
-          "q": "Which mountain range formed the western boundary beyond which the 1763 Proclamation forbade colonial settlement?",
-          "options": [
-            "Appalachian Mountains",
-            "Blue Mountains",
-            "Rocky Mountains",
-            "Pyrenees Mountains"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Appalachian Mountains",
-          "a": "Appalachian Mountains",
-          "explanation": "Colonists resented being barred from claiming fertile land west of the Appalachian Mountains after fighting in the Seven Years’ War."
+          "tier": "schema",
+          "question": "Why did British policies after 1763 quickly turn victorious American colonists against Westminster?",
+          "q": "Why did British policies after 1763 quickly turn victorious American colonists against Westminster?",
+          "options": [
+            "Western settlement bans, soldier housing, and new taxes angered settlers without MPs",
+            "Britain ordered American merchants to close Boston harbour and stop fishing",
+            "French armies returned to Canada and demanded taxes from colonial towns",
+            "King George III banned all colonial newspapers before 1763 ended"
+          ],
+          "answer": "Western settlement bans, soldier housing, and new taxes angered settlers without MPs",
+          "a": "Western settlement bans, soldier housing, and new taxes angered settlers without MPs",
+          "explanation": "Blocking westward land expansion, forcing towns to billet troops, and taxing colonists with no Westminster MPs turned postwar victory into deep resentment."
         },
         {
           "stage": 1,
@@ -7455,17 +7514,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which 1765 parliamentary law taxed colonial legal documents, newspapers, pamphlets, and playing cards?",
-          "q": "Which 1765 parliamentary law taxed colonial legal documents, newspapers, pamphlets, and playing cards?",
-          "options": [
-            "Tea Act",
-            "Quartering Act",
-            "Stamp Act",
-            "Abolition Act"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Stamp Act",
-          "a": "Stamp Act",
-          "explanation": "Passed in 1765 to raise colonial revenue, the Stamp Act placed direct taxes on printed paper goods and legal documents."
+          "tier": "schema",
+          "question": "How did colonial protesters force Parliament to repeal its first major paper tax in 1766?",
+          "q": "How did colonial protesters force Parliament to repeal its first major paper tax in 1766?",
+          "options": [
+            "Attacking collectors and refusing British imports hurt factory owners back in Britain",
+            "Colonial regiments marched to London and surrounded Parliament until MPs surrendered",
+            "Boston merchants bribed East India Company directors to cancel paper stamps",
+            "French warships escorted Dutch cargo fleets past British naval blockades"
+          ],
+          "answer": "Attacking collectors and refusing British imports hurt factory owners back in Britain",
+          "a": "Attacking collectors and refusing British imports hurt factory owners back in Britain",
+          "explanation": "Coordinated import boycotts combined with intimidation of tax collectors cost British manufacturers sales, pressuring MPs to repeal the Stamp Act."
         },
         {
           "stage": 2,
@@ -7567,17 +7631,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which May 1773 parliamentary law granted the East India Company a monopoly to sell tea directly to American ports?",
-          "q": "Which May 1773 parliamentary law granted the East India Company a monopoly to sell tea directly to American ports?",
-          "options": [
-            "Stamp Act",
-            "Calico Act",
-            "Tea Act",
-            "Coercive Act"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Tea Act",
-          "a": "Tea Act",
-          "explanation": "In May 1773, Parliament enacted the Tea Act to rescue the financially troubled East India Company."
+          "tier": "schema",
+          "question": "Why did Parliament’s harsh 1774 response to Boston’s tea protest backfire politically?",
+          "q": "Why did Parliament’s harsh 1774 response to Boston’s tea protest backfire politically?",
+          "options": [
+            "Closing Boston’s port and ending local government united other colonies in support",
+            "Dutch tea smugglers paid the £10,000 debt so Massachusetts kept self-rule",
+            "Terrified Boston merchants quickly repaid London and arrested Sons of Liberty leaders",
+            "Virginia planters sent redcoats north to help reopen Boston’s customs house"
+          ],
+          "answer": "Closing Boston’s port and ending local government united other colonies in support",
+          "a": "Closing Boston’s port and ending local government united other colonies in support",
+          "explanation": "Instead of isolating Massachusetts, shutting down Boston's port and elected assembly convinced the remaining colonies their own liberties were next."
         },
         {
           "stage": 4,
@@ -8504,30 +8573,6 @@ export default {
             "explanation": "Winning the global Seven Years’ War left Great Britain burdened with an enormous £133 million national debt in 1763."
           },
           {
-            "stage": 2,
-            "question": "Which 1765 parliamentary law taxed colonial legal documents, newspapers, pamphlets, and playing cards?",
-            "answer": "Stamp Act",
-            "explanation": "Passed in 1765 to raise colonial revenue, the Stamp Act placed direct taxes on printed paper goods and legal documents."
-          },
-          {
-            "stage": 3,
-            "question": "What immediately triggered panicked British soldiers to open fire on colonists during the 1770 Boston Massacre?",
-            "answer": "Crowds pelted a British sentry with snowballs, ice, and sharp oyster shells",
-            "explanation": "In the confusion of being surrounded and pelted with ice and oyster shells on King Street, panicked redcoats fired their muskets, killing five colonists."
-          },
-          {
-            "stage": 4,
-            "question": "Which May 1773 parliamentary law granted the East India Company a monopoly to sell tea directly to American ports?",
-            "answer": "Tea Act",
-            "explanation": "In May 1773, Parliament enacted the Tea Act to rescue the financially troubled East India Company."
-          },
-          {
-            "stage": 5,
-            "question": "How did Sons of Liberty protesters disguise themselves when boarding tea ships in Boston Harbour on 16 December 1773?",
-            "answer": "Disguised as Mohawks with war paint and blankets",
-            "explanation": "On the night of 16 December 1773, Sons of Liberty members disguised themselves as Mohawks to board three British tea ships."
-          },
-          {
             "stage": 1,
             "question": "Which 1763 royal decree issued by King George III forbade white colonists from settling west of the Appalachian Mountains?",
             "answer": "Proclamation Line of 1763",
@@ -8538,6 +8583,12 @@ export default {
             "question": "What constitutional grievance did colonists proclaim in opposition to the 1765 Stamp Act?",
             "answer": "Taxation without representation",
             "explanation": "Colonists declared that taxation without elected representation in Westminster violated their rights as freeborn Englishmen."
+          },
+          {
+            "stage": 3,
+            "question": "What immediately triggered panicked British soldiers to open fire on colonists during the 1770 Boston Massacre?",
+            "answer": "Crowds pelted a British sentry with snowballs, ice, and sharp oyster shells",
+            "explanation": "In the confusion of being surrounded and pelted with ice and oyster shells on King Street, panicked redcoats fired their muskets, killing five colonists."
           },
           {
             "stage": 3,
@@ -8553,9 +8604,30 @@ export default {
           },
           {
             "stage": 5,
-            "question": "How many chests of East India Company tea were smashed open and emptied into Boston Harbour on 16 December 1773?",
-            "answer": "342 chests",
-            "explanation": "In three disciplined hours, protesters smashed open 342 chests of tea and dumped them into Boston Harbour."
+            "question": "How did Sons of Liberty protesters disguise themselves when boarding tea ships in Boston Harbour on 16 December 1773?",
+            "answer": "Disguised as Mohawks with war paint and blankets",
+            "explanation": "On the night of 16 December 1773, Sons of Liberty members disguised themselves as Mohawks to board three British tea ships."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did British policies after 1763 quickly turn victorious American colonists against Westminster?",
+            "answer": "Western settlement bans, soldier housing, and new taxes angered settlers without MPs",
+            "explanation": "Blocking westward land expansion, forcing towns to billet troops, and taxing colonists with no Westminster MPs turned postwar victory into deep resentment."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did colonial protesters force Parliament to repeal its first major paper tax in 1766?",
+            "answer": "Attacking collectors and refusing British imports hurt factory owners back in Britain",
+            "explanation": "Coordinated import boycotts combined with intimidation of tax collectors cost British manufacturers sales, pressuring MPs to repeal the Stamp Act."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Parliament’s harsh 1774 response to Boston’s tea protest backfire politically?",
+            "answer": "Closing Boston’s port and ending local government united other colonies in support",
+            "explanation": "Instead of isolating Massachusetts, shutting down Boston's port and elected assembly convinced the remaining colonies their own liberties were next."
           }
         ]
       },
@@ -9385,17 +9457,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What famous principle of human equality did Thomas Jefferson write in the 1776 Declaration of Independence?",
-          "q": "What famous principle of human equality did Thomas Jefferson write in the 1776 Declaration of Independence?",
-          "options": [
-            "Deeds, not words",
-            "No taxation without representation",
-            "From the cradle to the grave",
-            "All men created equal"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "All men created equal",
-          "a": "All men created equal",
-          "explanation": "Jefferson wrote that all men are created equal with natural rights to life and liberty."
+          "tier": "schema",
+          "question": "Why did Britain’s 1775 freedom offer expose a contradiction among patriot leaders?",
+          "q": "Why did Britain’s 1775 freedom offer expose a contradiction among patriot leaders?",
+          "options": [
+            "Most Declaration signers owned enslaved people while demanding liberty from royal rule",
+            "British governors freed every enslaved worker in New England before fighting began",
+            "Continental Congress voted to abolish chattel slavery across all thirteen colonies",
+            "London writers agreed to serve in rebel militias to defend planter rights"
+          ],
+          "answer": "Most Declaration signers owned enslaved people while demanding liberty from royal rule",
+          "a": "Most Declaration signers owned enslaved people while demanding liberty from royal rule",
+          "explanation": "Many rebel leaders fiercely defended their own liberty against George III while holding hundreds of thousands of Black people in chattel slavery."
         },
         {
           "stage": 2,
@@ -9413,17 +9490,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "At which October 1777 battle did American continental forces defeat British General Burgoyne in a decisive turning point?",
-          "q": "At which October 1777 battle did American continental forces defeat British General Burgoyne in a decisive turning point?",
-          "options": [
-            "Yorktown",
-            "Saratoga",
-            "Plassey",
-            "Buxar"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Saratoga",
-          "a": "Saratoga",
-          "explanation": "The American triumph over General Burgoyne at Saratoga in October 1777 transformed the course of the war."
+          "tier": "schema",
+          "question": "How did rebel victory in New York in October 1777 transform the wider war by 1781?",
+          "q": "How did rebel victory in New York in October 1777 transform the wider war by 1781?",
+          "options": [
+            "France entered the war as an ally and blocked British sea escape",
+            "It persuaded Virginia planters to surrender eight thousand muskets to British redcoats",
+            "It forced Thomas Paine to retreat into Nova Scotia with loyalist settlers",
+            "It opened Chesapeake Bay so British warships could resupply inland camps"
+          ],
+          "answer": "France entered the war as an ally and blocked British sea escape",
+          "a": "France entered the war as an ally and blocked British sea escape",
+          "explanation": "Proving Americans could defeat a British army won French military and naval support, which later trapped Cornwallis by sea at Yorktown."
         },
         {
           "stage": 3,
@@ -9525,17 +9607,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "In which European capital was the September 1783 peace treaty signed recognising the United States as a sovereign republic?",
-          "q": "In which European capital was the September 1783 peace treaty signed recognising the United States as a sovereign republic?",
-          "options": [
-            "Berlin",
-            "Paris",
-            "Madrid",
-            "Vienna"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Paris",
-          "a": "Paris",
-          "explanation": "Signed in Paris in September 1783, the peace treaty formally recognised the independence of the United States."
+          "tier": "schema",
+          "question": "Why did three thousand Black Loyalists leave New York aboard British ships in 1783?",
+          "q": "Why did three thousand Black Loyalists leave New York aboard British ships in 1783?",
+          "options": [
+            "British commanders kept wartime freedom promises despite American demands to return escapees",
+            "Continental Congress paid every free carpenter to build warships in Sierra Leone",
+            "New York courts ordered all loyalist artisans to sail north to Philadelphia",
+            "Admiral de Grasse offered French citizenship to everyone recorded in harbour ledgers"
+          ],
+          "answer": "British commanders kept wartime freedom promises despite American demands to return escapees",
+          "a": "British commanders kept wartime freedom promises despite American demands to return escapees",
+          "explanation": "Refusing Washington's demand to hand back self-liberated people, British officials documented 3,000 Black Loyalists with freedom certificates bound for Canada."
         },
         {
           "stage": 5,
@@ -10336,34 +10423,16 @@ export default {
             "explanation": "In April 1775, colonial militia and British redcoats clashed at Lexington Green, opening the War of Independence."
           },
           {
-            "stage": 2,
-            "question": "In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?",
-            "answer": "Philadelphia",
-            "explanation": "Delegates of the Continental Congress gathered in Philadelphia in July 1776 to adopt the Declaration of Independence."
-          },
-          {
-            "stage": 3,
-            "question": "At which October 1777 battle did American continental forces defeat British General Burgoyne in a decisive turning point?",
-            "answer": "Saratoga",
-            "explanation": "The American triumph over General Burgoyne at Saratoga in October 1777 transformed the course of the war."
-          },
-          {
-            "stage": 4,
-            "question": "Which British commander was trapped on the peninsula at Yorktown, Virginia, in autumn 1781?",
-            "answer": "Lord Cornwallis",
-            "explanation": "In autumn 1781, Lord Cornwallis marched his British army into a peninsula trap at Yorktown, Virginia."
-          },
-          {
-            "stage": 5,
-            "question": "In which European capital was the September 1783 peace treaty signed recognising the United States as a sovereign republic?",
-            "answer": "Paris",
-            "explanation": "Signed in Paris in September 1783, the peace treaty formally recognised the independence of the United States."
-          },
-          {
             "stage": 1,
             "question": "To which town were British redcoats marching in April 1775 to seize colonial munitions stores?",
             "answer": "Concord",
             "explanation": "British troops marched out in April 1775 to seize colonial military supplies stockpiled at Concord."
+          },
+          {
+            "stage": 2,
+            "question": "In which city did the Continental Congress meet in July 1776 to adopt the Declaration of Independence?",
+            "answer": "Philadelphia",
+            "explanation": "Delegates of the Continental Congress gathered in Philadelphia in July 1776 to adopt the Declaration of Independence."
           },
           {
             "stage": 2,
@@ -10379,15 +10448,36 @@ export default {
           },
           {
             "stage": 4,
+            "question": "Which British commander was trapped on the peninsula at Yorktown, Virginia, in autumn 1781?",
+            "answer": "Lord Cornwallis",
+            "explanation": "In autumn 1781, Lord Cornwallis marched his British army into a peninsula trap at Yorktown, Virginia."
+          },
+          {
+            "stage": 4,
             "question": "Which American commander besieged Cornwallis’s British garrison by land at Yorktown in 1781?",
             "answer": "George Washington",
             "explanation": "George Washington’s forces besieged Cornwallis by land while the French fleet sealed off escape by sea."
           },
           {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Britain’s 1775 freedom offer expose a contradiction among patriot leaders?",
+            "answer": "Most Declaration signers owned enslaved people while demanding liberty from royal rule",
+            "explanation": "Many rebel leaders fiercely defended their own liberty against George III while holding hundreds of thousands of Black people in chattel slavery."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did rebel victory in New York in October 1777 transform the wider war by 1781?",
+            "answer": "France entered the war as an ally and blocked British sea escape",
+            "explanation": "Proving Americans could defeat a British army won French military and naval support, which later trapped Cornwallis by sea at Yorktown."
+          },
+          {
             "stage": 5,
-            "question": "Which British commander in New York protected three thousand Black Loyalists and issued freedom certificates in 1783?",
-            "answer": "Sir Guy Carleton",
-            "explanation": "In New York, Sir Guy Carleton refused to re-enslave three thousand Black Loyalists who had served the Crown."
+            "tier": "schema",
+            "question": "Why did three thousand Black Loyalists leave New York aboard British ships in 1783?",
+            "answer": "British commanders kept wartime freedom promises despite American demands to return escapees",
+            "explanation": "Refusing Washington's demand to hand back self-liberated people, British officials documented 3,000 Black Loyalists with freedom certificates bound for Canada."
           }
         ]
       },
@@ -11133,18 +11223,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "How many anti-slavery petitions flooded into Parliament during the peak 1792 petitioning wave?",
-          "q": "How many anti-slavery petitions flooded into Parliament during the peak 1792 petitioning wave?",
-          "options": [
-            "519 petitions",
-            "12 petitions",
-            "84 petitions",
-            "1,807 petitions"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "519 petitions",
-          "correctIndex": 0,
-          "explanation": "In 1792 alone, 519 petitions signed by hundreds of thousands of citizens reached Westminster—more than on any prior issue.",
-          "a": "519 petitions"
+          "tier": "schema",
+          "question": "How did British abolitionists build huge public pressure despite women and most men lacking the vote?",
+          "q": "How did British abolitionists build huge public pressure despite women and most men lacking the vote?",
+          "options": [
+            "Mass sugar boycotts, dockside proof, and eyewitness books convinced thousands of families",
+            "Parliament passed a law allowing anti-slavery societies to elect London MPs",
+            "Dockworkers seized Bristol slave ships and sailed them directly to Paris",
+            "Quaker bankers bought every Jamaican sugar plantation to shut down harvests"
+          ],
+          "answer": "Mass sugar boycotts, dockside proof, and eyewitness books convinced thousands of families",
+          "a": "Mass sugar boycotts, dockside proof, and eyewitness books convinced thousands of families",
+          "explanation": "Combining Clarkson's dockside evidence, Equiano's bestselling memoir, Wedgwood medallions, and women-led sugar boycotts created unstoppable public momentum."
         },
         {
           "stage": 2,
@@ -11163,18 +11257,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which wealthy French Caribbean colony produced 40% of Europe’s sugar before erupting in revolution in August 1791?",
-          "q": "Which wealthy French Caribbean colony produced 40% of Europe’s sugar before erupting in revolution in August 1791?",
-          "options": [
-            "Saint-Domingue",
-            "Jamaica",
-            "Barbados",
-            "Demerara"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Saint-Domingue",
-          "correctIndex": 0,
-          "explanation": "French Saint-Domingue on western Hispaniola produced 40% of Europe’s sugar and 60% of its coffee using 500,000 enslaved people.",
-          "a": "Saint-Domingue"
+          "tier": "schema",
+          "question": "How did enslaved revolutionaries defeat both European empires to establish Haiti in 1804?",
+          "q": "How did enslaved revolutionaries defeat both European empires to establish Haiti in 1804?",
+          "options": [
+            "Disciplined regiments, mountain ambushes, and yellow fever defeated invading British and French armies",
+            "Spanish generals paid sugar planters gold to hand over northern plantation towns",
+            "British redcoats trained rebel soldiers to overthrow Napoleon Bonaparte’s island forts",
+            "French officials voluntarily freed all workers after reading British abolitionist pamphlets"
+          ],
+          "answer": "Disciplined regiments, mountain ambushes, and yellow fever defeated invading British and French armies",
+          "a": "Disciplined regiments, mountain ambushes, and yellow fever defeated invading British and French armies",
+          "explanation": "Combining military discipline and ambush tactics with the deadly toll of yellow fever on European troops, Haitian forces defeated both Britain and France."
         },
         {
           "stage": 3,
@@ -11238,18 +11336,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which French ruler sent an expeditionary fleet in 1802 to re-impose slavery and imprisoned Toussaint Louverture in the Alps?",
-          "q": "Which French ruler sent an expeditionary fleet in 1802 to re-impose slavery and imprisoned Toussaint Louverture in the Alps?",
-          "options": [
-            "Napoleon Bonaparte",
-            "King Louis XIV",
-            "Emperor Shah Alam II",
-            "Marquis de Lafayette"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Napoleon Bonaparte",
-          "correctIndex": 0,
-          "explanation": "Napoleon Bonaparte sent General Leclerc’s fleet in 1802; Louverture was seized under truce and died in Fort de Joux in 1803.",
-          "a": "Napoleon Bonaparte"
+          "tier": "schema",
+          "question": "Why did William Pitt’s 1793 Caribbean invasion end in British military retreat by 1798?",
+          "q": "Why did William Pitt’s 1793 Caribbean invasion end in British military retreat by 1798?",
+          "options": [
+            "Freed regiments and yellow fever killed huge numbers over five grim years",
+            "Naval storms sank the entire British transport fleet before reaching the Caribbean",
+            "Thomas Clarkson persuaded Parliament to pull redcoats out to guard Liverpool docks",
+            "Napoleon Bonaparte surrendered his sugar ports in exchange for British peace"
+          ],
+          "answer": "Freed regiments and yellow fever killed huge numbers over five grim years",
+          "a": "Freed regiments and yellow fever killed huge numbers over five grim years",
+          "explanation": "Instead of a quick sugar conquest, British forces suffered devastating casualties from Haitian resistance and yellow fever, forcing evacuation in 1798."
         },
         {
           "stage": 4,
@@ -11770,34 +11872,16 @@ export default {
             "explanation": "Twelve campaigners including Granville Sharp and Thomas Clarkson founded the Society in London on 22 May 1787."
           },
           {
-            "stage": 2,
-            "question": "What was the name of the London political group of freed Black campaigners led by Olaudah Equiano and Ottobah Cugoano?",
-            "answer": "The Sons of Africa",
-            "explanation": "Equiano and Cugoano led the Sons of Africa, writing letters to newspapers and MPs and speaking across Britain."
-          },
-          {
-            "stage": 3,
-            "question": "Which wealthy French Caribbean colony produced 40% of Europe’s sugar before erupting in revolution in August 1791?",
-            "answer": "Saint-Domingue",
-            "explanation": "French Saint-Domingue on western Hispaniola produced 40% of Europe’s sugar and 60% of its coffee using 500,000 enslaved people."
-          },
-          {
-            "stage": 4,
-            "question": "Why did British Prime Minister William Pitt send tens of thousands of troops to invade Saint-Domingue in 1793?",
-            "answer": "To seize France’s rich sugar ports and crush the slave rebellion",
-            "explanation": "Pitt hoped to capture Saint-Domingue’s lucrative sugar trade and stop revolutionary ideas spreading to British Jamaica."
-          },
-          {
-            "stage": 5,
-            "question": "Which Yorkshire MP repeatedly introduced parliamentary bills to abolish the British slave trade between 1789 and 1807?",
-            "answer": "William Wilberforce",
-            "explanation": "William Wilberforce led the parliamentary campaign inside the House of Commons across eighteen years, surviving eleven defeats."
-          },
-          {
             "stage": 1,
             "question": "How many miles did Thomas Clarkson ride across Britain interviewing sailors and inspecting slave ships?",
             "answer": "35,000 miles",
             "explanation": "Clarkson rode roughly 35,000 miles across ports like Bristol and Liverpool gathering forensic dockside evidence."
+          },
+          {
+            "stage": 2,
+            "question": "What was the name of the London political group of freed Black campaigners led by Olaudah Equiano and Ottobah Cugoano?",
+            "answer": "The Sons of Africa",
+            "explanation": "Equiano and Cugoano led the Sons of Africa, writing letters to newspapers and MPs and speaking across Britain."
           },
           {
             "stage": 2,
@@ -11812,16 +11896,37 @@ export default {
             "explanation": "Toussaint Louverture trained disciplined guerrilla regiments that outfought French, Spanish, and British armies."
           },
           {
-            "stage": 4,
-            "question": "How many British troops were killed or crippled in Saint-Domingue before Britain evacuated in 1798?",
-            "answer": "Roughly forty thousand British troops",
-            "explanation": "Over five years, Louverture’s ambushes and yellow fever killed or crippled roughly forty thousand British troops."
+            "stage": 5,
+            "question": "Which Yorkshire MP repeatedly introduced parliamentary bills to abolish the British slave trade between 1789 and 1807?",
+            "answer": "William Wilberforce",
+            "explanation": "William Wilberforce led the parliamentary campaign inside the House of Commons across eighteen years, surviving eleven defeats."
           },
           {
-            "stage": 5,
-            "question": "How did the birth of independent Haiti in 1804 influence British MPs debating the slave trade in 1806–1807?",
-            "answer": "MPs feared importing newly captured Africans would spark a similar revolution in Jamaica",
-            "explanation": "Haiti proved enslaved majorities could overthrow European empires, making further imports of captives appear militarily dangerous."
+            "stage": 4,
+            "question": "Why did British Prime Minister William Pitt send tens of thousands of troops to invade Saint-Domingue in 1793?",
+            "answer": "To seize France’s rich sugar ports and crush the slave rebellion",
+            "explanation": "Pitt hoped to capture Saint-Domingue’s lucrative sugar trade and stop revolutionary ideas spreading to British Jamaica."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did British abolitionists build huge public pressure despite women and most men lacking the vote?",
+            "answer": "Mass sugar boycotts, dockside proof, and eyewitness books convinced thousands of families",
+            "explanation": "Combining Clarkson's dockside evidence, Equiano's bestselling memoir, Wedgwood medallions, and women-led sugar boycotts created unstoppable public momentum."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did enslaved revolutionaries defeat both European empires to establish Haiti in 1804?",
+            "answer": "Disciplined regiments, mountain ambushes, and yellow fever defeated invading British and French armies",
+            "explanation": "Combining military discipline and ambush tactics with the deadly toll of yellow fever on European troops, Haitian forces defeated both Britain and France."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did William Pitt’s 1793 Caribbean invasion end in British military retreat by 1798?",
+            "answer": "Freed regiments and yellow fever killed huge numbers over five grim years",
+            "explanation": "Instead of a quick sugar conquest, British forces suffered devastating casualties from Haitian resistance and yellow fever, forcing evacuation in 1798."
           }
         ]
       },
@@ -12559,19 +12664,23 @@ export default {
           "a": "Samuel Sharpe"
         },
         {
-          "question": "How many enslaved workers rose across two hundred Jamaican plantations during the 1831–1832 Baptist War?",
-          "q": "How many enslaved workers rose across two hundred Jamaican plantations during the 1831–1832 Baptist War?",
-          "options": [
-            "Six hundred enslaved workers",
-            "Sixty thousand enslaved workers",
-            "Three thousand enslaved workers",
-            "Five hundred thousand enslaved workers"
-          ],
-          "answer": "Sixty thousand enslaved workers",
-          "correct": 1,
           "stage": 2,
-          "explanation": "Sixty thousand enslaved workers rose across two hundred plantations after Kensington Estate burst into flames.",
-          "a": "Sixty thousand enslaved workers"
+          "stages": [
+            2,
+            3
+          ],
+          "tier": "schema",
+          "question": "How did Jamaica’s 1831 uprising and planter retaliation speed up abolition back in Britain?",
+          "q": "How did Jamaica’s 1831 uprising and planter retaliation speed up abolition back in Britain?",
+          "options": [
+            "Burned chapels angered British voters while missionaries warned slavery could never last peacefully",
+            "Colonial governors offered higher wages to persuade striking workers to halt cane cutting",
+            "West Africa Squadron brigs sailed straight to Kingston to arrest plantation owners",
+            "Absentee sugar barons bought extra rotten boroughs to block parliamentary reform"
+          ],
+          "answer": "Burned chapels angered British voters while missionaries warned slavery could never last peacefully",
+          "a": "Burned chapels angered British voters while missionaries warned slavery could never last peacefully",
+          "explanation": "The scale of the Baptist War and planters' attacks on chapels convinced British audiences that enslaved workers would bring slavery down if MPs did not act."
         },
         {
           "question": "How many prisoners did colonial authorities hang after crushing the ten-day Baptist War?",
@@ -12679,19 +12788,23 @@ export default {
           "a": "£20 million (about 40% of the annual state budget)"
         },
         {
-          "question": "How much compensation money did enslaved people receive when slaveholders were paid twenty million pounds in 1833?",
-          "q": "How much compensation money did enslaved people receive when slaveholders were paid twenty million pounds in 1833?",
-          "options": [
-            "Ten pounds for every adult worker",
-            "Half of the twenty million pound loan",
-            "Free freehold plots on every estate",
-            "Enslaved people received not a penny"
-          ],
-          "answer": "Enslaved people received not a penny",
-          "correct": 3,
           "stage": 4,
-          "explanation": "Forty-six thousand slaveholders shared twenty million pounds in compensation, while enslaved people received not a penny.",
-          "a": "Enslaved people received not a penny"
+          "stages": [
+            4,
+            5
+          ],
+          "tier": "schema",
+          "question": "Why was the 1833 Abolition Act a painful compromise rather than immediate freedom for enslaved adults?",
+          "q": "Why was the 1833 Abolition Act a painful compromise rather than immediate freedom for enslaved adults?",
+          "options": [
+            "Slaveholders received massive payouts while freed adults faced years of unpaid forced labour",
+            "Parliament forced former plantation owners to divide all sugar estates among freed families",
+            "Every enslaved adult received land grants and voting rights on 1 August 1834",
+            "Colonial assemblies abolished plantation work immediately after British troops left Kingston"
+          ],
+          "answer": "Slaveholders received massive payouts while freed adults faced years of unpaid forced labour",
+          "a": "Slaveholders received massive payouts while freed adults faced years of unpaid forced labour",
+          "explanation": "To pass the bill, MPs borrowed £20 million to pay slaveholders and kept adults bound to unpaid apprenticeship until protests ended it early in 1838."
         },
         {
           "stage": 4,
@@ -12755,18 +12868,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "On what exact date were all 800,000 apprentices across the British Caribbean finally granted full legal emancipation?",
-          "q": "On what exact date were all 800,000 apprentices across the British Caribbean finally granted full legal emancipation?",
-          "options": [
-            "1 August 1838",
-            "25 March 1807",
-            "4 July 1776",
-            "1 January 1804"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1 August 1838",
-          "correctIndex": 0,
-          "explanation": "Colonial assemblies ended Apprenticeship two years early at midnight on 1 August 1838 amid protests and half a million petitions.",
-          "a": "1 August 1838"
+          "tier": "schema",
+          "question": "Why did full emancipation in August 1838 still leave deep economic inequality across the Caribbean?",
+          "q": "Why did full emancipation in August 1838 still leave deep economic inequality across the Caribbean?",
+          "options": [
+            "Freed families received no land or votes while planters held pay down",
+            "British banks confiscated every mahogany coffin buried during midnight church celebrations",
+            "Parliament ordered former apprentices to repay half the £20 million loan personally",
+            "Colonial governors banned freed families from leaving islands or joining Baptist churches"
+          ],
+          "answer": "Freed families received no land or votes while planters held pay down",
+          "a": "Freed families received no land or votes while planters held pay down",
+          "explanation": "Even after winning legal freedom in 1838, formerly enslaved people were denied land and political power while planters suppressed wages."
         },
         {
           "stage": 5,

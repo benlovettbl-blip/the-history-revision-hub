@@ -1079,17 +1079,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "By what popular name did militant members of the WSPU become universally known?",
-          "q": "By what popular name did militant members of the WSPU become universally known?",
-          "options": [
-            "Suffragists",
-            "Canary Girls",
-            "Suffragettes",
-            "Teddy Girls"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Suffragettes",
-          "a": "Suffragettes",
-          "explanation": "WSPU militants who chained themselves to railings and disrupted rallies became known as the Suffragettes."
+          "tier": "schema",
+          "question": "Why did campaigners launch militant direct action in 1903 after years of peaceful petitions?",
+          "q": "Why did campaigners launch militant direct action in 1903 after years of peaceful petitions?",
+          "options": [
+            "Politicians had ignored polite petitions for forty years while barring women voters",
+            "Peaceful NUWSS marches were banned by Parliament across northern towns in 1903",
+            "Waitresses and factory hands had already gained local council votes in 1897",
+            "Holloway prison warders invited suffrage leaders to disrupt Liberal rallies"
+          ],
+          "answer": "Politicians had ignored polite petitions for forty years while barring women voters",
+          "a": "Politicians had ignored polite petitions for forty years while barring women voters",
+          "explanation": "Seeing decades of lawful lobbying fail to move Westminster, Pankhurst founded the WSPU under 'Deeds, not words' to force political attention."
         },
         {
           "stage": 3,
@@ -1149,17 +1154,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What name was given to the elite thirty-woman WSPU security unit formed to shield leaders from police arrest?",
-          "q": "What name was given to the elite thirty-woman WSPU security unit formed to shield leaders from police arrest?",
-          "options": [
-            "The Black Line",
-            "The Bodyguard",
-            "The Vanguard",
-            "The Yeomanry"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "The Bodyguard",
-          "a": "The Bodyguard",
-          "explanation": "As police violence escalated, the WSPU organised a thirty-woman security unit called \"The Bodyguard\"."
+          "tier": "schema",
+          "question": "How did militant campaigners adapt to brutal prison treatment and the 1913 temporary-release law?",
+          "q": "How did militant campaigners adapt to brutal prison treatment and the 1913 temporary-release law?",
+          "options": [
+            "Jiu-jitsu trained protectors shielded fugitive speakers from rearrest at packed public halls",
+            "Prisoners abandoned hunger strikes completely once temporary release licences began",
+            "WSPU leaders agreed to disband their union in exchange for medical care",
+            "Police officers escorted suffragette speakers safely onto the Epsom Derby turf"
+          ],
+          "answer": "Jiu-jitsu trained protectors shielded fugitive speakers from rearrest at packed public halls",
+          "a": "Jiu-jitsu trained protectors shielded fugitive speakers from rearrest at packed public halls",
+          "explanation": "Answering Cat and Mouse re-arrests, the WSPU formed a jiu-jitsu-trained Bodyguard to defend wanted speakers from police raids."
         },
         {
           "stage": 4,
@@ -1219,17 +1229,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Over how many women entered factories, farms, and hospitals during the First World War?",
-          "q": "Over how many women entered factories, farms, and hospitals during the First World War?",
-          "options": [
-            "Over 1.5 million women",
-            "Around 50,000 women",
-            "Fewer than 100,000 women",
-            "Exactly 200,000 women"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Over 1.5 million women",
-          "a": "Over 1.5 million women",
-          "explanation": "Over 1.5 million women entered wartime industry, agriculture, and nursing, shattering opposition to female suffrage."
+          "tier": "schema",
+          "question": "How did women’s wartime contribution between 1914 and 1918 transform arguments over voting rights?",
+          "q": "How did women’s wartime contribution between 1914 and 1918 transform arguments over voting rights?",
+          "options": [
+            "Running factories, farms, and hospitals swept away claims women lacked national duty",
+            "Parliament granted equal votes immediately to every female munitions worker aged eighteen",
+            "Suffrage rallies forced Wartime ministers to close Chilwell shell plants in 1918",
+            "Wartime laws banned male MPs from opposing constitutional petitions after 1914"
+          ],
+          "answer": "Running factories, farms, and hospitals swept away claims women lacked national duty",
+          "a": "Running factories, farms, and hospitals swept away claims women lacked national duty",
+          "explanation": "Stepping into vital wartime roles shattered anti-suffrage stereotypes and helped win the 1918 vote for over eight million women aged thirty and over."
         },
         {
           "stage": 5,
@@ -2056,34 +2071,16 @@ export default {
             "explanation": "In 1897, Dame Millicent Garrett Fawcett united seventeen regional groups into the peaceful NUWSS."
           },
           {
-            "stage": 2,
-            "question": "Who founded the militant Women’s Social and Political Union (WSPU) with her daughters in October 1903?",
-            "answer": "Emmeline Pankhurst",
-            "explanation": "Frustrated by parliamentary delay, Emmeline Pankhurst and her daughters founded the WSPU in October 1903."
-          },
-          {
-            "stage": 3,
-            "question": "In which famous prison alongside other jails did Suffragettes stage hunger strikes for political prisoner status?",
-            "answer": "Holloway",
-            "explanation": "Imprisoned in Holloway and other jails, Suffragettes went on hunger strike demanding recognition as political prisoners."
-          },
-          {
-            "stage": 4,
-            "question": "What name was given to the elite thirty-woman WSPU security unit formed to shield leaders from police arrest?",
-            "answer": "The Bodyguard",
-            "explanation": "As police violence escalated, the WSPU organised a thirty-woman security unit called \"The Bodyguard\"."
-          },
-          {
-            "stage": 5,
-            "question": "By what nickname were First World War female munitions workers whose skin turned yellow from toxic explosives known?",
-            "answer": "Canary Girls",
-            "explanation": "Hundreds of thousands of women worked as munitions \"Canary Girls\" handling toxic explosives for the war effort."
-          },
-          {
             "stage": 1,
             "question": "By what name were members of the peaceful, democratic NUWSS known?",
             "answer": "Suffragists",
             "explanation": "Members of the law-abiding NUWSS were known as Suffragists to distinguish them from militant Suffragettes."
+          },
+          {
+            "stage": 2,
+            "question": "Who founded the militant Women’s Social and Political Union (WSPU) with her daughters in October 1903?",
+            "answer": "Emmeline Pankhurst",
+            "explanation": "Frustrated by parliamentary delay, Emmeline Pankhurst and her daughters founded the WSPU in October 1903."
           },
           {
             "stage": 2,
@@ -2093,21 +2090,42 @@ export default {
           },
           {
             "stage": 3,
+            "question": "In which famous prison alongside other jails did Suffragettes stage hunger strikes for political prisoner status?",
+            "answer": "Holloway",
+            "explanation": "Imprisoned in Holloway and other jails, Suffragettes went on hunger strike demanding recognition as political prisoners."
+          },
+          {
+            "stage": 3,
             "question": "What agonising procedure shoving rubber hoses down throats did the Liberal government inflict on hunger strikers?",
             "answer": "Forced tube-feeding",
             "explanation": "To prevent prison deaths, authorities used brutal forced tube-feeding, provoking widespread public outrage."
           },
           {
+            "stage": 5,
+            "question": "By what nickname were First World War female munitions workers whose skin turned yellow from toxic explosives known?",
+            "answer": "Canary Girls",
+            "explanation": "Hundreds of thousands of women worked as munitions \"Canary Girls\" handling toxic explosives for the war effort."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did campaigners launch militant direct action in 1903 after years of peaceful petitions?",
+            "answer": "Politicians had ignored polite petitions for forty years while barring women voters",
+            "explanation": "Seeing decades of lawful lobbying fail to move Westminster, Pankhurst founded the WSPU under 'Deeds, not words' to force political attention."
+          },
+          {
             "stage": 4,
-            "question": "Which martial arts pioneer trained the Suffragette Bodyguard in jiu-jitsu self-defence?",
-            "answer": "Edith Garrud",
-            "explanation": "Martial arts pioneer Edith Garrud trained WSPU bodyguards in jiu-jitsu to fend off police batons."
+            "tier": "schema",
+            "question": "How did militant campaigners adapt to brutal prison treatment and the 1913 temporary-release law?",
+            "answer": "Jiu-jitsu trained protectors shielded fugitive speakers from rearrest at packed public halls",
+            "explanation": "Answering Cat and Mouse re-arrests, the WSPU formed a jiu-jitsu-trained Bodyguard to defend wanted speakers from police raids."
           },
           {
             "stage": 5,
-            "question": "Over how many women entered factories, farms, and hospitals during the First World War?",
-            "answer": "Over 1.5 million women",
-            "explanation": "Over 1.5 million women entered wartime industry, agriculture, and nursing, shattering opposition to female suffrage."
+            "tier": "schema",
+            "question": "How did women’s wartime contribution between 1914 and 1918 transform arguments over voting rights?",
+            "answer": "Running factories, farms, and hospitals swept away claims women lacked national duty",
+            "explanation": "Stepping into vital wartime roles shattered anti-suffrage stereotypes and helped win the 1918 vote for over eight million women aged thirty and over."
           }
         ]
       },
@@ -2917,17 +2935,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Alongside the Blitz and ARP service, what wartime food-sharing policy fostered cross-class social solidarity?",
-          "q": "Alongside the Blitz and ARP service, what wartime food-sharing policy fostered cross-class social solidarity?",
-          "options": [
-            "Laissez-faire pricing",
-            "Rationing",
-            "Mercantilist tariffs",
-            "Means-tested workhouses"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Rationing",
-          "a": "Rationing",
-          "explanation": "Queuing together under rationing and enduring the Blitz united citizens behind building a fairer post-war Britain."
+          "tier": "schema",
+          "question": "How did Second World War home-front experiences build support for a fairer post-war welfare system?",
+          "q": "How did Second World War home-front experiences build support for a fairer post-war welfare system?",
+          "options": [
+            "Evacuation exposed urban poverty while shared shelters and rationing built cross-class solidarity",
+            "Rural hosts demanded Victorian workhouses be reopened to shelter evacuated city children",
+            "Air-raid wardens organised private charity funds to replace all state schools",
+            "Wartime voters opposed national insurance because shelters kept families safe"
+          ],
+          "answer": "Evacuation exposed urban poverty while shared shelters and rationing built cross-class solidarity",
+          "a": "Evacuation exposed urban poverty while shared shelters and rationing built cross-class solidarity",
+          "explanation": "Seeing urban deprivation firsthand during evacuation and enduring Blitz raids together convinced Britons across classes never to return to 1930s poverty."
         },
         {
           "stage": 2,
@@ -3043,17 +3066,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which 1946 Act introduced universal sickness pay, unemployment benefit, and state retirement pensions?",
-          "q": "Which 1946 Act introduced universal sickness pay, unemployment benefit, and state retirement pensions?",
-          "options": [
-            "National Insurance Act 1946",
-            "British Nationality Act 1948",
-            "Race Relations Act 1965",
-            "Factory Act 1833"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "National Insurance Act 1946",
-          "a": "National Insurance Act 1946",
-          "explanation": "The National Insurance Act 1946 created flat-rate universal benefits funded by weekly contributions."
+          "tier": "schema",
+          "question": "How did Attlee’s 1946–1948 welfare laws change how Britain treated poverty and sickness?",
+          "q": "How did Attlee’s 1946–1948 welfare laws change how Britain treated poverty and sickness?",
+          "options": [
+            "Shared insurance funds and an unconditional safety net replaced Victorian charity and shame",
+            "Local parishes reopened Victorian workhouses to save taxpayers money after 1948",
+            "Employers stopped contributing weekly wages once pensions became strictly private",
+            "Disabled citizens had to borrow private loans before claiming state sickness pay"
+          ],
+          "answer": "Shared insurance funds and an unconditional safety net replaced Victorian charity and shame",
+          "a": "Shared insurance funds and an unconditional safety net replaced Victorian charity and shame",
+          "explanation": "Combining National Insurance contributions with National Assistance abolished humiliating Poor Law workhouses and established support as a legal right."
         },
         {
           "stage": 4,
@@ -3141,17 +3169,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "With what famous phrase did Aneurin Bevan describe winning over hospital consultants with private-bed concessions?",
-          "q": "With what famous phrase did Aneurin Bevan describe winning over hospital consultants with private-bed concessions?",
-          "options": [
-            "Stop the Duke, go for gold",
-            "Stuffed their mouths with gold",
-            "Deeds, not words",
-            "London is the place for me"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Stuffed their mouths with gold",
-          "a": "Stuffed their mouths with gold",
-          "explanation": "Bevan overcame consultant resistance by allowing private pay beds, quipping that he \"stuffed their mouths with gold\"."
+          "tier": "schema",
+          "question": "How did the Labour Health Minister overcome doctors’ resistance to open the NHS on 5 July 1948?",
+          "q": "How did the Labour Health Minister overcome doctors’ resistance to open the NHS on 5 July 1948?",
+          "options": [
+            "Allowing senior hospital consultants private-bed pay won them over before opening day",
+            "Parliament outlawed private clinics and arrested doctors who threatened a boycott",
+            "Attlee postponed the launch for ten years until hospital boards built more wards",
+            "Mothers paid small entrance fees at Park Hospital to fund nurses’ salaries"
+          ],
+          "answer": "Allowing senior hospital consultants private-bed pay won them over before opening day",
+          "a": "Allowing senior hospital consultants private-bed pay won them over before opening day",
+          "explanation": "Facing a BMA boycott, Bevan conceded private-bed income for senior consultants, ensuring universal free care launched on schedule."
         }
       ],
       "quick_quiz": [
@@ -3951,34 +3984,16 @@ export default {
             "explanation": "In September 1939, Operation Pied Piper relocated 1.5 million city children and mothers to rural foster homes."
           },
           {
-            "stage": 2,
-            "question": "Which civil servant published the landmark report Social Insurance and Allied Services in December 1942?",
-            "answer": "Sir William Beveridge",
-            "explanation": "In December 1942, Sir William Beveridge published his bestselling blueprint for post-war social security."
-          },
-          {
-            "stage": 3,
-            "question": "Which Labour Party leader won a sweeping General Election victory in July 1945?",
-            "answer": "Clement Attlee",
-            "explanation": "Clement Attlee led the Labour Party to a landslide victory in the July 1945 General Election."
-          },
-          {
-            "stage": 4,
-            "question": "Which 1946 Act introduced universal sickness pay, unemployment benefit, and state retirement pensions?",
-            "answer": "National Insurance Act 1946",
-            "explanation": "The National Insurance Act 1946 created flat-rate universal benefits funded by weekly contributions."
-          },
-          {
-            "stage": 5,
-            "question": "How did the founding of the National Health Service (NHS) in 1948 fundamentally change healthcare in Britain?",
-            "answer": "It guaranteed universal medical care free at the point of delivery",
-            "explanation": "Launched in July 1948 under Health Minister Aneurin Bevan, the NHS transformed medical treatment from a luxury for those who could pay into a free, universal right for every citizen."
-          },
-          {
             "stage": 1,
             "question": "How many city children and mothers were evacuated to the countryside in September 1939?",
             "answer": "1.5 million",
             "explanation": "Operation Pied Piper moved 1.5 million urban children and mothers away from threatened cities."
+          },
+          {
+            "stage": 2,
+            "question": "Which civil servant published the landmark report Social Insurance and Allied Services in December 1942?",
+            "answer": "Sir William Beveridge",
+            "explanation": "In December 1942, Sir William Beveridge published his bestselling blueprint for post-war social security."
           },
           {
             "stage": 2,
@@ -3988,21 +4003,42 @@ export default {
           },
           {
             "stage": 3,
+            "question": "Which Labour Party leader won a sweeping General Election victory in July 1945?",
+            "answer": "Clement Attlee",
+            "explanation": "Clement Attlee led the Labour Party to a landslide victory in the July 1945 General Election."
+          },
+          {
+            "stage": 3,
             "question": "What was the title of Labour’s 1945 election manifesto pledging to build the Welfare State?",
             "answer": "Let Us Face the Future",
             "explanation": "Labour campaigned in July 1945 on its socialist manifesto titled Let Us Face the Future."
           },
           {
+            "stage": 5,
+            "question": "How did the founding of the National Health Service (NHS) in 1948 fundamentally change healthcare in Britain?",
+            "answer": "It guaranteed universal medical care free at the point of delivery",
+            "explanation": "Launched in July 1948 under Health Minister Aneurin Bevan, the NHS transformed medical treatment from a luxury for those who could pay into a free, universal right for every citizen."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Second World War home-front experiences build support for a fairer post-war welfare system?",
+            "answer": "Evacuation exposed urban poverty while shared shelters and rationing built cross-class solidarity",
+            "explanation": "Seeing urban deprivation firsthand during evacuation and enduring Blitz raids together convinced Britons across classes never to return to 1930s poverty."
+          },
+          {
             "stage": 4,
-            "question": "Which three contributors paid weekly into the fund created by the 1946 National Insurance Act?",
-            "answer": "Workers, employers, and the state",
-            "explanation": "National Insurance was funded jointly through weekly contributions from workers, employers, and the state."
+            "tier": "schema",
+            "question": "How did Attlee’s 1946–1948 welfare laws change how Britain treated poverty and sickness?",
+            "answer": "Shared insurance funds and an unconditional safety net replaced Victorian charity and shame",
+            "explanation": "Combining National Insurance contributions with National Assistance abolished humiliating Poor Law workhouses and established support as a legal right."
           },
           {
             "stage": 5,
-            "question": "Which Labour Health Minister steered the creation of the National Health Service in 1948?",
-            "answer": "Aneurin Bevan",
-            "explanation": "Health Minister Aneurin Bevan founded the NHS, making medical care a universal civil right."
+            "tier": "schema",
+            "question": "How did the Labour Health Minister overcome doctors’ resistance to open the NHS on 5 July 1948?",
+            "answer": "Allowing senior hospital consultants private-bed pay won them over before opening day",
+            "explanation": "Facing a BMA boycott, Bevan conceded private-bed income for senior consultants, ensuring universal free care launched on schedule."
           }
         ]
       },
@@ -4946,17 +4982,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which newly founded or nationalised public services urgently needed staff in 1948?",
-          "q": "Which newly founded or nationalised public services urgently needed staff in 1948?",
-          "options": [
-            "East India Company dockyards",
-            "Workhouse spinning mills",
-            "NHS, London Transport, and railways",
-            "Turnpike tollgates"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "NHS, London Transport, and railways",
-          "a": "NHS, London Transport, and railways",
-          "explanation": "Expanding hospitals in the new NHS alongside railways and London Transport desperately required workers."
+          "tier": "schema",
+          "question": "Why did British public employers actively recruit Commonwealth workers in 1948?",
+          "q": "Why did British public employers actively recruit Commonwealth workers in 1948?",
+          "options": [
+            "Post-war rebuilding and new public services urgently needed nurses, drivers, and engineers",
+            "British workers emigrated in large numbers to Jamaica and Trinidad after 1945",
+            "Private landlords asked Commonwealth citizens to fill empty luxury suburban houses",
+            "Coal mines closed across Britain once Blitz rubble was cleared from streets"
+          ],
+          "answer": "Post-war rebuilding and new public services urgently needed nurses, drivers, and engineers",
+          "a": "Post-war rebuilding and new public services urgently needed nurses, drivers, and engineers",
+          "explanation": "Wartime losses alongside launching the NHS and rebuilding blitzed cities left vital hospitals, railways, and buses critically short of staff."
         },
         {
           "stage": 1,
@@ -4988,17 +5029,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which landmark 1948 law passed by Attlee’s government granted all imperial subjects the right to settle in Britain?",
-          "q": "Which landmark 1948 law passed by Attlee’s government granted all imperial subjects the right to settle in Britain?",
-          "options": [
-            "Race Relations Act 1965",
-            "Representation of the People Act 1918",
-            "National Insurance Act 1946",
-            "British Nationality Act 1948"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "British Nationality Act 1948",
-          "a": "British Nationality Act 1948",
-          "explanation": "The British Nationality Act 1948 affirmed unrestricted entry and settlement rights across the Empire and Commonwealth."
+          "tier": "schema",
+          "question": "What sharp gap existed between Commonwealth newcomers’ legal status in 1948 and their treatment in 1950s Britain?",
+          "q": "What sharp gap existed between Commonwealth newcomers’ legal status in 1948 and their treatment in 1950s Britain?",
+          "options": [
+            "Arriving as equal British citizens, newcomers still faced window cards and housing racism",
+            "They held no voting rights until Parliament passed the 1958 housing act",
+            "High-street banks offered lower interest rates to newcomers than local residents",
+            "British passports barred Caribbean veterans from working on London buses"
+          ],
+          "answer": "Arriving as equal British citizens, newcomers still faced window cards and housing racism",
+          "a": "Arriving as equal British citizens, newcomers still faced window cards and housing racism",
+          "explanation": "Although the 1948 Nationality Act gave Commonwealth arrivals full citizenship and voting rights, an informal colour bar restricted housing and credit."
         },
         {
           "stage": 2,
@@ -5198,17 +5244,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Where in London did Claudia Jones stage the first indoor Caribbean Carnival in 1959?",
-          "q": "Where in London did Claudia Jones stage the first indoor Caribbean Carnival in 1959?",
-          "options": [
-            "St Pancras Town Hall",
-            "Crystal Palace",
-            "Winchester Great Hall",
-            "Royal Albert Hall"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "St Pancras Town Hall",
-          "a": "St Pancras Town Hall",
-          "explanation": "Held in St Pancras Town Hall in 1959, Claudia Jones’s celebration of steel bands and dance inspired the Notting Hill Carnival."
+          "tier": "schema",
+          "question": "How did Caribbean communities respond positively to racial hostility and violence in 1950s London?",
+          "q": "How did Caribbean communities respond positively to racial hostility and violence in 1950s London?",
+          "options": [
+            "Neighbours shared funds to buy houses while launching a Brixton newspaper and carnival",
+            "Caribbean veterans demanded separate gated suburbs protected by armed police guards",
+            "Families immediately boarded troopships back to Trinidad after August 1958 riots",
+            "Local authorities passed strict housing laws banning white landlords from renting rooms"
+          ],
+          "answer": "Neighbours shared funds to buy houses while launching a Brixton newspaper and carnival",
+          "a": "Neighbours shared funds to buy houses while launching a Brixton newspaper and carnival",
+          "explanation": "Through rotating pardner savings clubs, the West Indian Gazette, and Claudia Jones's 1959 Caribbean Carnival, communities built solidarity and cultural pride."
         }
       ],
       "quick_quiz": [
@@ -6002,42 +6053,6 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did Britain face severe domestic worker shortages across vital industries after 1945?",
-            "answer": "Hundreds of thousands of British workers had been killed in the war",
-            "explanation": "Heavy Second World War casualties left post-war Britain short of hundreds of thousands of workers needed for reconstruction."
-          },
-          {
-            "stage": 2,
-            "question": "Which landmark 1948 law passed by Attlee’s government granted all imperial subjects the right to settle in Britain?",
-            "answer": "British Nationality Act 1948",
-            "explanation": "The British Nationality Act 1948 affirmed unrestricted entry and settlement rights across the Empire and Commonwealth."
-          },
-          {
-            "stage": 3,
-            "question": "Why was the arrival of HMT Empire Windrush at Tilbury Docks in 1948 a landmark moment in modern British history?",
-            "answer": "Its 492 Caribbean pioneers answered labour shortages and helped build multicultural Britain",
-            "explanation": "Arriving in June 1948 with 492 passengers from Jamaica, Trinidad, and Barbados, the Windrush pioneers brought vital skills to post-war Britain and laid the foundation of modern multicultural society."
-          },
-          {
-            "stage": 4,
-            "question": "What racist sign did many private landlords display in boarding house windows during the 1950s?",
-            "answer": "No Blacks, No Dogs, No Irish",
-            "explanation": "Discriminatory landlords openly hung \"No Blacks, No Dogs, No Irish\" signs in boarding house windows."
-          },
-          {
-            "stage": 5,
-            "question": "In which West London district did violent white mobs attack Black residents during late August 1958?",
-            "answer": "Notting Hill",
-            "explanation": "In late August 1958, violent anti-Black race riots erupted across Notting Hill in West London."
-          },
-          {
-            "stage": 1,
-            "question": "Which newly founded or nationalised public services urgently needed staff in 1948?",
-            "answer": "NHS, London Transport, and railways",
-            "explanation": "Expanding hospitals in the new NHS alongside railways and London Transport desperately required workers."
-          },
-          {
             "stage": 2,
             "question": "What shared legal citizenship status did the British Nationality Act 1948 create?",
             "answer": "Citizens of UK and colonies (CUKC)",
@@ -6051,15 +6066,54 @@ export default {
           },
           {
             "stage": 4,
+            "question": "What racist sign did many private landlords display in boarding house windows during the 1950s?",
+            "answer": "No Blacks, No Dogs, No Irish",
+            "explanation": "Discriminatory landlords openly hung \"No Blacks, No Dogs, No Irish\" signs in boarding house windows."
+          },
+          {
+            "stage": 4,
             "question": "What essential financial services did high-street banks routinely deny to Black homebuyers in the 1950s?",
             "answer": "Bank loans and mortgages",
             "explanation": "High-street banks refused loans and mortgages to Black families seeking to buy homes."
           },
           {
             "stage": 5,
-            "question": "Which youth gangs armed with iron bars and petrol bombs targeted Black residents in the 1958 riots?",
-            "answer": "Teddy Boy",
-            "explanation": "Violent white \"Teddy Boy\" gangs attacked Black residents in Notting Hill while police offered little protection."
+            "question": "In which West London district did violent white mobs attack Black residents during late August 1958?",
+            "answer": "Notting Hill",
+            "explanation": "In late August 1958, violent anti-Black race riots erupted across Notting Hill in West London."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Britain face severe domestic worker shortages across vital industries after 1945?",
+            "answer": "Hundreds of thousands of British workers had been killed in the war",
+            "explanation": "Heavy Second World War casualties left post-war Britain short of hundreds of thousands of workers needed for reconstruction."
+          },
+          {
+            "stage": 3,
+            "question": "Why was the arrival of HMT Empire Windrush at Tilbury Docks in 1948 a landmark moment in modern British history?",
+            "answer": "Its 492 Caribbean pioneers answered labour shortages and helped build multicultural Britain",
+            "explanation": "Arriving in June 1948 with 492 passengers from Jamaica, Trinidad, and Barbados, the Windrush pioneers brought vital skills to post-war Britain and laid the foundation of modern multicultural society."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did British public employers actively recruit Commonwealth workers in 1948?",
+            "answer": "Post-war rebuilding and new public services urgently needed nurses, drivers, and engineers",
+            "explanation": "Wartime losses alongside launching the NHS and rebuilding blitzed cities left vital hospitals, railways, and buses critically short of staff."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "What sharp gap existed between Commonwealth newcomers’ legal status in 1948 and their treatment in 1950s Britain?",
+            "answer": "Arriving as equal British citizens, newcomers still faced window cards and housing racism",
+            "explanation": "Although the 1948 Nationality Act gave Commonwealth arrivals full citizenship and voting rights, an informal colour bar restricted housing and credit."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Caribbean communities respond positively to racial hostility and violence in 1950s London?",
+            "answer": "Neighbours shared funds to buy houses while launching a Brixton newspaper and carnival",
+            "explanation": "Through rotating pardner savings clubs, the West Indian Gazette, and Claudia Jones's 1959 Caribbean Carnival, communities built solidarity and cultural pride."
           }
         ]
       },
@@ -6828,17 +6882,22 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "Which state-owned bus operator enforced an open \"colour bar\" banning Black and Asian crews in early 1963?",
-          "q": "Which state-owned bus operator enforced an open \"colour bar\" banning Black and Asian crews in early 1963?",
-          "options": [
-            "London Underground",
-            "Portsmouth Dockyard",
-            "Bristol Omnibus Company",
-            "British Overseas Airways"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Bristol Omnibus Company",
-          "a": "Bristol Omnibus Company",
-          "explanation": "In early 1963, the state-owned Bristol Omnibus Company openly refused to hire Black or Asian bus crews."
+          "tier": "schema",
+          "question": "Why was the 1963 Bristol bus ban clearly driven by racism rather than a lack of qualified staff?",
+          "q": "Why was the 1963 Bristol bus ban clearly driven by racism rather than a lack of qualified staff?",
+          "options": [
+            "Bus routes missed crews while managers cancelled a polite clerk’s interview over background",
+            "Local newspapers printed false job adverts to trick white union drivers",
+            "West Indian applicants refused to work overtime shifts on rainy winter mornings",
+            "Bristol city councillors banned university students from riding red double-deckers"
+          ],
+          "answer": "Bus routes missed crews while managers cancelled a polite clerk’s interview over background",
+          "a": "Bus routes missed crews while managers cancelled a polite clerk’s interview over background",
+          "explanation": "Even with 200 unfilled crew posts causing cancellations, the depot manager abruptly cancelled Guy Bailey's interview upon learning he was West Indian."
         },
         {
           "stage": 1,
@@ -6884,17 +6943,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which youth worker and activist organised a sting operation in April 1963 to prove the bus company’s racial ban?",
-          "q": "Which youth worker and activist organised a sting operation in April 1963 to prove the bus company’s racial ban?",
-          "options": [
-            "Tony Benn",
-            "Gerald Holtom",
-            "Paul Stephenson",
-            "Harold Wilson"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Paul Stephenson",
-          "a": "Paul Stephenson",
-          "explanation": "Paul Stephenson arranged a test job application for Guy Bailey to expose the Bristol Omnibus Company’s colour bar."
+          "tier": "schema",
+          "question": "How did Bristol’s community turn a single cancelled interview into an effective citywide campaign in spring 1963?",
+          "q": "How did Bristol’s community turn a single cancelled interview into an effective citywide campaign in spring 1963?",
+          "options": [
+            "Exposing clear proof in newspapers launched a street boycott leaving red double-deckers empty",
+            "Union drivers went on strike to demand immediate equal hiring across Bristol garages",
+            "Youth workers sued the depot manager in Westminster’s High Court before May",
+            "Church leaders bought private coaches to carry bus workers straight to London"
+          ],
+          "answer": "Exposing clear proof in newspapers launched a street boycott leaving red double-deckers empty",
+          "a": "Exposing clear proof in newspapers launched a street boycott leaving red double-deckers empty",
+          "explanation": "Armed with undeniable evidence of the colour bar, the West Indian Development Council mobilised thousands to walk to work, hitting company revenues."
         },
         {
           "stage": 2,
@@ -7038,17 +7102,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Alongside university students, which community groups joined street pickets outside the bus station?",
-          "q": "Alongside university students, which community groups joined street pickets outside the bus station?",
-          "options": [
-            "Portsmouth shipwrights",
-            "Royal Observer volunteers",
-            "Yorkshire wool guilds",
-            "West Indian church groups"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "West Indian church groups",
-          "a": "West Indian church groups",
-          "explanation": "West Indian church groups and local students stood together picketing bus headquarters."
+          "tier": "schema",
+          "question": "How did Bristol’s four-month peaceful protest bring lasting national change beyond one city’s buses?",
+          "q": "How did Bristol’s four-month peaceful protest bring lasting national change beyond one city’s buses?",
+          "options": [
+            "United pressure ended the colour bar and prompted national laws against racial discrimination",
+            "Parliament ordered state buses to stay segregated unless union crews voted yes",
+            "Bristol students forced every private landlord in London to abolish rent bars",
+            "Dr Martin Luther King Jr travelled to Bristol to negotiate directly with managers"
+          ],
+          "answer": "United pressure ended the colour bar and prompted national laws against racial discrimination",
+          "a": "United pressure ended the colour bar and prompted national laws against racial discrimination",
+          "explanation": "Combining student marches, church solidarity, and MP backing forced the company to retreat in August 1963 and led Harold Wilson's government to pass the Race Relations Acts."
         },
         {
           "stage": 5,
@@ -7900,36 +7969,6 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which state-owned bus operator enforced an open \"colour bar\" banning Black and Asian crews in early 1963?",
-            "answer": "Bristol Omnibus Company",
-            "explanation": "In early 1963, the state-owned Bristol Omnibus Company openly refused to hire Black or Asian bus crews."
-          },
-          {
-            "stage": 2,
-            "question": "Which youth worker and activist organised a sting operation in April 1963 to prove the bus company’s racial ban?",
-            "answer": "Paul Stephenson",
-            "explanation": "Paul Stephenson arranged a test job application for Guy Bailey to expose the Bristol Omnibus Company’s colour bar."
-          },
-          {
-            "stage": 3,
-            "question": "How did the 1963 Bristol Bus Boycott put immediate pressure on the Bristol Omnibus Company?",
-            "answer": "Thousands walked to work, cutting bus ticket revenue and drawing national media attention",
-            "explanation": "By refusing to ride the buses, thousands of Bristol residents hit the company's ticket profits directly and exposed racial discrimination in Britain to the national press."
-          },
-          {
-            "stage": 4,
-            "question": "Students from which university marched through Bristol with banners to picket the bus station and headquarters?",
-            "answer": "University of Bristol",
-            "explanation": "Hundreds of University of Bristol students marched in solidarity and picketed the bus company."
-          },
-          {
-            "stage": 5,
-            "question": "What wider national change did the victory of the 1963 Bristol Bus Boycott help bring about in Britain?",
-            "answer": "It defeated institutional racism and prompted the 1965 and 1968 Race Relations Acts",
-            "explanation": "The defeat of Bristol's colour bar showed the power of peaceful direct action and pushed Harold Wilson's government to pass statutory bans on racial discrimination in housing, employment, and public places."
-          },
-          {
-            "stage": 1,
             "question": "From which passenger-facing jobs were Black and Asian staff excluded by the Bristol Omnibus Company?",
             "answer": "Black drivers or conductors",
             "explanation": "While employing Black workers in low-paid garage cleaning roles, the company banned Black drivers and conductors."
@@ -7948,15 +7987,48 @@ export default {
           },
           {
             "stage": 4,
+            "question": "Students from which university marched through Bristol with banners to picket the bus station and headquarters?",
+            "answer": "University of Bristol",
+            "explanation": "Hundreds of University of Bristol students marched in solidarity and picketed the bus company."
+          },
+          {
+            "stage": 4,
             "question": "Which local Bristol South East MP backed the boycott and refused to share platforms with racist union officials?",
             "answer": "Tony Benn",
             "explanation": "Bristol South East MP Tony Benn publicly championed the boycott and condemned the colour bar."
           },
           {
             "stage": 5,
-            "question": "Which famous speech did Martin Luther King deliver in Washington on the exact day the Bristol colour bar ended?",
-            "answer": "I Have a Dream speech",
-            "explanation": "The Bristol victory on 28 August 1963 coincided with Martin Luther King’s \"I Have a Dream\" speech in Washington."
+            "question": "What wider national change did the victory of the 1963 Bristol Bus Boycott help bring about in Britain?",
+            "answer": "It defeated institutional racism and prompted the 1965 and 1968 Race Relations Acts",
+            "explanation": "The defeat of Bristol's colour bar showed the power of peaceful direct action and pushed Harold Wilson's government to pass statutory bans on racial discrimination in housing, employment, and public places."
+          },
+          {
+            "stage": 3,
+            "question": "How did the 1963 Bristol Bus Boycott put immediate pressure on the Bristol Omnibus Company?",
+            "answer": "Thousands walked to work, cutting bus ticket revenue and drawing national media attention",
+            "explanation": "By refusing to ride the buses, thousands of Bristol residents hit the company's ticket profits directly and exposed racial discrimination in Britain to the national press."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why was the 1963 Bristol bus ban clearly driven by racism rather than a lack of qualified staff?",
+            "answer": "Bus routes missed crews while managers cancelled a polite clerk’s interview over background",
+            "explanation": "Even with 200 unfilled crew posts causing cancellations, the depot manager abruptly cancelled Guy Bailey's interview upon learning he was West Indian."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Bristol’s community turn a single cancelled interview into an effective citywide campaign in spring 1963?",
+            "answer": "Exposing clear proof in newspapers launched a street boycott leaving red double-deckers empty",
+            "explanation": "Armed with undeniable evidence of the colour bar, the West Indian Development Council mobilised thousands to walk to work, hitting company revenues."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Bristol’s four-month peaceful protest bring lasting national change beyond one city’s buses?",
+            "answer": "United pressure ended the colour bar and prompted national laws against racial discrimination",
+            "explanation": "Combining student marches, church solidarity, and MP backing forced the company to retreat in August 1963 and led Harold Wilson's government to pass the Race Relations Acts."
           }
         ]
       },
@@ -8807,17 +8879,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Where did Britain detonate its first atomic bomb during Operation Hurricane in October 1952?",
-          "q": "Where did Britain detonate its first atomic bomb during Operation Hurricane in October 1952?",
-          "options": [
-            "Off the coast of Western Australia",
-            "Deep inside the Yorkshire Dales",
-            "Off the shores of Chesapeake Bay",
-            "On an uninhabited island off Nova Scotia"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Off the coast of Western Australia",
-          "a": "Off the coast of Western Australia",
-          "explanation": "Operation Hurricane took place off the coast of Western Australia in October 1952."
+          "tier": "schema",
+          "question": "Why did British prime ministers fund costly nuclear weapons in the 1950s despite post-war shortages?",
+          "q": "Why did British prime ministers fund costly nuclear weapons in the 1950s despite post-war shortages?",
+          "options": [
+            "To preserve great-power prestige and avoid facing Soviet threats alone if America hesitated",
+            "To clear wartime rubble from London docks using controlled Pacific island blasts",
+            "To obey United Nations rules requiring every European state to test hydrogen bombs",
+            "To reduce military spending by replacing all Royal Navy warships with missiles"
+          ],
+          "answer": "To preserve great-power prestige and avoid facing Soviet threats alone if America hesitated",
+          "a": "To preserve great-power prestige and avoid facing Soviet threats alone if America hesitated",
+          "explanation": "Both Attlee and Churchill believed an independent deterrent was essential so Britain would never stand defenceless against Soviet nuclear pressure."
         },
         {
           "stage": 1,
@@ -8891,17 +8968,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which two naval semaphore flag letters did Gerald Holtom combine to design the CND peace symbol?",
-          "q": "Which two naval semaphore flag letters did Gerald Holtom combine to design the CND peace symbol?",
-          "options": [
-            "P (Peace) and F (Freedom)",
-            "C (Campaign) and B (Ban)",
-            "N (Nuclear) and D (Disarmament)",
-            "H (Hydrogen) and A (Atomic)"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "N (Nuclear) and D (Disarmament)",
-          "a": "N (Nuclear) and D (Disarmament)",
-          "explanation": "Holtom superimposed the naval semaphore signals for \"N\" (Nuclear) and \"D\" (Disarmament) inside a circle."
+          "tier": "schema",
+          "question": "How did peace campaigners turn anti-nuclear fears into a visible national movement between 1958 and 1960?",
+          "q": "How did peace campaigners turn anti-nuclear fears into a visible national movement between 1958 and 1960?",
+          "options": [
+            "An uncopyrighted badge and long marches to Berkshire forged a questioning youth counter-culture",
+            "CND leaders persuaded Parliament to close the Aldermaston weapons plant in 1958",
+            "Jazz musicians banned protesters from carrying banners through Trafalgar Square at Easter",
+            "Home Office officials handed free peace badges to every Royal Observer Corps volunteer"
+          ],
+          "answer": "An uncopyrighted badge and long marches to Berkshire forged a questioning youth counter-culture",
+          "a": "An uncopyrighted badge and long marches to Berkshire forged a questioning youth counter-culture",
+          "explanation": "Combining Holtom's freely shared peace symbol with annual 52-mile Easter marches from London to Aldermaston drew students, families, and musicians into protest."
         },
         {
           "stage": 3,
@@ -9031,17 +9113,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What makeshift refuge made of wooden doors, sandbags, and mattresses did Protect and Survive advise families to build?",
-          "q": "What makeshift refuge made of wooden doors, sandbags, and mattresses did Protect and Survive advise families to build?",
-          "options": [
-            "Inner Core Shelter",
-            "York Cold War Bunker",
-            "Anderson corrugated hut",
-            "Deep tube platform"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Inner Core Shelter",
-          "a": "Inner Core Shelter",
-          "explanation": "If the four-minute warning sounded, families were told to shelter beneath interior doors and mattresses in an \"Inner Core Shelter\"."
+          "tier": "schema",
+          "question": "Why did official nuclear survival plans in 1980 provoke mockery and renewed mass protests?",
+          "q": "Why did official nuclear survival plans in 1980 provoke mockery and renewed mass protests?",
+          "options": [
+            "Telling families to hide under wooden doors against city-destroying missiles seemed grimly absurd",
+            "The government opened twenty-nine public underground bunkers for every London street family",
+            "American cruise missiles were withdrawn from Berkshire before protesters reached base fences",
+            "Royal Observer Corps officers burned civil defence booklets outside St Paul’s Cathedral"
+          ],
+          "answer": "Telling families to hide under wooden doors against city-destroying missiles seemed grimly absurd",
+          "a": "Telling families to hide under wooden doors against city-destroying missiles seemed grimly absurd",
+          "explanation": "While officials built secret bunkers for volunteer monitors, telling ordinary households to shelter beneath mattresses and doors sparked satire, E. P. Thompson's pamphlet, and Greenham Common."
         },
         {
           "stage": 5,

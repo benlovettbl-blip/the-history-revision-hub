@@ -1015,19 +1015,23 @@
           "explanation": "Western intervention in the Russian Civil War left lasting Soviet mistrust."
         },
         {
-          "id": "aqa_cold_war_l1_q4",
           "stage": 1,
-          "question": "What happened on the River Elbe in April 1945?",
-          "q": "What happened on the River Elbe in April 1945?",
-          "options": [
-            "American and Soviet soldiers clasped hands across a ruined bridge",
-            "Churchill delivered his Iron Curtain speech",
-            "The Berlin Airlift began",
-            "Stalin tested an atomic bomb"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "American and Soviet soldiers clasped hands across a ruined bridge",
-          "a": "American and Soviet soldiers clasped hands across a ruined bridge",
-          "explanation": "US and Soviet troops met at Torgau in April 1945 shortly before Germany surrendered."
+          "tier": "schema",
+          "question": "Why did the wartime partnership between Britain, America, and Russia unravel rapidly after May 1945?",
+          "options": [
+            "Defeating Nazi Germany removed shared purpose, leaving capitalist and communist mistrust exposed",
+            "Soviet forces withdrew from Eastern Europe before British elections replaced wartime leadership",
+            "American bombers destroyed German factories inside the Soviet zone during May 1945",
+            "Roosevelt ordered Western armies to attack Soviet troops along the River Elbe"
+          ],
+          "answer": "Defeating Nazi Germany removed shared purpose, leaving capitalist and communist mistrust exposed",
+          "explanation": "Only Hitler’s aggression held the Grand Alliance together; once Germany surrendered and Roosevelt died, deep ideological suspicion erupted.",
+          "q": "Why did the wartime partnership between Britain, America, and Russia unravel rapidly after May 1945?",
+          "a": "Defeating Nazi Germany removed shared purpose, leaving capitalist and communist mistrust exposed"
         },
         {
           "id": "aqa_cold_war_l1_q5",
@@ -1075,19 +1079,23 @@
           "explanation": "Stalin pledged to fight Japan three months after Germany surrendered."
         },
         {
-          "id": "aqa_cold_war_l1_q8",
           "stage": 2,
-          "question": "Which Eastern European country caused the sharpest argument at Yalta?",
-          "q": "Which Eastern European country caused the sharpest argument at Yalta?",
-          "options": [
-            "Poland",
-            "Spain",
-            "Norway",
-            "Switzerland"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "Poland",
-          "a": "Poland",
-          "explanation": "Stalin insisted on a pro-Soviet government in Poland, clashing with Western calls for free elections."
+          "tier": "schema",
+          "question": "Why did Eastern European borders and German repayments trigger fierce arguments between February and July 1945?",
+          "options": [
+            "Stalin wanted reparations and a buffer zone while Truman feared repeating 1919 mistakes",
+            "Britain demanded twenty-seven million marks from Soviet factories to rebuild London docks",
+            "Stalin refused to join the United Nations unless Allied troops left western Germany",
+            "Truman offered to hand Berlin’s western sectors to Moscow in exchange for Pacific help"
+          ],
+          "answer": "Stalin wanted reparations and a buffer zone while Truman feared repeating 1919 mistakes",
+          "explanation": "Having lost 27 million citizens, Stalin wanted reparations and a buffer zone, while Truman feared harsh demands would breed fascism again.",
+          "q": "Why did Eastern European borders and German repayments trigger fierce arguments between February and July 1945?",
+          "a": "Stalin wanted reparations and a buffer zone while Truman feared repeating 1919 mistakes"
         },
         {
           "id": "aqa_cold_war_l1_q9",
@@ -1255,19 +1263,23 @@
           "explanation": "America’s nuclear secrecy convinced Stalin to race urgently for a Soviet atomic bomb."
         },
         {
-          "id": "aqa_cold_war_l1_q20",
           "stage": 5,
-          "question": "Approximately how many civilians died in Hiroshima and Nagasaki in August 1945?",
-          "q": "Approximately how many civilians died in Hiroshima and Nagasaki in August 1945?",
-          "options": [
-            "Over 200,000 people",
-            "Around 5,000 people",
-            "Roughly 20,000 people",
-            "Over 10 million people"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Over 200,000 people",
-          "a": "Over 200,000 people",
-          "explanation": "The bombings killed over 200,000 people and forced Japan’s surrender in August 1945."
+          "tier": "schema",
+          "question": "Why did America’s secret atomic weapon worsen superpower hostility rather than forcing Soviet concessions?",
+          "options": [
+            "Atomic blasts made Stalin fear nuclear blackmail and order a breakneck Soviet bomb",
+            "Truman refused to deploy atomic bombers against Japan until Stalin pulled troops from Berlin",
+            "Soviet spies stole American factory blueprints to build capitalist markets across Eastern Europe",
+            "Allied leaders agreed at Potsdam to hand atomic weapon controls straight to the United Nations"
+          ],
+          "answer": "Atomic blasts made Stalin fear nuclear blackmail and order a breakneck Soviet bomb",
+          "explanation": "Instead of intimidating Moscow into backing down in Eastern Europe, Truman’s atomic secrecy drove Stalin to accelerate a Soviet bomb.",
+          "q": "Why did America’s secret atomic weapon worsen superpower hostility rather than forcing Soviet concessions?",
+          "a": "Atomic blasts made Stalin fear nuclear blackmail and order a breakneck Soviet bomb"
         }
       ],
       "exam_practice": {
@@ -2341,15 +2353,21 @@
         "items": [
           {
             "stage": 1,
-            "question": "Why did Britain, the USA, and the USSR form the Grand Alliance in 1941?",
-            "answer": "Adolf Hitler’s Nazi aggression forced their marriage of convenience",
-            "explanation": "Only the common threat of Nazi Germany united capitalist democracies and communist Russia."
+            "question": "Which core principle defines Western capitalism compared with Soviet communism?",
+            "answer": "Private property and multi-party elections",
+            "explanation": "Capitalist democracies protected private business, free trade, and multi-party voting."
           },
           {
             "stage": 2,
             "question": "Where and when did Roosevelt, Churchill, and Stalin meet for the Yalta Conference?",
             "answer": "Crimea in February 1945",
             "explanation": "The Yalta Conference met at Livadia Palace in Crimea in February 1945."
+          },
+          {
+            "stage": 2,
+            "question": "What did the Big Three agree at Yalta about defeated Germany?",
+            "answer": "To divide Germany into four occupation zones",
+            "explanation": "Britain, France, the USA, and the USSR each took an occupation zone in Germany."
           },
           {
             "stage": 3,
@@ -2371,33 +2389,30 @@
           },
           {
             "stage": 1,
-            "question": "Which core principle defines Western capitalism compared with Soviet communism?",
-            "answer": "Private property and multi-party elections",
-            "explanation": "Capitalist democracies protected private business, free trade, and multi-party voting."
+            "question": "Why did Britain, the USA, and the USSR form the Grand Alliance in 1941?",
+            "answer": "Adolf Hitler’s Nazi aggression forced their marriage of convenience",
+            "explanation": "Only the common threat of Nazi Germany united capitalist democracies and communist Russia."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did the wartime partnership between Britain, America, and Russia unravel rapidly after May 1945?",
+            "answer": "Defeating Nazi Germany removed shared purpose, leaving capitalist and communist mistrust exposed",
+            "explanation": "Only Hitler’s aggression held the Grand Alliance together; once Germany surrendered and Roosevelt died, deep ideological suspicion erupted."
           },
           {
             "stage": 2,
-            "question": "What did the Big Three agree at Yalta about defeated Germany?",
-            "answer": "To divide Germany into four occupation zones",
-            "explanation": "Britain, France, the USA, and the USSR each took an occupation zone in Germany."
-          },
-          {
-            "stage": 3,
-            "question": "Who replaced Winston Churchill midway through the Potsdam Conference in July 1945?",
-            "answer": "Clement Attlee",
-            "explanation": "Labour leader Clement Attlee won the July 1945 British general election."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Truman oppose Stalin’s demand for massive German reparations at Potsdam?",
-            "answer": "He remembered harsh 1919 reparations had bred Hitler’s rise",
-            "explanation": "Truman remembered how post-1919 economic collapse had helped Hitler rise."
+            "tier": "schema",
+            "question": "Why did Eastern European borders and German repayments trigger fierce arguments between February and July 1945?",
+            "answer": "Stalin wanted reparations and a buffer zone while Truman feared repeating 1919 mistakes",
+            "explanation": "Having lost 27 million citizens, Stalin wanted reparations and a buffer zone, while Truman feared harsh demands would breed fascism again."
           },
           {
             "stage": 5,
-            "question": "How did Stalin already know about America’s atomic weapon before Truman mentioned it at Potsdam?",
-            "answer": "Soviet spies had already alerted Moscow",
-            "explanation": "Soviet intelligence agents had infiltrated the top-secret American nuclear programme."
+            "tier": "schema",
+            "question": "Why did America’s secret atomic weapon worsen superpower hostility rather than forcing Soviet concessions?",
+            "answer": "Atomic blasts made Stalin fear nuclear blackmail and order a breakneck Soviet bomb",
+            "explanation": "Instead of intimidating Moscow into backing down in Eastern Europe, Truman’s atomic secrecy drove Stalin to accelerate a Soviet bomb."
           }
         ]
       },
@@ -2448,19 +2463,23 @@
           "explanation": "Stalin angrily accused Churchill of trying to start a war against the Soviet Union."
         },
         {
-          "id": "aqa_cold_war_l2_q4",
           "stage": 1,
-          "question": "Why did Churchill’s presence alongside President Truman make his Fulton speech so significant?",
-          "q": "Why did Churchill’s presence alongside President Truman make his Fulton speech so significant?",
-          "options": [
-            "President Truman sat behind Churchill on the stage",
-            "It proved Britain had joined the Soviet bloc",
-            "It ended the US occupation of Germany",
-            "It replaced the United Nations"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "President Truman sat behind Churchill on the stage",
-          "a": "President Truman sat behind Churchill on the stage",
-          "explanation": "Truman’s presence gave Churchill’s anti-Soviet message implicit American approval."
+          "tier": "schema",
+          "question": "How did the March 1946 Missouri speech reflect the political reality unfolding across Eastern Europe?",
+          "options": [
+            "Moscow installed police governments through coalitions while Western leaders warned of division",
+            "British and American armies invaded Romanian cities to stop rigged coalition elections",
+            "Soviet forces dismantled every communist party across Hungary and Bulgaria in March 1946",
+            "Prague and Warsaw formed an independent democratic alliance backed by Anglo-American troops"
+          ],
+          "answer": "Moscow installed police governments through coalitions while Western leaders warned of division",
+          "explanation": "Churchill’s Iron Curtain warning captured how Red Army presence and salami tactics turned Eastern capitals into one-party states.",
+          "q": "How did the March 1946 Missouri speech reflect the political reality unfolding across Eastern Europe?",
+          "a": "Moscow installed police governments through coalitions while Western leaders warned of division"
         },
         {
           "id": "aqa_cold_war_l2_q5",
@@ -2508,19 +2527,23 @@
           "explanation": "Intimidation, arrests, and ballot rigging crushed Poland’s democratic opposition."
         },
         {
-          "id": "aqa_cold_war_l2_q8",
           "stage": 2,
-          "question": "Why did Stalin believe Soviet control over Eastern Europe was vital after 1945?",
-          "q": "Why did Stalin believe Soviet control over Eastern Europe was vital after 1945?",
-          "options": [
-            "To build a buffer zone of obedient satellite states",
-            "To adopt Western free-market capitalism",
-            "To hand Poland back to Germany",
-            "To abolish the Red Army"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "To build a buffer zone of obedient satellite states",
-          "a": "To build a buffer zone of obedient satellite states",
-          "explanation": "After suffering 27 million dead, Stalin wanted obedient regimes along Soviet borders."
+          "tier": "schema",
+          "question": "How did Moscow’s takeover in Prague during February 1948 differ from earlier Eastern European takeovers?",
+          "options": [
+            "Armed militias crushed Europe’s last eastern democracy, convincing Western capitals freedom faced immediate peril",
+            "Fair 1946 elections gave Prague communists eighty per cent without needing police pressure",
+            "Western armies marched into Prague immediately to restore twelve non-communist cabinet ministers",
+            "Prague remained the only Balkan nation to expel Soviet advisers without losing borders"
+          ],
+          "answer": "Armed militias crushed Europe’s last eastern democracy, convincing Western capitals freedom faced immediate peril",
+          "explanation": "Unlike earlier rigged coalitions, Czechoslovakia’s 1948 coup toppled a functioning democracy and shocked London and Washington into urgent unity.",
+          "q": "How did Moscow’s takeover in Prague during February 1948 differ from earlier Eastern European takeovers?",
+          "a": "Armed militias crushed Europe’s last eastern democracy, convincing Western capitals freedom faced immediate peril"
         },
         {
           "id": "aqa_cold_war_l2_q9",
@@ -2613,19 +2636,23 @@
           "explanation": "East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania formed the Soviet buffer."
         },
         {
-          "id": "aqa_cold_war_l2_q15",
           "stage": 4,
-          "question": "Which Balkan leader broke Moscow’s uniform control because he liberated his country himself?",
-          "q": "Which Balkan leader broke Moscow’s uniform control because he liberated his country himself?",
-          "options": [
-            "A Balkan communist leader in Yugoslavia",
-            "A Polish leader flown from Moscow",
-            "An American governor in Rome",
-            "The King of Romania"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "A Balkan communist leader in Yugoslavia",
-          "a": "A Balkan communist leader in Yugoslavia",
-          "explanation": "Marshal Tito refused Kremlin orders after fighting Nazi occupation independently."
+          "tier": "schema",
+          "question": "Why could Belgrade defy Moscow in 1948 while neighbouring Eastern European countries fell into line?",
+          "options": [
+            "Home-grown guerrilla partisans had defeated Nazi occupiers without relying on occupying Soviet armies",
+            "American nuclear bombers defended Adriatic harbours whenever Kremlin advisers visited Belgrade",
+            "Hungarian and Polish leaders secretly supplied Yugoslav troops to break Kremlin border control",
+            "Belgrade stayed neutral during the Second World War and joined NATO in June 1948"
+          ],
+          "answer": "Home-grown guerrilla partisans had defeated Nazi occupiers without relying on occupying Soviet armies",
+          "explanation": "Because Tito’s Partisans liberated Yugoslavia themselves, he held genuine popular legitimacy and expelled Soviet interference without Red Army intervention.",
+          "q": "Why could Belgrade defy Moscow in 1948 while neighbouring Eastern European countries fell into line?",
+          "a": "Home-grown guerrilla partisans had defeated Nazi occupiers without relying on occupying Soviet armies"
         },
         {
           "id": "aqa_cold_war_l2_q16",
@@ -3800,22 +3827,34 @@
             "explanation": "Churchill spoke at Westminster College in Fulton, Missouri, with Truman seated beside him."
           },
           {
+            "stage": 1,
+            "question": "Between which two cities did Churchill say the Iron Curtain stretched across Europe?",
+            "answer": "Stettin to Trieste",
+            "explanation": "Churchill described a line from Stettin on the Baltic to Trieste on the Adriatic."
+          },
+          {
             "stage": 2,
             "question": "What did Hungarian communist leader Mátyás Rákosi mean by \"salami tactics\"?",
             "answer": "Slicing away rival parties piece by piece",
             "explanation": "Communists gradually arrested, banned, and dismantled opposition parties one by one."
           },
           {
-            "stage": 3,
-            "question": "Why was Czechoslovakia unique in Eastern Europe before February 1948?",
-            "answer": "It held fair 1946 elections and kept genuine democratic freedom",
-            "explanation": "Czechoslovakia held fair elections in 1946 before the February 1948 coup."
+            "stage": 2,
+            "question": "Which vital institutions did communists insist on grabbing inside 1945–47 coalitions?",
+            "answer": "Control of the police, army, and radio",
+            "explanation": "Controlling the police let communists arrest democratic opponents before rigged elections."
           },
           {
             "stage": 4,
             "question": "What term describes Eastern European countries forming Moscow’s 1948 eastern buffer?",
             "answer": "Satellite states",
             "explanation": "Satellite states orbited Moscow’s political, military, and economic control."
+          },
+          {
+            "stage": 3,
+            "question": "Why was Czechoslovakia unique in Eastern Europe before February 1948?",
+            "answer": "It held fair 1946 elections and kept genuine democratic freedom",
+            "explanation": "Czechoslovakia held fair elections in 1946 before the February 1948 coup."
           },
           {
             "stage": 5,
@@ -3825,33 +3864,24 @@
           },
           {
             "stage": 1,
-            "question": "Between which two cities did Churchill say the Iron Curtain stretched across Europe?",
-            "answer": "Stettin to Trieste",
-            "explanation": "Churchill described a line from Stettin on the Baltic to Trieste on the Adriatic."
+            "tier": "schema",
+            "question": "How did the March 1946 Missouri speech reflect the political reality unfolding across Eastern Europe?",
+            "answer": "Moscow installed police governments through coalitions while Western leaders warned of division",
+            "explanation": "Churchill’s Iron Curtain warning captured how Red Army presence and salami tactics turned Eastern capitals into one-party states."
           },
           {
             "stage": 2,
-            "question": "Which vital institutions did communists insist on grabbing inside 1945–47 coalitions?",
-            "answer": "Control of the police, army, and radio",
-            "explanation": "Controlling the police let communists arrest democratic opponents before rigged elections."
-          },
-          {
-            "stage": 3,
-            "question": "Who led the Czechoslovak Communist Party during the February 1948 Prague coup?",
-            "answer": "Klement Gottwald",
-            "explanation": "Prime Minister Klement Gottwald used armed workers’ militias to seize control."
+            "tier": "schema",
+            "question": "How did Moscow’s takeover in Prague during February 1948 differ from earlier Eastern European takeovers?",
+            "answer": "Armed militias crushed Europe’s last eastern democracy, convincing Western capitals freedom faced immediate peril",
+            "explanation": "Unlike earlier rigged coalitions, Czechoslovakia’s 1948 coup toppled a functioning democracy and shocked London and Washington into urgent unity."
           },
           {
             "stage": 4,
-            "question": "How many countries formed Stalin’s solid Soviet buffer along Russia’s border in 1948?",
-            "answer": "Seven countries from East Germany to Albania",
-            "explanation": "East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania formed the Soviet buffer."
-          },
-          {
-            "stage": 5,
-            "question": "In which month and year did Stalin expel Tito’s Yugoslavia from the Soviet bloc?",
-            "answer": "June 1948",
-            "explanation": "In June 1948, Moscow publicly expelled Yugoslavia, triggering an open split."
+            "tier": "schema",
+            "question": "Why could Belgrade defy Moscow in 1948 while neighbouring Eastern European countries fell into line?",
+            "answer": "Home-grown guerrilla partisans had defeated Nazi occupiers without relying on occupying Soviet armies",
+            "explanation": "Because Tito’s Partisans liberated Yugoslavia themselves, he held genuine popular legitimacy and expelled Soviet interference without Red Army intervention."
           }
         ]
       },
@@ -3872,19 +3902,23 @@
           "explanation": "US diplomat George Kennan argued that Moscow respected firmness rather than concessions."
         },
         {
-          "id": "aqa_cold_war_l3_q2",
           "stage": 1,
-          "question": "Which country’s financial exhaustion in February 1947 forced the USA to step into Greece and Turkey?",
-          "q": "Which country’s financial exhaustion in February 1947 forced the USA to step into Greece and Turkey?",
-          "options": [
-            "Britain",
-            "France",
-            "Italy",
-            "West Germany"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Britain",
-          "a": "Britain",
-          "explanation": "Bankrupt Britain warned Washington it could no longer afford troops defending Greece and Turkey."
+          "tier": "schema",
+          "question": "Why did Washington abandon traditional non-involvement in spring 1947 to adopt global containment?",
+          "options": [
+            "War debts forced American aid to shield Greece and Turkey from outside pressure",
+            "Soviet tank armies invaded Turkish ports before winter blizzards halted European railway trade",
+            "Congress feared George Kennan’s Moscow embassy would close unless Greece joined Western markets",
+            "French communist strikes forced American soldiers to occupy Athens and Istanbul in 1947"
+          ],
+          "answer": "War debts forced American aid to shield Greece and Turkey from outside pressure",
+          "explanation": "When exhausted Britain could no longer fund Greece and Turkey, Truman answered Kennan’s containment warning with $400 million in aid.",
+          "q": "Why did Washington abandon traditional non-involvement in spring 1947 to adopt global containment?",
+          "a": "War debts forced American aid to shield Greece and Turkey from outside pressure"
         },
         {
           "id": "aqa_cold_war_l3_q3",
@@ -3962,19 +3996,23 @@
           "explanation": "America committed permanently to global involvement against communism."
         },
         {
-          "id": "aqa_cold_war_l3_q8",
           "stage": 2,
-          "question": "How did Truman frame the global struggle in his March 1947 speech?",
-          "q": "How did Truman frame the global struggle in his March 1947 speech?",
-          "options": [
-            "A choice between \"free peoples\" and \"totalitarian regimes\"",
-            "A minor trade dispute over coal",
-            "A dispute solely about Polish rivers",
-            "A joint friendship treaty with Stalin"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "A choice between \"free peoples\" and \"totalitarian regimes\"",
-          "a": "A choice between \"free peoples\" and \"totalitarian regimes\"",
-          "explanation": "Truman presented containment as a moral defence of freedom against oppression."
+          "tier": "schema",
+          "question": "Why did American leaders pair military aid in 1947 with billions of dollars in European economic recovery?",
+          "options": [
+            "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers",
+            "Western factories refused to buy American tractors unless Greece repaid wartime loans first",
+            "Truman wanted sixteen European governments to spend recovery grants solely on nuclear weapons",
+            "Czechoslovakia and Poland demanded European food aid before joining Moscow’s rival trade bloc"
+          ],
+          "answer": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers",
+          "explanation": "Marshall Aid tackled the poverty and unemployment driving French and Italian communist votes while creating prosperous markets for US goods.",
+          "q": "Why did American leaders pair military aid in 1947 with billions of dollars in European economic recovery?",
+          "a": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers"
         },
         {
           "id": "aqa_cold_war_l3_q9",
@@ -4022,19 +4060,23 @@
           "explanation": "Wealthier European economies provided huge trading markets for American industry."
         },
         {
-          "id": "aqa_cold_war_l3_q12",
           "stage": 3,
-          "question": "Which two Western European countries had powerful communist parties topping polls in 1947?",
-          "q": "Which two Western European countries had powerful communist parties topping polls in 1947?",
-          "options": [
-            "France and Italy",
-            "Britain and Norway",
-            "Spain and Portugal",
-            "Switzerland and Ireland"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "France and Italy",
-          "a": "France and Italy",
-          "explanation": "Rationing and unemployment made France and Italy prime targets for Marshall Aid."
+          "tier": "schema",
+          "question": "How did Moscow retaliate in 1947–1949 to stop American economic aid breaking Soviet eastern control?",
+          "options": [
+            "Stalin forced satellites out of aid, coordinated parties, and launched a rival bloc",
+            "Soviet generals offered larger dollar grants to rebuild West Berlin’s bombed railways first",
+            "Moscow invited American budget inspectors into Warsaw to verify fair eastern food rationing",
+            "Eastern satellites joined Western European trade zones while keeping communist parties inside government"
+          ],
+          "answer": "Stalin forced satellites out of aid, coordinated parties, and launched a rival bloc",
+          "explanation": "Fearing US budget inspection and Western attraction, Stalin forced satellites out of Marshall Aid and countered with Cominform and Comecon.",
+          "q": "How did Moscow retaliate in 1947–1949 to stop American economic aid breaking Soviet eastern control?",
+          "a": "Stalin forced satellites out of aid, coordinated parties, and launched a rival bloc"
         },
         {
           "id": "aqa_cold_war_l3_q13",
@@ -5235,6 +5277,12 @@
             "explanation": "Truman spoke to Congress on 12 March 1947, pledging support for free peoples."
           },
           {
+            "stage": 2,
+            "question": "How much emergency aid did Congress vote for Greece and Turkey under the Truman Doctrine?",
+            "answer": "$400 million",
+            "explanation": "Truman won $400 million in military and economic assistance for Greece and Turkey."
+          },
+          {
             "stage": 3,
             "question": "Roughly how much economic recovery aid did the Marshall Plan provide to Western Europe?",
             "answer": "Over $13 billion",
@@ -5253,34 +5301,31 @@
             "explanation": "Western recovery contrasted sharply with rationing in the Soviet zone."
           },
           {
-            "stage": 1,
-            "question": "Which country’s financial exhaustion in February 1947 forced the USA to step into Greece and Turkey?",
-            "answer": "Britain",
-            "explanation": "Bankrupt Britain warned Washington it could no longer afford troops defending Greece and Turkey."
-          },
-          {
-            "stage": 2,
-            "question": "How much emergency aid did Congress vote for Greece and Turkey under the Truman Doctrine?",
-            "answer": "$400 million",
-            "explanation": "Truman won $400 million in military and economic assistance for Greece and Turkey."
-          },
-          {
             "stage": 3,
             "question": "Why did George Marshall worry about poverty and unemployment in France and Italy in 1947?",
             "answer": "Coal shortages and unemployment boosted powerful communist parties",
             "explanation": "Truman and Marshall believed economic prosperity was the best shield against communism."
           },
           {
-            "stage": 4,
-            "question": "Why did Stalin ban Poland and Czechoslovakia from accepting Marshall Aid?",
-            "answer": "American inspectors would examine budgets and lure satellites west",
-            "explanation": "Marshall Aid required open budgets and threatened Moscow’s satellite control."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Washington abandon traditional non-involvement in spring 1947 to adopt global containment?",
+            "answer": "War debts forced American aid to shield Greece and Turkey from outside pressure",
+            "explanation": "When exhausted Britain could no longer fund Greece and Turkey, Truman answered Kennan’s containment warning with $400 million in aid."
           },
           {
-            "stage": 5,
-            "question": "How did Britain, France, and the USA reorganise their western German zones by 1948?",
-            "answer": "They merged their western zones economically and poured Marshall dollars in",
-            "explanation": "Economic unification rebuilt West German industry and West Berlin."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did American leaders pair military aid in 1947 with billions of dollars in European economic recovery?",
+            "answer": "Starvation invited Soviet takeover while recovery grants gave factories wealthy European customers",
+            "explanation": "Marshall Aid tackled the poverty and unemployment driving French and Italian communist votes while creating prosperous markets for US goods."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Moscow retaliate in 1947–1949 to stop American economic aid breaking Soviet eastern control?",
+            "answer": "Stalin forced satellites out of aid, coordinated parties, and launched a rival bloc",
+            "explanation": "Fearing US budget inspection and Western attraction, Stalin forced satellites out of Marshall Aid and countered with Cominform and Comecon."
           }
         ]
       },
@@ -5301,19 +5346,23 @@
           "explanation": "Stalin feared a separate, prosperous West German economy anchored by the Deutschmark."
         },
         {
-          "id": "aqa_cold_war_l4_q2",
           "stage": 1,
-          "question": "When did Stalin launch the Berlin Blockade?",
-          "q": "When did Stalin launch the Berlin Blockade?",
-          "options": [
-            "24 June 1948",
-            "12 March 1947",
-            "4 April 1949",
-            "13 August 1961"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "24 June 1948",
-          "a": "24 June 1948",
-          "explanation": "Soviet troops severed road, rail, and canal access four days after the Deutschmark launched."
+          "tier": "schema",
+          "question": "Why did President Truman supply West Berlin by air rather than using tanks or retreating?",
+          "options": [
+            "Supplying the city exclusively from the sky bypassed tanks without wrecking Western credibility",
+            "Bad winter weather blocked German autobahns completely even before Soviet soldiers arrived",
+            "Three twenty-mile highways remained open to Allied lorries throughout the entire winter",
+            "West Berliners voted to accept Soviet ration cards rather than endure four-hour electricity cuts"
+          ],
+          "answer": "Supplying the city exclusively from the sky bypassed tanks without wrecking Western credibility",
+          "explanation": "Using the three agreed 1945 air corridors bypassed armed road clashes while refusing to surrender two million West Berliners to Stalin.",
+          "q": "Why did President Truman supply West Berlin by air rather than using tanks or retreating?",
+          "a": "Supplying the city exclusively from the sky bypassed tanks without wrecking Western credibility"
         },
         {
           "id": "aqa_cold_war_l4_q3",
@@ -5391,19 +5440,23 @@
           "explanation": "Tempelhof and Gatow kept West Berlin fed and heated throughout the winter of 1948–49."
         },
         {
-          "id": "aqa_cold_war_l4_q8",
           "stage": 2,
-          "question": "When did Stalin accept defeat and reopen land routes into Berlin?",
-          "q": "When did Stalin accept defeat and reopen land routes into Berlin?",
-          "options": [
-            "May 1949",
-            "August 1948",
-            "October 1950",
-            "June 1946"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "May 1949",
-          "a": "May 1949",
-          "explanation": "After 324 days of failure, Stalin lifted the blockade in May 1949."
+          "tier": "schema",
+          "question": "Why did Stalin lift his land blockade in May 1949 after 324 days without shooting down cargo planes?",
+          "options": [
+            "Air corridors protected cargo flights while West Berliners endured winter cold rather than surrender",
+            "French and British armies broke across Soviet borders to seize Tempelhof airport by force",
+            "East German factories depended on West Berlin’s coal mines for winter electrical power",
+            "Allied pilots agreed to fly solely unarmed chocolate parcels instead of flour and medicine"
+          ],
+          "answer": "Air corridors protected cargo flights while West Berliners endured winter cold rather than surrender",
+          "explanation": "Around-the-clock flights beat the siege, 1945 corridor treaties gave legal cover, and B-29 bombers in Britain kept Stalin from escalating.",
+          "q": "Why did Stalin lift his land blockade in May 1949 after 324 days without shooting down cargo planes?",
+          "a": "Air corridors protected cargo flights while West Berliners endured winter cold rather than surrender"
         },
         {
           "id": "aqa_cold_war_l4_q9",
@@ -5571,19 +5624,23 @@
           "explanation": "The August 1949 Soviet atomic test shattered US nuclear security."
         },
         {
-          "id": "aqa_cold_war_l4_q20",
           "stage": 5,
-          "question": "How did the Berlin Blockade change the nature of the Cold War by late 1949?",
-          "q": "How did the Berlin Blockade change the nature of the Cold War by late 1949?",
-          "options": [
-            "Germany split into FRG and GDR with nuclear rivals facing off",
-            "It ended Cold War tension across Europe",
-            "It united East and West Germany under the UN",
-            "It removed all Soviet troops from Eastern Europe"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Germany split into FRG and GDR with nuclear rivals facing off",
-          "a": "Germany split into FRG and GDR with nuclear rivals facing off",
-          "explanation": "Germany split into FRG and GDR, and NATO turned containment into armed confrontation."
+          "tier": "schema",
+          "question": "How did the 1948–1949 Berlin crisis permanently reshape Germany and European security alliances?",
+          "options": [
+            "Occupation lines hardened into two German states while twelve nations forged collective defence",
+            "Soviet withdrawal united Berlin peacefully under Konrad Adenauer before nuclear testing began",
+            "America returned to peacetime isolationism once East Germany established a communist republic",
+            "Twelve European states joined Moscow’s eastern alliance after the August 1949 atomic test"
+          ],
+          "answer": "Occupation lines hardened into two German states while twelve nations forged collective defence",
+          "explanation": "The blockade ended hopes of a united Germany—creating the FRG and GDR—and cemented armed collective containment through NATO.",
+          "q": "How did the 1948–1949 Berlin crisis permanently reshape Germany and European security alliances?",
+          "a": "Occupation lines hardened into two German states while twelve nations forged collective defence"
         }
       ],
       "exam_practice": {
@@ -6640,15 +6697,15 @@
           },
           {
             "stage": 2,
-            "question": "Why did President Truman reject sending an armed tank convoy down the roads into Berlin?",
-            "answer": "It risked sparking a full-scale Third World War",
-            "explanation": "Firing on Soviet roadblocks could have ignited immediate war."
+            "question": "Roughly how many supply flights did American and British aircrews fly during the Berlin Airlift?",
+            "answer": "Over 277,000 flights",
+            "explanation": "Allied aircraft flew 277,000+ sorties delivering 2.3 million tons of supplies."
           },
           {
             "stage": 3,
-            "question": "Why did international law protect the Western supply flights over Soviet-controlled East Germany?",
-            "answer": "1945 Allied agreements guaranteed three twenty-mile air corridors",
-            "explanation": "Written air corridor rights forced Stalin either to accept the flights or fire first."
+            "question": "Which aircraft did President Truman deploy to British airfields in July 1948 to deter Soviet attack?",
+            "answer": "Nuclear-capable B-29 bombers",
+            "explanation": "Moving B-29 bombers to Britain reminded Moscow of America’s nuclear monopoly."
           },
           {
             "stage": 4,
@@ -6663,34 +6720,37 @@
             "explanation": "NATO was founded in Washington on 4 April 1949 while the Berlin Airlift was still under way."
           },
           {
-            "stage": 1,
-            "question": "When did Stalin launch the Berlin Blockade?",
-            "answer": "24 June 1948",
-            "explanation": "Soviet troops severed road, rail, and canal access four days after the Deutschmark launched."
-          },
-          {
             "stage": 2,
-            "question": "Roughly how many supply flights did American and British aircrews fly during the Berlin Airlift?",
-            "answer": "Over 277,000 flights",
-            "explanation": "Allied aircraft flew 277,000+ sorties delivering 2.3 million tons of supplies."
+            "question": "Why did President Truman reject sending an armed tank convoy down the roads into Berlin?",
+            "answer": "It risked sparking a full-scale Third World War",
+            "explanation": "Firing on Soviet roadblocks could have ignited immediate war."
           },
           {
             "stage": 3,
-            "question": "Which aircraft did President Truman deploy to British airfields in July 1948 to deter Soviet attack?",
-            "answer": "Nuclear-capable B-29 bombers",
-            "explanation": "Moving B-29 bombers to Britain reminded Moscow of America’s nuclear monopoly."
+            "question": "Why did international law protect the Western supply flights over Soviet-controlled East Germany?",
+            "answer": "1945 Allied agreements guaranteed three twenty-mile air corridors",
+            "explanation": "Written air corridor rights forced Stalin either to accept the flights or fire first."
           },
           {
-            "stage": 4,
-            "question": "Who became the first Chancellor of democratic West Germany (FRG) in 1949?",
-            "answer": "Konrad Adenauer",
-            "explanation": "Konrad Adenauer led the new West German democracy from Bonn."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did President Truman supply West Berlin by air rather than using tanks or retreating?",
+            "answer": "Supplying the city exclusively from the sky bypassed tanks without wrecking Western credibility",
+            "explanation": "Using the three agreed 1945 air corridors bypassed armed road clashes while refusing to surrender two million West Berliners to Stalin."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Stalin lift his land blockade in May 1949 after 324 days without shooting down cargo planes?",
+            "answer": "Air corridors protected cargo flights while West Berliners endured winter cold rather than surrender",
+            "explanation": "Around-the-clock flights beat the siege, 1945 corridor treaties gave legal cover, and B-29 bombers in Britain kept Stalin from escalating."
           },
           {
             "stage": 5,
-            "question": "What did Article 5 of the NATO treaty promise member nations?",
-            "answer": "An attack on one member is treated as an attack on all",
-            "explanation": "Collective defence meant Soviet aggression in Europe would meet combined US military power."
+            "tier": "schema",
+            "question": "How did the 1948–1949 Berlin crisis permanently reshape Germany and European security alliances?",
+            "answer": "Occupation lines hardened into two German states while twelve nations forged collective defence",
+            "explanation": "The blockade ended hopes of a united Germany—creating the FRG and GDR—and cemented armed collective containment through NATO."
           }
         ]
       },
@@ -6711,19 +6771,23 @@
           "explanation": "Mao declared the PRC in Beijing after winning the Chinese Civil War."
         },
         {
-          "id": "aqa_cold_war_l5_q2",
           "stage": 1,
-          "question": "Where did Mao’s defeated Nationalist rivals under Chiang Kai-shek flee in 1949?",
-          "q": "Where did Mao’s defeated Nationalist rivals under Chiang Kai-shek flee in 1949?",
-          "options": [
-            "Taiwan",
-            "Japan",
-            "North Korea",
-            "Vietnam"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Taiwan",
-          "a": "Taiwan",
-          "explanation": "The US-backed Nationalists retreated to the island of Taiwan."
+          "tier": "schema",
+          "question": "How did communist victory in China during 1949 help trigger war on the Korean peninsula in 1950?",
+          "options": [
+            "Stalin gained confidence to supply North Korean tanks while Washington feared losing Asia",
+            "Chiang Kai-shek ordered South Korean troops across the northern border in June 1950",
+            "Chinese peasant armies marched directly through Seoul weeks before signing the February 1950 treaty",
+            "Secretary Acheson placed northern Korea inside America’s core Pacific defence perimeter"
+          ],
+          "answer": "Stalin gained confidence to supply North Korean tanks while Washington feared losing Asia",
+          "explanation": "Mao’s triumph and the Sino-Soviet Treaty emboldened Stalin to back Kim Il-sung’s tank attack while pushing Truman toward tougher containment.",
+          "q": "How did communist victory in China during 1949 help trigger war on the Korean peninsula in 1950?",
+          "a": "Stalin gained confidence to supply North Korean tanks while Washington feared losing Asia"
         },
         {
           "id": "aqa_cold_war_l5_q3",
@@ -6801,19 +6865,23 @@
           "explanation": "Anti-communist ruler Syngman Rhee governed South Korea from Seoul."
         },
         {
-          "id": "aqa_cold_war_l5_q8",
           "stage": 2,
-          "question": "Why did Kim Il-sung believe America would not defend South Korea in June 1950?",
-          "q": "Why did Kim Il-sung believe America would not defend South Korea in June 1950?",
-          "options": [
-            "US Secretary Acheson omitted Korea from America’s Pacific defence perimeter",
-            "Truman signed a treaty with Pyongyang",
-            "America had no ships in the Pacific",
-            "Britain owned South Korea"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "US Secretary Acheson omitted Korea from America’s Pacific defence perimeter",
-          "a": "US Secretary Acheson omitted Korea from America’s Pacific defence perimeter",
-          "explanation": "Acheson’s January 1950 speech led Kim and Stalin to gamble America would not intervene."
+          "tier": "schema",
+          "question": "How did initial battlefield shocks in 1950 lead to a dramatic United Nations military turnaround?",
+          "options": [
+            "Soviet-armed troops pinned defenders at Pusan until daring Inchon landings cut behind lines",
+            "Stalin signed a joint United Nations resolution asking General MacArthur to land at Inchon",
+            "North Korean tanks attacked Pusan before Soviet diplomats reached New York talks",
+            "South Korean generals invited Chinese troops to enforce the original 1945 northern frontier"
+          ],
+          "answer": "Soviet-armed troops pinned defenders at Pusan until daring Inchon landings cut behind lines",
+          "explanation": "With Moscow boycotting the UN Security Council, MacArthur’s September 1950 Inchon landings freed Seoul and reversed early North Korean gains.",
+          "q": "How did initial battlefield shocks in 1950 lead to a dramatic United Nations military turnaround?",
+          "a": "Soviet-armed troops pinned defenders at Pusan until daring Inchon landings cut behind lines"
         },
         {
           "id": "aqa_cold_war_l5_q9",
@@ -6921,19 +6989,23 @@
           "explanation": "Truman insisted on limited containment rather than an all-out nuclear war with China and the USSR."
         },
         {
-          "id": "aqa_cold_war_l5_q16",
           "stage": 4,
-          "question": "What kind of fighting characterised Korea from mid-1951 to July 1953?",
-          "q": "What kind of fighting characterised Korea from mid-1951 to July 1953?",
-          "options": [
-            "Trenches locked along the 38th Parallel",
-            "Swift nuclear conquest of Beijing",
-            "Peaceful open borders",
-            "Naval battles in the Atlantic"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Trenches locked along the 38th Parallel",
-          "a": "Trenches locked along the 38th Parallel",
-          "explanation": "Armies dug into freezing hills around the 38th Parallel for two years of attrition."
+          "tier": "schema",
+          "question": "Why did crossing north toward the Yalu River turn a swift victory into years of trench deadlock?",
+          "options": [
+            "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border",
+            "Truman ordered atomic strikes on Beijing, forcing Soviet armies to occupy Pusan until 1953",
+            "General MacArthur withdrew American forces voluntarily before autumn blizzards hit northern hills",
+            "Panmunjom truce talks opened in October 1950 before any Chinese forces crossed the river"
+          ],
+          "answer": "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border",
+          "explanation": "Switching from containment to rollback alarmed Beijing into sending 300,000 troops, producing bloody stalemate until the 1953 armistice.",
+          "q": "Why did crossing north toward the Yalu River turn a swift victory into years of trench deadlock?",
+          "a": "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border"
         },
         {
           "id": "aqa_cold_war_l5_q17",
@@ -8011,30 +8083,6 @@
             "explanation": "Soviet troops occupied north of the 38th Parallel and US troops occupied the south."
           },
           {
-            "stage": 3,
-            "question": "Why could the Soviet Union not veto UN military intervention in June 1950?",
-            "answer": "Moscow was boycotting the UN Security Council over China’s seat",
-            "explanation": "Because the USSR walked out in protest over Taiwan holding China’s UN seat, it missed the vote."
-          },
-          {
-            "stage": 4,
-            "question": "Why did China enter the Korean War in October 1950?",
-            "answer": "UN armies approached the Yalu River border, threatening Manchuria",
-            "explanation": "Mao feared US-backed forces on China’s border would threaten Manchuria and China’s revolution."
-          },
-          {
-            "stage": 5,
-            "question": "Where and when was the Korean War armistice signed?",
-            "answer": "Panmunjom on 27 July 1953",
-            "explanation": "The July 1953 Panmunjom armistice halted fighting without signing a permanent peace treaty."
-          },
-          {
-            "stage": 1,
-            "question": "Where did Mao’s defeated Nationalist rivals under Chiang Kai-shek flee in 1949?",
-            "answer": "Taiwan",
-            "explanation": "The US-backed Nationalists retreated to the island of Taiwan."
-          },
-          {
             "stage": 2,
             "question": "Who led communist North Korea when it invaded the South in 1950?",
             "answer": "Kim Il-sung",
@@ -8047,16 +8095,43 @@
             "explanation": "MacArthur led the September 1950 Inchon landings before clashing with Truman."
           },
           {
-            "stage": 4,
-            "question": "Roughly how many Chinese \"Volunteers\" surged across the Yalu River in autumn 1950?",
-            "answer": "Over 300,000 troops",
-            "explanation": "Massive Chinese attacks drove UN armies back south across the 38th Parallel."
+            "stage": 5,
+            "question": "Where and when was the Korean War armistice signed?",
+            "answer": "Panmunjom on 27 July 1953",
+            "explanation": "The July 1953 Panmunjom armistice halted fighting without signing a permanent peace treaty."
           },
           {
-            "stage": 5,
-            "question": "Which two 1953 leadership changes helped break the Panmunjom peace deadlock?",
-            "answer": "Stalin died and new US President Eisenhower took office",
-            "explanation": "Post-Stalin Soviet leaders wanted tension eased while Eisenhower warned of nuclear escalation."
+            "stage": 3,
+            "question": "Why could the Soviet Union not veto UN military intervention in June 1950?",
+            "answer": "Moscow was boycotting the UN Security Council over China’s seat",
+            "explanation": "Because the USSR walked out in protest over Taiwan holding China’s UN seat, it missed the vote."
+          },
+          {
+            "stage": 4,
+            "question": "Why did China enter the Korean War in October 1950?",
+            "answer": "UN armies approached the Yalu River border, threatening Manchuria",
+            "explanation": "Mao feared US-backed forces on China’s border would threaten Manchuria and China’s revolution."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did communist victory in China during 1949 help trigger war on the Korean peninsula in 1950?",
+            "answer": "Stalin gained confidence to supply North Korean tanks while Washington feared losing Asia",
+            "explanation": "Mao’s triumph and the Sino-Soviet Treaty emboldened Stalin to back Kim Il-sung’s tank attack while pushing Truman toward tougher containment."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did initial battlefield shocks in 1950 lead to a dramatic United Nations military turnaround?",
+            "answer": "Soviet-armed troops pinned defenders at Pusan until daring Inchon landings cut behind lines",
+            "explanation": "With Moscow boycotting the UN Security Council, MacArthur’s September 1950 Inchon landings freed Seoul and reversed early North Korean gains."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did crossing north toward the Yalu River turn a swift victory into years of trench deadlock?",
+            "answer": "Massive Chinese armies counterattacked to shield Manchuria, locking trenches near the original border",
+            "explanation": "Switching from containment to rollback alarmed Beijing into sending 300,000 troops, producing bloody stalemate until the 1953 armistice."
           }
         ]
       },
@@ -8077,19 +8152,23 @@
           "explanation": "France fought an eight-year war to hold French Indochina."
         },
         {
-          "id": "aqa_cold_war_l6_q2",
           "stage": 1,
-          "question": "Who led the Vietnamese nationalist and communist Viet Minh movement against France?",
-          "q": "Who led the Vietnamese nationalist and communist Viet Minh movement against France?",
-          "options": [
-            "Ho Chi Minh",
-            "Kim Il-sung",
-            "Mao Zedong",
-            "Syngman Rhee"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Ho Chi Minh",
-          "a": "Ho Chi Minh",
-          "explanation": "Ho Chi Minh declared independence in 1945 and led the Viet Minh."
+          "tier": "schema",
+          "question": "Why did Washington bankroll colonial warfare in Indochina before 1954 despite earlier doubts?",
+          "options": [
+            "Communist victory in China sparked Domino Theory fears that neighbouring nations would topple",
+            "Indochina held Europe’s largest coal reserves needed to rebuild devastated French railways",
+            "Geneva talks required American treasury funds to pay departing colonial soldiers’ pensions",
+            "Southern peasants begged Washington to protect royalist landlords along the northern border"
+          ],
+          "answer": "Communist victory in China sparked Domino Theory fears that neighbouring nations would topple",
+          "explanation": "After Mao armed the Viet Minh and Korea erupted, Eisenhower feared losing Vietnam would trigger communist takeovers across Asia, paying 80% of war costs.",
+          "q": "Why did Washington bankroll colonial warfare in Indochina before 1954 despite earlier doubts?",
+          "a": "Communist victory in China sparked Domino Theory fears that neighbouring nations would topple"
         },
         {
           "id": "aqa_cold_war_l6_q3",
@@ -8122,19 +8201,23 @@
           "explanation": "Eisenhower feared communism cascading through Laos, Cambodia, Thailand, and beyond."
         },
         {
-          "id": "aqa_cold_war_l6_q5",
           "stage": 2,
-          "question": "Which decisive battle in May 1954 ended French colonial rule in Indochina?",
-          "q": "Which decisive battle in May 1954 ended French colonial rule in Indochina?",
-          "options": [
-            "Dien Bien Phu",
-            "Inchon",
-            "Panmunjom",
-            "Saigon"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Dien Bien Phu",
-          "a": "Dien Bien Phu",
-          "explanation": "General Giáp’s Viet Minh artillery crushed the trapped French garrison at Dien Bien Phu."
+          "tier": "schema",
+          "question": "Why did the 1954 Geneva peace settlement soon collapse into fresh guerrilla conflict inside South Vietnam?",
+          "options": [
+            "Cancelling 1956 elections and reversing land reforms drove southern nationalists into guerrilla fighting",
+            "French garrison troops refused to leave northern valleys after surrendering in May 1954",
+            "Laos and Cambodia invaded southern villages along the Mekong river to overturn Geneva borders",
+            "Northern commanders ordered regular tank divisions straight across the seventeenth parallel in 1955"
+          ],
+          "answer": "Cancelling 1956 elections and reversing land reforms drove southern nationalists into guerrilla fighting",
+          "explanation": "Fearing a northern landslide, Eisenhower backed Saigon cancelling the 1956 vote; Diem’s corruption and Buddhist repression fuelled the Vietcong.",
+          "q": "Why did the 1954 Geneva peace settlement soon collapse into fresh guerrilla conflict inside South Vietnam?",
+          "a": "Cancelling 1956 elections and reversing land reforms drove southern nationalists into guerrilla fighting"
         },
         {
           "id": "aqa_cold_war_l6_q6",
@@ -8197,19 +8280,23 @@
           "explanation": "Catholic dictator Ngo Dinh Diem cancelled the 1956 poll fearing Ho Chi Minh would win."
         },
         {
-          "id": "aqa_cold_war_l6_q10",
           "stage": 3,
-          "question": "Why did South Vietnamese leader Ngo Dinh Diem lose support among Buddhist peasants?",
-          "q": "Why did South Vietnamese leader Ngo Dinh Diem lose support among Buddhist peasants?",
-          "options": [
-            "He jailed critics, reversed land reform, and repressed Buddhists",
-            "He gave free land to Vietcong commanders",
-            "He united peacefully with Ho Chi Minh",
-            "He banned American aid money"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "He jailed critics, reversed land reform, and repressed Buddhists",
-          "a": "He jailed critics, reversed land reform, and repressed Buddhists",
-          "explanation": "Diem’s corrupt, repressive regime alienated the majority peasant population."
+          "tier": "schema",
+          "question": "Why could growing American military technology and advisers not subdue Vietcong fighters by late 1963?",
+          "options": [
+            "Guerrillas avoided open battles using tunnels while Saigon’s corruption alienated local peasants",
+            "Congress refused to fund helicopters or green beret commandos after 1961 Berlin tensions",
+            "South Vietnamese generals defeated all jungle supply trails before Buddhist protests erupted",
+            "Moscow sent half a million Soviet combat troops to guard northern valleys against helicopters"
+          ],
+          "answer": "Guerrillas avoided open battles using tunnels while Saigon’s corruption alienated local peasants",
+          "explanation": "Heavy-handed raids and Saigon’s unpopularity made villagers view US troops as new colonialists, letting elusive Vietcong guerrillas trap Washington.",
+          "q": "Why could growing American military technology and advisers not subdue Vietcong fighters by late 1963?",
+          "a": "Guerrillas avoided open battles using tunnels while Saigon’s corruption alienated local peasants"
         },
         {
           "id": "aqa_cold_war_l6_q11",
@@ -9350,9 +9437,9 @@
           },
           {
             "stage": 2,
-            "question": "Which decisive battle in May 1954 ended French colonial rule in Indochina?",
-            "answer": "Dien Bien Phu",
-            "explanation": "General Giáp’s Viet Minh artillery crushed the trapped French garrison at Dien Bien Phu."
+            "question": "Which Vietnamese military commander engineered the victory at Dien Bien Phu?",
+            "answer": "General Võ Nguyên Giáp",
+            "explanation": "Giáp hauled heavy artillery up steep jungle hills to pound French bunkers."
           },
           {
             "stage": 3,
@@ -9367,30 +9454,6 @@
             "explanation": "Eisenhower sent money, weapons, and roughly 900 advisers without regular combat units."
           },
           {
-            "stage": 5,
-            "question": "What tactical advantage helped the Vietcong survive superior American firepower?",
-            "answer": "Ambushes, punji traps, and underground tunnel complexes",
-            "explanation": "Guerrilla stealth and underground tunnels frustrated high-tech US forces."
-          },
-          {
-            "stage": 1,
-            "question": "Who led the Vietnamese nationalist and communist Viet Minh movement against France?",
-            "answer": "Ho Chi Minh",
-            "explanation": "Ho Chi Minh declared independence in 1945 and led the Viet Minh."
-          },
-          {
-            "stage": 2,
-            "question": "Which Vietnamese military commander engineered the victory at Dien Bien Phu?",
-            "answer": "General Võ Nguyên Giáp",
-            "explanation": "Giáp hauled heavy artillery up steep jungle hills to pound French bunkers."
-          },
-          {
-            "stage": 3,
-            "question": "Why did South Vietnamese leader Ngo Dinh Diem lose support among Buddhist peasants?",
-            "answer": "He jailed critics, reversed land reform, and repressed Buddhists",
-            "explanation": "Diem’s corrupt, repressive regime alienated the majority peasant population."
-          },
-          {
             "stage": 4,
             "question": "How many US military advisers had President Kennedy deployed to Vietnam by 1963?",
             "answer": "Over 16,300 advisers",
@@ -9398,9 +9461,36 @@
           },
           {
             "stage": 5,
+            "question": "What tactical advantage helped the Vietcong survive superior American firepower?",
+            "answer": "Ambushes, punji traps, and underground tunnel complexes",
+            "explanation": "Guerrilla stealth and underground tunnels frustrated high-tech US forces."
+          },
+          {
+            "stage": 5,
             "question": "Why did many Vietnamese peasants resent growing US involvement in the South?",
             "answer": "Many peasants thought Americans were replacing French colonialists",
             "explanation": "Nationalist pride made foreign intervention deeply unpopular in rural villages."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Washington bankroll colonial warfare in Indochina before 1954 despite earlier doubts?",
+            "answer": "Communist victory in China sparked Domino Theory fears that neighbouring nations would topple",
+            "explanation": "After Mao armed the Viet Minh and Korea erupted, Eisenhower feared losing Vietnam would trigger communist takeovers across Asia, paying 80% of war costs."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did the 1954 Geneva peace settlement soon collapse into fresh guerrilla conflict inside South Vietnam?",
+            "answer": "Cancelling 1956 elections and reversing land reforms drove southern nationalists into guerrilla fighting",
+            "explanation": "Fearing a northern landslide, Eisenhower backed Saigon cancelling the 1956 vote; Diem’s corruption and Buddhist repression fuelled the Vietcong."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why could growing American military technology and advisers not subdue Vietcong fighters by late 1963?",
+            "answer": "Guerrillas avoided open battles using tunnels while Saigon’s corruption alienated local peasants",
+            "explanation": "Heavy-handed raids and Saigon’s unpopularity made villagers view US troops as new colonialists, letting elusive Vietcong guerrillas trap Washington."
           }
         ]
       },
@@ -9481,19 +9571,23 @@
           "explanation": "Nine days after West Germany entered NATO, Moscow created the Warsaw Pact."
         },
         {
-          "id": "aqa_cold_war_l7_q6",
           "stage": 2,
-          "question": "How many communist countries originally signed the May 1955 Warsaw Pact?",
-          "q": "How many communist countries originally signed the May 1955 Warsaw Pact?",
-          "options": [
-            "Eight countries",
-            "Two countries",
-            "Twenty countries",
-            "Four countries"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Eight countries",
-          "a": "Eight countries",
-          "explanation": "The USSR, East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania joined."
+          "tier": "schema",
+          "question": "Why did Western rearmament in May 1955 harden Europe into two opposing military blocs?",
+          "options": [
+            "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command",
+            "Building hydrogen bombs convinced Yugoslavia to join eight communist states inside a joint command",
+            "American Castle Bravo fallout pushed France and Britain to withdraw troops from western bases",
+            "Soviet tank cuts in 1954 persuaded European leaders to dissolve NATO before West Germany rearmed"
+          ],
+          "answer": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command",
+          "explanation": "Having lost 27 million people fighting Germany, the USSR answered West German NATO entry nine days later by forming the Warsaw Pact.",
+          "q": "Why did Western rearmament in May 1955 harden Europe into two opposing military blocs?",
+          "a": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command"
         },
         {
           "id": "aqa_cold_war_l7_q7",
@@ -9526,19 +9620,23 @@
           "explanation": "Independent Yugoslavia never joined the Soviet-commanded Warsaw Pact."
         },
         {
-          "id": "aqa_cold_war_l7_q9",
           "stage": 3,
-          "question": "What does ICBM stand for?",
-          "q": "What does ICBM stand for?",
-          "options": [
-            "Intercontinental Ballistic Missile",
-            "International Cold Border Monitor",
-            "Independent Communist Bloc Treaty",
-            "Internal Control Bomber Mission"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Intercontinental Ballistic Missile",
-          "a": "Intercontinental Ballistic Missile",
-          "explanation": "ICBMs could deliver nuclear warheads between continents in ~30 minutes."
+          "tier": "schema",
+          "question": "How did advances in missile technology during 1957–1960 transform nuclear strategy into mutual deterrence?",
+          "options": [
+            "Global ballistic rockets and submerged submarines guaranteed second-strike retaliation, deterring first strikes",
+            "Slow long-range bombers made surprise knockout raids safe before nuclear submarines were launched",
+            "Castle Bravo tests proved open-air blasts could destroy incoming enemy rockets over oceans",
+            "Minuteman rockets allowed Washington to disarm Soviet arsenals without risking any nuclear response"
+          ],
+          "answer": "Global ballistic rockets and submerged submarines guaranteed second-strike retaliation, deterring first strikes",
+          "explanation": "ICBMs shrank warning times to minutes, while hidden Polaris submarines ensured neither superpower could attack without Mutual Assured Destruction.",
+          "q": "How did advances in missile technology during 1957–1960 transform nuclear strategy into mutual deterrence?",
+          "a": "Global ballistic rockets and submerged submarines guaranteed second-strike retaliation, deterring first strikes"
         },
         {
           "id": "aqa_cold_war_l7_q10",
@@ -9601,19 +9699,23 @@
           "explanation": "Sputnik’s orbital radio beeps stunned Americans and launched the Space Race."
         },
         {
-          "id": "aqa_cold_war_l7_q14",
           "stage": 4,
-          "question": "Why did Sputnik panic American politicians and citizens in October 1957?",
-          "q": "Why did Sputnik panic American politicians and citizens in October 1957?",
-          "options": [
-            "The rocket lifting Sputnik could also launch nuclear ICBMs at US cities",
-            "Sputnik dropped leaflets on Washington",
-            "Sputnik landed troops in Alaska",
-            "America had banned all space rockets"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The rocket lifting Sputnik could also launch nuclear ICBMs at US cities",
-          "a": "The rocket lifting Sputnik could also launch nuclear ICBMs at US cities",
-          "explanation": "Sputnik proved Soviet R-7 rockets had intercontinental nuclear reach."
+          "tier": "schema",
+          "question": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
+          "options": [
+            "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+            "Soviet astronauts landed on the Moon in 1961 while American bombers stayed grounded",
+            "Vostok flights cut NASA budgets as Congress preferred investing purely in submarine missiles",
+            "Korolev’s death in 1966 persuaded Washington to cancel Apollo landings before 1970"
+          ],
+          "answer": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+          "explanation": "Sputnik and Yuri Gagarin exposed missile danger and humiliated Washington, spurring $25 billion for Apollo’s 1969 Moon landing.",
+          "q": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
+          "a": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race"
         },
         {
           "id": "aqa_cold_war_l7_q15",
@@ -10665,6 +10767,12 @@
             "explanation": "The USSR exploded its first atomic weapon in August 1949."
           },
           {
+            "stage": 1,
+            "question": "In which years did the USA and USSR test their first thermonuclear hydrogen bombs?",
+            "answer": "USA in 1952, USSR in 1953",
+            "explanation": "Both sides rapidly developed H-bombs within nine months of each other."
+          },
+          {
             "stage": 2,
             "question": "What Western decision triggered the formation of the Warsaw Pact on 14 May 1955?",
             "answer": "West Germany joining NATO and rearming",
@@ -10672,9 +10780,9 @@
           },
           {
             "stage": 3,
-            "question": "What does ICBM stand for?",
-            "answer": "Intercontinental Ballistic Missile",
-            "explanation": "ICBMs could deliver nuclear warheads between continents in ~30 minutes."
+            "question": "Roughly how long did an ICBM take to cross continents compared with bomber planes?",
+            "answer": "Under 30 minutes",
+            "explanation": "Ballistic missiles slashed warning time from hours to minutes."
           },
           {
             "stage": 4,
@@ -10689,34 +10797,31 @@
             "explanation": "Stung by Gagarin’s flight, Kennedy pledged to land Americans on the Moon by 1970."
           },
           {
-            "stage": 1,
-            "question": "In which years did the USA and USSR test their first thermonuclear hydrogen bombs?",
-            "answer": "USA in 1952, USSR in 1953",
-            "explanation": "Both sides rapidly developed H-bombs within nine months of each other."
-          },
-          {
-            "stage": 2,
-            "question": "How many communist countries originally signed the May 1955 Warsaw Pact?",
-            "answer": "Eight countries",
-            "explanation": "The USSR, East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania joined."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly how long did an ICBM take to cross continents compared with bomber planes?",
-            "answer": "Under 30 minutes",
-            "explanation": "Ballistic missiles slashed warning time from hours to minutes."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Sputnik panic American politicians and citizens in October 1957?",
-            "answer": "The rocket lifting Sputnik could also launch nuclear ICBMs at US cities",
-            "explanation": "Sputnik proved Soviet R-7 rockets had intercontinental nuclear reach."
-          },
-          {
             "stage": 5,
             "question": "Which NASA mathematician helped calculate critical orbital trajectories for Project Mercury and Apollo?",
             "answer": "Katherine Johnson",
             "explanation": "Katherine Johnson’s orbital maths helped ensure safe American spaceflights."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Western rearmament in May 1955 harden Europe into two opposing military blocs?",
+            "answer": "Western alliance expansion alarmed Russians, binding eight communist states under Soviet command",
+            "explanation": "Having lost 27 million people fighting Germany, the USSR answered West German NATO entry nine days later by forming the Warsaw Pact."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did advances in missile technology during 1957–1960 transform nuclear strategy into mutual deterrence?",
+            "answer": "Global ballistic rockets and submerged submarines guaranteed second-strike retaliation, deterring first strikes",
+            "explanation": "ICBMs shrank warning times to minutes, while hidden Polaris submarines ensured neither superpower could attack without Mutual Assured Destruction."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
+            "answer": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+            "explanation": "Sputnik and Yuri Gagarin exposed missile danger and humiliated Washington, spurring $25 billion for Apollo’s 1969 Moon landing."
           }
         ]
       },
@@ -10767,19 +10872,23 @@
           "explanation": "Attacking Stalin’s crimes raised dramatic expectations for reform in Poland and Hungary."
         },
         {
-          "id": "aqa_cold_war_l8_q4",
           "stage": 1,
-          "question": "Which neutral country did Soviet troops peacefully withdraw from in 1955 as part of the early Thaw?",
-          "q": "Which neutral country did Soviet troops peacefully withdraw from in 1955 as part of the early Thaw?",
-          "options": [
-            "Austria",
-            "Poland",
-            "Hungary",
-            "East Germany"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Austria",
-          "a": "Austria",
-          "explanation": "The 1955 Austrian State Treaty ended four-power occupation in exchange for Austrian neutrality."
+          "tier": "schema",
+          "question": "How did Khrushchev’s 1956 speech unintentionally ignite rebellion inside Hungary by October?",
+          "options": [
+            "Denouncing Stalin’s terror inspired Budapest reformers to demand free elections and Soviet withdrawal",
+            "Pulling Soviet tanks out of East Berlin convinced Hungarian students Moscow had disbanded its army",
+            "Promoting hardliner Rákosi in February 1956 sparked immediate strikes across neutral Austria",
+            "Promising Western military rescue persuaded Budapest workers to tear down border fences in spring"
+          ],
+          "answer": "Denouncing Stalin’s terror inspired Budapest reformers to demand free elections and Soviet withdrawal",
+          "explanation": "Leaks of the Secret Speech raised false hopes across Eastern Europe that Moscow’s Thaw permitted genuine self-rule and multi-party freedom.",
+          "q": "How did Khrushchev’s 1956 speech unintentionally ignite rebellion inside Hungary by October?",
+          "a": "Denouncing Stalin’s terror inspired Budapest reformers to demand free elections and Soviet withdrawal"
         },
         {
           "id": "aqa_cold_war_l8_q5",
@@ -10842,19 +10951,23 @@
           "explanation": "The AVH secret police had enforced Rákosi’s brutal Stalinist rule."
         },
         {
-          "id": "aqa_cold_war_l8_q9",
           "stage": 3,
-          "question": "When did 200,000 Soviet troops and 4,000 tanks storm Budapest to crush the uprising?",
-          "q": "When did 200,000 Soviet troops and 4,000 tanks storm Budapest to crush the uprising?",
-          "options": [
-            "4 November 1956",
-            "1 May 1960",
-            "21 August 1968",
-            "13 August 1961"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "4 November 1956",
-          "a": "4 November 1956",
-          "explanation": "Soviet armour attacked at dawn on 4 November 1956, killing over 2,500 Hungarians."
+          "tier": "schema",
+          "question": "Why did Moscow crush Hungary’s revolution ruthlessly in November 1956 without Western military interference?",
+          "options": [
+            "Leaving the Warsaw Pact crossed Moscow’s line while Western powers avoided war during Suez",
+            "Heroic Budapest fighters seized Soviet nuclear weapons, forcing Eisenhower to back Kremlin tanks",
+            "United Nations peacekeepers guarded Austrian borders to keep Western tanks out of Budapest",
+            "British and French troops arrived in Hungary too late after capturing Cairo airfields"
+          ],
+          "answer": "Leaving the Warsaw Pact crossed Moscow’s line while Western powers avoided war during Suez",
+          "explanation": "Nagy’s neutral walkout threatened the entire Soviet buffer, while the Suez Crisis and nuclear deterrence kept the USA and allies out.",
+          "q": "Why did Moscow crush Hungary’s revolution ruthlessly in November 1956 without Western military interference?",
+          "a": "Leaving the Warsaw Pact crossed Moscow’s line while Western powers avoided war during Suez"
         },
         {
           "id": "aqa_cold_war_l8_q10",
@@ -10917,19 +11030,23 @@
           "explanation": "A Soviet surface-to-air missile hit Gary Powers’ U-2 at high altitude over Sverdlovsk."
         },
         {
-          "id": "aqa_cold_war_l8_q14",
           "stage": 4,
-          "question": "What false cover story did Washington release before learning Gary Powers was alive?",
-          "q": "What false cover story did Washington release before learning Gary Powers was alive?",
-          "options": [
-            "That a NASA weather plane had drifted off course over Turkey",
-            "That the plane belonged to France",
-            "That the flight was carrying food parcels",
-            "That Khrushchev had invited the plane"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "That a NASA weather plane had drifted off course over Turkey",
-          "a": "That a NASA weather plane had drifted off course over Turkey",
-          "explanation": "Khrushchev trapped Eisenhower by producing Powers alive alongside intact spy film."
+          "tier": "schema",
+          "question": "Why did shooting down an American spy plane in May 1960 destroy hopes of easing superpower tensions?",
+          "options": [
+            "Pilot alive with spy cameras exposed Eisenhower’s weather plane lie and killed summit talks",
+            "Soviet radar failed to detect high-altitude flights until after Eisenhower arrived in Moscow",
+            "Khrushchev apologised publicly for firing missiles over Turkey, angering Chinese communist critics",
+            "Cancelling spy flights convinced incoming President Kennedy to close Berlin’s air corridors"
+          ],
+          "answer": "Pilot alive with spy cameras exposed Eisenhower’s weather plane lie and killed summit talks",
+          "explanation": "With Gary Powers alive and spy photos intact, Eisenhower was caught lying and refused an apology, killing the 1950s Thaw at Paris.",
+          "q": "Why did shooting down an American spy plane in May 1960 destroy hopes of easing superpower tensions?",
+          "a": "Pilot alive with spy cameras exposed Eisenhower’s weather plane lie and killed summit talks"
         },
         {
           "id": "aqa_cold_war_l8_q15",
@@ -12070,34 +12187,16 @@
             "explanation": "Stalin’s death in March 1953 triggered a Kremlin power struggle won by Nikita Khrushchev."
           },
           {
-            "stage": 2,
-            "question": "What symbolic act did Budapest protesters carry out on 23 October 1956?",
-            "answer": "They sawed down Stalin’s 25-foot bronze statue, leaving only his boots",
-            "explanation": "Protesters cut down Stalin’s statue and sliced communist emblems out of Hungarian flags."
-          },
-          {
-            "stage": 3,
-            "question": "When did 200,000 Soviet troops and 4,000 tanks storm Budapest to crush the uprising?",
-            "answer": "4 November 1956",
-            "explanation": "Soviet armour attacked at dawn on 4 November 1956, killing over 2,500 Hungarians."
-          },
-          {
-            "stage": 4,
-            "question": "Whose CIA U-2 spy plane was shot down over the Soviet Union on 1 May 1960?",
-            "answer": "Francis Gary Powers",
-            "explanation": "A Soviet surface-to-air missile hit Gary Powers’ U-2 at high altitude over Sverdlovsk."
-          },
-          {
-            "stage": 5,
-            "question": "Why did Nikita Khrushchev walk out of the May 1960 Paris Peace Summit after one day?",
-            "answer": "Eisenhower refused to apologise for the U-2 spy flights",
-            "explanation": "Eisenhower suspended future flights yet refused a public apology demanded by Khrushchev."
-          },
-          {
             "stage": 1,
             "question": "What did Nikita Khrushchev mean by \"peaceful coexistence\" in 1956?",
             "answer": "Capitalist and communist states should compete without nuclear war",
             "explanation": "Khrushchev believed communism would overtake the West peacefully through science and industry."
+          },
+          {
+            "stage": 2,
+            "question": "What symbolic act did Budapest protesters carry out on 23 October 1956?",
+            "answer": "They sawed down Stalin’s 25-foot bronze statue, leaving only his boots",
+            "explanation": "Protesters cut down Stalin’s statue and sliced communist emblems out of Hungarian flags."
           },
           {
             "stage": 2,
@@ -12113,15 +12212,36 @@
           },
           {
             "stage": 4,
-            "question": "What false cover story did Washington release before learning Gary Powers was alive?",
-            "answer": "That a NASA weather plane had drifted off course over Turkey",
-            "explanation": "Khrushchev trapped Eisenhower by producing Powers alive alongside intact spy film."
+            "question": "Whose CIA U-2 spy plane was shot down over the Soviet Union on 1 May 1960?",
+            "answer": "Francis Gary Powers",
+            "explanation": "A Soviet surface-to-air missile hit Gary Powers’ U-2 at high altitude over Sverdlovsk."
           },
           {
             "stage": 5,
-            "question": "Which foreign and domestic pressures pushed Khrushchev to take a hard line at Paris in 1960?",
-            "answer": "Pressure from Soviet military hardliners and criticism from Mao’s China",
-            "explanation": "Khrushchev could not look weak before Kremlin generals or Chinese critics after the U-2 intrusion."
+            "question": "Why did Nikita Khrushchev walk out of the May 1960 Paris Peace Summit after one day?",
+            "answer": "Eisenhower refused to apologise for the U-2 spy flights",
+            "explanation": "Eisenhower suspended future flights yet refused a public apology demanded by Khrushchev."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Khrushchev’s 1956 speech unintentionally ignite rebellion inside Hungary by October?",
+            "answer": "Denouncing Stalin’s terror inspired Budapest reformers to demand free elections and Soviet withdrawal",
+            "explanation": "Leaks of the Secret Speech raised false hopes across Eastern Europe that Moscow’s Thaw permitted genuine self-rule and multi-party freedom."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Moscow crush Hungary’s revolution ruthlessly in November 1956 without Western military interference?",
+            "answer": "Leaving the Warsaw Pact crossed Moscow’s line while Western powers avoided war during Suez",
+            "explanation": "Nagy’s neutral walkout threatened the entire Soviet buffer, while the Suez Crisis and nuclear deterrence kept the USA and allies out."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did shooting down an American spy plane in May 1960 destroy hopes of easing superpower tensions?",
+            "answer": "Pilot alive with spy cameras exposed Eisenhower’s weather plane lie and killed summit talks",
+            "explanation": "With Gary Powers alive and spy photos intact, Eisenhower was caught lying and refused an apology, killing the 1950s Thaw at Paris."
           }
         ]
       },
@@ -12247,19 +12367,23 @@
           "explanation": "Panic that the border would close triggered a record stampede in summer 1961."
         },
         {
-          "id": "aqa_cold_war_l9_q9",
           "stage": 3,
-          "question": "On what exact date did East German troops begin sealing off West Berlin with barbed wire?",
-          "q": "On what exact date did East German troops begin sealing off West Berlin with barbed wire?",
-          "options": [
-            "13 August 1961",
-            "1 May 1960",
-            "22 October 1962",
-            "21 August 1968"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "13 August 1961",
-          "a": "13 August 1961",
-          "explanation": "Border police strung barbed wire across streets just after midnight on 13 August 1961."
+          "tier": "schema",
+          "question": "Why did East Germany and Moscow choose to seal half of Berlin in August 1961?",
+          "options": [
+            "Stopping millions of skilled refugees without touching Western routes prevented state collapse and war",
+            "Western Allies threatened to invade East Berlin unless border guards dismantled countryside fences",
+            "Over thirty thousand West Berliners fled east in July seeking cheaper housing and jobs",
+            "East German militia wanted to test Soviet battle tanks along West German motorways"
+          ],
+          "answer": "Stopping millions of skilled refugees without touching Western routes prevented state collapse and war",
+          "explanation": "Faced with a 2.7-million brain drain, Ulbricht and Khrushchev sealed East Berlin inside their own zone so Western access stayed untouched.",
+          "q": "Why did East Germany and Moscow choose to seal half of Berlin in August 1961?",
+          "a": "Stopping millions of skilled refugees without touching Western routes prevented state collapse and war"
         },
         {
           "id": "aqa_cold_war_l9_q10",
@@ -12352,19 +12476,23 @@
           "explanation": "Quiet back-channel contacts between Washington and Moscow defused the clash."
         },
         {
-          "id": "aqa_cold_war_l9_q16",
           "stage": 4,
-          "question": "Why did Kennedy send 1,500 US soldiers down the autobahn to West Berlin?",
-          "q": "Why did Kennedy send 1,500 US soldiers down the autobahn to West Berlin?",
-          "options": [
-            "To reassure anxious West Berliners along the autobahn",
-            "To invade East Germany immediately",
-            "To knock down the Brandenburg Gate",
-            "To protect East German border guards"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "To reassure anxious West Berliners along the autobahn",
-          "a": "To reassure anxious West Berliners along the autobahn",
-          "explanation": "Visibly reinforcing the Western garrison boosted civilian morale in West Berlin."
+          "tier": "schema",
+          "question": "Why did the Berlin crisis shift from tense ultimatum to a peaceful pullback despite armed tanks facing off?",
+          "options": [
+            "Neither superpower attacked Western corridors, letting secret messages pull tanks back after sixteen hours",
+            "United Nations soldiers demolished barbed wire fences around Checkpoint Charlie in late October",
+            "Calling up 150,000 US reserves forced East German guards to reopen subway tunnels immediately",
+            "Soviet battle tanks captured West Berlin’s autobahn before Kennedy flew to Vienna talks"
+          ],
+          "answer": "Neither superpower attacked Western corridors, letting secret messages pull tanks back after sixteen hours",
+          "explanation": "Because the barrier stayed inside East Berlin, Kennedy avoided military assault and used secret back-channel diplomacy to end the Checkpoint Charlie standoff.",
+          "q": "Why did the Berlin crisis shift from tense ultimatum to a peaceful pullback despite armed tanks facing off?",
+          "a": "Neither superpower attacked Western corridors, letting secret messages pull tanks back after sixteen hours"
         },
         {
           "id": "aqa_cold_war_l9_q17",
@@ -12412,19 +12540,22 @@
           "explanation": "Hundreds of thousands cheered Kennedy’s defence of Western democracy."
         },
         {
-          "id": "aqa_cold_war_l9_q20",
           "stage": 5,
-          "question": "How did Kennedy turn the concrete Berlin Wall into a dramatic symbol of division in 1963?",
-          "q": "How did Kennedy turn the concrete Berlin Wall into a dramatic symbol of division in 1963?",
-          "options": [
-            "He declared \"Ich bin ein Berliner\" before roaring crowds",
-            "He ordered West Berliners to tear it down with tanks",
-            "He signed a pact joining Warsaw",
-            "He moved West Berlin to Bonn"
+          "stages": [
+            5
           ],
-          "answer": "He declared \"Ich bin ein Berliner\" before roaring crowds",
-          "a": "He declared \"Ich bin ein Berliner\" before roaring crowds",
-          "explanation": "Kennedy’s June 1963 speech turned the Wall into a lasting symbol of Cold War division."
+          "tier": "schema",
+          "question": "Why was the Berlin Wall simultaneously a strategic relief and a lasting propaganda disaster for Moscow?",
+          "options": [
+            "Concrete division cooled confrontations yet showed communism needed barbed wire to keep citizens inside",
+            "Stopping refugees forced West Berlin factories to close while Eastern living standards soared overnight",
+            "East German guards welcomed President Kennedy in 1963 to inspect the new watchtowers freely",
+            "Dropping Berlin deadlines allowed Warsaw Pact troops to withdraw permanently from Eastern Europe"
+          ],
+          "answer": "Concrete division cooled confrontations yet showed communism needed barbed wire to keep citizens inside",
+          "explanation": "Stabilising East Germany ended Moscow’s threat to seize West Berlin, yet armed border barriers exposed communism’s lack of popular consent.",
+          "q": "Why was the Berlin Wall simultaneously a strategic relief and a lasting propaganda disaster for Moscow?",
+          "a": "Concrete division cooled confrontations yet showed communism needed barbed wire to keep citizens inside"
         }
       ],
       "exam_practice": {
@@ -13452,22 +13583,10 @@
             "explanation": "Khrushchev threatened to hand access routes to East Germany unless NATO left."
           },
           {
-            "stage": 3,
-            "question": "On what exact date did East German troops begin sealing off West Berlin with barbed wire?",
-            "answer": "13 August 1961",
-            "explanation": "Border police strung barbed wire across streets just after midnight on 13 August 1961."
-          },
-          {
             "stage": 4,
             "question": "What private comment summed up President Kennedy’s pragmatic reaction to the Berlin Wall?",
             "answer": "\"A wall is a hell of a lot better than a war\"",
             "explanation": "Kennedy would not risk nuclear Third World War over East Berlin streets."
-          },
-          {
-            "stage": 5,
-            "question": "How did the Berlin Wall actually reduce the risk of war over Germany after 1961?",
-            "answer": "Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline",
-            "explanation": "With the escape hatch shut, neither superpower felt forced to fight over Berlin."
           },
           {
             "stage": 1,
@@ -13488,16 +13607,31 @@
             "explanation": "Sealing the eastern half stopped refugees without provoking NATO into war."
           },
           {
+            "stage": 5,
+            "question": "How did the Berlin Wall actually reduce the risk of war over Germany after 1961?",
+            "answer": "Stopping refugees stabilised East Germany so Moscow dropped its Berlin deadline",
+            "explanation": "With the escape hatch shut, neither superpower felt forced to fight over Berlin."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did East Germany and Moscow choose to seal half of Berlin in August 1961?",
+            "answer": "Stopping millions of skilled refugees without touching Western routes prevented state collapse and war",
+            "explanation": "Faced with a 2.7-million brain drain, Ulbricht and Khrushchev sealed East Berlin inside their own zone so Western access stayed untouched."
+          },
+          {
             "stage": 4,
-            "question": "What happened at Checkpoint Charlie for sixteen hours in October 1961?",
-            "answer": "US and Soviet tanks stood loaded and aimed 100 yards apart",
-            "explanation": "Disputes over diplomatic ID checks sparked an armed tank confrontation."
+            "tier": "schema",
+            "question": "Why did the Berlin crisis shift from tense ultimatum to a peaceful pullback despite armed tanks facing off?",
+            "answer": "Neither superpower attacked Western corridors, letting secret messages pull tanks back after sixteen hours",
+            "explanation": "Because the barrier stayed inside East Berlin, Kennedy avoided military assault and used secret back-channel diplomacy to end the Checkpoint Charlie standoff."
           },
           {
             "stage": 5,
-            "question": "Why was the Berlin Wall a huge propaganda defeat for the Soviet Union worldwide?",
-            "answer": "Communism looked like a system that had to trap its own citizens behind barbed wire",
-            "explanation": "Shootings at the Wall, like Peter Fechter in 1962, shocked global opinion."
+            "tier": "schema",
+            "question": "Why was the Berlin Wall simultaneously a strategic relief and a lasting propaganda disaster for Moscow?",
+            "answer": "Concrete division cooled confrontations yet showed communism needed barbed wire to keep citizens inside",
+            "explanation": "Stabilising East Germany ended Moscow’s threat to seize West Berlin, yet armed border barriers exposed communism’s lack of popular consent."
           }
         ]
       },
@@ -13533,19 +13667,23 @@
           "explanation": "When Eisenhower cut Cuban sugar imports, Castro turned to Soviet buyers."
         },
         {
-          "id": "aqa_cold_war_l10_q3",
           "stage": 1,
-          "question": "How far does the island of Cuba lie from the United States mainland in Florida?",
-          "q": "How far does the island of Cuba lie from the United States mainland in Florida?",
-          "options": [
-            "Just 90 miles",
-            "Over 3,000 miles",
-            "Around 1,500 miles",
-            "Across the Pacific Ocean"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Just 90 miles",
-          "a": "Just 90 miles",
-          "explanation": "Cuba’s closeness placed a Soviet ally right inside America’s traditional backyard."
+          "tier": "schema",
+          "question": "How did Washington’s reactions between 1959 and April 1961 push Cuba firmly into the Soviet camp?",
+          "options": [
+            "Banning sugar trade and backing an exile landing pushed Cuba toward Soviet weapons protection",
+            "Paying full compensation for American ranches persuaded Castro to join NATO against Moscow",
+            "Sending twenty thousand US marines in 1960 immediately overthrew Batista before Castro arrived",
+            "Cancelling exile air strikes kept Cuban ports closed to Soviet oil and tractors forever"
+          ],
+          "answer": "Banning sugar trade and backing an exile landing pushed Cuba toward Soviet weapons protection",
+          "explanation": "Eisenhower’s trade boycott and Kennedy’s botched Bay of Pigs invasion convinced Castro to declare Marxism-Leninism and seek Soviet defence.",
+          "q": "How did Washington’s reactions between 1959 and April 1961 push Cuba firmly into the Soviet camp?",
+          "a": "Banning sugar trade and backing an exile landing pushed Cuba toward Soviet weapons protection"
         },
         {
           "id": "aqa_cold_war_l10_q4",
@@ -13623,19 +13761,23 @@
           "explanation": "The fiasco emboldened Khrushchev at Vienna and later in sending missiles to Cuba."
         },
         {
-          "id": "aqa_cold_war_l10_q9",
           "stage": 3,
-          "question": "On what date did an American U-2 spy plane photograph Soviet missile sites in Cuba?",
-          "q": "On what date did an American U-2 spy plane photograph Soviet missile sites in Cuba?",
-          "options": [
-            "14 October 1962",
-            "13 August 1961",
-            "4 November 1956",
-            "22 May 1972"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "14 October 1962",
-          "a": "14 October 1962",
-          "explanation": "Major Richard Heyser’s U-2 flight exposed missile bases near San Cristóbal."
+          "tier": "schema",
+          "question": "Why did discovering secret Soviet weapons in October 1962 bring the superpowers to the nuclear brink?",
+          "options": [
+            "Five-minute strike warnings prompted a blockade until a submarine captain refused to fire torpedoes",
+            "Cuban pilots bombed Miami airfields before Kennedy’s secret crisis committee met in Washington",
+            "Soviet freighters rammed US destroyers across the blockade line during Black Saturday flights",
+            "American B-29 bombers struck San Cristóbal launch pads before any Soviet ships turned back"
+          ],
+          "answer": "Five-minute strike warnings prompted a blockade until a submarine captain refused to fire torpedoes",
+          "explanation": "Missiles 90 miles away threatened US cities within minutes, forcing a tense naval quarantine only averted from catastrophe by Vasili Arkhipov’s refusal.",
+          "q": "Why did discovering secret Soviet weapons in October 1962 bring the superpowers to the nuclear brink?",
+          "a": "Five-minute strike warnings prompted a blockade until a submarine captain refused to fire torpedoes"
         },
         {
           "id": "aqa_cold_war_l10_q10",
@@ -13758,19 +13900,22 @@
           "explanation": "Khrushchev ordered work crews to pack up missiles under UN inspection intent."
         },
         {
-          "id": "aqa_cold_war_l10_q18",
           "stage": 5,
-          "question": "What secret part of Robert Kennedy’s 27 October compromise remained hidden from the public at the time?",
-          "q": "What secret part of Robert Kennedy’s 27 October compromise remained hidden from the public at the time?",
-          "options": [
-            "America quietly agreed to remove US Jupiter missiles from Turkey months later",
-            "America sold Alaska to Moscow",
-            "NATO disbanded in 1963",
-            "Castro fled to Mexico"
+          "stages": [
+            5
           ],
-          "answer": "America quietly agreed to remove US Jupiter missiles from Turkey months later",
-          "a": "America quietly agreed to remove US Jupiter missiles from Turkey months later",
-          "explanation": "Keeping the Turkey swap quiet spared Kennedy domestic humiliation and calmed NATO."
+          "tier": "schema",
+          "question": "How did the peaceful resolution of the 1962 missile crisis reshape superpower nuclear management afterward?",
+          "options": [
+            "Dismantling missiles alongside secret trades led to instant hotline links and test bans",
+            "Publicly announcing Turkish missile withdrawals forced NATO allies to abandon European bases",
+            "Kremlin hardliners praised Khrushchev for winning permanent Soviet rocket bases near Florida",
+            "Washington ended all diplomacy with Moscow until nuclear testing resumed underwater in 1964"
+          ],
+          "answer": "Dismantling missiles alongside secret trades led to instant hotline links and test bans",
+          "explanation": "Surviving the brink prompted both leaders to build the 1963 Moscow–Washington Hotline and sign the Limited Test Ban Treaty.",
+          "q": "How did the peaceful resolution of the 1962 missile crisis reshape superpower nuclear management afterward?",
+          "a": "Dismantling missiles alongside secret trades led to instant hotline links and test bans"
         },
         {
           "id": "aqa_cold_war_l10_q19",
@@ -14845,9 +14990,9 @@
           },
           {
             "stage": 3,
-            "question": "On what date did an American U-2 spy plane photograph Soviet missile sites in Cuba?",
-            "answer": "14 October 1962",
-            "explanation": "Major Richard Heyser’s U-2 flight exposed missile bases near San Cristóbal."
+            "question": "Which nearby US missile deployment helped motivate Khrushchev to put missiles in Cuba?",
+            "answer": "American Jupiter nuclear missiles in Turkey",
+            "explanation": "Putting missiles in Cuba balanced America’s short-range threat from Turkey."
           },
           {
             "stage": 4,
@@ -14874,22 +15019,25 @@
             "explanation": "Trying to keep CIA involvement secret doomed the small exile force on the beach."
           },
           {
-            "stage": 3,
-            "question": "Which nearby US missile deployment helped motivate Khrushchev to put missiles in Cuba?",
-            "answer": "American Jupiter nuclear missiles in Turkey",
-            "explanation": "Putting missiles in Cuba balanced America’s short-range threat from Turkey."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Washington’s reactions between 1959 and April 1961 push Cuba firmly into the Soviet camp?",
+            "answer": "Banning sugar trade and backing an exile landing pushed Cuba toward Soviet weapons protection",
+            "explanation": "Eisenhower’s trade boycott and Kennedy’s botched Bay of Pigs invasion convinced Castro to declare Marxism-Leninism and seek Soviet defence."
           },
           {
-            "stage": 4,
-            "question": "Who averted accidental nuclear war aboard Soviet submarine B-59 by refusing to fire a nuclear torpedo?",
-            "answer": "Vasili Arkhipov",
-            "explanation": "Unlike the sub’s captain, Arkhipov kept his cool under US warning depth charges."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did discovering secret Soviet weapons in October 1962 bring the superpowers to the nuclear brink?",
+            "answer": "Five-minute strike warnings prompted a blockade until a submarine captain refused to fire torpedoes",
+            "explanation": "Missiles 90 miles away threatened US cities within minutes, forcing a tense naval quarantine only averted from catastrophe by Vasili Arkhipov’s refusal."
           },
           {
             "stage": 5,
-            "question": "What secret part of Robert Kennedy’s 27 October compromise remained hidden from the public at the time?",
-            "answer": "America quietly agreed to remove US Jupiter missiles from Turkey months later",
-            "explanation": "Keeping the Turkey swap quiet spared Kennedy domestic humiliation and calmed NATO."
+            "tier": "schema",
+            "question": "How did the peaceful resolution of the 1962 missile crisis reshape superpower nuclear management afterward?",
+            "answer": "Dismantling missiles alongside secret trades led to instant hotline links and test bans",
+            "explanation": "Surviving the brink prompted both leaders to build the 1963 Moscow–Washington Hotline and sign the Limited Test Ban Treaty."
           }
         ]
       },
@@ -14940,19 +15088,23 @@
           "explanation": "Kremlin leaders assumed Dubček would steady Czechoslovakia safely."
         },
         {
-          "id": "aqa_cold_war_l11_q4",
           "stage": 1,
-          "question": "What name did journalists give Czechoslovakia’s vibrant early-1968 reform era?",
-          "q": "What name did journalists give Czechoslovakia’s vibrant early-1968 reform era?",
-          "options": [
-            "The Prague Spring",
-            "Khrushchev’s Thaw",
-            "Détente",
-            "Operation Vittles"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Prague Spring",
-          "a": "The Prague Spring",
-          "explanation": "Free debate, satire, and public optimism blossomed across spring 1968."
+          "tier": "schema",
+          "question": "Why did Czechoslovakia’s 1968 reforms alarm neighbouring communist dictators despite promises of military loyalty?",
+          "options": [
+            "Press freedom and curbed secret police scared hardline rulers fearing contagion in nearby states",
+            "New Prague leaders announced immediate withdrawal from the Warsaw Pact like Hungary in 1956",
+            "Student protests over dormitory darkness shut down all heavy factories across East Germany",
+            "West German tanks crossed the Czech border to protect independent discussion groups in April"
+          ],
+          "answer": "Press freedom and curbed secret police scared hardline rulers fearing contagion in nearby states",
+          "explanation": "Even though Dubček promised Warsaw Pact loyalty, free media and the Two Thousand Words manifesto terrified Ulbricht and Gomułka.",
+          "q": "Why did Czechoslovakia’s 1968 reforms alarm neighbouring communist dictators despite promises of military loyalty?",
+          "a": "Press freedom and curbed secret police scared hardline rulers fearing contagion in nearby states"
         },
         {
           "id": "aqa_cold_war_l11_q5",
@@ -15015,19 +15167,23 @@
           "explanation": "Uncensored Czech broadcasts and papers crossed borders effortlessly."
         },
         {
-          "id": "aqa_cold_war_l11_q9",
           "stage": 3,
-          "question": "When did half a million Warsaw Pact troops invade Czechoslovakia?",
-          "q": "When did half a million Warsaw Pact troops invade Czechoslovakia?",
-          "options": [
-            "Night of 20–21 August 1968",
-            "4 November 1956",
-            "13 August 1961",
-            "26 May 1972"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Night of 20–21 August 1968",
-          "a": "Night of 20–21 August 1968",
-          "explanation": "Soviet, Polish, Hungarian, and Bulgarian troops occupied the country overnight."
+          "tier": "schema",
+          "question": "How did the Kremlin justify crushing a loyal Warsaw Pact ally in August 1968?",
+          "options": [
+            "Moscow declared any move from one-party socialism threatened all allies, justifying military invasion",
+            "Czechoslovak army units attacked Polish border towns, forcing neighbouring troops to defend Prague",
+            "United Nations resolutions invited five hundred thousand troops into Prague to protect human rights",
+            "Romanian generals demanded immediate occupation to restore Stalinist leader Antonín Novotný quickly"
+          ],
+          "answer": "Moscow declared any move from one-party socialism threatened all allies, justifying military invasion",
+          "explanation": "After 500,000 troops forced Dubček to retreat, Brezhnev unveiled his Doctrine claiming Moscow could invade any socialist state drifting toward pluralism.",
+          "q": "How did the Kremlin justify crushing a loyal Warsaw Pact ally in August 1968?",
+          "a": "Moscow declared any move from one-party socialism threatened all allies, justifying military invasion"
         },
         {
           "id": "aqa_cold_war_l11_q10",
@@ -15120,19 +15276,23 @@
           "explanation": "Palach’s sacrifice horrified the world and symbolised crushed Czech freedom."
         },
         {
-          "id": "aqa_cold_war_l11_q16",
           "stage": 4,
-          "question": "How many reformers lost Communist Party jobs during Gustáv Husák’s \"normalisation\"?",
-          "q": "How many reformers lost Communist Party jobs during Gustáv Husák’s \"normalisation\"?",
-          "options": [
-            "Half a million citizens",
-            "Around 5,000 citizens",
-            "Just fifty officials",
-            "Over 10 million workers"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Half a million citizens",
-          "a": "Half a million citizens",
-          "explanation": "Husák purged half a million reformers from jobs and party membership."
+          "tier": "schema",
+          "question": "Why did the 1968 invasion strengthen Moscow’s grip inside Eastern Europe yet fracture global communism?",
+          "options": [
+            "Normalisation silenced Prague reformers while Romania, European parties, and China broke from Kremlin control",
+            "Western sanctions forced Gustáv Husák to restore free press inside Wenceslas Square by 1970",
+            "President Johnson sent American forces into Prague after denouncing Moscow at the United Nations",
+            "Yugoslavia and Italy joined East Germany’s Erich Honecker in praising the Brezhnev Doctrine"
+          ],
+          "answer": "Normalisation silenced Prague reformers while Romania, European parties, and China broke from Kremlin control",
+          "explanation": "While Soviet tanks scared Eastern satellites into obedience under Husák and Honecker, Western communist parties split and Beijing turned toward Washington.",
+          "q": "Why did the 1968 invasion strengthen Moscow’s grip inside Eastern Europe yet fracture global communism?",
+          "a": "Normalisation silenced Prague reformers while Romania, European parties, and China broke from Kremlin control"
         },
         {
           "id": "aqa_cold_war_l11_q17",
@@ -16236,39 +16396,15 @@
         "items": [
           {
             "stage": 1,
-            "question": "Why did protests spread inside Czechoslovakia by late 1967?",
-            "answer": "Wages stagnated, shops ran short, and police beat protesting students",
-            "explanation": "Twenty years of central planning had damaged a once-thriving economy."
+            "question": "Who replaced hardliner Antonín Novotný as Communist Party leader in January 1968?",
+            "answer": "Alexander Dubček",
+            "explanation": "Slovak reformer Alexander Dubček promised honest governance within communism."
           },
           {
             "stage": 2,
             "question": "What famous phrase described Alexander Dubček’s Prague Spring reforms?",
             "answer": "\"Socialism with a human face\"",
             "explanation": "Dubček sought freedom and honesty while keeping socialist ownership."
-          },
-          {
-            "stage": 3,
-            "question": "When did half a million Warsaw Pact troops invade Czechoslovakia?",
-            "answer": "Night of 20–21 August 1968",
-            "explanation": "Soviet, Polish, Hungarian, and Bulgarian troops occupied the country overnight."
-          },
-          {
-            "stage": 4,
-            "question": "What did the November 1968 Brezhnev Doctrine state?",
-            "answer": "Moscow had the right to invade any communist state threatening one-party socialism",
-            "explanation": "Brezhnev subordinated national sovereignty to collective bloc survival."
-          },
-          {
-            "stage": 5,
-            "question": "How did US President Lyndon Johnson respond to the August 1968 Warsaw Pact invasion?",
-            "answer": "He denounced the attack at the United Nations yet took zero action",
-            "explanation": "Washington accepted Moscow’s sphere of influence rather than risk nuclear war."
-          },
-          {
-            "stage": 1,
-            "question": "Who replaced hardliner Antonín Novotný as Communist Party leader in January 1968?",
-            "answer": "Alexander Dubček",
-            "explanation": "Slovak reformer Alexander Dubček promised honest governance within communism."
           },
           {
             "stage": 2,
@@ -16284,15 +16420,42 @@
           },
           {
             "stage": 4,
-            "question": "Who replaced Dubček in April 1969 to impose strict pro-Soviet \"normalisation\"?",
-            "answer": "Gustáv Husák",
-            "explanation": "Husák restored censorship and purged roughly 500,000 party members."
+            "question": "What did the November 1968 Brezhnev Doctrine state?",
+            "answer": "Moscow had the right to invade any communist state threatening one-party socialism",
+            "explanation": "Brezhnev subordinated national sovereignty to collective bloc survival."
+          },
+          {
+            "stage": 1,
+            "question": "Why did protests spread inside Czechoslovakia by late 1967?",
+            "answer": "Wages stagnated, shops ran short, and police beat protesting students",
+            "explanation": "Twenty years of central planning had damaged a once-thriving economy."
           },
           {
             "stage": 5,
-            "question": "How did Mao’s China react to the 1968 Soviet invasion and Brezhnev Doctrine?",
-            "answer": "China feared Brezhnev’s invasion doctrine and drew closer to Washington",
-            "explanation": "Border clashes in 1969 pushed frightened Beijing to talk with Washington by 1972."
+            "question": "How did US President Lyndon Johnson respond to the August 1968 Warsaw Pact invasion?",
+            "answer": "He denounced the attack at the United Nations yet took zero action",
+            "explanation": "Washington accepted Moscow’s sphere of influence rather than risk nuclear war."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Czechoslovakia’s 1968 reforms alarm neighbouring communist dictators despite promises of military loyalty?",
+            "answer": "Press freedom and curbed secret police scared hardline rulers fearing contagion in nearby states",
+            "explanation": "Even though Dubček promised Warsaw Pact loyalty, free media and the Two Thousand Words manifesto terrified Ulbricht and Gomułka."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the Kremlin justify crushing a loyal Warsaw Pact ally in August 1968?",
+            "answer": "Moscow declared any move from one-party socialism threatened all allies, justifying military invasion",
+            "explanation": "After 500,000 troops forced Dubček to retreat, Brezhnev unveiled his Doctrine claiming Moscow could invade any socialist state drifting toward pluralism."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did the 1968 invasion strengthen Moscow’s grip inside Eastern Europe yet fracture global communism?",
+            "answer": "Normalisation silenced Prague reformers while Romania, European parties, and China broke from Kremlin control",
+            "explanation": "While Soviet tanks scared Eastern satellites into obedience under Husák and Honecker, Western communist parties split and Beijing turned toward Washington."
           }
         ]
       },
@@ -16358,19 +16521,23 @@
           "explanation": "Communist giants USSR and China nearly fought war along their frontier."
         },
         {
-          "id": "aqa_cold_war_l12_q5",
           "stage": 2,
-          "question": "What were forbidden hand-typed underground Soviet dissident writings called?",
-          "q": "What were forbidden hand-typed underground Soviet dissident writings called?",
-          "options": [
-            "Samizdat",
-            "Cominform",
-            "Ostpolitik",
-            "ExComm"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Samizdat",
-          "a": "Samizdat",
-          "explanation": "Citizens retyped censored essays and poems secretly on carbon paper."
+          "tier": "schema",
+          "question": "Why did superpower distrust persist between 1968 and 1972 despite nuclear stalemate?",
+          "options": [
+            "Proxy wars in Vietnam and the Middle East alongside KGB repression kept hostility alive",
+            "Soviet and American soldiers clashed along the Ussuri River over East Berlin borders",
+            "Dissident writers seized Red Square radio stations to stop grain imports from America",
+            "Secret police allowed Jewish emigration freely while banning underground newsletters across Moscow"
+          ],
+          "answer": "Proxy wars in Vietnam and the Middle East alongside KGB repression kept hostility alive",
+          "explanation": "Even with nuclear parity, Soviet aid to Hanoi and Arab states plus harsh KGB suppression of dissidents like Sakharov preserved sharp mistrust.",
+          "q": "Why did superpower distrust persist between 1968 and 1972 despite nuclear stalemate?",
+          "a": "Proxy wars in Vietnam and the Middle East alongside KGB repression kept hostility alive"
         },
         {
           "id": "aqa_cold_war_l12_q6",
@@ -16418,19 +16585,23 @@
           "explanation": "Abusing psychiatry branded political dissent as mental illness."
         },
         {
-          "id": "aqa_cold_war_l12_q9",
           "stage": 3,
-          "question": "What does the French Cold War word \"Détente\" mean?",
-          "q": "What does the French Cold War word \"Détente\" mean?",
-          "options": [
-            "A deliberate relaxation or easing of superpower tension",
-            "Total military surrender",
-            "Building nuclear shields in space",
-            "Cutting diplomatic ties forever"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "A deliberate relaxation or easing of superpower tension",
-          "a": "A deliberate relaxation or easing of superpower tension",
-          "explanation": "Nixon and Brezhnev replaced dangerous brinkmanship with structured talks."
+          "tier": "schema",
+          "question": "Why did both Washington and Moscow urgently seek relaxed relations between 1969 and 1972?",
+          "options": [
+            "America bled cash in Vietnam while Moscow needed grain, feared China, and accepted borders",
+            "Soviet farms produced massive grain surpluses that Moscow traded for West German weapons",
+            "Chinese troops conquered Siberia, forcing Nixon and Brezhnev to sign a military alliance",
+            "Anti-ballistic missile shields eliminated nuclear parity completely before Chancellor Brandt took office"
+          ],
+          "answer": "America bled cash in Vietnam while Moscow needed grain, feared China, and accepted borders",
+          "explanation": "Vietnam strains, Soviet economic troubles, Nixon’s Beijing trip, and Ostpolitik border treaties created shared pressure for Détente.",
+          "q": "Why did both Washington and Moscow urgently seek relaxed relations between 1969 and 1972?",
+          "a": "America bled cash in Vietnam while Moscow needed grain, feared China, and accepted borders"
         },
         {
           "id": "aqa_cold_war_l12_q10",
@@ -16538,19 +16709,23 @@
           "explanation": "Seeing a fragile blue planet above the Moon reinforced peace demands."
         },
         {
-          "id": "aqa_cold_war_l12_q17",
           "stage": 5,
-          "question": "On what exact date did Nixon and Brezhnev sign the SALT I agreements in Moscow?",
-          "q": "On what exact date did Nixon and Brezhnev sign the SALT I agreements in Moscow?",
-          "options": [
-            "26 May 1972",
-            "13 August 1961",
-            "28 October 1962",
-            "20 August 1968"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "26 May 1972",
-          "a": "26 May 1972",
-          "explanation": "It marked the first serving US president’s visit to Moscow."
+          "tier": "schema",
+          "question": "Why was the May 1972 Moscow summit a historic breakthrough despite leaving key weapons uncapped?",
+          "options": [
+            "Superpowers accepted mutual deterrence and capped missile sites, though multiple-warhead rockets remained free",
+            "SALT I permanently destroyed every Soviet and American submarine launcher within five years",
+            "Moscow ended all prison camp repression immediately in return for American grain shipments",
+            "West Berlin access remained blocked until both nations banned long-range bombers in 1972"
+          ],
+          "answer": "Superpowers accepted mutual deterrence and capped missile sites, though multiple-warhead rockets remained free",
+          "explanation": "SALT I and the ABM Treaty froze ICBMs and defensive shields to curb spending, even though bombers, cruise missiles, and MIRVs escaped limits.",
+          "q": "Why was the May 1972 Moscow summit a historic breakthrough despite leaving key weapons uncapped?",
+          "a": "Superpowers accepted mutual deterrence and capped missile sites, though multiple-warhead rockets remained free"
         },
         {
           "id": "aqa_cold_war_l12_q18",

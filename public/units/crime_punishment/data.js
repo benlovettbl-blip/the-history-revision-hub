@@ -1352,17 +1352,22 @@ const crimePunishmentData = {
       "quiz": [
         {
           "stage": 1,
-          "question": "Roughly what proportion of people in Anglo-Saxon England around c1000 lived in small farming villages?",
-          "q": "Roughly what proportion of people in Anglo-Saxon England around c1000 lived in small farming villages?",
-          "options": [
-            "Around nine in ten people",
-            "Fewer than two in ten people",
-            "Exactly half the population",
-            "Only coastal merchants"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Around nine in ten people",
-          "a": "Around nine in ten people",
-          "explanation": "Roughly ninety percent of Anglo-Saxon England’s population farmed small rural settlements."
+          "tier": "schema",
+          "question": "Why did Anglo-Saxon monarchs rely on local communities rather than salaried officers to keep order?",
+          "q": "Why did Anglo-Saxon monarchs rely on local communities rather than salaried officers to keep order?",
+          "options": [
+            "Without salaried officers across scattered shires, monarchs relied on neighbours to police communities",
+            "Royal clerks refused to issue written law codes outside cathedral towns",
+            "Monarchs disbanded village courts and paid French knights to guard highways",
+            "Farmers preferred paying silver war taxes rather than joining village patrols"
+          ],
+          "answer": "Without salaried officers across scattered shires, monarchs relied on neighbours to police communities",
+          "a": "Without salaried officers across scattered shires, monarchs relied on neighbours to police communities",
+          "explanation": "Because England had no professional police force, royal authority depended on collective village duties through neighbour groups and pursuit calls."
         },
         {
           "stage": 1,
@@ -1464,17 +1469,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "How often did local Anglo-Saxon hundred courts meet to hear cases?",
-          "q": "How often did local Anglo-Saxon hundred courts meet to hear cases?",
-          "options": [
-            "Monthly (every four weeks)",
-            "Once every ten years",
-            "Every morning at dawn",
-            "Only on Christmas Day"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Monthly (every four weeks)",
-          "a": "Monthly (every four weeks)",
-          "explanation": "Hundred courts met every four weeks while county shire courts met twice a year."
+          "tier": "schema",
+          "question": "How did Anglo-Saxon justice move from community witness checks to divine judgement in hard cases?",
+          "q": "How did Anglo-Saxon justice move from community witness checks to divine judgement in hard cases?",
+          "options": [
+            "Courts trusted sworn neighbours first, turning to hot iron or water when testimony failed",
+            "Sheriffs tortured every suspect until priests agreed to hold a local hearing",
+            "Villagers voted secretly by ballot before asking royal clerks to set fines",
+            "Accused strangers paid silver coins to buy instant acquittal from parish priests"
+          ],
+          "answer": "Courts trusted sworn neighbours first, turning to hot iron or water when testimony failed",
+          "a": "Courts trusted sworn neighbours first, turning to hot iron or water when testimony failed",
+          "explanation": "Local oath-helpers could clear trusted villagers through sworn character testimony, leaving repeat offenders or strangers to God’s judgement in Church ordeals."
         },
         {
           "stage": 3,
@@ -1534,17 +1544,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "To whom was the Saxon Wergild paid in Anglo-Saxon England?",
-          "q": "To whom was the Saxon Wergild paid in Anglo-Saxon England?",
-          "options": [
-            "Directly to the victim or the murdered person’s family",
-            "Directly to the Pope and senior cardinals sitting in Rome",
-            "To salaried private gaolers guarding county prison cells",
-            "To royal Norman foresters patrolling the New Forest woods"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Directly to the victim or the murdered person’s family",
-          "a": "Directly to the victim or the murdered person’s family",
-          "explanation": "Unlike later Norman fines paid to the king, Saxon Wergild compensated the injured family."
+          "tier": "schema",
+          "question": "How did Saxon compensation law balance peaceful fines with harsh deterrence across social ranks?",
+          "q": "How did Saxon compensation law balance peaceful fines with harsh deterrence across social ranks?",
+          "options": [
+            "Fixed silver fines settled feuds by rank, while traitors and repeat thieves faced hanging",
+            "Every convicted offender paid identical fines regardless of wealth or status",
+            "Long-term prisons replaced both family compensation and public corporal punishments",
+            "Only royal nobles could face execution while peasants always paid small fines"
+          ],
+          "answer": "Fixed silver fines settled feuds by rank, while traitors and repeat thieves faced hanging",
+          "a": "Fixed silver fines settled feuds by rank, while traitors and repeat thieves faced hanging",
+          "explanation": "Graded man-price payments prevented endless family revenge killings, yet unpardoned traitors, arsonists, and persistent thieves still met execution or mutilation."
         },
         {
           "stage": 4,
@@ -2612,9 +2627,9 @@ const crimePunishmentData = {
         "items": [
           {
             "stage": 1,
-            "question": "Roughly what proportion of people in Anglo-Saxon England around c1000 lived in small farming villages?",
-            "answer": "Around nine in ten people",
-            "explanation": "Roughly ninety percent of Anglo-Saxon England’s population farmed small rural settlements."
+            "question": "Into which three broad categories did Anglo-Saxon law divide criminal activity?",
+            "answer": "Crimes against the person, property, and authority",
+            "explanation": "Edexcel categorises criminal activity across crimes against the person, property, and authority."
           },
           {
             "stage": 2,
@@ -2623,10 +2638,22 @@ const crimePunishmentData = {
             "explanation": "Every free male aged twelve or over belonged to a ten-man tithing for collective self-policing."
           },
           {
+            "stage": 2,
+            "question": "How many neighbours belonged to an Anglo-Saxon tithing?",
+            "answer": "Ten men",
+            "explanation": "A tithing grouped ten local males together under a tithingman."
+          },
+          {
             "stage": 3,
-            "question": "How often did local Anglo-Saxon hundred courts meet to hear cases?",
-            "answer": "Monthly (every four weeks)",
-            "explanation": "Hundred courts met every four weeks while county shire courts met twice a year."
+            "question": "What did oath-helpers do during compurgation in an Anglo-Saxon court?",
+            "answer": "Swore before God on relics that the accused villager was trustworthy",
+            "explanation": "Compurgation relied on neighbours’ sworn character oaths when no physical proof existed."
+          },
+          {
+            "stage": 5,
+            "question": "Which Anglo-Saxon crimes carried capital punishment by public hanging?",
+            "answer": "Treason, arson, secret murder, and open theft",
+            "explanation": "Betraying a lord, burning property, and serious theft brought death on the gallows."
           },
           {
             "stage": 4,
@@ -2642,50 +2669,46 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "Into which three broad categories did Anglo-Saxon law divide criminal activity?",
-            "answer": "Crimes against the person, property, and authority",
-            "explanation": "Edexcel categorises criminal activity across crimes against the person, property, and authority."
-          },
-          {
-            "stage": 2,
-            "question": "How many neighbours belonged to an Anglo-Saxon tithing?",
-            "answer": "Ten men",
-            "explanation": "A tithing grouped ten local males together under a tithingman."
+            "tier": "schema",
+            "question": "Why did Anglo-Saxon monarchs rely on local communities rather than salaried officers to keep order?",
+            "answer": "Without salaried officers across scattered shires, monarchs relied on neighbours to police communities",
+            "explanation": "Because England had no professional police force, royal authority depended on collective village duties through neighbour groups and pursuit calls."
           },
           {
             "stage": 3,
-            "question": "What did oath-helpers do during compurgation in an Anglo-Saxon court?",
-            "answer": "Swore before God on relics that the accused villager was trustworthy",
-            "explanation": "Compurgation relied on neighbours’ sworn character oaths when no physical proof existed."
+            "tier": "schema",
+            "question": "How did Anglo-Saxon justice move from community witness checks to divine judgement in hard cases?",
+            "answer": "Courts trusted sworn neighbours first, turning to hot iron or water when testimony failed",
+            "explanation": "Local oath-helpers could clear trusted villagers through sworn character testimony, leaving repeat offenders or strangers to God’s judgement in Church ordeals."
           },
           {
             "stage": 4,
-            "question": "To whom was the Saxon Wergild paid in Anglo-Saxon England?",
-            "answer": "Directly to the victim or the murdered person’s family",
-            "explanation": "Unlike later Norman fines paid to the king, Saxon Wergild compensated the injured family."
-          },
-          {
-            "stage": 5,
-            "question": "Which Anglo-Saxon crimes carried capital punishment by public hanging?",
-            "answer": "Treason, arson, secret murder, and open theft",
-            "explanation": "Betraying a lord, burning property, and serious theft brought death on the gallows."
+            "tier": "schema",
+            "question": "How did Saxon compensation law balance peaceful fines with harsh deterrence across social ranks?",
+            "answer": "Fixed silver fines settled feuds by rank, while traitors and repeat thieves faced hanging",
+            "explanation": "Graded man-price payments prevented endless family revenge killings, yet unpardoned traitors, arsonists, and persistent thieves still met execution or mutilation."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "Roughly how many Norman settlers had to govern two million English subjects after 1066?",
-          "q": "Roughly how many Norman settlers had to govern two million English subjects after 1066?",
-          "options": [
-            "Around ten thousand Normans",
-            "Two million Normans",
-            "Half a million Normans",
-            "Fewer than fifty Normans"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Around ten thousand Normans",
-          "a": "Around ten thousand Normans",
-          "explanation": "Being heavily outnumbered made William I rely on castles and collective deterrence."
+          "tier": "schema",
+          "question": "How did ending family compensation and introducing collective hundred penalties strengthen Norman royal power?",
+          "q": "How did ending family compensation and introducing collective hundred penalties strengthen Norman royal power?",
+          "options": [
+            "Crown fines turned every felony into an insult against royal authority and treasury profit",
+            "William handed all court fines to Saxon widows to buy village loyalty",
+            "Local manor tenants gained power to veto royal decrees across every shire",
+            "Conquered towns paid silver tribute only when bishops declared a truce"
+          ],
+          "answer": "Crown fines turned every felony into an insult against royal authority and treasury profit",
+          "a": "Crown fines turned every felony into an insult against royal authority and treasury profit",
+          "explanation": "Abolishing Saxon family compensation redirected judicial fines to the Crown while collective murder penalties forced English hundreds to suppress anti-Norman resistance."
         },
         {
           "stage": 1,
@@ -2815,17 +2838,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "Which new trial method did the Normans introduce alongside existing trials by ordeal?",
-          "q": "Which new trial method did the Normans introduce alongside existing trials by ordeal?",
-          "options": [
-            "Trial by combat",
-            "Twelve-woman jury trials",
-            "DNA fingerprinting",
-            "Coroners’ inquests"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Trial by combat",
-          "a": "Trial by combat",
-          "explanation": "Normans introduced judicial duels with swords or batons, believing God gave victory to the innocent."
+          "tier": "schema",
+          "question": "Why did Norman rulers keep Anglo-Saxon village policing while adding a martial combat trial?",
+          "q": "Why did Norman rulers keep Anglo-Saxon village policing while adding a martial combat trial?",
+          "options": [
+            "Cheap parish tithings policed villagers, while armed combat settled serious feudal disputes by victory",
+            "Conquerors lacked enough Latin clerks to record oaths inside hundred courts",
+            "Saxon villagers demanded sword duels to replace every Church water ordeal",
+            "Norman sheriffs abolished village pursuit calls in favour of castle garrisons"
+          ],
+          "answer": "Cheap parish tithings policed villagers, while armed combat settled serious feudal disputes by victory",
+          "a": "Cheap parish tithings policed villagers, while armed combat settled serious feudal disputes by victory",
+          "explanation": "Continuity in community policing kept everyday order cheap across rural shires, whereas armed duels matched Norman aristocratic beliefs in God favouring the righteous fighter."
         },
         {
           "stage": 3,
@@ -2927,17 +2955,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "What medieval folk legends grew out of outlaw bands hiding inside royal greenwood forests?",
-          "q": "What medieval folk legends grew out of outlaw bands hiding inside royal greenwood forests?",
-          "options": [
-            "Robin Hood stories",
-            "Dick Turpin turnpike ballads",
-            "Gunpowder Plot rhymes",
-            "Tolpuddle union songs"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Robin Hood stories",
-          "a": "Robin Hood stories",
-          "explanation": "Tales of outlaws defying corrupt sheriffs and forest laws echoed real resentment of Norman Forest justice."
+          "tier": "schema",
+          "question": "Why did royal forest restrictions turn ordinary villagers into sympathetic protectors of poachers and outlaws?",
+          "q": "Why did royal forest restrictions turn ordinary villagers into sympathetic protectors of poachers and outlaws?",
+          "options": [
+            "Punishing peasants for hunting deer or cutting wood made defiance seem morally justified",
+            "Royal foresters paid generous silver rewards to families who hid wanted fugitives",
+            "Monarchs banned farming across every English county to expand royal stables",
+            "Local parish priests ordered congregations to break royal hunting fences on Sundays"
+          ],
+          "answer": "Punishing peasants for hunting deer or cutting wood made defiance seem morally justified",
+          "a": "Punishing peasants for hunting deer or cutting wood made defiance seem morally justified",
+          "explanation": "Because villagers believed wild game and fallen timber belonged by custom to feed families, harsh forest penalties bred widespread community shelter for hunters and fugitives."
         },
         {
           "stage": 5,
@@ -3947,9 +3980,9 @@ const crimePunishmentData = {
         "items": [
           {
             "stage": 1,
-            "question": "Roughly how many Norman settlers had to govern two million English subjects after 1066?",
-            "answer": "Around ten thousand Normans",
-            "explanation": "Being heavily outnumbered made William I rely on castles and collective deterrence."
+            "question": "What structures did William I build across English shire towns to enforce royal domination?",
+            "answer": "Motte-and-bailey castles",
+            "explanation": "Fortified castles secured Norman garrisons against local rebellions."
           },
           {
             "stage": 2,
@@ -3958,10 +3991,22 @@ const crimePunishmentData = {
             "explanation": "Vast tracts including Hampshire’s New Forest became protected royal hunting grounds."
           },
           {
+            "stage": 2,
+            "question": "What did William I’s Forest Laws forbid ordinary villagers from doing inside Royal Forests?",
+            "answer": "Hunting deer, carrying bows, cutting timber, or keeping unmaimed dogs",
+            "explanation": "Forest Laws criminalised everyday rural hunting and wood-gathering."
+          },
+          {
             "stage": 3,
             "question": "What Norman term described the continuation of Anglo-Saxon ten-man tithings?",
             "answer": "Frankpledge",
             "explanation": "Normans kept unpaid village tithings under the administrative name frankpledge."
+          },
+          {
+            "stage": 3,
+            "question": "Which community pursuit method continued unchanged from Anglo-Saxon into Norman villages?",
+            "answer": "The hue and cry",
+            "explanation": "Villagers still had to raise and join the hue and cry whenever a crime occurred."
           },
           {
             "stage": 4,
@@ -3977,33 +4022,24 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "What structures did William I build across English shire towns to enforce royal domination?",
-            "answer": "Motte-and-bailey castles",
-            "explanation": "Fortified castles secured Norman garrisons against local rebellions."
-          },
-          {
-            "stage": 2,
-            "question": "What did William I’s Forest Laws forbid ordinary villagers from doing inside Royal Forests?",
-            "answer": "Hunting deer, carrying bows, cutting timber, or keeping unmaimed dogs",
-            "explanation": "Forest Laws criminalised everyday rural hunting and wood-gathering."
+            "tier": "schema",
+            "question": "How did ending family compensation and introducing collective hundred penalties strengthen Norman royal power?",
+            "answer": "Crown fines turned every felony into an insult against royal authority and treasury profit",
+            "explanation": "Abolishing Saxon family compensation redirected judicial fines to the Crown while collective murder penalties forced English hundreds to suppress anti-Norman resistance."
           },
           {
             "stage": 3,
-            "question": "Which community pursuit method continued unchanged from Anglo-Saxon into Norman villages?",
-            "answer": "The hue and cry",
-            "explanation": "Villagers still had to raise and join the hue and cry whenever a crime occurred."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Norman feudal law justify abolishing the Saxon Wergild?",
-            "answer": "Every crime violated the King’s Peace personally rather than just harming a family",
-            "explanation": "Under Norman feudalism, peace and justice belonged directly to the Crown."
+            "tier": "schema",
+            "question": "Why did Norman rulers keep Anglo-Saxon village policing while adding a martial combat trial?",
+            "answer": "Cheap parish tithings policed villagers, while armed combat settled serious feudal disputes by victory",
+            "explanation": "Continuity in community policing kept everyday order cheap across rural shires, whereas armed duels matched Norman aristocratic beliefs in God favouring the righteous fighter."
           },
           {
             "stage": 5,
-            "question": "What legal status befell fugitives aged over fourteen who repeatedly fled court summonses?",
-            "answer": "Declared outlaws who could be killed on sight without penalty",
-            "explanation": "Outlawry stripped fugitives—and \"waived\" women—of all royal legal protection."
+            "tier": "schema",
+            "question": "Why did royal forest restrictions turn ordinary villagers into sympathetic protectors of poachers and outlaws?",
+            "answer": "Punishing peasants for hunting deer or cutting wood made defiance seem morally justified",
+            "explanation": "Because villagers believed wild game and fallen timber belonged by custom to feed families, harsh forest penalties bred widespread community shelter for hunters and fugitives."
           }
         ]
       },
@@ -4094,17 +4130,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "How long did a villager or townsman serve as unpaid parish constable?",
-          "q": "How long did a villager or townsman serve as unpaid parish constable?",
-          "options": [
-            "One year alongside their normal trade or farming job",
-            "Twenty-five consecutive years on a full salaried royal pension",
-            "One weekend every four weeks between monthly hundred court sessions",
-            "For life as an unpaid lay officer appointed by a monastery"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "One year alongside their normal trade or farming job",
-          "a": "One year alongside their normal trade or farming job",
-          "explanation": "Respected local householders served one unpaid year as parish constable."
+          "tier": "schema",
+          "question": "How did medieval kings link royal Westminster justice to everyday village policing without paid police?",
+          "q": "How did medieval kings link royal Westminster justice to everyday village policing without paid police?",
+          "options": [
+            "Travelling circuit judges checked local juries while unpaid parish constables led town watches",
+            "Salaried London detectives rode to every shire each month to arrest suspects",
+            "Barons replaced royal judges with private castle guards across all northern counties",
+            "Parish priests conducted armed night patrols after abolishing village pursuit horns"
+          ],
+          "answer": "Travelling circuit judges checked local juries while unpaid parish constables led town watches",
+          "a": "Travelling circuit judges checked local juries while unpaid parish constables led town watches",
+          "explanation": "Royal circuit justices imposed uniform Common Law at county assizes, relying on unpaid parish constables and watchmen to present suspects from local communities."
         },
         {
           "stage": 2,
@@ -4150,17 +4191,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "How often did Justices of the Peace meet at county Quarter Sessions to try local crimes?",
-          "q": "How often did Justices of the Peace meet at county Quarter Sessions to try local crimes?",
-          "options": [
-            "Four times a year",
-            "Every Tuesday morning",
-            "Once every seven years",
-            "Twice a century"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Four times a year",
-          "a": "Four times a year",
-          "explanation": "Quarter Sessions met quarterly in county towns to try most non-capital offences."
+          "tier": "schema",
+          "question": "Why did appointing wealthy gentry magistrates accelerate royal control over rural wages and village justice?",
+          "q": "Why did appointing wealthy gentry magistrates accelerate royal control over rural wages and village justice?",
+          "options": [
+            "Crown magistrates sidelined old lordly courts and strictly enforced post-plague wage caps on villagers",
+            "Elected peasant councils used quarterly meetings to abolish lordly rents and grain taxes",
+            "Gentry judges handed minor theft cases back to abbey courts after the Black Death",
+            "County magistrates armed farmworkers to demand higher daily pay from harsh lords"
+          ],
+          "answer": "Crown magistrates sidelined old lordly courts and strictly enforced post-plague wage caps on villagers",
+          "a": "Crown magistrates sidelined old lordly courts and strictly enforced post-plague wage caps on villagers",
+          "explanation": "Because county magistrates owed their commissions to the Crown and owned local estates, they sidelined feudal manor courts while enforcing strict labour statutes on peasants."
         },
         {
           "stage": 3,
@@ -4276,17 +4322,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "How were women convicted of treason executed in medieval and early modern England?",
-          "q": "How were women convicted of treason executed in medieval and early modern England?",
-          "options": [
-            "Burned at the stake",
-            "Sent into naval galleys",
-            "Tried by combat with swords",
-            "Imprisoned in Pentonville"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Burned at the stake",
-          "a": "Burned at the stake",
-          "explanation": "Medieval law burned female traitors (and heretics) rather than publicly quartering female bodies."
+          "tier": "schema",
+          "question": "Why did late medieval kings deploy grotesque public executions for both political traitors and religious critics?",
+          "q": "Why did late medieval kings deploy grotesque public executions for both political traitors and religious critics?",
+          "options": [
+            "Disembowelled traitors and burned heretics terrified subjects who challenged Church or royal authority",
+            "Secret prison hangings prevented crowds from learning why rebels had been arrested",
+            "Monarchs hoped merciful church penance would persuade Lollards to pay higher taxes",
+            "Sheriffs used mild village stocks to punish armed rebellion and counterfeiting"
+          ],
+          "answer": "Disembowelled traitors and burned heretics terrified subjects who challenged Church or royal authority",
+          "a": "Disembowelled traitors and burned heretics terrified subjects who challenged Church or royal authority",
+          "explanation": "Treating both political rebellion and religious dissent as direct threats to social order led rulers to stage brutal public spectacles for maximum deterrence."
         }
       ],
       "exam_practice": {
@@ -5282,10 +5333,22 @@ const crimePunishmentData = {
             "explanation": "Henry II centralised English felony courts after mid-twelfth-century civil war."
           },
           {
+            "stage": 1,
+            "question": "What name described the single uniform royal legal system applied across England from Henry II’s reign?",
+            "answer": "Common Law",
+            "explanation": "Common Law applied shared royal precedents nationwide rather than local manor customs."
+          },
+          {
             "stage": 2,
             "question": "In 1194, why did King Richard I create the office of county coroner?",
             "answer": "To investigate unnatural or suspicious deaths and safeguard royal revenues",
             "explanation": "Coroners held inquests into sudden or violent deaths across every shire."
+          },
+          {
+            "stage": 2,
+            "question": "Which 1285 royal law formalised the unpaid parish constable and town gate watches?",
+            "answer": "The Statute of Winchester",
+            "explanation": "Edward I’s 1285 Statute of Winchester organised parish constables and night watchmen."
           },
           {
             "stage": 3,
@@ -5306,34 +5369,25 @@ const crimePunishmentData = {
             "explanation": "The 1351 Treason Act defined high treason against the monarch for centuries."
           },
           {
-            "stage": 1,
-            "question": "What name described the single uniform royal legal system applied across England from Henry II’s reign?",
-            "answer": "Common Law",
-            "explanation": "Common Law applied shared royal precedents nationwide rather than local manor customs."
-          },
-          {
             "stage": 2,
-            "question": "Which 1285 royal law formalised the unpaid parish constable and town gate watches?",
-            "answer": "The Statute of Winchester",
-            "explanation": "Edward I’s 1285 Statute of Winchester organised parish constables and night watchmen."
+            "tier": "schema",
+            "question": "How did medieval kings link royal Westminster justice to everyday village policing without paid police?",
+            "answer": "Travelling circuit judges checked local juries while unpaid parish constables led town watches",
+            "explanation": "Royal circuit justices imposed uniform Common Law at county assizes, relying on unpaid parish constables and watchmen to present suspects from local communities."
           },
           {
             "stage": 3,
-            "question": "From which social group did monarchs appoint Justices of the Peace (JPs)?",
-            "answer": "Wealthy county gentry landowners",
-            "explanation": "Three or four wealthy local landowners per county received royal JP commissions."
-          },
-          {
-            "stage": 4,
-            "question": "Who were the Lollards in late fourteenth- and early fifteenth-century England?",
-            "answer": "Followers of John Wycliffe who criticised Church wealth and wanted English Bibles",
-            "explanation": "Lollard religious dissent alarmed both Catholic bishops and royal authorities."
+            "tier": "schema",
+            "question": "Why did appointing wealthy gentry magistrates accelerate royal control over rural wages and village justice?",
+            "answer": "Crown magistrates sidelined old lordly courts and strictly enforced post-plague wage caps on villagers",
+            "explanation": "Because county magistrates owed their commissions to the Crown and owned local estates, they sidelined feudal manor courts while enforcing strict labour statutes on peasants."
           },
           {
             "stage": 5,
-            "question": "Under the 1351 Treason Act, what counted as \"petty treason\"?",
-            "answer": "A wife killing her husband or a servant killing their master",
-            "explanation": "Petty treason treated betraying household hierarchy like betraying a miniature king."
+            "tier": "schema",
+            "question": "Why did late medieval kings deploy grotesque public executions for both political traitors and religious critics?",
+            "answer": "Disembowelled traitors and burned heretics terrified subjects who challenged Church or royal authority",
+            "explanation": "Treating both political rebellion and religious dissent as direct threats to social order led rulers to stage brutal public spectacles for maximum deterrence."
           }
         ]
       },
@@ -5410,17 +5464,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "For how many days could a fugitive shelter safely inside a consecrated church under Sanctuary?",
-          "q": "For how many days could a fugitive shelter safely inside a consecrated church under Sanctuary?",
-          "options": [
-            "Forty days",
-            "Seven days",
-            "Three hundred and sixty-five days",
-            "Twenty-four hours"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Forty days",
-          "a": "Forty days",
-          "explanation": "Sheriffs could not enter consecrated ground during the forty-day truce."
+          "tier": "schema",
+          "question": "How did Church Sanctuary limit royal sheriffs while still punishing serious felony fugitives?",
+          "q": "How did Church Sanctuary limit royal sheriffs while still punishing serious felony fugitives?",
+          "options": [
+            "Consecrated churches shielded suspects briefly before forcing exile barefoot with a wooden cross",
+            "Abbots paid silver bribes to sheriffs so killers could stay in England permanently",
+            "Parish clergy armed fugitives to fight royal officers outside cathedral doors",
+            "Bishops locked sanctuary seekers inside monastery cells for seven years of hard labour"
+          ],
+          "answer": "Consecrated churches shielded suspects briefly before forcing exile barefoot with a wooden cross",
+          "a": "Consecrated churches shielded suspects briefly before forcing exile barefoot with a wooden cross",
+          "explanation": "Sacred precincts delayed royal arrest temporarily, yet the county coroner still compelled fugitives either to stand trial or leave England forever."
         },
         {
           "stage": 2,
@@ -5550,17 +5609,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Why did Pope Innocent III’s ban immediately end trial by ordeal inside English royal courts?",
-          "q": "Why did Pope Innocent III’s ban immediately end trial by ordeal inside English royal courts?",
-          "options": [
-            "Without a priest’s blessing, hot iron or water lost all sacred authority as God’s judgement",
-            "Pope Innocent III threatened to excommunicate any county sheriff who entered Westminster Hall",
-            "English county sheriffs went on strike until Henry III repealed Common Law",
-            "County holding gaols built under Henry II burned down during the 1215 civil war"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Without a priest’s blessing, hot iron or water lost all sacred authority as God’s judgement",
-          "a": "Without a priest’s blessing, hot iron or water lost all sacred authority as God’s judgement",
-          "explanation": "Ordeals were religious rituals that could not function without ordained clergy."
+          "tier": "schema",
+          "question": "How did a papal decree in Rome unintentionally transform English courtroom verdicts after 1215?",
+          "q": "How did a papal decree in Rome unintentionally transform English courtroom verdicts after 1215?",
+          "options": [
+            "Banning priestly blessings ended divine ordeals, forcing royal judges to adopt local petty juries",
+            "Papal legates ordered English sheriffs to revive Norman sword duels in every shire",
+            "Rome instructed parish priests to decide felony guilt privately without hearing neighbours",
+            "Church councils transferred every murder case from Westminster courts to monastery chapels"
+          ],
+          "answer": "Banning priestly blessings ended divine ordeals, forcing royal judges to adopt local petty juries",
+          "a": "Banning priestly blessings ended divine ordeals, forcing royal judges to adopt local petty juries",
+          "explanation": "Removing sacred priestly rituals stripped hot iron and water trials of legitimacy, leaving royal ministers to rely on twelve local freemen for verdicts."
         },
         {
           "stage": 5,
@@ -5606,17 +5670,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "How did royal courts try to stop laymen claiming Benefit of Clergy more than once in later medieval England?",
-          "q": "How did royal courts try to stop laymen claiming Benefit of Clergy more than once in later medieval England?",
-          "options": [
-            "Branded claimants on the thumb",
-            "Cutting off both ears",
-            "Sending them to Virginia plantations",
-            "Taking digital fingerprints"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Branded claimants on the thumb",
-          "a": "Branded claimants on the thumb",
-          "explanation": "Thumb branding marked laymen so they could not recite the \"neck verse\" a second time."
+          "tier": "schema",
+          "question": "Why did clerical reading tests create an unequal escape from hanging between men and women?",
+          "q": "Why did clerical reading tests create an unequal escape from hanging between men and women?",
+          "options": [
+            "Laymen memorised Latin scripture to reach merciful Church courts, while barred women still hanged",
+            "Female suspects received automatic pardons from royal judges without needing to read",
+            "Priests taught Latin only to noblewomen while sending illiterate men to the gallows",
+            "Church courts executed female claimants by burning while sparing male thieves through fines"
+          ],
+          "answer": "Laymen memorised Latin scripture to reach merciful Church courts, while barred women still hanged",
+          "a": "Laymen memorised Latin scripture to reach merciful Church courts, while barred women still hanged",
+          "explanation": "Because judges tested clerical status by reciting Psalm 51, educated or memorising laymen escaped royal gallows whereas women could never claim priesthood."
         }
       ],
       "exam_practice": {
@@ -6604,6 +6673,12 @@ const crimePunishmentData = {
             "explanation": "Vast monastic and bishopric estates made the Church a powerful parallel institution."
           },
           {
+            "stage": 1,
+            "question": "Which everyday parish offences were judged inside medieval Church courts?",
+            "answer": "Moral sins such as adultery, drunkenness, slander, and missing Sunday Mass",
+            "explanation": "Church courts policed Christian morality alongside trying accused clerics."
+          },
+          {
             "stage": 2,
             "question": "Which two crimes were excluded from claiming medieval Church Sanctuary?",
             "answer": "High traitors against the monarch",
@@ -6628,34 +6703,31 @@ const crimePunishmentData = {
             "explanation": "Royal instructions in January 1219 directed circuit judges to rely on twelve-man jury verdicts."
           },
           {
-            "stage": 1,
-            "question": "Which everyday parish offences were judged inside medieval Church courts?",
-            "answer": "Moral sins such as adultery, drunkenness, slander, and missing Sunday Mass",
-            "explanation": "Church courts policed Christian morality alongside trying accused clerics."
-          },
-          {
-            "stage": 2,
-            "question": "For how many days could a fugitive shelter safely inside a consecrated church under Sanctuary?",
-            "answer": "Forty days",
-            "explanation": "Sheriffs could not enter consecrated ground during the forty-day truce."
-          },
-          {
             "stage": 3,
             "question": "How did royal courts test whether a male prisoner qualified for Benefit of Clergy?",
             "answer": "Reading aloud Latin Psalm 51 Verse 1 from the Bible",
             "explanation": "Because few laymen originally read Latin, literacy served as a quick courtroom test of clerical status."
           },
           {
-            "stage": 4,
-            "question": "Who ended trial by ordeal across Western Christendom in November 1215?",
-            "answer": "Pope Innocent III at the Fourth Lateran Council",
-            "explanation": "Canon 18 forbade Catholic priests from blessing hot iron or water in judicial ordeals."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Church Sanctuary limit royal sheriffs while still punishing serious felony fugitives?",
+            "answer": "Consecrated churches shielded suspects briefly before forcing exile barefoot with a wooden cross",
+            "explanation": "Sacred precincts delayed royal arrest temporarily, yet the county coroner still compelled fugitives either to stand trial or leave England forever."
           },
           {
-            "stage": 5,
-            "question": "How did a medieval twelve-man petty jury differ from a modern courtroom jury?",
-            "answer": "Medieval jurors were local men expected to already know the accused’s character and neighbourhood",
-            "explanation": "Self-informing local juries combined community knowledge with courtroom testimony."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did clerical reading tests create an unequal escape from hanging between men and women?",
+            "answer": "Laymen memorised Latin scripture to reach merciful Church courts, while barred women still hanged",
+            "explanation": "Because judges tested clerical status by reciting Psalm 51, educated or memorising laymen escaped royal gallows whereas women could never claim priesthood."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did a papal decree in Rome unintentionally transform English courtroom verdicts after 1215?",
+            "answer": "Banning priestly blessings ended divine ordeals, forcing royal judges to adopt local petty juries",
+            "explanation": "Removing sacred priestly rituals stripped hot iron and water trials of legitimacy, leaving royal ministers to rely on twelve local freemen for verdicts."
           }
         ]
       },
@@ -6704,17 +6776,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "How much change occurred in everyday petty theft and assault between medieval and early modern villages?",
-          "q": "How much change occurred in everyday petty theft and assault between medieval and early modern villages?",
-          "options": [
-            "Changed little from medieval villages",
-            "Petty theft largely disappeared after 1534",
-            "Assault was legalised across Tudor towns",
-            "All theft became heresy"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Changed little from medieval villages",
-          "a": "Changed little from medieval villages",
-          "explanation": "Petty theft of food, cloth, and livestock remained the commonest everyday offence."
+          "tier": "schema",
+          "question": "Why did breaking with Rome turn ordinary English subjects’ private religious beliefs into deadly political crimes?",
+          "q": "Why did breaking with Rome turn ordinary English subjects’ private religious beliefs into deadly political crimes?",
+          "options": [
+            "Royal supremacy fused state and Church, turning religious dissent against Tudor monarchs into treason",
+            "Parliament banned all parish churches and executed anyone owning an English Bible",
+            "Tudor kings allowed each county sheriff to choose whether villages stayed Catholic",
+            "Foreign invasions forced bishops to suspend heresy courts throughout the sixteenth century"
+          ],
+          "answer": "Royal supremacy fused state and Church, turning religious dissent against Tudor monarchs into treason",
+          "a": "Royal supremacy fused state and Church, turning religious dissent against Tudor monarchs into treason",
+          "explanation": "Once the monarch became Supreme Head of the English Church, worshipping differently challenged royal authority itself and shifted alongside swinging Tudor reigns."
         },
         {
           "stage": 2,
@@ -6872,17 +6949,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "What long-term institutional shift did abolishing Sanctuary in 1623 complete?",
-          "q": "What long-term institutional shift did abolishing Sanctuary in 1623 complete?",
-          "options": [
-            "Ended medieval church refuge forever across England",
-            "Restored the Saxon Wergild across shires",
-            "Put bishops in charge of all hangings",
-            "Created the Metropolitan Police"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Ended medieval church refuge forever across England",
-          "a": "Ended medieval church refuge forever across England",
-          "explanation": "No consecrated church door could block a royal constable after 1623."
+          "tier": "schema",
+          "question": "How did Tudor religious changes allow monarchs to dismantle medieval Church exemptions from royal justice?",
+          "q": "How did Tudor religious changes allow monarchs to dismantle medieval Church exemptions from royal justice?",
+          "options": [
+            "Dissolving monasteries closed abbey refuges, before Parliament ended church refuge and branded clerical claimants",
+            "Papal decrees persuaded English bishops to hand all church lands back to parish sheriffs",
+            "Tudor judges abolished reading tests immediately so priests faced hanging for petty theft",
+            "Queen Mary restored abbey sanctuaries nationwide while banning thumb branding in county courts"
+          ],
+          "answer": "Dissolving monasteries closed abbey refuges, before Parliament ended church refuge and branded clerical claimants",
+          "a": "Dissolving monasteries closed abbey refuges, before Parliament ended church refuge and branded clerical claimants",
+          "explanation": "Breaking papal control stripped the Church of independent legal immunity, enabling Tudor and Stuart Parliaments to shrink sanctuary towns and abolish church refuge."
         },
         {
           "stage": 5,
@@ -6928,17 +7010,21 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Why did villagers view both poaching and smuggling as \"social crimes\"?",
-          "q": "Why did villagers view both poaching and smuggling as \"social crimes\"?",
-          "options": [
-            "Labourers poached with neighbours’ sympathy and boatmen landed untaxed brandy",
-            "Only wealthy Justices of the Peace and sheriffs committed those two offences",
-            "Both offences earned cash bounties from county Quarter Sessions magistrates",
-            "Medieval Church courts blessed smugglers’ boats before every Channel crossing"
+          "stages": [
+            5
           ],
-          "answer": "Labourers poached with neighbours’ sympathy and boatmen landed untaxed brandy",
-          "a": "Labourers poached with neighbours’ sympathy and boatmen landed untaxed brandy",
-          "explanation": "Ordinary people bought smuggled tea or poached rabbits willingly."
+          "tier": "schema",
+          "question": "Why did seventeenth-century property laws and war taxes create widespread rural and coastal lawbreaking?",
+          "q": "Why did seventeenth-century property laws and war taxes create widespread rural and coastal lawbreaking?",
+          "options": [
+            "Fencing open commons drove villagers to snare rabbits while heavy import duties fuelled smuggling",
+            "Parliament banned fishing along southern beaches to protect royal warships from smugglers",
+            "Landowners paid high wages to farmhands so fewer labourers needed cheap tea or brandy",
+            "New country banks lent silver freely to coastal boatmen buying French silk"
+          ],
+          "answer": "Fencing open commons drove villagers to snare rabbits while heavy import duties fuelled smuggling",
+          "a": "Fencing open commons drove villagers to snare rabbits while heavy import duties fuelled smuggling",
+          "explanation": "Private land enclosures and restrictive game thresholds bred rural resentment, while steep wartime customs duties made landing untaxed luxuries lucrative for coastal communities."
         }
       ],
       "exam_practice": {
@@ -7395,7 +7481,8 @@ const crimePunishmentData = {
           "teacher_guidance": "Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.",
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
-          "publish_at": "2027-02-14T18:00:00Z"
+          "publish_at": "2027-02-14T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -7945,10 +8032,22 @@ const crimePunishmentData = {
             "explanation": "The 1534 Break with Rome fused religious obedience with loyalty to the Crown."
           },
           {
+            "stage": 1,
+            "question": "What was the exact difference between heresy and treason in Tudor England?",
+            "answer": "Heresy opposed the ruler’s religion while treason challenged royal authority",
+            "explanation": "Heretics were burned at the stake, whereas male traitors were hanged, drawn, and quartered."
+          },
+          {
             "stage": 2,
             "question": "Which religion did boy-king Edward VI enforce across England between 1547 and 1553?",
             "answer": "Strict Protestantism with an English Prayer Book",
             "explanation": "Edward VI replaced Latin Mass with compulsory English Protestant worship."
+          },
+          {
+            "stage": 2,
+            "question": "How many Protestants did Catholic Queen Mary I burn at the stake for heresy between 1553 and 1558?",
+            "answer": "283 Protestants",
+            "explanation": "Mary I restored papal authority and burned 283 unrepentant Protestants."
           },
           {
             "stage": 3,
@@ -7970,50 +8069,46 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "What was the exact difference between heresy and treason in Tudor England?",
-            "answer": "Heresy opposed the ruler’s religion while treason challenged royal authority",
-            "explanation": "Heretics were burned at the stake, whereas male traitors were hanged, drawn, and quartered."
-          },
-          {
-            "stage": 2,
-            "question": "How many Protestants did Catholic Queen Mary I burn at the stake for heresy between 1553 and 1558?",
-            "answer": "283 Protestants",
-            "explanation": "Mary I restored papal authority and burned 283 unrepentant Protestants."
-          },
-          {
-            "stage": 3,
-            "question": "What 1570 event caused Elizabeth I to treat Catholic missionary priests far more harshly?",
-            "answer": "The Pope excommunicated Elizabeth and urged Catholics to depose her",
-            "explanation": "After 1570, missionary priests ordained by Rome were viewed as political traitors."
+            "tier": "schema",
+            "question": "Why did breaking with Rome turn ordinary English subjects’ private religious beliefs into deadly political crimes?",
+            "answer": "Royal supremacy fused state and Church, turning religious dissent against Tudor monarchs into treason",
+            "explanation": "Once the monarch became Supreme Head of the English Church, worshipping differently challenged royal authority itself and shifted alongside swinging Tudor reigns."
           },
           {
             "stage": 4,
-            "question": "In what year did King James I and Parliament abolish Church Sanctuary completely?",
-            "answer": "1623",
-            "explanation": "The 1623 statute ended Church Sanctuary permanently across England."
+            "tier": "schema",
+            "question": "How did Tudor religious changes allow monarchs to dismantle medieval Church exemptions from royal justice?",
+            "answer": "Dissolving monasteries closed abbey refuges, before Parliament ended church refuge and branded clerical claimants",
+            "explanation": "Breaking papal control stripped the Church of independent legal immunity, enabling Tudor and Stuart Parliaments to shrink sanctuary towns and abolish church refuge."
           },
           {
             "stage": 5,
-            "question": "What annual land income did the 1671 Game Act require before a person could legally hunt hares or pheasants?",
-            "answer": "£100 a year",
-            "explanation": "Setting a £100 landed threshold barred over 95% of rural families from lawful hunting."
+            "tier": "schema",
+            "question": "Why did seventeenth-century property laws and war taxes create widespread rural and coastal lawbreaking?",
+            "answer": "Fencing open commons drove villagers to snare rabbits while heavy import duties fuelled smuggling",
+            "explanation": "Private land enclosures and restrictive game thresholds bred rural resentment, while steep wartime customs duties made landing untaxed luxuries lucrative for coastal communities."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "What exact term does the Edexcel specification use for the sixteenth-century crime of wandering without a master or job?",
-          "q": "What exact term does the Edexcel specification use for the sixteenth-century crime of wandering without a master or job?",
-          "options": [
-            "Vagabondage",
-            "Frankpledge",
-            "Compurgation",
-            "Transportation"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Vagabondage",
-          "a": "Vagabondage",
-          "explanation": "Always use the verbatim specification noun \"vagabondage\" in KT2 answers."
+          "tier": "schema",
+          "question": "Why did Tudor economic pressures make panicked magistrates treat masterless wanderers as a dangerous criminal threat?",
+          "q": "Why did Tudor economic pressures make panicked magistrates treat masterless wanderers as a dangerous criminal threat?",
+          "options": [
+            "Population growth, enclosures, and closed abbeys crowded highways with masterless wanderers, alarming settled villagers",
+            "Foreign armies invaded Kentish ports and hired homeless farmhands to burn London presses",
+            "Monasteries expanded charity kitchens, encouraging city artisans to abandon guild workshops",
+            "Falling food prices bankrupted landowners, forcing parishes to expel wealthy gentry merchants"
+          ],
+          "answer": "Population growth, enclosures, and closed abbeys crowded highways with masterless wanderers, alarming settled villagers",
+          "a": "Population growth, enclosures, and closed abbeys crowded highways with masterless wanderers, alarming settled villagers",
+          "explanation": "Rising numbers of displaced jobseekers coincided with sensational pamphlets about beggar gangs, driving Tudor rulers to brand and punish rootless poverty as a crime."
         },
         {
           "stage": 1,
@@ -8115,17 +8210,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "Which two categories of poor people did the 1597 and 1601 Elizabethan Poor Laws distinguish?",
-          "q": "Which two categories of poor people did the 1597 and 1601 Elizabethan Poor Laws distinguish?",
-          "options": [
-            "The deserving impotent poor and sturdy beggars",
-            "Thanes versus ceorls",
-            "Absolutists versus alternativists",
-            "Runners versus Peelers"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The deserving impotent poor and sturdy beggars",
-          "a": "The deserving impotent poor and sturdy beggars",
-          "explanation": "Elderly, sick, and orphaned neighbours received Poor Rate relief while idle vagrants faced punishment."
+          "tier": "schema",
+          "question": "How did Elizabethan poor legislation shift from pure corporal brutality toward separate relief and forced labour?",
+          "q": "How did Elizabethan poor legislation shift from pure corporal brutality toward separate relief and forced labour?",
+          "options": [
+            "Parish taxes aided disabled neighbours while able-bodied beggars faced whipping and labour in Bridewells",
+            "Parliament replaced every county gaol with free almshouses funded by royal customs duties",
+            "Magistrates abolished whipping altogether and gave equal cash doles to wandering soldiers",
+            "Town watchmen deported all elderly widows and orphans to overseas colonies for hard labour"
+          ],
+          "answer": "Parish taxes aided disabled neighbours while able-bodied beggars faced whipping and labour in Bridewells",
+          "a": "Parish taxes aided disabled neighbours while able-bodied beggars faced whipping and labour in Bridewells",
+          "explanation": "Harvest crises of the 1590s forced lawmakers to pair compassionate parish relief for helpless residents with reformative hard work for able-bodied vagrants."
         },
         {
           "stage": 3,
@@ -8227,17 +8327,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Why did traditional tithings and the hue and cry become less effective inside seventeenth-century London?",
-          "q": "Why did traditional tithings and the hue and cry become less effective inside seventeenth-century London?",
-          "options": [
-            "Packed tenements hid pickpockets while busy strangers ignored street cries",
-            "Parliament passed strict Tudor decrees banning shouting inside London alleys",
-            "Londoners still relied on Benedictine abbey almonries for neighbourhood policing",
-            "Street pickpocketing and robbery dropped almost to zero after the 1601 Poor Law"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Packed tenements hid pickpockets while busy strangers ignored street cries",
-          "a": "Packed tenements hid pickpockets while busy strangers ignored street cries",
-          "explanation": "Community self-policing relied on neighbours knowing everyone—impossible in a city of 500,000."
+          "tier": "schema",
+          "question": "Why did London’s rapid growth expose the limits of unpaid community policing and spark bounty hunting?",
+          "q": "Why did London’s rapid growth expose the limits of unpaid community policing and spark bounty hunting?",
+          "options": [
+            "Crowded tenements hid pickpockets as strangers ignored street cries, spawning corrupt private thief-takers",
+            "Parish constables banned night watchmen from carrying lanterns inside market districts",
+            "City merchants paid taxes to replace unpaid watches with uniformed daytime police",
+            "Royal sheriffs dissolved London’s courts so victims had to prosecute thieves privately"
+          ],
+          "answer": "Crowded tenements hid pickpockets as strangers ignored street cries, spawning corrupt private thief-takers",
+          "a": "Crowded tenements hid pickpockets as strangers ignored street cries, spawning corrupt private thief-takers",
+          "explanation": "Community pursuit failed in an anonymous metropolis of half a million residents, prompting cash bounties that corrupt intermediaries exploited for profit."
         },
         {
           "stage": 5,
@@ -9270,21 +9375,9 @@ const crimePunishmentData = {
         "items": [
           {
             "stage": 1,
-            "question": "What exact term does the Edexcel specification use for the sixteenth-century crime of wandering without a master or job?",
-            "answer": "Vagabondage",
-            "explanation": "Always use the verbatim specification noun \"vagabondage\" in KT2 answers."
-          },
-          {
-            "stage": 2,
-            "question": "How did Thomas Harman’s 1567 printed book shape gentry attitudes toward vagabondage?",
-            "answer": "Claimed beggars formed a criminal underworld speaking secret cant slang",
-            "explanation": "Cheap print spread moral panic about \"counterfeit cranks\" and \"sturdy beggars\"."
-          },
-          {
-            "stage": 3,
-            "question": "Which two categories of poor people did the 1597 and 1601 Elizabethan Poor Laws distinguish?",
-            "answer": "The deserving impotent poor and sturdy beggars",
-            "explanation": "Elderly, sick, and orphaned neighbours received Poor Rate relief while idle vagrants faced punishment."
+            "question": "How fast did England’s population grow between 1500 and 1600?",
+            "answer": "Nearly doubled from 2.4 million to 4.1 million",
+            "explanation": "Rapid population growth caused price inflation, falling real wages, and job shortages."
           },
           {
             "stage": 4,
@@ -9293,16 +9386,22 @@ const crimePunishmentData = {
             "explanation": "Tenfold growth turned London into Europe’s largest, most anonymous metropolis."
           },
           {
-            "stage": 5,
-            "question": "Why did traditional tithings and the hue and cry become less effective inside seventeenth-century London?",
-            "answer": "Packed tenements hid pickpockets while busy strangers ignored street cries",
-            "explanation": "Community self-policing relied on neighbours knowing everyone—impossible in a city of 500,000."
+            "stage": 4,
+            "question": "What equipment did early modern town watchmen carry on night patrol?",
+            "answer": "A lantern, a warning bell, and a wooden staff",
+            "explanation": "Watchmen walked streets from dusk till dawn calling out the hour and checking locked doors."
           },
           {
-            "stage": 1,
-            "question": "How fast did England’s population grow between 1500 and 1600?",
-            "answer": "Nearly doubled from 2.4 million to 4.1 million",
-            "explanation": "Rapid population growth caused price inflation, falling real wages, and job shortages."
+            "stage": 5,
+            "question": "What were private \"thief-takers\" in late seventeenth-century England?",
+            "answer": "Private individuals stepping forward for £40 blood-money rewards",
+            "explanation": "From 1692 Parliament offered £40 rewards for convicting highwaymen and burglars."
+          },
+          {
+            "stage": 2,
+            "question": "How did Thomas Harman’s 1567 printed book shape gentry attitudes toward vagabondage?",
+            "answer": "Claimed beggars formed a criminal underworld speaking secret cant slang",
+            "explanation": "Cheap print spread moral panic about \"counterfeit cranks\" and \"sturdy beggars\"."
           },
           {
             "stage": 2,
@@ -9317,16 +9416,25 @@ const crimePunishmentData = {
             "explanation": "Overseers of the Poor taxed local property owners weekly."
           },
           {
-            "stage": 4,
-            "question": "What equipment did early modern town watchmen carry on night patrol?",
-            "answer": "A lantern, a warning bell, and a wooden staff",
-            "explanation": "Watchmen walked streets from dusk till dawn calling out the hour and checking locked doors."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Tudor economic pressures make panicked magistrates treat masterless wanderers as a dangerous criminal threat?",
+            "answer": "Population growth, enclosures, and closed abbeys crowded highways with masterless wanderers, alarming settled villagers",
+            "explanation": "Rising numbers of displaced jobseekers coincided with sensational pamphlets about beggar gangs, driving Tudor rulers to brand and punish rootless poverty as a crime."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Elizabethan poor legislation shift from pure corporal brutality toward separate relief and forced labour?",
+            "answer": "Parish taxes aided disabled neighbours while able-bodied beggars faced whipping and labour in Bridewells",
+            "explanation": "Harvest crises of the 1590s forced lawmakers to pair compassionate parish relief for helpless residents with reformative hard work for able-bodied vagrants."
           },
           {
             "stage": 5,
-            "question": "What were private \"thief-takers\" in late seventeenth-century England?",
-            "answer": "Private individuals stepping forward for £40 blood-money rewards",
-            "explanation": "From 1692 Parliament offered £40 rewards for convicting highwaymen and burglars."
+            "tier": "schema",
+            "question": "Why did London’s rapid growth expose the limits of unpaid community policing and spark bounty hunting?",
+            "answer": "Crowded tenements hid pickpockets as strangers ignored street cries, spawning corrupt private thief-takers",
+            "explanation": "Community pursuit failed in an anonymous metropolis of half a million residents, prompting cash bounties that corrupt intermediaries exploited for profit."
           }
         ]
       },
@@ -9375,17 +9483,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "On what exact date was the State Opening of Parliament targeted by the Gunpowder Plotters?",
-          "q": "On what exact date was the State Opening of Parliament targeted by the Gunpowder Plotters?",
-          "options": [
-            "5 November 1605",
-            "30 January 1649",
-            "14 October 1066",
-            "22 September 1888"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "5 November 1605",
-          "a": "5 November 1605",
-          "explanation": "King James I, royal heirs, bishops, and MPs were all due to assemble on 5 November 1605."
+          "tier": "schema",
+          "question": "Why did Catholic conspirators target Parliament’s State Opening rather than staging a regional rebellion?",
+          "q": "Why did Catholic conspirators target Parliament’s State Opening rather than staging a regional rebellion?",
+          "options": [
+            "Plotting to blow up King, lords, and MPs aimed to crown a Catholic queen",
+            "Plotters wanted to steal royal silver stored inside Westminster cellars to pay recusancy fines",
+            "Local sheriffs in Warwickshire refused to enforce Protestant laws outside London",
+            "Conspirators hoped burning Parliament would force Spanish troops to land at York"
+          ],
+          "answer": "Plotting to blow up King, lords, and MPs aimed to crown a Catholic queen",
+          "a": "Plotting to blow up King, lords, and MPs aimed to crown a Catholic queen",
+          "explanation": "Disillusioned by renewed anti-Catholic fines in 1604, plotters sought a single decapitating strike at the heart of Protestant royal government."
         },
         {
           "stage": 2,
@@ -9417,17 +9530,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "Who had to sign a special warrant on 6 November 1605 before Guy Fawkes could be tortured on the Tower rack?",
-          "q": "Who had to sign a special warrant on 6 November 1605 before Guy Fawkes could be tortured on the Tower rack?",
-          "options": [
-            "King James I personally",
-            "The local parish constable",
-            "Pope Innocent III",
-            "The Sheriff of Yorkshire"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "King James I personally",
-          "a": "King James I personally",
-          "explanation": "Rack torture was illegal in ordinary courts and required special royal/Privy Council authority for high treason."
+          "tier": "schema",
+          "question": "How did royal ministers extract confessions and turn a foiled treason plot into lasting political deterrence?",
+          "q": "How did royal ministers extract confessions and turn a foiled treason plot into lasting political deterrence?",
+          "options": [
+            "Tower rack torture extracted confessions before gruesome executions and annual services deterred Catholic treason",
+            "Parliament pardoned captured plotters in exchange for converting to the Protestant Church",
+            "Ministers banned printed pamphlets so ordinary villagers never learned about the cellar arrests",
+            "Judges transported all surviving conspirators to Virginia tobacco farms instead of hanging them"
+          ],
+          "answer": "Tower rack torture extracted confessions before gruesome executions and annual services deterred Catholic treason",
+          "a": "Tower rack torture extracted confessions before gruesome executions and annual services deterred Catholic treason",
+          "explanation": "Special royal torture broke conspiracy secrecy, while public disembowelling, annual church remembrance, and new loyalty oaths warned Catholics against political defiance."
         },
         {
           "stage": 2,
@@ -9557,17 +9675,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "What name do historians give to the surge in capital-punishment laws starting around 1688?",
-          "q": "What name do historians give to the surge in capital-punishment laws starting around 1688?",
-          "options": [
-            "The Bloody Code",
-            "The Separate System",
-            "The Saxon Wergild",
-            "The Assize of Clarendon"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The Bloody Code",
-          "a": "The Bloody Code",
-          "explanation": "Beginning with ~50 capital crimes in 1688, the Bloody Code peaked at 222 by 1810."
+          "tier": "schema",
+          "question": "Why did judges and MPs combine colonial exile with scores of capital property laws after 1615?",
+          "q": "Why did judges and MPs combine colonial exile with scores of capital property laws after 1615?",
+          "options": [
+            "Without convict prisons or paid police, terrifying deterrence and overseas colonies guarded property",
+            "Rising wages made petty theft rare, so MPs restricted death sentences to treason alone",
+            "American planters funded London police forces to guard merchant ships from highwaymen",
+            "Judges abolished whipping and stocks so every minor offender sailed to Maryland"
+          ],
+          "answer": "Without convict prisons or paid police, terrifying deterrence and overseas colonies guarded property",
+          "a": "Without convict prisons or paid police, terrifying deterrence and overseas colonies guarded property",
+          "explanation": "Without a police force or long-term prisons, lawmakers relied on terrifying paper death penalties alongside overseas convict labour to deter crime and display mercy."
         },
         {
           "stage": 5,
@@ -10590,36 +10713,6 @@ const crimePunishmentData = {
         "items": [
           {
             "stage": 1,
-            "question": "Why had English Catholics initially hoped King James I would relax recusancy laws in 1603?",
-            "answer": "Hoped the new king would end recusancy fines",
-            "explanation": "Catholics felt betrayed when James I tightened fines and expelled priests in 1604."
-          },
-          {
-            "stage": 2,
-            "question": "How did the government first learn of the Gunpowder Plot in late October 1605?",
-            "answer": "Lord Monteagle handed an anonymous warning letter to Secretary of State Robert Cecil",
-            "explanation": "Delivered on 26 October 1605, the Monteagle letter warned of \"a terrible blow this parliament\"."
-          },
-          {
-            "stage": 3,
-            "question": "How were the eight surviving Gunpowder Plotters executed on 30–31 January 1606?",
-            "answer": "Publicly hanged, drawn, and quartered at Westminster and St Paul’s Churchyard",
-            "explanation": "Classic 1351 high treason punishment designed for maximum public deterrence."
-          },
-          {
-            "stage": 4,
-            "question": "Around what date did King James I formally introduce convict transportation to North America?",
-            "answer": "c1615",
-            "explanation": "A January 1615 Privy Council commission launched convict transportation to Virginia."
-          },
-          {
-            "stage": 5,
-            "question": "What name do historians give to the surge in capital-punishment laws starting around 1688?",
-            "answer": "The Bloody Code",
-            "explanation": "Beginning with ~50 capital crimes in 1688, the Bloody Code peaked at 222 by 1810."
-          },
-          {
-            "stage": 1,
             "question": "Who was the overall leader and mastermind of the 1605 Gunpowder Plot?",
             "answer": "Robert Catesby",
             "explanation": "Catesby organised the plotters; explosives expert Guy Fawkes guarded the cellar."
@@ -10638,15 +10731,48 @@ const crimePunishmentData = {
           },
           {
             "stage": 4,
-            "question": "Which North American colonies received most transported British convicts between c1615 and 1776?",
-            "answer": "Virginia and Maryland",
-            "explanation": "Roughly 50,000–80,000 convicts laboured on tobacco plantations in Virginia and Maryland before 1776."
+            "question": "Around what date did King James I formally introduce convict transportation to North America?",
+            "answer": "c1615",
+            "explanation": "A January 1615 Privy Council commission launched convict transportation to Virginia."
+          },
+          {
+            "stage": 1,
+            "question": "Why had English Catholics initially hoped King James I would relax recusancy laws in 1603?",
+            "answer": "Hoped the new king would end recusancy fines",
+            "explanation": "Catholics felt betrayed when James I tightened fines and expelled priests in 1604."
+          },
+          {
+            "stage": 2,
+            "question": "How did the government first learn of the Gunpowder Plot in late October 1605?",
+            "answer": "Lord Monteagle handed an anonymous warning letter to Secretary of State Robert Cecil",
+            "explanation": "Delivered on 26 October 1605, the Monteagle letter warned of \"a terrible blow this parliament\"."
+          },
+          {
+            "stage": 3,
+            "question": "How were the eight surviving Gunpowder Plotters executed on 30–31 January 1606?",
+            "answer": "Publicly hanged, drawn, and quartered at Westminster and St Paul’s Churchyard",
+            "explanation": "Classic 1351 high treason punishment designed for maximum public deterrence."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Catholic conspirators target Parliament’s State Opening rather than staging a regional rebellion?",
+            "answer": "Plotting to blow up King, lords, and MPs aimed to crown a Catholic queen",
+            "explanation": "Disillusioned by renewed anti-Catholic fines in 1604, plotters sought a single decapitating strike at the heart of Protestant royal government."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did royal ministers extract confessions and turn a foiled treason plot into lasting political deterrence?",
+            "answer": "Tower rack torture extracted confessions before gruesome executions and annual services deterred Catholic treason",
+            "explanation": "Special royal torture broke conspiracy secrecy, while public disembowelling, annual church remembrance, and new loyalty oaths warned Catholics against political defiance."
           },
           {
             "stage": 5,
-            "question": "Roughly how many crimes carried the death penalty at the start of the Bloody Code in 1688?",
-            "answer": "Around fifty crimes",
-            "explanation": "From ~50 capital statutes in 1688, MPs quadrupled death-penalty offences over the next century."
+            "tier": "schema",
+            "question": "Why did judges and MPs combine colonial exile with scores of capital property laws after 1615?",
+            "answer": "Without convict prisons or paid police, terrifying deterrence and overseas colonies guarded property",
+            "explanation": "Without a police force or long-term prisons, lawmakers relied on terrifying paper death penalties alongside overseas convict labour to deter crime and display mercy."
           }
         ]
       },
@@ -10695,17 +10821,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "What were \"familiars\" (\"imps\") in early modern English witchcraft beliefs?",
-          "q": "What were \"familiars\" (\"imps\") in early modern English witchcraft beliefs?",
-          "options": [
-            "Evil spirits kept as animal familiars fed from hidden skin marks",
-            "Unpaid parish night watchmen patrolling walled East Anglian towns",
-            "Parish Poor Law overseers collecting compulsory winter relief taxes",
-            "Latin Bible verses recited aloud to claim Benefit of Clergy in court"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Evil spirits kept as animal familiars fed from hidden skin marks",
-          "a": "Evil spirits kept as animal familiars fed from hidden skin marks",
-          "explanation": "Suspects’ ordinary pets were twisted into evidence of demonic pacts."
+          "tier": "schema",
+          "question": "How did royal witchcraft statutes combine with civil conflict to spark mass accusations across East Anglia?",
+          "q": "How did royal witchcraft statutes combine with civil conflict to spark mass accusations across East Anglia?",
+          "options": [
+            "Civil war suspended royal circuit judges while godly preachers and hard times scapegoated widows",
+            "Church bishops ordered army regiments to burn accused villagers without royal trial warrants",
+            "Good harvests and calm local courts encouraged towns to reward wandering beggars with milk",
+            "Parliament repealed Tudor magic statutes during wartime to free royal judges for battle"
+          ],
+          "answer": "Civil war suspended royal circuit judges while godly preachers and hard times scapegoated widows",
+          "a": "Civil war suspended royal circuit judges while godly preachers and hard times scapegoated widows",
+          "explanation": "Harsh statutory death penalties turned fatal when wartime disruption removed restraining royal circuit judges from fiercely Puritan parishes facing economic strain."
         },
         {
           "stage": 2,
@@ -10863,17 +10994,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "Up to how much could Matthew Hopkins charge an anxious East Anglian town for his witch-hunting visit?",
-          "q": "Up to how much could Matthew Hopkins charge an anxious East Anglian town for his witch-hunting visit?",
-          "options": [
-            "Up to £23 in parish fees and expenses",
-            "Fourpence a night",
-            "Two hundred Saxon shillings",
-            "Nothing—he worked unpaid"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Up to £23 in parish fees and expenses",
-          "a": "Up to £23 in parish fees and expenses",
-          "explanation": "£23 equalled more than a farm labourer’s entire annual earnings, exposing Hopkins’s greed."
+          "tier": "schema",
+          "question": "How did self-styled witchfinders bypass England’s ban on rack torture to secure gallows convictions?",
+          "q": "How did self-styled witchfinders bypass England’s ban on rack torture to secure gallows convictions?",
+          "options": [
+            "Sleep deprivation, pin pricking, and river swimming manufactured delirious confessions sending suspects to hang",
+            "Parish magistrates paid royal warrants allowing Tower guards to stretch suspects in Manningtree",
+            "Local doctors used scientific blood tests to prove whether neighbours fed animal spirits",
+            "Accused women were burned alive immediately unless they paid twenty-three pounds to town clerks"
+          ],
+          "answer": "Sleep deprivation, pin pricking, and river swimming manufactured delirious confessions sending suspects to hang",
+          "a": "Sleep deprivation, pin pricking, and river swimming manufactured delirious confessions sending suspects to hang",
+          "explanation": "Without formal rack torture, relentless sleeplessness and physical tests broke exhausted suspects into absurd confessions that felony courts punished by hanging."
         },
         {
           "stage": 5,
@@ -10891,17 +11027,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "What happened to Matthew Hopkins himself in August 1647?",
-          "q": "What happened to Matthew Hopkins himself in August 1647?",
-          "options": [
-            "Died of tuberculosis",
-            "Hanged for witchcraft at York",
-            "Transported to Virginia",
-            "Appointed Chief Justice by Charles II"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Died of tuberculosis",
-          "a": "Died of tuberculosis",
-          "explanation": "Hopkins died aged around twenty-seven shortly after publishing The Discovery of Witches."
+          "tier": "schema",
+          "question": "Why did elite backing for witchcraft prosecutions collapse so decisively within twenty years of 1645?",
+          "q": "Why did elite backing for witchcraft prosecutions collapse so decisively within twenty years of 1645?",
+          "options": [
+            "Critics exposed paid abuses, judges banned river swimming, and empirical science demanded physical proof",
+            "King Charles II ordered parish constables to arrest any vicar who doubted Satanic pacts",
+            "Puritan preachers persuaded Parliament to increase town fees for travelling witchfinders",
+            "Scottish judges banned hangings in Exeter after villagers protested against Royal Society trials"
+          ],
+          "answer": "Critics exposed paid abuses, judges banned river swimming, and empirical science demanded physical proof",
+          "a": "Critics exposed paid abuses, judges banned river swimming, and empirical science demanded physical proof",
+          "explanation": "Returning circuit order, moral revulsion at profit-driven interrogations, and Royal Society scepticism stripped accusations of credibility in higher courts."
         },
         {
           "stage": 5,
@@ -11923,10 +12064,22 @@ const crimePunishmentData = {
             "explanation": "Secular royal statutes (1542, 1563, 1604) turned witchcraft into a capital felony."
           },
           {
+            "stage": 1,
+            "question": "Which monarch wrote the 1597 book Daemonologie warning of Satanic pacts and familiars?",
+            "answer": "King James I (James VI of Scotland)",
+            "explanation": "Reprinted in London in 1603, Daemonologie legitimised elite witch-hunting."
+          },
+          {
             "stage": 2,
             "question": "During which major national conflict did the 1645–47 East Anglian witch-hunts occur?",
             "answer": "The English Civil War (1642–49)",
             "explanation": "Civil War fighting disrupted regular royal assize judges and heightened fear."
+          },
+          {
+            "stage": 2,
+            "question": "Which strict Protestant religious group dominated East Anglia during the 1640s?",
+            "answer": "Puritans",
+            "explanation": "Puritan communities feared Satan was actively working to destroy godly households."
           },
           {
             "stage": 3,
@@ -11948,33 +12101,24 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "Which monarch wrote the 1597 book Daemonologie warning of Satanic pacts and familiars?",
-            "answer": "King James I (James VI of Scotland)",
-            "explanation": "Reprinted in London in 1603, Daemonologie legitimised elite witch-hunting."
-          },
-          {
-            "stage": 2,
-            "question": "Which strict Protestant religious group dominated East Anglia during the 1640s?",
-            "answer": "Puritans",
-            "explanation": "Puritan communities feared Satan was actively working to destroy godly households."
+            "tier": "schema",
+            "question": "How did royal witchcraft statutes combine with civil conflict to spark mass accusations across East Anglia?",
+            "answer": "Civil war suspended royal circuit judges while godly preachers and hard times scapegoated widows",
+            "explanation": "Harsh statutory death penalties turned fatal when wartime disruption removed restraining royal circuit judges from fiercely Puritan parishes facing economic strain."
           },
           {
             "stage": 3,
-            "question": "Who was the eighty-year-old one-legged Manningtree widow first interrogated by Hopkins in March 1645?",
-            "answer": "Elizabeth Clarke",
-            "explanation": "Kept awake for nights on end, Clarke’s delirious confession launched the Essex hunt."
-          },
-          {
-            "stage": 4,
-            "question": "How were convicted witches executed under English law in 1645–47?",
-            "answer": "Capital punishment by hanging on the gallows",
-            "explanation": "Because English witchcraft was a secular felony, execution was by hanging, NOT burning."
+            "tier": "schema",
+            "question": "How did self-styled witchfinders bypass England’s ban on rack torture to secure gallows convictions?",
+            "answer": "Sleep deprivation, pin pricking, and river swimming manufactured delirious confessions sending suspects to hang",
+            "explanation": "Without formal rack torture, relentless sleeplessness and physical tests broke exhausted suspects into absurd confessions that felony courts punished by hanging."
           },
           {
             "stage": 5,
-            "question": "What happened to Matthew Hopkins himself in August 1647?",
-            "answer": "Died of tuberculosis",
-            "explanation": "Hopkins died aged around twenty-seven shortly after publishing The Discovery of Witches."
+            "tier": "schema",
+            "question": "Why did elite backing for witchcraft prosecutions collapse so decisively within twenty years of 1645?",
+            "answer": "Critics exposed paid abuses, judges banned river swimming, and empirical science demanded physical proof",
+            "explanation": "Returning circuit order, moral revulsion at profit-driven interrogations, and Royal Society scepticism stripped accusations of credibility in higher courts."
           }
         ]
       },
@@ -12023,17 +12167,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "Where and in what year was highwayman and Essex poacher Dick Turpin hanged?",
-          "q": "Where and in what year was highwayman and Essex poacher Dick Turpin hanged?",
-          "options": [
-            "York in 1739 (convicted of horse theft under the alias John Palmer)",
-            "Tyburn Tree in 1606 (executed alongside surviving Gunpowder Plotters)",
-            "Wandsworth Prison in 1953 (convicted under joint enterprise for murder)",
-            "Bury St Edmunds in 1645 (condemned during Matthew Hopkins’s witch-hunts)"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "York in 1739 (convicted of horse theft under the alias John Palmer)",
-          "a": "York in 1739 (convicted of horse theft under the alias John Palmer)",
-          "explanation": "Turpin’s famous Black Bess overnight ride was invented a century later in an 1834 novel."
+          "tier": "schema",
+          "question": "Why did mounted road robberies flourish during the 1700s before vanishing completely by the 1830s?",
+          "q": "Why did mounted road robberies flourish during the 1700s before vanishing completely by the 1830s?",
+          "options": [
+            "Unenclosed heaths and gold coin lured bandits until fences, banks, patrols, and railways spread",
+            "Heavy customs duties forced stagecoach passengers to carry silver bars along coastal cliffs",
+            "Parish constables rode fast armed horses until Parliament abolished toll roads in 1805",
+            "Rural poverty ended completely after 1800, leaving highwaymen without rogue roadside inns"
+          ],
+          "answer": "Unenclosed heaths and gold coin lured bandits until fences, banks, patrols, and railways spread",
+          "a": "Unenclosed heaths and gold coin lured bandits until fences, banks, patrols, and railways spread",
+          "explanation": "Isolated heaths, gold purses, and cheap pistols created ideal bandit opportunities before fencing, paper banking, mounted Bow Street guards, and steam trains closed them."
         },
         {
           "stage": 2,
@@ -12177,17 +12326,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Which social group passed the 1723 Waltham Black Act through Parliament?",
-          "q": "Which social group passed the 1723 Waltham Black Act through Parliament?",
-          "options": [
-            "Outraged landowner MPs after raids on Bishop’s Waltham Chase",
-            "Landless Dorset farm labourers demanding seven shillings a week",
-            "Quaker prison reformers campaigning alongside Elizabeth Fry",
-            "Casual East End dockworkers unloading tea at London Docks"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Outraged landowner MPs after raids on Bishop’s Waltham Chase",
-          "a": "Outraged landowner MPs after raids on Bishop’s Waltham Chase",
-          "explanation": "The Black Act exemplified Bloody Code class legislation."
+          "tier": "schema",
+          "question": "Why did fierce eighteenth-century statutes fail to deter coastal smugglers and night poachers?",
+          "q": "Why did fierce eighteenth-century statutes fail to deter coastal smugglers and night poachers?",
+          "options": [
+            "Tiny customs crews failed while resentful villagers hid poachers and bought cheap untaxed brandy",
+            "Twelve-man juries enthusiastically hanged every villager caught walking near a rabbit warren",
+            "Prime Minister Pitt armed coastal customs crews with steamships to blockade southern coves",
+            "Landowners opened private deer parks to villagers so nocturnal raids stopped naturally"
+          ],
+          "answer": "Tiny customs crews failed while resentful villagers hid poachers and bought cheap untaxed brandy",
+          "a": "Tiny customs crews failed while resentful villagers hid poachers and bought cheap untaxed brandy",
+          "explanation": "Overstretched customs men and unpaid parish constables could not match armed gangs whose cheap goods and game enjoyed widespread local protection."
         },
         {
           "stage": 4,
@@ -12247,17 +12401,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Along Sussex beaches and Hampshire woods, how did witnesses react under the Bloody Code?",
-          "q": "Along Sussex beaches and Hampshire woods, how did witnesses react under the Bloody Code?",
-          "options": [
-            "Witnesses kept silent while JPs and informers faced threats",
-            "Informers eagerly testified in court for £40 blood-money rewards",
-            "Parishioners marched smugglers straight to county Quarter Sessions",
-            "Landlords voluntarily cut high brandy duties to stop poaching gangs"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Witnesses kept silent while JPs and informers faced threats",
-          "a": "Witnesses kept silent while JPs and informers faced threats",
-          "explanation": "Passed at the height of turnpike coach hold-ups, though patrols and banks proved far more effective."
+          "tier": "schema",
+          "question": "Why did targeted economic and policing reforms succeed against smuggling and theft where gallows failed?",
+          "q": "Why did targeted economic and policing reforms succeed against smuggling and theft where gallows failed?",
+          "options": [
+            "Cutting tea taxes killed profits and patrols boosted detection, whereas juries dodged harsh hangings",
+            "Adding fifty new death sentences persuaded courtroom witnesses to inform on their neighbours",
+            "Public hangings at Tyburn frightened smuggling gangs into surrendering stolen brandy casks",
+            "Closing country banks forced travellers back onto stagecoaches guarded by parish watchmen"
+          ],
+          "answer": "Cutting tea taxes killed profits and patrols boosted detection, whereas juries dodged harsh hangings",
+          "a": "Cutting tea taxes killed profits and patrols boosted detection, whereas juries dodged harsh hangings",
+          "explanation": "Removing financial incentives and increasing certainty of arrest dismantled organised smuggling and road crime, whereas excessive capital penalties provoked jury acquittals."
         }
       ],
       "exam_practice": {
@@ -13246,22 +13405,34 @@ const crimePunishmentData = {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "How did new eighteenth-century turnpike roads encourage highway robbery?",
-            "answer": "More stagecoaches crossed dark, unenclosed heaths carrying purses of gold guineas",
-            "explanation": "Faster turnpikes carried rich passengers across dark commons with zero police protection."
-          },
-          {
             "stage": 2,
-            "question": "How did the spread of banks and banknotes help end highway robbery after 1800?",
-            "answer": "Travellers stopped carrying gold cash, and stolen numbered banknotes were hard for robbers to cash",
-            "explanation": "Tracing numbered banknotes removed the easy cash reward of coach hold-ups."
+            "question": "What force was set up in 1805 along London’s main roads to stop mounted highwaymen?",
+            "answer": "The armed Bow Street Horse Patrol",
+            "explanation": "High-paid mounted patrols guarded main turnpikes into London."
           },
           {
             "stage": 3,
             "question": "What government policy caused coastal smuggling to boom in eighteenth-century Britain?",
             "answer": "Raised import duties above 100% on tea alongside brandy, wine, and silk",
             "explanation": "Huge customs tariffs made untaxed contraband massively profitable."
+          },
+          {
+            "stage": 1,
+            "question": "How did new eighteenth-century turnpike roads encourage highway robbery?",
+            "answer": "More stagecoaches crossed dark, unenclosed heaths carrying purses of gold guineas",
+            "explanation": "Faster turnpikes carried rich passengers across dark commons with zero police protection."
+          },
+          {
+            "stage": 1,
+            "question": "Why did eighteenth-century travellers carry large sums of gold coin and jewellery in person?",
+            "answer": "Few provincial banks or banknotes existed yet",
+            "explanation": "Before widespread banking, merchants and gentry travelled with cash."
+          },
+          {
+            "stage": 2,
+            "question": "How did the spread of banks and banknotes help end highway robbery after 1800?",
+            "answer": "Travellers stopped carrying gold cash, and stolen numbered banknotes were hard for robbers to cash",
+            "explanation": "Tracing numbered banknotes removed the easy cash reward of coach hold-ups."
           },
           {
             "stage": 4,
@@ -13277,50 +13448,45 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "Why did eighteenth-century travellers carry large sums of gold coin and jewellery in person?",
-            "answer": "Few provincial banks or banknotes existed yet",
-            "explanation": "Before widespread banking, merchants and gentry travelled with cash."
-          },
-          {
-            "stage": 2,
-            "question": "What force was set up in 1805 along London’s main roads to stop mounted highwaymen?",
-            "answer": "The armed Bow Street Horse Patrol",
-            "explanation": "High-paid mounted patrols guarded main turnpikes into London."
-          },
-          {
-            "stage": 3,
-            "question": "Which notorious armed smuggling gang operated across Kent and Sussex in the 1740s?",
-            "answer": "The Hawkhurst Gang",
-            "explanation": "Fifty-to-hundred-strong armed gangs overpowered small customs crews and murdered informers."
+            "tier": "schema",
+            "question": "Why did mounted road robberies flourish during the 1700s before vanishing completely by the 1830s?",
+            "answer": "Unenclosed heaths and gold coin lured bandits until fences, banks, patrols, and railways spread",
+            "explanation": "Isolated heaths, gold purses, and cheap pistols created ideal bandit opportunities before fencing, paper banking, mounted Bow Street guards, and steam trains closed them."
           },
           {
             "stage": 4,
-            "question": "Roughly how many new capital offences did the 1723 Waltham Black Act create at one stroke?",
-            "answer": "Over fifty capital offences",
-            "explanation": "Even appearing near a park with a blackened face or owning snares became a hanging crime."
+            "tier": "schema",
+            "question": "Why did fierce eighteenth-century statutes fail to deter coastal smugglers and night poachers?",
+            "answer": "Tiny customs crews failed while resentful villagers hid poachers and bought cheap untaxed brandy",
+            "explanation": "Overstretched customs men and unpaid parish constables could not match armed gangs whose cheap goods and game enjoyed widespread local protection."
           },
           {
             "stage": 5,
-            "question": "What lesson did the failure of the Bloody Code against highwaymen, smugglers, and poachers teach reformers?",
-            "answer": "Pitt’s tax cuts, mounted patrols, and Peel’s 1820s reforms succeeded where gallows failed",
-            "explanation": "Directly inspired Peel’s 1820s penal cuts and 1829 Metropolitan Police."
+            "tier": "schema",
+            "question": "Why did targeted economic and policing reforms succeed against smuggling and theft where gallows failed?",
+            "answer": "Cutting tea taxes killed profits and patrols boosted detection, whereas juries dodged harsh hangings",
+            "explanation": "Removing financial incentives and increasing certainty of arrest dismantled organised smuggling and road crime, whereas excessive capital penalties provoked jury acquittals."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "Which eighteenth-century law formally ended witchcraft prosecutions across Britain?",
-          "q": "Which eighteenth-century law formally ended witchcraft prosecutions across Britain?",
-          "options": [
-            "The 1736 Witchcraft Act",
-            "The 1723 Waltham Black Act",
-            "The 1772 Highway Robbery Act",
-            "The 1797 Mutiny Act"
+          "stages": [
+            1
           ],
-          "answer": "The 1736 Witchcraft Act",
-          "a": "The 1736 Witchcraft Act",
-          "explanation": "Repealed James I’s 1604 capital statute."
+          "tier": "schema",
+          "question": "How did Enlightenment thinking alter legal definitions of magic between the seventeenth century and 1736?",
+          "q": "How did Enlightenment thinking alter legal definitions of magic between the seventeenth century and 1736?",
+          "options": [
+            "Rational science replaced superstition among lawmakers, downgrading claimed powers to petty fraud with prison",
+            "Royal Society members urged MPs to hang anyone using herbal remedies for crop blight",
+            "Parliament transferred magic trials back to Church courts to protect rural village traditions",
+            "Enlightenment writers banned newspapers from reporting mob attacks on suspected local witches"
+          ],
+          "answer": "Rational science replaced superstition among lawmakers, downgrading claimed powers to petty fraud with prison",
+          "a": "Rational science replaced superstition among lawmakers, downgrading claimed powers to petty fraud with prison",
+          "explanation": "As educated judges and MPs rejected belief in demonic pacts, statute law stopped treating magic as fatal felony and recast fortune-telling as deception."
         },
         {
           "stage": 1,
@@ -13394,17 +13560,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "Who led the six Dorset farmworkers who founded the Friendly Society of Agricultural Labourers?",
-          "q": "Who led the six Dorset farmworkers who founded the Friendly Society of Agricultural Labourers?",
-          "options": [
-            "Methodist lay preacher George Loveless",
-            "Dorset magistrate James Frampton",
-            "Bow Street magistrate Henry Fielding",
-            "Witchfinder General Matthew Hopkins"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Methodist lay preacher George Loveless",
-          "a": "Methodist lay preacher George Loveless",
-          "explanation": "Literate, peaceful preacher George Loveless became the Martyrs’ articulate voice."
+          "tier": "schema",
+          "question": "Why could Dorset landowners prosecute peaceful farm unionists in 1834 despite unions already being legal?",
+          "q": "Why could Dorset landowners prosecute peaceful farm unionists in 1834 despite unions already being legal?",
+          "options": [
+            "Fearing wage unrest, ministers bent an old naval law against swearing secret union oaths",
+            "Parliament passed an emergency statute banning Methodist preachers from forming friendly societies",
+            "Local magistrates charged farmworkers with rioting after labourers burned landowner barns at Dorchester",
+            "Home Secretary Melbourne ordered army officers to court-martial unionists under new Combination Acts"
+          ],
+          "answer": "Fearing wage unrest, ministers bent an old naval law against swearing secret union oaths",
+          "a": "Fearing wage unrest, ministers bent an old naval law against swearing secret union oaths",
+          "explanation": "Although unions were lawful after 1825, fearful authorities repurposed a 1797 anti-mutiny oath statute to crush rural wage bargaining before it spread."
         },
         {
           "stage": 2,
@@ -13464,17 +13635,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "What primary purpose of punishment drove the harsh March 1834 Dorchester sentence?",
-          "q": "What primary purpose of punishment drove the harsh March 1834 Dorchester sentence?",
-          "options": [
-            "Crush the Tolpuddle union and sentence them as an example to others",
-            "Rehabilitating the six Dorset labourers through prison schooling classes",
-            "Compensating Squire James Frampton through silver Saxon Wergild fines",
-            "Rewarding Methodist lay preachers with free passages to Australia"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Crush the Tolpuddle union and sentence them as an example to others",
-          "a": "Crush the Tolpuddle union and sentence them as an example to others",
-          "explanation": "Judge Williams stated openly that the sentence was meant as an example."
+          "tier": "schema",
+          "question": "How did extreme deterrence at Dorchester backfire and force ministers to pardon six Dorset labourers?",
+          "q": "How did extreme deterrence at Dorchester backfire and force ministers to pardon six Dorset labourers?",
+          "options": [
+            "Harsh exile sparked mass marches and huge petitions, pressuring ministers into granting free pardons",
+            "Australian colonists refused to let Dorset farmhands disembark from convict ships in Tasmania",
+            "Dorchester farmers protested that losing six labourers ruined the county wheat harvest",
+            "Judge Williams resigned after Parliament abolished convict transportation to New South Wales"
+          ],
+          "answer": "Harsh exile sparked mass marches and huge petitions, pressuring ministers into granting free pardons",
+          "a": "Harsh exile sparked mass marches and huge petitions, pressuring ministers into granting free pardons",
+          "explanation": "Instead of silencing workers, disproportionate transportation turned six quiet labourers into national martyrs whose cause mobilised unprecedented public protest."
         },
         {
           "stage": 4,
@@ -14580,22 +14756,28 @@ const crimePunishmentData = {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Which eighteenth-century law formally ended witchcraft prosecutions across Britain?",
-            "answer": "The 1736 Witchcraft Act",
-            "explanation": "Repealed James I’s 1604 capital statute."
-          },
-          {
             "stage": 2,
             "question": "Were trade unions legal or illegal in Britain when the Tolpuddle labourers met in 1833–34?",
             "answer": "Lawful since Parliament repealed the Combination Acts in 1824–25",
             "explanation": "Because unions were legal, authorities had to hunt for a secret-oath technicality."
           },
           {
+            "stage": 2,
+            "question": "To what weekly starvation wage had Tolpuddle farm labourers’ pay been cut by 1834?",
+            "answer": "Seven shillings a week (with six shillings threatened)",
+            "explanation": "Seven shillings barely bought bread and potatoes for a family."
+          },
+          {
             "stage": 3,
             "question": "Which Dorset landowner-magistrate and Whig Home Secretary worked together to prosecute the Tolpuddle men?",
             "answer": "Squire James Frampton and Home Secretary Lord Melbourne",
             "explanation": "Frampton wrote to Melbourne seeking a fast legal weapon to deter rural unions."
+          },
+          {
+            "stage": 3,
+            "question": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
+            "answer": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
+            "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797."
           },
           {
             "stage": 4,
@@ -14616,28 +14798,25 @@ const crimePunishmentData = {
             "explanation": "MPs no longer believed real demonic magic was possible."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Enlightenment thinking alter legal definitions of magic between the seventeenth century and 1736?",
+            "answer": "Rational science replaced superstition among lawmakers, downgrading claimed powers to petty fraud with prison",
+            "explanation": "As educated judges and MPs rejected belief in demonic pacts, statute law stopped treating magic as fatal felony and recast fortune-telling as deception."
+          },
+          {
             "stage": 2,
-            "question": "To what weekly starvation wage had Tolpuddle farm labourers’ pay been cut by 1834?",
-            "answer": "Seven shillings a week (with six shillings threatened)",
-            "explanation": "Seven shillings barely bought bread and potatoes for a family."
+            "tier": "schema",
+            "question": "Why could Dorset landowners prosecute peaceful farm unionists in 1834 despite unions already being legal?",
+            "answer": "Fearing wage unrest, ministers bent an old naval law against swearing secret union oaths",
+            "explanation": "Although unions were lawful after 1825, fearful authorities repurposed a 1797 anti-mutiny oath statute to crush rural wage bargaining before it spread."
           },
           {
             "stage": 3,
-            "question": "Under which earlier statute were the six Tolpuddle men actually convicted in March 1834?",
-            "answer": "The 1797 Unlawful Oaths (Mutiny) Act against secret oaths",
-            "explanation": "Originally passed against naval mutineers at Spithead/Nore in 1797."
-          },
-          {
-            "stage": 4,
-            "question": "How many signatures were collected on petitions demanding the Tolpuddle Martyrs’ release?",
-            "answer": "Around 800,000 signatures",
-            "explanation": "Sustained mass petitioning and press campaigns kept pressure on MPs."
-          },
-          {
-            "stage": 5,
-            "question": "Where did George Loveless and four other pardoned Martyrs eventually emigrate to farm freely?",
-            "answer": "Ontario, Canada",
-            "explanation": "Only James Hammett stayed permanently in Tolpuddle."
+            "tier": "schema",
+            "question": "How did extreme deterrence at Dorchester backfire and force ministers to pardon six Dorset labourers?",
+            "answer": "Harsh exile sparked mass marches and huge petitions, pressuring ministers into granting free pardons",
+            "explanation": "Instead of silencing workers, disproportionate transportation turned six quiet labourers into national martyrs whose cause mobilised unprecedented public protest."
           }
         ]
       },
@@ -14686,17 +14865,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "How were the Bow Street Runners funded after proving their success?",
-          "q": "How were the Bow Street Runners funded after proving their success?",
-          "options": [
-            "Court rewards plus an annual government Home Office grant",
-            "Shared Saxon Wergild fines paid by tithingmen",
-            "Mandatory 25% County Council rate contributions",
-            "Voluntary donations from medieval monasteries"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Court rewards plus an annual government Home Office grant",
-          "a": "Court rewards plus an annual government Home Office grant",
-          "explanation": "Received a £200–£600 government grant alongside legal rewards."
+          "tier": "schema",
+          "question": "How did Bow Street innovations pave the way for London’s first uniformed professional police force?",
+          "q": "How did Bow Street innovations pave the way for London’s first uniformed professional police force?",
+          "options": [
+            "Paid Bow Street runners and wanted gazettes proved honest salaried policing worked across London",
+            "Corrupt private thief-takers inspired Parliament to replace paid magistrates with unpaid volunteers",
+            "City of London aldermen merged their night watch with Bow Street constables in 1772",
+            "Henry Fielding armed London street patrols with muskets to disperse unemployed protest crowds"
+          ],
+          "answer": "Paid Bow Street runners and wanted gazettes proved honest salaried policing worked across London",
+          "a": "Paid Bow Street runners and wanted gazettes proved honest salaried policing worked across London",
+          "explanation": "By replacing bounty corruption with salaried detectives, information networks, and road patrols, Bow Street proved professional policing could curb crime without tyranny."
         },
         {
           "stage": 2,
@@ -14742,17 +14926,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "What were two main limitations of Peel’s 1823 Gaols Act?",
-          "q": "What were two main limitations of Peel’s 1823 Gaols Act?",
-          "options": [
-            "Lacked government inspectors until 1835 and covered only 130 town gaols",
-            "Applied only to Scottish burgh gaols and excluded London’s Newgate Prison",
-            "Was repealed by Lord Liverpool’s government after two years in 1825",
-            "Forbade paid prison chaplains and female matrons from entering cells"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Lacked government inspectors until 1835 and covered only 130 town gaols",
-          "a": "Lacked government inspectors until 1835 and covered only 130 town gaols",
-          "explanation": "Applied only to ~130 larger county and borough prisons."
+          "tier": "schema",
+          "question": "Why did 1820s penal reforms pair repealing death statutes with regulated gaols and uniformed patrols?",
+          "q": "Why did 1820s penal reforms pair repealing death statutes with regulated gaols and uniformed patrols?",
+          "options": [
+            "Abolishing death penalties required regulated prisons and visible beat prevention to deter theft",
+            "Repealing capital statutes freed Treasury funds to arm every London constable with rifles",
+            "Elizabeth Fry advised Parliament to close all town gaols once hangings were reduced",
+            "MPs demanded uniformed patrols only inside the City of London to guard banks"
+          ],
+          "answer": "Abolishing death penalties required regulated prisons and visible beat prevention to deter theft",
+          "a": "Abolishing death penalties required regulated prisons and visible beat prevention to deter theft",
+          "explanation": "Repealing over a hundred capital statutes meant crime prevention and orderly prisons had to replace empty gallows threats as reliable deterrents."
         },
         {
           "stage": 3,
@@ -14854,17 +15043,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Why did fewer than half of towns and counties form police forces under the 1835 and 1839 Acts?",
-          "q": "Why did fewer than half of towns and counties form police forces under the 1835 and 1839 Acts?",
-          "options": [
-            "Both Acts were voluntary and local ratepayers resented extra taxes",
-            "Both forces were immediately disbanded and replaced by ten-man tithings",
-            "Trained officers were all transferred to Australian penal settlements",
-            "Parish councils renamed their watchmen Neighbourhood Watch volunteers"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Both Acts were voluntary and local ratepayers resented extra taxes",
-          "a": "Both Acts were voluntary and local ratepayers resented extra taxes",
-          "explanation": "Unified London policing outside the City Square Mile."
+          "tier": "schema",
+          "question": "Why did Parliament shift from voluntary local policing in the 1830s to compulsory national forces and detectives?",
+          "q": "Why did Parliament shift from voluntary local policing in the 1830s to compulsory national forces and detectives?",
+          "options": [
+            "Local tax resistance left gaps until railway crime forced compulsory forces, inspectors, and detectives",
+            "Rural parishes enthusiastically paid higher taxes until London crime forced Westminster to cut patrols",
+            "Early detectives ended public suspicion by wearing bright red military tunics on street beats",
+            "Ending Australian transportation allowed every British town to abolish salaried county forces"
+          ],
+          "answer": "Local tax resistance left gaps until railway crime forced compulsory forces, inspectors, and detectives",
+          "a": "Local tax resistance left gaps until railway crime forced compulsory forces, inspectors, and detectives",
+          "explanation": "Thrifty ratepayers blocked uniform coverage under voluntary laws until mobile rail criminals, unrest, and fraud scandals drove mandatory inspection and specialist detection."
         },
         {
           "stage": 5,
@@ -15384,7 +15578,8 @@ const crimePunishmentData = {
           "teacher_guidance": "Two-voice Hub Original tour of William Hogarth’s Gin Lane (1751), linking the print to Henry Fielding’s campaign for the 1751 Gin Act and 18th-century fears over urban crime and poverty.",
           "viewing_task": "How does Hogarth use the contrast between the distant church steeple and the pawnbroker S. Gripe to argue for legal reform in 1751?",
           "model_answer": "The thriving pawnbroker profiting from ruined craftsmen beneath an untouched church steeple argues that cheap gin was destroying social order and required urgent Parliamentary regulation.",
-          "publish_at": "2026-12-24T18:00:00Z"
+          "publish_at": "2026-12-24T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -15929,10 +16124,22 @@ const crimePunishmentData = {
             "explanation": "Founded at No. 4 Bow Street to replace corrupt private thief-takers."
           },
           {
+            "stage": 1,
+            "question": "Who succeeded Henry Fielding at Bow Street in 1754 and was nicknamed \"the Blind Beak\"?",
+            "answer": "His half-brother Sir John Fielding",
+            "explanation": "Sir John Fielding expanded foot/horse patrols and criminal record-keeping."
+          },
+          {
             "stage": 2,
             "question": "What cabinet post did Sir Robert Peel take up in 1822 to reform criminal law and prisons?",
             "answer": "Home Secretary",
             "explanation": "Served as Home Secretary 1822–27 and 1828–30."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how many capital Bloody Code statutes did Robert Peel repeal during the 1820s?",
+            "answer": "Over 100 capital offences",
+            "explanation": "Included repealing the 1723 Waltham Black Act so juries would convict proportionately."
           },
           {
             "stage": 3,
@@ -15954,33 +16161,24 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "Who succeeded Henry Fielding at Bow Street in 1754 and was nicknamed \"the Blind Beak\"?",
-            "answer": "His half-brother Sir John Fielding",
-            "explanation": "Sir John Fielding expanded foot/horse patrols and criminal record-keeping."
+            "tier": "schema",
+            "question": "How did Bow Street innovations pave the way for London’s first uniformed professional police force?",
+            "answer": "Paid Bow Street runners and wanted gazettes proved honest salaried policing worked across London",
+            "explanation": "By replacing bounty corruption with salaried detectives, information networks, and road patrols, Bow Street proved professional policing could curb crime without tyranny."
           },
           {
             "stage": 2,
-            "question": "Roughly how many capital Bloody Code statutes did Robert Peel repeal during the 1820s?",
-            "answer": "Over 100 capital offences",
-            "explanation": "Included repealing the 1723 Waltham Black Act so juries would convict proportionately."
-          },
-          {
-            "stage": 3,
-            "question": "Why did Peel dress 1829 Metropolitan constables in navy-blue tailcoats and top hats rather than red?",
-            "answer": "To look like civilian public servants rather than a hated red-coated military army",
-            "explanation": "Overcame deep British fear of continental military police states."
+            "tier": "schema",
+            "question": "Why did 1820s penal reforms pair repealing death statutes with regulated gaols and uniformed patrols?",
+            "answer": "Abolishing death penalties required regulated prisons and visible beat prevention to deter theft",
+            "explanation": "Repealing over a hundred capital statutes meant crime prevention and orderly prisons had to replace empty gallows threats as reliable deterrents."
           },
           {
             "stage": 4,
-            "question": "Which landmark mid-Victorian law finally made professional police forces compulsory across British counties and towns?",
-            "answer": "The 1856 County and Borough Police Act",
-            "explanation": "Created Britain’s first truly nationwide professional police network."
-          },
-          {
-            "stage": 5,
-            "question": "What 1877 scandal forced Scotland Yard to scrap the old Detective Branch and create CID in 1878?",
-            "answer": "The Turf Fraud Scandal, where three senior detectives were jailed for taking bribes from con-men",
-            "explanation": "Prompted barrister Howard Vincent to study Paris policing and launch CID in 1878."
+            "tier": "schema",
+            "question": "Why did Parliament shift from voluntary local policing in the 1830s to compulsory national forces and detectives?",
+            "answer": "Local tax resistance left gaps until railway crime forced compulsory forces, inspectors, and detectives",
+            "explanation": "Thrifty ratepayers blocked uniform coverage under voluntary laws until mobile rail criminals, unrest, and fraud scandals drove mandatory inspection and specialist detection."
           }
         ]
       },
@@ -16015,17 +16213,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "In what year did the Capital Punishment Amendment Act end public executions in Britain?",
-          "q": "In what year did the Capital Punishment Amendment Act end public executions in Britain?",
-          "options": [
-            "1868",
-            "1829",
-            "1787",
-            "1965"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1868",
-          "a": "1868",
-          "explanation": "1868 ended PUBLIC hangings (moving them inside prisons); total murder abolition waited until 1965!"
+          "tier": "schema",
+          "question": "Why did Victorian lawmakers abolish both public hangings and colonial transportation by the late 1860s?",
+          "q": "Why did Victorian lawmakers abolish both public hangings and colonial transportation by the late 1860s?",
+          "options": [
+            "Rowdy scaffolds mocked deterrence while Australian resentment, gold rushes, and high costs ended exile",
+            "Typhus outbreaks inside Pentonville cells forced judges to return convicts to Thames river hulks",
+            "Falling street crime after 1850 made long-term prisons unnecessary across English towns",
+            "Charles Dickens campaigned for public gallows while demanding cheaper convict ships to Sydney"
+          ],
+          "answer": "Rowdy scaffolds mocked deterrence while Australian resentment, gold rushes, and high costs ended exile",
+          "a": "Rowdy scaffolds mocked deterrence while Australian resentment, gold rushes, and high costs ended exile",
+          "explanation": "Spectator disorder undermined scaffold deterrence just as rising colonial opposition, gold-rush incentives, and voyage expenses made convict exile unworkable."
         },
         {
           "stage": 1,
@@ -16127,17 +16330,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "What purpose of punishment did John Howard and Elizabeth Fry champion alongside humane conditions?",
-          "q": "What purpose of punishment did John Howard and Elizabeth Fry champion alongside humane conditions?",
-          "options": [
-            "Prison school, paid sewing work, female matrons, and clean separate cells",
-            "Maximum public bodily mutilation and branding to deter repeat felons",
-            "Public carnival humiliation outside Newgate every Monday",
-            "Permanent transportation to North American tobacco farms"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Prison school, paid sewing work, female matrons, and clean separate cells",
-          "a": "Prison school, paid sewing work, female matrons, and clean separate cells",
-          "explanation": "Both believed prisoners’ souls and lives could be reformed."
+          "tier": "schema",
+          "question": "How did eighteenth- and early nineteenth-century prison campaigners inspire the design of Pentonville’s Separate System?",
+          "q": "How did eighteenth- and early nineteenth-century prison campaigners inspire the design of Pentonville’s Separate System?",
+          "options": [
+            "Exposing filthy gaols pushed Parliament toward clean single cells separating novices from hardened criminals",
+            "Prison reformers campaigned for dark communal dormitories so inmates could comfort each other",
+            "Unpaid gaolers designed radiating brick wings to increase prisoner fees for food and bedding",
+            "Elizabeth Fry urged engineers to fit peaked cloth masks and silent oakum wheels in Newgate"
+          ],
+          "answer": "Exposing filthy gaols pushed Parliament toward clean single cells separating novices from hardened criminals",
+          "a": "Exposing filthy gaols pushed Parliament toward clean single cells separating novices from hardened criminals",
+          "explanation": "Campaigns against extortion, disease, and moral contamination directly shaped model prisons built for hygiene, separation, and solitary reflection."
         },
         {
           "stage": 3,
@@ -16169,17 +16377,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Why was Pentonville Prison built in 1842?",
-          "q": "Why was Pentonville Prison built in 1842?",
-          "options": [
-            "As hangings and transportation declined, the government needed a national Model Prison",
-            "To confine thousands of captured European soldiers as wartime prisoners in north London",
-            "To replace cramped Scotland Yard offices with a vast national detective headquarters",
-            "To rehouse displaced Whitechapel families cleared from Flower and Dean Street slums"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "As hangings and transportation declined, the government needed a national Model Prison",
-          "a": "As hangings and transportation declined, the government needed a national Model Prison",
-          "explanation": "Initially held convicts for 18 months’ solitary reflection before transport or release."
+          "tier": "schema",
+          "question": "Why did British prisons swing from Pentonville’s reformative solitude in 1842 to harsh silent deterrence by 1865?",
+          "q": "Why did British prisons swing from Pentonville’s reformative solitude in 1842 to harsh silent deterrence by 1865?",
+          "options": [
+            "High costs, breakdowns, and robbery panics soured faith in reform, bringing harsh silent labour",
+            "Nationalising local prisons in 1877 forced magistrates to replace plank beds with soft hammocks",
+            "Fewer suicides inside chapel stalls convinced Du Cane to abolish pointless crank and treadwheel tasks",
+            "Christian reformers demanded harsher gruel and oakum picking to encourage cheerful inmate conversation"
+          ],
+          "answer": "High costs, breakdowns, and robbery panics soured faith in reform, bringing harsh silent labour",
+          "a": "High costs, breakdowns, and robbery panics soured faith in reform, bringing harsh silent labour",
+          "explanation": "When expensive isolation produced mental collapse alongside urban robbery scares and theories of born criminals, authorities swung decisively toward punitive deterrence."
         },
         {
           "stage": 4,
@@ -17261,9 +17474,9 @@ const crimePunishmentData = {
           },
           {
             "stage": 2,
-            "question": "Why did Britain switch convict transportation from North America to Australia in May 1787?",
-            "answer": "The 1776 War of American Independence closed North American colonies and Thames hulks were overflowing",
-            "explanation": "The First Fleet sailed for Australia in May 1787."
+            "question": "Roughly how many British convicts were transported to Australia between 1787 and 1868?",
+            "answer": "Over 160,000 convicts",
+            "explanation": "Roughly one in six transported convicts were women."
           },
           {
             "stage": 3,
@@ -17291,27 +17504,30 @@ const crimePunishmentData = {
           },
           {
             "stage": 2,
-            "question": "Roughly how many British convicts were transported to Australia between 1787 and 1868?",
-            "answer": "Over 160,000 convicts",
-            "explanation": "Roughly one in six transported convicts were women."
+            "question": "Why did Britain switch convict transportation from North America to Australia in May 1787?",
+            "answer": "The 1776 War of American Independence closed North American colonies and Thames hulks were overflowing",
+            "explanation": "The First Fleet sailed for Australia in May 1787."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Victorian lawmakers abolish both public hangings and colonial transportation by the late 1860s?",
+            "answer": "Rowdy scaffolds mocked deterrence while Australian resentment, gold rushes, and high costs ended exile",
+            "explanation": "Spectator disorder undermined scaffold deterrence just as rising colonial opposition, gold-rush incentives, and voyage expenses made convict exile unworkable."
           },
           {
             "stage": 3,
-            "question": "Which Quaker reformer visited Newgate in 1813 and set up schooling, sewing work, and female matrons for women prisoners?",
-            "answer": "Elizabeth Fry",
-            "explanation": "Fry’s 1817 Newgate association and 1818 Commons testimony shaped Peel’s 1823 Gaols Act."
+            "tier": "schema",
+            "question": "How did eighteenth- and early nineteenth-century prison campaigners inspire the design of Pentonville’s Separate System?",
+            "answer": "Exposing filthy gaols pushed Parliament toward clean single cells separating novices from hardened criminals",
+            "explanation": "Campaigns against extortion, disease, and moral contamination directly shaped model prisons built for hygiene, separation, and solitary reflection."
           },
           {
             "stage": 4,
-            "question": "Why was Pentonville Prison built in 1842?",
-            "answer": "As hangings and transportation declined, the government needed a national Model Prison",
-            "explanation": "Initially held convicts for 18 months’ solitary reflection before transport or release."
-          },
-          {
-            "stage": 5,
-            "question": "Name the three pointless, exhausting tasks used as \"hard labour\" under the late-Victorian Silent System.",
-            "answer": "Climbing the treadwheel, turning the weighted cell crank, and picking tarred oakum rope",
-            "explanation": "Designed strictly to exhaust and deter prisoners in total silence."
+            "tier": "schema",
+            "question": "Why did British prisons swing from Pentonville’s reformative solitude in 1842 to harsh silent deterrence by 1865?",
+            "answer": "High costs, breakdowns, and robbery panics soured faith in reform, bringing harsh silent labour",
+            "explanation": "When expensive isolation produced mental collapse alongside urban robbery scares and theories of born criminals, authorities swung decisively toward punitive deterrence."
           }
         ]
       },
@@ -17360,17 +17576,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "Why does internet cybercrime create major new jurisdiction problems for British police?",
-          "q": "Why does internet cybercrime create major new jurisdiction problems for British police?",
-          "options": [
-            "Fraudsters empty bank accounts from thousands of miles away across borderless internet networks",
-            "British county police forces are legally forbidden from seizing digital computers or checking emails",
-            "Many forms of online theft were temporarily decriminalised under the 1967 Criminal Law Act",
-            "Fraud victims are still required to raise a local parish hue and cry before CID can act"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Fraudsters empty bank accounts from thousands of miles away across borderless internet networks",
-          "a": "Fraudsters empty bank accounts from thousands of miles away across borderless internet networks",
-          "explanation": "Requires international intelligence sharing and specialist e-crime units."
+          "tier": "schema",
+          "question": "How did twentieth-century consumer technology and global travel reshape traditional property theft and smuggling?",
+          "q": "How did twentieth-century consumer technology and global travel reshape traditional property theft and smuggling?",
+          "options": [
+            "Cars, supermarkets, internet links, and global cargo scaled old stealing and smuggling across borders",
+            "Home computers eliminated opportunistic shoplifting while air travel ended untaxed cigarette smuggling",
+            "Border scanners wiped out drug cartels by inspecting every sealed shipping container daily",
+            "Plastic bank cards stopped remote account theft by preventing criminals from cloning data"
+          ],
+          "answer": "Cars, supermarkets, internet links, and global cargo scaled old stealing and smuggling across borders",
+          "a": "Cars, supermarkets, internet links, and global cargo scaled old stealing and smuggling across borders",
+          "explanation": "While dishonest motives remained ancient, mass consumer goods, digital banking, and global transport multiplied criminal reach far beyond local streets."
         },
         {
           "stage": 2,
@@ -17416,17 +17637,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "How does public attitude toward people-trafficking and Class A drug smuggling differ from untaxed cigarettes?",
-          "q": "How does public attitude toward people-trafficking and Class A drug smuggling differ from untaxed cigarettes?",
-          "options": [
-            "Forced labour and sexual exploitation in people-trafficking provoke universal public revulsion",
-            "Both offences are treated as minor £5 fixed-penalty regulatory offences by local council wardens",
-            "Respectable village parsons and JPs openly buy trafficked heroin and cocaine in diaries",
-            "Neither Class A drug smuggling nor forced-labour trafficking is treated as illegal in Britain"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Forced labour and sexual exploitation in people-trafficking provoke universal public revulsion",
-          "a": "Forced labour and sexual exploitation in people-trafficking provoke universal public revulsion",
-          "explanation": "Crucial distinction when answering Q4/Q5 smuggling questions!"
+          "tier": "schema",
+          "question": "Why do modern British attitudes treat untaxed tobacco smuggling differently from human trafficking or terrorism?",
+          "q": "Why do modern British attitudes treat untaxed tobacco smuggling differently from human trafficking or terrorism?",
+          "options": [
+            "Buyers treat untaxed cigarettes lightly, whereas forced labour and city bombings provoke universal revulsion",
+            "Parliament decriminalised cigarette smuggling in 1967 while raising import taxes on tea and silk",
+            "Exploitation gangs charge migrants low fees, making channel crossings seem harmless like cheap tea",
+            "Compact explosives caused fewer injuries than highway robberies, softening public fear of extremist cells"
+          ],
+          "answer": "Buyers treat untaxed cigarettes lightly, whereas forced labour and city bombings provoke universal revulsion",
+          "a": "Buyers treat untaxed cigarettes lightly, whereas forced labour and city bombings provoke universal revulsion",
+          "explanation": "High excise taxes sustain a social-crime tolerance for cheap contraband, whereas violence and human exploitation strip offenders of public sympathy."
         },
         {
           "stage": 3,
@@ -17500,17 +17726,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Which 1967 law introduced the roadside breathalyser and a strict maximum blood-alcohol limit?",
-          "q": "Which 1967 law introduced the roadside breathalyser and a strict maximum blood-alcohol limit?",
-          "options": [
-            "The 1967 Road Safety Act",
-            "The 1967 Sexual Offences Act",
-            "The 1968 Race Relations Act",
-            "The 1971 Misuse of Drugs Act"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The 1967 Road Safety Act",
-          "a": "The 1967 Road Safety Act",
-          "explanation": "Turned drink-driving into an objectively testable criminal offence."
+          "tier": "schema",
+          "question": "How do modern driving laws and 1967 social reforms show changing public attitudes reshaping criminal law?",
+          "q": "How do modern driving laws and 1967 social reforms show changing public attitudes reshaping criminal law?",
+          "options": [
+            "Road deaths drove strict alcohol limits while liberal values simultaneously decriminalised private consensual acts",
+            "Parliament lowered motorway safety checks after 1967 while criminalising racial equality campaigns",
+            "Rising addiction led MPs to legalise Class A drugs alongside mandatory car seat belts",
+            "Traffic police banned roadside checks so courts could focus solely on hate-crime sentences"
+          ],
+          "answer": "Road deaths drove strict alcohol limits while liberal values simultaneously decriminalised private consensual acts",
+          "a": "Road deaths drove strict alcohol limits while liberal values simultaneously decriminalised private consensual acts",
+          "explanation": "Twentieth-century statutes both created new offences against dangerous driving and discrimination while unmaking older bans on private consenting behaviour."
         },
         {
           "stage": 4,
@@ -18582,15 +18813,15 @@ const crimePunishmentData = {
         "items": [
           {
             "stage": 1,
-            "question": "Why do historians argue that online fraud and hacking represent \"old crimes in new forms\"?",
-            "answer": "Dishonest theft motive is ancient, though borderless digital internet scale is new",
-            "explanation": "Technology transformed the method and scale of theft rather than its underlying motive."
+            "question": "Which retail change after 1945 contributed directly to a sharp rise in shoplifting?",
+            "answer": "Post-war self-service supermarkets",
+            "explanation": "Accessible open displays made concealing unpaid goods much easier."
           },
           {
             "stage": 2,
-            "question": "Why is smuggling untaxed cigarettes and alcohol into modern Britain still seen by some buyers as a \"social crime\"?",
-            "answer": "Many customers treat untaxed tobacco cigarettes as a minor social crime despite high taxes",
-            "explanation": "Direct continuity with eighteenth-century attitudes to untaxed tea and brandy."
+            "question": "What is \"people-trafficking\" in modern Britain?",
+            "answer": "Illegally smuggling human beings into Britain for fees, forced labour, or sexual exploitation",
+            "explanation": "A major modern crime combining border evasion with grave human abuse."
           },
           {
             "stage": 3,
@@ -18612,33 +18843,36 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "Which retail change after 1945 contributed directly to a sharp rise in shoplifting?",
-            "answer": "Post-war self-service supermarkets",
-            "explanation": "Accessible open displays made concealing unpaid goods much easier."
+            "question": "Why do historians argue that online fraud and hacking represent \"old crimes in new forms\"?",
+            "answer": "Dishonest theft motive is ancient, though borderless digital internet scale is new",
+            "explanation": "Technology transformed the method and scale of theft rather than its underlying motive."
           },
           {
             "stage": 2,
-            "question": "What is \"people-trafficking\" in modern Britain?",
-            "answer": "Illegally smuggling human beings into Britain for fees, forced labour, or sexual exploitation",
-            "explanation": "A major modern crime combining border evasion with grave human abuse."
+            "question": "Why is smuggling untaxed cigarettes and alcohol into modern Britain still seen by some buyers as a \"social crime\"?",
+            "answer": "Many customers treat untaxed tobacco cigarettes as a minor social crime despite high taxes",
+            "explanation": "Direct continuity with eighteenth-century attitudes to untaxed tea and brandy."
           },
           {
-            "stage": 3,
-            "question": "Which paramilitary organisation carried out mainland bombings in Britain from the 1970s to the 1990s?",
-            "answer": "The Irish Republican Army (IRA)",
-            "explanation": "Used car and timer bombs to campaign against British rule in Northern Ireland."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did twentieth-century consumer technology and global travel reshape traditional property theft and smuggling?",
+            "answer": "Cars, supermarkets, internet links, and global cargo scaled old stealing and smuggling across borders",
+            "explanation": "While dishonest motives remained ancient, mass consumer goods, digital banking, and global transport multiplied criminal reach far beyond local streets."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why do modern British attitudes treat untaxed tobacco smuggling differently from human trafficking or terrorism?",
+            "answer": "Buyers treat untaxed cigarettes lightly, whereas forced labour and city bombings provoke universal revulsion",
+            "explanation": "High excise taxes sustain a social-crime tolerance for cheap contraband, whereas violence and human exploitation strip offenders of public sympathy."
           },
           {
             "stage": 4,
-            "question": "Which 1967 law introduced the roadside breathalyser and a strict maximum blood-alcohol limit?",
-            "answer": "The 1967 Road Safety Act",
-            "explanation": "Turned drink-driving into an objectively testable criminal offence."
-          },
-          {
-            "stage": 5,
-            "question": "What sentencing power did the 2005 Criminal Justice Act give courts regarding \"hate crimes\"?",
-            "answer": "Ordered tougher sentences for hate crimes motivated by hostility toward race, religion, or sexuality",
-            "explanation": "Complemented by the 2006 Racial and Religious Hatred Act."
+            "tier": "schema",
+            "question": "How do modern driving laws and 1967 social reforms show changing public attitudes reshaping criminal law?",
+            "answer": "Road deaths drove strict alcohol limits while liberal values simultaneously decriminalised private consensual acts",
+            "explanation": "Twentieth-century statutes both created new offences against dangerous driving and discrimination while unmaking older bans on private consenting behaviour."
           }
         ]
       },
@@ -18673,17 +18907,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "What limitation reduced the impact of Neighbourhood Watch in some parts of Britain?",
-          "q": "What limitation reduced the impact of Neighbourhood Watch in some parts of Britain?",
-          "options": [
-            "Membership stayed higher in wealthy suburbs while transient inner-city estates lacked coordinators",
-            "Parliament abolished local Neighbourhood Watch schemes in 1990 amid public fears of street informants",
-            "Salaried Metropolitan Police officers refused to answer phone calls from coordinators",
-            "Neighbourhood Watch schemes were restricted mainly to international airports and seaports"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Membership stayed higher in wealthy suburbs while transient inner-city estates lacked coordinators",
-          "a": "Membership stayed higher in wealthy suburbs while transient inner-city estates lacked coordinators",
-          "explanation": "Inner-city communities with transient housing often had lower participation."
+          "tier": "schema",
+          "question": "Why did volunteer neighbourhood schemes struggle to protect every urban estate equally in modern Britain?",
+          "q": "Why did volunteer neighbourhood schemes struggle to protect every urban estate equally in modern Britain?",
+          "options": [
+            "Volunteer schemes thrived in suburbs while transient estates lacked coordinators, needing paid foot patrols",
+            "Neighbourhood Watch groups dissolved nationwide in 1995 because electronic car alarms ended all burglary",
+            "Volunteer coordinators demanded full firearms powers to patrol motorway cameras alongside dog handlers",
+            "Transient inner-city tenants refused to speak with beat officers unless rewarded with court bounties"
+          ],
+          "answer": "Volunteer schemes thrived in suburbs while transient estates lacked coordinators, needing paid foot patrols",
+          "a": "Volunteer schemes thrived in suburbs while transient estates lacked coordinators, needing paid foot patrols",
+          "explanation": "Voluntary self-policing remained uneven across transient or high-crime districts, prompting salaried community patrols to restore visible prevention."
         },
         {
           "stage": 1,
@@ -18771,17 +19010,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "What downside did some members of the public criticise when police switched from foot beats to motorised patrol cars?",
-          "q": "What downside did some members of the public criticise when police switched from foot beats to motorised patrol cars?",
-          "options": [
-            "Motorised patrols left fewer familiar bobbies walking local pavements",
-            "Early motorised police patrol cars travelled slower than brisk walking",
-            "Early police patrol cars could not carry portable two-way radios",
-            "Emergency crime scenes still took several days to reach by telephone"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Motorised patrols left fewer familiar bobbies walking local pavements",
-          "a": "Motorised patrols left fewer familiar bobbies walking local pavements",
-          "explanation": "One reason PCSOs were later introduced in 2002 to restore visible street presence."
+          "tier": "schema",
+          "question": "How did motorised response and digital networks transform modern policing while creating a new community trade-off?",
+          "q": "How did motorised response and digital networks transform modern policing while creating a new community trade-off?",
+          "options": [
+            "Patrol cars, radios, and databases sped emergency responses yet left fewer bobbies walking pavements",
+            "Police cars forced Scotland Yard to shut down specialist fraud and counter-terrorism branches",
+            "Emergency telephone numbers ended two-way radio communication between regional stations and motorways",
+            "Automated plate scanners replaced female detectives and ethnic-minority recruitment drives after 1974"
+          ],
+          "answer": "Patrol cars, radios, and databases sped emergency responses yet left fewer bobbies walking pavements",
+          "a": "Patrol cars, radios, and databases sped emergency responses yet left fewer bobbies walking pavements",
+          "explanation": "Fast vehicles and centralised records gave patrols unprecedented speed against mobile offenders, though reducing everyday face-to-face contact on neighbourhood streets."
         },
         {
           "stage": 3,
@@ -18855,17 +19099,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "In what year did Britain launch the world’s first National DNA Database?",
-          "q": "In what year did Britain launch the world’s first National DNA Database?",
-          "options": [
-            "1995",
-            "1901",
-            "1974",
-            "2013"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1995",
-          "a": "1995",
-          "explanation": "Allows instant matching of crime-scene swabs against stored offender DNA profiles."
+          "tier": "schema",
+          "question": "How have twentieth-century forensic breakthroughs and crime-prevention designs reduced reliance on eyewitnesses alone?",
+          "q": "How have twentieth-century forensic breakthroughs and crime-prevention designs reduced reliance on eyewitnesses alone?",
+          "options": [
+            "Fingerprints and genetic profiling proved guilt scientifically while car immobilisers and alarms prevented theft",
+            "Forensic ballistics replaced school e-safety talks and community partnerships against radicalisation",
+            "Mass DNA screening in 1901 allowed detectives to convict burglars without visiting crime scenes",
+            "Modern deadlocks and street lighting ended all cybercrime and phishing fraud after the 1990s"
+          ],
+          "answer": "Fingerprints and genetic profiling proved guilt scientifically while car immobilisers and alarms prevented theft",
+          "a": "Fingerprints and genetic profiling proved guilt scientifically while car immobilisers and alarms prevented theft",
+          "explanation": "Microscopic trace matching anchored courtroom proof in science while physical target-hardening and education stopped many offences before they occurred."
         },
         {
           "stage": 5,
@@ -19975,12 +20224,6 @@ const crimePunishmentData = {
             "explanation": "Used Sir Edward Henry’s classification system built on Galton’s fingerprint research."
           },
           {
-            "stage": 5,
-            "question": "How did electronic engine immobilisers, alarms, and crime-prevention officers affect car theft and burglary after the mid-1990s?",
-            "answer": "Helped reduce household burglary and vehicle theft significantly through \"target hardening\"",
-            "explanation": "Illustrates the modern move towards practical crime prevention."
-          },
-          {
             "stage": 1,
             "question": "How does modern Neighbourhood Watch differ fundamentally from Anglo-Saxon tithings and the hue and cry?",
             "answer": "Volunteer street coordinators used stickers and property marking with salaried police support",
@@ -19993,22 +20236,31 @@ const crimePunishmentData = {
             "explanation": "Specialists complement local response officers."
           },
           {
+            "stage": 5,
+            "question": "How did electronic engine immobilisers, alarms, and crime-prevention officers affect car theft and burglary after the mid-1990s?",
+            "answer": "Helped reduce household burglary and vehicle theft significantly through \"target hardening\"",
+            "explanation": "Illustrates the modern move towards practical crime prevention."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did volunteer neighbourhood schemes struggle to protect every urban estate equally in modern Britain?",
+            "answer": "Volunteer schemes thrived in suburbs while transient estates lacked coordinators, needing paid foot patrols",
+            "explanation": "Voluntary self-policing remained uneven across transient or high-crime districts, prompting salaried community patrols to restore visible prevention."
+          },
+          {
             "stage": 3,
-            "question": "What downside did some members of the public criticise when police switched from foot beats to motorised patrol cars?",
-            "answer": "Motorised patrols left fewer familiar bobbies walking local pavements",
-            "explanation": "One reason PCSOs were later introduced in 2002 to restore visible street presence."
+            "tier": "schema",
+            "question": "How did motorised response and digital networks transform modern policing while creating a new community trade-off?",
+            "answer": "Patrol cars, radios, and databases sped emergency responses yet left fewer bobbies walking pavements",
+            "explanation": "Fast vehicles and centralised records gave patrols unprecedented speed against mobile offenders, though reducing everyday face-to-face contact on neighbourhood streets."
           },
           {
             "stage": 4,
-            "question": "Who discovered forensic DNA profiling at the University of Leicester in September 1984?",
-            "answer": "Professor Sir Alec Jeffreys",
-            "explanation": "Revolutionised global forensic science."
-          },
-          {
-            "stage": 5,
-            "question": "What is the aim of the government’s multi-agency Prevent programme?",
-            "answer": "Working with schools, councils, and communities to challenge extremism and stop radicalisation before terrorism occurs",
-            "explanation": "Expanded significantly after the 7 July 2005 London bombings."
+            "tier": "schema",
+            "question": "How have twentieth-century forensic breakthroughs and crime-prevention designs reduced reliance on eyewitnesses alone?",
+            "answer": "Fingerprints and genetic profiling proved guilt scientifically while car immobilisers and alarms prevented theft",
+            "explanation": "Microscopic trace matching anchored courtroom proof in science while physical target-hardening and education stopped many offences before they occurred."
           }
         ]
       },
@@ -20071,17 +20323,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "How many men and women registered as Conscientious Objectors during the Second World War (from April 1939)?",
-          "q": "How many men and women registered as Conscientious Objectors during the Second World War (from April 1939)?",
-          "options": [
-            "Over 59,000 men and women",
-            "Exactly 1,500 men",
-            "Fewer than 5,000 men",
-            "Around 16,000 men"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over 59,000 men and women",
-          "a": "Over 59,000 men and women",
-          "explanation": "Nearly four times the WWI figure, including women conscripted from December 1941."
+          "tier": "schema",
+          "question": "Why did wartime tribunals treat British conscientious objectors far less harshly during the Second World War than the First?",
+          "q": "Why did wartime tribunals treat British conscientious objectors far less harshly during the Second World War than the First?",
+          "options": [
+            "Shame over prison deaths and contrasting liberty with Nazi tyranny brought fairer civilian panels",
+            "Fewer pacifists registered during 1939 because military conscription excluded women and Peace Pledge members",
+            "Friendly neighbours cheered pacifists in 1939, forcing local councils to protect their teaching jobs",
+            "Army officers took over judge-led tribunals in 1939 to send objectors straight to granite quarries"
+          ],
+          "answer": "Shame over prison deaths and contrasting liberty with Nazi tyranny brought fairer civilian panels",
+          "a": "Shame over prison deaths and contrasting liberty with Nazi tyranny brought fairer civilian panels",
+          "explanation": "Determined to distinguish British democracy from totalitarian rule and avoid repeating 1916 prison tragedies, ministers shifted hearings to civilian judges and constructive service."
         },
         {
           "stage": 2,
@@ -20225,17 +20482,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Why were separate juvenile courts (1908) and Borstals (1902) created for young offenders?",
-          "q": "Why were separate juvenile courts (1908) and Borstals (1902) created for young offenders?",
-          "options": [
-            "Separated boys from adult convicts using classrooms, trade workshops, and physical drill",
-            "To speed up felony assize trials and capital sentences for juvenile thieves aged under sixteen",
-            "To charge detained youths’ families nightly fees for straw bedding and gruel",
-            "To train teenage London pickpockets for mounted naval and colonial service"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Separated boys from adult convicts using classrooms, trade workshops, and physical drill",
-          "a": "Separated boys from adult convicts using classrooms, trade workshops, and physical drill",
-          "explanation": "Core rehabilitative goal of youth justice."
+          "tier": "schema",
+          "question": "Why did reformers separate juvenile courts and youth institutions from adult prisons after 1902?",
+          "q": "Why did reformers separate juvenile courts and youth institutions from adult prisons after 1902?",
+          "options": [
+            "Believing adult prisons corrupted children, reformers built separate youth workshops and raised responsibility ages",
+            "Teenagers endured lower reoffending rates inside adult high-security wings than inside Kent trade schools",
+            "Parliament lowered the age of criminal responsibility to seven in 1963 to deter youth theft",
+            "Replacing juvenile detention centres with oakum hard labour ended youth crime across Britain by 1982"
+          ],
+          "answer": "Believing adult prisons corrupted children, reformers built separate youth workshops and raised responsibility ages",
+          "a": "Believing adult prisons corrupted children, reformers built separate youth workshops and raised responsibility ages",
+          "explanation": "Treating youthful offenders as reformable led lawmakers to shield juveniles from hardened convicts through specialised schooling, training, and higher legal age thresholds."
         },
         {
           "stage": 5,
@@ -20281,17 +20543,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Why have British governments expanded non-custodial alternatives since the 1960s?",
-          "q": "Why have British governments expanded non-custodial alternatives since the 1960s?",
-          "options": [
-            "Overcrowded jails above 85,000 inmates, £40,000 cell costs, and high reoffending",
-            "Britain closed and demolished its high-security Victorian cell blocks after 1972",
-            "Crown Court judges wanted to restore public corporal whipping in town squares",
-            "Recorded property and violent crime fell to zero after 1990"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Overcrowded jails above 85,000 inmates, £40,000 cell costs, and high reoffending",
-          "a": "Overcrowded jails above 85,000 inmates, £40,000 cell costs, and high reoffending",
-          "explanation": "Combines financial practicality with community rehabilitation."
+          "tier": "schema",
+          "question": "Why did twentieth-century justice move away from harsh Victorian cell labour toward open prisons and community sentences?",
+          "q": "Why did twentieth-century justice move away from harsh Victorian cell labour toward open prisons and community sentences?",
+          "options": [
+            "Reformers championed rehabilitation while overcrowded cells, high jail costs, and reoffending demanded community sentences",
+            "Tabloid praise for holiday camps convinced Parliament to close all high-security wings by 1948",
+            "Electronic ankle bracelets replaced open prisons in 1933 after oakum-picking reduced reoffending",
+            "Ending hard labour emptied British prisons completely, allowing probation officers to retire by 1967"
+          ],
+          "answer": "Reformers championed rehabilitation while overcrowded cells, high jail costs, and reoffending demanded community sentences",
+          "a": "Reformers championed rehabilitation while overcrowded cells, high jail costs, and reoffending demanded community sentences",
+          "explanation": "Practical pressures of £40,000 cell costs and stubborn reoffending combined with rehabilitative ideals to expand supervised non-custodial alternatives."
         }
       ],
       "exam_practice": {
@@ -21289,16 +21556,22 @@ const crimePunishmentData = {
             "explanation": "Turned refusal to enlist without a tribunal exemption certificate into an offence."
           },
           {
-            "stage": 2,
-            "question": "How many men and women registered as Conscientious Objectors during the Second World War (from April 1939)?",
-            "answer": "Over 59,000 men and women",
-            "explanation": "Nearly four times the WWI figure, including women conscripted from December 1941."
+            "stage": 1,
+            "question": "Roughly how many men refused to fight as Conscientious Objectors during the First World War?",
+            "answer": "Around 16,000 men",
+            "explanation": "Out of 16,000 WWI COs, biased military tribunals granted only ~400 unconditional exemptions."
           },
           {
             "stage": 3,
             "question": "Which Prison Commissioner from 1922 championed rehabilitation with the maxim \"Men come to prison as a punishment, not for punishment\"?",
             "answer": "Sir Alexander Paterson",
             "explanation": "Ended convict crop haircuts, broad-arrow uniforms, oakum-picking, and silent-system rules."
+          },
+          {
+            "stage": 3,
+            "question": "Where and when was Britain’s first \"open prison\" established?",
+            "answer": "New Hall Camp near Wakefield in 1933 (later followed by prisons like Ford Open Prison)",
+            "explanation": "Trusted low-risk Category D inmates live without locked cell bars to prepare for work and release."
           },
           {
             "stage": 4,
@@ -21313,34 +21586,31 @@ const crimePunishmentData = {
             "explanation": "Allowed minor offenders to stay in work under a probation officer’s supervision."
           },
           {
-            "stage": 1,
-            "question": "Roughly how many men refused to fight as Conscientious Objectors during the First World War?",
-            "answer": "Around 16,000 men",
-            "explanation": "Out of 16,000 WWI COs, biased military tribunals granted only ~400 unconditional exemptions."
-          },
-          {
             "stage": 2,
             "question": "Why were Second World War CO tribunals far fairer than First World War tribunals?",
             "answer": "Ministers barred army officers from judge-led civilian tribunals",
             "explanation": "Nearly three-quarters received complete or conditional exemption for farm, hospital, or Blitz rescue work."
           },
           {
-            "stage": 3,
-            "question": "Where and when was Britain’s first \"open prison\" established?",
-            "answer": "New Hall Camp near Wakefield in 1933 (later followed by prisons like Ford Open Prison)",
-            "explanation": "Trusted low-risk Category D inmates live without locked cell bars to prepare for work and release."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did wartime tribunals treat British conscientious objectors far less harshly during the Second World War than the First?",
+            "answer": "Shame over prison deaths and contrasting liberty with Nazi tyranny brought fairer civilian panels",
+            "explanation": "Determined to distinguish British democracy from totalitarian rule and avoid repeating 1916 prison tragedies, ministers shifted hearings to civilian judges and constructive service."
           },
           {
             "stage": 4,
-            "question": "To what age was the minimum age of criminal responsibility in England and Wales raised in 1963?",
-            "answer": "Age ten (up from seven before 1933 and eight from 1933)",
-            "explanation": "Children under ten cannot be charged with a criminal offence."
+            "tier": "schema",
+            "question": "Why did reformers separate juvenile courts and youth institutions from adult prisons after 1902?",
+            "answer": "Believing adult prisons corrupted children, reformers built separate youth workshops and raised responsibility ages",
+            "explanation": "Treating youthful offenders as reformable led lawmakers to shield juveniles from hardened convicts through specialised schooling, training, and higher legal age thresholds."
           },
           {
             "stage": 5,
-            "question": "What non-custodial sentence was introduced in 1972 so minor offenders could pay back society through unpaid local work?",
-            "answer": "Community Service Orders",
-            "explanation": "Ordered 40 to 300 hours of unpaid community labour."
+            "tier": "schema",
+            "question": "Why did twentieth-century justice move away from harsh Victorian cell labour toward open prisons and community sentences?",
+            "answer": "Reformers championed rehabilitation while overcrowded cells, high jail costs, and reoffending demanded community sentences",
+            "explanation": "Practical pressures of £40,000 cell costs and stubborn reoffending combined with rehabilitative ideals to expand supervised non-custodial alternatives."
           }
         ]
       },
@@ -21389,17 +21659,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "Why is an execution miscarriage of justice like Timothy Evans (1950) uniquely devastating compared with a wrongful prison sentence?",
-          "q": "Why is an execution miscarriage of justice like Timothy Evans (1950) uniquely devastating compared with a wrongful prison sentence?",
-          "options": [
-            "Shattered faith that courts never hanged an innocent person, requiring a posthumous pardon",
-            "Wrongful long-term prison sentences can never be appealed once an assize jury gives its verdict",
-            "Trial juries never sit in English murder trials when the defendant pleads diminished capacity",
-            "Trial judges in 1950 remained unpaid local gentry magistrates rather than trained lawyers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Shattered faith that courts never hanged an innocent person, requiring a posthumous pardon",
-          "a": "Shattered faith that courts never hanged an innocent person, requiring a posthumous pardon",
-          "explanation": "Core moral argument used by Sydney Silverman and abolitionist MPs."
+          "tier": "schema",
+          "question": "How did wrongful execution revelations in 1950 weaken public confidence before the Croydon rooftop trial?",
+          "q": "How did wrongful execution revelations in 1950 weaken public confidence before the Croydon rooftop trial?",
+          "options": [
+            "Finding real killer bodies shattered faith that British courts never executed an innocent person",
+            "Parliament abolished hanging for all armed robberies immediately after the 1950 London murder verdict",
+            "Young children under sixteen remained eligible for the gallows until 1953 court reforms",
+            "Posthumous pardons were banned in 1950 to protect Home Office trial witnesses from scrutiny"
+          ],
+          "answer": "Finding real killer bodies shattered faith that British courts never executed an innocent person",
+          "a": "Finding real killer bodies shattered faith that British courts never executed an innocent person",
+          "explanation": "Exposing that chief witness John Christie had committed the Rillington Place murders demonstrated irreversibly that fallible courts could hang the wrong person."
         },
         {
           "stage": 2,
@@ -21459,17 +21734,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 3,
-          "question": "How many MPs signed a House of Commons motion urging Home Secretary Maxwell Fyfe to reprieve Derek Bentley in January 1953?",
-          "q": "How many MPs signed a House of Commons motion urging Home Secretary Maxwell Fyfe to reprieve Derek Bentley in January 1953?",
-          "options": [
-            "Over 200 MPs",
-            "Only 5 MPs",
-            "All 630 MPs",
-            "Zero MPs"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Over 200 MPs",
-          "a": "Over 200 MPs",
-          "explanation": "The motion was not debated before Bentley was hanged at Wandsworth on 28 January 1953."
+          "tier": "schema",
+          "question": "Why did the Croydon and Hampstead hangings expose deep unfairness in 1950s mandatory murder sentencing?",
+          "q": "Why did the Croydon and Hampstead hangings expose deep unfairness in 1950s mandatory murder sentencing?",
+          "options": [
+            "One execution ignored mental disability and mercy pleas, while another ignored severe domestic abuse",
+            "Both defendants fired lethal shots at unarmed civilians before refusing jury mercy appeals",
+            "Wealthy lawmakers exempted women from hanging in 1955 while executing sixteen-year-old offenders",
+            "Ministers pardoned every accomplice who shouted warnings before armed shootings in London"
+          ],
+          "answer": "One execution ignored mental disability and mercy pleas, while another ignored severe domestic abuse",
+          "a": "One execution ignored mental disability and mercy pleas, while another ignored severe domestic abuse",
+          "explanation": "Inflexible mandatory death sentences treated unequal culpability identically and left arbitrary ministerial reprieves exposed to public outrage."
         },
         {
           "stage": 3,
@@ -21571,17 +21851,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "What do 1960s opinion polls reveal about who drove the 1965 abolition of the death penalty?",
-          "q": "What do 1960s opinion polls reveal about who drove the 1965 abolition of the death penalty?",
-          "options": [
-            "Liberal-minded MPs voted to abolish hanging DESPITE majority public opinion polls still supporting capital punishment",
-            "Over 95% of British voters demanded immediate abolition in national opinion polls while backbench MPs opposed new bills",
-            "High Court judges went on national strike until Parliament voted to dismantle local gallows",
-            "A binding nationwide public referendum voted overwhelmingly to abolish capital punishment"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Liberal-minded MPs voted to abolish hanging DESPITE majority public opinion polls still supporting capital punishment",
-          "a": "Liberal-minded MPs voted to abolish hanging DESPITE majority public opinion polls still supporting capital punishment",
-          "explanation": "Top-band Grade 9 insight: Parliament led rather than followed public opinion on abolition!"
+          "tier": "schema",
+          "question": "Why did Parliament abolish murder hangings in the 1960s despite public opinion polls favouring executions?",
+          "q": "Why did Parliament abolish murder hangings in the 1960s despite public opinion polls favouring executions?",
+          "options": [
+            "Absurd 1957 loopholes convinced free-voting MPs to suspend murder hangings despite opposing opinion polls",
+            "Over sixty percent of voters demanded immediate abolition in 1965 opinion polls nationwide",
+            "The 1957 compromise law successfully ended all complaints about unfair murder categories",
+            "Treating poisoning and shooting identically forced judges to keep death penalties until 1969"
+          ],
+          "answer": "Absurd 1957 loopholes convinced free-voting MPs to suspend murder hangings despite opposing opinion polls",
+          "a": "Absurd 1957 loopholes convinced free-voting MPs to suspend murder hangings despite opposing opinion polls",
+          "explanation": "Once the 1957 partial reform created absurd loopholes alongside tragic miscarriage cases, MPs used free conscience votes to end capital punishment for murder."
         },
         {
           "stage": 5,
@@ -22647,30 +22932,6 @@ const crimePunishmentData = {
             "explanation": "This exact law spared 16-year-old gunman Christopher Craig from hanging in 1952!"
           },
           {
-            "stage": 2,
-            "question": "How old were Derek Bentley and Christopher Craig on the Croydon warehouse roof on 2 November 1952?",
-            "answer": "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
-            "explanation": "Their three-year age gap created the stark life-vs-death sentencing contrast."
-          },
-          {
-            "stage": 3,
-            "question": "How many MPs signed a House of Commons motion urging Home Secretary Maxwell Fyfe to reprieve Derek Bentley in January 1953?",
-            "answer": "Over 200 MPs",
-            "explanation": "The motion was not debated before Bentley was hanged at Wandsworth on 28 January 1953."
-          },
-          {
-            "stage": 4,
-            "question": "How did the government’s compromise 1957 Homicide Act attempt to rescue capital punishment?",
-            "answer": "Introduced diminished responsibility and restricted hanging to five categories of murder",
-            "explanation": "Created absurd anomalies—such as hanging shooters while sparing calculated poisoners!"
-          },
-          {
-            "stage": 5,
-            "question": "What do 1960s opinion polls reveal about who drove the 1965 abolition of the death penalty?",
-            "answer": "Liberal-minded MPs voted to abolish hanging DESPITE majority public opinion polls still supporting capital punishment",
-            "explanation": "Top-band Grade 9 insight: Parliament led rather than followed public opinion on abolition!"
-          },
-          {
             "stage": 1,
             "question": "What did the 1922 Infanticide Act remove the death penalty from?",
             "answer": "Spared mothers suffering post-birth mental distress",
@@ -22678,9 +22939,21 @@ const crimePunishmentData = {
           },
           {
             "stage": 2,
+            "question": "How old were Derek Bentley and Christopher Craig on the Croydon warehouse roof on 2 November 1952?",
+            "answer": "Derek Bentley was nineteen (with a mental age of around ten); Christopher Craig was sixteen",
+            "explanation": "Their three-year age gap created the stark life-vs-death sentencing contrast."
+          },
+          {
+            "stage": 2,
             "question": "Who actually fired the revolver shot that killed PC Sidney Miles on the Croydon rooftop?",
             "answer": "Sixteen-year-old Christopher Craig (fifteen minutes after DC Fairfax had arrested unarmed Derek Bentley)",
             "explanation": "Bentley had no gun and remained beside wounded DC Fairfax."
+          },
+          {
+            "stage": 4,
+            "question": "In what year were the last two executions carried out in Britain?",
+            "answer": "August 1964 (Peter Allen and Gwynne Evans)",
+            "explanation": "Followed fifteen months later by suspension of murder hangings."
           },
           {
             "stage": 3,
@@ -22690,15 +22963,30 @@ const crimePunishmentData = {
           },
           {
             "stage": 4,
-            "question": "In what year were the last two executions carried out in Britain?",
-            "answer": "August 1964 (Peter Allen and Gwynne Evans)",
-            "explanation": "Followed fifteen months later by suspension of murder hangings."
+            "question": "How did the government’s compromise 1957 Homicide Act attempt to rescue capital punishment?",
+            "answer": "Introduced diminished responsibility and restricted hanging to five categories of murder",
+            "explanation": "Created absurd anomalies—such as hanging shooters while sparing calculated poisoners!"
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did wrongful execution revelations in 1950 weaken public confidence before the Croydon rooftop trial?",
+            "answer": "Finding real killer bodies shattered faith that British courts never executed an innocent person",
+            "explanation": "Exposing that chief witness John Christie had committed the Rillington Place murders demonstrated irreversibly that fallible courts could hang the wrong person."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did the Croydon and Hampstead hangings expose deep unfairness in 1950s mandatory murder sentencing?",
+            "answer": "One execution ignored mental disability and mercy pleas, while another ignored severe domestic abuse",
+            "explanation": "Inflexible mandatory death sentences treated unequal culpability identically and left arbitrary ministerial reprieves exposed to public outrage."
           },
           {
             "stage": 5,
-            "question": "In what year did the Crime and Disorder Act and Human Rights Act abolish the last remaining UK death penalties (for treason and piracy)?",
-            "answer": "1998",
-            "explanation": "Completed total abolition of capital punishment across all UK law."
+            "tier": "schema",
+            "question": "Why did Parliament abolish murder hangings in the 1960s despite public opinion polls favouring executions?",
+            "answer": "Absurd 1957 loopholes convinced free-voting MPs to suspend murder hangings despite opposing opinion polls",
+            "explanation": "Once the 1957 partial reform created absurd loopholes alongside tragic miscarriage cases, MPs used free conscience votes to end capital punishment for murder."
           }
         ]
       },
@@ -22719,17 +23007,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "What name was given to Whitechapel’s densely packed slum mazes of narrow alleys and subdivided tenements?",
-          "q": "What name was given to Whitechapel’s densely packed slum mazes of narrow alleys and subdivided tenements?",
-          "options": [
-            "Rookeries",
-            "Burhs",
-            "Panopticons",
-            "Turnpikes"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Rookeries",
-          "a": "Rookeries",
-          "explanation": "Named after noisy colonies of nesting rooks crammed tightly together."
+          "tier": "schema",
+          "question": "How did Whitechapel’s physical housing and street layout directly foster disease and street crime?",
+          "q": "How did Whitechapel’s physical housing and street layout directly foster disease and street crime?",
+          "options": [
+            "Overflowing privies bred disease while dark slum mazes and gin palaces sheltered street crime",
+            "Model brick flats supplied piped hot water to every cellar while gas lamps lit courts",
+            "Wide open boulevards prevented pickpockets from hiding inside neighbouring common lodging houses",
+            "Clean artisan blocks eliminated East End fogs and stopped drunken violence around corner pubs"
+          ],
+          "answer": "Overflowing privies bred disease while dark slum mazes and gin palaces sheltered street crime",
+          "a": "Overflowing privies bred disease while dark slum mazes and gin palaces sheltered street crime",
+          "explanation": "Cramped tenements with leaking sanitation bred deadly illness, while blind courts and dark interconnecting passages sheltered criminals escaping lone constables."
         },
         {
           "stage": 1,
@@ -22803,17 +23096,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "What unintended side-effect did slum clearance for model dwellings cause in neighbouring streets?",
-          "q": "What unintended side-effect did slum clearance for model dwellings cause in neighbouring streets?",
-          "options": [
-            "Worsened overcrowding in nearby tenements and common lodging houses as displaced poor squeezed in",
-            "Emptied overcrowded Whitechapel rookery streets and common lodging houses across East London by 1882",
-            "Eliminated fourpence common lodging houses and two-penny hangovers across London",
-            "Halved weekly tenement rents across Spitalfields and Dorset Street immediately"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Worsened overcrowding in nearby tenements and common lodging houses as displaced poor squeezed in",
-          "a": "Worsened overcrowding in nearby tenements and common lodging houses as displaced poor squeezed in",
-          "explanation": "Demolishing slums without cheap replacement rooms compressed poverty into adjacent courts."
+          "tier": "schema",
+          "question": "Why did Victorian slum clearance and deterrent workhouses fail to rescue Whitechapel’s poorest casual labourers?",
+          "q": "Why did Victorian slum clearance and deterrent workhouses fail to rescue Whitechapel’s poorest casual labourers?",
+          "options": [
+            "Model rents excluded poor dockers and harsh workhouses split families, overcrowding nearby lodging houses",
+            "Charitable orphanages charged three shillings advance rent, forcing dockers into clean model flats",
+            "Slum demolition left half of Whitechapel’s lodging houses empty during the 1880s trade boom",
+            "Workhouse wards paid generous daily wages for stone-breaking so families queued willingly inside"
+          ],
+          "answer": "Model rents excluded poor dockers and harsh workhouses split families, overcrowding nearby lodging houses",
+          "a": "Model rents excluded poor dockers and harsh workhouses split families, overcrowding nearby lodging houses",
+          "explanation": "Rebuilt model flats remained unaffordable on irregular casual pay, while harsh Poor Law discipline drove desperate families into even tighter slums or petty survival theft."
         },
         {
           "stage": 3,
@@ -22901,17 +23199,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "What did solid BLACK shading represent on Charles Booth’s 1889 Descriptive Map of London Poverty?",
-          "q": "What did solid BLACK shading represent on Charles Booth’s 1889 Descriptive Map of London Poverty?",
-          "options": [
-            "\"Lowest class: vicious, semi-criminal\" (such as Flower and Dean Street and Dorset Street)",
-            "\"Wealthy upper-middle and upper classes\" (indicated by bright yellow shading on Booth’s map)",
-            "\"Well-to-do middle-class suburbs\" (shaded bright red for regular salaried earners)",
-            "\"Mixed comfortable and fairly comfortable working streets\" (shaded pale pink or blue)"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "\"Lowest class: vicious, semi-criminal\" (such as Flower and Dean Street and Dorset Street)",
-          "a": "\"Lowest class: vicious, semi-criminal\" (such as Flower and Dean Street and Dorset Street)",
-          "explanation": "Booth linked chronic rookery poverty directly to semi-criminal survival."
+          "tier": "schema",
+          "question": "How did the 1880s economic slump and starvation piecework connect East End poverty to crime?",
+          "q": "How did the 1880s economic slump and starvation piecework connect East End poverty to crime?",
+          "options": [
+            "Trade depression and starvation wages drove desperate residents toward survival theft, prostitution, and pubs",
+            "Steady dock wages kept East End poverty below five percent across Booth’s street maps",
+            "Well-paid matchbox factories let single women buy model flats without entering gin palaces",
+            "High living-wage employment for East End women prevented doss-house survival pressures after 1886"
+          ],
+          "answer": "Trade depression and starvation wages drove desperate residents toward survival theft, prostitution, and pubs",
+          "a": "Trade depression and starvation wages drove desperate residents toward survival theft, prostitution, and pubs",
+          "explanation": "Confirmed by Booth’s survey of widespread poverty, gruelling low pay and joblessness left thousands struggling nightly for basic food and lodging money."
         },
         {
           "stage": 4,
@@ -24171,6 +24474,12 @@ const crimePunishmentData = {
             "explanation": "Cleared insanitary rookery courts off Royal Mint Street for model flats."
           },
           {
+            "stage": 2,
+            "question": "How many sanitary flats were opened in the 1881 Whitechapel Peabody Estate off Royal Mint Street?",
+            "answer": "286 flats across eleven five-storey brick blocks",
+            "explanation": "Funded by American philanthropist George Peabody’s housing trust."
+          },
+          {
             "stage": 3,
             "question": "Where were Whitechapel’s main workhouse infirmary and casual wards located?",
             "answer": "South Grove (infirmary) and Baker’s Row (casual wards)",
@@ -24189,34 +24498,31 @@ const crimePunishmentData = {
             "explanation": "Desperate residents stole coats, food, or handkerchiefs to raise 4d bed money and avoid the workhouse."
           },
           {
-            "stage": 1,
-            "question": "What name was given to Whitechapel’s densely packed slum mazes of narrow alleys and subdivided tenements?",
-            "answer": "Rookeries",
-            "explanation": "Named after noisy colonies of nesting rooks crammed tightly together."
-          },
-          {
-            "stage": 2,
-            "question": "How many sanitary flats were opened in the 1881 Whitechapel Peabody Estate off Royal Mint Street?",
-            "answer": "286 flats across eleven five-storey brick blocks",
-            "explanation": "Funded by American philanthropist George Peabody’s housing trust."
-          },
-          {
             "stage": 3,
             "question": "How did Whitechapel workhouses deliberately deter able-bodied families from claiming indoor relief?",
             "answer": "Split husbands, wives, and children into separate dormitories, enforced uniforms, and set hard labour",
             "explanation": "Conditions were kept harsher than the lowest paid job outside (\"less eligibility\")."
           },
           {
-            "stage": 4,
-            "question": "What exact percentage of East Londoners did Charles Booth’s 1889 poverty survey prove were living in poverty?",
-            "answer": "35.7%",
-            "explanation": "Booth had set out expecting to disprove socialist claims of 25% poverty—and found 35.7% instead!"
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Whitechapel’s physical housing and street layout directly foster disease and street crime?",
+            "answer": "Overflowing privies bred disease while dark slum mazes and gin palaces sheltered street crime",
+            "explanation": "Cramped tenements with leaking sanitation bred deadly illness, while blind courts and dark interconnecting passages sheltered criminals escaping lone constables."
           },
           {
-            "stage": 5,
-            "question": "Roughly how many destitute women relied on prostitution in Whitechapel by 1888 due to the lack of female living-wage jobs?",
-            "answer": "Around 1,200 women",
-            "explanation": "Police estimated ~1,200 women worked in ~62 brothels or street lodging houses across H Division."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Victorian slum clearance and deterrent workhouses fail to rescue Whitechapel’s poorest casual labourers?",
+            "answer": "Model rents excluded poor dockers and harsh workhouses split families, overcrowding nearby lodging houses",
+            "explanation": "Rebuilt model flats remained unaffordable on irregular casual pay, while harsh Poor Law discipline drove desperate families into even tighter slums or petty survival theft."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the 1880s economic slump and starvation piecework connect East End poverty to crime?",
+            "answer": "Trade depression and starvation wages drove desperate residents toward survival theft, prostitution, and pubs",
+            "explanation": "Confirmed by Booth’s survey of widespread poverty, gruelling low pay and joblessness left thousands struggling nightly for basic food and lodging money."
           }
         ]
       },
@@ -24237,17 +24543,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "Which historic metalworking firm on Whitechapel Road was one of the few steady industrial employers in the area?",
-          "q": "Which historic metalworking firm on Whitechapel Road was one of the few steady industrial employers in the area?",
-          "options": [
-            "The Whitechapel Bell Foundry",
-            "The Royal Arsenal at Woolwich",
-            "Wedgwood Pottery",
-            "Boulton & Watt Steam Works"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Whitechapel Bell Foundry",
-          "a": "The Whitechapel Bell Foundry",
-          "explanation": "Alongside local breweries, steady factory jobs were outnumbered by casual and sweated work."
+          "tier": "schema",
+          "question": "How did uncertain dock wages and cheap doss-houses make policing Whitechapel far harder than settled villages?",
+          "q": "How did uncertain dock wages and cheap doss-houses make policing Whitechapel far harder than settled villages?",
+          "options": [
+            "Casual employment forced strangers into rotating lodging beds under false names without community loyalties",
+            "Steady foundry contracts kept every East End dockworker in the same family house for decades",
+            "Lodging-house deputies reported every overnight sleeper’s true name directly to Leman Street police",
+            "Village tithings functioned smoothly inside Whitechapel pubs because neighbours trusted transient strangers"
+          ],
+          "answer": "Casual employment forced strangers into rotating lodging beds under false names without community loyalties",
+          "a": "Casual employment forced strangers into rotating lodging beds under false names without community loyalties",
+          "explanation": "Irregular daily hiring created a shifting population lacking permanent addresses or shared social ties, stripping detectives of reliable local witnesses."
         },
         {
           "stage": 1,
@@ -24419,17 +24730,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Which language did most 1880s Russian and Polish Jewish arrivals in Whitechapel speak?",
-          "q": "Which language did most 1880s Russian and Polish Jewish arrivals in Whitechapel speak?",
-          "options": [
-            "Yiddish",
-            "Gaelic",
-            "Latin",
-            "Norman French"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Yiddish",
-          "a": "Yiddish",
-          "explanation": "Created a steep language barrier with English-only H Division beat constables."
+          "tier": "schema",
+          "question": "How did Irish and Eastern European migrants differ in their welfare networks after settling in East London?",
+          "q": "How did Irish and Eastern European migrants differ in their welfare networks after settling in East London?",
+          "options": [
+            "Jewish self-help charities supplied meals and loans, whereas impoverished Irish migrants crowded into rookeries",
+            "Eastern European refugees relied mostly on Christian workhouses while Irish dockers opened kosher kitchens",
+            "Special Branch protected Irish tenements from press stereotypes while closing Anglo-Jewish mutual societies",
+            "Jewish arrivals worked mainly as railway navvies while Irish families controlled Brick Lane tailoring"
+          ],
+          "answer": "Jewish self-help charities supplied meals and loans, whereas impoverished Irish migrants crowded into rookeries",
+          "a": "Jewish self-help charities supplied meals and loans, whereas impoverished Irish migrants crowded into rookeries",
+          "explanation": "While famine-era Irish migrants endured casual dock work and anti-Fenian suspicion in slums, Jewish charities buffered many refugees from workhouses and kept street crime low."
         },
         {
           "stage": 4,
@@ -24461,17 +24777,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Why did working days cause religious tension in 1880s Whitechapel?",
-          "q": "Why did working days cause religious tension in 1880s Whitechapel?",
-          "options": [
-            "Observant Jews rested on the Saturday Sabbath and worked on Sundays against Christian rules",
-            "East End tailoring workshops and breweries stayed locked from Monday morning until Friday night",
-            "Whitechapel public houses were legally allowed to open only on Tuesday evenings",
-            "London Docks unloading gangs operated mainly after midnight during winter frosts"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Observant Jews rested on the Saturday Sabbath and worked on Sundays against Christian rules",
-          "a": "Observant Jews rested on the Saturday Sabbath and worked on Sundays against Christian rules",
-          "explanation": "Highlighted visible cultural differences in crowded streets."
+          "tier": "schema",
+          "question": "Why did rapid 1880s migration spark street hostility and violent attacks across overcrowded Whitechapel?",
+          "q": "Why did rapid 1880s migration spark street hostility and violent attacks across overcrowded Whitechapel?",
+          "options": [
+            "Scarce jobs, undercut sweatshop pay, Sunday work clashes, and press scapegoating inflamed xenophobic violence",
+            "High dock wages ended competition between settled Londoners and refugee tailors around Brick Lane",
+            "Victorian newspapers praised Jewish radical clubs for calming East End fears during autumn 1888",
+            "English tradesmen welcomed Saturday shop closures and Sunday work inside overcrowded Spitalfields workshops"
+          ],
+          "answer": "Scarce jobs, undercut sweatshop pay, Sunday work clashes, and press scapegoating inflamed xenophobic violence",
+          "a": "Scarce jobs, undercut sweatshop pay, Sunday work clashes, and press scapegoating inflamed xenophobic violence",
+          "explanation": "Competition for dwindling jobs and housing combined with cultural friction, political suspicion, and inflammatory autumn 1888 reporting to trigger anti-Jewish street violence."
         },
         {
           "stage": 5,
@@ -25703,30 +26024,6 @@ const crimePunishmentData = {
             "explanation": "Concentrated heavily around Flower and Dean Street, Dorset Street, and Thrawl Street."
           },
           {
-            "stage": 3,
-            "question": "Why had large numbers of Irish migrants settled in East London since the 1840s?",
-            "answer": "Impoverished families from the 1840s famine ran out of fare money for New York",
-            "explanation": "Settled in cheap housing near the Thames docks and railways."
-          },
-          {
-            "stage": 4,
-            "question": "Which March 1881 event in the Russian Empire triggered violent anti-Jewish pogroms across Eastern Europe?",
-            "answer": "The assassination of Tsar Alexander II",
-            "explanation": "Scapegoating violence and harsh May Laws drove mass Jewish flight westward."
-          },
-          {
-            "stage": 5,
-            "question": "Why did sweatshop expansion cause economic friction between Jewish migrants and local workers?",
-            "answer": "Refugees accepted tiny wages in sweatshops, so local workers blamed them for undercut pay",
-            "explanation": "Fuelled anti-immigrant hostility during the 1880s depression."
-          },
-          {
-            "stage": 1,
-            "question": "Which historic metalworking firm on Whitechapel Road was one of the few steady industrial employers in the area?",
-            "answer": "The Whitechapel Bell Foundry",
-            "explanation": "Alongside local breweries, steady factory jobs were outnumbered by casual and sweated work."
-          },
-          {
             "stage": 2,
             "question": "What were the standard nightly prices in Whitechapel’s common lodging houses?",
             "answer": "Fourpence (4d) for a single bed, eightpence (8d) double, or twopence (2d) hangover rope",
@@ -25740,15 +26037,42 @@ const crimePunishmentData = {
           },
           {
             "stage": 4,
-            "question": "Roughly how many Eastern European Jewish refugees settled in East London during the 1880s?",
-            "answer": "Over 30,000 Russian and Polish Jewish refugees",
-            "explanation": "By 1888, parts of Spitalfields and Whitechapel were up to 95% Jewish."
+            "question": "Which March 1881 event in the Russian Empire triggered violent anti-Jewish pogroms across Eastern Europe?",
+            "answer": "The assassination of Tsar Alexander II",
+            "explanation": "Scapegoating violence and harsh May Laws drove mass Jewish flight westward."
+          },
+          {
+            "stage": 3,
+            "question": "Why had large numbers of Irish migrants settled in East London since the 1840s?",
+            "answer": "Impoverished families from the 1840s famine ran out of fare money for New York",
+            "explanation": "Settled in cheap housing near the Thames docks and railways."
           },
           {
             "stage": 5,
-            "question": "Why did working days cause religious tension in 1880s Whitechapel?",
-            "answer": "Observant Jews rested on the Saturday Sabbath and worked on Sundays against Christian rules",
-            "explanation": "Highlighted visible cultural differences in crowded streets."
+            "question": "Why did sweatshop expansion cause economic friction between Jewish migrants and local workers?",
+            "answer": "Refugees accepted tiny wages in sweatshops, so local workers blamed them for undercut pay",
+            "explanation": "Fuelled anti-immigrant hostility during the 1880s depression."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did uncertain dock wages and cheap doss-houses make policing Whitechapel far harder than settled villages?",
+            "answer": "Casual employment forced strangers into rotating lodging beds under false names without community loyalties",
+            "explanation": "Irregular daily hiring created a shifting population lacking permanent addresses or shared social ties, stripping detectives of reliable local witnesses."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Irish and Eastern European migrants differ in their welfare networks after settling in East London?",
+            "answer": "Jewish self-help charities supplied meals and loans, whereas impoverished Irish migrants crowded into rookeries",
+            "explanation": "While famine-era Irish migrants endured casual dock work and anti-Fenian suspicion in slums, Jewish charities buffered many refugees from workhouses and kept street crime low."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did rapid 1880s migration spark street hostility and violent attacks across overcrowded Whitechapel?",
+            "answer": "Scarce jobs, undercut sweatshop pay, Sunday work clashes, and press scapegoating inflamed xenophobic violence",
+            "explanation": "Competition for dwindling jobs and housing combined with cultural friction, political suspicion, and inflammatory autumn 1888 reporting to trigger anti-Jewish street violence."
           }
         ]
       },
@@ -25769,17 +26093,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "In 1885, roughly how many Metropolitan Police officers policed London’s population of over five million?",
-          "q": "In 1885, roughly how many Metropolitan Police officers policed London’s population of over five million?",
-          "options": [
-            "13,319 officers in total (with only ~1,383 on duty at any one time)",
-            "Around 250,000 full-time officers (with 50,000 walking street beats nightly)",
-            "Barely 500 officers across the capital (with fewer than 50 patrolling streets)",
-            "Over 85,000 officers (one salaried constable stationed inside major alleyways)"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "13,319 officers in total (with only ~1,383 on duty at any one time)",
-          "a": "13,319 officers in total (with only ~1,383 on duty at any one time)",
-          "explanation": "Stretched preventative manpower thinly across sprawling working-class districts."
+          "tier": "schema",
+          "question": "Why did low pay, harsh shifts, and thin officer numbers weaken everyday policing in East London?",
+          "q": "Why did low pay, harsh shifts, and thin officer numbers weaken everyday policing in East London?",
+          "options": [
+            "Gruelling shifts caused high turnover while barely one local officer covered three hundred residents",
+            "Rural farmhands refused police wages because factory work paid far more than twenty-four shillings",
+            "Central detectives walked every Whitechapel alley alongside uniformed constables from 1878 onward",
+            "Leman Street station stationed three constables on every courtyard corner throughout the night"
+          ],
+          "answer": "Gruelling shifts caused high turnover while barely one local officer covered three hundred residents",
+          "a": "Gruelling shifts caused high turnover while barely one local officer covered three hundred residents",
+          "explanation": "Strained manpower, inexperienced rural recruits, and exhausting beats left H Division thinly stretched across a dense, volatile district."
         },
         {
           "stage": 1,
@@ -25853,17 +26182,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 2,
-          "question": "How did many working-class East Enders view the Metropolitan Police after Bloody Sunday (1887)?",
-          "q": "How did many working-class East Enders view the Metropolitan Police after Bloody Sunday (1887)?",
-          "options": [
-            "Convinced many East End workers that police served wealthy elites against the poor",
-            "As sympathetic champions of East End trade unions and peaceful socialist demonstrations",
-            "As gentle parish social workers focused mainly on charity soup kitchens",
-            "As trusted allies of Berner Street anarchist clubs and radical speakers"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "Convinced many East End workers that police served wealthy elites against the poor",
-          "a": "Convinced many East End workers that police served wealthy elites against the poor",
-          "explanation": "Reduced witness cooperation during Whitechapel investigations."
+          "tier": "schema",
+          "question": "How did centralised Whitehall control and 1887 protest clashes damage police cooperation inside Whitechapel?",
+          "q": "How did centralised Whitehall control and 1887 protest clashes damage police cooperation inside Whitechapel?",
+          "options": [
+            "Crushing rallies convinced workers police served elites, breeding hostility and whistle warnings against patrols",
+            "Local borough councils ordered Whitechapel constables to support unemployed marchers inside Trafalgar Square",
+            "Military drill and heavy boots helped lone officers chase pickpockets quietly through dark cellars",
+            "Home Secretary reforms gave East End residents power to elect their own police commissioners"
+          ],
+          "answer": "Crushing rallies convinced workers police served elites, breeding hostility and whistle warnings against patrols",
+          "a": "Crushing rallies convinced workers police served elites, breeding hostility and whistle warnings against patrols",
+          "explanation": "Because the Home Secretary directed the Met against political protests, militarised crackdowns eroded working-class trust and turned entire courts against patrolmen."
         },
         {
           "stage": 3,
@@ -25979,17 +26313,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "Why did H Division rarely secure court convictions against protection-racket gangs?",
-          "q": "Why did H Division rarely secure court convictions against protection-racket gangs?",
-          "options": [
-            "Bessarabian Tigers smashed shopfronts, leaving terrified victims afraid to testify in court",
-            "Armed street extortion and shopkeeper protection rackets remained legal under Victorian statutes until 1950",
-            "Local Whitechapel magistrates secretly belonged to the Bessarabian Tiger gang",
-            "H Division’s Leman Street station had no holding cells for arrested suspects"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Bessarabian Tigers smashed shopfronts, leaving terrified victims afraid to testify in court",
-          "a": "Bessarabian Tigers smashed shopfronts, leaving terrified victims afraid to testify in court",
-          "explanation": "Without witness testimony, cases collapsed."
+          "tier": "schema",
+          "question": "Why did language barriers and gang intimidation prevent East End beat constables from stopping violent crime?",
+          "q": "Why did language barriers and gang intimidation prevent East End beat constables from stopping violent crime?",
+          "options": [
+            "Terrified traders feared gang retaliation in court, while few English officers could speak Yiddish",
+            "Protection gangs operated strictly inside wealthy West End clubs outside H Division’s boundaries",
+            "Shopkeepers willingly testified in court once constables began patrolling rough courts in pairs",
+            "Bilingual detectives arrested every racketeer immediately after receiving whistle alerts from witnesses"
+          ],
+          "answer": "Terrified traders feared gang retaliation in court, while few English officers could speak Yiddish",
+          "a": "Terrified traders feared gang retaliation in court, while few English officers could speak Yiddish",
+          "explanation": "Intimidation silenced shopkeeper witnesses against extortion gangs, while linguistic isolation hampered officers investigating antisemitic attacks and immigrant disputes."
         },
         {
           "stage": 5,
@@ -27292,10 +27631,22 @@ const crimePunishmentData = {
             "explanation": "National government kept direct control over policing in the capital."
           },
           {
+            "stage": 2,
+            "question": "What was Commissioner Sir Charles Warren’s career background before his 1886 appointment?",
+            "answer": "A former British Army Royal Engineers general",
+            "explanation": "Encouraged military-style drill, heavy boots, and forceful crowd suppression."
+          },
+          {
             "stage": 3,
             "question": "Which Metropolitan Police division policed Whitechapel, and where was its headquarters station?",
             "answer": "H Division, headquartered at Leman Street station",
             "explanation": "Commanded in 1888 by Superintendent Thomas Arnold with CID Inspector Edmund Reid."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many H Division officers policed Whitechapel’s ~176,000 residents at peak 1888 strength?",
+            "answer": "Around 575 officers (~1 officer per 300 residents before shift splits)",
+            "explanation": "Shift rotations, court attendance, and leave meant far fewer walked beats at once."
           },
           {
             "stage": 4,
@@ -27311,33 +27662,24 @@ const crimePunishmentData = {
           },
           {
             "stage": 1,
-            "question": "In 1885, roughly how many Metropolitan Police officers policed London’s population of over five million?",
-            "answer": "13,319 officers in total (with only ~1,383 on duty at any one time)",
-            "explanation": "Stretched preventative manpower thinly across sprawling working-class districts."
+            "tier": "schema",
+            "question": "Why did low pay, harsh shifts, and thin officer numbers weaken everyday policing in East London?",
+            "answer": "Gruelling shifts caused high turnover while barely one local officer covered three hundred residents",
+            "explanation": "Strained manpower, inexperienced rural recruits, and exhausting beats left H Division thinly stretched across a dense, volatile district."
           },
           {
             "stage": 2,
-            "question": "What was Commissioner Sir Charles Warren’s career background before his 1886 appointment?",
-            "answer": "A former British Army Royal Engineers general",
-            "explanation": "Encouraged military-style drill, heavy boots, and forceful crowd suppression."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly how many H Division officers policed Whitechapel’s ~176,000 residents at peak 1888 strength?",
-            "answer": "Around 575 officers (~1 officer per 300 residents before shift splits)",
-            "explanation": "Shift rotations, court attendance, and leave meant far fewer walked beats at once."
-          },
-          {
-            "stage": 4,
-            "question": "How did H Division adapt patrol routines inside Whitechapel’s roughest rookery courts?",
-            "answer": "Forced H Division men to patrol rough courts in pairs",
-            "explanation": "Aimed to stop echoing footsteps giving away approaching patrols."
+            "tier": "schema",
+            "question": "How did centralised Whitehall control and 1887 protest clashes damage police cooperation inside Whitechapel?",
+            "answer": "Crushing rallies convinced workers police served elites, breeding hostility and whistle warnings against patrols",
+            "explanation": "Because the Home Secretary directed the Met against political protests, militarised crackdowns eroded working-class trust and turned entire courts against patrolmen."
           },
           {
             "stage": 5,
-            "question": "Which notorious Whitechapel gangs ran violent protection rackets extorting local shopkeepers?",
-            "answer": "The Bessarabian Tigers and the Odessians",
-            "explanation": "Smashed shops and beat traders who refused to pay \"protection\" money."
+            "tier": "schema",
+            "question": "Why did language barriers and gang intimidation prevent East End beat constables from stopping violent crime?",
+            "answer": "Terrified traders feared gang retaliation in court, while few English officers could speak Yiddish",
+            "explanation": "Intimidation silenced shopkeeper witnesses against extortion gangs, while linguistic isolation hampered officers investigating antisemitic attacks and immigrant disputes."
           }
         ]
       },
@@ -27386,17 +27728,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 1,
-          "question": "Which identification system of body measurements and photographs did the Met adopt AFTER 1888 (before 1901 fingerprinting)?",
-          "q": "Which identification system of body measurements and photographs did the Met adopt AFTER 1888 (before 1901 fingerprinting)?",
-          "options": [
-            "Alphonse Bertillon’s anthropometric system",
-            "Pentonville’s 1842 Separate System",
-            "Cheshire’s Neighbourhood Watch",
-            "Medieval Benefit of Clergy"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Alphonse Bertillon’s anthropometric system",
-          "a": "Alphonse Bertillon’s anthropometric system",
-          "explanation": "Combined with 1890s police telephones to speed cross-London criminal checks."
+          "tier": "schema",
+          "question": "Why did pioneering interviews, crime photographs, and sketches still fail to catch the 1888 Whitechapel killer?",
+          "q": "Why did pioneering interviews, crime photographs, and sketches still fail to catch the 1888 Whitechapel killer?",
+          "options": [
+            "Detectives had no fingerprinting or blood-typing, while wiping the chalk clue spoiled border photography",
+            "East Middlesex coroners refused to hold medical inquests or question local slaughterhouse workers",
+            "Scotland Yard refused to print house-to-house handbills or interview lodging-house residents",
+            "City Police detectives confiscated all crime-scene photographs before Inspector Abberline reached Whitechapel"
+          ],
+          "answer": "Detectives had no fingerprinting or blood-typing, while wiping the chalk clue spoiled border photography",
+          "a": "Detectives had no fingerprinting or blood-typing, while wiping the chalk clue spoiled border photography",
+          "explanation": "Despite thorough door-to-door enquiries and visual documentation, the absence of modern forensics and divided Met-City command fatally hampered detection."
         },
         {
           "stage": 2,
@@ -27432,7 +27779,7 @@ const crimePunishmentData = {
           "q": "Which three policing bodies struggled to cooperate smoothly during the 1888 Whitechapel investigation?",
           "options": [
             "Metropolitan Police H Division, central Scotland Yard CID, and the separate City of London Police",
-            "Royal Navy coastal cutters, Customs & Excise officers, and mounted Bow Street Horse Patrol troopers",
+            "Royal Navy coastal cutters, Customs and Excise officers, and mounted Bow Street Horse Patrol troopers",
             "MI5 intelligence officers, National Crime Agency detectives, and uniformed PCSO patrols",
             "Anglo-Saxon county shire reeves, Norman royal foresters, and medieval parish Church courts"
           ],
@@ -27540,17 +27887,21 @@ const crimePunishmentData = {
         },
         {
           "stage": 4,
-          "question": "Which two local records track nightly Whitechapel beats, petty arrests, and post-mortem sketches?",
-          "q": "Which two local records track nightly Whitechapel beats, petty arrests, and post-mortem sketches?",
-          "options": [
-            "Local police records (Leman Street Occurrence Books) and Wynne Baxter’s coroners’ reports",
-            "Ten-yearly national census returns and Whitechapel Board of Works street paving registers",
-            "Charles Booth’s coloured street poverty survey maps and South Grove workhouse admission books",
-            "Tower Hamlets parliamentary election poll books and St Jude’s parish church baptismal registers"
+          "stages": [
+            4
           ],
-          "answer": "Local police records (Leman Street Occurrence Books) and Wynne Baxter’s coroners’ reports",
-          "a": "Local police records (Leman Street Occurrence Books) and Wynne Baxter’s coroners’ reports",
-          "explanation": "Cross-reference with Charles Booth’s 1889 survey (35.7% poverty) for the wider picture."
+          "tier": "schema",
+          "question": "Why must historians combine official housing, poverty, and inquest records with street photographs when studying Whitechapel?",
+          "q": "Why must historians combine official housing, poverty, and inquest records with street photographs when studying Whitechapel?",
+          "options": [
+            "Official maps and medical evidence balance census blind spots and sensational local press bias",
+            "Ten-yearly census books printed detailed surgical sketches and nightly Leman Street beat arrests",
+            "Workhouse clerks recorded every wealthy City merchant while ignoring sick and homeless East End paupers",
+            "Newspaper headlines remained completely objective, removing any need to check official council records"
+          ],
+          "answer": "Official maps and medical evidence balance census blind spots and sensational local press bias",
+          "a": "Official maps and medical evidence balance census blind spots and sensational local press bias",
+          "explanation": "Every local archive carries blind spots on mobile slum populations, so combining household returns with institutional and medical logs builds a fuller social picture."
         },
         {
           "stage": 5,
@@ -27596,17 +27947,22 @@ const crimePunishmentData = {
         },
         {
           "stage": 5,
-          "question": "In Paper 1 Question 2(b) (4 marks), what four linked items must every student supply?",
-          "q": "In Paper 1 Question 2(b) (4 marks), what four linked items must every student supply?",
-          "options": [
-            "Formulating targeted follow-up questions tied to a detail and selecting relevant archival sources",
-            "Listing four unrelated dates memorised from medieval Anglo-Saxon, Norman, and Tudor textbook chapters",
-            "Writing a 16-mark essay evaluating deterrence and retribution with SPaG",
-            "Comparing three similarity or difference paragraphs across four historical eras"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Formulating targeted follow-up questions tied to a detail and selecting relevant archival sources",
-          "a": "Formulating targeted follow-up questions tied to a detail and selecting relevant archival sources",
-          "explanation": "Every row must link directly to the enquiry topic in the question stem."
+          "tier": "schema",
+          "question": "Why should researchers test Victorian newspaper stories against central police files and court transcripts during enquiries?",
+          "q": "Why should researchers test Victorian newspaper stories against central police files and court transcripts during enquiries?",
+          "options": [
+            "Sensational papers stirred panic and hoaxes, whereas central investigation files preserve verified police evidence",
+            "Old Bailey transcripts contain full confessions from all five unsolved 1888 Whitechapel murder trials",
+            "Penny papers avoided exaggerating stories so private vigilance patrols could operate undisturbed",
+            "Satirical cartoons provide verbatim witness depositions from Thames Police Court petty hearings"
+          ],
+          "answer": "Sensational papers stirred panic and hoaxes, whereas central investigation files preserve verified police evidence",
+          "a": "Sensational papers stirred panic and hoaxes, whereas central investigation files preserve verified police evidence",
+          "explanation": "Testing dramatic press rumours and amateur theories against Home Office and Scotland Yard archives separates sensational panic from documented evidence."
         },
         {
           "stage": 5,

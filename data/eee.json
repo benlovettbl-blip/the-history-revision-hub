@@ -205,7 +205,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:59 | Lesson Phase: Starter Hook | Tone Alert: Animated overview of Elizabeth's early life, imprisonment in the Tower under Mary I, and accession in November 1558.",
           "viewing_task": "[01:15] Context: Why was Elizabeth imprisoned in the Tower of London during the reign of her half-sister Mary I?\n[03:10] Analysis: What immediate domestic and foreign challenges faced Elizabeth when she inherited the English throne in November 1558?",
-          "model_answer": "Mary I suspected Elizabeth of involvement in Wyatt's Rebellion (1554), leading to her imprisonment in the Tower. Upon accession in 1558, Elizabeth faced massive national debt (£300,000), war with France, a divided religious nation, and doubts over her legitimacy and ability to rule as a female monarch."
+          "model_answer": "Mary I suspected Elizabeth of involvement in Wyatt's Rebellion (1554), leading to her imprisonment in the Tower. Upon accession in 1558, Elizabeth faced massive national debt (£300,000), war with France, a divided religious nation, and doubts over her legitimacy and ability to rule as a female monarch.",
+          "channel": "Simple History",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -216,7 +219,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:30 | Lesson Phase: Enquiry Depth | Tone Alert: Analytical examination of Henry VIII's annulment, papal authority, and why Catholics viewed Elizabeth as illegitimate.",
           "viewing_task": "[01:45] Disciplinary Focus: Why did English and European Catholics refuse to recognise Henry VIII's marriage to Anne Boleyn as lawful?\n[04:20] Historical Significance: How did Elizabeth's perceived illegitimacy heighten the political threat posed by Mary, Queen of Scots?",
-          "model_answer": "Catholics believed Henry VIII's first marriage to Catherine of Aragon was valid before God and could not be annulled by the King; therefore, Anne Boleyn was never Henry's lawful wife, making Elizabeth illegitimate. Under Catholic succession rules, Henry's great-niece, Mary, Queen of Scots, was regarded as the rightful legitimate heir to the English crown."
+          "model_answer": "Catholics believed Henry VIII's first marriage to Catherine of Aragon was valid before God and could not be annulled by the King; therefore, Anne Boleyn was never Henry's lawful wife, making Elizabeth illegitimate. Under Catholic succession rules, Henry's great-niece, Mary, Queen of Scots, was regarded as the rightful legitimate heir to the English crown.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -227,7 +233,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:00 | Lesson Phase: Synoptic Synthesis | Tone Alert: Focused examination of Elizabeth's royal court, Privy Council, the royal prerogative, and patronage system.",
           "viewing_task": "[01:30] Recall: What was the primary constitutional difference between the Privy Council and Parliament in Tudor governance?\n[03:50] Structural Analysis: How did Elizabeth use patronage and monopolies to ensure loyalty among nobility and prevent factional rebellion?",
-          "model_answer": "The Privy Council was an advisory body of 19 trusted ministers who managed daily government, while Parliament was called occasionally to grant extraordinary taxation and pass statutes. Elizabeth distributed titles, offices, land leases, and lucrative commercial monopolies (patronage) to bind ambitious noble factions directly to her favour."
+          "model_answer": "The Privy Council was an advisory body of 19 trusted ministers who managed daily government, while Parliament was called occasionally to grant extraordinary taxation and pass statutes. Elizabeth distributed titles, offices, land leases, and lucrative commercial monopolies (patronage) to bind ambitious noble factions directly to her favour.",
+          "channel": "MrClokeHistory"
         }
       ],
       "teacher_notes": {
@@ -1003,17 +1010,22 @@
         },
         {
           "stage": 1,
-          "question": "Which European financial market provided loans to the English Crown at high interest rates of 14 per cent?",
-          "q": "Which European financial market provided loans to the English Crown at high interest rates of 14 per cent?",
-          "options": [
-            "The Amsterdam Bank",
-            "The Paris Bourse",
-            "The Antwerp Exchange",
-            "The Venice Exchange"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "The Antwerp Exchange",
-          "a": "The Antwerp Exchange",
-          "explanation": "Strict financial prudence and Crown land sales eliminated foreign debts by 1574."
+          "tier": "schema",
+          "question": "Why did inherited financial weakness limit royal independence from the House of Commons after 1558?",
+          "q": "Why did inherited financial weakness limit royal independence from the House of Commons after 1558?",
+          "options": [
+            "Ordinary royal income stood below borrowing costs, while extraordinary taxation required parliamentary consent",
+            "Foreign bankers forced Elizabeth to abolish all noble titles before approving emergency subsidies",
+            "Justices of the Peace refused to collect parish rents unless MPs controlled foreign diplomacy",
+            "Catholic bishops seized royal gold mines until Parliament passed a new succession statute"
+          ],
+          "answer": "Ordinary royal income stood below borrowing costs, while extraordinary taxation required parliamentary consent",
+          "a": "Ordinary royal income stood below borrowing costs, while extraordinary taxation required parliamentary consent",
+          "explanation": "Low ordinary revenues forced costly Antwerp borrowing, giving MPs real leverage because only Parliament could grant extraordinary subsidies."
         },
         {
           "stage": 2,
@@ -1059,17 +1071,22 @@
         },
         {
           "stage": 2,
-          "question": "Which ambitious courtier and royal favourite did Elizabeth balance against William Cecil within court factions?",
-          "q": "Which ambitious courtier and royal favourite did Elizabeth balance against William Cecil within court factions?",
-          "options": [
-            "Thomas Cromwell",
-            "Cardinal Wolsey",
-            "Robert Dudley",
-            "The Duke of Somerset"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Robert Dudley",
-          "a": "Robert Dudley",
-          "explanation": "Elizabeth balanced rival councillors like William Cecil and Robert Dudley so no single faction monopolised court power."
+          "tier": "schema",
+          "question": "How did Elizabeth's court patronage and faction balance help counter early doubts over female rule?",
+          "q": "How did Elizabeth's court patronage and faction balance help counter early doubts over female rule?",
+          "options": [
+            "Balancing rival courtiers and controlling rewards kept loyalty centred firmly upon the Queen",
+            "Paying a permanent standing army stopped ambitious noblemen from attending Whitehall council meetings",
+            "Marrying a senior privy councillor transferred royal authority safely into male noble hands",
+            "Abolishing trade monopolies forced courtiers to fund county militias out of private estates"
+          ],
+          "answer": "Balancing rival courtiers and controlling rewards kept loyalty centred firmly upon the Queen",
+          "a": "Balancing rival courtiers and controlling rewards kept loyalty centred firmly upon the Queen",
+          "explanation": "Because offices, leases, and monopolies flowed strictly from Elizabeth, competing councillors stayed loyal rather than uniting against a female monarch."
         },
         {
           "stage": 3,
@@ -1227,17 +1244,22 @@
         },
         {
           "stage": 5,
-          "question": "Which French port did Mary I surrender in January 1558, leaving England militarily vulnerable?",
-          "q": "Which French port did Mary I surrender in January 1558, leaving England militarily vulnerable?",
-          "options": [
-            "Dunkirk",
-            "Bordeaux",
-            "Calais",
-            "Boulogne"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Calais",
-          "a": "Calais",
-          "explanation": "French troops positioned on the River Tweed threatened northern England with invasion."
+          "tier": "schema",
+          "question": "Why did French influence in Scotland heighten anxiety over Elizabeth's unsettled succession and Catholic legitimacy?",
+          "q": "Why did French influence in Scotland heighten anxiety over Elizabeth's unsettled succession and Catholic legitimacy?",
+          "options": [
+            "French garrisons stationed along northern borders helped a Catholic rival claim Elizabeth's crown",
+            "French warships blockaded London's wool markets until Parliament repealed the 1544 succession law",
+            "Spanish troops joined Scottish Protestants to demand an immediate invasion of northern England",
+            "English privy councillors secretly offered Berwick and York to end the Auld Alliance"
+          ],
+          "answer": "French garrisons stationed along northern borders helped a Catholic rival claim Elizabeth's crown",
+          "a": "French garrisons stationed along northern borders helped a Catholic rival claim Elizabeth's crown",
+          "explanation": "With French garrisons just over the border and Mary, Queen of Scots claiming England's throne, Catholic legitimacy doubts became a security threat."
         }
       ],
       "sources": [
@@ -2027,10 +2049,22 @@
             "explanation": "Elizabeth was notified of Queen Mary I's death while seated beneath the Hatfield Oak."
           },
           {
+            "stage": 1,
+            "question": "How large was the Crown debt inherited by Elizabeth upon her accession in November 1558?",
+            "answer": "£300,000 Crown debt",
+            "explanation": "Mary left the English treasury nearly £300,000 in debt to foreign financiers."
+          },
+          {
             "stage": 2,
             "question": "Which trusted statesman was appointed Principal Secretary and remained Elizabeth's closest adviser for forty years?",
             "answer": "Sir William Cecil",
             "explanation": "Sir William Cecil (Lord Burghley) was Elizabeth's chief minister and master strategist."
+          },
+          {
+            "stage": 2,
+            "question": "How many members sat on Elizabeth's streamlined Privy Council, cutting down Mary's bloated assembly?",
+            "answer": "19-Man Council",
+            "explanation": "Elizabeth reduced the Privy Council to an efficient inner core of 19 trusted advisers."
           },
           {
             "stage": 3,
@@ -2052,33 +2086,24 @@
           },
           {
             "stage": 1,
-            "question": "How large was the Crown debt inherited by Elizabeth upon her accession in November 1558?",
-            "answer": "£300,000 Crown debt",
-            "explanation": "Mary left the English treasury nearly £300,000 in debt to foreign financiers."
+            "tier": "schema",
+            "question": "Why did inherited financial weakness limit royal independence from the House of Commons after 1558?",
+            "answer": "Ordinary royal income stood below borrowing costs, while extraordinary taxation required parliamentary consent",
+            "explanation": "Low ordinary revenues forced costly Antwerp borrowing, giving MPs real leverage because only Parliament could grant extraordinary subsidies."
           },
           {
             "stage": 2,
-            "question": "How many members sat on Elizabeth's streamlined Privy Council, cutting down Mary's bloated assembly?",
-            "answer": "19-Man Council",
-            "explanation": "Elizabeth reduced the Privy Council to an efficient inner core of 19 trusted advisers."
-          },
-          {
-            "stage": 3,
-            "question": "Why did devout Roman Catholics consider Elizabeth illegitimate and barred from the English crown?",
-            "answer": "They viewed Henry VIII's marriage to Anne Boleyn as invalid",
-            "explanation": "Under Catholic canon law, Henry VIII’s marriage to Catherine of Aragon remained valid, making Elizabeth’s birth illegitimate."
-          },
-          {
-            "stage": 4,
-            "question": "In what year did Elizabeth call her very first Parliament to pass her religious settlement and grant subsidies?",
-            "answer": "1559",
-            "explanation": "Elizabeth summoned Parliament in early 1559 to secure supply and establish church legislation."
+            "tier": "schema",
+            "question": "How did Elizabeth's court patronage and faction balance help counter early doubts over female rule?",
+            "answer": "Balancing rival courtiers and controlling rewards kept loyalty centred firmly upon the Queen",
+            "explanation": "Because offices, leases, and monopolies flowed strictly from Elizabeth, competing councillors stayed loyal rather than uniting against a female monarch."
           },
           {
             "stage": 5,
-            "question": "Which French Catholic regent ruled Scotland and stationed French garrisons on English borders in 1558?",
-            "answer": "Mary of Guise",
-            "explanation": "The Catholic Guise faction promoted Mary Stuart as the legitimate Queen of England."
+            "tier": "schema",
+            "question": "Why did French influence in Scotland heighten anxiety over Elizabeth's unsettled succession and Catholic legitimacy?",
+            "answer": "French garrisons stationed along northern borders helped a Catholic rival claim Elizabeth's crown",
+            "explanation": "With French garrisons just over the border and Mary, Queen of Scots claiming England's throne, Catholic legitimacy doubts became a security threat."
           }
         ]
       },
@@ -2213,7 +2238,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:48 | Lesson Phase: Starter Hook | Tone Alert: Step-by-step breakdown of the Act of Supremacy, Act of Uniformity, and Royal Injunctions establishing the Elizabethan 'Via Media'.",
           "viewing_task": "[01:50] Recall: Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the Act of Supremacy?\n[03:40] Detail: What compromises were included in the 1559 Act of Uniformity to appease both Catholic and Protestant subjects?",
-          "model_answer": "Elizabeth took the title 'Supreme Governor' to placate Catholics who believed only the Pope was Christ's vicar on earth, and Puritans who believed only Christ was head of the church. The Act of Uniformity compromised by enforcing Cranmer's Book of Common Prayer in English, while allowing priests to wear vestments and wording communion to accept both Catholic real presence and Protestant commemoration."
+          "model_answer": "Elizabeth took the title 'Supreme Governor' to placate Catholics who believed only the Pope was Christ's vicar on earth, and Puritans who believed only Christ was head of the church. The Act of Uniformity compromised by enforcing Cranmer's Book of Common Prayer in English, while allowing priests to wear vestments and wording communion to accept both Catholic real presence and Protestant commemoration.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -2224,7 +2252,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:00 | Lesson Phase: Enquiry Depth | Tone Alert: Deep dive into the Royal Injunctions, Church Courts, and visitation enforcement across English parishes.",
           "viewing_task": "[02:20] Mechanism: How did the 1559 Royal Injunctions regulate parish church practices regarding pilgrimages, images, and licensing of preachers?\n[04:45] Consequence: What penalties did recusants face for refusing to attend weekly Sunday Anglican services?",
-          "model_answer": "The Royal Injunctions ordered parishes to possess an English Bible, banned pilgrimages and fake monuments of idolatry, and required preachers to hold royal licences. Recusants who refused Sunday church attendance were fined one shilling (twelve pence) per week, which fell heavily on ordinary citizens while wealthier gentry could initially afford to pay."
+          "model_answer": "The Royal Injunctions ordered parishes to possess an English Bible, banned pilgrimages and fake monuments of idolatry, and required preachers to hold royal licences. Recusants who refused Sunday church attendance were fined one shilling (twelve pence) per week, which fell heavily on ordinary citizens while wealthier gentry could initially afford to pay.",
+          "channel": "MrClokeHistory"
         },
         {
           "type": "youtube",
@@ -2235,7 +2264,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:30 | Lesson Phase: Disciplinary Review | Tone Alert: Fast-paced revision summary tracking the legislative battle in the House of Lords and Bishop opposition.",
           "viewing_task": "[01:10] Context: Why did the Catholic bishops appointed by Mary I in the House of Lords attempt to vote down Elizabeth's settlement bills in early 1559?\n[03:00] Evaluation: How successful was Elizabeth's 'Middle Way' in maintaining religious peace across England during the 1560s?",
-          "model_answer": "Catholic bishops appointed by Mary I held a voting majority in the House of Lords and fiercely defended papal supremacy and Catholic liturgy against Protestant reform. Elizabeth arrested two dissenting bishops and gained a narrow majority; the settlement achieved outward conformity and political stability for a decade until the papal bull of 1570."
+          "model_answer": "Catholic bishops appointed by Mary I held a voting majority in the House of Lords and fiercely defended papal supremacy and Catholic liturgy against Protestant reform. Elizabeth arrested two dissenting bishops and gained a narrow majority; the settlement achieved outward conformity and political stability for a decade until the papal bull of 1570.",
+          "channel": "I'm Stuck - GCSE and A-Level Revision"
         }
       ],
       "exam_practice": {
@@ -2784,17 +2814,22 @@
         },
         {
           "stage": 4,
-          "question": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
-          "q": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
-          "options": [
-            "A Latin Vulgate Bible in every cathedral",
-            "A French Geneva translation for clergy",
-            "A Greek and Hebrew edition for scholars",
-            "An English Bible in every church"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "An English Bible in every church",
-          "a": "An English Bible in every church",
-          "explanation": "Parish churches were ordered to place a copy of the English Bible prominently in the nave."
+          "tier": "schema",
+          "question": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
+          "q": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
+          "options": [
+            "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
+            "Banning English Bibles in parishes placated northern earls while closing London port markets",
+            "Requiring weekly Latin Mass satisfied Geneva exiles while taxing bishops every single Sunday",
+            "Destroying every parish altar pleased Marian bishops while ending all royal church visitations"
+          ],
+          "answer": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
+          "a": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
+          "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while vernacular Bibles and bans on shrines satisfied moderate reformers."
         },
         {
           "stage": 1,
@@ -2868,17 +2903,22 @@
         },
         {
           "stage": 2,
-          "question": "Approximately how many ordinary parish priests took the Oath of Supremacy in 1559?",
-          "q": "Approximately how many ordinary parish priests took the Oath of Supremacy in 1559?",
-          "options": [
-            "Fewer than 500 parish priests",
-            "Roughly 8,000 ordinary parish priests",
-            "Roughly 25,000 monastic friars",
-            "Exactly 1,200 cathedral canons"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Roughly 8,000 ordinary parish priests",
-          "a": "Roughly 8,000 ordinary parish priests",
-          "explanation": "Whereas almost every bishop appointed by Mary I refused, around 8,000 parish clergy took the oath, ensuring smooth local continuity."
+          "tier": "schema",
+          "question": "Why did Elizabeth choose a governor title rather than head of the English Church in 1559?",
+          "q": "Why did Elizabeth choose a governor title rather than head of the English Church in 1559?",
+          "options": [
+            "To calm moderate Catholics and quieten male critics over a woman heading churches",
+            "To obey Pope Pius V after twenty-six bishops swore immediate obedience at Westminster",
+            "To abolish parish churches across northern shires and replace them with Geneva chapels",
+            "To allow foreign merchants in London to appoint bishops without consulting Parliament"
+          ],
+          "answer": "To calm moderate Catholics and quieten male critics over a woman heading churches",
+          "a": "To calm moderate Catholics and quieten male critics over a woman heading churches",
+          "explanation": "Calling herself Supreme Governor avoided offending Catholics who saw the Pope as spiritual head and reassured men uneasy about female spiritual leadership."
         },
         {
           "stage": 3,
@@ -3008,17 +3048,22 @@
         },
         {
           "stage": 5,
-          "question": "What was the oath of loyalty required of all clergymen and public officials under the 1559 Act of Supremacy?",
-          "q": "What was the oath of loyalty required of all clergymen and public officials under the 1559 Act of Supremacy?",
-          "options": [
-            "The Solemn League",
-            "The Recusant Pledge",
-            "The Covenant of Peace",
-            "The Oath of Supremacy"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "The Oath of Supremacy",
-          "a": "The Oath of Supremacy",
-          "explanation": "Clergymen had to swear that Elizabeth was the rightful Supreme Governor of the Church."
+          "tier": "schema",
+          "question": "Why did Elizabeth's 1559 religious settlement achieve a relatively peaceful start across English parishes?",
+          "q": "Why did Elizabeth's 1559 religious settlement achieve a relatively peaceful start across English parishes?",
+          "options": [
+            "Only around 400 clergy resigned, while bishops' visitations and set sermons reinforced parish obedience",
+            "Royal soldiers executed twenty-six Marian bishops inside Durham Cathedral before winter visitations began",
+            "Parishioners stopped paying poor relief taxes whenever royal commissioners entered northern county towns",
+            "Puritan preachers abolished bishops immediately and banned all traditional hymns across country parishes"
+          ],
+          "answer": "Only around 400 clergy resigned, while bishops' visitations and set sermons reinforced parish obedience",
+          "a": "Only around 400 clergy resigned, while bishops' visitations and set sermons reinforced parish obedience",
+          "explanation": "Low clerical resignations kept familiar vicars in village pulpits, while visitations, church courts, and homilies embedded the new settlement gradually."
         },
         {
           "stage": 5,
@@ -3831,6 +3876,18 @@
             "explanation": "Protestant exiles from Mary I's reign returned from John Calvin's Geneva demanding a thoroughly purified church."
           },
           {
+            "stage": 1,
+            "question": "Which English regions strongly favoured Protestant reform in 1558 due to continental trade links?",
+            "answer": "London, East Anglia, and south-eastern ports",
+            "explanation": "Merchant communities in London, East Anglia, and south-eastern ports absorbed Protestant ideas from northern Europe."
+          },
+          {
+            "stage": 1,
+            "question": "Who sat in the House of Lords opposing Elizabeth's Protestant legislation in 1559?",
+            "answer": "Twenty-six of Mary I's conservative bishops",
+            "explanation": "Catholic bishops appointed under Mary I voted solidly in the House of Lords against Elizabeth’s religious bills."
+          },
+          {
             "stage": 2,
             "question": "Which piece of legislation passed in 1559 re-established the monarch as the head of the Church of England?",
             "answer": "The Act of Supremacy",
@@ -3844,9 +3901,9 @@
           },
           {
             "stage": 4,
-            "question": "Under the 1559 Royal Injunctions, in which language was every parish church required to provide an English Bible?",
-            "answer": "An English Bible in every church",
-            "explanation": "Parish churches were ordered to place a copy of the English Bible prominently in the nave."
+            "question": "What set of 57 administrative directives was issued by William Cecil in 1559 to regulate parish clergy and services?",
+            "answer": "The Royal Injunctions",
+            "explanation": "The Royal Injunctions instructed clergy on preaching, vestments, and reporting recusants."
           },
           {
             "stage": 5,
@@ -3855,34 +3912,25 @@
             "explanation": "The one-shilling recusancy fine was collected by churchwardens to fund poor relief."
           },
           {
-            "stage": 1,
-            "question": "Which English regions strongly favoured Protestant reform in 1558 due to continental trade links?",
-            "answer": "London, East Anglia, and south-eastern ports",
-            "explanation": "Merchant communities in London, East Anglia, and south-eastern ports absorbed Protestant ideas from northern Europe."
-          },
-          {
             "stage": 2,
-            "question": "What deliberate title was granted to Elizabeth under the 1559 Act of Supremacy to appease Catholics and Puritans?",
-            "answer": "Supreme Governor of the Church of England",
-            "explanation": "The title 'Supreme Governor' avoided claiming Christ's headship or offending Catholic sensibilities."
-          },
-          {
-            "stage": 3,
-            "question": "What service book was made mandatory for all church services under the 1559 Act of Uniformity?",
-            "answer": "The Book of Common Prayer",
-            "explanation": "The 1559 Book of Common Prayer merged Edwardian Protestant theology with traditional rituals."
+            "tier": "schema",
+            "question": "Why did Elizabeth choose a governor title rather than head of the English Church in 1559?",
+            "answer": "To calm moderate Catholics and quieten male critics over a woman heading churches",
+            "explanation": "Calling herself Supreme Governor avoided offending Catholics who saw the Pope as spiritual head and reassured men uneasy about female spiritual leadership."
           },
           {
             "stage": 4,
-            "question": "What set of 57 administrative directives was issued by William Cecil in 1559 to regulate parish clergy and services?",
-            "answer": "The Royal Injunctions",
-            "explanation": "The Royal Injunctions instructed clergy on preaching, vestments, and reporting recusants."
+            "tier": "schema",
+            "question": "How did Cecil's 1559 parish directives and the new prayer book balance reform with reassurance?",
+            "answer": "Blending communion sentences and keeping clerical robes eased change while outlawing Catholic pilgrimages",
+            "explanation": "Flexible wording and traditional surplices reconciled many conservatives, while vernacular Bibles and bans on shrines satisfied moderate reformers."
           },
           {
             "stage": 5,
-            "question": "What was the oath of loyalty required of all clergymen and public officials under the 1559 Act of Supremacy?",
-            "answer": "The Oath of Supremacy",
-            "explanation": "Clergymen had to swear that Elizabeth was the rightful Supreme Governor of the Church."
+            "tier": "schema",
+            "question": "Why did Elizabeth's 1559 religious settlement achieve a relatively peaceful start across English parishes?",
+            "answer": "Only around 400 clergy resigned, while bishops' visitations and set sermons reinforced parish obedience",
+            "explanation": "Low clerical resignations kept familiar vicars in village pulpits, while visitations, church courts, and homilies embedded the new settlement gradually."
           }
         ]
       },
@@ -4017,7 +4065,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:00 | Lesson Phase: Starter Hook | Tone Alert: Explores the dual challenge from Puritan zealots (vestments controversy, crucifix debate) and Catholic recusants.",
           "viewing_task": "[01:40] Puritan Challenge: Why did Puritans object so furiously to clerical vestments and crucifixes in parish churches?\n[03:30] Royal Response: How did Archbishop Matthew Parker's 'Book of Advertisements' (1566) enforce clerical uniformity?",
-          "model_answer": "Puritans viewed ornate vestments (the surplice) and crucifixes as 'popish rags' and unscriptural idols linking the Church of England back to Rome. Parker's 1566 Book of Advertisements commanded all clergy to wear proper vestments or face expulsion, leading 37 London Puritan clergy to be dismissed from their livings."
+          "model_answer": "Puritans viewed ornate vestments (the surplice) and crucifixes as 'popish rags' and unscriptural idols linking the Church of England back to Rome. Parker's 1566 Book of Advertisements commanded all clergy to wear proper vestments or face expulsion, leading 37 London Puritan clergy to be dismissed from their livings.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -4028,7 +4079,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:30 | Lesson Phase: Enquiry Depth | Tone Alert: Detailed breakdown of the Presbyterian movement, prophesyings, and Elizabeth's clash with Archbishop Grindal.",
           "viewing_task": "[02:30] Presbyterians: How did Thomas Cartwright and John Field challenge the hierarchical structure of bishops in the Church of England?\n[05:15] Monarchical Authority: Why did Elizabeth suspend Archbishop Edmund Grindal in 1577 over the issue of 'prophesyings'?",
-          "model_answer": "Presbyterians sought to abolish bishops and church hierarchy altogether, proposing governance by local elders (presbyters) elected by congregations, which Elizabeth viewed as a direct assault on her royal supremacy. Grindal refused Elizabeth's direct order to suppress Puritan prayer meetings ('prophesyings'), leading Elizabeth to place him under house arrest."
+          "model_answer": "Presbyterians sought to abolish bishops and church hierarchy altogether, proposing governance by local elders (presbyters) elected by congregations, which Elizabeth viewed as a direct assault on her royal supremacy. Grindal refused Elizabeth's direct order to suppress Puritan prayer meetings ('prophesyings'), leading Elizabeth to place him under house arrest.",
+          "channel": "The EverLearner"
         },
         {
           "type": "youtube",
@@ -4039,7 +4091,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:45 | Lesson Phase: Clandestine Resistance | Tone Alert: Cinematic narrative tracing the secret Jesuit mission to England, priest holes, and Campion's capture.",
           "viewing_task": "[01:15] Investigation: What was the primary objective of seminary priests and Jesuits trained at Douai when sneaking into Elizabethan England?\n[02:50] Significance: How did the 1581 Act against Jesuits and Seminary Priests transform the legal definition of Catholic missionary work into high treason?",
-          "model_answer": "Jesuits and seminary priests sought to administer sacraments, celebrate illegal Latin masses, and keep English Catholic recusants loyal to Rome. The 1581 Act declared that attempting to convert any English subject from Anglicanism to Roman Catholicism was an act of high treason punishable by death."
+          "model_answer": "Jesuits and seminary priests sought to administer sacraments, celebrate illegal Latin masses, and keep English Catholic recusants loyal to Rome. The 1581 Act declared that attempting to convert any English subject from Anglicanism to Roman Catholicism was an act of high treason punishable by death.",
+          "channel": "Foederis Arca"
         }
       ],
       "exam_practice": {
@@ -4558,17 +4611,22 @@
         },
         {
           "stage": 1,
-          "question": "Which ornament was Elizabeth forced to remove from her Royal Chapel when Protestant bishops threatened to resign?",
-          "q": "Which ornament was Elizabeth forced to remove from her Royal Chapel when Protestant bishops threatened to resign?",
-          "options": [
-            "The silver crucifix",
-            "The stone baptismal font",
-            "The royal coat of arms",
-            "The carved oak pulpit"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The silver crucifix",
-          "a": "The silver crucifix",
-          "explanation": "Newly appointed Protestant bishops opposed images so strongly that Elizabeth removed the silver crucifix from her chapel."
+          "tier": "schema",
+          "question": "Why did Elizabeth concede over her chapel crucifix yet refuse compromise on clerical vestments?",
+          "q": "Why did Elizabeth concede over her chapel crucifix yet refuse compromise on clerical vestments?",
+          "options": [
+            "She initially lacked Protestant bishops, whereas later she ordered Parker to enforce clerical dress",
+            "Puritans held a parliamentary majority in 1559 before losing seats during northern rebellions",
+            "Pope Pius V endorsed white linen surplices in 1566 to reconcile moderate London clergy",
+            "Dutch Sea Beggars threatened to halt wool exports unless English vicars wore Geneva gowns"
+          ],
+          "answer": "She initially lacked Protestant bishops, whereas later she ordered Parker to enforce clerical dress",
+          "a": "She initially lacked Protestant bishops, whereas later she ordered Parker to enforce clerical dress",
+          "explanation": "Shortage of Protestant bishops in 1559 forced tactical caution, but by 1566 Elizabeth felt strong enough to have Parker deprive nonconforming clergy."
         },
         {
           "stage": 2,
@@ -4697,18 +4755,22 @@
           "explanation": "Alba's army in the Low Countries created acute fear of a Catholic invasion across the Channel."
         },
         {
-          "q": "What change in papal policy in 1566 stiffened Catholic opposition inside England?",
-          "options": [
-            "Pope Pius V ordered English Catholics not to attend Church of England services",
-            "The Pope signed a trade alliance with England",
-            "Rome ordered Catholic gentry to pay double poor rates",
-            "The Pope crowned Mary Stuart Queen of France"
+          "stage": 3,
+          "stages": [
+            3
           ],
-          "answer": "Pope Pius V ordered English Catholics not to attend Church of England services",
-          "explanation": "As part of the Counter-Reformation, Pope Pius V instructed English Catholics from 1566 to boycott Elizabethan parish churches.",
-          "question": "What change in papal policy in 1566 stiffened Catholic opposition inside England?",
-          "a": "Pope Pius V ordered English Catholics not to attend Church of England services",
-          "stage": 3
+          "tier": "schema",
+          "question": "Why did English Catholic resistance stay largely passive until 1566 before hardening?",
+          "q": "Why did English Catholic resistance stay largely passive until 1566 before hardening?",
+          "options": [
+            "Traditionalists escaped fines by attending parish church until Rome forbade attending Elizabethan services",
+            "Northern earls controlled London's Privy Council until Protestant exiles took over Lambeth Palace",
+            "Spanish armies occupied English ports in 1562 before withdrawing during French civil wars",
+            "Catholic priests could hold Latin Mass openly in cathedrals until Parliament banned all robes"
+          ],
+          "answer": "Traditionalists escaped fines by attending parish church until Rome forbade attending Elizabethan services",
+          "a": "Traditionalists escaped fines by attending parish church until Rome forbade attending Elizabethan services",
+          "explanation": "Early ambiguity let many traditionalists avoid penalties by outward attendance, but firmer Counter-Reformation decrees from 1566 forced sharper religious choices."
         },
         {
           "stage": 4,
@@ -4754,17 +4816,22 @@
         },
         {
           "stage": 5,
-          "question": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
-          "q": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
-          "options": [
-            "Declared immediate war and launched a cross-Channel invasion against Dover",
-            "Ordered Spanish agents in London to assassinate Sir William Cecil at court",
-            "Seized English merchant property and imposed a total trade embargo in Antwerp",
-            "Sailed the Spanish Flanders fleet up the Thames to blockade London's river ports"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Seized English merchant property and imposed a total trade embargo in Antwerp",
-          "a": "Seized English merchant property and imposed a total trade embargo in Antwerp",
-          "explanation": "Alba halted English cloth trade in Antwerp, triggering a severe reciprocal embargo."
+          "tier": "schema",
+          "question": "How did Spanish troops in the Netherlands turn the 1568 impounded silver crisis into an embargo?",
+          "q": "How did Spanish troops in the Netherlands turn the 1568 impounded silver crisis into an embargo?",
+          "options": [
+            "Impounding silver meant for Spanish troops provoked a retaliatory total trade embargo in Antwerp",
+            "French Huguenot sailors sank Italian galleons in Plymouth to regain Calais for Elizabeth",
+            "Genoese bankers ordered London wool merchants to pay recusancy fines directly to Rome",
+            "Elizabeth gave the treasure chests to Dutch rebels to purchase thirty Spanish warships"
+          ],
+          "answer": "Impounding silver meant for Spanish troops provoked a retaliatory total trade embargo in Antwerp",
+          "a": "Impounding silver meant for Spanish troops provoked a retaliatory total trade embargo in Antwerp",
+          "explanation": "By cutting off funds intended for Alba's army in Flanders, Elizabeth prompted an immediate Antwerp trade embargo that froze English cloth exports."
         },
         {
           "stage": 5,
@@ -5609,6 +5676,12 @@
             "explanation": "Cleverly disguised priest holes allowed Jesuit and seminary priests to evade royal pursuivants."
           },
           {
+            "stage": 3,
+            "question": "What term describes traditional English Catholics who outwardly attended parish church on Sundays to avoid the 1s fine?",
+            "answer": "Church papists",
+            "explanation": "Church papists obeyed royal law outwardly while practising private Catholic devotions at home."
+          },
+          {
             "stage": 4,
             "question": "Which Spanish general was sent by King Philip II to the Netherlands in 1567 with 10,000 veteran troops to crush Protestant rebels?",
             "answer": "The Duke of Alba",
@@ -5621,34 +5694,31 @@
             "explanation": "Elizabeth seized the silver intended for Alba's army, arguing the loan was owed to Italian bankers."
           },
           {
-            "stage": 1,
-            "question": "Why did Puritan bishops threaten to resign during the Crucifix Controversy?",
-            "answer": "Elizabeth kept a silver crucifix in her Royal Chapel",
-            "explanation": "Puritans rejected crucifixes as ungodly Catholic idols, forcing Elizabeth to remove her chapel crucifix when bishops threatened to quit."
-          },
-          {
             "stage": 2,
             "question": "How did Archbishop Matthew Parker crush Puritan defiance over vestments in 1566?",
             "answer": "He dismissed 37 London clergymen who refused to wear the surplice",
             "explanation": "Parker summoned London clergy to conform; 37 who refused to wear the white linen surplice lost their livings, ending the revolt."
           },
           {
-            "stage": 3,
-            "question": "What term describes traditional English Catholics who outwardly attended parish church on Sundays to avoid the 1s fine?",
-            "answer": "Church papists",
-            "explanation": "Church papists obeyed royal law outwardly while practising private Catholic devotions at home."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Elizabeth concede over her chapel crucifix yet refuse compromise on clerical vestments?",
+            "answer": "She initially lacked Protestant bishops, whereas later she ordered Parker to enforce clerical dress",
+            "explanation": "Shortage of Protestant bishops in 1559 forced tactical caution, but by 1566 Elizabeth felt strong enough to have Parker deprive nonconforming clergy."
           },
           {
-            "stage": 4,
-            "question": "Which French Protestant group did Elizabeth briefly aid with money and troops in 1562 hoping to regain Calais?",
-            "answer": "French Huguenot Protestants",
-            "explanation": "Elizabeth backed French Huguenots during the French Wars of Religion in 1562, ending in the 1564 Treaty of Troyes."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did English Catholic resistance stay largely passive until 1566 before hardening?",
+            "answer": "Traditionalists escaped fines by attending parish church until Rome forbade attending Elizabethan services",
+            "explanation": "Early ambiguity let many traditionalists avoid penalties by outward attendance, but firmer Counter-Reformation decrees from 1566 forced sharper religious choices."
           },
           {
             "stage": 5,
-            "question": "What retaliatory step did the Duke of Alba take in the Netherlands following Elizabeth's seizure of the Genoese gold?",
-            "answer": "Seized English merchant property and imposed a total trade embargo in Antwerp",
-            "explanation": "Alba halted English cloth trade in Antwerp, triggering a severe reciprocal embargo."
+            "tier": "schema",
+            "question": "How did Spanish troops in the Netherlands turn the 1568 impounded silver crisis into an embargo?",
+            "answer": "Impounding silver meant for Spanish troops provoked a retaliatory total trade embargo in Antwerp",
+            "explanation": "By cutting off funds intended for Alba's army in Flanders, Elizabeth prompted an immediate Antwerp trade embargo that froze English cloth exports."
           }
         ]
       },
@@ -5783,18 +5853,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:00 | Lesson Phase: Starter Hook | Tone Alert: Examines Mary Stuart's arrival in Cumberland in 1568 following her abdication and flight from Scotland.",
           "viewing_task": "[01:30] Scottish Crisis: Why was Mary forced to abdicate the Scottish throne in 1567, and why did she seek sanctuary in England?\n[03:45] Elizabeth's Dilemma: What were the three potential courses of action available to Elizabeth regarding Mary in 1568, and why was each dangerous?",
-          "model_answer": "Mary was forced to abdicate following the murder of Lord Darnley and her rapid marriage to the suspected killer, the Earl of Bothwell, sparking rebellion among Protestant Scottish lords. Elizabeth faced a dilemma: executing Mary would violate the divine right of anointed monarchs; restoring her to Scotland risked French intervention; and keeping her in England made her a figurehead for Catholic plots."
-        },
-        {
-          "type": "youtube",
-          "id": "j8oF4ALOGXo",
-          "url": "https://www.youtube.com/watch?v=j8oF4ALOGXo",
-          "title": "EDEXCEL GCSE History: The Threat of Mary Queen of Scots | History Revision",
-          "duration": "1 min 47 secs",
-          "pathway": "Enquiry Depth",
-          "teacher_guidance": "Recommended Watch Window: 00:00–01:47 | Lesson Phase: Enquiry Depth | Tone Alert: Detailed analysis of the York and Hampton Court conferences (1568–69) and the Duke of Norfolk marriage conspiracy.",
-          "viewing_task": "[00:35] Analysis: Why was the Duke of Norfolk drawn into the plan to marry Mary Queen of Scots, and how did Elizabeth react?\n[01:11] Historical Consequence: Why was Mary placed under permanent, heavily guarded house arrest under the Earl of Shrewsbury?",
-          "model_answer": "The Duke of Norfolk, England's premier Catholic peer, believed marrying Mary would secure the English royal succession and restore noble influence at court; Elizabeth forbade the marriage, viewing it as treasonous. To prevent Mary from rallying Catholic rebels or escaping abroad, Elizabeth confined her to remote inland castles under George Talbot, Earl of Shrewsbury."
+          "model_answer": "Mary was forced to abdicate following the murder of Lord Darnley and her rapid marriage to the suspected killer, the Earl of Bothwell, sparking rebellion among Protestant Scottish lords. Elizabeth faced a dilemma: executing Mary would violate the divine right of anointed monarchs; restoring her to Scotland risked French intervention; and keeping her in England made her a figurehead for Catholic plots.",
+          "channel": "The History Teacher",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -5805,7 +5867,10 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–00:27 | Lesson Phase: Forensic Evidence | Tone Alert: Explores the famous silver casket containing love sonnets and letters used to implicate Mary in Darnley's murder.",
           "viewing_task": "[00:09] Evidence: What were the 'Casket Letters', and who produced them at the York inquiry in 1568?\n[00:18] Historiography: Why did the English inquiry deliver a 'not proven' verdict regarding the authenticity of the casket letters?",
-          "model_answer": "The Casket Letters were eight unsigned letters and love poems produced by the Scottish Protestant Regent, the Earl of Moray, allegedly proving Mary conspired with Bothwell to murder Darnley. Elizabeth used the ambiguous 'not proven' verdict politically to avoid either declaring Mary guilty (which would justify overthrowing an anointed queen) or declaring her innocent (which would require restoring her to the Scottish throne)."
+          "model_answer": "The Casket Letters were eight unsigned letters and love poems produced by the Scottish Protestant Regent, the Earl of Moray, allegedly proving Mary conspired with Bothwell to murder Darnley. Elizabeth used the ambiguous 'not proven' verdict politically to avoid either declaring Mary guilty (which would justify overthrowing an anointed queen) or declaring her innocent (which would require restoring her to the Scottish throne).",
+          "channel": "Mickey Mayhew",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "exam_practice": {
@@ -6743,17 +6808,22 @@
         },
         {
           "stage": 2,
-          "question": "Which arrogant English cousin did Mary Stuart marry at Holyrood Palace in July 1565 to strengthen her claim to the English throne?",
-          "q": "Which arrogant English cousin did Mary Stuart marry at Holyrood Palace in July 1565 to strengthen her claim to the English throne?",
-          "options": [
-            "The Earl of Bothwell",
-            "The Duke of Norfolk",
-            "Lord Darnley (Henry Stuart)",
-            "Robert Dudley"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Lord Darnley (Henry Stuart)",
-          "a": "Lord Darnley (Henry Stuart)",
-          "explanation": "Darnley was also a grandchild of Margaret Tudor, uniting two powerful rival succession claims."
+          "tier": "schema",
+          "question": "Why did scandal in Scotland between 1565 and 1567 turn Mary from a rival queen into a dangerous fugitive?",
+          "q": "Why did scandal in Scotland between 1565 and 1567 turn Mary from a rival queen into a dangerous fugitive?",
+          "options": [
+            "Her suspected role in Darnley's murder and marrying Bothwell provoked Protestant nobles into rebellion",
+            "Pope Pius V excommunicated Scottish bishops after Margaret Tudor left Edinburgh for France",
+            "French troops invaded Cumbria to crown infant Prince James beside English northern borders",
+            "Elizabeth ordered Regent Moray to seize Lochleven Castle before Darnley reached Holyrood Palace"
+          ],
+          "answer": "Her suspected role in Darnley's murder and marrying Bothwell provoked Protestant nobles into rebellion",
+          "a": "Her suspected role in Darnley's murder and marrying Bothwell provoked Protestant nobles into rebellion",
+          "explanation": "Scandal over Darnley's killing and Mary's rapid marriage to Bothwell alienated Scottish lords, triggering her surrender, abdication, and flight to England."
         },
         {
           "q": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
@@ -6854,18 +6924,23 @@
           "stage": 3
         },
         {
-          "q": "In whose favour was Mary forced to abdicate the Scottish throne in 1567?",
-          "options": [
-            "Her Protestant half-brother Moray",
-            "Elizabeth I",
-            "Her infant son, James",
-            "The Earl of Bothwell"
+          "stage": 3,
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Her infant son, James",
-          "explanation": "Rebellious Scottish lords forced Mary to abdicate in favour of her infant son James VI.",
-          "question": "In whose favour was Mary forced to abdicate the Scottish throne in 1567?",
-          "a": "Her infant son, James",
-          "stage": 3
+          "tier": "schema",
+          "question": "Why did Mary's arrival in England create an insoluble security dilemma for Elizabeth in 1568?",
+          "q": "Why did Mary's arrival in England create an insoluble security dilemma for Elizabeth in 1568?",
+          "options": [
+            "Restoring her harmed Scottish alliances, freeing her risked invasion, yet keeping her invited plots",
+            "Parliament demanded immediate execution while French diplomats promised Calais in return for peace",
+            "Northern earls offered to disband their private armies if Mary returned to Edinburgh",
+            "Regent Moray threatened to invade Cumbria unless Elizabeth appointed Norfolk as Scottish governor"
+          ],
+          "answer": "Restoring her harmed Scottish alliances, freeing her risked invasion, yet keeping her invited plots",
+          "a": "Restoring her harmed Scottish alliances, freeing her risked invasion, yet keeping her invited plots",
+          "explanation": "Every option carried grave risks: restoring Mary alienated Scotland, releasing her to France invited invasion, and detaining her gave English Catholics a figurehead."
         },
         {
           "stage": 4,
@@ -6924,18 +6999,23 @@
           "stage": 3
         },
         {
-          "q": "What did William Cecil’s 1568–69 inquiry conclude regarding Mary and the Casket Letters?",
-          "options": [
-            "Mary was sentenced to immediate execution",
-            "No formal verdict was reached, leaving Mary captive in England",
-            "Mary was declared innocent and restored to Scotland",
-            "Bothwell was crowned King of England"
+          "stage": 4,
+          "stages": [
+            4,
+            5
           ],
-          "answer": "No formal verdict was reached, leaving Mary captive in England",
-          "explanation": "Ending with no formal verdict damaged Mary’s name while avoiding the danger of putting an anointed queen on trial.",
-          "question": "What did William Cecil’s 1568–69 inquiry conclude regarding Mary and the Casket Letters?",
-          "a": "No formal verdict was reached, leaving Mary captive in England",
-          "stage": 4
+          "tier": "schema",
+          "question": "How did the inconclusive 1568–69 inquiry at York and Westminster deepen domestic instability?",
+          "q": "How did the inconclusive 1568–69 inquiry at York and Westminster deepen domestic instability?",
+          "options": [
+            "Leaving Mary under indefinite house arrest made her a magnet for secret court plots",
+            "Convicting Mary of murder satisfied Regent Moray and ended all northern Catholic unrest",
+            "Banishing the Duke of Norfolk to France restored harmony among Elizabeth's Privy Councillors",
+            "Allowing Mary to address Parliament persuaded English MPs to endorse her Tudor succession"
+          ],
+          "answer": "Leaving Mary under indefinite house arrest made her a magnet for secret court plots",
+          "a": "Leaving Mary under indefinite house arrest made her a magnet for secret court plots",
+          "explanation": "Ending the hearing without a formal verdict left Protestant rebels ruling Scotland while keeping Mary captive in England as a focus for conspiracy."
         },
         {
           "q": "Why was Mary kept under close guard in English castles from 1568–69 onward?",
@@ -7752,16 +7832,10 @@
             "explanation": "Mary was the great-granddaughter of Henry VII through his eldest daughter Margaret Tudor."
           },
           {
-            "stage": 2,
-            "question": "Which arrogant English cousin did Mary Stuart marry at Holyrood Palace in July 1565 to strengthen her claim to the English throne?",
-            "answer": "Lord Darnley (Henry Stuart)",
-            "explanation": "Darnley was also a grandchild of Margaret Tudor, uniting two powerful rival succession claims."
-          },
-          {
-            "stage": 3,
-            "question": "Why did Elizabeth refuse to hand Mary back to the Scottish Protestant rebels?",
-            "answer": "Mary was a fellow anointed monarch and Elizabeth’s cousin",
-            "explanation": "Executing or returning an anointed queen risked setting a dangerous example against monarchy and angering Catholic Europe."
+            "stage": 1,
+            "question": "Which Catholic Scottish Queen returned to Edinburgh in 1561 following the sudden death of her husband King Francis II of France?",
+            "answer": "Mary Stuart, Queen of Scots",
+            "explanation": "Mary returned to Scotland in 1561 to assume direct monarchical rule over a Protestant realm."
           },
           {
             "stage": 4,
@@ -7776,16 +7850,16 @@
             "explanation": "Robert Dudley exposed the plot in September 1569, prompting Elizabeth to send the Duke of Norfolk to the Tower."
           },
           {
-            "stage": 1,
-            "question": "Which Catholic Scottish Queen returned to Edinburgh in 1561 following the sudden death of her husband King Francis II of France?",
-            "answer": "Mary Stuart, Queen of Scots",
-            "explanation": "Mary returned to Scotland in 1561 to assume direct monarchical rule over a Protestant realm."
-          },
-          {
             "stage": 2,
             "question": "Why was Mary, Queen of Scots’ marriage to Lord Darnley in 1565 alarming for Elizabeth?",
             "answer": "It produced a son, James, strengthening her Tudor succession claim",
             "explanation": "Giving birth to a healthy son, James, made Catholic Mary look even more attractive as a rival claimant while Elizabeth had no child."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Elizabeth refuse to hand Mary back to the Scottish Protestant rebels?",
+            "answer": "Mary was a fellow anointed monarch and Elizabeth’s cousin",
+            "explanation": "Executing or returning an anointed queen risked setting a dangerous example against monarchy and angering Catholic Europe."
           },
           {
             "stage": 3,
@@ -7794,16 +7868,25 @@
             "explanation": "Restoring a Catholic ruler in Scotland risked reviving the Auld Alliance with France on England’s northern border."
           },
           {
-            "stage": 4,
-            "question": "What formal judicial inquiry was convened between October 1568 and January 1569 to examine Mary's complicity in Darnley's death?",
-            "answer": "The York and Westminster Inquiries",
-            "explanation": "Commissioners met at York and Westminster to hear evidence presented by Regent Moray against Mary."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did scandal in Scotland between 1565 and 1567 turn Mary from a rival queen into a dangerous fugitive?",
+            "answer": "Her suspected role in Darnley's murder and marrying Bothwell provoked Protestant nobles into rebellion",
+            "explanation": "Scandal over Darnley's killing and Mary's rapid marriage to Bothwell alienated Scottish lords, triggering her surrender, abdication, and flight to England."
           },
           {
-            "stage": 5,
-            "question": "Why was Mary kept under close guard in English castles from 1568–69 onward?",
-            "answer": "She became a magnet for secret Catholic court plots against Elizabeth",
-            "explanation": "Keeping Mary under guard was intended to contain her claim, though she still became the focus of the 1569 Norfolk plot."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Mary's arrival in England create an insoluble security dilemma for Elizabeth in 1568?",
+            "answer": "Restoring her harmed Scottish alliances, freeing her risked invasion, yet keeping her invited plots",
+            "explanation": "Every option carried grave risks: restoring Mary alienated Scotland, releasing her to France invited invasion, and detaining her gave English Catholics a figurehead."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the inconclusive 1568–69 inquiry at York and Westminster deepen domestic instability?",
+            "answer": "Leaving Mary under indefinite house arrest made her a magnet for secret court plots",
+            "explanation": "Ending the hearing without a formal verdict left Protestant rebels ruling Scotland while keeping Mary captive in England as a focus for conspiracy."
           }
         ]
       },
@@ -7817,7 +7900,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:30 | Lesson Phase: Starter Hook | Tone Alert: Fast-paced narrative covering the Northern Earls (1569), Ridolfi (1571), Throckmorton (1583), and Babington (1586) plots.",
           "viewing_task": "[01:45] Northern Earls: Why did the Earls of Northumberland and Westmorland march on Durham Cathedral in November 1569?\n[04:10] Papal Escalation: How did Pope Pius V's 1570 papal bull 'Regnans in Excelsis' change the loyalty of English Catholics?",
-          "model_answer": "The northern Catholic earls sought to re-establish the Catholic mass, rescue Mary Queen of Scots, and remove William Cecil from power; they celebrated Catholic mass in Durham Cathedral and tore up English prayer books. In 1570, Pius V's bull excommunicated Elizabeth and released English Catholics from allegiance to her, meaning Catholics could no longer be loyal both to their Queen and to their faith."
+          "model_answer": "The northern Catholic earls sought to re-establish the Catholic mass, rescue Mary Queen of Scots, and remove William Cecil from power; they celebrated Catholic mass in Durham Cathedral and tore up English prayer books. In 1570, Pius V's bull excommunicated Elizabeth and released English Catholics from allegiance to her, meaning Catholics could no longer be loyal both to their Queen and to their faith.",
+          "channel": "MrClokeHistory",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -7828,7 +7914,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–00:30 | Lesson Phase: Cryptography & Espionage | Tone Alert: Technical breakdown of the substitution cipher used by Anthony Babington, Walsingham's codebreaker Thomas Phelippes, and the forged postscript.",
           "viewing_task": "[00:10] Secret Comm: How did Mary Queen of Scots smuggle encrypted letters in and out of Chartley Manor?\n[00:20] Codebreaking: How did Thomas Phelippes decipher the code and forge a postscript to implicate all co-conspirators?",
-          "model_answer": "Mary's letters were smuggled inside waterproof leather beer barrels by a brewer working as a double agent for Francis Walsingham. Thomas Phelippes deciphered Mary's substitution cipher and forged a postscript with a gallows mark asking Babington for the names of all conspirators, providing indisputable evidence of Mary's approval of Elizabeth's assassination."
+          "model_answer": "Mary's letters were smuggled inside waterproof leather beer barrels by a brewer working as a double agent for Francis Walsingham. Thomas Phelippes deciphered Mary's substitution cipher and forged a postscript with a gallows mark asking Babington for the names of all conspirators, providing indisputable evidence of Mary's approval of Elizabeth's assassination.",
+          "channel": "ScienceLocker",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -7839,7 +7928,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:00 | Lesson Phase: Intelligence Network | Tone Alert: Animated character study of Sir Francis Walsingham, his trauma during the St. Bartholomew's Day Massacre, and his clandestine spy ring.",
           "viewing_task": "[02:10] Motive: How did witnessing the 1572 St. Bartholomew's Day Massacre in Paris shape Walsingham's fanatical determination to protect Elizabeth?\n[05:00] Execution: Why was Elizabeth so reluctant to sign the death warrant for Mary Queen of Scots in February 1587?",
-          "model_answer": "Walsingham was English ambassador in Paris during the 1572 massacre where thousands of Huguenots were slaughtered, convincing him of an international Catholic conspiracy to exterminate Protestantism. Elizabeth delayed signing Mary's death warrant for months because executing an anointed monarch set a dangerous precedent, outraged Scotland and France, and gave Philip II of Spain religious justification to invade England."
+          "model_answer": "Walsingham was English ambassador in Paris during the 1572 massacre where thousands of Huguenots were slaughtered, convincing him of an international Catholic conspiracy to exterminate Protestantism. Elizabeth delayed signing Mary's death warrant for months because executing an anointed monarch set a dangerous precedent, outraged Scotland and France, and gave Philip II of Spain religious justification to invade England.",
+          "channel": "Extra History"
         }
       ],
       "teacher_notes": {
@@ -8648,17 +8738,22 @@
         },
         {
           "stage": 2,
-          "question": "Which statute was passed by Parliament in response to Regnans in Excelsis to outlaw bringing papal bulls into England?",
-          "q": "Which statute was passed by Parliament in response to Regnans in Excelsis to outlaw bringing papal bulls into England?",
-          "options": [
-            "The 1559 Act of Uniformity",
-            "The 1563 Statute of Artificers",
-            "The 1576 Poor Relief Act",
-            "The 1571 Treasons Act"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The 1571 Treasons Act",
-          "a": "The 1571 Treasons Act",
-          "explanation": "Following Pope Pius V’s 1570 excommunication bull, Parliament passed the harsh 1571 Treasons Act outlawing papal bulls."
+          "tier": "schema",
+          "question": "Why did Pope Pius V's 1570 excommunication fail to save the northern rising yet harden English law?",
+          "q": "Why did Pope Pius V's 1570 excommunication fail to save the northern rising yet harden English law?",
+          "options": [
+            "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
+            "Spanish troops landed at Hartlepool too late to rescue Norfolk from the Tower",
+            "Puritan councillors abolished the Council of the North before Durham Cathedral fell",
+            "English Catholics immediately surrendered their estates rather than disobey royal justices"
+          ],
+          "answer": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
+          "a": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
+          "explanation": "Arriving too late to aid the Northern Earls, Regnans in Excelsis made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
         },
         {
           "stage": 2,
@@ -8676,17 +8771,22 @@
         },
         {
           "stage": 3,
-          "question": "Which 1583 Catholic conspiracy involved French troops commanded by the Duke of Guise funded by King Philip II of Spain?",
-          "q": "Which 1583 Catholic conspiracy involved French troops commanded by the Duke of Guise funded by King Philip II of Spain?",
-          "options": [
-            "The Ridolfi Plot",
-            "The Throckmorton Plot",
-            "The Babington Plot",
-            "The Revolt of the Northern Earls"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Throckmorton Plot",
-          "a": "The Throckmorton Plot",
-          "explanation": "Francis Throckmorton served as the courier between Mary, Queen of Scots, and the Spanish ambassador."
+          "tier": "schema",
+          "question": "How did foreign Catholic plots between 1571 and 1584 escalate England's security measures?",
+          "q": "How did foreign Catholic plots between 1571 and 1584 escalate England's security measures?",
+          "options": [
+            "Uncovered invasion plans expelled Spain's ambassador and bound subjects to execute plotters",
+            "French armies occupied Sussex ports until Parliament halved monthly Catholic recusancy fines",
+            "Roberto Ridolfi returned to London to negotiate a peaceful marriage treaty with Norfolk",
+            "Elizabeth dissolved Walsingham's European spy network to avoid offending Catholic France"
+          ],
+          "answer": "Uncovered invasion plans expelled Spain's ambassador and bound subjects to execute plotters",
+          "a": "Uncovered invasion plans expelled Spain's ambassador and bound subjects to execute plotters",
+          "explanation": "Following the Ridolfi and Throckmorton plots, the Crown expelled Spain's ambassador and passed measures holding Mary personally liable for assassination plots."
         },
         {
           "stage": 3,
@@ -8760,17 +8860,22 @@
         },
         {
           "stage": 4,
-          "question": "Which master cryptanalyst and forger working for Sir Francis Walsingham decoded Mary Stuart's secret letters?",
-          "q": "Which master cryptanalyst and forger working for Sir Francis Walsingham decoded Mary Stuart's secret letters?",
-          "options": [
-            "William Cecil",
-            "Robert Dudley",
-            "Sir Ralph Sadler",
-            "Thomas Phelippes"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Thomas Phelippes",
-          "a": "Thomas Phelippes",
-          "explanation": "Phelippes cracked the substitution cipher and added the fatal gallows postscript mark."
+          "tier": "schema",
+          "question": "Why did the 1586 coded letter scheme finally break Elizabeth's long reluctance to execute Mary?",
+          "q": "Why did the 1586 coded letter scheme finally break Elizabeth's long reluctance to execute Mary?",
+          "options": [
+            "Double agents intercepted and decoded clear written proof that Mary backed Elizabeth's murder",
+            "Spanish warships sailed up the Channel before royal commissioners could meet at Fotheringhay",
+            "Six armed assassins confessed inside Chartley Hall before any secret letters were written",
+            "King James VI demanded his mother's immediate execution to preserve Scottish peace"
+          ],
+          "answer": "Double agents intercepted and decoded clear written proof that Mary backed Elizabeth's murder",
+          "a": "Double agents intercepted and decoded clear written proof that Mary backed Elizabeth's murder",
+          "explanation": "Unlike earlier schemes, Phelippes's deciphered evidence proved Mary's direct consent to assassination, leaving Elizabeth unable to shield her further."
         },
         {
           "stage": 4,
@@ -9660,34 +9765,16 @@
             "explanation": "Thomas Percy and Charles Neville mobilised 4,500 foot soldiers and 1,500 horsemen in the North."
           },
           {
-            "stage": 2,
-            "question": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
-            "answer": "Regnans in Excelsis",
-            "explanation": "Regnans in Excelsis declared Elizabeth a heretic and released her subjects from all oaths of allegiance."
-          },
-          {
-            "stage": 3,
-            "question": "Which 1583 Catholic conspiracy involved French troops commanded by the Duke of Guise funded by King Philip II of Spain?",
-            "answer": "The Throckmorton Plot",
-            "explanation": "Francis Throckmorton served as the courier between Mary, Queen of Scots, and the Spanish ambassador."
-          },
-          {
-            "stage": 4,
-            "question": "Which 1586 conspiracy provided the definitive smoking-gun evidence that led directly to Mary Stuart's trial and execution?",
-            "answer": "The Babington Plot",
-            "explanation": "Anthony Babington conspired to murder Elizabeth and rescue Mary with foreign backing."
-          },
-          {
-            "stage": 5,
-            "question": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
-            "answer": "Act for the Preservation of the Queen's Safety",
-            "explanation": "The 1585 Act gave priests 40 days to leave England or face execution for treason."
-          },
-          {
             "stage": 1,
             "question": "Which major cathedral did rebel northern forces seize on 14 November 1569 to celebrate the traditional Latin Mass?",
             "answer": "Durham Cathedral",
             "explanation": "Rebels tore down the communion table and burned English prayer books in Durham Cathedral."
+          },
+          {
+            "stage": 2,
+            "question": "What was the title of the Papal Bull issued by Pope Pius V in February 1570 that excommunicated Queen Elizabeth?",
+            "answer": "Regnans in Excelsis",
+            "explanation": "Regnans in Excelsis declared Elizabeth a heretic and released her subjects from all oaths of allegiance."
           },
           {
             "stage": 2,
@@ -9703,15 +9790,36 @@
           },
           {
             "stage": 4,
-            "question": "How were coded letters smuggled in and out of Chartley Manor to Mary Stuart during the Babington conspiracy?",
-            "answer": "Beer barrels",
-            "explanation": "A local brewer carried waterproof cipher packets hidden inside beer barrels."
+            "question": "Which 1586 conspiracy provided the definitive smoking-gun evidence that led directly to Mary Stuart's trial and execution?",
+            "answer": "The Babington Plot",
+            "explanation": "Anthony Babington conspired to murder Elizabeth and rescue Mary with foreign backing."
           },
           {
             "stage": 5,
-            "question": "In which Northamptonshire fortress was Mary, Queen of Scots, put on trial and executed in February 1587?",
-            "answer": "Fotheringhay Castle",
-            "explanation": "Mary was tried by 36 commissioners in the Great Hall of Fotheringhay Castle."
+            "question": "Under which 1585 statute was Mary, Queen of Scots, tried and condemned for conspiracy in 1586?",
+            "answer": "Act for the Preservation of the Queen's Safety",
+            "explanation": "The 1585 Act gave priests 40 days to leave England or face execution for treason."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Pope Pius V's 1570 excommunication fail to save the northern rising yet harden English law?",
+            "answer": "It arrived after rebels collapsed, prompting Parliament to outlaw papal bulls as high treason",
+            "explanation": "Arriving too late to aid the Northern Earls, Regnans in Excelsis made loyal Catholics look suspect and triggered the harsh 1571 Treasons Act."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did foreign Catholic plots between 1571 and 1584 escalate England's security measures?",
+            "answer": "Uncovered invasion plans expelled Spain's ambassador and bound subjects to execute plotters",
+            "explanation": "Following the Ridolfi and Throckmorton plots, the Crown expelled Spain's ambassador and passed measures holding Mary personally liable for assassination plots."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did the 1586 coded letter scheme finally break Elizabeth's long reluctance to execute Mary?",
+            "answer": "Double agents intercepted and decoded clear written proof that Mary backed Elizabeth's murder",
+            "explanation": "Unlike earlier schemes, Phelippes's deciphered evidence proved Mary's direct consent to assassination, leaving Elizabeth unable to shield her further."
           }
         ]
       },
@@ -9842,7 +9950,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:48 | Lesson Phase: Starter Hook | Tone Alert: Overview of the three core drivers of conflict: religious divergence, commercial rivalry in the New World, and the Dutch Revolt.",
           "viewing_task": "[01:40] Imperial Trade: Why did Philip II forbid English merchant ships from trading directly with Spanish colonies in the Caribbean and Americas?\n[03:30] Dutch Revolt: Why did Elizabeth covertly assist the Dutch Sea Beggars and Protestant rebels fighting the Duke of Alba?",
-          "model_answer": "Spain enforced a strict mercantilist monopoly prohibiting foreign vessels from trading in the New World without a Spanish royal licence, which was rarely granted. Elizabeth harboured Dutch 'Sea Beggars' in English ports and allowed English volunteers to fight in the Netherlands because Spanish control of the Low Countries directly threatened the English Channel and London's vital wool trade."
+          "model_answer": "Spain enforced a strict mercantilist monopoly prohibiting foreign vessels from trading in the New World without a Spanish royal licence, which was rarely granted. Elizabeth harboured Dutch 'Sea Beggars' in English ports and allowed English volunteers to fight in the Netherlands because Spanish control of the Low Countries directly threatened the English Channel and London's vital wool trade.",
+          "channel": "The History Teacher",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -9853,7 +9964,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:15 | Lesson Phase: Maritime Flashpoint | Tone Alert: Dramatic documentary recounting the 1568 Spanish surprise attack on John Hawkins and Francis Drake at San Juan de Ulúa (Mexico).",
           "viewing_task": "[01:50] Treachery: How did Spanish Viceroy Martín Enríquez violate a pledged truce with Hawkins at San Juan de Ulúa in September 1568?\n[04:00] Vengeance: How did the escape of the Judith transform Francis Drake's personal vendetta against the Spanish Empire?",
-          "model_answer": "Hawkins entered the Mexican harbour under a peace agreement to repair storm damage, but the Spanish viceroy launched a surprise ambush with hidden gunboats, destroying four English ships and slaughtering dozens of sailors. Drake escaped aboard the tiny Judith and vowed personal revenge against Philip II, dedicating the rest of his life to plundering Spanish treasure fleets across the Atlantic and Pacific."
+          "model_answer": "Hawkins entered the Mexican harbour under a peace agreement to repair storm damage, but the Spanish viceroy launched a surprise ambush with hidden gunboats, destroying four English ships and slaughtering dozens of sailors. Drake escaped aboard the tiny Judith and vowed personal revenge against Philip II, dedicating the rest of his life to plundering Spanish treasure fleets across the Atlantic and Pacific.",
+          "channel": "Past Historical Events"
         },
         {
           "type": "youtube",
@@ -9864,7 +9976,10 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:00 | Lesson Phase: Chronological Turning Point | Tone Alert: Detailed breakdown of the assassination of William the Silent (1584), Treaty of Joinville, and Treaty of Nonsuch (1585).",
           "viewing_task": "[02:00] Treaty of Joinville: Why did the secret 1584 pact between Spain and the French Catholic League terrify the English Privy Council?\n[04:15] Treaty of Nonsuch: What terms did Elizabeth agree to in August 1585 that effectively marked the declaration of open war with Spain?",
-          "model_answer": "The 1584 Treaty of Joinville allied Philip II with the French Catholic Guise family, removing the traditional rivalry between France and Spain and raising the nightmare scenario of a united Catholic invasion of England. In August 1585, Elizabeth signed the Treaty of Nonsuch, pledging to finance and send 7,400 English soldiers under Robert Dudley to aid the Dutch rebels, turning covert conflict into open war."
+          "model_answer": "The 1584 Treaty of Joinville allied Philip II with the French Catholic Guise family, removing the traditional rivalry between France and Spain and raising the nightmare scenario of a united Catholic invasion of England. In August 1585, Elizabeth signed the Treaty of Nonsuch, pledging to finance and send 7,400 English soldiers under Robert Dudley to aid the Dutch rebels, turning covert conflict into open war.",
+          "channel": "MrClokeHistory",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "extra_videos": [],
@@ -10366,17 +10481,22 @@
       "quiz": [
         {
           "stage": 1,
-          "question": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
-          "q": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
-          "options": [
-            "King Charles V",
-            "King Philip II",
-            "King Henry III",
-            "King Philip III"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "King Philip II",
-          "a": "King Philip II",
-          "explanation": "Philip II ruled Spain and the Netherlands, viewing himself as a champion of Catholic Europe."
+          "tier": "schema",
+          "question": "Why did Spanish control over the Netherlands pose both economic and military danger to England?",
+          "q": "Why did Spanish control over the Netherlands pose both economic and military danger to England?",
+          "options": [
+            "Spain controlled woollen cloth export markets while keeping permanent Catholic armies facing southern England",
+            "Portuguese fleets blockaded Plymouth Sound until English merchants closed London's overseas trading companies",
+            "Dutch Sea Beggars occupied Dover harbour while Philip II outlawed all European wool weaving",
+            "William of Orange allied with Spain to restrict English silver mines across Europe"
+          ],
+          "answer": "Spain controlled woollen cloth export markets while keeping permanent Catholic armies facing southern England",
+          "a": "Spain controlled woollen cloth export markets while keeping permanent Catholic armies facing southern England",
+          "explanation": "Philip II could strangle England's main export trade through Flanders while using nearby armies to back any Catholic invasion."
         },
         {
           "stage": 1,
@@ -10436,17 +10556,22 @@
         },
         {
           "stage": 2,
-          "question": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
-          "q": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
-          "options": [
-            "Robert Dudley and William Cecil",
-            "Charles Howard and Walter Raleigh",
-            "John Hawkins and Francis Drake",
-            "Martin Frobisher and Humphrey Gilbert"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "John Hawkins and Francis Drake",
-          "a": "John Hawkins and Francis Drake",
-          "explanation": "The 1568 Spanish ambush turned Hawkins and Drake into fierce enemies of Spain."
+          "tier": "schema",
+          "question": "How did Elizabeth's approach to New World raiding evolve between 1568 and 1581?",
+          "q": "How did Elizabeth's approach to New World raiding evolve between 1568 and 1581?",
+          "options": [
+            "Quietly taking Crown shares from privateers escalated into publicly knighting Drake on his flagship",
+            "Banning English ships from Panama gave way to handing Plymouth harbours over to Portugal",
+            "Paying reparations to Madrid ended Caribbean raids until Dutch rebels burned Spanish treasure fleets",
+            "Returning stolen American silver forced English captains to halt all Atlantic trade voyages"
+          ],
+          "answer": "Quietly taking Crown shares from privateers escalated into publicly knighting Drake on his flagship",
+          "a": "Quietly taking Crown shares from privateers escalated into publicly knighting Drake on his flagship",
+          "explanation": "While Elizabeth once apologised publicly to Madrid while taking secret profits, honouring Drake in 1581 turned commercial rivalry into an open royal insult."
         },
         {
           "stage": 2,
@@ -10618,17 +10743,22 @@
         },
         {
           "stage": 5,
-          "question": "Which key trading city fell to the Duke of Parma’s Spanish forces in 1585?",
-          "q": "Which key trading city fell to the Duke of Parma’s Spanish forces in 1585?",
-          "options": [
-            "Cadiz",
-            "Plymouth",
-            "Calais",
-            "Antwerp"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Antwerp",
-          "a": "Antwerp",
-          "explanation": "Antwerp’s fall to Parma in 1585 showed indirect English aid had failed."
+          "tier": "schema",
+          "question": "Why had Elizabeth's policy of indirect aid to Dutch Protestants collapsed by 1585?",
+          "q": "Why had Elizabeth's policy of indirect aid to Dutch Protestants collapsed by 1585?",
+          "options": [
+            "Murdered Dutch leadership and falling towns threatened Spanish control of every deep-water port",
+            "English woollen exports doubled in Flanders once Portuguese warships opened Antwerp to foreign traders",
+            "Dutch privateers conquered Madrid's Pacific empire and forced Philip II to retreat from Europe",
+            "Elizabeth withdrew loans because Catholic rebels in northern England captured London's royal dockyards"
+          ],
+          "answer": "Murdered Dutch leadership and falling towns threatened Spanish control of every deep-water port",
+          "a": "Murdered Dutch leadership and falling towns threatened Spanish control of every deep-water port",
+          "explanation": "Following William of Orange's murder and Parma's capture of Antwerp, indirect loans could no longer stop Spain from seizing every port opposite England."
         },
         {
           "stage": 5,
@@ -11400,45 +11530,15 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which devout Catholic monarch ruled the Spanish Empire and the Spanish Netherlands in the 1570s?",
-            "answer": "King Philip II",
-            "explanation": "Philip II ruled Spain and the Netherlands, viewing himself as a champion of Catholic Europe."
-          },
-          {
-            "stage": 2,
-            "question": "Why did commercial rivalry between England and Spain sharpen in the New World?",
-            "answer": "Spain barred foreign merchants from its American colonies without a royal licence",
-            "explanation": "Spain protected its American trade monopoly strictly, locking out unlicensed English merchants."
+            "question": "Which port in the Spanish Netherlands handled most of England’s woollen cloth exports?",
+            "answer": "Antwerp",
+            "explanation": "English merchants relied on Antwerp to sell woollen cloth across European markets."
           },
           {
             "stage": 3,
             "question": "In which year did Francis Drake depart on his secret voyage around the world?",
             "answer": "1577",
             "explanation": "Drake left in 1577 on a secret expedition backed by Elizabeth and leading councillors."
-          },
-          {
-            "stage": 4,
-            "question": "Which Iberian kingdom and Atlantic war fleet did King Philip II seize in 1580?",
-            "answer": "Portugal",
-            "explanation": "Seizing Portugal in 1580 gave Philip II Lisbon’s deep Atlantic harbour and powerful warships."
-          },
-          {
-            "stage": 5,
-            "question": "Which skilled Spanish commander steadily recaptured Dutch rebel towns between 1581 and 1585?",
-            "answer": "The Duke of Parma",
-            "explanation": "Parma’s veteran Spanish army pushed Dutch Protestant forces back across the Low Countries."
-          },
-          {
-            "stage": 1,
-            "question": "Which port in the Spanish Netherlands handled most of England’s woollen cloth exports?",
-            "answer": "Antwerp",
-            "explanation": "English merchants relied on Antwerp to sell woollen cloth across European markets."
-          },
-          {
-            "stage": 2,
-            "question": "Which two English captains were ambushed by Spanish warships in 1568, sparking privateering revenge?",
-            "answer": "John Hawkins and Francis Drake",
-            "explanation": "The 1568 Spanish ambush turned Hawkins and Drake into fierce enemies of Spain."
           },
           {
             "stage": 3,
@@ -11448,15 +11548,48 @@
           },
           {
             "stage": 4,
+            "question": "Which Iberian kingdom and Atlantic war fleet did King Philip II seize in 1580?",
+            "answer": "Portugal",
+            "explanation": "Seizing Portugal in 1580 gave Philip II Lisbon’s deep Atlantic harbour and powerful warships."
+          },
+          {
+            "stage": 4,
             "question": "What did Philip II demand after Drake returned from the Pacific in 1580?",
             "answer": "That Elizabeth return the stolen silver and execute Drake as a pirate",
             "explanation": "Philip II treated Drake as a common pirate and demanded his execution."
           },
           {
             "stage": 5,
-            "question": "Which Dutch Protestant leader was assassinated in 1584, weakening rebel resistance?",
-            "answer": "William of Orange",
-            "explanation": "William of Orange’s death in 1584 left the Dutch Protestant revolt faltering."
+            "question": "Which skilled Spanish commander steadily recaptured Dutch rebel towns between 1581 and 1585?",
+            "answer": "The Duke of Parma",
+            "explanation": "Parma’s veteran Spanish army pushed Dutch Protestant forces back across the Low Countries."
+          },
+          {
+            "stage": 2,
+            "question": "Why did commercial rivalry between England and Spain sharpen in the New World?",
+            "answer": "Spain barred foreign merchants from its American colonies without a royal licence",
+            "explanation": "Spain protected its American trade monopoly strictly, locking out unlicensed English merchants."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Spanish control over the Netherlands pose both economic and military danger to England?",
+            "answer": "Spain controlled woollen cloth export markets while keeping permanent Catholic armies facing southern England",
+            "explanation": "Philip II could strangle England's main export trade through Flanders while using nearby armies to back any Catholic invasion."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Elizabeth's approach to New World raiding evolve between 1568 and 1581?",
+            "answer": "Quietly taking Crown shares from privateers escalated into publicly knighting Drake on his flagship",
+            "explanation": "While Elizabeth once apologised publicly to Madrid while taking secret profits, honouring Drake in 1581 turned commercial rivalry into an open royal insult."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why had Elizabeth's policy of indirect aid to Dutch Protestants collapsed by 1585?",
+            "answer": "Murdered Dutch leadership and falling towns threatened Spanish control of every deep-water port",
+            "explanation": "Following William of Orange's murder and Parma's capture of Antwerp, indirect loans could no longer stop Spain from seizing every port opposite England."
           }
         ]
       },
@@ -11587,7 +11720,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:07 | Lesson Phase: Starter Hook | Tone Alert: Focuses on Robert Dudley's Dutch campaign (1585–87) and Drake's daring amphibious raid on Cádiz (1587).",
           "viewing_task": "[01:30] Leicester's Campaign: Why did Robert Dudley's acceptance of the title 'Governor-General of the United Provinces' infuriate Queen Elizabeth?\n[03:45] Drake's Raid: What was the military significance of Drake's raid on Cádiz harbour in April 1587 ('Singeing the King of Spain's Beard')?",
-          "model_answer": "Elizabeth was furious because Dudley's title implied that she was deposing Philip II and seizing sovereign control over the Netherlands, which she had explicitly promised not to do. Drake sailed directly into Cádiz harbour, sank or captured over 30 Spanish warships and supply vessels, and seized vital seasoned barrel staves, delaying the sailing of the Armada by over twelve months."
+          "model_answer": "Elizabeth was furious because Dudley's title implied that she was deposing Philip II and seizing sovereign control over the Netherlands, which she had explicitly promised not to do. Drake sailed directly into Cádiz harbour, sank or captured over 30 Spanish warships and supply vessels, and seized vital seasoned barrel staves, delaying the sailing of the Armada by over twelve months.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -11598,7 +11734,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:36 | Lesson Phase: Tactical Micro-Study | Tone Alert: High-density chronological overview of Drake's raid on Cádiz and the destruction of barrel staves.",
           "viewing_task": "[00:50] Tactical Manoeuvre: How did Drake use English galleon manoeuvrability inside the crowded harbour of Cádiz?\n[02:05] Strategic Impact: Why did the destruction of thousands of seasoned oak barrel staves prove catastrophic for Spanish sailors in 1588?",
-          "model_answer": "Drake boldly sailed into the narrow bay of Cádiz, outgunning Spanish galleys whose fixed forward guns could not pivot against fast-tacking English race-built galleons. The burning of seasoned oak barrel staves forced the Spanish to construct barrels from unseasoned green wood for the 1588 Armada; the green barrels leaked drinking water and spoiled salted food, causing mass dysentery and disease before the fleet even fought."
+          "model_answer": "Drake boldly sailed into the narrow bay of Cádiz, outgunning Spanish galleys whose fixed forward guns could not pivot against fast-tacking English race-built galleons. The burning of seasoned oak barrel staves forced the Spanish to construct barrels from unseasoned green wood for the 1588 Armada; the green barrels leaked drinking water and spoiled salted food, causing mass dysentery and disease before the fleet even fought.",
+          "channel": "HistoryPod",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -11609,7 +11748,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:00 | Lesson Phase: Strategic Assessment | Tone Alert: Examines Philip II's master invasion strategy combining the Medina-Sidonia naval fleet with Parma's army in the Netherlands.",
           "viewing_task": "[01:45] Spanish Plan: What was Philip II's grand strategic plan for the Enterprise of England in 1588?\n[04:20] Fatal Flaw: What critical communication and coordination flaw existed between the Duke of Medina-Sidonia and the Duke of Parma?",
-          "model_answer": "Philip planned for the Armada of 130 ships to sail up the English Channel, anchor off the Flemish coast, and convoy the Duke of Parma's veteran army of 30,000 soldiers across in flat-bottomed barges to invade Kent. The fatal flaw was that Parma possessed no deep-water port in the Netherlands; Dutch flyboats blockaded Parma's shallow canals, and communications by horseback took over 48 hours, leaving Medina-Sidonia stranded without cover."
+          "model_answer": "Philip planned for the Armada of 130 ships to sail up the English Channel, anchor off the Flemish coast, and convoy the Duke of Parma's veteran army of 30,000 soldiers across in flat-bottomed barges to invade Kent. The fatal flaw was that Parma possessed no deep-water port in the Netherlands; Dutch flyboats blockaded Parma's shallow canals, and communications by horseback took over 48 hours, leaving Medina-Sidonia stranded without cover.",
+          "channel": "VHS History"
         }
       ],
       "learning_objectives": {
@@ -12114,17 +12254,22 @@
         },
         {
           "stage": 2,
-          "question": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
-          "q": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
-          "options": [
-            "Governor-General",
-            "Lord High Admiral",
-            "King of Flanders",
-            "Supreme Head"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Governor-General",
-          "a": "Governor-General",
-          "explanation": "Accepting Governor-General infuriated Elizabeth because it implied claiming Spanish territory."
+          "tier": "schema",
+          "question": "Why did clashing war aims between Elizabeth and her Netherlands commander weaken the 1586 campaign?",
+          "q": "Why did clashing war aims between Elizabeth and her Netherlands commander weaken the 1586 campaign?",
+          "options": [
+            "Elizabeth hoped to negotiate peace, so she starved the expedition of money and supplies",
+            "Parliament banned Robert Dudley from sailing across the Channel until Antwerp surrendered to Spain",
+            "Dutch Protestant leaders dismissed all 7,400 English soldiers to negotiate peace with Philip II",
+            "Spanish warships sank English supply fleets in Cadiz before any troops reached Flanders"
+          ],
+          "answer": "Elizabeth hoped to negotiate peace, so she starved the expedition of money and supplies",
+          "a": "Elizabeth hoped to negotiate peace, so she starved the expedition of money and supplies",
+          "explanation": "Because Dudley sought full Dutch independence while Elizabeth still hoped for negotiated peace under Spain, she starved his army of pay and provisions."
         },
         {
           "stage": 2,
@@ -12268,17 +12413,22 @@
         },
         {
           "stage": 4,
-          "question": "Roughly how many Spanish ships did Drake destroy inside Cadiz harbour in 1587?",
-          "q": "Roughly how many Spanish ships did Drake destroy inside Cadiz harbour in 1587?",
-          "options": [
-            "5 Spanish ships",
-            "130 Spanish ships",
-            "30 Spanish ships",
-            "300 Spanish ships"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "30 Spanish ships",
-          "a": "30 Spanish ships",
-          "explanation": "Drake burned or sank 30 Spanish vessels along with vast naval stores."
+          "tier": "schema",
+          "question": "How did English strategy shift between 1586 in the Netherlands and spring 1587 at Spain's harbour?",
+          "q": "How did English strategy shift between 1586 in the Netherlands and spring 1587 at Spain's harbour?",
+          "options": [
+            "From slowing land advances defensively to striking Spain's unprepared invasion fleet directly inside harbour",
+            "From burning Spanish dockyards in Lisbon to abandoning Ostend without fighting Parma's army",
+            "From relying solely on Dutch privateers to surrendering English merchant vessels at Plymouth",
+            "From defending coastal forts in Kent to invading Madrid alongside French Catholic nobles"
+          ],
+          "answer": "From slowing land advances defensively to striking Spain's unprepared invasion fleet directly inside harbour",
+          "a": "From slowing land advances defensively to striking Spain's unprepared invasion fleet directly inside harbour",
+          "explanation": "While Dudley's underfunded garrisons tied down Parma on land, Drake took the offensive directly into Cadiz to destroy Spanish ships and stores."
         },
         {
           "stage": 4,
@@ -12296,17 +12446,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
-          "q": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
-          "options": [
-            "Philip II signed a permanent peace treaty",
-            "Elizabeth returned £400,000 in gold",
-            "It had to defend its coastline and replace burned warships and supplies",
-            "The Duke of Parma invaded Portugal"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "It had to defend its coastline and replace burned warships and supplies",
-          "a": "It had to defend its coastline and replace burned warships and supplies",
-          "explanation": "Rebuilding ruined ships and dockyard stores took huge money and months of labour."
+          "tier": "schema",
+          "question": "How did events in both the Netherlands and Spain's fortified port reshape England's readiness before 1588?",
+          "q": "How did events in both the Netherlands and Spain's fortified port reshape England's readiness before 1588?",
+          "options": [
+            "Denying deep-water ports and burning naval provisions bought vital time to fortify coastal defences",
+            "Capturing Antwerp and Lisbon forced Philip II to cancel all Atlantic invasion plans permanently",
+            "Signing a new treaty with Parma allowed English shipwrights to purchase cheap Spanish timber",
+            "Expelling Dutch rebels from Ostend freed 7,400 soldiers to guard London against French raids"
+          ],
+          "answer": "Denying deep-water ports and burning naval provisions bought vital time to fortify coastal defences",
+          "a": "Denying deep-water ports and burning naval provisions bought vital time to fortify coastal defences",
+          "explanation": "Holding Ostend blocked Spain from a deep-water invasion base, while Drake's Cadiz raid delayed the Armada by a full year so England could rearm."
         },
         {
           "stage": 5,
@@ -13131,40 +13286,16 @@
             "explanation": "The August 1585 Treaty of Nonsuch committed England to direct military involvement in the Netherlands."
           },
           {
-            "stage": 2,
-            "question": "Which supreme Dutch title did Robert Dudley accept in 1586 without Elizabeth’s permission?",
-            "answer": "Governor-General",
-            "explanation": "Accepting Governor-General infuriated Elizabeth because it implied claiming Spanish territory."
-          },
-          {
-            "stage": 3,
-            "question": "Which skilled Spanish general outnumbered Dudley’s army in the Netherlands in 1586–87?",
-            "answer": "The Duke of Parma",
-            "explanation": "Parma commanded Spain’s stronger army in the Low Countries."
-          },
-          {
-            "stage": 4,
-            "question": "What was Philip II assembling across Spanish ports during 1586–87?",
-            "answer": "A huge invasion fleet called an Armada",
-            "explanation": "Philip II prepared a massive Armada to invade England."
-          },
-          {
-            "stage": 5,
-            "question": "Why did Spain have to pause building its invasion fleet immediately after Drake’s Cadiz raid?",
-            "answer": "It had to defend its coastline and replace burned warships and supplies",
-            "explanation": "Rebuilding ruined ships and dockyard stores took huge money and months of labour."
-          },
-          {
             "stage": 1,
             "question": "How many English soldiers did Elizabeth pledge under the 1585 Treaty of Nonsuch?",
             "answer": "7,400 soldiers",
             "explanation": "Elizabeth agreed to pay for 7,400 English soldiers to fight alongside Dutch rebels."
           },
           {
-            "stage": 2,
-            "question": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
-            "answer": "It implied she was claiming rule over Spanish lands while still hoping for peace",
-            "explanation": "Elizabeth did not want to appear to depose a fellow monarch while peace talks remained possible."
+            "stage": 3,
+            "question": "Which skilled Spanish general outnumbered Dudley’s army in the Netherlands in 1586–87?",
+            "answer": "The Duke of Parma",
+            "explanation": "Parma commanded Spain’s stronger army in the Low Countries."
           },
           {
             "stage": 3,
@@ -13174,15 +13305,42 @@
           },
           {
             "stage": 4,
+            "question": "What was Philip II assembling across Spanish ports during 1586–87?",
+            "answer": "A huge invasion fleet called an Armada",
+            "explanation": "Philip II prepared a massive Armada to invade England."
+          },
+          {
+            "stage": 4,
             "question": "Which fortified Spanish naval port did Francis Drake strike in spring 1587?",
             "answer": "Cadiz",
             "explanation": "Elizabeth ordered Drake to strike Spain’s warships inside Cadiz harbour before they could sail."
           },
           {
+            "stage": 2,
+            "question": "Why did Dudley accepting the title Governor-General anger Queen Elizabeth?",
+            "answer": "It implied she was claiming rule over Spanish lands while still hoping for peace",
+            "explanation": "Elizabeth did not want to appear to depose a fellow monarch while peace talks remained possible."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did clashing war aims between Elizabeth and her Netherlands commander weaken the 1586 campaign?",
+            "answer": "Elizabeth hoped to negotiate peace, so she starved the expedition of money and supplies",
+            "explanation": "Because Dudley sought full Dutch independence while Elizabeth still hoped for negotiated peace under Spain, she starved his army of pay and provisions."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did English strategy shift between 1586 in the Netherlands and spring 1587 at Spain's harbour?",
+            "answer": "From slowing land advances defensively to striking Spain's unprepared invasion fleet directly inside harbour",
+            "explanation": "While Dudley's underfunded garrisons tied down Parma on land, Drake took the offensive directly into Cadiz to destroy Spanish ships and stores."
+          },
+          {
             "stage": 5,
-            "question": "By how long did Drake’s 1587 raid on Cadiz delay the launch of the Spanish Armada?",
-            "answer": "By one full year until 1588",
-            "explanation": "The raid bought England twelve vital months until summer 1588."
+            "tier": "schema",
+            "question": "How did events in both the Netherlands and Spain's fortified port reshape England's readiness before 1588?",
+            "answer": "Denying deep-water ports and burning naval provisions bought vital time to fortify coastal defences",
+            "explanation": "Holding Ostend blocked Spain from a deep-water invasion base, while Drake's Cadiz raid delayed the Armada by a full year so England could rearm."
           }
         ]
       },
@@ -13196,29 +13354,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–00:43 | Lesson Phase: Starter Hook | Tone Alert: Animated tactical breakdown of the Armada's crescent formation, the fireship attack at Calais, and the climactic cannon engagement at Gravelines.",
           "viewing_task": "[00:14] Calais Fireships: Why did the launch of eight burning fireships off Calais on the night of 7 August 1588 cause utter panic among the Spanish fleet?\n[00:28] Battle of Gravelines: How did English race-built galleons under Drake and Howard defeat the dispersed Spanish ships on 8 August?",
-          "model_answer": "The Spanish captains feared the fireships were 'hellburners' packed with explosives like those used in Antwerp; they panicked, cut their anchor cables, and scattered blindly into the North Sea, permanently shattering their protective crescent formation. At Gravelines, English galleons used superior manoeuvrability and quick-reloading long-range culverin cannon to batter Spanish hulls without coming within range of Spanish grappling hooks or boarding parties."
-        },
-        {
-          "type": "youtube",
-          "id": "O3JvGI4IqHY",
-          "url": "https://www.youtube.com/watch?v=O3JvGI4IqHY",
-          "title": "Queen Elizabeth I Speech at Tilbury - Spanish Armada | Screen Tell",
-          "duration": "1 min 43 secs",
-          "pathway": "Enquiry Depth",
-          "teacher_guidance": "Recommended Watch Window: 00:00–01:43 | Lesson Phase: Royal Oratory | Tone Alert: Archival recital of Elizabeth's historic Tilbury address to the English land forces assembled in Essex.",
-          "viewing_task": "[00:34] Analysis: Identify the famous rhetoric Elizabeth used to reconcile her gender with monarchical military command.\n[01:08] Disciplinary Significance: Why was the Tilbury speech delivered on 9 August 1588, after the Battle of Gravelines had already been fought?",
-          "model_answer": "Elizabeth famously declared: 'I know I have the body of a weak and feeble woman; but I have the heart and stomach of a king, and of a king of England too.' Although Gravelines had been won on 8 August, news travelled slowly and the government feared the Duke of Parma might still attempt a crossing from Flanders; the speech rallied morale and permanently mythologised Elizabeth as Protestant England's divine protector."
-        },
-        {
-          "type": "youtube",
-          "id": "-W4iFmJQfQw",
-          "url": "https://www.youtube.com/watch?v=-W4iFmJQfQw",
-          "title": "Elizabeth: The Golden Age (2007) - The Queen's Speech Scene | Movieclips",
-          "duration": "2 mins 30 secs",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–02:15 | Lesson Phase: Cinematic Dramatisation | Tone Alert: Cate Blanchett's dramatic interpretation of Elizabeth riding on horseback in silver breastplate at Tilbury.",
-          "viewing_task": "[00:45] Visual Analysis: How does the cinematography present Elizabeth as both divine sovereign and warrior queen?\n[01:50] Evaluation: How did Protestant propaganda portray the stormy weather ('Protestant Wind') that destroyed Spanish ships off Ireland and Scotland?",
-          "model_answer": "The film uses low-angle heroic tracking shots of Elizabeth in gleaming armour on a white steed, holding a sword while addressing thousands of cheering troops. Protestant propagandists struck commemorative medals declaring 'He blew with his winds, and they were scattered' (Afflavit Deus et dissipati sunt), claiming that God had directly intervened with storms to destroy the Catholic invaders."
+          "model_answer": "The Spanish captains feared the fireships were 'hellburners' packed with explosives like those used in Antwerp; they panicked, cut their anchor cables, and scattered blindly into the North Sea, permanently shattering their protective crescent formation. At Gravelines, English galleons used superior manoeuvrability and quick-reloading long-range culverin cannon to batter Spanish hulls without coming within range of Spanish grappling hooks or boarding parties.",
+          "channel": "Whys & Wows",
+          "block_index": 3,
+          "moment": "After Block 3"
         }
       ],
       "teacher_notes": {
@@ -14279,18 +14418,24 @@
           "explanation": "Heavy galleons protected the wings and rear, keeping vulnerable transports safe in the centre."
         },
         {
-          "q": "How many ships and men did Philip II’s Spanish Armada carry when it sailed in 1588?",
-          "options": [
-            "30 ships and 7,400 men",
-            "130 ships and 30,000 men",
-            "250 ships and 60,000 men",
-            "67 ships and 10,000 men"
+          "stage": 1,
+          "stages": [
+            1,
+            2,
+            4
           ],
-          "answer": "130 ships and 30,000 men",
-          "explanation": "Philip II launched roughly 130 ships carrying 30,000 men to sail up the English Channel and meet Parma.",
-          "question": "How many ships and men did Philip II’s Spanish Armada carry when it sailed in 1588?",
-          "a": "130 ships and 30,000 men",
-          "stage": 1
+          "tier": "schema",
+          "question": "Why was Philip II's plan to unite his invasion fleet with Parma's army flawed from the start?",
+          "q": "Why was Philip II's plan to unite his invasion fleet with Parma's army flawed from the start?",
+          "options": [
+            "Flanders lacked deep-water ports for galleons, while Dutch ships blockaded Parma's shallow invasion barges",
+            "Medina Sidonia refused to leave Spanish waters until English warships attacked the Isle of Wight",
+            "Elizabeth stationed 4,000 militiamen inside Dunkirk harbour to destroy Spanish anchor cables",
+            "Portuguese navigators steered the entire crescent formation north around Scotland before entering Kent"
+          ],
+          "answer": "Flanders lacked deep-water ports for galleons, while Dutch ships blockaded Parma's shallow invasion barges",
+          "a": "Flanders lacked deep-water ports for galleons, while Dutch ships blockaded Parma's shallow invasion barges",
+          "explanation": "Because Parma controlled no deep-water harbour and Dutch rebels blockaded his exit, Medina Sidonia could never safely embark the invasion army."
         },
         {
           "stage": 1,
@@ -14307,18 +14452,23 @@
           "explanation": "Lord Howard of Effingham led the English fleet out of Plymouth, seizing the windward weather gauge behind the Armada."
         },
         {
-          "q": "Who did Philip II appoint to command the Spanish Armada in 1588?",
-          "options": [
-            "The Duke of Alba",
-            "The Duke of Medina Sidonia",
-            "Lord Howard of Effingham",
-            "Sir Francis Drake"
+          "stage": 2,
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Duke of Medina Sidonia",
-          "explanation": "The Duke of Medina Sidonia commanded the Armada, though he suffered from seasickness and lacked naval combat experience.",
-          "question": "Who did Philip II appoint to command the Spanish Armada in 1588?",
-          "a": "The Duke of Medina Sidonia",
-          "stage": 2
+          "tier": "schema",
+          "question": "How did the midnight fireship attack off Calais weaken Spain's fleet before dawn fighting?",
+          "q": "How did the midnight fireship attack off Calais weaken Spain's fleet before dawn fighting?",
+          "options": [
+            "Spanish captains panicked and scattered northward, leaving their tall hulls exposed at daybreak",
+            "Blazing fireships burned thirty Spanish galleons instantly before English bronze guns opened fire",
+            "Spanish soldiers boarded Howard's low hulls in darkness after seizing Dunkirk's harbour defences",
+            "Smooth four-wheeled gun carriages sank Medina Sidonia's flagship before midnight along Flanders"
+          ],
+          "answer": "Spanish captains panicked and scattered northward, leaving their tall hulls exposed at daybreak",
+          "a": "Spanish captains panicked and scattered northward, leaving their tall hulls exposed at daybreak",
+          "explanation": "Cutting anchors to escape fireships destroyed the Armada's tight defensive formation, leaving isolated galleons vulnerable to nimble English broadsides at daybreak."
         },
         {
           "q": "What fatal flaw undermined Philip II’s plan to link Medina Sidonia’s fleet with Parma’s army?",
@@ -14518,17 +14668,23 @@
         },
         {
           "stage": 5,
-          "question": "What famous words did Elizabeth declare at Tilbury to assert her royal authority despite her gender?",
-          "q": "What famous words did Elizabeth declare at Tilbury to assert her royal authority despite her gender?",
-          "options": [
-            "L’État, c’est moi",
-            "God blew and they were scattered",
-            "No bishop, no queen",
-            "The heart and stomach of a king"
+          "stages": [
+            3,
+            4,
+            5
           ],
-          "answer": "The heart and stomach of a king",
-          "a": "The heart and stomach of a king",
-          "explanation": "Elizabeth inspired her troops at Tilbury by declaring she possessed \"the heart and stomach of a king, and of a king of England too\"."
+          "tier": "schema",
+          "question": "Why could Elizabeth claim at Tilbury that English victory owed more than storms alone?",
+          "q": "Why could Elizabeth claim at Tilbury that English victory owed more than storms alone?",
+          "options": [
+            "Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms",
+            "French warships joined John Hawkins at Plymouth to sink sixty-seven galleons in open sea",
+            "Irish rebels captured Medina Sidonia's charts and sold Spanish cannon to Dutch commanders",
+            "Militiamen from Essex crossed the Channel and defeated Parma's infantry outside Calais"
+          ],
+          "answer": "Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms",
+          "a": "Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms",
+          "explanation": "Superior English ship design, four-wheeled gun carriages, Calais fireships, and Philip's impossible rendezvous forced the battered fleet north into destructive gales."
         }
       ],
       "sources": [
@@ -15122,7 +15278,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Philip James de Loutherbourg’s The Defeat of the Spanish Armada (1796), contrasting 1588 fireship and culverin tactics with the painting’s 1796 Georgian invasion-scare context.",
           "viewing_task": "Why must historians check the 1796 signature before using Loutherbourg’s canvas as evidence for the 1588 Battle of Gravelines?",
           "model_answer": "Painted 208 years later during the French Revolutionary Wars, Loutherbourg’s theatrical lighting dramatises Drake’s Calais fireships and sunlit English warships to boost Georgian morale against a new invasion threat.",
-          "publish_at": "2027-02-28T18:00:00Z"
+          "publish_at": "2027-02-28T18:00:00Z",
+          "channel": "The History Revision Hub"
         },
         {
           "id": "hub_gallery_armada_portrait",
@@ -15135,7 +15292,10 @@
           "teacher_guidance": "Two-voice Hub Original painting tour of the Armada Portrait (c. 1588), contrasting the twin background seascapes and Elizabeth’s hand resting over the Americas.",
           "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
           "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
-          "publish_at": "2026-12-06T18:00:00Z"
+          "publish_at": "2026-12-06T18:00:00Z",
+          "channel": "The History Revision Hub",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "guided_reading": [
@@ -15375,16 +15535,22 @@
             "explanation": "The 'Great and Most Fortunate Navy' consisted of 130 ships carrying 30,000 men."
           },
           {
-            "stage": 2,
-            "question": "Who did Philip II appoint to command the Spanish Armada in 1588?",
-            "answer": "The Duke of Medina Sidonia",
-            "explanation": "The Duke of Medina Sidonia commanded the Armada, though he suffered from seasickness and lacked naval combat experience."
+            "stage": 1,
+            "question": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
+            "answer": "A tight crescent formation spanning seven miles",
+            "explanation": "Heavy galleons protected the wings and rear, keeping vulnerable transports safe in the centre."
           },
           {
             "stage": 3,
             "question": "What modern warship design pioneered by John Hawkins gave the English navy superior manoeuvrability against the Armada?",
             "answer": "Race-built warships",
             "explanation": "Drake led his squadron from the 46-gun race-built galleon Revenge."
+          },
+          {
+            "stage": 3,
+            "question": "What major close-range naval battle took place on 8 August 1588 off the coast of Flanders?",
+            "answer": "The Battle of Gravelines",
+            "explanation": "At the Battle of Gravelines on 8 August 1588, agile English warships hammered the scattered Spanish fleet."
           },
           {
             "stage": 4,
@@ -15399,34 +15565,31 @@
             "explanation": "English Protestants attributed the fierce squalls that drove the Armada northward to divine intervention."
           },
           {
-            "stage": 1,
-            "question": "What defensive naval formation did the Spanish Armada maintain as it sailed up the English Channel?",
-            "answer": "A tight crescent formation spanning seven miles",
-            "explanation": "Heavy galleons protected the wings and rear, keeping vulnerable transports safe in the centre."
-          },
-          {
             "stage": 2,
             "question": "How did Spanish captains react in panic to the approaching English fireships off Calais?",
             "answer": "Cut their anchor cables and scattered into the darkness",
             "explanation": "Cutting cables broke the crescent formation and left ships without replacement anchors in gale-force winds."
           },
           {
-            "stage": 3,
-            "question": "What major close-range naval battle took place on 8 August 1588 off the coast of Flanders?",
-            "answer": "The Battle of Gravelines",
-            "explanation": "At the Battle of Gravelines on 8 August 1588, agile English warships hammered the scattered Spanish fleet."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why was Philip II's plan to unite his invasion fleet with Parma's army flawed from the start?",
+            "answer": "Flanders lacked deep-water ports for galleons, while Dutch ships blockaded Parma's shallow invasion barges",
+            "explanation": "Because Parma controlled no deep-water harbour and Dutch rebels blockaded his exit, Medina Sidonia could never safely embark the invasion army."
           },
           {
-            "stage": 4,
-            "question": "What hazardous route was Medina Sidonia forced to take to guide the battered Armada back to Spain?",
-            "answer": "North around the stormy coasts of Scotland and western Ireland",
-            "explanation": "Lacking anchors and fresh water, ships were battered by Atlantic hurricanes on the Irish coast."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the midnight fireship attack off Calais weaken Spain's fleet before dawn fighting?",
+            "answer": "Spanish captains panicked and scattered northward, leaving their tall hulls exposed at daybreak",
+            "explanation": "Cutting anchors to escape fireships destroyed the Armada's tight defensive formation, leaving isolated galleons vulnerable to nimble English broadsides at daybreak."
           },
           {
             "stage": 5,
-            "question": "What slogan on commemorative medals celebrated the storm winds that destroyed the Spanish Armada?",
-            "answer": "God blew, and they were scattered",
-            "explanation": "The medal celebrated God's protection of the Protestant realm through the tempestuous winds."
+            "tier": "schema",
+            "question": "Why could Elizabeth claim at Tilbury that English victory owed more than storms alone?",
+            "answer": "Nimble ships, rapid gunnery, fireships, and flawed plans drove Spain into fatal Atlantic storms",
+            "explanation": "Superior English ship design, four-wheeled gun carriages, Calais fireships, and Philip's impossible rendezvous forced the battered fleet north into destructive gales."
           }
         ]
       },
@@ -16117,17 +16280,22 @@
         },
         {
           "stage": 2,
-          "question": "What type of fee-paying secondary school expanded rapidly during Elizabeth's reign to teach Latin, Greek, and rhetoric to boys?",
-          "q": "What type of fee-paying secondary school expanded rapidly during Elizabeth's reign to teach Latin, Greek, and rhetoric to boys?",
-          "options": [
-            "Monastic seminaries",
-            "Grammar schools",
-            "Dame schools",
-            "Technical institutes"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Grammar schools",
-          "a": "Grammar schools",
-          "explanation": "Over 70 new grammar schools were founded, providing classical humanist education."
+          "tier": "schema",
+          "question": "How did social class shape different educational routes for Elizabethan children beyond basic reading?",
+          "q": "How did social class shape different educational routes for Elizabethan children beyond basic reading?",
+          "options": [
+            "Labourers worked fields, craftsmen's sons learned trades, while wealthier boys entered town grammar schools",
+            "Poor farm girls attended London Inns of Court alongside merchants' sons to study common law",
+            "Every parish child received free university scholarships at Cambridge once hornbooks replaced church sermons",
+            "Gentry daughters trained for seven years in workshops while noble boys learned household needlework"
+          ],
+          "answer": "Labourers worked fields, craftsmen's sons learned trades, while wealthier boys entered town grammar schools",
+          "a": "Labourers worked fields, craftsmen's sons learned trades, while wealthier boys entered town grammar schools",
+          "explanation": "Schooling mirrored Tudor hierarchy: labouring children worked early, middling boys entered trades or grammar schools, and girls rarely went past dame schools."
         },
         {
           "stage": 2,
@@ -16215,17 +16383,23 @@
         },
         {
           "stage": 3,
-          "question": "Why were new Protestant colleges such as Emmanuel College (1584) founded at Oxford and Cambridge?",
-          "q": "Why were new Protestant colleges such as Emmanuel College (1584) founded at Oxford and Cambridge?",
-          "options": [
-            "To train Catholic seminary priests",
-            "To admit noblewomen into medical degrees",
-            "To train loyal, educated Anglican clergy",
-            "To abolish the study of Latin and Greek"
+          "stages": [
+            1,
+            2,
+            3
           ],
-          "answer": "To train loyal, educated Anglican clergy",
-          "a": "To train loyal, educated Anglican clergy",
-          "explanation": "Colleges like Jesus (1571) and Emmanuel (1584) expanded university training for preaching Protestant ministers and royal officials."
+          "tier": "schema",
+          "question": "Why did Elizabethan benefactors found both new town grammar schools and Protestant university colleges?",
+          "q": "Why did Elizabethan benefactors found both new town grammar schools and Protestant university colleges?",
+          "options": [
+            "Humanism and Protestantism encouraged Bible reading and trained educated clergy to preach against Catholicism",
+            "Parliament outlawed private noble tutors and forced aristocrats into public Shoreditch playhouses",
+            "Guild merchants closed university law courts so apprentices could study fencing and riding instead",
+            "Queen Elizabeth abolished Latin lessons so village labourers could govern local quarter sessions"
+          ],
+          "answer": "Humanism and Protestantism encouraged Bible reading and trained educated clergy to preach against Catholicism",
+          "a": "Humanism and Protestantism encouraged Bible reading and trained educated clergy to preach against Catholicism",
+          "explanation": "Reformed schooling and new colleges such as Emmanuel, Cambridge (1584) supplied literate Protestants and preaching ministers able to defend the Church of England."
         },
         {
           "stage": 3,
@@ -16327,17 +16501,22 @@
         },
         {
           "stage": 5,
-          "question": "Who erected England's first permanent commercial playhouse, The Theatre, in Shoreditch in 1576?",
-          "q": "Who erected England's first permanent commercial playhouse, The Theatre, in Shoreditch in 1576?",
-          "options": [
-            "William Shakespeare",
-            "Christopher Marlowe",
-            "James Burbage",
-            "Richard Burbage"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "James Burbage",
-          "a": "James Burbage",
-          "explanation": "Actor-carpenter James Burbage built The Theatre in Shoreditch in 1576 outside the Puritan-controlled City of London walls."
+          "tier": "schema",
+          "question": "Why did permanent London playhouses flourish despite fierce hostility from Puritans and city aldermen?",
+          "q": "Why did permanent London playhouses flourish despite fierce hostility from Puritans and city aldermen?",
+          "options": [
+            "Building outside city rule and royal protection drew huge crowds across every social class",
+            "Aldermen required every apprentice to pay one penny weekly toward Southwark bear-baiting rings",
+            "Puritan preachers wrote religious plays that replaced church sermons across London parishes",
+            "Noblemen banned rough village football so labourers could only watch courtly tennis"
+          ],
+          "answer": "Building outside city rule and royal protection drew huge crowds across every social class",
+          "a": "Building outside city rule and royal protection drew huge crowds across every social class",
+          "explanation": "Locating theatres in Shoreditch beyond London aldermen's control and winning Elizabeth's patronage let affordable drama draw both gentry and groundlings."
         }
       ],
       "sources": [
@@ -16498,7 +16677,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:30 | Lesson Phase: Starter Hook | Tone Alert: Examines Petty schools, Grammar schools, universities, and social class stratification in Tudor schooling.",
           "viewing_task": "[01:30] Social Divide: What was the primary curriculum in Elizabethan Grammar schools, and which social class attended them?\n[03:45] Gender: How did educational opportunities differ dramatically between boys and girls of the Tudor gentry and yeomanry?",
-          "model_answer": "Grammar schools taught boys from the gentry, professional, and wealthy merchant classes, focusing heavily on Latin grammar, classical literature, Greek, rhetoric, and arithmetic. Girls from wealthy families were educated at home by private governesses in domestic needlework, music, French, and household management, while lower-class girls received no formal schooling."
+          "model_answer": "Grammar schools taught boys from the gentry, professional, and wealthy merchant classes, focusing heavily on Latin grammar, classical literature, Greek, rhetoric, and arithmetic. Girls from wealthy families were educated at home by private governesses in domestic needlework, music, French, and household management, while lower-class girls received no formal schooling.",
+          "channel": "The History Teacher",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -16509,7 +16691,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:50 | Lesson Phase: Cultural Geography | Tone Alert: Explores the commercial theatre boom on London's Southwark Bankside, outside City jurisdiction. Exam Boundary Note (1558–88): focus on The Theatre (1576), Curtain (1577), and Rose (1587)—do NOT cite the 1599 Globe in Edexcel Option B4 answers.",
           "viewing_task": "[01:20] Bankside: Why were commercial theatres like The Theatre, The Curtain, and The Rose built outside the City of London walls?\n[03:30] Audience: How did the architecture of public playhouses reflect Elizabethan social hierarchy (Groundlings vs Galleries)?",
-          "model_answer": "The Puritan-dominated City of London authorities banned theatres within city walls, viewing them as centres of disease, petty crime, prostitution, and sinful distraction from church. The architecture accommodated all social strata: ordinary labourers ('groundlings') paid 1 penny to stand in the open pit exposed to rain, while wealthier merchants and nobles paid 2 to 3 pence for covered seats in the galleries."
+          "model_answer": "The Puritan-dominated City of London authorities banned theatres within city walls, viewing them as centres of disease, petty crime, prostitution, and sinful distraction from church. The architecture accommodated all social strata: ordinary labourers ('groundlings') paid 1 penny to stand in the open pit exposed to rain, while wealthier merchants and nobles paid 2 to 3 pence for covered seats in the galleries.",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -16520,7 +16705,8 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:42 | Lesson Phase: Popular Culture | Tone Alert: Explores violent sports (bear baiting, cock fighting, folk football) alongside aristocratic hunting and court masques.",
           "viewing_task": "[01:45] Popular Blood Sports: Why were spectacles like bear-baiting and bull-baiting so intensely popular across all social classes in Tudor England?\n[04:00] Class Distinction: How did elite leisure pursuits (hunting, hawking, archery) serve to display status and martial readiness?",
-          "model_answer": "Blood sports were popular because audiences enjoyed visceral violence, gambling on animal fights was common, and royal figures like Queen Elizabeth actively patronised bear pits at Southwark. Elite pursuits like hawking and hunting required vast private enclosed parklands, expensive pedigree animals, and mastery of horsemanship, serving as exclusive displays of wealth, nobility, and military prowess."
+          "model_answer": "Blood sports were popular because audiences enjoyed visceral violence, gambling on animal fights was common, and royal figures like Queen Elizabeth actively patronised bear pits at Southwark. Elite pursuits like hawking and hunting required vast private enclosed parklands, expensive pedigree animals, and mastery of horsemanship, serving as exclusive displays of wealth, nobility, and military prowess.",
+          "channel": "The History Teacher"
         }
       ],
       "enquiry_task": {
@@ -17199,16 +17385,28 @@
             "explanation": "Children learned the alphabet and the Lord's Prayer from small wooden hornbooks."
           },
           {
+            "stage": 1,
+            "question": "How widespread was illiteracy among ordinary labourers in Elizabethan England?",
+            "answer": "Widespread illiteracy",
+            "explanation": "Most ordinary labourers signed legal documents with marks rather than signatures."
+          },
+          {
             "stage": 2,
-            "question": "What type of fee-paying secondary school expanded rapidly during Elizabeth's reign to teach Latin, Greek, and rhetoric to boys?",
-            "answer": "Grammar schools",
-            "explanation": "Over 70 new grammar schools were founded, providing classical humanist education."
+            "question": "What language formed the core curriculum in Elizabethan grammar schools, studied through Virgil, Cicero, and Ovid?",
+            "answer": "Latin",
+            "explanation": "Boys memorised Latin grammar and were punished if caught speaking English in the schoolroom."
           },
           {
             "stage": 3,
             "question": "Which educational humanist and royal tutor authored 'The Scholemaster' (1570), advocating gentle teaching over the birch rod?",
             "answer": "Roger Ascham",
             "explanation": "Roger Ascham criticised the rampant physical cruelty and beatings common in Tudor grammar schools."
+          },
+          {
+            "stage": 3,
+            "question": "Which two universities provided higher education in Elizabethan England for clergymen, physicians, and statesmen?",
+            "answer": "Oxford and Cambridge",
+            "explanation": "Oxford and Cambridge were the sole universities in England, organised into autonomous colleges."
           },
           {
             "stage": 4,
@@ -17223,34 +17421,25 @@
             "explanation": "James Burbage constructed 'The Theatre' outside London's city boundary to escape municipal regulation."
           },
           {
-            "stage": 1,
-            "question": "How widespread was illiteracy among ordinary labourers in Elizabethan England?",
-            "answer": "Widespread illiteracy",
-            "explanation": "Most ordinary labourers signed legal documents with marks rather than signatures."
-          },
-          {
             "stage": 2,
-            "question": "What language formed the core curriculum in Elizabethan grammar schools, studied through Virgil, Cicero, and Ovid?",
-            "answer": "Latin",
-            "explanation": "Boys memorised Latin grammar and were punished if caught speaking English in the schoolroom."
+            "tier": "schema",
+            "question": "How did social class shape different educational routes for Elizabethan children beyond basic reading?",
+            "answer": "Labourers worked fields, craftsmen's sons learned trades, while wealthier boys entered town grammar schools",
+            "explanation": "Schooling mirrored Tudor hierarchy: labouring children worked early, middling boys entered trades or grammar schools, and girls rarely went past dame schools."
           },
           {
             "stage": 3,
-            "question": "Which two universities provided higher education in Elizabethan England for clergymen, physicians, and statesmen?",
-            "answer": "Oxford and Cambridge",
-            "explanation": "Oxford and Cambridge were the sole universities in England, organised into autonomous colleges."
-          },
-          {
-            "stage": 4,
-            "question": "What violent, chaotic sport was played between rival villages using an inflated pig's bladder?",
-            "answer": "Football",
-            "explanation": "Matches frequently involved hundreds of men and resulted in broken limbs, brawls, and occasional fatalities."
+            "tier": "schema",
+            "question": "Why did Elizabethan benefactors found both new town grammar schools and Protestant university colleges?",
+            "answer": "Humanism and Protestantism encouraged Bible reading and trained educated clergy to preach against Catholicism",
+            "explanation": "Reformed schooling and new colleges such as Emmanuel, Cambridge (1584) supplied literate Protestants and preaching ministers able to defend the Church of England."
           },
           {
             "stage": 5,
-            "question": "What term describes the poorest theatregoers who paid one penny to stand in the open yard around the thrust stage?",
-            "answer": "Groundlings",
-            "explanation": "Groundlings stood exposed to the rain, drinking ale and eating nuts during the performance."
+            "tier": "schema",
+            "question": "Why did permanent London playhouses flourish despite fierce hostility from Puritans and city aldermen?",
+            "answer": "Building outside city rule and royal protection drew huge crowds across every social class",
+            "explanation": "Locating theatres in Shoreditch beyond London aldermen's control and winning Elizabeth's patronage let affordable drama draw both gentry and groundlings."
           }
         ]
       },
@@ -17996,18 +18185,24 @@
           "explanation": "The 1572 statute made the collection of local poor rates legally compulsory across all parishes."
         },
         {
-          "q": "How did Tudor officials classify poor people who could work but had no master or employment?",
-          "options": [
-            "The impotent poor",
-            "The able-bodied or idle poor",
-            "Royal pensioners",
-            "Guild masters"
+          "stage": 3,
+          "stages": [
+            1,
+            2,
+            3
           ],
-          "answer": "The able-bodied or idle poor",
-          "explanation": "Tudor laws divided the deserving impotent poor from the able-bodied or idle poor, whom officials distrusted.",
-          "question": "How did Tudor officials classify poor people who could work but had no master or employment?",
-          "a": "The able-bodied or idle poor",
-          "stage": 3
+          "tier": "schema",
+          "question": "How did economic and farming pressures combine to turn displaced villagers into feared wandering beggars?",
+          "q": "How did economic and farming pressures combine to turn displaced villagers into feared wandering beggars?",
+          "options": [
+            "Rising grain prices, capped wages, and conversion to sheep pastures pushed families off land",
+            "Royal justices ordered every yeoman farmer to leave Midland villages for London workshops",
+            "Abolishing woollen cloth exports left wealthy landlords unable to afford local poor rates",
+            "Falling population numbers left empty farms across England while bread prices dropped sharply"
+          ],
+          "answer": "Rising grain prices, capped wages, and conversion to sheep pastures pushed families off land",
+          "a": "Rising grain prices, capped wages, and conversion to sheep pastures pushed families off land",
+          "explanation": "Population growth, inflation, wage caps under the 1563 Statute of Artificers, and labour-light sheep farming created growing bands of landless poor."
         },
         {
           "stage": 4,
@@ -18025,17 +18220,22 @@
         },
         {
           "stage": 4,
-          "question": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
-          "q": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
-          "options": [
-            "Fined one shilling by parish wardens",
-            "Imprisoned overnight in the stocks only",
-            "Banished to Oxford or Cambridge towns",
-            "Whipped and burned through the ear"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Whipped and burned through the ear",
-          "a": "Whipped and burned through the ear",
-          "explanation": "Persistent vagabondage was treated as a capital felony punishable by public execution."
+          "tier": "schema",
+          "question": "Why did the 1572 Vagabonds Act combine weekly poor taxes with harsh corporal punishment?",
+          "q": "Why did the 1572 Vagabonds Act combine weekly poor taxes with harsh corporal punishment?",
+          "options": [
+            "Officials sought to support unable poor locally while deterring able-bodied wanderers from disorder",
+            "Parliament abolished parish poor rates so Justices of the Peace could keep tax money",
+            "Magistrates feared orphan children would seize Midland sheep pastures without strict prison sentences",
+            "Town guilds demanded harsher whippings to stop wool weavers from accepting parish wages"
+          ],
+          "answer": "Officials sought to support unable poor locally while deterring able-bodied wanderers from disorder",
+          "a": "Officials sought to support unable poor locally while deterring able-bodied wanderers from disorder",
+          "explanation": "Tudor lawmakers separated the helpless poor who needed parish relief from able-bodied wanderers whom magistrates feared as threats to order."
         },
         {
           "q": "Who was required by the 1572 Vagabonds Act to register deserving paupers and collect weekly poor rates?",
@@ -18109,17 +18309,22 @@
         },
         {
           "stage": 5,
-          "question": "Which 1576 statute recognised genuine unemployment by ordering parishes to provide work materials for the able-bodied poor?",
-          "q": "Which 1576 statute recognised genuine unemployment by ordering parishes to provide work materials for the able-bodied poor?",
-          "options": [
-            "The 1559 Royal Injunctions",
-            "The 1576 Poor Relief Act",
-            "The 1569 Martial Law Decree",
-            "The 1584 Bond of Association"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The 1576 Poor Relief Act",
-          "a": "The 1576 Poor Relief Act",
-          "explanation": "The 1576 Poor Relief Act required parishes to buy wool, flax, hemp, and iron so willing unemployed residents could earn wages."
+          "tier": "schema",
+          "question": "How did the 1576 Poor Relief Act change official treatment of able-bodied unemployed people?",
+          "q": "How did the 1576 Poor Relief Act change official treatment of able-bodied unemployed people?",
+          "options": [
+            "Parishes supplied raw materials for paid work while sending stubborn refusers to hard labour",
+            "Justices of the Peace immediately hanged any unemployed weaver caught outside his home county",
+            "Landlords were forced to split enclosed sheep pastures back into shared arable village strips",
+            "Parliament cancelled weekly parish poor rates and handed poor relief entirely to monasteries"
+          ],
+          "answer": "Parishes supplied raw materials for paid work while sending stubborn refusers to hard labour",
+          "a": "Parishes supplied raw materials for paid work while sending stubborn refusers to hard labour",
+          "explanation": "After cloth slumps showed people could be genuinely jobless, the 1576 Act funded materials for honest work rather than immediately hanging vagrants."
         }
       ],
       "sources": [
@@ -18280,18 +18485,22 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–01:06 | Lesson Phase: Starter Hook | Tone Alert: Explores the demographic explosion, bad harvests, debasement of currency, and the collapse of the Antwerp cloth trade.",
           "viewing_task": "[00:22] Demographics: Why did population growth from 2.8 million to over 4 million cause severe inflation and wage depression?\n[00:44] Agriculture: How did sheep farming and land enclosure accelerate the eviction of tenant farmers and rural unemployment?",
-          "model_answer": "Rapid population growth caused food demand to outstrip supply, driving up bread prices while creating an oversupply of rural labourers that suppressed wages. Landowners discovered that sheep farming for the wool trade was far more profitable than arable farming; they enclosed common lands with hedges and evicted tenant farming families, leaving thousands of displaced peasants landless and unemployed."
+          "model_answer": "Rapid population growth caused food demand to outstrip supply, driving up bread prices while creating an oversupply of rural labourers that suppressed wages. Landowners discovered that sheep farming for the wool trade was far more profitable than arable farming; they enclosed common lands with hedges and evicted tenant farming families, leaving thousands of displaced peasants landless and unemployed.",
+          "channel": "Tracy Borman",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
           "id": "Odvchz9EVbI",
           "url": "https://www.youtube.com/watch?v=Odvchz9EVbI",
-          "title": "The Elizabethan Poor Laws (1572 & 1576) Explained | Door of the Past",
+          "title": "The 1601 Elizabethan Poor Law Explained (Post-1588 Epilogue) | Door of the Past",
           "duration": "43 secs",
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–00:43 | Lesson Phase: Legislative Evolution | Tone Alert: Examines the moral distinction between the 'deserving' (impotent) poor and the 'undeserving' (idle) poor across the 1572, 1576 acts.",
           "viewing_task": "[00:14] Categorisation: How did Tudor legislation distinguish between the 'impotent poor' and the 'idle vagabond'?\n[00:28] Solutions: What practical relief mechanisms did the 1576 Act for the Relief of the Poor introduce to put the able-bodied to work?",
-          "model_answer": "The impotent poor (the elderly, sick, orphans, disabled) were recognised as poor through no fault of their own, whereas idle vagabonds were viewed as criminal fraudsters who chose not to work. The 1576 Act ordered town authorities to provide a collective stock of raw materials (wool, hemp, iron) so the able-bodied unemployed could work in Houses of Correction rather than wander the highways."
+          "model_answer": "The impotent poor (the elderly, sick, orphans, disabled) were recognised as poor through no fault of their own, whereas idle vagabonds were viewed as criminal fraudsters who chose not to work. The 1576 Act ordered town authorities to provide a collective stock of raw materials (wool, hemp, iron) so the able-bodied unemployed could work in Houses of Correction rather than wander the highways.",
+          "channel": "Door of the Past"
         },
         {
           "type": "youtube",
@@ -18302,7 +18511,10 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:30 | Lesson Phase: Social Control & Enforcement | Tone Alert: Explores severe corporal punishments (whipping, ear-boring, hanging) and the introduction of local poor rates.",
           "viewing_task": "[02:10] Punishments: What gruesome punishments did the 1572 Vagrancy Act prescribe for convicted beggars caught without a licence?\n[04:30] Taxation: Why was the introduction of a compulsory parish poor rate a revolutionary development in English local government?",
-          "model_answer": "Under the 1572 Act, vagabonds over fourteen were publicly whipped and burned through the gristle of the right ear with a hot iron for a first offence; repeated offences carried the death penalty by hanging. Compulsory poor rates marked the historic transition from voluntary church charity to statutory local taxation, establishing that the State held legal responsibility for funding welfare support for impoverished citizens."
+          "model_answer": "Under the 1572 Act, vagabonds over fourteen were publicly whipped and burned through the gristle of the right ear with a hot iron for a first offence; repeated offences carried the death penalty by hanging. Compulsory poor rates marked the historic transition from voluntary church charity to statutory local taxation, establishing that the State held legal responsibility for funding welfare support for impoverished citizens.",
+          "channel": "The History Teacher",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "era",
@@ -18312,7 +18524,8 @@
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:00 | Lesson Phase: Elizabethan Social Hierarchy, Poverty & Poor Laws | Tone Alert: BBC Two History File investigating daily life across the Great Chain of Being—from royal progresses and gentry houses to enclosure, inflation, vagrancy, and Elizabethan Poor Relief.",
           "viewing_task": "[03:00] Recall: Give two economic causes of rising poverty and vagabondage in Elizabethan England.\n[11:00] Hinge Question: How did Elizabethan attitudes toward poverty shift from harsh physical punishment alone toward distinguishing between the \"impotent/deserving poor\" and \"able-bodied/idle poor\"?",
-          "model_answer": "Rapid population growth, bad harvests in the 1570s and 1580s, sheep-farming enclosures, and price inflation drove landless labourers onto the roads. While Elizabethans still feared sturdy beggars as a threat to social order (1572 Vagabonds Act), town experiments (like Norwich) and the 1572 and 1576 Poor Relief Acts introduced a compulsory local Poor Rate and work materials to support the genuinely deserving poor."
+          "model_answer": "Rapid population growth, bad harvests in the 1570s and 1580s, sheep-farming enclosures, and price inflation drove landless labourers onto the roads. While Elizabethans still feared sturdy beggars as a threat to social order (1572 Vagabonds Act), town experiments (like Norwich) and the 1572 and 1576 Poor Relief Acts introduced a compulsory local Poor Rate and work materials to support the genuinely deserving poor.",
+          "channel": "BBC / ERA"
         }
       ],
       "enquiry_task": {
@@ -18986,15 +19199,21 @@
         "items": [
           {
             "stage": 1,
-            "question": "How did England's population change between 1558 and 1588, placing severe pressure on food supplies, rents, and jobs?",
-            "answer": "It rose from roughly 3 million to nearly 4 million people",
-            "explanation": "A ~35% population rise toward 4 million outstripped grain output, fuelling food inflation, falling real wages, and rising vagabondage."
+            "question": "What term describes the sharp economic phenomenon where food prices doubled and tripled while real wages plunged during Elizabeth's reign?",
+            "answer": "Inflation (Price Rise)",
+            "explanation": "Debasement of coinage, population pressure, and bad harvests caused chronic inflation."
           },
           {
             "stage": 2,
             "question": "What agricultural practice involved landowners hedging common fields and evicting tenant farmers to convert arable land into sheep pastures?",
             "answer": "Enclosure",
             "explanation": "Landlords found sheep farming far more profitable than grain, throwing thousands of rural labourers off the land."
+          },
+          {
+            "stage": 2,
+            "question": "What proportion of English exports consisted of raw wool and woollen cloth during Elizabeth's reign?",
+            "answer": "Over 80% of exports",
+            "explanation": "Because wool and cloth accounted for over 80% of English exports, landlords enclosed arable land for lucrative sheep pastures."
           },
           {
             "stage": 3,
@@ -19016,33 +19235,30 @@
           },
           {
             "stage": 1,
-            "question": "What term describes the sharp economic phenomenon where food prices doubled and tripled while real wages plunged during Elizabeth's reign?",
-            "answer": "Inflation (Price Rise)",
-            "explanation": "Debasement of coinage, population pressure, and bad harvests caused chronic inflation."
-          },
-          {
-            "stage": 2,
-            "question": "What proportion of English exports consisted of raw wool and woollen cloth during Elizabeth's reign?",
-            "answer": "Over 80% of exports",
-            "explanation": "Because wool and cloth accounted for over 80% of English exports, landlords enclosed arable land for lucrative sheep pastures."
+            "question": "How did England's population change between 1558 and 1588, placing severe pressure on food supplies, rents, and jobs?",
+            "answer": "It rose from roughly 3 million to nearly 4 million people",
+            "explanation": "A ~35% population rise toward 4 million outstripped grain output, fuelling food inflation, falling real wages, and rising vagabondage."
           },
           {
             "stage": 3,
-            "question": "Why did Tudor authorities fear bands of wandering vagabonds across the countryside?",
-            "answer": "England had no police force and officials feared crime, plague, and rebellion",
-            "explanation": "Without a local police force, magistrates feared wandering bands of poor people threatened law, order, and public health."
+            "tier": "schema",
+            "question": "How did economic and farming pressures combine to turn displaced villagers into feared wandering beggars?",
+            "answer": "Rising grain prices, capped wages, and conversion to sheep pastures pushed families off land",
+            "explanation": "Population growth, inflation, wage caps under the 1563 Statute of Artificers, and labour-light sheep farming created growing bands of landless poor."
           },
           {
             "stage": 4,
-            "question": "What severe bodily punishment was inflicted on convicted vagrants under the 1572 Vagabonds Act?",
-            "answer": "Whipped and burned through the ear",
-            "explanation": "Persistent vagabondage was treated as a capital felony punishable by public execution."
+            "tier": "schema",
+            "question": "Why did the 1572 Vagabonds Act combine weekly poor taxes with harsh corporal punishment?",
+            "answer": "Officials sought to support unable poor locally while deterring able-bodied wanderers from disorder",
+            "explanation": "Tudor lawmakers separated the helpless poor who needed parish relief from able-bodied wanderers whom magistrates feared as threats to order."
           },
           {
             "stage": 5,
-            "question": "What raw materials were parishes ordered to provide under the 1576 Poor Act so that the able-bodied unemployed could work?",
-            "answer": "Raw wool, hemp, flax, and iron",
-            "explanation": "Justices of the Peace provided raw materials so the unemployed could earn wages spinning yarn."
+            "tier": "schema",
+            "question": "How did the 1576 Poor Relief Act change official treatment of able-bodied unemployed people?",
+            "answer": "Parishes supplied raw materials for paid work while sending stubborn refusers to hard labour",
+            "explanation": "After cloth slumps showed people could be genuinely jobless, the 1576 Act funded materials for honest work rather than immediately hanging vagrants."
           }
         ]
       },
@@ -19854,18 +20070,23 @@
           "explanation": "Combining square main sails with triangular lateen sails gave English race-built galleons speed and agile windward handling."
         },
         {
-          "q": "How did Sir John Hawkins improve Elizabethan warships from the 1570s?",
-          "options": [
-            "He replaced high-sided carracks with sleek race-built galleons",
-            "He removed all sails in favour of oars",
-            "He banned cannons from royal ships",
-            "He built ships from unseasoned pine"
+          "stage": 2,
+          "stages": [
+            1,
+            2
           ],
-          "answer": "He replaced high-sided carracks with sleek race-built galleons",
-          "explanation": "Hawkins’s race-built galleons were lower, faster, more stable in storms, and carried broadside gun decks.",
-          "question": "How did Sir John Hawkins improve Elizabethan warships from the 1570s?",
-          "a": "He replaced high-sided carracks with sleek race-built galleons",
-          "stage": 2
+          "tier": "schema",
+          "question": "How did better navigation tools and redesigned ships together make long ocean voyages possible?",
+          "q": "How did better navigation tools and redesigned ships together make long ocean voyages possible?",
+          "options": [
+            "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
+            "High-sided medieval carracks avoided Atlantic winds by staying inside fortified European river harbours",
+            "Translated Spanish manuals banned square mainsails so English explorers used only wooden oars",
+            "Bronze culverins replaced compasses so merchant ships could locate eastern spice markets quickly"
+          ],
+          "answer": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
+          "a": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
+          "explanation": "Better latitude instruments and straight-line charts matched Hawkins's storm-worthy galleons, letting crews navigate distant oceans with ample provisions."
         },
         {
           "q": "How did English merchants share the high cost and risk of funding distant ocean voyages?",
@@ -19910,18 +20131,22 @@
           "explanation": "Rounding the Cape of Good Hope brought the Golden Hind back into the Atlantic toward England."
         },
         {
-          "q": "Which English captain traded enslaved Africans in Spanish America in the 1560s, starting England’s transatlantic slave trade?",
-          "options": [
-            "Sir John Hawkins",
-            "Sir Walter Raleigh",
-            "William Cecil",
-            "Robert Dudley"
+          "stage": 3,
+          "stages": [
+            3
           ],
-          "answer": "Sir John Hawkins",
-          "explanation": "In the 1560s John Hawkins sailed to West Africa and sold enslaved Africans in the Americas for silver, sugar, and hides.",
-          "question": "Which English captain traded enslaved Africans in Spanish America in the 1560s, starting England’s transatlantic slave trade?",
-          "a": "Sir John Hawkins",
-          "stage": 3
+          "tier": "schema",
+          "question": "Why did sixteenth-century English merchants turn toward new overseas routes and transatlantic slaving?",
+          "q": "Why did sixteenth-century English merchants turn toward new overseas routes and transatlantic slaving?",
+          "options": [
+            "Disrupted European cloth markets pushed investors to seek Asian spices and American silver",
+            "Parliament banned domestic wool weaving so English sailors became full-time Pacific pirates",
+            "Queen Elizabeth prohibited joint-stock partnerships after losing English treasure fleets in Flanders",
+            "Spanish colonies opened American ports freely to foreign merchants without requiring royal licences"
+          ],
+          "answer": "Disrupted European cloth markets pushed investors to seek Asian spices and American silver",
+          "a": "Disrupted European cloth markets pushed investors to seek Asian spices and American silver",
+          "explanation": "With Antwerp cloth sales disrupted by conflict with Spain, English merchants backed joint-stock trade ventures and Hawkins's brutal slave-trading voyages."
         },
         {
           "q": "Which English sea captain completed the circumnavigation of the globe between 1577 and 1580?",
@@ -19995,17 +20220,22 @@
         },
         {
           "stage": 5,
-          "question": "What name did Francis Drake bestow upon the northern Pacific coast of California where he claimed territory for Queen Elizabeth in June 1579?",
-          "q": "What name did Francis Drake bestow upon the northern Pacific coast of California where he claimed territory for Queen Elizabeth in June 1579?",
-          "options": [
-            "Virginia",
-            "New England",
-            "Nova Albion",
-            "Florida"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Nova Albion",
-          "a": "Nova Albion",
-          "explanation": "Drake nailed a brass plate to a wooden post claiming Nova Albion for the English Crown."
+          "tier": "schema",
+          "question": "Why did Drake's 1577–80 voyage strengthen England financially while worsening hostility with Spain?",
+          "q": "Why did Drake's 1577–80 voyage strengthen England financially while worsening hostility with Spain?",
+          "options": [
+            "Captured treasure cleared royal debts and boosted prestige while deepening Spanish anger toward war",
+            "Losing four ships in Magellan's straits bankrupted backers and halted all English Pacific exploration",
+            "Claiming California forced Elizabeth to surrender Plymouth Sound to Spanish warships in 1581",
+            "Rounding Africa peacefully ended privateering across the Caribbean under a new Anglo-Spanish treaty"
+          ],
+          "answer": "Captured treasure cleared royal debts and boosted prestige while deepening Spanish anger toward war",
+          "a": "Captured treasure cleared royal debts and boosted prestige while deepening Spanish anger toward war",
+          "explanation": "While £400,000 of treasure enriched investors and cleared Crown debts, honouring Drake proved Elizabeth backed raids on Spanish wealth."
         },
         {
           "stage": 5,
@@ -20193,7 +20423,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:36 | Lesson Phase: Starter Hook | Tone Alert: Crisp chronological breakdown of Drake sailing from Plymouth aboard the Pelican (Golden Hind).",
           "viewing_task": "[00:50] Voyage Objectives: What official public purpose and secret royal mission was Drake given when leaving Plymouth in 1577?\n[01:55] Route: Which perilous maritime passage did Drake navigate to enter the Pacific Ocean?",
-          "model_answer": "Publicly, Drake was sent to explore trade routes to the Nile and South America; privately, Queen Elizabeth and her investors tasked him with plundering unprotected Spanish ports and silver ships along the Pacific coast of South America. Drake navigated the treacherous Straits of Magellan at the southern tip of South America, renaming his flagship the Golden Hind upon entering the Pacific."
+          "model_answer": "Publicly, Drake was sent to explore trade routes to the Nile and South America; privately, Queen Elizabeth and her investors tasked him with plundering unprotected Spanish ports and silver ships along the Pacific coast of South America. Drake navigated the treacherous Straits of Magellan at the southern tip of South America, renaming his flagship the Golden Hind upon entering the Pacific.",
+          "channel": "HistoryPod",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -20204,7 +20437,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:30 | Lesson Phase: Enquiry Depth | Tone Alert: Masterpiece cartographic and documentary exploration of the capture of the Cacafuego, exploration of Nova Albion (California), and return across the Indian Ocean.",
           "viewing_task": "[02:30] Treasure Raid: What vast treasure did Drake seize from the Spanish galleon Nuestra Señora de la Concepción (Cacafuego) off Ecuador?\n[05:15] Geopolitical Return: When Drake returned to Deptford in 1580, how did Elizabeth's decision to knight him aboard the Golden Hind provoke King Philip II?",
-          "model_answer": "Drake seized 26 tons of silver, 80 pounds of gold, and thirteen chests of coins and jewels worth over £400,000—more than England's entire annual crown revenue. Philip II demanded Drake's extradition and execution as an illegal pirate; Elizabeth openly defied Spain by boarding the Golden Hind at Deptford and knighting Drake, legitimising his plunder and sharing in the colossal profits."
+          "model_answer": "Drake seized 26 tons of silver, 80 pounds of gold, and thirteen chests of coins and jewels worth over £400,000—more than England's entire annual crown revenue. Philip II demanded Drake's extradition and execution as an illegal pirate; Elizabeth openly defied Spain by boarding the Golden Hind at Deptford and knighting Drake, legitimising his plunder and sharing in the colossal profits.",
+          "channel": "Epic History"
         },
         {
           "type": "youtube",
@@ -20215,7 +20449,10 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:30 | Lesson Phase: Technological Revolution | Tone Alert: Explores navigational advances: Mercator projections, astrolabes, cross-staffs, magnetic compasses, and race-built galleons.",
           "viewing_task": "[01:30] Navigation Tech: How did instruments like the astrolabe, cross-staff, and quadrant enable oceanic navigators to calculate latitude?\n[03:45] Ship Architecture: How did English 'race-built' galleons designed by John Hawkins differ from bulky Spanish carracks?",
-          "model_answer": "Navigators used the astrolabe and quadrant to measure the exact angular altitude of the North Star or midday sun above the horizon, allowing accurate calculation of their north-south latitude at sea. John Hawkins stripped away towering fore- and aft-castles, lowered the ship's profile in the water, and increased length-to-beam ratio, creating faster, more manoeuvrable race-built galleons capable of tacking close to the wind."
+          "model_answer": "Navigators used the astrolabe and quadrant to measure the exact angular altitude of the North Star or midday sun above the horizon, allowing accurate calculation of their north-south latitude at sea. John Hawkins stripped away towering fore- and aft-castles, lowered the ship's profile in the water, and increased length-to-beam ratio, creating faster, more manoeuvrable race-built galleons capable of tacking close to the wind.",
+          "channel": "Scott Thomas",
+          "block_index": 1,
+          "moment": "After Block 1"
         }
       ],
       "enquiry_task": {
@@ -20891,34 +21128,16 @@
             "explanation": "Mariners measured the angle of the noon sun above the horizon using brass astrolabes and quadrants."
           },
           {
-            "stage": 2,
-            "question": "Which veteran naval architect and treasurer of the navy designed fast, manoeuvrable 'race-built' galleons with lowered forecastles for the Royal Navy?",
-            "answer": "Sir John Hawkins",
-            "explanation": "Hawkins sheared off high forecastles, extended keels, and mounted heavy broadside armaments."
-          },
-          {
-            "stage": 3,
-            "question": "How did English merchants share the high cost and risk of funding distant ocean voyages?",
-            "answer": "By pooling capital inside joint-stock companies",
-            "explanation": "Investors used joint-stock companies to split costs and share voyage profits."
-          },
-          {
-            "stage": 4,
-            "question": "Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?",
-            "answer": "Nova Albion",
-            "explanation": "In June 1579 Drake landed on California’s coast, naming it Nova Albion and claiming it for Queen Elizabeth."
-          },
-          {
-            "stage": 5,
-            "question": "What name did Francis Drake bestow upon the northern Pacific coast of California where he claimed territory for Queen Elizabeth in June 1579?",
-            "answer": "Nova Albion",
-            "explanation": "Drake nailed a brass plate to a wooden post claiming Nova Albion for the English Crown."
-          },
-          {
             "stage": 1,
             "question": "Which Flemish cartographer published the revolutionary conformal cylindrical map projection in 1569 that allowed navigators to plot straight rhumb lines?",
             "answer": "Gerardus Mercator",
             "explanation": "Mercator's projection revolutionised ocean navigation by preserving true compass bearings."
+          },
+          {
+            "stage": 2,
+            "question": "Which veteran naval architect and treasurer of the navy designed fast, manoeuvrable 'race-built' galleons with lowered forecastles for the Royal Navy?",
+            "answer": "Sir John Hawkins",
+            "explanation": "Hawkins sheared off high forecastles, extended keels, and mounted heavy broadside armaments."
           },
           {
             "stage": 2,
@@ -20927,22 +21146,43 @@
             "explanation": "Combining square main sails with triangular lateen sails gave English race-built galleons speed and agile windward handling."
           },
           {
+            "stage": 4,
+            "question": "Which North American Pacific territory did Francis Drake claim for Elizabeth during his voyage?",
+            "answer": "Nova Albion",
+            "explanation": "In June 1579 Drake landed on California’s coast, naming it Nova Albion and claiming it for Queen Elizabeth."
+          },
+          {
+            "stage": 3,
+            "question": "How did English merchants share the high cost and risk of funding distant ocean voyages?",
+            "answer": "By pooling capital inside joint-stock companies",
+            "explanation": "Investors used joint-stock companies to split costs and share voyage profits."
+          },
+          {
             "stage": 3,
             "question": "Why did the disruption of the Antwerp cloth market push English merchants to explore further afield?",
             "answer": "They needed new overseas markets for woollen cloth and direct spice routes",
             "explanation": "Spanish embargoes at Antwerp forced English merchants to look beyond traditional European wool ports."
           },
           {
-            "stage": 4,
-            "question": "Which English sea captain completed the circumnavigation of the globe between 1577 and 1580?",
-            "answer": "Sir Francis Drake",
-            "explanation": "Francis Drake sailed the Golden Hind around the world between 1577 and 1580."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did better navigation tools and redesigned ships together make long ocean voyages possible?",
+            "answer": "Latitude tools plotted straight courses while sleek galleons carried months of food and water",
+            "explanation": "Better latitude instruments and straight-line charts matched Hawkins's storm-worthy galleons, letting crews navigate distant oceans with ample provisions."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did sixteenth-century English merchants turn toward new overseas routes and transatlantic slaving?",
+            "answer": "Disrupted European cloth markets pushed investors to seek Asian spices and American silver",
+            "explanation": "With Antwerp cloth sales disrupted by conflict with Spain, English merchants backed joint-stock trade ventures and Hawkins's brutal slave-trading voyages."
           },
           {
             "stage": 5,
-            "question": "What astronomical return did Drake's global circumnavigation deliver to his royal and aristocratic investors in 1580?",
-            "answer": "4,700% return",
-            "explanation": "The captured treasure paid off England's entire foreign debt and funded royal finances for years."
+            "tier": "schema",
+            "question": "Why did Drake's 1577–80 voyage strengthen England financially while worsening hostility with Spain?",
+            "answer": "Captured treasure cleared royal debts and boosted prestige while deepening Spanish anger toward war",
+            "explanation": "While £400,000 of treasure enriched investors and cleared Crown debts, honouring Drake proved Elizabeth backed raids on Spanish wealth."
           }
         ]
       },
@@ -21936,18 +22176,23 @@
           "explanation": "Raleigh was authorised to discover and colonise heathen and barbarous lands not possessed by any Christian prince."
         },
         {
-          "q": "Why did Sir Walter Raleigh send an initial scouting voyage to Virginia in 1584?",
-          "options": [
-            "To explore fertile lands and help plan a full settlement",
-            "To conquer Mexico from Spain",
-            "To capture French fishing boats",
-            "To arrest Chief Wingina immediately"
+          "stage": 1,
+          "stages": [
+            1,
+            2
           ],
-          "answer": "To explore fertile lands and help plan a full settlement",
-          "explanation": "Raleigh’s 1584 scouts surveyed Roanoke and brought back reports and two Indigenous interpreters to guide the 1585 settlement.",
-          "question": "Why did Sir Walter Raleigh send an initial scouting voyage to Virginia in 1584?",
-          "a": "To explore fertile lands and help plan a full settlement",
-          "stage": 1
+          "tier": "schema",
+          "question": "Why was the 1585 Roanoke settlement poorly equipped to survive on its own from arrival?",
+          "q": "Why was the 1585 Roanoke settlement poorly equipped to survive on its own from arrival?",
+          "options": [
+            "Quarrelling leaders recruited mostly soldiers seeking gold rather than farmers, masons, and fishermen",
+            "Spanish privateers burned all seven English ships before Raleigh obtained a royal patent",
+            "Algonquian guides refused to sail back to London with scientist Thomas Harriot in 1584",
+            "Elizabeth ordered colonists to hunt Atlantic fish rather than build a fortified coastal settlement"
+          ],
+          "answer": "Quarrelling leaders recruited mostly soldiers seeking gold rather than farmers, masons, and fishermen",
+          "a": "Quarrelling leaders recruited mostly soldiers seeking gold rather than farmers, masons, and fishermen",
+          "explanation": "Too few skilled food producers sailed in 1585, while bitter rivalry between Grenville and Lane undermined leadership before winter shortages hit."
         },
         {
           "stage": 5,
@@ -22105,17 +22350,22 @@
         },
         {
           "stage": 4,
-          "question": "What pre-emptive military action did Governor Ralph Lane take against the Secotan tribe in June 1586?",
-          "q": "What pre-emptive military action did Governor Ralph Lane take against the Secotan tribe in June 1586?",
-          "options": [
-            "Surrendering the fort",
-            "Killing Chief Wingina",
-            "Evacuating to Florida",
-            "Signing a peace treaty"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Killing Chief Wingina",
-          "a": "Killing Chief Wingina",
-          "explanation": "Lane's violent strike decapitated the native leadership but left the colony surrounded by enraged tribes."
+          "tier": "schema",
+          "question": "How did supply failures and English violence together force the evacuation of Roanoke in 1586?",
+          "q": "How did supply failures and English violence together force the evacuation of Roanoke in 1586?",
+          "options": [
+            "Ruined seed corn left settlers needing maize until village burnings and killings ended trade",
+            "Sir Francis Drake ordered colonists to abandon healthy crops and attack Caribbean Spanish forts",
+            "Severe winter storms destroyed every Secotan town before English ships landed in spring 1585",
+            "John White refused to bring families or gunpowder after quarrelling with Governor Grenville"
+          ],
+          "answer": "Ruined seed corn left settlers needing maize until village burnings and killings ended trade",
+          "a": "Ruined seed corn left settlers needing maize until village burnings and killings ended trade",
+          "explanation": "After seawater ruined seed supplies aboard The Tiger, settlers depended on Secotan maize, so Grenville's reprisal and Wingina's killing cut off survival food."
         },
         {
           "stage": 4,
@@ -22147,17 +22397,22 @@
         },
         {
           "stage": 5,
-          "question": "What name did Raleigh bestow upon the North American coast in honour of Queen Elizabeth, the Virgin Queen?",
-          "q": "What name did Raleigh bestow upon the North American coast in honour of Queen Elizabeth, the Virgin Queen?",
-          "options": [
-            "Carolina",
-            "New Albion",
-            "Virginia",
-            "Maryland"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Virginia",
-          "a": "Virginia",
-          "explanation": "Raleigh named the region Virginia to celebrate the Queen's unmarried status and imperial virginity."
+          "tier": "schema",
+          "question": "How did the 1587 expedition try to fix earlier mistakes, and why did it vanish?",
+          "q": "How did the 1587 expedition try to fix earlier mistakes, and why did it vanish?",
+          "options": [
+            "Sending families fixed recruitment flaws, yet the Armada delayed relief ships for three years",
+            "Dropping settlers on Croatoan Island forced Drake to evacuate Virginia Dare back to Plymouth",
+            "Quarrels between Manteo and John White prevented any English families from landing in 1587",
+            "Raleigh cancelled the royal patent once gold mines in Carolina ran dry by 1588"
+          ],
+          "answer": "Sending families fixed recruitment flaws, yet the Armada delayed relief ships for three years",
+          "a": "Sending families fixed recruitment flaws, yet the Armada delayed relief ships for three years",
+          "explanation": "Although John White brought women and children to build a lasting community, Elizabeth's naval blockade against Spain stranded them without supplies until 1590."
         },
         {
           "stage": 5,
@@ -22358,7 +22613,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:15 | Lesson Phase: Starter Hook | Tone Alert: Comprehensive examination of Walter Raleigh's patent, Amadas and Barlowe expedition (1584), and Richard Grenville's 1585 voyage.",
           "viewing_task": "[01:45] Royal Patent: What royal privileges did Elizabeth grant Sir Walter Raleigh in March 1584 to establish English settlements in North America?\n[03:50] Colony Location: Why did Raleigh choose Roanoke Island off the coast of modern North Carolina for the first settlement?",
-          "model_answer": "Elizabeth granted Raleigh a royal patent giving him exclusive proprietary rights to explore, settle, and govern any lands not possessed by Christian princes, with one-fifth of all gold and silver reserved for the Crown. Roanoke Island was chosen because the barrier islands offered natural concealment from roving Spanish naval patrols while providing access to fertile soil and friendly indigenous tribes reported by early scouts."
+          "model_answer": "Elizabeth granted Raleigh a royal patent giving him exclusive proprietary rights to explore, settle, and govern any lands not possessed by Christian princes, with one-fifth of all gold and silver reserved for the Crown. Roanoke Island was chosen because the barrier islands offered natural concealment from roving Spanish naval patrols while providing access to fertile soil and friendly indigenous tribes reported by early scouts.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -22369,7 +22627,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:20 | Lesson Phase: Causal Analysis | Tone Alert: Structured breakdown of the failure of the 1585 and 1587 Roanoke voyages (poor leadership, supplies, conflict with Chief Wingina).",
           "viewing_task": "[01:30] Logistical Crisis: Why did the loss of the supply ship Tiger ruin the 1585 expedition before the settlers even landed?\n[03:10] Indigenous Conflict: How did Ralph Lane's aggressive paranoia lead to the murder of Algonquian Chief Wingina in 1586?",
-          "model_answer": "The flagship Tiger ran aground on shallow shoals, flooding its cargo hold and spoiling virtually all the expedition's seed wheat, food provisions, and livestock, forcing the colonists to depend entirely on local tribes for survival. Ralph Lane suspected the local Secotan tribe planned to starve the colonists; he launched a preemptive strike, ambush-murdering Chief Wingina and decapitating him, making peaceful co-existence impossible."
+          "model_answer": "The flagship Tiger ran aground on shallow shoals, flooding its cargo hold and spoiling virtually all the expedition's seed wheat, food provisions, and livestock, forcing the colonists to depend entirely on local tribes for survival. Ralph Lane suspected the local Secotan tribe planned to starve the colonists; he launched a preemptive strike, ambush-murdering Chief Wingina and decapitating him, making peaceful co-existence impossible.",
+          "channel": "MrClokeHistory"
         },
         {
           "type": "youtube",
@@ -22380,7 +22639,10 @@
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:35 | Lesson Phase: Archival Mystery | Tone Alert: Investigates the 1587 'Lost Colony' under John White and the cryptic carving 'CROATOAN' found in 1590.",
           "viewing_task": "[01:20] Delayed Relief: Why was John White unable to return with relief supplies to Roanoke between 1587 and 1590?\n[03:30] The Clue: What clues did White discover carved into the palisade post upon finally reaching the deserted settlement in August 1590?",
-          "model_answer": "White was trapped in England because Queen Elizabeth requisitioned all seaworthy vessels to defend the realm against the imminent Spanish Armada in 1588. When White finally returned in 1590, the settlement was deserted with no signs of struggle; carved on a wooden post was the word 'CROATOAN' and on a tree 'CRO', indicating the surviving settlers had relocated peacefully to live with the nearby Croatoan tribe on Hatteras Island."
+          "model_answer": "White was trapped in England because Queen Elizabeth requisitioned all seaworthy vessels to defend the realm against the imminent Spanish Armada in 1588. When White finally returned in 1590, the settlement was deserted with no signs of struggle; carved on a wooden post was the word 'CROATOAN' and on a tree 'CRO', indicating the surviving settlers had relocated peacefully to live with the nearby Croatoan tribe on Hatteras Island.",
+          "channel": "HISTORY",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "enquiry_task": {

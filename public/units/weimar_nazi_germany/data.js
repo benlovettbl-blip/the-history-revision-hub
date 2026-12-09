@@ -32874,15 +32874,15 @@ const unitData = {
             5
           ],
           "tier": "schema",
-          "question": "How did post-Kristallnacht financial measures force roughly half of Germany’s Jews to flee by 1939?",
+          "question": "How did Nazi decrees and Aryanisation after November 1938 destroy Jewish livelihoods and force emigration?",
           "options": [
-            "Insurance seizures, a billion-mark fine, school bans, and forced business transfers stripped families penniless",
+            "Expelling children from state schools, public bans, and forced business transfers left families penniless",
             "Government compensation payments funded safe emigration ships for all 500,000 Jewish citizens",
-            "Expelling children from state schools allowed Jewish firms to expand inside Germany",
+            "Excluding non-Aryans from parks and cinemas allowed Jewish firms to expand inside Germany",
             "Göring ordered Reich offices to protect Jewish property until war broke out"
           ],
-          "answer": "Insurance seizures, a billion-mark fine, school bans, and forced business transfers stripped families penniless",
-          "explanation": "Blaming victims via collective fines and Aryanisation ruined Jewish livelihoods overnight while Heydrich’s office pressured desperate emigration."
+          "answer": "Expelling children from state schools, public bans, and forced business transfers left families penniless",
+          "explanation": "Closing state classrooms, barring public spaces, and seizing businesses at tiny fractions of their worth left families destitute while Heydrich pressed them to leave."
         },
         {
           "stage": 5,

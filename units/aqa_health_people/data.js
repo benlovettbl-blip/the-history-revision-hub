@@ -1193,17 +1193,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l1_q8",
           "stage": 2,
-          "question": "What practical habit did Hippocrates teach doctors at the bedside?",
-          "q": "What practical habit did Hippocrates teach doctors at the bedside?",
-          "options": [
-            "Observe patients carefully and record symptoms",
-            "Dissect human corpses daily",
-            "Spray carbolic acid over beds",
-            "Prescribe antibiotics immediately"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Observe patients carefully and record symptoms",
-          "a": "Observe patients carefully and record symptoms",
-          "explanation": "Hippocrates urged doctors to observe patients closely, record symptoms, and uphold the Hippocratic Oath."
+          "tier": "schema",
+          "question": "How did ancient Greek medical ideas differ from medieval Church teachings on the cause of sickness?",
+          "q": "How did ancient Greek medical ideas differ from medieval Church teachings on the cause of sickness?",
+          "options": [
+            "Greek doctors rejected supernatural myths, arguing sickness came from physical changes inside the body",
+            "Medieval bishops taught that unbalanced yellow bile caused sin rather than divine anger",
+            "Ancient Greek physicians relied exclusively on shrine pilgrimages and star charts for diagnosis",
+            "Church leaders banned herbal mixtures because astrology proved planets never touched human organs"
+          ],
+          "answer": "Greek doctors rejected supernatural myths, arguing sickness came from physical changes inside the body",
+          "a": "Greek doctors rejected supernatural myths, arguing sickness came from physical changes inside the body",
+          "explanation": "Hippocratic medicine shifted focus from divine punishment to natural observation of physical bodily fluids."
         },
         {
           "id": "aqa_health_people_l1_q9",
@@ -1253,17 +1258,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l1_q12",
           "stage": 3,
-          "question": "What was miasma in medieval medical belief?",
-          "q": "What was miasma in medieval medical belief?",
-          "options": [
-            "Poisonous foul-smelling air carrying disease",
-            "A sweet herbal ointment for burns",
-            "A Latin textbook on bone fractures",
-            "A clean monastic drinking pipe"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Poisonous foul-smelling air carrying disease",
-          "a": "Poisonous foul-smelling air carrying disease",
-          "explanation": "Medieval people believed foul smells from rotting rubbish and swamps produced deadly miasma."
+          "tier": "schema",
+          "question": "Why did university physicians rarely question ancient medical mistakes for over a thousand years?",
+          "q": "Why did university physicians rarely question ancient medical mistakes for over a thousand years?",
+          "options": [
+            "Church approval kept ancient texts unquestioned while university students memorised Latin books passively",
+            "Every medieval university required students to dissect fifty human bodies before graduating as doctors",
+            "Greek and Roman physicians had avoided dissecting animals and corrected all internal organ errors",
+            "English monarchs outlawed medical training at Oxford and Cambridge after discovering infectious germs"
+          ],
+          "answer": "Church approval kept ancient texts unquestioned while university students memorised Latin books passively",
+          "a": "Church approval kept ancient texts unquestioned while university students memorised Latin books passively",
+          "explanation": "Religious endorsement of one Creator and book-bound university study discouraged practical testing of anatomy."
         },
         {
           "id": "aqa_health_people_l1_q13",
@@ -1343,17 +1353,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l1_q18",
           "stage": 5,
-          "question": "What three tools were commonly used to carry out medieval bloodletting?",
-          "q": "What three tools were commonly used to carry out medieval bloodletting?",
-          "options": [
-            "Lancets, live leeches, and heated cups",
-            "Syringes, scalpels, and chloroform",
-            "X-rays, forceps, and silk ligatures",
-            "Clysters, posies, and bandages"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Lancets, live leeches, and heated cups",
-          "a": "Lancets, live leeches, and heated cups",
-          "explanation": "Barber-surgeons opened veins with lancets, applied leeches, or used heated glass cups on scratched skin."
+          "tier": "schema",
+          "question": "Why did doctors prescribe dangerous draining and vomiting treatments instead of comforting weak patients?",
+          "q": "Why did doctors prescribe dangerous draining and vomiting treatments instead of comforting weak patients?",
+          "options": [
+            "Balancing excess humours required draining fluids with sharp lancets, emetics, and strong laxatives",
+            "Physicians knew blood carried invisible germs and sought to remove infected cells quickly",
+            "Humoral theory taught that starving patients completely cured fevers faster than herbal broths",
+            "University surgeons refused to touch patients unless rich spices first caused violent vomiting"
+          ],
+          "answer": "Balancing excess humours required draining fluids with sharp lancets, emetics, and strong laxatives",
+          "a": "Balancing excess humours required draining fluids with sharp lancets, emetics, and strong laxatives",
+          "explanation": "Because illness meant too much of one humour, aggressive purging seemed logical even when it weakened patients."
         },
         {
           "id": "aqa_health_people_l1_q19",
@@ -2386,6 +2401,12 @@ const unitData = {
             "explanation": "Around 400 BC, Hippocrates argued that illness came from physical changes inside the body."
           },
           {
+            "stage": 2,
+            "question": "What were the Four Humours in Hippocratic medicine?",
+            "answer": "Blood, phlegm, yellow bile, and black bile",
+            "explanation": "Hippocratic theory held that the body contained blood, phlegm, yellow bile, and black bile."
+          },
+          {
             "stage": 3,
             "question": "Which treatment method did Roman physician Claudius Galen add to humoral medicine?",
             "answer": "The Theory of Opposites",
@@ -2411,27 +2432,24 @@ const unitData = {
           },
           {
             "stage": 2,
-            "question": "What were the Four Humours in Hippocratic medicine?",
-            "answer": "Blood, phlegm, yellow bile, and black bile",
-            "explanation": "Hippocratic theory held that the body contained blood, phlegm, yellow bile, and black bile."
+            "tier": "schema",
+            "question": "How did ancient Greek medical ideas differ from medieval Church teachings on the cause of sickness?",
+            "answer": "Greek doctors rejected supernatural myths, arguing sickness came from physical changes inside the body",
+            "explanation": "Hippocratic medicine shifted focus from divine punishment to natural observation of physical bodily fluids."
           },
           {
             "stage": 3,
-            "question": "Why did the medieval Christian Church approve and promote Galen’s textbooks?",
-            "answer": "Galen believed one Creator designed the body",
-            "explanation": "Galen’s belief in one intelligent Creator matched Christian teaching, so monks copied and protected his books."
-          },
-          {
-            "stage": 4,
-            "question": "What happened during a rare medieval university dissection?",
-            "answer": "A barber cut while the professor read Galen",
-            "explanation": "Professors read Galen aloud from a high desk while a barber cut, discouraging new discoveries."
+            "tier": "schema",
+            "question": "Why did university physicians rarely question ancient medical mistakes for over a thousand years?",
+            "answer": "Church approval kept ancient texts unquestioned while university students memorised Latin books passively",
+            "explanation": "Religious endorsement of one Creator and book-bound university study discouraged practical testing of anatomy."
           },
           {
             "stage": 5,
-            "question": "What three tools were commonly used to carry out medieval bloodletting?",
-            "answer": "Lancets, live leeches, and heated cups",
-            "explanation": "Barber-surgeons opened veins with lancets, applied leeches, or used heated glass cups on scratched skin."
+            "tier": "schema",
+            "question": "Why did doctors prescribe dangerous draining and vomiting treatments instead of comforting weak patients?",
+            "answer": "Balancing excess humours required draining fluids with sharp lancets, emetics, and strong laxatives",
+            "explanation": "Because illness meant too much of one humour, aggressive purging seemed logical even when it weakened patients."
           }
         ]
       },
@@ -2484,17 +2502,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l2_q4",
           "stage": 1,
-          "question": "How many drugs did Avicenna catalogue in his Canon of Medicine?",
-          "q": "How many drugs did Avicenna catalogue in his Canon of Medicine?",
-          "options": [
-            "760 drugs",
-            "40 drugs",
-            "120 drugs",
-            "5,000 drugs"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "760 drugs",
-          "a": "760 drugs",
-          "explanation": "Avicenna’s Canon of Medicine catalogued 760 medicinal substances and clinical conditions."
+          "tier": "schema",
+          "question": "How did Islamic caliphates advance medical learning and preserve surgical techniques for Western Europe?",
+          "q": "How did Islamic caliphates advance medical learning and preserve surgical techniques for Western Europe?",
+          "options": [
+            "Caliphs funded clean hospitals while translation centres turned Arabic medical books into Latin",
+            "Islamic scholars banned clinical bedside observation and copied medieval English leechbooks instead",
+            "Crusader knights burned libraries in Baghdad to hide surgical forceps from Christian doctors",
+            "University professors at Oxford translated Old English herbal manuscripts straight into Arabic texts"
+          ],
+          "answer": "Caliphs funded clean hospitals while translation centres turned Arabic medical books into Latin",
+          "a": "Caliphs funded clean hospitals while translation centres turned Arabic medical books into Latin",
+          "explanation": "State-backed Islamic hospitals and European translation centres such as Toledo and Salerno carried advanced medicine west."
         },
         {
           "id": "aqa_health_people_l2_q5",
@@ -2604,17 +2627,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l2_q12",
           "stage": 3,
-          "question": "What liquid did some medieval surgeons use as a mild antiseptic on wounds?",
-          "q": "What liquid did some medieval surgeons use as a mild antiseptic on wounds?",
-          "options": [
-            "Wine",
-            "Carbolic acid",
-            "Chlorine bleach",
-            "Distilled vinegar only"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Wine",
-          "a": "Wine",
-          "explanation": "Medieval surgeons sometimes washed wounds with wine, which acted as a mild natural antiseptic."
+          "tier": "schema",
+          "question": "How did John of Arderne achieve far better patient survival than ordinary barber-surgeons?",
+          "q": "How did John of Arderne achieve far better patient survival than ordinary barber-surgeons?",
+          "options": [
+            "Direct bedside experience, custom probes, herbal painkillers, and cleanliness avoided agonising red-hot cautery",
+            "He completed ten years of Latin theology at Oxford before cutting hair in London",
+            "He poured boiling wine into skull fractures and forced knights to walk immediately after war",
+            "Arderne ignored wound cleanliness and trusted astrology almanacs rather than steady surgical hands"
+          ],
+          "answer": "Direct bedside experience, custom probes, herbal painkillers, and cleanliness avoided agonising red-hot cautery",
+          "a": "Direct bedside experience, custom probes, herbal painkillers, and cleanliness avoided agonising red-hot cautery",
+          "explanation": "Combining battlefield observation with gentle painkilling ointment and careful hygiene pushed his survival rate above half."
         },
         {
           "id": "aqa_health_people_l2_q13",
@@ -2724,17 +2752,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l2_q20",
           "stage": 5,
-          "question": "Which natural plant did medieval wise women use to ease feverish aches?",
-          "q": "Which natural plant did medieval wise women use to ease feverish aches?",
-          "options": [
-            "Willow bark",
-            "Tobacco leaves",
-            "Cinchona bark",
-            "Carbolic soap"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Willow bark",
-          "a": "Willow bark",
-          "explanation": "Willow bark contains salicin (related to aspirin) and genuinely reduced everyday pain and fever."
+          "tier": "schema",
+          "question": "Why did medieval villagers and craftsmen depend on guild shopkeepers and village healers instead of physicians?",
+          "q": "Why did medieval villagers and craftsmen depend on guild shopkeepers and village healers instead of physicians?",
+          "options": [
+            "University doctors were scarce and costly, whereas local healers offered affordable plant remedies",
+            "English law forbade university physicians from treating townspeople or mixing spice syrups in shops",
+            "Wise women graduated from Cambridge medical faculties with official licences to perform amputations",
+            "Apothecaries charged higher fees than nobles paid, forcing peasants to visit monasteries exclusively"
+          ],
+          "answer": "University doctors were scarce and costly, whereas local healers offered affordable plant remedies",
+          "a": "University doctors were scarce and costly, whereas local healers offered affordable plant remedies",
+          "explanation": "With fewer than a hundred university physicians in England, practical guild apothecaries and village women filled everyday need."
         }
       ],
       "exam_practice": [
@@ -3737,16 +3770,22 @@ const unitData = {
             "explanation": "Islamic bimaristans separated infectious wards, treated rich and poor alike, and trained student doctors."
           },
           {
+            "stage": 1,
+            "question": "Which two diseases did Islamic physician Rhazes first distinguish clearly?",
+            "answer": "Smallpox and measles",
+            "explanation": "Rhazes relied on bedside observation to distinguish smallpox from measles and even questioned Galen."
+          },
+          {
             "stage": 2,
             "question": "How many surgical instruments did Abulcasis illustrate in his encyclopaedia Al-Tasrif?",
             "answer": "Over two hundred surgical instruments",
             "explanation": "Abulcasis illustrated over 200 instruments including forceps, scalpels, bone saws, and syringes."
           },
           {
-            "stage": 3,
-            "question": "How did medieval barber-surgeons learn their trade?",
-            "answer": "Through practical apprenticeships",
-            "explanation": "Barber-surgeons learned hands-on through apprenticeships rather than university lectures."
+            "stage": 2,
+            "question": "What dissolving stitching material did Abulcasis pioneer for closing wounds?",
+            "answer": "Animal catgut",
+            "explanation": "Abulcasis pioneered dissolving catgut stitches and silk ligatures centuries before Western Europe."
           },
           {
             "stage": 4,
@@ -3761,34 +3800,31 @@ const unitData = {
             "explanation": "Guild-trained apothecaries mixed affordable syrups, poultices, and ointments for ordinary townspeople."
           },
           {
-            "stage": 1,
-            "question": "Which two diseases did Islamic physician Rhazes first distinguish clearly?",
-            "answer": "Smallpox and measles",
-            "explanation": "Rhazes relied on bedside observation to distinguish smallpox from measles and even questioned Galen."
+            "stage": 3,
+            "question": "How did medieval barber-surgeons learn their trade?",
+            "answer": "Through practical apprenticeships",
+            "explanation": "Barber-surgeons learned hands-on through apprenticeships rather than university lectures."
           },
           {
-            "stage": 2,
-            "question": "What dissolving stitching material did Abulcasis pioneer for closing wounds?",
-            "answer": "Animal catgut",
-            "explanation": "Abulcasis pioneered dissolving catgut stitches and silk ligatures centuries before Western Europe."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Islamic caliphates advance medical learning and preserve surgical techniques for Western Europe?",
+            "answer": "Caliphs funded clean hospitals while translation centres turned Arabic medical books into Latin",
+            "explanation": "State-backed Islamic hospitals and European translation centres such as Toledo and Salerno carried advanced medicine west."
           },
           {
             "stage": 3,
-            "question": "What diagram did medieval military surgeons consult to treat battlefield injuries?",
-            "answer": "Wound men diagrams",
-            "explanation": "Wound men diagrams illustrated every arrow, sword, and club injury soldiers suffered in battle."
-          },
-          {
-            "stage": 4,
-            "question": "Which painful condition did John of Arderne famously cure with custom probes?",
-            "answer": "Anal fistulas",
-            "explanation": "Arderne achieved over 50% survival operating on painful anal fistulas suffered by knights on horseback."
+            "tier": "schema",
+            "question": "How did John of Arderne achieve far better patient survival than ordinary barber-surgeons?",
+            "answer": "Direct bedside experience, custom probes, herbal painkillers, and cleanliness avoided agonising red-hot cautery",
+            "explanation": "Combining battlefield observation with gentle painkilling ointment and careful hygiene pushed his survival rate above half."
           },
           {
             "stage": 5,
-            "question": "Who provided nearly all everyday medical care and childbirth help in medieval villages?",
-            "answer": "Mothers, midwives, and local wise women",
-            "explanation": "Barred from universities, women handed down practical herbal remedies and delivered almost every baby."
+            "tier": "schema",
+            "question": "Why did medieval villagers and craftsmen depend on guild shopkeepers and village healers instead of physicians?",
+            "answer": "University doctors were scarce and costly, whereas local healers offered affordable plant remedies",
+            "explanation": "With fewer than a hundred university physicians in England, practical guild apothecaries and village women filled everyday need."
           }
         ]
       },
@@ -3841,17 +3877,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l3_q4",
           "stage": 1,
-          "question": "What positive educational institutions did the medieval Church help establish across Europe?",
-          "q": "What positive educational institutions did the medieval Church help establish across Europe?",
-          "options": [
-            "The earliest European universities",
-            "State NHS clinics",
-            "Local Boards of Health",
-            "Modern pharmaceutical laboratories"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The earliest European universities",
-          "a": "The earliest European universities",
-          "explanation": "The Church founded medieval universities such as Oxford, Cambridge, Paris, and Bologna."
+          "tier": "schema",
+          "question": "Why did the medieval Christian Church both protect medical care and hold back scientific progress?",
+          "q": "Why did the medieval Christian Church both protect medical care and hold back scientific progress?",
+          "options": [
+            "Monks founded hospitals and copied texts, yet Church leaders banned dissection and experiments",
+            "Abbeys refused to care for travellers while encouraging monks to challenge ancient Greek textbooks",
+            "Parish priests ran surgical wards inside cathedrals yet burned every translated Arabic medical book",
+            "Bishops ordered universities to teach independent experimentation instead of memorising Latin authorities"
+          ],
+          "answer": "Monks founded hospitals and copied texts, yet Church leaders banned dissection and experiments",
+          "a": "Monks founded hospitals and copied texts, yet Church leaders banned dissection and experiments",
+          "explanation": "Christian charity built over a thousand hospitals and preserved manuscripts, but strict dogma suppressed anatomical inquiry."
         },
         {
           "id": "aqa_health_people_l3_q5",
@@ -3961,17 +4002,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l3_q12",
           "stage": 3,
-          "question": "What three advantages helped monasteries stay far cleaner than medieval towns?",
-          "q": "What three advantages helped monasteries stay far cleaner than medieval towns?",
-          "options": [
-            "Wealthy abbeys, fast-flowing rivers, and monastic rules",
-            "Microscopes, soap factories, and Parliament",
-            "Chlorine treatment, cars, and sewers",
-            "Free doctors, antibiotics, and X-rays"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Wealthy abbeys, fast-flowing rivers, and monastic rules",
-          "a": "Wealthy abbeys, fast-flowing rivers, and monastic rules",
-          "explanation": "Monasteries combined land wealth, uncrowded river locations, and religious rules valuing cleanliness."
+          "tier": "schema",
+          "question": "Why were wealthy abbeys far healthier places to live than walled medieval towns?",
+          "q": "Why were wealthy abbeys far healthier places to live than walled medieval towns?",
+          "options": [
+            "Isolated abbeys piped clean river water upstream while town cesspits poisoned nearby wells",
+            "Town councils built lead settling tanks everywhere while rural monks drank stagnant ditch water",
+            "Abbeys employed university physicians daily while towns banned rakers from clearing street dung",
+            "Monasteries packed timber houses tightly beside tanners while urban gutters flushed cleanly out"
+          ],
+          "answer": "Isolated abbeys piped clean river water upstream while town cesspits poisoned nearby wells",
+          "a": "Isolated abbeys piped clean river water upstream while town cesspits poisoned nearby wells",
+          "explanation": "Rich monastic estates afforded engineered lead waterworks away from crowded urban butchers, tanners, and leaking pits."
         },
         {
           "id": "aqa_health_people_l3_q13",
@@ -4081,17 +4127,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l3_q20",
           "stage": 5,
-          "question": "Why did medieval public health laws fail to stop waterborne diseases?",
-          "q": "Why did medieval public health laws fail to stop waterborne diseases?",
-          "options": [
-            "Officials blamed bad smells instead of invisible germs",
-            "Councils never passed any clean-up laws",
-            "Rivers never ran through English towns",
-            "Monasteries stole all town water"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Officials blamed bad smells instead of invisible germs",
-          "a": "Officials blamed bad smells instead of invisible germs",
-          "explanation": "Because rulers believed in miasma rather than germs, laws targeted smells while polluted wells stayed open."
+          "tier": "schema",
+          "question": "Why did royal street-cleaning orders fail to make medieval towns permanently clean?",
+          "q": "Why did royal street-cleaning orders fail to make medieval towns permanently clean?",
+          "options": [
+            "Councils lacked regular tax funding and permanent inspectors while blaming smells over germs",
+            "Medieval monarchs fined London mayors only during winter months when rivers froze solid",
+            "Urban residents happily paid heavy sanitary taxes yet refused to hire night-time gong farmers",
+            "Parliament repealed the 1388 Statute of Cambridge within weeks after butchers protested"
+          ],
+          "answer": "Councils lacked regular tax funding and permanent inspectors while blaming smells over germs",
+          "a": "Councils lacked regular tax funding and permanent inspectors while blaming smells over germs",
+          "explanation": "Without steady rates, enforcement staff, or germ knowledge, towns tackled bad odours while water stayed contaminated."
         }
       ],
       "exam_practice": [
@@ -5077,16 +5128,16 @@ const unitData = {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "How did medieval monasteries preserve ancient Greek and Arabic medical texts?",
-            "answer": "Monks copied manuscripts by hand in abbey libraries",
-            "explanation": "Before printing, monastic scriptoria preserved classical and Islamic books by copying them by hand."
-          },
-          {
             "stage": 2,
             "question": "Roughly how many Christian hospitals existed across England by 1500?",
             "answer": "Over 1,100 hospitals",
             "explanation": "Between 1000 and 1500, religious orders and charities founded more than 1,100 English hospitals."
+          },
+          {
+            "stage": 2,
+            "question": "What two major medieval English hospitals were founded in London and York?",
+            "answer": "St Bartholomew’s and St Leonard’s",
+            "explanation": "St Bartholomew’s in London (1123) and St Leonard’s in York were among England’s largest medieval hospitals."
           },
           {
             "stage": 3,
@@ -5108,33 +5159,36 @@ const unitData = {
           },
           {
             "stage": 1,
+            "question": "How did medieval monasteries preserve ancient Greek and Arabic medical texts?",
+            "answer": "Monks copied manuscripts by hand in abbey libraries",
+            "explanation": "Before printing, monastic scriptoria preserved classical and Islamic books by copying them by hand."
+          },
+          {
+            "stage": 1,
             "question": "Why did the medieval Christian Church restrict routine human dissection?",
             "answer": "It taught bodies must stay intact for Judgement Day",
             "explanation": "Church teaching on resurrection and respect for Galen severely restricted human dissection."
           },
           {
-            "stage": 2,
-            "question": "What two major medieval English hospitals were founded in London and York?",
-            "answer": "St Bartholomew’s and St Leonard’s",
-            "explanation": "St Bartholomew’s in London (1123) and St Leonard’s in York were among England’s largest medieval hospitals."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did the medieval Christian Church both protect medical care and hold back scientific progress?",
+            "answer": "Monks founded hospitals and copied texts, yet Church leaders banned dissection and experiments",
+            "explanation": "Christian charity built over a thousand hospitals and preserved manuscripts, but strict dogma suppressed anatomical inquiry."
           },
           {
             "stage": 3,
-            "question": "What were the flushing communal latrines inside a medieval monastery called?",
-            "answer": "Rere-dorters",
-            "explanation": "Monasteries built rere-dorter latrine blocks over diverted streams to flush waste downstream."
-          },
-          {
-            "stage": 4,
-            "question": "Why did medieval town cesspits pose a hidden health danger?",
-            "answer": "Sewage seeped underground into nearby drinking wells",
-            "explanation": "Cesspits were dug close to shallow wells, allowing human waste to contaminate drinking water."
+            "tier": "schema",
+            "question": "Why were wealthy abbeys far healthier places to live than walled medieval towns?",
+            "answer": "Isolated abbeys piped clean river water upstream while town cesspits poisoned nearby wells",
+            "explanation": "Rich monastic estates afforded engineered lead waterworks away from crowded urban butchers, tanners, and leaking pits."
           },
           {
             "stage": 5,
-            "question": "What landmark anti-pollution law did Parliament pass in 1388?",
-            "answer": "The Statute of Cambridge",
-            "explanation": "The 1388 Statute of Cambridge fined anyone dumping animal guts or filth into town ditches and rivers."
+            "tier": "schema",
+            "question": "Why did royal street-cleaning orders fail to make medieval towns permanently clean?",
+            "answer": "Councils lacked regular tax funding and permanent inspectors while blaming smells over germs",
+            "explanation": "Without steady rates, enforcement staff, or germ knowledge, towns tackled bad odours while water stayed contaminated."
           }
         ]
       },
@@ -5172,17 +5226,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l4_q3",
           "stage": 1,
-          "question": "What were the painful apple-sized swellings in the armpits and groin called?",
-          "q": "What were the painful apple-sized swellings in the armpits and groin called?",
-          "options": [
-            "Buboes",
-            "Fistulas",
-            "Pustules",
-            "Clysters"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Buboes",
-          "a": "Buboes",
-          "explanation": "Dark, painful swellings called buboes erupted in victims’ armpits and groin during bubonic plague."
+          "tier": "schema",
+          "question": "Why could neither supernatural beliefs nor humoral medicine explain how plague raced across Britain in 1348?",
+          "q": "Why could neither supernatural beliefs nor humoral medicine explain how plague raced across Britain in 1348?",
+          "options": [
+            "Invisible plague bacteria and coughing victims spread infection regardless of stars or sin",
+            "Jewish scapegoats poisoned village wells across Dorset before fleeing Scotland in trading ships",
+            "Bad smells only harmed elderly nobles while healthy young farmworkers stayed completely immune",
+            "Aligned planets cooled the atmosphere so bloodletting cleared buboes before fevers could begin"
+          ],
+          "answer": "Invisible plague bacteria and coughing victims spread infection regardless of stars or sin",
+          "a": "Invisible plague bacteria and coughing victims spread infection regardless of stars or sin",
+          "explanation": "Medieval observers had no concept of bacterial transmission, leaving prayer and humoral bleeding powerless against rapid contagion."
         },
         {
           "id": "aqa_health_people_l4_q4",
@@ -5292,17 +5351,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l4_q11",
           "stage": 3,
-          "question": "Why did huge crowds watching flagellants accidentally make the plague worse?",
-          "q": "Why did huge crowds watching flagellants accidentally make the plague worse?",
-          "options": [
-            "Crowds helped airborne pneumonic plague spread faster",
-            "Flagellants poisoned village wells",
-            "Whipping attracted swarms of rats",
-            "Processions blocked town sewers"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Crowds helped airborne pneumonic plague spread faster",
-          "a": "Crowds helped airborne pneumonic plague spread faster",
-          "explanation": "Packing thousands of onlookers tightly together spread cough-borne pneumonic plague rapidly."
+          "tier": "schema",
+          "question": "How did extreme public penances worsen transmission compared with forty-day civic isolation rules?",
+          "q": "How did extreme public penances worsen transmission compared with forty-day civic isolation rules?",
+          "options": [
+            "Watching crowds spread airborne coughing rapidly, whereas port quarantine slowed person-to-person infection",
+            "Port quarantine trapped rats inside bedrooms while barefoot processions purified urban air completely",
+            "Whipped penitents carried sweet lavender posies that cured pneumonic fevers across market squares",
+            "Closing incoming trading ships forced villagers to gather inside crowded churchyards for safety"
+          ],
+          "answer": "Watching crowds spread airborne coughing rapidly, whereas port quarantine slowed person-to-person infection",
+          "a": "Watching crowds spread airborne coughing rapidly, whereas port quarantine slowed person-to-person infection",
+          "explanation": "Mass religious spectacles packed coughing crowds together, whereas shutting infected homes and ships physically reduced contact."
         },
         {
           "id": "aqa_health_people_l4_q12",
@@ -5427,17 +5491,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l4_q20",
           "stage": 5,
-          "question": "Which 1381 English uprising was partly sparked by post-plague anger over frozen wages?",
-          "q": "Which 1381 English uprising was partly sparked by post-plague anger over frozen wages?",
-          "options": [
-            "The Peasants’ Revolt",
-            "The Pilgrimage of Grace",
-            "The Glorious Revolution",
-            "The Chartist Rising"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The Peasants’ Revolt",
-          "a": "The Peasants’ Revolt",
-          "explanation": "Anger over the Statute of Labourers and poll taxes helped ignite the 1381 Peasants’ Revolt."
+          "tier": "schema",
+          "question": "How did huge mortality between 1348 and 1350 transform England's economy yet leave medical theory unchanged?",
+          "q": "How did huge mortality between 1348 and 1350 transform England's economy yet leave medical theory unchanged?",
+          "options": [
+            "Surviving peasants demanded double wages, weakening serfdom while medical theory stayed unchanged",
+            "Frozen royal pay rates cured poverty completely while doctors abandoned astrology for microscope research",
+            "Parliament founded a national health service in 1351 after blaming invisible bacteria for deaths",
+            "Surviving landlords lowered farm wages while universities rewrote Galenic textbooks across Europe"
+          ],
+          "answer": "Surviving peasants demanded double wages, weakening serfdom while medical theory stayed unchanged",
+          "a": "Surviving peasants demanded double wages, weakening serfdom while medical theory stayed unchanged",
+          "explanation": "Demographic collapse gave surviving workers lasting economic leverage, even though medical ideas stayed trapped in dogma."
         }
       ],
       "exam_practice": [
@@ -6431,6 +6500,12 @@ const unitData = {
             "explanation": "Most medieval Britons believed an angry God sent the plague to punish pride, greed, and sin."
           },
           {
+            "stage": 2,
+            "question": "What astrological event of March 1345 did Paris University professors blame?",
+            "answer": "An alignment of Saturn, Jupiter, and Mars",
+            "explanation": "Paris professors blamed a rare March 1345 alignment of Saturn, Jupiter, and Mars for corrupting the air."
+          },
+          {
             "stage": 3,
             "question": "Who marched from town to town whipping themselves publicly to beg God’s forgiveness?",
             "answer": "Flagellants",
@@ -6455,28 +6530,25 @@ const unitData = {
             "explanation": "Unknown to medieval Britons, fleas living on black rats transmitted the bubonic plague bacterium."
           },
           {
-            "stage": 2,
-            "question": "What astrological event of March 1345 did Paris University professors blame?",
-            "answer": "An alignment of Saturn, Jupiter, and Mars",
-            "explanation": "Paris professors blamed a rare March 1345 alignment of Saturn, Jupiter, and Mars for corrupting the air."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why could neither supernatural beliefs nor humoral medicine explain how plague raced across Britain in 1348?",
+            "answer": "Invisible plague bacteria and coughing victims spread infection regardless of stars or sin",
+            "explanation": "Medieval observers had no concept of bacterial transmission, leaving prayer and humoral bleeding powerless against rapid contagion."
           },
           {
             "stage": 3,
-            "question": "What religious measures did archbishops order across English parishes in 1348–1349?",
-            "answer": "Fasting, special Masses, and barefoot processions",
-            "explanation": "Church leaders organised fasting, prayers, relic processions, and tall votive candles to ask God’s mercy."
-          },
-          {
-            "stage": 4,
-            "question": "Why did medieval citizens carry sweet-smelling herbal posies and pomanders?",
-            "answer": "To block miasma using lavender and herbs",
-            "explanation": "Believing bad smells spread disease, people carried lavender and herb posies to ward off miasma."
+            "tier": "schema",
+            "question": "How did extreme public penances worsen transmission compared with forty-day civic isolation rules?",
+            "answer": "Watching crowds spread airborne coughing rapidly, whereas port quarantine slowed person-to-person infection",
+            "explanation": "Mass religious spectacles packed coughing crowds together, whereas shutting infected homes and ships physically reduced contact."
           },
           {
             "stage": 5,
-            "question": "How did massive population loss immediately affect surviving English farmworkers?",
-            "answer": "Peasants demanded double wages and better food",
-            "explanation": "With crops unharvested and workers scarce, surviving labourers demanded double wages and better conditions."
+            "tier": "schema",
+            "question": "How did huge mortality between 1348 and 1350 transform England's economy yet leave medical theory unchanged?",
+            "answer": "Surviving peasants demanded double wages, weakening serfdom while medical theory stayed unchanged",
+            "explanation": "Demographic collapse gave surviving workers lasting economic leverage, even though medical ideas stayed trapped in dogma."
           }
         ]
       },
@@ -6529,17 +6601,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l5_q4",
           "stage": 1,
-          "question": "What was the name of the Royal Society’s journal that shared new scientific experiments?",
-          "q": "What was the name of the Royal Society’s journal that shared new scientific experiments?",
-          "options": [
-            "Philosophical Transactions",
-            "The Lancet",
-            "Canon of Medicine",
-            "Practica"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Philosophical Transactions",
-          "a": "Philosophical Transactions",
-          "explanation": "Philosophical Transactions circulated experimental results and microscope discoveries across Europe."
+          "tier": "schema",
+          "question": "How did printing technology and direct dissection allow Andreas Vesalius to challenge ancient medical dogma?",
+          "q": "How did printing technology and direct dissection allow Andreas Vesalius to challenge ancient medical dogma?",
+          "options": [
+            "Cheap printed woodcuts spread hands-on human dissections exposing three hundred ancient mistakes",
+            "Monastic scribes copied animal diagrams carefully while banning artists from university theatres",
+            "King Charles II ordered Padua professors to burn ancient textbooks before printing new pamphlets",
+            "Microscopes inside London shops let Renaissance doctors watch blood cells cross heart walls"
+          ],
+          "answer": "Cheap printed woodcuts spread hands-on human dissections exposing three hundred ancient mistakes",
+          "a": "Cheap printed woodcuts spread hands-on human dissections exposing three hundred ancient mistakes",
+          "explanation": "Gutenberg's press distributed Vesalius's accurate illustrated findings rapidly across Europe outside Church censorship."
         },
         {
           "id": "aqa_health_people_l5_q5",
@@ -6649,17 +6726,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l5_q12",
           "stage": 3,
-          "question": "What was one major danger with Ambroise Paré’s silk ligatures in the 1500s?",
-          "q": "What was one major danger with Ambroise Paré’s silk ligatures in the 1500s?",
-          "options": [
-            "Unwashed silk threads could carry deadly germs into wounds",
-            "Silk melted instantly in cold air",
-            "Silk stopped the heart pumping",
-            "Soldiers refused all pain relief"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Unwashed silk threads could carry deadly germs into wounds",
-          "a": "Unwashed silk threads could carry deadly germs into wounds",
-          "explanation": "Without germ theory, dirty hands and unsterilised silk threads could still cause fatal wound infections."
+          "tier": "schema",
+          "question": "How did wartime improvisation and mechanical thinking reshape Renaissance surgery and physiology?",
+          "q": "How did wartime improvisation and mechanical thinking reshape Renaissance surgery and physiology?",
+          "options": [
+            "Chance battlefield ointments replaced hot oil while water-pump experiments proved blood circulation",
+            "Boiled elderberry oil healed amputations cleanly while lizard dissections confirmed liver blood production",
+            "Silk ligatures stopped every wound infection while mechanical pumps kept ancient humoral theories intact",
+            "Royal doctors abandoned human experiments after soldiers died calmly following gentle dressings"
+          ],
+          "answer": "Chance battlefield ointments replaced hot oil while water-pump experiments proved blood circulation",
+          "a": "Chance battlefield ointments replaced hot oil while water-pump experiments proved blood circulation",
+          "explanation": "Practical testing in war and mechanical observation overturned both painful traditional cautery and Galenic blood dogma."
         },
         {
           "id": "aqa_health_people_l5_q13",
@@ -6769,17 +6851,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l5_q20",
           "stage": 5,
-          "question": "Why were Vesalius, Paré, and Harvey still a vital turning point in the long term?",
-          "q": "Why were Vesalius, Paré, and Harvey still a vital turning point in the long term?",
-          "options": [
-            "They shattered blind obedience to Galen through experiment",
-            "They wiped out the Great Plague",
-            "They discovered antibiotics in 1660",
-            "They created the National Health Service"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "They shattered blind obedience to Galen through experiment",
-          "a": "They shattered blind obedience to Galen through experiment",
-          "explanation": "Breaking uncritical loyalty to ancient textbooks opened the door to scientific medicine."
+          "tier": "schema",
+          "question": "Why did breakthrough discoveries in anatomy and circulation bring little immediate improvement to everyday patient survival?",
+          "q": "Why did breakthrough discoveries in anatomy and circulation bring little immediate improvement to everyday patient survival?",
+          "options": [
+            "Anatomy and circulation left infectious diseases unexplained, so bloodletting and purging remained routine",
+            "Printers refused to publish medical translations in English until after 1700",
+            "Patients recovered rapidly from infections once university libraries replaced Galenic textbooks immediately",
+            "Marcello Malpighi proved bloodletting cured Stuart monarchs faster than modern surgical ligatures"
+          ],
+          "answer": "Anatomy and circulation left infectious diseases unexplained, so bloodletting and purging remained routine",
+          "a": "Anatomy and circulation left infectious diseases unexplained, so bloodletting and purging remained routine",
+          "explanation": "Better knowledge of body structure could not prevent disease or sepsis while infection causes remained unknown."
         }
       ],
       "exam_practice": [
@@ -7739,15 +7826,21 @@ const unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "How did Johannes Gutenberg’s printing press transform medical communication?",
-            "answer": "It reproduced cheap, identical books with accurate diagrams",
-            "explanation": "Printing spread accurate diagrams cheaply across Europe outside Church scriptoria."
+            "question": "In which year did King Charles II grant a royal charter to the Royal Society in London?",
+            "answer": "1660",
+            "explanation": "The Royal Society received its charter in 1660 to champion experimental science."
           },
           {
             "stage": 2,
             "question": "At which Italian university did Andreas Vesalius conduct hands-on human dissections?",
             "answer": "The University of Padua",
             "explanation": "At Padua, Vesalius climbed down from the lectern to dissect executed criminals himself."
+          },
+          {
+            "stage": 2,
+            "question": "In what year did Andreas Vesalius publish On the Fabric of the Human Body?",
+            "answer": "1543",
+            "explanation": "Vesalius published De Humani Corporis Fabrica in 1543, transforming anatomical study."
           },
           {
             "stage": 3,
@@ -7762,6 +7855,12 @@ const unitData = {
             "explanation": "Galen taught that the liver continuously produced fresh blood consumed as bodily fuel."
           },
           {
+            "stage": 1,
+            "question": "How did Johannes Gutenberg’s printing press transform medical communication?",
+            "answer": "It reproduced cheap, identical books with accurate diagrams",
+            "explanation": "Printing spread accurate diagrams cheaply across Europe outside Church scriptoria."
+          },
+          {
             "stage": 5,
             "question": "How did many conservative doctors initially react to William Harvey’s 1628 discovery?",
             "answer": "They attacked him as crack-brained and patients stopped hiring him",
@@ -7769,33 +7868,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "In which year did King Charles II grant a royal charter to the Royal Society in London?",
-            "answer": "1660",
-            "explanation": "The Royal Society received its charter in 1660 to champion experimental science."
-          },
-          {
-            "stage": 2,
-            "question": "In what year did Andreas Vesalius publish On the Fabric of the Human Body?",
-            "answer": "1543",
-            "explanation": "Vesalius published De Humani Corporis Fabrica in 1543, transforming anatomical study."
+            "tier": "schema",
+            "question": "How did printing technology and direct dissection allow Andreas Vesalius to challenge ancient medical dogma?",
+            "answer": "Cheap printed woodcuts spread hands-on human dissections exposing three hundred ancient mistakes",
+            "explanation": "Gutenberg's press distributed Vesalius's accurate illustrated findings rapidly across Europe outside Church censorship."
           },
           {
             "stage": 3,
-            "question": "What ingredients did Ambroise Paré mix into his soothing battlefield ointment?",
-            "answer": "Egg yolks, oil of roses, and turpentine",
-            "explanation": "Paré’s ointment of egg yolks, rose oil, and turpentine healed soldiers far more gently than boiling oil."
-          },
-          {
-            "stage": 4,
-            "question": "In what year did William Harvey publish De Motu Cordis proving blood circulation?",
-            "answer": "1628",
-            "explanation": "Harvey published De Motu Cordis in 1628, proving the heart pumped one fixed blood supply."
+            "tier": "schema",
+            "question": "How did wartime improvisation and mechanical thinking reshape Renaissance surgery and physiology?",
+            "answer": "Chance battlefield ointments replaced hot oil while water-pump experiments proved blood circulation",
+            "explanation": "Practical testing in war and mechanical observation overturned both painful traditional cautery and Galenic blood dogma."
           },
           {
             "stage": 5,
-            "question": "Which Italian scientist finally used a microscope in 1661 to spot the capillaries Harvey predicted?",
-            "answer": "Marcello Malpighi",
-            "explanation": "Weak lenses stopped Harvey seeing capillaries until Marcello Malpighi observed them in 1661."
+            "tier": "schema",
+            "question": "Why did breakthrough discoveries in anatomy and circulation bring little immediate improvement to everyday patient survival?",
+            "answer": "Anatomy and circulation left infectious diseases unexplained, so bloodletting and purging remained routine",
+            "explanation": "Better knowledge of body structure could not prevent disease or sepsis while infection causes remained unknown."
           }
         ]
       },
@@ -7833,17 +7923,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l6_q3",
           "stage": 1,
-          "question": "What treatment did Thomas Sydenham introduce for smallpox instead of hot stuffy sickrooms?",
-          "q": "What treatment did Thomas Sydenham introduce for smallpox instead of hot stuffy sickrooms?",
-          "options": [
-            "Fresh air and cool therapy",
-            "Cowpox vaccination",
-            "Carbolic steam spray",
-            "Heavy daily bloodletting"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Fresh air and cool therapy",
-          "a": "Fresh air and cool therapy",
-          "explanation": "Sydenham prescribed fresh air, light blankets, and cool therapy alongside iron pills for anaemia."
+          "tier": "schema",
+          "question": "Why did unqualified market salesmen profit easily while bedside pioneers began replacing dusty medical books?",
+          "q": "Why did unqualified market salesmen profit easily while bedside pioneers began replacing dusty medical books?",
+          "options": [
+            "No law banned branded bottles, letting market sellers trade cheap alcohol and opium",
+            "Parliament taxed cinchona bark heavily so poor Londoners could only afford trained university physicians",
+            "Thomas Sydenham wrote newspaper adverts promoting mercury fever powders for smallpox rooms",
+            "Newspapers refused medical adverts, forcing quacks to close market stages across growing towns"
+          ],
+          "answer": "No law banned branded bottles, letting market sellers trade cheap alcohol and opium",
+          "a": "No law banned branded bottles, letting market sellers trade cheap alcohol and opium",
+          "explanation": "Unregulated markets and expensive qualified doctors allowed persuasive salesmen to sell numbing, sometimes toxic nostrums."
         },
         {
           "id": "aqa_health_people_l6_q4",
@@ -7998,17 +8093,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l6_q14",
           "stage": 4,
-          "question": "What job did elderly women called \"searchers\" perform under London’s 1665 orders?",
-          "q": "What job did elderly women called \"searchers\" perform under London’s 1665 orders?",
-          "options": [
-            "Inspecting corpses to report plague deaths",
-            "Performing amputations in hospitals",
-            "Emptying cesspits at night",
-            "Vaccinating infants with cowpox"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Inspecting corpses to report plague deaths",
-          "a": "Inspecting corpses to report plague deaths",
-          "explanation": "Parish searchers inspected bodies so clerks could compile weekly Bills of Mortality and lock up infected homes."
+          "tier": "schema",
+          "question": "Why did London's stricter 1665 civic quarantine still fail to stop plague from killing tens of thousands?",
+          "q": "Why did London's stricter 1665 civic quarantine still fail to stop plague from killing tens of thousands?",
+          "options": [
+            "Blaming miasma led officials to slaughter cats and dogs, leaving rat fleas unharmed",
+            "Watchmen unlocked red-cross doors early so rich citizens could attend crowded theatres",
+            "Coal fires on street corners attracted fleas directly into physicians' waxed leather coats",
+            "Elderly female searchers refused to report parish deaths in weekly printed mortality sheets"
+          ],
+          "answer": "Blaming miasma led officials to slaughter cats and dogs, leaving rat fleas unharmed",
+          "a": "Blaming miasma led officials to slaughter cats and dogs, leaving rat fleas unharmed",
+          "explanation": "Without germ theory, killing household predators removed natural checks on the rats carrying infected fleas."
         },
         {
           "id": "aqa_health_people_l6_q15",
@@ -8088,17 +8188,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l6_q20",
           "stage": 5,
-          "question": "How did the purpose of eighteenth-century voluntary hospitals differ from medieval infirmaries?",
-          "q": "How did the purpose of eighteenth-century voluntary hospitals differ from medieval infirmaries?",
-          "options": [
-            "They employed doctors to cure patients and train students",
-            "They offered only daily prayer without doctors",
-            "They treated only wealthy royalty",
-            "They banned all surgery on wards"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "They employed doctors to cure patients and train students",
-          "a": "They employed doctors to cure patients and train students",
-          "explanation": "Voluntary hospitals shifted from monastic shelter towards medical treatment, curing the poor, and ward teaching."
+          "tier": "schema",
+          "question": "How did eighteenth-century voluntary hospitals transform medical care compared with closed medieval infirmaries?",
+          "q": "How did eighteenth-century voluntary hospitals transform medical care compared with closed medieval infirmaries?",
+          "options": [
+            "Private subscriptions funded active doctors and surgeons curing patients while training ward students",
+            "Royal monasteries reopened across London to offer prayer alone without employing trained surgeons",
+            "Voluntary hospitals rejected poor workers and treated only wealthy aristocrats for high fees",
+            "Foundling nurseries replaced clinical wards so students studied books rather than living patients"
+          ],
+          "answer": "Private subscriptions funded active doctors and surgeons curing patients while training ward students",
+          "a": "Private subscriptions funded active doctors and surgeons curing patients while training ward students",
+          "explanation": "Philanthropic hospitals shifted institutional care from religious shelter towards active clinical treatment and medical education."
         }
       ],
       "exam_practice": [
@@ -9088,10 +9193,22 @@ const unitData = {
             "explanation": "Cinchona bark contained natural quinine and offered an effective imported cure for malaria."
           },
           {
+            "stage": 1,
+            "question": "Which London physician became known as \"the English Hippocrates\" for championing bedside observation?",
+            "answer": "Thomas Sydenham",
+            "explanation": "Thomas Sydenham urged doctors to watch symptoms closely rather than rely blindly on old books."
+          },
+          {
             "stage": 2,
             "question": "Who were \"quacks\" in seventeenth- and eighteenth-century Britain?",
             "answer": "Untrained salesmen hawking fake miracle cures",
             "explanation": "Quacks dressed flamboyantly at fairs and in newspapers to sell unregulated miracle cure-alls."
+          },
+          {
+            "stage": 2,
+            "question": "Which branded cure-all was one of Britain’s most famous eighteenth-century patent medicines?",
+            "answer": "Daffy’s Elixir",
+            "explanation": "Daffy’s Elixir and Dr James’s Fever Powder were widely advertised commercial patent medicines."
           },
           {
             "stage": 3,
@@ -9113,33 +9230,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "Which London physician became known as \"the English Hippocrates\" for championing bedside observation?",
-            "answer": "Thomas Sydenham",
-            "explanation": "Thomas Sydenham urged doctors to watch symptoms closely rather than rely blindly on old books."
-          },
-          {
-            "stage": 2,
-            "question": "Which branded cure-all was one of Britain’s most famous eighteenth-century patent medicines?",
-            "answer": "Daffy’s Elixir",
-            "explanation": "Daffy’s Elixir and Dr James’s Fever Powder were widely advertised commercial patent medicines."
-          },
-          {
-            "stage": 3,
-            "question": "What weekly printed sheets tallied London’s rising plague deaths parish by parish in 1665?",
-            "answer": "The Bills of Mortality",
-            "explanation": "Weekly printed Bills of Mortality tracked deaths across London’s parishes, peaking above 7,000 a week."
+            "tier": "schema",
+            "question": "Why did unqualified market salesmen profit easily while bedside pioneers began replacing dusty medical books?",
+            "answer": "No law banned branded bottles, letting market sellers trade cheap alcohol and opium",
+            "explanation": "Unregulated markets and expensive qualified doctors allowed persuasive salesmen to sell numbing, sometimes toxic nostrums."
           },
           {
             "stage": 4,
-            "question": "What job did elderly women called \"searchers\" perform under London’s 1665 orders?",
-            "answer": "Inspecting corpses to report plague deaths",
-            "explanation": "Parish searchers inspected bodies so clerks could compile weekly Bills of Mortality and lock up infected homes."
+            "tier": "schema",
+            "question": "Why did London's stricter 1665 civic quarantine still fail to stop plague from killing tens of thousands?",
+            "answer": "Blaming miasma led officials to slaughter cats and dogs, leaving rat fleas unharmed",
+            "explanation": "Without germ theory, killing household predators removed natural checks on the rats carrying infected fleas."
           },
           {
             "stage": 5,
-            "question": "How were eighteenth-century voluntary hospitals such as Guy’s (1724) funded?",
-            "answer": "By wealthy private philanthropists and subscribers",
-            "explanation": "Rich merchants and subscribers funded voluntary hospitals like Westminster, Guy’s, and St George’s."
+            "tier": "schema",
+            "question": "How did eighteenth-century voluntary hospitals transform medical care compared with closed medieval infirmaries?",
+            "answer": "Private subscriptions funded active doctors and surgeons curing patients while training ward students",
+            "explanation": "Philanthropic hospitals shifted institutional care from religious shelter towards active clinical treatment and medical education."
           }
         ]
       },
@@ -9192,17 +9300,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l7_q4",
           "stage": 1,
-          "question": "Which British university became Europe’s premier practical medical school in the 1700s?",
-          "q": "Which British university became Europe’s premier practical medical school in the 1700s?",
-          "options": [
-            "The University of Edinburgh",
-            "Padua University",
-            "Oxford University",
-            "Cambridge University"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The University of Edinburgh",
-          "a": "The University of Edinburgh",
-          "explanation": "Edinburgh led Europe in clinical hospital teaching and practical anatomy during the 1700s."
+          "tier": "schema",
+          "question": "How did breaking from barbers and testing ideas by experiment elevate eighteenth-century surgical standards?",
+          "q": "How did breaking from barbers and testing ideas by experiment elevate eighteenth-century surgical standards?",
+          "options": [
+            "Walking hospital wards and testing deer-antler experiments replaced ancient dogma with clinical evidence",
+            "Surgeons rejoined hairdressers in 1745 to study Latin lectures inside ancient monasteries",
+            "Army surgeons dug aggressively for every battlefield bullet while rejecting hospital ward teaching",
+            "Edinburgh professors banned human dissection so students relied purely on deer-antler drawings"
+          ],
+          "answer": "Walking hospital wards and testing deer-antler experiments replaced ancient dogma with clinical evidence",
+          "a": "Walking hospital wards and testing deer-antler experiments replaced ancient dogma with clinical evidence",
+          "explanation": "Institutional independence and Hunter's experimental discipline turned surgery from a manual craft into clinical science."
         },
         {
           "id": "aqa_health_people_l7_q5",
@@ -9312,17 +9425,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l7_q12",
           "stage": 3,
-          "question": "Which institution bought John Hunter’s 14,000-specimen museum after his death in 1793?",
-          "q": "Which institution bought John Hunter’s 14,000-specimen museum after his death in 1793?",
-          "options": [
-            "Parliament, for the Royal College of Surgeons",
-            "The Christian Church",
-            "The East India Company",
-            "Oxford University alone"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Parliament, for the Royal College of Surgeons",
-          "a": "Parliament, for the Royal College of Surgeons",
-          "explanation": "Parliament purchased Hunter’s collection to form the Hunterian Museum at the Royal College of Surgeons."
+          "tier": "schema",
+          "question": "Why did London's growing anatomy schools rely on illegal night-time grave-robbing before 1832?",
+          "q": "Why did London's growing anatomy schools rely on illegal night-time grave-robbing before 1832?",
+          "options": [
+            "Law supplied only executed murderers' corpses, leaving far too few bodies for students",
+            "Parliament banned dissecting criminals and ordered medical schools to study animal skeletons solely",
+            "Workhouse governors sold fresh unclaimed bodies cheaply to Edinburgh universities every winter",
+            "John Hunter refused to buy anatomical specimens unless grave-robbers collected foreign whales"
+          ],
+          "answer": "Law supplied only executed murderers' corpses, leaving far too few bodies for students",
+          "a": "Law supplied only executed murderers' corpses, leaving far too few bodies for students",
+          "explanation": "Legal corpse shortages drove high demand for black-market bodies until the 1832 Anatomy Act reformed supply."
         },
         {
           "id": "aqa_health_people_l7_q13",
@@ -9372,17 +9490,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l7_q16",
           "stage": 4,
-          "question": "Which topics did John Hunter publish influential English medical books on?",
-          "q": "Which topics did John Hunter publish influential English medical books on?",
-          "options": [
-            "Teeth, inflammation, blood, and gunshot wounds",
-            "Cholera pumps and sewers",
-            "Penicillin and X-rays",
-            "Astrology and urine wheels"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Teeth, inflammation, blood, and gunshot wounds",
-          "a": "Teeth, inflammation, blood, and gunshot wounds",
-          "explanation": "Hunter’s English-language surgical books raised scientific standards across Britain and America."
+          "tier": "schema",
+          "question": "Why did surgical mortality remain dangerously high in 1800 despite John Hunter's scientific breakthroughs?",
+          "q": "Why did surgical mortality remain dangerously high in 1800 despite John Hunter's scientific breakthroughs?",
+          "options": [
+            "Racing agony forced hasty amputations while blood-encrusted coats spread fatal post-operative infection",
+            "Female midwives banned male surgeons from using steel forceps inside voluntary hospital wards",
+            "Surgeons lacked anatomical specimens and refused to read English books on gunshot wounds",
+            "Early anaesthetics poisoned every patient before surgeons could tie off major thigh arteries"
+          ],
+          "answer": "Racing agony forced hasty amputations while blood-encrusted coats spread fatal post-operative infection",
+          "a": "Racing agony forced hasty amputations while blood-encrusted coats spread fatal post-operative infection",
+          "explanation": "Scientific anatomy could not conquer pain or sepsis until nineteenth-century anaesthetics and germ-killing antiseptics arrived."
         },
         {
           "id": "aqa_health_people_l7_q17",
@@ -10411,10 +10534,22 @@ const unitData = {
             "explanation": "London surgeons broke from barbers in 1745 and won a royal charter as the Royal College of Surgeons in 1800."
           },
           {
+            "stage": 1,
+            "question": "What title did the Company of Surgeons receive by royal charter in 1800?",
+            "answer": "The Royal College of Surgeons",
+            "explanation": "Becoming the Royal College of Surgeons in 1800 marked surgeons’ new professional status."
+          },
+          {
             "stage": 2,
             "question": "During which conflict did John Hunter gain crucial experience treating gunshot wounds?",
             "answer": "The Seven Years’ War",
             "explanation": "Serving as an army surgeon in the Seven Years’ War taught Hunter that probing deep bullets often did harm."
+          },
+          {
+            "stage": 2,
+            "question": "What condition behind a coachman’s knee did John Hunter famously cure in 1785?",
+            "answer": "A popliteal aneurysm",
+            "explanation": "Hunter tied the main thigh artery above the aneurysm so smaller vessels fed the leg, saving it."
           },
           {
             "stage": 3,
@@ -10436,33 +10571,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "What title did the Company of Surgeons receive by royal charter in 1800?",
-            "answer": "The Royal College of Surgeons",
-            "explanation": "Becoming the Royal College of Surgeons in 1800 marked surgeons’ new professional status."
-          },
-          {
-            "stage": 2,
-            "question": "What condition behind a coachman’s knee did John Hunter famously cure in 1785?",
-            "answer": "A popliteal aneurysm",
-            "explanation": "Hunter tied the main thigh artery above the aneurysm so smaller vessels fed the leg, saving it."
+            "tier": "schema",
+            "question": "How did breaking from barbers and testing ideas by experiment elevate eighteenth-century surgical standards?",
+            "answer": "Walking hospital wards and testing deer-antler experiments replaced ancient dogma with clinical evidence",
+            "explanation": "Institutional independence and Hunter's experimental discipline turned surgery from a manual craft into clinical science."
           },
           {
             "stage": 3,
-            "question": "Who were the \"resurrection men\" hired by eighteenth-century London anatomy schools?",
-            "answer": "Illegal grave-robbers supplying fresh corpses",
-            "explanation": "Because only executed murderers could legally be dissected, schools bought dug-up bodies from resurrection men."
+            "tier": "schema",
+            "question": "Why did London's growing anatomy schools rely on illegal night-time grave-robbing before 1832?",
+            "answer": "Law supplied only executed murderers' corpses, leaving far too few bodies for students",
+            "explanation": "Legal corpse shortages drove high demand for black-market bodies until the 1832 Anatomy Act reformed supply."
           },
           {
             "stage": 4,
-            "question": "What famous advice did John Hunter write to his former pupil Edward Jenner?",
-            "answer": "Why think? Why not try the experiment?",
-            "explanation": "Hunter’s motto \"Don’t think, try\" captured Enlightenment experimental science."
-          },
-          {
-            "stage": 5,
-            "question": "Why did up to half of hospital surgery patients still die after operations in the 1700s?",
-            "answer": "Dirty coats and unwashed knives caused deadly infection",
-            "explanation": "Without Germ Theory or antiseptics, blood-encrusted frock coats and dirty instruments spread sepsis."
+            "tier": "schema",
+            "question": "Why did surgical mortality remain dangerously high in 1800 despite John Hunter's scientific breakthroughs?",
+            "answer": "Racing agony forced hasty amputations while blood-encrusted coats spread fatal post-operative infection",
+            "explanation": "Scientific anatomy could not conquer pain or sepsis until nineteenth-century anaesthetics and germ-killing antiseptics arrived."
           }
         ]
       },
@@ -10515,17 +10641,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l8_q4",
           "stage": 1,
-          "question": "In what year did Lady Mary Wortley Montagu have her daughter inoculated before London doctors?",
-          "q": "In what year did Lady Mary Wortley Montagu have her daughter inoculated before London doctors?",
-          "options": [
-            "1721",
-            "1796",
-            "1665",
-            "1840"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1721",
-          "a": "1721",
-          "explanation": "Montagu proved inoculation publicly in London during the 1721 smallpox outbreak."
+          "tier": "schema",
+          "question": "Why was cowpox vaccination far safer for communities than older smallpox inoculation?",
+          "q": "Why was cowpox vaccination far safer for communities than older smallpox inoculation?",
+          "options": [
+            "Harmless cowpox protected children safely without risking live deaths or triggering village epidemics",
+            "Inoculation used dead cow scabs that failed to shield wealthy royal children from blindness",
+            "Turkish inoculation cost nothing for poor families yet killed half of rural milkmaids",
+            "Cowpox blisters spread rapidly through coughs to immunise entire towns without lancets"
+          ],
+          "answer": "Harmless cowpox protected children safely without risking live deaths or triggering village epidemics",
+          "a": "Harmless cowpox protected children safely without risking live deaths or triggering village epidemics",
+          "explanation": "Using mild animal cowpox gave immunity without exposing patients or neighbours to contagious live smallpox."
         },
         {
           "id": "aqa_health_people_l8_q5",
@@ -10635,17 +10766,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l8_q12",
           "stage": 3,
-          "question": "What practical mistake by early vaccinators caused accidental deaths and public distrust?",
-          "q": "What practical mistake by early vaccinators caused accidental deaths and public distrust?",
-          "options": [
-            "Mixing cowpox with live smallpox or using dirty lancets",
-            "Using boiling oil on infants",
-            "Testing vaccines on frogs",
-            "Refusing to charge rich fees"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Mixing cowpox with live smallpox or using dirty lancets",
-          "a": "Mixing cowpox with live smallpox or using dirty lancets",
-          "explanation": "Contaminated lancets inside smallpox hospitals accidentally spread live smallpox."
+          "tier": "schema",
+          "question": "Why did many doctors and families initially reject cowpox vaccination despite Edward Jenner's successful trials?",
+          "q": "Why did many doctors and families initially reject cowpox vaccination despite Edward Jenner's successful trials?",
+          "options": [
+            "Threatened inoculators, religious critics, and missing microbe knowledge fuelled deep public distrust",
+            "James Phipps caught severe smallpox six weeks after Jenner scratched his arm",
+            "The Royal Society banned country doctors from publishing animal folklore inside Gloucestershire",
+            "Emperor Napoleon outlawed cowpox experiments across Britain before 1805 clinics opened"
+          ],
+          "answer": "Threatened inoculators, religious critics, and missing microbe knowledge fuelled deep public distrust",
+          "a": "Threatened inoculators, religious critics, and missing microbe knowledge fuelled deep public distrust",
+          "explanation": "Vested inoculator interests, caricature terror, and lack of immunological theory created fierce early resistance."
         },
         {
           "id": "aqa_health_people_l8_q13",
@@ -10755,17 +10891,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l8_q20",
           "stage": 5,
-          "question": "In what year did the World Health Organization declare smallpox completely eradicated worldwide?",
-          "q": "In what year did the World Health Organization declare smallpox completely eradicated worldwide?",
-          "options": [
-            "1980",
-            "1853",
-            "1948",
-            "1918"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1980",
-          "a": "1980",
-          "explanation": "Edward Jenner’s 1796 breakthrough ultimately led to global smallpox eradication in 1980."
+          "tier": "schema",
+          "question": "How did British government intervention transform vaccination from a controversial experiment into smallpox's defeat?",
+          "q": "How did British government intervention transform vaccination from a controversial experiment into smallpox's defeat?",
+          "options": [
+            "Outlawing inoculation, funding free clinics, and appointing Vaccination Officers slashed smallpox deaths",
+            "Leaving vaccination purely voluntary let Anti-Vaccination campaigners wipe out smallpox by 1853",
+            "Parliament repealed free Poor Law clinics after Louis Pasteur explained immunity in 1870",
+            "State officials fined doctors who vaccinated infants without checking zodiac star charts"
+          ],
+          "answer": "Outlawing inoculation, funding free clinics, and appointing Vaccination Officers slashed smallpox deaths",
+          "a": "Outlawing inoculation, funding free clinics, and appointing Vaccination Officers slashed smallpox deaths",
+          "explanation": "Step-by-step legislation moved Britain from grants and free provision to enforced compulsory infant vaccination."
         }
       ],
       "exam_practice": [
@@ -11729,16 +11870,22 @@ const unitData = {
             "explanation": "Smallpox killed around 30% of sufferers and left survivors severely scarred or blinded."
           },
           {
+            "stage": 1,
+            "question": "Where did Lady Mary Wortley Montagu witness smallpox inoculation in 1717?",
+            "answer": "Constantinople",
+            "explanation": "Montagu watched elderly Turkish women safely performing variolation in Constantinople and brought it to London in 1721."
+          },
+          {
             "stage": 2,
             "question": "From which Gloucestershire milkmaid did Edward Jenner take cowpox pus on 14 May 1796?",
             "answer": "Sarah Nelmes",
             "explanation": "Jenner collected mild cowpox matter from blisters on milkmaid Sarah Nelmes’s hand."
           },
           {
-            "stage": 3,
-            "question": "Why did established London smallpox inoculators attack Edward Jenner fiercely?",
-            "answer": "Cheap cowpox threatened their profitable businesses",
-            "explanation": "Inoculators earned huge fees from wealthy families and feared losing their livelihood."
+            "stage": 2,
+            "question": "Who was the eight-year-old boy Edward Jenner vaccinated against smallpox in May 1796?",
+            "answer": "James Phipps",
+            "explanation": "Jenner infected James Phipps with cowpox, then proved six weeks later that live smallpox could not harm him."
           },
           {
             "stage": 4,
@@ -11753,34 +11900,31 @@ const unitData = {
             "explanation": "The 1853 Act made infant vaccination compulsory under threat of fines, cracking Victorian laissez-faire."
           },
           {
-            "stage": 1,
-            "question": "Where did Lady Mary Wortley Montagu witness smallpox inoculation in 1717?",
-            "answer": "Constantinople",
-            "explanation": "Montagu watched elderly Turkish women safely performing variolation in Constantinople and brought it to London in 1721."
+            "stage": 3,
+            "question": "Why did established London smallpox inoculators attack Edward Jenner fiercely?",
+            "answer": "Cheap cowpox threatened their profitable businesses",
+            "explanation": "Inoculators earned huge fees from wealthy families and feared losing their livelihood."
           },
           {
-            "stage": 2,
-            "question": "Who was the eight-year-old boy Edward Jenner vaccinated against smallpox in May 1796?",
-            "answer": "James Phipps",
-            "explanation": "Jenner infected James Phipps with cowpox, then proved six weeks later that live smallpox could not harm him."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why was cowpox vaccination far safer for communities than older smallpox inoculation?",
+            "answer": "Harmless cowpox protected children safely without risking live deaths or triggering village epidemics",
+            "explanation": "Using mild animal cowpox gave immunity without exposing patients or neighbours to contagious live smallpox."
           },
           {
             "stage": 3,
-            "question": "Which famous 1802 cartoonist mocked vaccination by drawing patients sprouting tiny cows?",
-            "answer": "James Gillray",
-            "explanation": "James Gillray’s 1802 Cow-Pock cartoon captured religious and popular fears of animal matter."
-          },
-          {
-            "stage": 4,
-            "question": "How many Londoners did the Royal Jennerian Society (1803) vaccinate in its first eighteen months?",
-            "answer": "Over 12,000 people",
-            "explanation": "The Royal Jennerian Society vaccinated 12,000 people free in 18 months, cutting London smallpox deaths by two-thirds."
+            "tier": "schema",
+            "question": "Why did many doctors and families initially reject cowpox vaccination despite Edward Jenner's successful trials?",
+            "answer": "Threatened inoculators, religious critics, and missing microbe knowledge fuelled deep public distrust",
+            "explanation": "Vested inoculator interests, caricature terror, and lack of immunological theory created fierce early resistance."
           },
           {
             "stage": 5,
-            "question": "Which protest group opposed the compulsory Vaccination Acts as interference in family liberty?",
-            "answer": "The Anti-Vaccination League",
-            "explanation": "Protesters in the Anti-Vaccination League objected to state fines and prison terms for refusing vaccination."
+            "tier": "schema",
+            "question": "How did British government intervention transform vaccination from a controversial experiment into smallpox's defeat?",
+            "answer": "Outlawing inoculation, funding free clinics, and appointing Vaccination Officers slashed smallpox deaths",
+            "explanation": "Step-by-step legislation moved Britain from grants and free provision to enforced compulsory infant vaccination."
           }
         ]
       },
@@ -11833,17 +11977,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l9_q4",
           "stage": 1,
-          "question": "What two major flaws limited ether as a Victorian anaesthetic?",
-          "q": "What two major flaws limited ether as a Victorian anaesthetic?",
-          "options": [
-            "It irritated lungs and was dangerously flammable",
-            "It cost too much and froze skin",
-            "It caused smallpox blisters",
-            "It only lasted ten seconds"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "It irritated lungs and was dangerously flammable",
-          "a": "It irritated lungs and was dangerously flammable",
-          "explanation": "Ether triggered violent vomiting, burned lungs, and risked explosions near theatre candles and gas lamps."
+          "tier": "schema",
+          "question": "Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?",
+          "q": "Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?",
+          "options": [
+            "Asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss",
+            "Ether explosions burned down London operating theatres whenever surgeons used steel knives",
+            "Queen Victoria banned John Snow's inhalers after Hannah Greener died in 1848",
+            "Chloroform killed every army soldier because surgeons amputated legs in thirty seconds"
+          ],
+          "answer": "Asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss",
+          "a": "Asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss",
+          "explanation": "Conquering pain without conquering germs allowed longer, deeper operations that carried bacteria straight inside bodies."
         },
         {
           "id": "aqa_health_people_l9_q5",
@@ -11953,17 +12102,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l9_q12",
           "stage": 3,
-          "question": "Where did Joseph Lister publish his groundbreaking 1867 antiseptic results?",
-          "q": "Where did Joseph Lister publish his groundbreaking 1867 antiseptic results?",
-          "options": [
-            "In The Lancet",
-            "In Punch magazine",
-            "In the Bills of Mortality",
-            "In the Beveridge Report"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "In The Lancet",
-          "a": "In The Lancet",
-          "explanation": "Lister shared his case results and survival statistics nationwide in The Lancet in March 1867."
+          "tier": "schema",
+          "question": "How did new microscopic decay findings unlock Joseph Lister's dramatic drop in Glasgow ward deaths?",
+          "q": "How did new microscopic decay findings unlock Joseph Lister's dramatic drop in Glasgow ward deaths?",
+          "options": [
+            "Realising invisible microbes rotted flesh inspired sterile catgut ligatures, hand-washing, and antiseptic sprays",
+            "Pasteur invented rubber gloves and steam autoclaves to sterilise Edinburgh maternity wards",
+            "Hospital cleaners poured boiling beer over amputated stumps to eliminate poisonous miasma air",
+            "Surgeons replaced ether inhalers with carbolic acid vapours to numb crushed bones"
+          ],
+          "answer": "Realising invisible microbes rotted flesh inspired sterile catgut ligatures, hand-washing, and antiseptic sprays",
+          "a": "Realising invisible microbes rotted flesh inspired sterile catgut ligatures, hand-washing, and antiseptic sprays",
+          "explanation": "Linking beer spoilage to wound sepsis turned sewage disinfectant into a life-saving barrier against infection."
         },
         {
           "id": "aqa_health_people_l9_q13",
@@ -12013,17 +12167,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l9_q16",
           "stage": 4,
-          "question": "Why did Lister’s own personality and habits briefly slow acceptance of his methods?",
-          "q": "Why did Lister’s own personality and habits briefly slow acceptance of his methods?",
-          "options": [
-            "He kept tweaking his equipment and seemed inconsistent",
-            "He refused to treat poor patients",
-            "He hid his spray from students",
-            "He banned printed articles"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "He kept tweaking his equipment and seemed inconsistent",
-          "a": "He kept tweaking his equipment and seemed inconsistent",
-          "explanation": "Critics attacked Lister’s repeated refinements to his bandages and spray as signs of doubt."
+          "tier": "schema",
+          "question": "How did surgical practice evolve from chemical sprays in 1867 to sterile white-tiled theatres by 1900?",
+          "q": "How did surgical practice evolve from chemical sprays in 1867 to sterile white-tiled theatres by 1900?",
+          "options": [
+            "Koch's sepsis proof ended resistance, bringing boiled instruments, gloves, gauze masks, and gowns",
+            "James Simpson convinced British doctors to keep spraying carbolic mist over wooden floors",
+            "Surgeons discarded rubber gloves because thin sheets trapped invisible germs on steel blades",
+            "Female doctors banned steam sterilisers inside gleaming hospitals until blood groups arrived"
+          ],
+          "answer": "Koch's sepsis proof ended resistance, bringing boiled instruments, gloves, gauze masks, and gowns",
+          "a": "Koch's sepsis proof ended resistance, bringing boiled instruments, gloves, gauze masks, and gowns",
+          "explanation": "Proving specific sepsis microbes paved the way from irritating chemical antiseptics to germ-free aseptic operating theatres."
         },
         {
           "id": "aqa_health_people_l9_q17",
@@ -13075,10 +13234,22 @@ const unitData = {
             "explanation": "Until the Victorian era, surgical shock from pain, haemorrhage, and post-operative sepsis killed patients."
           },
           {
+            "stage": 1,
+            "question": "Which chemist noticed in 1799 that nitrous oxide (\"laughing gas\") numbed toothache?",
+            "answer": "Humphry Davy",
+            "explanation": "Humphry Davy discovered nitrous oxide eased pain, though it proved too weak for major amputations."
+          },
+          {
             "stage": 2,
             "question": "In what year did Edinburgh professor James Simpson discover chloroform?",
             "answer": "1847",
             "explanation": "James Simpson and two colleagues discovered chloroform’s knockout effect at his Edinburgh home in November 1847."
+          },
+          {
+            "stage": 2,
+            "question": "Who died tragically from a chloroform overdose during a toenail operation in 1848?",
+            "answer": "Fifteen-year-old Hannah Greener",
+            "explanation": "Hannah Greener’s 1848 death heightened fears about unmeasured chloroform overdoses."
           },
           {
             "stage": 3,
@@ -13100,33 +13271,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "Which chemist noticed in 1799 that nitrous oxide (\"laughing gas\") numbed toothache?",
-            "answer": "Humphry Davy",
-            "explanation": "Humphry Davy discovered nitrous oxide eased pain, though it proved too weak for major amputations."
-          },
-          {
-            "stage": 2,
-            "question": "Who died tragically from a chloroform overdose during a toenail operation in 1848?",
-            "answer": "Fifteen-year-old Hannah Greener",
-            "explanation": "Hannah Greener’s 1848 death heightened fears about unmeasured chloroform overdoses."
+            "tier": "schema",
+            "question": "Why did early Victorian painkillers accidentally cause surgical death rates to rise during the 1850s?",
+            "answer": "Asleep patients let surgeons cut deeper with unwashed hands, worsening fatal blood loss",
+            "explanation": "Conquering pain without conquering germs allowed longer, deeper operations that carried bacteria straight inside bodies."
           },
           {
             "stage": 3,
-            "question": "What germ-killing chemical did Joseph Lister test on Jamie Greenlees’s crushed leg in August 1865?",
-            "answer": "Carbolic acid",
-            "explanation": "Knowing carbolic acid cleared sewage smells, Lister soaked bandages and wounds in it to save Jamie Greenlees."
+            "tier": "schema",
+            "question": "How did new microscopic decay findings unlock Joseph Lister's dramatic drop in Glasgow ward deaths?",
+            "answer": "Realising invisible microbes rotted flesh inspired sterile catgut ligatures, hand-washing, and antiseptic sprays",
+            "explanation": "Linking beer spoilage to wound sepsis turned sewage disinfectant into a life-saving barrier against infection."
           },
           {
             "stage": 4,
-            "question": "Why did many senior British doctors reject Lister’s methods in the 1860s and 1870s?",
-            "answer": "They refused to believe invisible germs caused disease",
-            "explanation": "Many conservative doctors—even James Simpson—still doubted Pasteur’s Germ Theory."
-          },
-          {
-            "stage": 5,
-            "question": "What germ-killing machine did Ernst von Bergmann introduce in 1886 to sterilise metal instruments?",
-            "answer": "The steam steriliser (autoclave)",
-            "explanation": "Bergmann’s steam autoclave boiled steel instruments and dressings completely free of microbes."
+            "tier": "schema",
+            "question": "How did surgical practice evolve from chemical sprays in 1867 to sterile white-tiled theatres by 1900?",
+            "answer": "Koch's sepsis proof ended resistance, bringing boiled instruments, gloves, gauze masks, and gowns",
+            "explanation": "Proving specific sepsis microbes paved the way from irritating chemical antiseptics to germ-free aseptic operating theatres."
           }
         ]
       },
@@ -13179,17 +13341,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l10_q4",
           "stage": 1,
-          "question": "In what year did Louis Pasteur publish his groundbreaking Germ Theory?",
-          "q": "In what year did Louis Pasteur publish his groundbreaking Germ Theory?",
-          "options": [
-            "1861",
-            "1847",
-            "1875",
-            "1909"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1861",
-          "a": "1861",
-          "explanation": "Pasteur published Germ Theory in 1861, disproving spontaneous generation and miasma."
+          "tier": "schema",
+          "question": "How did Robert Koch turn Louis Pasteur's general Germ Theory into precise disease diagnosis?",
+          "q": "How did Robert Koch turn Louis Pasteur's general Germ Theory into precise disease diagnosis?",
+          "options": [
+            "Growing pure colonies on solid jelly and staining bacteria proved specific germs caused illnesses",
+            "Boiling wine inside swan-neck flasks exposed invisible human viruses under weak optical lenses",
+            "Testing arsenic dyes on Parisian brewers isolated tuberculosis bacteria before 1861",
+            "Dissecting silkworms proved rotting meat magically generated cholera inside dirty ponds"
+          ],
+          "answer": "Growing pure colonies on solid jelly and staining bacteria proved specific germs caused illnesses",
+          "a": "Growing pure colonies on solid jelly and staining bacteria proved specific germs caused illnesses",
+          "explanation": "Koch's laboratory techniques isolated individual microbes and linked each bacterium unmistakably to a specific disease."
         },
         {
           "id": "aqa_health_people_l10_q5",
@@ -13299,17 +13466,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l10_q12",
           "stage": 3,
-          "question": "Which 1896 British vaccine developed by Almroth Wright protected soldiers from enteric fever?",
-          "q": "Which 1896 British vaccine developed by Almroth Wright protected soldiers from enteric fever?",
-          "options": [
-            "The British typhoid vaccine",
-            "The smallpox vaccine",
-            "The rabies vaccine",
-            "The yellow fever vaccine"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The British typhoid vaccine",
-          "a": "The British typhoid vaccine",
-          "explanation": "By the 1890s British researchers like Almroth Wright created vaccines such as typhoid (1896)."
+          "tier": "schema",
+          "question": "Why did patriotic French-German rivalry and a holiday accident accelerate late-nineteenth-century vaccine breakthroughs?",
+          "q": "Why did patriotic French-German rivalry and a holiday accident accelerate late-nineteenth-century vaccine breakthroughs?",
+          "options": [
+            "State rivalry funded labs while aged weakened microbes trained bodies against lethal doses",
+            "French and German armies shared typhoid antitoxins freely during the 1870–71 war",
+            "Dr Henry Bastian proved spontaneous generation explained why summer hens survived cholera",
+            "Assistant Charles Chamberland boiled anthrax cultures inside broken glass flasks for soldiers"
+          ],
+          "answer": "State rivalry funded labs while aged weakened microbes trained bodies against lethal doses",
+          "a": "State rivalry funded labs while aged weakened microbes trained bodies against lethal doses",
+          "explanation": "Patriotic funding paired with serendipitous attenuation turned bacteriology into practical vaccines for animals and humans."
         },
         {
           "id": "aqa_health_people_l10_q13",
@@ -13419,17 +13591,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l10_q20",
           "stage": 5,
-          "question": "How did Germ Theory help British public health reformers after 1861?",
-          "q": "How did Germ Theory help British public health reformers after 1861?",
-          "options": [
-            "It gave Parliament undeniable proof to pass compulsory clean-water laws",
-            "It proved miasma caused cholera",
-            "It lowered the cost of building houses",
-            "It ended the need for clean sewers"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "It gave Parliament undeniable proof to pass compulsory clean-water laws",
-          "a": "It gave Parliament undeniable proof to pass compulsory clean-water laws",
-          "explanation": "Scientific proof of microbes destroyed laissez-faire excuses and backed compulsory sanitary laws."
+          "tier": "schema",
+          "question": "Why was Salvarsan 606 a major breakthrough in curing disease yet still limited by 1910?",
+          "q": "Why was Salvarsan 606 a major breakthrough in curing disease yet still limited by 1910?",
+          "options": [
+            "Targeted arsenic compounds cured syphilis selectively, yet left viruses and deadly infections untreatable",
+            "Magic bullets eliminated tuberculosis and pneumonia overnight without causing any toxic side-effects",
+            "Sahachiro Hata failed 606 times and abandoned chemical research before testing syphilis",
+            "Optical microscopes spotted tiny viruses clearly yet Parliament banned curing bacterial illnesses"
+          ],
+          "answer": "Targeted arsenic compounds cured syphilis selectively, yet left viruses and deadly infections untreatable",
+          "a": "Targeted arsenic compounds cured syphilis selectively, yet left viruses and deadly infections untreatable",
+          "explanation": "Despite proving targeted chemical cures worked, safe broad antibiotics like penicillin remained decades away."
         }
       ],
       "exam_practice": [
@@ -14393,16 +14570,22 @@ const unitData = {
             "explanation": "Before 1861, doctors believed germs appeared spontaneously from decay rather than causing it."
           },
           {
+            "stage": 1,
+            "question": "What practical French industry first asked Louis Pasteur why liquids turned sour?",
+            "answer": "French brewers and winemakers",
+            "explanation": "French brewers hired chemist Pasteur to find why beer and wine soured, sparking Germ Theory."
+          },
+          {
             "stage": 2,
             "question": "Which war sparked intense patriotic rivalry between France’s Pasteur and Germany’s Koch?",
             "answer": "The Franco-Prussian War (1870–71)",
             "explanation": "National rivalry after the 1870–71 Franco-Prussian War drove both governments to fund microbe hunting."
           },
           {
-            "stage": 3,
-            "question": "How did chance help Louis Pasteur discover how to make weakened germ vaccines in 1879?",
-            "answer": "His assistant left chicken cholera germs out over a holiday",
-            "explanation": "Injecting stale weakened germs protected chickens, revealing the scientific principle behind vaccines."
+            "stage": 2,
+            "question": "What solid jelly medium did Robert Koch use inside Petri dishes to grow pure bacterial colonies?",
+            "answer": "Agar",
+            "explanation": "Solid agar plates let Koch isolate pure single strains of bacteria cleanly for study."
           },
           {
             "stage": 4,
@@ -14417,34 +14600,31 @@ const unitData = {
             "explanation": "Pasteur and Koch ended two millennia of guessing with humours, bad air, and spontaneous generation."
           },
           {
-            "stage": 1,
-            "question": "What practical French industry first asked Louis Pasteur why liquids turned sour?",
-            "answer": "French brewers and winemakers",
-            "explanation": "French brewers hired chemist Pasteur to find why beer and wine soured, sparking Germ Theory."
+            "stage": 3,
+            "question": "How did chance help Louis Pasteur discover how to make weakened germ vaccines in 1879?",
+            "answer": "His assistant left chicken cholera germs out over a holiday",
+            "explanation": "Injecting stale weakened germs protected chickens, revealing the scientific principle behind vaccines."
           },
           {
-            "stage": 2,
-            "question": "What solid jelly medium did Robert Koch use inside Petri dishes to grow pure bacterial colonies?",
-            "answer": "Agar",
-            "explanation": "Solid agar plates let Koch isolate pure single strains of bacteria cleanly for study."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Robert Koch turn Louis Pasteur's general Germ Theory into precise disease diagnosis?",
+            "answer": "Growing pure colonies on solid jelly and staining bacteria proved specific germs caused illnesses",
+            "explanation": "Koch's laboratory techniques isolated individual microbes and linked each bacterium unmistakably to a specific disease."
           },
           {
             "stage": 3,
-            "question": "Which two famous vaccines did Louis Pasteur develop between 1881 and 1885?",
-            "answer": "Anthrax (1881) and human rabies (1885)",
-            "explanation": "Pasteur created vaccines for sheep anthrax (1881) and saved Joseph Meister with his rabies vaccine (1885)."
-          },
-          {
-            "stage": 4,
-            "question": "Which Japanese bacteriologist re-tested compound 606 in Paul Ehrlich’s lab in 1909?",
-            "answer": "Sahachiro Hata",
-            "explanation": "Teamwork between Paul Ehrlich and Sahachiro Hata identified Salvarsan 606 in 1909."
+            "tier": "schema",
+            "question": "Why did patriotic French-German rivalry and a holiday accident accelerate late-nineteenth-century vaccine breakthroughs?",
+            "answer": "State rivalry funded labs while aged weakened microbes trained bodies against lethal doses",
+            "explanation": "Patriotic funding paired with serendipitous attenuation turned bacteriology into practical vaccines for animals and humans."
           },
           {
             "stage": 5,
-            "question": "Why could nineteenth-century scientists still not see viruses after 1883?",
-            "answer": "Viruses were too small for optical microscopes",
-            "explanation": "Viruses remained invisible until electron microscopes were invented in the 1930s."
+            "tier": "schema",
+            "question": "Why was Salvarsan 606 a major breakthrough in curing disease yet still limited by 1910?",
+            "answer": "Targeted arsenic compounds cured syphilis selectively, yet left viruses and deadly infections untreatable",
+            "explanation": "Despite proving targeted chemical cures worked, safe broad antibiotics like penicillin remained decades away."
           }
         ]
       },
@@ -14497,17 +14677,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l11_q4",
           "stage": 1,
-          "question": "Roughly what share of children in industrial slums died before reaching age five?",
-          "q": "Roughly what share of children in industrial slums died before reaching age five?",
-          "options": [
-            "Half of all children",
-            "Less than two per cent",
-            "Almost none",
-            "Only five per cent"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Half of all children",
-          "a": "Half of all children",
-          "explanation": "Typhoid, TB, and diarrhoeal diseases killed roughly half of working-class infants before age five."
+          "tier": "schema",
+          "question": "Why did deadly waterborne epidemics go unchecked in booming Victorian factory cities before 1848?",
+          "q": "Why did deadly waterborne epidemics go unchecked in booming Victorian factory cities before 1848?",
+          "options": [
+            "Overcrowded slums poisoned shared wells while laissez-faire politicians refused to raise local taxes",
+            "Working-class voters demanded low poor rates so water companies could close public pumps",
+            "Back-to-back houses included indoor flushing plumbing that overwhelmed clean mountain rivers",
+            "Cholera struck only rural cottages while wealthy factory neighbourhoods stayed completely dry"
+          ],
+          "answer": "Overcrowded slums poisoned shared wells while laissez-faire politicians refused to raise local taxes",
+          "a": "Overcrowded slums poisoned shared wells while laissez-faire politicians refused to raise local taxes",
+          "explanation": "Rapid industrialisation overwhelmed urban sanitation while non-interventionist politics blocked tax-funded public works."
         },
         {
           "id": "aqa_health_people_l11_q5",
@@ -14617,17 +14802,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l11_q12",
           "stage": 3,
-          "question": "What scientific mistake did Edwin Chadwick still make in 1842 despite his right solutions?",
-          "q": "What scientific mistake did Edwin Chadwick still make in 1842 despite his right solutions?",
-          "options": [
-            "He still blamed miasma rather than invisible germs",
-            "He blamed planets and astrology",
-            "He denied cholera existed",
-            "He supported the Dirty Party"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "He still blamed miasma rather than invisible germs",
-          "a": "He still blamed miasma rather than invisible germs",
-          "explanation": "Chadwick believed filth bred poisonous miasma—yet his clean-water remedy still helped."
+          "tier": "schema",
+          "question": "Why did Edwin Chadwick's 1842 Sanitary Report fail to deliver nationwide clean water across Britain?",
+          "q": "Why did Edwin Chadwick's 1842 Sanitary Report fail to deliver nationwide clean water across Britain?",
+          "options": [
+            "Only extreme death rates forced action, letting rate-hating councillors block voluntary local boards",
+            "Chadwick opposed piped water and argued that smelly drains kept poor rates low",
+            "Parliament refused to pass any public health law despite fifty thousand cholera deaths",
+            "Liverpool landlords backed Chadwick's Central Board until Soho breweries closed public wells"
+          ],
+          "answer": "Only extreme death rates forced action, letting rate-hating councillors block voluntary local boards",
+          "a": "Only extreme death rates forced action, letting rate-hating councillors block voluntary local boards",
+          "explanation": "Because the 1848 Act left most towns free to ignore sanitary boards, vested interests stalled reform."
         },
         {
           "id": "aqa_health_people_l11_q13",
@@ -14737,17 +14927,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l11_q20",
           "stage": 5,
-          "question": "Why did Parliament and the Board of Health reject John Snow’s 1854 proof at first?",
-          "q": "Why did Parliament and the Board of Health reject John Snow’s 1854 proof at first?",
-          "options": [
-            "Snow could not show the invisible germ under a microscope",
-            "Deaths did not stop when the handle came off",
-            "Snow refused to publish his map",
-            "Pasteur disagreed with Snow"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Snow could not show the invisible germ under a microscope",
-          "a": "Snow could not show the invisible germ under a microscope",
-          "explanation": "Without Germ Theory (1861) or Koch’s cholera microbe (1883), officials clung to miasma."
+          "tier": "schema",
+          "question": "Why did authorities reject Dr John Snow's Broad Street proof even after removing the pump handle cut deaths?",
+          "q": "Why did authorities reject Dr John Snow's Broad Street proof even after removing the pump handle cut deaths?",
+          "options": [
+            "Officials clung to miasma because Snow could not show invisible germs under microscopes",
+            "Lion Brewery workers died faster than water drinkers, contradicting Snow's Soho spot map",
+            "Digging beneath Broad Street revealed intact brick sewers miles away from the well",
+            "Southwark water customers suffered fewer cases than Lambeth residents upstream in 1854"
+          ],
+          "answer": "Officials clung to miasma because Snow could not show invisible germs under microscopes",
+          "a": "Officials clung to miasma because Snow could not show invisible germs under microscopes",
+          "explanation": "Without visual microbial proof, the medical establishment dismissed epidemiological evidence until Pasteur and Koch."
         }
       ],
       "exam_practice": [
@@ -15751,6 +15946,12 @@ const unitData = {
             "explanation": "Builders crammed workers into back-to-back houses sharing three walls with zero indoor plumbing."
           },
           {
+            "stage": 1,
+            "question": "How many houses often shared a single overflowing courtyard privy in early industrial slums?",
+            "answer": "Twenty or thirty houses",
+            "explanation": "Extreme overcrowding forced dozens of families to share one leaking courtyard privy beside drinking wells."
+          },
+          {
             "stage": 2,
             "question": "At which north-eastern port did Britain’s first deadly cholera epidemic land in October 1831?",
             "answer": "Sunderland",
@@ -15769,6 +15970,12 @@ const unitData = {
             "explanation": "The deadly 1848–49 cholera outbreak finally forced MPs to act on Chadwick’s ideas."
           },
           {
+            "stage": 2,
+            "question": "Why did Victorian cholera terrify middle-class citizens even more than slum typhus?",
+            "answer": "It killed rich and poor alike within twenty-four hours",
+            "explanation": "Severe dehydration turned victims’ skin blue and killed swiftly across social classes."
+          },
+          {
             "stage": 5,
             "question": "How did Dr John Snow prove cholera centred on Soho’s Broad Street pump in 1854?",
             "answer": "He plotted over 500 deaths on a street spot map",
@@ -15776,33 +15983,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "How many houses often shared a single overflowing courtyard privy in early industrial slums?",
-            "answer": "Twenty or thirty houses",
-            "explanation": "Extreme overcrowding forced dozens of families to share one leaking courtyard privy beside drinking wells."
-          },
-          {
-            "stage": 2,
-            "question": "Why did Victorian cholera terrify middle-class citizens even more than slum typhus?",
-            "answer": "It killed rich and poor alike within twenty-four hours",
-            "explanation": "Severe dehydration turned victims’ skin blue and killed swiftly across social classes."
+            "tier": "schema",
+            "question": "Why did deadly waterborne epidemics go unchecked in booming Victorian factory cities before 1848?",
+            "answer": "Overcrowded slums poisoned shared wells while laissez-faire politicians refused to raise local taxes",
+            "explanation": "Rapid industrialisation overwhelmed urban sanitation while non-interventionist politics blocked tax-funded public works."
           },
           {
             "stage": 3,
-            "question": "What clever economic argument did Edwin Chadwick use to persuade wealthy taxpayers?",
-            "answer": "Clean water and drainage would cut disease and lower poor rates",
-            "explanation": "Chadwick argued preventing workers’ deaths would keep widows and orphans out of expensive workhouses."
-          },
-          {
-            "stage": 4,
-            "question": "What was the fatal flaw of the 1848 Public Health Act?",
-            "answer": "Taking action was voluntary for most local towns",
-            "explanation": "Because compliance was permissive rather than compulsory, most councils simply refused to spend money."
+            "tier": "schema",
+            "question": "Why did Edwin Chadwick's 1842 Sanitary Report fail to deliver nationwide clean water across Britain?",
+            "answer": "Only extreme death rates forced action, letting rate-hating councillors block voluntary local boards",
+            "explanation": "Because the 1848 Act left most towns free to ignore sanitary boards, vested interests stalled reform."
           },
           {
             "stage": 5,
-            "question": "Why did workers at the Lion Brewery near Broad Street escape cholera in 1854?",
-            "answer": "They drank free brewed beer instead of pump water",
-            "explanation": "Boiling water during brewing killed the cholera bacteria, giving Snow a vital clue."
+            "tier": "schema",
+            "question": "Why did authorities reject Dr John Snow's Broad Street proof even after removing the pump handle cut deaths?",
+            "answer": "Officials clung to miasma because Snow could not show invisible germs under microscopes",
+            "explanation": "Without visual microbial proof, the medical establishment dismissed epidemiological evidence until Pasteur and Koch."
           }
         ]
       },
@@ -15840,17 +16038,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l12_q3",
           "stage": 1,
-          "question": "Which famous 1858 Punch cartoon shamed London over Diphtheria, Scrofula, and Cholera?",
-          "q": "Which famous 1858 Punch cartoon shamed London over Diphtheria, Scrofula, and Cholera?",
-          "options": [
-            "Punch’s Father Thames cartoon",
-            "The Cow-Pock",
-            "A Court for King Cholera",
-            "The Dawn of Hope"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Punch’s Father Thames cartoon",
-          "a": "Punch’s Father Thames cartoon",
-          "explanation": "Punch’s July 1858 Father Thames cartoon depicted river filth presenting deadly diseases to London."
+          "tier": "schema",
+          "question": "How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?",
+          "q": "How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?",
+          "options": [
+            "Baking Thames sewage sickened MPs inside Parliament, forcing instant millions for London's sewers",
+            "Flushing toilets carried clean mountain spring water through Westminster chambers during July",
+            "Satirical cartoons persuaded northern mill owners to fund cross-country clay drains voluntarily",
+            "East End outbreaks wiped out Abbey Mills pumps before Joseph Bazalgette drew blueprints"
+          ],
+          "answer": "Baking Thames sewage sickened MPs inside Parliament, forcing instant millions for London's sewers",
+          "a": "Baking Thames sewage sickened MPs inside Parliament, forcing instant millions for London's sewers",
+          "explanation": "When river stench threatened lawmakers personally, Parliament swept aside cost objections in eighteen days."
         },
         {
           "id": "aqa_health_people_l12_q4",
@@ -15975,17 +16178,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l12_q12",
           "stage": 3,
-          "question": "Why did provincial northern cities still need national legislation even after Bazalgette finished London?",
-          "q": "Why did provincial northern cities still need national legislation even after Bazalgette finished London?",
-          "options": [
-            "Most industrial northern towns still lacked compulsory sanitary rules",
-            "Northern cities had no cholera",
-            "Scotland rejected clean water",
-            "London refused to share bricks"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Most industrial northern towns still lacked compulsory sanitary rules",
-          "a": "Most industrial northern towns still lacked compulsory sanitary rules",
-          "explanation": "London’s £3m sewer project left other industrial towns awaiting a compulsory national law."
+          "tier": "schema",
+          "question": "How did scientific proof and voting reform in the 1860s make the compulsory 1875 Act possible?",
+          "q": "How did scientific proof and voting reform in the 1860s make the compulsory 1875 Act possible?",
+          "options": [
+            "Pasteur's microbes silenced critics while one million new urban voters forced sanitary pledges",
+            "Conservative MPs repealed working-class voting rights so landlords could demolish rotting slums",
+            "Disraeli opposed compulsory laws until Birmingham's mayor dismantled city waterworks in 1874",
+            "Dirty Party councillors demanded national medical officers before Germ Theory was published"
+          ],
+          "answer": "Pasteur's microbes silenced critics while one million new urban voters forced sanitary pledges",
+          "a": "Pasteur's microbes silenced critics while one million new urban voters forced sanitary pledges",
+          "explanation": "Microbiological proof plus democratic pressure from enfranchised townsmen forced parties to mandate clean cities."
         },
         {
           "id": "aqa_health_people_l12_q13",
@@ -16095,17 +16303,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l12_q20",
           "stage": 5,
-          "question": "What major health challenges remained unsolved in 1900 despite cleaner streets and sewers?",
-          "q": "What major health challenges remained unsolved in 1900 despite cleaner streets and sewers?",
-          "options": [
-            "Poverty, poor nutrition, and unaffordable doctors’ bills",
-            "Lack of anaesthetics in surgery",
-            "Open cesspits in every palace",
-            "Absence of any medical schools"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Poverty, poor nutrition, and unaffordable doctors’ bills",
-          "a": "Poverty, poor nutrition, and unaffordable doctors’ bills",
-          "explanation": "Clean streets could not feed hungry children or pay doctors’ fees—leading to 1906–11 Liberal Reforms and the NHS."
+          "tier": "schema",
+          "question": "Why did public health improvements by 1900 still leave Britain's poorest citizens vulnerable to sickness?",
+          "q": "Why did public health improvements by 1900 still leave Britain's poorest citizens vulnerable to sickness?",
+          "options": [
+            "Clean piped water ended waterborne epidemics, yet poverty, hunger, and medical bills remained",
+            "Compulsory sewers raised local taxes so high that scarlet fever deaths doubled nationwide",
+            "Sale of Food laws banned bread and milk inside industrial towns after 1875",
+            "Average British life expectancy stayed stuck at forty years until after 1948"
+          ],
+          "answer": "Clean piped water ended waterborne epidemics, yet poverty, hunger, and medical bills remained",
+          "a": "Clean piped water ended waterborne epidemics, yet poverty, hunger, and medical bills remained",
+          "explanation": "Municipal engineering conquered waterborne disease, leaving economic poverty and healthcare access for twentieth-century welfare."
         }
       ],
       "exam_practice": [
@@ -17096,15 +17309,21 @@ const unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "Why did the River Thames smell unbearably foul during the scorching summer of 1858?",
-            "answer": "Raw sewage from toilets baked in low river mud",
-            "explanation": "Flushing toilets had poured raw sewage into the Thames, which baked outside Westminster in the 1858 heatwave."
+            "question": "What did MPs soak Westminster’s curtains in during the 1858 Great Stink?",
+            "answer": "Chloride of lime",
+            "explanation": "MPs hung curtains soaked in chloride of lime yet still fled the chamber holding handkerchiefs."
           },
           {
             "stage": 2,
             "question": "Who was the chief engineer who designed London’s vast brick sewer network (1858–1865)?",
             "answer": "Sir Joseph Bazalgette",
             "explanation": "Joseph Bazalgette of the Metropolitan Board of Works designed London’s gravity-fed interceptor sewers."
+          },
+          {
+            "stage": 2,
+            "question": "How many miles of giant brick interceptor sewers and street drains did Bazalgette build?",
+            "answer": "83 miles of interceptor sewers and 1,100 miles of street drains",
+            "explanation": "Using 318 million bricks and Portland cement, Bazalgette built 83 miles of main tunnels and 1,100 miles of drains."
           },
           {
             "stage": 3,
@@ -17126,33 +17345,30 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "What did MPs soak Westminster’s curtains in during the 1858 Great Stink?",
-            "answer": "Chloride of lime",
-            "explanation": "MPs hung curtains soaked in chloride of lime yet still fled the chamber holding handkerchiefs."
+            "question": "Why did the River Thames smell unbearably foul during the scorching summer of 1858?",
+            "answer": "Raw sewage from toilets baked in low river mud",
+            "explanation": "Flushing toilets had poured raw sewage into the Thames, which baked outside Westminster in the 1858 heatwave."
           },
           {
-            "stage": 2,
-            "question": "How many miles of giant brick interceptor sewers and street drains did Bazalgette build?",
-            "answer": "83 miles of interceptor sewers and 1,100 miles of street drains",
-            "explanation": "Using 318 million bricks and Portland cement, Bazalgette built 83 miles of main tunnels and 1,100 miles of drains."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did a scorching 1858 heatwave succeed where fifty thousand poor cholera deaths had failed?",
+            "answer": "Baking Thames sewage sickened MPs inside Parliament, forcing instant millions for London's sewers",
+            "explanation": "When river stench threatened lawmakers personally, Parliament swept aside cost objections in eighteen days."
           },
           {
             "stage": 3,
-            "question": "Who gained the right to vote under the 1867 Reform Act?",
-            "answer": "Over one million skilled urban working-class men",
-            "explanation": "The 1867 Reform Act doubled the electorate by enfranchising skilled working men in industrial towns."
-          },
-          {
-            "stage": 4,
-            "question": "What key difference made the 1875 Public Health Act far more effective than the 1848 Act?",
-            "answer": "It was legally compulsory on every local council",
-            "explanation": "Every British council was legally forced (\"shall\") to provide clean water, sewers, lighting, and rubbish collection."
+            "tier": "schema",
+            "question": "How did scientific proof and voting reform in the 1860s make the compulsory 1875 Act possible?",
+            "answer": "Pasteur's microbes silenced critics while one million new urban voters forced sanitary pledges",
+            "explanation": "Microbiological proof plus democratic pressure from enfranchised townsmen forced parties to mandate clean cities."
           },
           {
             "stage": 5,
-            "question": "Roughly how much did average British life expectancy rise between 1850 and 1900?",
-            "answer": "From roughly forty to nearly fifty years",
-            "explanation": "Clean water, sewers, and safer food helped push average British life expectancy towards fifty by 1900."
+            "tier": "schema",
+            "question": "Why did public health improvements by 1900 still leave Britain's poorest citizens vulnerable to sickness?",
+            "answer": "Clean piped water ended waterborne epidemics, yet poverty, hunger, and medical bills remained",
+            "explanation": "Municipal engineering conquered waterborne disease, leaving economic poverty and healthcare access for twentieth-century welfare."
           }
         ]
       },
@@ -17205,17 +17421,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l13_q4",
           "stage": 1,
-          "question": "At which London hospital did Alexander Fleming make his 1928 discovery?",
-          "q": "At which London hospital did Alexander Fleming make his 1928 discovery?",
-          "options": [
-            "St Mary’s Hospital, London",
-            "St George’s Hospital",
-            "Park Hospital, Manchester",
-            "Glasgow Royal Infirmary"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "St Mary’s Hospital, London",
-          "a": "St Mary’s Hospital, London",
-          "explanation": "Fleming worked in a cluttered laboratory at St Mary’s Hospital in Paddington, London."
+          "tier": "schema",
+          "question": "Why did Alexander Fleming's 1928 mould discovery wait over a decade before saving human lives?",
+          "q": "Why did Alexander Fleming's 1928 mould discovery wait over a decade before saving human lives?",
+          "options": [
+            "Fleming was no chemist and lacked funding until Oxford extracted pure brown powder",
+            "Staphylococcus bacteria resisted blue-green mould completely inside St Mary's Hospital dishes",
+            "Fleming refused to publish his 1929 paper because wartime bombs destroyed his London laboratory",
+            "Oxford mice died when injected with penicillin before Norman Heatley tested human blood"
+          ],
+          "answer": "Fleming was no chemist and lacked funding until Oxford extracted pure brown powder",
+          "a": "Fleming was no chemist and lacked funding until Oxford extracted pure brown powder",
+          "explanation": "Turning a lucky lab observation into a usable drug required chemical extraction skills and living trials."
         },
         {
           "id": "aqa_health_people_l13_q5",
@@ -17280,17 +17501,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l13_q9",
           "stage": 3,
-          "question": "Why did Howard Florey fly to the United States in July 1941?",
-          "q": "Why did Howard Florey fly to the United States in July 1941?",
-          "options": [
-            "Bombed British factories could not mass-produce penicillin",
-            "British doctors refused antibiotics",
-            "Fleming lived in New York",
-            "Only America grew mould"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Bombed British factories could not mass-produce penicillin",
-          "a": "Bombed British factories could not mass-produce penicillin",
-          "explanation": "With British industry focused on war production under the Blitz, Florey sought American industrial backing."
+          "tier": "schema",
+          "question": "Why did penicillin move from tiny Oxford bedpans to 2.3 million D-Day doses in three years?",
+          "q": "Why did penicillin move from tiny Oxford bedpans to 2.3 million D-Day doses in three years?",
+          "options": [
+            "Bombed Britain lacked factories, so American chemical firms built deep-tank vats for D-Day",
+            "Oxford policeman Albert Alexander produced enough recycled medicine to supply Allied beaches",
+            "British scientists patented corn-steep liquor and banned foreign firms from brewing mould",
+            "Gerhard Domagk shared Nazi fermentation tanks with Pfizer engineers after December 1941"
+          ],
+          "answer": "Bombed Britain lacked factories, so American chemical firms built deep-tank vats for D-Day",
+          "a": "Bombed Britain lacked factories, so American chemical firms built deep-tank vats for D-Day",
+          "explanation": "Wartime urgency and huge US industrial fermentation capacity scaled Oxford's fragile breakthrough into mass medicine."
         },
         {
           "id": "aqa_health_people_l13_q10",
@@ -17445,17 +17671,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l13_q20",
           "stage": 5,
-          "question": "What are two common examples of modern alternative or complementary treatments in Britain?",
-          "q": "What are two common examples of modern alternative or complementary treatments in Britain?",
-          "options": [
-            "Acupuncture and homeopathy",
-            "Bloodletting and cauterisation",
-            "Chloroform and carbolic acid",
-            "CT scans and heart transplants"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Acupuncture and homeopathy",
-          "a": "Acupuncture and homeopathy",
-          "explanation": "Many Britons try acupuncture, herbalism, osteopathy, or homeopathy alongside conventional NHS care."
+          "tier": "schema",
+          "question": "Why have both drug-safety regulation and strict prescribing become vital since the 1960s?",
+          "q": "Why have both drug-safety regulation and strict prescribing become vital since the 1960s?",
+          "options": [
+            "Birth defects forced rigorous clinical trials while antibiotic overuse bred resistant hospital superbugs",
+            "Complementary therapies replaced penicillin completely after streptomycin failed to cure tuberculosis",
+            "The 1968 Medicines Act banned prescribing antibiotics for bacterial wound infections in hospitals",
+            "Pharmaceutical firms stopped testing new vaccines once mutated viruses disappeared after 1945"
+          ],
+          "answer": "Birth defects forced rigorous clinical trials while antibiotic overuse bred resistant hospital superbugs",
+          "a": "Birth defects forced rigorous clinical trials while antibiotic overuse bred resistant hospital superbugs",
+          "explanation": "Thalidomide exposed testing gaps, while careless antibiotic use drove Darwinian resistance in dangerous bacteria."
         }
       ],
       "exam_practice": [
@@ -18431,34 +18662,16 @@ const unitData = {
             "explanation": "Fleming spotted Penicillium notatum killing Staphylococcus at St Mary’s Hospital in September 1928."
           },
           {
-            "stage": 2,
-            "question": "Which two Oxford scientists led the team that purified penicillin from 1938?",
-            "answer": "Howard Florey and Ernst Chain",
-            "explanation": "Pathologist Howard Florey, biochemist Ernst Chain, and Norman Heatley purified pure penicillin powder."
-          },
-          {
-            "stage": 3,
-            "question": "Why did Howard Florey fly to the United States in July 1941?",
-            "answer": "Bombed British factories could not mass-produce penicillin",
-            "explanation": "With British industry focused on war production under the Blitz, Florey sought American industrial backing."
-          },
-          {
-            "stage": 4,
-            "question": "Which 1932 sulphonamide drug discovered by Gerhard Domagk preceded penicillin?",
-            "answer": "Prontosil",
-            "explanation": "Domagk’s red dye Prontosil (1932) was the second magic bullet, curing blood poisoning."
-          },
-          {
-            "stage": 5,
-            "question": "What causes dangerous antibiotic resistance to evolve in bacteria?",
-            "answer": "Over-prescribing antibiotics and patients stopping courses early",
-            "explanation": "Under-dosing and unnecessary prescriptions let the toughest mutated bacteria survive and multiply."
-          },
-          {
             "stage": 1,
             "question": "Which deadly bacteria had dissolved around the blue-green mould on Fleming’s dish?",
             "answer": "Staphylococcus bacteria",
             "explanation": "A clear bacteria-free halo surrounded the mould where Staphylococcus germs had died."
+          },
+          {
+            "stage": 2,
+            "question": "Which two Oxford scientists led the team that purified penicillin from 1938?",
+            "answer": "Howard Florey and Ernst Chain",
+            "explanation": "Pathologist Howard Florey, biochemist Ernst Chain, and Norman Heatley purified pure penicillin powder."
           },
           {
             "stage": 2,
@@ -18474,15 +18687,36 @@ const unitData = {
           },
           {
             "stage": 4,
-            "question": "Which 1943 antibiotic became the first effective cure for tuberculosis (TB)?",
-            "answer": "Streptomycin",
-            "explanation": "The post-war pharmaceutical boom produced streptomycin (1943), conquering deadly TB."
+            "question": "Which 1932 sulphonamide drug discovered by Gerhard Domagk preceded penicillin?",
+            "answer": "Prontosil",
+            "explanation": "Domagk’s red dye Prontosil (1932) was the second magic bullet, curing blood poisoning."
           },
           {
             "stage": 5,
-            "question": "What well-known hospital \"superbug\" evolved resistance to standard penicillin?",
-            "answer": "MRSA",
-            "explanation": "MRSA resisted standard antibiotics, prompting strict NHS hygiene and careful prescribing."
+            "question": "What causes dangerous antibiotic resistance to evolve in bacteria?",
+            "answer": "Over-prescribing antibiotics and patients stopping courses early",
+            "explanation": "Under-dosing and unnecessary prescriptions let the toughest mutated bacteria survive and multiply."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Alexander Fleming's 1928 mould discovery wait over a decade before saving human lives?",
+            "answer": "Fleming was no chemist and lacked funding until Oxford extracted pure brown powder",
+            "explanation": "Turning a lucky lab observation into a usable drug required chemical extraction skills and living trials."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did penicillin move from tiny Oxford bedpans to 2.3 million D-Day doses in three years?",
+            "answer": "Bombed Britain lacked factories, so American chemical firms built deep-tank vats for D-Day",
+            "explanation": "Wartime urgency and huge US industrial fermentation capacity scaled Oxford's fragile breakthrough into mass medicine."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why have both drug-safety regulation and strict prescribing become vital since the 1960s?",
+            "answer": "Birth defects forced rigorous clinical trials while antibiotic overuse bred resistant hospital superbugs",
+            "explanation": "Thalidomide exposed testing gaps, while careless antibiotic use drove Darwinian resistance in dangerous bacteria."
           }
         ]
       },
@@ -18535,17 +18769,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l14_q4",
           "stage": 1,
-          "question": "At which Edinburgh hospital were traumatised WWI officers treated for shell shock?",
-          "q": "At which Edinburgh hospital were traumatised WWI officers treated for shell shock?",
-          "options": [
-            "Craiglockhart War Hospital",
-            "Guy’s Hospital",
-            "Park Hospital",
-            "St George’s Hospital"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Craiglockhart War Hospital",
-          "a": "Craiglockhart War Hospital",
-          "explanation": "Craiglockhart pioneered humane psychological treatment for officers with shell shock."
+          "tier": "schema",
+          "question": "How did industrial warfare during two world wars accelerate breakthroughs in trauma and reconstructive care?",
+          "q": "How did industrial warfare during two world wars accelerate breakthroughs in trauma and reconstructive care?",
+          "options": [
+            "Shrapnel and burns drove chilled blood banks, Thomas splints, and living skin-graft surgery",
+            "Generals banned mobile X-ray lorries and executed traumatised soldiers suffering from shell shock",
+            "Tannic acid baths healed burned RAF pilots faster than seawater treatments at East Grinstead",
+            "Crashed biplanes ended facial reconstruction until robotic surgery arrived after 1967"
+          ],
+          "answer": "Shrapnel and burns drove chilled blood banks, Thomas splints, and living skin-graft surgery",
+          "a": "Shrapnel and burns drove chilled blood banks, Thomas splints, and living skin-graft surgery",
+          "explanation": "Mass casualties from shells and aircraft fires forced surgeons to conquer blood loss, fractures, and facial injuries."
         },
         {
           "id": "aqa_health_people_l14_q5",
@@ -18580,17 +18819,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l14_q7",
           "stage": 2,
-          "question": "What gentle treatment did Archibald McIndoe adopt after noticing pilots rescued from seawater healed better?",
-          "q": "What gentle treatment did Archibald McIndoe adopt after noticing pilots rescued from seawater healed better?",
-          "options": [
-            "Saline (salt-water) baths instead of painful tannic acid",
-            "Carbolic acid steam sprays",
-            "Boiling elderberry oil",
-            "Cold mud poultices"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Saline (salt-water) baths instead of painful tannic acid",
-          "a": "Saline (salt-water) baths instead of painful tannic acid",
-          "explanation": "Saline baths kept delicate burned skin supple for grafting instead of hardening scars like tannic acid."
+          "tier": "schema",
+          "question": "How did twentieth-century surgical teams tackle both physical survival and patients' emotional recovery?",
+          "q": "How did twentieth-century surgical teams tackle both physical survival and patients' emotional recovery?",
+          "options": [
+            "Saline baths and Guinea Pig Club rebuilt confidence while keyhole surgery slashed scarring",
+            "Hospital commanders hid burned airmen away from local towns and banned normal uniforms",
+            "Surgeons avoided skin grafts and preferred long abdominal cuts to speed recovery times",
+            "Early heart transplants ended immune rejection without needing cyclosporine or trauma support"
+          ],
+          "answer": "Saline baths and Guinea Pig Club rebuilt confidence while keyhole surgery slashed scarring",
+          "a": "Saline baths and Guinea Pig Club rebuilt confidence while keyhole surgery slashed scarring",
+          "explanation": "From McIndoe's holistic pilot care to minimally invasive robotics, modern surgery reduced both physical trauma and stigma."
         },
         {
           "id": "aqa_health_people_l14_q8",
@@ -18715,17 +18959,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l14_q16",
           "stage": 4,
-          "question": "What thin flexible camera device lets doctors inspect inside the stomach or lungs without major cuts?",
-          "q": "What thin flexible camera device lets doctors inspect inside the stomach or lungs without major cuts?",
-          "options": [
-            "A flexible endoscope",
-            "A glass urine matula",
-            "A brass carbolic spray",
-            "A swan-neck flask"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "A flexible endoscope",
-          "a": "A flexible endoscope",
-          "explanation": "Flexible endoscopes and ultrasound ended much risky blind exploratory surgery."
+          "tier": "schema",
+          "question": "How did computing power transform both genetic diagnosis and non-invasive internal imaging after 1970?",
+          "q": "How did computing power transform both genetic diagnosis and non-invasive internal imaging after 1970?",
+          "options": [
+            "Computers mapped three billion DNA letters and built 3D scanner slices without cutting",
+            "Surgeons still cut open chests blindly because MRI magnets damaged soft brain tissue",
+            "X-ray diffraction images ended all need for chemotherapy or focused cancer radiation beams",
+            "Preventative embryo screening replaced ultrasound cameras and flexible endoscopes in every hospital"
+          ],
+          "answer": "Computers mapped three billion DNA letters and built 3D scanner slices without cutting",
+          "a": "Computers mapped three billion DNA letters and built 3D scanner slices without cutting",
+          "explanation": "Computing unlocked genome sequencing and detailed internal imaging, ending exploratory surgery and enabling targeted prevention."
         },
         {
           "id": "aqa_health_people_l14_q17",
@@ -19754,10 +20003,22 @@ const unitData = {
             "explanation": "Landsteiner identified blood groups A, B, and O in 1901, stopping fatal clumping reactions."
           },
           {
+            "stage": 1,
+            "question": "What chemical added to blood during WWI stopped it clotting in storage bottles?",
+            "answer": "Sodium citrate",
+            "explanation": "Adding sodium citrate stopped clotting, letting Captain Oswald Robertson chill stored blood at Cambrai (1917)."
+          },
+          {
             "stage": 2,
             "question": "What pioneering skin-graft technique did Harold Gillies invent at Queen’s Hospital, Sidcup?",
             "answer": "The tubed pedicle skin graft",
             "explanation": "Rolling skin into a living tube kept its own blood supply alive while moving grafts onto shattered faces."
+          },
+          {
+            "stage": 2,
+            "question": "Who treated horribly burned WWII RAF fighter pilots at Queen Victoria Hospital, East Grinstead?",
+            "answer": "Sir Archibald McIndoe",
+            "explanation": "Gillies’s cousin Archibald McIndoe pioneered burns reconstruction and psychological care at East Grinstead."
           },
           {
             "stage": 3,
@@ -19779,33 +20040,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "What chemical added to blood during WWI stopped it clotting in storage bottles?",
-            "answer": "Sodium citrate",
-            "explanation": "Adding sodium citrate stopped clotting, letting Captain Oswald Robertson chill stored blood at Cambrai (1917)."
+            "tier": "schema",
+            "question": "How did industrial warfare during two world wars accelerate breakthroughs in trauma and reconstructive care?",
+            "answer": "Shrapnel and burns drove chilled blood banks, Thomas splints, and living skin-graft surgery",
+            "explanation": "Mass casualties from shells and aircraft fires forced surgeons to conquer blood loss, fractures, and facial injuries."
           },
           {
             "stage": 2,
-            "question": "Who treated horribly burned WWII RAF fighter pilots at Queen Victoria Hospital, East Grinstead?",
-            "answer": "Sir Archibald McIndoe",
-            "explanation": "Gillies’s cousin Archibald McIndoe pioneered burns reconstruction and psychological care at East Grinstead."
-          },
-          {
-            "stage": 3,
-            "question": "Whose sharp X-ray diffraction image (Photograph 51) was vital to uncovering DNA’s structure?",
-            "answer": "Rosalind Franklin",
-            "explanation": "Chemist Rosalind Franklin’s X-ray images at King’s College London gave essential proof of DNA’s double helix."
+            "tier": "schema",
+            "question": "How did twentieth-century surgical teams tackle both physical survival and patients' emotional recovery?",
+            "answer": "Saline baths and Guinea Pig Club rebuilt confidence while keyhole surgery slashed scarring",
+            "explanation": "From McIndoe's holistic pilot care to minimally invasive robotics, modern surgery reduced both physical trauma and stigma."
           },
           {
             "stage": 4,
-            "question": "How do MRI scanners create detailed 3D images of soft brain and spinal tissue safely?",
-            "answer": "Using powerful magnets and radio waves without radiation",
-            "explanation": "MRI scanners image soft tissues sharply without exposing patients to X-ray radiation."
-          },
-          {
-            "stage": 5,
-            "question": "Which 1980s anti-rejection drug made routine organ transplants far more successful?",
-            "answer": "Cyclosporine",
-            "explanation": "Cyclosporine stopped patients’ immune systems rejecting donor kidneys, livers, and hearts."
+            "tier": "schema",
+            "question": "How did computing power transform both genetic diagnosis and non-invasive internal imaging after 1970?",
+            "answer": "Computers mapped three billion DNA letters and built 3D scanner slices without cutting",
+            "explanation": "Computing unlocked genome sequencing and detailed internal imaging, ending exploratory surgery and enabling targeted prevention."
           }
         ]
       },
@@ -19858,17 +20110,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l15_q4",
           "stage": 1,
-          "question": "What Victorian myth did Booth and Rowntree’s surveys destroy?",
-          "q": "What Victorian myth did Booth and Rowntree’s surveys destroy?",
-          "options": [
-            "That poverty was caused mainly by laziness or drunkenness",
-            "That cholera came from bad water",
-            "That vaccines prevented smallpox",
-            "That London had brick sewers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "That poverty was caused mainly by laziness or drunkenness",
-          "a": "That poverty was caused mainly by laziness or drunkenness",
-          "explanation": "Both reformers proved structural causes—low pay, illness, and old age—trapped sober working families."
+          "tier": "schema",
+          "question": "Why did social surveys and army medical rejections force British politicians to abandon pure laissez-faire after 1906?",
+          "q": "Why did social surveys and army medical rejections force British politicians to abandon pure laissez-faire after 1906?",
+          "options": [
+            "Low-wage poverty and unfit volunteers alarmed politicians, pushing the state to tackle hunger directly",
+            "Booth and Rowntree proved drunkenness caused all slum hardship across London and York",
+            "Conservative landlords cut land taxes to fund free school clinics before 1906",
+            "Boer War armies passed every medical check without showing rickets or malnutrition"
+          ],
+          "answer": "Low-wage poverty and unfit volunteers alarmed politicians, pushing the state to tackle hunger directly",
+          "a": "Low-wage poverty and unfit volunteers alarmed politicians, pushing the state to tackle hunger directly",
+          "explanation": "Scientific poverty lines and military weakness convinced New Liberals that national survival required state welfare."
         },
         {
           "id": "aqa_health_people_l15_q5",
@@ -19933,17 +20190,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l15_q9",
           "stage": 3,
-          "question": "What catchy slogan did David Lloyd George use to sell the 1911 National Insurance Act?",
-          "q": "What catchy slogan did David Lloyd George use to sell the 1911 National Insurance Act?",
-          "options": [
-            "Ninepence for fourpence",
-            "Care, not cure",
-            "Cradle to the grave",
-            "Don’t think, try"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Ninepence for fourpence",
-          "a": "Ninepence for fourpence",
-          "explanation": "Workers paid 4d, employers 3d, and the state 2d—giving workers 9d of protection for 4d."
+          "tier": "schema",
+          "question": "Why did the 1906–1911 Liberal Social Reforms mark a major turning point yet leave major gaps?",
+          "q": "Why did the 1906–1911 Liberal Social Reforms mark a major turning point yet leave major gaps?",
+          "options": [
+            "Pensions and sick pay helped insured male workers, yet excluded wives, children, and hospitals",
+            "The People's Budget funded free dental care, spectacles, and operations for every Briton",
+            "National Insurance paid full wages forever to unemployed workers across every British industry",
+            "Old age pensions started at age fifty so every factory labourer escaped workhouses"
+          ],
+          "answer": "Pensions and sick pay helped insured male workers, yet excluded wives, children, and hospitals",
+          "a": "Pensions and sick pay helped insured male workers, yet excluded wives, children, and hospitals",
+          "explanation": "Though breaking laissez-faire, pre-1914 reforms covered wage-earners rather than providing universal family healthcare."
         },
         {
           "id": "aqa_health_people_l15_q10",
@@ -20038,17 +20300,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l15_q16",
           "stage": 4,
-          "question": "Why did shared wartime sacrifice transform post-war British voter expectations?",
-          "q": "Why did shared wartime sacrifice transform post-war British voter expectations?",
-          "options": [
-            "All classes demanded a fairer Britain free from 1930s poverty",
-            "Voters demanded a return to laissez-faire",
-            "Voters rejected all national taxes",
-            "Soldiers opposed state pensions"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "All classes demanded a fairer Britain free from 1930s poverty",
-          "a": "All classes demanded a fairer Britain free from 1930s poverty",
-          "explanation": "Enduring the Blitz and total war side by side created overwhelming support for universal state welfare."
+          "tier": "schema",
+          "question": "How did the Second World War persuade voters of all classes to support Beveridge's 1945 vision?",
+          "q": "How did the Second World War persuade voters of all classes to support Beveridge's 1945 vision?",
+          "options": [
+            "Evacuation exposed slum poverty while free emergency hospitals proved bold state planning worked",
+            "Wartime food rationing starved working-class children until private voluntary clinics reopened in 1942",
+            "Middle-class rural hosts rejected universal National Insurance after seeing barefoot city evacuees",
+            "Churchill's Conservatives promised to abolish family allowances and council housing after victory"
+          ],
+          "answer": "Evacuation exposed slum poverty while free emergency hospitals proved bold state planning worked",
+          "a": "Evacuation exposed slum poverty while free emergency hospitals proved bold state planning worked",
+          "explanation": "Shared wartime hardship and successful state hospitals built cross-class demand for a cradle-to-grave Welfare State."
         },
         {
           "id": "aqa_health_people_l15_q17",
@@ -21106,34 +21373,16 @@ const unitData = {
             "explanation": "Booth’s colour-coded London maps proved 30% lived in poverty despite Victorian prosperity."
           },
           {
-            "stage": 2,
-            "question": "Which two leading New Liberal ministers drove the 1906–1911 Liberal Social Reforms?",
-            "answer": "David Lloyd George and Winston Churchill",
-            "explanation": "David Lloyd George and Winston Churchill led Britain’s first national welfare legislation."
-          },
-          {
-            "stage": 3,
-            "question": "What catchy slogan did David Lloyd George use to sell the 1911 National Insurance Act?",
-            "answer": "Ninepence for fourpence",
-            "explanation": "Workers paid 4d, employers 3d, and the state 2d—giving workers 9d of protection for 4d."
-          },
-          {
-            "stage": 4,
-            "question": "How did September 1939 wartime evacuation shock middle-class rural families?",
-            "answer": "City children arrived barefoot, undernourished, and with lice or rickets",
-            "explanation": "Housing 1.5 million urban evacuees exposed inner-city deprivation directly to middle-class Britain."
-          },
-          {
-            "stage": 5,
-            "question": "Who authored the bestselling December 1942 blueprint for Britain’s post-war Welfare State?",
-            "answer": "Sir William Beveridge",
-            "explanation": "Sir William Beveridge’s 1942 Report sold over 600,000 copies across wartime Britain."
-          },
-          {
             "stage": 1,
             "question": "In which city did Seebohm Rowntree conduct his 1901 poverty survey proving 28% fell below the poverty line?",
             "answer": "York",
             "explanation": "Rowntree proved poverty was nationwide, not confined to London, blaming low wages, sickness, and old age."
+          },
+          {
+            "stage": 2,
+            "question": "Which two leading New Liberal ministers drove the 1906–1911 Liberal Social Reforms?",
+            "answer": "David Lloyd George and Winston Churchill",
+            "explanation": "David Lloyd George and Winston Churchill led Britain’s first national welfare legislation."
           },
           {
             "stage": 2,
@@ -21148,16 +21397,37 @@ const unitData = {
             "explanation": "Insured workers received sick pay for 26 weeks, a maternity grant, and free GP consultations."
           },
           {
-            "stage": 4,
-            "question": "How did Second World War food rationing unexpectedly affect working-class children’s health?",
-            "answer": "Fair shares, cod-liver oil, and orange juice improved nutrition",
-            "explanation": "Equitable wartime rationing gave poor families healthier balanced diets than in the 1930s."
+            "stage": 5,
+            "question": "Who authored the bestselling December 1942 blueprint for Britain’s post-war Welfare State?",
+            "answer": "Sir William Beveridge",
+            "explanation": "Sir William Beveridge’s 1942 Report sold over 600,000 copies across wartime Britain."
           },
           {
-            "stage": 5,
-            "question": "What were the \"Five Giants\" the 1942 Beveridge Report vowed to slay?",
-            "answer": "Want, Disease, Ignorance, Squalor, and Idleness",
-            "explanation": "Beveridge targeted poverty, illness, poor schooling, slum housing, and unemployment."
+            "stage": 4,
+            "question": "How did September 1939 wartime evacuation shock middle-class rural families?",
+            "answer": "City children arrived barefoot, undernourished, and with lice or rickets",
+            "explanation": "Housing 1.5 million urban evacuees exposed inner-city deprivation directly to middle-class Britain."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did social surveys and army medical rejections force British politicians to abandon pure laissez-faire after 1906?",
+            "answer": "Low-wage poverty and unfit volunteers alarmed politicians, pushing the state to tackle hunger directly",
+            "explanation": "Scientific poverty lines and military weakness convinced New Liberals that national survival required state welfare."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did the 1906–1911 Liberal Social Reforms mark a major turning point yet leave major gaps?",
+            "answer": "Pensions and sick pay helped insured male workers, yet excluded wives, children, and hospitals",
+            "explanation": "Though breaking laissez-faire, pre-1914 reforms covered wage-earners rather than providing universal family healthcare."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the Second World War persuade voters of all classes to support Beveridge's 1945 vision?",
+            "answer": "Evacuation exposed slum poverty while free emergency hospitals proved bold state planning worked",
+            "explanation": "Shared wartime hardship and successful state hospitals built cross-class demand for a cradle-to-grave Welfare State."
           }
         ]
       },
@@ -21195,17 +21465,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l16_q3",
           "stage": 1,
-          "question": "How did Aneurin Bevan win over hospital consultants (\"stuffing their mouths with gold\")?",
-          "q": "How did Aneurin Bevan win over hospital consultants (\"stuffing their mouths with gold\")?",
-          "options": [
-            "He allowed private pay-beds in NHS hospitals and merit awards",
-            "He banned all private medicine completely",
-            "He let consultants avoid taxes",
-            "He gave them seats in Parliament"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "He allowed private pay-beds in NHS hospitals and merit awards",
-          "a": "He allowed private pay-beds in NHS hospitals and merit awards",
-          "explanation": "Shrewd concessions on private beds, merit pay, and independent GP contracts ended BMA resistance."
+          "tier": "schema",
+          "question": "How did Labour's Health Minister overcome doctors' hostility and transform ordinary families' access to care in 1948?",
+          "q": "How did Labour's Health Minister overcome doctors' hostility and transform ordinary families' access to care in 1948?",
+          "options": [
+            "Allowing private pay-beds broke opposition, bringing free spectacles, dentists, and antibiotics to families",
+            "Forcing all GPs onto fixed state salaries ended opposition within one week in 1948",
+            "Adding prescription charges on day one balanced NHS budgets before Windrush nurses arrived",
+            "Nationalising every hospital banned consultants from earning merit awards inside public wards"
+          ],
+          "answer": "Allowing private pay-beds broke opposition, bringing free spectacles, dentists, and antibiotics to families",
+          "a": "Allowing private pay-beds broke opposition, bringing free spectacles, dentists, and antibiotics to families",
+          "explanation": "Strategic compromises secured doctors' cooperation, unlocking free healthcare for millions previously left uninsured."
         },
         {
           "id": "aqa_health_people_l16_q4",
@@ -21330,17 +21605,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l16_q12",
           "stage": 3,
-          "question": "Why is the NHS’s modern funding challenge described as a paradox of success?",
-          "q": "Why is the NHS’s modern funding challenge described as a paradox of success?",
-          "options": [
-            "Longer lives and modern science drive steeply rising healthcare costs",
-            "Modern drugs are worse than medieval herbs",
-            "People no longer visit doctors",
-            "British lifespans have dropped sharply"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Longer lives and modern science drive steeply rising healthcare costs",
-          "a": "Longer lives and modern science drive steeply rising healthcare costs",
-          "explanation": "The better the NHS keeps citizens alive with cutting-edge tools, the more expensive care becomes."
+          "tier": "schema",
+          "question": "Why did the National Health Service's success in extending lives create severe long-term funding pressures?",
+          "q": "Why did the National Health Service's success in extending lives create severe long-term funding pressures?",
+          "options": [
+            "Longer lives bring chronic dementia alongside expensive modern hospital scanners and targeted drugs",
+            "Maternal deaths climbed after 1948 as Windrush midwives replaced independent family doctors",
+            "Aspirin and basic penicillin bags cost over £180 billion during the 1950s",
+            "Ending spectacle charges in 1952 forced Bevan to close 2,600 nationalised hospitals"
+          ],
+          "answer": "Longer lives bring chronic dementia alongside expensive modern hospital scanners and targeted drugs",
+          "a": "Longer lives bring chronic dementia alongside expensive modern hospital scanners and targeted drugs",
+          "explanation": "Demographic ageing and high-tech treatments constantly expand demand and costs far beyond 1948 budgets."
         },
         {
           "id": "aqa_health_people_l16_q13",
@@ -21450,17 +21730,22 @@ const unitData = {
         {
           "id": "aqa_health_people_l16_q20",
           "stage": 5,
-          "question": "Why do top AQA Paper 2A Q4 essays never argue that one single factor worked alone?",
-          "q": "Why do top AQA Paper 2A Q4 essays never argue that one single factor worked alone?",
-          "options": [
-            "Because none of AQA’s seven factors acted in isolation",
-            "Because AQA bans reaching a final verdict",
-            "Because only medieval eras matter",
-            "Because all seven factors had equal zero impact"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Because none of AQA’s seven factors acted in isolation",
-          "a": "Because none of AQA’s seven factors acted in isolation",
-          "explanation": "Level 4 essays show how AQA’s seven factors enabled and reinforced one another across centuries."
+          "tier": "schema",
+          "question": "How have AQA's seven factors combined since 1948 to tackle modern lifestyle diseases and global pandemics?",
+          "q": "How have AQA's seven factors combined since 1948 to tackle modern lifestyle diseases and global pandemics?",
+          "options": [
+            "Scientific research proved smoking dangers and built vaccines while government laws enforced bans",
+            "Individual epidemiologists cured lung cancer single-handedly without parliamentary taxes or public leaflets",
+            "Modern Britain relied solely on ancient quarantine and abandoned mRNA vaccine technology",
+            "Tobacco lobbying stopped public health campaigns while sugar taxes replaced hospital cancer care"
+          ],
+          "answer": "Scientific research proved smoking dangers and built vaccines while government laws enforced bans",
+          "a": "Scientific research proved smoking dangers and built vaccines while government laws enforced bans",
+          "explanation": "Scientific discovery, public communication, and compulsory state legislation interlocked to prevent modern disease."
         }
       ],
       "exam_practice": [

@@ -1071,19 +1071,23 @@
           "explanation": "Conscripting 15 million peasant men deprived villages of essential farm labour."
         },
         {
-          "id": "russia_lesson_1_1_q_6",
           "stage": 2,
-          "q": "Besides young men, what vital farm asset did the army seize from villages?",
-          "question": "Besides young men, what vital farm asset did the army seize from villages?",
-          "options": [
-            "Tractors",
-            "Over two million horses",
-            "Windmills",
-            "Combine harvesters"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over two million horses",
-          "a": "Over two million horses",
-          "explanation": "Over two million farm horses were requisitioned for army transport and cavalry."
+          "tier": "schema",
+          "question": "How did First World War mobilisation break the food trade between villages and Russian towns?",
+          "q": "How did First World War mobilisation break the food trade between villages and Russian towns?",
+          "options": [
+            "Conscripting peasants and printing money pushed prices higher, causing farmers to hoard grain",
+            "German armies captured southern Ukraine before the 1915 harvest could reach Moscow",
+            "Tsarist ministers outlawed rural grain markets and seized every peasant cow without payment",
+            "Railway unions refused to transport winter wheat until factory wages tripled"
+          ],
+          "answer": "Conscripting peasants and printing money pushed prices higher, causing farmers to hoard grain",
+          "a": "Conscripting peasants and printing money pushed prices higher, causing farmers to hoard grain",
+          "explanation": "Stripping villages of men and horses while inflation made roubles worthless left peasants unwilling to sell food to starving cities."
         },
         {
           "id": "russia_lesson_1_1_q_7",
@@ -1161,19 +1165,23 @@
           "explanation": "Severe food and fuel hardship sparked strikes involving 145,000 Petrograd workers in January 1917."
         },
         {
-          "id": "russia_lesson_1_1_q_12",
           "stage": 3,
-          "q": "In what freezing condition did city women queue outside bakeries by early 1917?",
-          "question": "In what freezing condition did city women queue outside bakeries by early 1917?",
-          "options": [
-            "Summer heatwaves",
-            "Minus twenty degrees Celsius",
-            "Dry autumn winds",
-            "Spring floods"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Minus twenty degrees Celsius",
-          "a": "Minus twenty degrees Celsius",
-          "explanation": "Citizens queued from pre-dawn hours in bitter minus twenty degree winter cold."
+          "tier": "schema",
+          "question": "Why did industrial strikes surge across Petrograd by January 1917 despite patriotic support in 1914?",
+          "q": "Why did industrial strikes surge across Petrograd by January 1917 despite patriotic support in 1914?",
+          "options": [
+            "Military railway priority cut city flour deliveries while soaring prices slashed worker buying power",
+            "Petrograd factory owners locked out skilled workers to avoid paying higher wartime taxes",
+            "Tsarina Alexandra closed city bakeries after rumours of worker sabotage inside munitions plants",
+            "Returning front-line soldiers formed secret committees demanding immediate peace with Germany"
+          ],
+          "answer": "Military railway priority cut city flour deliveries while soaring prices slashed worker buying power",
+          "a": "Military railway priority cut city flour deliveries while soaring prices slashed worker buying power",
+          "explanation": "Single-track railways prioritised army supplies over urban coal and flour, leaving freezing families queued before empty bakeries as real wages plunged."
         },
         {
           "id": "russia_lesson_1_1_q_13",
@@ -1206,19 +1214,23 @@
           "explanation": "Nicholas II stayed hundreds of miles away at Stavka headquarters in Mogilev."
         },
         {
-          "id": "russia_lesson_1_1_q_15",
           "stage": 4,
-          "q": "Which senior general did Tsar Nicholas II dismiss when taking supreme command in August 1915?",
-          "question": "Which senior general did Tsar Nicholas II dismiss when taking supreme command in August 1915?",
-          "options": [
-            "General Brusilov",
-            "Grand Duke Nikolai",
-            "General Kornilov",
-            "General Ruzsky"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Grand Duke Nikolai",
-          "a": "Grand Duke Nikolai",
-          "explanation": "Against unanimous cabinet advice, Nicholas II dismissed Grand Duke Nikolai and took personal command."
+          "tier": "schema",
+          "question": "How did Nicholas II's 1915 military decision worsen political hatred of the Romanov dynasty?",
+          "q": "How did Nicholas II's 1915 military decision worsen political hatred of the Romanov dynasty?",
+          "options": [
+            "Every casualty list damaged Nicholas directly while Alexandra and Rasputin oversaw Petrograd affairs",
+            "Dismissing loyal nobles forced experienced Duma ministers to resign from cabinet seats",
+            "Moving court headquarters to Mogilev allowed German agents to infiltrate Petrograd bakeries",
+            "Ordering generals to shoot strikers made Russian aristocrats demand immediate constitutional elections"
+          ],
+          "answer": "Every casualty list damaged Nicholas directly while Alexandra and Rasputin oversaw Petrograd affairs",
+          "a": "Every casualty list damaged Nicholas directly while Alexandra and Rasputin oversaw Petrograd affairs",
+          "explanation": "Taking command tied Nicholas personally to every retreat, while his absence left the unpopular German-born Tsarina and Rasputin running domestic politics."
         },
         {
           "id": "russia_lesson_1_1_q_16",
@@ -1852,22 +1864,16 @@
             "explanation": "Nicholas II replaced Grand Duke Nikolai in August 1915 at Mogilev headquarters."
           },
           {
+            "stage": 4,
+            "question": "Which railway town served as Imperial Army headquarters while the Tsar was away?",
+            "answer": "Mogilev",
+            "explanation": "Nicholas II stayed hundreds of miles away at Stavka headquarters in Mogilev."
+          },
+          {
             "stage": 5,
             "question": "Which royal illness caused Tsarina Alexandra to depend on Rasputin?",
             "answer": "Haemophilia in Tsarevich Alexei",
             "explanation": "Rasputin appeared able to calm young Alexei’s life-threatening haemophilia bleeding episodes."
-          },
-          {
-            "stage": 1,
-            "question": "Roughly how many Russian soldiers were killed, wounded, or captured by late 1916?",
-            "answer": "Over 5 million",
-            "explanation": "Russia had lost over 5 million men dead, wounded, or captured by December 1916."
-          },
-          {
-            "stage": 2,
-            "question": "Besides young men, what vital farm asset did the army seize from villages?",
-            "answer": "Over two million horses",
-            "explanation": "Over two million farm horses were requisitioned for army transport and cavalry."
           },
           {
             "stage": 3,
@@ -1876,16 +1882,25 @@
             "explanation": "Army priority clogged limited single-track rail capacity, halving Petrograd deliveries."
           },
           {
-            "stage": 4,
-            "question": "Which railway town served as Imperial Army headquarters while the Tsar was away?",
-            "answer": "Mogilev",
-            "explanation": "Nicholas II stayed hundreds of miles away at Stavka headquarters in Mogilev."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did First World War mobilisation break the food trade between villages and Russian towns?",
+            "answer": "Conscripting peasants and printing money pushed prices higher, causing farmers to hoard grain",
+            "explanation": "Stripping villages of men and horses while inflation made roubles worthless left peasants unwilling to sell food to starving cities."
           },
           {
-            "stage": 5,
-            "question": "Why did Tsarina Alexandra attract suspicion during the war against Germany?",
-            "answer": "German-born background while Russians died fighting Germany",
-            "explanation": "Wartime rumours targeted German-born Alexandra and Rasputin while Russian soldiers died fighting Germany."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did industrial strikes surge across Petrograd by January 1917 despite patriotic support in 1914?",
+            "answer": "Military railway priority cut city flour deliveries while soaring prices slashed worker buying power",
+            "explanation": "Single-track railways prioritised army supplies over urban coal and flour, leaving freezing families queued before empty bakeries as real wages plunged."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Nicholas II's 1915 military decision worsen political hatred of the Romanov dynasty?",
+            "answer": "Every casualty list damaged Nicholas directly while Alexandra and Rasputin oversaw Petrograd affairs",
+            "explanation": "Taking command tied Nicholas personally to every retreat, while his absence left the unpopular German-born Tsarina and Rasputin running domestic politics."
           }
         ]
       },
@@ -2461,19 +2476,23 @@
           "explanation": "International Women’s Day marches merged with bread-queue anger to trigger widespread strikes."
         },
         {
-          "id": "russia_lesson_1_2_q_3",
           "stage": 1,
-          "q": "Roughly how many Petrograd workers were striking by the end of 23 February 1917?",
-          "question": "Roughly how many Petrograd workers were striking by the end of 23 February 1917?",
-          "options": [
-            "5,000",
-            "90,000",
-            "500,000",
-            "1,200"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "90,000",
-          "a": "90,000",
-          "explanation": "Nearly 90,000 women and men marched across the city demanding bread and an end to the war."
+          "tier": "schema",
+          "question": "How did economic grievances in February 1917 escalate rapidly into an open political strike against Nicholas II?",
+          "q": "How did economic grievances in February 1917 escalate rapidly into an open political strike against Nicholas II?",
+          "options": [
+            "Steel lockouts, bread rationing, and women's marches grew into citywide strikes against the Tsar",
+            "Duma politicians ordered Putilov engineers to stop railway engines across Petrograd",
+            "German submarines blocked Baltic coal ships, forcing city tram drivers to seize factories",
+            "Middle-class clerks armed textile workers to overthrow Grand Duke Mikhail in the Vyborg district"
+          ],
+          "answer": "Steel lockouts, bread rationing, and women's marches grew into citywide strikes against the Tsar",
+          "a": "Steel lockouts, bread rationing, and women's marches grew into citywide strikes against the Tsar",
+          "explanation": "Within days, winter lockouts and International Women's Day bread protests snowballed into 200,000 strikers carrying red banners demanding the Tsar's removal."
         },
         {
           "id": "russia_lesson_1_2_q_4",
@@ -2611,19 +2630,23 @@
           "explanation": "Rebels stormed police stations, arsenals, and the Peter and Paul Fortress."
         },
         {
-          "id": "russia_lesson_1_2_q_13",
           "stage": 4,
-          "q": "Which palace became home to both the Duma Provisional Committee and the new Petrograd Soviet?",
-          "question": "Which palace became home to both the Duma Provisional Committee and the new Petrograd Soviet?",
-          "options": [
-            "Kremlin Palace",
-            "Tauride Palace",
-            "Winter Palace",
-            "Tsarskoye Selo"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Tauride Palace",
-          "a": "Tauride Palace",
-          "explanation": "Both the Duma Committee and the Petrograd Soviet met in rival wings of the Tauride Palace."
+          "tier": "schema",
+          "question": "Why did the Tsar's order to crush Petrograd protests on 26 February backfire completely?",
+          "q": "Why did the Tsar's order to crush Petrograd protests on 26 February backfire completely?",
+          "options": [
+            "Shooting demonstrators sparked garrison mutiny while Duma deputies and workers formed rival bodies",
+            "Front-line Cossack divisions marched back from Mogilev to arrest General Khabalov in Petrograd",
+            "Petrograd police joined rebel railwaymen to blow up bridges across the frozen Neva",
+            "British ambassadors ordered Duma deputies to seize the Winter Palace that evening"
+          ],
+          "answer": "Shooting demonstrators sparked garrison mutiny while Duma deputies and workers formed rival bodies",
+          "a": "Shooting demonstrators sparked garrison mutiny while Duma deputies and workers formed rival bodies",
+          "explanation": "Firing along Nevsky Prospekt turned shock into fury, prompting 170,000 garrison soldiers to mutiny and leaving twin committees running the Tauride Palace."
         },
         {
           "id": "russia_lesson_1_2_q_14",
@@ -2716,19 +2739,23 @@
           "explanation": "Nicholas passed the crown to his brother Grand Duke Mikhail instead of his fragile son Alexei."
         },
         {
-          "id": "russia_lesson_1_2_q_20",
           "stage": 5,
-          "q": "What ended when Grand Duke Mikhail refused the throne on 3 March 1917?",
-          "question": "What ended when Grand Duke Mikhail refused the throne on 3 March 1917?",
-          "options": [
-            "The First World War",
-            "Three centuries of Romanov rule",
-            "The Provisional Government",
-            "All strikes across Russia"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Three centuries of Romanov rule",
-          "a": "Three centuries of Romanov rule",
-          "explanation": "Mikhail refused to rule without an elected assembly’s consent, ending three centuries of Romanov rule."
+          "tier": "schema",
+          "question": "Why did Nicholas II finally agree to abdicate inside his railway carriage on 2 March 1917?",
+          "q": "Why did Nicholas II finally agree to abdicate inside his railway carriage on 2 March 1917?",
+          "options": [
+            "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
+            "Bolshevik Red Guards surrounded the royal carriage outside Mogilev headquarters",
+            "Grand Duke Mikhail promised to crush Petrograd strikers if Nicholas resigned immediately",
+            "Duma envoys threatened to put Tsarina Alexandra on trial unless Nicholas stepped aside"
+          ],
+          "answer": "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
+          "a": "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
+          "explanation": "Cut off from his capital and told by every leading front-line commander that troops would no longer obey him, Nicholas gave up the crown."
         }
       ],
       "tasks": [
@@ -3215,6 +3242,12 @@
             "explanation": "Workers at the Putilov engineering works were locked out on 22 February 1917, pouring angry strikers into the streets."
           },
           {
+            "stage": 1,
+            "question": "What event brought tens of thousands of women textile workers onto Petrograd streets on 23 February?",
+            "answer": "International Women’s Day",
+            "explanation": "International Women’s Day marches merged with bread-queue anger to trigger widespread strikes."
+          },
+          {
             "stage": 2,
             "question": "How many workers joined Petrograd’s city-wide general strike by 25 February 1917?",
             "answer": "Over 200,000",
@@ -3227,10 +3260,10 @@
             "explanation": "General Khabalov commanded the Petrograd military district."
           },
           {
-            "stage": 4,
-            "question": "Which palace became home to both the Duma Provisional Committee and the new Petrograd Soviet?",
-            "answer": "Tauride Palace",
-            "explanation": "Both the Duma Committee and the Petrograd Soviet met in rival wings of the Tauride Palace."
+            "stage": 3,
+            "question": "Which regiment sparked the full army mutiny on the morning of 27 February 1917?",
+            "answer": "Volynsky Regiment",
+            "explanation": "Sergeants in the Volynsky Regiment refused to fire on crowds again, killed their captain, and marched to rally other barracks."
           },
           {
             "stage": 5,
@@ -3239,34 +3272,31 @@
             "explanation": "Trapped in his royal carriage at Pskov, Nicholas signed his abdication manifesto."
           },
           {
-            "stage": 1,
-            "question": "What event brought tens of thousands of women textile workers onto Petrograd streets on 23 February?",
-            "answer": "International Women’s Day",
-            "explanation": "International Women’s Day marches merged with bread-queue anger to trigger widespread strikes."
-          },
-          {
             "stage": 2,
             "question": "How did Cossack cavalry famously react to crowds on 24–25 February?",
             "answer": "Winked at marchers and refused to attack",
             "explanation": "Cossack units held back, refusing to charge protesters and smiling at strikers."
           },
           {
-            "stage": 3,
-            "question": "Which regiment sparked the full army mutiny on the morning of 27 February 1917?",
-            "answer": "Volynsky Regiment",
-            "explanation": "Sergeants in the Volynsky Regiment refused to fire on crowds again, killed their captain, and marched to rally other barracks."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did economic grievances in February 1917 escalate rapidly into an open political strike against Nicholas II?",
+            "answer": "Steel lockouts, bread rationing, and women's marches grew into citywide strikes against the Tsar",
+            "explanation": "Within days, winter lockouts and International Women's Day bread protests snowballed into 200,000 strikers carrying red banners demanding the Tsar's removal."
           },
           {
             "stage": 4,
-            "question": "How did Nicholas II’s distance at Mogilev weaken his response on 26–27 February?",
-            "answer": "Relying on optimistic wires, he ordered the Duma dissolved",
-            "explanation": "Relying on optimistic palace wires at Mogilev, Nicholas ordered the Duma dissolved, sparking open defiance."
+            "tier": "schema",
+            "question": "Why did the Tsar's order to crush Petrograd protests on 26 February backfire completely?",
+            "answer": "Shooting demonstrators sparked garrison mutiny while Duma deputies and workers formed rival bodies",
+            "explanation": "Firing along Nevsky Prospekt turned shock into fury, prompting 170,000 garrison soldiers to mutiny and leaving twin committees running the Tauride Palace."
           },
           {
             "stage": 5,
-            "question": "Who persuaded Nicholas II that stepping down was unavoidable?",
-            "answer": "His own senior army generals alongside Duma envoys",
-            "explanation": "Telegrams from Russia’s front-line generals unanimously backed Duma envoys urging abdication."
+            "tier": "schema",
+            "question": "Why did Nicholas II finally agree to abdicate inside his railway carriage on 2 March 1917?",
+            "answer": "Rebel railwaymen trapped his train and senior generals warned the army could not fight",
+            "explanation": "Cut off from his capital and told by every leading front-line commander that troops would no longer obey him, Nicholas gave up the crown."
           }
         ]
       },
@@ -3920,19 +3950,23 @@
           "explanation": "Workers and soldiers in the Soviet held real practical power over railways, communications, and troops."
         },
         {
-          "id": "russia_lesson_1_3_q_8",
           "stage": 2,
-          "q": "Why was Dual Control paralysing for the Provisional Government?",
-          "question": "Why was Dual Control paralysing for the Provisional Government?",
-          "options": [
-            "Ministers had formal responsibility without real armed obedience",
-            "The Soviet abolished money in March",
-            "Both bodies moved to Paris",
-            "Trotsky became Tsar"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Ministers had formal responsibility without real armed obedience",
-          "a": "Ministers had formal responsibility without real armed obedience",
-          "explanation": "Whenever ministers disagreed with the Soviet, troops and railmen followed the Soviet instead."
+          "tier": "schema",
+          "question": "Why did the Provisional Government struggle to enforce its laws despite introducing popular liberal freedoms?",
+          "q": "Why did the Provisional Government struggle to enforce its laws despite introducing popular liberal freedoms?",
+          "options": [
+            "Unelected ministers had formal responsibility while soldiers obeyed elected committees controlling railways and factories",
+            "Abolishing the Okhrana secret police forced cabinet ministers to resign before elections began",
+            "Tsarist generals refused to serve under liberal ministers who ended religious discrimination",
+            "Peasant deputies inside the Constituent Assembly voted against every press freedom decree"
+          ],
+          "answer": "Unelected ministers had formal responsibility while soldiers obeyed elected committees controlling railways and factories",
+          "a": "Unelected ministers had formal responsibility while soldiers obeyed elected committees controlling railways and factories",
+          "explanation": "Under Dual Control and Soviet Order Number 1, troops obeyed ministers only when approved by the Petrograd Soviet, which held real control of infrastructure."
         },
         {
           "id": "russia_lesson_1_3_q_9",
@@ -3980,19 +4014,23 @@
           "explanation": "Impatient villagers burned manor houses and seized noble estates illegally in summer 1917."
         },
         {
-          "id": "russia_lesson_1_3_q_12",
           "stage": 3,
-          "q": "Why did Foreign Minister Milyukov’s leaked April note anger crowds in Petrograd?",
-          "question": "Why did Foreign Minister Milyukov’s leaked April note anger crowds in Petrograd?",
-          "options": [
-            "It stopped food imports",
-            "It revealed cabinet commitment to Allied victory",
-            "It ordered troops home immediately",
-            "It praised Tsar Nicholas II"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "It revealed cabinet commitment to Allied victory",
-          "a": "It revealed cabinet commitment to Allied victory",
-          "explanation": "Milyukov’s leaked commitment to Allied victory provoked furious street protests demanding peace."
+          "tier": "schema",
+          "question": "Why did continuing the First World War fatally erode support for ministers across both villages and trenches?",
+          "q": "Why did continuing the First World War fatally erode support for ministers across both villages and trenches?",
+          "options": [
+            "Allied loans kept Russia fighting while delayed reform drove village seizures and disintegrating regiments",
+            "British bankers forced Lvov to export Russian grain instead of feeding Petrograd factories",
+            "German reinforcements captured Moscow after Kerensky ordered front-line troops to share manor lands",
+            "Peasants supported Allied victory but opposed releasing political prisoners into rural districts"
+          ],
+          "answer": "Allied loans kept Russia fighting while delayed reform drove village seizures and disintegrating regiments",
+          "a": "Allied loans kept Russia fighting while delayed reform drove village seizures and disintegrating regiments",
+          "explanation": "Allied loan dependence tied ministers to an unpopular war, stalling Constituent Assembly land reform while the June Offensive broke the army."
         },
         {
           "id": "russia_lesson_1_3_q_13",
@@ -4025,19 +4063,23 @@
           "explanation": "Austro-German counter-attacks inflicted around 400,000 casualties, collapsing morale."
         },
         {
-          "id": "russia_lesson_1_3_q_15",
           "stage": 4,
-          "q": "What political promotion did Kerensky receive in July 1917 despite army collapse?",
-          "question": "What political promotion did Kerensky receive in July 1917 despite army collapse?",
-          "options": [
-            "Tsar",
-            "Prime Minister of the Provisional Government",
-            "Mayor of Moscow",
-            "Head of Cheka"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Prime Minister of the Provisional Government",
-          "a": "Prime Minister of the Provisional Government",
-          "explanation": "Following Prince Lvov’s resignation during July protests, Kerensky became Prime Minister."
+          "tier": "schema",
+          "question": "How did events between June and August 1917 fatally weaken Kerensky while reviving the Bolsheviks?",
+          "q": "How did events between June and August 1917 fatally weaken Kerensky while reviving the Bolsheviks?",
+          "options": [
+            "Offensive collapse discredited Kerensky before begging Soviet aid armed Red Guards against Kornilov",
+            "Winning Galicia allowed Kornilov to arrest Petrograd Soviet delegates without worker resistance",
+            "Railwaymen backed Kornilov's military rule to end urban bread shortages in August",
+            "Jailed Bolsheviks negotiated a peace treaty directly with Austria during July protests"
+          ],
+          "answer": "Offensive collapse discredited Kerensky before begging Soviet aid armed Red Guards against Kornilov",
+          "a": "Offensive collapse discredited Kerensky before begging Soviet aid armed Red Guards against Kornilov",
+          "explanation": "Disaster in Galicia left Kerensky isolated, and relying on Soviet workers to stop Kornilov made him look weak while arming Bolshevik heroes."
         },
         {
           "id": "russia_lesson_1_3_q_16",
@@ -4605,10 +4647,10 @@
             "explanation": "Dual Control (or Dual Power) split authority between ministers and the Petrograd Soviet."
           },
           {
-            "stage": 3,
-            "question": "Why did ministers decide to keep fighting in the First World War after March 1917?",
-            "answer": "Dependent on British and French financial loans",
-            "explanation": "Honouring Allied alliances secured crucial British and French loans keeping Russia’s economy afloat."
+            "stage": 2,
+            "question": "Which crucial 1 March 1917 decree placed soldiers’ committees in charge of weapons?",
+            "answer": "Soviet Order Number 1",
+            "explanation": "Soviet Order Number 1 instructed soldiers to guard weapons via committees and obey ministers only if the Soviet agreed."
           },
           {
             "stage": 4,
@@ -4629,28 +4671,31 @@
             "explanation": "Ministers were unelected Duma landlords and industrialists out of touch with workers."
           },
           {
+            "stage": 3,
+            "question": "Why did ministers decide to keep fighting in the First World War after March 1917?",
+            "answer": "Dependent on British and French financial loans",
+            "explanation": "Honouring Allied alliances secured crucial British and French loans keeping Russia’s economy afloat."
+          },
+          {
             "stage": 2,
-            "question": "Which crucial 1 March 1917 decree placed soldiers’ committees in charge of weapons?",
-            "answer": "Soviet Order Number 1",
-            "explanation": "Soviet Order Number 1 instructed soldiers to guard weapons via committees and obey ministers only if the Soviet agreed."
+            "tier": "schema",
+            "question": "Why did the Provisional Government struggle to enforce its laws despite introducing popular liberal freedoms?",
+            "answer": "Unelected ministers had formal responsibility while soldiers obeyed elected committees controlling railways and factories",
+            "explanation": "Under Dual Control and Soviet Order Number 1, troops obeyed ministers only when approved by the Petrograd Soviet, which held real control of infrastructure."
           },
           {
             "stage": 3,
-            "question": "Why did Foreign Minister Milyukov lose office during the April Crisis?",
-            "answer": "He leaked a note promising to keep fighting until Allied victory",
-            "explanation": "Milyukov’s leaked note triggered street outrage against continuing the unpopular war."
+            "tier": "schema",
+            "question": "Why did continuing the First World War fatally erode support for ministers across both villages and trenches?",
+            "answer": "Allied loans kept Russia fighting while delayed reform drove village seizures and disintegrating regiments",
+            "explanation": "Allied loan dependence tied ministers to an unpopular war, stalling Constituent Assembly land reform while the June Offensive broke the army."
           },
           {
             "stage": 4,
-            "question": "Roughly how many Russian casualties were suffered in the failed June Offensive?",
-            "answer": "Around 400,000",
-            "explanation": "Austro-German counter-attacks inflicted around 400,000 casualties, collapsing morale."
-          },
-          {
-            "stage": 5,
-            "question": "How did Prime Minister Kerensky defeat the Kornilov Revolt?",
-            "answer": "By freeing jailed Bolsheviks and issuing 40,000 rifles to Red Guard workers",
-            "explanation": "Kerensky armed the Petrograd Soviet’s Red Guards and relied on railworkers to block Kornilov’s trains."
+            "tier": "schema",
+            "question": "How did events between June and August 1917 fatally weaken Kerensky while reviving the Bolsheviks?",
+            "answer": "Offensive collapse discredited Kerensky before begging Soviet aid armed Red Guards against Kornilov",
+            "explanation": "Disaster in Galicia left Kerensky isolated, and relying on Soviet workers to stop Kornilov made him look weak while arming Bolshevik heroes."
           }
         ]
       },
@@ -5364,19 +5409,24 @@
           "explanation": "Trotsky’s MRC controlled garrison arsenals and organised every strategic seizure point."
         },
         {
-          "id": "russia_lesson_1_4_q_12",
           "stage": 3,
-          "q": "Why did Lenin insist on striking before the Soviet Congress opened?",
-          "question": "Why did Lenin insist on striking before the Soviet Congress opened?",
-          "options": [
-            "To strike before the Soviet Congress opened",
-            "Because German soldiers arrived on 26 October",
-            "To save Nicholas II at Pskov",
-            "Because railways froze on 27 October"
+          "stages": [
+            1,
+            3,
+            5
           ],
-          "answer": "To strike before the Soviet Congress opened",
-          "a": "To strike before the Soviet Congress opened",
-          "explanation": "Presenting the Soviet Congress with a completed overthrow prevented coalition compromise."
+          "tier": "schema",
+          "question": "Why did Lenin press reluctant Bolshevik leaders for an armed takeover before the late October Congress met?",
+          "q": "Why did Lenin press reluctant Bolshevik leaders for an armed takeover before the late October Congress met?",
+          "options": [
+            "Striking before the Soviet Congress opened stopped rival opposition uniting and delivered immediate peace",
+            "German generals threatened to cut off sealed-train funds unless Petrograd fell before winter",
+            "Kronstadt sailors refused to obey Central Committee orders after returning from Finland",
+            "Zinoviev and Kamenev had already scheduled multi-party parliamentary elections for November"
+          ],
+          "answer": "Striking before the Soviet Congress opened stopped rival opposition uniting and delivered immediate peace",
+          "a": "Striking before the Soviet Congress opened stopped rival opposition uniting and delivered immediate peace",
+          "explanation": "Lenin insisted on seizing power before moderate socialists could unite at the Congress, then presenting the coup as a Soviet fait accompli."
         },
         {
           "id": "russia_lesson_1_4_q_13",
@@ -5424,19 +5474,23 @@
           "explanation": "With Petrograd’s garrison backing Trotsky or remaining neutral, only cadets and the Women’s Battalion guarded ministers."
         },
         {
-          "id": "russia_lesson_1_4_q_16",
           "stage": 4,
-          "q": "What was remarkable about everyday civilian life in Petrograd during 24–25 October?",
-          "question": "What was remarkable about everyday civilian life in Petrograd during 24–25 October?",
-          "options": [
-            "Petrograd cafés, trams, and theatres stayed open normally",
-            "The entire city burned down",
-            "300,000 citizens died in street trench warfare",
-            "Foreign ships shelled Nevsky Prospekt"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Petrograd cafés, trams, and theatres stayed open normally",
-          "a": "Petrograd cafés, trams, and theatres stayed open normally",
-          "explanation": "Because Trotsky seized strategic hubs smoothly overnight, cafés, trams, and theatres stayed open normally."
+          "tier": "schema",
+          "question": "How did Trotsky's committee execute the October takeover with minimal street fighting across Petrograd?",
+          "q": "How did Trotsky's committee execute the October takeover with minimal street fighting across Petrograd?",
+          "options": [
+            "Winning over garrison troops let Red Guards occupy bridges, banks, and railways calmly",
+            "Cruiser guns demolished the Winter Palace walls before cadets could raise their rifles",
+            "American diplomats ordered Kerensky's cabinet to surrender state banks without firing shots",
+            "Mass factory strikes shut down Petrograd trams and cafés for three days in October"
+          ],
+          "answer": "Winning over garrison troops let Red Guards occupy bridges, banks, and railways calmly",
+          "a": "Winning over garrison troops let Red Guards occupy bridges, banks, and railways calmly",
+          "explanation": "Using the MRC legally under the guise of city defence, Trotsky secured garrison loyalty and seized key infrastructure quietly overnight."
         },
         {
           "id": "russia_lesson_1_4_q_17",
@@ -5484,19 +5538,23 @@
           "explanation": "As moderates walked out, Trotsky jeered they belonged in the “dustbin of history”."
         },
         {
-          "id": "russia_lesson_1_4_q_20",
           "stage": 5,
-          "q": "Where were the Bolsheviks’ revolutionary headquarters located in October 1917?",
-          "question": "Where were the Bolsheviks’ revolutionary headquarters located in October 1917?",
-          "options": [
-            "Tauride Palace",
-            "Smolny Institute",
-            "Peterhof Palace",
-            "Pskov station"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Smolny Institute",
-          "a": "Smolny Institute",
-          "explanation": "Bolsheviks and the Petrograd Soviet moved headquarters from the Tauride Palace to the Smolny Institute."
+          "tier": "schema",
+          "question": "Why did Mensheviks and moderate Socialist Revolutionaries lose initiative to Lenin during autumn 1917?",
+          "q": "Why did Mensheviks and moderate Socialist Revolutionaries lose initiative to Lenin during autumn 1917?",
+          "options": [
+            "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
+            "Boycotting the September Moscow Soviet elections let Bolsheviks appoint every city delegate",
+            "Failing to join Kerensky's cabinet prevented moderates from contesting October street marches",
+            "Printing false peace decrees discredited moderate leaders among Kronstadt sailors in July"
+          ],
+          "answer": "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
+          "a": "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
+          "explanation": "Pro-war moderates bled support to Bolshevik slogans, and walking out of the Second Soviet Congress in protest left Lenin unchallenged."
         }
       ],
       "tasks": [
@@ -6377,30 +6435,6 @@
             "explanation": "German officials allowed Lenin through in a sealed train hoping his anti-war message would knock Russia out of WWI."
           },
           {
-            "stage": 2,
-            "question": "Why did the chaotic July Days demonstrations end in a setback for the Bolsheviks?",
-            "answer": "Loyal troops scattered crowds, shut Pravda, arrested Trotsky, and forced Lenin to flee to Finland",
-            "explanation": "Kerensky temporarily rallied troops, accused Lenin of taking German gold, and drove him into hiding."
-          },
-          {
-            "stage": 3,
-            "question": "How did Lenin convince doubting Bolshevik leaders on 10 October 1917?",
-            "answer": "He badgered his hesitant Central Committee into voting 10–2",
-            "explanation": "Returning in disguise, Lenin badgered his Central Committee into voting 10–2 for armed seizure."
-          },
-          {
-            "stage": 4,
-            "question": "What action by Kerensky on 24 October gave Trotsky a legal excuse to deploy Red Guards?",
-            "answer": "Shut down Bolshevik presses on 24 October",
-            "explanation": "Closing Bolshevik presses allowed Trotsky to claim the MRC was defending the Soviet."
-          },
-          {
-            "stage": 5,
-            "question": "How did Mensheviks and moderate SRs help Lenin inside the Soviet Congress on 25 October?",
-            "answer": "They walked out of the Soviet Congress in protest",
-            "explanation": "Walking out of the Congress in protest handed Lenin clear Soviet backing."
-          },
-          {
             "stage": 1,
             "question": "At which Petrograd railway terminal did Lenin deliver his first speech on 3 April 1917?",
             "answer": "Finland Station",
@@ -6413,22 +6447,49 @@
             "explanation": "Arming Bolshevik Red Guards to stop Kornilov turned them into defenders of the Revolution."
           },
           {
-            "stage": 3,
-            "question": "Which two Bolshevik leaders opposed Lenin’s October uprising plan and leaked criticism?",
-            "answer": "Zinoviev and Kamenev",
-            "explanation": "Zinoviev and Kamenev feared crushing defeat and published arguments against immediate action."
+            "stage": 4,
+            "question": "What action by Kerensky on 24 October gave Trotsky a legal excuse to deploy Red Guards?",
+            "answer": "Shut down Bolshevik presses on 24 October",
+            "explanation": "Closing Bolshevik presses allowed Trotsky to claim the MRC was defending the Soviet."
           },
           {
-            "stage": 4,
-            "question": "Which warship fired a blank signal shot at the Winter Palace on 25 October 1917?",
-            "answer": "Aurora",
-            "explanation": "The cruiser Aurora anchored near Nikolayevsky Bridge and fired a blank shot at 9:40 pm."
+            "stage": 2,
+            "question": "Why did the chaotic July Days demonstrations end in a setback for the Bolsheviks?",
+            "answer": "Loyal troops scattered crowds, shut Pravda, arrested Trotsky, and forced Lenin to flee to Finland",
+            "explanation": "Kerensky temporarily rallied troops, accused Lenin of taking German gold, and drove him into hiding."
+          },
+          {
+            "stage": 3,
+            "question": "How did Lenin convince doubting Bolshevik leaders on 10 October 1917?",
+            "answer": "He badgered his hesitant Central Committee into voting 10–2",
+            "explanation": "Returning in disguise, Lenin badgered his Central Committee into voting 10–2 for armed seizure."
           },
           {
             "stage": 5,
-            "question": "Why could the Provisional Government not defend itself on 25 October 1917?",
-            "answer": "It possessed almost no loyal troops after Kornilov",
-            "explanation": "After the Kornilov crisis, the Provisional Government had almost no loyal troops willing to fight."
+            "question": "How did Mensheviks and moderate SRs help Lenin inside the Soviet Congress on 25 October?",
+            "answer": "They walked out of the Soviet Congress in protest",
+            "explanation": "Walking out of the Congress in protest handed Lenin clear Soviet backing."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Lenin press reluctant Bolshevik leaders for an armed takeover before the late October Congress met?",
+            "answer": "Striking before the Soviet Congress opened stopped rival opposition uniting and delivered immediate peace",
+            "explanation": "Lenin insisted on seizing power before moderate socialists could unite at the Congress, then presenting the coup as a Soviet fait accompli."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Trotsky's committee execute the October takeover with minimal street fighting across Petrograd?",
+            "answer": "Winning over garrison troops let Red Guards occupy bridges, banks, and railways calmly",
+            "explanation": "Using the MRC legally under the guise of city defence, Trotsky secured garrison loyalty and seized key infrastructure quietly overnight."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Mensheviks and moderate Socialist Revolutionaries lose initiative to Lenin during autumn 1917?",
+            "answer": "Backing the unpopular war cost them Soviet majorities before walking out handed Lenin power",
+            "explanation": "Pro-war moderates bled support to Bolshevik slogans, and walking out of the Second Soviet Congress in protest left Lenin unchallenged."
           }
         ]
       },
@@ -7094,19 +7155,23 @@
           "explanation": "The liberal Kadet party was declared illegal as an enemy of the people."
         },
         {
-          "id": "russia_lesson_2_1_q_7",
           "stage": 2,
-          "q": "Which minor socialist party briefly joined Sovnarkom as junior partners in late 1917?",
-          "question": "Which minor socialist party briefly joined Sovnarkom as junior partners in late 1917?",
-          "options": [
-            "The Left Socialist Revolutionaries",
-            "The Conservative Octobrists",
-            "The German Social Democrats",
-            "The British Labour Party"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Left Socialist Revolutionaries",
-          "a": "The Left Socialist Revolutionaries",
-          "explanation": "Left SRs briefly entered Sovnarkom before quitting over Brest-Litovsk."
+          "tier": "schema",
+          "question": "How did Sovnarkom combine popular concessions with political coercion during its first two months in power?",
+          "q": "How did Sovnarkom combine popular concessions with political coercion during its first two months in power?",
+          "options": [
+            "Early peace and land decrees brought urgent popularity while press bans crushed opposition",
+            "Sovnarkom invited Kadet ministers to share cabinet posts in exchange for ending peasant seizures",
+            "Lenin disbanded Red Guard factories immediately after granting workers an eight-hour day",
+            "Free newspapers praised Cheka raids on noble estates throughout November and December"
+          ],
+          "answer": "Early peace and land decrees brought urgent popularity while press bans crushed opposition",
+          "a": "Early peace and land decrees brought urgent popularity while press bans crushed opposition",
+          "explanation": "Popular decrees on peace, land, and eight-hour days secured crucial support while banning hostile papers, Kadets, and creating the Cheka silenced opposition."
         },
         {
           "id": "russia_lesson_2_1_q_8",
@@ -7199,19 +7264,23 @@
           "explanation": "Russia’s army melted away while German forces marched rapidly eastward in February 1918."
         },
         {
-          "id": "russia_lesson_2_1_q_14",
           "stage": 4,
-          "q": "Approximately what share of Russia’s population was lost under Brest-Litovsk?",
-          "question": "Approximately what share of Russia’s population was lost under Brest-Litovsk?",
-          "options": [
-            "34 per cent (around one-third)",
-            "2 per cent",
-            "75 per cent",
-            "0 per cent"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "34 per cent (around one-third)",
-          "a": "34 per cent (around one-third)",
-          "explanation": "Russia lost roughly 34% of its population across ceded western provinces."
+          "tier": "schema",
+          "question": "Why did Lenin gamble on accepting Germany's harsh territorial terms in March 1918 despite fierce party division?",
+          "q": "Why did Lenin gamble on accepting Germany's harsh territorial terms in March 1918 despite fierce party division?",
+          "options": [
+            "Russia's army had melted away so refusing the ultimatum risked destroying Bolshevik rule",
+            "Peasant votes in the Constituent Assembly instructed Lenin to surrender Poland and Finland",
+            "German workers had already staged successful revolutions across Berlin and Munich in February",
+            "Trotsky convinced Western Allies to pay the three billion gold roubles on Moscow's behalf"
+          ],
+          "answer": "Russia's army had melted away so refusing the ultimatum risked destroying Bolshevik rule",
+          "a": "Russia's army had melted away so refusing the ultimatum risked destroying Bolshevik rule",
+          "explanation": "After Trotsky's walkout provoked rapid German advances, Lenin insisted only immediate peace could save the infant regime from destruction."
         },
         {
           "id": "russia_lesson_2_1_q_15",
@@ -7244,19 +7313,23 @@
           "explanation": "Germany imposed three billion roubles in gold alongside vast land losses."
         },
         {
-          "id": "russia_lesson_2_1_q_17",
           "stage": 5,
-          "q": "How did the Left Socialist Revolutionaries react to the Treaty of Brest-Litovsk?",
-          "question": "How did the Left Socialist Revolutionaries react to the Treaty of Brest-Litovsk?",
-          "options": [
-            "They resigned from Sovnarkom in protest",
-            "They voted unanimously to praise Trotsky",
-            "They joined the German army in Finland",
-            "They disbanded all peasant villages"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "They resigned from Sovnarkom in protest",
-          "a": "They resigned from Sovnarkom in protest",
-          "explanation": "Outraged Left SRs walked out of Sovnarkom, ending the coalition."
+          "tier": "schema",
+          "question": "Why did signing peace with Germany prove politically double-edged for Lenin's government during 1918?",
+          "q": "Why did signing peace with Germany prove politically double-edged for Lenin's government during 1918?",
+          "options": [
+            "It bought Moscow breathing space yet alienated former allies and united White enemies",
+            "Surrendering coalfields ended urban hunger while encouraging Allied troops to leave Russia",
+            "Killing the German ambassador forced Western powers to recognise Sovnarkom immediately",
+            "Moving the capital to Moscow ended officer anger over giving away Ukrainian farmland"
+          ],
+          "answer": "It bought Moscow breathing space yet alienated former allies and united White enemies",
+          "a": "It bought Moscow breathing space yet alienated former allies and united White enemies",
+          "explanation": "Peace allowed Lenin to survive and relocate to Moscow, yet provoked Left SR resignations, Allied anger, and patriotic White resistance."
         },
         {
           "id": "russia_lesson_2_1_q_18",
@@ -7815,34 +7888,16 @@
             "explanation": "Sovnarkom was the Council of People’s Commissars chaired by Lenin."
           },
           {
-            "stage": 2,
-            "question": "Who led the Cheka secret police founded in December 1917?",
-            "answer": "Felix Dzerzhinsky",
-            "explanation": "Polish revolutionary Felix Dzerzhinsky headed the Cheka."
-          },
-          {
-            "stage": 3,
-            "question": "Which party won the largest share of seats (370) in the November 1917 Constituent Assembly elections?",
-            "answer": "The Socialist Revolutionaries (SRs)",
-            "explanation": "Peasant backing gave the SRs 370 seats against 175 for the Bolsheviks."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Lenin insist on signing the Treaty of Brest-Litovsk in March 1918?",
-            "answer": "Russia’s army melted away as German forces marched eastward",
-            "explanation": "Russia’s army melted away while German forces marched rapidly eastward in February 1918."
-          },
-          {
-            "stage": 5,
-            "question": "How did the Left Socialist Revolutionaries react to the Treaty of Brest-Litovsk?",
-            "answer": "They resigned from Sovnarkom in protest",
-            "explanation": "Outraged Left SRs walked out of Sovnarkom, ending the coalition."
-          },
-          {
             "stage": 1,
             "question": "What did the Decree on Land of October 1917 permit?",
             "answer": "Peasants to keep seized noble and Church land without compensation",
             "explanation": "It legalised peasant seizures of aristocratic, Crown and Church estates."
+          },
+          {
+            "stage": 2,
+            "question": "Who led the Cheka secret police founded in December 1917?",
+            "answer": "Felix Dzerzhinsky",
+            "explanation": "Polish revolutionary Felix Dzerzhinsky headed the Cheka."
           },
           {
             "stage": 2,
@@ -7852,21 +7907,42 @@
           },
           {
             "stage": 3,
+            "question": "Which party won the largest share of seats (370) in the November 1917 Constituent Assembly elections?",
+            "answer": "The Socialist Revolutionaries (SRs)",
+            "explanation": "Peasant backing gave the SRs 370 seats against 175 for the Bolsheviks."
+          },
+          {
+            "stage": 3,
             "question": "How many seats did the Bolsheviks win in the Constituent Assembly election?",
             "answer": "Just 175 seats",
             "explanation": "The Bolsheviks won just 175 seats against 370 for the Socialist Revolutionaries."
           },
           {
             "stage": 4,
-            "question": "Approximately what share of Russia’s population was lost under Brest-Litovsk?",
-            "answer": "34 per cent (around one-third)",
-            "explanation": "Russia lost roughly 34% of its population across ceded western provinces."
+            "question": "Why did Lenin insist on signing the Treaty of Brest-Litovsk in March 1918?",
+            "answer": "Russia’s army melted away as German forces marched eastward",
+            "explanation": "Russia’s army melted away while German forces marched rapidly eastward in February 1918."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Sovnarkom combine popular concessions with political coercion during its first two months in power?",
+            "answer": "Early peace and land decrees brought urgent popularity while press bans crushed opposition",
+            "explanation": "Popular decrees on peace, land, and eight-hour days secured crucial support while banning hostile papers, Kadets, and creating the Cheka silenced opposition."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Lenin gamble on accepting Germany's harsh territorial terms in March 1918 despite fierce party division?",
+            "answer": "Russia's army had melted away so refusing the ultimatum risked destroying Bolshevik rule",
+            "explanation": "After Trotsky's walkout provoked rapid German advances, Lenin insisted only immediate peace could save the infant regime from destruction."
           },
           {
             "stage": 5,
-            "question": "Why did Britain, France and Western Allies condemn the Treaty of Brest-Litovsk?",
-            "answer": "It freed German divisions for the Western Front",
-            "explanation": "Allies condemned Russia’s exit for freeing German divisions to attack on the Western Front."
+            "tier": "schema",
+            "question": "Why did signing peace with Germany prove politically double-edged for Lenin's government during 1918?",
+            "answer": "It bought Moscow breathing space yet alienated former allies and united White enemies",
+            "explanation": "Peace allowed Lenin to survive and relocate to Moscow, yet provoked Left SR resignations, Allied anger, and patriotic White resistance."
           }
         ]
       },
@@ -8492,19 +8568,23 @@
           "explanation": "Green peasant armies fought both Reds and Whites to stop men and grain being taken from villages."
         },
         {
-          "id": "russia_lesson_2_2_q_4",
           "stage": 1,
-          "q": "Name two prominent White military commanders.",
-          "question": "Name two prominent White military commanders.",
-          "options": [
-            "Kolchak and Denikin",
-            "Stalin and Molotov",
-            "Zinoviev and Kamenev",
-            "Rasputin and Stolypin"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Kolchak and Denikin",
-          "a": "Kolchak and Denikin",
-          "explanation": "Admiral Kolchak fought in Siberia and General Denikin commanded in southern Russia."
+          "tier": "schema",
+          "question": "Why did anti-Bolshevik armies struggle to defeat Lenin despite uniting tsarist generals and foreign backers?",
+          "q": "Why did anti-Bolshevik armies struggle to defeat Lenin despite uniting tsarist generals and foreign backers?",
+          "options": [
+            "Whites lacked unity beyond hating Bolshevism and quarrelled across separate fronts while restoring landlords",
+            "Green peasant armies supplied Red factories with grain throughout every winter campaign",
+            "Czech Legion units switched sides in 1919 to defend Petrograd against Admiral Kolchak",
+            "Moderate socialists abolished tsarist ranks inside Kolchak's Siberian armies"
+          ],
+          "answer": "Whites lacked unity beyond hating Bolshevism and quarrelled across separate fronts while restoring landlords",
+          "a": "Whites lacked unity beyond hating Bolshevism and quarrelled across separate fronts while restoring landlords",
+          "explanation": "Divided by rival goals and separated across distant fronts, White generals alienated peasants by returning land to old landlords."
         },
         {
           "id": "russia_lesson_2_2_q_5",
@@ -8612,19 +8692,23 @@
           "explanation": "Commissars countersigned orders while family hostages deterred betrayal."
         },
         {
-          "id": "russia_lesson_2_2_q_12",
           "stage": 3,
-          "q": "What equipped Trotsky’s fortified armoured train during his two years at the front?",
-          "question": "What equipped Trotsky’s fortified armoured train during his two years at the front?",
-          "options": [
-            "Printing presses, radio transmitters and spare boots",
-            "Tsar Nicholas II and British tanks",
-            "Gold bars from Siberia",
-            "Naval torpedo launchers"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Printing presses, radio transmitters and spare boots",
-          "a": "Printing presses, radio transmitters and spare boots",
-          "explanation": "Trotsky’s fortified armoured train carried printing presses, radio transmitters and spare boots."
+          "tier": "schema",
+          "question": "How did Trotsky's military organisation combine with geography to secure Red survival by 1920?",
+          "q": "How did Trotsky's military organisation combine with geography to secure Red survival by 1920?",
+          "options": [
+            "Central rail hubs let disciplined conscripts under watched former officers shift rapidly between fronts",
+            "Red Guards fought purely as volunteer militias without ranks or former tsarist commanders",
+            "Siberia's main armaments factories supplied Trotsky's armoured train across Estonia",
+            "Western powers transferred Allied weapons ports in Crimea directly to Moscow"
+          ],
+          "answer": "Central rail hubs let disciplined conscripts under watched former officers shift rapidly between fronts",
+          "a": "Central rail hubs let disciplined conscripts under watched former officers shift rapidly between fronts",
+          "explanation": "Controlling central railways and factories let Trotsky's ruthless, officer-led five-million-strong Red Army shuttle reinforcements faster than fragmented Whites."
         },
         {
           "id": "russia_lesson_2_2_q_13",
@@ -8702,19 +8786,23 @@
           "explanation": "Baron Wrangel evacuated his surviving White forces from Crimea in November 1920."
         },
         {
-          "id": "russia_lesson_2_2_q_18",
           "stage": 5,
-          "q": "Roughly how low had Russian industrial output dropped by the end of the Civil War?",
-          "question": "Roughly how low had Russian industrial output dropped by the end of the Civil War?",
-          "options": [
-            "To about one-fifth (20%) of 1913 levels",
-            "It doubled compared to 1913",
-            "It stayed unchanged at 100%",
-            "It fell by only 5%"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "To about one-fifth (20%) of 1913 levels",
-          "a": "To about one-fifth (20%) of 1913 levels",
-          "explanation": "Years of war wrecked factories, reducing industrial output to around 20% of 1913 levels."
+          "tier": "schema",
+          "question": "What political and economic legacy did winning the Civil War leave for Soviet Russia by 1921?",
+          "q": "What political and economic legacy did winning the Civil War leave for Soviet Russia by 1921?",
+          "options": [
+            "Industrial collapse and ten million deaths left a hardened dictatorship ruling by decree",
+            "Defeating Poland outside Warsaw sparked immediate worker revolutions across Germany and France",
+            "Victory restored pre-war factory output and encouraged democratic elections across provincial Soviets",
+            "Foreign intervention troops stayed in Petrograd until Baron Wrangel signed peace in 1922"
+          ],
+          "answer": "Industrial collapse and ten million deaths left a hardened dictatorship ruling by decree",
+          "a": "Industrial collapse and ten million deaths left a hardened dictatorship ruling by decree",
+          "explanation": "Victory cost roughly ten million lives, wrecked industry to one-fifth of 1913 output, and accustomed Bolsheviks to authoritarian military rule."
         },
         {
           "id": "russia_lesson_2_2_q_19",
@@ -9285,10 +9373,10 @@
             "explanation": "The armed Czech Legion seized stations along the Trans-Siberian Railway in May 1918."
           },
           {
-            "stage": 2,
-            "question": "How did Civil War battles differ from First World War trench fighting?",
-            "answer": "Fast-moving along railway corridors using cavalry and armoured trains",
-            "explanation": "Armoured trains and cavalry gave the Civil War fast-moving campaigns along railway corridors."
+            "stage": 1,
+            "question": "Who were the \"Whites\" during the Russian Civil War?",
+            "answer": "Anti-Bolshevik forces around tsarist generals and moderate socialists",
+            "explanation": "The Whites united tsarist officers and moderate socialists sharing hatred of Bolshevism."
           },
           {
             "stage": 3,
@@ -9309,10 +9397,10 @@
             "explanation": "Baron Wrangel evacuated his surviving White forces from Crimea in November 1920."
           },
           {
-            "stage": 1,
-            "question": "Who were the \"Whites\" during the Russian Civil War?",
-            "answer": "Anti-Bolshevik forces around tsarist generals and moderate socialists",
-            "explanation": "The Whites united tsarist officers and moderate socialists sharing hatred of Bolshevism."
+            "stage": 2,
+            "question": "How did Civil War battles differ from First World War trench fighting?",
+            "answer": "Fast-moving along railway corridors using cavalry and armoured trains",
+            "explanation": "Armoured trains and cavalry gave the Civil War fast-moving campaigns along railway corridors."
           },
           {
             "stage": 2,
@@ -9321,22 +9409,25 @@
             "explanation": "Typhus, cold and starvation claimed far more lives than battlefield bullets."
           },
           {
-            "stage": 3,
-            "question": "Approximately how many former tsarist officers did Trotsky recruit into the Red Army?",
-            "answer": "Around 50,000 experienced officers",
-            "explanation": "Roughly 50,000 ex-imperial officers led troops under strict commissar supervision."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did anti-Bolshevik armies struggle to defeat Lenin despite uniting tsarist generals and foreign backers?",
+            "answer": "Whites lacked unity beyond hating Bolshevism and quarrelled across separate fronts while restoring landlords",
+            "explanation": "Divided by rival goals and separated across distant fronts, White generals alienated peasants by returning land to old landlords."
           },
           {
-            "stage": 4,
-            "question": "Why did White offensives fail to crush the Reds in 1919?",
-            "answer": "White generals quarrelled and rarely attacked together",
-            "explanation": "White generals quarrelled over power and rarely attacked together."
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Trotsky's military organisation combine with geography to secure Red survival by 1920?",
+            "answer": "Central rail hubs let disciplined conscripts under watched former officers shift rapidly between fronts",
+            "explanation": "Controlling central railways and factories let Trotsky's ruthless, officer-led five-million-strong Red Army shuttle reinforcements faster than fragmented Whites."
           },
           {
             "stage": 5,
-            "question": "Roughly how low had Russian industrial output dropped by the end of the Civil War?",
-            "answer": "To about one-fifth (20%) of 1913 levels",
-            "explanation": "Years of war wrecked factories, reducing industrial output to around 20% of 1913 levels."
+            "tier": "schema",
+            "question": "What political and economic legacy did winning the Civil War leave for Soviet Russia by 1921?",
+            "answer": "Industrial collapse and ten million deaths left a hardened dictatorship ruling by decree",
+            "explanation": "Victory cost roughly ten million lives, wrecked industry to one-fifth of 1913 output, and accustomed Bolsheviks to authoritarian military rule."
           }
         ]
       },
@@ -9961,19 +10052,23 @@
           "explanation": "Kaplan’s shooting of Lenin and Uritsky’s murder triggered mass Red Terror reprisals."
         },
         {
-          "id": "russia_lesson_2_3_q_3",
           "stage": 1,
-          "q": "Approximately how many victims were shot by the Cheka during the Red Terror era (1918–22)?",
-          "question": "Approximately how many victims were shot by the Cheka during the Red Terror era (1918–22)?",
-          "options": [
-            "Perhaps 140,000 victims by 1922",
-            "Only 12 former tsarist ministers",
-            "Over 40 million peasants",
-            "Exactly 500 German spies"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Perhaps 140,000 victims by 1922",
-          "a": "Perhaps 140,000 victims by 1922",
-          "explanation": "Summary Cheka courts shot perhaps 140,000 victims without trial by 1922."
+          "tier": "schema",
+          "question": "How did emergency conditions in summer 1918 reshape Bolshevik policing and economic policy simultaneously?",
+          "q": "How did emergency conditions in summer 1918 reshape Bolshevik policing and economic policy simultaneously?",
+          "options": [
+            "Assassination plots and hunger drove Cheka terror alongside state control over factories and grain",
+            "Executing the Romanovs ended all peasant resistance to nationalised factories across Russia",
+            "Losing Ukraine led Lenin to legalise private trade and close Cheka courts in Moscow",
+            "Czech troops captured Petrograd, forcing workers into volunteer labour brigades"
+          ],
+          "answer": "Assassination plots and hunger drove Cheka terror alongside state control over factories and grain",
+          "a": "Assassination plots and hunger drove Cheka terror alongside state control over factories and grain",
+          "explanation": "Faced with the shooting of Lenin, Czech advances, and urban starvation, Moscow unleashed the Cheka's Red Terror and launched War Communism."
         },
         {
           "id": "russia_lesson_2_3_q_4",
@@ -10066,19 +10161,23 @@
           "explanation": "Furious peasants killed cattle, hid crops and sowed barely half as much food."
         },
         {
-          "id": "russia_lesson_2_3_q_10",
           "stage": 3,
-          "q": "Roughly how many people died during the catastrophic 1921–22 Volga famine?",
-          "question": "Roughly how many people died during the catastrophic 1921–22 Volga famine?",
-          "options": [
-            "Around five million people",
-            "Around 5,000 people",
-            "Around 50,000 people",
-            "No deaths occurred thanks to War Communism"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Around five million people",
-          "a": "Around five million people",
-          "explanation": "Requisitioning of seed grain combined with drought killed about five million people."
+          "tier": "schema",
+          "question": "Why did forced grain requisitioning deepen starvation across Russian villages by 1921?",
+          "q": "Why did forced grain requisitioning deepen starvation across Russian villages by 1921?",
+          "options": [
+            "Seizing seed grain led peasants to kill cattle and sow half before severe drought",
+            "Class rationing gave rural peasants larger bread allowances than Petrograd factory workers",
+            "American charity ships refused to enter Volga ports until private shops reopened",
+            "Tambov rebels burned all collective railways leading into southern Ukraine"
+          ],
+          "answer": "Seizing seed grain led peasants to kill cattle and sow half before severe drought",
+          "a": "Seizing seed grain led peasants to kill cattle and sow half before severe drought",
+          "explanation": "Because armed squads confiscated even spring seed grain, farmers slaughtered livestock and cut planting by half, turning 1921 drought into catastrophe."
         },
         {
           "id": "russia_lesson_2_3_q_11",
@@ -10201,19 +10300,23 @@
           "explanation": "The Ban on Factions silenced organised public disagreement inside the Communist Party."
         },
         {
-          "id": "russia_lesson_2_3_q_19",
           "stage": 5,
-          "q": "When was the Union of Soviet Socialist Republics (USSR) formally created?",
-          "question": "When was the Union of Soviet Socialist Republics (USSR) formally created?",
-          "options": [
-            "December 1922",
-            "March 1917",
-            "July 1918",
-            "November 1936"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "December 1922",
-          "a": "December 1922",
-          "explanation": "Russia, Ukraine, Belarus and Transcaucasia united into the USSR in December 1922."
+          "tier": "schema",
+          "question": "How did the March 1921 crisis transform internal Communist Party discipline and state authority?",
+          "q": "How did the March 1921 crisis transform internal Communist Party discipline and state authority?",
+          "options": [
+            "Even while ending War Communism, Lenin banned Party factions and concentrated Politburo power",
+            "Sailors won secret Soviet elections across Petrograd while Sovnarkom expanded local republic autonomy",
+            "Tukhachevsky's soldiers overthrew the Politburo to restore free speech inside the Tenth Congress",
+            "Founding the USSR ended Moscow's control over defence and secret policing in Ukraine"
+          ],
+          "answer": "Even while ending War Communism, Lenin banned Party factions and concentrated Politburo power",
+          "a": "Even while ending War Communism, Lenin banned Party factions and concentrated Politburo power",
+          "explanation": "Alarmed by Kronstadt, Lenin abandoned War Communism economically yet tightened political control through the Ban on Factions and Politburo rule."
         },
         {
           "id": "russia_lesson_2_3_q_20",
@@ -10746,10 +10849,28 @@
             "explanation": "Local Ural Bolsheviks executed the entire family in Yekaterinburg as Czech troops neared."
           },
           {
+            "stage": 1,
+            "question": "Which event directly sparked the official declaration of the Red Terror in late August 1918?",
+            "answer": "Fanny Kaplan shooting and wounding Lenin in Moscow",
+            "explanation": "Kaplan’s shooting of Lenin and Uritsky’s murder triggered mass Red Terror reprisals."
+          },
+          {
             "stage": 2,
             "question": "What was \"prodrazverstka\" under War Communism?",
             "answer": "Armed detachments seizing grain by force",
             "explanation": "Armed requisition squads seized grain by force to feed cities and the Red Army."
+          },
+          {
+            "stage": 2,
+            "question": "What were the two main reasons Lenin introduced War Communism in 1918?",
+            "answer": "To feed cities and the Red Army in war while advancing state control",
+            "explanation": "War Communism met urgent military supply needs while abolishing private trade."
+          },
+          {
+            "stage": 5,
+            "question": "What was the Politburo created in 1919?",
+            "answer": "Five-member leadership including Lenin, Trotsky and Stalin",
+            "explanation": "Real authority passed from Sovnarkom into the five-member Politburo."
           },
           {
             "stage": 3,
@@ -10764,40 +10885,25 @@
             "explanation": "Once praised as the “pride and glory of the Revolution”, their revolt proved Bolshevik unpopularity ran deep."
           },
           {
-            "stage": 5,
-            "question": "What was the Politburo created in 1919?",
-            "answer": "Five-member leadership including Lenin, Trotsky and Stalin",
-            "explanation": "Real authority passed from Sovnarkom into the five-member Politburo."
-          },
-          {
             "stage": 1,
-            "question": "Which event directly sparked the official declaration of the Red Terror in late August 1918?",
-            "answer": "Fanny Kaplan shooting and wounding Lenin in Moscow",
-            "explanation": "Kaplan’s shooting of Lenin and Uritsky’s murder triggered mass Red Terror reprisals."
-          },
-          {
-            "stage": 2,
-            "question": "What were the two main reasons Lenin introduced War Communism in 1918?",
-            "answer": "To feed cities and the Red Army in war while advancing state control",
-            "explanation": "War Communism met urgent military supply needs while abolishing private trade."
+            "tier": "schema",
+            "question": "How did emergency conditions in summer 1918 reshape Bolshevik policing and economic policy simultaneously?",
+            "answer": "Assassination plots and hunger drove Cheka terror alongside state control over factories and grain",
+            "explanation": "Faced with the shooting of Lenin, Czech advances, and urban starvation, Moscow unleashed the Cheka's Red Terror and launched War Communism."
           },
           {
             "stage": 3,
-            "question": "Roughly how many people died during the catastrophic 1921–22 Volga famine?",
-            "answer": "Around five million people",
-            "explanation": "Requisitioning of seed grain combined with drought killed about five million people."
-          },
-          {
-            "stage": 4,
-            "question": "What did the Kronstadt rebels mean by demanding “Soviets without Bolsheviks”?",
-            "answer": "Free secret-ballot elections to local Soviets without Communist monopoly",
-            "explanation": "Sailors wanted democratic worker-peasant Soviets rather than one-party rule."
+            "tier": "schema",
+            "question": "Why did forced grain requisitioning deepen starvation across Russian villages by 1921?",
+            "answer": "Seizing seed grain led peasants to kill cattle and sow half before severe drought",
+            "explanation": "Because armed squads confiscated even spring seed grain, farmers slaughtered livestock and cut planting by half, turning 1921 drought into catastrophe."
           },
           {
             "stage": 5,
-            "question": "What was the purpose of Lenin’s March 1921 “Ban on Factions”?",
-            "answer": "Silencing public disagreement inside the Party",
-            "explanation": "The Ban on Factions silenced organised public disagreement inside the Communist Party."
+            "tier": "schema",
+            "question": "How did the March 1921 crisis transform internal Communist Party discipline and state authority?",
+            "answer": "Even while ending War Communism, Lenin banned Party factions and concentrated Politburo power",
+            "explanation": "Alarmed by Kronstadt, Lenin abandoned War Communism economically yet tightened political control through the Ban on Factions and Politburo rule."
           }
         ]
       },
@@ -11384,19 +11490,23 @@
       ],
       "quiz": [
         {
-          "id": "russia_lesson_2_4_q_1",
           "stage": 1,
-          "q": "When did Lenin officially announce the New Economic Policy (NEP)?",
-          "question": "When did Lenin officially announce the New Economic Policy (NEP)?",
-          "options": [
-            "March 1921",
-            "October 1917",
-            "November 1918",
-            "December 1924"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "March 1921",
-          "a": "March 1921",
-          "explanation": "Lenin unveiled the NEP in March 1921 after Tambov, Petrograd strikes and Kronstadt."
+          "tier": "schema",
+          "question": "Why did Lenin introduce market incentives in 1921 despite angering idealistic Communists?",
+          "q": "Why did Lenin introduce market incentives in 1921 despite angering idealistic Communists?",
+          "options": [
+            "Peasant rebellions and mutiny proved survival required encouraging farmers to grow grain again",
+            "Western capitalists offered loans only if Lenin privatised Soviet heavy industry and railways",
+            "Urban factory workers went on strike demanding private middlemen reopen luxury cafés",
+            "Grain harvests had already doubled to 72 million tonnes before War Communism ended"
+          ],
+          "answer": "Peasant rebellions and mutiny proved survival required encouraging farmers to grow grain again",
+          "a": "Peasant rebellions and mutiny proved survival required encouraging farmers to grow grain again",
+          "explanation": "After Tambov and Kronstadt exposed War Communism's collapse, Lenin accepted a tactical retreat to revive food production while keeping state control of heavy industry."
         },
         {
           "id": "russia_lesson_2_4_q_2",
@@ -11549,19 +11659,23 @@
           "explanation": "NEP unemployment hit women hardest while easy “postcard divorces” left many mothers alone."
         },
         {
-          "id": "russia_lesson_2_4_q_12",
           "stage": 3,
-          "q": "How did conservative Central Asian villages respond to Zhenotdel unveiling drives?",
-          "question": "How did conservative Central Asian villages respond to Zhenotdel unveiling drives?",
-          "options": [
-            "Conservative villages violently resisted unveiling",
-            "Central Asian cities banned cotton farming",
-            "All schools in Tashkent taught only German",
-            "White armies still ruled Moscow"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Conservative villages violently resisted unveiling",
-          "a": "Conservative villages violently resisted unveiling",
-          "explanation": "Conservative Central Asian villages violently resisted unveiling campaigns."
+          "tier": "schema",
+          "question": "Why did early Bolshevik social reforms deliver uneven gains for women and rural citizens during the 1920s?",
+          "q": "Why did early Bolshevik social reforms deliver uneven gains for women and rural citizens during the 1920s?",
+          "options": [
+            "Legal equality and literacy drives clashed with unemployment, abandoned mothers, and village resistance",
+            "Ending school fees barred factory youths from entering university worker faculties",
+            "Zhenotdel leaders opposed abortion clinics and campaigned to restrict civil divorce laws",
+            "Rural villages adopted mixed co-educational schools faster than Petrograd industrial districts"
+          ],
+          "answer": "Legal equality and literacy drives clashed with unemployment, abandoned mothers, and village resistance",
+          "a": "Legal equality and literacy drives clashed with unemployment, abandoned mothers, and village resistance",
+          "explanation": "Progressive laws on divorce, abortion, and Likbez literacy expanded rights, yet NEP joblessness, easy divorces, and Central Asian backlash limited real equality."
         },
         {
           "id": "russia_lesson_2_4_q_13",
@@ -11639,19 +11753,23 @@
           "explanation": "Calling cinema “the most important of all arts”, Lenin backed mobile film trucks reaching villages."
         },
         {
-          "id": "russia_lesson_2_4_q_18",
           "stage": 5,
-          "q": "Who directed bold revolutionary Soviet films of the 1920s such as Battleship Potemkin?",
-          "question": "Who directed bold revolutionary Soviet films of the 1920s such as Battleship Potemkin?",
-          "options": [
-            "Sergei Eisenstein",
-            "Felix Dzerzhinsky",
-            "Anton Denikin",
-            "Viktor Chernov"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Sergei Eisenstein",
-          "a": "Sergei Eisenstein",
-          "explanation": "Eisenstein pioneered dramatic Soviet montage cinema in the 1920s."
+          "tier": "schema",
+          "question": "How did Bolshevik cultural policy combine creative energy with strict political boundaries during the 1920s?",
+          "q": "How did Bolshevik cultural policy combine creative energy with strict political boundaries during the 1920s?",
+          "options": [
+            "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
+            "Lunacharsky closed mobile film trucks so village schools focused solely on classical literature",
+            "Glavlit encouraged critical intellectuals to publish opposition newspapers inside Moscow clubs",
+            "Constructivist architects refused state funding until Lenin abolished Marxist atheism lessons"
+          ],
+          "answer": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
+          "a": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
+          "explanation": "While Lenin and Lunacharsky backed avant-garde murals and village film trucks, Glavlit censorship from 1922 policed writers and deported critics."
         },
         {
           "id": "russia_lesson_2_4_q_19",
@@ -12588,36 +12706,6 @@
         "items": [
           {
             "stage": 1,
-            "question": "When did Lenin officially announce the New Economic Policy (NEP)?",
-            "answer": "March 1921",
-            "explanation": "Lenin unveiled the NEP in March 1921 after Tambov, Petrograd strikes and Kronstadt."
-          },
-          {
-            "stage": 2,
-            "question": "How did grain production change between 1921 and 1925 under the NEP?",
-            "answer": "It nearly doubled from 37 million tonnes to over 72 million tonnes",
-            "explanation": "Private market incentives spurred farmers to plant more acres and rebuild herds."
-          },
-          {
-            "stage": 3,
-            "question": "What did \"Zhenotdel\" do up to 1924 under Aleksandra Kollontai and Inessa Armand?",
-            "answer": "Trained female delegates and campaigned for equal rights",
-            "explanation": "Zhenotdel trained female delegates and campaigned actively for women’s equal rights."
-          },
-          {
-            "stage": 4,
-            "question": "What was the aim of the 1919 “Likbez” decree launched by Lenin?",
-            "answer": "The Campaign to Liquidate Illiteracy",
-            "explanation": "Likbez was the Campaign to Liquidate Illiteracy across towns, villages and barracks."
-          },
-          {
-            "stage": 5,
-            "question": "How did Lenin bring cinema propaganda into remote villages in the 1920s?",
-            "answer": "Mobile film trucks screening Eisenstein’s dramas in villages",
-            "explanation": "Calling cinema “the most important of all arts”, Lenin backed mobile film trucks reaching villages."
-          },
-          {
-            "stage": 1,
             "question": "What replaced armed grain requisitioning under the NEP?",
             "answer": "A smaller fixed tax in kind (later cash), letting peasants sell surplus grain privately",
             "explanation": "Peasants paid a fixed tax and traded leftover food on open markets."
@@ -12630,21 +12718,54 @@
           },
           {
             "stage": 3,
+            "question": "What did \"Zhenotdel\" do up to 1924 under Aleksandra Kollontai and Inessa Armand?",
+            "answer": "Trained female delegates and campaigned for equal rights",
+            "explanation": "Zhenotdel trained female delegates and campaigned actively for women’s equal rights."
+          },
+          {
+            "stage": 3,
             "question": "Which major medical and legal step did Soviet Russia take in 1920 before any other state?",
             "answer": "Legalising abortion on demand alongside easy civil divorce",
             "explanation": "Soviet Russia became the first country to legalise abortion on demand in 1920."
           },
           {
             "stage": 4,
-            "question": "What were “Rabfaks” in early Soviet education?",
-            "answer": "Worker faculties helping factory youths reach university",
-            "explanation": "Special worker faculties (Rabfaks) helped factory youths qualify for university."
+            "question": "What was the aim of the 1919 “Likbez” decree launched by Lenin?",
+            "answer": "The Campaign to Liquidate Illiteracy",
+            "explanation": "Likbez was the Campaign to Liquidate Illiteracy across towns, villages and barracks."
+          },
+          {
+            "stage": 2,
+            "question": "How did grain production change between 1921 and 1925 under the NEP?",
+            "answer": "It nearly doubled from 37 million tonnes to over 72 million tonnes",
+            "explanation": "Private market incentives spurred farmers to plant more acres and rebuild herds."
           },
           {
             "stage": 5,
-            "question": "Who directed bold revolutionary Soviet films of the 1920s such as Battleship Potemkin?",
-            "answer": "Sergei Eisenstein",
-            "explanation": "Eisenstein pioneered dramatic Soviet montage cinema in the 1920s."
+            "question": "How did Lenin bring cinema propaganda into remote villages in the 1920s?",
+            "answer": "Mobile film trucks screening Eisenstein’s dramas in villages",
+            "explanation": "Calling cinema “the most important of all arts”, Lenin backed mobile film trucks reaching villages."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Lenin introduce market incentives in 1921 despite angering idealistic Communists?",
+            "answer": "Peasant rebellions and mutiny proved survival required encouraging farmers to grow grain again",
+            "explanation": "After Tambov and Kronstadt exposed War Communism's collapse, Lenin accepted a tactical retreat to revive food production while keeping state control of heavy industry."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did early Bolshevik social reforms deliver uneven gains for women and rural citizens during the 1920s?",
+            "answer": "Legal equality and literacy drives clashed with unemployment, abandoned mothers, and village resistance",
+            "explanation": "Progressive laws on divorce, abortion, and Likbez literacy expanded rights, yet NEP joblessness, easy divorces, and Central Asian backlash limited real equality."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Bolshevik cultural policy combine creative energy with strict political boundaries during the 1920s?",
+            "answer": "Experimental cinema and art spread propaganda, yet censors banned manuscripts attacking Soviet rule",
+            "explanation": "While Lenin and Lunacharsky backed avant-garde murals and village film trucks, Glavlit censorship from 1922 policed writers and deported critics."
           }
         ]
       },
@@ -13255,19 +13376,23 @@
           "explanation": "Lenin warned Stalin held too much power and lacked caution."
         },
         {
-          "id": "russia_lesson_3_1_q_3",
           "stage": 1,
-          "q": "Why was Lenin’s Testament kept hidden from Party Congress delegates in May 1924?",
-          "question": "Why was Lenin’s Testament kept hidden from Party Congress delegates in May 1924?",
-          "options": [
-            "Zinoviev and Kamenev persuaded the Central Committee to hide it",
-            "Stalin burned the only copy before Lenin died",
-            "British spies stole the file from Moscow",
-            "Trotsky asked Lenin to shred it"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Zinoviev and Kamenev persuaded the Central Committee to hide it",
-          "a": "Zinoviev and Kamenev persuaded the Central Committee to hide it",
-          "explanation": "Zinoviev and Kamenev feared Lenin’s verdicts embarrassed all leaders, rescuing Stalin."
+          "tier": "schema",
+          "question": "Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin's warning to remove him?",
+          "q": "Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin's warning to remove him?",
+          "options": [
+            "Every top leader felt embarrassed by Lenin's criticisms while underestimating quiet Secretariat patronage",
+            "Trotsky threatened to resign as War Commissar unless the Central Committee hid Lenin's letter",
+            "Half a million Lenin Enrolment workers marched into the Kremlin demanding Stalin's promotion",
+            "Bukharin persuaded Party Congresses that Lenin had written the Testament before his strokes"
+          ],
+          "answer": "Every top leader felt embarrassed by Lenin's criticisms while underestimating quiet Secretariat patronage",
+          "a": "Every top leader felt embarrassed by Lenin's criticisms while underestimating quiet Secretariat patronage",
+          "explanation": "Because the Testament stung Trotsky, Zinoviev, and Kamenev too, Zinoviev and Kamenev suppressed it while mocking Stalin as harmless."
         },
         {
           "id": "russia_lesson_3_1_q_4",
@@ -13405,19 +13530,23 @@
           "explanation": "Losing the War Ministry left Trotsky without military leverage."
         },
         {
-          "id": "russia_lesson_3_1_q_13",
           "stage": 4,
-          "q": "Who were the leaders of the “United Opposition” formed in 1926 to stop Stalin?",
-          "question": "Who were the leaders of the “United Opposition” formed in 1926 to stop Stalin?",
-          "options": [
-            "Trotsky, Zinoviev and Kamenev",
-            "Bukharin, Rykov and Tomsky",
-            "Stalin, Molotov and Voroshilov",
-            "Kirov, Yezhov and Beria"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Trotsky, Zinoviev and Kamenev",
-          "a": "Trotsky, Zinoviev and Kamenev",
-          "explanation": "Zinoviev and Kamenev joined Trotsky in 1926 once they realised Stalin controlled the Party."
+          "tier": "schema",
+          "question": "How did Stalin turn the 1921 Ban on Factions into a weapon against his Politburo rivals between 1924 and 1927?",
+          "q": "How did Stalin turn the 1921 Ban on Factions into a weapon against his Politburo rivals between 1924 and 1927?",
+          "options": [
+            "Packing Congresses with regional delegates painted opponents as splitters and got rivals expelled",
+            "He accused Bukharin of plotting with Western capitalists during the 1925 War Commissar vote",
+            "Stalin used secret police troops to arrest Zinoviev inside Lenin's 1924 funeral hall",
+            "Trotsky's Permanent Revolution slogan violated the 1921 ban on agricultural trade"
+          ],
+          "answer": "Packing Congresses with regional delegates painted opponents as splitters and got rivals expelled",
+          "a": "Packing Congresses with regional delegates painted opponents as splitters and got rivals expelled",
+          "explanation": "Using his patronage over delegates, Stalin outvoted Trotsky first and then allied with Bukharin to expel the 1926–27 opposition for factionalism."
         },
         {
           "id": "russia_lesson_3_1_q_14",
@@ -13495,19 +13624,23 @@
           "explanation": "Having crushed Trotsky, Stalin adopted aggressive forced industrialisation and collectivisation."
         },
         {
-          "id": "russia_lesson_3_1_q_19",
           "stage": 5,
-          "q": "How did Stalin label Nikolai Bukharin and his supporters when pushing them off the Politburo in 1929?",
-          "question": "How did Stalin label Nikolai Bukharin and his supporters when pushing them off the Politburo in 1929?",
-          "options": [
-            "“Right Deviationists”",
-            "“Tsarist Generals”",
-            "“Kronstadt Sailors”",
-            "“Foreign Bankers”"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "“Right Deviationists”",
-          "a": "“Right Deviationists”",
-          "explanation": "Moderate NEP supporters were condemned as \"Right Deviationists\" opposing Stalin’s left turn."
+          "tier": "schema",
+          "question": "How did Stalin's political alliances shift between 1925 and 1929 to defeat every remaining leadership rival?",
+          "q": "How did Stalin's political alliances shift between 1925 and 1929 to defeat every remaining leadership rival?",
+          "options": [
+            "Defending the NEP crushed the Left before a grain crisis let Stalin purge Bukharin",
+            "Supporting Permanent Revolution won Trotsky's backing to expel Zinoviev and Kamenev",
+            "Bukharin joined exiled Trotsky in 1928 to oppose forced grain collection",
+            "Secretariats nominated Rykov and Tomsky to replace Lenin's Central Committee in 1929"
+          ],
+          "answer": "Defending the NEP crushed the Left before a grain crisis let Stalin purge Bukharin",
+          "a": "Defending the NEP crushed the Left before a grain crisis let Stalin purge Bukharin",
+          "explanation": "Stalin teamed up with Bukharin's Party Right against Trotsky, then stole Leftist rapid industrialisation during the 1928 grain crisis to oust Bukharin."
         },
         {
           "id": "russia_lesson_3_1_q_20",
@@ -14036,6 +14169,12 @@
             "explanation": "Lenin died on 21 January 1924 after several strokes."
           },
           {
+            "stage": 1,
+            "question": "What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?",
+            "answer": "Remove Stalin from the post of General Secretary because he was too rude",
+            "explanation": "Lenin warned Stalin held too much power and lacked caution."
+          },
+          {
             "stage": 2,
             "question": "What Party post gave Stalin secret control over regional appointments and Congress delegates?",
             "answer": "General Secretary of the Communist Party",
@@ -14046,30 +14185,6 @@
             "question": "Which two leaders initially formed the \"Triumvirate\" with Stalin to isolate Trotsky?",
             "answer": "Kamenev and Zinoviev",
             "explanation": "Stalin teamed up with Kamenev and Zinoviev in 1923–25 against Trotsky."
-          },
-          {
-            "stage": 4,
-            "question": "Who were the leaders of the “United Opposition” formed in 1926 to stop Stalin?",
-            "answer": "Trotsky, Zinoviev and Kamenev",
-            "explanation": "Zinoviev and Kamenev joined Trotsky in 1926 once they realised Stalin controlled the Party."
-          },
-          {
-            "stage": 5,
-            "question": "What economic crisis in winter 1927–28 gave Stalin an excuse to attack Bukharin and abandon the NEP?",
-            "answer": "A sharp grain procurement crisis as peasants withheld crops over low prices",
-            "explanation": "Stalin blamed NEP policies and rich peasants for falling urban grain supplies."
-          },
-          {
-            "stage": 1,
-            "question": "What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?",
-            "answer": "Remove Stalin from the post of General Secretary because he was too rude",
-            "explanation": "Lenin warned Stalin held too much power and lacked caution."
-          },
-          {
-            "stage": 2,
-            "question": "Which political weakness seriously hurt Leon Trotsky inside the Communist Party?",
-            "answer": "Looked arrogant and joined Bolsheviks only in 1917",
-            "explanation": "Old Bolsheviks resented Trotsky looking arrogant after joining only in 1917."
           },
           {
             "stage": 3,
@@ -14085,9 +14200,30 @@
           },
           {
             "stage": 5,
-            "question": "Which policies did Stalin suddenly steal from his defeated Left rivals in 1928?",
-            "answer": "Rapid industrialisation and forced grain collection from peasants",
-            "explanation": "Having crushed Trotsky, Stalin adopted aggressive forced industrialisation and collectivisation."
+            "question": "What economic crisis in winter 1927–28 gave Stalin an excuse to attack Bukharin and abandon the NEP?",
+            "answer": "A sharp grain procurement crisis as peasants withheld crops over low prices",
+            "explanation": "Stalin blamed NEP policies and rich peasants for falling urban grain supplies."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin's warning to remove him?",
+            "answer": "Every top leader felt embarrassed by Lenin's criticisms while underestimating quiet Secretariat patronage",
+            "explanation": "Because the Testament stung Trotsky, Zinoviev, and Kamenev too, Zinoviev and Kamenev suppressed it while mocking Stalin as harmless."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Stalin turn the 1921 Ban on Factions into a weapon against his Politburo rivals between 1924 and 1927?",
+            "answer": "Packing Congresses with regional delegates painted opponents as splitters and got rivals expelled",
+            "explanation": "Using his patronage over delegates, Stalin outvoted Trotsky first and then allied with Bukharin to expel the 1926–27 opposition for factionalism."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Stalin's political alliances shift between 1925 and 1929 to defeat every remaining leadership rival?",
+            "answer": "Defending the NEP crushed the Left before a grain crisis let Stalin purge Bukharin",
+            "explanation": "Stalin teamed up with Bukharin's Party Right against Trotsky, then stole Leftist rapid industrialisation during the 1928 grain crisis to oust Bukharin."
           }
         ]
       },
@@ -14695,19 +14831,23 @@
           "explanation": "Stalin mixed paranoia, fear of Nazi Germany and blaming “wreckers” when factory targets failed."
         },
         {
-          "id": "russia_lesson_3_2_q_4",
           "stage": 1,
-          "q": "What did the emergency decrees issued right after Kirov’s death permit?",
-          "question": "What did the emergency decrees issued right after Kirov’s death permit?",
-          "options": [
-            "Emergency decrees allowing instant secret arrests",
-            "Free multi-party debates in Leningrad",
-            "Releasing all prisoners from Siberia",
-            "Returning church property to priests"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Emergency decrees allowing instant secret arrests",
-          "a": "Emergency decrees allowing instant secret arrests",
-          "explanation": "Emergency decrees after Kirov’s death allowed instant secret arrests and lethal Party checks."
+          "tier": "schema",
+          "question": "How did the December 1934 assassination in Leningrad transform Party discipline into public show trials?",
+          "q": "How did the December 1934 assassination in Leningrad transform Party discipline into public show trials?",
+          "options": [
+            "Emergency arrest decrees escalated into staged confessions blaming old Bolsheviks for foreign treason",
+            "Kirov's supporters arrested NKVD chief Yagoda to stop secret police torture",
+            "Congress delegates voted out Stalin after hearing secret evidence about factory failures",
+            "Nazi agents admitted murdering Kirov, sparing Bukharin and Zinoviev from execution"
+          ],
+          "answer": "Emergency arrest decrees escalated into staged confessions blaming old Bolsheviks for foreign treason",
+          "a": "Emergency arrest decrees escalated into staged confessions blaming old Bolsheviks for foreign treason",
+          "explanation": "Using Kirov's murder as a pretext for instant secret arrests, Stalin escalated membership checks into the 1936–38 Moscow Show Trials."
         },
         {
           "id": "russia_lesson_3_2_q_5",
@@ -14845,19 +14985,23 @@
           "explanation": "Stalin executed brilliant Red Army moderniser Marshal Tukhachevsky in June 1937."
         },
         {
-          "id": "russia_lesson_3_2_q_14",
           "stage": 4,
-          "q": "Roughly what proportion of the USSR’s five top Marshals were killed in the 1937–38 armed forces purges?",
-          "question": "Roughly what proportion of the USSR’s five top Marshals were killed in the 1937–38 armed forces purges?",
-          "options": [
-            "Three out of five Marshals",
-            "None of them",
-            "Only one retired colonel",
-            "All five survived safely"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Three out of five Marshals",
-          "a": "Three out of five Marshals",
-          "explanation": "Three of five Marshals—Tukhachevsky, Yegorov and Blyukher—were executed."
+          "tier": "schema",
+          "question": "Why did Stalin's 1937–38 armed forces purges create severe danger for Soviet national defence?",
+          "q": "Why did Stalin's 1937–38 armed forces purges create severe danger for Soviet national defence?",
+          "options": [
+            "Executing top marshals and 35,000 officers left untrained junior captains commanding forces before 1941",
+            "Regional NKVD quotas forced Red Army generals to abandon tanks for Gulag mining",
+            "Tukhachevsky had secretly handed Soviet frontier maps to Japanese generals in 1937",
+            "Disbanding political commissars left soldiers without Party supervision during German invasion"
+          ],
+          "answer": "Executing top marshals and 35,000 officers left untrained junior captains commanding forces before 1941",
+          "a": "Executing top marshals and 35,000 officers left untrained junior captains commanding forces before 1941",
+          "explanation": "Torturing and shooting seasoned commanders while restoring commissar interference hollowed out Red Army leadership right before Nazi invasion."
         },
         {
           "id": "russia_lesson_3_2_q_15",
@@ -14905,19 +15049,23 @@
           "explanation": "Millions of zeks endured brutal NKVD labour camps like Kolyma and Vorkuta."
         },
         {
-          "id": "russia_lesson_3_2_q_18",
           "stage": 5,
-          "q": "Roughly how many people were executed during the peak Great Terror years of 1937–38 alone?",
-          "question": "Roughly how many people were executed during the peak Great Terror years of 1937–38 alone?",
-          "options": [
-            "Around 700,000 executions",
-            "Around 700 executions",
-            "Around 7,000 executions",
-            "Zero executions"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Around 700,000 executions",
-          "a": "Around 700,000 executions",
-          "explanation": "Secret NKVD troikas and courts shot roughly 700,000 people in 1937–38."
+          "tier": "schema",
+          "question": "Why did Stalin replace his fanatical secret police chief with Lavrentiy Beria by late 1938?",
+          "q": "Why did Stalin replace his fanatical secret police chief with Lavrentiy Beria by late 1938?",
+          "options": [
+            "Runaway terror threatened to wreck railways and defence, so Stalin made him a scapegoat",
+            "The police chief refused to enforce Order 00447 execution lists across Moscow cities",
+            "Kolyma gold miners staged an armed strike demanding Beria improve winter rations",
+            "Foreign diplomats threatened war unless Stalin released all Gulag prisoners immediately"
+          ],
+          "answer": "Runaway terror threatened to wreck railways and defence, so Stalin made him a scapegoat",
+          "a": "Runaway terror threatened to wreck railways and defence, so Stalin made him a scapegoat",
+          "explanation": "Once mass arrests crippled transport, industry, and army command, Stalin blamed Yezhov as scapegoat to ease the chaos while keeping police control."
         },
         {
           "id": "russia_lesson_3_2_q_19",
@@ -15471,6 +15619,12 @@
             "explanation": "Kamenev, Zinoviev and fourteen colleagues were executed after the August 1936 show trial."
           },
           {
+            "stage": 2,
+            "question": "Who was the chief prosecutor famous for screaming “shoot the mad dogs!” at Moscow Show Trials?",
+            "answer": "Andrei Vyshinsky",
+            "explanation": "Vyshinsky led the vicious public prosecutions of 1936–38."
+          },
+          {
             "stage": 3,
             "question": "Who led the NKVD at the height of mass arrests from September 1936 to 1938 (\"Yezhovshchina\")?",
             "answer": "Nikolai Yezhov",
@@ -15495,28 +15649,25 @@
             "explanation": "At the 1934 Seventeenth Party Congress, Sergei Kirov received fewer negative ballots than Stalin."
           },
           {
-            "stage": 2,
-            "question": "Who was the chief prosecutor famous for screaming “shoot the mad dogs!” at Moscow Show Trials?",
-            "answer": "Andrei Vyshinsky",
-            "explanation": "Vyshinsky led the vicious public prosecutions of 1936–38."
-          },
-          {
-            "stage": 3,
-            "question": "What did NKVD Order 00447 introduce in summer 1937?",
-            "answer": "Regional target quotas to arrest and shoot fixed numbers",
-            "explanation": "NKVD Order 00447 issued regional target quotas to arrest and shoot fixed numbers."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did the December 1934 assassination in Leningrad transform Party discipline into public show trials?",
+            "answer": "Emergency arrest decrees escalated into staged confessions blaming old Bolsheviks for foreign treason",
+            "explanation": "Using Kirov's murder as a pretext for instant secret arrests, Stalin escalated membership checks into the 1936–38 Moscow Show Trials."
           },
           {
             "stage": 4,
-            "question": "Roughly what proportion of the USSR’s five top Marshals were killed in the 1937–38 armed forces purges?",
-            "answer": "Three out of five Marshals",
-            "explanation": "Three of five Marshals—Tukhachevsky, Yegorov and Blyukher—were executed."
+            "tier": "schema",
+            "question": "Why did Stalin's 1937–38 armed forces purges create severe danger for Soviet national defence?",
+            "answer": "Executing top marshals and 35,000 officers left untrained junior captains commanding forces before 1941",
+            "explanation": "Torturing and shooting seasoned commanders while restoring commissar interference hollowed out Red Army leadership right before Nazi invasion."
           },
           {
             "stage": 5,
-            "question": "Roughly how many people were executed during the peak Great Terror years of 1937–38 alone?",
-            "answer": "Around 700,000 executions",
-            "explanation": "Secret NKVD troikas and courts shot roughly 700,000 people in 1937–38."
+            "tier": "schema",
+            "question": "Why did Stalin replace his fanatical secret police chief with Lavrentiy Beria by late 1938?",
+            "answer": "Runaway terror threatened to wreck railways and defence, so Stalin made him a scapegoat",
+            "explanation": "Once mass arrests crippled transport, industry, and army command, Stalin blamed Yezhov as scapegoat to ease the chaos while keeping police control."
           }
         ]
       },
@@ -16149,19 +16300,23 @@
           "explanation": "Censors hid famine, accidents and Gulag horrors behind upbeat progress stories."
         },
         {
-          "id": "russia_lesson_3_3_q_4",
           "stage": 1,
-          "q": "How did everyday townspeople encounter state radio broadcasts even without home sets?",
-          "question": "How did everyday townspeople encounter state radio broadcasts even without home sets?",
-          "options": [
-            "Through public street loudspeakers wired into squares, factories and hostels",
-            "Only by travelling to Paris",
-            "Through British newsreels",
-            "Via private church towers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Through public street loudspeakers wired into squares, factories and hostels",
-          "a": "Through public street loudspeakers wired into squares, factories and hostels",
-          "explanation": "Wired speakers relayed state news and marches into communal spaces daily."
+          "tier": "schema",
+          "question": "How did state media and creative unions reinforce NKVD terror across Soviet life in the 1930s?",
+          "q": "How did state media and creative unions reinforce NKVD terror across Soviet life in the 1930s?",
+          "options": [
+            "Censorship hid famine and disasters while radiant socialist art inspired loyal factory effort",
+            "Newspapers published honest factory failure figures to encourage creative writers to suggest reforms",
+            "Wired loudspeakers broadcast foreign radio debates inside Moscow canteens and farm clubs",
+            "Maxim Gorky defended independent avant-garde painters against arrest by Glavlit censors"
+          ],
+          "answer": "Censorship hid famine and disasters while radiant socialist art inspired loyal factory effort",
+          "a": "Censorship hid famine and disasters while radiant socialist art inspired loyal factory effort",
+          "explanation": "While Glavlit and Pravda concealed disasters like the 1932–33 famine, socialist realism flooded public life with heroic, optimistic images."
         },
         {
           "id": "russia_lesson_3_3_q_5",
@@ -16239,19 +16394,23 @@
           "explanation": "They published Bezbozhnik (\"The Godless\") and turned churches into atheist museums."
         },
         {
-          "id": "russia_lesson_3_3_q_10",
           "stage": 3,
-          "q": "What happened to Moscow’s massive Cathedral of Christ the Saviour in December 1931?",
-          "question": "What happened to Moscow’s massive Cathedral of Christ the Saviour in December 1931?",
-          "options": [
-            "Engineers dynamited it in December 1931",
-            "It became Russia’s supreme parliament hall",
-            "Stalin attended Sunday service inside it",
-            "Tsar Nicholas II’s family moved into it"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Engineers dynamited it in December 1931",
-          "a": "Engineers dynamited it in December 1931",
-          "explanation": "In December 1931 Soviet engineers dynamited the cathedral to enforce state atheism."
+          "tier": "schema",
+          "question": "What contradiction exposed the gap between official Soviet promises and reality during the 1930s?",
+          "q": "What contradiction exposed the gap between official Soviet promises and reality during the 1930s?",
+          "options": [
+            "Written rights promised religious freedom even as Moscow dynamited churches and jailed 80,000 priests",
+            "Article 126 permitted multi-party elections across mosques while banning Orthodox Easter services",
+            "The 1937 census proved atheist museums had converted almost every rural adult citizen",
+            "Supreme Soviet deputies voted in 1936 to reopen all 50,000 Russian Orthodox churches"
+          ],
+          "answer": "Written rights promised religious freedom even as Moscow dynamited churches and jailed 80,000 priests",
+          "a": "Written rights promised religious freedom even as Moscow dynamited churches and jailed 80,000 priests",
+          "explanation": "Though the 1936 Constitution guaranteed religious liberty on paper, state agencies destroyed churches, persecuted faiths, and suppressed the 1937 census."
         },
         {
           "id": "russia_lesson_3_3_q_11",
@@ -16359,19 +16518,23 @@
           "explanation": "The Cult turned Stalin into an infallible father figure hailed as “Great Leader”."
         },
         {
-          "id": "russia_lesson_3_3_q_18",
           "stage": 5,
-          "q": "Which major Soviet city was renamed in Stalin’s honour under the Cult of Stalin?",
-          "question": "Which major Soviet city was renamed in Stalin’s honour under the Cult of Stalin?",
-          "options": [
-            "Stalingrad",
-            "Kronstadt",
-            "Yekaterinburg",
-            "Kiev"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Stalingrad",
-          "a": "Stalingrad",
-          "explanation": "To unify the nation under the Cult of Stalin, major cities like Stalingrad bore his name."
+          "tier": "schema",
+          "question": "Why did the Cult of Stalin remain persuasive to many ordinary citizens despite terror and shortages?",
+          "q": "Why did the Cult of Stalin remain persuasive to many ordinary citizens despite terror and shortages?",
+          "options": [
+            "Traditional reverence, promoted workers' pride, and blaming local bosses shielded Stalin from anger",
+            "Universal secret ballots allowed citizens to vote out unpopular regional Party leaders freely",
+            "Stalin personally visited every kolkhoz canteen to overturn cruel NKVD sentences",
+            "Western anti-fascist observers praised Soviet living standards inside Pravda newspapers"
+          ],
+          "answer": "Traditional reverence, promoted workers' pride, and blaming local bosses shielded Stalin from anger",
+          "a": "Traditional reverence, promoted workers' pride, and blaming local bosses shielded Stalin from anger",
+          "explanation": "Blending tsarist 'Little Father' traditions with genuine pride among newly promoted youth led citizens to blame local officials rather than Stalin."
         },
         {
           "id": "russia_lesson_3_3_q_19",
@@ -16919,10 +17082,22 @@
             "explanation": "Glavlit pre-censored every printed work and public script across the USSR."
           },
           {
+            "stage": 1,
+            "question": "What were the two most famous national Soviet daily newspapers controlled by the Party?",
+            "answer": "Pravda (“Truth”) and Izvestia (“News”)",
+            "explanation": "Pravda spoke for the Communist Party and Izvestia for the Soviet government."
+          },
+          {
             "stage": 2,
             "question": "What did Stalin replace independent 1920s writers’ and artists’ groups with in April 1932?",
             "answer": "Strict state-controlled creative unions, such as the Union of Soviet Writers",
             "explanation": "Artists had to join state unions to publish, exhibit or buy paint."
+          },
+          {
+            "stage": 2,
+            "question": "What was \"socialist realism\"?",
+            "answer": "Showing life in radiant “revolutionary development” to inspire workers",
+            "explanation": "Socialist realism depicted radiant revolutionary development to inspire workers."
           },
           {
             "stage": 3,
@@ -16944,33 +17119,24 @@
           },
           {
             "stage": 1,
-            "question": "What were the two most famous national Soviet daily newspapers controlled by the Party?",
-            "answer": "Pravda (“Truth”) and Izvestia (“News”)",
-            "explanation": "Pravda spoke for the Communist Party and Izvestia for the Soviet government."
-          },
-          {
-            "stage": 2,
-            "question": "What was \"socialist realism\"?",
-            "answer": "Showing life in radiant “revolutionary development” to inspire workers",
-            "explanation": "Socialist realism depicted radiant revolutionary development to inspire workers."
+            "tier": "schema",
+            "question": "How did state media and creative unions reinforce NKVD terror across Soviet life in the 1930s?",
+            "answer": "Censorship hid famine and disasters while radiant socialist art inspired loyal factory effort",
+            "explanation": "While Glavlit and Pravda concealed disasters like the 1932–33 famine, socialist realism flooded public life with heroic, optimistic images."
           },
           {
             "stage": 3,
-            "question": "What happened to Moscow’s massive Cathedral of Christ the Saviour in December 1931?",
-            "answer": "Engineers dynamited it in December 1931",
-            "explanation": "In December 1931 Soviet engineers dynamited the cathedral to enforce state atheism."
-          },
-          {
-            "stage": 4,
-            "question": "How did Article 126 inside the 1936 Constitution make multi-party democracy impossible?",
-            "answer": "It permanently named the Communist Party as the “leading core” of every organisation",
-            "explanation": "Single-candidate Communist lists meant elections were choreographed rituals."
+            "tier": "schema",
+            "question": "What contradiction exposed the gap between official Soviet promises and reality during the 1930s?",
+            "answer": "Written rights promised religious freedom even as Moscow dynamited churches and jailed 80,000 priests",
+            "explanation": "Though the 1936 Constitution guaranteed religious liberty on paper, state agencies destroyed churches, persecuted faiths, and suppressed the 1937 census."
           },
           {
             "stage": 5,
-            "question": "Which major Soviet city was renamed in Stalin’s honour under the Cult of Stalin?",
-            "answer": "Stalingrad",
-            "explanation": "To unify the nation under the Cult of Stalin, major cities like Stalingrad bore his name."
+            "tier": "schema",
+            "question": "Why did the Cult of Stalin remain persuasive to many ordinary citizens despite terror and shortages?",
+            "answer": "Traditional reverence, promoted workers' pride, and blaming local bosses shielded Stalin from anger",
+            "explanation": "Blending tsarist 'Little Father' traditions with genuine pride among newly promoted youth led citizens to blame local officials rather than Stalin."
           }
         ]
       },
@@ -17569,19 +17735,23 @@
           "explanation": "Stalin restored traditional academic discipline alongside heavy state propaganda."
         },
         {
-          "id": "russia_lesson_3_4_q_2",
           "stage": 1,
-          "q": "Roughly how high had reported Soviet adult literacy climbed by 1939?",
-          "question": "Roughly how high had reported Soviet adult literacy climbed by 1939?",
-          "options": [
-            "Above 87 per cent",
-            "Around 15 per cent",
-            "Down to 30 per cent",
-            "Zero outside Moscow"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Above 87 per cent",
-          "a": "Above 87 per cent",
-          "explanation": "Expanding compulsory primary schools pushed literacy above 87% by 1939."
+          "tier": "schema",
+          "question": "How did Stalin's 1930s schooling and youth clubs serve both industrial and political goals?",
+          "q": "How did Stalin's 1930s schooling and youth clubs serve both industrial and political goals?",
+          "options": [
+            "Strict exams lifted literacy to train engineers while posters and brigades enforced Party loyalty",
+            "Permissive classrooms taught rural children to challenge collective farm targets and Party bosses",
+            "Technical institutes admitted only Pioneers who refused to learn compulsory Russian lessons",
+            "Homework bans let Komsomol teenagers run factories without adult teacher supervision"
+          ],
+          "answer": "Strict exams lifted literacy to train engineers while posters and brigades enforced Party loyalty",
+          "a": "Strict exams lifted literacy to train engineers while posters and brigades enforced Party loyalty",
+          "explanation": "Restoring discipline pushed literacy past 87% to supply skilled specialists, while youth clubs and ideological lessons taught obedience to the Party above family."
         },
         {
           "id": "russia_lesson_3_4_q_3",
@@ -17704,19 +17874,22 @@
           "explanation": "Skilled airbrush retouchers erased disgraced officials from historic photos."
         },
         {
-          "id": "russia_lesson_3_4_q_11",
           "stage": 3,
-          "q": "What were librarians instructed to do with books praising Tukhachevsky or Bukharin?",
-          "question": "What were librarians instructed to do with books praising Tukhachevsky or Bukharin?",
-          "options": [
-            "Slice out names or pages praising disgraced officials",
-            "Hold open debates praising Tukhachevsky’s tactics",
-            "Send textbooks directly to Paris",
-            "Leave portraits hanging in hallways"
+          "stages": [
+            3
           ],
-          "answer": "Slice out names or pages praising disgraced officials",
-          "a": "Slice out names or pages praising disgraced officials",
-          "explanation": "Librarians received secret orders to slice out names or pages praising purged leaders."
+          "tier": "schema",
+          "question": "Why did Soviet libraries and photo studios systematically alter books and pictures after 1936?",
+          "q": "Why did Soviet libraries and photo studios systematically alter books and pictures after 1936?",
+          "options": [
+            "Executing old 1917 leaders made historical records embarrassing unless erased from citizens' memory",
+            "Short Course sales required destroying every nineteenth-century novel by Russian writers",
+            "Paper shortages forced librarians to cut older pages out of factory engineering manuals",
+            "Airbrush retouchers updated old photos to show collective tractors built before 1917"
+          ],
+          "answer": "Executing old 1917 leaders made historical records embarrassing unless erased from citizens' memory",
+          "a": "Executing old 1917 leaders made historical records embarrassing unless erased from citizens' memory",
+          "explanation": "Because most of Lenin's 1917 Politburo had been shot as traitors, erasing Trotsky, Bukharin, and Tukhachevsky made Stalin look like Lenin's sole loyal partner."
         },
         {
           "id": "russia_lesson_3_4_q_12",
@@ -17764,19 +17937,23 @@
           "explanation": "Diaries reveal mixed mindsets mixing enthusiasm with secret anger over bread shortages and arrests."
         },
         {
-          "id": "russia_lesson_3_4_q_15",
           "stage": 4,
-          "q": "How did ordinary Soviet families react inside communal apartments whenever colleagues vanished overnight?",
-          "question": "How did ordinary Soviet families react inside communal apartments whenever colleagues vanished overnight?",
-          "options": [
-            "Families lowered voices and kept quiet",
-            "Because no neighbours were ever arrested",
-            "Because schools banned asking teachers anything",
-            "Because radios answered all family questions"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Families lowered voices and kept quiet",
-          "a": "Families lowered voices and kept quiet",
-          "explanation": "Families lowered voices behind communal kitchen walls and kept quiet when colleagues vanished."
+          "tier": "schema",
+          "question": "Why do 1930s diaries show that Stalin's dictatorship relied on opportunity as well as fear?",
+          "q": "Why do 1930s diaries show that Stalin's dictatorship relied on opportunity as well as fear?",
+          "options": [
+            "While families feared Article 58, loyal youths praised building dams and gained purged posts",
+            "Communal kitchen debates forced Stalin to legalise political jokes across urban hostels",
+            "Open resistance by student notebooks halted Kirov mourning rallies in Moscow schools",
+            "Technical colleges barred young factory workers from replacing purged Red Army officers"
+          ],
+          "answer": "While families feared Article 58, loyal youths praised building dams and gained purged posts",
+          "a": "While families feared Article 58, loyal youths praised building dams and gained purged posts",
+          "explanation": "Private diaries reveal bitter resentment over arrests and bread queues alongside genuine enthusiasm for literacy, construction projects, and rapid upward promotion."
         },
         {
           "id": "russia_lesson_3_4_q_16",
@@ -18753,12 +18930,6 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?",
-            "answer": "By restoring uniforms, homework, formal exams and strict teacher authority",
-            "explanation": "Stalin restored traditional academic discipline alongside heavy state propaganda."
-          },
-          {
             "stage": 2,
             "question": "Roughly how many youths belonged to the Komsomol (Young Communist League) by 1940?",
             "answer": "Over ten million members",
@@ -18784,9 +18955,9 @@
           },
           {
             "stage": 1,
-            "question": "Roughly how high had reported Soviet adult literacy climbed by 1939?",
-            "answer": "Above 87 per cent",
-            "explanation": "Expanding compulsory primary schools pushed literacy above 87% by 1939."
+            "question": "How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?",
+            "answer": "By restoring uniforms, homework, formal exams and strict teacher authority",
+            "explanation": "Stalin restored traditional academic discipline alongside heavy state propaganda."
           },
           {
             "stage": 2,
@@ -18801,16 +18972,25 @@
             "explanation": "Skilled airbrush retouchers erased disgraced officials from historic photos."
           },
           {
-            "stage": 4,
-            "question": "What do recently opened 1930s private diaries prove about everyday Soviet beliefs?",
-            "answer": "Mixed mindsets with secret anger over bread shortages",
-            "explanation": "Diaries reveal mixed mindsets mixing enthusiasm with secret anger over bread shortages and arrests."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Stalin's 1930s schooling and youth clubs serve both industrial and political goals?",
+            "answer": "Strict exams lifted literacy to train engineers while posters and brigades enforced Party loyalty",
+            "explanation": "Restoring discipline pushed literacy past 87% to supply skilled specialists, while youth clubs and ideological lessons taught obedience to the Party above family."
           },
           {
-            "stage": 5,
-            "question": "How did the 1936 Constitution blend with the Cult of Stalin in official messaging?",
-            "answer": "Served as a democratic mask alongside the Cult of Stalin",
-            "explanation": "The democratic mask of the 1936 Constitution blended with the unifying Cult of Stalin."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Soviet libraries and photo studios systematically alter books and pictures after 1936?",
+            "answer": "Executing old 1917 leaders made historical records embarrassing unless erased from citizens' memory",
+            "explanation": "Because most of Lenin's 1917 Politburo had been shot as traitors, erasing Trotsky, Bukharin, and Tukhachevsky made Stalin look like Lenin's sole loyal partner."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why do 1930s diaries show that Stalin's dictatorship relied on opportunity as well as fear?",
+            "answer": "While families feared Article 58, loyal youths praised building dams and gained purged posts",
+            "explanation": "Private diaries reveal bitter resentment over arrests and bread queues alongside genuine enthusiasm for literacy, construction projects, and rapid upward promotion."
           }
         ]
       },
@@ -19431,19 +19611,23 @@
           "explanation": "Ending private farming shattered capitalist independence across the countryside."
         },
         {
-          "id": "russia_lesson_4_1_q_4",
           "stage": 1,
-          "q": "What did Stalin intend to buy abroad using surplus wheat exported overseas?",
-          "question": "What did Stalin intend to buy abroad using surplus wheat exported overseas?",
-          "options": [
-            "Western machinery",
-            "Luxury palaces for priests",
-            "British battlecruisers for Tsar Nicholas II",
-            "Private café food in Moscow"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Western machinery",
-          "a": "Western machinery",
-          "explanation": "Moscow had to export surplus wheat abroad to buy Western machinery."
+          "tier": "schema",
+          "question": "How did Machine Tractor Stations help Stalin achieve both economic and political goals in the countryside?",
+          "q": "How did Machine Tractor Stations help Stalin achieve both economic and political goals in the countryside?",
+          "options": [
+            "Renting shared tractors modernised farms while political officers watched harvests and enforced quotas",
+            "Giving peasants free tractors encouraged independent farmers to keep surplus grain under the NEP",
+            "Urban activists abolished state grain quotas so kolkhoz families could buy Western machinery",
+            "Local village councils owned all MTS depots and selected Party supervisors independently"
+          ],
+          "answer": "Renting shared tractors modernised farms while political officers watched harvests and enforced quotas",
+          "a": "Renting shared tractors modernised farms while political officers watched harvests and enforced quotas",
+          "explanation": "MTS depots combined scarce mechanisation with political policing, ensuring collective farms delivered state grain first and crushed peasant independence."
         },
         {
           "id": "russia_lesson_4_1_q_5",
@@ -19611,34 +19795,41 @@
           "explanation": "Alarmed, Stalin blamed local bosses briefly before forcing peasants back into collectives."
         },
         {
-          "id": "russia_lesson_4_1_q_16",
           "stage": 4,
-          "q": "How drastically did peasant slaughter reduce Soviet horse numbers between 1929 and 1933?",
-          "question": "How drastically did peasant slaughter reduce Soviet horse numbers between 1929 and 1933?",
-          "options": [
-            "Horses halved to 16 million",
-            "Horse herds tripled in size",
-            "No horses were slaughtered anywhere",
-            "Only twenty horses were lost"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Horses halved to 16 million",
-          "a": "Horses halved to 16 million",
-          "explanation": "Between 1929 and 1933, Soviet horses halved to 16 million while cattle fell nearly half."
+          "tier": "schema",
+          "question": "Why did deporting richer farmers and enforcing collective mergers devastate Soviet food output by 1933?",
+          "q": "Why did deporting richer farmers and enforcing collective mergers devastate Soviet food output by 1933?",
+          "options": [
+            "Removing skilled farmers and mass livestock slaughter crippled harvests across merged villages",
+            "Urban activists lacked railway trains to transport wheat from Siberia to Moscow bakeries",
+            "Women's riots persuaded Stalin to cancel all collective farming across southern Russia permanently",
+            "Poor farmers refused to accept shared ploughs unless OGPU squads left Kazakhstan"
+          ],
+          "answer": "Removing skilled farmers and mass livestock slaughter crippled harvests across merged villages",
+          "a": "Removing skilled farmers and mass livestock slaughter crippled harvests across merged villages",
+          "explanation": "Deporting 1.8 million experienced farmers as kulaks wrecked farming skill, while angry peasants killed half their horses and cattle rather than surrender them."
         },
         {
-          "id": "russia_lesson_4_1_q_17",
           "stage": 5,
-          "q": "When did the catastrophic Famine in Ukraine (Holodomor) kill millions of villagers?",
-          "question": "When did the catastrophic Famine in Ukraine (Holodomor) kill millions of villagers?",
-          "options": [
-            "1932–33",
-            "1917–18",
-            "1924–25",
-            "1939–40"
+          "stages": [
+            5
           ],
-          "answer": "1932–33",
-          "a": "1932–33",
-          "explanation": "Excessive grain quotas and punitive border cordons peaked in 1932–33."
+          "tier": "schema",
+          "question": "Why did millions starve in Ukraine and Kazakhstan during 1932–33 even while Soviet ships exported wheat abroad?",
+          "q": "Why did millions starve in Ukraine and Kazakhstan during 1932–33 even while Soviet ships exported wheat abroad?",
+          "options": [
+            "Moscow enforced impossible grain quotas, blacklisted villages, and cordoned railways to feed towns",
+            "Drought destroyed every collective barn in southern Russia while cities ate imported American bread",
+            "Ukrainian farmers burned surplus harvests rather than rent shared tractors from MTS depots",
+            "NKVD troops lacked railway cars to move surplus Kazakh wheat toward hungry southern villages"
+          ],
+          "answer": "Moscow enforced impossible grain quotas, blacklisted villages, and cordoned railways to feed towns",
+          "a": "Moscow enforced impossible grain quotas, blacklisted villages, and cordoned railways to feed towns",
+          "explanation": "Suspecting Ukrainian sabotage despite falling yields, Stalin doubled state grain seizures, banned food relief, and exported wheat to buy Western machinery."
         },
         {
           "id": "russia_lesson_4_1_q_18",
@@ -20191,40 +20382,10 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did Stalin decide Lenin’s NEP had to end in 1928–29?",
-            "answer": "Needed cheap state bread and surplus wheat exports",
-            "explanation": "Five-Year Plans needed cheap state bread and surplus wheat exports to buy Western machinery."
-          },
-          {
             "stage": 2,
             "question": "Who were the “Twenty-Five Thousanders” sent into Soviet villages in late 1929?",
             "answer": "Fanatical urban Party workers tasked with forcing peasants into kolkhoz collectives",
             "explanation": "Backed by OGPU police, 25,000 city activists drove early collectivisation."
-          },
-          {
-            "stage": 3,
-            "question": "What did Stalin announce toward richer peasants in December 1929?",
-            "answer": "“Liquidating the kulaks as a class”",
-            "explanation": "Stalin launched brutal class war against supposed wealthy rural hoarders."
-          },
-          {
-            "stage": 4,
-            "question": "How did peasants react with devastating economic impact when told to hand cattle over to kolkhozes?",
-            "answer": "They slaughtered roughly half of Russia’s cattle and horses and two-thirds of its sheep",
-            "explanation": "Slaughtering animals before joining caused catastrophic meat, milk and draught-power losses."
-          },
-          {
-            "stage": 5,
-            "question": "When did the catastrophic Famine in Ukraine (Holodomor) kill millions of villagers?",
-            "answer": "1932–33",
-            "explanation": "Excessive grain quotas and punitive border cordons peaked in 1932–33."
-          },
-          {
-            "stage": 1,
-            "question": "How was agricultural \"mechanisation\" supposed to help Soviet farming?",
-            "answer": "Promised modern mechanisation through shared tractors",
-            "explanation": "Merging tiny strips into collective kolkhozes promised modern mechanisation through shared tractors."
           },
           {
             "stage": 2,
@@ -20234,21 +20395,54 @@
           },
           {
             "stage": 3,
+            "question": "What did Stalin announce toward richer peasants in December 1929?",
+            "answer": "“Liquidating the kulaks as a class”",
+            "explanation": "Stalin launched brutal class war against supposed wealthy rural hoarders."
+          },
+          {
+            "stage": 3,
             "question": "Approximately how many peasant villagers were deported as alleged kulaks during 1929–33?",
             "answer": "Around 1.8 million people (often packed into cattle trains to Siberia and Kazakhstan)",
             "explanation": "Roughly 1.8 million peasants lost homes, possessions and often lives in remote special settlements."
           },
           {
+            "stage": 1,
+            "question": "Why did Stalin decide Lenin’s NEP had to end in 1928–29?",
+            "answer": "Needed cheap state bread and surplus wheat exports",
+            "explanation": "Five-Year Plans needed cheap state bread and surplus wheat exports to buy Western machinery."
+          },
+          {
+            "stage": 1,
+            "question": "How was agricultural \"mechanisation\" supposed to help Soviet farming?",
+            "answer": "Promised modern mechanisation through shared tractors",
+            "explanation": "Merging tiny strips into collective kolkhozes promised modern mechanisation through shared tractors."
+          },
+          {
             "stage": 4,
-            "question": "What were “bab’i bunty” during early 1930 collectivisation?",
-            "answer": "Village women’s protests blocking officials because mothers believed soldiers hesitated to shoot women",
-            "explanation": "Peasant women frequently fronted angry village resistance against requisitions and church closures."
+            "question": "How did peasants react with devastating economic impact when told to hand cattle over to kolkhozes?",
+            "answer": "They slaughtered roughly half of Russia’s cattle and horses and two-thirds of its sheep",
+            "explanation": "Slaughtering animals before joining caused catastrophic meat, milk and draught-power losses."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Machine Tractor Stations help Stalin achieve both economic and political goals in the countryside?",
+            "answer": "Renting shared tractors modernised farms while political officers watched harvests and enforced quotas",
+            "explanation": "MTS depots combined scarce mechanisation with political policing, ensuring collective farms delivered state grain first and crushed peasant independence."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did deporting richer farmers and enforcing collective mergers devastate Soviet food output by 1933?",
+            "answer": "Removing skilled farmers and mass livestock slaughter crippled harvests across merged villages",
+            "explanation": "Deporting 1.8 million experienced farmers as kulaks wrecked farming skill, while angry peasants killed half their horses and cattle rather than surrender them."
           },
           {
             "stage": 5,
-            "question": "How many Soviet citizens died during the 1932–33 famine across Ukraine, Kazakhstan and southern Russia?",
-            "answer": "Around 5 to 7 million people (with roughly 4 million in Ukraine alone)",
-            "explanation": "Between 5 and 7 million starved while state propaganda denied the tragedy."
+            "tier": "schema",
+            "question": "Why did millions starve in Ukraine and Kazakhstan during 1932–33 even while Soviet ships exported wheat abroad?",
+            "answer": "Moscow enforced impossible grain quotas, blacklisted villages, and cordoned railways to feed towns",
+            "explanation": "Suspecting Ukrainian sabotage despite falling yields, Stalin doubled state grain seizures, banned food relief, and exported wheat to buy Western machinery."
           }
         ]
       },
@@ -20852,19 +21046,23 @@
           "explanation": "Rapid growth visibly proved socialist planning beat Western Great Depression unemployment."
         },
         {
-          "id": "russia_lesson_4_2_q_4",
           "stage": 1,
-          "q": "How did industrialisation strengthen Stalin’s political base?",
-          "question": "How did industrialisation strengthen Stalin’s political base?",
-          "options": [
-            "Expanded the Soviet working class",
-            "It doubled the power of aristocratic landlords",
-            "It restored the State Duma in 1930",
-            "It cut the size of Moscow in half"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Expanded the Soviet working class",
-          "a": "Expanded the Soviet working class",
-          "explanation": "Replacing slow NEP workshops with giant blast furnaces expanded the Soviet working class."
+          "tier": "schema",
+          "question": "How did external military fears and Gosplan priorities shape the shift across the three Five-Year Plans?",
+          "q": "How did external military fears and Gosplan priorities shape the shift across the three Five-Year Plans?",
+          "options": [
+            "Catching advanced countries drove coal and steel before Hitler forced tanks and munitions",
+            "Western Great Depression loans allowed Gosplan to prioritise shoes and clothing from 1928 onward",
+            "Closing NEP workshops let the Second Plan replace all steelworks with consumer goods factories",
+            "Achieving target quotas in four years eliminated the need for military munitions by 1938"
+          ],
+          "answer": "Catching advanced countries drove coal and steel before Hitler forced tanks and munitions",
+          "a": "Catching advanced countries drove coal and steel before Hitler forced tanks and munitions",
+          "explanation": "Stalin's 1931 'catch up in ten years' warning drove heavy foundations in coal and steel, then Nazi rearmament forced the Third Plan into tanks and aircraft."
         },
         {
           "id": "russia_lesson_4_2_q_5",
@@ -21002,19 +21200,23 @@
           "explanation": "Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
         },
         {
-          "id": "russia_lesson_4_2_q_14",
           "stage": 4,
-          "q": "Which everyday items ran desperately short during the Five-Year Plans?",
-          "question": "Which everyday items ran desperately short during the Five-Year Plans?",
-          "options": [
-            "Ordinary clothes, shoes and soap",
-            "Iron smelting furnaces",
-            "Artillery shell casings",
-            "Coal wagons"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Ordinary clothes, shoes and soap",
-          "a": "Ordinary clothes, shoes and soap",
-          "explanation": "Heavy targets meant ordinary clothes, shoes and soap ran desperately short."
+          "tier": "schema",
+          "question": "Why did soaring output figures during the Five-Year Plans mask severe waste and consumer hardship?",
+          "q": "Why did soaring output figures during the Five-Year Plans mask severe waste and consumer hardship?",
+          "options": [
+            "Weight targets produced brittle goods, faked books, scarce clothing, and lethal prisoner labour",
+            "Building factories east of the Urals prevented coal and electricity reaching Moscow flats",
+            "Stalingrad tractor plants refused to manufacture farm equipment after 1933",
+            "Engineers prioritised cheap consumer goods over steelworks to satisfy impatient urban shoppers"
+          ],
+          "answer": "Weight targets produced brittle goods, faked books, scarce clothing, and lethal prisoner labour",
+          "a": "Weight targets produced brittle goods, faked books, scarce clothing, and lethal prisoner labour",
+          "explanation": "Measuring success purely by tonnage encouraged shoddy quality and falsified reports while starving citizens of basic consumer goods and using Gulag deaths."
         },
         {
           "id": "russia_lesson_4_2_q_15",
@@ -21077,19 +21279,22 @@
           "explanation": "Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift."
         },
         {
-          "id": "russia_lesson_4_2_q_19",
           "stage": 5,
-          "q": "What rewards did champion Stakhanovites receive?",
-          "question": "What rewards did champion Stakhanovites receive?",
-          "options": [
-            "Medals, bonuses and scarce Moscow flats",
-            "Exile to Siberian Gulags",
-            "Forced demotion back to farms",
-            "Banishment from Moscow theatres"
+          "stages": [
+            5
           ],
-          "answer": "Medals, bonuses and scarce Moscow flats",
-          "a": "Medals, bonuses and scarce Moscow flats",
-          "explanation": "Record-breakers won medals, bonuses and scarce Moscow flats to inspire effort."
+          "tier": "schema",
+          "question": "Why did the Stakhanovite publicity campaign provoke anger among ordinary Soviet miners and factory hands?",
+          "q": "Why did the Stakhanovite publicity campaign provoke anger among ordinary Soviet miners and factory hands?",
+          "options": [
+            "Staged coal records led Gosplan to raise baseline daily targets without raising pay",
+            "Foreign engineers won scarce Moscow flats while Soviet coal miners lost bonus payments",
+            "Alexei Stakhanov secretly cut factory shifts to four hours across Donbas coal pits",
+            "Mine managers banned ordinary workers from entering Moscow Metro stations after 1935"
+          ],
+          "answer": "Staged coal records led Gosplan to raise baseline daily targets without raising pay",
+          "a": "Staged coal records led Gosplan to raise baseline daily targets without raising pay",
+          "explanation": "Because planners used Stakhanov's assisted shift to raise everyday quotas by up to 30%, exhausted workers faced harder targets for identical wages."
         },
         {
           "id": "russia_lesson_4_2_q_20",
@@ -21612,40 +21817,10 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?",
-            "answer": "Behind advanced countries—catch up or they crush us",
-            "explanation": "Stalin warned the USSR was far behind advanced countries and had to catch up before rivals crushed it."
-          },
-          {
             "stage": 2,
             "question": "What was the chief role of “Gosplan”?",
             "answer": "Drafting central Five-Year Plan output targets for every factory, mine and railway",
             "explanation": "Gosplan replaced market pricing with central state targets and supply quotas."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly how did annual Soviet steel output change between 1928 and 1940?",
-            "answer": "It grew more than fourfold, from around 4 million to over 18 million tonnes",
-            "explanation": "Coal and steel quadrupled while electricity output soared nearly tenfold."
-          },
-          {
-            "stage": 4,
-            "question": "Why did many Soviet factories produce brittle tractors or unusable bolts under Gosplan?",
-            "answer": "Measuring output solely by weight encouraged brittle tractors",
-            "explanation": "Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
-          },
-          {
-            "stage": 5,
-            "question": "Who sparked the nationwide Stakhanovite Movement in August 1935?",
-            "answer": "Donbas coal miner Alexei Stakhanov, allegedly cutting 102 tonnes in a single shift",
-            "explanation": "Stakhanov’s fourteen-fold coal record launched intense productivity drives."
-          },
-          {
-            "stage": 1,
-            "question": "Why did “Socialism in One Country” require rapid heavy industrialisation?",
-            "answer": "Needed steel, tractors and tanks without capitalist loans",
-            "explanation": "Economic self-sufficiency demanded domestic steel, tractors and tanks without capitalist loans."
           },
           {
             "stage": 2,
@@ -21655,21 +21830,54 @@
           },
           {
             "stage": 3,
-            "question": "Where were vital heavy factories built—and why did that help Soviet survival after 1941?",
-            "answer": "East of Moscow, saving Soviet war output after 1941",
-            "explanation": "Putting major factories east of Moscow saved Soviet war output after Germany invaded in 1941."
-          },
-          {
-            "stage": 4,
-            "question": "Which everyday items ran desperately short during the Five-Year Plans?",
-            "answer": "Ordinary clothes, shoes and soap",
-            "explanation": "Heavy targets meant ordinary clothes, shoes and soap ran desperately short."
+            "question": "Roughly how did annual Soviet steel output change between 1928 and 1940?",
+            "answer": "It grew more than fourfold, from around 4 million to over 18 million tonnes",
+            "explanation": "Coal and steel quadrupled while electricity output soared nearly tenfold."
           },
           {
             "stage": 5,
-            "question": "Why was Alexei Stakhanov’s record shift actually staged?",
-            "answer": "Extra helpers cleared coal during a staged publicity shift",
-            "explanation": "Privately, extra helpers cleared coal behind Stakhanov during a staged publicity shift."
+            "question": "Who sparked the nationwide Stakhanovite Movement in August 1935?",
+            "answer": "Donbas coal miner Alexei Stakhanov, allegedly cutting 102 tonnes in a single shift",
+            "explanation": "Stakhanov’s fourteen-fold coal record launched intense productivity drives."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?",
+            "answer": "Behind advanced countries—catch up or they crush us",
+            "explanation": "Stalin warned the USSR was far behind advanced countries and had to catch up before rivals crushed it."
+          },
+          {
+            "stage": 1,
+            "question": "Why did “Socialism in One Country” require rapid heavy industrialisation?",
+            "answer": "Needed steel, tractors and tanks without capitalist loans",
+            "explanation": "Economic self-sufficiency demanded domestic steel, tractors and tanks without capitalist loans."
+          },
+          {
+            "stage": 4,
+            "question": "Why did many Soviet factories produce brittle tractors or unusable bolts under Gosplan?",
+            "answer": "Measuring output solely by weight encouraged brittle tractors",
+            "explanation": "Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did external military fears and Gosplan priorities shape the shift across the three Five-Year Plans?",
+            "answer": "Catching advanced countries drove coal and steel before Hitler forced tanks and munitions",
+            "explanation": "Stalin's 1931 'catch up in ten years' warning drove heavy foundations in coal and steel, then Nazi rearmament forced the Third Plan into tanks and aircraft."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did soaring output figures during the Five-Year Plans mask severe waste and consumer hardship?",
+            "answer": "Weight targets produced brittle goods, faked books, scarce clothing, and lethal prisoner labour",
+            "explanation": "Measuring success purely by tonnage encouraged shoddy quality and falsified reports while starving citizens of basic consumer goods and using Gulag deaths."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did the Stakhanovite publicity campaign provoke anger among ordinary Soviet miners and factory hands?",
+            "answer": "Staged coal records led Gosplan to raise baseline daily targets without raising pay",
+            "explanation": "Because planners used Stakhanov's assisted shift to raise everyday quotas by up to 30%, exhausted workers faced harder targets for identical wages."
           }
         ]
       },
@@ -22313,19 +22521,23 @@
           "explanation": "Factories went up first while basic flats lagged years behind."
         },
         {
-          "id": "russia_lesson_4_3_q_4",
           "stage": 1,
-          "q": "During which years were Soviet urban food ration cards strictly enforced during the Plans?",
-          "question": "During which years were Soviet urban food ration cards strictly enforced during the Plans?",
-          "options": [
-            "From 1929 to 1935 (with shortages returning again around 1939–41)",
-            "Never—food was plentiful throughout",
-            "Only during 1924",
-            "Only in Siberian coal mines"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "From 1929 to 1935 (with shortages returning again around 1939–41)",
-          "a": "From 1929 to 1935 (with shortages returning again around 1939–41)",
-          "explanation": "Rationing divided scarce bread until 1935, while endless shopping queues persisted."
+          "tier": "schema",
+          "question": "Why did millions of new urban migrants face both cramped rooms and harsh workplace controls by 1940?",
+          "q": "Why did millions of new urban migrants face both cramped rooms and harsh workplace controls by 1940?",
+          "options": [
+            "Planners poured concrete into mills instead of flats while strict rules prevented quitting",
+            "City councils banned rural migrants from entering Moscow after unemployment pay doubled",
+            "Shortages forced factory bosses to let skilled workers switch cities freely every winter",
+            "Timber barracks in Magnitogorsk offered running water only to unmarried factory apprentices"
+          ],
+          "answer": "Planners poured concrete into mills instead of flats while strict rules prevented quitting",
+          "a": "Planners poured concrete into mills instead of flats while strict rules prevented quitting",
+          "explanation": "Rapid urbanisation overwhelmed housing as funds went to industry, while high job-hopping prompted passports, labour books, and criminal lateness penalties."
         },
         {
           "id": "russia_lesson_4_3_q_5",
@@ -22373,19 +22585,23 @@
           "explanation": "By June 1940 decrees imposed criminal prison terms for arriving over twenty minutes late."
         },
         {
-          "id": "russia_lesson_4_3_q_8",
           "stage": 2,
-          "q": "What happened to Soviet unemployment pay from 1930 onwards?",
-          "question": "What happened to Soviet unemployment pay from 1930 onwards?",
-          "options": [
-            "Unemployment pay ended in 1930",
-            "Payments tripled for factory workers",
-            "Benefits became payable in British gold",
-            "Nepmen paid all unemployment relief"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Unemployment pay ended in 1930",
-          "a": "Unemployment pay ended in 1930",
-          "explanation": "Moscow ended unemployment pay in 1930, obliging citizens to accept assigned jobs."
+          "tier": "schema",
+          "question": "Why did Stalinism leave collective farmers even worse off than strictly disciplined urban factory workers?",
+          "q": "Why did Stalinism leave collective farmers even worse off than strictly disciplined urban factory workers?",
+          "options": [
+            "Denied internal passports and fixed wages, villagers survived on tiny cottage plots without hospitals",
+            "Urban workers earned free Crimean holidays while peasants paid criminal fines for late harvests",
+            "Machine Tractor Stations supplied electricity and paved roads only to nomadic northern villages",
+            "City rationing ended in 1929 while kolkhoz families received guaranteed monthly cash salaries"
+          ],
+          "answer": "Denied internal passports and fixed wages, villagers survived on tiny cottage plots without hospitals",
+          "a": "Denied internal passports and fixed wages, villagers survived on tiny cottage plots without hospitals",
+          "explanation": "Lacking passports to move legally to towns, rural peasants received leftover grain instead of wages and depended on half-acre plots with scant public services."
         },
         {
           "id": "russia_lesson_4_3_q_9",
@@ -22478,19 +22694,23 @@
           "explanation": "A privileged nomenklatura elite of engineers, army officers and senior Party officials rose above labourers."
         },
         {
-          "id": "russia_lesson_4_3_q_15",
           "stage": 4,
-          "q": "What were “closed stores” in 1930s Soviet cities?",
-          "question": "What were “closed stores” in 1930s Soviet cities?",
-          "options": [
-            "Curtained stores selling elites hidden butter and silk",
-            "Bankrupt Nepman stalls shut in 1928",
-            "Public libraries burning Trotsky’s pamphlets",
-            "Hospital pharmacies open only to peasants"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Curtained stores selling elites hidden butter and silk",
-          "a": "Curtained stores selling elites hidden butter and silk",
-          "explanation": "Curtained closed stores sold elites butter and silk hidden from public street queues."
+          "tier": "schema",
+          "question": "How did Soviet social reality in the late 1930s contradict the classless equality promised by propaganda?",
+          "q": "How did Soviet social reality in the late 1930s contradict the classless equality promised by propaganda?",
+          "options": [
+            "Elite bosses enjoyed dachas and closed stores while welfare gains barely eased worker crowding",
+            "Attacking equal pay forced senior Party officials into shared kommunalki beside Gulag survivors",
+            "Moscow Metro stations excluded ordinary labourers in favour of chauffeur-driven engineers",
+            "Tripling Soviet doctors eliminated all material differences between collective farms and cities"
+          ],
+          "answer": "Elite bosses enjoyed dachas and closed stores while welfare gains barely eased worker crowding",
+          "a": "Elite bosses enjoyed dachas and closed stores while welfare gains barely eased worker crowding",
+          "explanation": "Despite tripling doctors and grand Metro stations, attacking equal pay created a privileged nomenklatura elite enjoying luxury goods hidden from ordinary queues."
         },
         {
           "id": "russia_lesson_4_3_q_16",
@@ -23083,30 +23303,6 @@
             "explanation": "Massive peasant migration doubled the USSR’s urban population in thirteen years."
           },
           {
-            "stage": 2,
-            "question": "Why did Stalin introduce mandatory urban “internal passports” in December 1932?",
-            "answer": "High job-hopping alarmed planners",
-            "explanation": "High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports."
-          },
-          {
-            "stage": 3,
-            "question": "Why did collective farm (kolkhoz) peasants stay trapped in the countryside after 1932?",
-            "answer": "They were excluded from receiving internal passports needed to live legally in towns",
-            "explanation": "Without internal passports, peasants could leave only with manager permits or military drafts."
-          },
-          {
-            "stage": 4,
-            "question": "What did Stalin attack in 1931 to justify huge wage gaps between bosses and labourers?",
-            "answer": "Equal pay",
-            "explanation": "Stalin attacked equal pay in 1931, rewarding engineers and officials far above average labourers."
-          },
-          {
-            "stage": 5,
-            "question": "How did public healthcare provision develop in Soviet cities between 1928 and 1940?",
-            "answer": "Doctor numbers tripled and hospital beds doubled",
-            "explanation": "Doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera."
-          },
-          {
             "stage": 1,
             "question": "What was a “kommunalka” inside 1930s Soviet cities?",
             "answer": "Crowded single rooms sharing one stove, toilet and corridor",
@@ -23119,22 +23315,49 @@
             "explanation": "From 1938 bosses held every worker’s labour book to prevent quitting without permission."
           },
           {
-            "stage": 3,
-            "question": "How were kolkhoz villagers paid for their farm work under Stalin?",
-            "answer": "Only leftover grain after state quotas and tractor fees",
-            "explanation": "Villagers received no fixed wages—only leftover grain after state quotas and tractor fees."
+            "stage": 4,
+            "question": "What did Stalin attack in 1931 to justify huge wage gaps between bosses and labourers?",
+            "answer": "Equal pay",
+            "explanation": "Stalin attacked equal pay in 1931, rewarding engineers and officials far above average labourers."
           },
           {
-            "stage": 4,
-            "question": "Who belonged to the privileged Soviet “nomenklatura” elite during the 1930s?",
-            "answer": "Engineers, army officers and senior Party officials",
-            "explanation": "A privileged nomenklatura elite of engineers, army officers and senior Party officials rose above labourers."
+            "stage": 2,
+            "question": "Why did Stalin introduce mandatory urban “internal passports” in December 1932?",
+            "answer": "High job-hopping alarmed planners",
+            "explanation": "High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports."
+          },
+          {
+            "stage": 3,
+            "question": "Why did collective farm (kolkhoz) peasants stay trapped in the countryside after 1932?",
+            "answer": "They were excluded from receiving internal passports needed to live legally in towns",
+            "explanation": "Without internal passports, peasants could leave only with manager permits or military drafts."
           },
           {
             "stage": 5,
-            "question": "Why were Moscow’s ornate 1935 Metro stations nicknamed “Palaces for the People”?",
-            "answer": "Chandelier-lit marble stations offered tired commuters grand halls",
-            "explanation": "Chandelier-lit marble Moscow Metro stations gave tired commuters grand public architecture."
+            "question": "How did public healthcare provision develop in Soviet cities between 1928 and 1940?",
+            "answer": "Doctor numbers tripled and hospital beds doubled",
+            "explanation": "Doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did millions of new urban migrants face both cramped rooms and harsh workplace controls by 1940?",
+            "answer": "Planners poured concrete into mills instead of flats while strict rules prevented quitting",
+            "explanation": "Rapid urbanisation overwhelmed housing as funds went to industry, while high job-hopping prompted passports, labour books, and criminal lateness penalties."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Stalinism leave collective farmers even worse off than strictly disciplined urban factory workers?",
+            "answer": "Denied internal passports and fixed wages, villagers survived on tiny cottage plots without hospitals",
+            "explanation": "Lacking passports to move legally to towns, rural peasants received leftover grain instead of wages and depended on half-acre plots with scant public services."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Soviet social reality in the late 1930s contradict the classless equality promised by propaganda?",
+            "answer": "Elite bosses enjoyed dachas and closed stores while welfare gains barely eased worker crowding",
+            "explanation": "Despite tripling doctors and grand Metro stations, attacking equal pay created a privileged nomenklatura elite enjoying luxury goods hidden from ordinary queues."
           }
         ]
       },
@@ -23779,19 +24002,23 @@
           "explanation": "The June 1936 Family Code outlawed most abortions, raised divorce fees and gave mothers cash grants."
         },
         {
-          "id": "russia_lesson_4_4_q_3",
           "stage": 1,
-          "q": "Why did Stalin fear falling Soviet birth rates in the mid-1930s?",
-          "question": "Why did Stalin fear falling Soviet birth rates in the mid-1930s?",
-          "options": [
-            "Stable homes raising workers and soldiers",
-            "Too many empty flats stood waiting across Moscow",
-            "Elementary schools had no teachers left",
-            "Gosplan wanted fewer kolkhoz labourers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Stable homes raising workers and soldiers",
-          "a": "Stable homes raising workers and soldiers",
-          "explanation": "Falling birth rates alarmed leaders wanting stable homes raising future workers and soldiers."
+          "tier": "schema",
+          "question": "Why did Stalin's 1930s family and labour policies create a heavy 'double burden' for Soviet women?",
+          "q": "Why did Stalin's 1930s family and labour policies create a heavy 'double burden' for Soviet women?",
+          "options": [
+            "Labour shortages drew women into factories while banning abortion left an exhausting double burden",
+            "Raising divorce fees forced women out of skilled medicine back into rural collective farming",
+            "Closing Zhenotdel barred mothers from working inside heavy engineering or tractor driving roles",
+            "Cash motherhood grants doubled female factory pay above male managers by 1940"
+          ],
+          "answer": "Labour shortages drew women into factories while banning abortion left an exhausting double burden",
+          "a": "Labour shortages drew women into factories while banning abortion left an exhausting double burden",
+          "explanation": "Women poured into 43% of industrial jobs yet received lower pay and lacked promised nurseries or laundries, leaving them to shoulder both factory shifts and housework."
         },
         {
           "id": "russia_lesson_4_4_q_4",
@@ -23884,19 +24111,23 @@
           "explanation": "Top Kremlin decision-making stayed overwhelmingly male throughout Stalin’s rule."
         },
         {
-          "id": "russia_lesson_4_4_q_10",
           "stage": 3,
-          "q": "Roughly what share of ceremonial Supreme Soviet deputies were women after 1936?",
-          "question": "Roughly what share of ceremonial Supreme Soviet deputies were women after 1936?",
-          "options": [
-            "Around 19 per cent of ceremonial seats",
-            "90 per cent commanding the Red Army",
-            "Less than 0.1 per cent",
-            "100 per cent after 1938"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Around 19 per cent of ceremonial seats",
-          "a": "Around 19 per cent of ceremonial seats",
-          "explanation": "Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies."
+          "tier": "schema",
+          "question": "Why do historians argue Soviet women achieved economic mobilisation without genuine political equality under Stalin?",
+          "q": "Why do historians argue Soviet women achieved economic mobilisation without genuine political equality under Stalin?",
+          "options": [
+            "Women entered industry and medicine in millions yet stayed excluded from Politburo leadership",
+            "Closing Zhenotdel gave female deputies full control over Supreme Soviet foreign policy",
+            "Poster campaigns barred Pasha Angelina from joining trade unions or technical institutes",
+            "Female Party membership rose past 43 per cent while male doctors disappeared from clinics"
+          ],
+          "answer": "Women entered industry and medicine in millions yet stayed excluded from Politburo leadership",
+          "a": "Women entered industry and medicine in millions yet stayed excluded from Politburo leadership",
+          "explanation": "Despite filling 79% of doctor posts and ceremonial Supreme Soviet seats, women held zero Politburo, NKVD, or Red Army leadership roles."
         },
         {
           "id": "russia_lesson_4_4_q_11",
@@ -23974,19 +24205,23 @@
           "explanation": "Both Ukraine’s intelligentsia and Kazakhstan’s nomadic society suffered catastrophic trauma."
         },
         {
-          "id": "russia_lesson_4_4_q_16",
           "stage": 4,
-          "q": "Which Central Asian nomadic group was devastated alongside Ukraine during 1930s collectivisation?",
-          "question": "Which Central Asian nomadic group was devastated alongside Ukraine during 1930s collectivisation?",
-          "options": [
-            "Nomadic Kazakhs",
-            "Swiss watchmakers",
-            "British engineers",
-            "Paris landlords"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Nomadic Kazakhs",
-          "a": "Nomadic Kazakhs",
-          "explanation": "Alongside arresting Ukrainian writers and closing Yiddish schools, Moscow devastated nomadic Kazakhs."
+          "tier": "schema",
+          "question": "How did Stalin reverse 1920s nationalities policy across Soviet republics and borderlands by 1941?",
+          "q": "How did Stalin reverse 1920s nationalities policy across Soviet republics and borderlands by 1941?",
+          "options": [
+            "Mandatory Russian schooling and mass deportations crushed minority pride and suspected border groups",
+            "Indigenisation expanded Yiddish schools across Ukraine right up to the 1941 invasion",
+            "Nomadic Kazakhs received extra grain reserves to protect border regions from Japanese spies",
+            "Borderland annexations in 1939 restored local cultural autonomy across Poland and Baltic states"
+          ],
+          "answer": "Mandatory Russian schooling and mass deportations crushed minority pride and suspected border groups",
+          "a": "Mandatory Russian schooling and mass deportations crushed minority pride and suspected border groups",
+          "explanation": "Replacing Korenizatsiya with compulsory Russian and attacks on 'bourgeois nationalism', Stalin moved to ethnic operations and wholesale deportations of border peoples."
         },
         {
           "id": "russia_lesson_4_4_q_17",

@@ -664,18 +664,22 @@
         },
         {
           "stage": 1,
-          "question": "What tool in Source B helped Roman market officials check if merchants were cheating with light weights?",
-          "q": "What tool in Source B helped Roman market officials check if merchants were cheating with light weights?",
-          "options": [
-            "A bronze steelyard balance scale",
-            "A pair of iron magistrate handcuffs",
-            "A folded lead Roman curse tablet",
-            "A brass legionary signal trumpet"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "A bronze steelyard balance scale",
-          "a": "A bronze steelyard balance scale",
-          "explanation": "Bronze steelyard scales let officials test bread and market goods accurately on the spot."
+          "tier": "schema",
+          "question": "How did Roman law try to treat citizens fairly while still punishing people unequally?",
+          "q": "How did Roman law try to treat citizens fairly while still punishing people unequally?",
+          "options": [
+            "Written laws stopped unfair rules, yet rank decided punishments",
+            "Only enslaved workers read the Twelve Tables inside town halls",
+            "Magistrates let angry victims choose any penalty without witnesses",
+            "Every rich citizen faced hard mine labour for minor thefts"
+          ],
+          "answer": "Written laws stopped unfair rules, yet rank decided punishments",
+          "a": "Written laws stopped unfair rules, yet rank decided punishments",
+          "explanation": "Posted rules from Rome’s Twelve Tables prevented chiefs inventing laws, yet Roman courts still gave fines to wealthy citizens and whipping to enslaved people."
         },
         {
           "stage": 2,
@@ -697,15 +701,14 @@
           "question": "What was the main job of Roman town \"vigiles\" patrolling streets after dark?",
           "q": "What was the main job of Roman town \"vigiles\" patrolling streets after dark?",
           "options": [
-            "Collecting market taxes from dishonest grain sellers",
-            "Spotting dangerous fires and stopping street brawls",
-            "Guarding silver mines and chaining enslaved workers",
-            "Reading Latin curse tablets at the Aquae Sulis spring"
+            "To spot fires and stop street brawls",
+            "To collect gold taxes from rich citizens",
+            "To guard amphitheatre gates during royal parades",
+            "To fold lead curse tablets at Bath"
           ],
-          "correct": 1,
-          "answer": "Spotting dangerous fires and stopping street brawls",
-          "a": "Spotting dangerous fires and stopping street brawls",
-          "explanation": "Vigiles acted primarily as night watchmen and firefighters rather than crime-scene detectives."
+          "answer": "To spot fires and stop street brawls",
+          "a": "To spot fires and stop street brawls",
+          "explanation": "Because Roman Britain had no police force, town vigiles patrolled dark streets to spot fires early and break up street brawls."
         },
         {
           "stage": 2,
@@ -739,18 +742,22 @@
         },
         {
           "stage": 2,
-          "question": "Why were some harsh Roman executions staged publicly inside amphitheatres like Caerleon?",
-          "q": "Why were some harsh Roman executions staged publicly inside amphitheatres like Caerleon?",
-          "options": [
-            "To entertain passing traders with cheerful music and acrobatic displays",
-            "As terrifying deterrence so crowds feared rebelling or copying crimes",
-            "To elect new town magistrates by letting cheering citizens vote aloud",
-            "To celebrate autumn harvest markets and check bronze weights in public"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 1,
-          "answer": "As terrifying deterrence so crowds feared rebelling or copying crimes",
-          "a": "As terrifying deterrence so crowds feared rebelling or copying crimes",
-          "explanation": "Public spectacles were designed as deterrence to frighten onlookers into obedience."
+          "tier": "schema",
+          "question": "Why did victims in Roman Britain turn to street vigiles or curse tablets instead of police?",
+          "q": "Why did victims in Roman Britain turn to street vigiles or curse tablets instead of police?",
+          "options": [
+            "No police existed, so victims caught suspects or left tablets",
+            "Magistrates banned citizens from entering stone basilicas after dark",
+            "Legionaries guarded Bath springs against poor bathers stealing cloaks",
+            "Roman governors closed public courts across Londinium in AD 43"
+          ],
+          "answer": "No police existed, so victims caught suspects or left tablets",
+          "a": "No police existed, so victims caught suspects or left tablets",
+          "explanation": "Without a police force, victims had to catch suspects themselves or scratch secret pleas onto lead curse tablets for goddess Sulis Minerva."
         },
         {
           "stage": 3,
@@ -799,8 +806,8 @@
         },
         {
           "stage": 3,
-          "question": "Which goddess did bathers at Aquae Sulis beg to track down and punish unseen thieves?",
-          "q": "Which goddess did bathers at Aquae Sulis beg to track down and punish unseen thieves?",
+          "question": "Which goddess did bathers at Bath beg to track down and punish unseen thieves?",
+          "q": "Which goddess did bathers at Bath beg to track down and punish unseen thieves?",
           "options": [
             "Sulis Minerva",
             "Juno",
@@ -1105,31 +1112,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: What was the name of Rome’s famous ancient code of written laws?",
+            "stage": 1,
+            "question": "In which year did Emperor Claudius’s Roman army invade Britain and bring written Roman law?",
+            "answer": "AD 43",
+            "explanation": "Roman rule and written Roman courts arrived in Britain after Emperor Claudius’s invasion in AD 43."
+          },
+          {
+            "stage": 1,
+            "question": "What was the name of Rome’s famous ancient code of written laws?",
             "answer": "The Twelve Tables",
-            "explanation": "Roman magistrates judged disputes using written laws shaped by Rome’s ancient Twelve Tables."
+            "explanation": "Rome’s ancient Twelve Tables established the principle that laws should be written down clearly."
           },
           {
-            "question": "Last Lesson: Inside which grand stone hall did a Roman town magistrate hear court cases?",
-            "answer": "The basilica",
-            "explanation": "Every major Roman town built a stone basilica hall beside its central market forum."
+            "stage": 1,
+            "question": "Inside which grand stone town building did a Roman judge hear serious court cases?",
+            "answer": "A basilica",
+            "explanation": "Roman towns built a grand stone basilica beside the forum for law courts and civic business."
           },
           {
-            "question": "Last Lesson: Why couldn’t a robbed bather in Roman Britain ask police detectives to find an unseen thief?",
-            "answer": "Roman Britain had no detective police force—victims had to catch suspects themselves",
-            "explanation": "Soldiers guarded forts and vigiles watched for fires, leaving victims to track petty thieves."
+            "stage": 2,
+            "question": "Did Roman Britain have a modern 999 detective police force to investigate burglaries?",
+            "answer": "No—victims had to catch suspects themselves",
+            "explanation": "Without crime detectives, ordinary victims had to catch a thief themselves before going to court."
           },
           {
-            "question": "Last Lesson: How did Roman punishments differ between wealthy citizens and enslaved people?",
-            "answer": "Wealthy citizens usually paid fines or faced exile, whereas enslaved people faced whipping or mine labour",
-            "explanation": "Social rank mattered deeply in Roman courts."
+            "stage": 2,
+            "question": "What was the main job of Roman town \"vigiles\" patrolling streets after dark?",
+            "answer": "To spot fires and stop street brawls",
+            "explanation": "Because Roman Britain had no police force, town vigiles patrolled dark streets to spot fires early and break up street brawls."
           },
           {
-            "question": "Last Lesson: Where in Britain did archaeologists find over 130 scratched Roman lead curse tablets?",
-            "answer": "Aquae Sulis (the Roman Baths in Bath)",
-            "explanation": "Robbed bathers dropped folded lead curses into the hot spring of goddess Sulis Minerva."
+            "stage": 3,
+            "question": "What was the Roman name for the steaming spa town of Bath in Somerset?",
+            "answer": "Aquae Sulis",
+            "explanation": "Romans named Bath Aquae Sulis (\"the Waters of Sulis\") after its hot mineral springs."
+          },
+          {
+            "stage": 3,
+            "question": "Which everyday items were most often named on Bath’s stolen-property curse tablets?",
+            "answer": "Cloaks, gloves, tunics, and small coins",
+            "explanation": "Over 130 Bath curses complain about everyday items snatched while bathers swam!"
+          },
+          {
+            "stage": 2,
+            "question": "How were wealthy Roman citizens usually punished for non-treason offences?",
+            "answer": "With money fines or exile",
+            "explanation": "Privileged Roman citizens usually paid fines or were exiled rather than whipped."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Roman law try to treat citizens fairly while still punishing people unequally?",
+            "answer": "Written laws stopped unfair rules, yet rank decided punishments",
+            "explanation": "Posted rules from Rome’s Twelve Tables prevented chiefs inventing laws, yet Roman courts still gave fines to wealthy citizens and whipping to enslaved people."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did victims in Roman Britain turn to street vigiles or curse tablets instead of police?",
+            "answer": "No police existed, so victims caught suspects or left tablets",
+            "explanation": "Without a police force, victims had to catch suspects themselves or scratch secret pleas onto lead curse tablets for goddess Sulis Minerva."
           }
         ]
       },
@@ -1656,15 +1701,14 @@
           "question": "Did Anglo-Saxon villages build large prisons to lock criminals up for years?",
           "q": "Did Anglo-Saxon villages build large prisons to lock criminals up for years?",
           "options": [
-            "No—they used fines, compensation, or physical penalties instead of long prison sentences",
-            "Yes—every Anglo-Saxon village built a big, guarded stone prison beside the wooden church hall",
-            "Yes—convicted thieves were locked in guarded stone dungeons for ten or twenty long years",
-            "Yes—the village tithing paid armed gaolers to watch locked prisoners every single night"
+            "No — villages had no prisons, using fines and compensation instead",
+            "Yes — every village built stone prisons beside the church",
+            "Yes — suspects waited inside wooden towers for five years",
+            "No — every thief was sent across the sea immediately"
           ],
-          "correct": 0,
-          "answer": "No—they used fines, compensation, or physical penalties instead of long prison sentences",
-          "a": "No—they used fines, compensation, or physical penalties instead of long prison sentences",
-          "explanation": "Prisons were rare holding rooms; Anglo-Saxons preferred silver compensation so families kept farming."
+          "answer": "No — villages had no prisons, using fines and compensation instead",
+          "a": "No — villages had no prisons, using fines and compensation instead",
+          "explanation": "Anglo-Saxon villages had no prisons or police forces, relying on tithings, fines, and silver compensation instead."
         },
         {
           "stage": 2,
@@ -1728,18 +1772,22 @@
         },
         {
           "stage": 2,
-          "question": "Which manuscript in Source A preserves King Aethelberht’s early Old English list of shilling fines?",
-          "q": "Which manuscript in Source A preserves King Aethelberht’s early Old English list of shilling fines?",
-          "options": [
-            "Textus Roffensis",
-            "The Dresden Codex",
-            "The Monteagle Letter",
-            "A Study in Scarlet"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Textus Roffensis",
-          "a": "Textus Roffensis",
-          "explanation": "Textus Roffensis preserves the oldest surviving written English law code from Kent."
+          "tier": "schema",
+          "question": "How did Anglo-Saxon tithings and silver wergild both work to keep village peace?",
+          "q": "How did Anglo-Saxon tithings and silver wergild both work to keep village peace?",
+          "options": [
+            "Neighbours brought suspects to court and silver stopped blood feuds",
+            "Royal judges paid gold coins so thanes chased thieves alone",
+            "Church priests locked accused farmers inside stone prisons overnight",
+            "Victims hunted rival families with swords after blowing warning horns"
+          ],
+          "answer": "Neighbours brought suspects to court and silver stopped blood feuds",
+          "a": "Neighbours brought suspects to court and silver stopped blood feuds",
+          "explanation": "Tithings and the Hue and Cry made neighbours catch suspects together, while fixed wergild payments settled injuries without deadly family blood feuds."
         },
         {
           "stage": 3,
@@ -1803,18 +1851,21 @@
         },
         {
           "stage": 3,
-          "question": "In the early medieval Cold-Water Ordeal, what did priests believe pure blessed water would do to an innocent person?",
-          "q": "In the early medieval Cold-Water Ordeal, what did priests believe pure blessed water would do to an innocent person?",
-          "options": [
-            "Accept them so they sank (before being pulled up on a rope!)",
-            "Reject them immediately so they floated high upon the cold water",
-            "Turn warm and clear like the steaming sacred spring at Bath",
-            "Wash away any burnt scars left over from Trial by Hot Iron"
+          "stages": [
+            3
           ],
-          "correct": 0,
-          "answer": "Accept them so they sank (before being pulled up on a rope!)",
-          "a": "Accept them so they sank (before being pulled up on a rope!)",
-          "explanation": "Believing blessed water rejected liars, floating meant guilty while sinking on the safety rope meant innocent!"
+          "tier": "schema",
+          "question": "Why did Anglo-Saxon courts treat Trial by Ordeal strictly as a last resort?",
+          "q": "Why did Anglo-Saxon courts treat Trial by Ordeal strictly as a last resort?",
+          "options": [
+            "Priests only held it when witnesses could not agree",
+            "Villagers liked paying heavy silver wergild fines to bishops",
+            "Tithings met once a year inside locked royal castles",
+            "Oath-helpers refused to speak inside outdoor Hundred Courts"
+          ],
+          "answer": "Priests only held it when witnesses could not agree",
+          "a": "Priests only held it when witnesses could not agree",
+          "explanation": "Most disputes were settled at the monthly Hundred Court using trusted oath-helpers; Trial by Ordeal in church happened only when human witnesses could not agree."
         }
       ],
       "video": [],
@@ -2066,31 +2117,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: How many Anglo-Saxon neighbours aged twelve and over belonged to one \"tithing\"?",
-            "answer": "Ten neighbours",
-            "explanation": "Every ten-person tithing promised to bring members to court if anyone broke the King’s Peace."
+            "stage": 1,
+            "question": "Around when did Roman rule in Britain end and the Anglo-Saxon era begin?",
+            "answer": "Around AD 410",
+            "explanation": "After Roman legions left around AD 410, Anglo-Saxon kingdoms developed village community justice."
           },
           {
-            "question": "Last Lesson: Why did Anglo-Saxon kings enforce silver \"wergild\" payments instead of family revenge?",
-            "answer": "To stop violent family blood feuds and settle injuries peacefully",
-            "explanation": "Wergild (\"person-price\") replaced sword revenge with fixed silver shilling compensation."
+            "stage": 1,
+            "question": "At what age did an Anglo-Saxon boy have to join a local ten-person \"tithing\"?",
+            "answer": "Aged twelve",
+            "explanation": "From age twelve, every male villager belonged to a tithing of ten neighbours."
           },
           {
-            "question": "Last Lesson: When did an Anglo-Saxon Hundred Court use \"Trial by Ordeal\"?",
-            "answer": "Only when human witnesses and oath-helpers could not agree on who was telling the truth",
-            "explanation": "Priests oversaw hot-iron or cold-water tests as a religious last resort."
+            "stage": 1,
+            "question": "How many neighbours belonged to one Anglo-Saxon \"tithing\"?",
+            "answer": "Ten",
+            "explanation": "\"Tithing\" comes from Old English for a tenth—a group of ten neighbours answering for one another."
           },
           {
-            "question": "Earlier in Unit: Why did Roman Britons at Aquae Sulis (Bath) scratch messages onto thin lead sheets?",
-            "answer": "Because Roman Britain had no police detectives, so victims begged Sulis Minerva to punish unseen cloak thieves",
-            "explanation": "Over 130 folded lead curse tablets survived in Bath’s sacred spring."
+            "stage": 2,
+            "question": "What does the Old English word \"wergild\" literally mean?",
+            "answer": "Person-price",
+            "explanation": "\"Wer\" meant man/person and \"gild\" meant payment or price—silver paid to stop blood feuds."
           },
           {
-            "question": "Bridge to 1066: Which Duke of Normandy defeated King Harold at the Battle of Hastings in 1066?",
-            "answer": "William the Conqueror (Duke William of Normandy)",
-            "explanation": "After 1066, King William kept useful Saxon village rules while tightening royal power and punishments."
+            "stage": 2,
+            "question": "What dangerous village problem was silver \"wergild\" designed to stop?",
+            "answer": "Deadly family revenge \"blood feuds\"",
+            "explanation": "Paying agreed silver compensation stopped injured families taking bloody revenge with weapons."
+          },
+          {
+            "stage": 2,
+            "question": "Which Anglo-Saxon king of Wessex gathered earlier English laws into his famous written law code (Domboc)?",
+            "answer": "King Alfred the Great",
+            "explanation": "King Alfred the Great (r. 871–899) compiled earlier Saxon laws into a shared written code."
+          },
+          {
+            "stage": 3,
+            "question": "How often did local elders meet outdoors at the Anglo-Saxon \"Hundred Court\"?",
+            "answer": "Once a month",
+            "explanation": "Hundred Courts met roughly every four weeks in the open air to settle local disputes."
+          },
+          {
+            "stage": 3,
+            "question": "Who were \"oath-helpers\" at an Anglo-Saxon Hundred Court?",
+            "answer": "Neighbours who swore before God that the accused person was trustworthy",
+            "explanation": "Respectable local witnesses swore solemn religious oaths supporting honest neighbours."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Anglo-Saxon tithings and silver wergild both work to keep village peace?",
+            "answer": "Neighbours brought suspects to court and silver stopped blood feuds",
+            "explanation": "Tithings and the Hue and Cry made neighbours catch suspects together, while fixed wergild payments settled injuries without deadly family blood feuds."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Anglo-Saxon courts treat Trial by Ordeal strictly as a last resort?",
+            "answer": "Priests only held it when witnesses could not agree",
+            "explanation": "Most disputes were settled at the monthly Hundred Court using trusted oath-helpers; Trial by Ordeal in church happened only when human witnesses could not agree."
           }
         ]
       },
@@ -2581,18 +2670,22 @@
         },
         {
           "stage": 1,
-          "question": "What did William the Conqueror’s \"Forest Laws\" forbid ordinary villagers from doing in royal forests?",
-          "q": "What did William the Conqueror’s \"Forest Laws\" forbid ordinary villagers from doing in royal forests?",
-          "options": [
-            "Hunting wild deer or cutting wood without royal permission",
-            "Walking along muddy village tracks on Sundays",
-            "Growing wheat, oats, or cabbages in cottage plots",
-            "Speaking Old English inside local parish churches"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Hunting wild deer or cutting wood without royal permission",
-          "a": "Hunting wild deer or cutting wood without royal permission",
-          "explanation": "Royal forests like the New Forest protected deer for the King’s sport under fierce penalties."
+          "tier": "schema",
+          "question": "How did royal justice in England change between William the Conqueror and 1215?",
+          "q": "How did royal justice in England change between William the Conqueror and 1215?",
+          "options": [
+            "Trial by Combat gave way to shared Common Law juries",
+            "Normans ended tithings while Henry II brought back blood feuds",
+            "Forest Laws allowed villagers to hunt deer without royal permission",
+            "Magna Carta ordered travelling judges to use glowing hot iron"
+          ],
+          "answer": "Trial by Combat gave way to shared Common Law juries",
+          "a": "Trial by Combat gave way to shared Common Law juries",
+          "explanation": "Normans kept tithings and added Trial by Combat, then Henry II built Common Law juries and in 1215 the Pope banned Trial by Ordeal."
         },
         {
           "stage": 1,
@@ -2659,15 +2752,14 @@
           "question": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "q": "What vital right did Clause 39 of 1215 Magna Carta promise free citizens?",
           "options": [
-            "Free permission for every villager to hunt royal deer inside the New Forest",
-            "No imprisonment or punishment without lawful judgment by peers or the law of the land",
-            "Total freedom from all royal taxes, market tolls, and sheriff fines forever",
-            "The right for every accused suspect to demand Trial by Hot Iron instead of a twelve-person jury"
+            "No free person faced prison without lawful judgment by peers",
+            "Every villager could hunt wild deer inside royal forests freely",
+            "Priests would lead Trial by Combat inside every market square",
+            "Local sheriffs could jail suspects without asking twelve jurors"
           ],
-          "correct": 1,
-          "answer": "No imprisonment or punishment without lawful judgment by peers or the law of the land",
-          "a": "No imprisonment or punishment without lawful judgment by peers or the law of the land",
-          "explanation": "Magna Carta established that even the monarch must obey the law and respect fair trials."
+          "answer": "No free person faced prison without lawful judgment by peers",
+          "a": "No free person faced prison without lawful judgment by peers",
+          "explanation": "At Runnymede in 1215, King John sealed Magna Carta promising that no free person could be imprisoned without lawful judgment by their peers."
         },
         {
           "stage": 2,
@@ -2734,30 +2826,33 @@
           "question": "How did wooden village \"stocks\" differ physically from an upright \"pillory\"?",
           "q": "How did wooden village \"stocks\" differ physically from an upright \"pillory\"?",
           "options": [
-            "Stocks locked a sitting person’s ankles low down; a pillory locked a standing person’s head and wrists",
-            "Stocks locked a standing person’s head and wrists in public; a pillory locked a sitting person’s ankles",
-            "Stocks locked a suspect inside a stone cathedral cell; a pillory chained them onto a river barge",
-            "Stocks held heavy market weights for checking bread; a pillory held village horns for the Hue and Cry"
+            "Stocks locked sitting ankles; a pillory locked standing head and wrists",
+            "Stocks held hanging bells; a pillory guarded royal forest deer",
+            "Stocks stood in cathedrals; a pillory stayed inside prison cells",
+            "Stocks locked horses outside inns; a pillory measured market bread"
           ],
-          "correct": 0,
-          "answer": "Stocks locked a sitting person’s ankles low down; a pillory locked a standing person’s head and wrists",
-          "a": "Stocks locked a sitting person’s ankles low down; a pillory locked a standing person’s head and wrists",
-          "explanation": "Both used public shame, but ankle stocks held sitting offenders while pillories held standing traders by neck and wrists."
+          "answer": "Stocks locked sitting ankles; a pillory locked standing head and wrists",
+          "a": "Stocks locked sitting ankles; a pillory locked standing head and wrists",
+          "explanation": "Market towns shamed cheats publicly by locking a sitting person’s ankles in wooden stocks or locking a standing person’s head and wrists in a pillory."
         },
         {
           "stage": 3,
-          "question": "Which everyday medieval cheat might be locked in the market-square pillory in front of customers?",
-          "q": "Which everyday medieval cheat might be locked in the market-square pillory in front of customers?",
-          "options": [
-            "A dishonest baker selling underweight bread or bad ale",
-            "A royal judge travelling on the King’s Bench",
-            "A cathedral monk ringing the evening curfew bell",
-            "A noble baron fighting in a Trial by Combat"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "A dishonest baker selling underweight bread or bad ale",
-          "a": "A dishonest baker selling underweight bread or bad ale",
-          "explanation": "Town courts shamed dishonest food-sellers right in the marketplace where neighbours knew their faces!"
+          "tier": "schema",
+          "question": "Why did medieval justice rely on both cathedral sanctuary and public market shaming?",
+          "q": "Why did medieval justice rely on both cathedral sanctuary and public market shaming?",
+          "options": [
+            "Churches gave fugitives time while stocks and pillories shamed cheats",
+            "Sheriffs locked guilty bakers inside Durham Cathedral for forty days",
+            "Travelling royal judges let hungry hunters choose exile before trial",
+            "Magna Carta required every town baker to pay silver wergild"
+          ],
+          "answer": "Churches gave fugitives time while stocks and pillories shamed cheats",
+          "a": "Churches gave fugitives time while stocks and pillories shamed cheats",
+          "explanation": "Cathedral sanctuary gave fugitives 37 to 40 days before trial or exile, while wooden stocks and pillories publicly shamed dishonest town cheats."
         }
       ],
       "video": [
@@ -2770,7 +2865,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 2 Anchor | Trace why King John was forced to seal Magna Carta in 1215 and how Clause 39 shaped fair jury trials.",
           "viewing_task": "Quick Check: Why were people across England so angry with King John before June 1215?\nClass Discussion: Why does Clause 39 (\"lawful judgment of peers\") still protect ordinary citizens today?",
-          "model_answer": "Quick Check: King John demanded heavy taxes for failed wars and locked up rivals without fair trials.\nClass Discussion: It stops any leader locking people up unfairly and guarantees a proper trial before independent jurors and judges!"
+          "model_answer": "Quick Check: King John demanded heavy taxes for failed wars and locked up rivals without fair trials.\nClass Discussion: It stops any leader locking people up unfairly and guarantees a proper trial before independent jurors and judges!",
+          "channel": "British Library"
         }
       ],
       "banner": {
@@ -3040,31 +3136,68 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: Why did medieval English villagers hate William the Conqueror’s \"Forest Laws\" so deeply?",
-            "answer": "They banned villagers from hunting wild deer or cutting wood in royal forests under harsh punishments",
-            "explanation": "Turning traditional hunting into \"poaching\" made outlaw ballads like Robin Hood hugely popular."
+            "stage": 1,
+            "question": "Which two Anglo-Saxon peacekeeping rules did William the Conqueror KEEP after 1066?",
+            "answer": "Tithings and the Hue and Cry",
+            "explanation": "Normans kept ten-person tithings and the Hue and Cry because they policed villages effectively at zero cost."
           },
           {
-            "question": "Last Lesson: Which medieval king set up travelling royal judges and twelve-person juries under one \"Common Law\"?",
+            "stage": 1,
+            "question": "After 1066, where did Norman court fines go instead of being paid as wergild to victims’ families?",
+            "answer": "Directly into the King’s royal treasury",
+            "explanation": "Normans treated crime as breaking the King’s Peace, so fines enriched the Crown rather than injured kin."
+          },
+          {
+            "stage": 1,
+            "question": "What new trial method did Normans introduce allowing wealthy nobles to settle disputes with swords or clubs?",
+            "answer": "Trial by Combat",
+            "explanation": "Normans believed God would give strength to the truthful fighter in Trial by Combat."
+          },
+          {
+            "stage": 2,
+            "question": "Which medieval king sent travelling royal judges around England from 1154 to create one shared \"Common Law\"?",
             "answer": "King Henry II",
-            "explanation": "From 1154, Henry II’s royal assize courts spread twelve-person trial juries across England."
+            "explanation": "King Henry II reformed royal courts so every county followed one consistent Common Law."
           },
           {
-            "question": "Last Lesson: Which two major events in 1215 strengthened fair jury trials in England?",
-            "answer": "King John sealed Magna Carta AND Pope Innocent III banned priests from leading Trial by Ordeal",
-            "explanation": "Together in 1215, Magna Carta and the end of Ordeals made jury trials central to English law."
+            "stage": 2,
+            "question": "How many local neighbours sat on a medieval English trial jury?",
+            "answer": "Twelve",
+            "explanation": "Henry II’s twelve-person jury became the direct ancestor of our modern courtroom jury!"
           },
           {
-            "question": "Last Lesson: How many days of safe Church shelter could a fugitive claim by striking Durham Cathedral’s Sanctuary Knocker?",
+            "stage": 2,
+            "question": "At Runnymede in June 1215, which king sealed Magna Carta (\"the Great Charter\")?",
+            "answer": "King John",
+            "explanation": "Rebellious barons forced King John to seal Magna Carta beside the River Thames in 1215."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how long could a fugitive shelter safely inside a church after striking a Sanctuary Knocker?",
             "answer": "37 to 40 days",
-            "explanation": "Church sanctuary paused arrest before the fugitive chose royal trial or exile abroad."
+            "explanation": "Cathedral sanctuary gave fugitives 37–40 days to stay safe before choosing royal trial or exile abroad."
           },
           {
-            "question": "Earlier in Unit: How did Anglo-Saxon villages catch runaway thieves without paid police officers?",
-            "answer": "Every boy aged twelve joined a ten-person tithing, and everyone chased thieves when the Hue and Cry sounded",
-            "explanation": "Tudor parishes still relied on unpaid local constables and night watchmen rather than modern police!"
+            "stage": 3,
+            "question": "Which famous northern English cathedral still displays its twelfth-century bronze lion-head Sanctuary Knocker?",
+            "answer": "Durham Cathedral",
+            "explanation": "Durham Cathedral’s fierce bronze lion-head Sanctuary Knocker guarded fugitives on its oak north door."
+          },
+          {
+            "stage": 3,
+            "question": "What choice faced a medieval sanctuary seeker if they refused royal trial when their forty days ended?",
+            "answer": "Abjuring the realm—walking barefoot with a wooden cross to a port for lifelong exile",
+            "explanation": "Swearing to leave England forever (\"abjuring the realm\") spared their life at the cost of permanent exile."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did medieval justice rely on both cathedral sanctuary and public market shaming?",
+            "answer": "Churches gave fugitives time while stocks and pillories shamed cheats",
+            "explanation": "Cathedral sanctuary gave fugitives 37 to 40 days before trial or exile, while wooden stocks and pillories publicly shamed dishonest town cheats."
           }
         ]
       },
@@ -3549,18 +3682,22 @@
         },
         {
           "stage": 1,
-          "question": "What harsh public punishment is shown in Thomas Harman’s 1567 woodcut (Source A)?",
-          "q": "What harsh public punishment is shown in Thomas Harman’s 1567 woodcut (Source A)?",
-          "options": [
-            "Vagabonds tied and whipped behind a horse-drawn cart",
-            "Healthy beggars locked silently inside Pentonville cells",
-            "Vagrants forced to drop folded lead tablets into rivers",
-            "Dishonest bakers standing inside a market-square pillory"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Vagabonds tied and whipped behind a horse-drawn cart",
-          "a": "Vagabonds tied and whipped behind a horse-drawn cart",
-          "explanation": "Tudor vagrancy acts ordered sturdy beggars whipped at the cart’s tail back to their home parish."
+          "tier": "schema",
+          "question": "Why did Tudor and Stuart rulers rely on harsh public punishments like whipping and execution?",
+          "q": "Why did Tudor and Stuart rulers rely on harsh public punishments like whipping and execution?",
+          "options": [
+            "Without a paid police force, rulers used fear as deterrence",
+            "Parish constables wanted every vagrant sent to royal palaces",
+            "The 1601 Poor Law gave healthy beggars free food and wages",
+            "Night watchmen lacked lanterns to search beneath London Parliament"
+          ],
+          "answer": "Without a paid police force, rulers used fear as deterrence",
+          "a": "Without a paid police force, rulers used fear as deterrence",
+          "explanation": "With only unpaid constables and watchmen, Tudor and Stuart rulers tried to scare off vagrants and treason plotters through harsh public punishments."
         },
         {
           "stage": 1,
@@ -3639,18 +3776,22 @@
         },
         {
           "stage": 2,
-          "question": "Where is Guy Fawkes’s real 1605 sheet-iron \"dark lantern\" preserved today?",
-          "q": "Where is Guy Fawkes’s real 1605 sheet-iron \"dark lantern\" preserved today?",
-          "options": [
-            "The Ashmolean Museum in Oxford",
-            "The Tower of London Crown armouries",
-            "Durham Cathedral’s north stone porch",
-            "The Roman Baths stone museum"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "The Ashmolean Museum in Oxford",
-          "a": "The Ashmolean Museum in Oxford",
-          "explanation": "Fawkes’s shuttered iron lantern has been kept safely in Oxford since 1641."
+          "tier": "schema",
+          "question": "Why did English witchcraft panics fade after 1660 while 1605 plots brought harsh executions?",
+          "q": "Why did English witchcraft panics fade after 1660 while 1605 plots brought harsh executions?",
+          "options": [
+            "Peace and science demanded real proof instead of unfair tests",
+            "King James I passed the 1736 Witchcraft Act before Guy Fawkes",
+            "The Royal Society banned parish constables from guarding London streets",
+            "Matthew Hopkins advised calm judges to use river ducking stools"
+          ],
+          "answer": "Peace and science demanded real proof instead of unfair tests",
+          "a": "Peace and science demanded real proof instead of unfair tests",
+          "explanation": "Wartime fear fuelled the 1645–1647 witch panic, whereas peace after 1660 and Royal Society science made judges demand real evidence until the 1736 Act."
         },
         {
           "stage": 3,
@@ -3699,18 +3840,17 @@
         },
         {
           "stage": 3,
-          "question": "In England (unlike Scotland and parts of Europe), how were people convicted under royal Witchcraft Acts executed?",
-          "q": "In England (unlike Scotland and parts of Europe), how were people convicted under royal Witchcraft Acts executed?",
+          "question": "How were people convicted during the 1645–1647 East Anglia witchcraft panics executed?",
+          "q": "How were people convicted during the 1645–1647 East Anglia witchcraft panics executed?",
           "options": [
-            "By hanging rather than burning",
-            "By burning at the stake in market squares",
-            "By lifelong cathedral exile across the sea",
-            "By heavy silver wergild paid to neighbours"
+            "By hanging after unfair trials",
+            "By lifelong exile overseas",
+            "By fines paid to parish constables",
+            "By work inside Bridewell halls"
           ],
-          "correct": 0,
-          "answer": "By hanging rather than burning",
-          "a": "By hanging rather than burning",
-          "explanation": "English law treated witchcraft as a felony punishable by hanging (unless combined with treason)."
+          "answer": "By hanging after unfair trials",
+          "a": "By hanging after unfair trials",
+          "explanation": "Matthew Hopkins kept accused poor women awake for nights and used unfair tests, leading to hangings rather than calm legal proof."
         },
         {
           "stage": 3,
@@ -4005,31 +4145,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: How did Elizabeth I’s 1601 Poor Law treat elderly sick locals differently from healthy \"sturdy beggars\"?",
-            "answer": "Sick or elderly locals received parish relief, whereas \"sturdy beggars\" were whipped or sent to workhouses",
-            "explanation": "Tudor towns separated local \"deserving poor\" from wandering able-bodied vagrants."
+            "stage": 1,
+            "question": "Who patrolled Tudor streets before Britain had a paid uniformed police force?",
+            "answer": "Unpaid local parish constables and night watchmen",
+            "explanation": "Ordinary tradesmen served one-year unpaid turns as local parish constables."
           },
           {
-            "question": "Last Lesson: How was Guy Fawkes’s 1605 Gunpowder Plot discovered before Parliament opened?",
-            "answer": "The anonymous Monteagle Letter warned of a \"terrible blow\", prompting guards to search the cellar",
-            "explanation": "Guards caught Fawkes holding his shuttered iron dark lantern beside 36 gunpowder barrels."
+            "stage": 2,
+            "question": "What crime meant plotting to kill the monarch or blow up Parliament?",
+            "answer": "High Treason",
+            "explanation": "High Treason struck at the ruler and state, carrying the fiercest public punishments."
           },
           {
-            "question": "Last Lesson: Why did English witchcraft trials collapse after 1660 and end officially in 1736?",
-            "answer": "Peace returned, the 1660 Royal Society spread scientific thinking, and calm judges demanded real proof",
-            "explanation": "Reason and strict courtroom evidence defeated wartime superstition."
+            "stage": 2,
+            "question": "Who led the 1605 Gunpowder Plot, and who was caught guarding the cellar barrels?",
+            "answer": "Robert Catesby led the plot; Guy Fawkes guarded the barrels",
+            "explanation": "Robert Catesby masterminded the 1605 plot while explosives soldier Guy Fawkes guarded the cellar."
           },
           {
-            "question": "Earlier in Unit: Why did medieval villagers call hunting royal deer \"poaching\" a \"social crime\"?",
-            "answer": "Neighbours felt Norman Forest Laws were unfair, so they sympathised with hungry hunters",
-            "explanation": "Watch out for ANOTHER famous \"social crime\" on 18th-century beaches today—smuggling!"
+            "stage": 2,
+            "question": "How many barrels of gunpowder were hidden beneath stacked firewood under the House of Lords in November 1605?",
+            "answer": "Thirty-six",
+            "explanation": "Guards uncovered thirty-six barrels of gunpowder just hours before Parliament opened!"
           },
           {
-            "question": "Earlier in Unit: Since King Henry II and 1215, who listened to evidence in English courts to decide guilty or not guilty?",
-            "answer": "A twelve-person jury of citizens",
-            "explanation": "In the 1700s, ordinary twelve-person juries will bravely push back against overly cruel laws!"
+            "stage": 3,
+            "question": "What waterside wooden contraption did Tudor and Stuart towns use to dunk accused \"scolds\" or cheats?",
+            "answer": "A ducking stool",
+            "explanation": "Towns wheeled wooden ducking stools to ponds or rivers to shame quarrelsome neighbours or bad brewers."
+          },
+          {
+            "stage": 3,
+            "question": "During which turbulent years (1645–1647) did England’s worst witchcraft panic sweep East Anglia?",
+            "answer": "During the English Civil War",
+            "explanation": "Civil War fighting disrupted normal royal assize courts and filled communities with fear."
+          },
+          {
+            "stage": 1,
+            "question": "Why did thousands of Tudor farmworkers lose their jobs and walk the roads as \"vagrants\"?",
+            "answer": "Bad harvests, rising prices, and landowners fencing fields for sheep",
+            "explanation": "Rapid population growth, inflation, and sheep enclosures left many Tudor families homeless."
+          },
+          {
+            "stage": 1,
+            "question": "How did Queen Elizabeth I’s 1601 Poor Law divide poor people into two groups?",
+            "answer": "\"Deserving poor\" (elderly/sick locals helped) vs \"sturdy beggars\" (whipped or sent to workhouses)",
+            "explanation": "The 1601 Poor Law funded local parish relief for the sick while punishing able-bodied beggars."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Tudor and Stuart rulers rely on harsh public punishments like whipping and execution?",
+            "answer": "Without a paid police force, rulers used fear as deterrence",
+            "explanation": "With only unpaid constables and watchmen, Tudor and Stuart rulers tried to scare off vagrants and treason plotters through harsh public punishments."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did English witchcraft panics fade after 1660 while 1605 plots brought harsh executions?",
+            "answer": "Peace and science demanded real proof instead of unfair tests",
+            "explanation": "Wartime fear fuelled the 1645–1647 witch panic, whereas peace after 1660 and Royal Society science made judges demand real evidence until the 1736 Act."
           }
         ]
       },
@@ -4505,18 +4683,22 @@
         },
         {
           "stage": 1,
-          "question": "Which compact weapon in Source A allowed a lone mounted highwayman to hold up a stagecoach quickly?",
-          "q": "Which compact weapon in Source A allowed a lone mounted highwayman to hold up a stagecoach quickly?",
-          "options": [
-            "A flintlock pistol",
-            "A Roman pilum spear",
-            "A bronze sword",
-            "A wooden rattle"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "A flintlock pistol",
-          "a": "A flintlock pistol",
-          "explanation": "Loaded pocket flintlock pistols let mounted robbers threaten coachmen and passengers instantly."
+          "tier": "schema",
+          "question": "Why did ordinary villagers cheer smugglers while lawmakers expanded hanging laws?",
+          "q": "Why did ordinary villagers cheer smugglers while lawmakers expanded hanging laws?",
+          "options": [
+            "Villagers wanted cheap tea while MPs feared paying police taxes",
+            "Highwaymen guarded Sussex beaches to protect Royal Mail coaches",
+            "Twelve-person juries wanted every smuggler sent to Australia immediately",
+            "Turnpike roads forced MPs to hire mounted police patrols everywhere"
+          ],
+          "answer": "Villagers wanted cheap tea while MPs feared paying police taxes",
+          "a": "Villagers wanted cheap tea while MPs feared paying police taxes",
+          "explanation": "Heavy import taxes made locals welcome untaxed tea as a social crime, while MPs resisted tax-funded police and passed over 220 hanging laws instead."
         },
         {
           "stage": 1,
@@ -4565,18 +4747,17 @@
         },
         {
           "stage": 2,
-          "question": "Why did wealthy 18th-century MPs pass the Bloody Code instead of setting up a police force?",
-          "q": "Why did wealthy 18th-century MPs pass the Bloody Code instead of setting up a police force?",
+          "question": "Why did wealthy 18th-century MPs pass over 220 capital laws instead of setting up a police force?",
+          "q": "Why did wealthy 18th-century MPs pass over 220 capital laws instead of setting up a police force?",
           "options": [
-            "They disliked paying taxes for police and feared a government police force might limit their freedom",
-            "They genuinely believed village tithings and horn alarms worked well enough inside busy Georgian London",
-            "They thought London had almost no street crime and needed no watchmen, magistrates, or prison hulks",
-            "They wanted Elizabeth Fry to command a private army of prison matrons across every English parish"
+            "They disliked paying police taxes and feared losing freedom",
+            "Smugglers promised to guard dark turnpike roads for free",
+            "Twelve-person juries asked Parliament for harsher public hangings",
+            "Highwaymen guarded Royal Mail coaches across southern England"
           ],
-          "correct": 0,
-          "answer": "They disliked paying taxes for police and feared a government police force might limit their freedom",
-          "a": "They disliked paying taxes for police and feared a government police force might limit their freedom",
-          "explanation": "Landowners hoped cheap, terrifying deterrence on the gallows would protect their property without police taxes."
+          "answer": "They disliked paying police taxes and feared losing freedom",
+          "a": "They disliked paying police taxes and feared losing freedom",
+          "explanation": "MPs avoided setting up paid police because they disliked paying extra taxes and feared police might threaten personal freedom."
         },
         {
           "stage": 2,
@@ -4610,33 +4791,36 @@
         },
         {
           "stage": 2,
-          "question": "Why did public hangings at Tyburn in London eventually fail even as deterrence?",
-          "q": "Why did public hangings at Tyburn in London eventually fail even as deterrence?",
-          "options": [
-            "Huge crowds treated hangings like noisy carnivals while pickpockets worked the crowd!",
-            "Nobody ever came to watch public executions, so Londoners forgot all about the gallows",
-            "Sympathetic parish constables freed every prisoner before the wooden cart reached Tyburn",
-            "Judges stopped using Tyburn because horse patrols caught every thief before nightfall"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Huge crowds treated hangings like noisy carnivals while pickpockets worked the crowd!",
-          "a": "Huge crowds treated hangings like noisy carnivals while pickpockets worked the crowd!",
-          "explanation": "Rowdy carnival crowds proved public executions failed to inspire solemn fear of the law."
+          "tier": "schema",
+          "question": "Why did Britain turn toward sending convicts overseas and rehabilitation as hanging failed?",
+          "q": "Why did Britain turn toward sending convicts overseas and rehabilitation as hanging failed?",
+          "options": [
+            "Kind juries acquitted thieves and reformers proved prison education worked",
+            "Public hangings scared pickpockets away from crowded London streets",
+            "Over 160,000 convicts returned safely from Australia to run hulks",
+            "Dick Turpin persuaded Parliament to pass the 1823 Gaols Act"
+          ],
+          "answer": "Kind juries acquitted thieves and reformers proved prison education worked",
+          "a": "Kind juries acquitted thieves and reformers proved prison education worked",
+          "explanation": "Crowded hangings failed to deter theft and juries acquitted petty thieves, pushing Britain toward overseas ships and Elizabeth Fry’s rehabilitation reforms."
         },
         {
           "stage": 3,
-          "question": "What were \"prison hulks\" moored along the River Thames?",
-          "q": "What were \"prison hulks\" moored along the River Thames?",
+          "question": "What were Thames \"prison hulks\" used for before convicts were shipped overseas?",
+          "q": "What were Thames \"prison hulks\" used for before convicts were shipped overseas?",
           "options": [
-            "Old dismasted wooden warships used as damp, overcrowded floating prisons",
-            "Fast armed Royal Mail ships carrying silver coins between Cornwall and London",
-            "Shallow smuggling rowboats hidden inside rocky Sussex coves on dark nights",
-            "Stone model prisons built along London streets with five hundred single cells"
+            "Old dismasted warships holding convicts before transportation",
+            "Fast armed mail ships carrying silver across the Channel",
+            "Floating school classrooms funded by Quaker reformers in 1817",
+            "Smuggling boats rowed ashore onto Cornwall beaches at night"
           ],
-          "correct": 0,
-          "answer": "Old dismasted wooden warships used as damp, overcrowded floating prisons",
-          "a": "Old dismasted wooden warships used as damp, overcrowded floating prisons",
-          "explanation": "Rotting ex-warships held thousands of chained convicts awaiting transportation ships."
+          "answer": "Old dismasted warships holding convicts before transportation",
+          "a": "Old dismasted warships holding convicts before transportation",
+          "explanation": "Judges held convicts in old dismasted Thames warships called prison hulks before Britain transported over 160,000 prisoners to Australia."
         },
         {
           "stage": 3,
@@ -4949,31 +5133,68 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: Why did twelve-person juries often refuse to convict petty thieves under the 18th-century \"Bloody Code\"?",
-            "answer": "They felt hanging people for stealing five shillings was cruelly unfair, so they undervalued goods or acquitted suspects",
-            "explanation": "Reluctant juries showed Britain needed professional crime prevention and reformed prisons instead of 220 hanging laws."
+            "stage": 1,
+            "question": "Who was the notorious highwayman executed at York in 1739 (later romanticised in Victorian stories)?",
+            "answer": "Dick Turpin",
+            "explanation": "Real-life highwayman and horse-thief Dick Turpin was hanged at York in 1739."
           },
           {
-            "question": "Last Lesson: What did Quaker reformer Elizabeth Fry set up inside Newgate Prison in 1817?",
-            "answer": "A prison school for children, clean clothes, female warders, and paid sewing workshops",
-            "explanation": "Elizabeth Fry proved humane rehabilitation reformed prisoners far better than filth and fear."
+            "stage": 2,
+            "question": "What nickname did historians give the 220+ Georgian laws carrying the death penalty by 1810?",
+            "answer": "The Bloody Code",
+            "explanation": "By 1810 over 220 crimes—most of them property thefts—carried hanging under the \"Bloody Code\"."
           },
           {
-            "question": "Enquiry 4: Why did English witchcraft trials end after 1660 and the 1736 Witchcraft Act?",
-            "answer": "Scientific thinking (like the 1660 Royal Society) and calm judges demanded real courtroom evidence over superstition",
-            "explanation": "Keep watching that theme of science replacing guesswork—today it reaches fingerprints and DNA!"
+            "stage": 3,
+            "question": "What were Thames \"prison hulks\" used for before convicts were shipped overseas?",
+            "answer": "Old dismasted warships holding convicts before transportation",
+            "explanation": "Judges held convicts in old dismasted Thames warships called prison hulks before Britain transported over 160,000 prisoners to Australia."
           },
           {
-            "question": "Enquiry 3: Which two medieval breakthroughs from Henry II and 1215 still protect citizens in British courts today?",
-            "answer": "Twelve-person trial juries and Magna Carta’s right to a fair lawful trial",
-            "explanation": "Even with modern forensics, twelve-person juries still weigh evidence in Crown Courts today!"
+            "stage": 3,
+            "question": "Between 1787 and 1868, where did Britain transport over 160,000 convicted prisoners?",
+            "answer": "Australia (New South Wales and Van Diemen’s Land / Tasmania)",
+            "explanation": "After American independence closed American colonies, Britain shipped convicts to Australia from 1787."
           },
           {
-            "question": "Enquiries 1 and 2: How did Roman Britons and Anglo-Saxons try to catch thieves before police forces existed?",
-            "answer": "Romans caught thieves themselves (or wrote Bath curse tablets); Anglo-Saxons used ten-person tithings and the Hue and Cry",
-            "explanation": "For nearly 1,800 years Britain had zero professional police—until 1829!"
+            "stage": 3,
+            "question": "Which compassionate Quaker reformer entered London’s filthy Newgate Prison in 1813 to help women and children?",
+            "answer": "Elizabeth Fry",
+            "explanation": "Elizabeth Fry (1780–1845) transformed Newgate’s women’s ward through dignity, clean clothes, and education."
+          },
+          {
+            "stage": 1,
+            "question": "Why did 18th-century smuggling gangs land tea, silk, and brandy onto dark Cornish and Sussex beaches?",
+            "answer": "To dodge heavy government import taxes (customs duties)",
+            "explanation": "Soaring customs duties made untaxed tea and brandy far cheaper for eager local buyers."
+          },
+          {
+            "stage": 1,
+            "question": "Why did coastal villagers often hide smugglers from customs officers (\"excisemen\")?",
+            "answer": "Because villagers enjoyed buying affordable untaxed tea and saw smuggling as a \"social crime\"",
+            "explanation": "Just like medieval deer poaching, whole communities benefitted from cheap smuggled tea!"
+          },
+          {
+            "stage": 2,
+            "question": "Why did wealthy 18th-century MPs pass over 220 capital laws instead of setting up a police force?",
+            "answer": "They disliked paying police taxes and feared losing freedom",
+            "explanation": "MPs avoided setting up paid police because they disliked paying extra taxes and feared police might threaten personal freedom."
+          },
+          {
+            "stage": 2,
+            "question": "How did sympathetic twelve-person juries avoid sending petty thieves to the gallows?",
+            "answer": "They deliberately priced stolen goods under five shillings or acquitted suspects",
+            "explanation": "Historians call this \"pious perjury\"—jurors bent valuations mercifully to save lives!"
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Britain turn toward sending convicts overseas and rehabilitation as hanging failed?",
+            "answer": "Kind juries acquitted thieves and reformers proved prison education worked",
+            "explanation": "Crowded hangings failed to deter theft and juries acquitted petty thieves, pushing Britain toward overseas ships and Elizabeth Fry’s rehabilitation reforms."
           }
         ]
       },
@@ -5535,18 +5756,22 @@
         },
         {
           "stage": 2,
-          "question": "What exhausting hard-labour machine is shown in Source B at Brixton Prison (1822)?",
-          "q": "What exhausting hard-labour machine is shown in Source B at Brixton Prison (1822)?",
-          "options": [
-            "The wooden prison treadwheel (\"tread-mill\")",
-            "A Tudor wooden river ducking stool",
-            "A medieval market-square pillory",
-            "A weighted bronze market balance scale"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "The wooden prison treadwheel (\"tread-mill\")",
-          "a": "The wooden prison treadwheel (\"tread-mill\")",
-          "explanation": "Prisoners climbed wooden paddle steps for hours—giving us the modern word \"treadmill\"!"
+          "tier": "schema",
+          "question": "How did British policing and prisons shift in purpose between 1829 and today?",
+          "q": "How did British policing and prisons shift in purpose between 1829 and today?",
+          "options": [
+            "Harsh solitary treadwheels gave way to prevention and rehabilitation",
+            "Unarmed Bobbies replaced forensic scientists across Scotland Yard in 1965",
+            "Sir Robert Peel built Pentonville cells to restart public hangings",
+            "Modern youth courts brought back the silent Separate System"
+          ],
+          "answer": "Harsh solitary treadwheels gave way to prevention and rehabilitation",
+          "a": "Harsh solitary treadwheels gave way to prevention and rehabilitation",
+          "explanation": "While early Victorian Pentonville used silent cells and treadwheels, Peel’s prevention focus and 20th-century reforms moved justice toward rehabilitation."
         },
         {
           "stage": 2,
@@ -5655,18 +5880,22 @@
         },
         {
           "stage": 3,
-          "question": "Which brand-new type of crime do 21st-century British police specialists investigate using computers rather than horses?",
-          "q": "Which brand-new type of crime do 21st-century British police specialists investigate using computers rather than horses?",
-          "options": [
-            "Online cyber-crime, hacking, and digital fraud",
-            "Norman deer poaching",
-            "Cornish tea smuggling by rowboat",
-            "Stagecoach holdups"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "Online cyber-crime, hacking, and digital fraud",
-          "a": "Online cyber-crime, hacking, and digital fraud",
-          "explanation": "Every new technology—from 18th-century turnpikes to modern smartphones—creates new policing challenges!"
+          "tier": "schema",
+          "question": "Why did detective work still need modern science even after Peel founded paid police in 1829?",
+          "q": "Why did detective work still need modern science even after Peel founded paid police in 1829?",
+          "options": [
+            "Fingerprints and DNA profiling proved guilt or innocence fairly",
+            "Wooden truncheons and alarm rattles solved every crime alone",
+            "999 phone calls stopped burglars from entering dark Victorian alleys",
+            "Separate System cells taught convicts how to trace digital crimes"
+          ],
+          "answer": "Fingerprints and DNA profiling proved guilt or innocence fairly",
+          "a": "Fingerprints and DNA profiling proved guilt or innocence fairly",
+          "explanation": "Street patrols prevented crime, yet scientific tools like the 1901 Fingerprint Bureau and 1984 DNA profiling proved who was innocent or guilty fairly."
         }
       ],
       "video": [],

@@ -613,8 +613,8 @@
         },
         {
           "stage": 1,
-          "question": "Who did Queen Victoria marry in February 1840?",
-          "q": "Who did Queen Victoria marry in February 1840?",
+          "question": "Who did the young Victorian monarch marry in February 1840?",
+          "q": "Who did the young Victorian monarch marry in February 1840?",
           "options": [
             "Prince Albert",
             "Isambard Kingdom Brunel",
@@ -628,8 +628,8 @@
         },
         {
           "stage": 1,
-          "question": "What does calling Queen Victoria a \"constitutional monarch\" mean?",
-          "q": "What does calling Queen Victoria a \"constitutional monarch\" mean?",
+          "question": "What does calling Britain’s nineteenth-century ruler a \"constitutional monarch\" mean?",
+          "q": "What does calling Britain’s nineteenth-century ruler a \"constitutional monarch\" mean?",
           "options": [
             "She made every law on her own without asking Parliament or elected MPs",
             "She reigned as head of state while elected Parliament debated and passed laws",
@@ -643,8 +643,8 @@
         },
         {
           "stage": 1,
-          "question": "In June 1842, Queen Victoria became the very first British monarch to travel by what?",
-          "q": "In June 1842, Queen Victoria became the very first British monarch to travel by what?",
+          "question": "In June 1842, the young monarch became the first British ruler to travel by what?",
+          "q": "In June 1842, the young monarch became the first British ruler to travel by what?",
           "options": [
             "A fast horse-drawn mail coach from Windsor Castle",
             "A coal-powered steam train into London Paddington",
@@ -658,18 +658,22 @@
         },
         {
           "stage": 1,
-          "question": "Which pioneering 1829 steam locomotive in Source A helped launch the inter-city railway age?",
-          "q": "Which pioneering 1829 steam locomotive in Source A helped launch the inter-city railway age?",
-          "options": [
-            "Stephenson’s Rocket",
-            "HMS Victory",
-            "The Golden Hind",
-            "Flying Scotsman"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Stephenson’s Rocket",
-          "a": "Stephenson’s Rocket",
-          "explanation": "George and Robert Stephenson’s Rocket won the 1829 Rainhill Trials at thirty miles an hour."
+          "tier": "schema",
+          "question": "How did Queen Victoria’s 1842 train ride and Brunel’s Railway Mania change everyday life?",
+          "q": "How did Queen Victoria’s 1842 train ride and Brunel’s Railway Mania change everyday life?",
+          "options": [
+            "Victoria’s train ride convinced families while railways carried fresh food",
+            "Navvies closed Paddington Station so horse carts kept carrying milk",
+            "Ocean steamships sailed up the Box Tunnel into Bristol harbour",
+            "Nervous families refused to board coal-powered trains until 1860"
+          ],
+          "answer": "Victoria’s train ride convinced families while railways carried fresh food",
+          "a": "Victoria’s train ride convinced families while railways carried fresh food",
+          "explanation": "Victoria’s smooth 1842 journey reassured the public, while navvies and Brunel built 6,000 miles of track bringing fresh milk, fish, and vegetables to cities."
         },
         {
           "stage": 2,
@@ -808,18 +812,22 @@
         },
         {
           "stage": 3,
-          "question": "What do the raised letters \"V.R.\" cast onto a Victorian red pillar postbox stand for?",
-          "q": "What do the raised letters \"V.R.\" cast onto a Victorian red pillar postbox stand for?",
-          "options": [
-            "Victoria Regina (Latin for Queen Victoria)",
-            "Very Rapid (showing express mail delivery)",
-            "Victorian Railways (for station mail boxes)",
-            "Village Road (marking local parish letters)"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Victoria Regina (Latin for Queen Victoria)",
-          "a": "Victoria Regina (Latin for Queen Victoria)",
-          "explanation": "British pillar boxes still carry the royal cypher of the monarch reigning when they were installed!"
+          "tier": "schema",
+          "question": "Why did fast railways force Victorian towns to adopt shared Greenwich Railway Time and better post?",
+          "q": "Why did fast railways force Victorian towns to adopt shared Greenwich Railway Time and better post?",
+          "options": [
+            "Local sun clocks caused missed trains, while stamps connected distant families",
+            "Bristol clocks stayed ten minutes behind so Penny Blacks arrived early",
+            "Sir Rowland Hill built red postboxes to stop steam trains crashing",
+            "Navvies paid high doorstep mileage fees whenever trains crossed tunnels"
+          ],
+          "answer": "Local sun clocks caused missed trains, while stamps connected distant families",
+          "a": "Local sun clocks caused missed trains, while stamps connected distant families",
+          "explanation": "Fast trains needed one national timetable to prevent crashes, and cheap Penny Black stamps plus V.R. postboxes let working families stay in touch."
         }
       ],
       "video": [
@@ -832,7 +840,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 1–3 Investigation | Follow how Brunel’s bridges, Box Tunnel, Railway Time, and mail trains united Victorian Britain.",
           "viewing_task": "Quick Check: Which engineering obstacles did Brunel have to overcome between London and Bristol?\nClass Discussion: Why did cheap third-class carriages and one-penny stamps matter most to ordinary working families?",
-          "model_answer": "Quick Check: Steep hills and gorges—solved by blasting the two-mile Box Tunnel and spanning rivers with iron and brick bridges.\nClass Discussion: Working families could finally afford to travel to find work, visit relatives, and read news from home!"
+          "model_answer": "Quick Check: Steep hills and gorges—solved by blasting the two-mile Box Tunnel and spanning rivers with iron and brick bridges.\nClass Discussion: Working families could finally afford to travel to find work, visit relatives, and read news from home!",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1089,31 +1098,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: How old was Queen Victoria when she came to the throne in June 1837?",
+            "stage": 1,
+            "question": "How old was Princess Victoria when she inherited the British throne on 20 June 1837?",
             "answer": "Eighteen years old",
-            "explanation": "Crowned aged eighteen, Victoria reigned for over sixty-three years until January 1901."
+            "explanation": "Born in May 1819, Victoria became Queen aged just eighteen in June 1837!"
           },
           {
-            "question": "Last Lesson: Which chief engineer built the Great Western Railway, Box Tunnel, and Clifton Suspension Bridge?",
+            "stage": 1,
+            "question": "Who did the young Victorian monarch marry in February 1840?",
+            "answer": "Prince Albert",
+            "explanation": "Prince Albert shared Victoria’s passion for science, industry, and the 1851 Great Exhibition."
+          },
+          {
+            "stage": 1,
+            "question": "What does calling Britain’s nineteenth-century ruler a \"constitutional monarch\" mean?",
+            "answer": "She reigned as head of state while elected Parliament debated and passed laws",
+            "explanation": "In Victorian Britain, elected MPs and Prime Ministers in Parliament passed the laws."
+          },
+          {
+            "stage": 2,
+            "question": "What nickname was given to the thousands of labourers who dug railway cuttings and laid tracks?",
+            "answer": "Navvies",
+            "explanation": "Short for \"navigators\" (from earlier canal builders), navvies built Britain’s tracks with picks and shovels!"
+          },
+          {
+            "stage": 2,
+            "question": "Which top-hatted engineer designed the Great Western Railway, Box Tunnel, and Clifton Suspension Bridge?",
             "answer": "Isambard Kingdom Brunel",
-            "explanation": "Brunel also designed the iron ocean-going steamship SS Great Britain at Bristol!"
+            "explanation": "Isambard Kingdom Brunel was one of history’s boldest railway, bridge, and ship engineers."
           },
           {
-            "question": "Last Lesson: Why did British stations adopt one shared \"Railway Time\" based on London Greenwich?",
-            "answer": "Because local sun clocks differed by up to ten minutes, risking missed trains and crashes",
-            "explanation": "Fast steam timetables united every town clock in Britain for the first time."
+            "stage": 2,
+            "question": "Which pioneering iron-hulled ocean steamship did Brunel launch at Bristol in 1843?",
+            "answer": "SS Great Britain",
+            "explanation": "SS Great Britain combined an iron hull with a screw propeller to cross the Atlantic Ocean."
           },
           {
-            "question": "Last Lesson: What was the name and price of the world’s first sticky postage stamp in May 1840?",
-            "answer": "The Penny Black, costing just one penny",
-            "explanation": "Rowland Hill’s Penny Black let working families prepay letters anywhere in Britain."
+            "stage": 3,
+            "question": "Before railways arrived, why did Bristol’s clocks run ten minutes behind London’s clocks?",
+            "answer": "Each town set its own local clock by when the sun was highest overhead",
+            "explanation": "Because Bristol lies west of London, noon by the sun arrives ten minutes later there!"
           },
           {
-            "question": "Last Lesson: What do the raised letters \"V.R.\" on a red Victorian pillar postbox stand for?",
-            "answer": "Victoria Regina (Latin for Queen Victoria)",
-            "explanation": "Hundreds of sturdy Victorian V.R. cast-iron postboxes still stand on British streets today!"
+            "stage": 3,
+            "question": "Why did railway companies introduce one standard \"Railway Time\" (Greenwich Mean Time) across Britain?",
+            "answer": "So fast trains followed one shared timetable without missed connections or crashes",
+            "explanation": "Shared Greenwich Railway Time united every town clock in Britain for the first time."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Queen Victoria’s 1842 train ride and Brunel’s Railway Mania change everyday life?",
+            "answer": "Victoria’s train ride convinced families while railways carried fresh food",
+            "explanation": "Victoria’s smooth 1842 journey reassured the public, while navvies and Brunel built 6,000 miles of track bringing fresh milk, fish, and vegetables to cities."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did fast railways force Victorian towns to adopt shared Greenwich Railway Time and better post?",
+            "answer": "Local sun clocks caused missed trains, while stamps connected distant families",
+            "explanation": "Fast trains needed one national timetable to prevent crashes, and cheap Penny Black stamps plus V.R. postboxes let working families stay in touch."
           }
         ]
       },
@@ -1589,48 +1636,45 @@
         },
         {
           "stage": 1,
-          "question": "Why did loving working-class parents often send eight- or nine-year-old children to work in mills?",
-          "q": "Why did loving working-class parents often send eight- or nine-year-old children to work in mills?",
+          "question": "Why did working-class parents often send eight- or nine-year-old children to work in mills?",
+          "q": "Why did working-class parents often send eight- or nine-year-old children to work in mills?",
           "options": [
-            "Because low adult wages and zero welfare meant families needed every penny for bread and rent",
-            "Because mill owners gave every child worker free warm cottages and free schooling",
-            "Because Parliament passed an 1837 law ordering every eight-year-old child to work twelve hours",
-            "Because greedy landlords banned children from staying inside damp brick cellars during daylight"
+            "Tiny adult wages meant parents needed children’s pennies for bread",
+            "Manchester mill owners paid children gold coins for school",
+            "The 1851 Census banned young children from living in villages",
+            "Country farms closed down completely after steam trains arrived"
           ],
-          "correct": 0,
-          "answer": "Because low adult wages and zero welfare meant families needed every penny for bread and rent",
-          "a": "Because low adult wages and zero welfare meant families needed every penny for bread and rent",
-          "explanation": "If a parent fell ill or wages dropped, a child’s few shillings kept the family out of the workhouse."
+          "answer": "Tiny adult wages meant parents needed children’s pennies for bread",
+          "a": "Tiny adult wages meant parents needed children’s pennies for bread",
+          "explanation": "With tiny adult wages in crowded cities, poor parents needed their children’s pennies just to buy bread."
         },
         {
           "stage": 1,
-          "question": "How long was a typical daily factory or coal-pit shift for early Victorian working children?",
-          "q": "How long was a typical daily factory or coal-pit shift for early Victorian working children?",
+          "question": "Where did poor factory workers squeeze beside muddy lanes in smoky Victorian mill towns?",
+          "q": "Where did poor factory workers squeeze beside muddy lanes in smoky Victorian mill towns?",
           "options": [
-            "Six hours a day, five days a week",
-            "Twelve hours a day, six days a week",
-            "Four hours each morning only",
-            "One short day every fortnight"
+            "Damp brick cellars",
+            "Warm stone cottages",
+            "Tall glass mansions",
+            "Quiet hillside farms"
           ],
-          "correct": 1,
-          "answer": "Twelve hours a day, six days a week",
-          "a": "Twelve hours a day, six days a week",
-          "explanation": "Children often started at five or six in the morning and finished late in the evening, resting only on Sundays."
+          "answer": "Damp brick cellars",
+          "a": "Damp brick cellars",
+          "explanation": "As families crowded into booming Northern mill towns, poor workers squeezed into damp brick cellars beside muddy lanes."
         },
         {
           "stage": 1,
-          "question": "What hung in the hot air of cotton mills, giving young textile workers sore throats and lung illness?",
-          "q": "What hung in the hot air of cotton mills, giving young textile workers sore throats and lung illness?",
+          "question": "What turned daytime skies dark grey across booming Northern mill towns like Manchester?",
+          "q": "What turned daytime skies dark grey across booming Northern mill towns like Manchester?",
           "options": [
-            "Thick white cotton fluff and dust",
-            "Cold sea spray blown off canals",
-            "Black coal smoke from chimneys",
-            "Dry chalk dust from schoolrooms"
+            "Red-brick mills and coal smoke from tall chimneys",
+            "Thick white cotton dust from seaside trains",
+            "Explosion sparks from underground Davy lamps",
+            "Muddy river barges crossing open country fields"
           ],
-          "correct": 0,
-          "answer": "Thick white cotton fluff and dust",
-          "a": "Thick white cotton fluff and dust",
-          "explanation": "Mill windows were kept shut in damp heat so threads did not snap, trapping choking cotton dust inside."
+          "answer": "Red-brick mills and coal smoke from tall chimneys",
+          "a": "Red-brick mills and coal smoke from tall chimneys",
+          "explanation": "Crowded red-brick cotton mills and tall chimneys burning coal turned daytime skies dark grey over Manchester."
         },
         {
           "stage": 2,
@@ -1652,90 +1696,89 @@
           "question": "What terrifying job did tiny barefoot \"scavengers\" do inside cotton mills?",
           "q": "What terrifying job did tiny barefoot \"scavengers\" do inside cotton mills?",
           "options": [
-            "Crawled right underneath moving iron spinning mules and power looms to sweep up loose cotton",
-            "Stood at high wooden desks writing out factory wage lists with steel-nibbed dip pens",
-            "Walked beside spinning frames all day twisting snapped cotton threads back together by hand",
-            "Wore heavy leather belts and iron chains to drag wooden coal corves uphill through wet seams"
+            "Crawled underneath moving iron power looms to sweep loose fluff",
+            "Leaning over frames to twist snapped threads together",
+            "Dragged heavy wooden coal corves up steep rock tunnels",
+            "Checked factory clocks beside five o’clock morning bells"
           ],
-          "correct": 0,
-          "answer": "Crawled right underneath moving iron spinning mules and power looms to sweep up loose cotton",
-          "a": "Crawled right underneath moving iron spinning mules and power looms to sweep up loose cotton",
-          "explanation": "One mistimed crawl beneath a heavy returning carriage could crush a child’s fingers, head, or limbs."
+          "answer": "Crawled underneath moving iron power looms to sweep loose fluff",
+          "a": "Crawled underneath moving iron power looms to sweep loose fluff",
+          "explanation": "Tiny barefoot scavengers crawled directly beneath moving iron power looms to sweep up loose cotton fluff."
         },
         {
           "stage": 2,
-          "question": "How did strict factory overseers punish tired children who arrived late or talked on shift?",
-          "q": "How did strict factory overseers punish tired children who arrived late or talked on shift?",
+          "question": "How did strict adult overseers punish tired workers who arrived even minutes late?",
+          "q": "How did strict adult overseers punish tired workers who arrived even minutes late?",
           "options": [
-            "With wage fines or a leather strap",
-            "With extra Bank Holidays",
-            "With free train tickets",
-            "With golden medals"
+            "Overseers fined workers who arrived minutes late",
+            "Overseers sent late children home with paid holidays",
+            "Overseers gave children warm bread and fresh milk",
+            "Overseers let late workers sit by quiet windows"
           ],
-          "correct": 0,
-          "answer": "With wage fines or a leather strap",
-          "a": "With wage fines or a leather strap",
-          "explanation": "Factory rules docked pennies from tiny wages if workers arrived even a few minutes after the dawn bell!"
+          "answer": "Overseers fined workers who arrived minutes late",
+          "a": "Overseers fined workers who arrived minutes late",
+          "explanation": "Strict overseers fined low-paid mill workers if they arrived even a few minutes after the five o’clock factory bell."
         },
         {
           "stage": 2,
-          "question": "Why was it almost impossible to talk normally inside a Victorian weaving shed like Source A?",
-          "q": "Why was it almost impossible to talk normally inside a Victorian weaving shed like Source A?",
-          "options": [
-            "Dozens of iron power looms clattered so loudly that workers had to lip-read",
-            "Thick iron walls separated every spinning frame so workers could not see each other",
-            "Thick white cotton fluff stuffed every child’s ears throughout the twelve hours",
-            "Steam whistles blew nonstop from five in the morning until late every evening"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Dozens of iron power looms clattered so loudly that workers had to lip-read",
-          "a": "Dozens of iron power looms clattered so loudly that workers had to lip-read",
-          "explanation": "The deafening clatter of wooden shuttles and iron gears caused lifelong hearing loss for many weavers."
+          "tier": "schema",
+          "question": "Why did so many working-class families send young children into dangerous cotton mills?",
+          "q": "Why did so many working-class families send young children into dangerous cotton mills?",
+          "options": [
+            "Tiny adult wages meant families needed children’s pennies for bread",
+            "The 1851 Census ordered every child to leave school for Manchester",
+            "Damp brick cellars paid parents extra money for sweeping loose fluff",
+            "Factory bells rang gently at noon for short two-hour shifts"
+          ],
+          "answer": "Tiny adult wages meant families needed children’s pennies for bread",
+          "a": "Tiny adult wages meant families needed children’s pennies for bread",
+          "explanation": "With adult wages tiny in overcrowded Cottonopolis, parents needed children’s pennies to buy bread while greedy owners exploited cheap, small workers."
         },
         {
           "stage": 2,
-          "question": "Why did unscrupulous mill owners prefer hiring children rather than grown adults for piecing and scavenging?",
-          "q": "Why did unscrupulous mill owners prefer hiring children rather than grown adults for piecing and scavenging?",
+          "question": "Why did greedy mill owners hire children rather than grown adults for piecing and scavenging?",
+          "q": "Why did greedy mill owners hire children rather than grown adults for piecing and scavenging?",
           "options": [
-            "Children were paid a tiny fraction of an adult’s wage and fitted under low machines",
-            "Children stayed awake far longer than adults on twelve-hour shifts without resting",
-            "Adults were banned by the 1837 Factory Act from entering cotton spinning or weaving sheds",
-            "Children were strong enough to lift heavy cast-iron power looms onto wooden carts"
+            "Children were cheap and nimble small fingers fitted tight machines",
+            "Adults refused to learn how power looms wove soft wool",
+            "Children owned the cotton mills in Manchester and Yorkshire",
+            "Lawmakers banned grown adults from entering noisy weaving sheds"
           ],
-          "correct": 0,
-          "answer": "Children were paid a tiny fraction of an adult’s wage and fitted under low machines",
-          "a": "Children were paid a tiny fraction of an adult’s wage and fitted under low machines",
-          "explanation": "Cheap child wages boosted factory profits until Parliament’s Factory Inspectors enforced strict age limits."
+          "answer": "Children were cheap and nimble small fingers fitted tight machines",
+          "a": "Children were cheap and nimble small fingers fitted tight machines",
+          "explanation": "Greedy mill owners hired children cheaply because small fingers and tiny bodies fitted underneath moving iron power looms."
         },
         {
           "stage": 3,
-          "question": "What was the job of a seven- or eight-year-old \"trapper\" like Sarah Gooder in a coal pit?",
-          "q": "What was the job of a seven- or eight-year-old \"trapper\" like Sarah Gooder in a coal pit?",
+          "question": "What was the job of an eight-year-old \"trapper\" like Sarah Gooder in a coal pit?",
+          "q": "What was the job of an eight-year-old \"trapper\" like Sarah Gooder in a coal pit?",
           "options": [
-            "Sitting alone in pitch darkness pulling a string to open air doors when coal tubs passed",
-            "Wearing a tight leather belt and iron chain to drag heavy wooden coal corves uphill",
-            "Leaning over moving spinning frames all day to twist snapped cotton threads together",
-            "Lowering fine wire-mesh Davy safety lamps down the shaft to test for explosive firedamp gas"
+            "Sat alone without candles pulling air doors open for twelve hours",
+            "Wore tight leather belts dragging coal corves uphill",
+            "Carried wire-mesh Davy lamps checking dark rock seams",
+            "Twisted snapped threads on whirring Lancashire spinning frames"
           ],
-          "correct": 0,
-          "answer": "Sitting alone in pitch darkness pulling a string to open air doors when coal tubs passed",
-          "a": "Sitting alone in pitch darkness pulling a string to open air doors when coal tubs passed",
-          "explanation": "Ventilation trapdoors guided fresh air down deep tunnels so miners could breathe and gas cleared."
+          "answer": "Sat alone without candles pulling air doors open for twelve hours",
+          "a": "Sat alone without candles pulling air doors open for twelve hours",
+          "explanation": "Scared eight-year-old trappers like Sarah Gooder sat alone in pitch darkness for twelve hours pulling pit air doors open."
         },
         {
           "stage": 3,
-          "question": "Why did eight-year-old Sarah Gooder sit in total darkness underground without a candle?",
-          "q": "Why did eight-year-old Sarah Gooder sit in total darkness underground without a candle?",
+          "question": "How did eight-year-old coal-pit \"trappers\" like Sarah Gooder spend their twelve-hour shifts underground?",
+          "q": "How did eight-year-old coal-pit \"trappers\" like Sarah Gooder spend their twelve-hour shifts underground?",
           "options": [
-            "Pit owners refused to waste candle money on young trappers sitting by doors",
-            "Passing coal hurriers knocked every trapper’s candle out into deep mud puddles",
-            "Bright daylight shone right down the mine shaft to every wooden trapdoor below",
-            "Pit laws said only adult overseers were allowed to carry matches underground"
+            "Scared eight-year-olds sat alone without candles in pitch darkness",
+            "Young children rode steam trains carrying coal up sunny hills",
+            "Trappers carried bright Davy lamps while checking weaving looms",
+            "Children sat beside warm fires reading books with overseers"
           ],
-          "correct": 0,
-          "answer": "Pit owners refused to waste candle money on young trappers sitting by doors",
-          "a": "Pit owners refused to waste candle money on young trappers sitting by doors",
-          "explanation": "Sarah told the 1842 inspector she sang when passing miners shared light, \"but not in the dark; I dare not sing then!\""
+          "answer": "Scared eight-year-olds sat alone without candles in pitch darkness",
+          "a": "Scared eight-year-olds sat alone without candles in pitch darkness",
+          "explanation": "Young trappers like Sarah Gooder sat alone for twelve hours in pitch darkness without candles, pulling strings to open air doors."
         },
         {
           "stage": 3,
@@ -1754,33 +1797,36 @@
         },
         {
           "stage": 3,
-          "question": "What was \"firedamp\" inside a deep Victorian coal mine?",
-          "q": "What was \"firedamp\" inside a deep Victorian coal mine?",
+          "question": "What dangerous hidden hazard inside coal mines led miners to carry fine wire-mesh Davy lamps?",
+          "q": "What dangerous hidden hazard inside coal mines led miners to carry fine wire-mesh Davy lamps?",
           "options": [
-            "Invisible explosive methane gas trapped in coal seams",
-            "Cold rainwater pouring down pit shafts into damp tunnels",
-            "Thick white cotton dust floating inside Lancashire sheds",
-            "Black coal soot rising out of tall factory brick chimneys"
+            "Invisible firedamp gas that could explode",
+            "Thick white cotton fluff inside wet tunnels",
+            "Flooding from the River Thames at midnight",
+            "Falling bricks from factory chimneys overhead"
           ],
-          "correct": 0,
-          "answer": "Invisible explosive methane gas trapped in coal seams",
-          "a": "Invisible explosive methane gas trapped in coal seams",
-          "explanation": "One naked candle spark in a pocket of firedamp gas could trigger a deadly underground explosion."
+          "answer": "Invisible firedamp gas that could explode",
+          "a": "Invisible firedamp gas that could explode",
+          "explanation": "Miners carried wire-mesh Davy lamps because invisible underground firedamp gas could explode violently near open flames."
         },
         {
           "stage": 3,
-          "question": "How did Sir Humphry Davy’s 1815 safety lamp in Source C stop firedamp explosions?",
-          "q": "How did Sir Humphry Davy’s 1815 safety lamp in Source C stop firedamp explosions?",
-          "options": [
-            "Fine metal wire mesh cooled the enclosed flame so gas outside did not ignite",
-            "A thick glass chimney sealed the flame completely so no air could enter inside",
-            "Water dripped slowly over the oil wick to keep the brass lamp cool underground",
-            "Tiny clockwork bellows blew explosive firedamp gas away from every coal seam"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Fine metal wire mesh cooled the enclosed flame so gas outside did not ignite",
-          "a": "Fine metal wire mesh cooled the enclosed flame so gas outside did not ignite",
-          "explanation": "Wire gauze conducted heat away safely—and the flame’s blue halo even warned miners when gas was present!"
+          "tier": "schema",
+          "question": "How did children’s dangerous jobs in cotton mills compare with work underground in coal pits?",
+          "q": "How did children’s dangerous jobs in cotton mills compare with work underground in coal pits?",
+          "options": [
+            "Both forced long dark hours near moving looms or pitch-dark tunnels",
+            "Cotton mills stayed bright and silent while coal mines used gas lamps",
+            "Coal trappers earned high adult wages while piecers worked for free",
+            "Only boys worked in Lancashire mills while girls worked in Dorset"
+          ],
+          "answer": "Both forced long dark hours near moving looms or pitch-dark tunnels",
+          "a": "Both forced long dark hours near moving looms or pitch-dark tunnels",
+          "explanation": "Whether crawling barefoot under moving power looms as scavengers or sitting in pitch darkness pulling air doors, Victorian child labourers faced grim hazards."
         }
       ],
       "video": [
@@ -1793,7 +1839,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 2–3 Primary Evidence | Experience twelve-hour shifts for mill scavengers, piecers, eight-year-old trappers, and coal hurriers.",
           "viewing_task": "Quick Check: Why did factory owners keep cotton-mill windows shut tight even in hot weather?\nClass Discussion: Which job would have frightened you more—crawling under a moving cotton loom or sitting alone in pitch darkness as a pit trapper?",
-          "model_answer": "Quick Check: Warm, damp air stopped stretched cotton threads drying out and snapping on the spinning frames.\nClass Discussion: Loom scavengers faced sudden crushing injury in deafening noise, while pit trappers endured terrifying twelve-hour loneliness and gas danger underground!"
+          "model_answer": "Quick Check: Warm, damp air stopped stretched cotton threads drying out and snapping on the spinning frames.\nClass Discussion: Loom scavengers faced sudden crushing injury in deafening noise, while pit trappers endured terrifying twelve-hour loneliness and gas danger underground!",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -2065,31 +2112,68 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: What nickname did Victorians give smoky Manchester because of its cotton mills?",
-            "answer": "Cottonopolis",
-            "explanation": "Lancashire’s steam-powered mills spun and wove cotton cloth for markets around the globe."
+            "stage": 1,
+            "question": "Which booming Lancashire city was nicknamed \"Cottonopolis\" because of its steam-powered cotton mills?",
+            "answer": "Manchester",
+            "explanation": "Manchester and surrounding Lancashire towns spun and wove cotton cloth exported worldwide."
           },
           {
-            "question": "Last Lesson: What dangerous job did barefoot child \"scavengers\" perform inside cotton mills?",
-            "answer": "Crawling underneath moving iron spinning frames and power looms to sweep up loose cotton fluff",
-            "explanation": "Tired scavengers risked crushed hands or tangled hair if they mistimed the moving carriage!"
+            "stage": 1,
+            "question": "What historic milestone did the 1851 Victorian Census reveal for the very first time?",
+            "answer": "More people in Britain lived in towns and cities than in the countryside",
+            "explanation": "Rapid factory and railway growth turned Britain into the world’s first urban industrial nation by 1851."
           },
           {
-            "question": "Last Lesson: Why did eight-year-old coal-mine \"trappers\" like Sarah Gooder sit underground for twelve hours?",
-            "answer": "To pull ventilation doors open with a string whenever coal tubs passed, keeping fresh air flowing",
-            "explanation": "Trappers sat alone in total pitch darkness because owners would not buy them candles."
+            "stage": 2,
+            "question": "What was the job of a nimble child \"piecer\" inside a Victorian cotton mill?",
+            "answer": "Leaning over moving spinning frames to twist snapped cotton threads back together",
+            "explanation": "Piecers walked miles up and down spinning frames every day tying broken threads without stopping the machine."
           },
           {
-            "question": "Earlier in Unit: How did Sir Humphry Davy’s 1815 safety lamp protect coal miners underground?",
-            "answer": "Fine metal wire mesh cooled the enclosed oil flame so explosive firedamp gas outside did not ignite",
-            "explanation": "Davy’s clever wire gauze saved lives, though deep seams still suffered roof falls and dust."
+            "stage": 2,
+            "question": "What terrifying job did tiny barefoot \"scavengers\" do inside cotton mills?",
+            "answer": "Crawled underneath moving iron power looms to sweep loose fluff",
+            "explanation": "Tiny barefoot scavengers crawled directly beneath moving iron power looms to sweep up loose cotton fluff."
           },
           {
-            "question": "Earlier in Unit: Why did Rowland Hill’s 1840 Penny Black stamp help poor working families?",
-            "answer": "Senders could prepay just one penny to post a letter anywhere in Britain instead of receivers paying high fees",
-            "explanation": "Mail trains and red V.R. pillar boxes linked country families with relatives in mill towns."
+            "stage": 3,
+            "question": "What was the job of an eight-year-old \"trapper\" like Sarah Gooder in a coal pit?",
+            "answer": "Sat alone without candles pulling air doors open for twelve hours",
+            "explanation": "Scared eight-year-old trappers like Sarah Gooder sat alone in pitch darkness for twelve hours pulling pit air doors open."
+          },
+          {
+            "stage": 3,
+            "question": "What were wooden coal tubs called—and who dragged them on belts and chains along low seams?",
+            "answer": "\"Corves\", dragged and pushed by child \"hurriers\"",
+            "explanation": "Heavy loaded corves rubbed hurriers’ backs and heads raw against low rock roofs."
+          },
+          {
+            "stage": 1,
+            "question": "Why did working-class parents often send eight- or nine-year-old children to work in mills?",
+            "answer": "Tiny adult wages meant parents needed children’s pennies for bread",
+            "explanation": "With tiny adult wages in crowded cities, poor parents needed their children’s pennies just to buy bread."
+          },
+          {
+            "stage": 2,
+            "question": "How did strict adult overseers punish tired workers who arrived even minutes late?",
+            "answer": "Overseers fined workers who arrived minutes late",
+            "explanation": "Strict overseers fined low-paid mill workers if they arrived even a few minutes after the five o’clock factory bell."
+          },
+          {
+            "stage": 3,
+            "question": "How did eight-year-old coal-pit \"trappers\" like Sarah Gooder spend their twelve-hour shifts underground?",
+            "answer": "Scared eight-year-olds sat alone without candles in pitch darkness",
+            "explanation": "Young trappers like Sarah Gooder sat alone for twelve hours in pitch darkness without candles, pulling strings to open air doors."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did children’s dangerous jobs in cotton mills compare with work underground in coal pits?",
+            "answer": "Both forced long dark hours near moving looms or pitch-dark tunnels",
+            "explanation": "Whether crawling barefoot under moving power looms as scavengers or sitting in pitch darkness pulling air doors, Victorian child labourers faced grim hazards."
           }
         ]
       },
@@ -2607,33 +2691,36 @@
         },
         {
           "stage": 1,
-          "question": "What was \"oakum\" that workhouse inmates had to unpick with sore fingers for hours?",
-          "q": "What was \"oakum\" that workhouse inmates had to unpick with sore fingers for hours?",
+          "question": "What was \"oakum\" that hungry workhouse inmates had to unpick for hours?",
+          "q": "What was \"oakum\" that hungry workhouse inmates had to unpick for hours?",
           "options": [
-            "Stiff, tar-soaked old ship ropes",
-            "Soft silk ribbons",
-            "Fresh garden daisies",
-            "Gold coins"
+            "Stiff tarred ship rope unpicked until fingers bled",
+            "Thick grey woollen cloth spun for uniforms",
+            "Thin oatmeal gruel boiled inside iron pots",
+            "Soft coal dust swept from factory chimneys"
           ],
-          "correct": 0,
-          "answer": "Stiff, tar-soaked old ship ropes",
-          "a": "Stiff, tar-soaked old ship ropes",
-          "explanation": "Loose oakum fibres were sold back to shipbuilders to pack (\"caulk\") gaps between wooden ship planks!"
+          "answer": "Stiff tarred ship rope unpicked until fingers bled",
+          "a": "Stiff tarred ship rope unpicked until fingers bled",
+          "explanation": "Workhouse inmates endured painful labour breaking yard stones or unpicking stiff tarred oakum ship rope until their fingers bled."
         },
         {
           "stage": 1,
-          "question": "Which famous 1838 novel by Charles Dickens exposed workhouse hunger when an orphan asked for more gruel?",
-          "q": "Which famous 1838 novel by Charles Dickens exposed workhouse hunger when an orphan asked for more gruel?",
-          "options": [
-            "Oliver Twist",
-            "Treasure Island",
-            "A Study in Scarlet",
-            "Alice in Wonderland"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Oliver Twist",
-          "a": "Oliver Twist",
-          "explanation": "Charles Dickens had worked in a blacking factory aged twelve and championed poor children throughout his life."
+          "tier": "schema",
+          "question": "Why did Victorian attitudes toward poor workers slowly change between 1834 and 1847?",
+          "q": "Why did Victorian attitudes toward poor workers slowly change between 1834 and 1847?",
+          "options": [
+            "Novels, pit drawings, and Lord Shaftesbury shocked MPs into passing laws",
+            "The 1834 Poor Law closed every brick workhouse across London",
+            "Charles Dickens banned Factory Inspectors from visiting Bradford mills",
+            "Harsh guardians gave hungry inmates warm cottages at Saltaire"
+          ],
+          "answer": "Novels, pit drawings, and Lord Shaftesbury shocked MPs into passing laws",
+          "a": "Novels, pit drawings, and Lord Shaftesbury shocked MPs into passing laws",
+          "explanation": "Dickens’s Oliver Twist, shocking 1842 coal-pit drawings, and Lord Shaftesbury’s campaigns pushed Parliament toward Factory Inspectors, the 1842 Mines Act, and ten-hour limits."
         },
         {
           "stage": 2,
@@ -2757,18 +2844,22 @@
         },
         {
           "stage": 3,
-          "question": "Instead of locking orphans in grim giant wards, how did Barnardo’s Barkingside \"Village Home\" care for girls?",
-          "q": "Instead of locking orphans in grim giant wards, how did Barnardo’s Barkingside \"Village Home\" care for girls?",
-          "options": [
-            "In smaller family-style cottages cared for by a house \"mother\" and taught practical skills",
-            "In vast silent brick workhouse dormitories guarded overnight by strict parish beadles",
-            "On moored river hulks where destitute orphans worked twelve-hour shifts unpicking ship oakum",
-            "In crowded damp brick cellars beside Lancashire cotton mills where they worked six days"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "In smaller family-style cottages cared for by a house \"mother\" and taught practical skills",
-          "a": "In smaller family-style cottages cared for by a house \"mother\" and taught practical skills",
-          "explanation": "Family-style cottage homes gave orphaned girls warmth, schooling, and dignity."
+          "tier": "schema",
+          "question": "How did Ragged Schools and Barnardo’s Homes treat homeless children differently from 1834 workhouses?",
+          "q": "How did Ragged Schools and Barnardo’s Homes treat homeless children differently from 1834 workhouses?",
+          "options": [
+            "Homeless children received reading lessons, trades, and hot soup",
+            "Workhouses gave every orphan free reading lessons and hot soup",
+            "Thomas Barnardo locked shoeless street boys inside silent stone wards",
+            "Lord Shaftesbury forced orphans to unpick tarred ship rope daily"
+          ],
+          "answer": "Homeless children received reading lessons, trades, and hot soup",
+          "a": "Homeless children received reading lessons, trades, and hot soup",
+          "explanation": "Unlike grim workhouses that separated families on thin gruel, Ragged Schools and Barnardo’s Homes welcomed destitute children with soup, warmth, and trades."
         },
         {
           "stage": 3,
@@ -2796,7 +2887,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 1–3 Reformers | Discover how Jim Jarvis inspired Dr Barnardo’s Homes alongside Lord Shaftesbury’s Ragged Schools and Mines Act.",
           "viewing_task": "Quick Check: Why did destitute families try everything possible to stay out of a Union Workhouse?\nClass Discussion: What saw Thomas Barnardo switch from travelling abroad to opening homes right in East London?",
-          "model_answer": "Quick Check: Workhouses separated husbands, wives, and children into locked wards with rough uniforms, gruel, and oakum-picking.\nClass Discussion: Ten-year-old orphan Jim Jarvis led Barnardo onto freezing Stepney rooftops where shoeless boys slept in winter!"
+          "model_answer": "Quick Check: Workhouses separated husbands, wives, and children into locked wards with rough uniforms, gruel, and oakum-picking.\nClass Discussion: Ten-year-old orphan Jim Jarvis led Barnardo onto freezing Stepney rooftops where shoeless boys slept in winter!",
+          "channel": "Learnhistory3"
         }
       ],
       "banner": {
@@ -3040,31 +3132,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: Why did poor families dread entering a Victorian Union Workhouse after 1834?",
-            "answer": "Families were split into separate locked wards, fed watery gruel, and forced to unpick tarred oakum rope",
-            "explanation": "Workhouses were deliberately made harsher than the lowest-paid job outside."
+            "stage": 1,
+            "question": "Which Victorian law grouped parishes together to build harsh brick \"Union Workhouses\"?",
+            "answer": "The 1834 Poor Law Amendment Act",
+            "explanation": "The 1834 Poor Law ended most outdoor parish cash handouts and pushed destitute families into Union Workhouses."
           },
           {
-            "question": "Last Lesson: Which groups did Lord Shaftesbury’s 1842 Mines Act ban from working underground?",
-            "answer": "All women and girls, plus all boys under the age of ten",
-            "explanation": "Shocking 1842 Royal Commission pit drawings persuaded MPs to pass the ban."
+            "stage": 1,
+            "question": "What shocking rule greeted poor families the moment they stepped inside a Victorian workhouse?",
+            "answer": "Husbands, wives, and children were split up into separate locked wards",
+            "explanation": "Splitting loving families apart was one of the cruellest parts of the Victorian workhouse system."
           },
           {
-            "question": "Last Lesson: Who showed Dr Thomas Barnardo eleven shoeless boys sleeping on an icy East End roof in 1870?",
-            "answer": "Ten-year-old homeless orphan Jim Jarvis",
-            "explanation": "Barnardo opened warm East End homes promising \"No Destitute Child Ever Refused Admission\"!"
+            "stage": 1,
+            "question": "What thin, watery food was served to hungry inmates inside workhouse dining halls?",
+            "answer": "Oatmeal gruel",
+            "explanation": "Boiled from a handful of oatmeal in giant copper cauldrons, watery gruel left growing children hungry."
           },
           {
-            "question": "Earlier in Unit: What was the difference between a cotton-mill \"piecer\" and a \"scavenger\"?",
-            "answer": "Piecers twisted snapped threads on moving frames, while scavengers crawled underneath looms to sweep fluff",
-            "explanation": "Both jobs kept children on their feet for twelve exhausting hours a day."
+            "stage": 2,
+            "question": "Which compassionate MP—nicknamed \"the Poor Man’s Earl\"—championed child miners, mill workers, and Ragged Schools?",
+            "answer": "Lord Shaftesbury (7th Earl of Shaftesbury)",
+            "explanation": "Anthony Ashley-Cooper, 7th Earl of Shaftesbury, dedicated over fifty years in Parliament to social reform."
           },
           {
-            "question": "Earlier in Unit: In which year did Queen Victoria ride her first steam train into London Paddington?",
-            "answer": "1842 (five years after becoming Queen in 1837)",
-            "explanation": "Engineer Isambard Kingdom Brunel rode on the locomotive footplate during the 25-minute journey!"
+            "stage": 2,
+            "question": "Which landmark law banned all women, girls, and boys under the age of ten from working underground in coal pits?",
+            "answer": "The 1842 Mines Act",
+            "explanation": "Shocked by the 1842 Royal Commission drawings, MPs passed Shaftesbury’s Mines Act in August 1842."
+          },
+          {
+            "stage": 3,
+            "question": "Which ten-year-old homeless orphan showed Thomas Barnardo eleven boys sleeping on an icy East End roof in 1870?",
+            "answer": "Jim Jarvis",
+            "explanation": "Seeing barefoot boys shivering on freezing Stepney rooftops changed young Thomas Barnardo’s life forever!"
+          },
+          {
+            "stage": 2,
+            "question": "Why was the 1833 Factory Act a turning point even though four men had a huge job ahead?",
+            "answer": "It appointed the first paid, independent Factory Inspectors to check mills",
+            "explanation": "Earlier laws had failed because nobody independent checked if mill owners were lying about children’s ages!"
+          },
+          {
+            "stage": 3,
+            "question": "Why were charity classrooms run by Lord Shaftesbury’s union called \"Ragged Schools\"?",
+            "answer": "They welcomed shoeless, raggedly dressed street children free of charge",
+            "explanation": "Before free state schools, Ragged Schools gave hundreds of thousands of poor children reading, hot soup, and hope."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Victorian attitudes toward poor workers slowly change between 1834 and 1847?",
+            "answer": "Novels, pit drawings, and Lord Shaftesbury shocked MPs into passing laws",
+            "explanation": "Dickens’s Oliver Twist, shocking 1842 coal-pit drawings, and Lord Shaftesbury’s campaigns pushed Parliament toward Factory Inspectors, the 1842 Mines Act, and ten-hour limits."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Ragged Schools and Barnardo’s Homes treat homeless children differently from 1834 workhouses?",
+            "answer": "Homeless children received reading lessons, trades, and hot soup",
+            "explanation": "Unlike grim workhouses that separated families on thin gruel, Ragged Schools and Barnardo’s Homes welcomed destitute children with soup, warmth, and trades."
           }
         ]
       },
@@ -3573,15 +3703,14 @@
           "question": "Why did architects build Victorian Board School windows high up above children’s heads?",
           "q": "Why did architects build Victorian Board School windows high up above children’s heads?",
           "options": [
-            "To let daylight in while stopping pupils daydreaming at horses and street life outside",
-            "So tall gas streetlamps outside could shine straight down onto the teacher’s desk",
-            "Because Victorian brickmakers could only fit small glass panes right under the roof",
-            "To stop cold winter winds blowing away sheets of clean writing paper from wooden desks"
+            "So pupils could not daydream outside",
+            "To stop cold winter rain entering rooms",
+            "So teachers could hang wooden inkwells high",
+            "To hide bolted wooden desk rows"
           ],
-          "correct": 0,
-          "answer": "To let daylight in while stopping pupils daydreaming at horses and street life outside",
-          "a": "To let daylight in while stopping pupils daydreaming at horses and street life outside",
-          "explanation": "High sills flooded tall classrooms with light while keeping every pair of eyes fixed on the blackboard!"
+          "answer": "So pupils could not daydream outside",
+          "a": "So pupils could not daydream outside",
+          "explanation": "Board Schools placed windows high up on brick walls so children sat quietly in rows without looking out and daydreaming."
         },
         {
           "stage": 2,
@@ -3600,33 +3729,31 @@
         },
         {
           "stage": 2,
-          "question": "What was a Victorian \"Object Lesson\"?",
-          "q": "What was a Victorian \"Object Lesson\"?",
+          "question": "What did Victorian pupils do during an \"Object Lesson\" in the classroom?",
+          "q": "What did Victorian pupils do during an \"Object Lesson\" in the classroom?",
           "options": [
-            "Examining and drawing a real object—like a lump of coal, stuffed bird, or wheat ear—placed at the front",
-            "Marching in straight playground rows while swinging heavy wooden dumbbells to barked commands",
-            "Chanting multiplication tables aloud in unison while scratching neat arithmetic sums onto grey slates",
-            "Standing beside the blackboard copying long rows of pounds, shillings, and pence sums into exercise books"
+            "Carefully drew coal, wheat, or seashells",
+            "Marched outdoors swinging iron playground hoops",
+            "Practised copperplate writing with red ink",
+            "Swept grey slate dust beside the coal stove"
           ],
-          "correct": 0,
-          "answer": "Examining and drawing a real object—like a lump of coal, stuffed bird, or wheat ear—placed at the front",
-          "a": "Examining and drawing a real object—like a lump of coal, stuffed bird, or wheat ear—placed at the front",
-          "explanation": "Teachers held up one specimen so sixty children observed its shape, colour, and uses together."
+          "answer": "Carefully drew coal, wheat, or seashells",
+          "a": "Carefully drew coal, wheat, or seashells",
+          "explanation": "Alongside chanting the Three Rs, Victorian classes held Object Lessons where pupils carefully observed and drew real items like coal, wheat, or seashells."
         },
         {
           "stage": 2,
-          "question": "Why did younger Victorian pupils write on framed grey Welsh slates instead of paper books?",
-          "q": "Why did younger Victorian pupils write on framed grey Welsh slates instead of paper books?",
+          "question": "Why did younger Victorian five-year-olds write on grey Welsh slates instead of clean paper?",
+          "q": "Why did younger Victorian five-year-olds write on grey Welsh slates instead of clean paper?",
           "options": [
-            "Slates could be wiped clean and reused thousands of times without wasting costly paper",
-            "Slate pencils never broke even if children dropped them onto hard stone school floors",
-            "Clean white writing paper had not yet been invented anywhere in Victorian Britain",
-            "Every pupil carried their heavy wooden-framed Welsh slate home each evening for homework"
+            "Clean paper cost far too much for young beginners",
+            "Welsh slates held wet black ink better than paper",
+            "Left-handed pupils preferred squeaky slate pencils",
+            "Steel dip pens broke easily on wooden desk rows"
           ],
-          "correct": 0,
-          "answer": "Slates could be wiped clean and reused thousands of times without wasting costly paper",
-          "a": "Slates could be wiped clean and reused thousands of times without wasting costly paper",
-          "explanation": "Only once handwriting grew neat did older pupils move up to paper copybooks and wet ink!"
+          "answer": "Clean paper cost far too much for young beginners",
+          "a": "Clean paper cost far too much for young beginners",
+          "explanation": "Because clean paper was expensive, five-year-olds scratched sums onto reusable grey Welsh slates before older pupils earned inkwells."
         },
         {
           "stage": 2,
@@ -3645,33 +3772,36 @@
         },
         {
           "stage": 2,
-          "question": "Roughly how many children often sat together in bolted wooden rows inside one city Board School room?",
-          "q": "Roughly how many children often sat together in bolted wooden rows inside one city Board School room?",
-          "options": [
-            "Eight pupils",
-            "Sixty or more pupils",
-            "Two pupils",
-            "Three hundred teachers"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Sixty or more pupils",
-          "a": "Sixty or more pupils",
-          "explanation": "Huge class sizes were one reason Victorian teachers demanded total silence and chanting in unison!"
+          "tier": "schema",
+          "question": "Why did ending \"school pence\" fees in 1891 matter after the 1870 and 1880 school laws?",
+          "q": "Why did ending \"school pence\" fees in 1891 matter after the 1870 and 1880 school laws?",
+          "options": [
+            "Free primary school let every child attend, even using reusable slates",
+            "Expensive inkwells were given free to all sixty-pupil classes in 1837",
+            "Left-handed pupils could finally leave school at age five legally",
+            "Board Schools banned the Three Rs once weekly fees ended"
+          ],
+          "answer": "Free primary school let every child attend, even using reusable slates",
+          "a": "Free primary school let every child attend, even using reusable slates",
+          "explanation": "While the 1870 Act built Board Schools and 1880 made ages 5–10 compulsory, ending school pence in 1891 removed the cost barrier for poor families."
         },
         {
           "stage": 3,
-          "question": "Which painful punishment awaited Victorian pupils who talked out of turn, told lies, or blotched inkbooks?",
-          "q": "Which painful punishment awaited Victorian pupils who talked out of turn, told lies, or blotched inkbooks?",
+          "question": "Which painful punishment awaited Victorian pupils who talked out of turn or smudged ink?",
+          "q": "Which painful punishment awaited Victorian pupils who talked out of turn or smudged ink?",
           "options": [
-            "Strikes across the hand with a thin bamboo cane",
-            "Copying ten sums onto a grey Welsh slate",
-            "Missing afternoon woodwork or sewing",
-            "Standing quietly by the back doorway"
+            "Sharp swipes of a bamboo cane across the palm",
+            "Extra breaktime bowling iron playground hoops",
+            "Sitting near high windows drawing seashells",
+            "Writing sums on Welsh slates at home"
           ],
-          "correct": 0,
-          "answer": "Strikes across the hand with a thin bamboo cane",
-          "a": "Strikes across the hand with a thin bamboo cane",
-          "explanation": "Every Board School kept a punishment logbook recording strokes of the cane!"
+          "answer": "Sharp swipes of a bamboo cane across the palm",
+          "a": "Sharp swipes of a bamboo cane across the palm",
+          "explanation": "Stern Victorian headmasters enforced silence using sharp swipes of a bamboo cane across the palm or a pointed paper Dunce’s Cap."
         },
         {
           "stage": 3,
@@ -3705,18 +3835,22 @@
         },
         {
           "stage": 3,
-          "question": "What was Victorian school \"drill\"?",
-          "q": "What was Victorian school \"drill\"?",
-          "options": [
-            "Marching in straight playground rows and swinging wooden dumbbells to strict commands",
-            "Practising rapid addition and subtraction sums aloud using a ten-wire wooden bead abacus",
-            "Scratching neat spelling lists onto framed Welsh slates during morning lessons",
-            "Testing steam engine whistles and railway bells outside the main school entrance"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Marching in straight playground rows and swinging wooden dumbbells to strict commands",
-          "a": "Marching in straight playground rows and swinging wooden dumbbells to strict commands",
-          "explanation": "Military-style drill aimed to build straight backs, lung health, and instant obedience."
+          "tier": "schema",
+          "question": "How did discipline and strict separate routines shape a child’s day inside a Board School?",
+          "q": "How did discipline and strict separate routines shape a child’s day inside a Board School?",
+          "options": [
+            "Silence, canes, and separate doorways drilled obedience alongside boys’ and girls’ tasks",
+            "Pupils chose their own desks and chatted freely during Object Lessons",
+            "Boys stitched needlework samplers while girls studied woodwork and drawing",
+            "Headmasters threw away Dunce’s Caps whenever pupils played chalk hopscotch"
+          ],
+          "answer": "Silence, canes, and separate doorways drilled obedience alongside boys’ and girls’ tasks",
+          "a": "Silence, canes, and separate doorways drilled obedience alongside boys’ and girls’ tasks",
+          "explanation": "Strict silence enforced by the cane, separate boys’ and girls’ doors and afternoon lessons, and military playground drill trained Victorian pupils in strict order."
         },
         {
           "stage": 3,
@@ -3744,7 +3878,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 2–3 Empathy | Step into an 1880s classroom to see slates, copperplate dip pens, Object Lessons, cane rules, and playground hoops.",
           "viewing_task": "Quick Check: Why did Victorian pupils stand up straight whenever an adult or inspector entered the room?\nClass Discussion: Why was winning free compulsory schooling by 1891 still a giant victory despite strict canes and slates?",
-          "model_answer": "Quick Check: Standing silently in unison showed strict Victorian respect and obedience.\nClass Discussion: Literacy rose above 95% by 1900—giving working-class children reading, maths, and far brighter life chances than dark coal pits!"
+          "model_answer": "Quick Check: Standing silently in unison showed strict Victorian respect and obedience.\nClass Discussion: Literacy rose above 95% by 1900—giving working-class children reading, maths, and far brighter life chances than dark coal pits!",
+          "channel": "HistoryExtra"
         }
       ],
       "banner": {
@@ -4002,31 +4137,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: Which three landmark years built Board Schools (1st), made school compulsory (2nd), and made it free (3rd)?",
-            "answer": "1870 (built Board Schools), 1880 (compulsory to age ten), and 1891 (abolished penny fees)",
-            "explanation": "Together these three Education Acts pushed British literacy above ninety-five per cent!"
+            "stage": 1,
+            "question": "At the start of Queen Victoria’s reign in 1837, could every poor child attend a free local state school?",
+            "answer": "No—over half of poor children never went to school at all",
+            "explanation": "Before 1870, Britain relied on a patchwork of fee-paying schools, church schools, Dame Schools, and Ragged Schools."
           },
           {
-            "question": "Last Lesson: Why did younger Victorian pupils practise sums on Welsh slates before using paper?",
-            "answer": "Because paper and ink were expensive, whereas slates could be wiped clean thousands of times",
-            "explanation": "Older classes graduated to desk inkwells and steel-nibbed dip pens for neat copperplate script."
+            "stage": 1,
+            "question": "Who steered the landmark 1870 Elementary Education Act through Parliament to build local \"Board Schools\"?",
+            "answer": "William Forster",
+            "explanation": "Forster’s 1870 Act created elected local School Boards to build schools wherever places were lacking."
           },
           {
-            "question": "Earlier in Unit: What did Lord Shaftesbury’s 1842 Mines Act ban across British coal pits?",
-            "answer": "All women and girls, plus every boy under the age of ten, from working underground",
-            "explanation": "Eight-year-old trappers like Sarah Gooder never legally sat in dark pit tunnels again."
+            "stage": 1,
+            "question": "In which year did school attendance become COMPULSORY by law for children aged five to ten?",
+            "answer": "1880",
+            "explanation": "Mundella’s 1880 Education Act required parents to send five-to-ten-year-olds to school rather than casual jobs."
           },
           {
-            "question": "Earlier in Unit: What thin food and tough rope task awaited inmates inside an 1834 Union Workhouse?",
-            "answer": "Watery oatmeal gruel to eat and stiff, tar-soaked oakum ship rope to unpick by hand",
-            "explanation": "Charles Dickens exposed harsh workhouse rules in his famous 1838 novel Oliver Twist."
+            "stage": 2,
+            "question": "What did the Victorian classroom nickname \"the Three Rs\" stand for?",
+            "answer": "Reading, Writing, and Arithmetic",
+            "explanation": "Chanting times tables, spelling lists, and reading aloud dominated every morning timetable."
           },
           {
-            "question": "Earlier in Unit: Which chief engineer built Box Tunnel, Clifton Suspension Bridge, and SS Great Britain?",
-            "answer": "Isambard Kingdom Brunel",
-            "explanation": "Brunel’s fast Great Western trains soon carried millions of visitors to London in 1851!"
+            "stage": 2,
+            "question": "What did Victorian pupils do during an \"Object Lesson\" in the classroom?",
+            "answer": "Carefully drew coal, wheat, or seashells",
+            "explanation": "Alongside chanting the Three Rs, Victorian classes held Object Lessons where pupils carefully observed and drew real items like coal, wheat, or seashells."
+          },
+          {
+            "stage": 3,
+            "question": "Which painful punishment awaited Victorian pupils who talked out of turn or smudged ink?",
+            "answer": "Sharp swipes of a bamboo cane across the palm",
+            "explanation": "Stern Victorian headmasters enforced silence using sharp swipes of a bamboo cane across the palm or a pointed paper Dunce’s Cap."
+          },
+          {
+            "stage": 3,
+            "question": "What humiliating item was placed on the head of a child who struggled to answer sums or spellings?",
+            "answer": "A tall pointed paper \"Dunce’s Cap\"",
+            "explanation": "Victorian teachers did not yet understand dyslexia or learning differences, unfairly shaming slower readers."
+          },
+          {
+            "stage": 2,
+            "question": "Why did younger Victorian five-year-olds write on grey Welsh slates instead of clean paper?",
+            "answer": "Clean paper cost far too much for young beginners",
+            "explanation": "Because clean paper was expensive, five-year-olds scratched sums onto reusable grey Welsh slates before older pupils earned inkwells."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did ending \"school pence\" fees in 1891 matter after the 1870 and 1880 school laws?",
+            "answer": "Free primary school let every child attend, even using reusable slates",
+            "explanation": "While the 1870 Act built Board Schools and 1880 made ages 5–10 compulsory, ending school pence in 1891 removed the cost barrier for poor families."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did discipline and strict separate routines shape a child’s day inside a Board School?",
+            "answer": "Silence, canes, and separate doorways drilled obedience alongside boys’ and girls’ tasks",
+            "explanation": "Strict silence enforced by the cane, separate boys’ and girls’ doors and afternoon lessons, and military playground drill trained Victorian pupils in strict order."
           }
         ]
       },
@@ -4502,8 +4675,8 @@
         },
         {
           "stage": 1,
-          "question": "Why did Joseph Paxton give the central Transept of the Crystal Palace a towering curved glass arch?",
-          "q": "Why did Joseph Paxton give the central Transept of the Crystal Palace a towering curved glass arch?",
+          "question": "Why did the central arch of the Crystal Palace rise so high in Hyde Park?",
+          "q": "Why did the central arch of the Crystal Palace rise so high in Hyde Park?",
           "options": [
             "To enclose full-grown living Hyde Park elm trees without chopping them down",
             "To let steam locomotives drive straight through the glass hall on iron rails",
@@ -4562,18 +4735,22 @@
         },
         {
           "stage": 2,
-          "question": "How did Cooke and Wheatstone’s electric telegraph in Source C transform long-distance messages?",
-          "q": "How did Cooke and Wheatstone’s electric telegraph in Source C transform long-distance messages?",
-          "options": [
-            "Coded electric pulses travelled instantly along wires instead of waiting hours for horses or trains",
-            "Operators shouted loudly down long copper speaking tubes buried beside Britain’s main railway lines",
-            "Fast steam locomotives dropped sealed canvas mail bags onto iron hooks at every countryside station",
-            "Glowing electric lightbulbs flashed bright signals from tall church towers across cities in seconds"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Coded electric pulses travelled instantly along wires instead of waiting hours for horses or trains",
-          "a": "Coded electric pulses travelled instantly along wires instead of waiting hours for horses or trains",
-          "explanation": "By the 1860s, armoured undersea telegraph cables even linked Britain to America in minutes!"
+          "tier": "schema",
+          "question": "How did cheap rail tickets and new Victorian inventions connect people faster than ever before?",
+          "q": "How did cheap rail tickets and new Victorian inventions connect people faster than ever before?",
+          "options": [
+            "Six million visitors rode trains while telegraphs and phones linked towns",
+            "Joseph Paxton built electric telegraphs inside Hyde Park elm trees",
+            "Alexander Graham Bell lit Cragside using 300,000 glass panes",
+            "Coal mines stopped burning fuel once hydro-electric lamps reached London"
+          ],
+          "answer": "Six million visitors rode trains while telegraphs and phones linked towns",
+          "a": "Six million visitors rode trains while telegraphs and phones linked towns",
+          "explanation": "Cheap train tickets brought six million visitors to the Great Exhibition, while Cooke and Wheatstone’s telegraph and Bell’s 1876 telephone sped up messages."
         },
         {
           "stage": 2,
@@ -4592,8 +4769,8 @@
         },
         {
           "stage": 2,
-          "question": "Which British chemist in Newcastle demonstrated a working carbon-filament incandescent lightbulb in 1878?",
-          "q": "Which British chemist in Newcastle demonstrated a working carbon-filament incandescent lightbulb in 1878?",
+          "question": "Which British chemist in Newcastle demonstrated a glowing incandescent electric lightbulb in 1878?",
+          "q": "Which British chemist in Newcastle demonstrated a glowing incandescent electric lightbulb in 1878?",
           "options": [
             "Sir Joseph Swan",
             "Guy Fawkes",
@@ -4637,8 +4814,8 @@
         },
         {
           "stage": 3,
-          "question": "What brilliant future prediction did Ada Lovelace make about programmable machines in 1843?",
-          "q": "What brilliant future prediction did Ada Lovelace make about programmable machines in 1843?",
+          "question": "What brilliant future prediction was made about Charles Babbage’s Analytical Engine in 1843?",
+          "q": "What brilliant future prediction was made about Charles Babbage’s Analytical Engine in 1843?",
           "options": [
             "They could manipulate symbols and even compose music—not merely calculate number sums",
             "They could run on coal and water to replace every steam locomotive on British railways",
@@ -4670,30 +4847,33 @@
           "question": "How did Mary Seacole care for sick and wounded soldiers during the 1855 Crimean War?",
           "q": "How did Mary Seacole care for sick and wounded soldiers during the 1855 Crimean War?",
           "options": [
-            "She funded and built the \"British Hotel\" near Balaclava to provide hot food, remedies, and battlefield care",
-            "She sailed to Portsmouth to run a grand coastal military hospital inside Osborne House for wounded sailors",
-            "She persuaded Lord Shaftesbury to pass a new 1855 Act sending paid Factory Inspectors out to Crimean camps",
-            "She raised money in Hyde Park to ship prefabricated iron-and-glass Crystal Palace hospital wards to the sea"
+            "She funded her British Hotel serving hot food and remedies",
+            "She built London’s Great Exhibition out of iron girders",
+            "She wired electric telegraphs across wounded hospital wards",
+            "She taught computer algorithms to nurses in Jamaica"
           ],
-          "correct": 0,
-          "answer": "She funded and built the \"British Hotel\" near Balaclava to provide hot food, remedies, and battlefield care",
-          "a": "She funded and built the \"British Hotel\" near Balaclava to provide hot food, remedies, and battlefield care",
-          "explanation": "Soldiers affectionately called her \"Mother Seacole\" for riding out under fire with bandages and warm tea!"
+          "answer": "She funded her British Hotel serving hot food and remedies",
+          "a": "She funded her British Hotel serving hot food and remedies",
+          "explanation": "Born in Kingston, Jamaica, Mary Seacole funded her own British Hotel near Balaclava to serve hot food and remedies to wounded soldiers under fire."
         },
         {
           "stage": 3,
-          "question": "Which everyday Victorian hygiene invention at the 1851 Exhibition gave English the phrase \"spending a penny\"?",
-          "q": "Which everyday Victorian hygiene invention at the 1851 Exhibition gave English the phrase \"spending a penny\"?",
-          "options": [
-            "George Jennings’s clean flushing public toilets costing 1d to use",
-            "Rowland Hill’s sticky Penny Black stamps sold at Post Offices",
-            "Weekly \"school pence\" fees paid at local Board Schools",
-            "Cheap one-penny wooden slates sold to London Board Schools"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "George Jennings’s clean flushing public toilets costing 1d to use",
-          "a": "George Jennings’s clean flushing public toilets costing 1d to use",
-          "explanation": "Over 827,000 Crystal Palace visitors paid one penny each for a clean flushing toilet, towel, and comb!"
+          "tier": "schema",
+          "question": "Why do pioneering women in computing and nursing deserve recognition alongside famous 1851 inventors?",
+          "q": "Why do pioneering women in computing and nursing deserve recognition alongside famous 1851 inventors?",
+          "options": [
+            "One wrote the first algorithm while the other ran battlefield care",
+            "Both women designed the Crystal Palace glass roof in Hyde Park",
+            "Mary Seacole patented the electric telephone in Kingston, Jamaica",
+            "Ada Lovelace funded London’s Natural History Museum from ticket profits"
+          ],
+          "answer": "One wrote the first algorithm while the other ran battlefield care",
+          "a": "One wrote the first algorithm while the other ran battlefield care",
+          "explanation": "Ada Lovelace saw computers could manipulate symbols and music in 1843, while Jamaican healer Mary Seacole funded her British Hotel caring for wounded soldiers."
         }
       ],
       "video": [
@@ -4706,7 +4886,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Act 1–3 Innovation | Explore Hyde Park’s 1851 Crystal Palace, Joseph Swan’s lightbulb, Bell’s telephone, and Ada Lovelace’s 1843 computer algorithm.",
           "viewing_task": "Quick Check: Why could Joseph Paxton build the giant Crystal Palace so fast in under nine months?\nClass Discussion: Why is Ada Lovelace remembered as the world’s first computer programmer even though Babbage’s full machine was never finished?",
-          "model_answer": "Quick Check: Standardised factory-made cast-iron girders and glass panes bolted together like giant building blocks!\nClass Discussion: Her published 1843 notes set out the first step-by-step loop algorithm and foresaw computers processing symbols and music!"
+          "model_answer": "Quick Check: Standardised factory-made cast-iron girders and glass panes bolted together like giant building blocks!\nClass Discussion: Her published 1843 notes set out the first step-by-step loop algorithm and foresaw computers processing symbols and music!",
+          "channel": "MocomiKids"
         }
       ],
       "banner": {
@@ -4964,31 +5145,69 @@
       },
       "do_now": {
         "type": "questions",
+        "derived_from_prev": true,
         "items": [
           {
-            "question": "Last Lesson: How many visitors explored Hyde Park’s glass-and-iron Crystal Palace in 1851?",
-            "answer": "Six million visitors (around a third of Britain’s entire population)",
-            "explanation": "Profits from their tickets funded South Kensington’s Science Museum and Natural History Museum!"
+            "stage": 1,
+            "question": "On 1 May 1851, which royal couple opened the Great Exhibition inside London’s Hyde Park?",
+            "answer": "Queen Victoria and Prince Albert",
+            "explanation": "Prince Albert planned the 1851 Great Exhibition of the Works of Industry of All Nations."
           },
           {
-            "question": "Last Lesson: What did Newcastle chemist Sir Joseph Swan demonstrate in 1878—and what did Ada Lovelace write in 1843?",
-            "answer": "Swan demonstrated a carbon-filament electric lightbulb, and Lovelace wrote the first computer algorithm",
-            "explanation": "Both Victorian breakthroughs remain part of everyday life across the globe today."
+            "stage": 1,
+            "question": "Who designed the giant cast-iron and glass \"Crystal Palace\" in just a few days?",
+            "answer": "Sir Joseph Paxton",
+            "explanation": "Joseph Paxton had perfected iron-and-glass greenhouses as head gardener at Chatsworth House!"
           },
           {
-            "question": "Earlier in Unit: Which three years built Board Schools, made school compulsory, and abolished weekly penny fees?",
-            "answer": "1870, 1880, and 1891",
-            "explanation": "By 1900, over ninety-five per cent of young adults in Britain could read and write!"
+            "stage": 2,
+            "question": "Which Scottish-born inventor patented the speaking electric telephone in 1876?",
+            "answer": "Alexander Graham Bell",
+            "explanation": "Born in Edinburgh, Bell’s 1876 telephone carried real human voices along copper wires for the first time!"
           },
           {
-            "question": "Earlier in Unit: How did Lord Shaftesbury (1842) and Dr Thomas Barnardo (1870) help vulnerable children?",
-            "answer": "Shaftesbury’s 1842 Mines Act banned under-tens underground, and Barnardo opened free homes for destitute orphans",
-            "explanation": "Reformers combined tough laws in Parliament with compassionate charity on city streets."
+            "stage": 3,
+            "question": "Which Victorian mathematician studied Charles Babbage’s brass Analytical Engine and wrote the first computer algorithm in 1843?",
+            "answer": "Ada Lovelace",
+            "explanation": "Daughter of poet Lord Byron, Ada Lovelace published step-by-step instructions a whole century before electronic computers!"
           },
           {
-            "question": "Earlier in Unit: How did fast steam trains in the 1840s change town clocks and postage across Britain?",
-            "answer": "Every station adopted shared Greenwich Railway Time, and mail trains carried 1840 Penny Black letters overnight",
-            "explanation": "Soon those same steam tracks carried millions of families to the seaside on Bank Holidays!"
+            "stage": 3,
+            "question": "What brilliant future prediction was made about Charles Babbage’s Analytical Engine in 1843?",
+            "answer": "They could manipulate symbols and even compose music—not merely calculate number sums",
+            "explanation": "Lovelace foresaw modern general-purpose computing long before silicon chips existed!"
+          },
+          {
+            "stage": 3,
+            "question": "Where was pioneering Victorian nurse and businesswoman Mary Seacole born in 1805?",
+            "answer": "Kingston, Jamaica (to a Jamaican healer mother and Scottish army officer father)",
+            "explanation": "Mary Seacole learned herbal medicine and tropical nursing from her mother in Jamaica before travelling widely."
+          },
+          {
+            "stage": 1,
+            "question": "Why did the central arch of the Crystal Palace rise so high in Hyde Park?",
+            "answer": "To enclose full-grown living Hyde Park elm trees without chopping them down",
+            "explanation": "Visitors marvelled at full-grown green elm trees standing right inside the bright glass hall!"
+          },
+          {
+            "stage": 2,
+            "question": "Why was mid-Victorian Britain proudly nicknamed \"the Workshop of the World\"?",
+            "answer": "Britain mined the most coal and manufactured world-leading iron, ships, trains, and textiles",
+            "explanation": "Half of all 100,000 exhibits inside the 1851 Crystal Palace came from Britain and the British Empire."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did cheap rail tickets and new Victorian inventions connect people faster than ever before?",
+            "answer": "Six million visitors rode trains while telegraphs and phones linked towns",
+            "explanation": "Cheap train tickets brought six million visitors to the Great Exhibition, while Cooke and Wheatstone’s telegraph and Bell’s 1876 telephone sped up messages."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why do pioneering women in computing and nursing deserve recognition alongside famous 1851 inventors?",
+            "answer": "One wrote the first algorithm while the other ran battlefield care",
+            "explanation": "Ada Lovelace saw computers could manipulate symbols and music in 1843, while Jamaican healer Mary Seacole funded her British Hotel caring for wounded soldiers."
           }
         ]
       },
@@ -5490,15 +5709,14 @@
           "question": "How did most working-class Victorian families take a warm wash on Friday nights?",
           "q": "How did most working-class Victorian families take a warm wash on Friday nights?",
           "options": [
-            "Boiling kettles on the coal range to fill a tin bath in front of the fire",
-            "Turning on silver taps above an enamelled iron bath in an upstairs room",
-            "Stepping out of horse-drawn wooden bathing machines on Margate beaches",
-            "Visiting public railway washrooms with hot running water on Friday nights"
+            "Mothers boiled kettles on the coal range for a tin bath",
+            "Servants filled indoor marble baths using hot steam pipes",
+            "Families walked down to seaside piers for warm salt water",
+            "Children washed outdoors beneath cold courtyard standpipes"
           ],
-          "correct": 0,
-          "answer": "Boiling kettles on the coal range to fill a tin bath in front of the fire",
-          "a": "Boiling kettles on the coal range to fill a tin bath in front of the fire",
-          "explanation": "Parents and children took turns in the same tin tub beside the kitchen hearth!"
+          "answer": "Mothers boiled kettles on the coal range for a tin bath",
+          "a": "Mothers boiled kettles on the coal range for a tin bath",
+          "explanation": "In cramped houses without indoor plumbing, mothers boiled kettles on the coal range to fill a tin bath by the fire."
         },
         {
           "stage": 1,
@@ -5517,18 +5735,22 @@
         },
         {
           "stage": 1,
-          "question": "How did wealthy homeowners summon a maid or footman from the downstairs scullery?",
-          "q": "How did wealthy homeowners summon a maid or footman from the downstairs scullery?",
-          "options": [
-            "Pulling a cord or pressing a button linked to a row of jangling wall bells downstairs",
-            "Posting a one-penny Penny Black letter into a red V.R. pillar box outside the villa",
-            "Tapping urgent orders along an electric telegraph wire straight down to the kitchen range",
-            "Sending a young scullery boy up three flights of stairs every fifteen minutes to ask"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Pulling a cord or pressing a button linked to a row of jangling wall bells downstairs",
-          "a": "Pulling a cord or pressing a button linked to a row of jangling wall bells downstairs",
-          "explanation": "Each room had its own labelled bell swaying on springs along the downstairs passage!"
+          "tier": "schema",
+          "question": "How did life for working families differ at home versus on paid public holidays?",
+          "q": "How did life for working families differ at home versus on paid public holidays?",
+          "options": [
+            "Cramped houses lacked baths, yet excursion trains brought seaside trips",
+            "Rich villas shared cold courtyard taps while workers rang wall bells",
+            "Every factory family had indoor baths before the 1871 holiday law",
+            "Steam excursion trains carried tin baths to Blackpool and Margate piers"
+          ],
+          "answer": "Cramped houses lacked baths, yet excursion trains brought seaside trips",
+          "a": "Cramped houses lacked baths, yet excursion trains brought seaside trips",
+          "explanation": "Though many families shared courtyard standpipes and boiled kettles for Friday tin baths, shorter shifts and the 1871 Bank Holidays Act brought joyful seaside outings."
         },
         {
           "stage": 2,
@@ -5562,18 +5784,22 @@
         },
         {
           "stage": 2,
-          "question": "What was a Victorian seaside \"bathing machine\"?",
-          "q": "What was a Victorian seaside \"bathing machine\"?",
-          "options": [
-            "A wheeled wooden changing hut pulled into the sea by a horse for modest paddling",
-            "A heated copper boiler that pumped hot seawater straight into grand seaside hotels",
-            "A tall iron pier staircase lowering excursion train passengers onto wooden boats",
-            "A galvanised tin tub shared by working-class families beside a coal kitchen fire"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "A wheeled wooden changing hut pulled into the sea by a horse for modest paddling",
-          "a": "A wheeled wooden changing hut pulled into the sea by a horse for modest paddling",
-          "explanation": "Strict Victorian modesty meant bathers stepped straight from the wooden hut steps into the waves!"
+          "tier": "schema",
+          "question": "Why does Queen Victoria’s 63-year reign present a mixed picture by 1901?",
+          "q": "Why does Queen Victoria’s 63-year reign present a mixed picture by 1901?",
+          "options": [
+            "Population doubled with holidays and trains, yet poverty and crowding remained",
+            "Old-age pensions solved every back-to-back housing problem before 1897",
+            "The British Empire ended bank holidays after the Diamond Jubilee",
+            "FA Cup stadiums replaced all red-brick villas across southern England"
+          ],
+          "answer": "Population doubled with holidays and trains, yet poverty and crowding remained",
+          "a": "Population doubled with holidays and trains, yet poverty and crowding remained",
+          "explanation": "Alongside express trains, free schools, FA Cup football, and paid holidays, Britain in 1901 still faced overcrowded housing, poverty, and no old-age pensions."
         },
         {
           "stage": 2,
@@ -5595,15 +5821,14 @@
           "question": "Why did John Kemp Starley’s 1885 \"safety bicycle\" replace the tall \"penny-farthing\"?",
           "q": "Why did John Kemp Starley’s 1885 \"safety bicycle\" replace the tall \"penny-farthing\"?",
           "options": [
-            "Two equal wheels driven by a chain prevented dangerous headfirst crashes and let women cycle safely",
-            "Tiny steam boilers mounted behind the leather saddle meant riders never needed to pedal uphill",
-            "A towering fifty-four-inch front wheel gave riders a clear view over high brick garden walls in towns",
-            "Solid cast-iron tyres attached directly to the front hub carried three passengers along lanes"
+            "The chain-driven safety bicycle let women and men ride safely",
+            "Wobbly high-wheeled penny-farthings rolled smoothly up mountain hills",
+            "Horse-drawn bathing machines banned tall bicycles from seaside piers",
+            "Steam excursion trains refused to carry two-wheeled iron bikes"
           ],
-          "correct": 0,
-          "answer": "Two equal wheels driven by a chain prevented dangerous headfirst crashes and let women cycle safely",
-          "a": "Two equal wheels driven by a chain prevented dangerous headfirst crashes and let women cycle safely",
-          "explanation": "Coupled with air-filled tyres in 1888, the safety bicycle sparked a nationwide 1890s cycling craze!"
+          "answer": "The chain-driven safety bicycle let women and men ride safely",
+          "a": "The chain-driven safety bicycle let women and men ride safely",
+          "explanation": "Replacing tall, wobbly penny-farthings, Starley’s 1885 chain-driven safety bicycle let women and men cycle safely together on country lanes."
         },
         {
           "stage": 3,
@@ -5655,15 +5880,14 @@
           "question": "How did Britain’s total population change across Queen Victoria’s reign from 1837 to 1901?",
           "q": "How did Britain’s total population change across Queen Victoria’s reign from 1837 to 1901?",
           "options": [
-            "It more than doubled (from around 16 million to over 37 million in Great Britain)",
-            "It shrank by nearly half (as millions left crowded factory towns for country farms)",
-            "It stayed almost unchanged (because Victorian towns still lacked clean water pipes)",
-            "It tripled overnight in 1851 (when six million Exhibition visitors stayed in London)"
+            "Great Britain’s population more than doubled since 1837",
+            "Overcrowded cities caused the population to halve by 1901",
+            "The population stayed exactly the same until old-age pensions",
+            "Millions moved abroad so towns emptied before 1897"
           ],
-          "correct": 0,
-          "answer": "It more than doubled (from around 16 million to over 37 million in Great Britain)",
-          "a": "It more than doubled (from around 16 million to over 37 million in Great Britain)",
-          "explanation": "Clean water pipes, rising food imports, and growing towns saw Britain’s population more than double!"
+          "answer": "Great Britain’s population more than doubled since 1837",
+          "a": "Great Britain’s population more than doubled since 1837",
+          "explanation": "Between 1837 and Victoria’s death in 1901, Great Britain’s population more than doubled amidst rapid industrial growth."
         },
         {
           "stage": 3,
@@ -5691,7 +5915,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Full Short Clip | Lesson Phase: Synoptic Finale | Contrast rich villas and back-to-back courts, visit a Victorian seaside pier, and weigh Queen Victoria’s 63-year reign.",
           "viewing_task": "Quick Check: Name three everyday jobs a Victorian teenage housemaid had to finish before the wealthy family even ate breakfast!\nClass Discussion: Looking back from 1901 to 1837, what had improved MOST for an ordinary ten-year-old child in Britain?",
-          "model_answer": "Quick Check: Lighting and black-leading iron grates, carrying coal and hot water upstairs, and sweeping steps!\nClass Discussion: Instead of twelve-hour shifts in dark coal pits or mills, every ten-year-old now had child-labour protection, free compulsory schooling, and Bank Holiday leisure!"
+          "model_answer": "Quick Check: Lighting and black-leading iron grates, carrying coal and hot water upstairs, and sweeping steps!\nClass Discussion: Instead of twelve-hour shifts in dark coal pits or mills, every ten-year-old now had child-labour protection, free compulsory schooling, and Bank Holiday leisure!",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {

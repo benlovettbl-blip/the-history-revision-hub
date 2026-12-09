@@ -1082,17 +1082,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which economic feature of Anglo-Saxon England particularly attracted Viking warriors and traders?",
-          "q": "Which economic feature of Anglo-Saxon England particularly attracted Viking warriors and traders?",
-          "options": [
-            "Fertile farmland, thriving sheep pastures, and high-grade silver coinage",
-            "Deep Midlands coal seams and water-powered ironworks by the Humber",
-            "Royal charters granting foreign traders control of London’s ports",
-            "Stone spice warehouses built beside southern monastic harbours"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Fertile farmland, thriving sheep pastures, and high-grade silver coinage",
-          "a": "Fertile farmland, thriving sheep pastures, and high-grade silver coinage",
-          "explanation": "Mild winters, productive agriculture, and abundant silver pennies offered rich rewards."
+          "tier": "schema",
+          "question": "How did Scandinavian migration shift from seasonal raiding to permanent settlement during the ninth century?",
+          "q": "How did Scandinavian migration shift from seasonal raiding to permanent settlement during the ninth century?",
+          "options": [
+            "Warriors wintered in England, conquered Anglo-Saxon kingdoms, and shared out ploughland for families",
+            "Danish merchants bought walled stone castles from King Alfred across southern Wessex",
+            "Norman dukes paid Scandinavian sailors to garrison fortified towns along the English Channel",
+            "Monastery leaders invited Norwegian farmers to clear royal forests around Winchester and London"
+          ],
+          "answer": "Warriors wintered in England, conquered Anglo-Saxon kingdoms, and shared out ploughland for families",
+          "a": "Warriors wintered in England, conquered Anglo-Saxon kingdoms, and shared out ploughland for families",
+          "explanation": "After 865 the Great Heathen Army wintered in England, conquered kingdoms, and settled farming families across the Danelaw."
         },
         {
           "stage": 2,
@@ -1211,13 +1216,13 @@ export default {
           "question": "Roughly how many French-speaking migrants settled in England after 1066 among two million English subjects?",
           "q": "Roughly how many French-speaking migrants settled in England after 1066 among two million English subjects?",
           "options": [
-            "10,000 to 20,000",
-            "250,000 to 300,000",
+            "Fewer than twenty thousand",
+            "Around 250,000 to 300,000",
             "Over one million",
             "Fewer than 200 individuals"
           ],
-          "answer": "10,000 to 20,000",
-          "a": "10,000 to 20,000",
+          "answer": "Fewer than twenty thousand",
+          "a": "Fewer than twenty thousand",
           "explanation": "Normans formed a tiny minority of around 10,000–20,000 nobles, knights, churchmen, and burgesses."
         },
         {
@@ -1236,17 +1241,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Where did many French merchants and craftworkers settle inside English county towns after 1066?",
-          "q": "Where did many French merchants and craftworkers settle inside English county towns after 1066?",
-          "options": [
-            "In distinct French boroughs laid out alongside new royal castles",
-            "Inside isolated moorland monasteries far from county towns",
-            "Exclusively within coastal Cinque Ports along southern Kent",
-            "Only inside older Scandinavian villages in rural Lincolnshire"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "In distinct French boroughs laid out alongside new royal castles",
-          "a": "In distinct French boroughs laid out alongside new royal castles",
-          "explanation": "Towns such as Norwich, Nottingham, and Shrewsbury gained French boroughs enjoying French legal customs."
+          "tier": "schema",
+          "question": "How did William’s post-conquest land redistribution allow a tiny Norman minority to control England?",
+          "q": "How did William’s post-conquest land redistribution allow a tiny Norman minority to control England?",
+          "options": [
+            "Confiscating over 4,000 Anglo-Saxon estates gave loyal French tenants-in-chief conditional feudal fiefs across shires",
+            "French merchants outnumbered English peasants across northern villages after the 1086 Domesday survey",
+            "Norman bishops abolished all royal castles and governed exclusively through English parish councils",
+            "William shared captured ploughland equally between Danish farmers and native Anglo-Saxon earls"
+          ],
+          "answer": "Confiscating over 4,000 Anglo-Saxon estates gave loyal French tenants-in-chief conditional feudal fiefs across shires",
+          "a": "Confiscating over 4,000 Anglo-Saxon estates gave loyal French tenants-in-chief conditional feudal fiefs across shires",
+          "explanation": "Seizing over 4,000 English estates concentrated land and military power in roughly 190 French tenants-in-chief."
         },
         {
           "stage": 4,
@@ -1267,13 +1277,13 @@ export default {
           "question": "What was the main geographical difference between Viking and Norman patterns of settlement?",
           "q": "What was the main geographical difference between Viking and Norman patterns of settlement?",
           "options": [
-            "Vikings concentrated in the northern and eastern Danelaw, while Normans took control across every shire",
+            "Scandinavians settled mainly in northern shires, while Normans ruled every English shire",
             "Vikings settled mainly in southern Wessex and Cornwall, while Normans stayed north of the Humber",
             "Both Vikings and Normans settled exclusively inside London’s walled wards without rural holdings",
-            "Vikings concentrated along the Scottish borderlands, while Normans settled purely in East Anglian ports"
+            "Vikings settled along the Scottish borderlands, while Normans settled purely in East Anglian ports"
           ],
-          "answer": "Vikings concentrated in the northern and eastern Danelaw, while Normans took control across every shire",
-          "a": "Vikings concentrated in the northern and eastern Danelaw, while Normans took control across every shire",
+          "answer": "Scandinavians settled mainly in northern shires, while Normans ruled every English shire",
+          "a": "Scandinavians settled mainly in northern shires, while Normans ruled every English shire",
           "explanation": "Viking settlement was regional and heavy at village level; Norman settlement was nationwide but elite."
         },
         {
@@ -1281,13 +1291,13 @@ export default {
           "question": "How did the Norman Conquest alter England’s main overseas trading and political links?",
           "q": "How did the Norman Conquest alter England’s main overseas trading and political links?",
           "options": [
-            "It pivoted England away from Scandinavia toward France, Flanders, and continental Christendom",
+            "Cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy",
             "It severed all cross-Channel trade and diplomatic links with Normandy for three centuries",
             "It bound England’s trade and royal alliances permanently to Norway, Denmark, and Iceland",
             "It redirected English wool exports away from Europe toward the Mediterranean and Asia"
           ],
-          "answer": "It pivoted England away from Scandinavia toward France, Flanders, and continental Christendom",
-          "a": "It pivoted England away from Scandinavia toward France, Flanders, and continental Christendom",
+          "answer": "Cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy",
+          "a": "Cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy",
           "explanation": "Cross-Channel Anglo-Norman rule tied England closely to French, Flemish, and Italian trade and finance."
         },
         {
@@ -1306,17 +1316,23 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Why did Viking settlers assimilate faster with ordinary villagers than early Norman barons did?",
-          "q": "Why did Viking settlers assimilate faster with ordinary villagers than early Norman barons did?",
-          "options": [
-            "Vikings farmed side by side with English villagers, converted to Christianity, and spoke related Germanic dialects",
-            "Viking settlers were legally forbidden to own farmland, forcing them to work for Anglo-Saxon earls",
-            "Norman barons immediately abandoned stone castles to marry into English peasant families across every shire",
-            "King Alfred required every Scandinavian settler in the Danelaw to serve inside English monasteries before marrying"
+          "stages": [
+            2,
+            4,
+            5
           ],
-          "answer": "Vikings farmed side by side with English villagers, converted to Christianity, and spoke related Germanic dialects",
-          "a": "Vikings farmed side by side with English villagers, converted to Christianity, and spoke related Germanic dialects",
-          "explanation": "Shared village farming and mutually intelligible speech sped Anglo-Danish assimilation."
+          "tier": "schema",
+          "question": "Why did Viking settlers blend into English village life faster than early Norman barons?",
+          "q": "Why did Viking settlers blend into English village life faster than early Norman barons?",
+          "options": [
+            "Scandinavian farmers worked their own plots and shared parish life, while Normans ruled apart",
+            "Norman knights were legally forbidden to learn English or enter town markets",
+            "Viking warriors immediately abandoned farming to build stone keeps across southern England",
+            "King Alfred forced Norman barons to marry into Danish merchant families in Lincoln"
+          ],
+          "answer": "Scandinavian farmers worked their own plots and shared parish life, while Normans ruled apart",
+          "a": "Scandinavian farmers worked their own plots and shared parish life, while Normans ruled apart",
+          "explanation": "Farming beside English neighbours and shared parish worship blurred boundaries between Dane and Saxon within two generations."
         }
       ],
       "exam_practice": {
@@ -2323,10 +2339,22 @@ export default {
             "explanation": "The sack of Lindisfarne in 793 opened decades of seasonal coastal raiding before full conquest began in 865."
           },
           {
+            "stage": 1,
+            "question": "What pushed many young Scandinavians to leave Norway and Denmark during the ninth century?",
+            "answer": "Shortage of fertile ploughland amid steep fjords and sandy soils",
+            "explanation": "Growing populations and limited arable land pushed younger sons overseas toward England’s rich fields and silver."
+          },
+          {
             "stage": 2,
             "question": "Which West Saxon king defeated Danish leader Guthrum in 878 and agreed the Danelaw boundary?",
             "answer": "King Alfred",
             "explanation": "Following victory at Edington in 878, King Alfred agreed peace with baptised Guthrum, defining the Danelaw."
+          },
+          {
+            "stage": 2,
+            "question": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
+            "answer": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
+            "explanation": "Old Norse ‘-by’ (farm/village) and ‘-thorpe’ (outlying hamlet) map dense peasant settlement across the Danelaw."
           },
           {
             "stage": 3,
@@ -2337,44 +2365,35 @@ export default {
           {
             "stage": 4,
             "question": "Roughly how many French-speaking migrants settled in England after 1066 among two million English subjects?",
-            "answer": "10,000 to 20,000",
+            "answer": "Fewer than twenty thousand",
             "explanation": "Normans formed a tiny minority of around 10,000–20,000 nobles, knights, churchmen, and burgesses."
           },
           {
             "stage": 5,
             "question": "What was the main geographical difference between Viking and Norman patterns of settlement?",
-            "answer": "Vikings concentrated in the northern and eastern Danelaw, while Normans took control across every shire",
+            "answer": "Scandinavians settled mainly in northern shires, while Normans ruled every English shire",
             "explanation": "Viking settlement was regional and heavy at village level; Norman settlement was nationwide but elite."
           },
           {
             "stage": 1,
-            "question": "What pushed many young Scandinavians to leave Norway and Denmark during the ninth century?",
-            "answer": "Shortage of fertile ploughland amid steep fjords and sandy soils",
-            "explanation": "Growing populations and limited arable land pushed younger sons overseas toward England’s rich fields and silver."
-          },
-          {
-            "stage": 2,
-            "question": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
-            "answer": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
-            "explanation": "Old Norse ‘-by’ (farm/village) and ‘-thorpe’ (outlying hamlet) map dense peasant settlement across the Danelaw."
-          },
-          {
-            "stage": 3,
-            "question": "How did England’s position within Catholic Christendom assist Duke William’s 1066 invasion?",
-            "answer": "Pope Alexander II blessed the invasion with a papal banner, helping recruit French knights",
-            "explanation": "Promising Church reform won papal backing, attracting Breton, Flemish, and Norman warriors with hopes of land."
+            "tier": "schema",
+            "question": "How did Scandinavian migration shift from seasonal raiding to permanent settlement during the ninth century?",
+            "answer": "Warriors wintered in England, conquered Anglo-Saxon kingdoms, and shared out ploughland for families",
+            "explanation": "After 865 the Great Heathen Army wintered in England, conquered kingdoms, and settled farming families across the Danelaw."
           },
           {
             "stage": 4,
-            "question": "According to the 1086 Domesday Book, what proportion of English land remained in Anglo-Saxon hands?",
-            "answer": "Barely 5 per cent",
-            "explanation": "Confiscations after 1066–71 transferred around 95 per cent of land to roughly 190 Norman barons and prelates."
+            "tier": "schema",
+            "question": "How did William’s post-conquest land redistribution allow a tiny Norman minority to control England?",
+            "answer": "Confiscating over 4,000 Anglo-Saxon estates gave loyal French tenants-in-chief conditional feudal fiefs across shires",
+            "explanation": "Seizing over 4,000 English estates concentrated land and military power in roughly 190 French tenants-in-chief."
           },
           {
             "stage": 5,
-            "question": "How did the Norman Conquest alter England’s main overseas trading and political links?",
-            "answer": "It pivoted England away from Scandinavia toward France, Flanders, and continental Christendom",
-            "explanation": "Cross-Channel Anglo-Norman rule tied England closely to French, Flemish, and Italian trade and finance."
+            "tier": "schema",
+            "question": "Why did Viking settlers blend into English village life faster than early Norman barons?",
+            "answer": "Scandinavian farmers worked their own plots and shared parish life, while Normans ruled apart",
+            "explanation": "Farming beside English neighbours and shared parish worship blurred boundaries between Dane and Saxon within two generations."
           }
         ]
       },
@@ -2423,17 +2442,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What legal status placed medieval England’s Jewish communities completely at the mercy of royal taxation?",
-          "q": "What legal status placed medieval England’s Jewish communities completely at the mercy of royal taxation?",
-          "options": [
-            "They were classed as direct possessions of the Crown rather than feudal vassals",
-            "They held hereditary seats in Parliament alongside senior English barons",
-            "They operated under the independent jurisdiction of the Hanseatic Steelyard",
-            "They paid fixed parish tithes directly to local bishops rather than to royal sheriffs"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "They were classed as direct possessions of the Crown rather than feudal vassals",
-          "a": "They were classed as direct possessions of the Crown rather than feudal vassals",
-          "explanation": "Royal protection came with direct royal ownership, letting kings levy arbitrary tallage taxes."
+          "tier": "schema",
+          "question": "Why did English kings turn from Jewish financiers to Lombard merchant-bankers by the 1270s?",
+          "q": "Why did English kings turn from Jewish financiers to Lombard merchant-bankers by the 1270s?",
+          "options": [
+            "Heavy royal tallage taxes drained Jewish cash, so kings needed Christian Lombard bankers",
+            "Jewish families voluntarily sailed back to Rouen after building Lincoln Cathedral and castles",
+            "Lombard Street bankers offered loans without collecting any customs duties or fees",
+            "Edward I outlawed raw wool exports to Bruges and seized German Hanseatic ships"
+          ],
+          "answer": "Heavy royal tallage taxes drained Jewish cash, so kings needed Christian Lombard bankers",
+          "a": "Heavy royal tallage taxes drained Jewish cash, so kings needed Christian Lombard bankers",
+          "explanation": "Repeated royal tallages exhausted Jewish wealth, prompting Edward I to rely on Italian Christian houses like the Riccardi."
         },
         {
           "stage": 2,
@@ -2465,17 +2489,21 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Why was Edward III eager to attract skilled Flemish clothworkers to England in 1331 and 1337?",
-          "q": "Why was Edward III eager to attract skilled Flemish clothworkers to England in 1331 and 1337?",
-          "options": [
-            "To manufacture high-value finished cloth inside England and boost jobs and royal customs revenue",
-            "To replace England’s sheep pastures with Flemish flax fields and coastal salt-pans",
-            "To end all raw wool exports to Flanders and enforce a strict royal ban on cloth weaving",
-            "To recruit skilled overseas soldiers for Edward III’s coastal garrisons against Scottish border raids"
+          "stages": [
+            2
           ],
-          "answer": "To manufacture high-value finished cloth inside England and boost jobs and royal customs revenue",
-          "a": "To manufacture high-value finished cloth inside England and boost jobs and royal customs revenue",
-          "explanation": "Domestic cloth weaving multiplied export value and royal customs income."
+          "tier": "schema",
+          "question": "Why did Edward III welcome skilled Flemish clothworkers instead of only exporting raw English wool?",
+          "q": "Why did Edward III welcome skilled Flemish clothworkers instead of only exporting raw English wool?",
+          "options": [
+            "Migrant craftsmen kept cloth profits inside England and boosted royal customs duties",
+            "Flemish weavers agreed to halt all sheep farming across Yorkshire and Lincolnshire pastures",
+            "Raw English wool could no longer be shipped across the North Sea to Bruges",
+            "Hanseatic captains refused to carry English woollen cloth unless Flemish masters sailed aboard"
+          ],
+          "answer": "Migrant craftsmen kept cloth profits inside England and boosted royal customs duties",
+          "a": "Migrant craftsmen kept cloth profits inside England and boosted royal customs duties",
+          "explanation": "Weaving luxury cloth inside England captured high manufacturing profits that previously enriched Bruges, Ghent, and Ypres."
         },
         {
           "stage": 2,
@@ -2510,13 +2538,13 @@ export default {
           "question": "How did Christian Lombard bankers sidestep the Catholic Church’s ban on usury?",
           "q": "How did Christian Lombard bankers sidestep the Catholic Church’s ban on usury?",
           "options": [
-            "By charging administrative gifts, late penalties, and currency-exchange fees instead of open interest",
-            "By lending silver gold and silver directly to parish churches rather than to English monarchs",
+            "Through late-payment fees, currency exchange, or ‘gifts’",
+            "By lending silver directly to parish churches rather than to English monarchs",
             "By receiving hereditary English baronies instead of demanding repayment in silver coin",
             "By obtaining special papal dispensations allowing Christian merchants to charge twenty per cent interest"
           ],
-          "answer": "By charging administrative gifts, late penalties, and currency-exchange fees instead of open interest",
-          "a": "By charging administrative gifts, late penalties, and currency-exchange fees instead of open interest",
+          "answer": "Through late-payment fees, currency exchange, or ‘gifts’",
+          "a": "Through late-payment fees, currency exchange, or ‘gifts’",
           "explanation": "Exchange fees and ‘gifts’ gave Italian banking houses a lawful way to profit from royal loans."
         },
         {
@@ -2580,13 +2608,13 @@ export default {
           "question": "What legal guarantee did Edward I’s 1303 Carta Mercatoria give foreign merchants in English town courts?",
           "q": "What legal guarantee did Edward I’s 1303 Carta Mercatoria give foreign merchants in English town courts?",
           "options": [
-            "Mixed juries in which half the jurors were fellow foreign merchants",
+            "Safe passage, mixed juries, and freedom from local town tolls",
             "Full exemption from all English criminal courts and royal sheriffs",
             "Guaranteed representation inside the English Parliament’s House of Commons",
             "Permanent immunity from paying any royal wool customs or harbour tolls"
           ],
-          "answer": "Mixed juries in which half the jurors were fellow foreign merchants",
-          "a": "Mixed juries in which half the jurors were fellow foreign merchants",
+          "answer": "Safe passage, mixed juries, and freedom from local town tolls",
+          "a": "Safe passage, mixed juries, and freedom from local town tolls",
           "explanation": "Half-alien juries (‘de medietate linguae’) protected overseas merchants against local bias."
         },
         {
@@ -2619,17 +2647,21 @@ export default {
         },
         {
           "stage": 5,
-          "question": "How did French monastic orders such as the Cistercians contribute directly to England’s medieval economy?",
-          "q": "How did French monastic orders such as the Cistercians contribute directly to England’s medieval economy?",
-          "options": [
-            "They established vast sheep-farming abbeys like Rievaulx and Fountains that drove wool exports",
-            "They operated walled banking halls in London to lend silver gold and silver to King Henry III",
-            "They settled exclusively inside coastal ports to import Baltic timber and salted herring",
-            "They dismantled rural pastures across Yorkshire to turn monastic estates into walled market towns"
+          "stages": [
+            5
           ],
-          "answer": "They established vast sheep-farming abbeys like Rievaulx and Fountains that drove wool exports",
-          "a": "They established vast sheep-farming abbeys like Rievaulx and Fountains that drove wool exports",
-          "explanation": "Continental Cistercian monks turned upland Yorkshire and Welsh valleys into powerhouse wool estates."
+          "tier": "schema",
+          "question": "How did England’s shared place within Catholic Christendom encourage peaceful migration before 1500?",
+          "q": "How did England’s shared place within Catholic Christendom encourage peaceful migration before 1500?",
+          "options": [
+            "Shared Latin faith brought Italian archbishops, French monks, and specialist artisans to royal projects",
+            "Papal decrees forced English towns to grant every foreign sailor free freehold farmland",
+            "Catholic monasteries banned Dutch beer-brewers and Flemish brickmakers from southern English ports",
+            "Parisian church scholars closed Oxford University to protect continental guild monopolies"
+          ],
+          "answer": "Shared Latin faith brought Italian archbishops, French monks, and specialist artisans to royal projects",
+          "a": "Shared Latin faith brought Italian archbishops, French monks, and specialist artisans to royal projects",
+          "explanation": "Religious unity under the Pope enabled clerics, scholars, Cistercian wool abbeys, and Roman marble-workers to move freely."
         },
         {
           "stage": 5,
@@ -3173,7 +3205,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original tour of Jan van Eyck’s The Arnolfini Portrait (1434), unpacking medieval Bruges merchant wealth, imported luxuries, the single candle, and Van Eyck’s Latin witness signature.",
           "viewing_task": "Identify two signs of international merchant wealth in 1434 Bruges and explain what Van Eyck’s convex mirror and wall inscription reveal.",
           "model_answer": "Imported Mediterranean oranges and fur-lined dyed wool display Bruges mercantile wealth, while the convex mirror and Latin inscription (\"Jan van Eyck was here 1434\") cast the artist as a legal witness to the oath.",
-          "publish_at": "2027-02-11T18:00:00Z"
+          "publish_at": "2027-02-11T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -3696,15 +3729,21 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
-            "answer": "Catholic Church law condemned lending at interest as the sin of usury",
-            "explanation": "Canon law banned Christian usury, prompting William I to invite Jewish financiers from Rouen."
+            "question": "From which Norman city did King William I invite Jewish families to settle in London around 1070?",
+            "answer": "Rouen",
+            "explanation": "French-speaking Jewish families crossed from William’s ducal capital at Rouen around 1070."
           },
           {
             "stage": 2,
             "question": "Before the 1330s, where was most raw English wool shipped to be woven into high-quality cloth?",
             "answer": "Flanders (Bruges, Ghent, and Ypres)",
             "explanation": "Flemish textile cities bought raw English fleeces and sold finished cloth back at high profit."
+          },
+          {
+            "stage": 2,
+            "question": "Which Flemish master weaver received personal royal protection from King Edward III in 1331?",
+            "answer": "John Kempe",
+            "explanation": "Edward III’s 1331 letter protected John Kempe of Flanders and invited weavers, fullers, and dyers."
           },
           {
             "stage": 3,
@@ -3726,33 +3765,30 @@ export default {
           },
           {
             "stage": 1,
-            "question": "From which Norman city did King William I invite Jewish families to settle in London around 1070?",
-            "answer": "Rouen",
-            "explanation": "French-speaking Jewish families crossed from William’s ducal capital at Rouen around 1070."
+            "question": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
+            "answer": "Catholic Church law condemned lending at interest as the sin of usury",
+            "explanation": "Canon law banned Christian usury, prompting William I to invite Jewish financiers from Rouen."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did English kings turn from Jewish financiers to Lombard merchant-bankers by the 1270s?",
+            "answer": "Heavy royal tallage taxes drained Jewish cash, so kings needed Christian Lombard bankers",
+            "explanation": "Repeated royal tallages exhausted Jewish wealth, prompting Edward I to rely on Italian Christian houses like the Riccardi."
           },
           {
             "stage": 2,
-            "question": "Which Flemish master weaver received personal royal protection from King Edward III in 1331?",
-            "answer": "John Kempe",
-            "explanation": "Edward III’s 1331 letter protected John Kempe of Flanders and invited weavers, fullers, and dyers."
-          },
-          {
-            "stage": 3,
-            "question": "How did Christian Lombard bankers sidestep the Catholic Church’s ban on usury?",
-            "answer": "By charging administrative gifts, late penalties, and currency-exchange fees instead of open interest",
-            "explanation": "Exchange fees and ‘gifts’ gave Italian banking houses a lawful way to profit from royal loans."
-          },
-          {
-            "stage": 4,
-            "question": "Which goods did Hanseatic merchants import into eastern English ports such as Boston, Hull, and London?",
-            "answer": "Baltic ship-timber, pitch, furs, beeswax, iron, and salted herring",
-            "explanation": "North Sea and Baltic raw materials were vital for English shipbuilding, church candles, and winter food."
+            "tier": "schema",
+            "question": "Why did Edward III welcome skilled Flemish clothworkers instead of only exporting raw English wool?",
+            "answer": "Migrant craftsmen kept cloth profits inside England and boosted royal customs duties",
+            "explanation": "Weaving luxury cloth inside England captured high manufacturing profits that previously enriched Bruges, Ghent, and Ypres."
           },
           {
             "stage": 5,
-            "question": "How did French monastic orders such as the Cistercians contribute directly to England’s medieval economy?",
-            "answer": "They established vast sheep-farming abbeys like Rievaulx and Fountains that drove wool exports",
-            "explanation": "Continental Cistercian monks turned upland Yorkshire and Welsh valleys into powerhouse wool estates."
+            "tier": "schema",
+            "question": "How did England’s shared place within Catholic Christendom encourage peaceful migration before 1500?",
+            "answer": "Shared Latin faith brought Italian archbishops, French monks, and specialist artisans to royal projects",
+            "explanation": "Religious unity under the Pope enabled clerics, scholars, Cistercian wool abbeys, and Roman marble-workers to move freely."
           }
         ]
       },
@@ -3801,31 +3837,39 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why was King Edward I financially willing to expel England’s Jewish population in July 1290?",
-          "q": "Why was King Edward I financially willing to expel England’s Jewish population in July 1290?",
-          "options": [
-            "Tallages had exhausted Jewish wealth, Lombards now lent to the Crown, and Parliament offered £116,000 in taxes",
-            "Hanseatic ships threatened to blockade London unless Edward banished all moneylenders",
-            "Edward wanted to seize Jewish estates after bubonic plague wiped out his Italian bankers",
-            "Parliament threatened to withhold all taxes for his Scottish wars unless Edward also expelled Lombard merchants"
+          "stages": [
+            1
           ],
-          "answer": "Tallages had exhausted Jewish wealth, Lombards now lent to the Crown, and Parliament offered £116,000 in taxes",
-          "a": "Tallages had exhausted Jewish wealth, Lombards now lent to the Crown, and Parliament offered £116,000 in taxes",
-          "explanation": "With Italian bankers replacing exhausted Jewish lenders, Edward traded expulsion for Parliament’s largest medieval tax grant."
+          "tier": "schema",
+          "question": "Why did royal financial shifts enable the expulsion of England’s Jewish communities in 1290?",
+          "q": "Why did royal financial shifts enable the expulsion of England’s Jewish communities in 1290?",
+          "options": [
+            "Tallage taxes emptied Jewish savings while Lombard bankers lent and Parliament offered £116,000",
+            "Hanseatic ships blockaded London until the Crown banished every European moneylender",
+            "Bubonic plague wiped out Lombard banking houses across Florence and Lucca in 1289",
+            "Anti-Jewish knights in Parliament refused to fund English woollen cloth exports to Flanders"
+          ],
+          "answer": "Tallage taxes emptied Jewish savings while Lombard bankers lent and Parliament offered £116,000",
+          "a": "Tallage taxes emptied Jewish savings while Lombard bankers lent and Parliament offered £116,000",
+          "explanation": "Once Italian bankers replaced drained Jewish lenders, Edward I traded expulsion for Parliament’s £116,000 tax grant."
         },
         {
           "stage": 2,
-          "question": "How did the Black Death of 1348–50 affect economic opportunities for migrants in England?",
-          "q": "How did the Black Death of 1348–50 affect economic opportunities for migrants in England?",
-          "options": [
-            "Severe population loss created high demand for foreign craftworkers and farm labourers",
-            "Parliament passed strict laws barring all Irish and Scottish labourers from entering England",
-            "Town guilds lowered wages across every craft to drive foreign workers out of English ports",
-            "Flemish weavers abandoned English towns en masse to return permanently to Bruges and Ghent"
+          "stages": [
+            2
           ],
-          "answer": "Severe population loss created high demand for foreign craftworkers and farm labourers",
-          "a": "Severe population loss created high demand for foreign craftworkers and farm labourers",
-          "explanation": "Losing over a third of the workforce forced landlords and master artisans to welcome migrant labour."
+          "tier": "schema",
+          "question": "How did the 1348–50 Black Death reshape economic opportunities for migrants in England?",
+          "q": "How did the 1348–50 Black Death reshape economic opportunities for migrants in England?",
+          "options": [
+            "Plague killed over one-third of England, creating an urgent shortage of workers",
+            "Parliament barred all Irish farmhands and Scottish labourers from entering northern English counties",
+            "Town guilds slashed daily wages to drive Flemish weavers out of London workshops",
+            "English landlords expelled Dutch cobblers after blaming foreign ships for spreading bubonic plague"
+          ],
+          "answer": "Plague killed over one-third of England, creating an urgent shortage of workers",
+          "a": "Plague killed over one-third of England, creating an urgent shortage of workers",
+          "explanation": "Mass plague deaths left farms and workshops desperate for labour, welcoming Irish, Scottish, Dutch, and Flemish workers."
         },
         {
           "stage": 2,
@@ -3860,13 +3904,13 @@ export default {
           "question": "How did England differ from several continental regions during the 1348–50 Black Death?",
           "q": "How did England differ from several continental regions during the 1348–50 Black Death?",
           "options": [
-            "England saw no mass pogroms scapegoating foreigners for poisoning wells",
+            "England saw no mass scapegoating of foreigners for spreading pestilence",
             "England suffered zero deaths from bubonic plague",
             "England expelled all Italian and German merchants in 1349",
             "England closed every port on the east coast until 1400"
           ],
-          "answer": "England saw no mass pogroms scapegoating foreigners for poisoning wells",
-          "a": "England saw no mass pogroms scapegoating foreigners for poisoning wells",
+          "answer": "England saw no mass scapegoating of foreigners for spreading pestilence",
+          "a": "England saw no mass scapegoating of foreigners for spreading pestilence",
           "explanation": "Jews had already been expelled in 1290, and English authorities did not blame foreign merchants for the plague."
         },
         {
@@ -3874,41 +3918,41 @@ export default {
           "question": "In late-medieval English law, who was classed as an ‘alien’?",
           "q": "In late-medieval English law, who was classed as an ‘alien’?",
           "options": [
-            "Anyone born outside the territories and allegiance of the English monarch",
-            "Anyone moving from rural northern shires into London without guild membership",
-            "Every non-Christian merchant trading inside English ports without royal letters",
-            "Any landless labourer travelling outside their home parish without a magistrate’s pass"
+            "Anyone born abroad",
+            "Anyone moving from northern shires into London",
+            "Every merchant trading without royal letters",
+            "Any labourer travelling outside their home parish"
           ],
-          "answer": "Anyone born outside the territories and allegiance of the English monarch",
-          "a": "Anyone born outside the territories and allegiance of the English monarch",
+          "answer": "Anyone born abroad",
+          "a": "Anyone born abroad",
           "explanation": "Birth outside royal allegiance defined legal ‘alien’ status."
         },
         {
           "stage": 3,
-          "question": "What legal restriction applied to foreign-born ‘aliens’ who had not obtained denization?",
-          "q": "What legal restriction applied to foreign-born ‘aliens’ who had not obtained denization?",
+          "question": "Which property and guild restrictions applied to foreign-born ‘aliens’ in late-medieval England?",
+          "q": "Which property and guild restrictions applied to foreign-born ‘aliens’ in late-medieval England?",
           "options": [
-            "They could not inherit or pass on English freehold land",
-            "They were forbidden to attend Christian churches",
-            "They were banned from living in Southwark or Westminster",
-            "They had to wear iron chains at market"
+            "They could not inherit freehold land, hold office, or open retail shops",
+            "They were forbidden to attend Christian parish churches in English towns",
+            "They were banned from living in Southwark or Westminster suburbs",
+            "They had to wear iron chains when selling goods at market"
           ],
-          "answer": "They could not inherit or pass on English freehold land",
-          "a": "They could not inherit or pass on English freehold land",
+          "answer": "They could not inherit freehold land, hold office, or open retail shops",
+          "a": "They could not inherit freehold land, hold office, or open retail shops",
           "explanation": "Aliens could rent workshops and own movable goods, but could not own or bequeath freehold land."
         },
         {
           "stage": 3,
-          "question": "What did purchasing royal Letters of Denization grant to a wealthy migrant?",
-          "q": "What did purchasing royal Letters of Denization grant to a wealthy migrant?",
+          "question": "What did purchasing royal Letters of Denization grant to wealthy foreign merchants or artisans?",
+          "q": "What did purchasing royal Letters of Denization grant to wealthy foreign merchants or artisans?",
           "options": [
-            "Lifelong rights to buy and inherit English land and sue in royal courts as a ‘denizen’",
-            "Complete exemption from all royal customs duties, subsidy taxes, and parish tithes",
-            "An automatic hereditary barony and seat in the House of Lords upon swearing allegiance",
-            "Permanent permission to trade outside royal law without answering to any English court"
+            "Lifelong denizen status with property rights",
+            "Complete exemption from all royal customs and taxes",
+            "An automatic hereditary seat in the House of Lords",
+            "Immunity from answering to any English royal court"
           ],
-          "answer": "Lifelong rights to buy and inherit English land and sue in royal courts as a ‘denizen’",
-          "a": "Lifelong rights to buy and inherit English land and sue in royal courts as a ‘denizen’",
+          "answer": "Lifelong denizen status with property rights",
+          "a": "Lifelong denizen status with property rights",
           "explanation": "Denization cost roughly £5 to £50+, placing it mainly within reach of prosperous merchants and master artisans."
         },
         {
@@ -3927,16 +3971,16 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Roughly what share of fifteenth-century England’s population appears in the 1440 Alien Subsidy rolls?",
-          "q": "Roughly what share of fifteenth-century England’s population appears in the 1440 Alien Subsidy rolls?",
+          "question": "What did tax collectors compiling the 1440 Alien Subsidy discover about where migrants lived?",
+          "q": "What did tax collectors compiling the 1440 Alien Subsidy discover about where migrants lived?",
           "options": [
-            "Around 1 per cent (over 16,000 named adults)",
-            "Around 25 per cent (over one million adults)",
-            "Over 50 per cent (roughly two million people)",
-            "Fewer than 500 individuals across London only"
+            "Foreign-born residents lived across every single English county",
+            "Foreign-born workers lived strictly inside London’s walled wards only",
+            "Over half of England’s rural population was born abroad",
+            "Only northern Yorkshire and Kent villages recorded any foreign residents"
           ],
-          "answer": "Around 1 per cent (over 16,000 named adults)",
-          "a": "Around 1 per cent (over 16,000 named adults)",
+          "answer": "Foreign-born residents lived across every single English county",
+          "a": "Foreign-born residents lived across every single English county",
           "explanation": "Historians studying England’s Immigrants 1330–1550 found migrants living across every county."
         },
         {
@@ -3944,13 +3988,13 @@ export default {
           "question": "Why did many Low Countries brewers, shoemakers, and hatters choose to live in Southwark or Westminster?",
           "q": "Why did many Low Countries brewers, shoemakers, and hatters choose to live in Southwark or Westminster?",
           "options": [
-            "Those suburbs lay outside the strict monopoly rules of City of London craft guilds",
-            "Royal decrees banned all foreign-born artisans from renting property north of the Thames",
-            "Southwark and Westminster were the only parishes exempt from the 1440 Alien Subsidy tax",
-            "The Hanseatic Steelyard stood inside Westminster Abbey and protected foreign brewsters"
+            "Those suburbs lay outside City of London guild rules",
+            "Royal decrees banned all foreign-born artisans from living north of the Thames",
+            "Southwark and Westminster were exempt from the 1440 Alien Subsidy tax",
+            "The Hanseatic Steelyard stood inside Westminster Abbey and sheltered foreign brewsters"
           ],
-          "answer": "Those suburbs lay outside the strict monopoly rules of City of London craft guilds",
-          "a": "Those suburbs lay outside the strict monopoly rules of City of London craft guilds",
+          "answer": "Those suburbs lay outside City of London guild rules",
+          "a": "Those suburbs lay outside City of London guild rules",
           "explanation": "Living just outside City guild jurisdiction let migrant masters and women brewsters run independent workshops."
         },
         {
@@ -3969,16 +4013,16 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which London merchant compound was attacked by angry London apprentices in 1493 over trade privileges?",
-          "q": "Which London merchant compound was attacked by angry London apprentices in 1493 over trade privileges?",
+          "question": "Which independent trades did migrant women prominently practise in fifteenth-century London suburbs?",
+          "q": "Which independent trades did migrant women prominently practise in fifteenth-century London suburbs?",
           "options": [
-            "The German Hanseatic Steelyard",
-            "Jew’s Court in Lincoln",
-            "The Lombard Exchange Hall",
-            "The Flemish Wool Staple"
+            "Independent brewsters, silkwomen, and household servants",
+            "Royal customs collectors and cathedral master masons",
+            "Armoured cavalry guards and parliamentary tax sheriffs",
+            "Lombard chief bankers and Hanseatic ship captains"
           ],
-          "answer": "The German Hanseatic Steelyard",
-          "a": "The German Hanseatic Steelyard",
+          "answer": "Independent brewsters, silkwomen, and household servants",
+          "a": "Independent brewsters, silkwomen, and household servants",
           "explanation": "Resentment of low Hanseatic tariffs under the 1474 Treaty of Utrecht sparked the 1493 Steelyard riot."
         },
         {
@@ -3997,17 +4041,21 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Why did English gain words like ‘beef’, ‘pork’, and ‘mutton’ for cooked meat alongside Anglo-Saxon ‘cow’, ‘pig’, and ‘sheep’?",
-          "q": "Why did English gain words like ‘beef’, ‘pork’, and ‘mutton’ for cooked meat alongside Anglo-Saxon ‘cow’, ‘pig’, and ‘sheep’?",
-          "options": [
-            "French-speaking Norman lords ate the meat at castle tables while English-speaking peasants tended the animals",
-            "Flemish weavers renamed English livestock breeds after establishing cloth markets across East Anglia",
-            "Lombard bankers wrote royal court banquet accounts exclusively in northern Italian dialects after 1290",
-            "Norman merchants imported prepared French meats across the Channel rather than raising cattle on English manors"
+          "stages": [
+            5
           ],
-          "answer": "French-speaking Norman lords ate the meat at castle tables while English-speaking peasants tended the animals",
-          "a": "French-speaking Norman lords ate the meat at castle tables while English-speaking peasants tended the animals",
-          "explanation": "Social hierarchy embedded French dining, legal, and political terms above Anglo-Saxon farming vocabulary."
+          "tier": "schema",
+          "question": "How did Scandinavian and Norman migration together transform the vocabulary of Middle English?",
+          "q": "How did Scandinavian and Norman migration together transform the vocabulary of Middle English?",
+          "options": [
+            "Danelaw settlers gave everyday core words while Normans added ten thousand French terms",
+            "Vikings banned Anglo-Saxon speech while Norman lords enforced Latin inside every peasant cottage",
+            "Flemish weavers replaced Old English nouns with Dutch brewing words after 1381",
+            "Italian bankers introduced Latin legal terms only inside London’s Steelyard after 1400"
+          ],
+          "answer": "Danelaw settlers gave everyday core words while Normans added ten thousand French terms",
+          "a": "Danelaw settlers gave everyday core words while Normans added ten thousand French terms",
+          "explanation": "Old Norse everyday words blended with thousands of Norman-French legal and political terms to forge Chaucer’s Middle English."
         },
         {
           "stage": 5,
@@ -5062,21 +5110,27 @@ export default {
             "explanation": "The death of William of Norwich in 1144 sparked Europe’s first recorded blood-libel accusation."
           },
           {
-            "stage": 2,
-            "question": "How did the Black Death of 1348–50 affect economic opportunities for migrants in England?",
-            "answer": "Severe population loss created high demand for foreign craftworkers and farm labourers",
-            "explanation": "Losing over a third of the workforce forced landlords and master artisans to welcome migrant labour."
+            "stage": 1,
+            "question": "Where did around 150 Jewish men, women, and children perish in March 1190 when besieged by indebted nobles and a crusading mob?",
+            "answer": "Clifford’s Tower (York Castle)",
+            "explanation": "Seeking royal protection inside York Castle’s tower in March 1190, York’s Jewish community was fatally besieged."
           },
           {
             "stage": 3,
             "question": "In late-medieval English law, who was classed as an ‘alien’?",
-            "answer": "Anyone born outside the territories and allegiance of the English monarch",
+            "answer": "Anyone born abroad",
             "explanation": "Birth outside royal allegiance defined legal ‘alien’ status."
           },
           {
+            "stage": 3,
+            "question": "Which property and guild restrictions applied to foreign-born ‘aliens’ in late-medieval England?",
+            "answer": "They could not inherit freehold land, hold office, or open retail shops",
+            "explanation": "Aliens could rent workshops and own movable goods, but could not own or bequeath freehold land."
+          },
+          {
             "stage": 4,
-            "question": "Roughly what share of fifteenth-century England’s population appears in the 1440 Alien Subsidy rolls?",
-            "answer": "Around 1 per cent (over 16,000 named adults)",
+            "question": "What did tax collectors compiling the 1440 Alien Subsidy discover about where migrants lived?",
+            "answer": "Foreign-born residents lived across every single English county",
             "explanation": "Historians studying England’s Immigrants 1330–1550 found migrants living across every county."
           },
           {
@@ -5086,34 +5140,31 @@ export default {
             "explanation": "Core everyday nouns, verbs, and pronouns entered English directly from Old Norse settlement."
           },
           {
-            "stage": 1,
-            "question": "Where did around 150 Jewish men, women, and children perish in March 1190 when besieged by indebted nobles and a crusading mob?",
-            "answer": "Clifford’s Tower (York Castle)",
-            "explanation": "Seeking royal protection inside York Castle’s tower in March 1190, York’s Jewish community was fatally besieged."
-          },
-          {
             "stage": 2,
             "question": "Why were forty to sixty Flemish residents murdered in London during the June 1381 Peasants’ Revolt?",
             "answer": "Jealous London textile workers resented Flemish weavers’ royal protections and rival workshops",
             "explanation": "Economic guild rivalry in London—not nationwide hatred—drove the 1381 killings at St Martin Vintry."
           },
           {
-            "stage": 3,
-            "question": "What legal restriction applied to foreign-born ‘aliens’ who had not obtained denization?",
-            "answer": "They could not inherit or pass on English freehold land",
-            "explanation": "Aliens could rent workshops and own movable goods, but could not own or bequeath freehold land."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did royal financial shifts enable the expulsion of England’s Jewish communities in 1290?",
+            "answer": "Tallage taxes emptied Jewish savings while Lombard bankers lent and Parliament offered £116,000",
+            "explanation": "Once Italian bankers replaced drained Jewish lenders, Edward I traded expulsion for Parliament’s £116,000 tax grant."
           },
           {
-            "stage": 4,
-            "question": "Why did many Low Countries brewers, shoemakers, and hatters choose to live in Southwark or Westminster?",
-            "answer": "Those suburbs lay outside the strict monopoly rules of City of London craft guilds",
-            "explanation": "Living just outside City guild jurisdiction let migrant masters and women brewsters run independent workshops."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the 1348–50 Black Death reshape economic opportunities for migrants in England?",
+            "answer": "Plague killed over one-third of England, creating an urgent shortage of workers",
+            "explanation": "Mass plague deaths left farms and workshops desperate for labour, welcoming Irish, Scottish, Dutch, and Flemish workers."
           },
           {
             "stage": 5,
-            "question": "Why did English gain words like ‘beef’, ‘pork’, and ‘mutton’ for cooked meat alongside Anglo-Saxon ‘cow’, ‘pig’, and ‘sheep’?",
-            "answer": "French-speaking Norman lords ate the meat at castle tables while English-speaking peasants tended the animals",
-            "explanation": "Social hierarchy embedded French dining, legal, and political terms above Anglo-Saxon farming vocabulary."
+            "tier": "schema",
+            "question": "How did Scandinavian and Norman migration together transform the vocabulary of Middle English?",
+            "answer": "Danelaw settlers gave everyday core words while Normans added ten thousand French terms",
+            "explanation": "Old Norse everyday words blended with thousands of Norman-French legal and political terms to forge Chaucer’s Middle English."
           }
         ]
       },
@@ -5162,17 +5213,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why was the fertile Vale of York important to Jorvik’s success after 876?",
-          "q": "Why was the fertile Vale of York important to Jorvik’s success after 876?",
-          "options": [
-            "Rich surrounding ploughland and pastures fed thousands of urban artisans and supplied wool and hides for export",
-            "It held northern England’s richest silver and tin mines, funding Viking coin mints directly",
-            "Dense royal forests prevented any Anglo-Saxon armies from marching north toward York’s gates",
-            "Its coastal salt-marshes supplied all the preserved fish and woollen cloth needed across northern Scandinavia"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Rich surrounding ploughland and pastures fed thousands of urban artisans and supplied wool and hides for export",
-          "a": "Rich surrounding ploughland and pastures fed thousands of urban artisans and supplied wool and hides for export",
-          "explanation": "Productive rural farming sustained Jorvik’s booming non-farming workshop population."
+          "tier": "schema",
+          "question": "Why did sharing out surrounding Yorkshire ploughland in 876 drive Jorvik’s rapid urban growth?",
+          "q": "Why did sharing out surrounding Yorkshire ploughland in 876 drive Jorvik’s rapid urban growth?",
+          "options": [
+            "Farm surpluses fed booming town populations up to 15,000 residents and artisan workshops",
+            "Yorkshire tin mines funded royal silver pennies straight from the River Foss",
+            "Dense royal forests blocked southern English armies from attacking York’s earth banks",
+            "Scandinavian farmers turned all Coppergate streets into rural sheep pastures after 876"
+          ],
+          "answer": "Farm surpluses fed booming town populations up to 15,000 residents and artisan workshops",
+          "a": "Farm surpluses fed booming town populations up to 15,000 residents and artisan workshops",
+          "explanation": "Productive rural farms in the Vale of York supplied grain, wool, and leather to thousands of urban craftworkers."
         },
         {
           "stage": 2,
@@ -5207,28 +5263,33 @@ export default {
           "question": "What craft gave Coppergate its Old Norse name?",
           "q": "What craft gave Coppergate its Old Norse name?",
           "options": [
-            "Turners who made wooden cups, bowls, and barrels (‘koppari-gata’)",
-            "Miners who dug deep copper seams beneath the streets of Anglian York",
-            "Royal moneyers who struck copper pennies inside the Archbishop’s mint",
-            "Scandinavian guards who patrolled the Roman gates along the River Foss"
+            "Wooden-cup turners (‘street of the wooden-cup turners’)",
+            "Copper miners digging seams beneath Anglian York",
+            "Royal moneyers striking pennies inside the mint",
+            "Scandinavian guards patrolling gates along the Foss"
           ],
-          "answer": "Turners who made wooden cups, bowls, and barrels (‘koppari-gata’)",
-          "a": "Turners who made wooden cups, bowls, and barrels (‘koppari-gata’)",
+          "answer": "Wooden-cup turners (‘street of the wooden-cup turners’)",
+          "a": "Wooden-cup turners (‘street of the wooden-cup turners’)",
           "explanation": "Old Norse ‘koppari’ meant wooden cup-maker or lathe-turner, confirmed by wood-turning cores dug up on site."
         },
         {
           "stage": 2,
-          "question": "Why did over 40,000 wood, leather, bone, and cloth artefacts survive beneath Coppergate until the 1976–81 dig?",
-          "q": "Why did over 40,000 wood, leather, bone, and cloth artefacts survive beneath Coppergate until the 1976–81 dig?",
-          "options": [
-            "Waterlogged, oxygen-free peat soil prevented bacteria from rotting organic materials",
-            "Viking craftsmen coated every wooden bowl and leather shoe in thick Baltic beeswax",
-            "Norman castle builders sealed the tenth-century streets beneath thick limestone paving",
-            "Cold Yorkshire winters kept underground workshops permanently frozen beneath the River Ouse"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Waterlogged, oxygen-free peat soil prevented bacteria from rotting organic materials",
-          "a": "Waterlogged, oxygen-free peat soil prevented bacteria from rotting organic materials",
-          "explanation": "Anaerobic wet ground preserved timber workshops, shoes, combs, and textiles intact."
+          "tier": "schema",
+          "question": "How did Coppergate excavations show Jorvik combined local craft production with long-distance trade?",
+          "q": "How did Coppergate excavations show Jorvik combined local craft production with long-distance trade?",
+          "options": [
+            "Wet peat preserved iron knives and leather shoes beside Norwegian whetstones and Asian silk",
+            "Stone church crypts stored Roman wine jars without any local craft workshops nearby",
+            "Archaeologists uncovered only Scandinavian weapons and zero overseas luxury goods in York",
+            "Dry sandy soils destroyed leather shoes while preserving silver coins from Dublin only"
+          ],
+          "answer": "Wet peat preserved iron knives and leather shoes beside Norwegian whetstones and Asian silk",
+          "a": "Wet peat preserved iron knives and leather shoes beside Norwegian whetstones and Asian silk",
+          "explanation": "Waterlogged Coppergate plots yielded both everyday bone, iron, and leather crafts and luxury imports from Europe and Asia."
         },
         {
           "stage": 3,
@@ -5277,13 +5338,13 @@ export default {
           "question": "From which distant sea did the cowrie shell excavated in Viking Jorvik originate?",
           "q": "From which distant sea did the cowrie shell excavated in Viking Jorvik originate?",
           "options": [
-            "The Red Sea or Persian Gulf",
+            "The Red Sea",
             "The Irish Sea",
             "Lake Windermere",
             "Hudson Bay"
           ],
-          "answer": "The Red Sea or Persian Gulf",
-          "a": "The Red Sea or Persian Gulf",
+          "answer": "The Red Sea",
+          "a": "The Red Sea",
           "explanation": "Along with a Samarkand coin, the Red Sea cowrie shell highlights Scandinavian trade links across eastern rivers."
         },
         {
@@ -5291,13 +5352,13 @@ export default {
           "question": "How did Viking King Guthfrith (c883–895) stabilise relations with native English Christians in York?",
           "q": "How did Viking King Guthfrith (c883–895) stabilise relations with native English Christians in York?",
           "options": [
-            "He converted to Christianity, partnered with the Archbishop of York, and was buried in York Minster",
+            "He converted to Christianity, allied with the Archbishop, and was buried in York Minster",
             "He demolished York Minster to build a timber temple dedicated to Odin and Thor",
             "He expelled every native English priest and bishop south of the River Humber",
-            "He allowed pagan Norse worship inside York Minster while forbidding English townsfolk from holding land"
+            "He forbade English townsfolk from owning land or entering parish churches in York"
           ],
-          "answer": "He converted to Christianity, partnered with the Archbishop of York, and was buried in York Minster",
-          "a": "He converted to Christianity, partnered with the Archbishop of York, and was buried in York Minster",
+          "answer": "He converted to Christianity, allied with the Archbishop, and was buried in York Minster",
+          "a": "He converted to Christianity, allied with the Archbishop, and was buried in York Minster",
           "explanation": "Cooperating with the Archbishop legitimised Scandinavian kingship and kept York peaceful."
         },
         {
@@ -5319,13 +5380,13 @@ export default {
           "question": "What were ‘hogback’ monuments carved in Viking-Age Yorkshire churchyards?",
           "q": "What were ‘hogback’ monuments carved in Viking-Age Yorkshire churchyards?",
           "options": [
-            "Stone grave-markers shaped like curved-roof Scandinavian longhouses placed in Christian burial grounds",
-            "Heavy iron battering rams stored outside Micklegate Bar to defend against Wessex armies",
-            "Carved oak boundary posts marking out Scandinavian farm plots across the Vale of York",
-            "Lead-lined wooden tax chests kept inside York Minster for storing silver tribute paid by Northumbrian earls"
+            "Tombstones shaped like Norse longhouses in Yorkshire churchyards",
+            "Heavy iron battering rams stored outside Micklegate Bar",
+            "Carved oak boundary posts marking Scandinavian farm plots",
+            "Lead-lined silver tax chests kept inside York Minster"
           ],
-          "answer": "Stone grave-markers shaped like curved-roof Scandinavian longhouses placed in Christian burial grounds",
-          "a": "Stone grave-markers shaped like curved-roof Scandinavian longhouses placed in Christian burial grounds",
+          "answer": "Tombstones shaped like Norse longhouses in Yorkshire churchyards",
+          "a": "Tombstones shaped like Norse longhouses in Yorkshire churchyards",
           "explanation": "Hogback stones blended Norse architecture and gripping-beast art with Christian churchyard burial."
         },
         {
@@ -5358,17 +5419,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Why did York’s Anglo-Scandinavian citizens accept English kings peacefully after 954?",
-          "q": "Why did York’s Anglo-Scandinavian citizens accept English kings peacefully after 954?",
-          "options": [
-            "English kings respected Danelaw legal customs, appointed Anglo-Danish earls, and protected peaceful sea trade",
-            "English kings abolished all royal taxes and silver tolls across Yorkshire and the Five Boroughs",
-            "All Scandinavian settlers surrendered their York workshops and sailed back to Norway in 954",
-            "King Eadred ordered every Northumbrian town to demolish its defensive earth banks and disband local trade guilds"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "English kings respected Danelaw legal customs, appointed Anglo-Danish earls, and protected peaceful sea trade",
-          "a": "English kings respected Danelaw legal customs, appointed Anglo-Danish earls, and protected peaceful sea trade",
-          "explanation": "Local autonomy under Anglo-Danish earls let York’s merchants prosper without constant dynastic wars."
+          "tier": "schema",
+          "question": "Why did Jorvik’s citizens expel their last Viking king and accept English rule in 954?",
+          "q": "Why did Jorvik’s citizens expel their last Viking king and accept English rule in 954?",
+          "options": [
+            "Warfare hurt trade, whereas English kings kept Scandinavian laws and Anglo-Danish earls",
+            "King Eadred abolished all royal taxes and port tolls across Yorkshire forever",
+            "Every Scandinavian craftworker abandoned Coppergate workshops to sail home to Norway",
+            "English armies burned York Minster until townsfolk surrendered their silver coin dies"
+          ],
+          "answer": "Warfare hurt trade, whereas English kings kept Scandinavian laws and Anglo-Danish earls",
+          "a": "Warfare hurt trade, whereas English kings kept Scandinavian laws and Anglo-Danish earls",
+          "explanation": "Tired of destructive Dublin–York wars, merchants welcomed peaceful English rule that respected local Danelaw customs."
         },
         {
           "stage": 5,
@@ -6625,34 +6691,16 @@ export default {
             "explanation": "Anglian Eoforwic was renamed Jorvik by Scandinavian settlers, evolving into modern ‘York’."
           },
           {
-            "stage": 2,
-            "question": "Roughly how large did Jorvik’s population grow in the tenth century, making it England’s second city after London?",
-            "answer": "10,000 to 15,000 people",
-            "explanation": "Jorvik’s 10,000–15,000 residents made it a major European commercial metropolis for the tenth century."
-          },
-          {
-            "stage": 3,
-            "question": "Which raw material imported from the Baltic Sea was carved on Coppergate lathes into beads and rings?",
-            "answer": "Amber",
-            "explanation": "Baltic amber offcuts and finished beads were abundant inside Coppergate jewellery workshops."
-          },
-          {
-            "stage": 4,
-            "question": "How did Viking King Guthfrith (c883–895) stabilise relations with native English Christians in York?",
-            "answer": "He converted to Christianity, partnered with the Archbishop of York, and was buried in York Minster",
-            "explanation": "Cooperating with the Archbishop legitimised Scandinavian kingship and kept York peaceful."
-          },
-          {
-            "stage": 5,
-            "question": "Who was the last independent Viking King of Jorvik, driven out by York’s citizens in 954?",
-            "answer": "Eric Bloodaxe",
-            "explanation": "Expelling Eric Bloodaxe in 954 brought York permanently inside the united Kingdom of England."
-          },
-          {
             "stage": 1,
             "question": "Which two rivers met at York, giving Viking longships direct tidal access via the Humber to the North Sea?",
             "answer": "The Rivers Ouse and Foss",
             "explanation": "The Ouse–Foss confluence made Jorvik naturally defensible and ideal for shallow-draught ships."
+          },
+          {
+            "stage": 2,
+            "question": "Roughly how large did Jorvik’s population grow in the tenth century, making it England’s second city after London?",
+            "answer": "10,000 to 15,000 people",
+            "explanation": "Jorvik’s 10,000–15,000 residents made it a major European commercial metropolis for the tenth century."
           },
           {
             "stage": 2,
@@ -6662,21 +6710,42 @@ export default {
           },
           {
             "stage": 3,
-            "question": "From which European region did Jorvik import red-painted Pingsdorf wine jars and basalt lava grindstones?",
-            "answer": "The German Rhineland",
-            "explanation": "Rhineland wine jars and Mayen lava quernstones reached York regularly across the North Sea."
-          },
-          {
-            "stage": 4,
-            "question": "What combination of symbols appeared on early tenth-century ‘St Peter’ silver pennies minted in Jorvik?",
-            "answer": "Christian Latin text (‘St Peter’s Money’) alongside a Viking sword and Thor’s hammer",
-            "explanation": "Dual religious imagery appealed simultaneously to Christian townsfolk and Norse settlers."
+            "question": "Which raw material imported from the Baltic Sea was carved on Coppergate lathes into beads and rings?",
+            "answer": "Amber",
+            "explanation": "Baltic amber offcuts and finished beads were abundant inside Coppergate jewellery workshops."
           },
           {
             "stage": 5,
-            "question": "Why did York’s Anglo-Scandinavian citizens accept English kings peacefully after 954?",
-            "answer": "English kings respected Danelaw legal customs, appointed Anglo-Danish earls, and protected peaceful sea trade",
-            "explanation": "Local autonomy under Anglo-Danish earls let York’s merchants prosper without constant dynastic wars."
+            "question": "Who was the last independent Viking King of Jorvik, driven out by York’s citizens in 954?",
+            "answer": "Eric Bloodaxe",
+            "explanation": "Expelling Eric Bloodaxe in 954 brought York permanently inside the united Kingdom of England."
+          },
+          {
+            "stage": 4,
+            "question": "How did Viking King Guthfrith (c883–895) stabilise relations with native English Christians in York?",
+            "answer": "He converted to Christianity, allied with the Archbishop, and was buried in York Minster",
+            "explanation": "Cooperating with the Archbishop legitimised Scandinavian kingship and kept York peaceful."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did sharing out surrounding Yorkshire ploughland in 876 drive Jorvik’s rapid urban growth?",
+            "answer": "Farm surpluses fed booming town populations up to 15,000 residents and artisan workshops",
+            "explanation": "Productive rural farms in the Vale of York supplied grain, wool, and leather to thousands of urban craftworkers."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Coppergate excavations show Jorvik combined local craft production with long-distance trade?",
+            "answer": "Wet peat preserved iron knives and leather shoes beside Norwegian whetstones and Asian silk",
+            "explanation": "Waterlogged Coppergate plots yielded both everyday bone, iron, and leather crafts and luxury imports from Europe and Asia."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Jorvik’s citizens expel their last Viking king and accept English rule in 954?",
+            "answer": "Warfare hurt trade, whereas English kings kept Scandinavian laws and Anglo-Danish earls",
+            "explanation": "Tired of destructive Dublin–York wars, merchants welcomed peaceful English rule that respected local Danelaw customs."
           }
         ]
       },
@@ -6725,30 +6794,35 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What element of continuity linked medieval migration (c1330s) with early modern migration (c1560s–1680s)?",
-          "q": "What element of continuity linked medieval migration (c1330s) with early modern migration (c1560s–1680s)?",
-          "options": [
-            "Monarchs continued welcoming skilled Low Countries and French textile artisans to boost England’s cloth industry",
-            "Scandinavian armies continued seizing northern English shires and sharing out rural village ploughland",
-            "Parliament continued forcing all foreign-born workers to settle only outside walled English towns",
-            "English monarchs continued forbidding all foreign craftworkers from living outside London’s medieval Steelyard hall"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Monarchs continued welcoming skilled Low Countries and French textile artisans to boost England’s cloth industry",
-          "a": "Monarchs continued welcoming skilled Low Countries and French textile artisans to boost England’s cloth industry",
-          "explanation": "Economic demand for specialist cloth weaving bridged medieval and early modern royal migration policy."
+          "tier": "schema",
+          "question": "How did Tudor religious changes transform the reasons migrants sought refuge in England?",
+          "q": "How did Tudor religious changes transform the reasons migrants sought refuge in England?",
+          "options": [
+            "England became Europe’s premier Protestant haven for persecuted Dutch, Walloon, and Huguenot refugees",
+            "Catholic monarchs invited Spanish troops to expel all Protestant artisans from London",
+            "English kings banned continental weavers to protect medieval wool exports to Bruges",
+            "Parliament closed south-eastern ports to religious refugees after the 1559 Settlement"
+          ],
+          "answer": "England became Europe’s premier Protestant haven for persecuted Dutch, Walloon, and Huguenot refugees",
+          "a": "England became Europe’s premier Protestant haven for persecuted Dutch, Walloon, and Huguenot refugees",
+          "explanation": "Becoming a Protestant nation made England a magnet for Protestants fleeing Alba’s terror and Louis XIV’s bans."
         },
         {
           "stage": 2,
           "question": "What was the legal and economic status of the 300+ documented Africans living in Tudor England?",
           "q": "What was the legal and economic status of the 300+ documented Africans living in Tudor England?",
           "options": [
-            "They lived as free individuals earning wages, learning crafts, testifying in court, and marrying in local parishes",
-            "They were legally defined as chattel slaves under Tudor parliamentary statutes passed in London",
-            "They were confined strictly inside walled dockyard compounds like London’s Hanseatic Steelyard",
-            "They were forced under Tudor vagrancy laws to labour without wages inside royal naval dockyards across southern ports"
+            "Free wage-earners rather than enslaved property",
+            "Chattel slaves governed under Tudor statutes",
+            "Workers confined inside walled dockyard compounds",
+            "Unpaid labourers restricted to royal shipyards"
           ],
-          "answer": "They lived as free individuals earning wages, learning crafts, testifying in court, and marrying in local parishes",
-          "a": "They lived as free individuals earning wages, learning crafts, testifying in court, and marrying in local parishes",
+          "answer": "Free wage-earners rather than enslaved property",
+          "a": "Free wage-earners rather than enslaved property",
           "explanation": "Tudor common law did not recognise chattel slavery in England; Black Tudors lived and worked freely."
         },
         {
@@ -6767,16 +6841,16 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Why was West African salvage diver Jacques Francis’s 1548 appearance in the High Court of Admiralty significant?",
-          "q": "Why was West African salvage diver Jacques Francis’s 1548 appearance in the High Court of Admiralty significant?",
+          "question": "What notable salvage and legal role did West African master diver Jacques Francis perform in 1547?",
+          "q": "What notable salvage and legal role did West African master diver Jacques Francis perform in 1547?",
           "options": [
-            "Enslaved people could not testify in court, so his sworn evidence proved English courts treated him as a free man",
-            "He won legal ownership of the salvaged Mary Rose cannon and sold them directly to Spain",
-            "His defence forced Parliament to pass the 1559 Religious Settlement protecting sailors",
-            "His sworn testimony proved that the High Court of Admiralty recognised Tudor salvage divers as salaried royal knights"
+            "He salvaged Tudor cannon from the Mary Rose and testified in court",
+            "He claimed ownership of salvaged cannon and sold them directly to Spain",
+            "He drafted Parliament’s 1559 Religious Settlement protecting sailors",
+            "He commanded English privateering warships sailing from Plymouth against Spanish galleons"
           ],
-          "answer": "Enslaved people could not testify in court, so his sworn evidence proved English courts treated him as a free man",
-          "a": "Enslaved people could not testify in court, so his sworn evidence proved English courts treated him as a free man",
+          "answer": "He salvaged Tudor cannon from the Mary Rose and testified in court",
+          "a": "He salvaged Tudor cannon from the Mary Rose and testified in court",
           "explanation": "Leading salvage dives on the sunken Mary Rose, Francis gave valid legal testimony in Southampton."
         },
         {
@@ -6795,17 +6869,21 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Who was Diego, who sailed from Plymouth aboard Sir Francis Drake’s Golden Hind in 1577?",
-          "q": "Who was Diego, who sailed from Plymouth aboard Sir Francis Drake’s Golden Hind in 1577?",
-          "options": [
-            "A formerly enslaved African from Panama who joined Drake as a free navigator, shipbuilder, and ally against Spain",
-            "The Catholic Spanish ambassador expelled from Queen Elizabeth I’s court before the Armada",
-            "A Portuguese Sephardic financier who funded English privateering voyages out of Bristol",
-            "A skilled Flemish master shipwright hired in Plymouth to design fast ocean-going galleons against Spanish warships"
+          "stages": [
+            3
           ],
-          "answer": "A formerly enslaved African from Panama who joined Drake as a free navigator, shipbuilder, and ally against Spain",
-          "a": "A formerly enslaved African from Panama who joined Drake as a free navigator, shipbuilder, and ally against Spain",
-          "explanation": "Escaping Spanish enslavement in 1572, Diego sailed freely with Drake on his circumnavigation."
+          "tier": "schema",
+          "question": "How did English privateering and global trading companies diversify migration beyond Europe?",
+          "q": "How did English privateering and global trading companies diversify migration beyond Europe?",
+          "options": [
+            "Ocean voyages brought African interpreters alongside returning Indian ayahs and South Asian lascars",
+            "Chartered fleets carried only Dutch textile workers between London and Antwerp",
+            "The East India Company banned South Asian sailors from stepping ashore in London",
+            "Stuart royal charters limited Atlantic trade strictly to English-born cabin crews"
+          ],
+          "answer": "Ocean voyages brought African interpreters alongside returning Indian ayahs and South Asian lascars",
+          "a": "Ocean voyages brought African interpreters alongside returning Indian ayahs and South Asian lascars",
+          "explanation": "Oceanic voyages against Spain and trade to India and Africa brought Black voyagers, ayahs, and lascars to ports."
         },
         {
           "stage": 3,
@@ -6854,13 +6932,13 @@ export default {
           "question": "Why did Tudor lawmakers pass the Egyptians Act of 1530 against Romani Gypsies?",
           "q": "Why did Tudor lawmakers pass the Egyptians Act of 1530 against Romani Gypsies?",
           "options": [
-            "Authorities feared mobile, masterless travellers living outside fixed parish control and accused them of deception",
-            "Romani merchants monopolised England’s raw wool exports and undercut London’s chartered cloth guilds",
-            "Spanish Catholic agents paid Romani horse-dealers to spy on Tudor coastal fortresses in Kent",
-            "Tudor lawmakers suspected nomadic Romani families of evading parish tax rolls and spreading rebellion across rural shires"
+            "Authorities feared masterless ‘vagabondage’ outside settled parishes",
+            "Romani merchants monopolised England’s raw wool exports",
+            "Spanish agents paid Romani horse-dealers to spy on forts",
+            "Tudor lawmakers accused Romani families of seizing London guilds"
           ],
-          "answer": "Authorities feared mobile, masterless travellers living outside fixed parish control and accused them of deception",
-          "a": "Authorities feared mobile, masterless travellers living outside fixed parish control and accused them of deception",
+          "answer": "Authorities feared masterless ‘vagabondage’ outside settled parishes",
+          "a": "Authorities feared masterless ‘vagabondage’ outside settled parishes",
           "explanation": "Tudor vagrancy fears targeted nomadic Romani families, though local villagers often welcomed their horse-dealing and music."
         },
         {
@@ -6896,13 +6974,13 @@ export default {
           "question": "Why was Oliver Cromwell legally able to allow Jewish readmission in 1656 without passing a new Act of Parliament?",
           "q": "Why was Oliver Cromwell legally able to allow Jewish readmission in 1656 without passing a new Act of Parliament?",
           "options": [
-            "Lawyers ruled that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary statute law",
-            "Parliament voted unanimously in 1656 to grant full voting rights and peerages to Sephardic merchants",
-            "Cromwell repealed Magna Carta by military decree to allow synagogues inside the City of London",
-            "Judges declared that the 1559 Religious Settlement had automatically reversed all medieval anti-Jewish laws in England"
+            "Edward I’s 1290 expulsion was a personal royal decree, not parliamentary law",
+            "Parliament voted in 1656 to grant peerages to Sephardic merchants",
+            "Cromwell repealed Magna Carta to allow synagogues inside London",
+            "Judges ruled the 1559 Settlement had reversed all medieval decrees"
           ],
-          "answer": "Lawyers ruled that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary statute law",
-          "a": "Lawyers ruled that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary statute law",
+          "answer": "Edward I’s 1290 expulsion was a personal royal decree, not parliamentary law",
+          "a": "Edward I’s 1290 expulsion was a personal royal decree, not parliamentary law",
           "explanation": "Because 1290 was a royal prerogative act, Cromwell informally permitted Creechurch Lane synagogue and a Jewish burial ground in 1656."
         },
         {
@@ -6924,41 +7002,46 @@ export default {
           "question": "Which group of early modern migrants primarily settled in London’s Aldgate district after 1656?",
           "q": "Which group of early modern migrants primarily settled in London’s Aldgate district after 1656?",
           "options": [
-            "Sephardic Jewish families with Iberian and Dutch trading links",
-            "Norwegian Viking farmers and shipbuilders from Bergen",
-            "German Hanseatic timber-cutters from Baltic Lübeck",
-            "Flemish drainage engineers settling in Lincolnshire"
+            "Sephardic Jewish merchants",
+            "Norwegian Viking farmers",
+            "German Hanseatic traders",
+            "Flemish drainage engineers"
           ],
-          "answer": "Sephardic Jewish families with Iberian and Dutch trading links",
-          "a": "Sephardic Jewish families with Iberian and Dutch trading links",
+          "answer": "Sephardic Jewish merchants",
+          "a": "Sephardic Jewish merchants",
           "explanation": "Spanish- and Portuguese-heritage Sephardic merchants opened England’s first post-readmission synagogue at Creechurch Lane, Aldgate."
         },
         {
           "stage": 5,
-          "question": "Why did port cities like Plymouth, Bristol, and London have growing African and Asian populations by 1700?",
-          "q": "Why did port cities like Plymouth, Bristol, and London have growing African and Asian populations by 1700?",
-          "options": [
-            "They served as the home bases for privateers, East India Company ships, and Atlantic colonial trade",
-            "Tudor royal charters banned European Protestant refugees from settling anywhere near inland cloth towns",
-            "Crop failures forced all rural farmworkers across southern England into maritime dockyards by 1680",
-            "Parliament required every East India and Royal African vessel to land all foreign passengers at Bristol"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "They served as the home bases for privateers, East India Company ships, and Atlantic colonial trade",
-          "a": "They served as the home bases for privateers, East India Company ships, and Atlantic colonial trade",
-          "explanation": "Oceanic shipping concentrated sailors, servants, ayahs, and freedmen around major maritime ports."
+          "tier": "schema",
+          "question": "Why did early modern settlement patterns spread beyond south-eastern textile towns by 1700?",
+          "q": "Why did early modern settlement patterns spread beyond south-eastern textile towns by 1700?",
+          "options": [
+            "Global shipping expanded African and Asian port communities alongside Aldgate Jews and rural Romani",
+            "Royal charters forced Protestant Strangers to abandon Norwich and Sandwich for northern mines",
+            "London’s population shrank sharply as textile artisans returned to Catholic France",
+            "Parliament confined all overseas seamen inside walled rural villages away from ports"
+          ],
+          "answer": "Global shipping expanded African and Asian port communities alongside Aldgate Jews and rural Romani",
+          "a": "Global shipping expanded African and Asian port communities alongside Aldgate Jews and rural Romani",
+          "explanation": "While European Protestants clustered in cloth towns, oceanic trade anchored Black and Asian port hubs alongside Aldgate and rural lanes."
         },
         {
           "stage": 5,
           "question": "How did Romani settlement patterns differ sharply from those of Huguenot and Walloon refugees?",
           "q": "How did Romani settlement patterns differ sharply from those of Huguenot and Walloon refugees?",
           "options": [
-            "Romani families travelled rural lanes and seasonal country fairs rather than clustering in chartered textile towns",
-            "Romani families settled exclusively inside cathedral precincts in Canterbury and Winchester for royal protection",
-            "Huguenot and Walloon weavers refused to live inside walled cities and worked only as nomadic rural pedlars",
-            "Romani families settled mostly inside fortified royal dockyards while Huguenots worked exclusively on fenland farms"
+            "Nomadic Romani families followed rural lanes and country fairs instead of towns",
+            "Romani families settled exclusively inside cathedral precincts in Canterbury and Winchester",
+            "Huguenot and Walloon weavers worked only as nomadic rural pedlars",
+            "Romani families settled mostly inside fortified royal dockyards across southern England"
           ],
-          "answer": "Romani families travelled rural lanes and seasonal country fairs rather than clustering in chartered textile towns",
-          "a": "Romani families travelled rural lanes and seasonal country fairs rather than clustering in chartered textile towns",
+          "answer": "Nomadic Romani families followed rural lanes and country fairs instead of towns",
+          "a": "Nomadic Romani families followed rural lanes and country fairs instead of towns",
           "explanation": "Rural seasonal mobility set Romani communities apart from urban Protestant craft clusters."
         }
       ],
@@ -7986,39 +8069,15 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
-            "answer": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
-            "explanation": "Protestant England became a natural sanctuary for Low Countries Calvinists and French Huguenots."
+            "question": "Which violent event in Paris in August 1572 drove thousands of French Huguenots to flee to England?",
+            "answer": "The St Bartholomew’s Day Massacre",
+            "explanation": "Thousands of French Protestants were killed across France in August 1572, sparking immediate flight across the Channel."
           },
           {
             "stage": 2,
             "question": "What was the legal and economic status of the 300+ documented Africans living in Tudor England?",
-            "answer": "They lived as free individuals earning wages, learning crafts, testifying in court, and marrying in local parishes",
+            "answer": "Free wage-earners rather than enslaved property",
             "explanation": "Tudor common law did not recognise chattel slavery in England; Black Tudors lived and worked freely."
-          },
-          {
-            "stage": 3,
-            "question": "Who was Diego, who sailed from Plymouth aboard Sir Francis Drake’s Golden Hind in 1577?",
-            "answer": "A formerly enslaved African from Panama who joined Drake as a free navigator, shipbuilder, and ally against Spain",
-            "explanation": "Escaping Spanish enslavement in 1572, Diego sailed freely with Drake on his circumnavigation."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Tudor lawmakers pass the Egyptians Act of 1530 against Romani Gypsies?",
-            "answer": "Authorities feared mobile, masterless travellers living outside fixed parish control and accused them of deception",
-            "explanation": "Tudor vagrancy fears targeted nomadic Romani families, though local villagers often welcomed their horse-dealing and music."
-          },
-          {
-            "stage": 5,
-            "question": "By the 1580s, roughly what proportion of Norwich’s population consisted of Dutch and Walloon Protestant ‘Strangers’?",
-            "answer": "Around one-third (roughly 4,000–6,000 people)",
-            "explanation": "Invited in 1565 to revive Norwich’s textile economy, Strangers grew to roughly a third of the city."
-          },
-          {
-            "stage": 1,
-            "question": "Which violent event in Paris in August 1572 drove thousands of French Huguenots to flee to England?",
-            "answer": "The St Bartholomew’s Day Massacre",
-            "explanation": "Thousands of French Protestants were killed across France in August 1572, sparking immediate flight across the Channel."
           },
           {
             "stage": 2,
@@ -8033,16 +8092,43 @@ export default {
             "explanation": "Chartered on 31 December 1600, the East India Company connected London directly to Indian ports."
           },
           {
+            "stage": 5,
+            "question": "By the 1580s, roughly what proportion of Norwich’s population consisted of Dutch and Walloon Protestant ‘Strangers’?",
+            "answer": "Around one-third (roughly 4,000–6,000 people)",
+            "explanation": "Invited in 1565 to revive Norwich’s textile economy, Strangers grew to roughly a third of the city."
+          },
+          {
+            "stage": 1,
+            "question": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
+            "answer": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
+            "explanation": "Protestant England became a natural sanctuary for Low Countries Calvinists and French Huguenots."
+          },
+          {
             "stage": 4,
-            "question": "Where had Romani people originally migrated from centuries before reaching Britain around 1505–14?",
-            "answer": "Northern India",
-            "explanation": "Linguistic evidence proves Romani people originated in northern India, though Tudors mistakenly called them ‘Egyptians’."
+            "question": "Why did Tudor lawmakers pass the Egyptians Act of 1530 against Romani Gypsies?",
+            "answer": "Authorities feared masterless ‘vagabondage’ outside settled parishes",
+            "explanation": "Tudor vagrancy fears targeted nomadic Romani families, though local villagers often welcomed their horse-dealing and music."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Tudor religious changes transform the reasons migrants sought refuge in England?",
+            "answer": "England became Europe’s premier Protestant haven for persecuted Dutch, Walloon, and Huguenot refugees",
+            "explanation": "Becoming a Protestant nation made England a magnet for Protestants fleeing Alba’s terror and Louis XIV’s bans."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did English privateering and global trading companies diversify migration beyond Europe?",
+            "answer": "Ocean voyages brought African interpreters alongside returning Indian ayahs and South Asian lascars",
+            "explanation": "Oceanic voyages against Spain and trade to India and Africa brought Black voyagers, ayahs, and lascars to ports."
           },
           {
             "stage": 5,
-            "question": "Which group of early modern migrants primarily settled in London’s Aldgate district after 1656?",
-            "answer": "Sephardic Jewish families with Iberian and Dutch trading links",
-            "explanation": "Spanish- and Portuguese-heritage Sephardic merchants opened England’s first post-readmission synagogue at Creechurch Lane, Aldgate."
+            "tier": "schema",
+            "question": "Why did early modern settlement patterns spread beyond south-eastern textile towns by 1700?",
+            "answer": "Global shipping expanded African and Asian port communities alongside Aldgate Jews and rural Romani",
+            "explanation": "While European Protestants clustered in cloth towns, oceanic trade anchored Black and Asian port hubs alongside Aldgate and rural lanes."
           }
         ]
       },
@@ -8052,13 +8138,13 @@ export default {
           "question": "What triggered the Evil May Day riot in London on 1 May 1517?",
           "q": "What triggered the Evil May Day riot in London on 1 May 1517?",
           "options": [
-            "Xenophobic preaching by Dr Bell blaming foreign artisans and merchants for taking livelihoods from Englishmen",
-            "False reports of the St Bartholomew’s Day Massacre reaching London’s apprentice weavers",
-            "Dutch drainage engineers diverting parish streams around Hatfield Chase and Lincolnshire",
-            "King Charles II offering free Letters of Denization and customs tax breaks to French Huguenot Protestant families"
+            "A fiery Easter sermon accusing aliens of stealing English livelihoods",
+            "False reports of the St Bartholomew’s Day Massacre reaching London’s weavers",
+            "Dutch drainage engineers diverting parish streams around Hatfield Chase",
+            "King Charles II offering free denization to French Huguenot Protestant families"
           ],
-          "answer": "Xenophobic preaching by Dr Bell blaming foreign artisans and merchants for taking livelihoods from Englishmen",
-          "a": "Xenophobic preaching by Dr Bell blaming foreign artisans and merchants for taking livelihoods from Englishmen",
+          "answer": "A fiery Easter sermon accusing aliens of stealing English livelihoods",
+          "a": "A fiery Easter sermon accusing aliens of stealing English livelihoods",
           "explanation": "Stirred up by John Lincoln and Dr Bell’s Easter sermon, around 1,000 apprentices looted foreign workshops."
         },
         {
@@ -8066,13 +8152,13 @@ export default {
           "question": "How many foreign migrants were killed during London’s Evil May Day riot of 1517?",
           "q": "How many foreign migrants were killed during London’s Evil May Day riot of 1517?",
           "options": [
-            "None (zero deaths, though workshops were looted)",
+            "Nobody was killed before royal cannon restored order",
             "Forty-five foreign craftworkers killed near St Martin le Grand",
             "Around 150 Flemish shoemakers killed inside the Steelyard",
             "Over 1,000 English apprentices killed by royal cannon fire"
           ],
-          "answer": "None (zero deaths, though workshops were looted)",
-          "a": "None (zero deaths, though workshops were looted)",
+          "answer": "Nobody was killed before royal cannon restored order",
+          "a": "Nobody was killed before royal cannon restored order",
           "explanation": "Although homes and shoe stalls were wrecked, zero foreigners died before royal forces restored order and executed 13 ringleaders."
         },
         {
@@ -8094,13 +8180,13 @@ export default {
           "question": "Why did English craft guilds periodically complain to town councils about ‘stranger’ artisans?",
           "q": "Why did English craft guilds periodically complain to town councils about ‘stranger’ artisans?",
           "options": [
-            "They feared skilled migrants working outside guild rules would undercut prices and take local trade",
-            "Foreign weavers refused to buy English-spun wool or silk from local parish markets",
-            "Stranger Church elders demanded extra Poor Law subsidies from English parish councils",
-            "Native guild masters claimed foreign artisans evaded apprenticeship rules and took local retail custom"
+            "They feared foreign artisans working outside guild caps",
+            "Foreign weavers refused to buy English-spun wool from local markets",
+            "Stranger Church elders demanded extra Poor Law subsidies from parishes",
+            "Foreign merchants banned English apprentices from entering London ports"
           ],
-          "answer": "They feared skilled migrants working outside guild rules would undercut prices and take local trade",
-          "a": "They feared skilled migrants working outside guild rules would undercut prices and take local trade",
+          "answer": "They feared foreign artisans working outside guild caps",
+          "a": "They feared foreign artisans working outside guild caps",
           "explanation": "Economic protectionism by urban guilds remained the main source of tension with the existing population."
         },
         {
@@ -8136,28 +8222,33 @@ export default {
           "question": "What generous legal offer did King Charles II make to persecuted French Huguenots in 1681?",
           "q": "What generous legal offer did King Charles II make to persecuted French Huguenots in 1681?",
           "options": [
-            "Free Letters of Denization and customs-free entry for their household goods and tools",
-            "Full ownership of the closed German Hanseatic Steelyard along the Thames",
-            "Complete exemption from all English criminal courts and county sheriffs",
-            "Monopoly overseas trading rights for silk and silver gold and silver through the Royal African Company"
+            "Free denization",
+            "Ownership of the German Hanseatic Steelyard",
+            "Exemption from all English criminal courts",
+            "Monopoly trading rights across West Africa"
           ],
-          "answer": "Free Letters of Denization and customs-free entry for their household goods and tools",
-          "a": "Free Letters of Denization and customs-free entry for their household goods and tools",
+          "answer": "Free denization",
+          "a": "Free denization",
           "explanation": "Charles II’s 1681 proclamation waived expensive denization fees and ordered national charity collections."
         },
         {
           "stage": 2,
-          "question": "What did Parliament’s brief Foreign Protestants Naturalisation Act of 1709 allow (before Tories repealed it in 1712)?",
-          "q": "What did Parliament’s brief Foreign Protestants Naturalisation Act of 1709 allow (before Tories repealed it in 1712)?",
-          "options": [
-            "Any European Protestant taking royal oaths and Anglican communion to become a full British subject for one shilling",
-            "Automatic parliamentary naturalisation for Catholic soldiers from Spain and Portugal",
-            "Immediate expulsion of all Dutch and Walloon weavers living in Sandwich and Canterbury",
-            "Immediate closure of London’s Austin Friars and Threadneedle Street Stranger Churches alongside steep fines for elders"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Any European Protestant taking royal oaths and Anglican communion to become a full British subject for one shilling",
-          "a": "Any European Protestant taking royal oaths and Anglican communion to become a full British subject for one shilling",
-          "explanation": "Passed by Whigs in 1709, it sparked an influx of poor ‘Palatine’ Germans before Tory repeal in 1712."
+          "tier": "schema",
+          "question": "Why did Tudor and Stuart authorities protect Stranger Churches despite periodic English guild complaints?",
+          "q": "Why did Tudor and Stuart authorities protect Stranger Churches despite periodic English guild complaints?",
+          "options": [
+            "Elders policed conduct and funded their own poor, avoiding parish poor rates",
+            "Refugees paid double parish poor rates directly to London craft guild masters",
+            "Privy Council laws banned English apprentices from joining weaving or shoemaking guilds",
+            "Stranger congregations promised to close their churches and move outside England after 1598"
+          ],
+          "answer": "Elders policed conduct and funded their own poor, avoiding parish poor rates",
+          "a": "Elders policed conduct and funded their own poor, avoiding parish poor rates",
+          "explanation": "Because Stranger elders disciplined members and supported widows and orphans independently, the Privy Council shielded them."
         },
         {
           "stage": 3,
@@ -8175,17 +8266,21 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Why did local villagers nicknamed ‘Fen Tigers’ sabotage Dutch dykes and sluices in the 1630s–40s?",
-          "q": "Why did local villagers nicknamed ‘Fen Tigers’ sabotage Dutch dykes and sluices in the 1630s–40s?",
-          "options": [
-            "Draining common marshes destroyed their free fishing, reed-cutting, and wildfowling livelihoods",
-            "Salt sea water flooded Cambridge colleges after Cornelius Vermuyden broke river embankments",
-            "Vermuyden’s Flemish workmen banned traditional sheep grazing across Norfolk and Lincolnshire",
-            "Drainage engineers refused to employ local Fenland labourers when digging straight Bedford channels across Ely"
+          "stages": [
+            3
           ],
-          "answer": "Draining common marshes destroyed their free fishing, reed-cutting, and wildfowling livelihoods",
-          "a": "Draining common marshes destroyed their free fishing, reed-cutting, and wildfowling livelihoods",
-          "explanation": "Enclosure of drained fenland transferred common resources to wealthy aristocratic investors and settlers."
+          "tier": "schema",
+          "question": "Why did seventeenth-century fenland drainage projects bring both agricultural wealth and nightly sabotage?",
+          "q": "Why did seventeenth-century fenland drainage projects bring both agricultural wealth and nightly sabotage?",
+          "options": [
+            "Channels turned waterlogged marsh into grain fields while destroying common fishing and grazing",
+            "Sea water flooded Cambridge colleges after engineers demolished ancient Roman river walls",
+            "Flemish labourers refused to dig drainage ditches unless paid in silver wool customs",
+            "Local Fen Tigers wanted windmills built exclusively for grinding imported Baltic rye"
+          ],
+          "answer": "Channels turned waterlogged marsh into grain fields while destroying common fishing and grazing",
+          "a": "Channels turned waterlogged marsh into grain fields while destroying common fishing and grazing",
+          "explanation": "Draining over 40,000 acres boosted grain production, yet angered local Fen Tigers who lost common marshes."
         },
         {
           "stage": 3,
@@ -8220,13 +8315,13 @@ export default {
           "question": "What were the ‘new draperies’ introduced by sixteenth-century Flemish and Walloon weavers?",
           "q": "What were the ‘new draperies’ introduced by sixteenth-century Flemish and Walloon weavers?",
           "options": [
-            "Lighter, cheaper, colourful worsted fabrics (such as bays and says) suited to warm export markets",
-            "Heavy medieval raw-wool sacks exported unspun across the North Sea to Bruges looms",
-            "Cast-iron cannon barrels forged in charcoal blast furnaces across Kent and Sussex",
-            "Watermarked white rag-paper sheets manufactured in Hampshire mills exclusively for Bank of England notes"
+            "Lighter, cheaper, brightly dyed worsted cloths called bays and says",
+            "Heavy medieval raw-wool sacks exported unspun across the North Sea",
+            "Cast-iron cannon barrels forged in charcoal blast furnaces across Kent",
+            "Watermarked white rag-paper sheets manufactured in Hampshire mills for banknotes"
           ],
-          "answer": "Lighter, cheaper, colourful worsted fabrics (such as bays and says) suited to warm export markets",
-          "a": "Lighter, cheaper, colourful worsted fabrics (such as bays and says) suited to warm export markets",
+          "answer": "Lighter, cheaper, brightly dyed worsted cloths called bays and says",
+          "a": "Lighter, cheaper, brightly dyed worsted cloths called bays and says",
           "explanation": "Light bays and says revived Norwich, Colchester, and Sandwich when traditional heavy woollens stalled."
         },
         {
@@ -8234,13 +8329,13 @@ export default {
           "question": "Why did Elizabeth I’s government recruit 400 German miners to Keswick in Cumbria in 1564?",
           "q": "Why did Elizabeth I’s government recruit 400 German miners to Keswick in Cumbria in 1564?",
           "options": [
-            "To mine and smelt copper ore needed for English brass and naval bronze cannon",
-            "To dig a subterranean tunnel beneath the English Channel toward Calais",
-            "To weave luxury silk ribbons and gold lace for Queen Elizabeth’s court",
-            "To drain flooded Fenland marshes and reclaim rich wheatland around Ely Cathedral and Cambridge"
+            "To supply domestic copper and brass",
+            "To dig a tunnel beneath the English Channel",
+            "To weave luxury silk ribbons for the court",
+            "To drain flooded Fenland marshes around Ely"
           ],
-          "answer": "To mine and smelt copper ore needed for English brass and naval bronze cannon",
-          "a": "To mine and smelt copper ore needed for English brass and naval bronze cannon",
+          "answer": "To supply domestic copper and brass",
+          "a": "To supply domestic copper and brass",
           "explanation": "Led by Daniel Höchstetter from Augsburg, German miners ended England’s dangerous dependence on imported war metals."
         },
         {
@@ -8304,28 +8399,33 @@ export default {
           "question": "Who served as the very first Governor of the Bank of England when it opened in 1694?",
           "q": "Who served as the very first Governor of the Bank of England when it opened in 1694?",
           "options": [
-            "Sir John Houblon (grandson of a Protestant refugee and elder of Threadneedle Street French Church)",
-            "Aaron of Lincoln (a twelfth-century Jewish financier who funded Cistercian abbeys across northern England)",
-            "Sir Francis Drake (an Elizabethan naval commander who sailed round the globe aboard the Golden Hind)",
-            "Cornelius Vermuyden (the Dutch drainage engineer knighted by King Charles I after draining Hatfield Chase)"
+            "Sir John Houblon",
+            "Aaron of Lincoln",
+            "Sir Francis Drake",
+            "Cornelius Vermuyden"
           ],
-          "answer": "Sir John Houblon (grandson of a Protestant refugee and elder of Threadneedle Street French Church)",
-          "a": "Sir John Houblon (grandson of a Protestant refugee and elder of Threadneedle Street French Church)",
+          "answer": "Sir John Houblon",
+          "a": "Sir John Houblon",
           "explanation": "Houblon’s portrait later appeared on the £50 Bank of England note, celebrating Huguenot financial leadership."
         },
         {
           "stage": 5,
-          "question": "Roughly how much of the Bank of England’s initial £1.2 million subscription in 1694 came from Huguenot investors?",
-          "q": "Roughly how much of the Bank of England’s initial £1.2 million subscription in 1694 came from Huguenot investors?",
-          "options": [
-            "Over £100,000 (around £104,000)",
-            "Under £500 in silver coin",
-            "Nothing—aliens were barred",
-            "Over £500,000 from France"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Over £100,000 (around £104,000)",
-          "a": "Over £100,000 (around £104,000)",
-          "explanation": "Alongside Dutch and Sephardic Jewish brokers, Huguenot investors supplied vital founding capital in 1694."
+          "tier": "schema",
+          "question": "How did Huguenot and Dutch newcomers help establish Britain’s financial power after 1688?",
+          "q": "How did Huguenot and Dutch newcomers help establish Britain’s financial power after 1688?",
+          "options": [
+            "Merchants poured capital into London’s stock market and Bank of England",
+            "Refugees banned foreign wool imports and seized the German Steelyard wharf",
+            "Flemish weavers printed copper coinage inside Canterbury Cathedral’s western crypt",
+            "Dutch market-gardeners lent royal silver from Hatfield Chase to King Charles II"
+          ],
+          "answer": "Merchants poured capital into London’s stock market and Bank of England",
+          "a": "Merchants poured capital into London’s stock market and Bank of England",
+          "explanation": "Huguenot investors subscribed over £100,000 to the 1694 Bank of England and supplied its first Governor."
         }
       ],
       "exam_practice": {
@@ -9362,9 +9462,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "What triggered the Evil May Day riot in London on 1 May 1517?",
-            "answer": "Xenophobic preaching by Dr Bell blaming foreign artisans and merchants for taking livelihoods from Englishmen",
-            "explanation": "Stirred up by John Lincoln and Dr Bell’s Easter sermon, around 1,000 apprentices looted foreign workshops."
+            "question": "How many foreign migrants were killed during London’s Evil May Day riot of 1517?",
+            "answer": "Nobody was killed before royal cannon restored order",
+            "explanation": "Although homes and shoe stalls were wrecked, zero foreigners died before royal forces restored order and executed 13 ringleaders."
           },
           {
             "stage": 2,
@@ -9381,7 +9481,7 @@ export default {
           {
             "stage": 4,
             "question": "What were the ‘new draperies’ introduced by sixteenth-century Flemish and Walloon weavers?",
-            "answer": "Lighter, cheaper, colourful worsted fabrics (such as bays and says) suited to warm export markets",
+            "answer": "Lighter, cheaper, brightly dyed worsted cloths called bays and says",
             "explanation": "Light bays and says revived Norwich, Colchester, and Sandwich when traditional heavy woollens stalled."
           },
           {
@@ -9392,9 +9492,9 @@ export default {
           },
           {
             "stage": 1,
-            "question": "How many foreign migrants were killed during London’s Evil May Day riot of 1517?",
-            "answer": "None (zero deaths, though workshops were looted)",
-            "explanation": "Although homes and shoe stalls were wrecked, zero foreigners died before royal forces restored order and executed 13 ringleaders."
+            "question": "What triggered the Evil May Day riot in London on 1 May 1517?",
+            "answer": "A fiery Easter sermon accusing aliens of stealing English livelihoods",
+            "explanation": "Stirred up by John Lincoln and Dr Bell’s Easter sermon, around 1,000 apprentices looted foreign workshops."
           },
           {
             "stage": 2,
@@ -9403,22 +9503,25 @@ export default {
             "explanation": "Self-financed welfare reassured town councils that welcoming refugees cost local ratepayers nothing."
           },
           {
-            "stage": 3,
-            "question": "Why did local villagers nicknamed ‘Fen Tigers’ sabotage Dutch dykes and sluices in the 1630s–40s?",
-            "answer": "Draining common marshes destroyed their free fishing, reed-cutting, and wildfowling livelihoods",
-            "explanation": "Enclosure of drained fenland transferred common resources to wealthy aristocratic investors and settlers."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Tudor and Stuart authorities protect Stranger Churches despite periodic English guild complaints?",
+            "answer": "Elders policed conduct and funded their own poor, avoiding parish poor rates",
+            "explanation": "Because Stranger elders disciplined members and supported widows and orphans independently, the Privy Council shielded them."
           },
           {
-            "stage": 4,
-            "question": "Why did Elizabeth I’s government recruit 400 German miners to Keswick in Cumbria in 1564?",
-            "answer": "To mine and smelt copper ore needed for English brass and naval bronze cannon",
-            "explanation": "Led by Daniel Höchstetter from Augsburg, German miners ended England’s dangerous dependence on imported war metals."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did seventeenth-century fenland drainage projects bring both agricultural wealth and nightly sabotage?",
+            "answer": "Channels turned waterlogged marsh into grain fields while destroying common fishing and grazing",
+            "explanation": "Draining over 40,000 acres boosted grain production, yet angered local Fen Tigers who lost common marshes."
           },
           {
             "stage": 5,
-            "question": "Which two European migrant court painters shaped iconic royal portraits of Henry VIII and Charles I respectively?",
-            "answer": "Hans Holbein (Germany) and Anthony van Dyck (Flanders)",
-            "explanation": "Holbein and Van Dyck revolutionised British portraiture and visual court culture."
+            "tier": "schema",
+            "question": "How did Huguenot and Dutch newcomers help establish Britain’s financial power after 1688?",
+            "answer": "Merchants poured capital into London’s stock market and Bank of England",
+            "explanation": "Huguenot investors subscribed over £100,000 to the 1694 Bank of England and supplied its first Governor."
           }
         ]
       },
@@ -9428,13 +9531,13 @@ export default {
           "question": "What local geographical problem had crippled Sandwich’s medieval port economy by 1560?",
           "q": "What local geographical problem had crippled Sandwich’s medieval port economy by 1560?",
           "options": [
-            "Silting up of the River Stour prevented large trading ships from reaching the harbour",
-            "Repeated coastal earthquakes flattened Sandwich’s medieval town walls and harbour quays",
-            "Spanish naval raids burned down Sandwich’s woollen warehouses and fishing fleet in 1559",
-            "A prolonged sheep murrain wiped out wool production across eastern Kent during the 1550s"
+            "Silt blocking the River Stour crippled shipping",
+            "Coastal earthquakes flattened Sandwich’s medieval town walls",
+            "Spanish naval raids burned down Sandwich’s woollen warehouses",
+            "A prolonged sheep murrain wiped out Kentish wool"
           ],
-          "answer": "Silting up of the River Stour prevented large trading ships from reaching the harbour",
-          "a": "Silting up of the River Stour prevented large trading ships from reaching the harbour",
+          "answer": "Silt blocking the River Stour crippled shipping",
+          "a": "Silt blocking the River Stour crippled shipping",
           "explanation": "Sand and silt choked the Wantsum Channel and River Stour, leaving Sandwich desperate for a new industry."
         },
         {
@@ -9453,16 +9556,16 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What pushed thousands more Flemish and Walloon Protestants to join Sandwich’s pioneers after 1567?",
-          "q": "What pushed thousands more Flemish and Walloon Protestants to join Sandwich’s pioneers after 1567?",
+          "question": "Why did Flemish Protestant weavers flee Spanish-ruled Flanders for Sandwich in the 1560s?",
+          "q": "Why did Flemish Protestant weavers flee Spanish-ruled Flanders for Sandwich in the 1560s?",
           "options": [
-            "Brutal anti-Protestant repression in the Spanish-ruled Netherlands led by the Catholic Duke of Alba",
-            "The 1290 Edict of Expulsion signed against merchants by King Edward I",
-            "Severe harvest failure and famine following cold winters in northern France",
-            "Heavy denization fees levied upon Dutch Protestant artisans by Oliver Cromwell’s Protectorate government"
+            "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
+            "King Edward I’s 1290 Edict of Expulsion banished merchants",
+            "Severe harvest failure struck rural farms in Scotland",
+            "Heavy denization fees drove Dutch artisans out of London"
           ],
-          "answer": "Brutal anti-Protestant repression in the Spanish-ruled Netherlands led by the Catholic Duke of Alba",
-          "a": "Brutal anti-Protestant repression in the Spanish-ruled Netherlands led by the Catholic Duke of Alba",
+          "answer": "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
+          "a": "Protestant weavers faced arrest and execution in Spanish-ruled Flanders",
           "explanation": "Alba’s ‘Council of Troubles’ executed thousands of Low Countries Protestants from 1567."
         },
         {
@@ -9498,13 +9601,13 @@ export default {
           "question": "Why did Sandwich officials attach stamped lead seals to bolts of Flemish ‘bays and says’?",
           "q": "Why did Sandwich officials attach stamped lead seals to bolts of Flemish ‘bays and says’?",
           "options": [
-            "To guarantee strict length, weight, and weave quality so ‘Sandwich bays’ fetched premium prices in London",
-            "To weigh down heavy cloth bundles aboard barges sailing down the shallow River Stour",
-            "To identify smuggled Spanish wool seized by English customs officers at Dover Harbour",
-            "To prove the woven worsted fabrics belonged exclusively to London’s German Hanseatic Steelyard wool merchants"
+            "To mark official quality so ‘Sandwich bays’ fetched high prices",
+            "To weigh down cloth bundles aboard shallow River Stour barges",
+            "To identify smuggled Spanish wool seized at Dover Harbour",
+            "To show fabrics belonged exclusively to London’s Hanseatic Steelyard"
           ],
-          "answer": "To guarantee strict length, weight, and weave quality so ‘Sandwich bays’ fetched premium prices in London",
-          "a": "To guarantee strict length, weight, and weave quality so ‘Sandwich bays’ fetched premium prices in London",
+          "answer": "To mark official quality so ‘Sandwich bays’ fetched high prices",
+          "a": "To mark official quality so ‘Sandwich bays’ fetched high prices",
           "explanation": "Strict Stranger Drapery Hall inspections made Sandwich’s seal a trusted mark of excellence."
         },
         {
@@ -9512,55 +9615,64 @@ export default {
           "question": "Alongside celery, carrots, and cabbages, why did Flemish market gardeners grow prickly teasel plants around Sandwich?",
           "q": "Alongside celery, carrots, and cabbages, why did Flemish market gardeners grow prickly teasel plants around Sandwich?",
           "options": [
-            "Dried teasel heads were used by cloth-finishers to brush up a soft nap on woven woollen cloth",
-            "Dried teasels were boiled in copper vats to brew spiced Flemish beer",
-            "Teasel leaves fed silkworms housed inside Canterbury Cathedral’s crypt",
-            "Teasel roots were crushed inside Kentish charcoal furnaces to manufacture clear leaded window-glass"
+            "Spiky teasels brushed soft nap onto woven cloth",
+            "Dried teasels were boiled to brew spiced beer",
+            "Teasel leaves fed silkworms inside Canterbury’s crypt",
+            "Teasel roots were crushed to manufacture clear window-glass"
           ],
-          "answer": "Dried teasel heads were used by cloth-finishers to brush up a soft nap on woven woollen cloth",
-          "a": "Dried teasel heads were used by cloth-finishers to brush up a soft nap on woven woollen cloth",
+          "answer": "Spiky teasels brushed soft nap onto woven cloth",
+          "a": "Spiky teasels brushed soft nap onto woven cloth",
           "explanation": "Market gardening directly supported both local cloth finishing and London’s vegetable markets."
         },
         {
           "stage": 2,
-          "question": "How did Queen Elizabeth I react when she visited Sandwich in person in 1573?",
-          "q": "How did Queen Elizabeth I react when she visited Sandwich in person in 1573?",
-          "options": [
-            "She was delighted by street displays of Stranger children spinning and weaving and praised the town’s revival",
-            "She ordered Sandwich’s mayor to expel all non-denizen Flemish weavers back across the Channel",
-            "She closed St Clement’s Dutch Church and barred French preaching inside Kentish parishes",
-            "She fined Sandwich Corporation £5,000 for permitting foreign artisans to weave light worsted cloth without guild consent"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "She was delighted by street displays of Stranger children spinning and weaving and praised the town’s revival",
-          "a": "She was delighted by street displays of Stranger children spinning and weaving and praised the town’s revival",
-          "explanation": "Elizabeth’s 1573 royal progress publicly celebrated the Protestant refugees’ industry and loyalty."
+          "tier": "schema",
+          "question": "Why did Sandwich’s mayor welcome Flemish weavers in 1561, and how did they revive the port?",
+          "q": "Why did Sandwich’s mayor welcome Flemish weavers in 1561, and how did they revive the port?",
+          "options": [
+            "Empty workshops reopened as bays and says trebled harbour customs and employed English workers",
+            "Refugees dredged the River Stour to build royal iron cannon foundries across Kent",
+            "Walloon bakers took over English retail shops to feed London’s growing army",
+            "Flemish families cleared Kentish sheep pastures to plant Baltic timber forests"
+          ],
+          "answer": "Empty workshops reopened as bays and says trebled harbour customs and employed English workers",
+          "a": "Empty workshops reopened as bays and says trebled harbour customs and employed English workers",
+          "explanation": "Licensing Strangers filled empty properties, boosted port customs threefold, and created spinning work for English townsfolk."
         },
         {
           "stage": 3,
-          "question": "Why did tension rise between native Sandwich townsfolk and Strangers between 1569 and 1582?",
-          "q": "Why did tension rise between native Sandwich townsfolk and Strangers between 1569 and 1582?",
-          "options": [
-            "Some Strangers branched out into retail shops, baking, tailoring, and shoemaking, competing directly with English tradesmen",
-            "Flemish weavers refused to weave standard bays and says under Sandwich’s official drapery seals",
-            "Stranger elders demanded that English parish ratepayers fund all food and housing for refugees",
-            "Walloon fishermen blockaded Dover Harbour and refused to pay royal wool or fish customs duties to the bailiffs of Sandwich Town"
+          "stages": [
+            3
           ],
-          "answer": "Some Strangers branched out into retail shops, baking, tailoring, and shoemaking, competing directly with English tradesmen",
-          "a": "Some Strangers branched out into retail shops, baking, tailoring, and shoemaking, competing directly with English tradesmen",
-          "explanation": "Local shopkeepers welcomed export weaving but opposed competition in everyday domestic retail."
+          "tier": "schema",
+          "question": "Why did Sandwich’s 1569–82 retail trade disputes end without anti-stranger riots?",
+          "q": "Why did Sandwich’s 1569–82 retail trade disputes end without anti-stranger riots?",
+          "options": [
+            "Bylaws kept Strangers in fishing and new draperies while families relocated peacefully",
+            "Privy Council soldiers arrested every native English cobbler and baker in Kent",
+            "Flemish merchants bought out all English guild stalls along the River Stour",
+            "Queen Elizabeth revoked the 1561 Letters Patent and expelled Strangers back overseas"
+          ],
+          "answer": "Bylaws kept Strangers in fishing and new draperies while families relocated peacefully",
+          "a": "Bylaws kept Strangers in fishing and new draperies while families relocated peacefully",
+          "explanation": "Magistrates enforced occupational boundaries lawfully while allowing surplus artisan families to move peacefully to Canterbury or Norwich."
         },
         {
           "stage": 3,
           "question": "What ruling did Sandwich’s council and the Privy Council enforce in 1581–82?",
           "q": "What ruling did Sandwich’s council and the Privy Council enforce in 1581–82?",
           "options": [
-            "Non-denizen Strangers in Sandwich could practise only new-drapery clothmaking and fishing, not retail crafts",
-            "All Dutch and Walloon Strangers in Kent were ordered to conform to Catholic worship immediately",
-            "Native English spinners were forbidden from selling woollen yarn to Sandwich drapery workshops",
-            "Every Stranger house on King Street had to be dismantled immediately to clear the silted River Stour channel"
+            "Non-denizen migrants had to stick strictly to new draperies and fishing",
+            "All Dutch and Walloon Strangers had to conform to Catholic worship",
+            "Native English spinners were forbidden from selling woollen yarn to Strangers",
+            "Every Stranger house had to be dismantled to clear the Stour"
           ],
-          "answer": "Non-denizen Strangers in Sandwich could practise only new-drapery clothmaking and fishing, not retail crafts",
-          "a": "Non-denizen Strangers in Sandwich could practise only new-drapery clothmaking and fishing, not retail crafts",
+          "answer": "Non-denizen migrants had to stick strictly to new draperies and fishing",
+          "a": "Non-denizen migrants had to stick strictly to new draperies and fishing",
           "explanation": "Enforcing the 1561 occupational limits calmed native guilds while nudging some artisans to relocate."
         },
         {
@@ -9582,13 +9694,13 @@ export default {
           "question": "Did the 1581–82 Sandwich trade dispute lead to lethal violence against Flemish residents?",
           "q": "Did the 1581–82 Sandwich trade dispute lead to lethal violence against Flemish residents?",
           "options": [
-            "No—disputes were handled peacefully through town bylaws and Privy Council petitions with zero killings",
-            "Yes—over 150 Flemish artisans were killed inside Fisher Gate during an apprentice uprising",
-            "Yes—angry Kentish cobblers burned down St Clement’s and St Peter’s churches in May 1581",
-            "Yes—English mobs tore down Stranger looms across Sandwich before Privy Council soldiers restored royal order"
+            "No, peaceful regulation prevented any outbreak of anti-stranger riots",
+            "Yes, over 150 Flemish artisans were killed inside Fisher Gate",
+            "Yes, angry cobblers burned down St Clement’s and St Peter’s churches",
+            "Yes, English mobs tore down Stranger looms across Sandwich"
           ],
-          "answer": "No—disputes were handled peacefully through town bylaws and Privy Council petitions with zero killings",
-          "a": "No—disputes were handled peacefully through town bylaws and Privy Council petitions with zero killings",
+          "answer": "No, peaceful regulation prevented any outbreak of anti-stranger riots",
+          "a": "No, peaceful regulation prevented any outbreak of anti-stranger riots",
           "explanation": "Unlike medieval 1190 or 1381, Elizabethan Kentish disputes were resolved lawfully through civic negotiation."
         },
         {
@@ -9596,13 +9708,13 @@ export default {
           "question": "Why had Canterbury suffered economic decline in the decades before inviting Walloons in 1575?",
           "q": "Why had Canterbury suffered economic decline in the decades before inviting Walloons in 1575?",
           "options": [
-            "Henry VIII’s 1538 destruction of Thomas Becket’s shrine ended medieval pilgrim tourism, leaving houses and inns empty",
-            "The River Stour dried up completely in 1540, isolating Canterbury’s grain markets from Kentish farms",
-            "Bubonic plague wiped out over ninety per cent of Canterbury’s cathedral clergy and wool weavers in 1570",
-            "Italian Lombard bankers foreclosed on Canterbury’s medieval city charters and permanently closed its historic cloth halls"
+            "Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538",
+            "The River Stour dried up completely in 1540",
+            "Bubonic plague wiped out ninety per cent of Canterbury’s weavers",
+            "Italian bankers foreclosed on Canterbury’s medieval cloth halls"
           ],
-          "answer": "Henry VIII’s 1538 destruction of Thomas Becket’s shrine ended medieval pilgrim tourism, leaving houses and inns empty",
-          "a": "Henry VIII’s 1538 destruction of Thomas Becket’s shrine ended medieval pilgrim tourism, leaving houses and inns empty",
+          "answer": "Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538",
+          "a": "Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538",
           "explanation": "Losing Becket’s pilgrim trade left Canterbury eager for a productive new industry to fill empty properties."
         },
         {
@@ -9652,41 +9764,46 @@ export default {
           "question": "How did Canterbury’s Walloon master weavers directly help poor native English families in the city?",
           "q": "How did Canterbury’s Walloon master weavers directly help poor native English families in the city?",
           "options": [
-            "They employed over a thousand poor English women and children to card, spin, and wind yarn for their looms",
-            "They distributed free silk gowns to every English parish widow living inside Canterbury’s walls",
-            "They petitioned Parliament to abolish all local parish rents and customs duties across eastern Kent",
-            "They shipped all unspun English wool directly back to Bruges so local Canterbury weavers faced zero rivalry"
+            "Walloon masters employed over a thousand poor English women and children",
+            "They distributed free silk gowns to every English parish widow",
+            "They petitioned Parliament to abolish all local parish poor rates",
+            "They shipped all unspun English wool back to Bruges looms"
           ],
-          "answer": "They employed over a thousand poor English women and children to card, spin, and wind yarn for their looms",
-          "a": "They employed over a thousand poor English women and children to card, spin, and wind yarn for their looms",
+          "answer": "Walloon masters employed over a thousand poor English women and children",
+          "a": "Walloon masters employed over a thousand poor English women and children",
           "explanation": "Each loom required several spinners, turning unemployed English poor into wage-earners."
         },
         {
           "stage": 5,
-          "question": "How did Stranger deacons contribute financially to Poor Law relief in Canterbury and Sandwich?",
-          "q": "How did Stranger deacons contribute financially to Poor Law relief in Canterbury and Sandwich?",
-          "options": [
-            "They funded all care for their own needy refugees AND still paid parish poor rates toward English neighbours",
-            "They refused to contribute a penny toward English parish rates under their 1575 cathedral charter",
-            "They borrowed relief stipends directly from the Royal Exchequer to feed their own sick and widowed",
-            "They shipped elderly or disabled Walloon weavers back to Artois rather than supporting them inside English towns"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "They funded all care for their own needy refugees AND still paid parish poor rates toward English neighbours",
-          "a": "They funded all care for their own needy refugees AND still paid parish poor rates toward English neighbours",
-          "explanation": "Paying both their own church charity and local parish rates silenced accusations of being a financial burden."
+          "tier": "schema",
+          "question": "Why did Kentish authorities and Strangers maintain peaceful coexistence despite occasional local grumbles?",
+          "q": "Why did Kentish authorities and Strangers maintain peaceful coexistence despite occasional local grumbles?",
+          "options": [
+            "Deacons funded congregation welfare while paying English poor rates and raising militias",
+            "Cathedral deans received half of every silk loom’s profits in silver coin",
+            "Walloon merchants threatened to relocate Canterbury’s cloth hall back to northern France",
+            "Local English weavers refused to work with wool or silk inside city walls"
+          ],
+          "answer": "Deacons funded congregation welfare while paying English poor rates and raising militias",
+          "a": "Deacons funded congregation welfare while paying English poor rates and raising militias",
+          "explanation": "Employing poor English families and funding their own congregation’s welfare lifted burdens off local parishes."
         },
         {
           "stage": 5,
           "question": "How did Kent’s Flemish and Walloon communities demonstrate patriotic loyalty to England in 1588?",
           "q": "How did Kent’s Flemish and Walloon communities demonstrate patriotic loyalty to England in 1588?",
           "options": [
-            "They raised and equipped armed militia companies to help defend Kent against the Catholic Spanish Armada",
-            "They chartered fishing boats back to Brussels to negotiate neutral safe conduct with Spanish envoys",
-            "They shut down all eight hundred silk looms for ten years until the naval war with Spain ended",
-            "They dismantled Canterbury Cathedral’s western crypt to forge iron cannon balls for coastal Tudor fortresses"
+            "Kent’s Strangers raised armed militia companies against the Spanish Armada",
+            "They chartered fishing boats back to Brussels for neutral talks",
+            "They shut down all eight hundred silk looms for ten years",
+            "They dismantled Canterbury Cathedral’s crypt to forge iron cannon"
           ],
-          "answer": "They raised and equipped armed militia companies to help defend Kent against the Catholic Spanish Armada",
-          "a": "They raised and equipped armed militia companies to help defend Kent against the Catholic Spanish Armada",
+          "answer": "Kent’s Strangers raised armed militia companies against the Spanish Armada",
+          "a": "Kent’s Strangers raised armed militia companies against the Spanish Armada",
           "explanation": "Shared Protestant opposition to Philip II’s Spain united Strangers and Kentish Englishmen in 1588."
         },
         {
@@ -9694,13 +9811,13 @@ export default {
           "question": "What happened to most Flemish and Walloon families in Kent over the following two to three generations?",
           "q": "What happened to most Flemish and Walloon families in Kent over the following two to three generations?",
           "options": [
-            "They gradually spoke English, anglicised surnames, and intermarried into local Kentish families",
-            "They were expelled across the Channel under an early Stuart royal proclamation in 1620",
-            "They remained legally barred by Kentish bylaws from marrying English spouses for two centuries",
-            "They relocated together to Liverpool’s new granite docks after Canterbury’s sixteenth-century silk trade declined"
+            "French and Dutch names softened into Kentish English",
+            "Families were expelled under an early Stuart royal proclamation",
+            "Strangers remained legally barred from marrying English spouses",
+            "Families abandoned textile towns to farm Fenland marshes"
           ],
-          "answer": "They gradually spoke English, anglicised surnames, and intermarried into local Kentish families",
-          "a": "They gradually spoke English, anglicised surnames, and intermarried into local Kentish families",
+          "answer": "French and Dutch names softened into Kentish English",
+          "a": "French and Dutch names softened into Kentish English",
           "explanation": "Shared Protestant faith and economic success produced smooth generational assimilation."
         }
       ],
@@ -10731,32 +10848,8 @@ export default {
           {
             "stage": 1,
             "question": "What local geographical problem had crippled Sandwich’s medieval port economy by 1560?",
-            "answer": "Silting up of the River Stour prevented large trading ships from reaching the harbour",
+            "answer": "Silt blocking the River Stour crippled shipping",
             "explanation": "Sand and silt choked the Wantsum Channel and River Stour, leaving Sandwich desperate for a new industry."
-          },
-          {
-            "stage": 2,
-            "question": "By the 1570s, roughly how large had Sandwich’s Stranger community grown?",
-            "answer": "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
-            "explanation": "Chain migration turned Strangers into more than a third of Sandwich’s residents."
-          },
-          {
-            "stage": 3,
-            "question": "Why did tension rise between native Sandwich townsfolk and Strangers between 1569 and 1582?",
-            "answer": "Some Strangers branched out into retail shops, baking, tailoring, and shoemaking, competing directly with English tradesmen",
-            "explanation": "Local shopkeepers welcomed export weaving but opposed competition in everyday domestic retail."
-          },
-          {
-            "stage": 4,
-            "question": "Why had Canterbury suffered economic decline in the decades before inviting Walloons in 1575?",
-            "answer": "Henry VIII’s 1538 destruction of Thomas Becket’s shrine ended medieval pilgrim tourism, leaving houses and inns empty",
-            "explanation": "Losing Becket’s pilgrim trade left Canterbury eager for a productive new industry to fill empty properties."
-          },
-          {
-            "stage": 5,
-            "question": "How did Canterbury’s Walloon master weavers directly help poor native English families in the city?",
-            "answer": "They employed over a thousand poor English women and children to card, spin, and wind yarn for their looms",
-            "explanation": "Each loom required several spinners, turning unemployed English poor into wage-earners."
           },
           {
             "stage": 1,
@@ -10766,27 +10859,54 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Why did Sandwich officials attach stamped lead seals to bolts of Flemish ‘bays and says’?",
-            "answer": "To guarantee strict length, weight, and weave quality so ‘Sandwich bays’ fetched premium prices in London",
-            "explanation": "Strict Stranger Drapery Hall inspections made Sandwich’s seal a trusted mark of excellence."
+            "question": "By the 1570s, roughly how large had Sandwich’s Stranger community grown?",
+            "answer": "Around 2,400–2,900 people (over one-third of Sandwich’s population)",
+            "explanation": "Chain migration turned Strangers into more than a third of Sandwich’s residents."
           },
           {
             "stage": 3,
             "question": "What ruling did Sandwich’s council and the Privy Council enforce in 1581–82?",
-            "answer": "Non-denizen Strangers in Sandwich could practise only new-drapery clothmaking and fishing, not retail crafts",
+            "answer": "Non-denizen migrants had to stick strictly to new draperies and fishing",
             "explanation": "Enforcing the 1561 occupational limits calmed native guilds while nudging some artisans to relocate."
           },
           {
+            "stage": 2,
+            "question": "Why did Sandwich officials attach stamped lead seals to bolts of Flemish ‘bays and says’?",
+            "answer": "To mark official quality so ‘Sandwich bays’ fetched high prices",
+            "explanation": "Strict Stranger Drapery Hall inspections made Sandwich’s seal a trusted mark of excellence."
+          },
+          {
             "stage": 4,
-            "question": "Which historic space was granted to Canterbury’s French-speaking Walloons from 1575–76 for worship and schooling?",
-            "answer": "The western crypt (undercroft) of Canterbury Cathedral",
-            "explanation": "The Cathedral’s western crypt hosted Walloon French services, elders’ meetings, and children’s schooling."
+            "question": "Why had Canterbury suffered economic decline in the decades before inviting Walloons in 1575?",
+            "answer": "Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538",
+            "explanation": "Losing Becket’s pilgrim trade left Canterbury eager for a productive new industry to fill empty properties."
           },
           {
             "stage": 5,
-            "question": "How did Stranger deacons contribute financially to Poor Law relief in Canterbury and Sandwich?",
-            "answer": "They funded all care for their own needy refugees AND still paid parish poor rates toward English neighbours",
-            "explanation": "Paying both their own church charity and local parish rates silenced accusations of being a financial burden."
+            "question": "How did Canterbury’s Walloon master weavers directly help poor native English families in the city?",
+            "answer": "Walloon masters employed over a thousand poor English women and children",
+            "explanation": "Each loom required several spinners, turning unemployed English poor into wage-earners."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Sandwich’s mayor welcome Flemish weavers in 1561, and how did they revive the port?",
+            "answer": "Empty workshops reopened as bays and says trebled harbour customs and employed English workers",
+            "explanation": "Licensing Strangers filled empty properties, boosted port customs threefold, and created spinning work for English townsfolk."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Sandwich’s 1569–82 retail trade disputes end without anti-stranger riots?",
+            "answer": "Bylaws kept Strangers in fishing and new draperies while families relocated peacefully",
+            "explanation": "Magistrates enforced occupational boundaries lawfully while allowing surplus artisan families to move peacefully to Canterbury or Norwich."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Kentish authorities and Strangers maintain peaceful coexistence despite occasional local grumbles?",
+            "answer": "Deacons funded congregation welfare while paying English poor rates and raising militias",
+            "explanation": "Employing poor English families and funding their own congregation’s welfare lifted burdens off local parishes."
           }
         ]
       },
@@ -10796,13 +10916,13 @@ export default {
           "question": "What were the ‘dragonnades’ launched by King Louis XIV in France from 1681?",
           "q": "What were the ‘dragonnades’ launched by King Louis XIV in France from 1681?",
           "options": [
-            "Billeting violent mounted soldiers in Huguenot homes to bully Protestant families into converting to Catholicism",
-            "Naval battles fought between French and Dutch Protestant warships across the English Channel",
-            "Annual silk-weaving fairs organised every summer by Protestant guilds in southern Lyon",
-            "Royal tax exemptions offered to Huguenot silk merchants in Rouen and Bordeaux who agreed to convert to Catholicism"
+            "Catholic King Louis XIV billeted violent dragoons in Protestant homes",
+            "Naval battles fought between French and Dutch warships across the Channel",
+            "Annual silk-weaving fairs organised by Protestant guilds in southern Lyon",
+            "Royal tax exemptions offered to Huguenot merchants in Bordeaux and Rouen"
           ],
-          "answer": "Billeting violent mounted soldiers in Huguenot homes to bully Protestant families into converting to Catholicism",
-          "a": "Billeting violent mounted soldiers in Huguenot homes to bully Protestant families into converting to Catholicism",
+          "answer": "Catholic King Louis XIV billeted violent dragoons in Protestant homes",
+          "a": "Catholic King Louis XIV billeted violent dragoons in Protestant homes",
           "explanation": "Abusive dragoons quartered inside families’ homes drove thousands to convert or flee even before 1685."
         },
         {
@@ -10810,13 +10930,13 @@ export default {
           "question": "What did Louis XIV’s Revocation of the Edict of Nantes (October 1685) do?",
           "q": "What did Louis XIV’s Revocation of the Edict of Nantes (October 1685) do?",
           "options": [
-            "Outlawed Protestant worship across France, demolished Huguenot churches, and forbade ordinary Protestants to emigrate",
-            "Granted legal freedom of worship to French Protestants across northern France for the first time",
-            "Invited English and Flemish worsted weavers to resettle permanently inside Paris workshops",
-            "Restored Normandy and Gascony back to the English Crown as self-governing Protestant provinces under William of Orange"
+            "Revoked the Edict of Nantes, demolished churches, and banished ministers",
+            "Granted legal freedom of worship to French Protestants across France",
+            "Invited English and Flemish weavers to settle inside Paris workshops",
+            "Restored Normandy and Gascony back to the English Crown"
           ],
-          "answer": "Outlawed Protestant worship across France, demolished Huguenot churches, and forbade ordinary Protestants to emigrate",
-          "a": "Outlawed Protestant worship across France, demolished Huguenot churches, and forbade ordinary Protestants to emigrate",
+          "answer": "Revoked the Edict of Nantes, demolished churches, and banished ministers",
+          "a": "Revoked the Edict of Nantes, demolished churches, and banished ministers",
           "explanation": "Signing the Edict of Fontainebleau in October 1685 stripped Huguenots of all religious and civil liberties."
         },
         {
@@ -10835,30 +10955,35 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which modern English word entered our language directly from the 1680s arrival of French ‘réfugiés’?",
-          "q": "Which modern English word entered our language directly from the 1680s arrival of French ‘réfugiés’?",
-          "options": [
-            "Refugee",
-            "Alien",
-            "Denizen",
-            "Stranger"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Refugee",
-          "a": "Refugee",
-          "explanation": "Huguenots fleeing after 1685 were the first group in English history called ‘refugees’."
+          "tier": "schema",
+          "question": "Why did Catholic King James II authorise nationwide charity collections for Huguenots after 1685?",
+          "q": "Why did Catholic King James II authorise nationwide charity collections for Huguenots after 1685?",
+          "options": [
+            "Outraged Protestant opinion and graphic pamphlets pressured him to authorise the Royal Bounty",
+            "James II hoped Huguenot silk weavers would fund a Catholic army against France",
+            "Louis XIV ordered English bishops to house fleeing French Protestant ministers",
+            "Parliament withheld royal customs duties until Charles II offered free denization"
+          ],
+          "answer": "Outraged Protestant opinion and graphic pamphlets pressured him to authorise the Royal Bounty",
+          "a": "Outraged Protestant opinion and graphic pamphlets pressured him to authorise the Royal Bounty",
+          "explanation": "Though James II admired Louis XIV privately, fierce English Protestant sympathy forced him to approve parish collections."
         },
         {
           "stage": 2,
           "question": "Why was King James II’s authorisation of the 1686 Royal Bounty collection politically striking?",
           "q": "Why was King James II’s authorisation of the 1686 Royal Bounty collection politically striking?",
           "options": [
-            "James II was personally a Catholic monarch, yet fierce English Protestant public sympathy forced him to aid Huguenots",
-            "James II was himself a French-speaking Huguenot raised inside Geneva’s Calvinist churches",
-            "King Louis XIV sent gold from Versailles to James II to fund Spitalfields silk workshops",
-            "Parliament had passed a statute in 1685 requiring every English parish to shelter exiled French Catholic aristocrats"
+            "James II admired Louis XIV privately yet feared outraged Protestant opinion",
+            "James II was himself a Huguenot raised in Geneva’s Calvinist churches",
+            "Louis XIV sent gold from Versailles to fund Spitalfields silk workshops",
+            "Parliament passed a law requiring parishes to shelter French Catholic nobles"
           ],
-          "answer": "James II was personally a Catholic monarch, yet fierce English Protestant public sympathy forced him to aid Huguenots",
-          "a": "James II was personally a Catholic monarch, yet fierce English Protestant public sympathy forced him to aid Huguenots",
+          "answer": "James II admired Louis XIV privately yet feared outraged Protestant opinion",
+          "a": "James II admired Louis XIV privately yet feared outraged Protestant opinion",
           "explanation": "Outraged Protestant sermons and pamphlets compelled reluctant James II to authorise nationwide church briefs."
         },
         {
@@ -10880,13 +11005,13 @@ export default {
           "question": "How did the 1688 Glorious Revolution (bringing Protestant William III and Mary II to the throne) affect Huguenots?",
           "q": "How did the 1688 Glorious Revolution (bringing Protestant William III and Mary II to the throne) affect Huguenots?",
           "options": [
-            "It guaranteed enthusiastic royal patronage, annual treasury grants, and Huguenot regiments fighting Louis XIV",
-            "It triggered the immediate expulsion of all French-speaking families back across the Channel",
-            "It ordered the closure of all thirty French Protestant churches across Soho and Spitalfields",
-            "It banned Huguenot artisans from weaving silk or working as silversmiths across London, Westminster, and Soho"
+            "William III and Mary II added £16,000 yearly grants and funded kitchens",
+            "They ordered the immediate expulsion of all French-speaking families",
+            "They closed all thirty French Protestant churches across London",
+            "They banned Huguenots from weaving silk or working in Soho"
           ],
-          "answer": "It guaranteed enthusiastic royal patronage, annual treasury grants, and Huguenot regiments fighting Louis XIV",
-          "a": "It guaranteed enthusiastic royal patronage, annual treasury grants, and Huguenot regiments fighting Louis XIV",
+          "answer": "William III and Mary II added £16,000 yearly grants and funded kitchens",
+          "a": "William III and Mary II added £16,000 yearly grants and funded kitchens",
           "explanation": "Dutch Protestant William III welcomed Huguenot soldiers, financiers, and artisans as close allies against France."
         },
         {
@@ -10894,13 +11019,13 @@ export default {
           "question": "What was ‘La Soupe’ in late-seventeenth-century Spitalfields and Soho?",
           "q": "What was ‘La Soupe’ in late-seventeenth-century Spitalfields and Soho?",
           "options": [
-            "Huguenot charity soup kitchens feeding impoverished newly arrived refugee families with broth, meat, and bread",
-            "An exclusive French aristocratic dining club established near Westminster Palace for royal envoys",
-            "A punitive royal customs duty levied by Charles II upon imported French claret and brandy",
-            "A charitable mutual-aid guild run by Wandsworth hat-makers to subsidise beaver-felt imports from North America"
+            "London’s charity kitchens funded by William III and Mary II",
+            "An exclusive French aristocratic dining club near Westminster Palace",
+            "A punitive customs duty levied upon imported French brandy",
+            "A hat-making guild along the River Wandle in Wandsworth"
           ],
-          "answer": "Huguenot charity soup kitchens feeding impoverished newly arrived refugee families with broth, meat, and bread",
-          "a": "Huguenot charity soup kitchens feeding impoverished newly arrived refugee families with broth, meat, and bread",
+          "answer": "London’s charity kitchens funded by William III and Mary II",
+          "a": "London’s charity kitchens funded by William III and Mary II",
           "explanation": "Huguenot mutual-aid societies ran soup kitchens, friendly societies, and the 1718 French Hospital (‘La Providence’)."
         },
         {
@@ -10908,13 +11033,13 @@ export default {
           "question": "Why did 15,000–20,000 Huguenot silk-weavers choose Spitalfields just east of Bishopsgate?",
           "q": "Why did 15,000–20,000 Huguenot silk-weavers choose Spitalfields just east of Bishopsgate?",
           "options": [
-            "It lay just outside City of London guild restrictions while staying right beside wealthy London buyers",
-            "Spitalfields contained rich coal and copper seams powering early steam looms",
-            "King James II legally barred Huguenots from living west of Westminster Abbey",
-            "The River Stour carried raw silk barges straight down Brick Lane directly into Spitalfields weavers’ workshops"
+            "Suburbs lay just outside City guild limits",
+            "Spitalfields contained coal seams powering early steam looms",
+            "James II legally barred Huguenots from living west of Westminster",
+            "The River Stour carried raw silk straight into Brick Lane"
           ],
-          "answer": "It lay just outside City of London guild restrictions while staying right beside wealthy London buyers",
-          "a": "It lay just outside City of London guild restrictions while staying right beside wealthy London buyers",
+          "answer": "Suburbs lay just outside City guild limits",
+          "a": "Suburbs lay just outside City guild limits",
           "explanation": "Suburban freedom plus proximity to court and merchant customers made Spitalfields ideal."
         },
         {
@@ -10922,13 +11047,13 @@ export default {
           "question": "Which distinctive architectural feature still identifies Huguenot houses along Fournier Street in Spitalfields?",
           "q": "Which distinctive architectural feature still identifies Huguenot houses along Fournier Street in Spitalfields?",
           "options": [
-            "Wide, multi-paned top-floor attic windows designed to flood silk looms with natural daylight",
-            "Narrow medieval arrow-slits and drawbridges protecting silk stock",
-            "Steep thatched Saxon roofs built with central timber smoke-holes",
-            "Cast-iron steam cranes mounted above dockside warehouse loading bays in London"
+            "Wide attic windows on Fournier Street",
+            "Narrow medieval arrow-slits and drawbridges",
+            "Steep thatched Saxon roofs with smoke-holes",
+            "Cast-iron steam cranes mounted above bays"
           ],
-          "answer": "Wide, multi-paned top-floor attic windows designed to flood silk looms with natural daylight",
-          "a": "Wide, multi-paned top-floor attic windows designed to flood silk looms with natural daylight",
+          "answer": "Wide attic windows on Fournier Street",
+          "a": "Wide attic windows on Fournier Street",
           "explanation": "Long horizontal ‘weaver’s windows’ in bright attics allowed fine pattern weaving from dawn till dusk."
         },
         {
@@ -11003,30 +11128,35 @@ export default {
         },
         {
           "stage": 4,
-          "question": "In which provincial port did Huguenot weavers establish Royal Navy sailcloth manufacturing?",
-          "q": "In which provincial port did Huguenot weavers establish Royal Navy sailcloth manufacturing?",
-          "options": [
-            "Ipswich",
-            "Keswick",
-            "Lincoln",
-            "Winchester"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Ipswich",
-          "a": "Ipswich",
-          "explanation": "Supported by Royal Bounty funds, Huguenot linen and canvas weavers launched sailcloth works at Ipswich."
+          "tier": "schema",
+          "question": "Why do economists describe the 1685 French persecution as Britain’s industrial windfall?",
+          "q": "Why do economists describe the 1685 French persecution as Britain’s industrial windfall?",
+          "options": [
+            "English silk exports rose twentyfold as luxury crafts and £104,000 investment arrived",
+            "French troops transferred royal tapestry looms directly to English coastal ports",
+            "Huguenot families imported cheap raw wool from Lyon to replace Kentish sheep",
+            "Britain banned all domestic silverwork and paper production after 1685"
+          ],
+          "answer": "English silk exports rose twentyfold as luxury crafts and £104,000 investment arrived",
+          "a": "English silk exports rose twentyfold as luxury crafts and £104,000 investment arrived",
+          "explanation": "Skilled silk-weavers, silversmiths, papermakers, and Bank of England investors turned France’s brain drain into British prosperity."
         },
         {
           "stage": 5,
           "question": "How did the City of London’s Weavers’ Company respond to skilled Huguenot master weavers?",
           "q": "How did the City of London’s Weavers’ Company respond to skilled Huguenot master weavers?",
           "options": [
-            "It pragmatically admitted Huguenot masters as foreign brethren rather than launching violent riots",
-            "It demolished silk looms along Fournier Street during an apprentice uprising in 1688",
-            "It petitioned King Louis XIV to reclaim all Huguenot masters back to Lyon and Paris",
-            "It persuaded Parliament to ban all woven silk dresses across London and the south-east"
+            "London’s Weavers’ Company admitted French masters",
+            "It demolished silk looms along Fournier Street in 1688",
+            "It petitioned Louis XIV to reclaim all Huguenot masters",
+            "It persuaded Parliament to ban all woven silk dresses"
           ],
-          "answer": "It pragmatically admitted Huguenot masters as foreign brethren rather than launching violent riots",
-          "a": "It pragmatically admitted Huguenot masters as foreign brethren rather than launching violent riots",
+          "answer": "London’s Weavers’ Company admitted French masters",
+          "a": "London’s Weavers’ Company admitted French masters",
           "explanation": "Growing export demand allowed English and Huguenot weavers to coexist inside an expanding market."
         },
         {
@@ -11048,28 +11178,33 @@ export default {
           "question": "What does translating surnames such as ‘Le Blanc’ to White and ‘Chevalier’ to Knight show about eighteenth-century Huguenots?",
           "q": "What does translating surnames such as ‘Le Blanc’ to White and ‘Chevalier’ to Knight show about eighteenth-century Huguenots?",
           "options": [
-            "Rapid voluntary linguistic and marital assimilation into mainstream British society within two to three generations",
-            "A strict parliamentary law banning French surnames across London parishes on pain of heavy fines",
-            "Mass forced deportation of second-generation French speakers from Spitalfields to Ireland in 1750",
-            "Complete refusal by second-generation Huguenot families to mix, intermarry, worship, or trade with English neighbours"
+            "Grandchildren spoke English, intermarried, and translated surnames within three generations",
+            "Parliament passed a law banning French surnames across London parishes",
+            "Second-generation French speakers were deported to Ireland in 1750",
+            "Second-generation families refused to mix or worship with English neighbours"
           ],
-          "answer": "Rapid voluntary linguistic and marital assimilation into mainstream British society within two to three generations",
-          "a": "Rapid voluntary linguistic and marital assimilation into mainstream British society within two to three generations",
+          "answer": "Grandchildren spoke English, intermarried, and translated surnames within three generations",
+          "a": "Grandchildren spoke English, intermarried, and translated surnames within three generations",
           "explanation": "Shared Protestantism and rising prosperity enabled seamless assimilation."
         },
         {
           "stage": 5,
-          "question": "Built as ‘La Neuve Église’ Huguenot chapel on Brick Lane in 1743, what did that famous Spitalfields building later become?",
-          "q": "Built as ‘La Neuve Église’ Huguenot chapel on Brick Lane in 1743, what did that famous Spitalfields building later become?",
-          "options": [
-            "First a nineteenth-century Ashkenazi synagogue (Machzike Hadath) and since 1976 the Brick Lane Jamme Masjid (Mosque)",
-            "The first London headquarters of the Bank of England after Sir John Houblon relocated from Threadneedle Street in 1694",
-            "A residential workhouse built in 1785 for stranded Indian lascars before Hackney’s Ayahs’ Home opened in 1897",
-            "An official port inspection office enforcing the 1905 Aliens Act on Eastern European arrivals at London Docks"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "First a nineteenth-century Ashkenazi synagogue (Machzike Hadath) and since 1976 the Brick Lane Jamme Masjid (Mosque)",
-          "a": "First a nineteenth-century Ashkenazi synagogue (Machzike Hadath) and since 1976 the Brick Lane Jamme Masjid (Mosque)",
-          "explanation": "59 Brick Lane stands as Britain’s most famous physical monument to three successive centuries of East End migration."
+          "tier": "schema",
+          "question": "Why did Huguenot families assimilate smoothly into British life within three generations?",
+          "q": "Why did Huguenot families assimilate smoothly into British life within three generations?",
+          "options": [
+            "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
+            "Every Huguenot family remained hidden inside walled royal fortresses outside London",
+            "Parliament barred English artisans from competing with French luxury crafts in Soho",
+            "Charles II stationed armed cavalry along Bishopsgate to crush apprentice strikes"
+          ],
+          "answer": "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
+          "a": "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
+          "explanation": "Guild inclusion, expanding silk markets, and shared Protestant opposition to Louis XIV prevented violent backlash."
         }
       ],
       "exam_practice": {
@@ -12282,37 +12417,13 @@ export default {
           {
             "stage": 1,
             "question": "What were the ‘dragonnades’ launched by King Louis XIV in France from 1681?",
-            "answer": "Billeting violent mounted soldiers in Huguenot homes to bully Protestant families into converting to Catholicism",
+            "answer": "Catholic King Louis XIV billeted violent dragoons in Protestant homes",
             "explanation": "Abusive dragoons quartered inside families’ homes drove thousands to convert or flee even before 1685."
-          },
-          {
-            "stage": 2,
-            "question": "Why was King James II’s authorisation of the 1686 Royal Bounty collection politically striking?",
-            "answer": "James II was personally a Catholic monarch, yet fierce English Protestant public sympathy forced him to aid Huguenots",
-            "explanation": "Outraged Protestant sermons and pamphlets compelled reluctant James II to authorise nationwide church briefs."
-          },
-          {
-            "stage": 3,
-            "question": "Why did 15,000–20,000 Huguenot silk-weavers choose Spitalfields just east of Bishopsgate?",
-            "answer": "It lay just outside City of London guild restrictions while staying right beside wealthy London buyers",
-            "explanation": "Suburban freedom plus proximity to court and merchant customers made Spitalfields ideal."
-          },
-          {
-            "stage": 4,
-            "question": "By what factor did English silk exports multiply within thirty years of the 1685 Huguenot arrival?",
-            "answer": "Roughly twentyfold (20×)",
-            "explanation": "Domestic silk output soared twentyfold while expensive imports from Lyon plummeted."
-          },
-          {
-            "stage": 5,
-            "question": "How did the City of London’s Weavers’ Company respond to skilled Huguenot master weavers?",
-            "answer": "It pragmatically admitted Huguenot masters as foreign brethren rather than launching violent riots",
-            "explanation": "Growing export demand allowed English and Huguenot weavers to coexist inside an expanding market."
           },
           {
             "stage": 1,
             "question": "What did Louis XIV’s Revocation of the Edict of Nantes (October 1685) do?",
-            "answer": "Outlawed Protestant worship across France, demolished Huguenot churches, and forbade ordinary Protestants to emigrate",
+            "answer": "Revoked the Edict of Nantes, demolished churches, and banished ministers",
             "explanation": "Signing the Edict of Fontainebleau in October 1685 stripped Huguenots of all religious and civil liberties."
           },
           {
@@ -12322,22 +12433,49 @@ export default {
             "explanation": "Tens of thousands of pounds—worth millions today—purchased food, tools, looms, and sea passage to provincial towns."
           },
           {
-            "stage": 3,
-            "question": "Which distinctive architectural feature still identifies Huguenot houses along Fournier Street in Spitalfields?",
-            "answer": "Wide, multi-paned top-floor attic windows designed to flood silk looms with natural daylight",
-            "explanation": "Long horizontal ‘weaver’s windows’ in bright attics allowed fine pattern weaving from dawn till dusk."
+            "stage": 4,
+            "question": "By what factor did English silk exports multiply within thirty years of the 1685 Huguenot arrival?",
+            "answer": "Roughly twentyfold (20×)",
+            "explanation": "Domestic silk output soared twentyfold while expensive imports from Lyon plummeted."
           },
           {
-            "stage": 4,
-            "question": "Which Huguenot refugee became Britain’s most celebrated eighteenth-century Rococo silversmith?",
-            "answer": "Paul de Lamerie",
-            "explanation": "Working in Soho, Paul de Lamerie set the gold standard for British decorative silverwork."
+            "stage": 2,
+            "question": "Why was King James II’s authorisation of the 1686 Royal Bounty collection politically striking?",
+            "answer": "James II admired Louis XIV privately yet feared outraged Protestant opinion",
+            "explanation": "Outraged Protestant sermons and pamphlets compelled reluctant James II to authorise nationwide church briefs."
+          },
+          {
+            "stage": 3,
+            "question": "Why did 15,000–20,000 Huguenot silk-weavers choose Spitalfields just east of Bishopsgate?",
+            "answer": "Suburbs lay just outside City guild limits",
+            "explanation": "Suburban freedom plus proximity to court and merchant customers made Spitalfields ideal."
           },
           {
             "stage": 5,
-            "question": "Why did Tory MPs repeal the 1709 Foreign Protestants Naturalisation Act in 1712?",
-            "answer": "They feared naturalised Protestant Dissenters voted Whig and pointed to destitute German ‘Palatine’ arrivals",
-            "explanation": "Party politics and concern over 13,000 poor Palatine Germans led Tories to repeal the 1709 Act, though Huguenots stayed secure."
+            "question": "How did the City of London’s Weavers’ Company respond to skilled Huguenot master weavers?",
+            "answer": "London’s Weavers’ Company admitted French masters",
+            "explanation": "Growing export demand allowed English and Huguenot weavers to coexist inside an expanding market."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Catholic King James II authorise nationwide charity collections for Huguenots after 1685?",
+            "answer": "Outraged Protestant opinion and graphic pamphlets pressured him to authorise the Royal Bounty",
+            "explanation": "Though James II admired Louis XIV privately, fierce English Protestant sympathy forced him to approve parish collections."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why do economists describe the 1685 French persecution as Britain’s industrial windfall?",
+            "answer": "English silk exports rose twentyfold as luxury crafts and £104,000 investment arrived",
+            "explanation": "Skilled silk-weavers, silversmiths, papermakers, and Bank of England investors turned France’s brain drain into British prosperity."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Huguenot families assimilate smoothly into British life within three generations?",
+            "answer": "Britons admired fellow Protestants, while grandchildren spoke English, intermarried, and translated surnames",
+            "explanation": "Guild inclusion, expanding silk markets, and shared Protestant opposition to Louis XIV prevented violent backlash."
           }
         ]
       },
@@ -12361,41 +12499,46 @@ export default {
           "question": "Which transport changes dramatically lowered the cost and time of migrating from Ireland and Europe to Britain?",
           "q": "Which transport changes dramatically lowered the cost and time of migrating from Ireland and Europe to Britain?",
           "options": [
-            "Regular steamships and expanding railway networks",
+            "Steamships, railways, and cheap Irish Sea deck tickets",
             "Long-distance electric tramways across the Irish Sea",
-            "Wooden coastal sailing barges and turnpikes",
+            "Wooden coastal sailing barges and royal turnpikes",
             "Early Viking clinker-built oak longships"
           ],
-          "answer": "Regular steamships and expanding railway networks",
-          "a": "Regular steamships and expanding railway networks",
+          "answer": "Steamships, railways, and cheap Irish Sea deck tickets",
+          "a": "Steamships, railways, and cheap Irish Sea deck tickets",
           "explanation": "Cheap steam packet deck fares across the Irish Sea and North Sea enabled mass working-class migration."
         },
         {
           "stage": 1,
-          "question": "In which Census year did Britain first record more than half of its population living in towns and cities (urbanisation)?",
-          "q": "In which Census year did Britain first record more than half of its population living in towns and cities (urbanisation)?",
-          "options": [
-            "1851",
-            "1550",
-            "1707",
-            "1948"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "1851",
-          "a": "1851",
-          "explanation": "The 1851 Census confirmed Britain had become the world’s first predominantly urban industrial society."
+          "tier": "schema",
+          "question": "How did industrial transport and factory demand reshape Victorian patterns of settlement?",
+          "q": "How did industrial transport and factory demand reshape Victorian patterns of settlement?",
+          "options": [
+            "Steamships and railways carried Irish, European, and Empire workers to booming mill towns",
+            "Sailing ships confined nineteenth-century migrants solely to southern Kentish ports and farms",
+            "Factory owners banned Irish workers from settling in Liverpool, Glasgow, or Manchester",
+            "Railways carried rural English weavers back to Flanders rather than into northern cities"
+          ],
+          "answer": "Steamships and railways carried Irish, European, and Empire workers to booming mill towns",
+          "a": "Steamships and railways carried Irish, European, and Empire workers to booming mill towns",
+          "explanation": "Cheap steam packets and rail lines shifted settlement northwards toward industrial mill towns, coal valleys, and ports."
         },
         {
           "stage": 1,
-          "question": "What Irish catastrophe between 1845 and 1852 turned steady labour migration into an urgent refugee crisis?",
-          "q": "What Irish catastrophe between 1845 and 1852 turned steady labour migration into an urgent refugee crisis?",
+          "question": "Why did Victorian Britain’s Industrial Revolution draw hundreds of thousands of migrants?",
+          "q": "Why did Victorian Britain’s Industrial Revolution draw hundreds of thousands of migrants?",
           "options": [
-            "An Gorta Mór (the Great Potato Famine caused by potato blight)",
-            "The 1685 Revocation of the Edict of Nantes in France",
-            "The eleventh-century Norman Harrying of the North",
-            "Severe rural wool-price crashes across Yorkshire dales"
+            "Booming mill towns, coal valleys, and docks demanded huge armies of workers",
+            "Royal charters banned English-born villagers from working inside northern textile mills",
+            "Britain’s rural manors offered free freehold ploughland to every European migrant",
+            "Steamship lines offered free luxury cabin tickets to every overseas traveller"
           ],
-          "answer": "An Gorta Mór (the Great Potato Famine caused by potato blight)",
-          "a": "An Gorta Mór (the Great Potato Famine caused by potato blight)",
+          "answer": "Booming mill towns, coal valleys, and docks demanded huge armies of workers",
+          "a": "Booming mill towns, coal valleys, and docks demanded huge armies of workers",
           "explanation": "Failure of the potato crop killed over one million people in Ireland and forced another million+ to emigrate."
         },
         {
@@ -12417,13 +12560,13 @@ export default {
           "question": "What did Lord Chief Justice Mansfield actually rule in the landmark Somerset Case of June 1772?",
           "q": "What did Lord Chief Justice Mansfield actually rule in the landmark Somerset Case of June 1772?",
           "options": [
-            "Chattel slavery had no basis in English statute law, so masters could not forcibly deport James Somerset from England",
-            "Every enslaved person across Jamaica and Barbados was freed immediately with Treasury compensation",
-            "Black Britons were legally forbidden to live or earn wages anywhere inside Westminster and London",
-            "Only ships owned by the Royal African Company could lawfully employ African sailors and dock stewards at Liverpool Docks"
+            "English law gave masters no right to deport someone into slavery",
+            "Every enslaved person across Jamaica and Barbados was freed immediately",
+            "Black Britons were barred from earning wages inside Westminster and London",
+            "Only Royal African Company ships could employ African sailors at Liverpool"
           ],
-          "answer": "Chattel slavery had no basis in English statute law, so masters could not forcibly deport James Somerset from England",
-          "a": "Chattel slavery had no basis in English statute law, so masters could not forcibly deport James Somerset from England",
+          "answer": "English law gave masters no right to deport someone into slavery",
+          "a": "English law gave masters no right to deport someone into slavery",
           "explanation": "Mansfield stopped forced removal into colonial slavery from England, though colonial emancipation waited until 1833."
         },
         {
@@ -12431,13 +12574,13 @@ export default {
           "question": "Who were the ‘Black Loyalists’ who arrived in London after 1783?",
           "q": "Who were the ‘Black Loyalists’ who arrived in London after 1783?",
           "options": [
-            "Formerly enslaved African Americans promised freedom for fighting on Britain’s side in the American War of Independence",
-            "French Protestant silk weavers loyal to William III who settled around Spitalfields in 1688",
-            "German cavalrymen hired by King George III during the American campaigns to garrison London",
-            "Irish canal navvies who settled permanently in London after digging the Grand Junction Canal across the rural Midlands"
+            "Freed Black Loyalists who reached London after 1783",
+            "French Protestant silk weavers loyal to William III",
+            "German cavalrymen hired by King George III",
+            "Irish canal navvies who settled in London"
           ],
-          "answer": "Formerly enslaved African Americans promised freedom for fighting on Britain’s side in the American War of Independence",
-          "a": "Formerly enslaved African Americans promised freedom for fighting on Britain’s side in the American War of Independence",
+          "answer": "Freed Black Loyalists who reached London after 1783",
+          "a": "Freed Black Loyalists who reached London after 1783",
           "explanation": "Over a thousand Black Loyalists reached London via Nova Scotia after 1783, though many faced severe post-war poverty."
         },
         {
@@ -12473,13 +12616,13 @@ export default {
           "question": "Why did shipping companies employ tens of thousands of South Asian and Yemeni ‘lascars’ on imperial steamers?",
           "q": "Why did shipping companies employ tens of thousands of South Asian and Yemeni ‘lascars’ on imperial steamers?",
           "options": [
-            "Under colonial ‘Lascar Articles’ they could be paid one-fifth to one-quarter of British sailors’ wages and given smaller rations",
-            "British shipping law required every steamship line to pay South Asian deckhands double European wages",
-            "European sailors were legally barred from working inside hot coal-fired steamship engine rooms",
-            "Indian and Yemeni lascar crews collectively owned both the P&O and Blue Funnel steamship companies operating directly out of London"
+            "Shipping lines hired them at fraction wages",
+            "Shipping law required lines to pay Indian crews double",
+            "European sailors were barred from steamship engine rooms",
+            "Indian crews owned P and O and Blue Funnel ships"
           ],
-          "answer": "Under colonial ‘Lascar Articles’ they could be paid one-fifth to one-quarter of British sailors’ wages and given smaller rations",
-          "a": "Under colonial ‘Lascar Articles’ they could be paid one-fifth to one-quarter of British sailors’ wages and given smaller rations",
+          "answer": "Shipping lines hired them at fraction wages",
+          "a": "Shipping lines hired them at fraction wages",
           "explanation": "Unequal colonial contracts made lascars indispensable to British steam lines while leaving many stranded in cold UK ports."
         },
         {
@@ -12487,13 +12630,13 @@ export default {
           "question": "What vital support did the Ayahs’ Home in Aldgate and Hackney provide to South Asian nannies?",
           "q": "What vital support did the Ayahs’ Home in Aldgate and Hackney provide to South Asian nannies?",
           "options": [
-            "Safe lodging, meals, and help matching dismissed ayahs with families sailing back to India and Asia",
-            "Training in heavy iron founding and steam-loom weaving for Lancashire textile factories",
-            "Interest-free mortgage loans to purchase brick townhouses near London’s Lombard Street",
-            "Legal representation before Old Bailey juries for Indian seamen arrested during the 1852 Stockport disturbances"
+            "Shelter and onward voyages for dismissed women",
+            "Training in heavy iron founding for factories",
+            "Interest-free mortgage loans near Lombard Street",
+            "Legal defence for Indian seamen at Old Bailey"
           ],
-          "answer": "Safe lodging, meals, and help matching dismissed ayahs with families sailing back to India and Asia",
-          "a": "Safe lodging, meals, and help matching dismissed ayahs with families sailing back to India and Asia",
+          "answer": "Shelter and onward voyages for dismissed women",
+          "a": "Shelter and onward voyages for dismissed women",
           "explanation": "Run by the London City Mission, the Ayahs’ Home protected women abandoned without return tickets."
         },
         {
@@ -12526,17 +12669,21 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which two landmark laws of 1829 and 1858 expanded religious civil liberties in Parliament?",
-          "q": "Which two landmark laws of 1829 and 1858 expanded religious civil liberties in Parliament?",
-          "options": [
-            "The Catholic Relief Act (1829) and the Jews Relief Act (1858, allowing Lionel de Rothschild to sit as an MP)",
-            "The medieval Statute of Jewry (1275) and the peacetime Aliens Act (1905)",
-            "The Tudor Egyptians Act (1530) and the Slavery Abolition Act (1833)",
-            "The French Edict of Nantes (1598) and Edward I’s Carta Mercatoria (1303) protecting foreign wool merchants"
+          "stages": [
+            4
           ],
-          "answer": "The Catholic Relief Act (1829) and the Jews Relief Act (1858, allowing Lionel de Rothschild to sit as an MP)",
-          "a": "The Catholic Relief Act (1829) and the Jews Relief Act (1858, allowing Lionel de Rothschild to sit as an MP)",
-          "explanation": "Removing Anglican-only oaths enabled Catholic and Jewish citizens to sit as Members of Parliament."
+          "tier": "schema",
+          "question": "Why did Victorian Britain become a sanctuary for European political refugees after 1848?",
+          "q": "Why did Victorian Britain become a sanctuary for European political refugees after 1848?",
+          "options": [
+            "Expanding civil liberties meant zero peacetime passport checks and zero deported political refugees",
+            "Britain signed treaties with Russia and Austria to imprison exiled democrats in Soho",
+            "Parliament passed the 1848 Aliens Act granting free houses to European revolutionaries",
+            "Victorian border officers inspected every steamer passenger arriving from continental ports"
+          ],
+          "answer": "Expanding civil liberties meant zero peacetime passport checks and zero deported political refugees",
+          "a": "Expanding civil liberties meant zero peacetime passport checks and zero deported political refugees",
+          "explanation": "Between 1826 and 1905 Britain maintained open peacetime borders, sheltering exiles like Mazzini, Marx, and 120,000 Jews."
         },
         {
           "stage": 4,
@@ -12596,17 +12743,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Where in central London did nineteenth-century Italian instrument-makers, mosaic workers, and ice-cream vendors establish ‘Little Italy’?",
-          "q": "Where in central London did nineteenth-century Italian instrument-makers, mosaic workers, and ice-cream vendors establish ‘Little Italy’?",
-          "options": [
-            "Clerkenwell (around Saffron Hill and Clerkenwell Road)",
-            "Tilbury Docks east of London",
-            "Notting Hill and Kensington",
-            "Bamburgh Castle and coastal Berwick-upon-Tweed in Northumbria"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Clerkenwell (around Saffron Hill and Clerkenwell Road)",
-          "a": "Clerkenwell (around Saffron Hill and Clerkenwell Road)",
-          "explanation": "Clerkenwell’s Italian community built St Peter’s Italian Church (1863) and the Italian Hospital (1884)."
+          "tier": "schema",
+          "question": "How did global steam shipping transform Britain’s Victorian docklands compared with medieval cities?",
+          "q": "How did global steam shipping transform Britain’s Victorian docklands compared with medieval cities?",
+          "options": [
+            "Chinese, Somali, Yemeni, Kru, and lascar sailors built multi-ethnic communities in port docklands",
+            "Steam lines forced all Asian and African mariners to remain aboard ships offshore",
+            "Global shipping concentrated every nineteenth-century migrant exclusively inside London’s Aldgate",
+            "Port authorities banned foreign boarding houses across Liverpool, Cardiff, and South Shields"
+          ],
+          "answer": "Chinese, Somali, Yemeni, Kru, and lascar sailors built multi-ethnic communities in port docklands",
+          "a": "Chinese, Somali, Yemeni, Kru, and lascar sailors built multi-ethnic communities in port docklands",
+          "explanation": "Imperial sea routes anchored lasting Chinese, Somali, Yemeni, West African, and South Asian communities in port cities."
         },
         {
           "stage": 5,
@@ -13643,10 +13795,22 @@ export default {
             "explanation": "Industrial jobs and the 1845–52 Great Famine raised Britain’s Irish-born population above 805,000 by 1861."
           },
           {
+            "stage": 1,
+            "question": "Which transport changes dramatically lowered the cost and time of migrating from Ireland and Europe to Britain?",
+            "answer": "Steamships, railways, and cheap Irish Sea deck tickets",
+            "explanation": "Cheap steam packet deck fares across the Irish Sea and North Sea enabled mass working-class migration."
+          },
+          {
             "stage": 2,
             "question": "Roughly how many Black people lived in Britain by the 1770s–1780s, concentrated in London, Liverpool, and Bristol?",
             "answer": "Around 10,000 to 15,000",
             "explanation": "Historians estimate around 10,000–15,000 African people lived in late-eighteenth-century Britain, mostly in London and slave-trading ports."
+          },
+          {
+            "stage": 2,
+            "question": "What did Lord Chief Justice Mansfield actually rule in the landmark Somerset Case of June 1772?",
+            "answer": "English law gave masters no right to deport someone into slavery",
+            "explanation": "Mansfield stopped forced removal into colonial slavery from England, though colonial emancipation waited until 1833."
           },
           {
             "stage": 3,
@@ -13668,33 +13832,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "Which transport changes dramatically lowered the cost and time of migrating from Ireland and Europe to Britain?",
-            "answer": "Regular steamships and expanding railway networks",
-            "explanation": "Cheap steam packet deck fares across the Irish Sea and North Sea enabled mass working-class migration."
-          },
-          {
-            "stage": 2,
-            "question": "What did Lord Chief Justice Mansfield actually rule in the landmark Somerset Case of June 1772?",
-            "answer": "Chattel slavery had no basis in English statute law, so masters could not forcibly deport James Somerset from England",
-            "explanation": "Mansfield stopped forced removal into colonial slavery from England, though colonial emancipation waited until 1833."
-          },
-          {
-            "stage": 3,
-            "question": "Why did shipping companies employ tens of thousands of South Asian and Yemeni ‘lascars’ on imperial steamers?",
-            "answer": "Under colonial ‘Lascar Articles’ they could be paid one-fifth to one-quarter of British sailors’ wages and given smaller rations",
-            "explanation": "Unequal colonial contracts made lascars indispensable to British steam lines while leaving many stranded in cold UK ports."
+            "tier": "schema",
+            "question": "How did industrial transport and factory demand reshape Victorian patterns of settlement?",
+            "answer": "Steamships and railways carried Irish, European, and Empire workers to booming mill towns",
+            "explanation": "Cheap steam packets and rail lines shifted settlement northwards toward industrial mill towns, coal valleys, and ports."
           },
           {
             "stage": 4,
-            "question": "Which two landmark laws of 1829 and 1858 expanded religious civil liberties in Parliament?",
-            "answer": "The Catholic Relief Act (1829) and the Jews Relief Act (1858, allowing Lionel de Rothschild to sit as an MP)",
-            "explanation": "Removing Anglican-only oaths enabled Catholic and Jewish citizens to sit as Members of Parliament."
+            "tier": "schema",
+            "question": "Why did Victorian Britain become a sanctuary for European political refugees after 1848?",
+            "answer": "Expanding civil liberties meant zero peacetime passport checks and zero deported political refugees",
+            "explanation": "Between 1826 and 1905 Britain maintained open peacetime borders, sheltering exiles like Mazzini, Marx, and 120,000 Jews."
           },
           {
             "stage": 5,
-            "question": "Which Welsh coal-exporting port developed a famous multi-ethnic seafaring community of Somali, Yemeni, West African, and Caribbean families in Butetown (‘Tiger Bay’)?",
-            "answer": "Cardiff",
-            "explanation": "As the world’s premier steam-coal port, Cardiff’s Butetown became one of Britain’s oldest diverse communities."
+            "tier": "schema",
+            "question": "How did global steam shipping transform Britain’s Victorian docklands compared with medieval cities?",
+            "answer": "Chinese, Somali, Yemeni, Kru, and lascar sailors built multi-ethnic communities in port docklands",
+            "explanation": "Imperial sea routes anchored lasting Chinese, Somali, Yemeni, West African, and South Asian communities in port cities."
           }
         ]
       },
@@ -13704,13 +13859,13 @@ export default {
           "question": "What does historian Edward Said’s term ‘Orientalism’ describe in nineteenth-century British culture?",
           "q": "What does historian Edward Said’s term ‘Orientalism’ describe in nineteenth-century British culture?",
           "options": [
-            "Depicting Asian and Middle Eastern peoples as exotic, unchanging, and inferior to justify unequal imperial rule",
+            "Depicting Asian societies as exotic, passive, and inferior to justify colonial rule",
             "Building stone railway viaducts and tunnels across northern industrial England",
             "Granting equal British sailor wages to Indian and Yemeni lascars in 1823",
-            "Teaching classical Latin grammar and theology inside medieval Norman cathedral monastery schools across England"
+            "Teaching classical Latin grammar inside medieval Norman cathedral schools"
           ],
-          "answer": "Depicting Asian and Middle Eastern peoples as exotic, unchanging, and inferior to justify unequal imperial rule",
-          "a": "Depicting Asian and Middle Eastern peoples as exotic, unchanging, and inferior to justify unequal imperial rule",
+          "answer": "Depicting Asian societies as exotic, passive, and inferior to justify colonial rule",
+          "a": "Depicting Asian societies as exotic, passive, and inferior to justify colonial rule",
           "explanation": "Said showed how Victorian newspapers, exhibitions, and novels framed ‘the East’ as exotic and backwards."
         },
         {
@@ -13718,13 +13873,13 @@ export default {
           "question": "How did the Merchant Shipping Act of 1823 discriminate against Indian ‘lascars’?",
           "q": "How did the Merchant Shipping Act of 1823 discriminate against Indian ‘lascars’?",
           "options": [
-            "It legally denied lascars British sailor status, allowing lower pay, smaller quarters, and restrictions on staying in Britain",
-            "It barred all foreign-owned steamships from docking in London and Liverpool ports",
-            "It compelled every shipowner to pay Indian sailors double British naval wages",
-            "It closed the Suez Canal to commercial passenger steamers carrying Indian seamen between Bombay and all British naval dockyards"
+            "It denied Indian lascars British sailor status, fraction wages, and barred settlement",
+            "It barred all foreign-owned steamships from docking in London and Liverpool",
+            "It compelled every shipowner to pay Indian sailors double British wages",
+            "It closed the Suez Canal to steamers carrying Indian seamen"
           ],
-          "answer": "It legally denied lascars British sailor status, allowing lower pay, smaller quarters, and restrictions on staying in Britain",
-          "a": "It legally denied lascars British sailor status, allowing lower pay, smaller quarters, and restrictions on staying in Britain",
+          "answer": "It denied Indian lascars British sailor status, fraction wages, and barred settlement",
+          "a": "It denied Indian lascars British sailor status, fraction wages, and barred settlement",
           "explanation": "Compulsory ‘Lascar Articles’ locked South Asian seamen into unequal colonial terms into the twentieth century."
         },
         {
@@ -13732,13 +13887,13 @@ export default {
           "question": "What triggered three days of violent anti-Irish rioting in Stockport in June 1852?",
           "q": "What triggered three days of violent anti-Irish rioting in Stockport in June 1852?",
           "options": [
-            "Economic wage tensions inflamed by anti-Catholic campaigning after the restoration of Catholic bishops and a school procession",
-            "The sudden landing of rival Danish merchants along the River Mersey near Liverpool",
-            "Parliament’s repeal of the 1709 Foreign Protestants Naturalisation Act in 1712",
-            "The founding of the Bank of England by French Huguenot financiers along Threadneedle Street inside the City of London in June 1694"
+            "Friction over wages and anti-Catholicism, wrecking two Catholic chapels",
+            "The sudden landing of rival Danish merchants near Liverpool",
+            "Parliament’s repeal of the 1709 Naturalisation Act in 1712",
+            "The founding of the Bank of England along Threadneedle Street"
           ],
-          "answer": "Economic wage tensions inflamed by anti-Catholic campaigning after the restoration of Catholic bishops and a school procession",
-          "a": "Economic wage tensions inflamed by anti-Catholic campaigning after the restoration of Catholic bishops and a school procession",
+          "answer": "Friction over wages and anti-Catholicism, wrecking two Catholic chapels",
+          "a": "Friction over wages and anti-Catholicism, wrecking two Catholic chapels",
           "explanation": "During the 1852 Stockport riots, one Irish man was killed and two Catholic chapels were wrecked."
         },
         {
@@ -13799,17 +13954,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Where in London did Karl Marx research and write ‘Das Kapital’ during his decades of political exile?",
-          "q": "Where in London did Karl Marx research and write ‘Das Kapital’ during his decades of political exile?",
-          "options": [
-            "Soho lodgings and the British Museum Reading Room",
-            "Canterbury Cathedral’s Western Crypt",
-            "The Hanseatic Steelyard wharf",
-            "Guildhall Library in Cheapside"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Soho lodgings and the British Museum Reading Room",
-          "a": "Soho lodgings and the British Museum Reading Room",
-          "explanation": "Marx lived on Dean Street in Soho in the 1850s and studied daily in the British Museum Reading Room."
+          "tier": "schema",
+          "question": "How did political movements and parliamentary voters enable migrants to influence Victorian Britain?",
+          "q": "How did political movements and parliamentary voters enable migrants to influence Victorian Britain?",
+          "options": [
+            "Chartists, exiled thinkers, and voters elected Britain’s first Asian MPs in the 1890s",
+            "Parliament banned foreign-born residents from editing newspapers or standing in London seats",
+            "The 1823 Merchant Shipping Act gave Indian lascars automatic voting rights at Westminster",
+            "Victorian trade unions expelled Irish Chartists and Black tailors after 1848"
+          ],
+          "answer": "Chartists, exiled thinkers, and voters elected Britain’s first Asian MPs in the 1890s",
+          "a": "Chartists, exiled thinkers, and voters elected Britain’s first Asian MPs in the 1890s",
+          "explanation": "From Cuffay and O’Connor’s Chartism to Naoroji and Bhownaggree winning London seats, migrants reshaped British politics."
         },
         {
           "stage": 3,
@@ -13827,8 +13987,8 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds Kirkgate Market in 1884, co-founding Marks & Spencer?",
-          "q": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds Kirkgate Market in 1884, co-founding Marks & Spencer?",
+          "question": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds in 1884, co-founding Marks and Spencer?",
+          "q": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds in 1884, co-founding Marks and Spencer?",
           "options": [
             "Michael Marks",
             "Nathan Mayer Rothschild",
@@ -13886,28 +14046,32 @@ export default {
           "question": "How did Britain’s iconic dish of ‘fish and chips’ emerge in East London around 1860?",
           "q": "How did Britain’s iconic dish of ‘fish and chips’ emerge in East London around 1860?",
           "options": [
-            "Sephardic and Ashkenazi Jewish fried-fish traditions combined with fried chipped potatoes at shops like Joseph Malin’s",
-            "Norman knights brought the battered-fish recipe straight across the Channel from Rouen in 1066",
-            "Parliamentary clerks invented the pairing during the 1848 Chartist rally on Kennington Common",
-            "East India Company captains imported salted fried potatoes directly from Calcutta aboard fast Victorian iron steamships"
+            "Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop",
+            "Norman knights brought the battered-fish recipe straight from Rouen in 1066",
+            "Parliamentary clerks invented the pairing during the 1848 Chartist rally",
+            "East India captains imported fried potatoes directly from Calcutta aboard steamers"
           ],
-          "answer": "Sephardic and Ashkenazi Jewish fried-fish traditions combined with fried chipped potatoes at shops like Joseph Malin’s",
-          "a": "Sephardic and Ashkenazi Jewish fried-fish traditions combined with fried chipped potatoes at shops like Joseph Malin’s",
+          "answer": "Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop",
+          "a": "Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop",
           "explanation": "Jewish migrant cooks introduced battered fried fish (‘pescado frito’), which Joseph Malin paired with fried potatoes in Bow around 1860."
         },
         {
           "stage": 4,
-          "question": "How did Jamaican-Scottish nurse Mary Seacole respond when London officials rejected her offer to nurse in the Crimean War in 1854?",
-          "q": "How did Jamaican-Scottish nurse Mary Seacole respond when London officials rejected her offer to nurse in the Crimean War in 1854?",
-          "options": [
-            "She funded her own journey and opened the ‘British Hotel’ near Balaclava to nurse and feed sick and wounded soldiers",
-            "She retired quietly to rural Scotland without attempting to travel to the battlefront",
-            "She accepted a medical posting nursing wounded soldiers inside the Russian Tsar’s army",
-            "She became headmistress of Spitalfields’ Jews’ Free School alongside headmaster Moses Angel across East London parishes"
+          "stages": [
+            4
           ],
-          "answer": "She funded her own journey and opened the ‘British Hotel’ near Balaclava to nurse and feed sick and wounded soldiers",
-          "a": "She funded her own journey and opened the ‘British Hotel’ near Balaclava to nurse and feed sick and wounded soldiers",
-          "explanation": "Seacole treated wounded soldiers on the battlefield and later published her bestselling 1857 memoir."
+          "tier": "schema",
+          "question": "Why was Mary Seacole’s 1857 festival reception a striking contrast to official wartime rejection?",
+          "q": "Why was Mary Seacole’s 1857 festival reception a striking contrast to official wartime rejection?",
+          "options": [
+            "After War Office rejection, 80,000 Britons cheered her Crimean nursing and bought her memoir",
+            "Parliament appointed her War Secretary after she closed her Brighton vapour baths",
+            "War Office officials funded her hospital in 1854 before newspapers attacked her memoir",
+            "She stayed in London running an Indian coffee house while soldiers fought abroad"
+          ],
+          "answer": "After War Office rejection, 80,000 Britons cheered her Crimean nursing and bought her memoir",
+          "a": "After War Office rejection, 80,000 Britons cheered her Crimean nursing and bought her memoir",
+          "explanation": "Though officials rejected her in 1854, her ‘British Hotel’ care in the Crimea won huge public admiration in Britain."
         },
         {
           "stage": 4,
@@ -13967,17 +14131,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Who was elected Bradford’s first foreign-born Jewish mayor in 1864, symbolising Little Germany’s civic integration?",
-          "q": "Who was elected Bradford’s first foreign-born Jewish mayor in 1864, symbolising Little Germany’s civic integration?",
-          "options": [
-            "Charles Semon",
-            "Moses Angel",
-            "Feargus O’Connor",
-            "Lionel de Rothschild"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Charles Semon",
-          "a": "Charles Semon",
-          "explanation": "Born in Danzig, textile merchant Charles Semon served as Mayor of Bradford in 1864 and funded a convalescent home for the town."
+          "tier": "schema",
+          "question": "How did permanent Victorian settlement physically reshape Britain’s industrial towns and port cities?",
+          "q": "How did permanent Victorian settlement physically reshape Britain’s industrial towns and port cities?",
+          "options": [
+            "Communities built Bradford wool warehouses, Catholic schools, a Clerkenwell hospital, and first mosques",
+            "Migrants lived solely in temporary timber camps outside town boundaries without building churches",
+            "City councils banned Hebrew shop signs, Italian hospitals, and Chinese laundries after 1860",
+            "Victorian mayors demolished industrial mills in Bradford to restore medieval pastures"
+          ],
+          "answer": "Communities built Bradford wool warehouses, Catholic schools, a Clerkenwell hospital, and first mosques",
+          "a": "Communities built Bradford wool warehouses, Catholic schools, a Clerkenwell hospital, and first mosques",
+          "explanation": "From Little Germany’s sandstone warehouses to churches, hospitals, and 1889 mosques, migrants transformed urban landscapes."
         }
       ],
       "exam_practice": {
@@ -15020,7 +15189,7 @@ export default {
           {
             "stage": 1,
             "question": "What does historian Edward Said’s term ‘Orientalism’ describe in nineteenth-century British culture?",
-            "answer": "Depicting Asian and Middle Eastern peoples as exotic, unchanging, and inferior to justify unequal imperial rule",
+            "answer": "Depicting Asian societies as exotic, passive, and inferior to justify colonial rule",
             "explanation": "Said showed how Victorian newspapers, exhibitions, and novels framed ‘the East’ as exotic and backwards."
           },
           {
@@ -15028,6 +15197,12 @@ export default {
             "question": "Who was elected president of the London Chartists in 1848 before being transported to Tasmania?",
             "answer": "William Cuffay",
             "explanation": "Chatham-born tailor William Cuffay, son of a formerly enslaved Kittitian, led militant London Chartism in 1848."
+          },
+          {
+            "stage": 2,
+            "question": "Which Irish-born MP edited the ‘Northern Star’ newspaper and addressed the 1848 Kennington Common Chartist rally?",
+            "answer": "Feargus O’Connor",
+            "explanation": "Feargus O’Connor was the most charismatic national orator and press organiser of the Chartist movement."
           },
           {
             "stage": 3,
@@ -15050,32 +15225,29 @@ export default {
           {
             "stage": 1,
             "question": "How did the Merchant Shipping Act of 1823 discriminate against Indian ‘lascars’?",
-            "answer": "It legally denied lascars British sailor status, allowing lower pay, smaller quarters, and restrictions on staying in Britain",
+            "answer": "It denied Indian lascars British sailor status, fraction wages, and barred settlement",
             "explanation": "Compulsory ‘Lascar Articles’ locked South Asian seamen into unequal colonial terms into the twentieth century."
           },
           {
             "stage": 2,
-            "question": "Which Irish-born MP edited the ‘Northern Star’ newspaper and addressed the 1848 Kennington Common Chartist rally?",
-            "answer": "Feargus O’Connor",
-            "explanation": "Feargus O’Connor was the most charismatic national orator and press organiser of the Chartist movement."
-          },
-          {
-            "stage": 3,
-            "question": "Which Polish-Belarusian Jewish refugee opened a Penny Bazaar in Leeds Kirkgate Market in 1884, co-founding Marks & Spencer?",
-            "answer": "Michael Marks",
-            "explanation": "Knowing little English at first, Marks displayed the famous sign “Don’t Ask the Price, It’s a Penny” before partnering with Thomas Spencer in 1894."
+            "tier": "schema",
+            "question": "How did political movements and parliamentary voters enable migrants to influence Victorian Britain?",
+            "answer": "Chartists, exiled thinkers, and voters elected Britain’s first Asian MPs in the 1890s",
+            "explanation": "From Cuffay and O’Connor’s Chartism to Naoroji and Bhownaggree winning London seats, migrants reshaped British politics."
           },
           {
             "stage": 4,
-            "question": "How did Britain’s iconic dish of ‘fish and chips’ emerge in East London around 1860?",
-            "answer": "Sephardic and Ashkenazi Jewish fried-fish traditions combined with fried chipped potatoes at shops like Joseph Malin’s",
-            "explanation": "Jewish migrant cooks introduced battered fried fish (‘pescado frito’), which Joseph Malin paired with fried potatoes in Bow around 1860."
+            "tier": "schema",
+            "question": "Why was Mary Seacole’s 1857 festival reception a striking contrast to official wartime rejection?",
+            "answer": "After War Office rejection, 80,000 Britons cheered her Crimean nursing and bought her memoir",
+            "explanation": "Though officials rejected her in 1854, her ‘British Hotel’ care in the Crimea won huge public admiration in Britain."
           },
           {
             "stage": 5,
-            "question": "Which two famous Scottish football clubs were founded in 1875 and 1887 by Irish Catholic communities to raise charity funds for the poor?",
-            "answer": "Hibernian FC (Edinburgh) and Celtic FC (Glasgow)",
-            "explanation": "Brother Walfrid founded Celtic in Glasgow’s East End in 1887 to fund soup kitchens for poor Irish families."
+            "tier": "schema",
+            "question": "How did permanent Victorian settlement physically reshape Britain’s industrial towns and port cities?",
+            "answer": "Communities built Bradford wool warehouses, Catholic schools, a Clerkenwell hospital, and first mosques",
+            "explanation": "From Little Germany’s sandstone warehouses to churches, hospitals, and 1889 mosques, migrants transformed urban landscapes."
           }
         ]
       },
@@ -15096,17 +15268,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How rapidly did Liverpool’s population grow between the 1801 and 1901 Censuses?",
-          "q": "How rapidly did Liverpool’s population grow between the 1801 and 1901 Censuses?",
-          "options": [
-            "From around 78,000 in 1801 to 685,000 in 1901",
-            "It shrank sharply from 500,000 in 1801 to around 100,000 in 1901",
-            "It remained almost static at 40,000 between 1801 and 1901",
-            "It grew modestly from around 2,000 in 1801 to 12,000 in 1901"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "From around 78,000 in 1801 to 685,000 in 1901",
-          "a": "From around 78,000 in 1801 to 685,000 in 1901",
-          "explanation": "Seven miles of enclosed docks and massive inward migration multiplied Liverpool’s population nearly ninefold."
+          "tier": "schema",
+          "question": "Why did Liverpool’s Atlantic docks generate both mass onward emigration and permanent migrant settlement?",
+          "q": "Why did Liverpool’s Atlantic docks generate both mass onward emigration and permanent migrant settlement?",
+          "options": [
+            "Emigrants crossed Pier Head overseas while dock construction, warehouses, and refineries drew settlers",
+            "Royal laws forbade Irish steamer passengers from buying onward tickets to New York",
+            "Liverpool’s enclosed granite docks closed completely to passenger liners between 1830 and 1901",
+            "Jesse Hartley’s Albert Dock employed only Welsh stonemasons on temporary seasonal contracts"
+          ],
+          "answer": "Emigrants crossed Pier Head overseas while dock construction, warehouses, and refineries drew settlers",
+          "a": "Emigrants crossed Pier Head overseas while dock construction, warehouses, and refineries drew settlers",
+          "explanation": "Liverpool acted both as a transatlantic gateway for emigrants and an industrial boomtown pulling workers to settle."
         },
         {
           "stage": 1,
@@ -15141,13 +15318,13 @@ export default {
           "question": "Approximately how many Irish migrants landed at Liverpool’s Clarence Dock during ‘Black ’47’ (1847) alone?",
           "q": "Approximately how many Irish migrants landed at Liverpool’s Clarence Dock during ‘Black ’47’ (1847) alone?",
           "options": [
-            "Around 300,000",
-            "Around 8,000",
-            "Exactly 25,000",
-            "Over 3 million"
+            "Nearly 300,000 Irish migrants",
+            "Around 8,000 Irish migrants",
+            "Exactly 25,000 Irish migrants",
+            "Over 3 million Irish migrants"
           ],
-          "answer": "Around 300,000",
-          "a": "Around 300,000",
+          "answer": "Nearly 300,000 Irish migrants",
+          "a": "Nearly 300,000 Irish migrants",
           "explanation": "Nearly 300,000 Irish Famine arrivals disembarked at Liverpool in 1847; roughly 130,000 sailed on to North America."
         },
         {
@@ -15169,13 +15346,13 @@ export default {
           "question": "Why did the poorest Famine refugees remain in north Liverpool districts like Vauxhall and Scotland Road rather than sailing to New York?",
           "q": "Why did the poorest Famine refugees remain in north Liverpool districts like Vauxhall and Scotland Road rather than sailing to New York?",
           "options": [
-            "Cheap Irish Sea deck tickets cost shillings or pennies, leaving destitute families without the pounds needed for transatlantic fares",
-            "The United States government barred all Irish and European steerage passengers from landing at New York in 1847",
-            "Liverpool Corporation offered guaranteed £5-a-week factory pensions to every Irish arrival who settled in Vauxhall",
-            "Coal-fired ocean steamships were technically unable to complete transatlantic passenger crossings between Liverpool and New York until 1910"
+            "Penniless and starving arrivals stayed beside northern docks without onward savings",
+            "The United States barred all Irish steerage passengers from New York in 1847",
+            "Liverpool Corporation offered guaranteed factory pensions in Vauxhall",
+            "Coal-fired steamships could not cross the Atlantic until 1910"
           ],
-          "answer": "Cheap Irish Sea deck tickets cost shillings or pennies, leaving destitute families without the pounds needed for transatlantic fares",
-          "a": "Cheap Irish Sea deck tickets cost shillings or pennies, leaving destitute families without the pounds needed for transatlantic fares",
+          "answer": "Penniless and starving arrivals stayed beside northern docks without onward savings",
+          "a": "Penniless and starving arrivals stayed beside northern docks without onward savings",
           "explanation": "Having spent their last coins crossing the Irish Sea, penniless arrivals had to seek immediate survival work by the northern docks."
         },
         {
@@ -15211,13 +15388,13 @@ export default {
           "question": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
           "q": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
           "options": [
-            "Around 15,000",
+            "15,000 destitute Irish claimants",
             "None at all",
-            "Around 250,000",
-            "Exactly 100"
+            "250,000 Irish claimants",
+            "Exactly 100 claimants"
           ],
-          "answer": "Around 15,000",
-          "a": "Around 15,000",
+          "answer": "15,000 destitute Irish claimants",
+          "a": "15,000 destitute Irish claimants",
           "explanation": "Overburdened parish guardians used Poor Removal laws to ship around 15,000 destitute non-settled Irish claimants back across the Irish Sea in 1847."
         },
         {
@@ -15225,28 +15402,32 @@ export default {
           "question": "How were unskilled dock porters hired along Liverpool’s docks in the nineteenth century?",
           "q": "How were unskilled dock porters hired along Liverpool’s docks in the nineteenth century?",
           "options": [
-            "Twice daily at open-air ‘calling-on stands’, leaving thousands with irregular half-day casual earnings",
-            "On guaranteed ten-year salaried civil service contracts signed at Pier Head",
-            "Exclusively through membership in London’s medieval Weavers’ Company guild",
-            "Through annual autumn agricultural hiring fairs held beside St George’s Hall across rural Cheshire and North Wales"
+            "Twice daily at casual dock ‘calling-on stands’",
+            "On guaranteed ten-year civil service contracts at Pier Head",
+            "Through membership in London’s medieval Weavers’ Company",
+            "Through autumn hiring fairs beside St George’s Hall"
           ],
-          "answer": "Twice daily at open-air ‘calling-on stands’, leaving thousands with irregular half-day casual earnings",
-          "a": "Twice daily at open-air ‘calling-on stands’, leaving thousands with irregular half-day casual earnings",
+          "answer": "Twice daily at casual dock ‘calling-on stands’",
+          "a": "Twice daily at casual dock ‘calling-on stands’",
           "explanation": "Casual dock ‘stands’ pitted hundreds of men against one another each morning and afternoon."
         },
         {
           "stage": 3,
-          "question": "What unique political distinction did the Liverpool Scotland constituency hold from 1885 to 1929 under MP T.P. O’Connor?",
-          "q": "What unique political distinction did the Liverpool Scotland constituency hold from 1885 to 1929 under MP T.P. O’Connor?",
-          "options": [
-            "It was the only parliamentary seat in Britain outside Ireland to elect an Irish Nationalist MP",
-            "It allowed only wealthy Liverpool shipowners to cast votes in parliamentary elections",
-            "It returned Joseph Chamberlain and Conservative Unionists continuously for forty years",
-            "It boycotted the Westminster Parliament completely and suspended all municipal borough council elections across Liverpool"
+          "stages": [
+            3
           ],
-          "answer": "It was the only parliamentary seat in Britain outside Ireland to elect an Irish Nationalist MP",
-          "a": "It was the only parliamentary seat in Britain outside Ireland to elect an Irish Nationalist MP",
-          "explanation": "Dense Irish Catholic residence around Scotland Road returned T.P. O’Connor continuously for forty-four years."
+          "tier": "schema",
+          "question": "Why did Scotland Road remain an Irish Nationalist stronghold despite severe dockland poverty?",
+          "q": "Why did Scotland Road remain an Irish Nationalist stronghold despite severe dockland poverty?",
+          "options": [
+            "Catholic schools, Father Nugent’s charities, and voter drives elected MP T.P. O’Connor",
+            "Conservative Orange lodges joined Catholic marches to support Irish Home Rule in 1885",
+            "Liverpool Corporation barred English-born dockers from voting inside northern wards",
+            "Dock owners guaranteed permanent salaried contracts to every Irish voter in Vauxhall"
+          ],
+          "answer": "Catholic schools, Father Nugent’s charities, and voter drives elected MP T.P. O’Connor",
+          "a": "Catholic schools, Father Nugent’s charities, and voter drives elected MP T.P. O’Connor",
+          "explanation": "Strong parish networks, charity relief, and voter organisation kept Scotland Road loyal to T.P. O’Connor until 1929."
         },
         {
           "stage": 4,
@@ -15281,13 +15462,13 @@ export default {
           "question": "Why was Victorian Liverpool often nicknamed the ‘capital of North Wales’?",
           "q": "Why was Victorian Liverpool often nicknamed the ‘capital of North Wales’?",
           "options": [
-            "Over 50,000 Welsh migrants settled there, building terraced suburbs and founding more than seventy Welsh-language chapels",
-            "Parliament officially moved the Welsh county border north of the River Mersey under the 1850 Reform Act",
-            "Only Welsh-speaking mariners were legally permitted to sign articles aboard Cunard transatlantic steamships",
-            "King Edward I built Britain’s first Welsh-speaking cathedral beside Liverpool’s Pier Head to crown his infant son in 1284"
+            "Over 50,000 Welsh migrants built suburbs and seventy Welsh chapels",
+            "Parliament moved the Welsh border north of the Mersey in 1850",
+            "Only Welsh-speaking mariners could sign articles on Cunard liners",
+            "Edward I built Britain’s first Welsh cathedral beside Pier Head"
           ],
-          "answer": "Over 50,000 Welsh migrants settled there, building terraced suburbs and founding more than seventy Welsh-language chapels",
-          "a": "Over 50,000 Welsh migrants settled there, building terraced suburbs and founding more than seventy Welsh-language chapels",
+          "answer": "Over 50,000 Welsh migrants built suburbs and seventy Welsh chapels",
+          "a": "Over 50,000 Welsh migrants built suburbs and seventy Welsh chapels",
           "explanation": "Liverpool Welsh builders, quarrymen, and drapers left a huge architectural and cultural mark across the city."
         },
         {
@@ -15337,28 +15518,33 @@ export default {
           "question": "From which food dish did Liverpool residents gain the nickname and dialect name ‘Scouse’?",
           "q": "From which food dish did Liverpool residents gain the nickname and dialect name ‘Scouse’?",
           "options": [
-            "Lobscouse—a cheap sailors’ stew of meat, potatoes, and ship’s biscuit eaten across northern European ports",
-            "A fine worsted fabric woven by Flemish Strangers in sixteenth-century Sandwich",
-            "East London battered fried fish and chipped potatoes sold beside Petticoat Lane",
-            "A spiced rice-and-lentil dish introduced by South Asian lascar sailors along London’s nineteenth-century Limehouse docks"
+            "Lobscouse, a cheap sailors’ meat-and-potato stew",
+            "A fine worsted fabric woven by Flemish Strangers",
+            "East London battered fried fish and chipped potatoes",
+            "A spiced rice-and-lentil dish from Limehouse docks"
           ],
-          "answer": "Lobscouse—a cheap sailors’ stew of meat, potatoes, and ship’s biscuit eaten across northern European ports",
-          "a": "Lobscouse—a cheap sailors’ stew of meat, potatoes, and ship’s biscuit eaten across northern European ports",
+          "answer": "Lobscouse, a cheap sailors’ meat-and-potato stew",
+          "a": "Lobscouse, a cheap sailors’ meat-and-potato stew",
           "explanation": "Maritime stew (‘lobscouse’) and blended Irish, Welsh, and Lancastrian speech forged Liverpool’s Scouse identity."
         },
         {
           "stage": 5,
-          "question": "Which persistent division split Liverpool’s working-class politics right through the late nineteenth and early twentieth centuries?",
-          "q": "Which persistent division split Liverpool’s working-class politics right through the late nineteenth and early twentieth centuries?",
-          "options": [
-            "Sectarian rivalry between Protestant Orange lodges (allied to Conservatives) and Irish Catholic Home Rulers",
-            "Armed territorial battles fought between rival Welsh quarrymen and Lancashire mill owners",
-            "Bitter trade boycotts between Flemish brickmakers and Italian Lombard merchant-bankers",
-            "Violent riots led by rural Fen Tigers opposing Cornelius Vermuyden’s seventeenth-century fenland drainage canals"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Sectarian rivalry between Protestant Orange lodges (allied to Conservatives) and Irish Catholic Home Rulers",
-          "a": "Sectarian rivalry between Protestant Orange lodges (allied to Conservatives) and Irish Catholic Home Rulers",
-          "explanation": "Sectarian residential and job divides gave Liverpool politics a distinct Orange–Green fault line."
+          "tier": "schema",
+          "question": "How did nineteenth-century migrants transform Liverpool’s public health and municipal housing?",
+          "q": "How did nineteenth-century migrants transform Liverpool’s public health and municipal housing?",
+          "options": [
+            "Kitty Wilkinson inspired Britain’s first wash-house, and 1869 St Martin’s Cottages pioneered council flats",
+            "Poor Law removals closed every public wash-house and cellar clearance scheme across Vauxhall",
+            "Elder Dempster steamships funded luxury villas in Everton for all Kru and lascar crews",
+            "Orange lodges and Catholic parishes jointly built private marble hospitals along Albert Dock"
+          ],
+          "answer": "Kitty Wilkinson inspired Britain’s first wash-house, and 1869 St Martin’s Cottages pioneered council flats",
+          "a": "Kitty Wilkinson inspired Britain’s first wash-house, and 1869 St Martin’s Cottages pioneered council flats",
+          "explanation": "Cholera hygiene pioneering and post-typhus cellar clearances led Liverpool to create Britain’s first wash-house and European council flats."
         }
       ],
       "exam_practice": {
@@ -16387,14 +16573,26 @@ export default {
           {
             "stage": 2,
             "question": "Approximately how many Irish migrants landed at Liverpool’s Clarence Dock during ‘Black ’47’ (1847) alone?",
-            "answer": "Around 300,000",
+            "answer": "Nearly 300,000 Irish migrants",
             "explanation": "Nearly 300,000 Irish Famine arrivals disembarked at Liverpool in 1847; roughly 130,000 sailed on to North America."
+          },
+          {
+            "stage": 2,
+            "question": "According to the 1851 Census, what percentage of Liverpool’s population had been born in Ireland?",
+            "answer": "22.3 per cent (83,813 Irish-born residents)",
+            "explanation": "Over a fifth of Liverpool’s residents in 1851 were Irish-born, rising higher still when counting Liverpool-born children."
           },
           {
             "stage": 3,
             "question": "Who was appointed by Liverpool in January 1847 as Britain’s very first Medical Officer of Health?",
             "answer": "Dr William Henry Duncan",
             "explanation": "Under the 1846 Liverpool Sanitary Act, Dr Duncan pioneered municipal public health inspection."
+          },
+          {
+            "stage": 3,
+            "question": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
+            "answer": "15,000 destitute Irish claimants",
+            "explanation": "Overburdened parish guardians used Poor Removal laws to ship around 15,000 destitute non-settled Irish claimants back across the Irish Sea in 1847."
           },
           {
             "stage": 4,
@@ -16410,33 +16608,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "How rapidly did Liverpool’s population grow between the 1801 and 1901 Censuses?",
-            "answer": "From around 78,000 in 1801 to 685,000 in 1901",
-            "explanation": "Seven miles of enclosed docks and massive inward migration multiplied Liverpool’s population nearly ninefold."
-          },
-          {
-            "stage": 2,
-            "question": "According to the 1851 Census, what percentage of Liverpool’s population had been born in Ireland?",
-            "answer": "22.3 per cent (83,813 Irish-born residents)",
-            "explanation": "Over a fifth of Liverpool’s residents in 1851 were Irish-born, rising higher still when counting Liverpool-born children."
+            "tier": "schema",
+            "question": "Why did Liverpool’s Atlantic docks generate both mass onward emigration and permanent migrant settlement?",
+            "answer": "Emigrants crossed Pier Head overseas while dock construction, warehouses, and refineries drew settlers",
+            "explanation": "Liverpool acted both as a transatlantic gateway for emigrants and an industrial boomtown pulling workers to settle."
           },
           {
             "stage": 3,
-            "question": "Roughly how many destitute Irish paupers did Liverpool authorities deport back to Ireland under Poor Law removal powers in 1847?",
-            "answer": "Around 15,000",
-            "explanation": "Overburdened parish guardians used Poor Removal laws to ship around 15,000 destitute non-settled Irish claimants back across the Irish Sea in 1847."
-          },
-          {
-            "stage": 4,
-            "question": "Around which Liverpool street did Alfred Holt’s Blue Funnel Line seamen establish Europe’s oldest Chinatown from the 1860s?",
-            "answer": "Pitt Street (and Cleveland Square)",
-            "explanation": "Direct steam trade between Liverpool and Shanghai/Hong Kong created Pitt Street Chinatown."
+            "tier": "schema",
+            "question": "Why did Scotland Road remain an Irish Nationalist stronghold despite severe dockland poverty?",
+            "answer": "Catholic schools, Father Nugent’s charities, and voter drives elected MP T.P. O’Connor",
+            "explanation": "Strong parish networks, charity relief, and voter organisation kept Scotland Road loyal to T.P. O’Connor until 1929."
           },
           {
             "stage": 5,
-            "question": "What European housing milestone did Liverpool Corporation open at St Martin’s Cottages in Vauxhall in 1869?",
-            "answer": "The very first municipal council housing flats in Europe",
-            "explanation": "St Martin’s Cottages (1869) pioneered local council housebuilding to replace cleared cellar slums."
+            "tier": "schema",
+            "question": "How did nineteenth-century migrants transform Liverpool’s public health and municipal housing?",
+            "answer": "Kitty Wilkinson inspired Britain’s first wash-house, and 1869 St Martin’s Cottages pioneered council flats",
+            "explanation": "Cholera hygiene pioneering and post-typhus cellar clearances led Liverpool to create Britain’s first wash-house and European council flats."
           }
         ]
       },
@@ -16474,13 +16663,13 @@ export default {
           "question": "What was the ‘Pale of Settlement’ in the nineteenth-century Russian Empire?",
           "q": "What was the ‘Pale of Settlement’ in the nineteenth-century Russian Empire?",
           "options": [
-            "The western border region (Poland, Lithuania, Belarus, Ukraine) to which Jewish families were legally confined",
-            "A walled Hanseatic League merchant wharf beside the River Thames in London",
-            "The ancient Viking Danelaw frontier stretching from London northwest to Chester",
-            "An enclosed granite dockyard basin in nineteenth-century Liverpool reserved exclusively for transatlantic steamships"
+            "Poland, Lithuania, and Ukraine where Russian mobs launched violent pogroms",
+            "A walled Hanseatic merchant wharf beside the River Thames",
+            "The ancient Viking Danelaw frontier stretching toward Chester",
+            "An enclosed granite dockyard basin in nineteenth-century Liverpool"
           ],
-          "answer": "The western border region (Poland, Lithuania, Belarus, Ukraine) to which Jewish families were legally confined",
-          "a": "The western border region (Poland, Lithuania, Belarus, Ukraine) to which Jewish families were legally confined",
+          "answer": "Poland, Lithuania, and Ukraine where Russian mobs launched violent pogroms",
+          "a": "Poland, Lithuania, and Ukraine where Russian mobs launched violent pogroms",
           "explanation": "Russian laws restricted millions of Jews to the Pale of Settlement and evicted rural families under the 1882 May Laws."
         },
         {
@@ -16502,13 +16691,13 @@ export default {
           "question": "Why did the Anglo-Jewish community fund the Jewish Board of Guardians and Brune Street Soup Kitchen so generously?",
           "q": "Why did the Anglo-Jewish community fund the Jewish Board of Guardians and Brune Street Soup Kitchen so generously?",
           "options": [
-            "Out of religious charity and to ensure poor newcomers did not burden English parish Poor Law rates and provoke antisemitism",
-            "Because Parliament fined London synagogues £10,000 annually whenever newcomers applied for aid",
-            "To persuade Yiddish-speaking refugees to re-emigrate onward to northern France and Germany",
-            "Because East End parish workhouses legally barred anyone who spoke Yiddish or observed the Sabbath from entering relief wards"
+            "To provide kosher self-help without claiming parish Poor Law relief",
+            "Because Parliament fined London synagogues £10,000 annually for poor migrants",
+            "To persuade Yiddish-speaking refugees to sail onward to France",
+            "Because parish workhouses legally barred Yiddish-speaking workers from aid"
           ],
-          "answer": "Out of religious charity and to ensure poor newcomers did not burden English parish Poor Law rates and provoke antisemitism",
-          "a": "Out of religious charity and to ensure poor newcomers did not burden English parish Poor Law rates and provoke antisemitism",
+          "answer": "To provide kosher self-help without claiming parish Poor Law relief",
+          "a": "To provide kosher self-help without claiming parish Poor Law relief",
           "explanation": "Self-funded communal welfare meant Jewish refugees rarely claimed municipal Poor Law relief."
         },
         {
@@ -16516,13 +16705,13 @@ export default {
           "question": "Up to how many pupils attended the Jews’ Free School (JFS) on Bell Lane, Spitalfields—making it the largest school in the world?",
           "q": "Up to how many pupils attended the Jews’ Free School (JFS) on Bell Lane, Spitalfields—making it the largest school in the world?",
           "options": [
-            "Around 4,000 pupils",
-            "Around 120 pupils",
-            "Exactly 500 pupils",
-            "Over 40,000 pupils"
+            "4,000 pupils",
+            "120 pupils",
+            "500 pupils",
+            "40,000 pupils"
           ],
-          "answer": "Around 4,000 pupils",
-          "a": "Around 4,000 pupils",
+          "answer": "4,000 pupils",
+          "a": "4,000 pupils",
           "explanation": "Under long-serving headmaster Moses Angel, JFS educated up to 4,000 boys and girls at one time."
         },
         {
@@ -16530,41 +16719,46 @@ export default {
           "question": "What did ‘anglicisation’ mean inside classrooms at the Jews’ Free School?",
           "q": "What did ‘anglicisation’ mean inside classrooms at the Jews’ Free School?",
           "options": [
-            "Replacing Yiddish with fluent English speech, British history, hygiene habits, and practical trade skills",
-            "Forcing every immigrant pupil to convert to the Church of England before leaving school",
-            "Teaching geography and arithmetic classes exclusively in Russian and German dialects",
-            "Training urban East End children to resettle permanently as agricultural labourers on farms across rural Lincolnshire"
+            "Teaching fluent English and British history while forbidding Yiddish",
+            "Forcing every immigrant pupil to convert to the Church of England",
+            "Teaching geography and arithmetic exclusively in Russian dialects",
+            "Training urban East End children for rural farm labour in Lincolnshire"
           ],
-          "answer": "Replacing Yiddish with fluent English speech, British history, hygiene habits, and practical trade skills",
-          "a": "Replacing Yiddish with fluent English speech, British history, hygiene habits, and practical trade skills",
+          "answer": "Teaching fluent English and British history while forbidding Yiddish",
+          "a": "Teaching fluent English and British history while forbidding Yiddish",
           "explanation": "JFS kept Jewish faith instruction while rapidly turning immigrant children into confident English speakers."
         },
         {
           "stage": 2,
-          "question": "How did Nathan Rothschild’s Four Per Cent Industrial Dwellings Company tackle East End slum housing?",
-          "q": "How did Nathan Rothschild’s Four Per Cent Industrial Dwellings Company tackle East End slum housing?",
-          "options": [
-            "By building sanitary multi-storey brick tenement flats with clean water and toilets at affordable rents",
-            "By demolishing every terraced street in Spitalfields to build Liverpool Street railway station",
-            "By charging extortionate upfront ‘key-money’ bribes enforced by aggressive rent collectors",
-            "By campaigning for Parliament to resettle every Whitechapel tailoring and bootmaking family in Bristol’s dockland slums"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "By building sanitary multi-storey brick tenement flats with clean water and toilets at affordable rents",
-          "a": "By building sanitary multi-storey brick tenement flats with clean water and toilets at affordable rents",
-          "explanation": "Philanthropic ‘four per cent’ model dwellings such as Charlotte de Rothschild Buildings improved East End housing."
+          "tier": "schema",
+          "question": "How did established Anglo-Jewish leaders improve East End housing and speed refugee integration?",
+          "q": "How did established Anglo-Jewish leaders improve East End housing and speed refugee integration?",
+          "options": [
+            "Rothschild built sanitary Spitalfields flats while JFS drilled fluent English and British history",
+            "Communal charities encouraged refugees to reject English speech and return to Hamburg",
+            "Parish Poor Law officers forced wealthy London bankers to demolish Spitalfields tenements",
+            "Moses Angel closed Bell Lane classrooms so children entered tailoring garrets aged eight"
+          ],
+          "answer": "Rothschild built sanitary Spitalfields flats while JFS drilled fluent English and British history",
+          "a": "Rothschild built sanitary Spitalfields flats while JFS drilled fluent English and British history",
+          "explanation": "Fearing poverty would provoke antisemitism, established leaders funded kosher welfare, model flats, and rapid JFS anglicisation."
         },
         {
           "stage": 3,
           "question": "Why did orthodox Jewish migrants prefer small East End ‘sweating’ workshops over large English factories?",
           "q": "Why did orthodox Jewish migrants prefer small East End ‘sweating’ workshops over large English factories?",
           "options": [
-            "Yiddish was spoken at work and workshops closed from Friday dusk through Saturday to honour the Jewish Sabbath",
-            "Small East End garment workshops legally limited working shifts to forty hours per week",
-            "Large English factories paid ten times less per garment than Whitechapel garret subcontractors",
-            "British trade unions legally barred foot-powered sewing machines inside provincial Lancashire and Yorkshire textile factories"
+            "Yiddish-speaking subcontractors closed for the Saturday Sabbath and worked Sundays",
+            "Small East End garment workshops legally capped shifts at forty hours weekly",
+            "Large English factories paid ten times less per coat than Whitechapel sweaters",
+            "British trade unions banned sewing machines inside Lancashire textile factories"
           ],
-          "answer": "Yiddish was spoken at work and workshops closed from Friday dusk through Saturday to honour the Jewish Sabbath",
-          "a": "Yiddish was spoken at work and workshops closed from Friday dusk through Saturday to honour the Jewish Sabbath",
+          "answer": "Yiddish-speaking subcontractors closed for the Saturday Sabbath and worked Sundays",
+          "a": "Yiddish-speaking subcontractors closed for the Saturday Sabbath and worked Sundays",
           "explanation": "Small Jewish-run workshops accommodated Yiddish speech and Saturday Sabbath rest while working on Sundays."
         },
         {
@@ -16572,13 +16766,13 @@ export default {
           "question": "Which three trades employed the largest numbers of late-nineteenth-century Jewish workers in East London?",
           "q": "Which three trades employed the largest numbers of late-nineteenth-century Jewish workers in East London?",
           "options": [
-            "Tailoring/garments, boot-and-shoe making, and cabinet/furniture making",
+            "Tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops",
             "Coal mining, Atlantic shipbuilding, and North Wales slate quarrying",
             "Copper smelting, Lincolnshire fen drainage, and sheep shearing",
             "Dockside stevedoring, railway tunnel navvying, and ironworks"
           ],
-          "answer": "Tailoring/garments, boot-and-shoe making, and cabinet/furniture making",
-          "a": "Tailoring/garments, boot-and-shoe making, and cabinet/furniture making",
+          "answer": "Tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops",
+          "a": "Tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops",
           "explanation": "Subdivided garment, boot, cap, and furniture workshops formed the economic backbone of Jewish Whitechapel."
         },
         {
@@ -16597,17 +16791,21 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What did economic witnesses tell Parliament about whether Jewish tailors ‘stole’ English bespoke tailors’ jobs?",
-          "q": "What did economic witnesses tell Parliament about whether Jewish tailors ‘stole’ English bespoke tailors’ jobs?",
-          "options": [
-            "Jewish workshops created a new mass market for cheap ready-made coats rather than taking bespoke West End tailoring",
-            "West End Savile Row bespoke tailors all went bankrupt within two years of 1890",
-            "Britain ceased exporting woollen coats and suits across the Empire after 1885",
-            "Only imported French silk gowns, Flemish worsteds, and Italian shawls were sold legally along Petticoat Lane Market"
+          "stages": [
+            3
           ],
-          "answer": "Jewish workshops created a new mass market for cheap ready-made coats rather than taking bespoke West End tailoring",
-          "a": "Jewish workshops created a new mass market for cheap ready-made coats rather than taking bespoke West End tailoring",
-          "explanation": "Machine subdivision pioneered affordable ready-to-wear coats and suits for working-class consumers."
+          "tier": "schema",
+          "question": "How did garment workshops change working-class clothing and challenge harsh sweating conditions?",
+          "q": "How did garment workshops change working-class clothing and challenge harsh sweating conditions?",
+          "options": [
+            "Subdivided stitching made affordable ready-to-wear clothes, while the 1889 strike won twelve-hour days",
+            "Garret sweaters banned Sunday work to match West End bespoke tailoring hours",
+            "London dock strikers forced Parliament to close all Whitechapel coat workshops in 1889",
+            "High-street factories replaced Jewish tailors after the House of Lords banned sewing machines"
+          ],
+          "answer": "Subdivided stitching made affordable ready-to-wear clothes, while the 1889 strike won twelve-hour days",
+          "a": "Subdivided stitching made affordable ready-to-wear clothes, while the 1889 strike won twelve-hour days",
+          "explanation": "Machine division lowered coat prices for British workers, while solidarity with dockers won shorter shifts in 1889."
         },
         {
           "stage": 4,
@@ -16656,13 +16854,13 @@ export default {
           "question": "What were ‘shtiebels’ in late-nineteenth-century Whitechapel and Spitalfields?",
           "q": "What were ‘shtiebels’ in late-nineteenth-century Whitechapel and Spitalfields?",
           "options": [
-            "Small, informal orthodox prayer and study rooms founded by neighbours from the same Eastern European towns",
-            "Large Atlantic cargo steamships sailing weekly between Bremen, Hamburg, and Tilbury Docks",
-            "Boisterous anti-alien political rallies organised along Mile End Road by local MPs",
-            "Heavy charcoal pressing irons used inside cramped Whitechapel tailoring garret workshops during busy summer seasons"
+            "Warm upstairs prayer rooms founded by Russian and Polish arrivals",
+            "Large Atlantic cargo steamships sailing between Bremen and Tilbury",
+            "Boisterous anti-alien rallies organised along Mile End Road",
+            "Heavy charcoal pressing irons used inside tailoring garrets"
           ],
-          "answer": "Small, informal orthodox prayer and study rooms founded by neighbours from the same Eastern European towns",
-          "a": "Small, informal orthodox prayer and study rooms founded by neighbours from the same Eastern European towns",
+          "answer": "Warm upstairs prayer rooms founded by Russian and Polish arrivals",
+          "a": "Warm upstairs prayer rooms founded by Russian and Polish arrivals",
           "explanation": "Small ‘shtiebels’ preserved warm hometown worship alongside mutual sick-benefit support."
         },
         {
@@ -16670,13 +16868,13 @@ export default {
           "question": "What was ‘key-money’ in late-Victorian Stepney and Whitechapel?",
           "q": "What was ‘key-money’ in late-Victorian Stepney and Whitechapel?",
           "options": [
-            "An illegal or informal upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a vacant room",
-            "A royal customs duty paid by Hanseatic League merchants inside London’s Steelyard",
-            "Informal weekly rotating savings clubs organised by Polish garment workers in Leeds",
-            "Charitable relief grants paid out of the 1685 Protestant Royal Bounty to arriving French Huguenot silk weavers in Spitalfields"
+            "Upfront bribes demanded by unscrupulous landlords for room keys",
+            "A royal customs duty paid inside London’s Hanseatic Steelyard",
+            "Weekly rotating savings clubs organised by tailors in Leeds",
+            "Charitable relief grants paid from the 1685 Royal Bounty"
           ],
-          "answer": "An illegal or informal upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a vacant room",
-          "a": "An illegal or informal upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a vacant room",
+          "answer": "Upfront bribes demanded by unscrupulous landlords for room keys",
+          "a": "Upfront bribes demanded by unscrupulous landlords for room keys",
           "explanation": "Cottage demolitions for railways and warehouses created acute room shortages that let landlords extract key-money."
         },
         {
@@ -16698,28 +16896,33 @@ export default {
           "question": "Founded in May 1901 under the slogan ‘England for the English’, how many East End petition signatures did the British Brothers’ League collect?",
           "q": "Founded in May 1901 under the slogan ‘England for the English’, how many East End petition signatures did the British Brothers’ League collect?",
           "options": [
-            "Around 45,000 signatures",
-            "Fewer than 300 names",
-            "Over 5 million names",
-            "Zero signatures sent"
+            "45,000 petition signatures",
+            "300 petition signatures",
+            "5 million petition signatures",
+            "Zero petition signatures"
           ],
-          "answer": "Around 45,000 signatures",
-          "a": "Around 45,000 signatures",
+          "answer": "45,000 petition signatures",
+          "a": "45,000 petition signatures",
           "explanation": "Packing rallies at the People’s Palace on Mile End Road, the BBL presented a 45,000-signature petition to Parliament."
         },
         {
           "stage": 5,
-          "question": "What did the 1902–03 Royal Commission on Alien Immigration conclude, and what law followed two years later?",
-          "q": "What did the 1902–03 Royal Commission on Alien Immigration conclude, and what law followed two years later?",
-          "options": [
-            "It rejected racial slurs and praised Jewish thrift and low crime, yet recommended port inspections that led to the Aliens Act (1905)",
-            "It expelled every foreign-born resident from Stepney and Whitechapel in 1903 by royal proclamation",
-            "It abolished all British port inspections in 1904 and kept Victorian open-door borders unchanged",
-            "It closed the Jews’ Free School on Bell Lane in 1904, banned Yiddish trading on Petticoat Lane, and deported 20,000 East End tailors"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "It rejected racial slurs and praised Jewish thrift and low crime, yet recommended port inspections that led to the Aliens Act (1905)",
-          "a": "It rejected racial slurs and praised Jewish thrift and low crime, yet recommended port inspections that led to the Aliens Act (1905)",
-          "explanation": "Although evidence disproved BBL slurs on crime and wages, political pressure produced the Aliens Act of 1905."
+          "tier": "schema",
+          "question": "How did Stepney housing pressures in the 1890s build political momentum toward the 1905 Aliens Act?",
+          "q": "How did Stepney housing pressures in the 1890s build political momentum toward the 1905 Aliens Act?",
+          "options": [
+            "Demolitions drove rents up, letting Mile End rallies prompt the 1902–03 Royal Commission",
+            "Police reports blamed high East End drunkenness for forcing landlords to build railways",
+            "Evicted tenants praised Sunday workshop noise and demanded free entry at Tilbury Docks",
+            "Israel Zangwill’s novel urged Conservative MPs to close Whitechapel theatres and bakeries"
+          ],
+          "answer": "Demolitions drove rents up, letting Mile End rallies prompt the 1902–03 Royal Commission",
+          "a": "Demolitions drove rents up, letting Mile End rallies prompt the 1902–03 Royal Commission",
+          "explanation": "Rising rents from railway demolitions fuelled anti-alien rallies, leading ministers to appoint the Commission paving way for 1905."
         }
       ],
       "exam_practice": {
@@ -17906,16 +18109,16 @@ export default {
             "explanation": "Scapegoating after Alexander II’s assassination unleashed pogroms and Tsar Alexander III’s 1882 May Laws."
           },
           {
-            "stage": 2,
-            "question": "Why did the Anglo-Jewish community fund the Jewish Board of Guardians and Brune Street Soup Kitchen so generously?",
-            "answer": "Out of religious charity and to ensure poor newcomers did not burden English parish Poor Law rates and provoke antisemitism",
-            "explanation": "Self-funded communal welfare meant Jewish refugees rarely claimed municipal Poor Law relief."
+            "stage": 1,
+            "question": "Roughly how many Eastern European ‘Ashkenazi’ Jewish migrants settled permanently in Britain between 1881 and 1914?",
+            "answer": "120,000 to 150,000",
+            "explanation": "Between 120,000 and 150,000 Ashkenazi Jews settled permanently in Britain, roughly half in London’s East End."
           },
           {
-            "stage": 3,
-            "question": "Why did orthodox Jewish migrants prefer small East End ‘sweating’ workshops over large English factories?",
-            "answer": "Yiddish was spoken at work and workshops closed from Friday dusk through Saturday to honour the Jewish Sabbath",
-            "explanation": "Small Jewish-run workshops accommodated Yiddish speech and Saturday Sabbath rest while working on Sundays."
+            "stage": 2,
+            "question": "Up to how many pupils attended the Jews’ Free School (JFS) on Bell Lane, Spitalfields—making it the largest school in the world?",
+            "answer": "4,000 pupils",
+            "explanation": "Under long-serving headmaster Moses Angel, JFS educated up to 4,000 boys and girls at one time."
           },
           {
             "stage": 4,
@@ -17926,38 +18129,41 @@ export default {
           {
             "stage": 5,
             "question": "What was ‘key-money’ in late-Victorian Stepney and Whitechapel?",
-            "answer": "An illegal or informal upfront cash bribe demanded by landlords from desperate tenants just to obtain the key to a vacant room",
+            "answer": "Upfront bribes demanded by unscrupulous landlords for room keys",
             "explanation": "Cottage demolitions for railways and warehouses created acute room shortages that let landlords extract key-money."
           },
           {
-            "stage": 1,
-            "question": "Roughly how many Eastern European ‘Ashkenazi’ Jewish migrants settled permanently in Britain between 1881 and 1914?",
-            "answer": "120,000 to 150,000",
-            "explanation": "Between 120,000 and 150,000 Ashkenazi Jews settled permanently in Britain, roughly half in London’s East End."
-          },
-          {
             "stage": 2,
-            "question": "Up to how many pupils attended the Jews’ Free School (JFS) on Bell Lane, Spitalfields—making it the largest school in the world?",
-            "answer": "Around 4,000 pupils",
-            "explanation": "Under long-serving headmaster Moses Angel, JFS educated up to 4,000 boys and girls at one time."
+            "question": "Why did the Anglo-Jewish community fund the Jewish Board of Guardians and Brune Street Soup Kitchen so generously?",
+            "answer": "To provide kosher self-help without claiming parish Poor Law relief",
+            "explanation": "Self-funded communal welfare meant Jewish refugees rarely claimed municipal Poor Law relief."
           },
           {
             "stage": 3,
-            "question": "Which three trades employed the largest numbers of late-nineteenth-century Jewish workers in East London?",
-            "answer": "Tailoring/garments, boot-and-shoe making, and cabinet/furniture making",
-            "explanation": "Subdivided garment, boot, cap, and furniture workshops formed the economic backbone of Jewish Whitechapel."
+            "question": "Why did orthodox Jewish migrants prefer small East End ‘sweating’ workshops over large English factories?",
+            "answer": "Yiddish-speaking subcontractors closed for the Saturday Sabbath and worked Sundays",
+            "explanation": "Small Jewish-run workshops accommodated Yiddish speech and Saturday Sabbath rest while working on Sundays."
           },
           {
-            "stage": 4,
-            "question": "Which Spitalfields-born author wrote the bestselling 1892 novel ‘Children of the Ghetto’?",
-            "answer": "Israel Zangwill",
-            "explanation": "Educated at JFS, Israel Zangwill portrayed Spitalfields’ tensions between orthodox tradition and modern English life."
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did established Anglo-Jewish leaders improve East End housing and speed refugee integration?",
+            "answer": "Rothschild built sanitary Spitalfields flats while JFS drilled fluent English and British history",
+            "explanation": "Fearing poverty would provoke antisemitism, established leaders funded kosher welfare, model flats, and rapid JFS anglicisation."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did garment workshops change working-class clothing and challenge harsh sweating conditions?",
+            "answer": "Subdivided stitching made affordable ready-to-wear clothes, while the 1889 strike won twelve-hour days",
+            "explanation": "Machine division lowered coat prices for British workers, while solidarity with dockers won shorter shifts in 1889."
           },
           {
             "stage": 5,
-            "question": "Which Stepney Conservative MP helped lead anti-alien agitation alongside the British Brothers’ League from 1901?",
-            "answer": "Major William Evans-Gordon",
-            "explanation": "Elected for Stepney in 1900, Evans-Gordon allied with the British Brothers’ League to demand an Aliens Act."
+            "tier": "schema",
+            "question": "How did Stepney housing pressures in the 1890s build political momentum toward the 1905 Aliens Act?",
+            "answer": "Demolitions drove rents up, letting Mile End rallies prompt the 1902–03 Royal Commission",
+            "explanation": "Rising rents from railway demolitions fuelled anti-alien rallies, leading ministers to appoint the Commission paving way for 1905."
           }
         ]
       },
@@ -17967,13 +18173,13 @@ export default {
           "question": "Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?",
           "q": "Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?",
           "options": [
-            "It introduced Britain’s first modern peacetime border inspections and power to refuse ‘undesirable’ poor steerage arrivals",
-            "It abolished all peacetime passports and maintained unrestricted open borders across Britain until 1981",
-            "It granted every continental European worker automatic free movement to live and work in Britain",
-            "It forcibly expelled all British-born descendants of seventeenth-century French Huguenot silk weavers from Spitalfields and Soho"
+            "Britain’s first peacetime law barring ‘undesirable’ steerage passengers lacking £5",
+            "It abolished all passports and maintained unrestricted borders until 1981",
+            "It granted every continental worker automatic free movement to Britain",
+            "It expelled British-born descendants of Huguenot silk weavers from Spitalfields"
           ],
-          "answer": "It introduced Britain’s first modern peacetime border inspections and power to refuse ‘undesirable’ poor steerage arrivals",
-          "a": "It introduced Britain’s first modern peacetime border inspections and power to refuse ‘undesirable’ poor steerage arrivals",
+          "answer": "Britain’s first peacetime law barring ‘undesirable’ steerage passengers lacking £5",
+          "a": "Britain’s first peacetime law barring ‘undesirable’ steerage passengers lacking £5",
           "explanation": "Passed under Arthur Balfour in 1905, it ended nearly eighty years of unrestricted Victorian entry."
         },
         {
@@ -17995,13 +18201,13 @@ export default {
           "question": "Which passengers were exempt from inspection under the 1905 Aliens Act, revealing its class bias?",
           "q": "Which passengers were exempt from inspection under the 1905 Aliens Act, revealing its class bias?",
           "options": [
-            "Wealthier first- and second-class cabin passengers (and ships carrying 20 or fewer alien steerage passengers)",
-            "Poorer steerage passengers carrying fewer than five shillings in silver coin",
-            "Russian Tsarist police detectives travelling on official diplomatic passports",
-            "Irish agricultural navvies travelling from New York and Boston aboard luxury transatlantic cabin passenger liners"
+            "Wealthier cabin passengers",
+            "Poorer steerage passengers lacking £5",
+            "Russian Tsarist police detectives",
+            "Irish navvies arriving from Boston"
           ],
-          "answer": "Wealthier first- and second-class cabin passengers (and ships carrying 20 or fewer alien steerage passengers)",
-          "a": "Wealthier first- and second-class cabin passengers (and ships carrying 20 or fewer alien steerage passengers)",
+          "answer": "Wealthier cabin passengers",
+          "a": "Wealthier cabin passengers",
           "explanation": "Only poor third-class steerage passengers on larger immigrant steamers faced inspection."
         },
         {
@@ -18009,13 +18215,13 @@ export default {
           "question": "How did the Aliens Restriction Acts of 1914 and 1919 tighten state powers beyond the 1905 Act?",
           "q": "How did the Aliens Restriction Acts of 1914 and 1919 tighten state powers beyond the 1905 Act?",
           "options": [
-            "They introduced wartime internment/deportation of ‘enemy aliens’, compulsory police registration, and peacetime Home Office work permits",
-            "They repealed every wartime border inspection immediately after the November 1918 Armistice Day",
-            "They merged British port and customs controls into a single passport union with the United States",
-            "They handed responsibility for issuing foreign work permits and port entry visas back to City of London craft guilds and elected aldermen"
+            "Compulsory police registration and Home Office work permits",
+            "Repealing border inspections immediately after the 1918 Armistice",
+            "Merging British customs into a passport union with America",
+            "Handing visa control back to City of London guilds"
           ],
-          "answer": "They introduced wartime internment/deportation of ‘enemy aliens’, compulsory police registration, and peacetime Home Office work permits",
-          "a": "They introduced wartime internment/deportation of ‘enemy aliens’, compulsory police registration, and peacetime Home Office work permits",
+          "answer": "Compulsory police registration and Home Office work permits",
+          "a": "Compulsory police registration and Home Office work permits",
           "explanation": "Wartime emergency powers in 1914 were extended into peacetime by the 1919 Aliens Restriction (Amendment) Act."
         },
         {
@@ -18037,13 +18243,13 @@ export default {
           "question": "What was the 1938–39 ‘Kindertransport’?",
           "q": "What was the 1938–39 ‘Kindertransport’?",
           "options": [
-            "A rescue mission after Kristallnacht bringing nearly 10,000 unaccompanied Jewish children from Nazi-occupied Central Europe to Britain",
-            "A Royal Navy Atlantic convoy carrying Caribbean RAF volunteers from Jamaica to British airbases",
-            "A post-war British Rail scheme bringing southern Italian brickmakers to Bedfordshire brickworks",
-            "A 1972 emergency military airlift bringing British-passport Ugandan Asian families from Entebbe Airport directly into London Stansted Airport"
+            "Rescuing nearly 10,000 unaccompanied Jewish children after Kristallnacht",
+            "A Royal Navy convoy carrying Caribbean RAF volunteers from Jamaica",
+            "A British Rail scheme bringing Italian workers to brickworks",
+            "A 1972 military airlift bringing Ugandan Asians from Entebbe"
           ],
-          "answer": "A rescue mission after Kristallnacht bringing nearly 10,000 unaccompanied Jewish children from Nazi-occupied Central Europe to Britain",
-          "a": "A rescue mission after Kristallnacht bringing nearly 10,000 unaccompanied Jewish children from Nazi-occupied Central Europe to Britain",
+          "answer": "Rescuing nearly 10,000 unaccompanied Jewish children after Kristallnacht",
+          "a": "Rescuing nearly 10,000 unaccompanied Jewish children after Kristallnacht",
           "explanation": "Between December 1938 and September 1939, nearly 10,000 children arrived via Harwich and Liverpool Street Station."
         },
         {
@@ -18062,58 +18268,66 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Why did Clement Attlee’s Labour government pass the ‘Polish Resettlement Act (1947)’?",
-          "q": "Why did Clement Attlee’s Labour government pass the ‘Polish Resettlement Act (1947)’?",
-          "options": [
-            "To allow ~160,000 Polish Allied troops and families to settle and work in Britain rather than face persecution in Soviet-ruled Poland",
-            "To deport all 200,000 Polish Allied soldiers back to Soviet-controlled Warsaw in autumn 1945",
-            "To recruit skilled medieval Polish cloth weavers under royal charters modelled on Edward III",
-            "To prepare the United Kingdom for immediate entry into the European Economic Community and the open continental single market by autumn 1948"
+          "stages": [
+            2
           ],
-          "answer": "To allow ~160,000 Polish Allied troops and families to settle and work in Britain rather than face persecution in Soviet-ruled Poland",
-          "a": "To allow ~160,000 Polish Allied troops and families to settle and work in Britain rather than face persecution in Soviet-ruled Poland",
-          "explanation": "Britain honoured its wartime debt while filling urgent post-war coal, textile, and building labour shortages."
+          "tier": "schema",
+          "question": "Why did wartime Polish soldiers receive permanent British resettlement rights in 1947?",
+          "q": "Why did wartime Polish soldiers receive permanent British resettlement rights in 1947?",
+          "options": [
+            "Soviet communism made returning home mean arrest, so Attlee’s Act settled 160,000 veterans",
+            "Post-war Poland paid Attlee’s Labour government to keep No. 303 Squadron in Britain",
+            "Britain refused shelter to Polish airmen until the 1951 UN Convention passed",
+            "All 250,000 wartime Belgian refugees settled permanently alongside Polish troops in 1947"
+          ],
+          "answer": "Soviet communism made returning home mean arrest, so Attlee’s Act settled 160,000 veterans",
+          "a": "Soviet communism made returning home mean arrest, so Attlee’s Act settled 160,000 veterans",
+          "explanation": "Having fought beside Britain against Nazism, Polish veterans faced Soviet arrest at home, prompting the 1947 Resettlement Act."
         },
         {
           "stage": 3,
           "question": "What legal status did the ‘British Nationality Act (1948)’ confirm for 800 million people across Britain and its Empire/Commonwealth?",
           "q": "What legal status did the ‘British Nationality Act (1948)’ confirm for 800 million people across Britain and its Empire/Commonwealth?",
           "options": [
-            "Citizen of the United Kingdom and Colonies (CUKC), carrying full right to enter, live, and work in Britain",
-            "Temporary two-year guest-worker permits carrying zero parliamentary voting rights in Britain",
-            "Medieval denizen status requiring a £50 royal patent signed by the reigning monarch",
-            "Automatic dual citizenship of both the British Commonwealth and the United States"
+            "Citizen of the United Kingdom and Colonies",
+            "Temporary two-year guest-worker permits without votes",
+            "Medieval denizen status requiring a £50 patent",
+            "Automatic dual citizenship of the United States"
           ],
-          "answer": "Citizen of the United Kingdom and Colonies (CUKC), carrying full right to enter, live, and work in Britain",
-          "a": "Citizen of the United Kingdom and Colonies (CUKC), carrying full right to enter, live, and work in Britain",
+          "answer": "Citizen of the United Kingdom and Colonies",
+          "a": "Citizen of the United Kingdom and Colonies",
           "explanation": "Caribbean and South Asian arrivals between 1948 and 1962 entered Britain as full British citizens."
         },
         {
           "stage": 3,
-          "question": "How did the ‘Commonwealth Immigrants Act (1962)’ restrict Commonwealth migration—and what unintended effect did it produce?",
-          "q": "How did the ‘Commonwealth Immigrants Act (1962)’ restrict Commonwealth migration—and what unintended effect did it produce?",
-          "options": [
-            "It required scarce work vouchers, prompting workers already in Britain to bring wives and children permanently to ‘beat the ban’",
-            "It doubled single male Commonwealth labour migration steadily throughout the late 1960s and 1970s",
-            "It restricted Irish Republic citizens strictly while exempting arrivals from Jamaica and India",
-            "It abolished all work permits, visas, and passport checks across every independent Commonwealth nation from August 1962 onward permanently"
+          "stages": [
+            3
           ],
-          "answer": "It required scarce work vouchers, prompting workers already in Britain to bring wives and children permanently to ‘beat the ban’",
-          "a": "It required scarce work vouchers, prompting workers already in Britain to bring wives and children permanently to ‘beat the ban’",
-          "explanation": "Before 1962 many solo workers planned to return home; voucher barriers turned temporary stays into permanent family settlement."
+          "tier": "schema",
+          "question": "Why did Macmillan’s 1962 work-voucher law accelerate permanent family settlement rather than halting it?",
+          "q": "Why did Macmillan’s 1962 work-voucher law accelerate permanent family settlement rather than halting it?",
+          "options": [
+            "Scarce work vouchers prompted solo workers to bring families permanently before curbs tightened",
+            "The 1962 Act exempted all Kenyan Asians from needing UK-born grandparents",
+            "Removing CUKC status let 800 million Commonwealth citizens enter freely without vouchers",
+            "Abolishing birthright citizenship encouraged seasonal workers to leave families overseas"
+          ],
+          "answer": "Scarce work vouchers prompted solo workers to bring families permanently before curbs tightened",
+          "a": "Scarce work vouchers prompted solo workers to bring families permanently before curbs tightened",
+          "explanation": "Fearing future doors would shut completely, temporary solo workers sent for wives and children to settle permanently."
         },
         {
           "stage": 3,
           "question": "Why was the ‘Commonwealth Immigrants Act (1968)’ rushed through Parliament in just three days?",
           "q": "Why was the ‘Commonwealth Immigrants Act (1968)’ rushed through Parliament in just three days?",
           "options": [
-            "To block Kenyan Asian UK passport holders from entering freely unless they had a parent or grandparent born in the UK",
-            "To welcome 27,000 Ugandan Asians expelled at ninety days’ notice by President Idi Amin",
-            "To prepare Britain’s border laws for joining the European Economic Community in 1973",
-            "To outlaw racial discrimination in private housing, employment, and public places across all British cities and towns"
+            "It restricted Kenyan Asians lacking a UK-born grandparent",
+            "It welcomed 27,000 Ugandan Asians expelled by Idi Amin",
+            "It prepared Britain for entering the European Economic Community",
+            "It outlawed racial discrimination in private housing and jobs"
           ],
-          "answer": "To block Kenyan Asian UK passport holders from entering freely unless they had a parent or grandparent born in the UK",
-          "a": "To block Kenyan Asian UK passport holders from entering freely unless they had a parent or grandparent born in the UK",
+          "answer": "It restricted Kenyan Asians lacking a UK-born grandparent",
+          "a": "It restricted Kenyan Asians lacking a UK-born grandparent",
           "explanation": "The 1968 grandparent rule stripped non-white UK passport holders in East Africa of automatic right of entry."
         },
         {
@@ -18121,13 +18335,13 @@ export default {
           "question": "What did the ‘Immigration Act (1971)’ and ‘British Nationality Act (1981)’ establish together?",
           "q": "What did the ‘Immigration Act (1971)’ and ‘British Nationality Act (1981)’ establish together?",
           "options": [
-            "Restricted automatic right of abode to ‘patrials’ with UK-born ancestry and ended automatic citizenship purely by birth on UK soil",
-            "Reopened unrestricted right of abode in Britain for all 800 million Commonwealth subjects",
-            "Granted automatic British citizenship and passports to all residents of EEC member states",
-            "Abolished work permits, entry visas, and border registration checks for all non-Commonwealth overseas labour migrants permanently across Britain"
+            "Entry limited to ‘patrials’ and ending automatic birthright citizenship",
+            "Reopened unrestricted entry for all 800 million Commonwealth subjects",
+            "Granted automatic British passports to all EEC member citizens",
+            "Abolished work permits and visas for all overseas workers"
           ],
-          "answer": "Restricted automatic right of abode to ‘patrials’ with UK-born ancestry and ended automatic citizenship purely by birth on UK soil",
-          "a": "Restricted automatic right of abode to ‘patrials’ with UK-born ancestry and ended automatic citizenship purely by birth on UK soil",
+          "answer": "Entry limited to ‘patrials’ and ending automatic birthright citizenship",
+          "a": "Entry limited to ‘patrials’ and ending automatic birthright citizenship",
           "explanation": "Together the 1971 and 1981 Acts ended the imperial citizenship era that had begun in 1948."
         },
         {
@@ -18163,13 +18377,13 @@ export default {
           "question": "What two major South Asian events in 1947 and the early 1960s drove migration from Punjab, Gujarat, Mirpur, and Sylhet to Britain?",
           "q": "What two major South Asian events in 1947 and the early 1960s drove migration from Punjab, Gujarat, Mirpur, and Sylhet to Britain?",
           "options": [
-            "The 1947 Partition of British India and early-1960s displacement of 100,000 people by Pakistan’s Mangla Dam",
-            "The 1882 Russian May Laws and the mid-nineteenth-century Irish Potato Famine across Europe",
-            "The May 2004 European Union enlargement and Britain’s 2016 Brexit referendum vote",
-            "The opening of the Stockton and Darlington Railway across northern English coal and ironworking towns in 1825"
+            "The 1947 Indian Partition and 1960s Mangla Dam displacement",
+            "The 1882 Russian May Laws and Irish Famine",
+            "The 2004 EU enlargement and 2016 Brexit vote",
+            "Opening the Stockton and Darlington Railway in 1825"
           ],
-          "answer": "The 1947 Partition of British India and early-1960s displacement of 100,000 people by Pakistan’s Mangla Dam",
-          "a": "The 1947 Partition of British India and early-1960s displacement of 100,000 people by Pakistan’s Mangla Dam",
+          "answer": "The 1947 Indian Partition and 1960s Mangla Dam displacement",
+          "a": "The 1947 Indian Partition and 1960s Mangla Dam displacement",
           "explanation": "Partition displacement and Mangla Dam compensation vouchers linked Mirpur and Punjab directly to northern textile mills."
         },
         {
@@ -18177,13 +18391,13 @@ export default {
           "question": "Why did British employers like London Transport and the NHS travel directly to Barbados and the Caribbean in the 1950s?",
           "q": "Why did British employers like London Transport and the NHS travel directly to Barbados and the Caribbean in the 1950s?",
           "options": [
-            "Post-war reconstruction left Britain short of over one million workers to staff hospitals, buses, railways, and factories",
-            "Post-war unemployment in 1950s Britain stood above 40 per cent across industrial towns",
-            "The 1962 Commonwealth Immigrants Act forced British hospitals to hire overseas nurses",
-            "European Economic Community rules barred British-born applicants from driving London Transport buses and Underground trains"
+            "Rebuilding bombed cities left Britain short of over one million workers",
+            "Post-war unemployment in 1950s Britain stood above 40 per cent",
+            "The 1962 Immigrants Act forced hospitals to hire overseas nurses",
+            "EEC rules barred British-born applicants from driving London buses"
           ],
-          "answer": "Post-war reconstruction left Britain short of over one million workers to staff hospitals, buses, railways, and factories",
-          "a": "Post-war reconstruction left Britain short of over one million workers to staff hospitals, buses, railways, and factories",
+          "answer": "Rebuilding bombed cities left Britain short of over one million workers",
+          "a": "Rebuilding bombed cities left Britain short of over one million workers",
           "explanation": "Full employment and rebuilding created acute staffing shortages across public services and industry."
         },
         {
@@ -18205,28 +18419,33 @@ export default {
           "question": "How did post-2004 EU migration alter traditional ‘patterns of settlement’ inside Britain?",
           "q": "How did post-2004 EU migration alter traditional ‘patterns of settlement’ inside Britain?",
           "options": [
-            "Alongside big cities, tens of thousands settled in rural farming and food-processing towns like Boston in Lincolnshire",
-            "Every European Union migrant was legally confined within two square miles of Whitechapel",
-            "Eastern European arrivals settled exclusively inside Cardiff’s Butetown dockland quarter",
-            "All A8 workers remained housed aboard anchored accommodation vessels stationed permanently outside Tilbury Docks and Hull"
+            "Over 800,000 Eastern European workers settled in rural farming towns like Boston",
+            "Every European Union migrant was confined inside Whitechapel",
+            "Eastern European arrivals settled exclusively inside Cardiff’s Tiger Bay",
+            "All A8 workers remained housed aboard ships outside Tilbury Docks"
           ],
-          "answer": "Alongside big cities, tens of thousands settled in rural farming and food-processing towns like Boston in Lincolnshire",
-          "a": "Alongside big cities, tens of thousands settled in rural farming and food-processing towns like Boston in Lincolnshire",
+          "answer": "Over 800,000 Eastern European workers settled in rural farming towns like Boston",
+          "a": "Over 800,000 Eastern European workers settled in rural farming towns like Boston",
           "explanation": "Horticulture, food packing, and logistics spread Eastern European communities into East Anglian and Lincolnshire market towns."
         },
         {
           "stage": 5,
-          "question": "How did Britain’s 2016 Brexit referendum and 2020 exit from the EU change immigration rules from January 2021?",
-          "q": "How did Britain’s 2016 Brexit referendum and 2020 exit from the EU change immigration rules from January 2021?",
-          "options": [
-            "It ended automatic EU free movement and placed EU and non-EU applicants under a single points-based skilled visa system",
-            "It restored automatic right of abode under the 1948 British Nationality Act for Commonwealth citizens",
-            "It abolished all points visas and border passport checks for European and global workers alike",
-            "It banned non-EU doctors, nurses, and engineers from applying for NHS hospital or social-care posts across the United Kingdom"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "It ended automatic EU free movement and placed EU and non-EU applicants under a single points-based skilled visa system",
-          "a": "It ended automatic EU free movement and placed EU and non-EU applicants under a single points-based skilled visa system",
-          "explanation": "From 2021 EU citizens required skilled-worker points visas on the same basis as global applicants."
+          "tier": "schema",
+          "question": "How did Britain’s post-2016 migration laws echo earlier twentieth-century shifts from open entry to selection?",
+          "q": "How did Britain’s post-2016 migration laws echo earlier twentieth-century shifts from open entry to selection?",
+          "options": [
+            "Brexit ended EU free movement and introduced a global points visa system in 2021",
+            "Leaving the EU restored unrestricted CUKC entry across 800 million Commonwealth subjects",
+            "The 2021 visa system exempted all European farm workers from border checks",
+            "Asylum Acts abolished the 1951 UN Convention and halted all refugee shelter"
+          ],
+          "answer": "Brexit ended EU free movement and introduced a global points visa system in 2021",
+          "a": "Brexit ended EU free movement and introduced a global points visa system in 2021",
+          "explanation": "Just as post-1962 Acts replaced open Commonwealth entry with vouchers, Brexit replaced EU free movement with global points."
         },
         {
           "stage": 5,
@@ -19260,9 +19479,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?",
-            "answer": "It introduced Britain’s first modern peacetime border inspections and power to refuse ‘undesirable’ poor steerage arrivals",
-            "explanation": "Passed under Arthur Balfour in 1905, it ended nearly eighty years of unrestricted Victorian entry."
+            "question": "Which vital humanitarian safeguard did Liberal MPs preserve inside the Aliens Act of 1905?",
+            "answer": "An asylum exemption protecting immigrants fleeing religious or political persecution",
+            "explanation": "Section 1(3) protected genuine political and religious refugees from refusal at port."
           },
           {
             "stage": 2,
@@ -19271,9 +19490,15 @@ export default {
             "explanation": "Supported by 2,500 local War Refugees Committees, ~250,000 Belgians sheltered in Britain during WWI before returning home by 1919."
           },
           {
+            "stage": 2,
+            "question": "What was the 1938–39 ‘Kindertransport’?",
+            "answer": "Rescuing nearly 10,000 unaccompanied Jewish children after Kristallnacht",
+            "explanation": "Between December 1938 and September 1939, nearly 10,000 children arrived via Harwich and Liverpool Street Station."
+          },
+          {
             "stage": 3,
             "question": "What legal status did the ‘British Nationality Act (1948)’ confirm for 800 million people across Britain and its Empire/Commonwealth?",
-            "answer": "Citizen of the United Kingdom and Colonies (CUKC), carrying full right to enter, live, and work in Britain",
+            "answer": "Citizen of the United Kingdom and Colonies",
             "explanation": "Caribbean and South Asian arrivals between 1948 and 1962 entered Britain as full British citizens."
           },
           {
@@ -19290,33 +19515,30 @@ export default {
           },
           {
             "stage": 1,
-            "question": "Which vital humanitarian safeguard did Liberal MPs preserve inside the Aliens Act of 1905?",
-            "answer": "An asylum exemption protecting immigrants fleeing religious or political persecution",
-            "explanation": "Section 1(3) protected genuine political and religious refugees from refusal at port."
+            "question": "Why is the ‘Aliens Act (1905)’ a major turning point in British migration history?",
+            "answer": "Britain’s first peacetime law barring ‘undesirable’ steerage passengers lacking £5",
+            "explanation": "Passed under Arthur Balfour in 1905, it ended nearly eighty years of unrestricted Victorian entry."
           },
           {
             "stage": 2,
-            "question": "What was the 1938–39 ‘Kindertransport’?",
-            "answer": "A rescue mission after Kristallnacht bringing nearly 10,000 unaccompanied Jewish children from Nazi-occupied Central Europe to Britain",
-            "explanation": "Between December 1938 and September 1939, nearly 10,000 children arrived via Harwich and Liverpool Street Station."
+            "tier": "schema",
+            "question": "Why did wartime Polish soldiers receive permanent British resettlement rights in 1947?",
+            "answer": "Soviet communism made returning home mean arrest, so Attlee’s Act settled 160,000 veterans",
+            "explanation": "Having fought beside Britain against Nazism, Polish veterans faced Soviet arrest at home, prompting the 1947 Resettlement Act."
           },
           {
             "stage": 3,
-            "question": "How did the ‘Commonwealth Immigrants Act (1962)’ restrict Commonwealth migration—and what unintended effect did it produce?",
-            "answer": "It required scarce work vouchers, prompting workers already in Britain to bring wives and children permanently to ‘beat the ban’",
-            "explanation": "Before 1962 many solo workers planned to return home; voucher barriers turned temporary stays into permanent family settlement."
-          },
-          {
-            "stage": 4,
-            "question": "Which single national group actually formed the largest number of migrants living and working in post-war Britain in the 1950s–60s?",
-            "answer": "Irish migrants (over half a million working in construction, nursing, and manufacturing)",
-            "explanation": "Exempt from the 1962 Commonwealth Immigrants Act, Irish citizens remained Britain’s largest post-war migrant group."
+            "tier": "schema",
+            "question": "Why did Macmillan’s 1962 work-voucher law accelerate permanent family settlement rather than halting it?",
+            "answer": "Scarce work vouchers prompted solo workers to bring families permanently before curbs tightened",
+            "explanation": "Fearing future doors would shut completely, temporary solo workers sent for wives and children to settle permanently."
           },
           {
             "stage": 5,
-            "question": "How did post-2004 EU migration alter traditional ‘patterns of settlement’ inside Britain?",
-            "answer": "Alongside big cities, tens of thousands settled in rural farming and food-processing towns like Boston in Lincolnshire",
-            "explanation": "Horticulture, food packing, and logistics spread Eastern European communities into East Anglian and Lincolnshire market towns."
+            "tier": "schema",
+            "question": "How did Britain’s post-2016 migration laws echo earlier twentieth-century shifts from open entry to selection?",
+            "answer": "Brexit ended EU free movement and introduced a global points visa system in 2021",
+            "explanation": "Just as post-1962 Acts replaced open Commonwealth entry with vouchers, Brexit replaced EU free movement with global points."
           }
         ]
       },
@@ -19368,27 +19590,27 @@ export default {
           "question": "Why did Yorkshire wool mills and Midlands engineering foundries recruit heavily among Pakistani and Indian men in the 1950s–60s?",
           "q": "Why did Yorkshire wool mills and Midlands engineering foundries recruit heavily among Pakistani and Indian men in the 1950s–60s?",
           "options": [
-            "They filled hard-to-staff night shifts that kept automated looms and furnaces competitive against foreign rivals",
-            "Post-war British statutes legally forbade white men from working inside Yorkshire wool mills",
-            "Night-shift textile wages were ten times higher than City of London bank managers’ salaries",
-            "All northern woollen spinning mills had already closed down and relocated beside London’s Tilbury and Surrey Docks"
+            "South Asian night shifts kept wool mills and foundries competitive",
+            "British statutes legally forbade white men from working inside wool mills",
+            "Night-shift textile wages were ten times higher than bank managers’ salaries",
+            "All northern woollen mills had closed and moved beside Tilbury Docks"
           ],
-          "answer": "They filled hard-to-staff night shifts that kept automated looms and furnaces competitive against foreign rivals",
-          "a": "They filled hard-to-staff night shifts that kept automated looms and furnaces competitive against foreign rivals",
+          "answer": "South Asian night shifts kept wool mills and foundries competitive",
+          "a": "South Asian night shifts kept wool mills and foundries competitive",
           "explanation": "Continuous night-shift work by Punjabi, Mirpuri, and Gujarati operatives sustained British textiles for decades."
         },
         {
           "stage": 2,
-          "question": "What triggered the deadly 1919 port race riots in Cardiff, Liverpool, Glasgow, South Shields, and London?",
-          "q": "What triggered the deadly 1919 port race riots in Cardiff, Liverpool, Glasgow, South Shields, and London?",
+          "question": "What happened during the 1919 port riots across nine British coastal cities?",
+          "q": "What happened during the 1919 port riots across nine British coastal cities?",
           "options": [
-            "Post-WWI shipping unemployment and demobilised white sailors blaming Black, Arab, and Chinese seamen for scarce ship berths",
-            "Parliament’s passage of the first Race Relations Act outlawing discrimination in pubs",
-            "Britain’s formal entry into the European Economic Community under Edward Heath",
-            "The opening of the Suez Canal in Egypt doubling steamship passenger traffic through Cardiff Docks and Avonmouth during 1919"
+            "White sailors rioted across nine ports, killing Jamaican seaman Charles Wotten",
+            "Parliament passed the first Race Relations Act outlawing pub colour bars",
+            "Britain entered the European Economic Community under Edward Heath",
+            "The Suez Canal doubled steamship traffic through Avonmouth in 1919"
           ],
-          "answer": "Post-WWI shipping unemployment and demobilised white sailors blaming Black, Arab, and Chinese seamen for scarce ship berths",
-          "a": "Post-WWI shipping unemployment and demobilised white sailors blaming Black, Arab, and Chinese seamen for scarce ship berths",
+          "answer": "White sailors rioted across nine ports, killing Jamaican seaman Charles Wotten",
+          "a": "White sailors rioted across nine ports, killing Jamaican seaman Charles Wotten",
           "explanation": "Five people died during the 1919 riots, including Jamaican seaman Charles Wotten in Liverpool."
         },
         {
@@ -19421,30 +19643,34 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What caused the 2018 ‘Windrush Scandal’?",
-          "q": "What caused the 2018 ‘Windrush Scandal’?",
-          "options": [
-            "Under the ‘Hostile Environment’, the Home Office destroyed landing cards and wrongly treated lawful pre-1973 Commonwealth citizens as illegal immigrants",
-            "HMT Empire Windrush ran aground in the Thames Estuary in 1948 before passengers could disembark",
-            "London Transport abruptly cancelled its Bridgetown recruitment scheme and stranded staff in 1957",
-            "Parliament passed an emergency Windrush Act in 2018 repealing the 1948 Nationality Act and deporting pre-1973 Commonwealth residents back to Barbados"
+          "stages": [
+            2
           ],
-          "answer": "Under the ‘Hostile Environment’, the Home Office destroyed landing cards and wrongly treated lawful pre-1973 Commonwealth citizens as illegal immigrants",
-          "a": "Under the ‘Hostile Environment’, the Home Office destroyed landing cards and wrongly treated lawful pre-1973 Commonwealth citizens as illegal immigrants",
-          "explanation": "Lawful elderly Britons lost jobs, NHS cancer care, or suffered detention/deportation before government apologies in 2018."
+          "tier": "schema",
+          "question": "How did state policies from 1925 to 2018 reinforce institutional barriers for Black Britons?",
+          "q": "How did state policies from 1925 to 2018 reinforce institutional barriers for Black Britons?",
+          "options": [
+            "The 1925 Order registered Black Britons as aliens, while Hostile Environment caused Windrush Scandal",
+            "Parliament abolished all police ‘sus’ stops across Brixton immediately after 1948",
+            "Enoch Powell’s 1968 speech introduced equal-pay protections for Black seamen",
+            "The 1999 Macpherson Report praised police stops as free from institutional racism"
+          ],
+          "answer": "The 1925 Order registered Black Britons as aliens, while Hostile Environment caused Windrush Scandal",
+          "a": "The 1925 Order registered Black Britons as aliens, while Hostile Environment caused Windrush Scandal",
+          "explanation": "Across nearly a century, alien registration, ‘sus’ stops, and Hostile Environment rules subjected lawful Black citizens to exclusion."
         },
         {
           "stage": 3,
           "question": "What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?",
           "q": "What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?",
           "options": [
-            "It outlawed racial discrimination in public places (pubs, hotels, transport), but left out housing and employment",
-            "It outlawed racial discrimination in private housing and jobs, while allowing pub colour bars",
-            "It made every racist insult in Britain punishable by twenty years in high-security prison",
-            "It abolished all Ministry of Labour employment work vouchers introduced earlier under the 1962 Commonwealth Immigrants Act"
+            "Outlawed discrimination in public places, omitting housing and jobs",
+            "Outlawed discrimination in housing and jobs while allowing pub colour bars",
+            "Made every racist insult punishable by twenty years in prison",
+            "Abolished all employment work vouchers under the 1962 Immigrants Act"
           ],
-          "answer": "It outlawed racial discrimination in public places (pubs, hotels, transport), but left out housing and employment",
-          "a": "It outlawed racial discrimination in public places (pubs, hotels, transport), but left out housing and employment",
+          "answer": "Outlawed discrimination in public places, omitting housing and jobs",
+          "a": "Outlawed discrimination in public places, omitting housing and jobs",
           "explanation": "Housing and employment were only brought under anti-discrimination law by the second Race Relations Act in 1968."
         },
         {
@@ -19452,13 +19678,13 @@ export default {
           "question": "How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?",
           "q": "How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?",
           "options": [
-            "It outlawed indirect discrimination and created the Commission for Racial Equality (CRE) with investigative powers",
-            "It repealed the 1968 protections covering racial discrimination in council housing and employment",
-            "It applied solely to Westminster Members of Parliament and senior civil servants in Whitehall",
-            "It replaced British magistrates’ courts with medieval City of London craft guild arbitration tribunals for workplace complaints"
+            "Banned indirect discrimination under the Commission for Racial Equality",
+            "Repealed the 1968 protections covering council housing and jobs",
+            "Applied solely to Westminster MPs and senior civil servants",
+            "Replaced magistrates’ courts with medieval City of London guild tribunals"
           ],
-          "answer": "It outlawed indirect discrimination and created the Commission for Racial Equality (CRE) with investigative powers",
-          "a": "It outlawed indirect discrimination and created the Commission for Racial Equality (CRE) with investigative powers",
+          "answer": "Banned indirect discrimination under the Commission for Racial Equality",
+          "a": "Banned indirect discrimination under the Commission for Racial Equality",
           "explanation": "Banning rules that unfairly disadvantaged minority groups in practice (‘indirect discrimination’) was a major legal advance."
         },
         {
@@ -19466,13 +19692,13 @@ export default {
           "question": "How did ‘Rock Against Racism’ mobilise young people in April 1978?",
           "q": "How did ‘Rock Against Racism’ mobilise young people in April 1978?",
           "options": [
-            "100,000 black and white fans marched from Trafalgar Square to East London’s Victoria Park for a joint punk-and-reggae concert against the National Front",
-            "It petitioned Parliament to ban loud punk and reggae broadcasts across all BBC Radio channels",
-            "It staged classical symphony concerts inside Brighton Pavilion to raise funds for the NHS",
-            "It campaigned across London against British membership of the United Nations and urged Parliament to withdraw immediately from the 1951 Refugee Convention"
+            "Rock Against Racism united 100,000 music fans in 1978",
+            "It petitioned Parliament to ban punk and reggae broadcasts on radio",
+            "It staged classical symphony concerts inside Brighton Pavilion",
+            "It campaigned to withdraw from the 1951 UN Refugee Convention"
           ],
-          "answer": "100,000 black and white fans marched from Trafalgar Square to East London’s Victoria Park for a joint punk-and-reggae concert against the National Front",
-          "a": "100,000 black and white fans marched from Trafalgar Square to East London’s Victoria Park for a joint punk-and-reggae concert against the National Front",
+          "answer": "Rock Against Racism united 100,000 music fans in 1978",
+          "a": "Rock Against Racism united 100,000 music fans in 1978",
           "explanation": "Headlined by The Clash, Steel Pulse, and Tom Robinson, RAR undercut far-right attempts to recruit working-class youth."
         },
         {
@@ -19505,17 +19731,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Why was the July 1977 solidarity march outside Grunwick a turning point in British labour history?",
-          "q": "Why was the July 1977 solidarity march outside Grunwick a turning point in British labour history?",
-          "options": [
-            "Around 20,000 mostly white trade unionists—including Yorkshire miners and local postmen—marched in support of South Asian women strikers",
-            "Grunwick factory management immediately doubled wages and recognised the union on day two",
-            "Parliament passed an emergency law banning sympathetic strike pickets across Greater London",
-            "The national TGWU leadership expelled the Willesden strike committee from the union movement and forbade Yorkshire miners from joining pickets"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Around 20,000 mostly white trade unionists—including Yorkshire miners and local postmen—marched in support of South Asian women strikers",
-          "a": "Around 20,000 mostly white trade unionists—including Yorkshire miners and local postmen—marched in support of South Asian women strikers",
-          "explanation": "After earlier union indifference in 1965–74, Grunwick forged lasting anti-racist solidarity inside the British labour movement."
+          "tier": "schema",
+          "question": "Why was the 1976 Grunwick walkout a turning point compared with earlier migrant strikes?",
+          "q": "Why was the 1976 Grunwick walkout a turning point compared with earlier migrant strikes?",
+          "options": [
+            "Earlier strikes lacked white union backing, whereas Grunwick drew miners, postmen, and 20,000 unionists",
+            "Grunwick strikers rejected support from British trade unions and worked night shifts",
+            "The 1965 and 1974 Leicester strikes had already won full white union backing",
+            "Westminster MPs banned miners and postmen from joining solidarity pickets in Willesden"
+          ],
+          "answer": "Earlier strikes lacked white union backing, whereas Grunwick drew miners, postmen, and 20,000 unionists",
+          "a": "Earlier strikes lacked white union backing, whereas Grunwick drew miners, postmen, and 20,000 unionists",
+          "explanation": "Unlike 1965 and 1974 strikes left isolated, Jayaben Desai’s Willesden picket forged broad working-class anti-racist solidarity."
         },
         {
           "stage": 4,
@@ -19578,28 +19809,33 @@ export default {
           "question": "Completed in Neasden, North-West London in 1995 by Gujarati Hindu volunteers, what architectural first did the BAPS Shri Swaminarayan Mandir set?",
           "q": "Completed in Neasden, North-West London in 1995 by Gujarati Hindu volunteers, what architectural first did the BAPS Shri Swaminarayan Mandir set?",
           "options": [
-            "Europe’s first traditional hand-carved stone Hindu temple (mandir)",
-            "Britain’s first French Huguenot chapel on Brick Lane",
+            "Neasden’s hand-carved stone Swaminarayan Mandir",
+            "Britain’s first Huguenot chapel on Brick Lane",
             "Europe’s oldest municipal council housing blocks",
             "London’s first purpose-built Saturday Yiddish theatre"
           ],
-          "answer": "Europe’s first traditional hand-carved stone Hindu temple (mandir)",
-          "a": "Europe’s first traditional hand-carved stone Hindu temple (mandir)",
+          "answer": "Neasden’s hand-carved stone Swaminarayan Mandir",
+          "a": "Neasden’s hand-carved stone Swaminarayan Mandir",
           "explanation": "Carved in India from Bulgarian limestone and Carrara marble and assembled in Neasden, it transformed North-West London’s skyline."
         },
         {
           "stage": 5,
-          "question": "What name was adopted in the late twentieth century for Spitalfields’ Brick Lane district, reflecting its thriving Sylheti Bangladeshi restaurants and businesses?",
-          "q": "What name was adopted in the late twentieth century for Spitalfields’ Brick Lane district, reflecting its thriving Sylheti Bangladeshi restaurants and businesses?",
-          "options": [
-            "Banglatown",
-            "Little Germany",
-            "Little Italy",
-            "The Steelyard"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Banglatown",
-          "a": "Banglatown",
-          "explanation": "Brick Lane’s ornamental arches and curry houses mark the latest chapter in Spitalfields’ 350-year migration story."
+          "tier": "schema",
+          "question": "How did post-war migration reshape everyday British public services, science, and urban culture?",
+          "q": "How did post-war migration reshape everyday British public services, science, and urban culture?",
+          "options": [
+            "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
+            "Migrants remained restricted to brickworks and coal mines without entering medicine or sport",
+            "Refugee scientists returned to continental Europe before penicillin or the Paralympics began",
+            "Inner-city streets banned curry houses, espresso bars, and purpose-built mosques after 1977"
+          ],
+          "answer": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
+          "a": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
+          "explanation": "Post-war arrivals rebuilt public transport and healthcare while transforming British science, literature, music, and city skylines."
         }
       ],
       "exam_practice": {
@@ -20623,15 +20859,27 @@ export default {
             "explanation": "Windrush (22 June 1948) and the NHS (5 July 1948) arrived within a fortnight, growing up side by side."
           },
           {
+            "stage": 1,
+            "question": "By the 1970s, roughly what proportion of all NHS hospital doctors had qualified overseas (especially in India, Pakistan, Sri Lanka, and Bangladesh)?",
+            "answer": "Over 30 per cent (around one-third)",
+            "explanation": "Overseas-qualified South Asian doctors were particularly vital in general practice, geriatrics, and northern/Midlands hospitals."
+          },
+          {
             "stage": 2,
-            "question": "What triggered the deadly 1919 port race riots in Cardiff, Liverpool, Glasgow, South Shields, and London?",
-            "answer": "Post-WWI shipping unemployment and demobilised white sailors blaming Black, Arab, and Chinese seamen for scarce ship berths",
+            "question": "What happened during the 1919 port riots across nine British coastal cities?",
+            "answer": "White sailors rioted across nine ports, killing Jamaican seaman Charles Wotten",
             "explanation": "Five people died during the 1919 riots, including Jamaican seaman Charles Wotten in Liverpool."
+          },
+          {
+            "stage": 2,
+            "question": "Which Conservative Shadow Cabinet MP was sacked by Edward Heath after delivering his inflammatory April 1968 ‘Rivers of Blood’ speech in Birmingham?",
+            "answer": "Enoch Powell",
+            "explanation": "Powell’s 20 April 1968 speech inflamed street hostility and boosted support for tighter immigration controls."
           },
           {
             "stage": 3,
             "question": "What did Britain’s first ‘Race Relations Act (1965)’ make unlawful—and what two major areas did it leave out?",
-            "answer": "It outlawed racial discrimination in public places (pubs, hotels, transport), but left out housing and employment",
+            "answer": "Outlawed discrimination in public places, omitting housing and jobs",
             "explanation": "Housing and employment were only brought under anti-discrimination law by the second Race Relations Act in 1968."
           },
           {
@@ -20647,34 +20895,25 @@ export default {
             "explanation": "Fleeing Nazi Breslau in 1939, Dr Ludwig Guttmann revolutionised spinal-injury rehabilitation and launched the 1948 Stoke Mandeville Games."
           },
           {
-            "stage": 1,
-            "question": "By the 1970s, roughly what proportion of all NHS hospital doctors had qualified overseas (especially in India, Pakistan, Sri Lanka, and Bangladesh)?",
-            "answer": "Over 30 per cent (around one-third)",
-            "explanation": "Overseas-qualified South Asian doctors were particularly vital in general practice, geriatrics, and northern/Midlands hospitals."
-          },
-          {
             "stage": 2,
-            "question": "Which Conservative Shadow Cabinet MP was sacked by Edward Heath after delivering his inflammatory April 1968 ‘Rivers of Blood’ speech in Birmingham?",
-            "answer": "Enoch Powell",
-            "explanation": "Powell’s 20 April 1968 speech inflamed street hostility and boosted support for tighter immigration controls."
-          },
-          {
-            "stage": 3,
-            "question": "How did the ‘Race Relations Act (1976)’ strengthen earlier 1965 and 1968 laws?",
-            "answer": "It outlawed indirect discrimination and created the Commission for Racial Equality (CRE) with investigative powers",
-            "explanation": "Banning rules that unfairly disadvantaged minority groups in practice (‘indirect discrimination’) was a major legal advance."
+            "tier": "schema",
+            "question": "How did state policies from 1925 to 2018 reinforce institutional barriers for Black Britons?",
+            "answer": "The 1925 Order registered Black Britons as aliens, while Hostile Environment caused Windrush Scandal",
+            "explanation": "Across nearly a century, alien registration, ‘sus’ stops, and Hostile Environment rules subjected lawful Black citizens to exclusion."
           },
           {
             "stage": 4,
-            "question": "Why was the July 1977 solidarity march outside Grunwick a turning point in British labour history?",
-            "answer": "Around 20,000 mostly white trade unionists—including Yorkshire miners and local postmen—marched in support of South Asian women strikers",
-            "explanation": "After earlier union indifference in 1965–74, Grunwick forged lasting anti-racist solidarity inside the British labour movement."
+            "tier": "schema",
+            "question": "Why was the 1976 Grunwick walkout a turning point compared with earlier migrant strikes?",
+            "answer": "Earlier strikes lacked white union backing, whereas Grunwick drew miners, postmen, and 20,000 unionists",
+            "explanation": "Unlike 1965 and 1974 strikes left isolated, Jayaben Desai’s Willesden picket forged broad working-class anti-racist solidarity."
           },
           {
             "stage": 5,
-            "question": "Which Somalia-born British distance runner won four Olympic gold medals in the 5,000m and 10,000m at London 2012 and Rio 2016?",
-            "answer": "Sir Mo Farah",
-            "explanation": "Arriving in West London aged eight, Mo Farah became Britain’s most decorated Olympic track athlete."
+            "tier": "schema",
+            "question": "How did post-war migration reshape everyday British public services, science, and urban culture?",
+            "answer": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
+            "explanation": "Post-war arrivals rebuilt public transport and healthcare while transforming British science, literature, music, and city skylines."
           }
         ]
       },
@@ -20698,13 +20937,13 @@ export default {
           "question": "Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?",
           "q": "Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?",
           "options": [
-            "Council waiting-list barriers and private suburban ‘No Coloureds’ housing and mortgage bans left war-damaged St Paul’s terraces one of the few accessible areas",
-            "Bristol City Council reserved newly built luxury suburban houses exclusively for arriving Caribbean nurses",
-            "A medieval royal charter required every overseas newcomer to settle along Grosvenor Road in St Paul’s",
-            "St Paul’s lay directly beside Avonmouth’s deep-water ocean docks where Caribbean ships regularly unloaded thousands of newly arrived Bristol factory and hospital staff"
+            "Waiting-list rules, ‘No Coloureds’ cards, and refused mortgages pushed families into St Paul’s",
+            "Bristol Council reserved newly built suburban houses exclusively for Caribbean nurses",
+            "A medieval charter required overseas newcomers to settle along Grosvenor Road",
+            "St Paul’s lay directly beside Avonmouth’s deep-water ocean docks"
           ],
-          "answer": "Council waiting-list barriers and private suburban ‘No Coloureds’ housing and mortgage bans left war-damaged St Paul’s terraces one of the few accessible areas",
-          "a": "Council waiting-list barriers and private suburban ‘No Coloureds’ housing and mortgage bans left war-damaged St Paul’s terraces one of the few accessible areas",
+          "answer": "Waiting-list rules, ‘No Coloureds’ cards, and refused mortgages pushed families into St Paul’s",
+          "a": "Waiting-list rules, ‘No Coloureds’ cards, and refused mortgages pushed families into St Paul’s",
           "explanation": "Housing discrimination pushed families to pool ‘pardner’ savings for multi-occupied terraces around Grosvenor Road."
         },
         {
@@ -20726,13 +20965,13 @@ export default {
           "question": "How did Caribbean families in St Paul’s raise house deposits when high-street banks refused them mortgages?",
           "q": "How did Caribbean families in St Paul’s raise house deposits when high-street banks refused them mortgages?",
           "options": [
-            "Through informal community rotating-credit savings pools known as ‘pardner’ (partner) schemes",
-            "Through commercial credit loans arranged with Italian Lombard bankers",
-            "Through charitable grants paid out of the 1685 Protestant Royal Bounty",
-            "Through four per cent industrial housing debentures backed by Nathan Mayer Rothschild in East London"
+            "Weekly pardner savings",
+            "Commercial loans from Lombard bankers",
+            "Charitable grants from the Royal Bounty",
+            "Four per cent industrial debentures"
           ],
-          "answer": "Through informal community rotating-credit savings pools known as ‘pardner’ (partner) schemes",
-          "a": "Through informal community rotating-credit savings pools known as ‘pardner’ (partner) schemes",
+          "answer": "Weekly pardner savings",
+          "a": "Weekly pardner savings",
           "explanation": "Weekly ‘pardner’ hands enabled families to buy freehold houses in St Paul’s and Easton."
         },
         {
@@ -20740,28 +20979,33 @@ export default {
           "question": "Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?",
           "q": "Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?",
           "options": [
-            "The British government (nationalised since 1950 under the state Transport Holding Company)",
-            "Peter Rachman’s private London property group formed after the 1957 Rent Act across Kensington",
-            "The American Greyhound Bus Corporation expanding services into Britain in 1955",
-            "Bristol University’s Students’ Union transport committee founded in 1948"
+            "State-owned since 1950 under the Transport Holding Company",
+            "Peter Rachman’s private London property group",
+            "The American Greyhound Bus Corporation",
+            "Bristol University’s Students’ Union transport committee"
           ],
-          "answer": "The British government (nationalised since 1950 under the state Transport Holding Company)",
-          "a": "The British government (nationalised since 1950 under the state Transport Holding Company)",
+          "answer": "State-owned since 1950 under the Transport Holding Company",
+          "a": "State-owned since 1950 under the Transport Holding Company",
           "explanation": "Public ownership made the company’s open racial bar a sharp embarrassment to Westminster ministers."
         },
         {
           "stage": 2,
-          "question": "What hypocritical employment pattern did the Bristol Omnibus Company operate before August 1963?",
-          "q": "What hypocritical employment pattern did the Bristol Omnibus Company operate before August 1963?",
-          "options": [
-            "It hired Black workers in lower-paid hidden depot canteens and maintenance sheds, while barring them from better-paid visible driver and conductor posts",
-            "It hired Black bus managers exclusively while banning white drivers from Bristol bus routes",
-            "It suspended every double-decker bus service across inner-city Bristol neighbourhoods",
-            "It paid visible platform bus drivers and conductors far lower weekly wages than hidden depot canteen washers and night-shift engineering staff inside garages"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "It hired Black workers in lower-paid hidden depot canteens and maintenance sheds, while barring them from better-paid visible driver and conductor posts",
-          "a": "It hired Black workers in lower-paid hidden depot canteens and maintenance sheds, while barring them from better-paid visible driver and conductor posts",
-          "explanation": "Excluding Black staff strictly from public-facing platform roles proved the bar was about status, pay, and prejudice."
+          "tier": "schema",
+          "question": "Why did the Bristol Omnibus Company’s hiring policy spark organised community protest in 1963?",
+          "q": "Why did the Bristol Omnibus Company’s hiring policy spark organised community protest in 1963?",
+          "options": [
+            "Management hired Black workers in hidden canteens yet barred them from platform crews",
+            "Union officials demanded equal overtime pay for newly hired Black bus drivers in 1955",
+            "Company garages lacked sufficient drivers because Jamaican applicants refused canteen jobs",
+            "Private Clifton landlords banned state-owned green double-decker buses from suburban streets"
+          ],
+          "answer": "Management hired Black workers in hidden canteens yet barred them from platform crews",
+          "a": "Management hired Black workers in hidden canteens yet barred them from platform crews",
+          "explanation": "Despite severe crew shortages, excluding Black workers from visible driver and conductor roles exposed naked racial prejudice."
         },
         {
           "stage": 2,
@@ -20824,13 +21068,13 @@ export default {
           "question": "How did Paul Stephenson use eighteen-year-old ‘Guy Bailey’ to prove the colour bar beyond dispute?",
           "q": "How did Paul Stephenson use eighteen-year-old ‘Guy Bailey’ to prove the colour bar beyond dispute?",
           "options": [
-            "He booked an interview by phone for well-qualified Boys’ Brigade officer Bailey without stating his race, exposing instant cancellation when managers saw he was Black",
-            "He asked Guy Bailey to drive a double-decker bus without a licence through wealthy Clifton streets",
-            "He sent Bailey to Downing Street to confront Prime Minister Harold Macmillan during Question Time",
-            "He hired a private detective agency from London to inspect the state-owned Bristol Omnibus Company’s confidential payroll ledgers and bus-depot hiring archives in Bristol"
+            "Booked a conductor’s interview without mentioning race, exposing rejection on sight",
+            "Asked Guy Bailey to drive a bus without a licence through Clifton",
+            "Sent Bailey to Downing Street to confront Harold Macmillan",
+            "Hired private detectives to inspect confidential bus-depot payroll ledgers"
           ],
-          "answer": "He booked an interview by phone for well-qualified Boys’ Brigade officer Bailey without stating his race, exposing instant cancellation when managers saw he was Black",
-          "a": "He booked an interview by phone for well-qualified Boys’ Brigade officer Bailey without stating his race, exposing instant cancellation when managers saw he was Black",
+          "answer": "Booked a conductor’s interview without mentioning race, exposing rejection on sight",
+          "a": "Booked a conductor’s interview without mentioning race, exposing rejection on sight",
           "explanation": "Cancelling the interview on sight while newspaper adverts still begged for staff proved pure racial discrimination."
         },
         {
@@ -20891,30 +21135,35 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Why could Bristol’s 3,000 Black residents not have won the boycott through lost bus-ticket revenue alone?",
-          "q": "Why could Bristol’s 3,000 Black residents not have won the boycott through lost bus-ticket revenue alone?",
-          "options": [
-            "They made up less than 1 per cent of Bristol’s ~430,000 population, so winning white student, MP, church, and national press allies was crucial",
-            "Local bus fares in Bristol were completely subsidised and free to all passengers throughout 1963",
-            "Almost nobody living inside St Paul’s ever used public buses to commute to factories or hospitals",
-            "The boycott lasted barely twenty-four hours before General Manager Ian Patey and local TGWU leaders immediately reversed the company’s colour bar"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "They made up less than 1 per cent of Bristol’s ~430,000 population, so winning white student, MP, church, and national press allies was crucial",
-          "a": "They made up less than 1 per cent of Bristol’s ~430,000 population, so winning white student, MP, church, and national press allies was crucial",
-          "explanation": "Coalition-building magnified moral pressure on a state-owned company far beyond fare losses alone."
+          "tier": "schema",
+          "question": "How did national solidarity combine with local boycotting to defeat Bristol’s bus colour bar?",
+          "q": "How did national solidarity combine with local boycotting to defeat Bristol’s bus colour bar?",
+          "options": [
+            "National press shame, lost passenger fares, church letters, and union pressure forced victory",
+            "Black residents stopped riding buses for one day until the government closed Bristol Omnibus",
+            "University students replaced striking TGWU bus drivers across every Bristol route",
+            "General Manager Ian Patey resigned after losing support from Clifton landlords"
+          ],
+          "answer": "National press shame, lost passenger fares, church letters, and union pressure forced victory",
+          "a": "National press shame, lost passenger fares, church letters, and union pressure forced victory",
+          "explanation": "Because Black Bristolians were a small minority, winning students, MPs, churches, national press, and Frank Cousins broke resistance."
         },
         {
           "stage": 5,
           "question": "What did Paul Stephenson do at Bristol’s Bay Horse pub in 1964 that further highlighted the need for the 1965 Race Relations Act?",
           "q": "What did Paul Stephenson do at Bristol’s Bay Horse pub in 1964 that further highlighted the need for the 1965 Race Relations Act?",
           "options": [
-            "He staged a peaceful one-man sit-in after the manager refused to serve him half a pint because of his skin colour, winning arrest dismissal and headlines",
-            "He purchased the Bay Horse freehold and converted the bar into a St Paul’s bus depot",
-            "He staged an anti-fascist youth festival inside the public bar with steelpan musicians",
-            "He opened an interest-free community credit bank inside the Bay Horse pub to finance St Paul’s pardner savings pools and house deposits for black tenants"
+            "Staged a 1964 one-man sit-in exposing public-house colour bars",
+            "Purchased the Bay Horse freehold as a bus depot",
+            "Staged a steelpan youth festival inside the public bar",
+            "Opened an interest-free credit bank inside the pub"
           ],
-          "answer": "He staged a peaceful one-man sit-in after the manager refused to serve him half a pint because of his skin colour, winning arrest dismissal and headlines",
-          "a": "He staged a peaceful one-man sit-in after the manager refused to serve him half a pint because of his skin colour, winning arrest dismissal and headlines",
+          "answer": "Staged a 1964 one-man sit-in exposing public-house colour bars",
+          "a": "Staged a 1964 one-man sit-in exposing public-house colour bars",
           "explanation": "Stephenson’s 1964 Bay Horse sit-in directly demonstrated why public-house colour bars had to be outlawed in the 1965 Act."
         },
         {
@@ -20947,17 +21196,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What April 1980 event on Grosvenor Road showed that inner-city tensions over policing and youth unemployment remained unresolved in St Paul’s?",
-          "q": "What April 1980 event on Grosvenor Road showed that inner-city tensions over policing and youth unemployment remained unresolved in St Paul’s?",
-          "options": [
-            "A heavy-handed police raid on the Black and White Café that sparked the St Paul’s uprising",
-            "Immediate reintroduction of the bus colour bar ordered by General Manager Ian Patey",
-            "Permanent closure of the annual St Paul’s Carnival for the next thirty consecutive years",
-            "Sudden arrival of thousands of expelled Ugandan Asian refugees at Avonmouth Docks in April 1980"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "A heavy-handed police raid on the Black and White Café that sparked the St Paul’s uprising",
-          "a": "A heavy-handed police raid on the Black and White Café that sparked the St Paul’s uprising",
-          "explanation": "The 2 April 1980 St Paul’s disturbance warned Whitehall a full year before the 1981 Brixton and Toxteth uprisings."
+          "tier": "schema",
+          "question": "How did the 1963 Bristol campaign lead directly to lasting national anti-discrimination laws?",
+          "q": "How did the 1963 Bristol campaign lead directly to lasting national anti-discrimination laws?",
+          "options": [
+            "Fulfilling boycott pledges, Harold Wilson passed the 1965 and 1968 Race Relations Acts",
+            "Bristol City Council banned private ‘No Coloureds’ housing signs nationwide in 1964",
+            "Paul Stephenson’s Bay Horse sit-in persuaded MPs to restore bus colour bars",
+            "The 1980 St Paul’s uprising prompted the first Race Relations Act in 1981"
+          ],
+          "answer": "Fulfilling boycott pledges, Harold Wilson passed the 1965 and 1968 Race Relations Acts",
+          "a": "Fulfilling boycott pledges, Harold Wilson passed the 1965 and 1968 Race Relations Acts",
+          "explanation": "Pledges made to boycott leaders in 1963 committed Labour to banning discrimination in public places, jobs, and housing."
         }
       ],
       "exam_practice": {
@@ -21978,7 +22232,7 @@ export default {
           {
             "stage": 2,
             "question": "Who owned the ‘Bristol Omnibus Company’ in 1963 when it enforced a strict ban on Black bus crews?",
-            "answer": "The British government (nationalised since 1950 under the state Transport Holding Company)",
+            "answer": "State-owned since 1950 under the Transport Holding Company",
             "explanation": "Public ownership made the company’s open racial bar a sharp embarrassment to Westminster ministers."
           },
           {
@@ -21986,6 +22240,12 @@ export default {
             "question": "Which four Jamaican Bristolians founded the ‘West Indian Development Council (WIDC)’ to challenge discrimination in the city?",
             "answer": "Roy Hackett, Owen Henry, Audley Evans, and Prince Brown",
             "explanation": "Dissatisfied with older passive associations, Hackett, Henry, Evans, and Brown formed WIDC and recruited Paul Stephenson."
+          },
+          {
+            "stage": 3,
+            "question": "Which 1955–56 American civil-rights protest directly inspired Paul Stephenson and WIDC to boycott Bristol’s buses?",
+            "answer": "Rosa Parks and the Montgomery Bus Boycott in Alabama",
+            "explanation": "Stephenson had visited the United States and adapted Montgomery’s peaceful direct-action strategy to Bristol."
           },
           {
             "stage": 4,
@@ -21996,38 +22256,35 @@ export default {
           {
             "stage": 5,
             "question": "What did Paul Stephenson do at Bristol’s Bay Horse pub in 1964 that further highlighted the need for the 1965 Race Relations Act?",
-            "answer": "He staged a peaceful one-man sit-in after the manager refused to serve him half a pint because of his skin colour, winning arrest dismissal and headlines",
+            "answer": "Staged a 1964 one-man sit-in exposing public-house colour bars",
             "explanation": "Stephenson’s 1964 Bay Horse sit-in directly demonstrated why public-house colour bars had to be outlawed in the 1965 Act."
           },
           {
             "stage": 1,
             "question": "Why did Caribbean families in 1950s Bristol cluster heavily in the inner-city district of ‘St Paul’s’?",
-            "answer": "Council waiting-list barriers and private suburban ‘No Coloureds’ housing and mortgage bans left war-damaged St Paul’s terraces one of the few accessible areas",
+            "answer": "Waiting-list rules, ‘No Coloureds’ cards, and refused mortgages pushed families into St Paul’s",
             "explanation": "Housing discrimination pushed families to pool ‘pardner’ savings for multi-occupied terraces around Grosvenor Road."
           },
           {
             "stage": 2,
-            "question": "What hypocritical employment pattern did the Bristol Omnibus Company operate before August 1963?",
-            "answer": "It hired Black workers in lower-paid hidden depot canteens and maintenance sheds, while barring them from better-paid visible driver and conductor posts",
-            "explanation": "Excluding Black staff strictly from public-facing platform roles proved the bar was about status, pay, and prejudice."
-          },
-          {
-            "stage": 3,
-            "question": "Which 1955–56 American civil-rights protest directly inspired Paul Stephenson and WIDC to boycott Bristol’s buses?",
-            "answer": "Rosa Parks and the Montgomery Bus Boycott in Alabama",
-            "explanation": "Stephenson had visited the United States and adapted Montgomery’s peaceful direct-action strategy to Bristol."
+            "tier": "schema",
+            "question": "Why did the Bristol Omnibus Company’s hiring policy spark organised community protest in 1963?",
+            "answer": "Management hired Black workers in hidden canteens yet barred them from platform crews",
+            "explanation": "Despite severe crew shortages, excluding Black workers from visible driver and conductor roles exposed naked racial prejudice."
           },
           {
             "stage": 4,
-            "question": "Who stepped onto a Bristol bus on 17 September 1963 as the company’s very first non-white conductor?",
-            "answer": "Raghbir Singh, a Punjabi-born Sikh university graduate",
-            "explanation": "Raghbir Singh was joined days later by Jamaican conductors Norman Samuels and Norris Edwards and Pakistani crews."
+            "tier": "schema",
+            "question": "How did national solidarity combine with local boycotting to defeat Bristol’s bus colour bar?",
+            "answer": "National press shame, lost passenger fares, church letters, and union pressure forced victory",
+            "explanation": "Because Black Bristolians were a small minority, winning students, MPs, churches, national press, and Frank Cousins broke resistance."
           },
           {
             "stage": 5,
-            "question": "Which Jamaican-born nurse and Bristol’s first Community Relations Officer co-founded the St Paul’s Festival (now Carnival) in 1968?",
-            "answer": "Carmen Beckford MBE",
-            "explanation": "Arriving aged seventeen to train as an NHS midwife, Carmen Beckford co-founded St Paul’s Festival in 1968."
+            "tier": "schema",
+            "question": "How did the 1963 Bristol campaign lead directly to lasting national anti-discrimination laws?",
+            "answer": "Fulfilling boycott pledges, Harold Wilson passed the 1965 and 1968 Race Relations Acts",
+            "explanation": "Pledges made to boycott leaders in 1963 committed Labour to banning discrimination in public places, jobs, and housing."
           }
         ]
       },
@@ -22062,16 +22319,16 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Why were post-1968 Kenyan and 1972 Ugandan Asian arrivals often described by historians as ‘twice migrants’?",
-          "q": "Why were post-1968 Kenyan and 1972 Ugandan Asian arrivals often described by historians as ‘twice migrants’?",
+          "question": "Which community institutions did early South Asian families open in Highfields after 1962?",
+          "q": "Which community institutions did early South Asian families open in Highfields after 1962?",
           "options": [
-            "Their families had migrated earlier from India (especially Gujarat and Punjab) to British East Africa before migrating a second time to Britain",
-            "They first sailed from Bombay to New York before returning to Tilbury Docks in 1968",
-            "Every family relocated twice between Bristol’s St Paul’s and Liverpool’s Scotland Road",
-            "Their families had migrated earlier from Gujarat and Punjab to New York textile workshops before re-migrating eastward across the Atlantic to Britain"
+            "Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers",
+            "Britain’s first Hanseatic League warehouse and Lombard banking hall",
+            "A Victorian railway viaduct and St Martin’s municipal council flats",
+            "The Western world’s first Jain Centre and Belgrave Road Diwali lights"
           ],
-          "answer": "Their families had migrated earlier from India (especially Gujarat and Punjab) to British East Africa before migrating a second time to Britain",
-          "a": "Their families had migrated earlier from India (especially Gujarat and Punjab) to British East Africa before migrating a second time to Britain",
+          "answer": "Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers",
+          "a": "Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers",
           "explanation": "British imperial railways and administration had taken South Asian clerks and traders to East Africa generations earlier."
         },
         {
@@ -22079,13 +22336,13 @@ export default {
           "question": "How did the 1962 Commonwealth Immigrants Act affect South Asian men already working in Highfields factories?",
           "q": "How did the 1962 Commonwealth Immigrants Act affect South Asian men already working in Highfields factories?",
           "options": [
-            "It encouraged solo male earners to bring wives and children permanently to Leicester to reunite families",
-            "It deported every South Asian factory worker back from the East Midlands within ninety days",
-            "It permanently abolished all Commonwealth family reunification visas across British consulates",
-            "It closed all Leicester hosiery and knitwear factories in 1963 and moved staff to Lancashire cotton mills"
+            "Pioneer men brought wives and children permanently to reunite families",
+            "It deported every South Asian factory worker within ninety days",
+            "It abolished all Commonwealth family visas across British consulates",
+            "It closed all Leicester hosiery factories and moved staff north"
           ],
-          "answer": "It encouraged solo male earners to bring wives and children permanently to Leicester to reunite families",
-          "a": "It encouraged solo male earners to bring wives and children permanently to Leicester to reunite families",
+          "answer": "Pioneer men brought wives and children permanently to reunite families",
+          "a": "Pioneer men brought wives and children permanently to reunite families",
           "explanation": "Family reunification transformed male lodging houses into settled family parishes, temples, and schools."
         },
         {
@@ -22121,41 +22378,46 @@ export default {
           "question": "What did Leicester City Council place in the ‘Uganda Argus’ newspaper on 15 September 1972?",
           "q": "What did Leicester City Council place in the ‘Uganda Argus’ newspaper on 15 September 1972?",
           "options": [
-            "A prominent advertisement warning Ugandan Asians NOT to come to Leicester because housing and schools were already stretched",
-            "A welcoming front-page notice offering free council houses on Belgrave Road to 10,000 expelled families",
-            "Job advertisements recruiting experienced South Asian bus drivers and conductors for Highfields routes",
-            "Formal council invitations urging newly expelled Ugandan Asian families to attend and open Leicester’s annual Diwali lights switch-on"
+            "An advert warning Ugandan Asians not to come to Leicester",
+            "A notice offering free council houses on Belgrave Road",
+            "Job adverts recruiting South Asian bus drivers for Highfields",
+            "Official invitations to open Leicester’s annual Diwali lights"
           ],
-          "answer": "A prominent advertisement warning Ugandan Asians NOT to come to Leicester because housing and schools were already stretched",
-          "a": "A prominent advertisement warning Ugandan Asians NOT to come to Leicester because housing and schools were already stretched",
+          "answer": "An advert warning Ugandan Asians not to come to Leicester",
+          "a": "An advert warning Ugandan Asians not to come to Leicester",
           "explanation": "Council leaders hoped to deter arrivals, designating Leicester a ‘red’ pressure area."
         },
         {
           "stage": 2,
-          "question": "Why did the September 1972 ‘Uganda Argus’ advert famously backfire?",
-          "q": "Why did the September 1972 ‘Uganda Argus’ advert famously backfire?",
-          "options": [
-            "It advertised to anxious families across Kampala that Leicester already had a settled Asian community, attracting 6,000 immediately and 10,000+ by 1978",
-            "Hardly anyone in Kampala could read English-language newspapers printed in Uganda during 1972",
-            "President Idi Amin abruptly cancelled the ninety-day expulsion order in November 1972 after reading the advert",
-            "Westminster Parliament fined Leicester City Council £1 million in 1976 after Ugandan Asian families successfully sued the council in London’s High Court"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "It advertised to anxious families across Kampala that Leicester already had a settled Asian community, attracting 6,000 immediately and 10,000+ by 1978",
-          "a": "It advertised to anxious families across Kampala that Leicester already had a settled Asian community, attracting 6,000 immediately and 10,000+ by 1978",
-          "explanation": "Rather than scattering to isolated rural camps, refugees naturally headed where relatives, temples, and Asian food existed."
+          "tier": "schema",
+          "question": "Why did Leicester City Council’s 1972 Uganda Argus advert backfire completely?",
+          "q": "Why did Leicester City Council’s 1972 Uganda Argus advert backfire completely?",
+          "options": [
+            "Families learned Leicester had a settled Asian community, bringing 10,000 arrivals by 1978",
+            "Hardly anyone in Kampala read English newspapers printed in East Africa in 1972",
+            "Idi Amin cancelled his ninety-day expulsion order after reading the council warning",
+            "Highfields landlords refused to rent terraced houses to arriving Ugandan Asian families"
+          ],
+          "answer": "Families learned Leicester had a settled Asian community, bringing 10,000 arrivals by 1978",
+          "a": "Families learned Leicester had a settled Asian community, bringing 10,000 arrivals by 1978",
+          "explanation": "Ironically, the warning revealed Leicester already possessed temples, grocers, and settled Asian neighbours."
         },
         {
           "stage": 3,
           "question": "What triggered the twelve-week ‘Imperial Typewriters Strike’ in Leicester in May 1974?",
           "q": "What triggered the twelve-week ‘Imperial Typewriters Strike’ in Leicester in May 1974?",
           "options": [
-            "500 mostly South Asian women and men walked out over higher output targets, lower bonuses than white staff, and local TGWU refusal to allow Asian shop stewards",
-            "The factory management stopped manufacturing office typewriters in 1974 to assemble double-decker buses",
-            "Asian factory workers demanded Friday dusk and Saturday closing to honour the Jewish Sabbath traditions",
-            "Leicester City Council compulsorily purchased and demolished the Imperial Typewriters factory complex in May 1974 to construct a new outer ring road around Highfields"
+            "Higher output quotas, lower bonuses, and barring Asian shop stewards",
+            "Factory managers stopped making typewriters to assemble buses",
+            "Workers demanded Saturday Sabbath closing across the whole year",
+            "Leicester City Council demolished the factory for road widening"
           ],
-          "answer": "500 mostly South Asian women and men walked out over higher output targets, lower bonuses than white staff, and local TGWU refusal to allow Asian shop stewards",
-          "a": "500 mostly South Asian women and men walked out over higher output targets, lower bonuses than white staff, and local TGWU refusal to allow Asian shop stewards",
+          "answer": "Higher output quotas, lower bonuses, and barring Asian shop stewards",
+          "a": "Higher output quotas, lower bonuses, and barring Asian shop stewards",
           "explanation": "Imperial Typewriters exposed dual discrimination by factory managers and local union officials."
         },
         {
@@ -22163,13 +22425,13 @@ export default {
           "question": "How close did the far-right ‘National Front’ come to winning seats on Leicester City Council in the May 1976 local elections?",
           "q": "How close did the far-right ‘National Front’ come to winning seats on Leicester City Council in the May 1976 local elections?",
           "options": [
-            "It won 18.5 per cent of the vote (43,733 votes), missing a council seat in Abbey Ward by just 63 votes",
-            "It won an outright council majority and governed Leicester Town Hall for ten consecutive years",
-            "It won fewer than one hundred votes across every ward in the entire city of Leicester",
-            "It failed to register or stand a single candidate anywhere in Leicestershire in 1976"
+            "Won 18.5 per cent of votes, missing a seat by sixty-three votes",
+            "Won an outright majority and governed Leicester Town Hall",
+            "Won fewer than one hundred votes across the city",
+            "Failed to register a single candidate anywhere in Leicestershire"
           ],
-          "answer": "It won 18.5 per cent of the vote (43,733 votes), missing a council seat in Abbey Ward by just 63 votes",
-          "a": "It won 18.5 per cent of the vote (43,733 votes), missing a council seat in Abbey Ward by just 63 votes",
+          "answer": "Won 18.5 per cent of votes, missing a seat by sixty-three votes",
+          "a": "Won 18.5 per cent of votes, missing a seat by sixty-three votes",
           "explanation": "1976 marked the dangerous high-water mark of National Front electoral support in Leicester."
         },
         {
@@ -22177,41 +22439,46 @@ export default {
           "question": "How was the National Front’s influence in Leicester defeated by May 1979?",
           "q": "How was the National Front’s influence in Leicester defeated by May 1979?",
           "options": [
-            "Broad anti-racist unity—Asian youth, Indian Workers’ Association, churches, unions, and 5,000 counter-marchers in April 1979—coupled with Labour council reform",
-            "The National Front voluntarily dissolved in 1977 and merged its Leicester branch into the Liberal Party",
-            "Parliament suspended all municipal borough council elections across Leicestershire for ten years after 1976",
-            "Almost every South Asian family relocated permanently out of Highfields and Belgrave to West Midlands factory towns ahead of the May 1979 local council elections"
+            "Indian Workers’ Association, youth groups, churches, and 5,000 marchers united",
+            "The National Front voluntarily dissolved and merged into Labour",
+            "Parliament suspended all municipal council elections across Leicestershire",
+            "Asian families left Highfields for West Midlands factories before 1979"
           ],
-          "answer": "Broad anti-racist unity—Asian youth, Indian Workers’ Association, churches, unions, and 5,000 counter-marchers in April 1979—coupled with Labour council reform",
-          "a": "Broad anti-racist unity—Asian youth, Indian Workers’ Association, churches, unions, and 5,000 counter-marchers in April 1979—coupled with Labour council reform",
+          "answer": "Indian Workers’ Association, youth groups, churches, and 5,000 marchers united",
+          "a": "Indian Workers’ Association, youth groups, churches, and 5,000 marchers united",
           "explanation": "Community mobilisation and municipal investment undercut far-right politics."
         },
         {
           "stage": 3,
-          "question": "How did Leicester City Council’s policies shift from the late 1970s onward?",
-          "q": "How did Leicester City Council’s policies shift from the late 1970s onward?",
-          "options": [
-            "Younger Labour and Asian councillors replaced deterrence with housing improvement grants, bilingual services, and funding for multicultural centres and Diwali",
-            "It placed a second deterrence advert in European newspapers in 1985 barring Polish and Lithuanian workers",
-            "It compulsorily purchased and bulldozed the entire Belgrave Road shopping district for motorway widening",
-            "It banned all public religious processions, Belgrave Road Diwali lights, and outdoor multicultural festivals across Leicester for the next twenty consecutive years"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Younger Labour and Asian councillors replaced deterrence with housing improvement grants, bilingual services, and funding for multicultural centres and Diwali",
-          "a": "Younger Labour and Asian councillors replaced deterrence with housing improvement grants, bilingual services, and funding for multicultural centres and Diwali",
-          "explanation": "Leicester became nationally admired for municipal race equality and interfaith partnership."
+          "tier": "schema",
+          "question": "How did Leicester overcome far-right National Front momentum between 1976 and 1979?",
+          "q": "How did Leicester overcome far-right National Front momentum between 1976 and 1979?",
+          "options": [
+            "Asian groups, churches, and 5,000 Anti-Nazi League marchers united as younger councillors led reform",
+            "Council leaders placed fresh newspaper adverts banning public marches across Highfields and Belgrave",
+            "Local TGWU union officers paid strike benefits during the 1974 walkout to defeat racism",
+            "Westminster abolished local borough elections in Leicester after the 1976 vote"
+          ],
+          "answer": "Asian groups, churches, and 5,000 Anti-Nazi League marchers united as younger councillors led reform",
+          "a": "Asian groups, churches, and 5,000 Anti-Nazi League marchers united as younger councillors led reform",
+          "explanation": "Broad anti-racist street mobilisation combined with new municipal leadership toward multiculturalism to collapse the NF."
         },
         {
           "stage": 4,
           "question": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
           "q": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
           "options": [
-            "Fluent English, professional/clerical education, commercial retail know-how, and close extended-family pooling of capital",
-            "£10,000 cash resettlement grants paid out to every departing family by Idi Amin in Kampala",
-            "Free freehold corner shops gifted to arriving families by the British Brothers’ League in 1972",
-            "Exclusive royal customs monopolies on East Midlands woollen cloth exports granted directly by Whitehall ministries in 1972"
+            "Fluent English, higher education, accounting skill, and retail experience",
+            "£10,000 cash resettlement grants paid by Idi Amin",
+            "Free freehold corner shops gifted by the National Front",
+            "Exclusive royal monopolies on East Midlands wool exports"
           ],
-          "answer": "Fluent English, professional/clerical education, commercial retail know-how, and close extended-family pooling of capital",
-          "a": "Fluent English, professional/clerical education, commercial retail know-how, and close extended-family pooling of capital",
+          "answer": "Fluent English, higher education, accounting skill, and retail experience",
+          "a": "Fluent English, higher education, accounting skill, and retail experience",
           "explanation": "Human and social capital enabled rapid recovery from complete material confiscation."
         },
         {
@@ -22233,13 +22500,13 @@ export default {
           "question": "Why did ‘Belgrave Road’ earn the famous nickname the ‘Golden Mile’?",
           "q": "Why did ‘Belgrave Road’ earn the famous nickname the ‘Golden Mile’?",
           "options": [
-            "Its dense row of 22-carat gold jewellery boutiques, silk sari emporiums, sweet marts, and Gujarati restaurants attracting shoppers nationwide",
-            "Hoards of Roman gold coins were excavated beneath Belgrave Road pavements during 1975 roadworks",
-            "Every cast-iron streetlamp along Belgrave Road was gilded in gold leaf for Queen Victoria’s Jubilee",
-            "The Bank of England relocated half of its national gold gold and silver reserves from Threadneedle Street into secure Belgrave Road bank vaults in 1975"
+            "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
+            "Hoards of Roman gold coins found beneath pavements",
+            "Cast-iron streetlamps gilded in gold leaf for Victoria",
+            "Bank of England vaults built beneath Belgrave terraces"
           ],
-          "answer": "Its dense row of 22-carat gold jewellery boutiques, silk sari emporiums, sweet marts, and Gujarati restaurants attracting shoppers nationwide",
-          "a": "Its dense row of 22-carat gold jewellery boutiques, silk sari emporiums, sweet marts, and Gujarati restaurants attracting shoppers nationwide",
+          "answer": "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
+          "a": "22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants",
           "explanation": "Weekend coach excursions from across Britain made Belgrave Road an economic powerhouse."
         },
         {
@@ -22247,13 +22514,13 @@ export default {
           "question": "How did Asian entrepreneurs impact Leicester’s traditional textile and knitwear sector in the 1970s–90s?",
           "q": "How did Asian entrepreneurs impact Leicester’s traditional textile and knitwear sector in the 1970s–90s?",
           "options": [
-            "They founded hundreds of agile family-run knitwear, hosiery, and garment firms that sustained thousands of manufacturing jobs as older mills closed",
-            "They closed every traditional hosiery and bootmaking factory across the East Midlands during the 1970s",
-            "They shipped raw unspun Midlands wool across the North Sea to Bruges and Antwerp instead of weaving locally",
-            "They converted Leicester’s industrial workshops from knitwear manufacturing into heavy railway locomotive engineering and deep coal-mining businesses"
+            "Asian-owned knitwear firms rescued Leicester’s declining textile trade",
+            "Entrepreneurs closed every hosiery and bootmaking factory in Leicestershire",
+            "Firms shipped raw Midlands wool unspun to Antwerp looms",
+            "Workshops converted knitwear factories into heavy coal-mining depots"
           ],
-          "answer": "They founded hundreds of agile family-run knitwear, hosiery, and garment firms that sustained thousands of manufacturing jobs as older mills closed",
-          "a": "They founded hundreds of agile family-run knitwear, hosiery, and garment firms that sustained thousands of manufacturing jobs as older mills closed",
+          "answer": "Asian-owned knitwear firms rescued Leicester’s declining textile trade",
+          "a": "Asian-owned knitwear firms rescued Leicester’s declining textile trade",
           "explanation": "Asian enterprise gave Leicester’s garment and hosiery trade a vital second lease of life."
         },
         {
@@ -22261,13 +22528,13 @@ export default {
           "question": "What global distinction do Leicester’s annual ‘Diwali’ celebrations on Belgrave Road hold?",
           "q": "What global distinction do Leicester’s annual ‘Diwali’ celebrations on Belgrave Road hold?",
           "options": [
-            "They are the largest Diwali street celebrations anywhere outside India, drawing 35,000–40,000 visitors",
-            "They are held exclusively indoors behind closed doors inside Westminster Hall in London",
-            "They take place once every ten years in July to celebrate Leicester’s medieval town charters",
-            "They were originally founded in 1575 by Dutch and Walloon Protestant refugees settling across Kentish towns"
+            "Largest Diwali festival outside India with over 35,000 spectators",
+            "Held strictly indoors inside Westminster Hall in London",
+            "Staged once every decade to mark medieval town charters",
+            "Founded in 1575 by Dutch Protestant refugees in Kent"
           ],
-          "answer": "They are the largest Diwali street celebrations anywhere outside India, drawing 35,000–40,000 visitors",
-          "a": "They are the largest Diwali street celebrations anywhere outside India, drawing 35,000–40,000 visitors",
+          "answer": "Largest Diwali festival outside India with over 35,000 spectators",
+          "a": "Largest Diwali festival outside India with over 35,000 spectators",
           "explanation": "Co-sponsored by the council since 1983, Leicester’s Diwali switch-on and Diwali Day attract massive diverse crowds."
         },
         {
@@ -22275,13 +22542,13 @@ export default {
           "question": "What double political milestone did Leicester reach in 1987?",
           "q": "What double political milestone did Leicester reach in 1987?",
           "options": [
-            "Inaugurating its first Asian Lord Mayor (Gordhan Parmar) and electing Keith Vaz as Labour MP for Leicester East",
-            "Electing Dadabhai Naoroji and T.P. O’Connor simultaneously to represent Midlands seats in Parliament",
-            "Passing the 1905 Aliens Act while repealing the Victorian Corn Laws across Leicestershire",
-            "Sending Leicester delegates to address the April 1848 Chartist mass rally led by Feargus O’Connor in South London"
+            "First Asian Lord Mayor Gordhan Parmar and MP Keith Vaz",
+            "Dadabhai Naoroji and T.P. O’Connor elected in Midlands seats",
+            "Passing the 1905 Aliens Act across Leicestershire",
+            "Sending Leicester delegates to the 1848 Chartist rally"
           ],
-          "answer": "Inaugurating its first Asian Lord Mayor (Gordhan Parmar) and electing Keith Vaz as Labour MP for Leicester East",
-          "a": "Inaugurating its first Asian Lord Mayor (Gordhan Parmar) and electing Keith Vaz as Labour MP for Leicester East",
+          "answer": "First Asian Lord Mayor Gordhan Parmar and MP Keith Vaz",
+          "a": "First Asian Lord Mayor Gordhan Parmar and MP Keith Vaz",
           "explanation": "1987 cemented British Asian leadership in both Leicester Town Hall and Westminster."
         },
         {
@@ -22300,17 +22567,23 @@ export default {
         },
         {
           "stage": 5,
-          "question": "By the 2021 Census, roughly what proportion of Leicester’s residents identified as British Asian?",
-          "q": "By the 2021 Census, roughly what proportion of Leicester’s residents identified as British Asian?",
-          "options": [
-            "Around 43 per cent",
-            "Under 3 per cent",
-            "Exactly 95 per cent",
-            "Around 10 per cent"
+          "stages": [
+            2,
+            4,
+            5
           ],
-          "answer": "Around 43 per cent",
-          "a": "Around 43 per cent",
-          "explanation": "Leicester became one of Britain’s flagship plural cities with thriving Hindu, Muslim, Sikh, Jain, and Christian communities."
+          "tier": "schema",
+          "question": "How did the refugees warned away in 1972 transform Leicester’s economy and culture?",
+          "q": "How did the refugees warned away in 1972 transform Leicester’s economy and culture?",
+          "options": [
+            "Extended families renovated Belgrave terraces, built the Golden Mile, and sparked global Diwali festivals",
+            "Arrivals depended permanently on council flats while traditional hosiery and shoe factories shut",
+            "Ugandan Asians relocated quickly to rural Lincolnshire farms, leaving Belgrave properties derelict",
+            "Leicester City Council blocked temple conversions and banned Belgrave Road street celebrations"
+          ],
+          "answer": "Extended families renovated Belgrave terraces, built the Golden Mile, and sparked global Diwali festivals",
+          "a": "Extended families renovated Belgrave terraces, built the Golden Mile, and sparked global Diwali festivals",
+          "explanation": "Families warned not to come rescued run-down housing, revived textiles, and created Britain’s plural Asian hub."
         }
       ],
       "exam_practice": {
@@ -23531,34 +23804,16 @@ export default {
             "explanation": "Prosperous East Midlands textile, shoe, and engineering factories had acute post-war labour shortages."
           },
           {
-            "stage": 2,
-            "question": "Who ordered the sudden 90-day expulsion of Uganda’s entire Asian population on 4 August 1972?",
-            "answer": "Ugandan military dictator Idi Amin",
-            "explanation": "Idi Amin confiscated Asian businesses and bank accounts, allowing departing families barely £55 and one suitcase."
-          },
-          {
-            "stage": 3,
-            "question": "What triggered the twelve-week ‘Imperial Typewriters Strike’ in Leicester in May 1974?",
-            "answer": "500 mostly South Asian women and men walked out over higher output targets, lower bonuses than white staff, and local TGWU refusal to allow Asian shop stewards",
-            "explanation": "Imperial Typewriters exposed dual discrimination by factory managers and local union officials."
-          },
-          {
-            "stage": 4,
-            "question": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
-            "answer": "Fluent English, professional/clerical education, commercial retail know-how, and close extended-family pooling of capital",
-            "explanation": "Human and social capital enabled rapid recovery from complete material confiscation."
-          },
-          {
-            "stage": 5,
-            "question": "What global distinction do Leicester’s annual ‘Diwali’ celebrations on Belgrave Road hold?",
-            "answer": "They are the largest Diwali street celebrations anywhere outside India, drawing 35,000–40,000 visitors",
-            "explanation": "Co-sponsored by the council since 1983, Leicester’s Diwali switch-on and Diwali Day attract massive diverse crowds."
-          },
-          {
             "stage": 1,
             "question": "In which inner-city Leicester district did early post-1945 South Asian factory workers settle first?",
             "answer": "Highfields (and Spinney Hills)",
             "explanation": "Affordable Victorian terraces in Highfields lay close to the city station and hosiery factories."
+          },
+          {
+            "stage": 2,
+            "question": "Who ordered the sudden 90-day expulsion of Uganda’s entire Asian population on 4 August 1972?",
+            "answer": "Ugandan military dictator Idi Amin",
+            "explanation": "Idi Amin confiscated Asian businesses and bank accounts, allowing departing families barely £55 and one suitcase."
           },
           {
             "stage": 2,
@@ -23567,22 +23822,43 @@ export default {
             "explanation": "Honouring their UK passports, Heath’s government airlifted ~27,000–28,000 Ugandan Asians to Britain while Canada and India took others."
           },
           {
-            "stage": 3,
-            "question": "How close did the far-right ‘National Front’ come to winning seats on Leicester City Council in the May 1976 local elections?",
-            "answer": "It won 18.5 per cent of the vote (43,733 votes), missing a council seat in Abbey Ward by just 63 votes",
-            "explanation": "1976 marked the dangerous high-water mark of National Front electoral support in Leicester."
-          },
-          {
             "stage": 4,
-            "question": "What had Leicester City Council originally planned for the run-down ‘Belgrave’ neighbourhood before Ugandan Asian families bought and renovated its terraces?",
-            "answer": "Widespread slum-clearance demolition",
-            "explanation": "Owner-occupier renovation and council improvement grants saved thousands of Victorian terraces from the bulldozer."
+            "question": "What invisible advantages helped Ugandan and Kenyan Asian families launch businesses rapidly despite arriving with £55?",
+            "answer": "Fluent English, higher education, accounting skill, and retail experience",
+            "explanation": "Human and social capital enabled rapid recovery from complete material confiscation."
           },
           {
             "stage": 5,
-            "question": "What double political milestone did Leicester reach in 1987?",
-            "answer": "Inaugurating its first Asian Lord Mayor (Gordhan Parmar) and electing Keith Vaz as Labour MP for Leicester East",
-            "explanation": "1987 cemented British Asian leadership in both Leicester Town Hall and Westminster."
+            "question": "What global distinction do Leicester’s annual ‘Diwali’ celebrations on Belgrave Road hold?",
+            "answer": "Largest Diwali festival outside India with over 35,000 spectators",
+            "explanation": "Co-sponsored by the council since 1983, Leicester’s Diwali switch-on and Diwali Day attract massive diverse crowds."
+          },
+          {
+            "stage": 3,
+            "question": "What triggered the twelve-week ‘Imperial Typewriters Strike’ in Leicester in May 1974?",
+            "answer": "Higher output quotas, lower bonuses, and barring Asian shop stewards",
+            "explanation": "Imperial Typewriters exposed dual discrimination by factory managers and local union officials."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Leicester City Council’s 1972 Uganda Argus advert backfire completely?",
+            "answer": "Families learned Leicester had a settled Asian community, bringing 10,000 arrivals by 1978",
+            "explanation": "Ironically, the warning revealed Leicester already possessed temples, grocers, and settled Asian neighbours."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Leicester overcome far-right National Front momentum between 1976 and 1979?",
+            "answer": "Asian groups, churches, and 5,000 Anti-Nazi League marchers united as younger councillors led reform",
+            "explanation": "Broad anti-racist street mobilisation combined with new municipal leadership toward multiculturalism to collapse the NF."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did the refugees warned away in 1972 transform Leicester’s economy and culture?",
+            "answer": "Extended families renovated Belgrave terraces, built the Golden Mile, and sparked global Diwali festivals",
+            "explanation": "Families warned not to come rescued run-down housing, revived textiles, and created Britain’s plural Asian hub."
           }
         ]
       },
@@ -23592,13 +23868,13 @@ export default {
           "question": "Which part of the Royal Borough of Kensington did Notting Hill (W11/W10) occupy, and how did its social character compare with South Kensington?",
           "q": "Which part of the Royal Borough of Kensington did Notting Hill (W11/W10) occupy, and how did its social character compare with South Kensington?",
           "options": [
-            "Working-class North Kensington—marked by multi-occupied Victorian slums and poverty, in sharp contrast to wealthy South Kensington",
-            "Affluent diplomatic South Kensington around Knightsbridge, museum avenues, and Hyde Park Mansions",
-            "Rural market-gardening farmland situated far outside Greater London’s nineteenth-century boundary",
-            "An ancient walled commercial quarter located inside the medieval City of London between Bishopsgate, Lombard Street, and Threadneedle Street"
+            "Working-class North Kensington contrasted sharply with rich South Kensington",
+            "Affluent South Kensington beside museum avenues and Hyde Park",
+            "Rural market-gardening farmland outside Greater London’s boundary",
+            "An ancient walled quarter inside the medieval City of London"
           ],
-          "answer": "Working-class North Kensington—marked by multi-occupied Victorian slums and poverty, in sharp contrast to wealthy South Kensington",
-          "a": "Working-class North Kensington—marked by multi-occupied Victorian slums and poverty, in sharp contrast to wealthy South Kensington",
+          "answer": "Working-class North Kensington contrasted sharply with rich South Kensington",
+          "a": "Working-class North Kensington contrasted sharply with rich South Kensington",
           "explanation": "North Kensington’s decaying 1850s terraces around Colville and Golborne suffered some of London’s worst post-war poverty."
         },
         {
@@ -23606,13 +23882,13 @@ export default {
           "question": "Why did nearby transport and hospital hubs make Notting Hill an attractive base for newly arrived Caribbean workers?",
           "q": "Why did nearby transport and hospital hubs make Notting Hill an attractive base for newly arrived Caribbean workers?",
           "options": [
-            "Proximity to Paddington Station, St Mary’s Hospital, and Westbourne Park Underground/bus depots",
-            "Proximity to Tilbury Ocean Terminal along the eastern Thames estuary docks",
-            "Free municipal staff houses reserved along wealthy Kensington Palace Gardens",
-            "Direct tramway routes connecting Ladbroke Grove straight to Avonmouth Docks and Bristol"
+            "Paddington Station, St Mary’s Hospital, and London Transport",
+            "Tilbury Ocean Terminal along the eastern Thames estuary",
+            "Free municipal houses along wealthy Kensington Palace Gardens",
+            "Direct tramway routes connecting Ladbroke Grove to Bristol"
           ],
-          "answer": "Proximity to Paddington Station, St Mary’s Hospital, and Westbourne Park Underground/bus depots",
-          "a": "Proximity to Paddington Station, St Mary’s Hospital, and Westbourne Park Underground/bus depots",
+          "answer": "Paddington Station, St Mary’s Hospital, and London Transport",
+          "a": "Paddington Station, St Mary’s Hospital, and London Transport",
           "explanation": "Early-morning shift workers on trains, buses, and hospital wards needed rooms within walking or short Tube distance."
         },
         {
@@ -23634,13 +23910,13 @@ export default {
           "question": "Which other migrant communities already lived in working-class North Kensington when Caribbean arrivals increased after 1948?",
           "q": "Which other migrant communities already lived in working-class North Kensington when Caribbean arrivals increased after 1948?",
           "options": [
-            "Irish labourers, Spanish/Portuguese and Moroccan workers, Polish veterans, and Traveller/Gypsy families",
-            "Hanseatic League timber merchants and Italian Lombard financiers from Florence",
-            "Exclusively wealthy aristocratic peers and diplomatic envoys of the Crown",
-            "Flemish worsted bay-and-say guild masters relocated directly from sixteenth-century Kent"
+            "Irish and Gypsy neighbours",
+            "Hanseatic merchants and Lombard financiers",
+            "Wealthy aristocratic peers and envoys",
+            "Flemish worsted weavers from sixteenth-century Kent"
           ],
-          "answer": "Irish labourers, Spanish/Portuguese and Moroccan workers, Polish veterans, and Traveller/Gypsy families",
-          "a": "Irish labourers, Spanish/Portuguese and Moroccan workers, Polish veterans, and Traveller/Gypsy families",
+          "answer": "Irish and Gypsy neighbours",
+          "a": "Irish and Gypsy neighbours",
           "explanation": "North Kensington had been a working-class lodging district since the late nineteenth century."
         },
         {
@@ -23662,13 +23938,13 @@ export default {
           "question": "Why could newly arrived Caribbean British citizens NOT simply rent a Kensington Borough Council flat in the 1950s?",
           "q": "Why could newly arrived Caribbean British citizens NOT simply rent a Kensington Borough Council flat in the 1950s?",
           "options": [
-            "Kensington Council required at least five years’ prior residency in the borough even to join its long waiting list",
-            "Caribbean British citizens were legally barred from paying Kensington municipal borough council rates",
-            "Kensington Borough Council owned zero municipal flats or terraced housing anywhere in the borough",
-            "All council flats stood empty in affluent South Kensington awaiting private purchase by wealthy West End property owners"
+            "Council required five years’ local residency to join its waiting list",
+            "Caribbean British citizens were barred from paying borough rates",
+            "Kensington Borough Council owned zero flats anywhere in London",
+            "All council flats stood empty awaiting West End private buyers"
           ],
-          "answer": "Kensington Council required at least five years’ prior residency in the borough even to join its long waiting list",
-          "a": "Kensington Council required at least five years’ prior residency in the borough even to join its long waiting list",
+          "answer": "Council required five years’ local residency to join its waiting list",
+          "a": "Council required five years’ local residency to join its waiting list",
           "explanation": "Strict residency points rules locked recent arrivals out of municipal housing throughout the 1950s."
         },
         {
@@ -23676,27 +23952,27 @@ export default {
           "question": "What everyday living conditions did researcher Pearl Jephcott record in her 1964 study ‘A Troubled Area’?",
           "q": "What everyday living conditions did researcher Pearl Jephcott record in her 1964 study ‘A Troubled Area’?",
           "options": [
-            "Fifteen to twenty-five people sharing one basement cold tap, landing slot-meter gas rings, paraffin heaters, and one broken toilet",
-            "Full central heating, hot running water, and private indoor bathrooms fitted on every tenement floor",
-            "Weekly rents strictly capped at five shillings per family across every terrace in Colville and Golborne",
-            "Almost zero families with young children lived inside multi-occupied Victorian rooming houses north of Westbourne Grove and Talbot Road"
+            "Fifteen to twenty-five tenants queuing for one basement tap and gas rings",
+            "Full central heating and private indoor bathrooms on every floor",
+            "Weekly rents capped at five shillings across Colville and Golborne",
+            "Zero families with children living north of Talbot Road"
           ],
-          "answer": "Fifteen to twenty-five people sharing one basement cold tap, landing slot-meter gas rings, paraffin heaters, and one broken toilet",
-          "a": "Fifteen to twenty-five people sharing one basement cold tap, landing slot-meter gas rings, paraffin heaters, and one broken toilet",
+          "answer": "Fifteen to twenty-five tenants queuing for one basement tap and gas rings",
+          "a": "Fifteen to twenty-five tenants queuing for one basement tap and gas rings",
           "explanation": "Severe HMO overcrowding produced high infant mortality and deadly paraffin-heater fires."
         },
         {
           "stage": 2,
-          "question": "Why did landlords place a few broken sticks of furniture inside HMO rooms before letting them?",
-          "q": "Why did landlords place a few broken sticks of furniture inside HMO rooms before letting them?",
+          "question": "How severely did infant mortality in North Kensington’s overcrowded HMOs compare with wealthy South Kensington?",
+          "q": "How severely did infant mortality in North Kensington’s overcrowded HMOs compare with wealthy South Kensington?",
           "options": [
-            "‘Furnished’ lettings carried far weaker legal protection against rent hikes and summary eviction than unfurnished tenancies",
-            "Kensington Borough Council awarded £100 repair grants for landlords supplying antique chairs",
-            "Newly arrived rail and bus workers refused to carry wooden trunks up Paddington Station stairs",
-            "West London Rent Tribunals legally prohibited private landlords from letting unfurnished rooms across North Kensington streets"
+            "Infant mortality ran five times South Kensington’s rate",
+            "Infant mortality was lower than in South Kensington",
+            "Kensington Council fixed equal mortality across all wards",
+            "Paraffin heaters eliminated dampness and illness in basements"
           ],
-          "answer": "‘Furnished’ lettings carried far weaker legal protection against rent hikes and summary eviction than unfurnished tenancies",
-          "a": "‘Furnished’ lettings carried far weaker legal protection against rent hikes and summary eviction than unfurnished tenancies",
+          "answer": "Infant mortality ran five times South Kensington’s rate",
+          "a": "Infant mortality ran five times South Kensington’s rate",
           "explanation": "Letting rooms as ‘furnished’ let landlords evict anyone who complained to the Rent Tribunal."
         },
         {
@@ -23704,13 +23980,13 @@ export default {
           "question": "How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?",
           "q": "How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?",
           "options": [
-            "It removed rent caps whenever controlled sitting tenants vacated, giving landlords a huge financial incentive to harass protected tenants out",
-            "It made all private residential renting illegal across the Royal Borough of Kensington and Chelsea",
-            "It awarded every rent-controlled sitting tenant £1,000 in Treasury compensation upon moving out",
-            "It compelled private HMO landlords across North Kensington to install free central heating, hot running water, and private indoor bathrooms on every floor"
+            "It lifted rent caps whenever controlled sitting tenants left",
+            "It made private residential renting illegal across Kensington",
+            "It awarded every sitting tenant £1,000 compensation on leaving",
+            "It forced landlords to install free central heating everywhere"
           ],
-          "answer": "It removed rent caps whenever controlled sitting tenants vacated, giving landlords a huge financial incentive to harass protected tenants out",
-          "a": "It removed rent caps whenever controlled sitting tenants vacated, giving landlords a huge financial incentive to harass protected tenants out",
+          "answer": "It lifted rent caps whenever controlled sitting tenants left",
+          "a": "It lifted rent caps whenever controlled sitting tenants left",
           "explanation": "‘Creeping decontrol’ meant emptying a £1-a-week controlled flat let a landlord split it into four £5-a-week rooms."
         },
         {
@@ -23732,28 +24008,33 @@ export default {
           "question": "What ‘winkling’ tactics did Peter Rachman’s enforcers use to drive out rent-controlled white sitting tenants?",
           "q": "What ‘winkling’ tactics did Peter Rachman’s enforcers use to drive out rent-controlled white sitting tenants?",
           "options": [
-            "Patrolling hallways with Alsatian guard dogs, cutting off water/electricity, removing roof tiles, and staging noisy all-night parties",
-            "Applying politely through High Court barristers over ten years for peaceful vacant possession of flats",
-            "Offering sitting tenants subsidised modern luxury council flats across neighbouring Chelsea and Fulham",
-            "Closing Portobello Road street market on Saturdays to force protected sitting tenants and stallholders out of North Kensington terraces"
+            "Alsatian guard dogs, smashed toilets, or removing roof tiles",
+            "Applying politely through High Court barristers over ten years",
+            "Offering sitting tenants modern luxury flats across Chelsea",
+            "Closing Portobello Road street market on Saturdays"
           ],
-          "answer": "Patrolling hallways with Alsatian guard dogs, cutting off water/electricity, removing roof tiles, and staging noisy all-night parties",
-          "a": "Patrolling hallways with Alsatian guard dogs, cutting off water/electricity, removing roof tiles, and staging noisy all-night parties",
+          "answer": "Alsatian guard dogs, smashed toilets, or removing roof tiles",
+          "a": "Alsatian guard dogs, smashed toilets, or removing roof tiles",
           "explanation": "Intimidation forced protected tenants out so houses could be subdivided at uncontrolled rents."
         },
         {
           "stage": 3,
-          "question": "Why did many Caribbean newcomers rent from Peter Rachman despite his extortionate £4–£6 weekly room charges?",
-          "q": "Why did many Caribbean newcomers rent from Peter Rachman despite his extortionate £4–£6 weekly room charges?",
-          "options": [
-            "When up to 90 per cent of private London adverts enforced a ‘Whites Only’ colour bar, Rachman accepted Black tenants immediately for cash",
-            "Rachman charged barely half the weekly rent of Kensington Borough Council’s municipal family flats",
-            "Rachman served as a founding trustee of Reverend Bruce Kenrick’s Notting Hill Housing Trust charity",
-            "Every multi-occupied Victorian townhouse Rachman bought in W11 boasted newly renovated private kitchens, hot baths, and private back gardens"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "When up to 90 per cent of private London adverts enforced a ‘Whites Only’ colour bar, Rachman accepted Black tenants immediately for cash",
-          "a": "When up to 90 per cent of private London adverts enforced a ‘Whites Only’ colour bar, Rachman accepted Black tenants immediately for cash",
-          "explanation": "Widespread racial discrimination by ‘respectable’ landlords handed Rachman a captive clientele."
+          "tier": "schema",
+          "question": "How did the 1957 Rent Act combine with racial exclusion to trap Caribbean tenants in W11?",
+          "q": "How did the 1957 Rent Act combine with racial exclusion to trap Caribbean tenants in W11?",
+          "options": [
+            "Landlords harassed protected tenants out and charged excluded Caribbean workers £4 to £6 weekly",
+            "Removing rent caps cut weekly HMO room charges down to £1 for Caribbean families",
+            "Kensington Council gave five-year residency waivers to tenants living in Powis Square basements",
+            "Building societies offered cheap mortgages to Black workers leaving damp Colville rooming houses"
+          ],
+          "answer": "Landlords harassed protected tenants out and charged excluded Caribbean workers £4 to £6 weekly",
+          "a": "Landlords harassed protected tenants out and charged excluded Caribbean workers £4 to £6 weekly",
+          "explanation": "Creeping decontrol incentivised ruthless winkling while colour-bar exclusions forced newcomers to pay inflated rents."
         },
         {
           "stage": 4,
@@ -23774,19 +24055,19 @@ export default {
           "question": "How did the Notting Hill Housing Trust turn £500 donations into renovated family homes?",
           "q": "How did the Notting Hill Housing Trust turn £500 donations into renovated family homes?",
           "options": [
-            "It combined public donations with council mortgage loans to purchase decaying townhouses, install kitchens and bathrooms, and charge fair rents",
-            "It compulsorily demolished Portobello Road terraces to construct elevated Westway motorway flyovers",
-            "It paid single steamship and air fares for dissatisfied Notting Hill tenants returning to Port of Spain",
-            "It campaigned vigorously inside Westminster to repeal Labour’s 1965 Rent Act protections against private landlord harassment and forced eviction"
+            "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
+            "It demolished Portobello Road terraces to construct motorway flyovers",
+            "It paid single air fares for tenants returning to Trinidad",
+            "It campaigned in Westminster to repeal the 1965 Rent Act"
           ],
-          "answer": "It combined public donations with council mortgage loans to purchase decaying townhouses, install kitchens and bathrooms, and charge fair rents",
-          "a": "It combined public donations with council mortgage loans to purchase decaying townhouses, install kitchens and bathrooms, and charge fair rents",
+          "answer": "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
+          "a": "Public donations and council mortgage loans renovated decaying houses into fair-rent flats",
           "explanation": "Charitable renovation preserved W11’s Victorian streetscape while giving families clean, secure homes."
         },
         {
           "stage": 4,
-          "question": "Which famous national homelessness charity did Bruce Kenrick co-found in December 1966, building directly on NHHT’s work?",
-          "q": "Which famous national homelessness charity did Bruce Kenrick co-found in December 1966, building directly on NHHT’s work?",
+          "question": "Which famous national homelessness charity was co-founded in 1966 building on the Notting Hill Housing Trust?",
+          "q": "Which famous national homelessness charity was co-founded in 1966 building on the Notting Hill Housing Trust?",
           "options": [
             "Shelter",
             "The Royal Bounty",
@@ -23799,30 +24080,34 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What did community organiser George Clark’s 1967 ‘Notting Hill Summer Project’ achieve?",
-          "q": "What did community organiser George Clark’s 1967 ‘Notting Hill Summer Project’ achieve?",
-          "options": [
-            "Over a hundred student volunteers surveyed 5,000 W11 households door to door, compiling hard evidence of slum rents and playspace shortages",
-            "It organised Sir Oswald Mosley’s Union Movement parliamentary election campaign across North Kensington",
-            "It forced London Transport to close Westbourne Park Underground Station throughout summer 1967",
-            "It financed and constructed the twenty-seven-storey Trellick Tower council block in six weeks to rehouse every Colville and Golborne tenant"
+          "stages": [
+            4
           ],
-          "answer": "Over a hundred student volunteers surveyed 5,000 W11 households door to door, compiling hard evidence of slum rents and playspace shortages",
-          "a": "Over a hundred student volunteers surveyed 5,000 W11 households door to door, compiling hard evidence of slum rents and playspace shortages",
-          "explanation": "The 1967 Housing Register exposed systematic overcrowding and led to adventure playgrounds under the Westway."
+          "tier": "schema",
+          "question": "How did community action in Notting Hill tackle slum housing before Westminster intervened?",
+          "q": "How did community action in Notting Hill tackle slum housing before Westminster intervened?",
+          "options": [
+            "The Housing Trust rehoused nearly 1,000 residents while 1967 volunteers surveyed 5,000 homes",
+            "Council sanitary inspectors jailed every shell-company landlord around Colville Road in 1962",
+            "Church leaders raised £10 to ship Caribbean tenants out to suburban council estates",
+            "Students demolished decaying Golborne terraces to build private boutique arcades"
+          ],
+          "answer": "The Housing Trust rehoused nearly 1,000 residents while 1967 volunteers surveyed 5,000 homes",
+          "a": "The Housing Trust rehoused nearly 1,000 residents while 1967 volunteers surveyed 5,000 homes",
+          "explanation": "Grassroots charities bought and repaired slum houses, documented overcrowding, and launched national charity Shelter."
         },
         {
           "stage": 5,
           "question": "How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?",
           "q": "How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?",
           "options": [
-            "Stalls and shops began importing and selling yams, green bananas, plantain, sweet potatoes, dasheen, okra, and saltfish",
-            "All fresh produce stalls closed in 1955 and were replaced permanently by West London motor showrooms",
-            "Only wartime rationed turnips, cabbage, and salted Baltic herring were sold along Portobello Road",
-            "Kensington Borough Council relocated Portobello street market permanently into wealthy South Kensington residential squares"
+            "Green bananas, yams, sweet potatoes, dasheen, okra, and salted cod",
+            "Only motor showrooms replaced fresh produce stalls in 1955",
+            "Only wartime rationed turnips and salted Baltic herring",
+            "Italian mosaic floors and German copper pots"
           ],
-          "answer": "Stalls and shops began importing and selling yams, green bananas, plantain, sweet potatoes, dasheen, okra, and saltfish",
-          "a": "Stalls and shops began importing and selling yams, green bananas, plantain, sweet potatoes, dasheen, okra, and saltfish",
+          "answer": "Green bananas, yams, sweet potatoes, dasheen, okra, and salted cod",
+          "a": "Green bananas, yams, sweet potatoes, dasheen, okra, and salted cod",
           "explanation": "Caribbean ingredients made Portobello Road and Golborne Road culinary anchors for West London’s Black community."
         },
         {
@@ -23841,30 +24126,35 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which 1964–65 Labour housing laws finally curbed Rachman-style harassment after the 1963 scandal?",
-          "q": "Which 1964–65 Labour housing laws finally curbed Rachman-style harassment after the 1963 scandal?",
-          "options": [
-            "The Protection from Eviction Act (1964) and Rent Act (1965), making tenant harassment and illegal eviction criminal offences and introducing ‘fair rents’",
-            "The Aliens Act (1905) and the Merchant Shipping Act (1823) governing port arrival and seafarers",
-            "The Commonwealth Immigrants Acts (1962 and 1968) restricting entry via employment work vouchers",
-            "The Elizabethan Statute of Artificers (1563) and Edward I’s 1303 Carta Mercatoria regulating foreign craft guilds, mixed juries, and royal wool customs duties"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "The Protection from Eviction Act (1964) and Rent Act (1965), making tenant harassment and illegal eviction criminal offences and introducing ‘fair rents’",
-          "a": "The Protection from Eviction Act (1964) and Rent Act (1965), making tenant harassment and illegal eviction criminal offences and introducing ‘fair rents’",
-          "explanation": "Exposure of Rachmanism forced Westminster to criminalise landlord intimidation and restore rent regulation."
+          "tier": "schema",
+          "question": "How did the 1963 exposure of slum harassment force national housing law reform?",
+          "q": "How did the 1963 exposure of slum harassment force national housing law reform?",
+          "options": [
+            "Rachmanism scandals forced criminal bans on harassment in the 1964–65 Rent Acts",
+            "Westminster repealed the 1964 Rent Act to help boutique shoppers on Portobello Road",
+            "Swinging Sixties vintage stalls bought decaying Colville HMOs to end overcrowding",
+            "Shell companies gained legal protection against council sanitary repair notices"
+          ],
+          "answer": "Rachmanism scandals forced criminal bans on harassment in the 1964–65 Rent Acts",
+          "a": "Rachmanism scandals forced criminal bans on harassment in the 1964–65 Rent Acts",
+          "explanation": "National exposure of W11 slum intimidation forced Parliament to criminalise tenant harassment and regulate rents."
         },
         {
           "stage": 5,
           "question": "Why was the sharp contrast between wealthy South Kensington and impoverished North Kensington important in Notting Hill’s history?",
           "q": "Why was the sharp contrast between wealthy South Kensington and impoverished North Kensington important in Notting Hill’s history?",
           "options": [
-            "Borough-wide statistics hid Colville and Golborne’s severe poverty and fivefold higher infant mortality behind South Kensington’s affluence",
-            "North Kensington rooming-house residents were legally exempt from paying municipal rates or weekly rents",
-            "A nine-foot brick boundary wall physically prevented pedestrians from walking south of Notting Hill Gate",
-            "Affluent South Kensington actually suffered far worse HMO overcrowding, damp basements, and fivefold higher infant mortality than North W11"
+            "Affluent boutique shoppers brushed past families returning to damp Colville HMOs",
+            "North Kensington residents were legally exempt from paying municipal rates",
+            "A nine-foot brick wall prevented walking south of Notting Hill Gate",
+            "Wealthy South Kensington suffered worse overcrowding and higher infant mortality"
           ],
-          "answer": "Borough-wide statistics hid Colville and Golborne’s severe poverty and fivefold higher infant mortality behind South Kensington’s affluence",
-          "a": "Borough-wide statistics hid Colville and Golborne’s severe poverty and fivefold higher infant mortality behind South Kensington’s affluence",
+          "answer": "Affluent boutique shoppers brushed past families returning to damp Colville HMOs",
+          "a": "Affluent boutique shoppers brushed past families returning to damp Colville HMOs",
           "explanation": "Activists like Bruce Kenrick and Pearl Jephcott had to expose hidden poverty inside a famously rich Royal Borough."
         }
       ],
@@ -25064,7 +25354,7 @@ export default {
           {
             "stage": 1,
             "question": "Which part of the Royal Borough of Kensington did Notting Hill (W11/W10) occupy, and how did its social character compare with South Kensington?",
-            "answer": "Working-class North Kensington—marked by multi-occupied Victorian slums and poverty, in sharp contrast to wealthy South Kensington",
+            "answer": "Working-class North Kensington contrasted sharply with rich South Kensington",
             "explanation": "North Kensington’s decaying 1850s terraces around Colville and Golborne suffered some of London’s worst post-war poverty."
           },
           {
@@ -25074,52 +25364,55 @@ export default {
             "explanation": "Large Victorian townhouses were split into ten or more separately rented single furnished rooms."
           },
           {
-            "stage": 3,
-            "question": "How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?",
-            "answer": "It removed rent caps whenever controlled sitting tenants vacated, giving landlords a huge financial incentive to harass protected tenants out",
-            "explanation": "‘Creeping decontrol’ meant emptying a £1-a-week controlled flat let a landlord split it into four £5-a-week rooms."
-          },
-          {
             "stage": 4,
             "question": "Who founded the charitable ‘Notting Hill Housing Trust (NHHT)’ in late 1963 to buy and renovate multi-occupied slum houses?",
             "answer": "Reverend Bruce Kenrick",
             "explanation": "Church of Scotland minister Bruce Kenrick launched NHHT in 1963 and rehoused nearly 1,000 people in its first five years."
           },
           {
-            "stage": 5,
-            "question": "How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?",
-            "answer": "Stalls and shops began importing and selling yams, green bananas, plantain, sweet potatoes, dasheen, okra, and saltfish",
-            "explanation": "Caribbean ingredients made Portobello Road and Golborne Road culinary anchors for West London’s Black community."
-          },
-          {
             "stage": 1,
             "question": "Why did nearby transport and hospital hubs make Notting Hill an attractive base for newly arrived Caribbean workers?",
-            "answer": "Proximity to Paddington Station, St Mary’s Hospital, and Westbourne Park Underground/bus depots",
+            "answer": "Paddington Station, St Mary’s Hospital, and London Transport",
             "explanation": "Early-morning shift workers on trains, buses, and hospital wards needed rooms within walking or short Tube distance."
           },
           {
             "stage": 2,
             "question": "Why could newly arrived Caribbean British citizens NOT simply rent a Kensington Borough Council flat in the 1950s?",
-            "answer": "Kensington Council required at least five years’ prior residency in the borough even to join its long waiting list",
+            "answer": "Council required five years’ local residency to join its waiting list",
             "explanation": "Strict residency points rules locked recent arrivals out of municipal housing throughout the 1950s."
           },
           {
             "stage": 3,
-            "question": "Which notorious Notting Hill slum landlord gave his name to the dictionary term ‘Rachmanism’?",
-            "answer": "Peter Rachman",
-            "explanation": "Polish-born Perec ‘Peter’ Rachman controlled over eighty houses and clubs around St Stephen’s Gardens and Powis Square before dying in 1962."
-          },
-          {
-            "stage": 4,
-            "question": "How did the Notting Hill Housing Trust turn £500 donations into renovated family homes?",
-            "answer": "It combined public donations with council mortgage loans to purchase decaying townhouses, install kitchens and bathrooms, and charge fair rents",
-            "explanation": "Charitable renovation preserved W11’s Victorian streetscape while giving families clean, secure homes."
+            "question": "How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?",
+            "answer": "It lifted rent caps whenever controlled sitting tenants left",
+            "explanation": "‘Creeping decontrol’ meant emptying a £1-a-week controlled flat let a landlord split it into four £5-a-week rooms."
           },
           {
             "stage": 5,
-            "question": "What simultaneous cultural trend transformed the southern end of Portobello Road during the late 1950s and 1960s?",
-            "answer": "London’s ‘Swinging Sixties’ antiques arcades, vintage fashion stalls, photographers, and bohemian music culture",
-            "explanation": "Fashionable Swinging Sixties visitors mingled just streets away from overcrowded Colville tenements."
+            "question": "How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?",
+            "answer": "Green bananas, yams, sweet potatoes, dasheen, okra, and salted cod",
+            "explanation": "Caribbean ingredients made Portobello Road and Golborne Road culinary anchors for West London’s Black community."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the 1957 Rent Act combine with racial exclusion to trap Caribbean tenants in W11?",
+            "answer": "Landlords harassed protected tenants out and charged excluded Caribbean workers £4 to £6 weekly",
+            "explanation": "Creeping decontrol incentivised ruthless winkling while colour-bar exclusions forced newcomers to pay inflated rents."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did community action in Notting Hill tackle slum housing before Westminster intervened?",
+            "answer": "The Housing Trust rehoused nearly 1,000 residents while 1967 volunteers surveyed 5,000 homes",
+            "explanation": "Grassroots charities bought and repaired slum houses, documented overcrowding, and launched national charity Shelter."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did the 1963 exposure of slum harassment force national housing law reform?",
+            "answer": "Rachmanism scandals forced criminal bans on harassment in the 1964–65 Rent Acts",
+            "explanation": "National exposure of W11 slum intimidation forced Parliament to criminalise tenant harassment and regulate rents."
           }
         ]
       },
@@ -25129,13 +25422,13 @@ export default {
           "question": "Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?",
           "q": "Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?",
           "options": [
-            "Because damp single HMO rooms lacked living space and white pubs operated colour bars, cafes served as warm community living rooms and advice hubs",
-            "Kensington Borough Council awarded every Caribbean-owned café £500 annually from ratepayers’ funds",
-            "Cooking hot evening meals inside Notting Hill HMOs was outlawed under 1958 municipal fire bylaws",
-            "Registered Caribbean coffee bars along Westbourne Park Road were authorised by the Home Office to issue British passports and Commonwealth vouchers"
+            "Warm cafes and barbershops became community living rooms for shift workers",
+            "Kensington Council awarded every café £500 from ratepayers’ funds",
+            "Cooking hot meals inside HMOs was outlawed under fire bylaws",
+            "Coffee bars along Westbourne Park Road issued British passports"
           ],
-          "answer": "Because damp single HMO rooms lacked living space and white pubs operated colour bars, cafes served as warm community living rooms and advice hubs",
-          "a": "Because damp single HMO rooms lacked living space and white pubs operated colour bars, cafes served as warm community living rooms and advice hubs",
+          "answer": "Warm cafes and barbershops became community living rooms for shift workers",
+          "a": "Warm cafes and barbershops became community living rooms for shift workers",
           "explanation": "Cafes gave shift workers affordable island food, newspapers from home, and informal housing/legal support."
         },
         {
@@ -25157,27 +25450,27 @@ export default {
           "question": "Which traditional Caribbean dishes became everyday staples in Notting Hill’s cafes and market kitchens?",
           "q": "Which traditional Caribbean dishes became everyday staples in Notting Hill’s cafes and market kitchens?",
           "options": [
-            "Trinidadian roti and callaloo, Jamaican curried goat, ackee and saltfish, fried plantain, and rice and peas",
+            "Trinidadian roti, curried goat, rice and peas, plantain, ackee, and callaloo",
             "Baltic salted herring barrels and medieval spiced barley pottage",
-            "Liverpool sailors’ lobscouse stew and Lancashire mutton hotpot only",
-            "Flemish worsted weavers’ herb soups, Baltic salted herring, and medieval mutton pottage boiled in copper vats"
+            "Liverpool sailors’ lobscouse stew and Lancashire mutton hotpot",
+            "Flemish worsted weavers’ herb soups boiled in copper vats"
           ],
-          "answer": "Trinidadian roti and callaloo, Jamaican curried goat, ackee and saltfish, fried plantain, and rice and peas",
-          "a": "Trinidadian roti and callaloo, Jamaican curried goat, ackee and saltfish, fried plantain, and rice and peas",
+          "answer": "Trinidadian roti, curried goat, rice and peas, plantain, ackee, and callaloo",
+          "a": "Trinidadian roti, curried goat, rice and peas, plantain, ackee, and callaloo",
           "explanation": "Portobello and Golborne grocers imported tropical tubers, spices, and saltfish so cafes and mothers could cook island recipes."
         },
         {
           "stage": 1,
-          "question": "What informal nickname did residents give to ‘All Saints Road’ as it grew into W11’s premier Black-owned commercial street?",
-          "q": "What informal nickname did residents give to ‘All Saints Road’ as it grew into W11’s premier Black-owned commercial street?",
+          "question": "Which Caribbean ingredients did Portobello and Golborne grocers import for W11 households?",
+          "q": "Which Caribbean ingredients did Portobello and Golborne grocers import for W11 households?",
           "options": [
-            "‘The Frontline’ or ‘the Village’",
-            "‘The Golden Mile, W11’",
-            "‘Little Germany, W11’",
-            "‘The Steelyard, W11’"
+            "Green plantain, ackee, callaloo, coconut oil, and pepper sauces",
+            "Baltic ship-timber, pitch, wax, furs, and salted herring",
+            "Red-painted Pingsdorf wine jars and basalt lava grindstones",
+            "Market-garden celery, carrots, cabbages, and spiky teasels"
           ],
-          "answer": "‘The Frontline’ or ‘the Village’",
-          "a": "‘The Frontline’ or ‘the Village’",
+          "answer": "Green plantain, ackee, callaloo, coconut oil, and pepper sauces",
+          "a": "Green plantain, ackee, callaloo, coconut oil, and pepper sauces",
           "explanation": "All Saints Road’s dense cluster of Black cafes, barbers, tailors, and record shops made it the heart of Caribbean W11."
         },
         {
@@ -25213,41 +25506,46 @@ export default {
           "question": "What vital practical welfare role did the Mangrove play beyond serving Trinidadian food?",
           "q": "What vital practical welfare role did the Mangrove play beyond serving Trinidadian food?",
           "options": [
-            "Helping newcomers find rooms, read official letters, contact sympathetic lawyers, and share community news",
-            "Operating London Underground passenger trains along the Circle and Hammersmith & City lines",
-            "Collecting overdue municipal housing rates on behalf of Kensington Borough Council inspectors",
-            "Issuing official Ministry of Labour employment work vouchers under Macmillan’s 1962 Commonwealth Immigrants Act"
+            "Helping tenants find rooms or lawyers",
+            "Operating London Underground trains on the Hammersmith and City line",
+            "Collecting overdue municipal housing rates for Kensington Council",
+            "Issuing official Ministry of Labour work vouchers under the 1962 Act"
           ],
-          "answer": "Helping newcomers find rooms, read official letters, contact sympathetic lawyers, and share community news",
-          "a": "Helping newcomers find rooms, read official letters, contact sympathetic lawyers, and share community news",
+          "answer": "Helping tenants find rooms or lawyers",
+          "a": "Helping tenants find rooms or lawyers",
           "explanation": "Crichlow’s restaurant operated as an informal community centre and support desk."
         },
         {
           "stage": 2,
-          "question": "How did Kensington Council’s licensing committee deal a blow to the Mangrove’s finances in 1969?",
-          "q": "How did Kensington Council’s licensing committee deal a blow to the Mangrove’s finances in 1969?",
-          "options": [
-            "Following unsubstantiated police objections, it stripped the Mangrove of its late-night catering licence after 11 p.m.",
-            "It compulsorily purchased all properties on All Saints Road to clear space for a municipal park",
-            "It passed a Kensington bylaw prohibiting spicy Trinidadian and Jamaican cooking across the borough",
-            "It raised commercial business property rates tenfold across every West London Caribbean restaurant, coffee bar, and grocer"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Following unsubstantiated police objections, it stripped the Mangrove of its late-night catering licence after 11 p.m.",
-          "a": "Following unsubstantiated police objections, it stripped the Mangrove of its late-night catering licence after 11 p.m.",
-          "explanation": "Losing the post-11 p.m. licence barred Crichlow from serving late-shift transport workers as a sit-down restaurant."
+          "tier": "schema",
+          "question": "Why did cafes and the Mangrove Restaurant become vital community hubs across 1950s–60s W11?",
+          "q": "Why did cafes and the Mangrove Restaurant become vital community hubs across 1950s–60s W11?",
+          "options": [
+            "Exclusion from pubs and cramped rooms turned cafes into living rooms and welfare desks",
+            "White landlords paid Frank Crichlow to house evicted tenants inside El Rio",
+            "West End nightclubs closed at 11 p.m. to send diners to All Saints Road",
+            "Kensington Council funded Trinidadian cafes to replace borough housing waiting lists"
+          ],
+          "answer": "Exclusion from pubs and cramped rooms turned cafes into living rooms and welfare desks",
+          "a": "Exclusion from pubs and cramped rooms turned cafes into living rooms and welfare desks",
+          "explanation": "Cramped single rooms and pub colour bars made cafes and the Mangrove essential social and practical lifelines."
         },
         {
           "stage": 3,
           "question": "What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?",
           "q": "What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?",
           "options": [
-            "Unlicensed basement music, dancing, and drinking gatherings charging small entry fees where Black patrons were safe from pub/West End colour bars",
-            "Licensed five-star members’ nightclubs located along Knightsbridge and South Kensington squares",
-            "Official Kensington Borough Council youth recreation clubs funded through local parish rates",
-            "Charitable housing hostels operated by Reverend Bruce Kenrick and Church of Scotland elders to rehouse newly arrived North Kensington families in clean flats"
+            "Unlicensed basement dances selling rum punch, Red Stripe, and curried goat",
+            "Licensed five-star members’ nightclubs located along Knightsbridge squares",
+            "Official Kensington Council youth clubs funded through parish rates",
+            "Charitable housing hostels operated by Reverend Bruce Kenrick"
           ],
-          "answer": "Unlicensed basement music, dancing, and drinking gatherings charging small entry fees where Black patrons were safe from pub/West End colour bars",
-          "a": "Unlicensed basement music, dancing, and drinking gatherings charging small entry fees where Black patrons were safe from pub/West End colour bars",
+          "answer": "Unlicensed basement dances selling rum punch, Red Stripe, and curried goat",
+          "a": "Unlicensed basement dances selling rum punch, Red Stripe, and curried goat",
           "explanation": "Basement shebeens bypassed both discriminatory club doormen and 11 p.m. licensing laws."
         },
         {
@@ -25276,21 +25574,25 @@ export default {
           ],
           "answer": "Count Suckle (Wilbert Campbell)",
           "a": "Count Suckle (Wilbert Campbell)",
-          "explanation": "Count Suckle introduced white British youth and bands like the Rolling Stones to Jamaican ska, R&B, and soul."
+          "explanation": "Count Suckle introduced white British youth and Swinging Sixties Mods to Jamaican ska, rhythm and blues, and soul."
         },
         {
           "stage": 3,
-          "question": "Why did Notting Hill basement shebeens frequently clash with local police patrols?",
-          "q": "Why did Notting Hill basement shebeens frequently clash with local police patrols?",
-          "options": [
-            "Unlicensed alcohol sales, late-night bass noise complaints, cannabis allegations, and police hostility toward interracial socialising",
-            "Long-standing commercial disputes over medieval Hanseatic League Baltic wool customs duties",
-            "Systematic refusal by W11 party hosts to pay the 1905 Aliens Act £5 port landing deposit",
-            "Operating unlicensed private double-decker bus routes carrying hospital and rail workers between Notting Hill Gate and Paddington railway station"
+          "stages": [
+            3
           ],
-          "answer": "Unlicensed alcohol sales, late-night bass noise complaints, cannabis allegations, and police hostility toward interracial socialising",
-          "a": "Unlicensed alcohol sales, late-night bass noise complaints, cannabis allegations, and police hostility toward interracial socialising",
-          "explanation": "Heavy-handed raids that smashed speakers and arrested guests deepened distrust between W11 youth and F Division police."
+          "tier": "schema",
+          "question": "Why did Notting Hill basement shebeens flourish despite heavy police raids?",
+          "q": "Why did Notting Hill basement shebeens flourish despite heavy police raids?",
+          "options": [
+            "West End colour bars and 11 p.m. pub closing shut out late-shift workers",
+            "Police officers protected unlicensed blues dances from Kensington Council noise inspectors",
+            "High-street banks lent funds to convert basement flats into licensed dancehalls",
+            "Hospital shift staff refused to listen to imported Jamaican ska records indoors"
+          ],
+          "answer": "West End colour bars and 11 p.m. pub closing shut out late-shift workers",
+          "a": "West End colour bars and 11 p.m. pub closing shut out late-shift workers",
+          "explanation": "Exclusion from mainstream clubs and late work hours drove residents to build independent sound-system nightlife."
         },
         {
           "stage": 4,
@@ -25311,13 +25613,13 @@ export default {
           "question": "From what everyday industrial object had Trinidadian musicians originally crafted ‘steel pans’ before bringing them to Notting Hill?",
           "q": "From what everyday industrial object had Trinidadian musicians originally crafted ‘steel pans’ before bringing them to Notting Hill?",
           "options": [
-            "55-gallon steel oil drums hammered and tuned into chromatic musical notes",
-            "Cast-iron railway carriage wheels salvaged from Paddington sidings",
-            "Copper brewing vats bought from Spitalfields and Brick Lane breweries",
-            "Cast bronze cathedral bells salvaged from sixteenth-century Canterbury workshops"
+            "Tuned oil-drum steelpans",
+            "Cast-iron railway carriage wheels",
+            "Copper brewing vats from Brick Lane",
+            "Cast bronze cathedral bells from Canterbury"
           ],
-          "answer": "55-gallon steel oil drums hammered and tuned into chromatic musical notes",
-          "a": "55-gallon steel oil drums hammered and tuned into chromatic musical notes",
+          "answer": "Tuned oil-drum steelpans",
+          "a": "Tuned oil-drum steelpans",
           "explanation": "Invented in Trinidad in the 1930s–40s, steelpan orchestras became the signature acoustic sound of Notting Hill Carnival."
         },
         {
@@ -25325,13 +25627,13 @@ export default {
           "question": "What happened in September 1966 when Trinidadian musician ‘Russ Henderson’’s steelband trio played at Rhaune Laslett’s Notting Hill Fayre?",
           "q": "What happened in September 1966 when Trinidadian musician ‘Russ Henderson’’s steelband trio played at Rhaune Laslett’s Notting Hill Fayre?",
           "options": [
-            "They slung their pans round their necks and led a spontaneous dancing street procession down Portobello Road—launching outdoor Notting Hill Carnival",
-            "Metropolitan Police immediately banned steelpan music across London streets for ten years",
-            "They played strictly inside St Pancras Town Hall without stepping onto Portobello Road",
-            "Nobody turned out to watch the street fayre because heavy September snowstorms forced police to barricade Ladbroke Grove and Portobello Road streets"
+            "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
+            "Metropolitan Police immediately banned steelpan music for ten years",
+            "They played strictly indoors at St Pancras Town Hall",
+            "Heavy storms forced police to barricade Portobello Road"
           ],
-          "answer": "They slung their pans round their necks and led a spontaneous dancing street procession down Portobello Road—launching outdoor Notting Hill Carnival",
-          "a": "They slung their pans round their necks and led a spontaneous dancing street procession down Portobello Road—launching outdoor Notting Hill Carnival",
+          "answer": "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
+          "a": "Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road",
           "explanation": "Combining Laslett’s multi-ethnic street fayre with Henderson’s Trinidadian road-march created the outdoor street Carnival."
         },
         {
@@ -25353,13 +25655,13 @@ export default {
           "question": "Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?",
           "q": "Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?",
           "options": [
-            "High-street banks and building societies routinely discriminated against Black applicants and refused mortgages on multi-occupied W11 streets",
-            "British law strictly forbade Commonwealth citizens from opening high-street Post Office savings accounts",
-            "Pardner clubs received generous 50 per cent government matching bonuses under the 1957 Rent Act",
-            "Slum landlord Peter Rachman owned and managed every high-street bank and building society branch operating across the Royal Borough of Kensington"
+            "High-street banks routinely refused loans to Black workers",
+            "British law forbade Commonwealth citizens from opening Post Office accounts",
+            "Pardner clubs received 50 per cent matching bonuses under the 1957 Act",
+            "Peter Rachman owned every high-street bank branch across Kensington"
           ],
-          "answer": "High-street banks and building societies routinely discriminated against Black applicants and refused mortgages on multi-occupied W11 streets",
-          "a": "High-street banks and building societies routinely discriminated against Black applicants and refused mortgages on multi-occupied W11 streets",
+          "answer": "High-street banks routinely refused loans to Black workers",
+          "a": "High-street banks routinely refused loans to Black workers",
           "explanation": "Before the 1968 Race Relations Act, banks could lawfully refuse mortgages or business loans on racial grounds."
         },
         {
@@ -25367,13 +25669,13 @@ export default {
           "question": "How did a ‘pardner’ rotating-savings pool actually operate each week?",
           "q": "How did a ‘pardner’ rotating-savings pool actually operate each week?",
           "options": [
-            "Trusted members each paid a fixed weekly ‘hand’ to an honest ‘banker’, and each week one member took home the full interest-free lump-sum ‘draw’",
-            "Participants gambled their weekly wages on dice so a single lucky winner kept the entire cash pot permanently",
-            "Kensington Borough Council matched every £1 saved by Caribbean tenants with £2 from municipal ratepayers’ funds",
-            "Community bankers charged 40 per cent compound monthly interest whenever working-class Notting Hill members repaid their weekly lump-sum draws late"
+            "Members paid a weekly ‘hand’, and one took the interest-free lump-sum ‘draw’",
+            "Participants gambled weekly wages on dice for a single winner",
+            "Kensington Council matched every £1 saved with £2 from rates",
+            "Community bankers charged 40 per cent monthly compound interest"
           ],
-          "answer": "Trusted members each paid a fixed weekly ‘hand’ to an honest ‘banker’, and each week one member took home the full interest-free lump-sum ‘draw’",
-          "a": "Trusted members each paid a fixed weekly ‘hand’ to an honest ‘banker’, and each week one member took home the full interest-free lump-sum ‘draw’",
+          "answer": "Members paid a weekly ‘hand’, and one took the interest-free lump-sum ‘draw’",
+          "a": "Members paid a weekly ‘hand’, and one took the interest-free lump-sum ‘draw’",
           "explanation": "Every participant received back the exact total they contributed, concentrated into a single life-changing lump sum."
         },
         {
@@ -25392,17 +25694,21 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What major family milestones did lump-sum ‘pardner’ draws pay for across Notting Hill?",
-          "q": "What major family milestones did lump-sum ‘pardner’ draws pay for across Notting Hill?",
-          "options": [
-            "Freehold house deposits, boat/air fares to reunite children from the Caribbean, and start-up stock for All Saints Road shops and cafes",
-            "Paying medieval feudal knight-service dues to Kensington Palace bailiffs",
-            "Buying seventeenth-century stock shares in the Stuart Royal African Company",
-            "Printing racist election leaflets and hiring loudspeaker vans for Sir Oswald Mosley’s 1959 North Kensington Union Movement campaign across W11"
+          "stages": [
+            5
           ],
-          "answer": "Freehold house deposits, boat/air fares to reunite children from the Caribbean, and start-up stock for All Saints Road shops and cafes",
-          "a": "Freehold house deposits, boat/air fares to reunite children from the Caribbean, and start-up stock for All Saints Road shops and cafes",
-          "explanation": "Pardner draws turned modest weekly wages into homeownership and small businesses."
+          "tier": "schema",
+          "question": "How did Caribbean ‘pardner’ savings schemes help families escape slum landlords in W11?",
+          "q": "How did Caribbean ‘pardner’ savings schemes help families escape slum landlords in W11?",
+          "options": [
+            "Interest-free lump-sum draws funded freehold house deposits, boat fares, and All Saints Road shops",
+            "Pardner pools borrowed high-interest loans from high-street banks to repair damp basements",
+            "Weekly hands paid higher rents to slum landlords in Powis Square and Colville",
+            "Trinidadian sou-sou clubs replaced community honour with formal court mortgage deeds"
+          ],
+          "answer": "Interest-free lump-sum draws funded freehold house deposits, boat fares, and All Saints Road shops",
+          "a": "Interest-free lump-sum draws funded freehold house deposits, boat fares, and All Saints Road shops",
+          "explanation": "Pooling weekly wages on trust enabled Black families excluded by banks to buy freehold homes and launch businesses."
         }
       ],
       "exam_practice": {
@@ -26596,39 +26902,15 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?",
-            "answer": "Because damp single HMO rooms lacked living space and white pubs operated colour bars, cafes served as warm community living rooms and advice hubs",
-            "explanation": "Cafes gave shift workers affordable island food, newspapers from home, and informal housing/legal support."
+            "question": "Which popular coffee bar did Trinidadian veteran Frank Crichlow open at 127 Westbourne Park Road in 1959?",
+            "answer": "El Rio",
+            "explanation": "El Rio (1959–68) was Crichlow’s lively precursor to the Mangrove Restaurant on All Saints Road."
           },
           {
             "stage": 2,
             "question": "At what address did Frank Crichlow open the famous ‘Mangrove Restaurant’ in March 1968?",
             "answer": "8 All Saints Road, Notting Hill (W11)",
             "explanation": "8 All Saints Road became the cultural and civil-rights landmark of Notting Hill."
-          },
-          {
-            "stage": 3,
-            "question": "What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?",
-            "answer": "Unlicensed basement music, dancing, and drinking gatherings charging small entry fees where Black patrons were safe from pub/West End colour bars",
-            "explanation": "Basement shebeens bypassed both discriminatory club doormen and 11 p.m. licensing laws."
-          },
-          {
-            "stage": 4,
-            "question": "Which Trinidadian calypso star arrived on ‘Empire Windrush’ in 1948 singing ‘London Is the Place for Me’ and chronicled Notting Hill life in 1950s records?",
-            "answer": "Lord Kitchener (Aldwyn Roberts)",
-            "explanation": "Lord Kitchener’s witty calypsos (‘My Landlady’, ‘Underground Train’, ‘Sweet Jamaica’) captured migrant optimism and daily trials."
-          },
-          {
-            "stage": 5,
-            "question": "Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?",
-            "answer": "High-street banks and building societies routinely discriminated against Black applicants and refused mortgages on multi-occupied W11 streets",
-            "explanation": "Before the 1968 Race Relations Act, banks could lawfully refuse mortgages or business loans on racial grounds."
-          },
-          {
-            "stage": 1,
-            "question": "Which popular coffee bar did Trinidadian veteran Frank Crichlow open at 127 Westbourne Park Road in 1959?",
-            "answer": "El Rio",
-            "explanation": "El Rio (1959–68) was Crichlow’s lively precursor to the Mangrove Restaurant on All Saints Road."
           },
           {
             "stage": 2,
@@ -26638,21 +26920,48 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Which Jamaican selector launched Britain’s very first custom-built sound system in Ladbroke Grove in 1955?",
-            "answer": "Duke Vin (Vincent Forbes)",
-            "explanation": "Arriving from Kingston in 1954, Duke Vin built Tickler’s Sound System in 1955—pioneering UK sound-system culture."
+            "question": "What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?",
+            "answer": "Unlicensed basement dances selling rum punch, Red Stripe, and curried goat",
+            "explanation": "Basement shebeens bypassed both discriminatory club doormen and 11 p.m. licensing laws."
           },
           {
             "stage": 4,
-            "question": "From what everyday industrial object had Trinidadian musicians originally crafted ‘steel pans’ before bringing them to Notting Hill?",
-            "answer": "55-gallon steel oil drums hammered and tuned into chromatic musical notes",
-            "explanation": "Invented in Trinidad in the 1930s–40s, steelpan orchestras became the signature acoustic sound of Notting Hill Carnival."
+            "question": "Which Trinidadian calypso star arrived on ‘Empire Windrush’ in 1948 singing ‘London Is the Place for Me’ and chronicled Notting Hill life in 1950s records?",
+            "answer": "Lord Kitchener (Aldwyn Roberts)",
+            "explanation": "Lord Kitchener’s witty calypsos (‘My Landlady’, ‘Underground Train’, ‘Sweet Jamaica’) captured migrant optimism and daily trials."
+          },
+          {
+            "stage": 1,
+            "question": "Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?",
+            "answer": "Warm cafes and barbershops became community living rooms for shift workers",
+            "explanation": "Cafes gave shift workers affordable island food, newspapers from home, and informal housing/legal support."
           },
           {
             "stage": 5,
-            "question": "How did a ‘pardner’ rotating-savings pool actually operate each week?",
-            "answer": "Trusted members each paid a fixed weekly ‘hand’ to an honest ‘banker’, and each week one member took home the full interest-free lump-sum ‘draw’",
-            "explanation": "Every participant received back the exact total they contributed, concentrated into a single life-changing lump sum."
+            "question": "Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?",
+            "answer": "High-street banks routinely refused loans to Black workers",
+            "explanation": "Before the 1968 Race Relations Act, banks could lawfully refuse mortgages or business loans on racial grounds."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did cafes and the Mangrove Restaurant become vital community hubs across 1950s–60s W11?",
+            "answer": "Exclusion from pubs and cramped rooms turned cafes into living rooms and welfare desks",
+            "explanation": "Cramped single rooms and pub colour bars made cafes and the Mangrove essential social and practical lifelines."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Notting Hill basement shebeens flourish despite heavy police raids?",
+            "answer": "West End colour bars and 11 p.m. pub closing shut out late-shift workers",
+            "explanation": "Exclusion from mainstream clubs and late work hours drove residents to build independent sound-system nightlife."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Caribbean ‘pardner’ savings schemes help families escape slum landlords in W11?",
+            "answer": "Interest-free lump-sum draws funded freehold house deposits, boat fares, and All Saints Road shops",
+            "explanation": "Pooling weekly wages on trust enabled Black families excluded by banks to buy freehold homes and launch businesses."
           }
         ]
       },
@@ -26662,13 +26971,13 @@ export default {
           "question": "What was the ‘‘sus’ law’ used heavily by London police officers against Black men in 1950s–70s Notting Hill?",
           "q": "What was the ‘‘sus’ law’ used heavily by London police officers against Black men in 1950s–70s Notting Hill?",
           "options": [
-            "Section 4 of the 1824 Vagrancy Act, allowing two officers to arrest anyone merely ‘suspected’ of loitering with intent to commit an offence",
-            "A 1948 clause of the British Nationality Act allowing police to deport Commonwealth citizens",
-            "A 1957 Kensington Council housing bylaw regulating coin-operated gas meters in multi-occupied rooms",
-            "A 1939 wartime blackout regulation restricting night-shift workers from walking outside London Underground stations across North Kensington"
+            "The 1824 law used to arrest men merely on ‘suspicion’",
+            "A 1948 clause allowing police to deport Commonwealth citizens",
+            "A 1957 Kensington bylaw regulating coin-operated gas meters",
+            "A 1939 blackout rule restricting night-shift rail workers"
           ],
-          "answer": "Section 4 of the 1824 Vagrancy Act, allowing two officers to arrest anyone merely ‘suspected’ of loitering with intent to commit an offence",
-          "a": "Section 4 of the 1824 Vagrancy Act, allowing two officers to arrest anyone merely ‘suspected’ of loitering with intent to commit an offence",
+          "answer": "The 1824 law used to arrest men merely on ‘suspicion’",
+          "a": "The 1824 law used to arrest men merely on ‘suspicion’",
           "explanation": "Because ‘sus’ required zero actual victim witness, subjective police stereotypes led to disproportionate arrests of young Black men."
         },
         {
@@ -26690,13 +26999,13 @@ export default {
           "question": "Who were the ‘Teddy Boys’ involved in late-1950s Notting Hill street attacks?",
           "q": "Who were the ‘Teddy Boys’ involved in late-1950s Notting Hill street attacks?",
           "options": [
-            "Alienated white working-class youths wearing Edwardian-style drape coats, sections of whom formed gangs attacking Black residents",
-            "Volunteer housing surveyors recruited by Reverend Bruce Kenrick for the Notting Hill Trust",
-            "Trinidadian steel-pan drummers performing at street fayres along Portobello Road Market",
-            "Plain-clothes Special Branch detectives patrolling Ladbroke Grove and Latimer Road from New Scotland Yard in long Edwardian coats"
+            "White working-class youths in drape coats incited by fascists",
+            "Volunteer housing surveyors recruited by Bruce Kenrick",
+            "Trinidadian steelpan drummers performing on Portobello Road",
+            "Plain-clothes Special Branch detectives patrolling Ladbroke Grove"
           ],
-          "answer": "Alienated white working-class youths wearing Edwardian-style drape coats, sections of whom formed gangs attacking Black residents",
-          "a": "Alienated white working-class youths wearing Edwardian-style drape coats, sections of whom formed gangs attacking Black residents",
+          "answer": "White working-class youths in drape coats incited by fascists",
+          "a": "White working-class youths in drape coats incited by fascists",
           "explanation": "Far-right agitators channelled Teddy Boy gang aggression toward newly arrived Caribbean neighbours."
         },
         {
@@ -26746,33 +27055,38 @@ export default {
           "question": "How did Caribbean residents at ‘Blenheim Crescent’ respond when mobs marched toward the heart of Notting Hill and police failed to stop them?",
           "q": "How did Caribbean residents at ‘Blenheim Crescent’ respond when mobs marched toward the heart of Notting Hill and police failed to stop them?",
           "options": [
-            "They organised collective self-defence inside cafés and houses on Blenheim Crescent, driving the attackers back",
-            "Every Caribbean household packed up and moved permanently out of West London that very evening",
-            "Residents invited Sir Oswald Mosley and Colin Jordan to mediate peace outside Latimer Road",
-            "Shopkeepers permanently shut down Portobello Road Market and moved all food stalls south to Knightsbridge squares"
+            "Gathering inside Blenheim Crescent cafés, Caribbean residents drove the mob back",
+            "Every Caribbean household moved permanently out of West London",
+            "Residents invited Oswald Mosley and Colin Jordan to mediate peace",
+            "Shopkeepers permanently closed Portobello Road Market food stalls"
           ],
-          "answer": "They organised collective self-defence inside cafés and houses on Blenheim Crescent, driving the attackers back",
-          "a": "They organised collective self-defence inside cafés and houses on Blenheim Crescent, driving the attackers back",
+          "answer": "Gathering inside Blenheim Crescent cafés, Caribbean residents drove the mob back",
+          "a": "Gathering inside Blenheim Crescent cafés, Caribbean residents drove the mob back",
           "explanation": "Firm collective defence around Blenheim Crescent forced police commanders to deploy heavy reinforcements and end the rioting."
         },
         {
           "stage": 2,
-          "question": "Roughly how many people were arrested during the 1958 Notting Hill disturbances—and why did arrest figures anger Black leaders?",
-          "q": "Roughly how many people were arrested during the 1958 Notting Hill disturbances—and why did arrest figures anger Black leaders?",
-          "options": [
-            "Over 140 arrests—including over 40 Black men charged with carrying defensive weapons while defending their homes",
-            "Zero arrests were recorded anywhere in North Kensington by Metropolitan Police officers",
-            "Only fascist leaders Colin Jordan and Sir Oswald Mosley were arrested during the disturbances",
-            "Over 5,000 rioters were arrested and detained inside Kensington Town Hall cells during the first week of September"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over 140 arrests—including over 40 Black men charged with carrying defensive weapons while defending their homes",
-          "a": "Over 140 arrests—including over 40 Black men charged with carrying defensive weapons while defending their homes",
-          "explanation": "Treating frightened residents defending their doorways symmetrically with invading mobs deepened bitterness."
+          "tier": "schema",
+          "question": "Why did police responses during the 1958 riots deepen distrust among Black W11 residents?",
+          "q": "Why did police responses during the 1958 riots deepen distrust among Black W11 residents?",
+          "options": [
+            "Officers ignored earlier assaults, denied racial motives, and arrested home defenders alongside attackers",
+            "Scotland Yard immediately closed Colin Jordan’s Princedale Road headquarters before 29 August",
+            "White patrols jailed 300 Teddy Boys on the first night outside Latimer Road Station",
+            "Ladbroke Road officers marched beside Caribbean residents to defend Blenheim Crescent cafés"
+          ],
+          "answer": "Officers ignored earlier assaults, denied racial motives, and arrested home defenders alongside attackers",
+          "a": "Officers ignored earlier assaults, denied racial motives, and arrested home defenders alongside attackers",
+          "explanation": "Dismissing racist attacks as ordinary rows and arresting Black residents defending their homes fractured community trust."
         },
         {
           "stage": 3,
-          "question": "What exemplary sentence did ‘Mr Justice Cyril Salmon’ pass at the Old Bailey on 15 September 1958 on nine white youths convicted of ‘n*****-hunting’?",
-          "q": "What exemplary sentence did ‘Mr Justice Cyril Salmon’ pass at the Old Bailey on 15 September 1958 on nine white youths convicted of ‘n*****-hunting’?",
+          "question": "What exemplary sentence did Mr Justice Cyril Salmon pass at the Old Bailey on 15 September 1958 on nine white teenage attackers?",
+          "q": "What exemplary sentence did Mr Justice Cyril Salmon pass at the Old Bailey on 15 September 1958 on nine white teenage attackers?",
           "options": [
             "Four years’ imprisonment each",
             "A ten-shilling fine and probation",
@@ -26802,13 +27116,13 @@ export default {
           "question": "How did internal police reports (MEPO) mischaracterise the August–September 1958 Notting Hill violence?",
           "q": "How did internal police reports (MEPO) mischaracterise the August–September 1958 Notting Hill violence?",
           "options": [
-            "They insisted the riots were ordinary ‘hooliganism’ by ‘ruffians of both colours’ rather than organised racial violence",
-            "They blamed seventeenth-century French Huguenot silk weavers for stirring local unrest",
-            "They demanded an immediate 1958 Race Relations Act outlawing discrimination in pubs",
-            "They immediately shut down Colin Jordan’s 74 Princedale Road headquarters under strict wartime anti-fascism regulations"
+            "Dismissed the riots as ‘hooliganism’ by ‘ruffians of both colours’",
+            "Blamed seventeenth-century French Huguenot weavers for unrest",
+            "Demanded an immediate Race Relations Act outlawing pub bars",
+            "Shut down 74 Princedale Road under wartime regulations"
           ],
-          "answer": "They insisted the riots were ordinary ‘hooliganism’ by ‘ruffians of both colours’ rather than organised racial violence",
-          "a": "They insisted the riots were ordinary ‘hooliganism’ by ‘ruffians of both colours’ rather than organised racial violence",
+          "answer": "Dismissed the riots as ‘hooliganism’ by ‘ruffians of both colours’",
+          "a": "Dismissed the riots as ‘hooliganism’ by ‘ruffians of both colours’",
           "explanation": "Official reluctance to acknowledge racism persisted directly into the 1959 Kelso Cochrane investigation."
         },
         {
@@ -26816,13 +27130,13 @@ export default {
           "question": "What perverse political conclusion did anti-immigration MPs and newspapers draw from the 1958 Notting Hill Riots?",
           "q": "What perverse political conclusion did anti-immigration MPs and newspapers draw from the 1958 Notting Hill Riots?",
           "options": [
-            "They argued Black migration numbers caused racial friction, building momentum for the restrictive 1962 Commonwealth Immigrants Act",
-            "They immediately repealed the 1905 Aliens Act to allow unrestricted entry",
-            "They banned Oswald Mosley’s Union Movement before the 1959 election",
-            "They awarded Kensington Borough Council £10 million in emergency Treasury grants to demolish and rebuild all Colville W11 terraces"
+            "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
+            "They immediately repealed the 1905 Aliens Act",
+            "They banned Oswald Mosley’s Union Movement before 1959",
+            "They awarded Kensington £10 million to rebuild Colville terraces"
           ],
-          "answer": "They argued Black migration numbers caused racial friction, building momentum for the restrictive 1962 Commonwealth Immigrants Act",
-          "a": "They argued Black migration numbers caused racial friction, building momentum for the restrictive 1962 Commonwealth Immigrants Act",
+          "answer": "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
+          "a": "They blamed Black migration numbers, building pressure for the 1962 Immigrants Act",
           "explanation": "Victims of racist violence saw their own Commonwealth kin restricted four years later."
         },
         {
@@ -26830,13 +27144,13 @@ export default {
           "question": "Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?",
           "q": "Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?",
           "options": [
-            "A 32-year-old Antiguan carpenter walking home from hospital with a bandaged thumb, fatally stabbed by a gang of white youths at Southam Street / Golborne Road",
-            "A Trinidadian steelband pianist attacked outside a Soho jazz cellar late at night",
-            "A Jamaican bus conductor applicant rejected on sight at a Bristol omnibus depot",
-            "A church housing volunteer working alongside Reverend Bruce Kenrick to renovate overcrowded Colville Gardens and Powis Square Victorian tenement basements in 1964"
+            "A thirty-two-year-old Antiguan carpenter fatally stabbed by six white youths",
+            "A Trinidadian steelband pianist attacked outside a Soho jazz cellar",
+            "A Jamaican bus conductor applicant rejected at a Bristol depot",
+            "A church housing volunteer renovating Colville basements in 1964"
           ],
-          "answer": "A 32-year-old Antiguan carpenter walking home from hospital with a bandaged thumb, fatally stabbed by a gang of white youths at Southam Street / Golborne Road",
-          "a": "A 32-year-old Antiguan carpenter walking home from hospital with a bandaged thumb, fatally stabbed by a gang of white youths at Southam Street / Golborne Road",
+          "answer": "A thirty-two-year-old Antiguan carpenter fatally stabbed by six white youths",
+          "a": "A thirty-two-year-old Antiguan carpenter fatally stabbed by six white youths",
           "explanation": "Engaged to marry nurse Olivia Ellington days later, Cochrane’s murder deeply shocked Britain."
         },
         {
@@ -26844,13 +27158,13 @@ export default {
           "question": "Why did Caribbean residents and the ‘West Indian Gazette’ reject the police claim that Kelso Cochrane’s murder was a ‘robbery’?",
           "q": "Why did Caribbean residents and the ‘West Indian Gazette’ reject the police claim that Kelso Cochrane’s murder was a ‘robbery’?",
           "options": [
-            "Cochrane had no money on him, nothing was stolen, and fascist White Defence League activity saturated the surrounding streets",
-            "Police detectives immediately arrested and convicted six known local bank robbers",
-            "The attackers accidentally dropped a signed receipt from St Mary’s Paddington casualty",
-            "Street robbery was not classified as an indictable criminal offence under English magistrates’ court rules during the late 1950s"
+            "He carried no cash and fascist slogans covered nearby walls",
+            "Police detectives immediately convicted six local bank robbers",
+            "Attackers dropped a signed receipt from St Mary’s casualty",
+            "Street robbery was not an offence in late-1950s London"
           ],
-          "answer": "Cochrane had no money on him, nothing was stolen, and fascist White Defence League activity saturated the surrounding streets",
-          "a": "Cochrane had no money on him, nothing was stolen, and fascist White Defence League activity saturated the surrounding streets",
+          "answer": "He carried no cash and fascist slogans covered nearby walls",
+          "a": "He carried no cash and fascist slogans covered nearby walls",
           "explanation": "Claiming ‘robbery’ without a shred of theft evidence looked like a deliberate cover-up to avoid admitting a racist murder."
         },
         {
@@ -26858,28 +27172,32 @@ export default {
           "question": "How many people were ever convicted of Kelso Cochrane’s murder?",
           "q": "How many people were ever convicted of Kelso Cochrane’s murder?",
           "options": [
-            "Zero—his murder remains officially unsolved to this day",
-            "Nine youths jailed for life sentences",
-            "Two Union Movement stewards jailed in 1960",
-            "One suspect convicted in 1965 at Old Bailey"
+            "Detectives convicted nobody",
+            "Nine youths jailed for life",
+            "Two stewards jailed in 1960",
+            "One suspect convicted in 1965"
           ],
-          "answer": "Zero—his murder remains officially unsolved to this day",
-          "a": "Zero—his murder remains officially unsolved to this day",
+          "answer": "Detectives convicted nobody",
+          "a": "Detectives convicted nobody",
           "explanation": "Failure to secure a single conviction cemented lasting grief and distrust of local CID."
         },
         {
           "stage": 4,
-          "question": "How did the local Notting Hill community demonstrate unity at Kelso Cochrane’s funeral on 6 June 1959?",
-          "q": "How did the local Notting Hill community demonstrate unity at Kelso Cochrane’s funeral on 6 June 1959?",
-          "options": [
-            "Over 1,200 Black and white mourners walked in dignified silence up Ladbroke Grove past Notting Hill Police Station to Kensal Green Cemetery",
-            "Mourners set fire to empty slum houses along Golborne Road in angry retaliation",
-            "Only twelve close family members were permitted by police to attend Kensal Green",
-            "The burial service was conducted quietly in secret outside West London so hostile Fleet Street tabloid newspaper reporters could not witness it"
+          "stages": [
+            4
           ],
-          "answer": "Over 1,200 Black and white mourners walked in dignified silence up Ladbroke Grove past Notting Hill Police Station to Kensal Green Cemetery",
-          "a": "Over 1,200 Black and white mourners walked in dignified silence up Ladbroke Grove past Notting Hill Police Station to Kensal Green Cemetery",
-          "explanation": "Organised with the Interracial Committee, the 1,200-strong cortege showed interracial solidarity against fascism."
+          "tier": "schema",
+          "question": "How did Notting Hill residents respond collectively after the unsolved May 1959 murder?",
+          "q": "How did Notting Hill residents respond collectively after the unsolved May 1959 murder?",
+          "options": [
+            "Activists formed the Interracial Committee and 1,200 Black and white mourners marched silently",
+            "Caribbean residents organised violent reprisal marches against Latimer Road police station",
+            "Claudia Jones and Amy Ashwood Garvey accepted the police claim of robbery",
+            "Mourners boycotted Kensal Green Cemetery until detectives convicted six attackers"
+          ],
+          "answer": "Activists formed the Interracial Committee and 1,200 Black and white mourners marched silently",
+          "a": "Activists formed the Interracial Committee and 1,200 Black and white mourners marched silently",
+          "explanation": "Refusing revenge, Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt led dignified interracial unity at the funeral."
         },
         {
           "stage": 5,
@@ -26900,13 +27218,13 @@ export default {
           "question": "What central policy did Oswald Mosley campaign on in North Kensington in autumn 1959?",
           "q": "What central policy did Oswald Mosley campaign on in North Kensington in autumn 1959?",
           "options": [
-            "Halting Black immigration completely and enforcing compulsory ‘assisted repatriation’ of Caribbean residents",
-            "Building 5,000 new municipal council flats for arriving Commonwealth families in W11",
-            "Joining the European Economic Community with unrestricted European labour migration",
-            "Passing a national Race Relations Act outlawing racial discrimination in North Kensington housing and employment"
+            "An end to Black migration and compulsory repatriation",
+            "Building 5,000 new council flats in W11",
+            "Joining the European Economic Community with free movement",
+            "Passing a national Race Relations Act outlawing discrimination"
           ],
-          "answer": "Halting Black immigration completely and enforcing compulsory ‘assisted repatriation’ of Caribbean residents",
-          "a": "Halting Black immigration completely and enforcing compulsory ‘assisted repatriation’ of Caribbean residents",
+          "answer": "An end to Black migration and compulsory repatriation",
+          "a": "An end to Black migration and compulsory repatriation",
           "explanation": "Mosley tried to exploit HMO overcrowding through racist repatriation slogans."
         },
         {
@@ -26914,28 +27232,32 @@ export default {
           "question": "What result did Oswald Mosley receive in North Kensington on 8 October 1959?",
           "q": "What result did Oswald Mosley receive in North Kensington on 8 October 1959?",
           "options": [
-            "Dead last (4th of 4 candidates) with just 2,821 votes (8.1 per cent), losing his £150 election deposit",
-            "He won the North Kensington parliamentary seat narrowly by 63 votes",
-            "He finished a close runner-up behind Labour with 41 per cent of the vote",
-            "The 1959 General Election in North Kensington was postponed by the Home Office until 1961"
+            "Finished dead last with 8.1 per cent and lost his deposit",
+            "Won the North Kensington seat narrowly by 63 votes",
+            "Finished runner-up behind Labour with 41 per cent",
+            "Election in North Kensington was postponed until 1961"
           ],
-          "answer": "Dead last (4th of 4 candidates) with just 2,821 votes (8.1 per cent), losing his £150 election deposit",
-          "a": "Dead last (4th of 4 candidates) with just 2,821 votes (8.1 per cent), losing his £150 election deposit",
+          "answer": "Finished dead last with 8.1 per cent and lost his deposit",
+          "a": "Finished dead last with 8.1 per cent and lost his deposit",
           "explanation": "Over 91 per cent of North Kensington voters rejected Mosley, ending his Westminster ambitions."
         },
         {
           "stage": 5,
-          "question": "Why were newly arrived Caribbean migrants legally entitled to vote against Oswald Mosley in the 1959 General Election?",
-          "q": "Why were newly arrived Caribbean migrants legally entitled to vote against Oswald Mosley in the 1959 General Election?",
-          "options": [
-            "As Citizens of the United Kingdom and Colonies under the 1948 British Nationality Act, registered Commonwealth residents held full parliamentary voting rights",
-            "Only wealthy freehold property owners worth at least £500 could lawfully vote in 1959",
-            "Kensington Borough Council issued special temporary municipal voting passes for Commonwealth tenants",
-            "The 1965 Race Relations Act had already granted full parliamentary voting rights to all adult Commonwealth residents living inside North Kensington terraced rooms"
+          "stages": [
+            5
           ],
-          "answer": "As Citizens of the United Kingdom and Colonies under the 1948 British Nationality Act, registered Commonwealth residents held full parliamentary voting rights",
-          "a": "As Citizens of the United Kingdom and Colonies under the 1948 British Nationality Act, registered Commonwealth residents held full parliamentary voting rights",
-          "explanation": "Voter-registration drives by Claudia Jones, Dr David Pitt, and Labour activists helped defeat Mosley at the ballot box."
+          "tier": "schema",
+          "question": "Why did the Union Movement suffer a crushing defeat in North Kensington in October 1959?",
+          "q": "Why did the Union Movement suffer a crushing defeat in North Kensington in October 1959?",
+          "options": [
+            "Caribbean citizens held voting rights and united with anti-fascist Irish and English neighbours",
+            "The 1948 Nationality Act barred Caribbean tenants from registering on electoral rolls",
+            "Most Notting Hill voters supported compulsory repatriation but stayed home on polling day",
+            "Loudspeaker vans and smear leaflets won over Golborne and Irish voters"
+          ],
+          "answer": "Caribbean citizens held voting rights and united with anti-fascist Irish and English neighbours",
+          "a": "Caribbean citizens held voting rights and united with anti-fascist Irish and English neighbours",
+          "explanation": "Registered under the 1948 Act, Black voters combined with anti-fascist neighbours to reject repatriation overwhelmingly."
         }
       ],
       "exam_practice": {
@@ -28125,32 +28447,8 @@ export default {
           {
             "stage": 1,
             "question": "What was the ‘‘sus’ law’ used heavily by London police officers against Black men in 1950s–70s Notting Hill?",
-            "answer": "Section 4 of the 1824 Vagrancy Act, allowing two officers to arrest anyone merely ‘suspected’ of loitering with intent to commit an offence",
+            "answer": "The 1824 law used to arrest men merely on ‘suspicion’",
             "explanation": "Because ‘sus’ required zero actual victim witness, subjective police stereotypes led to disproportionate arrests of young Black men."
-          },
-          {
-            "stage": 2,
-            "question": "Which couple’s harassment outside Latimer Road Station on 29–30 August 1958 sparked the week-long ‘Notting Hill Riots’?",
-            "answer": "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
-            "explanation": "When Majbritt refused to back down against racist jeers at Latimer Road, a gang returned with iron bars and milk bottles."
-          },
-          {
-            "stage": 3,
-            "question": "What exemplary sentence did ‘Mr Justice Cyril Salmon’ pass at the Old Bailey on 15 September 1958 on nine white youths convicted of ‘n*****-hunting’?",
-            "answer": "Four years’ imprisonment each",
-            "explanation": "Four-year prison terms shocked Teddy Boy gangs and affirmed equal protection before the courts."
-          },
-          {
-            "stage": 4,
-            "question": "Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?",
-            "answer": "A 32-year-old Antiguan carpenter walking home from hospital with a bandaged thumb, fatally stabbed by a gang of white youths at Southam Street / Golborne Road",
-            "explanation": "Engaged to marry nurse Olivia Ellington days later, Cochrane’s murder deeply shocked Britain."
-          },
-          {
-            "stage": 5,
-            "question": "Who led the ‘Union Movement’ and stood as parliamentary candidate in North Kensington in the October 1959 General Election?",
-            "answer": "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
-            "explanation": "Mosley came out of exile hoping Notting Hill’s racial tensions would carry him back into Westminster."
           },
           {
             "stage": 1,
@@ -28160,27 +28458,54 @@ export default {
           },
           {
             "stage": 2,
+            "question": "Which couple’s harassment outside Latimer Road Station on 29–30 August 1958 sparked the week-long ‘Notting Hill Riots’?",
+            "answer": "Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison",
+            "explanation": "When Majbritt refused to back down against racist jeers at Latimer Road, a gang returned with iron bars and milk bottles."
+          },
+          {
+            "stage": 2,
             "question": "Roughly how large were the white mobs that marched through Bramley Road and toward Blenheim Crescent during the peak of the August–September 1958 riots?",
             "answer": "300 to 400 strong",
             "explanation": "Crowds of 300–400 armed with iron railings, knives, and milk-bottle petrol bombs attacked Black homes over seven nights."
           },
           {
             "stage": 3,
-            "question": "Which senior Caribbean political leader flew immediately to London in September 1958 to visit Notting Hill residents and demand British government protection?",
-            "answer": "Jamaican Chief Minister Norman Manley (joined by Barbadian Premier Grantley Adams)",
-            "explanation": "Manley toured Notting Hill personally, reassuring shaken families and pressing Whitehall for firm policing."
+            "question": "What exemplary sentence did Mr Justice Cyril Salmon pass at the Old Bailey on 15 September 1958 on nine white teenage attackers?",
+            "answer": "Four years’ imprisonment each",
+            "explanation": "Four-year prison terms shocked Teddy Boy gangs and affirmed equal protection before the courts."
           },
           {
             "stage": 4,
-            "question": "Why did Caribbean residents and the ‘West Indian Gazette’ reject the police claim that Kelso Cochrane’s murder was a ‘robbery’?",
-            "answer": "Cochrane had no money on him, nothing was stolen, and fascist White Defence League activity saturated the surrounding streets",
-            "explanation": "Claiming ‘robbery’ without a shred of theft evidence looked like a deliberate cover-up to avoid admitting a racist murder."
+            "question": "Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?",
+            "answer": "A thirty-two-year-old Antiguan carpenter fatally stabbed by six white youths",
+            "explanation": "Engaged to marry nurse Olivia Ellington days later, Cochrane’s murder deeply shocked Britain."
           },
           {
             "stage": 5,
-            "question": "What central policy did Oswald Mosley campaign on in North Kensington in autumn 1959?",
-            "answer": "Halting Black immigration completely and enforcing compulsory ‘assisted repatriation’ of Caribbean residents",
-            "explanation": "Mosley tried to exploit HMO overcrowding through racist repatriation slogans."
+            "question": "Who led the ‘Union Movement’ and stood as parliamentary candidate in North Kensington in the October 1959 General Election?",
+            "answer": "Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)",
+            "explanation": "Mosley came out of exile hoping Notting Hill’s racial tensions would carry him back into Westminster."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did police responses during the 1958 riots deepen distrust among Black W11 residents?",
+            "answer": "Officers ignored earlier assaults, denied racial motives, and arrested home defenders alongside attackers",
+            "explanation": "Dismissing racist attacks as ordinary rows and arresting Black residents defending their homes fractured community trust."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Notting Hill residents respond collectively after the unsolved May 1959 murder?",
+            "answer": "Activists formed the Interracial Committee and 1,200 Black and white mourners marched silently",
+            "explanation": "Refusing revenge, Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt led dignified interracial unity at the funeral."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did the Union Movement suffer a crushing defeat in North Kensington in October 1959?",
+            "answer": "Caribbean citizens held voting rights and united with anti-fascist Irish and English neighbours",
+            "explanation": "Registered under the 1948 Act, Black voters combined with anti-fascist neighbours to reject repatriation overwhelmingly."
           }
         ]
       },
@@ -28204,13 +28529,13 @@ export default {
           "question": "Why had Claudia Jones arrived in London in 1955 before launching her journalism and activism in Britain?",
           "q": "Why had Claudia Jones arrived in London in 1955 before launching her journalism and activism in Britain?",
           "options": [
-            "She had been imprisoned on Ellis Island and deported from McCarthy-era America for her communist and civil-rights journalism",
-            "London Transport recruited her directly in Bridgetown, Barbados as a bus conductor",
-            "She won a prestigious Rhodes Scholarship to study constitutional law at Oxford",
-            "She fled the sudden ninety-day expulsion of Asian residents ordered by Ugandan military dictator Idi Amin in August 1972 with £55"
+            "Deported to London from McCarthy-era America in 1955",
+            "Recruited in Bridgetown, Barbados as a bus conductor",
+            "Won a Rhodes Scholarship to study law at Oxford",
+            "Fled Idi Amin’s 90-day expulsion from Uganda in 1972"
           ],
-          "answer": "She had been imprisoned on Ellis Island and deported from McCarthy-era America for her communist and civil-rights journalism",
-          "a": "She had been imprisoned on Ellis Island and deported from McCarthy-era America for her communist and civil-rights journalism",
+          "answer": "Deported to London from McCarthy-era America in 1955",
+          "a": "Deported to London from McCarthy-era America in 1955",
           "explanation": "Denied return to colonial Trinidad, Jones channelled her formidable organising brilliance into Black Britain."
         },
         {
@@ -28218,13 +28543,13 @@ export default {
           "question": "How did the ‘West Indian Gazette’ strengthen Black activism in Notting Hill during 1958–62?",
           "q": "How did the ‘West Indian Gazette’ strengthen Black activism in Notting Hill during 1958–62?",
           "options": [
-            "It united people from separate Caribbean islands, exposed police bias over Kelso Cochrane, and campaigned against the 1962 Commonwealth Immigrants Act",
-            "It urged Caribbean tenants in 1959 to back Oswald Mosley’s repatriation proposals",
-            "It printed exclusively West Indies cricket scores and Sunday island recipes in 1961",
-            "It campaigned throughout 1965 to defend Peter Rachman’s private North Kensington property groups against the 1965 Rent Act and Notting Hill Housing Trust flats"
+            "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
+            "Urged Caribbean tenants in 1959 to back Mosley’s repatriation proposals",
+            "Printed exclusively West Indies cricket scores and Sunday recipes",
+            "Campaigned in 1965 to defend slum landlords against Rent Acts"
           ],
-          "answer": "It united people from separate Caribbean islands, exposed police bias over Kelso Cochrane, and campaigned against the 1962 Commonwealth Immigrants Act",
-          "a": "It united people from separate Caribbean islands, exposed police bias over Kelso Cochrane, and campaigned against the 1962 Commonwealth Immigrants Act",
+          "answer": "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
+          "a": "United Caribbean islands, led community defence, and opposed the 1962 Immigration Bill",
           "explanation": "The Gazette gave Caribbean Britons an independent voice that refused to let official cover-ups stand unchallenged."
         },
         {
@@ -28288,28 +28613,32 @@ export default {
           "question": "How did Trinidadian organiser Leslie Palmer transform Notting Hill Carnival further in 1973–75?",
           "q": "How did Trinidadian organiser Leslie Palmer transform Notting Hill Carnival further in 1973–75?",
           "options": [
-            "He introduced static Jamaican reggae sound systems alongside Trinidadian steelbands and masquerade, swelling crowds from thousands to hundreds of thousands",
-            "He moved the entire festival back indoors permanently into St Pancras Town Hall",
-            "He prohibited Jamaican reggae music so only classical brass orchestras performed",
-            "He erected ticketed £20 admission gates at every side street entrance along Portobello Road, Ladbroke Grove, and All Saints Road to restrict Carnival street attendance"
+            "Expanded with Jamaican sound systems in the 1970s by Leslie Palmer",
+            "Moved the entire festival indoors into St Pancras Town Hall",
+            "Prohibited Jamaican reggae so only classical orchestras performed",
+            "Erected ticketed £20 admission gates along Portobello Road"
           ],
-          "answer": "He introduced static Jamaican reggae sound systems alongside Trinidadian steelbands and masquerade, swelling crowds from thousands to hundreds of thousands",
-          "a": "He introduced static Jamaican reggae sound systems alongside Trinidadian steelbands and masquerade, swelling crowds from thousands to hundreds of thousands",
+          "answer": "Expanded with Jamaican sound systems in the 1970s by Leslie Palmer",
+          "a": "Expanded with Jamaican sound systems in the 1970s by Leslie Palmer",
           "explanation": "Uniting Trinidadian ‘mas’/steelpan with Jamaican sound systems drew young Black Britons from across London."
         },
         {
           "stage": 3,
-          "question": "Who led the ‘British Black Panthers’ from 1969, bringing disciplined community education and legal self-defence to London?",
-          "q": "Who led the ‘British Black Panthers’ from 1969, bringing disciplined community education and legal self-defence to London?",
-          "options": [
-            "Trinidadian UCL biochemistry PhD scholar Altheia Jones-LeCointe (with Darcus Howe and Barbara Beese)",
-            "Reverend Bruce Kenrick of the Housing Trust",
-            "High Commissioner Sir Learie Constantine",
-            "Telegraph news agency founder Paul Julius Reuter and Notting Hill Housing Trust pioneer George Clark"
+          "stages": [
+            3
           ],
-          "answer": "Trinidadian UCL biochemistry PhD scholar Altheia Jones-LeCointe (with Darcus Howe and Barbara Beese)",
-          "a": "Trinidadian UCL biochemistry PhD scholar Altheia Jones-LeCointe (with Darcus Howe and Barbara Beese)",
-          "explanation": "Following founder Obi Egbuna’s arrest, Altheia Jones-LeCointe built disciplined Saturday schools, bookshops, and legal defence."
+          "tier": "schema",
+          "question": "Why did the August 1970 Hands Off the Mangrove march end in riot charges?",
+          "q": "Why did the August 1970 Hands Off the Mangrove march end in riot charges?",
+          "options": [
+            "Twelve fruitless police raids and licence loss sparked a march surrounded by 500 officers",
+            "Demonstrators attacked Harrow Road police station before PC Pulley ever raided All Saints Road",
+            "Frank Crichlow closed his restaurant voluntarily after Marylebone magistrates dropped charges",
+            "British Black Panthers refused to ally with Crichlow when Kensington stripped his licence"
+          ],
+          "answer": "Twelve fruitless police raids and licence loss sparked a march surrounded by 500 officers",
+          "a": "Twelve fruitless police raids and licence loss sparked a march surrounded by 500 officers",
+          "explanation": "Repeated drug raids finding nothing and the loss of a night licence provoked the protest that 500 police confronted."
         },
         {
           "stage": 3,
@@ -28330,27 +28659,27 @@ export default {
           "question": "What happened on Sunday 9 August 1970 when 150 ‘Hands Off the Mangrove’ protesters marched to Notting Hill, Notting Dale, and Harrow Road police stations?",
           "q": "What happened on Sunday 9 August 1970 when 150 ‘Hands Off the Mangrove’ protesters marched to Notting Hill, Notting Dale, and Harrow Road police stations?",
           "options": [
-            "Over 500 police officers surrounded the march, violent clashes broke out on Portnall Road, and nine leading activists were later charged with incitement to riot",
-            "Senior officers apologised publicly on the steps of Ladbroke Road Station and restored Crichlow’s licence",
-            "Heavy August rainstorms discouraged protesters so nobody turned up at Portnall Road",
-            "Sir Oswald Mosley staged a counter-demonstration with 2,000 Union Movement supporters along Harrow Road, forcing police to escort the 150 protesters safely home"
+            "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
+            "Senior officers apologised publicly and restored Crichlow’s catering licence",
+            "Heavy August rainstorms discouraged protesters so nobody turned up",
+            "Union Movement supporters escorted all 150 protesters safely home"
           ],
-          "answer": "Over 500 police officers surrounded the march, violent clashes broke out on Portnall Road, and nine leading activists were later charged with incitement to riot",
-          "a": "Over 500 police officers surrounded the march, violent clashes broke out on Portnall Road, and nine leading activists were later charged with incitement to riot",
+          "answer": "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
+          "a": "Over 500 officers surrounded 150 marchers, violent clashes erupted, and nine faced charges",
           "explanation": "Outnumbering peaceful marchers more than three to one, police targeted well-known organisers for serious riot charges."
         },
         {
           "stage": 3,
-          "question": "Why was the reinstatement of riot charges against the ‘Mangrove Nine’ by the Director of Public Prosecutions seen as politically motivated?",
-          "q": "Why was the reinstatement of riot charges against the ‘Mangrove Nine’ by the Director of Public Prosecutions seen as politically motivated?",
+          "question": "Why did Frank Crichlow ally with the British Black Panthers’ Action Committee in 1970?",
+          "q": "Why did Frank Crichlow ally with the British Black Panthers’ Action Committee in 1970?",
           "options": [
-            "A Marylebone stipendiary magistrate had already thrown out the riot charges for lack of evidence, yet prosecutors revived an obscure high-tariff riot count at the Old Bailey",
-            "All nine defendants had already pleaded guilty to riot inside Notting Hill Police Station",
-            "Parliament passed an emergency 1970 Mangrove Act requiring a mandatory Old Bailey trial",
-            "Restaurateur Frank Crichlow and Barbara Beese formally petitioned the Home Secretary for a full Old Bailey jury trial against PC Pulley to clear the Mangrove’s name publicly"
+            "PC Pulley raided his restaurant twelve times and Kensington stripped his night licence",
+            "All nine defendants had already pleaded guilty inside Notting Hill station",
+            "Parliament passed an emergency 1970 Mangrove Act requiring Old Bailey trials",
+            "Frank Crichlow petitioned the Home Secretary for an Old Bailey jury trial"
           ],
-          "answer": "A Marylebone stipendiary magistrate had already thrown out the riot charges for lack of evidence, yet prosecutors revived an obscure high-tariff riot count at the Old Bailey",
-          "a": "A Marylebone stipendiary magistrate had already thrown out the riot charges for lack of evidence, yet prosecutors revived an obscure high-tariff riot count at the Old Bailey",
+          "answer": "PC Pulley raided his restaurant twelve times and Kensington stripped his night licence",
+          "a": "PC Pulley raided his restaurant twelve times and Kensington stripped his night licence",
           "explanation": "Home Office and Special Branch discussions hoped Old Bailey convictions would break Black Power activism."
         },
         {
@@ -28372,55 +28701,60 @@ export default {
           "question": "How did the Mangrove Nine defence team secure two Black Londoners on their twelve-person Old Bailey jury?",
           "q": "How did the Mangrove Nine defence team secure two Black Londoners on their twelve-person Old Bailey jury?",
           "options": [
-            "After Judge Clarke refused an all-Black jury under Magna Carta, defendants used sixty-three legal peremptory jury challenges",
-            "A 1970 Home Office statute required half of every London criminal jury to be Caribbean-born",
-            "New Scotland Yard detectives selected the twelve Old Bailey jurors personally before trial",
-            "The fifty-five-day Old Bailey trial was conducted before Judge Edward Clarke alone without any jury under emergency riot powers"
+            "Defendants challenged sixty-three jurors to seat two Black Londoners",
+            "A 1970 statute required half of every jury to be Caribbean-born",
+            "Scotland Yard detectives selected the twelve Old Bailey jurors personally",
+            "The fifty-five-day trial was conducted before Judge Clarke without a jury"
           ],
-          "answer": "After Judge Clarke refused an all-Black jury under Magna Carta, defendants used sixty-three legal peremptory jury challenges",
-          "a": "After Judge Clarke refused an all-Black jury under Magna Carta, defendants used sixty-three legal peremptory jury challenges",
+          "answer": "Defendants challenged sixty-three jurors to seat two Black Londoners",
+          "a": "Defendants challenged sixty-three jurors to seat two Black Londoners",
           "explanation": "Having two Black Londoners in the jury box ensured lived understanding of street policing entered deliberations."
         },
         {
           "stage": 4,
-          "question": "What verdicts did the Old Bailey jury return on 16 December 1971 in the ‘Mangrove Nine’ trial?",
-          "q": "What verdicts did the Old Bailey jury return on 16 December 1971 in the ‘Mangrove Nine’ trial?",
-          "options": [
-            "All nine defendants were acquitted of incitement to riot (with five, including Crichlow, Howe, Jones-LeCointe, and Beese, cleared of every single charge)",
-            "All nine defendants were convicted of incitement to riot and sentenced to four years each",
-            "The twelve-person jury deadlocked completely and Judge Clarke ordered a 1972 retrial",
-            "Frank Crichlow, Darcus Howe, and Altheia Jones-LeCointe were stripped of their British citizenship under emergency powers and deported straight to Trinidad"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "All nine defendants were acquitted of incitement to riot (with five, including Crichlow, Howe, Jones-LeCointe, and Beese, cleared of every single charge)",
-          "a": "All nine defendants were acquitted of incitement to riot (with five, including Crichlow, Howe, Jones-LeCointe, and Beese, cleared of every single charge)",
-          "explanation": "Only minor affray/assault counts remained against four defendants (mostly suspended sentences); the state’s riot case collapsed."
+          "tier": "schema",
+          "question": "How did self-representation during the 1971 Old Bailey trial turn police raids against prosecutors?",
+          "q": "How did self-representation during the 1971 Old Bailey trial turn police raids against prosecutors?",
+          "options": [
+            "Cross-examining PC Pulley exposed witness collusion and twelve fruitless raids, winning nine acquittals",
+            "Prosecutors withdrew all charges voluntarily before defendants challenged sixty-three jurors",
+            "Judge Edward Clarke barred defendants from questioning police officers during the trial",
+            "The jury convicted five leaders of riot while acquitting Frank Crichlow alone"
+          ],
+          "answer": "Cross-examining PC Pulley exposed witness collusion and twelve fruitless raids, winning nine acquittals",
+          "a": "Cross-examining PC Pulley exposed witness collusion and twelve fruitless raids, winning nine acquittals",
+          "explanation": "Acting as their own barristers let Howe and Jones-LeCointe dismantle police evidence and secure Britain’s first judicial admission of police racism."
         },
         {
           "stage": 4,
           "question": "Why was Judge Edward Clarke’s summing-up remark—that the trial had “regrettably shown evidence of racial hatred on both sides”—a historic milestone?",
           "q": "Why was Judge Edward Clarke’s summing-up remark—that the trial had “regrettably shown evidence of racial hatred on both sides”—a historic milestone?",
           "options": [
-            "It marked the very first judicial acknowledgement in British legal history of racial prejudice inside the Metropolitan Police",
-            "It warmly praised PC Frank Pulley and Ladbroke Road officers for impartial street policing",
-            "It immediately repealed Section 4 of the 1824 Vagrancy (‘sus’) Act across England in 1970",
-            "It ordered Kensington Borough Council to ban the annual Notting Hill Carnival permanently from Ladbroke Grove and Portobello Road"
+            "Britain’s first judicial admission of police racism",
+            "Warm praise for PC Pulley’s impartial street policing",
+            "Immediate repeal of the 1824 Vagrancy Act in 1970",
+            "Orders banning Notting Hill Carnival from Portobello Road"
           ],
-          "answer": "It marked the very first judicial acknowledgement in British legal history of racial prejudice inside the Metropolitan Police",
-          "a": "It marked the very first judicial acknowledgement in British legal history of racial prejudice inside the Metropolitan Police",
+          "answer": "Britain’s first judicial admission of police racism",
+          "a": "Britain’s first judicial admission of police racism",
           "explanation": "Scotland Yard privately asked Judge Clarke to retract his words, and he refused."
         },
         {
           "stage": 5,
-          "question": "In Edexcel KT 5.2, which of the following is a ‘publication written for the Caribbean community’ rather than a national newspaper?",
-          "q": "In Edexcel KT 5.2, which of the following is a ‘publication written for the Caribbean community’ rather than a national newspaper?",
+          "question": "Which publication in Edexcel KT 5.2 was written specifically for the Caribbean community in Britain?",
+          "q": "Which publication in Edexcel KT 5.2 was written specifically for the Caribbean community in Britain?",
           "options": [
-            "Claudia Jones’s ‘West Indian Gazette’ (or ‘Flamingo’ magazine)",
-            "The national ‘Daily Mirror’ newspaper",
-            "The national ‘Times’ of London",
-            "The ‘General Register Office Decennial Census Population Tables’"
+            "The West Indian Gazette",
+            "The Kensington News",
+            "Home Office government records",
+            "Gallup opinion polls"
           ],
-          "answer": "Claudia Jones’s ‘West Indian Gazette’ (or ‘Flamingo’ magazine)",
-          "a": "Claudia Jones’s ‘West Indian Gazette’ (or ‘Flamingo’ magazine)",
+          "answer": "The West Indian Gazette",
+          "a": "The West Indian Gazette",
           "explanation": "Community publications voice Black residents’ own perspectives and priorities directly."
         },
         {
@@ -28428,13 +28762,13 @@ export default {
           "question": "Which specific local archive would best follow up a source claim about overcrowded rooms lacking baths on Colville Terrace in 1960?",
           "q": "Which specific local archive would best follow up a source claim about overcrowded rooms lacking baths on Colville Terrace in 1960?",
           "options": [
-            "Royal Borough of Kensington Medical Officer of Health / Sanitary Inspectors’ HMO house-inspection registers (and Rent Tribunal logs)",
-            "1905 Aliens Act port entry inspection books compiled at Harwich harbour",
-            "Canterbury Cathedral western crypt Walloon baptism and marriage registers",
-            "National Gallup opinion polls measuring British public attitudes across southern England toward joining the European Economic Community"
+            "Local council and police records alongside Housing Trust and bus garage records",
+            "1905 Aliens Act port inspection books from Harwich harbour",
+            "Canterbury Cathedral western crypt Walloon baptism registers",
+            "Gallup opinion polls on joining the European Economic Community"
           ],
-          "answer": "Royal Borough of Kensington Medical Officer of Health / Sanitary Inspectors’ HMO house-inspection registers (and Rent Tribunal logs)",
-          "a": "Royal Borough of Kensington Medical Officer of Health / Sanitary Inspectors’ HMO house-inspection registers (and Rent Tribunal logs)",
+          "answer": "Local council and police records alongside Housing Trust and bus garage records",
+          "a": "Local council and police records alongside Housing Trust and bus garage records",
           "explanation": "In Paper 1 Q2(b), always name a precise, relevant archival record rather than vague categories like ‘books’ or ‘websites’."
         },
         {
@@ -28442,28 +28776,32 @@ export default {
           "question": "What key limitation must historians remember when using 1951 or 1961 ‘census data’ to investigate Notting Hill’s population?",
           "q": "What key limitation must historians remember when using 1951 or 1961 ‘census data’ to investigate Notting Hill’s population?",
           "options": [
-            "Ten-yearly snapshots undercounted transient or unregistered sub-tenants hidden by slum landlords like Rachman to evade overcrowding orders",
-            "No official national population census was taken anywhere in Britain between 1931 and 1991",
-            "Decennial census enumerators recorded only affluent owner-occupiers in South Kensington",
-            "Official 1951 and 1961 census summary tables for North Kensington were compiled exclusively from voluntary parish church wedding registers"
+            "Census undercounting and police defensive bias",
+            "No national population census was taken between 1931 and 1991",
+            "Enumerators recorded only wealthy owners in South Kensington",
+            "Summary tables came strictly from parish wedding registers"
           ],
-          "answer": "Ten-yearly snapshots undercounted transient or unregistered sub-tenants hidden by slum landlords like Rachman to evade overcrowding orders",
-          "a": "Ten-yearly snapshots undercounted transient or unregistered sub-tenants hidden by slum landlords like Rachman to evade overcrowding orders",
+          "answer": "Census undercounting and police defensive bias",
+          "a": "Census undercounting and police defensive bias",
           "explanation": "Pairing decennial census data with Pearl Jephcott’s 1964 house visits and NHHT surveys corrects undercounting."
         },
         {
           "stage": 5,
-          "question": "To win full 4/4 marks on Paper 1 Section A Question 2(b) (‘Follow-Up’), how must your four answers connect?",
-          "q": "To win full 4/4 marks on Paper 1 Section A Question 2(b) (‘Follow-Up’), how must your four answers connect?",
-          "options": [
-            "All four rows—quoted detail, focused question, specific archival source type, and how that source answers the question—must link directly together and to the enquiry",
-            "You should write four separate, unrelated trivia facts about Notting Hill’s music scene",
-            "You should name a general category like ‘modern library books’ or ‘online encyclopaedias’ instead of naming a specific contemporary archival record from 1950s–70s Notting Hill",
-            "You only need to complete the first two rows if the source excerpt mentions a street address"
+          "stages": [
+            5
           ],
-          "answer": "All four rows—quoted detail, focused question, specific archival source type, and how that source answers the question—must link directly together and to the enquiry",
-          "a": "All four rows—quoted detail, focused question, specific archival source type, and how that source answers the question—must link directly together and to the enquiry",
-          "explanation": "Examiners reward a tight four-link chain anchored to a specific archival record."
+          "tier": "schema",
+          "question": "Why must historians combine local Caribbean newspapers with national records when investigating Notting Hill?",
+          "q": "Why must historians combine local Caribbean newspapers with national records when investigating Notting Hill?",
+          "options": [
+            "Cross-checking local memoirs, council records, and national polls counters police bias and undercounting",
+            "National newspapers and Home Office files always agree completely with Caribbean community perspectives",
+            "Census data recorded every unregistered sub-tenant without needing Housing Trust records",
+            "Local newspapers like Kensington News never displayed defensive bias during the 1950s"
+          ],
+          "answer": "Cross-checking local memoirs, council records, and national polls counters police bias and undercounting",
+          "a": "Cross-checking local memoirs, council records, and national polls counters police bias and undercounting",
+          "explanation": "Testing varied local and national sources against their limitations produces balanced follow-up historical enquiries."
         }
       ],
       "exam_practice": {

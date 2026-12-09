@@ -1086,17 +1086,22 @@
         },
         {
           "stage": 2,
-          "question": "Where and when did the Big Three meet face-to-face for the first time?",
-          "q": "Where and when did the Big Three meet face-to-face for the first time?",
-          "options": [
-            "Tehran, November 1943",
-            "Yalta, February 1945",
-            "Potsdam, July 1945",
-            "Geneva, November 1985"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Tehran, November 1943",
-          "a": "Tehran, November 1943",
-          "explanation": "Stalin, Roosevelt, and Churchill held their first summit at Tehran in November 1943."
+          "tier": "schema",
+          "question": "Why did Britain and the USA accept Soviet territorial gains in Poland during late 1943?",
+          "q": "Why did Britain and the USA accept Soviet territorial gains in Poland during late 1943?",
+          "options": [
+            "American leaders prioritised winning Soviet trust to secure lasting post-war cooperation",
+            "British forces lacked landing craft to defend Warsaw from advancing German troops",
+            "Stalin threatened to sign a separate peace treaty with Hitler in November",
+            "Western leaders wanted Soviet troops to govern all of western Germany after victory"
+          ],
+          "answer": "American leaders prioritised winning Soviet trust to secure lasting post-war cooperation",
+          "a": "American leaders prioritised winning Soviet trust to secure lasting post-war cooperation",
+          "explanation": "At Tehran, Roosevelt put Stalin's personal trust first so the superpowers would cooperate after defeating Nazi Germany, conceding eastern Poland in return."
         },
         {
           "stage": 2,
@@ -1156,17 +1161,22 @@
         },
         {
           "stage": 3,
-          "question": "What total figure for German reparations was provisionally agreed at Yalta, with half earmarked for the USSR?",
-          "q": "What total figure for German reparations was provisionally agreed at Yalta, with half earmarked for the USSR?",
-          "options": [
-            "$20 billion",
-            "$400 million",
-            "$13 billion",
-            "$100 billion"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "$20 billion",
-          "a": "$20 billion",
-          "explanation": "At Yalta the Big Three agreed on $20 billion in reparations, half going to the devastated Soviet Union."
+          "tier": "schema",
+          "question": "Why did wartime summit unity in February 1945 give way to sharp clashes by July?",
+          "q": "Why did wartime summit unity in February 1945 give way to sharp clashes by July?",
+          "options": [
+            "Nazi defeat removed their shared enemy while new Western leaders confronted Polish arrests",
+            "British voters demanded an immediate military alliance with Germany against Moscow",
+            "Soviet forces refused to enter the Pacific war against Japan after May",
+            "French diplomats vetoed all four-power occupation zones across Berlin and eastern Germany"
+          ],
+          "answer": "Nazi defeat removed their shared enemy while new Western leaders confronted Polish arrests",
+          "a": "Nazi defeat removed their shared enemy while new Western leaders confronted Polish arrests",
+          "explanation": "Once Germany surrendered, the shared threat vanished and Truman replaced Roosevelt, confronting Stalin openly over arrested non-communist Polish politicians."
         },
         {
           "stage": 3,
@@ -1282,17 +1292,22 @@
         },
         {
           "stage": 5,
-          "question": "Which two Japanese cities were destroyed by US atomic bombs on 6 and 9 August 1945?",
-          "q": "Which two Japanese cities were destroyed by US atomic bombs on 6 and 9 August 1945?",
-          "options": [
-            "Hiroshima and Nagasaki",
-            "Tokyo and Kyoto",
-            "Osaka and Yokohama",
-            "Sapporo and Kobe"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Hiroshima and Nagasaki",
-          "a": "Hiroshima and Nagasaki",
-          "explanation": "The bombings of Hiroshima (6 August) and Nagasaki (9 August 1945) ended WWII without Soviet occupation of mainland Japan."
+          "tier": "schema",
+          "question": "How did America's nuclear monopoly in summer 1945 affect trust inside the wartime alliance?",
+          "q": "How did America's nuclear monopoly in summer 1945 affect trust inside the wartime alliance?",
+          "options": [
+            "Atomic intimidation deepened mutual fear and ended the wartime marriage of convenience",
+            "Nuclear blasts persuaded Stalin to grant free multi-party elections across occupied Poland",
+            "British and Soviet scientists immediately shared Manhattan Project blueprints in Berlin",
+            "Truman agreed to dismantle all American bombers once Japan signed its surrender"
+          ],
+          "answer": "Atomic intimidation deepened mutual fear and ended the wartime marriage of convenience",
+          "a": "Atomic intimidation deepened mutual fear and ended the wartime marriage of convenience",
+          "explanation": "Rather than making Moscow compliant, dropping atomic bombs on Japan convinced Stalin he faced nuclear intimidation and accelerated Soviet bomb research."
         },
         {
           "stage": 5,
@@ -1864,7 +1879,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:55 | Lesson Phase: Starter Hook | Tone Alert: Clear Edexcel Option P4 walkthrough comparing agreements and tensions across Tehran (1943), Yalta (Feb 1945), and Potsdam (July–Aug 1945).",
           "viewing_task": "[01:20] Recall: Why were Roosevelt and Stalin able to reach compromise over the Second Front and Poland at Tehran in November 1943?\n[04:35] Change Over Time: Which three major developments between February and July 1945 explain why relations soured sharply at Potsdam?",
-          "model_answer": "At Tehran (1943), both superpowers urgently needed each other to defeat Nazi Germany, so Roosevelt backed a May 1944 Second Front in France in exchange for Soviet entry against Japan. By Potsdam (July 1945), Nazi Germany was defeated, anti-communist Harry S. Truman had replaced Roosevelt, and the USA had tested the atomic bomb on 16 July 1945."
+          "model_answer": "At Tehran (1943), both superpowers urgently needed each other to defeat Nazi Germany, so Roosevelt backed a May 1944 Second Front in France in exchange for Soviet entry against Japan. By Potsdam (July 1945), Nazi Germany was defeated, anti-communist Harry S. Truman had replaced Roosevelt, and the USA had tested the atomic bomb on 16 July 1945.",
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -1875,7 +1893,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–08:30 | Lesson Phase: Enquiry Depth | Tone Alert: Detailed Edexcel Paper 2 revision breakdown of ideological rivalry, the Lublin vs London Poles dispute, zone-by-zone German reparations, and atomic diplomacy.",
           "viewing_task": "[02:50] Comparison: Contrast Stalin’s goals for Poland and German reparations at Yalta with Churchill’s and Truman’s aims.\n[06:40] Exam Link: How did the August 1945 Hiroshima and Nagasaki bombings accelerate rather than prevent Soviet control over Eastern Europe?",
-          "model_answer": "Stalin demanded a pro-Soviet Lublin government in Poland as a defensive buffer zone and heavy German reparations to rebuild the devastated USSR, whereas Churchill backed the democratic London Poles and Truman feared crippling reparations would push Germany toward communism. Viewing Hiroshima and Nagasaki as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Beria to build a Soviet atomic bomb by 1949."
+          "model_answer": "Stalin demanded a pro-Soviet Lublin government in Poland as a defensive buffer zone and heavy German reparations to rebuild the devastated USSR, whereas Churchill backed the democratic London Poles and Truman feared crippling reparations would push Germany toward communism. Viewing Hiroshima and Nagasaki as atomic intimidation, Stalin tightened his Eastern European buffer zone and ordered Beria to build a Soviet atomic bomb by 1949.",
+          "channel": "MrClokeHistory"
         }
       ],
       "extra_videos": [
@@ -2468,15 +2487,9 @@
           },
           {
             "stage": 2,
-            "question": "Where and when did the Big Three meet face-to-face for the first time?",
-            "answer": "Tehran, November 1943",
-            "explanation": "Stalin, Roosevelt, and Churchill held their first summit at Tehran in November 1943."
-          },
-          {
-            "stage": 3,
-            "question": "How did the Big Three agree to administer defeated Germany and Berlin at the Yalta Conference (February 1945)?",
-            "answer": "Divide both Germany and Berlin into four Allied occupation zones",
-            "explanation": "Germany and Berlin (inside the Soviet zone) were each split into US, British, French, and Soviet occupation zones."
+            "question": "What key military promise did Britain and the USA make to Stalin at the Tehran Conference (1943)?",
+            "answer": "To open a Second Front in Nazi-occupied France by May 1944",
+            "explanation": "Roosevelt backed Stalin against Churchill’s Balkan plan, promising cross-Channel landings in France for May 1944."
           },
           {
             "stage": 4,
@@ -2485,10 +2498,10 @@
             "explanation": "Vice-President Harry S. Truman succeeded Roosevelt on 12 April 1945 and adopted a much firmer anti-communist stance."
           },
           {
-            "stage": 5,
-            "question": "How did America's atomic monopoly and the bombings of Japan affect Stalin's post-war strategy?",
-            "answer": "Stalin tightened his Eastern European buffer zone and built a Soviet atomic bomb",
-            "explanation": "Seeing the Hiroshima and Nagasaki bombings as atomic intimidation aimed at Moscow, Stalin tightened Soviet control over Eastern Europe and ordered physicists under Beria to develop a Soviet atomic bomb."
+            "stage": 4,
+            "question": "Which Labour leader replaced Winston Churchill as British Prime Minister midway through the Potsdam Conference?",
+            "answer": "Clement Attlee",
+            "explanation": "Labour’s July 1945 general election victory brought Clement Attlee to the Potsdam negotiating table."
           },
           {
             "stage": 1,
@@ -2497,28 +2510,37 @@
             "explanation": "Soviet communism abolished private enterprise in favour of state ownership and Communist Party monopoly."
           },
           {
-            "stage": 2,
-            "question": "What key military promise did Britain and the USA make to Stalin at the Tehran Conference (1943)?",
-            "answer": "To open a Second Front in Nazi-occupied France by May 1944",
-            "explanation": "Roosevelt backed Stalin against Churchill’s Balkan plan, promising cross-Channel landings in France for May 1944."
-          },
-          {
             "stage": 3,
-            "question": "What total figure for German reparations was provisionally agreed at Yalta, with half earmarked for the USSR?",
-            "answer": "$20 billion",
-            "explanation": "At Yalta the Big Three agreed on $20 billion in reparations, half going to the devastated Soviet Union."
-          },
-          {
-            "stage": 4,
-            "question": "Which Labour leader replaced Winston Churchill as British Prime Minister midway through the Potsdam Conference?",
-            "answer": "Clement Attlee",
-            "explanation": "Labour’s July 1945 general election victory brought Clement Attlee to the Potsdam negotiating table."
+            "question": "How did the Big Three agree to administer defeated Germany and Berlin at the Yalta Conference (February 1945)?",
+            "answer": "Divide both Germany and Berlin into four Allied occupation zones",
+            "explanation": "Germany and Berlin (inside the Soviet zone) were each split into US, British, French, and Soviet occupation zones."
           },
           {
             "stage": 5,
-            "question": "Why was Stalin seemingly unfazed when Truman mentioned a weapon of \"unusual destructive force\" on 24 July 1945?",
-            "answer": "Soviet spies inside the Manhattan Project had already kept Stalin informed",
-            "explanation": "Atomic espionage meant Stalin already knew about the Manhattan Project and immediately ordered Lavrentiy Beria to speed up Soviet research."
+            "question": "How did America's atomic monopoly and the bombings of Japan affect Stalin's post-war strategy?",
+            "answer": "Stalin tightened his Eastern European buffer zone and built a Soviet atomic bomb",
+            "explanation": "Seeing the Hiroshima and Nagasaki bombings as atomic intimidation aimed at Moscow, Stalin tightened Soviet control over Eastern Europe and ordered physicists under Beria to develop a Soviet atomic bomb."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Britain and the USA accept Soviet territorial gains in Poland during late 1943?",
+            "answer": "American leaders prioritised winning Soviet trust to secure lasting post-war cooperation",
+            "explanation": "At Tehran, Roosevelt put Stalin's personal trust first so the superpowers would cooperate after defeating Nazi Germany, conceding eastern Poland in return."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did wartime summit unity in February 1945 give way to sharp clashes by July?",
+            "answer": "Nazi defeat removed their shared enemy while new Western leaders confronted Polish arrests",
+            "explanation": "Once Germany surrendered, the shared threat vanished and Truman replaced Roosevelt, confronting Stalin openly over arrested non-communist Polish politicians."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did America's nuclear monopoly in summer 1945 affect trust inside the wartime alliance?",
+            "answer": "Atomic intimidation deepened mutual fear and ended the wartime marriage of convenience",
+            "explanation": "Rather than making Moscow compliant, dropping atomic bombs on Japan convinced Stalin he faced nuclear intimidation and accelerated Soviet bomb research."
           }
         ]
       },
@@ -2567,17 +2589,22 @@
         },
         {
           "stage": 1,
-          "question": "Which speech by Stalin on 9 February 1946 prompted Washington to ask its Moscow embassy for an urgent assessment?",
-          "q": "Which speech by Stalin on 9 February 1946 prompted Washington to ask its Moscow embassy for an urgent assessment?",
-          "options": [
-            "His February 1946 Moscow speech declaring capitalism made wars inevitable",
-            "His February 1946 Secret Speech to the Party Congress denouncing past purges",
-            "His March 1946 Fulton, Missouri speech warning of an Iron Curtain in Europe",
-            "His July 1946 Potsdam opening statement demanding German war reparations"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "His February 1946 Moscow speech declaring capitalism made wars inevitable",
-          "a": "His February 1946 Moscow speech declaring capitalism made wars inevitable",
-          "explanation": "Stalin’s 9 February 1946 Bolshoi speech blaming capitalism for war and demanding heavy industrial build-up alarmed Washington."
+          "tier": "schema",
+          "question": "How did the secret 1946 diplomatic telegrams reshape policy in both Washington and Moscow?",
+          "q": "How did the secret 1946 diplomatic telegrams reshape policy in both Washington and Moscow?",
+          "options": [
+            "Both messages convinced governments that compromise was impossible and Eastern Europe was vital",
+            "Diplomats persuaded Truman and Stalin to withdraw all occupying troops from Germany",
+            "American officials agreed to lend Moscow billions for post-war industrial rebuilding",
+            "Soviet envoys recommended disbanding Communist parties across France, Italy, and Hungary"
+          ],
+          "answer": "Both messages convinced governments that compromise was impossible and Eastern Europe was vital",
+          "a": "Both messages convinced governments that compromise was impossible and Eastern Europe was vital",
+          "explanation": "Kennan's Long Telegram and Novikov's reply framed the rival superpower as hostile, hardening both capitals against compromise over Eastern Europe."
         },
         {
           "stage": 2,
@@ -2665,17 +2692,22 @@
         },
         {
           "stage": 4,
-          "question": "Which Eastern European country suffered a Communist coup in February 1948, shocking the US Congress into passing Marshall Aid?",
-          "q": "Which Eastern European country suffered a Communist coup in February 1948, shocking the US Congress into passing Marshall Aid?",
-          "options": [
-            "Czechoslovakia",
-            "Tito's Yugoslavia",
-            "Kingdom of Greece",
-            "Allied Austria"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Czechoslovakia",
-          "a": "Czechoslovakia",
-          "explanation": "The February 1948 Communist takeover in Prague—and the death of Foreign Minister Jan Masaryk—eliminated the last Eastern European democracy."
+          "tier": "schema",
+          "question": "Why did American lawmakers reverse their hesitation over European economic recovery aid in early 1948?",
+          "q": "Why did American lawmakers reverse their hesitation over European economic recovery aid in early 1948?",
+          "options": [
+            "Jan Masaryk's mysterious death and a Communist seizure of power shocked Congress",
+            "Soviet tank columns crossed the Austrian border toward French coal ports in January",
+            "British troops withdrew suddenly from West Berlin after running out of food",
+            "Stalin invited American bankers to manage heavy industry across Poland and Hungary"
+          ],
+          "answer": "Jan Masaryk's mysterious death and a Communist seizure of power shocked Congress",
+          "a": "Jan Masaryk's mysterious death and a Communist seizure of power shocked Congress",
+          "explanation": "Lawmakers initially doubted the vast cost of Marshall Aid until Communists seized power in Prague and Jan Masaryk died mysteriously in February 1948."
         },
         {
           "stage": 4,
@@ -2749,17 +2781,22 @@
         },
         {
           "stage": 5,
-          "question": "What organisation did Stalin establish in September 1947 to enforce ideological obedience across European Communist parties?",
-          "q": "What organisation did Stalin establish in September 1947 to enforce ideological obedience across European Communist parties?",
-          "options": [
-            "Cominform",
-            "Comecon",
-            "Warsaw Pact",
-            "NATO"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Cominform",
-          "a": "Cominform",
-          "explanation": "Cominform (the Communist Information Bureau) coordinated Communist parties under strict Moscow control from September 1947."
+          "tier": "schema",
+          "question": "How did Moscow counter Western European economic recovery and political containment between 1947 and 1949?",
+          "q": "How did Moscow counter Western European economic recovery and political containment between 1947 and 1949?",
+          "options": [
+            "Moscow bound Communist parties under strict ideological control and barred Western trade",
+            "Kremlin leaders matched dollar grants by lending gold reserves to France and Italy",
+            "Soviet ministers invited Marshall Plan inspectors into Polish and Czech coal mines",
+            "Stalin dissolved Balkan Communist parties to win favour with the US Congress"
+          ],
+          "answer": "Moscow bound Communist parties under strict ideological control and barred Western trade",
+          "a": "Moscow bound Communist parties under strict ideological control and barred Western trade",
+          "explanation": "Stalin founded Cominform to enforce obedience across European Communist parties and Comecon to bind Eastern Bloc economies around Soviet trade."
         },
         {
           "stage": 5,
@@ -3355,7 +3392,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:51 | Lesson Phase: Starter Hook | Tone Alert: Archival newsreel and historian analysis of Britain’s 1947 withdrawal from Greece, Truman’s $400m speech to Congress, and the shift from isolationism to containment.",
           "viewing_task": "[01:05] Trigger: Why did Britain’s February 1947 announcement over Greece and Turkey force an urgent decision in Washington?\n[03:10] Significance: How did the Truman Doctrine permanently change peacetime US foreign policy?",
-          "model_answer": "Bankrupted by WWII, Britain could no longer fund royalist forces in the Greek Civil War or defend Turkey near the Dardanelles straits. Truman stepped in on 12 March 1947 with $400 million in aid, ending peacetime US isolationism and committing America to global containment of communism."
+          "model_answer": "Bankrupted by WWII, Britain could no longer fund royalist forces in the Greek Civil War or defend Turkey near the Dardanelles straits. Truman stepped in on 12 March 1947 with $400 million in aid, ending peacetime US isolationism and committing America to global containment of communism.",
+          "channel": "HISTORY",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -3366,7 +3406,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:40 | Lesson Phase: Enquiry Depth | Tone Alert: Targeted Edexcel GCSE Option P4 analysis linking the Marshall Plan ($13bn+), the February 1948 Czechoslovak coup, dollar imperialism, Cominform (1947), and Comecon (1949).",
           "viewing_task": "[01:45] Mechanism: Why did George Marshall believe economic recovery aid was essential to contain communism in Western Europe, and why did US Congress pass it in 1948?\n[03:55] Counter-Move: How did Stalin use Cominform (1947) and Comecon (1949) to lock Eastern Europe into a rival camp?",
-          "model_answer": "Marshall believed communism thrived on post-war hunger and unemployment, and the February 1948 Communist coup in Czechoslovakia shocked Congress into approving over $13 billion in Marshall Aid. Condemning the plan as \"dollar imperialism\", Stalin barred Poland and Czechoslovakia from participating, enforced ideological obedience via Cominform (Sept 1947), and integrated Eastern Bloc state trade via Comecon (Jan 1949)."
+          "model_answer": "Marshall believed communism thrived on post-war hunger and unemployment, and the February 1948 Communist coup in Czechoslovakia shocked Congress into approving over $13 billion in Marshall Aid. Condemning the plan as \"dollar imperialism\", Stalin barred Poland and Czechoslovakia from participating, enforced ideological obedience via Cominform (Sept 1947), and integrated Eastern Bloc state trade via Comecon (Jan 1949).",
+          "channel": "The History Teacher"
         }
       ],
       "extra_videos": [
@@ -3946,30 +3987,6 @@
             "explanation": "US Embassy diplomat George F. Kennan authored the Long Telegram recommending firm containment of Soviet power."
           },
           {
-            "stage": 2,
-            "question": "Where did Winston Churchill deliver his famous \"Iron Curtain\" speech on 5 March 1946?",
-            "answer": "Fulton, Missouri (USA)",
-            "explanation": "Churchill spoke at Westminster College in Fulton, Missouri with President Harry S. Truman seated on the platform."
-          },
-          {
-            "stage": 3,
-            "question": "Which country’s announcement in February 1947 that it could no longer afford aid to Greece and Turkey triggered the Truman Doctrine?",
-            "answer": "Britain",
-            "explanation": "Exhausted by wartime debt and the severe winter of 1946–47, Britain handed responsibility for supporting Greek royalists to the USA."
-          },
-          {
-            "stage": 4,
-            "question": "Which Eastern European country suffered a Communist coup in February 1948, shocking the US Congress into passing Marshall Aid?",
-            "answer": "Czechoslovakia",
-            "explanation": "The February 1948 Communist takeover in Prague—and the death of Foreign Minister Jan Masaryk—eliminated the last Eastern European democracy."
-          },
-          {
-            "stage": 5,
-            "question": "What organisation did Stalin establish in September 1947 to enforce ideological obedience across European Communist parties?",
-            "answer": "Cominform",
-            "explanation": "Cominform (the Communist Information Bureau) coordinated Communist parties under strict Moscow control from September 1947."
-          },
-          {
             "stage": 1,
             "question": "What key reassuring conclusion did Kennan’s Long Telegram offer US leaders alongside its warning about Soviet hostility?",
             "answer": "The USSR was cautious and would back down when faced with firm resistance",
@@ -3977,9 +3994,21 @@
           },
           {
             "stage": 2,
+            "question": "Where did Winston Churchill deliver his famous \"Iron Curtain\" speech on 5 March 1946?",
+            "answer": "Fulton, Missouri (USA)",
+            "explanation": "Churchill spoke at Westminster College in Fulton, Missouri with President Harry S. Truman seated on the platform."
+          },
+          {
+            "stage": 2,
             "question": "What phrase did Hungarian Communist Matyas Rakosi coin for slicing away non-communist opposition piece by piece?",
             "answer": "\"Salami tactics\"",
             "explanation": "\"Salami tactics\" sliced away rival parties slice-by-slice through police intimidation and rigged elections."
+          },
+          {
+            "stage": 3,
+            "question": "Which country’s announcement in February 1947 that it could no longer afford aid to Greece and Turkey triggered the Truman Doctrine?",
+            "answer": "Britain",
+            "explanation": "Exhausted by wartime debt and the severe winter of 1946–47, Britain handed responsibility for supporting Greek royalists to the USA."
           },
           {
             "stage": 3,
@@ -3994,10 +4023,25 @@
             "explanation": "Secretary of State George Marshall launched the European Recovery Programme—known as the Marshall Plan—in June 1947."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did the secret 1946 diplomatic telegrams reshape policy in both Washington and Moscow?",
+            "answer": "Both messages convinced governments that compromise was impossible and Eastern Europe was vital",
+            "explanation": "Kennan's Long Telegram and Novikov's reply framed the rival superpower as hostile, hardening both capitals against compromise over Eastern Europe."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did American lawmakers reverse their hesitation over European economic recovery aid in early 1948?",
+            "answer": "Jan Masaryk's mysterious death and a Communist seizure of power shocked Congress",
+            "explanation": "Lawmakers initially doubted the vast cost of Marshall Aid until Communists seized power in Prague and Jan Masaryk died mysteriously in February 1948."
+          },
+          {
             "stage": 5,
-            "question": "Which independent Communist state led by Marshal Tito was expelled from Cominform in June 1948 for defying Stalin?",
-            "answer": "Yugoslavia",
-            "explanation": "Because Tito’s partisans had liberated Yugoslavia largely without the Red Army, Tito refused Moscow’s dictation and was expelled from Cominform in 1948."
+            "tier": "schema",
+            "question": "How did Moscow counter Western European economic recovery and political containment between 1947 and 1949?",
+            "answer": "Moscow bound Communist parties under strict ideological control and barred Western trade",
+            "explanation": "Stalin founded Cominform to enforce obedience across European Communist parties and Comecon to bind Eastern Bloc economies around Soviet trade."
           }
         ]
       },
@@ -4046,17 +4090,22 @@
         },
         {
           "stage": 1,
-          "question": "Roughly how many civilians lived in blockaded West Berlin in June 1948?",
-          "q": "Roughly how many civilians lived in blockaded West Berlin in June 1948?",
-          "options": [
-            "Around 2.1 million",
-            "Around 150,000",
-            "Around 10 million",
-            "Around 25 million"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Around 2.1 million",
-          "a": "Around 2.1 million",
-          "explanation": "Supplying over 2 million West Berliners with food and winter coal by air alone seemed almost impossible at first."
+          "tier": "schema",
+          "question": "How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?",
+          "q": "How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?",
+          "options": [
+            "The Deutschmark blockade ended any realistic prospect of reunifying Germany, creating two separate states",
+            "Bizonia persuaded Stalin to withdraw Soviet troops and hold nationwide German elections",
+            "Marshall Plan loans forced Bonn to pay full reparations directly to East Berlin",
+            "Four-power ministers agreed to merge Berlin into a single neutral Swiss-style republic"
+          ],
+          "answer": "The Deutschmark blockade ended any realistic prospect of reunifying Germany, creating two separate states",
+          "a": "The Deutschmark blockade ended any realistic prospect of reunifying Germany, creating two separate states",
+          "explanation": "Introducing the Deutschmark triggered Stalin's blockade; once the airlift defeated it, West and East formed separate rival German states in 1949."
         },
         {
           "stage": 2,
@@ -4144,17 +4193,22 @@
         },
         {
           "stage": 3,
-          "question": "How many founding countries signed the original North Atlantic Treaty in April 1949?",
-          "q": "How many founding countries signed the original North Atlantic Treaty in April 1949?",
-          "options": [
-            "12",
-            "4",
-            "28",
-            "7"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "12",
-          "a": "12",
-          "explanation": "NATO began with 12 founding members in April 1949 (USA, Canada, UK, France, and 8 European partners)."
+          "tier": "schema",
+          "question": "Why did Western European governments press Washington for a permanent peacetime defence treaty in 1949?",
+          "q": "Why did Western European governments press Washington for a permanent peacetime defence treaty in 1949?",
+          "options": [
+            "Shattered post-war armies could not match Red Army strength after Prague and Berlin",
+            "European voters demanded immediate nuclear strikes against Soviet factories in eastern Germany",
+            "Truman wanted British aircraft to take over all occupation duties inside West Germany",
+            "Marshal Tito offered Yugoslav troops to defend Paris if America withdrew from Europe"
+          ],
+          "answer": "Shattered post-war armies could not match Red Army strength after Prague and Berlin",
+          "a": "Shattered post-war armies could not match Red Army strength after Prague and Berlin",
+          "explanation": "The 1948 Prague coup and the Berlin Blockade convinced Western Europe that only American military backing under NATO could deter the vast Red Army."
         },
         {
           "stage": 4,
@@ -4214,17 +4268,21 @@
         },
         {
           "stage": 5,
-          "question": "In what years did the USA and USSR respectively test their first thermonuclear hydrogen bombs (H-bombs)?",
-          "q": "In what years did the USA and USSR respectively test their first thermonuclear hydrogen bombs (H-bombs)?",
-          "options": [
-            "USA in 1952; USSR in 1953",
-            "USA in 1945; USSR in 1949",
-            "USA in 1957; USSR in 1961",
-            "USA in 1962; USSR in 1968"
+          "stages": [
+            5
           ],
-          "answer": "USA in 1952; USSR in 1953",
-          "a": "USA in 1952; USSR in 1953",
-          "explanation": "The USA tested an H-bomb in November 1952 and the USSR matched it within nine months in August 1953."
+          "tier": "schema",
+          "question": "How did the superpower military balance escalate beyond atomic bombs between 1952 and 1957?",
+          "q": "How did the superpower military balance escalate beyond atomic bombs between 1952 and 1957?",
+          "options": [
+            "Both powers built far deadlier hydrogen bombs and missiles capable of crossing oceans",
+            "Washington and Moscow signed treaties banning all nuclear warheads on European soil",
+            "Soviet engineers scrapped intercontinental rockets in favour of larger conventional tank armies",
+            "NATO dissolved its air command once Britain tested its first thermonuclear device"
+          ],
+          "answer": "Both powers built far deadlier hydrogen bombs and missiles capable of crossing oceans",
+          "a": "Both powers built far deadlier hydrogen bombs and missiles capable of crossing oceans",
+          "explanation": "By developing thermonuclear H-bombs and long-range ICBMs, both superpowers gained the power to strike each other's homelands directly."
         },
         {
           "stage": 5,
@@ -4834,7 +4892,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:45 | Lesson Phase: Starter Hook | Tone Alert: Crisp Edexcel GCSE narrative tracing Bizonia, Trizonia, the June 1948 Deutschmark trigger, Stalin’s 24 June blockade, Operation Vittles/Plainfare, and the 1949 creation of FRG and GDR.",
           "viewing_task": "[01:15] Causation: Why did the creation of Trizonia and introduction of the Deutschmark in June 1948 alarm Joseph Stalin?\n[04:20] Consequences: Explain how Operation Vittles defeated the blockade without firing a shot and permanently divided Germany in 1949.",
-          "model_answer": "Stalin feared a prosperous, unified capitalist West Germany funded by Marshall Aid and saw the Deutschmark in West Berlin as an economic threat inside his Soviet zone. Rather than retreating or risking war with armed convoys, Allied planes delivered up to 8,000–13,000 tons daily along three air corridors for 11 months until Stalin lifted the blockade in May 1949, leading directly to two separate German states: the FRG (May 1949) and GDR (October 1949)."
+          "model_answer": "Stalin feared a prosperous, unified capitalist West Germany funded by Marshall Aid and saw the Deutschmark in West Berlin as an economic threat inside his Soviet zone. Rather than retreating or risking war with armed convoys, Allied planes delivered up to 8,000–13,000 tons daily along three air corridors for 11 months until Stalin lifted the blockade in May 1949, leading directly to two separate German states: the FRG (May 1949) and GDR (October 1949).",
+          "channel": "The History Teacher"
         },
         {
           "type": "youtube",
@@ -4845,7 +4904,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:52 | Lesson Phase: Enquiry Depth | Tone Alert: Focused Edexcel Option P4 analysis connecting NATO’s Article 5 (April 1949), the 1949–53 A-bomb and H-bomb escalation, West German rearmament, and the May 1955 Warsaw Pact.",
           "viewing_task": "[01:10] Collective Security: Why was Article 5 of the April 1949 NATO treaty a historic turning point in peacetime US foreign policy?\n[03:40] Escalation: Connect the 1949–53 nuclear arms race and West Germany’s May 1955 entry into NATO to Khrushchev’s creation of the Warsaw Pact.",
-          "model_answer": "Under NATO Article 5, an armed attack on one member in Europe or North America counted as an attack on all twelve allies, binding the USA to station peacetime forces permanently in Europe. Meanwhile, the USSR ended America’s nuclear monopoly in August 1949, prompting rival US (1952) and Soviet (1953) hydrogen bombs, and when NATO admitted rearmed West Germany in May 1955, Khrushchev immediately united the USSR and seven Eastern satellites in the Warsaw Pact."
+          "model_answer": "Under NATO Article 5, an armed attack on one member in Europe or North America counted as an attack on all twelve allies, binding the USA to station peacetime forces permanently in Europe. Meanwhile, the USSR ended America’s nuclear monopoly in August 1949, prompting rival US (1952) and Soviet (1953) hydrogen bombs, and when NATO admitted rearmed West Germany in May 1955, Khrushchev immediately united the USSR and seven Eastern satellites in the Warsaw Pact.",
+          "channel": "The History Teacher",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "extra_videos": [
@@ -5332,6 +5394,12 @@
             "explanation": "Britain and the USA merged their zones into Bizonia in January 1947, joined by France in 1948 to form Trizonia."
           },
           {
+            "stage": 1,
+            "question": "What immediate Western economic action in June 1948 triggered Stalin’s Berlin Blockade?",
+            "answer": "Introducing a new currency, the Deutschmark, into Trizonia and West Berlin",
+            "explanation": "Stalin saw the June 1948 Deutschmark reform as proof that the West was creating a separate capitalist German state."
+          },
+          {
             "stage": 2,
             "question": "What were the American and British codenames for the 1948–49 Berlin Airlift?",
             "answer": "Operation Vittles (US) and Operation Plainfare (UK)",
@@ -5356,34 +5424,31 @@
             "explanation": "The Soviet RDS-1 test in August 1949 shocked Washington and accelerated the race for the hydrogen bomb."
           },
           {
-            "stage": 1,
-            "question": "What immediate Western economic action in June 1948 triggered Stalin’s Berlin Blockade?",
-            "answer": "Introducing a new currency, the Deutschmark, into Trizonia and West Berlin",
-            "explanation": "Stalin saw the June 1948 Deutschmark reform as proof that the West was creating a separate capitalist German state."
-          },
-          {
             "stage": 2,
             "question": "Why could Stalin not block the Berlin Airlift without risking a full-scale war with the United States?",
             "answer": "Stopping unarmed Allied aircraft in the three agreed air corridors would require shooting them down",
             "explanation": "Shooting down unarmed cargo planes inside agreed air corridors would have been an open act of war against a nuclear-armed USA."
           },
           {
-            "stage": 3,
-            "question": "What principle is enshrined in Article 5 of the 1949 NATO treaty?",
-            "answer": "Collective security: an armed attack on one member equals an attack on all",
-            "explanation": "Article 5 bound the United States to defend Western Europe militarily against any Soviet attack."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Western economic zone mergers between 1947 and 1949 deepen Germany's political division?",
+            "answer": "The Deutschmark blockade ended any realistic prospect of reunifying Germany, creating two separate states",
+            "explanation": "Introducing the Deutschmark triggered Stalin's blockade; once the airlift defeated it, West and East formed separate rival German states in 1949."
           },
           {
-            "stage": 4,
-            "question": "Who became the first Chancellor of West Germany (FRG) in 1949?",
-            "answer": "Konrad Adenauer",
-            "explanation": "Christian Democrat Konrad Adenauer led West Germany’s economic recovery and integration into NATO."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Western European governments press Washington for a permanent peacetime defence treaty in 1949?",
+            "answer": "Shattered post-war armies could not match Red Army strength after Prague and Berlin",
+            "explanation": "The 1948 Prague coup and the Berlin Blockade convinced Western Europe that only American military backing under NATO could deter the vast Red Army."
           },
           {
             "stage": 5,
-            "question": "In what years did the USA and USSR respectively test their first thermonuclear hydrogen bombs (H-bombs)?",
-            "answer": "USA in 1952; USSR in 1953",
-            "explanation": "The USA tested an H-bomb in November 1952 and the USSR matched it within nine months in August 1953."
+            "tier": "schema",
+            "question": "How did the superpower military balance escalate beyond atomic bombs between 1952 and 1957?",
+            "answer": "Both powers built far deadlier hydrogen bombs and missiles capable of crossing oceans",
+            "explanation": "By developing thermonuclear H-bombs and long-range ICBMs, both superpowers gained the power to strike each other's homelands directly."
           }
         ]
       },
@@ -5446,31 +5511,41 @@
         },
         {
           "stage": 1,
-          "question": "What key demands did student demonstrators make in Budapest in October 1956 as they toppled Stalin's statue?",
-          "q": "What key demands did student demonstrators make in Budapest in October 1956 as they toppled Stalin's statue?",
-          "options": [
-            "Immediate entry into NATO and American Marshall Plan loans",
-            "Free elections, press freedom, and the withdrawal of Soviet troops",
-            "The restoration of Mátyás Rákosi and stricter Comecon quotas",
-            "A military alliance with Yugoslavia to invade Czechoslovakia"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Free elections, press freedom, and the withdrawal of Soviet troops",
-          "a": "Free elections, press freedom, and the withdrawal of Soviet troops",
-          "explanation": "Inspired by Khrushchev's Secret Speech and Polish worker protests, Budapest students marched demanding free elections, press freedom, and the withdrawal of Soviet troops from Hungary."
+          "tier": "schema",
+          "question": "Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?",
+          "q": "Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?",
+          "options": [
+            "Exposing past terror raised reform hopes that boiled over into street marches",
+            "Khrushchev ordered secret police officers to disband the Hungarian Communist Party immediately",
+            "Comecon doubled Hungarian living standards, giving students wealth to fund armed militias",
+            "Western troops parachuted supplies into Budapest to support Rákosi against Soviet generals"
+          ],
+          "answer": "Exposing past terror raised reform hopes that boiled over into street marches",
+          "a": "Exposing past terror raised reform hopes that boiled over into street marches",
+          "explanation": "Denouncing Stalin's abuses encouraged Hungarians battered by Rákosi's police terror and low wages to march in October 1956 for political freedom."
         },
         {
           "stage": 2,
-          "question": "Who was appointed Hungarian Prime Minister on 24 October 1956 in an effort to calm the protests?",
-          "q": "Who was appointed Hungarian Prime Minister on 24 October 1956 in an effort to calm the protests?",
-          "options": [
-            "Imre Nagy",
-            "János Kádár",
-            "Alexander Dubček",
-            "Marshal Tito"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Imre Nagy",
-          "a": "Imre Nagy",
-          "explanation": "Reformist Communist Imre Nagy took office on 24 October 1956 and initially won Soviet agreement to pull tanks out of Budapest."
+          "tier": "schema",
+          "question": "Why did Soviet troops tolerate cautious Polish reform in 1956 yet crush Budapest with tanks?",
+          "q": "Why did Soviet troops tolerate cautious Polish reform in 1956 yet crush Budapest with tanks?",
+          "options": [
+            "Losing an ally to neutrality threatened to shatter Moscow's Eastern European buffer zone",
+            "Hungarian oil reserves supplied over half of the Red Army's European tank fuel",
+            "Polish leaders threatened to deploy British bombers if Soviet troops entered Warsaw",
+            "Mao Zedong ordered Khrushchev to withdraw Soviet garrisons from Poland during October"
+          ],
+          "answer": "Losing an ally to neutrality threatened to shatter Moscow's Eastern European buffer zone",
+          "a": "Losing an ally to neutrality threatened to shatter Moscow's Eastern European buffer zone",
+          "explanation": "Poland stayed loyal to Soviet security, whereas Nagy's pledge to leave the Warsaw Pact risked unravelling Moscow's entire Eastern European buffer."
         },
         {
           "stage": 2,
@@ -5614,17 +5689,21 @@
         },
         {
           "stage": 4,
-          "question": "Which international sporting event saw Western boycotts following the 1956 Soviet invasion of Hungary?",
-          "q": "Which international sporting event saw Western boycotts following the 1956 Soviet invasion of Hungary?",
-          "options": [
-            "The 1956 Melbourne Olympics",
-            "The 1960 Rome Olympics",
-            "The 1958 Stockholm Athletics",
-            "The 1952 Helsinki Olympics"
+          "stages": [
+            4
           ],
-          "answer": "The 1956 Melbourne Olympics",
-          "a": "The 1956 Melbourne Olympics",
-          "explanation": "Outraged by Soviet tanks crushing Budapest, several Western nations boycotted the 1956 Melbourne Olympics while offering $20 million in relief."
+          "tier": "schema",
+          "question": "Why did Western powers limit their response to Hungary's invasion to aid and diplomatic protest?",
+          "q": "Why did Western powers limit their response to Hungary's invasion to aid and diplomatic protest?",
+          "options": [
+            "Nuclear war fears and the simultaneous Suez invasion split allies and tied diplomacy",
+            "US intelligence concluded that Hungarian students supported Rákosi's return to power",
+            "Britain and France sent troops to Austria instead of condemning Moscow at the UN",
+            "President Eisenhower believed Radio Free Europe broadcasts had already rescued Budapest"
+          ],
+          "answer": "Nuclear war fears and the simultaneous Suez invasion split allies and tied diplomacy",
+          "a": "Nuclear war fears and the simultaneous Suez invasion split allies and tied diplomacy",
+          "explanation": "Washington would not risk nuclear conflict inside Moscow's sphere, while Britain, France, and Israel's attack on Egypt split NATO and distracted the UN."
         },
         {
           "stage": 5,
@@ -6325,7 +6404,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:50 | Lesson Phase: Starter Hook | Tone Alert: Concise animated overview of Rákosi’s ÁVH terror, the 23 October 1956 Budapest student march, toppling Stalin’s statue, and street resistance against Soviet tanks.",
           "viewing_task": "[00:35] Grievances: Why was Mátyás Rákosi’s Stalinist regime deeply hated across Hungary between 1949 and 1956?\n[01:45] Turning Point: Why did Soviet tanks return in overwhelming force on 4 November 1956 after initially pulling out of Budapest?",
-          "model_answer": "Rákosi’s secret police (the ÁVH) arrested hundreds of thousands and executed opponents while Comecon drained Hungarian industry and living standards fell. Although Khrushchev initially appointed reformist Imre Nagy to calm protests, Nagy’s 1 November announcement taking Hungary out of the Warsaw Pact crossed Moscow’s strategic red line."
+          "model_answer": "Rákosi’s secret police (the ÁVH) arrested hundreds of thousands and executed opponents while Comecon drained Hungarian industry and living standards fell. Although Khrushchev initially appointed reformist Imre Nagy to calm protests, Nagy’s 1 November announcement taking Hungary out of the Warsaw Pact crossed Moscow’s strategic red line.",
+          "channel": "Simple History",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -6336,7 +6418,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:14 | Lesson Phase: Enquiry Depth | Tone Alert: Edexcel Paper 2 analytical guide covering Khrushchev’s Secret Speech, Nagy’s 1 November Warsaw Pact withdrawal, Operation Whirlwind, János Kádár’s repression, and Eisenhower’s non-intervention during Suez.",
           "viewing_task": "[01:55] Red Line: Why could Khrushchev tolerate limited domestic reform in Poland yet launch Operation Whirlwind against Imre Nagy’s Hungary?\n[03:50] International Reaction: Give two reasons why President Eisenhower and NATO refused to send military aid to Budapest despite \"rollback\" broadcasts on Radio Free Europe.",
-          "model_answer": "Unlike Polish reformers who kept one-party rule and stayed loyal to the Soviet alliance, Nagy ended Communist monopoly and announced Hungary’s withdrawal from the Warsaw Pact on 1 November 1956, threatening to unravel the entire Eastern European buffer zone. Eisenhower refused military intervention because sending US troops inside an existing Warsaw Pact state risked H-bomb nuclear war, while Britain and France were simultaneously distracted and divided by the Suez Crisis."
+          "model_answer": "Unlike Polish reformers who kept one-party rule and stayed loyal to the Soviet alliance, Nagy ended Communist monopoly and announced Hungary’s withdrawal from the Warsaw Pact on 1 November 1956, threatening to unravel the entire Eastern European buffer zone. Eisenhower refused military intervention because sending US troops inside an existing Warsaw Pact state risked H-bomb nuclear war, while Britain and France were simultaneously distracted and divided by the Suez Crisis.",
+          "channel": "The History Teacher"
         }
       ],
       "extra_videos": [
@@ -6972,30 +7055,6 @@
             "explanation": "Mátyás Rákosi enforced ruthless Stalinist dictatorship in Hungary through secret-police terror and censorship."
           },
           {
-            "stage": 2,
-            "question": "Who was appointed Hungarian Prime Minister on 24 October 1956 in an effort to calm the protests?",
-            "answer": "Imre Nagy",
-            "explanation": "Reformist Communist Imre Nagy took office on 24 October 1956 and initially won Soviet agreement to pull tanks out of Budapest."
-          },
-          {
-            "stage": 3,
-            "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to launch Operation Whirlwind in November 1956?",
-            "answer": "Kremlin hardliners and Chinese leader Mao Zedong demanded decisive force to defend communism",
-            "explanation": "Khrushchev faced intense pressure from Kremlin hardliners and Chinese leader Mao Zedong, who demanded decisive military force to stop Hungary from weakening the Communist bloc."
-          },
-          {
-            "stage": 4,
-            "question": "Why had many Hungarian rebels hoped the United States might assist them in October–November 1956?",
-            "answer": "Radio Free Europe broadcasts and Dulles talked of \"rolling back\" communism",
-            "explanation": "Radio Free Europe broadcasts gave Hungarians false hope of Western military intervention."
-          },
-          {
-            "stage": 5,
-            "question": "Which loyal pro-Soviet leader did Khrushchev install to replace Imre Nagy in November 1956?",
-            "answer": "János Kádár",
-            "explanation": "János Kádár restored strict Communist Party rule, kept Hungary inside the Warsaw Pact, and oversaw 35,000 arrests."
-          },
-          {
             "stage": 1,
             "question": "What were the initials of Hungary’s hated Communist state security police under Rákosi?",
             "answer": "ÁVH",
@@ -7009,21 +7068,48 @@
           },
           {
             "stage": 3,
+            "question": "Alongside protecting the Soviet buffer zone, what political pressure pushed Khrushchev to launch Operation Whirlwind in November 1956?",
+            "answer": "Kremlin hardliners and Chinese leader Mao Zedong demanded decisive force to defend communism",
+            "explanation": "Khrushchev faced intense pressure from Kremlin hardliners and Chinese leader Mao Zedong, who demanded decisive military force to stop Hungary from weakening the Communist bloc."
+          },
+          {
+            "stage": 5,
+            "question": "Which loyal pro-Soviet leader did Khrushchev install to replace Imre Nagy in November 1956?",
+            "answer": "János Kádár",
+            "explanation": "János Kádár restored strict Communist Party rule, kept Hungary inside the Warsaw Pact, and oversaw 35,000 arrests."
+          },
+          {
+            "stage": 3,
             "question": "Why did Khrushchev fear a \"domino effect\" if he permitted Hungary to leave the Warsaw Pact?",
             "answer": "It threatened to shatter the Soviet buffer zone across Poland, East Germany, and Czechoslovakia",
             "explanation": "Allowing one Warsaw Pact member to become neutral risked the collapse of Moscow’s entire Eastern European security buffer."
           },
           {
             "stage": 4,
-            "question": "What was the primary strategic reason President Eisenhower refused to send US or NATO military forces to Hungary?",
-            "answer": "Intervening inside a Warsaw Pact state risked nuclear World War Three",
-            "explanation": "With both superpowers armed with hydrogen bombs, Eisenhower refused to risk World War Three inside the Warsaw Pact."
+            "question": "Why had many Hungarian rebels hoped the United States might assist them in October–November 1956?",
+            "answer": "Radio Free Europe broadcasts and Dulles talked of \"rolling back\" communism",
+            "explanation": "Radio Free Europe broadcasts gave Hungarians false hope of Western military intervention."
           },
           {
-            "stage": 5,
-            "question": "Where did Imre Nagy seek refuge on 4 November 1956 before Soviet agents seized him despite a safe-conduct promise?",
-            "answer": "The Yugoslav Embassy in Budapest",
-            "explanation": "Nagy took shelter in the Yugoslav Embassy; when he stepped onto a bus under Kádár’s safe-conduct pledge on 22 November, Soviet KGB officers arrested him."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Moscow's 1956 de-Stalinisation speech backfire inside Hungary's hardline Communist state?",
+            "answer": "Exposing past terror raised reform hopes that boiled over into street marches",
+            "explanation": "Denouncing Stalin's abuses encouraged Hungarians battered by Rákosi's police terror and low wages to march in October 1956 for political freedom."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Soviet troops tolerate cautious Polish reform in 1956 yet crush Budapest with tanks?",
+            "answer": "Losing an ally to neutrality threatened to shatter Moscow's Eastern European buffer zone",
+            "explanation": "Poland stayed loyal to Soviet security, whereas Nagy's pledge to leave the Warsaw Pact risked unravelling Moscow's entire Eastern European buffer."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Western powers limit their response to Hungary's invasion to aid and diplomatic protest?",
+            "answer": "Nuclear war fears and the simultaneous Suez invasion split allies and tied diplomacy",
+            "explanation": "Washington would not risk nuclear conflict inside Moscow's sphere, while Britain, France, and Israel's attack on Egypt split NATO and distracted the UN."
           }
         ]
       },
@@ -7128,17 +7214,22 @@
         },
         {
           "stage": 2,
-          "question": "What false cover story did Washington initially issue before learning Gary Powers had been captured alive?",
-          "q": "What false cover story did Washington initially issue before learning Gary Powers had been captured alive?",
-          "options": [
-            "A NASA weather plane strayed off course",
-            "A commercial airliner lost radio contact",
-            "A British mail plane landed in fog",
-            "No US aircraft existed in Europe"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "A NASA weather plane strayed off course",
-          "a": "A NASA weather plane strayed off course",
-          "explanation": "Khrushchev waited for Washington to publish its weather-plane excuse before revealing Powers and the intact spy cameras."
+          "tier": "schema",
+          "question": "Why did superpower summit diplomacy over Berlin between 1959 and May 1960 collapse in Paris?",
+          "q": "Why did superpower summit diplomacy over Berlin between 1959 and May 1960 collapse in Paris?",
+          "options": [
+            "Shooting down an American spy plane exposed false claims and collapsed Paris talks",
+            "West German troops tore down sector checkpoints before foreign ministers met at Geneva",
+            "Eisenhower signed a binding peace treaty handing West Berlin's airports to East Germany",
+            "Khrushchev refused to attend Camp David unless NATO withdrew from West Germany first"
+          ],
+          "answer": "Shooting down an American spy plane exposed false claims and collapsed Paris talks",
+          "a": "Shooting down an American spy plane exposed false claims and collapsed Paris talks",
+          "explanation": "Although Camp David eased tension temporarily, the May 1960 U-2 shootdown and Washington's false cover story ruined trust before the Paris Summit."
         },
         {
           "stage": 3,
@@ -7198,17 +7289,23 @@
         },
         {
           "stage": 4,
-          "question": "Why did East German leader Walter Ulbricht persuade Khrushchev to seal the border around West Berlin in August 1961?",
-          "q": "Why did East German leader Walter Ulbricht persuade Khrushchev to seal the border around West Berlin in August 1961?",
-          "options": [
-            "To prepare for a joint Soviet-East German invasion of West Berlin in 1961",
-            "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
-            "To retaliate after the US shot down a Soviet reconnaissance plane in 1960",
-            "To enforce the Berlin border terms agreed at the 1959 Camp David Summit"
+          "stages": [
+            1,
+            4,
+            5
           ],
-          "answer": "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
-          "a": "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
-          "explanation": "With 40,000 refugees fleeing in early August 1961 and Kennedy signalling he would defend West Berlin but not intervene inside East Berlin, sealing the border halted the exodus without sparking war."
+          "tier": "schema",
+          "question": "How did sealing the sector boundary inside East Berlin solve Ulbricht's crisis without causing war?",
+          "q": "How did sealing the sector boundary inside East Berlin solve Ulbricht's crisis without causing war?",
+          "options": [
+            "Halting the skilled worker exodus preserved Western access rights while stabilising East Germany",
+            "Closing West Berlin's airports forced Allied diplomats to surrender their occupation zones",
+            "Building a wall allowed Soviet tanks to expel American garrisons from West Berlin",
+            "East German guards opened new factory jobs in Bonn for departing young doctors"
+          ],
+          "answer": "Halting the skilled worker exodus preserved Western access rights while stabilising East Germany",
+          "a": "Halting the skilled worker exodus preserved Western access rights while stabilising East Germany",
+          "explanation": "Because barriers went up inside East Berlin, the brain drain stopped and GDR rule stabilised without infringing Allied rights in West Berlin."
         },
         {
           "stage": 4,
@@ -7254,17 +7351,22 @@
         },
         {
           "stage": 5,
-          "question": "How did President Kennedy privately compare the Berlin Wall against fighting a war over Berlin?",
-          "q": "How did President Kennedy privately compare the Berlin Wall against fighting a war over Berlin?",
-          "options": [
-            "\"Better than a war\"",
-            "\"Worse than nuclear war\"",
-            "\"Tear down this wall\"",
-            "\"Peace for our time\""
+          "stages": [
+            4,
+            5
           ],
-          "answer": "\"Better than a war\"",
-          "a": "\"Better than a war\"",
-          "explanation": "Kennedy remarked privately that \"a wall is a hell of a lot better than a war\" once Khrushchev dropped threats to West Berlin."
+          "tier": "schema",
+          "question": "Why did building the Berlin barrier create opposite strategic and propaganda outcomes after 1961?",
+          "q": "Why did building the Berlin barrier create opposite strategic and propaganda outcomes after 1961?",
+          "options": [
+            "Removing the flashpoint eased superpower tension while exposing Communist repression behind wire",
+            "Tearing down sector walls encouraged 120,000 West Berliners to move eastward for work",
+            "Western leaders praised East German border guards for restoring four-power unity",
+            "Khrushchev kept his 1958 ultimatum active by ordering tank standoffs every October"
+          ],
+          "answer": "Removing the flashpoint eased superpower tension while exposing Communist repression behind wire",
+          "a": "Removing the flashpoint eased superpower tension while exposing Communist repression behind wire",
+          "explanation": "Privately the Wall ended the threat of war over Berlin, yet publicly it shamed Moscow as a system needing concrete to lock citizens inside."
         },
         {
           "stage": 5,
@@ -7857,7 +7959,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:33 | Lesson Phase: Starter Hook | Tone Alert: Concise Imperial War Museums curator overview explaining why East Germany sealed the Berlin sector border on 13 August 1961 and how the \"Death Strip\" operated.",
           "viewing_task": "[00:45] Context: Why were millions of East Germans crossing into West Berlin before August 1961?\n[02:10] Analysis: How did the physical structure of the Berlin Wall evolve from overnight barbed wire into a fortified \"Death Strip\"?",
-          "model_answer": "Between 1949 and 1961 roughly 2.7 to 3 million East Germans fled low wages and Stasi repression via open West Berlin (\"brain drain\"). Beginning with barbed wire on 13 August 1961, the GDR built a 3.6-metre concrete outer and inner wall backed by floodlit watchtowers, guard dogs, and a raked Death Strip."
+          "model_answer": "Between 1949 and 1961 roughly 2.7 to 3 million East Germans fled low wages and Stasi repression via open West Berlin (\"brain drain\"). Beginning with barbed wire on 13 August 1961, the GDR built a 3.6-metre concrete outer and inner wall backed by floodlit watchtowers, guard dogs, and a raked Death Strip.",
+          "channel": "Imperial War Museums",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -7868,7 +7973,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:46 | Lesson Phase: Enquiry Depth | Tone Alert: Directly aligned to Pearson Edexcel Option P4 KT 2.1 covering Khrushchev’s 1958 Ultimatum, the 1959–61 summits, Checkpoint Charlie, and Kennedy’s 1963 visit.",
           "viewing_task": "[01:20] Causation: How did the May 1960 U-2 spy plane incident and the June 1961 Vienna Summit escalate tensions over Berlin?\n[03:35] Consequences: Why did the Berlin Wall paradoxically reduce the risk of nuclear war while handing the USA a propaganda victory?",
-          "model_answer": "Shooting down Gary Powers’ U-2 wrecked the 1960 Paris Summit, and at Vienna in June 1961 Khrushchev renewed his six-month Berlin Ultimatum to test Kennedy. Once built, the Wall halted East Germany’s refugee crisis without touching Allied West Berlin—stabilising peace (\"better than a war\") while proving communism had to wall its citizens in (\"Ich bin ein Berliner\", 1963)."
+          "model_answer": "Shooting down Gary Powers’ U-2 wrecked the 1960 Paris Summit, and at Vienna in June 1961 Khrushchev renewed his six-month Berlin Ultimatum to test Kennedy. Once built, the Wall halted East Germany’s refugee crisis without touching Allied West Berlin—stabilising peace (\"better than a war\") while proving communism had to wall its citizens in (\"Ich bin ein Berliner\", 1963).",
+          "channel": "The History Teacher"
         }
       ],
       "extra_videos": [
@@ -8512,30 +8618,6 @@
             "explanation": "Around a sixth of East Germany’s population—heavily young skilled professionals—fled through West Berlin between 1949 and 1961."
           },
           {
-            "stage": 2,
-            "question": "At which September 1959 summit with President Eisenhower did Khrushchev withdraw his six-month Berlin Ultimatum?",
-            "answer": "The Camp David Summit",
-            "explanation": "Personal talks between Eisenhower and Khrushchev at Camp David in September 1959 eased tensions and postponed the deadline."
-          },
-          {
-            "stage": 3,
-            "question": "Where and when did new US President John F. Kennedy meet Nikita Khrushchev face-to-face?",
-            "answer": "Vienna, June 1961",
-            "explanation": "Khrushchev met the 43-year-old Kennedy at the Vienna Summit in June 1961 and renewed his six-month Berlin Ultimatum."
-          },
-          {
-            "stage": 4,
-            "question": "Why did East German leader Walter Ulbricht persuade Khrushchev to seal the border around West Berlin in August 1961?",
-            "answer": "To stop 40,000 August 1961 refugees without prompting Kennedy to fight",
-            "explanation": "With 40,000 refugees fleeing in early August 1961 and Kennedy signalling he would defend West Berlin but not intervene inside East Berlin, sealing the border halted the exodus without sparking war."
-          },
-          {
-            "stage": 5,
-            "question": "How did President Kennedy privately compare the Berlin Wall against fighting a war over Berlin?",
-            "answer": "\"Better than a war\"",
-            "explanation": "Kennedy remarked privately that \"a wall is a hell of a lot better than a war\" once Khrushchev dropped threats to West Berlin."
-          },
-          {
             "stage": 1,
             "question": "Who was the unpopular Communist leader of East Germany (GDR) aided by the Stasi secret police?",
             "answer": "Walter Ulbricht",
@@ -8543,9 +8625,21 @@
           },
           {
             "stage": 2,
+            "question": "At which September 1959 summit with President Eisenhower did Khrushchev withdraw his six-month Berlin Ultimatum?",
+            "answer": "The Camp David Summit",
+            "explanation": "Personal talks between Eisenhower and Khrushchev at Camp David in September 1959 eased tensions and postponed the deadline."
+          },
+          {
+            "stage": 2,
             "question": "Who piloted the American U-2 spy plane shot down over the Soviet Union on 1 May 1960?",
             "answer": "Francis Gary Powers",
             "explanation": "CIA pilot Francis Gary Powers survived the missile strike and was captured with intact reconnaissance photographs, exposing Washington’s cover story."
+          },
+          {
+            "stage": 3,
+            "question": "Where and when did new US President John F. Kennedy meet Nikita Khrushchev face-to-face?",
+            "answer": "Vienna, June 1961",
+            "explanation": "Khrushchev met the 43-year-old Kennedy at the Vienna Summit in June 1961 and renewed his six-month Berlin Ultimatum."
           },
           {
             "stage": 3,
@@ -8560,10 +8654,25 @@
             "explanation": "US M48 and Soviet T-55 tanks confronted each other for 18 hours at Checkpoint Charlie on 27–28 October 1961."
           },
           {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did superpower summit diplomacy over Berlin between 1959 and May 1960 collapse in Paris?",
+            "answer": "Shooting down an American spy plane exposed false claims and collapsed Paris talks",
+            "explanation": "Although Camp David eased tension temporarily, the May 1960 U-2 shootdown and Washington's false cover story ruined trust before the Paris Summit."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did sealing the sector boundary inside East Berlin solve Ulbricht's crisis without causing war?",
+            "answer": "Halting the skilled worker exodus preserved Western access rights while stabilising East Germany",
+            "explanation": "Because barriers went up inside East Berlin, the brain drain stopped and GDR rule stabilised without infringing Allied rights in West Berlin."
+          },
+          {
             "stage": 5,
-            "question": "What famous German phrase did President Kennedy declare to 120,000 citizens in West Berlin on 26 June 1963?",
-            "answer": "\"Ich bin ein Berliner\"",
-            "explanation": "Speaking outside Schöneberg Rathaus in June 1963, Kennedy proclaimed \"Ich bin ein Berliner\" (\"I am a Berliner\") to express solidarity."
+            "tier": "schema",
+            "question": "Why did building the Berlin barrier create opposite strategic and propaganda outcomes after 1961?",
+            "answer": "Removing the flashpoint eased superpower tension while exposing Communist repression behind wire",
+            "explanation": "Privately the Wall ended the threat of war over Berlin, yet publicly it shamed Moscow as a system needing concrete to lock citizens inside."
           }
         ]
       },
@@ -8584,17 +8693,22 @@
         },
         {
           "stage": 1,
-          "question": "Roughly how close is the island of Cuba to the southern coast of Florida in the United States?",
-          "q": "Roughly how close is the island of Cuba to the southern coast of Florida in the United States?",
-          "options": [
-            "90 miles",
-            "1,500 miles",
-            "3,000 miles",
-            "12 miles"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "90 miles",
-          "a": "90 miles",
-          "explanation": "Located just 90 miles south of Florida, Cuba lay squarely inside America’s traditional sphere of influence."
+          "tier": "schema",
+          "question": "Why did American economic pressure and the 1961 exile landing push Havana toward Moscow?",
+          "q": "Why did American economic pressure and the 1961 exile landing push Havana toward Moscow?",
+          "options": [
+            "Trade retaliation and covert invasion drove revolutionary leaders toward Soviet military protection",
+            "Washington offered to buy Cuban oil refineries if Castro joined the Warsaw Pact",
+            "Eisenhower withdrew American warships from Florida to welcome Cuban land reforms",
+            "Soviet advisers seized Havana's sugar estates before Batista fled the island in 1959"
+          ],
+          "answer": "Trade retaliation and covert invasion drove revolutionary leaders toward Soviet military protection",
+          "a": "Trade retaliation and covert invasion drove revolutionary leaders toward Soviet military protection",
+          "explanation": "US sanctions and the failed Bay of Pigs landing convinced Castro he needed Marxist ideology and Soviet military backing to survive."
         },
         {
           "stage": 1,
@@ -8668,17 +8782,22 @@
         },
         {
           "stage": 2,
-          "question": "Which NATO country bordering the USSR already hosted American Jupiter nuclear missiles in 1962?",
-          "q": "Which NATO country bordering the USSR already hosted American Jupiter nuclear missiles in 1962?",
-          "options": [
-            "Turkey",
-            "Norway",
-            "Portugal",
-            "Canada"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "Turkey",
-          "a": "Turkey",
-          "explanation": "Khrushchev placed medium-range missiles in Cuba partly to counterbalance US Jupiter nuclear missiles stationed in Turkey and Italy."
+          "tier": "schema",
+          "question": "Why did Khrushchev view placing medium-range nuclear missiles on Cuba as strategically justified in 1962?",
+          "q": "Why did Khrushchev view placing medium-range nuclear missiles on Cuba as strategically justified in 1962?",
+          "options": [
+            "Caribbean bases defended an island ally while balancing American missiles near Soviet borders",
+            "Soviet submarines lacked enough fuel to patrol the Atlantic Ocean during winter",
+            "Castro threatened to reopen American sugar estates unless Moscow shipped nuclear warheads",
+            "Kennedy had secretly promised to withdraw NATO forces from Berlin in exchange"
+          ],
+          "answer": "Caribbean bases defended an island ally while balancing American missiles near Soviet borders",
+          "a": "Caribbean bases defended an island ally while balancing American missiles near Soviet borders",
+          "explanation": "Deploying missiles in Cuba deterred another US invasion of Castro's regime while matching US nuclear missiles already stationed near Soviet borders."
         },
         {
           "stage": 3,
@@ -8822,17 +8941,21 @@
         },
         {
           "stage": 5,
-          "question": "Which two further nuclear arms-control treaties followed in 1967 and 1968?",
-          "q": "Which two further nuclear arms-control treaties followed in 1967 and 1968?",
-          "options": [
-            "Outer Space Treaty and Non-Proliferation Treaty",
-            "NATO Charter and ANZUS Pact",
-            "Yalta Accords and Potsdam Protocol",
-            "Locarno Treaties and Kellogg-Briand Pact"
+          "stages": [
+            5
           ],
-          "answer": "Outer Space Treaty and Non-Proliferation Treaty",
-          "a": "Outer Space Treaty and Non-Proliferation Treaty",
-          "explanation": "The 1967 Outer Space Treaty barred weapons in orbit, and the 1968 Nuclear Non-Proliferation Treaty (NPT) curbed nuclear spread."
+          "tier": "schema",
+          "question": "How did surviving nuclear brinkmanship in October 1962 transform superpower crisis rules afterward?",
+          "q": "How did surviving nuclear brinkmanship in October 1962 transform superpower crisis rules afterward?",
+          "options": [
+            "Leaders built direct communication links and signed treaties limiting atomic tests and spread",
+            "Both capitals dismantled all submarine missiles and withdrew from Europe within twelve months",
+            "Washington ended all diplomacy with Moscow until Khrushchev returned to office in 1968",
+            "Britain replaced America as the sole nuclear negotiator inside the United Nations"
+          ],
+          "answer": "Leaders built direct communication links and signed treaties limiting atomic tests and spread",
+          "a": "Leaders built direct communication links and signed treaties limiting atomic tests and spread",
+          "explanation": "Coming close to Mutually Assured Destruction pushed the superpowers to install the hotline and negotiate the 1963, 1967, and 1968 nuclear treaties."
         },
         {
           "stage": 5,
@@ -9395,7 +9518,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:10 | Lesson Phase: Starter Hook | Tone Alert: Fast-paced animated walkthrough of Castro’s revolution, the Bay of Pigs fiasco, U-2 missile discovery, and the Thirteen Days.",
           "viewing_task": "[00:50] Causation: How did US actions between 1959 and April 1961 push Fidel Castro toward Nikita Khrushchev?\n[02:30] Crisis Decision: Why did President Kennedy order a naval \"quarantine\" around Cuba in October 1962 rather than immediate airstrikes?",
-          "model_answer": "Eisenhower’s 1960 trade embargo and Kennedy’s failed April 1961 CIA-backed Bay of Pigs invasion drove Castro to seek Soviet economic aid and nuclear protection. In October 1962 Kennedy chose a 500-mile naval quarantine to block incoming Soviet missile ships without killing Soviet troops on Cuba and triggering immediate nuclear war."
+          "model_answer": "Eisenhower’s 1960 trade embargo and Kennedy’s failed April 1961 CIA-backed Bay of Pigs invasion drove Castro to seek Soviet economic aid and nuclear protection. In October 1962 Kennedy chose a 500-mile naval quarantine to block incoming Soviet missile ships without killing Soviet troops on Cuba and triggering immediate nuclear war.",
+          "channel": "Simple History",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -9406,7 +9532,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–08:37 | Lesson Phase: Enquiry Depth | Tone Alert: Tailored to Edexcel GCSE Option P4 KT 2.2, analysing ExComm’s options, Khrushchev’s two letters (26–27 Oct), the secret Turkish Jupiter deal, and post-1962 treaties.",
           "viewing_task": "[04:15] Diplomacy: How did Robert Kennedy resolve the dilemma between Khrushchev’s two letters of 26 and 27 October 1962?\n[06:50] Long-Term Impact: Which four agreements between 1963 and 1968 showed improved superpower communication and nuclear restraint after Cuba?",
-          "model_answer": "Kennedy publicly accepted Khrushchev’s first letter (dismantling Cuban sites in exchange for a US non-invasion pledge) while Robert Kennedy privately assured Ambassador Dobrynin that US Jupiter missiles would leave Turkey. Shaken by near-war, the superpowers established the June 1963 Hotline, the August 1963 Limited Test Ban Treaty, the 1967 Outer Space Treaty, and the 1968 Nuclear Non-Proliferation Treaty."
+          "model_answer": "Kennedy publicly accepted Khrushchev’s first letter (dismantling Cuban sites in exchange for a US non-invasion pledge) while Robert Kennedy privately assured Ambassador Dobrynin that US Jupiter missiles would leave Turkey. Shaken by near-war, the superpowers established the June 1963 Hotline, the August 1963 Limited Test Ban Treaty, the 1967 Outer Space Treaty, and the 1968 Nuclear Non-Proliferation Treaty.",
+          "channel": "The History Teacher"
         }
       ],
       "extra_videos": [
@@ -9417,8 +9544,9 @@
           "channel": "TED-Ed",
           "duration": "4 mins 52 secs",
           "pathway": "Core Overview",
-          "moment": "Lesson Recap",
-          "teacher_guidance": "TED-Ed explainer analysing Castro's alignment with Moscow, the failed Bay of Pigs invasion, U-2 discovery of Soviet missiles in October 1962, Kennedy's naval quarantine, and subsequent nuclear treaties."
+          "moment": "After Block 4",
+          "teacher_guidance": "TED-Ed explainer analysing Castro's alignment with Moscow, the failed Bay of Pigs invasion, U-2 discovery of Soviet missiles in October 1962, Kennedy's naval quarantine, and subsequent nuclear treaties.",
+          "block_index": 4
         }
       ],
       "banner_caption": "United States Navy destroyers steaming on patrol in Caribbean waters to enforce President John F. Kennedy’s naval quarantine around Cuba during the October 1962 Cuban Missile Crisis."
@@ -9995,10 +10123,16 @@
             "explanation": "Trained in Guatemala by the CIA, 1,400 Cuban exiles of Brigade 2506 landed at the Bay of Pigs on 17 April 1961."
           },
           {
+            "stage": 2,
+            "question": "How quickly did Castro’s 20,000 Cuban troops defeat the CIA-backed Bay of Pigs landing in April 1961?",
+            "answer": "Within 72 hours",
+            "explanation": "Deprived of US air cover and popular Cuban support, Brigade 2506 surrendered within 72 hours with 1,189 exiles captured."
+          },
+          {
             "stage": 3,
-            "question": "Why did President Kennedy reject his advisers' calls for immediate airstrikes and an invasion of Cuba in October 1962?",
-            "answer": "Attacking Cuba risked killing Soviet troops and triggering nuclear war",
-            "explanation": "In ExComm meetings, Kennedy recognised that bombing or invading Cuba risked killing Soviet personnel on the island and escalating rapidly into full-scale nuclear war."
+            "question": "What was the name of President Kennedy’s secret crisis committee convened during the Thirteen Days?",
+            "answer": "ExComm",
+            "explanation": "The Executive Committee of the National Security Council (ExComm) debated airstrikes, invasion, diplomacy, and naval quarantine."
           },
           {
             "stage": 4,
@@ -10013,51 +10147,53 @@
             "explanation": "Installed in June 1963, the direct teletype \"hotline\" prevented dangerous delays in urgent superpower communication."
           },
           {
+            "stage": 3,
+            "question": "Why did President Kennedy reject his advisers' calls for immediate airstrikes and an invasion of Cuba in October 1962?",
+            "answer": "Attacking Cuba risked killing Soviet troops and triggering nuclear war",
+            "explanation": "In ExComm meetings, Kennedy recognised that bombing or invading Cuba risked killing Soviet personnel on the island and escalating rapidly into full-scale nuclear war."
+          },
+          {
             "stage": 1,
-            "question": "Roughly how close is the island of Cuba to the southern coast of Florida in the United States?",
-            "answer": "90 miles",
-            "explanation": "Located just 90 miles south of Florida, Cuba lay squarely inside America’s traditional sphere of influence."
+            "tier": "schema",
+            "question": "Why did American economic pressure and the 1961 exile landing push Havana toward Moscow?",
+            "answer": "Trade retaliation and covert invasion drove revolutionary leaders toward Soviet military protection",
+            "explanation": "US sanctions and the failed Bay of Pigs landing convinced Castro he needed Marxist ideology and Soviet military backing to survive."
           },
           {
             "stage": 2,
-            "question": "How quickly did Castro’s 20,000 Cuban troops defeat the CIA-backed Bay of Pigs landing in April 1961?",
-            "answer": "Within 72 hours",
-            "explanation": "Deprived of US air cover and popular Cuban support, Brigade 2506 surrendered within 72 hours with 1,189 exiles captured."
-          },
-          {
-            "stage": 3,
-            "question": "What was the name of President Kennedy’s secret crisis committee convened during the Thirteen Days?",
-            "answer": "ExComm",
-            "explanation": "The Executive Committee of the National Security Council (ExComm) debated airstrikes, invasion, diplomacy, and naval quarantine."
-          },
-          {
-            "stage": 4,
-            "question": "What extra demand did Khrushchev add in his tougher second letter on 27 October 1962?",
-            "answer": "Removal of US Jupiter missiles from Turkey",
-            "explanation": "Whereas Khrushchev’s 26 October letter sought only a US non-invasion pledge, his 27 October letter demanded removing US missiles from Turkey."
+            "tier": "schema",
+            "question": "Why did Khrushchev view placing medium-range nuclear missiles on Cuba as strategically justified in 1962?",
+            "answer": "Caribbean bases defended an island ally while balancing American missiles near Soviet borders",
+            "explanation": "Deploying missiles in Cuba deterred another US invasion of Castro's regime while matching US nuclear missiles already stationed near Soviet borders."
           },
           {
             "stage": 5,
-            "question": "Which August 1963 treaty banned nuclear weapons tests in the atmosphere, outer space, and underwater?",
-            "answer": "The Limited Test Ban Treaty",
-            "explanation": "Signed in Moscow on 5 August 1963 by the USA, USSR, and Britain, the Limited Test Ban Treaty restricted testing to underground sites."
+            "tier": "schema",
+            "question": "How did surviving nuclear brinkmanship in October 1962 transform superpower crisis rules afterward?",
+            "answer": "Leaders built direct communication links and signed treaties limiting atomic tests and spread",
+            "explanation": "Coming close to Mutually Assured Destruction pushed the superpowers to install the hotline and negotiate the 1963, 1967, and 1968 nuclear treaties."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "Which hardline Stalinist leader ruled Czechoslovakia as Communist Party First Secretary from 1957 to January 1968?",
-          "q": "Which hardline Stalinist leader ruled Czechoslovakia as Communist Party First Secretary from 1957 to January 1968?",
-          "options": [
-            "Antonín Novotný",
-            "Alexander Dubček",
-            "Imre Nagy",
-            "Władysław Gomułka"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Antonín Novotný",
-          "a": "Antonín Novotný",
-          "explanation": "Antonín Novotný resisted de-Stalinisation and presided over growing economic stagnation and StB repression until January 1968."
+          "tier": "schema",
+          "question": "Why did Soviet leaders initially tolerate a change of Communist leadership in Prague in January 1968?",
+          "q": "Why did Soviet leaders initially tolerate a change of Communist leadership in Prague in January 1968?",
+          "options": [
+            "Brezhnev hoped a loyal reformer would calm economic anger without ending Communist rule",
+            "Red Army generals wanted Czechoslovakia to leave Comecon and trade freely with Bonn",
+            "Novotný had asked NATO observers to monitor Prague university student protests in 1967",
+            "Slovak factory workers threatened to blow up railway lines unless censorship ended immediately"
+          ],
+          "answer": "Brezhnev hoped a loyal reformer would calm economic anger without ending Communist rule",
+          "a": "Brezhnev hoped a loyal reformer would calm economic anger without ending Communist rule",
+          "explanation": "After police beatings and stagnation discredited Novotný, Brezhnev expected Russian-educated Communist Dubček to revive socialism's popularity safely."
         },
         {
           "stage": 1,
@@ -10159,17 +10295,22 @@
         },
         {
           "stage": 3,
-          "question": "Which two Soviet-led organisations did Dubček repeatedly promise Czechoslovakia would remain loyal to in 1968?",
-          "q": "Which two Soviet-led organisations did Dubček repeatedly promise Czechoslovakia would remain loyal to in 1968?",
-          "options": [
-            "The Warsaw Pact and Comecon",
-            "NATO and the Marshall Plan",
-            "Bizonia and Trizonia",
-            "SEATO and CENTO"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Warsaw Pact and Comecon",
-          "a": "The Warsaw Pact and Comecon",
-          "explanation": "Having learned from Hungary in 1956, Dubček constantly reassured Moscow that Czechoslovakia would stay inside the Warsaw Pact and Comecon."
+          "tier": "schema",
+          "question": "How did abolishing censorship unintentionally undermine Dubček's efforts to reassure Kremlin leaders?",
+          "q": "How did abolishing censorship unintentionally undermine Dubček's efforts to reassure Kremlin leaders?",
+          "options": [
+            "Open television debates and radical manifestos alarmed hardliners despite repeated alliance pledges",
+            "Prague newspapers immediately demanded that Czechoslovak troops invade East Berlin and Poland",
+            "Ending censorship forced Ota Šik to ban all trade unions across Slovak factories",
+            "Writers voted in June 1968 to proclaim Cold War neutrality modelled on Austria"
+          ],
+          "answer": "Open television debates and radical manifestos alarmed hardliners despite repeated alliance pledges",
+          "a": "Open television debates and radical manifestos alarmed hardliners despite repeated alliance pledges",
+          "explanation": "Even though Dubček vowed loyalty to Moscow, uncensored media exposed past crimes and spurred calls for pluralism beyond his control."
         },
         {
           "stage": 3,
@@ -10299,17 +10440,22 @@
         },
         {
           "stage": 5,
-          "question": "At which two border and Slovak towns did Dubček meet Soviet and Warsaw Pact leaders in late July and early August 1968?",
-          "q": "At which two border and Slovak towns did Dubček meet Soviet and Warsaw Pact leaders in late July and early August 1968?",
-          "options": [
-            "Čierna nad Tisou and Bratislava",
-            "Yalta and Potsdam",
-            "Geneva and Reykjavik",
-            "Vienna and Camp David"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Čierna nad Tisou and Bratislava",
-          "a": "Čierna nad Tisou and Bratislava",
-          "explanation": "Tense talks in a railway carriage at Čierna nad Tisou (29 July–1 August) and at Bratislava (3 August) failed to restore censorship."
+          "tier": "schema",
+          "question": "Why did neighbouring Eastern Bloc rulers press Moscow so fiercely to halt Prague's reforms in 1968?",
+          "q": "Why did neighbouring Eastern Bloc rulers press Moscow so fiercely to halt Prague's reforms in 1968?",
+          "options": [
+            "Smuggled uncensored newspapers risked inspiring anti-Communist protests inside East Germany and Poland",
+            "Czechoslovak armies had seized coal mines along the Polish border during June exercises",
+            "Romania and Yugoslavia threatened to withdraw from Comecon unless Prague restored StB arrests",
+            "Austrian border guards allowed NATO tanks to cross into Slovakia after Bratislava talks"
+          ],
+          "answer": "Smuggled uncensored newspapers risked inspiring anti-Communist protests inside East Germany and Poland",
+          "a": "Smuggled uncensored newspapers risked inspiring anti-Communist protests inside East Germany and Poland",
+          "explanation": "Hardline neighbours Ulbricht and Gomułka already faced unrest and feared Prague's uncensored press and debates would spread across their borders."
         },
         {
           "stage": 5,
@@ -10878,7 +11024,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:15 (Pause before August invasion) | Lesson Phase: Starter Hook | Tone Alert: Clear GCSE revision breakdown of Stalinist discontent under Antonín Novotný and Alexander Dubček’s April 1968 reforms.",
           "viewing_task": "[00:55] Causes: Why had opposition to Antonín Novotný’s Communist rule grown across Czechoslovakia by 1967?\n[02:25] Reform: What key freedoms did Alexander Dubček introduce under \"Socialism with a human face\" in April 1968?",
-          "model_answer": "Czechs and Slovaks resented falling living standards under Comecon quotas, harsh StB secret-police censorship, and police brutality against Prague student protesters in October 1967. Replacing Novotný in January 1968, Dubček abolished press censorship, curbed StB arrests, allowed foreign travel, and decentralized industry while promising loyalty to the Warsaw Pact."
+          "model_answer": "Czechs and Slovaks resented falling living standards under Comecon quotas, harsh StB secret-police censorship, and police brutality against Prague student protesters in October 1967. Replacing Novotný in January 1968, Dubček abolished press censorship, curbed StB arrests, allowed foreign travel, and decentralized industry while promising loyalty to the Warsaw Pact.",
+          "channel": "I'm Stuck - GCSE and A-Level Revision"
         },
         {
           "type": "youtube",
@@ -10889,7 +11036,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:35 (Pre-invasion January–July 1968 focus) | Lesson Phase: Enquiry Depth | Tone Alert: Exam-focused Edexcel Option P4 analysis of why Dubček’s reforms alarmed Ulbricht, Gomułka, and Brezhnev despite Warsaw Pact loyalty.",
           "viewing_task": "[01:50] Reassurance: How did Dubček try to avoid repeating Imre Nagy’s 1956 fate in Hungary?\n[03:30] Escalation: Why did uncensored debate and the July 1968 Warsaw Letter bring Moscow to the brink of intervention?",
-          "model_answer": "Unlike Nagy in 1956, Dubček repeatedly pledged that Czechoslovakia would remain inside both the Warsaw Pact and Comecon under Communist leadership. Yet abolishing censorship unleashed radical calls like Vaculík’s \"Two Thousand Words\" manifesto, convincing East German, Polish, and Soviet leaders (in the 15 July Warsaw Letter) that reform would infect the entire Eastern Bloc."
+          "model_answer": "Unlike Nagy in 1956, Dubček repeatedly pledged that Czechoslovakia would remain inside both the Warsaw Pact and Comecon under Communist leadership. Yet abolishing censorship unleashed radical calls like Vaculík’s \"Two Thousand Words\" manifesto, convincing East German, Polish, and Soviet leaders (in the 15 July Warsaw Letter) that reform would infect the entire Eastern Bloc.",
+          "channel": "The History Teacher"
         }
       ],
       "extra_videos": [
@@ -10900,8 +11048,9 @@
           "channel": "Radio Free Europe/Radio Liberty",
           "duration": "4 mins 39 secs",
           "pathway": "Documentary",
-          "moment": "Lesson Recap",
-          "teacher_guidance": "Archival documentary account of Alexander Dubček's 1968 'Socialism with a human face' reforms, lifting of censorship in Prague, and growing alarm among Warsaw Pact hardliners."
+          "moment": "After Block 2",
+          "teacher_guidance": "Archival documentary account of Alexander Dubček's 1968 'Socialism with a human face' reforms, lifting of censorship in Prague, and growing alarm among Warsaw Pact hardliners.",
+          "block_index": 2
         }
       ],
       "banner_caption": "Panoramic view across the River Vltava toward Charles Bridge and Prague Castle (Hradčany), political heart of Czechoslovakia during Alexander Dubček’s 1968 Prague Spring reforms."
@@ -11526,39 +11675,15 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which hardline Stalinist leader ruled Czechoslovakia as Communist Party First Secretary from 1957 to January 1968?",
-            "answer": "Antonín Novotný",
-            "explanation": "Antonín Novotný resisted de-Stalinisation and presided over growing economic stagnation and StB repression until January 1968."
+            "question": "What were the initials of Czechoslovakia’s feared Communist secret police?",
+            "answer": "StB",
+            "explanation": "The StB (Státní bezpečnost) enforced strict press censorship and arrested critics of Novotný’s Stalinist regime."
           },
           {
             "stage": 2,
             "question": "Who replaced Antonín Novotný as First Secretary of the Czechoslovak Communist Party on 5 January 1968?",
             "answer": "Alexander Dubček",
             "explanation": "Reform-minded Slovak Communist Alexander Dubček became First Secretary in January 1968 with Brezhnev’s initial acquiescence."
-          },
-          {
-            "stage": 3,
-            "question": "Which two Soviet-led organisations did Dubček repeatedly promise Czechoslovakia would remain loyal to in 1968?",
-            "answer": "The Warsaw Pact and Comecon",
-            "explanation": "Having learned from Hungary in 1956, Dubček constantly reassured Moscow that Czechoslovakia would stay inside the Warsaw Pact and Comecon."
-          },
-          {
-            "stage": 4,
-            "question": "Who had replaced Nikita Khrushchev as Soviet leader in 1964 and confronted the Prague Spring in 1968?",
-            "answer": "Leonid Brezhnev",
-            "explanation": "General Secretary Leonid Brezhnev led the USSR from 1964 to 1982 and refused to let Eastern Bloc satellites weaken one-party rule."
-          },
-          {
-            "stage": 5,
-            "question": "How did Moscow use Warsaw Pact troops in June 1968 to intimidate Dubček’s government?",
-            "answer": "Staging military exercises inside Czechoslovakia and delaying withdrawal",
-            "explanation": "June 1968 Warsaw Pact command exercises brought Soviet tanks onto Czech soil both to intimidate Prague and rehearse invasion routes."
-          },
-          {
-            "stage": 1,
-            "question": "What were the initials of Czechoslovakia’s feared Communist secret police?",
-            "answer": "StB",
-            "explanation": "The StB (Státní bezpečnost) enforced strict press censorship and arrested critics of Novotný’s Stalinist regime."
           },
           {
             "stage": 2,
@@ -11574,15 +11699,42 @@
           },
           {
             "stage": 4,
+            "question": "Who had replaced Nikita Khrushchev as Soviet leader in 1964 and confronted the Prague Spring in 1968?",
+            "answer": "Leonid Brezhnev",
+            "explanation": "General Secretary Leonid Brezhnev led the USSR from 1964 to 1982 and refused to let Eastern Bloc satellites weaken one-party rule."
+          },
+          {
+            "stage": 4,
             "question": "Which two hardline Eastern Bloc neighbours pressed Brezhnev hardest to crush Dubček’s reforms?",
             "answer": "Walter Ulbricht (GDR) and Władysław Gomułka (Poland)",
             "explanation": "East Germany’s Ulbricht and Poland’s Gomułka feared uncensored Czech reforms would spark uprisings in their own states."
           },
           {
             "stage": 5,
-            "question": "What joint warning did the USSR, East Germany, Poland, Hungary, and Bulgaria send to Prague on 15 July 1968?",
-            "answer": "The Warsaw Letter",
-            "explanation": "The 15 July 1968 Warsaw Letter warned that defending socialism in Czechoslovakia was the \"common affair\" of the entire bloc."
+            "question": "How did Moscow use Warsaw Pact troops in June 1968 to intimidate Dubček’s government?",
+            "answer": "Staging military exercises inside Czechoslovakia and delaying withdrawal",
+            "explanation": "June 1968 Warsaw Pact command exercises brought Soviet tanks onto Czech soil both to intimidate Prague and rehearse invasion routes."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Soviet leaders initially tolerate a change of Communist leadership in Prague in January 1968?",
+            "answer": "Brezhnev hoped a loyal reformer would calm economic anger without ending Communist rule",
+            "explanation": "After police beatings and stagnation discredited Novotný, Brezhnev expected Russian-educated Communist Dubček to revive socialism's popularity safely."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did abolishing censorship unintentionally undermine Dubček's efforts to reassure Kremlin leaders?",
+            "answer": "Open television debates and radical manifestos alarmed hardliners despite repeated alliance pledges",
+            "explanation": "Even though Dubček vowed loyalty to Moscow, uncensored media exposed past crimes and spurred calls for pluralism beyond his control."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did neighbouring Eastern Bloc rulers press Moscow so fiercely to halt Prague's reforms in 1968?",
+            "answer": "Smuggled uncensored newspapers risked inspiring anti-Communist protests inside East Germany and Poland",
+            "explanation": "Hardline neighbours Ulbricht and Gomułka already faced unrest and feared Prague's uncensored press and debates would spread across their borders."
           }
         ]
       },
@@ -11603,17 +11755,22 @@
         },
         {
           "stage": 1,
-          "question": "Roughly how many Warsaw Pact troops invaded Czechoslovakia in August 1968?",
-          "q": "Roughly how many Warsaw Pact troops invaded Czechoslovakia in August 1968?",
-          "options": [
-            "Around 500,000 troops",
-            "Around 15,000 troops",
-            "Around 2 million troops",
-            "Around 1,500 exile fighters"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Around 500,000 troops",
-          "a": "Around 500,000 troops",
-          "explanation": "Roughly half a million troops backed by thousands of tanks rapidly overwhelmed Czechoslovakia overnight."
+          "tier": "schema",
+          "question": "Why did August 1968 in Prague cause far fewer deaths than November 1956 in Budapest?",
+          "q": "Why did August 1968 in Prague cause far fewer deaths than November 1956 in Budapest?",
+          "options": [
+            "Army restraint and peaceful street defiance denied invading troops excuses for mass slaughter",
+            "Western air forces bombed Soviet tank columns before they reached Prague's airport",
+            "Warsaw Pact commanders withdrew all white-striped tanks within twenty-four hours of entering",
+            "Czechoslovak border guards blocked Polish and Bulgarian divisions from crossing the frontier"
+          ],
+          "answer": "Army restraint and peaceful street defiance denied invading troops excuses for mass slaughter",
+          "a": "Army restraint and peaceful street defiance denied invading troops excuses for mass slaughter",
+          "explanation": "Keeping soldiers in barracks and urging non-violent resistance prevented street warfare, limiting civilian deaths to under a hundred."
         },
         {
           "stage": 1,
@@ -11729,17 +11886,21 @@
         },
         {
           "stage": 3,
-          "question": "How did the Brezhnev Doctrine view the national sovereignty of individual Communist countries?",
-          "q": "How did the Brezhnev Doctrine view the national sovereignty of individual Communist countries?",
-          "options": [
-            "Subordinate to preserving the wider socialist bloc",
-            "Completely independent of Moscow",
-            "Protected by United Nations peacekeepers",
-            "Decided by national referendums"
+          "stages": [
+            3
           ],
-          "answer": "Subordinate to preserving the wider socialist bloc",
-          "a": "Subordinate to preserving the wider socialist bloc",
-          "explanation": "Western analysts dubbed this \"limited sovereignty\": no socialist state was permitted to revert toward multi-party capitalism."
+          "tier": "schema",
+          "question": "Why did Soviet leaders formulate a new intervention doctrine after invading Czechoslovakia in 1968?",
+          "q": "Why did Soviet leaders formulate a new intervention doctrine after invading Czechoslovakia in 1968?",
+          "options": [
+            "Prague never tried leaving, so Brezhnev made independence subordinate to preserving the socialist bloc",
+            "United Nations peacekeepers demanded written proof that Warsaw had approved the August operation",
+            "Yugoslavia and Romania agreed to sign a joint defence treaty under Pravda's editors",
+            "Dubček had formally declared Cold War neutrality before Soviet paratroopers seized Prague's airport"
+          ],
+          "answer": "Prague never tried leaving, so Brezhnev made independence subordinate to preserving the socialist bloc",
+          "a": "Prague never tried leaving, so Brezhnev made independence subordinate to preserving the socialist bloc",
+          "explanation": "Unlike Hungary, Prague stayed in the Warsaw Pact, forcing Brezhnev to argue that fellow socialist states could intervene whenever one-party rule seemed threatened."
         },
         {
           "stage": 4,
@@ -11785,17 +11946,22 @@
         },
         {
           "stage": 4,
-          "question": "What happened to Alexander Dubček personally after his removal as Party leader in 1969?",
-          "q": "What happened to Alexander Dubček personally after his removal as Party leader in 1969?",
-          "options": [
-            "Demoted to Ambassador to Turkey, then forestry clerk",
-            "Sentenced and executed following a secret Prague trial",
-            "Appointed deputy director of the Comecon planning board",
-            "Expelled permanently into political exile in Switzerland"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Demoted to Ambassador to Turkey, then forestry clerk",
-          "a": "Demoted to Ambassador to Turkey, then forestry clerk",
-          "explanation": "Avoiding making Dubček a martyr like Imre Nagy, Moscow sidelined him to Ankara and then to a minor Slovak forestry job."
+          "tier": "schema",
+          "question": "How did crushing Prague's reforms reshape both domestic Czechoslovak society and world communism?",
+          "q": "How did crushing Prague's reforms reshape both domestic Czechoslovak society and world communism?",
+          "options": [
+            "Mass party purges enforced domestic silence while foreign Communist parties broke from Moscow",
+            "Free university elections returned across Prague once Husák ended StB police surveillance",
+            "China and Romania sent extra tank divisions to praise Soviet discipline in Bratislava",
+            "President Johnson launched a naval blockade to force Soviet troops out of Bohemia"
+          ],
+          "answer": "Mass party purges enforced domestic silence while foreign Communist parties broke from Moscow",
+          "a": "Mass party purges enforced domestic silence while foreign Communist parties broke from Moscow",
+          "explanation": "While Husák purged half a million Czech reformists, invading a socialist ally alienated Romania, China, and Western Communist parties."
         },
         {
           "stage": 4,
@@ -12560,7 +12726,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:43 | Lesson Phase: Starter Hook | Tone Alert: Focused GCSE overview of Leonid Brezhnev’s leadership style and why he proclaimed the autumn 1968 Brezhnev Doctrine after invading Czechoslovakia.",
           "viewing_task": "[01:20] Ideology: What core rule did Leonid Brezhnev lay down for every Eastern Bloc country under the 1968 Brezhnev Doctrine?\n[02:45] Control: How did the Brezhnev Doctrine tighten Soviet grip over the Warsaw Pact until the late 1980s?",
-          "model_answer": "Brezhnev declared that socialist states held only limited sovereignty: if internal or external forces threatened one-party Communist rule or Warsaw Pact unity in any satellite state, all Communist countries had a collective duty to intervene militarily—freezing open reform across Eastern Europe until Gorbachev abandoned the doctrine in 1989."
+          "model_answer": "Brezhnev declared that socialist states held only limited sovereignty: if internal or external forces threatened one-party Communist rule or Warsaw Pact unity in any satellite state, all Communist countries had a collective duty to intervene militarily—freezing open reform across Eastern Europe until Gorbachev abandoned the doctrine in 1989.",
+          "channel": "I'm Stuck - GCSE and A-Level Revision",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -12571,7 +12740,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 03:45–08:40 | Lesson Phase: Enquiry Depth | Tone Alert: Detailed Edexcel GCSE examination of Operation Danube (20–21 August 1968), Prague passive resistance, Husák’s \"normalisation\", Western restraint, and splits in world communism.",
           "viewing_task": "[04:30] Occupation: How did Czechoslovaks resist the 500,000 invading Warsaw Pact troops, and how did Gustáv Husák enforce \"normalisation\" from April 1969?\n[06:55] International Reaction: Why did the USA limit its response to verbal condemnation while world communism fractured deeply?",
-          "model_answer": "Citizens mounted non-violent passive resistance—removing road signs, confronting tank crews, and later witnessing Jan Palach’s January 1969 protest—before Moscow forced Dubček to sign the Moscow Protocol and installed Gustáv Husák to purge nearly 500,000 party members. Tied down in Vietnam, President Johnson avoided military action, whereas Romania, Yugoslavia, China, and Western European \"Eurocommunist\" parties publicly condemned Soviet aggression."
+          "model_answer": "Citizens mounted non-violent passive resistance—removing road signs, confronting tank crews, and later witnessing Jan Palach’s January 1969 protest—before Moscow forced Dubček to sign the Moscow Protocol and installed Gustáv Husák to purge nearly 500,000 party members. Tied down in Vietnam, President Johnson avoided military action, whereas Romania, Yugoslavia, China, and Western European \"Eurocommunist\" parties publicly condemned Soviet aggression.",
+          "channel": "MrClokeHistory"
         }
       ],
       "extra_videos": [
@@ -13209,6 +13379,30 @@
         "derived_from_prev": true,
         "items": [
           {
+            "stage": 2,
+            "question": "Approximately how many Czechoslovaks were killed during the August 1968 invasion, compared with thousands in Hungary in 1956?",
+            "answer": "Fewer than 100",
+            "explanation": "Because Dubček ordered non-violent passive resistance rather than armed combat, fewer than 100 people died during the August invasion."
+          },
+          {
+            "stage": 3,
+            "question": "In which Soviet newspaper was the justification known as the Brezhnev Doctrine first published in September 1968?",
+            "answer": "Pravda",
+            "explanation": "Pravda published the doctrine on 26 September 1968 before Brezhnev proclaimed it formally in Warsaw in November 1968."
+          },
+          {
+            "stage": 3,
+            "question": "What core rule did the 1968 Brezhnev Doctrine impose on every Warsaw Pact satellite state?",
+            "answer": "Maintain one-party Communist rule and Warsaw Pact membership",
+            "explanation": "The Brezhnev Doctrine declared Warsaw Pact states had a duty to intervene militarily whenever one-party socialism was threatened."
+          },
+          {
+            "stage": 4,
+            "question": "Which 20-year-old Prague student set himself alight in Wenceslas Square on 16 January 1969 in protest?",
+            "answer": "Jan Palach",
+            "explanation": "History student Jan Palach set himself on fire in Wenceslas Square in January 1969 to rouse citizens against returning censorship."
+          },
+          {
             "stage": 1,
             "question": "Why did the Soviet Politburo vote for armed intervention in Czechoslovakia after the Čierna nad Tisou and Bratislava summits in August 1968?",
             "answer": "They concluded Dubček would never reimpose censorship or silence anti-Soviet newspapers",
@@ -13221,18 +13415,6 @@
             "explanation": "Citizens removed or repainted road signs to confuse tank columns, argued with soldiers in Russian, and broadcast from hidden studios."
           },
           {
-            "stage": 3,
-            "question": "In which Soviet newspaper was the justification known as the Brezhnev Doctrine first published in September 1968?",
-            "answer": "Pravda",
-            "explanation": "Pravda published the doctrine on 26 September 1968 before Brezhnev proclaimed it formally in Warsaw in November 1968."
-          },
-          {
-            "stage": 4,
-            "question": "Which 20-year-old Prague student set himself alight in Wenceslas Square on 16 January 1969 in protest?",
-            "answer": "Jan Palach",
-            "explanation": "History student Jan Palach set himself on fire in Wenceslas Square in January 1969 to rouse citizens against returning censorship."
-          },
-          {
             "stage": 5,
             "question": "How did US President Lyndon B. Johnson respond to the August 1968 Soviet invasion of Czechoslovakia?",
             "answer": "Condemned it verbally and cancelled a Moscow summit",
@@ -13240,33 +13422,24 @@
           },
           {
             "stage": 1,
-            "question": "Roughly how many Warsaw Pact troops invaded Czechoslovakia in August 1968?",
-            "answer": "Around 500,000 troops",
-            "explanation": "Roughly half a million troops backed by thousands of tanks rapidly overwhelmed Czechoslovakia overnight."
-          },
-          {
-            "stage": 2,
-            "question": "Approximately how many Czechoslovaks were killed during the August 1968 invasion, compared with thousands in Hungary in 1956?",
-            "answer": "Fewer than 100",
-            "explanation": "Because Dubček ordered non-violent passive resistance rather than armed combat, fewer than 100 people died during the August invasion."
+            "tier": "schema",
+            "question": "Why did August 1968 in Prague cause far fewer deaths than November 1956 in Budapest?",
+            "answer": "Army restraint and peaceful street defiance denied invading troops excuses for mass slaughter",
+            "explanation": "Keeping soldiers in barracks and urging non-violent resistance prevented street warfare, limiting civilian deaths to under a hundred."
           },
           {
             "stage": 3,
-            "question": "What core rule did the 1968 Brezhnev Doctrine impose on every Warsaw Pact satellite state?",
-            "answer": "Maintain one-party Communist rule and Warsaw Pact membership",
-            "explanation": "The Brezhnev Doctrine declared Warsaw Pact states had a duty to intervene militarily whenever one-party socialism was threatened."
+            "tier": "schema",
+            "question": "Why did Soviet leaders formulate a new intervention doctrine after invading Czechoslovakia in 1968?",
+            "answer": "Prague never tried leaving, so Brezhnev made independence subordinate to preserving the socialist bloc",
+            "explanation": "Unlike Hungary, Prague stayed in the Warsaw Pact, forcing Brezhnev to argue that fellow socialist states could intervene whenever one-party rule seemed threatened."
           },
           {
             "stage": 4,
-            "question": "What coerced agreement was an arrested Alexander Dubček forced to sign in the Kremlin on 26 August 1968?",
-            "answer": "The Moscow Protocol",
-            "explanation": "Flown to Moscow under arrest, Dubček signed the Moscow Protocol restoring censorship and stationing Soviet garrisons in Czechoslovakia."
-          },
-          {
-            "stage": 5,
-            "question": "Which major Asian conflict tying down 500,000 US soldiers deterred Washington from confronting Moscow in 1968?",
-            "answer": "The Vietnam War",
-            "explanation": "With 500,000 US troops bogged down in Vietnam and a 1968 presidential election underway, Washington avoided a European crisis."
+            "tier": "schema",
+            "question": "How did crushing Prague's reforms reshape both domestic Czechoslovak society and world communism?",
+            "answer": "Mass party purges enforced domestic silence while foreign Communist parties broke from Moscow",
+            "explanation": "While Husák purged half a million Czech reformists, invading a socialist ally alienated Romania, China, and Western Communist parties."
           }
         ]
       },
@@ -13315,17 +13488,21 @@
         },
         {
           "stage": 1,
-          "question": "Which nuclear deterrence concept convinced both superpowers after 1962 that nuclear war was unwinnable?",
-          "q": "Which nuclear deterrence concept convinced both superpowers after 1962 that nuclear war was unwinnable?",
-          "options": [
-            "Mutually Assured Destruction (MAD)",
-            "Massive Retaliation Monopoly",
-            "Flexible Conventional Response",
-            "Brinkmanship Containment"
+          "stages": [
+            1
           ],
-          "answer": "Mutually Assured Destruction (MAD)",
-          "a": "Mutually Assured Destruction (MAD)",
-          "explanation": "With rough nuclear parity, any nuclear first strike guaranteed devastating retaliation and mutual annihilation under MAD."
+          "tier": "schema",
+          "question": "Why did economic and diplomatic pressures push both superpowers toward negotiation in the early 1970s?",
+          "q": "Why did economic and diplomatic pressures push both superpowers toward negotiation in the early 1970s?",
+          "options": [
+            "Vietnam spending, Soviet farm needs, and fears of diplomatic isolation encouraged arms talks",
+            "Both nations had already scrapped all nuclear submarines and overseas military bases by 1970",
+            "Western Europe cut off all trade with Washington unless Nixon signed treaties in Moscow",
+            "Soviet factories produced surplus grain that Brezhnev hoped to sell across American cities"
+          ],
+          "answer": "Vietnam spending, Soviet farm needs, and fears of diplomatic isolation encouraged arms talks",
+          "a": "Vietnam spending, Soviet farm needs, and fears of diplomatic isolation encouraged arms talks",
+          "explanation": "Nixon needed spending cuts after Vietnam while Brezhnev needed Western grain, technology, and relief from isolation after the Sino-Soviet split."
         },
         {
           "stage": 2,
@@ -13441,17 +13618,21 @@
         },
         {
           "stage": 4,
-          "question": "How many nations signed the Helsinki Accords in Finland in August 1975?",
-          "q": "How many nations signed the Helsinki Accords in Finland in August 1975?",
-          "options": [
-            "35 nations",
-            "2 nations",
-            "12 nations",
-            "100 nations"
+          "stages": [
+            4
           ],
-          "answer": "35 nations",
-          "a": "35 nations",
-          "explanation": "Thirty-five states—the USA, Canada, the USSR, and 32 European countries—signed the Helsinki Final Act on 1 August 1975."
+          "tier": "schema",
+          "question": "How did the 1975 European security conference produce both a Soviet gain and an unexpected setback?",
+          "q": "How did the 1975 European security conference produce both a Soviet gain and an unexpected setback?",
+          "options": [
+            "Accepting post-1945 borders alongside free speech and press freedom pledges embarrassed Moscow before journalists",
+            "Soviet troops agreed to leave East Germany in exchange for unlimited American grain shipments",
+            "European nations banned all East-West scientific links until dissidents won free elections",
+            "Ford rejected Basket 1 borders while forcing Brezhnev to dismantle the Berlin Wall"
+          ],
+          "answer": "Accepting post-1945 borders alongside free speech and press freedom pledges embarrassed Moscow before journalists",
+          "a": "Accepting post-1945 borders alongside free speech and press freedom pledges embarrassed Moscow before journalists",
+          "explanation": "Basket 1 recognised Moscow's Eastern European borders, yet Basket 3 human rights commitments gave dissidents legal grounds to expose Soviet repression."
         },
         {
           "stage": 4,
@@ -13525,17 +13706,22 @@
         },
         {
           "stage": 5,
-          "question": "What key arms limitation did the June 1979 SALT 2 treaty establish between the USA and the USSR?",
-          "q": "What key arms limitation did the June 1979 SALT 2 treaty establish between the USA and the USSR?",
-          "options": [
-            "It banned all nuclear weapons testing in the atmosphere and underwater",
-            "It eliminated all intermediate-range nuclear missiles across Europe",
-            "It set an equal cap of 2,400 strategic delivery vehicles and limited MIRV launchers",
-            "It dismantled all Anti-Ballistic Missile sites in both superpowers"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "It set an equal cap of 2,400 strategic delivery vehicles and limited MIRV launchers",
-          "a": "It set an equal cap of 2,400 strategic delivery vehicles and limited MIRV launchers",
-          "explanation": "Signed in Vienna in June 1979, SALT 2 closed a major SALT 1 loophole by capping strategic nuclear delivery vehicles at 2,400 (falling to 2,250) and restricting MIRV launchers."
+          "tier": "schema",
+          "question": "Why did 1970s strategic arms treaties fail to halt superpower nuclear rivalry by 1979?",
+          "q": "Why did 1970s strategic arms treaties fail to halt superpower nuclear rivalry by 1979?",
+          "options": [
+            "Early launcher caps left multi-warhead missiles unrestricted and Senate approval collapsed over Kabul",
+            "Both presidents refused to inspect missile submarines after the Apollo-Soyuz orbital mission failed",
+            "Congress banned all diplomatic summits with Brezhnev immediately after Nixon resigned in 1974",
+            "Soviet scientists dismantled their ABM sites around Moscow to build nuclear stations in Cuba"
+          ],
+          "answer": "Early launcher caps left multi-warhead missiles unrestricted and Senate approval collapsed over Kabul",
+          "a": "Early launcher caps left multi-warhead missiles unrestricted and Senate approval collapsed over Kabul",
+          "explanation": "SALT 1 left MIRVs unrestricted so warheads kept multiplying, and Carter withdrew SALT 2 from Senate ratification after the Soviet invasion of Afghanistan."
         },
         {
           "stage": 5,
@@ -14107,7 +14293,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–07:45 | Lesson Phase: Starter Hook | Tone Alert: Concise Edexcel-aligned overview explaining why Nixon and Brezhnev pursued Détente after Vietnam, MAD parity, and the Sino-Soviet split.",
           "viewing_task": "[01:20] Causal Pressures: Why did the Vietnam War and domestic inflation push President Nixon to seek Détente with the Soviet Union?\n[04:30] Treaty Balance: What did Moscow gain from Basket 1 of the 1975 Helsinki Accords, and why did Basket 3 become a political problem for Brezhnev?",
-          "model_answer": "The Vietnam War cost the USA over $150 billion and 58,000 lives, fuelling domestic protest and inflation that forced Nixon to curb arms spending. At Helsinki in 1975, Basket 1 gave Moscow formal Western recognition of post-1945 Eastern European borders and East Germany, whereas Basket 3's human-rights pledges empowered dissidents and Western critics to expose Soviet political repression."
+          "model_answer": "The Vietnam War cost the USA over $150 billion and 58,000 lives, fuelling domestic protest and inflation that forced Nixon to curb arms spending. At Helsinki in 1975, Basket 1 gave Moscow formal Western recognition of post-1945 Eastern European borders and East Germany, whereas Basket 3's human-rights pledges empowered dissidents and Western critics to expose Soviet political repression.",
+          "channel": "The History Teacher",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -14118,7 +14307,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–09:30 | Lesson Phase: Enquiry Depth | Tone Alert: Detailed Edexcel Option P4 analysis of SALT 1's ABM and Interim agreements, MIRV loopholes, Apollo–Soyuz, Helsinki, and the collapse of SALT 2.",
           "viewing_task": "[02:45] Arms Control Analysis: Why did the 1972 ABM Treaty and Interim Agreement fail to halt the growth of nuclear warhead stockpiles during the 1970s?\n[08:10] Turning Point: Why did Détente unravel under President Jimmy Carter between 1977 and December 1979?",
-          "model_answer": "SALT 1 froze the number of ICBM and SLBM missile launchers rather than warheads and left MIRV technology (multiple warheads on a single missile) unrestricted. Under Carter from 1977, disputes over Soviet human-rights abuses, Soviet interventions in Angola and Ethiopia, SS-20 missiles, and finally the December 1979 Soviet invasion of Afghanistan caused Carter to withdraw SALT 2."
+          "model_answer": "SALT 1 froze the number of ICBM and SLBM missile launchers rather than warheads and left MIRV technology (multiple warheads on a single missile) unrestricted. Under Carter from 1977, disputes over Soviet human-rights abuses, Soviet interventions in Angola and Ethiopia, SS-20 missiles, and finally the December 1979 Soviet invasion of Afghanistan caused Carter to withdraw SALT 2.",
+          "channel": "MrClokeHistory"
         }
       ],
       "extra_videos": [
@@ -14130,7 +14320,8 @@
           "pathway": "Documentary",
           "moment": "After Block 3",
           "block_index": 3,
-          "teacher_guidance": "BBC Witness History feature on the July 1975 Apollo-Soyuz orbital docking and handshake, illustrating the symbolic peak of 1970s US–Soviet Détente."
+          "teacher_guidance": "BBC Witness History feature on the July 1975 Apollo-Soyuz orbital docking and handshake, illustrating the symbolic peak of 1970s US–Soviet Détente.",
+          "duration": "4 mins 13 secs"
         }
       ],
       "banner_caption": "Plenary Session of the 35-Nation Conference on Security and Cooperation in Europe (CSCE) Inside Alvar Aalto’s Finlandia Hall, Helsinki (July–August 1975)"
@@ -14758,34 +14949,16 @@
             "explanation": "Since the 1962 Cuban crisis, both superpowers dreaded Mutually Assured Destruction (MAD), alongside soaring defence costs and Soviet need for Western grain and technology."
           },
           {
-            "stage": 2,
-            "question": "Where and when did Richard Nixon and Leonid Brezhnev sign the SALT 1 agreements?",
-            "answer": "Moscow, May 1972",
-            "explanation": "Nixon and Brezhnev signed SALT 1 in the Grand Kremlin Palace in Moscow on 26 May 1972."
-          },
-          {
-            "stage": 3,
-            "question": "Who succeeded Richard Nixon as US President in August 1974 after the Watergate scandal?",
-            "answer": "Gerald Ford",
-            "explanation": "Vice-President Gerald Ford assumed the presidency in August 1974 and continued Détente summits with Brezhnev."
-          },
-          {
-            "stage": 4,
-            "question": "How many nations signed the Helsinki Accords in Finland in August 1975?",
-            "answer": "35 nations",
-            "explanation": "Thirty-five states—the USA, Canada, the USSR, and 32 European countries—signed the Helsinki Final Act on 1 August 1975."
-          },
-          {
-            "stage": 5,
-            "question": "Which issue did President Jimmy Carter place at the heart of US foreign policy from January 1977?",
-            "answer": "Human rights",
-            "explanation": "Carter wrote to dissident Andrei Sakharov and linked Soviet trade to human rights, angering Brezhnev."
-          },
-          {
             "stage": 1,
             "question": "Which Communist power did President Richard Nixon visit in February 1972, alarming Moscow?",
             "answer": "China",
             "explanation": "Following the Sino-Soviet border split, Nixon’s February 1972 visit to Mao’s China made Brezhnev eager to avoid facing a US–Chinese alignment."
+          },
+          {
+            "stage": 2,
+            "question": "Where and when did Richard Nixon and Leonid Brezhnev sign the SALT 1 agreements?",
+            "answer": "Moscow, May 1972",
+            "explanation": "Nixon and Brezhnev signed SALT 1 in the Grand Kremlin Palace in Moscow on 26 May 1972."
           },
           {
             "stage": 2,
@@ -14795,21 +14968,42 @@
           },
           {
             "stage": 3,
+            "question": "Who succeeded Richard Nixon as US President in August 1974 after the Watergate scandal?",
+            "answer": "Gerald Ford",
+            "explanation": "Vice-President Gerald Ford assumed the presidency in August 1974 and continued Détente summits with Brezhnev."
+          },
+          {
+            "stage": 3,
             "question": "Which joint US–Soviet space mission docked in Earth orbit on 17 July 1975?",
             "answer": "Apollo–Soyuz",
             "explanation": "An American Apollo capsule docked with a Soviet Soyuz spacecraft on 17 July 1975 in a televised symbol of Détente."
           },
           {
+            "stage": 5,
+            "question": "Which issue did President Jimmy Carter place at the heart of US foreign policy from January 1977?",
+            "answer": "Human rights",
+            "explanation": "Carter wrote to dissident Andrei Sakharov and linked Soviet trade to human rights, angering Brezhnev."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did economic and diplomatic pressures push both superpowers toward negotiation in the early 1970s?",
+            "answer": "Vietnam spending, Soviet farm needs, and fears of diplomatic isolation encouraged arms talks",
+            "explanation": "Nixon needed spending cuts after Vietnam while Brezhnev needed Western grain, technology, and relief from isolation after the Sino-Soviet split."
+          },
+          {
             "stage": 4,
-            "question": "What did Basket 1 of the August 1975 Helsinki Accords establish regarding Europe?",
-            "answer": "European borders were inviolable, recognising East Germany",
-            "explanation": "Basket 1 formally accepted Europe’s post-1945 frontiers and recognised Communist East Germany, fulfilling a long-held Soviet diplomatic goal."
+            "tier": "schema",
+            "question": "How did the 1975 European security conference produce both a Soviet gain and an unexpected setback?",
+            "answer": "Accepting post-1945 borders alongside free speech and press freedom pledges embarrassed Moscow before journalists",
+            "explanation": "Basket 1 recognised Moscow's Eastern European borders, yet Basket 3 human rights commitments gave dissidents legal grounds to expose Soviet repression."
           },
           {
             "stage": 5,
-            "question": "In which two African countries did Soviet-backed Communist interventions anger US Senators in the late 1970s?",
-            "answer": "Angola and Ethiopia",
-            "explanation": "Soviet arms and Cuban troops in Angola and Ethiopia convinced US hawks that Moscow was exploiting Détente."
+            "tier": "schema",
+            "question": "Why did 1970s strategic arms treaties fail to halt superpower nuclear rivalry by 1979?",
+            "answer": "Early launcher caps left multi-warhead missiles unrestricted and Senate approval collapsed over Kabul",
+            "explanation": "SALT 1 left MIRVs unrestricted so warheads kept multiplying, and Carter withdrew SALT 2 from Senate ratification after the Soviet invasion of Afghanistan."
           }
         ]
       },
@@ -14844,17 +15038,22 @@
         },
         {
           "stage": 1,
-          "question": "What were the Islamic guerrilla fighters rebelling against Communist rule in Afghanistan called?",
-          "q": "What were the Islamic guerrilla fighters rebelling against Communist rule in Afghanistan called?",
-          "options": [
-            "The Mujahideen",
-            "The Contras",
-            "The Viet Cong",
-            "Charter 77"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Mujahideen",
-          "a": "The Mujahideen",
-          "explanation": "The Mujahideen waged holy war (jihad) from Afghanistan’s mountains against PDPA secular reforms and the invading Red Army."
+          "tier": "schema",
+          "question": "Why did Moscow's December 1979 military intervention in Kabul destroy superpower cooperation overnight?",
+          "q": "Why did Moscow's December 1979 military intervention in Kabul destroy superpower cooperation overnight?",
+          "options": [
+            "Red Army troops entering Kabul ended Détente and triggered Western embargoes and covert arming",
+            "Islamic guerrillas captured Soviet nuclear submarines stationed along the Pakistani coast",
+            "Babrak Karmal invited American Rapid Deployment forces to guard Kabul's presidential palace",
+            "President Carter signed a joint grain treaty with Iran to blockade Soviet railways"
+          ],
+          "answer": "Red Army troops entering Kabul ended Détente and triggered Western embargoes and covert arming",
+          "a": "Red Army troops entering Kabul ended Détente and triggered Western embargoes and covert arming",
+          "explanation": "Washington saw the Red Army's first invasion outside the Warsaw Pact as a threat to Persian Gulf oil, triggering the Carter Doctrine and sanctions."
         },
         {
           "stage": 1,
@@ -14942,17 +15141,22 @@
         },
         {
           "stage": 3,
-          "question": "Which alternative athletics event did the USA host in Philadelphia for boycotting athletes in 1980?",
-          "q": "Which alternative athletics event did the USA host in Philadelphia for boycotting athletes in 1980?",
-          "options": [
-            "The Liberty Bell Classic",
-            "The Goodwill Games",
-            "The Pan-American Trials",
-            "The Freedom Olympiad"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "The Liberty Bell Classic",
-          "a": "The Liberty Bell Classic",
-          "explanation": "Washington organised the rival Liberty Bell Classic in July 1980 for athletes from nations boycotting Moscow."
+          "tier": "schema",
+          "question": "How did sporting boycotts and US military expansion reflect the renewed Cold War after 1979?",
+          "q": "How did sporting boycotts and US military expansion reflect the renewed Cold War after 1979?",
+          "options": [
+            "Empty Olympic lanes, fierce rhetoric, and guerrilla arming underscored deeply frozen superpower relations",
+            "Joint Soviet and American athletics teams competed together in Philadelphia under neutral flags",
+            "Washington slashed defence spending so Congress could fund new stadiums in California",
+            "European allies forced Reagan to withdraw Pershing missiles before the 1984 Summer Games"
+          ],
+          "answer": "Empty Olympic lanes, fierce rhetoric, and guerrilla arming underscored deeply frozen superpower relations",
+          "a": "Empty Olympic lanes, fierce rhetoric, and guerrilla arming underscored deeply frozen superpower relations",
+          "explanation": "Tit-for-tat Olympic boycotts in 1980 and 1984 symbolised frozen diplomacy while Reagan's massive rearmament raised tension to 1960s levels."
         },
         {
           "stage": 3,
@@ -14984,17 +15188,22 @@
         },
         {
           "stage": 4,
-          "question": "When was Republican Ronald Reagan inaugurated as President of the United States?",
-          "q": "When was Republican Ronald Reagan inaugurated as President of the United States?",
-          "options": [
-            "January 1981",
-            "January 1977",
-            "August 1974",
-            "November 1985"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "January 1981",
-          "a": "January 1981",
-          "explanation": "Elected in November 1980, Ronald Reagan took office in January 1981 promising peace through overwhelming American strength."
+          "tier": "schema",
+          "question": "Why did Reagan's March 1983 space-shield announcement alarm Kremlin leaders more than conventional weapons?",
+          "q": "Why did Reagan's March 1983 space-shield announcement alarm Kremlin leaders more than conventional weapons?",
+          "options": [
+            "Orbiting laser defences bypassed treaty limits and threatened to neutralise Soviet deterrence",
+            "American stealth aircraft had already destroyed Soviet ICBM silos across Central Asia",
+            "Reagan invited Eastern Bloc scientists to help build nuclear warheads in California",
+            "Andropov planned to scrap Soviet rockets if Washington stopped funding Nicaraguan rebels"
+          ],
+          "answer": "Orbiting laser defences bypassed treaty limits and threatened to neutralise Soviet deterrence",
+          "a": "Orbiting laser defences bypassed treaty limits and threatened to neutralise Soviet deterrence",
+          "explanation": "SDI undermined the 1972 ABM Treaty and threatened to give America a first-strike edge that the lagging Soviet economy could not afford to match."
         },
         {
           "stage": 4,
@@ -15646,7 +15855,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:44 | Lesson Phase: Starter Hook | Tone Alert: Clear chronological breakdown of the 1978 Saur Revolution, Hafizullah Amin, Brezhnev's motives in December 1979, and the Carter Doctrine.",
           "viewing_task": "[01:30] Kremlin Motives: Why did events in neighbouring Iran and Kabul convince Leonid Brezhnev to send Soviet troops into Afghanistan in December 1979?\n[04:15] Immediate Consequences: How did President Jimmy Carter respond politically, economically, and militarily in January 1980?",
-          "model_answer": "Watching the 1979 Iranian Revolution, Brezhnev feared Islamic fundamentalism spreading into 30 million Soviet Muslims in Central Asia, suspected Hafizullah Amin of contacting the USA after killing Taraki, and invaded to install Babrak Karmal. Carter withdrew SALT 2, proclaimed the Carter Doctrine over the Persian Gulf, imposed a grain and technology embargo, armed the Mujahideen, and led the 1980 Moscow Olympic boycott."
+          "model_answer": "Watching the 1979 Iranian Revolution, Brezhnev feared Islamic fundamentalism spreading into 30 million Soviet Muslims in Central Asia, suspected Hafizullah Amin of contacting the USA after killing Taraki, and invaded to install Babrak Karmal. Carter withdrew SALT 2, proclaimed the Carter Doctrine over the Persian Gulf, imposed a grain and technology embargo, armed the Mujahideen, and led the 1980 Moscow Olympic boycott.",
+          "channel": "The History Teacher"
         },
         {
           "type": "youtube",
@@ -15657,7 +15867,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:00 | Lesson Phase: Enquiry Depth | Tone Alert: Focused Edexcel Option P4 analysis of Reagan's $1 trillion military build-up, 'Evil Empire' speech (March 1983), and SDI ('Star Wars').",
           "viewing_task": "[01:25] Policy Shift: How did Ronald Reagan's defence spending and 'Evil Empire' speech break with 1970s Détente?\n[03:45] Strategic Impact: Why did Moscow view the March 1983 Strategic Defence Initiative (SDI) as such an alarming economic and technological threat?",
-          "model_answer": "Reagan rejected Détente as a 'one-way street', launched a $1 trillion defence build-up (B-1 bombers, Trident submarines, Pershing II and Cruise missiles), and denounced the USSR as an 'Evil Empire'. SDI proposed orbiting space lasers to shoot down Soviet ICBMs, threatening to end Mutually Assured Destruction while forcing the lagging Soviet economy into a high-tech race in microchips and supercomputers it could not afford."
+          "model_answer": "Reagan rejected Détente as a 'one-way street', launched a $1 trillion defence build-up (B-1 bombers, Trident submarines, Pershing II and Cruise missiles), and denounced the USSR as an 'Evil Empire'. SDI proposed orbiting space lasers to shoot down Soviet ICBMs, threatening to end Mutually Assured Destruction while forcing the lagging Soviet economy into a high-tech race in microchips and supercomputers it could not afford.",
+          "channel": "MrClokeHistory",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "extra_videos": [
@@ -16234,34 +16447,16 @@
             "explanation": "In April 1978 the Saur Revolution installed Communist leader Nur Muhammad Taraki in Kabul, sparking fierce Islamic resistance."
           },
           {
-            "stage": 2,
-            "question": "Which vital oil-producing region did the January 1980 Carter Doctrine pledge US military force to defend?",
-            "answer": "The Persian Gulf",
-            "explanation": "On 23 January 1980 Carter warned that any outside bid to control the oil-rich Persian Gulf would be repelled by military force."
-          },
-          {
-            "stage": 3,
-            "question": "How many countries joined the US-led boycott of the 1980 Moscow Summer Olympics?",
-            "answer": "Over 60 nations",
-            "explanation": "After Moscow ignored Carter’s February 1980 withdrawal deadline, over 60 countries boycotted the Moscow Summer Games."
-          },
-          {
-            "stage": 4,
-            "question": "When was Republican Ronald Reagan inaugurated as President of the United States?",
-            "answer": "January 1981",
-            "explanation": "Elected in November 1980, Ronald Reagan took office in January 1981 promising peace through overwhelming American strength."
-          },
-          {
-            "stage": 5,
-            "question": "What media nickname was given to Reagan’s 23 March 1983 Strategic Defence Initiative (SDI)?",
-            "answer": "\"Star Wars\"",
-            "explanation": "Journalists dubbed SDI \"Star Wars\" after George Lucas’s sci-fi films because it proposed orbiting laser satellites in space."
-          },
-          {
             "stage": 1,
             "question": "Who overthrew and murdered Nur Muhammad Taraki in September 1979, alarming Leonid Brezhnev?",
             "answer": "Hafizullah Amin",
             "explanation": "Prime Minister Hafizullah Amin seized power in September 1979, and Brezhnev suspected him of secretly contacting the USA."
+          },
+          {
+            "stage": 2,
+            "question": "Which vital oil-producing region did the January 1980 Carter Doctrine pledge US military force to defend?",
+            "answer": "The Persian Gulf",
+            "explanation": "On 23 January 1980 Carter warned that any outside bid to control the oil-rich Persian Gulf would be repelled by military force."
           },
           {
             "stage": 2,
@@ -16271,9 +16466,9 @@
           },
           {
             "stage": 3,
-            "question": "Which alternative athletics event did the USA host in Philadelphia for boycotting athletes in 1980?",
-            "answer": "The Liberty Bell Classic",
-            "explanation": "Washington organised the rival Liberty Bell Classic in July 1980 for athletes from nations boycotting Moscow."
+            "question": "How many countries joined the US-led boycott of the 1980 Moscow Summer Olympics?",
+            "answer": "Over 60 nations",
+            "explanation": "After Moscow ignored Carter’s February 1980 withdrawal deadline, over 60 countries boycotted the Moscow Summer Games."
           },
           {
             "stage": 4,
@@ -16283,9 +16478,30 @@
           },
           {
             "stage": 5,
-            "question": "What was the core military purpose of the Strategic Defence Initiative (SDI)?",
-            "answer": "Destroy Soviet ICBMs in flight with space lasers",
-            "explanation": "SDI aimed to intercept Soviet ballistic missiles from orbit before they could strike the USA, rendering Soviet ICBMs obsolete."
+            "question": "What media nickname was given to Reagan’s 23 March 1983 Strategic Defence Initiative (SDI)?",
+            "answer": "\"Star Wars\"",
+            "explanation": "Journalists dubbed SDI \"Star Wars\" after George Lucas’s sci-fi films because it proposed orbiting laser satellites in space."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Moscow's December 1979 military intervention in Kabul destroy superpower cooperation overnight?",
+            "answer": "Red Army troops entering Kabul ended Détente and triggered Western embargoes and covert arming",
+            "explanation": "Washington saw the Red Army's first invasion outside the Warsaw Pact as a threat to Persian Gulf oil, triggering the Carter Doctrine and sanctions."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did sporting boycotts and US military expansion reflect the renewed Cold War after 1979?",
+            "answer": "Empty Olympic lanes, fierce rhetoric, and guerrilla arming underscored deeply frozen superpower relations",
+            "explanation": "Tit-for-tat Olympic boycotts in 1980 and 1984 symbolised frozen diplomacy while Reagan's massive rearmament raised tension to 1960s levels."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Reagan's March 1983 space-shield announcement alarm Kremlin leaders more than conventional weapons?",
+            "answer": "Orbiting laser defences bypassed treaty limits and threatened to neutralise Soviet deterrence",
+            "explanation": "SDI undermined the 1972 ABM Treaty and threatened to give America a first-strike edge that the lagging Soviet economy could not afford to match."
           }
         ]
       },
@@ -16390,17 +16606,22 @@
         },
         {
           "stage": 2,
-          "question": "Which prominent exiled Soviet dissident physicist did Gorbachev release under Glasnost in December 1986?",
-          "q": "Which prominent exiled Soviet dissident physicist did Gorbachev release under Glasnost in December 1986?",
-          "options": [
-            "Andrei Sakharov",
-            "Alexander Dubček",
-            "Imre Nagy",
-            "Nikolai Novikov"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Andrei Sakharov",
-          "a": "Andrei Sakharov",
-          "explanation": "Gorbachev personally telephoned Nobel Peace Prize-winning dissident Andrei Sakharov in December 1986 to end his internal exile."
+          "tier": "schema",
+          "question": "Why did Gorbachev's survival plan for communism depend directly on reducing nuclear tensions with Washington?",
+          "q": "Why did Gorbachev's survival plan for communism depend directly on reducing nuclear tensions with Washington?",
+          "options": [
+            "Military spending absorbed a quarter of Soviet output needed to rebuild civilian industry",
+            "Reagan promised to transfer American microchip factories to Moscow once Chernobyl closed",
+            "Soviet cooperatives could only sell grain after joining NATO's European trade council",
+            "Russian voters elected a new parliament in 1985 demanding immediate withdrawal from Berlin"
+          ],
+          "answer": "Military spending absorbed a quarter of Soviet output needed to rebuild civilian industry",
+          "a": "Military spending absorbed a quarter of Soviet output needed to rebuild civilian industry",
+          "explanation": "With 25% of GDP tied up in the arms race and Afghanistan, Gorbachev had to cut defence costs to fund Perestroika's domestic recovery."
         },
         {
           "stage": 3,
@@ -16432,17 +16653,21 @@
         },
         {
           "stage": 3,
-          "question": "What famous joint principle did Reagan and Gorbachev sign at the close of the November 1985 Geneva Summit?",
-          "q": "What famous joint principle did Reagan and Gorbachev sign at the close of the November 1985 Geneva Summit?",
-          "options": [
-            "Nuclear war cannot be won",
-            "Germany must remain divided forever",
-            "NATO and Warsaw Pact will merge",
-            "Space lasers will be shared"
+          "stages": [
+            3
           ],
-          "answer": "Nuclear war cannot be won",
-          "a": "Nuclear war cannot be won",
-          "explanation": "Both leaders formally declared that \"a nuclear war cannot be won and must never be fought\" and renounced military superiority."
+          "tier": "schema",
+          "question": "How did summit talks in 1985 and 1986 advance disarmament despite ending without a signed treaty?",
+          "q": "How did summit talks in 1985 and 1986 advance disarmament despite ending without a signed treaty?",
+          "options": [
+            "Fireside talks forged warm rapport and proved sweeping missile reductions were genuinely achievable",
+            "Both leaders agreed to dismantle all space satellites before meeting in Washington",
+            "Reagan secretly accepted Soviet troop deployments in Afghanistan in exchange for grain sales",
+            "European diplomats drafted the INF Treaty inside Reykjavik once advisers stepped aside"
+          ],
+          "answer": "Fireside talks forged warm rapport and proved sweeping missile reductions were genuinely achievable",
+          "a": "Fireside talks forged warm rapport and proved sweeping missile reductions were genuinely achievable",
+          "explanation": "Geneva forged personal warmth between Reagan and Gorbachev, while Reykjavik revealed both sides were ready for sweeping cuts once SDI was separated."
         },
         {
           "stage": 3,
@@ -16488,17 +16713,22 @@
         },
         {
           "stage": 4,
-          "question": "What missile range band was completely eliminated by the December 1987 INF Treaty?",
-          "q": "What missile range band was completely eliminated by the December 1987 INF Treaty?",
-          "options": [
-            "500 to 5,500 km",
-            "10 to 100 km",
-            "Over 15,000 km only",
-            "Submarine torpedoes only"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "500 to 5,500 km",
-          "a": "500 to 5,500 km",
-          "explanation": "The INF Treaty destroyed all US and Soviet land-based nuclear and conventional missiles with ranges between 500 and 5,500 km."
+          "tier": "schema",
+          "question": "How did Gorbachev's December 1988 United Nations announcement alter the survival of Eastern European regimes?",
+          "q": "How did Gorbachev's December 1988 United Nations announcement alter the survival of Eastern European regimes?",
+          "options": [
+            "Stripped of Red Army tank backing, Communist governments suddenly stood defenceless before citizens",
+            "Soviet paratroopers replaced hardline Berlin and Prague ministers with elected social democrats",
+            "NATO divisions crossed the Elbe river to enforce multi-party elections across Poland",
+            "Eastern Bloc leaders formed a new defensive pact to replace Soviet garrisons"
+          ],
+          "answer": "Stripped of Red Army tank backing, Communist governments suddenly stood defenceless before citizens",
+          "a": "Stripped of Red Army tank backing, Communist governments suddenly stood defenceless before citizens",
+          "explanation": "By cutting 500,000 troops and ending the Brezhnev Doctrine, Gorbachev signalled Moscow would no longer rescue unpopular satellite rulers with tanks."
         },
         {
           "stage": 4,
@@ -17122,7 +17352,8 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:30 | Lesson Phase: Starter Hook | Tone Alert: Visual explanation of Soviet economic stagnation in 1985, the 1986 Chernobyl disaster, and Gorbachev's twin domestic reforms of Perestroika and Glasnost.",
           "viewing_task": "[01:15] Domestic Crisis: What economic and technological problems convinced Mikhail Gorbachev that the USSR urgently needed reform in 1985–86?\n[04:10] Reform Aims: Distinguish clearly between Perestroika and Glasnost—and explain why Gorbachev introduced them to save communism rather than end it.",
-          "model_answer": "By 1985–86 the USSR suffered industrial stagnation, food shortages, heavy military spending (~25% of GDP), the costly Afghan war, and the April 1986 Chernobyl nuclear disaster. Perestroika restructured the economy by allowing small private cooperatives and lower arms spending, while Glasnost relaxed state censorship so public scrutiny could overcome corrupt Communist Party hardliners."
+          "model_answer": "By 1985–86 the USSR suffered industrial stagnation, food shortages, heavy military spending (~25% of GDP), the costly Afghan war, and the April 1986 Chernobyl nuclear disaster. Perestroika restructured the economy by allowing small private cooperatives and lower arms spending, while Glasnost relaxed state censorship so public scrutiny could overcome corrupt Communist Party hardliners.",
+          "channel": "Simple History"
         },
         {
           "type": "youtube",
@@ -17133,7 +17364,10 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 02:30–10:05 | Lesson Phase: Enquiry Depth | Tone Alert: Step-by-step GCSE revision sequence tracing Geneva (1985), Reykjavik (1986), Washington and the INF Treaty (Dec 1987), Moscow (1988), and Malta (1989).",
           "viewing_task": "[03:40] Summit Comparison: Why did the October 1986 Reykjavik Summit break down without a treaty despite personal rapport built at Geneva in 1985?\n[06:50] Breakthrough: Why was the December 1987 INF Treaty in Washington a far deeper disarmament milestone than SALT 1?",
-          "model_answer": "At Reykjavik, Gorbachev offered 50% strategic cuts only if Reagan restricted SDI ('Star Wars') to laboratory research, which Reagan refused. Once Gorbachev uncoupled missile talks from SDI in 1987, the Washington INF Treaty eliminated an entire class of land-based nuclear and conventional missiles (ranges 500–5,500 km, over 2,600 SS-20, Pershing II, and Cruise missiles) verified by on-site inspections."
+          "model_answer": "At Reykjavik, Gorbachev offered 50% strategic cuts only if Reagan restricted SDI ('Star Wars') to laboratory research, which Reagan refused. Once Gorbachev uncoupled missile talks from SDI in 1987, the Washington INF Treaty eliminated an entire class of land-based nuclear and conventional missiles (ranges 500–5,500 km, over 2,600 SS-20, Pershing II, and Cruise missiles) verified by on-site inspections.",
+          "channel": "I'm Stuck - GCSE and A-Level Revision",
+          "block_index": 3,
+          "moment": "After Block 3"
         }
       ],
       "extra_videos": [
@@ -17785,10 +18019,22 @@
             "explanation": "Following the deaths of Brezhnev, Andropov, and Chernenko, 54-year-old Mikhail Gorbachev became General Secretary in March 1985."
           },
           {
+            "stage": 1,
+            "question": "Roughly what proportion of Soviet GDP was consumed by military spending by 1985?",
+            "answer": "Around 25% of GDP",
+            "explanation": "Trying to match US nuclear and computer spending drained roughly a quarter of Soviet GDP while civilian shops suffered acute shortages."
+          },
+          {
             "stage": 2,
             "question": "Which April 1986 catastrophe in Ukraine exposed Soviet technological decay and official state cover-ups?",
             "answer": "The Chernobyl nuclear explosion",
             "explanation": "The explosion at the Chernobyl nuclear plant in April 1986 spread radiation across Europe and reinforced Gorbachev’s case for openness."
+          },
+          {
+            "stage": 2,
+            "question": "What was Mikhail Gorbachev’s ultimate ideological goal in launching \"New Thinking\" in 1985?",
+            "answer": "To modernise and save communism",
+            "explanation": "Gorbachev was a committed socialist who intended Perestroika and Glasnost to revitalise Soviet communism, not destroy it."
           },
           {
             "stage": 3,
@@ -17809,34 +18055,25 @@
             "explanation": "At the Moscow Summit in May–June 1988, Reagan declared his 1983 \"Evil Empire\" description belonged to \"another time, another era\"."
           },
           {
-            "stage": 1,
-            "question": "Roughly what proportion of Soviet GDP was consumed by military spending by 1985?",
-            "answer": "Around 25% of GDP",
-            "explanation": "Trying to match US nuclear and computer spending drained roughly a quarter of Soviet GDP while civilian shops suffered acute shortages."
-          },
-          {
             "stage": 2,
-            "question": "What was Mikhail Gorbachev’s ultimate ideological goal in launching \"New Thinking\" in 1985?",
-            "answer": "To modernise and save communism",
-            "explanation": "Gorbachev was a committed socialist who intended Perestroika and Glasnost to revitalise Soviet communism, not destroy it."
+            "tier": "schema",
+            "question": "Why did Gorbachev's survival plan for communism depend directly on reducing nuclear tensions with Washington?",
+            "answer": "Military spending absorbed a quarter of Soviet output needed to rebuild civilian industry",
+            "explanation": "With 25% of GDP tied up in the arms race and Afghanistan, Gorbachev had to cut defence costs to fund Perestroika's domestic recovery."
           },
           {
             "stage": 3,
-            "question": "Why did the October 1986 Reykjavik Summit collapse without a signed disarmament treaty?",
-            "answer": "Reagan refused to scrap SDI",
-            "explanation": "Although both leaders nearly agreed to abolish ballistic missiles, Reagan refused Gorbachev’s condition that SDI be confined to laboratories."
+            "tier": "schema",
+            "question": "How did summit talks in 1985 and 1986 advance disarmament despite ending without a signed treaty?",
+            "answer": "Fireside talks forged warm rapport and proved sweeping missile reductions were genuinely achievable",
+            "explanation": "Geneva forged personal warmth between Reagan and Gorbachev, while Reykjavik revealed both sides were ready for sweeping cuts once SDI was separated."
           },
           {
             "stage": 4,
-            "question": "Which landmark treaty did Reagan and Gorbachev sign at the Washington Summit on 8 December 1987?",
-            "answer": "The INF Treaty",
-            "explanation": "The Intermediate-Range Nuclear Forces (INF) Treaty was signed at the White House on 8 December 1987."
-          },
-          {
-            "stage": 5,
-            "question": "How many Red Army troops did Gorbachev pledge to cut unilaterally at the United Nations in December 1988?",
-            "answer": "500,000 troops",
-            "explanation": "Addressing the UN on 7 December 1988, Gorbachev announced unilateral cuts of 500,000 Soviet troops and abandoned the Brezhnev Doctrine."
+            "tier": "schema",
+            "question": "How did Gorbachev's December 1988 United Nations announcement alter the survival of Eastern European regimes?",
+            "answer": "Stripped of Red Army tank backing, Communist governments suddenly stood defenceless before citizens",
+            "explanation": "By cutting 500,000 troops and ending the Brezhnev Doctrine, Gorbachev signalled Moscow would no longer rescue unpopular satellite rulers with tanks."
           }
         ]
       },
@@ -17899,17 +18136,22 @@
         },
         {
           "stage": 2,
-          "question": "Which East German city staged massive peaceful Monday evening protests of over 70,000 citizens in October 1989?",
-          "q": "Which East German city staged massive peaceful Monday evening protests of over 70,000 citizens in October 1989?",
-          "options": [
-            "Leipzig",
-            "Munich",
-            "Bonn",
-            "Frankfurt"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Leipzig",
-          "a": "Leipzig",
-          "explanation": "Peaceful candlelit Monday marches in Leipzig—combined with Gorbachev’s refusal to use Soviet troops—forced Erich Honecker from office."
+          "tier": "schema",
+          "question": "Why did dismantling a barbed-wire frontier with Austria rapidly destabilise Communist rule in East Germany?",
+          "q": "Why did dismantling a barbed-wire frontier with Austria rapidly destabilise Communist rule in East Germany?",
+          "options": [
+            "Mass westward escapes and street protests forced hardliners out before travel rules collapsed",
+            "Austrian border guards handed Soviet weapons directly to protesters outside Berlin checkpoints",
+            "Lech Wałęsa's Polish union declared a general strike across East German shipyards",
+            "Soviet garrisons helped demonstrators dismantle concrete walls along the Elbe in May"
+          ],
+          "answer": "Mass westward escapes and street protests forced hardliners out before travel rules collapsed",
+          "a": "Mass westward escapes and street protests forced hardliners out before travel rules collapsed",
+          "explanation": "As thousands fled via Hungary and marched in East German cities, Gorbachev refused troop intervention, toppling Honecker and triggering the 9 November breach."
         },
         {
           "stage": 2,
@@ -18039,17 +18281,22 @@
         },
         {
           "stage": 4,
-          "question": "What collective name was given to the Communist and KGB hardliners who detained Gorbachev in Crimea in August 1991?",
-          "q": "What collective name was given to the Communist and KGB hardliners who detained Gorbachev in Crimea in August 1991?",
-          "options": [
-            "The Gang of Eight",
-            "The Big Three",
-            "ExComm",
-            "The Lublin Committee"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The Gang of Eight",
-          "a": "The Gang of Eight",
-          "explanation": "Eight senior Communist Party, military, and KGB leaders formed an emergency committee (\"Gang of Eight\") on 19 August 1991."
+          "tier": "schema",
+          "question": "How did the failed August 1991 Moscow coup accelerate the final breakup of the Soviet Union?",
+          "q": "How did the failed August 1991 Moscow coup accelerate the final breakup of the Soviet Union?",
+          "options": [
+            "Defeating hardliners shifted authority to Russian leaders and encouraged republics to declare independence",
+            "Gorbachev restored strict party censorship across all fifteen republics from Crimea in September",
+            "Western banks cancelled all loans to Moscow until Warsaw Pact armies reassembled",
+            "Baltic parliaments voted to join a tighter Soviet federation under emergency martial law"
+          ],
+          "answer": "Defeating hardliners shifted authority to Russian leaders and encouraged republics to declare independence",
+          "a": "Defeating hardliners shifted authority to Russian leaders and encouraged republics to declare independence",
+          "explanation": "When Yeltsin's defiance defeated the coup, Gorbachev's power evaporated and republics like Ukraine voted overwhelmingly for full independence."
         },
         {
           "stage": 4,
@@ -18109,17 +18356,22 @@
         },
         {
           "stage": 5,
-          "question": "Into how many independent sovereign states did the Soviet Union split when it dissolved in December 1991?",
-          "q": "Into how many independent sovereign states did the Soviet Union split when it dissolved in December 1991?",
-          "options": [
-            "15 independent states",
-            "4 occupation zones",
-            "6 satellite states",
-            "50 federal states"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "15 independent states",
-          "a": "15 independent states",
-          "explanation": "All fifteen constituent Soviet Socialist Republics became independent countries, ending both the USSR and the Cold War."
+          "tier": "schema",
+          "question": "Why did Communist rule in Eastern Europe and the USSR end without a superpower European war?",
+          "q": "Why did Communist rule in Eastern Europe and the USSR end without a superpower European war?",
+          "options": [
+            "Abandoning intervention let popular revolutions and republic votes dissolve Communist rule peacefully",
+            "NATO armies disarmed Soviet nuclear silos before Baltic states held independence votes",
+            "European leaders paid Moscow to keep Warsaw Pact alliances active until 1995",
+            "United Nations forces occupied Prague and Bucharest to supervise peaceful power transfers"
+          ],
+          "answer": "Abandoning intervention let popular revolutions and republic votes dissolve Communist rule peacefully",
+          "a": "Abandoning intervention let popular revolutions and republic votes dissolve Communist rule peacefully",
+          "explanation": "By replacing the Brezhnev Doctrine with the Sinatra Doctrine, Gorbachev removed military coercion, allowing democratic movements and republic votes to end the Cold War."
         }
       ],
       "exam_practice": {
@@ -18778,7 +19030,10 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:16 | Lesson Phase: Starter Hook | Tone Alert: Crisp GCSE chronological sweep of the 'Sinatra Doctrine', Solidarity in Poland, Hungary's open border, the fall of the Berlin Wall (9 Nov 1989), and Velvet/Romanian revolutions.",
           "viewing_task": "[00:55] Causal Trigger: Why did Gorbachev's 'Sinatra Doctrine' undermine Communist regimes across Eastern Europe in 1989?\n[02:45] Chain Reaction: How did events in Poland and Hungary between May and September 1989 help trigger the fall of the Berlin Wall on 9 November 1989?",
-          "model_answer": "By abandoning the 1968 Brezhnev Doctrine under the 'Sinatra Doctrine', Gorbachev made clear Red Army tanks would no longer prop up unpopular Eastern Bloc dictatorships. Solidarity's June 1989 election landslide in Poland proved Moscow would accept non-communist governments, while Hungary dismantling its Austrian border fence enabled tens of thousands of East Germans to flee West—fuelling mass protests in Leipzig and East Berlin."
+          "model_answer": "By abandoning the 1968 Brezhnev Doctrine under the 'Sinatra Doctrine', Gorbachev made clear Red Army tanks would no longer prop up unpopular Eastern Bloc dictatorships. Solidarity's June 1989 election landslide in Poland proved Moscow would accept non-communist governments, while Hungary dismantling its Austrian border fence enabled tens of thousands of East Germans to flee West—fuelling mass protests in Leipzig and East Berlin.",
+          "channel": "GCSEHistoryChannel",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -18789,7 +19044,8 @@
           "pathway": "Enquiry Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–09:15 | Lesson Phase: Enquiry Depth | Tone Alert: Focused Edexcel Option P4 analysis of German reunification (Oct 1990), dissolution of the Warsaw Pact (July 1991), Baltic secession, the August 1991 coup, Boris Yeltsin, and Gorbachev's resignation (25 Dec 1991).",
           "viewing_task": "[03:20] Internal Fracture: Why did Communist hardliners ('the Gang of Eight') launch a coup against Gorbachev on 19 August 1991, and how did Boris Yeltsin defeat it?\n[06:45] Final Collapse: How did the Belavezha Accords and the creation of the CIS lead to Gorbachev's resignation on 25 December 1991?",
-          "model_answer": "Hardliners launched the August 1991 coup one day before Gorbachev's New Union Treaty to prevent the USSR decentralising after losing Eastern Europe and the Baltic states, but Russian President Boris Yeltsin rallied Moscow crowds and army units from atop a tank to defeat them. With Gorbachev's authority shattered, the leaders of Russia, Ukraine, and Belarus signed the December 1991 Belavezha Accords establishing the CIS and dissolving the USSR, leaving Gorbachev president without a state."
+          "model_answer": "Hardliners launched the August 1991 coup one day before Gorbachev's New Union Treaty to prevent the USSR decentralising after losing Eastern Europe and the Baltic states, but Russian President Boris Yeltsin rallied Moscow crowds and army units from atop a tank to defeat them. With Gorbachev's authority shattered, the leaders of Russia, Ukraine, and Belarus signed the December 1991 Belavezha Accords establishing the CIS and dissolving the USSR, leaving Gorbachev president without a state.",
+          "channel": "MrClokeHistory"
         }
       ],
       "extra_videos": [

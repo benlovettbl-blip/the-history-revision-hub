@@ -1655,17 +1655,22 @@
         },
         {
           "stage": 2,
-          "question": "Which three urban destinations received priority from pressurised Roman lead and terracotta water pipes?",
-          "q": "Which three urban destinations received priority from pressurised Roman lead and terracotta water pipes?",
-          "options": [
-            "Rural Celtic roundhouses, farm drainage ditches, and cattle stables",
-            "Roman military prisons, stone quarries, and underground lead mines",
-            "Public street fountains, communal thermae baths, and wealthy private villas",
-            "Commercial dockyard warehouses, smelly leather tanneries, and wool dye works"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Public street fountains, communal thermae baths, and wealthy private villas",
-          "a": "Public street fountains, communal thermae baths, and wealthy private villas",
-          "explanation": "From castella reservoirs, pipes prioritised street fountains, thermae bathhouses, and elite private villas."
+          "tier": "schema",
+          "question": "Why did Roman rule force British towns to engineer stone aqueducts rather than relying on simple village cesspits?",
+          "q": "Why did Roman rule force British towns to engineer stone aqueducts rather than relying on simple village cesspits?",
+          "options": [
+            "Crowded walled cities risked epidemics as nearby rivers fouled with urban waste",
+            "Celtic villagers banned Roman soldiers from using hilltop streams in winter",
+            "Emperor Claudius ordered engineers to drain coastal marshes for timber roundhouses",
+            "Steam water pumps could not lift clay pipes over flat farmland"
+          ],
+          "answer": "Crowded walled cities risked epidemics as nearby rivers fouled with urban waste",
+          "a": "Crowded walled cities risked epidemics as nearby rivers fouled with urban waste",
+          "explanation": "Packing thousands of residents into walled Roman towns fouled nearby rivers, forcing engineers to channel pure spring water from upland hills."
         },
         {
           "stage": 3,
@@ -1753,17 +1758,22 @@
         },
         {
           "stage": 4,
-          "question": "What continuously flushed waste away beneath the stone seats of Roman communal latrines?",
-          "q": "What continuously flushed waste away beneath the stone seats of Roman communal latrines?",
-          "options": [
-            "Perfumed olive oil",
-            "Boiled rainwater",
-            "Imported seawater barrels",
-            "Bathhouse wastewater"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Bathhouse wastewater",
-          "a": "Bathhouse wastewater",
-          "explanation": "Roman communal stone latrines were flushed continuously by wastewater channelled from nearby public bathhouses."
+          "tier": "schema",
+          "question": "Why did Roman public bathhouses still spread illness despite gleaming marble walls and running drains?",
+          "q": "Why did Roman public bathhouses still spread illness despite gleaming marble walls and running drains?",
+          "options": [
+            "Warm pools were rarely drained while water flowed through toxic lead pipes",
+            "Bathers refused to apply olive oil or use bronze scrapers after sweating",
+            "Cold plunge pools froze solid during mild southern British winters",
+            "Stone aqueducts carried salt ocean tides straight into town fountains"
+          ],
+          "answer": "Warm pools were rarely drained while water flowed through toxic lead pipes",
+          "a": "Warm pools were rarely drained while water flowed through toxic lead pipes",
+          "explanation": "Costly firewood meant bath pools were seldom emptied, allowing parasites to spread while lead piping caused gradual poisoning."
         },
         {
           "stage": 4,
@@ -1795,17 +1805,22 @@
         },
         {
           "stage": 5,
-          "question": "In what year did the Roman legions withdraw from Britain?",
-          "q": "In what year did the Roman legions withdraw from Britain?",
-          "options": [
-            "AD 410",
-            "AD 43",
-            "AD 312",
-            "AD 1066"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "AD 410",
-          "a": "AD 410",
-          "explanation": "When vanishing Roman legions withdrew from Britain in AD 410, complex maintenance collapsed, leaving a thousand-year sanitation void as urban aqueducts decayed into overgrown rubble."
+          "tier": "schema",
+          "question": "Why did Britain lose piped public water for a thousand years after Roman legions left?",
+          "q": "Why did Britain lose piped public water for a thousand years after Roman legions left?",
+          "options": [
+            "Skilled engineers and tax money vanished, leaving scavengers to melt lead pipes",
+            "Celtic kings ordered soldiers to smash stone baths as symbols of war",
+            "Mountain springs dried up permanently across northern Britain after severe earthquakes",
+            "Medieval monks moved every bronze boiler into isolated abbey kitchens"
+          ],
+          "answer": "Skilled engineers and tax money vanished, leaving scavengers to melt lead pipes",
+          "a": "Skilled engineers and tax money vanished, leaving scavengers to melt lead pipes",
+          "explanation": "Roman hydraulics depended entirely on state taxes and army engineers; once Rome withdrew, weeds cracked aqueducts and pipes were stripped for metal."
         },
         {
           "stage": 5,
@@ -2498,6 +2513,12 @@
             "explanation": "Roman engineers solved urban water shortages through mastery of gravity hydraulics."
           },
           {
+            "stage": 2,
+            "question": "What was the central water distribution tower in a Roman city called?",
+            "answer": "Castella (distribution towers)",
+            "explanation": "Engineers constructed massive stone aqueducts built on a precise mathematical downward gradient, channeling millions of gallons into castella water towers."
+          },
+          {
             "stage": 3,
             "question": "What were large public bathhouses called in Roman Britain?",
             "answer": "Thermae",
@@ -2523,27 +2544,24 @@
           },
           {
             "stage": 2,
-            "question": "What was the central water distribution tower in a Roman city called?",
-            "answer": "Castella (distribution towers)",
-            "explanation": "Engineers constructed massive stone aqueducts built on a precise mathematical downward gradient, channeling millions of gallons into castella water towers."
-          },
-          {
-            "stage": 3,
-            "question": "What was the name of the cold plunge pool in a Roman bathhouse?",
-            "answer": "Frigidarium",
-            "explanation": "Bathers moved between heated steam chambers and the invigorating frigidarium cold plunge pool to close their pores."
+            "tier": "schema",
+            "question": "Why did Roman rule force British towns to engineer stone aqueducts rather than relying on simple village cesspits?",
+            "answer": "Crowded walled cities risked epidemics as nearby rivers fouled with urban waste",
+            "explanation": "Packing thousands of residents into walled Roman towns fouled nearby rivers, forcing engineers to channel pure spring water from upland hills."
           },
           {
             "stage": 4,
-            "question": "What chronic medical condition was caused by lead pipes and lead cookware?",
-            "answer": "Plumbism (lead poisoning)",
-            "explanation": "Furthermore, drinking water delivered through toxic lead water pipes caused chronic plumbism poisoning among urban populations."
+            "tier": "schema",
+            "question": "Why did Roman public bathhouses still spread illness despite gleaming marble walls and running drains?",
+            "answer": "Warm pools were rarely drained while water flowed through toxic lead pipes",
+            "explanation": "Costly firewood meant bath pools were seldom emptied, allowing parasites to spread while lead piping caused gradual poisoning."
           },
           {
             "stage": 5,
-            "question": "In what year did the Roman legions withdraw from Britain?",
-            "answer": "AD 410",
-            "explanation": "When vanishing Roman legions withdrew from Britain in AD 410, complex maintenance collapsed, leaving a thousand-year sanitation void as urban aqueducts decayed into overgrown rubble."
+            "tier": "schema",
+            "question": "Why did Britain lose piped public water for a thousand years after Roman legions left?",
+            "answer": "Skilled engineers and tax money vanished, leaving scavengers to melt lead pipes",
+            "explanation": "Roman hydraulics depended entirely on state taxes and army engineers; once Rome withdrew, weeds cracked aqueducts and pipes were stripped for metal."
           }
         ]
       },
@@ -3448,17 +3466,22 @@
         },
         {
           "stage": 1,
-          "question": "Where did medieval cloth dyers empty their toxic chemical dyes after colouring wool?",
-          "q": "Where did medieval cloth dyers empty their toxic chemical dyes after colouring wool?",
-          "options": [
-            "Into sealed lead tanks buried outside town",
-            "Directly into rivers used downstream for drinking water",
-            "Onto rural monastery wheat fields",
-            "Into stone Roman castella towers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Directly into rivers used downstream for drinking water",
-          "a": "Directly into rivers used downstream for drinking water",
-          "explanation": "Dyers poured toxic dye waste straight into local rivers that downstream families relied upon for drinking water."
+          "tier": "schema",
+          "question": "Why did medieval town drinking wells frequently become polluted despite clean-up efforts by bailiffs?",
+          "q": "Why did medieval town drinking wells frequently become polluted despite clean-up efforts by bailiffs?",
+          "options": [
+            "Shallow wells sat beside leaking backyard toilets while street trades fouled rivers",
+            "Monasteries redirected polluted abbey gutters straight into borough market squares",
+            "Town charters forbade bailiffs from cleaning horse dung off cobbled alleys",
+            "Lead aqueducts carried dirty sea water into inland town fountains"
+          ],
+          "answer": "Shallow wells sat beside leaking backyard toilets while street trades fouled rivers",
+          "a": "Shallow wells sat beside leaking backyard toilets while street trades fouled rivers",
+          "explanation": "Packing timber tenements with zero underground sewers put drinking wells right next to leaking backyard privies and polluting workshops."
         },
         {
           "stage": 2,
@@ -3588,17 +3611,22 @@
         },
         {
           "stage": 4,
-          "question": "What bacterium caused the Black Death?",
-          "q": "What bacterium caused the Black Death?",
-          "options": [
-            "Vibrio cholerae",
-            "Mycobacterium tuberculosis",
-            "Salmonella typhi",
-            "Yersinia pestis"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Yersinia pestis",
-          "a": "Yersinia pestis",
-          "explanation": "Carried by the bacterium *Yersinia pestis* living in fleas on black rats, the plague swept along trade routes, killing between thirty and fifty percent of Britain's population in under eighteen months."
+          "tier": "schema",
+          "question": "Why did medieval councils struggle to stop the 1348 plague even when lighting fires and quarantining ships?",
+          "q": "Why did medieval councils struggle to stop the 1348 plague even when lighting fires and quarantining ships?",
+          "options": [
+            "Doctors blamed foul-smelling air and knew nothing of microscopic plague germs",
+            "Angry parish monks refused to allow forty-day quarantines at port towns",
+            "Smithfield burial pits overflowed because nightmen stopped digging cesspits after midnight",
+            "Royal judges banned bonfires inside walled boroughs during winter outbreaks"
+          ],
+          "answer": "Doctors blamed foul-smelling air and knew nothing of microscopic plague germs",
+          "a": "Doctors blamed foul-smelling air and knew nothing of microscopic plague germs",
+          "explanation": "Because medieval medicine blamed poisonous air and angry stars rather than germs, measures could not stop flea-borne transmission."
         },
         {
           "stage": 4,
@@ -3658,17 +3686,22 @@
         },
         {
           "stage": 5,
-          "question": "How heavy was the statutory fine introduced by the 1388 Statute of Cambridge for dumping animal entrails into rivers?",
-          "q": "How heavy was the statutory fine introduced by the 1388 Statute of Cambridge for dumping animal entrails into rivers?",
-          "options": [
-            "Twelve pence fines",
-            "Five shilling fines",
-            "£20 fines",
-            "£1,000 fines"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "£20 fines",
-          "a": "£20 fines",
-          "explanation": "Parliament's 1388 Statute of Cambridge imposed huge £20 fines on anyone polluting urban waterways with dung and offal."
+          "tier": "schema",
+          "question": "Why could wealthy medieval monasteries keep far cleaner water than crowded town boroughs?",
+          "q": "Why could wealthy medieval monasteries keep far cleaner water than crowded town boroughs?",
+          "options": [
+            "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
+            "Town aldermen taxed poor borough lanes to pay for abbey fountains",
+            "Parliament ordered every butcher and dyer to clean monastic kitchens weekly",
+            "Monks banned all livestock from entering walled towns across Hampshire"
+          ],
+          "answer": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
+          "a": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
+          "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Titchfield could afford closed spring systems and engineered drainage."
         },
         {
           "stage": 5,
@@ -4330,10 +4363,22 @@
             "explanation": "As the Anglo-Saxons and Normans rebuilt society, population centres shifted toward river valleys, river crossings, and fortified boroughs."
           },
           {
+            "stage": 1,
+            "question": "Which three medieval street trades polluted lanes and rivers with animal offal, urine vats, and chemical dyes?",
+            "answer": "Butchers, tanners, and dyers",
+            "explanation": "Operating directly in town lanes, medieval butchers, tanners, and dyers fouled gutters and drinking rivers."
+          },
+          {
             "stage": 2,
             "question": "What was a deep pit dug behind a house to collect human toilet waste called?",
             "answer": "A cesspit",
             "explanation": "Narrow streets were lined with overcrowded timber tenements, where families constructed wooden privies over private backyard cesspits."
+          },
+          {
+            "stage": 2,
+            "question": "What specialist workers were hired to dig out cesspits under cover of darkness?",
+            "answer": "Gong farmers (nightmen)",
+            "explanation": "To prevent overflows, householders paid night-time gong farmers to shovel human excrement into barrels for rural crop fertiliser."
           },
           {
             "stage": 3,
@@ -4355,33 +4400,24 @@
           },
           {
             "stage": 1,
-            "question": "Which three medieval street trades polluted lanes and rivers with animal offal, urine vats, and chemical dyes?",
-            "answer": "Butchers, tanners, and dyers",
-            "explanation": "Operating directly in town lanes, medieval butchers, tanners, and dyers fouled gutters and drinking rivers."
-          },
-          {
-            "stage": 2,
-            "question": "What specialist workers were hired to dig out cesspits under cover of darkness?",
-            "answer": "Gong farmers (nightmen)",
-            "explanation": "To prevent overflows, householders paid night-time gong farmers to shovel human excrement into barrels for rural crop fertiliser."
-          },
-          {
-            "stage": 3,
-            "question": "Which local abbey in Hampshire engineered fishponds and river diversions for clean water?",
-            "answer": "Titchfield Abbey",
-            "explanation": "Establishments like Titchfield Abbey fishponds and Canterbury Priory managed advanced fisheries and clean running conduits, combining immense monastic wealth with technical literacy."
+            "tier": "schema",
+            "question": "Why did medieval town drinking wells frequently become polluted despite clean-up efforts by bailiffs?",
+            "answer": "Shallow wells sat beside leaking backyard toilets while street trades fouled rivers",
+            "explanation": "Packing timber tenements with zero underground sewers put drinking wells right next to leaking backyard privies and polluting workshops."
           },
           {
             "stage": 4,
-            "question": "What bacterium caused the Black Death?",
-            "answer": "Yersinia pestis",
-            "explanation": "Carried by the bacterium *Yersinia pestis* living in fleas on black rats, the plague swept along trade routes, killing between thirty and fifty percent of Britain's population in under eighteen months."
+            "tier": "schema",
+            "question": "Why did medieval councils struggle to stop the 1348 plague even when lighting fires and quarantining ships?",
+            "answer": "Doctors blamed foul-smelling air and knew nothing of microscopic plague germs",
+            "explanation": "Because medieval medicine blamed poisonous air and angry stars rather than germs, measures could not stop flea-borne transmission."
           },
           {
             "stage": 5,
-            "question": "Why did medieval town councils struggle to stop street filth despite passing local laws?",
-            "answer": "Councils lacked tax money, mechanical pumps, and full-time inspectors",
-            "explanation": "Medieval boroughs tried to clean lanes with scavengers and fines, but small councils lacked tax money, mechanical pumps, and full-time inspectors."
+            "tier": "schema",
+            "question": "Why could wealthy medieval monasteries keep far cleaner water than crowded town boroughs?",
+            "answer": "Church wealth funded hillside spring pipes, clean fishponds, and stone river channels",
+            "explanation": "Unlike cash-strapped boroughs lacking full-time inspectors, rich abbeys like Canterbury and Titchfield could afford closed spring systems and engineered drainage."
           }
         ]
       },
@@ -5255,17 +5291,22 @@
         },
         {
           "stage": 2,
-          "question": "Who invented the world’s first mechanical flush toilet in 1596?",
-          "q": "Who invented the world’s first mechanical flush toilet in 1596?",
-          "options": [
-            "Sir Hugh Myddelton",
-            "King Charles II",
-            "Samuel Pepys",
-            "Sir John Harington"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Sir John Harington",
-          "a": "Sir John Harington",
-          "explanation": "In 1596, Queen Elizabeth’s godson, Sir John Harington, invented the world’s first flushing water closet, known as the 'Ajax'."
+          "tier": "schema",
+          "question": "Why did Sir John Harington’s 1596 flush toilet fail to change everyday London life for two centuries?",
+          "q": "Why did Sir John Harington’s 1596 flush toilet fail to change everyday London life for two centuries?",
+          "options": [
+            "London lacked pressurised water mains or street sewers for ordinary family homes",
+            "Queen Elizabeth I banned brass valves after pipes flooded Richmond Palace",
+            "Nightsoil men smashed wooden toilets to protect their midnight cart jobs",
+            "Parliament outlawed iron plumbing across London until 1700"
+          ],
+          "answer": "London lacked pressurised water mains or street sewers for ordinary family homes",
+          "a": "London lacked pressurised water mains or street sewers for ordinary family homes",
+          "explanation": "A working flushing mechanism could not help ordinary households without underground piped water pressure and public street drainage."
         },
         {
           "stage": 2,
@@ -5353,17 +5394,22 @@
         },
         {
           "stage": 3,
-          "question": "What was Sir Hugh Myddelton's profession when he stepped forward in 1609 to fund the New River project?",
-          "q": "What was Sir Hugh Myddelton's profession when he stepped forward in 1609 to fund the New River project?",
-          "options": [
-            "Goldsmith and financier",
-            "Royal physician and surgeon",
-            "Archbishop of Canterbury",
-            "Naval dockyard admiral"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Goldsmith and financier",
-          "a": "Goldsmith and financier",
-          "explanation": "Wealthy goldsmith and financier Sir Hugh Myddelton funded the private New River venture for paying London subscribers."
+          "tier": "schema",
+          "question": "Why did the 1613 New River project still leave poor Londoners drinking dirty river water?",
+          "q": "Why did the 1613 New River project still leave poor Londoners drinking dirty river water?",
+          "options": [
+            "Clean piped spring water only reached wealthy homes paying yearly private fees",
+            "King James I reserved Hertfordshire springs solely for royal palace gardens",
+            "Wooden elm pipes rotted completely before crossing north London streets",
+            "Street water carriers bribed aldermen to block public fountains in Islington"
+          ],
+          "answer": "Clean piped spring water only reached wealthy homes paying yearly private fees",
+          "a": "Clean piped spring water only reached wealthy homes paying yearly private fees",
+          "explanation": "Because the New River operated as a private commercial venture, families unable to afford annual fees still relied on contaminated wells and street sellers."
         },
         {
           "stage": 4,
@@ -5381,17 +5427,22 @@
         },
         {
           "stage": 4,
-          "question": "Why was Samuel Pepys’ cellar flooded with sewage?",
-          "q": "Why was Samuel Pepys’ cellar flooded with sewage?",
-          "options": [
-            "The tidal River Thames overflowed its stone embankments at night",
-            "His servants forgot to empty the household chamber pots outdoors",
-            "His neighbour’s cesspit cracked and leaked through the wall",
-            "A pressurised wooden elm water main burst beneath Seething Lane"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "His neighbour’s cesspit cracked and leaked through the wall",
-          "a": "His neighbour’s cesspit cracked and leaked through the wall",
-          "explanation": "Because urban cellars were poorly constructed, fractured brick cesspits routinely cracked and leaked raw sewage into adjoining properties and shallow drinking wells."
+          "tier": "schema",
+          "question": "Why did deaths in London’s 1665 Great Plague stay tragically high even during the Scientific Revolution?",
+          "q": "Why did deaths in London’s 1665 Great Plague stay tragically high even during the Scientific Revolution?",
+          "options": [
+            "Officials blamed foul night air and killed cats and dogs, helping fleas spread",
+            "Watchmen opened infected houses early so families could buy clean spring water",
+            "Microscopes proved rat fleas harmless while tobacco smoke spread infection",
+            "Fractured brick cellars flooded every street well after the 1666 fire"
+          ],
+          "answer": "Officials blamed foul night air and killed cats and dogs, helping fleas spread",
+          "a": "Officials blamed foul night air and killed cats and dogs, helping fleas spread",
+          "explanation": "With authorities still trapped in miasma thinking, killing stray animals actually removed rat predators and worsened flea-borne plague."
         },
         {
           "stage": 4,
@@ -5874,9 +5925,15 @@
             "explanation": "Between 1500 and 1700, England underwent a dramatic demographic transformation as national population doubles from roughly three million to over five million."
           },
           {
+            "stage": 1,
+            "question": "What was London’s approximate population by 1700?",
+            "answer": "Over 500,000",
+            "explanation": "By 1665, London was home to over 500,000 London residents crammed into towering, cantilevered timber tenements that jutted out over narrow streets, blocking sunlight and trapping sewer stench at ground level."
+          },
+          {
             "stage": 2,
-            "question": "Who invented the world’s first mechanical flush toilet in 1596?",
-            "answer": "Sir John Harington",
+            "question": "What monarch was Sir John Harington godson to?",
+            "answer": "Queen Elizabeth I",
             "explanation": "In 1596, Queen Elizabeth’s godson, Sir John Harington, invented the world’s first flushing water closet, known as the 'Ajax'."
           },
           {
@@ -5884,6 +5941,12 @@
             "question": "Who financed the 38-mile New River canal to bring clean water into London in 1613?",
             "answer": "Sir Hugh Myddelton",
             "explanation": "In 1609, goldsmith and financier Sir Hugh Myddelton funded the construction of the New River to bring clean water to the expanding capital."
+          },
+          {
+            "stage": 3,
+            "question": "Where did the New River bring clean spring water from?",
+            "answer": "Hertfordshire (Amwell and Chadwell)",
+            "explanation": "As London’s medieval parish wells became dangerously polluted by expanding cesspits, wealthy commercial entrepreneurs stepped forward."
           },
           {
             "stage": 4,
@@ -5898,34 +5961,25 @@
             "explanation": "When the Great Plague of 1665 struck London, causing over 100,000 plague fatalities in seven months, authorities still blamed miasma and planetary alignment."
           },
           {
-            "stage": 1,
-            "question": "What was London’s approximate population by 1700?",
-            "answer": "Over 500,000",
-            "explanation": "By 1665, London was home to over 500,000 London residents crammed into towering, cantilevered timber tenements that jutted out over narrow streets, blocking sunlight and trapping sewer stench at ground level."
-          },
-          {
             "stage": 2,
-            "question": "What monarch was Sir John Harington godson to?",
-            "answer": "Queen Elizabeth I",
-            "explanation": "In 1596, Queen Elizabeth’s godson, Sir John Harington, invented the world’s first flushing water closet, known as the 'Ajax'."
+            "tier": "schema",
+            "question": "Why did Sir John Harington’s 1596 flush toilet fail to change everyday London life for two centuries?",
+            "answer": "London lacked pressurised water mains or street sewers for ordinary family homes",
+            "explanation": "A working flushing mechanism could not help ordinary households without underground piped water pressure and public street drainage."
           },
           {
             "stage": 3,
-            "question": "Where did the New River bring clean spring water from?",
-            "answer": "Hertfordshire (Amwell and Chadwell)",
-            "explanation": "As London’s medieval parish wells became dangerously polluted by expanding cesspits, wealthy commercial entrepreneurs stepped forward."
+            "tier": "schema",
+            "question": "Why did the 1613 New River project still leave poor Londoners drinking dirty river water?",
+            "answer": "Clean piped spring water only reached wealthy homes paying yearly private fees",
+            "explanation": "Because the New River operated as a private commercial venture, families unable to afford annual fees still relied on contaminated wells and street sellers."
           },
           {
             "stage": 4,
-            "question": "Why was Samuel Pepys’ cellar flooded with sewage?",
-            "answer": "His neighbour’s cesspit cracked and leaked through the wall",
-            "explanation": "Because urban cellars were poorly constructed, fractured brick cesspits routinely cracked and leaked raw sewage into adjoining properties and shallow drinking wells."
-          },
-          {
-            "stage": 5,
-            "question": "What sign was painted on the doors of plague-infected houses in 1665?",
-            "answer": "A red cross with \"Lord Have Mercy Upon Us\"",
-            "explanation": "The Lord Mayor ordered the slaughter of over 40,000 dogs and 200,000 cats (the very predators that hunted plague rats), while watchmen locked infected families inside boarded-up houses marked with red crosses."
+            "tier": "schema",
+            "question": "Why did deaths in London’s 1665 Great Plague stay tragically high even during the Scientific Revolution?",
+            "answer": "Officials blamed foul night air and killed cats and dogs, helping fleas spread",
+            "explanation": "With authorities still trapped in miasma thinking, killing stray animals actually removed rat predators and worsened flea-borne plague."
           }
         ]
       },
@@ -6921,17 +6975,22 @@
         },
         {
           "stage": 1,
-          "question": "Roughly how many residents in an industrial slum street often had to share a single privy over an overflowing midden?",
-          "q": "Roughly how many residents in an industrial slum street often had to share a single privy over an overflowing midden?",
-          "options": [
-            "Sixty people",
-            "Four people",
-            "Twelve people",
-            "Five hundred people"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Sixty people",
-          "a": "Sixty people",
-          "explanation": "Entire streets of sixty residents shared a single privy over overflowing privy middens that spilled across unpaved courts."
+          "tier": "schema",
+          "question": "Why did early Victorian street remedies like burning tar fail to stop the 1831–1832 cholera outbreak?",
+          "q": "Why did early Victorian street remedies like burning tar fail to stop the 1831–1832 cholera outbreak?",
+          "options": [
+            "Tar smoke could not stop bacteria seeping from leaking cesspools into water pumps",
+            "Factory owners closed clean rural wells so migrants drank stagnant river water",
+            "Baltic merchant ships carried fresh sewage into Manchester canals every winter",
+            "Doctors refused to treat blue-skinned patients inside crowded workhouse wards"
+          ],
+          "answer": "Tar smoke could not stop bacteria seeping from leaking cesspools into water pumps",
+          "a": "Tar smoke could not stop bacteria seeping from leaking cesspools into water pumps",
+          "explanation": "Because councils still blamed foul miasma air, burning pitch failed to block waterborne bacteria contaminating shared slum pumps."
         },
         {
           "stage": 1,
@@ -7005,17 +7064,22 @@
         },
         {
           "stage": 3,
-          "question": "Which civil servant published the landmark Report on the Sanitary Condition of the Labouring Population in 1842?",
-          "q": "Which civil servant published the landmark Report on the Sanitary Condition of the Labouring Population in 1842?",
-          "options": [
-            "Joseph Bazalgette",
-            "Dr John Snow",
-            "Edwin Chadwick",
-            "Benjamin Disraeli"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Edwin Chadwick",
-          "a": "Edwin Chadwick",
-          "explanation": "In 1842, civil servant Edwin Chadwick used hard statistical data to prove that slum filth and bad drainage caused epidemic disease."
+          "tier": "schema",
+          "question": "Why did Britain’s first national board of health fail to clean towns after 1848?",
+          "q": "Why did Britain’s first national board of health fail to clean towns after 1848?",
+          "options": [
+            "Guided by hands-off beliefs, local councils refused to spend local taxes on sewers",
+            "Parliament outlawed brick drains after underground pipes poisoned Manchester’s drinking wells",
+            "Ratepayers demanded higher workhouse budgets instead of cleaner urban street drains",
+            "General Board of Health engineers lacked cement to line deep city tunnels"
+          ],
+          "answer": "Guided by hands-off beliefs, local councils refused to spend local taxes on sewers",
+          "a": "Guided by hands-off beliefs, local councils refused to spend local taxes on sewers",
+          "explanation": "Because the 1848 law was optional rather than compulsory, laissez-faire town councils avoided raising rates to build sewers."
         },
         {
           "stage": 3,
@@ -7089,17 +7153,22 @@
         },
         {
           "stage": 4,
-          "question": "In what chemical did desperate parliamentary staff soak the curtains of Parliament during the Great Stink of 1858?",
-          "q": "In what chemical did desperate parliamentary staff soak the curtains of Parliament during the Great Stink of 1858?",
-          "options": [
-            "Chloride of lime",
-            "Carbolic acid",
-            "Vinegar and camphor",
-            "Coal tar"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Chloride of lime",
-          "a": "Chloride of lime",
-          "explanation": "Overwhelmed MPs soaked parliamentary curtains in chloride of lime to mask the stench before rushing through sewer legislation."
+          "tier": "schema",
+          "question": "How did a crisis in June 1858 finally break years of parliamentary deadlock over London’s sewage?",
+          "q": "How did a crisis in June 1858 finally break years of parliamentary deadlock over London’s sewage?",
+          "options": [
+            "Heatwave river stench drove MPs to drop inaction and fund giant intercepting sewers",
+            "Michael Faraday proved chloride curtains poisoned parliamentary clerks inside Westminster",
+            "Flushing water closets automatically cleaned storm drains before entering the tidal Thames",
+            "Working-class voters threatened to flood Westminster cellars unless drains were dug"
+          ],
+          "answer": "Heatwave river stench drove MPs to drop inaction and fund giant intercepting sewers",
+          "a": "Heatwave river stench drove MPs to drop inaction and fund giant intercepting sewers",
+          "explanation": "When the 1858 heatwave baked raw Thames sewage right outside Westminster Palace, MPs abandoned laissez-faire delay and funded Bazalgette's 82-mile sewer network."
         },
         {
           "stage": 4,
@@ -7457,34 +7526,22 @@
             "explanation": "Millions of rural workers migrated to steam-powered industrial boomtowns such as Manchester, Birmingham, and Leeds."
           },
           {
+            "stage": 1,
+            "question": "What cramped, unventilated courtyard housing did speculative builders squeeze industrial workers into?",
+            "answer": "Back-to-back slums",
+            "explanation": "Speculative builders crammed thousands of unventilated back-to-back slum houses into tight courtyards without drains or running water."
+          },
+          {
             "stage": 2,
             "question": "At which north-eastern British shipping port did Asiatic cholera first arrive from the Baltic in October 1831?",
             "answer": "Sunderland",
             "explanation": "Asiatic cholera entered Britain at the Baltic shipping port of Sunderland in October 1831 before sweeping nationwide."
           },
           {
-            "stage": 3,
-            "question": "Which civil servant published the landmark Report on the Sanitary Condition of the Labouring Population in 1842?",
-            "answer": "Edwin Chadwick",
-            "explanation": "In 1842, civil servant Edwin Chadwick used hard statistical data to prove that slum filth and bad drainage caused epidemic disease."
-          },
-          {
-            "stage": 4,
-            "question": "Why did the spread of over 200,000 flushing water closets by 1855 create an environmental catastrophe in London?",
-            "answer": "They poured raw sewage through storm drains into the tidal Thames",
-            "explanation": "Connecting 200,000 water closets to old storm drains turned the tidal River Thames — London's drinking supply — into an open sewer."
-          },
-          {
             "stage": 5,
             "question": "Which civil engineer of the Metropolitan Board of Works designed and built London's modern sewer network between 1859 and 1875?",
             "answer": "Joseph Bazalgette",
             "explanation": "Chief engineer Joseph Bazalgette masterminded London's monumental Victorian sewer and embankment system."
-          },
-          {
-            "stage": 1,
-            "question": "What cramped, unventilated courtyard housing did speculative builders squeeze industrial workers into?",
-            "answer": "Back-to-back slums",
-            "explanation": "Speculative builders crammed thousands of unventilated back-to-back slum houses into tight courtyards without drains or running water."
           },
           {
             "stage": 2,
@@ -7500,15 +7557,30 @@
           },
           {
             "stage": 4,
-            "question": "What famous crisis struck London in the scorching summer of 1858 when temperatures above 35°C fermented Thames sewage?",
-            "answer": "The Great Stink",
-            "explanation": "In summer 1858, soaring heat fermented exposed Thames sewage banks into the overpowering stench known as the Great Stink."
+            "question": "Why did the spread of over 200,000 flushing water closets by 1855 create an environmental catastrophe in London?",
+            "answer": "They poured raw sewage through storm drains into the tidal Thames",
+            "explanation": "Connecting 200,000 water closets to old storm drains turned the tidal River Thames — London's drinking supply — into an open sewer."
           },
           {
-            "stage": 5,
-            "question": "How many miles of underground brick intercepting sewers did Bazalgette construct along the north and south banks of the Thames?",
-            "answer": "82 miles",
-            "explanation": "Bazalgette constructed 82 miles of main brick intercepting sewers that captured waste before it could enter the central Thames."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did early Victorian street remedies like burning tar fail to stop the 1831–1832 cholera outbreak?",
+            "answer": "Tar smoke could not stop bacteria seeping from leaking cesspools into water pumps",
+            "explanation": "Because councils still blamed foul miasma air, burning pitch failed to block waterborne bacteria contaminating shared slum pumps."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Britain’s first national board of health fail to clean towns after 1848?",
+            "answer": "Guided by hands-off beliefs, local councils refused to spend local taxes on sewers",
+            "explanation": "Because the 1848 law was optional rather than compulsory, laissez-faire town councils avoided raising rates to build sewers."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did a crisis in June 1858 finally break years of parliamentary deadlock over London’s sewage?",
+            "answer": "Heatwave river stench drove MPs to drop inaction and fund giant intercepting sewers",
+            "explanation": "When the 1858 heatwave baked raw Thames sewage right outside Westminster Palace, MPs abandoned laissez-faire delay and funded Bazalgette's 82-mile sewer network."
           }
         ]
       },
@@ -8621,17 +8693,22 @@
         },
         {
           "stage": 2,
-          "question": "Which London physician and anaesthetist rejected miasma dogma and investigated the 1854 Broad Street cholera outbreak?",
-          "q": "Which London physician and anaesthetist rejected miasma dogma and investigated the 1854 Broad Street cholera outbreak?",
-          "options": [
-            "Edwin Chadwick",
-            "Dr John Snow",
-            "Louis Pasteur",
-            "Robert Koch"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Dr John Snow",
-          "a": "Dr John Snow",
-          "explanation": "Dr John Snow — who had also given chloroform to Queen Victoria — proved through fieldwork that cholera was waterborne."
+          "tier": "schema",
+          "question": "How did John Snow’s 1854 Broad Street investigation disprove the official medical consensus on cholera?",
+          "q": "How did John Snow’s 1854 Broad Street investigation disprove the official medical consensus on cholera?",
+          "options": [
+            "Clustered deaths and healthy brewery workers proved polluted water carried the outbreak",
+            "Microscopes inside Soho alleyways revealed airborne dust spores causing blue dehydration",
+            "Three-quarters of neighbourhood residents survived by burning pitch outside brick cesspools",
+            "Senior parish doctors discovered soiled nappies floating down open street gutters"
+          ],
+          "answer": "Clustered deaths and healthy brewery workers proved polluted water carried the outbreak",
+          "a": "Clustered deaths and healthy brewery workers proved polluted water carried the outbreak",
+          "explanation": "Snow's spot map clustered fatalities around one pump while unaffected beer-drinking brewery staff showed cholera was swallowed in water, not breathed in air."
         },
         {
           "stage": 2,
@@ -8677,17 +8754,22 @@
         },
         {
           "stage": 3,
-          "question": "What famous practical action did parish officials take on 8 September 1854 after Dr John Snow presented his evidence?",
-          "q": "What famous practical action did parish officials take on 8 September 1854 after Dr John Snow presented his evidence?",
-          "options": [
-            "Burned down 40 Broad Street",
-            "Removed the Broad Street pump handle",
-            "Drained the River Thames at Westminster",
-            "Quarantined the Lion Brewery"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Removed the Broad Street pump handle",
-          "a": "Removed the Broad Street pump handle",
-          "explanation": "Removing the Broad Street pump handle stopped residents drawing infected water, and the local outbreak rapidly subsided."
+          "tier": "schema",
+          "question": "Why did senior health officials still doubt John Snow’s pump evidence until 1861–1884?",
+          "q": "Why did senior health officials still doubt John Snow’s pump evidence until 1861–1884?",
+          "options": [
+            "No microscope had yet shown the germ until laboratory science confirmed microbes",
+            "Parish officials refused to unlock the Broad Street well for Reverend Whitehead",
+            "Soho residents insisted free brewery ale caused worse deaths than pump water",
+            "French chemists argued cholera vanished automatically whenever winter frosts arrived"
+          ],
+          "answer": "No microscope had yet shown the germ until laboratory science confirmed microbes",
+          "a": "No microscope had yet shown the germ until laboratory science confirmed microbes",
+          "explanation": "Removing the pump handle slowed the Soho outbreak, yet hard proof waited until Pasteur's 1861 flasks and Koch's 1884 isolation of Vibrio cholerae."
         },
         {
           "stage": 3,
@@ -8789,17 +8871,22 @@
         },
         {
           "stage": 5,
-          "question": "Which landmark parliamentary statute permanently ended laissez-faire ideology in British sanitation?",
-          "q": "Which landmark parliamentary statute permanently ended laissez-faire ideology in British sanitation?",
-          "options": [
-            "The Public Health Act of 1848",
-            "The Public Health Act of 1875",
-            "The Statute of Labourers",
-            "The Defence of the Realm Act"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "The Public Health Act of 1875",
-          "a": "The Public Health Act of 1875",
-          "explanation": "Combining scientific proof, engineering success, and working-class votes, the 1875 Public Health Act made sanitary provision universal."
+          "tier": "schema",
+          "question": "Why did Parliament finally pass a strict, nationwide clean-water law in 1875 after earlier inaction?",
+          "q": "Why did Parliament finally pass a strict, nationwide clean-water law in 1875 after earlier inaction?",
+          "options": [
+            "Urban working men won the vote while germ proof destroyed old laissez-faire excuses",
+            "Prime Minister Disraeli feared London breweries would close without clean street wells",
+            "Town councils begged Westminster to abolish local health officers and water inspectors",
+            "Doctors proved miasma air travelled faster through newly built underground railways"
+          ],
+          "answer": "Urban working men won the vote while germ proof destroyed old laissez-faire excuses",
+          "a": "Urban working men won the vote while germ proof destroyed old laissez-faire excuses",
+          "explanation": "The 1867 Reform Act gave urban workers political leverage just as Germ Theory buried miasma doubts, enabling Disraeli's compulsory 1875 Act."
         },
         {
           "stage": 5,
@@ -9118,40 +9205,16 @@
             "explanation": "In late August 1854, a ferocious localised cholera outbreak struck Soho around the junction of Broad Street and Cambridge Street."
           },
           {
-            "stage": 2,
-            "question": "Which London physician and anaesthetist rejected miasma dogma and investigated the 1854 Broad Street cholera outbreak?",
-            "answer": "Dr John Snow",
-            "explanation": "Dr John Snow — who had also given chloroform to Queen Victoria — proved through fieldwork that cholera was waterborne."
-          },
-          {
-            "stage": 3,
-            "question": "What famous practical action did parish officials take on 8 September 1854 after Dr John Snow presented his evidence?",
-            "answer": "Removed the Broad Street pump handle",
-            "explanation": "Removing the Broad Street pump handle stopped residents drawing infected water, and the local outbreak rapidly subsided."
-          },
-          {
-            "stage": 4,
-            "question": "Which French chemist published his revolutionary Germ Theory of Disease in 1861?",
-            "answer": "Louis Pasteur",
-            "explanation": "In 1861, French chemist Louis Pasteur proved scientifically that microscopic organisms in the air caused fermentation and decay."
-          },
-          {
-            "stage": 5,
-            "question": "Which landmark parliamentary statute permanently ended laissez-faire ideology in British sanitation?",
-            "answer": "The Public Health Act of 1875",
-            "explanation": "Combining scientific proof, engineering success, and working-class votes, the 1875 Public Health Act made sanitary provision universal."
-          },
-          {
             "stage": 1,
             "question": "Roughly how many people died within ten days inside 250 yards of the Broad Street intersection in August–September 1854?",
             "answer": "Over 500 deaths",
             "explanation": "More than 500 Soho residents died within ten days inside a 250-yard radius of the Broad Street pump."
           },
           {
-            "stage": 2,
-            "question": "Why did Dr John Snow deduce that cholera must be swallowed in contaminated water rather than inhaled in foul air?",
-            "answer": "Because cholera attacked the digestive tract rather than the lungs",
-            "explanation": "Snow observed clinically that cholera attacked the gut, proving the infectious agent had to be ingested in water or food."
+            "stage": 1,
+            "question": "What share of terrified residents fled the Soho neighbourhood during the deadly ten-day outbreak in 1854?",
+            "answer": "Three-quarters of the neighbourhood",
+            "explanation": "Terrorised by the sudden lethality of the outbreak, three-quarters of residents fled the area within days."
           },
           {
             "stage": 3,
@@ -9161,15 +9224,42 @@
           },
           {
             "stage": 4,
-            "question": "What curved glass laboratory equipment did Louis Pasteur use in 1861 to trap airborne dust and microbes?",
-            "answer": "Swan-neck flasks",
-            "explanation": "Pasteur's swan-neck flasks kept boiled broth completely sterile until tilted to touch dust-laden microbes trapped in the bend."
+            "question": "Which French chemist published his revolutionary Germ Theory of Disease in 1861?",
+            "answer": "Louis Pasteur",
+            "explanation": "In 1861, French chemist Louis Pasteur proved scientifically that microscopic organisms in the air caused fermentation and decay."
           },
           {
             "stage": 5,
             "question": "What crucial legal difference made the Public Health Act of 1875 succeed where the 1848 Act had failed?",
             "answer": "It was strictly compulsory across Great Britain",
             "explanation": "Unlike the permissive 1848 Act, the 1875 Act legally compelled every council in Britain to provide clean water and sewers."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Dr John Snow deduce that cholera must be swallowed in contaminated water rather than inhaled in foul air?",
+            "answer": "Because cholera attacked the digestive tract rather than the lungs",
+            "explanation": "Snow observed clinically that cholera attacked the gut, proving the infectious agent had to be ingested in water or food."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did John Snow’s 1854 Broad Street investigation disprove the official medical consensus on cholera?",
+            "answer": "Clustered deaths and healthy brewery workers proved polluted water carried the outbreak",
+            "explanation": "Snow's spot map clustered fatalities around one pump while unaffected beer-drinking brewery staff showed cholera was swallowed in water, not breathed in air."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did senior health officials still doubt John Snow’s pump evidence until 1861–1884?",
+            "answer": "No microscope had yet shown the germ until laboratory science confirmed microbes",
+            "explanation": "Removing the pump handle slowed the Soho outbreak, yet hard proof waited until Pasteur's 1861 flasks and Koch's 1884 isolation of Vibrio cholerae."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Parliament finally pass a strict, nationwide clean-water law in 1875 after earlier inaction?",
+            "answer": "Urban working men won the vote while germ proof destroyed old laissez-faire excuses",
+            "explanation": "The 1867 Reform Act gave urban workers political leverage just as Germ Theory buried miasma doubts, enabling Disraeli's compulsory 1875 Act."
           }
         ]
       },
@@ -10073,17 +10163,22 @@
         },
         {
           "stage": 1,
-          "question": "Which hands-off political attitude left filthy slums and dirty river water unchecked in 1800?",
-          "q": "Which hands-off political attitude left filthy slums and dirty river water unchecked in 1800?",
-          "options": [
-            "Laissez-faire",
-            "Romanitas",
-            "Compulsory state regulation",
-            "Forty-day quarantine"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Laissez-faire",
-          "a": "Laissez-faire",
-          "explanation": "Under hands-off laissez-faire attitudes in 1800, governments left housing and water supplies to private landlords and companies."
+          "tier": "schema",
+          "question": "How did the four nineteenth-century turning points work together to raise urban lifespans by 1900?",
+          "q": "How did the four nineteenth-century turning points work together to raise urban lifespans by 1900?",
+          "options": [
+            "Water evidence, brick sewers, germ proof, and compulsory law replaced deadly town filth",
+            "Private river companies voluntarily built free street fountains across Victorian factory towns",
+            "Burning tar barrels and closing local breweries ended urban cholera before 1858",
+            "Permissive local health boards forced workers to pay for private cesspools"
+          ],
+          "answer": "Water evidence, brick sewers, germ proof, and compulsory law replaced deadly town filth",
+          "a": "Water evidence, brick sewers, germ proof, and compulsory law replaced deadly town filth",
+          "explanation": "Progress required Snow's map to identify water, Bazalgette's tunnels to remove waste, Pasteur and Koch's science to prove cause, and Disraeli's compulsory law."
         },
         {
           "stage": 1,
@@ -10199,17 +10294,22 @@
         },
         {
           "stage": 3,
-          "question": "How many gallons of sewage per day did Bazalgette's eighty-two miles of intercepting sewers carry safely past central London?",
-          "q": "How many gallons of sewage per day did Bazalgette's eighty-two miles of intercepting sewers carry safely past central London?",
-          "options": [
-            "1 million gallons daily",
-            "420 million gallons daily",
-            "10,000 gallons daily",
-            "50,000 gallons daily"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "420 million gallons daily",
-          "a": "420 million gallons daily",
-          "explanation": "Bazalgette's brick intercepting sewers transported 420 million gallons of sewage daily downstream, eradicating cholera from central London."
+          "tier": "schema",
+          "question": "Why did Joseph Bazalgette’s underground tunnels stop London cholera even though he built them to stop bad smells?",
+          "q": "Why did Joseph Bazalgette’s underground tunnels stop London cholera even though he built them to stop bad smells?",
+          "options": [
+            "Waterproof brick intercepting tunnels kept raw sewage out of London’s drinking water",
+            "Portable steam fans blew smelly Thames air away from Westminster Parliament windows",
+            "Chloride of lime poured into street pumps killed microscopic bacteria in 1858",
+            "New stone embankments forced 200,000 Londoners to stop using flushing water closets"
+          ],
+          "answer": "Waterproof brick intercepting tunnels kept raw sewage out of London’s drinking water",
+          "a": "Waterproof brick intercepting tunnels kept raw sewage out of London’s drinking water",
+          "explanation": "Even before germ science was widely accepted, isolating sewage inside sealed interceptor sewers severed the waterborne transmission route."
         },
         {
           "stage": 4,
@@ -10283,17 +10383,22 @@
         },
         {
           "stage": 5,
-          "question": "In what year did working-class urban men gain the parliamentary vote, forcing politicians to care about slum sanitation?",
-          "q": "In what year did working-class urban men gain the parliamentary vote, forcing politicians to care about slum sanitation?",
-          "options": [
-            "1832",
-            "1848",
-            "1899",
-            "1867"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1867",
-          "a": "1867",
-          "explanation": "Following working-class male enfranchisement in 1867, political parties had to win the votes of urban ratepayers and workers."
+          "tier": "schema",
+          "question": "Why did politicians act forcefully on slum sanitation after 1867 whereas the 1848 law had stalled?",
+          "q": "Why did politicians act forcefully on slum sanitation after 1867 whereas the 1848 law had stalled?",
+          "options": [
+            "Working-class voters pressured politicians while microscopic proof left zero scientific excuse",
+            "Private water companies offered free brick sewers to every factory town in 1875",
+            "Edwin Chadwick persuaded Parliament to ban all flushing toilets in London homes",
+            "Cholera vanished naturally across Europe once summer temperatures cooled after 1858"
+          ],
+          "answer": "Working-class voters pressured politicians while microscopic proof left zero scientific excuse",
+          "a": "Working-class voters pressured politicians while microscopic proof left zero scientific excuse",
+          "explanation": "Extending the vote in 1867 gave working-class townsmen political influence just as Pasteur and Koch demolished miasma and spontaneous-generation excuses."
         },
         {
           "stage": 5,

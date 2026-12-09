@@ -1016,19 +1016,23 @@
           "explanation": "The collapse of four empires left power vacuums, famine, and border disputes across Europe."
         },
         {
-          "id": "aqa_conflict_interwar_l1_q4",
           "stage": 1,
-          "question": "Which deadly disease swept across devastated Europe alongside famine in 1918?",
-          "q": "Which deadly disease swept across devastated Europe alongside famine in 1918?",
-          "options": [
-            "Spanish flu",
-            "Black Death",
-            "Smallpox",
-            "Cholera"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Spanish flu",
-          "a": "Spanish flu",
-          "explanation": "The 1918 Spanish flu pandemic killed millions of weakened civilians across war-torn Europe."
+          "tier": "schema",
+          "question": "Why did French security demands clash so bitterly with American peacemaking aims in 1919?",
+          "options": [
+            "Northern French coalmines and farmland lay ruined while America suffered no invasion",
+            "Britain demanded returning Alsace-Lorraine to Germany to restart pre-war factory trade quickly",
+            "French crowds cheered Woodrow Wilson’s speeches while demanding fewer reparations from collapsed empires",
+            "America lost more soldiers along the Western Front than France and Britain combined"
+          ],
+          "answer": "Northern French coalmines and farmland lay ruined while America suffered no invasion",
+          "explanation": "Having suffered two German invasions and 1.4 million deaths, France wanted security and reparations, unlike untouched America.",
+          "q": "Why did French security demands clash so bitterly with American peacemaking aims in 1919?",
+          "a": "Northern French coalmines and farmland lay ruined while America suffered no invasion"
         },
         {
           "id": "aqa_conflict_interwar_l1_q5",
@@ -1076,19 +1080,23 @@
           "explanation": "Wilson wanted national groups in former empires to choose their own independent governments."
         },
         {
-          "id": "aqa_conflict_interwar_l1_q8",
           "stage": 2,
-          "question": "Which international organisation was the centrepiece of Woodrow Wilson’s Fourteen Points?",
-          "q": "Which international organisation was the centrepiece of Woodrow Wilson’s Fourteen Points?",
-          "options": [
-            "The League of Nations",
-            "The Triple Entente",
-            "The Congress of Vienna",
-            "The Warsaw Pact"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "The League of Nations",
-          "a": "The League of Nations",
-          "explanation": "Wilson championed the League of Nations as a global forum to settle disputes peacefully."
+          "tier": "schema",
+          "question": "What crucial price did President Wilson pay in Paris to secure his international parliament?",
+          "options": [
+            "He surrendered pure colonial self-determination, turning territories into mandates run by European powers",
+            "He accepted breaking Germany into tiny separate states along the River Rhine forever",
+            "He abandoned freedom of the seas to let France annex German coastal shipyards",
+            "He invited German delegates inside every Paris talk to rewrite territorial boundaries"
+          ],
+          "answer": "He surrendered pure colonial self-determination, turning territories into mandates run by European powers",
+          "explanation": "Wilson compromised his Fourteen Points by turning German colonies into League mandates for Britain and France to save the League Covenant.",
+          "q": "What crucial price did President Wilson pay in Paris to secure his international parliament?",
+          "a": "He surrendered pure colonial self-determination, turning territories into mandates run by European powers"
         },
         {
           "id": "aqa_conflict_interwar_l1_q9",
@@ -1121,19 +1129,23 @@
           "explanation": "Two German invasions in 1870 and 1914 convinced Clemenceau that France needed permanent border security."
         },
         {
-          "id": "aqa_conflict_interwar_l1_q11",
           "stage": 3,
-          "question": "Approximately how many French soldiers had died during the First World War?",
-          "q": "Approximately how many French soldiers had died during the First World War?",
-          "options": [
-            "Nearly 1.4 million soldiers",
-            "Around 100,000 soldiers",
-            "Roughly 50,000 soldiers",
-            "Over 8 million soldiers"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Nearly 1.4 million soldiers",
-          "a": "Nearly 1.4 million soldiers",
-          "explanation": "Massive French casualties and ruined north-eastern farmland drove Clemenceau’s demands."
+          "tier": "schema",
+          "question": "Why did British and French leaders disagree privately over how harshly to punish Germany?",
+          "options": [
+            "France wanted permanent security while Britain feared ruining the economy and Communist revolution",
+            "Britain sought an independent Rhineland buffer state while France demanded zero reparations",
+            "French newspapers opposed punishing the Kaiser while British voters demanded forgiving wartime debts",
+            "Both leaders secretly agreed to return German colonies before signing the final peace"
+          ],
+          "answer": "France wanted permanent security while Britain feared ruining the economy and Communist revolution",
+          "explanation": "Clemenceau prioritised crushing German power, whereas Lloyd George feared economic ruin would cost British factory jobs and spread communism.",
+          "q": "Why did British and French leaders disagree privately over how harshly to punish Germany?",
+          "a": "France wanted permanent security while Britain feared ruining the economy and Communist revolution"
         },
         {
           "id": "aqa_conflict_interwar_l1_q12",
@@ -2273,6 +2285,12 @@
             "explanation": "German civilian delegates signed the Armistice inside Marshal Foch’s railway carriage on 11 November 1918."
           },
           {
+            "stage": 1,
+            "question": "Roughly how many soldiers were killed across Europe during the First World War?",
+            "answer": "Ten million soldiers",
+            "explanation": "Four years of industrial trench warfare left ten million soldiers dead and twenty million wounded."
+          },
+          {
             "stage": 2,
             "question": "What was the name of President Woodrow Wilson’s January 1918 peace blueprint?",
             "answer": "The Fourteen Points",
@@ -2283,6 +2301,12 @@
             "question": "What nickname did French Prime Minister Georges Clemenceau earn for his fierce determination?",
             "answer": "The Tiger",
             "explanation": "Clemenceau was nicknamed \"The Tiger\" for his relentless focus on French security."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Woodrow Wilson view Germany less vengefully than European leaders?",
+            "answer": "The USA entered late in 1917 and suffered no invasion",
+            "explanation": "Untouched American cities and later wartime entry allowed Wilson to prioritise idealistic long-term peace."
           },
           {
             "stage": 4,
@@ -2298,33 +2322,24 @@
           },
           {
             "stage": 1,
-            "question": "Roughly how many soldiers were killed across Europe during the First World War?",
-            "answer": "Ten million soldiers",
-            "explanation": "Four years of industrial trench warfare left ten million soldiers dead and twenty million wounded."
+            "tier": "schema",
+            "question": "Why did French security demands clash so bitterly with American peacemaking aims in 1919?",
+            "answer": "Northern French coalmines and farmland lay ruined while America suffered no invasion",
+            "explanation": "Having suffered two German invasions and 1.4 million deaths, France wanted security and reparations, unlike untouched America."
           },
           {
             "stage": 2,
-            "question": "Why did Woodrow Wilson view Germany less vengefully than European leaders?",
-            "answer": "The USA entered late in 1917 and suffered no invasion",
-            "explanation": "Untouched American cities and later wartime entry allowed Wilson to prioritise idealistic long-term peace."
+            "tier": "schema",
+            "question": "What crucial price did President Wilson pay in Paris to secure his international parliament?",
+            "answer": "He surrendered pure colonial self-determination, turning territories into mandates run by European powers",
+            "explanation": "Wilson compromised his Fourteen Points by turning German colonies into League mandates for Britain and France to save the League Covenant."
           },
           {
             "stage": 3,
-            "question": "In which two years within living memory had Germany invaded France before 1919?",
-            "answer": "1870 and 1914",
-            "explanation": "Two German invasions in 1870 and 1914 convinced Clemenceau that France needed permanent border security."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Lloyd George privately oppose crippling the German economy?",
-            "answer": "Germany had been Britain’s second-largest trading partner",
-            "explanation": "A bankrupt Germany could not buy British factory exports, threatening British jobs."
-          },
-          {
-            "stage": 5,
-            "question": "What compromise replaced Clemenceau’s demand for an independent Rhineland state?",
-            "answer": "Allied occupation for fifteen years and permanent demilitarisation",
-            "explanation": "Wilson and Lloyd George blocked splitting the Rhineland, offering 15-year occupation and permanent demilitarisation instead."
+            "tier": "schema",
+            "question": "Why did British and French leaders disagree privately over how harshly to punish Germany?",
+            "answer": "France wanted permanent security while Britain feared ruining the economy and Communist revolution",
+            "explanation": "Clemenceau prioritised crushing German power, whereas Lloyd George feared economic ruin would cost British factory jobs and spread communism."
           }
         ]
       },
@@ -2435,19 +2450,23 @@
           "explanation": "Without Germany admitting legal guilt for wartime damage, the Allies lacked a legal basis to demand reparations."
         },
         {
-          "id": "aqa_conflict_interwar_l2_q8",
           "stage": 2,
-          "question": "Until which year were Germany’s £6.6 billion reparations instalments scheduled to run?",
-          "q": "Until which year were Germany’s £6.6 billion reparations instalments scheduled to run?",
-          "options": [
-            "1984",
-            "1929",
-            "1935",
-            "1950"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1984",
-          "a": "1984",
-          "explanation": "The original 1921 repayment schedule stretched across generations until 1984."
+          "tier": "schema",
+          "question": "Why did Germans view the War Guilt clause and financial penalties together as an unjust insult?",
+          "options": [
+            "Excluded delegates faced forced sole guilt, justifying massive yearly cash and material payments",
+            "German negotiators voluntarily accepted blame in May 1919 in exchange for colonial trade",
+            "Article 231 forgave wartime allies while billing Austria-Hungary for all northern French coal",
+            "Allied commissions lifted the naval blockade months before Germany signed the finished text"
+          ],
+          "answer": "Excluded delegates faced forced sole guilt, justifying massive yearly cash and material payments",
+          "explanation": "Without negotiation rights, Germany signed a Diktat accepting sole blame under Article 231, which legally underpinned £6.6 billion in reparations.",
+          "q": "Why did Germans view the War Guilt clause and financial penalties together as an unjust insult?",
+          "a": "Excluded delegates faced forced sole guilt, justifying massive yearly cash and material payments"
         },
         {
           "id": "aqa_conflict_interwar_l2_q9",
@@ -2465,19 +2484,23 @@
           "explanation": "Versailles removed 13 per cent of Germany’s European land, 10 per cent of its people, and nearly half its iron."
         },
         {
-          "id": "aqa_conflict_interwar_l2_q10",
           "stage": 3,
-          "question": "For how many years was the coal-rich Saar region placed under League of Nations control?",
-          "q": "For how many years was the coal-rich Saar region placed under League of Nations control?",
-          "options": [
-            "Fifteen years",
-            "Five years",
-            "Fifty years",
-            "Two years"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Fifteen years",
-          "a": "Fifteen years",
-          "explanation": "France took Saar coal for fifteen years before a 1935 plebiscite let residents vote on their future."
+          "tier": "schema",
+          "question": "How did territorial losses and army limits combine to leave Germany deeply vulnerable after 1919?",
+          "options": [
+            "Losing iron, coal, and East Prussia left an exposed frontier with tiny forces",
+            "Keeping tanks and submarines let Germany defend its western border despite losing Alsace-Lorraine",
+            "Uniting with German-speaking Austria offset the loss of thirteen per cent of European land",
+            "Victorious Allies matched German army cuts by disbanding their own battleships and air forces"
+          ],
+          "answer": "Losing iron, coal, and East Prussia left an exposed frontier with tiny forces",
+          "explanation": "Versailles stripped vital resources and split Prussia while capping the army at 100,000 and demilitarising the Rhineland.",
+          "q": "How did territorial losses and army limits combine to leave Germany deeply vulnerable after 1919?",
+          "a": "Losing iron, coal, and East Prussia left an exposed frontier with tiny forces"
         },
         {
           "id": "aqa_conflict_interwar_l2_q11",
@@ -2615,19 +2638,22 @@
           "explanation": "Poles and Czechs gained states while Germans in Danzig, Poland, Czechoslovakia, and Austria were denied union."
         },
         {
-          "id": "aqa_conflict_interwar_l2_q20",
           "stage": 5,
-          "question": "Which groups were placed under foreign rule in Poland and Czechoslovakia despite self-determination?",
-          "q": "Which groups were placed under foreign rule in Poland and Czechoslovakia despite self-determination?",
-          "options": [
-            "Millions of German speakers",
-            "British sailors",
-            "French factory owners",
-            "American diplomats"
+          "stages": [
+            5
           ],
-          "answer": "Millions of German speakers",
-          "a": "Millions of German speakers",
-          "explanation": "Millions of German speakers were placed under Polish and Czech rule, fuelling anger at double standards."
+          "tier": "schema",
+          "question": "Why did tying the League Covenant to the treaty undermine long-term respect for international peace?",
+          "options": [
+            "Excluding Germany while denying German-speaking self-determination made attacks on borders target peace itself",
+            "Granting Germany immediate Council membership allowed Berlin to veto every European border change",
+            "Moving League articles out of the treaty left peacemakers unable to administer Danzig",
+            "Letting Austria unite with Germany satisfied nationalists and strengthened League prestige across Europe"
+          ],
+          "answer": "Excluding Germany while denying German-speaking self-determination made attacks on borders target peace itself",
+          "explanation": "Making the League part of Versailles while banning Anschluss and barring Germany linked hatred of the treaty to resentment of the League.",
+          "q": "Why did tying the League Covenant to the treaty undermine long-term respect for international peace?",
+          "a": "Excluding Germany while denying German-speaking self-determination made attacks on borders target peace itself"
         }
       ],
       "exam_practice": {
@@ -3144,7 +3170,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Sir William Orpen’s The Signing of Peace in the Hall of Mirrors (1919, IWM ART 2856), analysing why Orpen dwarfed the Big Three beneath Louis XIV’s gilded motto.",
           "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
           "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
-          "publish_at": "2026-12-27T18:00:00Z"
+          "publish_at": "2026-12-27T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -3660,10 +3687,22 @@
             "explanation": "Allied leaders chose the Hall of Mirrors symbolically because the German Empire had been proclaimed there in 1871."
           },
           {
+            "stage": 1,
+            "question": "What did Germans mean when they called the Treaty of Versailles a \"Diktat\"?",
+            "answer": "A dictated peace imposed without negotiation",
+            "explanation": "German delegates were excluded from Paris talks and ordered to sign 440 clauses or face invasion."
+          },
+          {
             "stage": 2,
             "question": "Which clause of the Treaty of Versailles forced Germany to accept sole War Guilt?",
             "answer": "Article 231",
             "explanation": "Article 231 pinned full responsibility for wartime loss and damage onto Germany and its allies."
+          },
+          {
+            "stage": 2,
+            "question": "What total reparations figure did the Allied commission fix for Germany in 1921?",
+            "answer": "£6.6 billion",
+            "explanation": "The 1921 commission set reparations at £6.6 billion (132 billion gold marks), payable until 1984."
           },
           {
             "stage": 3,
@@ -3684,34 +3723,25 @@
             "explanation": "Placing the League Covenant at the start of Versailles bound the League to enforcing the treaty."
           },
           {
-            "stage": 1,
-            "question": "What did Germans mean when they called the Treaty of Versailles a \"Diktat\"?",
-            "answer": "A dictated peace imposed without negotiation",
-            "explanation": "German delegates were excluded from Paris talks and ordered to sign 440 clauses or face invasion."
-          },
-          {
             "stage": 2,
-            "question": "What total reparations figure did the Allied commission fix for Germany in 1921?",
-            "answer": "£6.6 billion",
-            "explanation": "The 1921 commission set reparations at £6.6 billion (132 billion gold marks), payable until 1984."
+            "tier": "schema",
+            "question": "Why did Germans view the War Guilt clause and financial penalties together as an unjust insult?",
+            "answer": "Excluded delegates faced forced sole guilt, justifying massive yearly cash and material payments",
+            "explanation": "Without negotiation rights, Germany signed a Diktat accepting sole blame under Article 231, which legally underpinned £6.6 billion in reparations."
           },
           {
             "stage": 3,
-            "question": "For how many years was the coal-rich Saar region placed under League of Nations control?",
-            "answer": "Fifteen years",
-            "explanation": "France took Saar coal for fifteen years before a 1935 plebiscite let residents vote on their future."
-          },
-          {
-            "stage": 4,
-            "question": "Which weapons were completely forbidden to Germany under Versailles’s military clauses?",
-            "answer": "Tanks, submarines, and an air force",
-            "explanation": "Germany was banned from owning tanks, submarines, or any military air force, and capped at six battleships."
+            "tier": "schema",
+            "question": "How did territorial losses and army limits combine to leave Germany deeply vulnerable after 1919?",
+            "answer": "Losing iron, coal, and East Prussia left an exposed frontier with tiny forces",
+            "explanation": "Versailles stripped vital resources and split Prussia while capping the army at 100,000 and demilitarising the Rhineland."
           },
           {
             "stage": 5,
-            "question": "Why was Germany barred from joining the League of Nations immediately in 1919?",
-            "answer": "Allies insisted Germany first prove itself a peaceful nation",
-            "explanation": "Excluding defeated Germany reinforced German resentment that the League was a \"victors’ club\"."
+            "tier": "schema",
+            "question": "Why did tying the League Covenant to the treaty undermine long-term respect for international peace?",
+            "answer": "Excluding Germany while denying German-speaking self-determination made attacks on borders target peace itself",
+            "explanation": "Making the League part of Versailles while banning Anschluss and barring Germany linked hatred of the treaty to resentment of the League."
           }
         ]
       },
@@ -3762,19 +3792,23 @@
           "explanation": "Angry Freikorps veterans launched the March 1920 Kapp Putsch against the Weimar government."
         },
         {
-          "id": "aqa_conflict_interwar_l3_q4",
           "stage": 1,
-          "question": "Roughly how many moderate politicians were murdered by extremists in early Weimar Germany?",
-          "q": "Roughly how many moderate politicians were murdered by extremists in early Weimar Germany?",
-          "options": [
-            "Over three hundred politicians",
-            "None at all",
-            "Exactly ten politicians",
-            "Fifty thousand politicians"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over three hundred politicians",
-          "a": "Over three hundred politicians",
-          "explanation": "Political hatred over defeat and Versailles fuelled over 300 assassinations in early Weimar Germany."
+          "tier": "schema",
+          "question": "How did hatred of Versailles directly trigger Germany’s political and economic crises through 1923?",
+          "options": [
+            "Right-wing putsches and missed coal deliveries sparked Ruhr occupation, striking workers, and worthless money",
+            "Scapa Flow sailors marched on Berlin alongside French troops to demand higher coal reparations",
+            "Passive resistance strikes rebuilt German savings rapidly while raising the mark’s value abroad",
+            "Weimar ministers cancelled all Versailles payments peacefully after defeating the 1920 Kapp Putsch"
+          ],
+          "answer": "Right-wing putsches and missed coal deliveries sparked Ruhr occupation, striking workers, and worthless money",
+          "explanation": "Treaty anger fuelled the Kapp Putsch and extremist murders before 1923 reparations defaults led to the Ruhr crisis and hyperinflation.",
+          "q": "How did hatred of Versailles directly trigger Germany’s political and economic crises through 1923?",
+          "a": "Right-wing putsches and missed coal deliveries sparked Ruhr occupation, striking workers, and worthless money"
         },
         {
           "id": "aqa_conflict_interwar_l3_q5",
@@ -3927,19 +3961,23 @@
           "explanation": "Trianon left over three million ethnic Hungarians living outside Hungary’s reduced borders."
         },
         {
-          "id": "aqa_conflict_interwar_l3_q15",
           "stage": 4,
-          "question": "Which country was punished by the November 1919 Treaty of Neuilly?",
-          "q": "Which country was punished by the November 1919 Treaty of Neuilly?",
-          "options": [
-            "Bulgaria",
-            "Austria",
-            "Turkey",
-            "Poland"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Bulgaria",
-          "a": "Bulgaria",
-          "explanation": "Neuilly cut Bulgaria’s army to 20,000 men and removed its access to the Aegean Sea."
+          "tier": "schema",
+          "question": "Why did peace settlements beyond Germany face fierce backlash from both voters and defeated nations?",
+          "options": [
+            "Senates rejected treaties and voters ousted leaders while Turkish nationalists forced fairer peace",
+            "British crowds booed Lloyd George because Germany kept its High Seas Fleet intact",
+            "Austrian and Hungarian kings regained lost territories immediately after signing treaties in 1920",
+            "American senators joined the League of Nations after approving the Treaty of Sèvres"
+          ],
+          "answer": "Senates rejected treaties and voters ousted leaders while Turkish nationalists forced fairer peace",
+          "explanation": "Clemenceau was voted out, the US Senate rejected Versailles, and Mustafa Kemal’s rebellion replaced Sèvres with the 1923 Treaty of Lausanne.",
+          "q": "Why did peace settlements beyond Germany face fierce backlash from both voters and defeated nations?",
+          "a": "Senates rejected treaties and voters ousted leaders while Turkish nationalists forced fairer peace"
         },
         {
           "id": "aqa_conflict_interwar_l3_q16",
@@ -4002,19 +4040,22 @@
           "explanation": "Czechoslovakia and Yugoslavia emerged as new states alongside Poland and the Baltic republics."
         },
         {
-          "id": "aqa_conflict_interwar_l3_q20",
           "stage": 5,
-          "question": "What economic weakness troubled the newly created states of central Europe after 1919?",
-          "q": "What economic weakness troubled the newly created states of central Europe after 1919?",
-          "options": [
-            "Weak economies and tariff walls divided former imperial markets",
-            "They struggled to govern vast overseas colonial empires in Asia",
-            "They refused to construct cross-border railways after the war",
-            "They abolished agricultural production in favour of heavy steel"
+          "stages": [
+            5
           ],
-          "answer": "Weak economies and tariff walls divided former imperial markets",
-          "a": "Weak economies and tariff walls divided former imperial markets",
-          "explanation": "Breaking up Austria-Hungary erected new customs barriers across what had once been one integrated market."
+          "tier": "schema",
+          "question": "Why did newly created central European states remain dangerously fragile between 1919 and the late 1930s?",
+          "options": [
+            "German-speaking minorities, weak economies, and tariff walls left new nations exposed between great powers",
+            "Mountain fortifications and shared imperial markets prevented ethnic disputes across Czechoslovakia and Poland",
+            "Communist Russia and Germany signed permanent friendship treaties guaranteeing Baltic and Polish borders",
+            "Austro-Hungarian emperors stayed in power to coordinate regional trade and mountain border defences"
+          ],
+          "answer": "German-speaking minorities, weak economies, and tariff walls left new nations exposed between great powers",
+          "explanation": "Placing millions of Germans inside new states like Czechoslovakia alongside tariff barriers left young democracies vulnerable to German and Soviet pressure.",
+          "q": "Why did newly created central European states remain dangerously fragile between 1919 and the late 1930s?",
+          "a": "German-speaking minorities, weak economies, and tariff walls left new nations exposed between great powers"
         }
       ],
       "exam_practice": {
@@ -5021,16 +5062,16 @@
             "explanation": "German officers scuttled their own warships at Scapa Flow rather than surrender them permanently."
           },
           {
+            "stage": 1,
+            "question": "What insulting nickname did German nationalists give the Weimar politicians who signed the Armistice and Versailles?",
+            "answer": "November Criminals",
+            "explanation": "Right-wing extremists smeared democratic ministers as \"November Criminals\" who had stabbed the army in the back."
+          },
+          {
             "stage": 2,
             "question": "Which soldiers marched into Germany’s Ruhr valley in January 1923?",
             "answer": "Sixty thousand French and Belgian soldiers",
             "explanation": "Sixty thousand French and Belgian troops occupied the Ruhr after Germany fell behind on reparations."
-          },
-          {
-            "stage": 3,
-            "question": "Why did French voters remove Georges Clemenceau from office in January 1920?",
-            "answer": "They felt he had been too soft on Germany",
-            "explanation": "Many French voters wanted Germany broken apart and punished Clemenceau for compromising."
           },
           {
             "stage": 4,
@@ -5045,12 +5086,6 @@
             "explanation": "Poland was restored from former German, Russian, and Austro-Hungarian lands."
           },
           {
-            "stage": 1,
-            "question": "What insulting nickname did German nationalists give the Weimar politicians who signed the Armistice and Versailles?",
-            "answer": "November Criminals",
-            "explanation": "Right-wing extremists smeared democratic ministers as \"November Criminals\" who had stabbed the army in the back."
-          },
-          {
             "stage": 2,
             "question": "How did the Weimar government tell Ruhr workers to resist the 1923 occupation?",
             "answer": "By staging passive resistance strikes",
@@ -5058,21 +5093,30 @@
           },
           {
             "stage": 3,
-            "question": "What happened when Woodrow Wilson took the Treaty of Versailles back to the US Senate?",
-            "answer": "The isolationist US Senate refused to ratify it",
-            "explanation": "Republican senators feared being dragged into European wars and rejected Versailles and the League."
+            "question": "Why did French voters remove Georges Clemenceau from office in January 1920?",
+            "answer": "They felt he had been too soft on Germany",
+            "explanation": "Many French voters wanted Germany broken apart and punished Clemenceau for compromising."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did hatred of Versailles directly trigger Germany’s political and economic crises through 1923?",
+            "answer": "Right-wing putsches and missed coal deliveries sparked Ruhr occupation, striking workers, and worthless money",
+            "explanation": "Treaty anger fuelled the Kapp Putsch and extremist murders before 1923 reparations defaults led to the Ruhr crisis and hyperinflation."
           },
           {
             "stage": 4,
-            "question": "Which June 1920 treaty stripped Hungary of over two-thirds of its territory?",
-            "answer": "The Treaty of Trianon",
-            "explanation": "Trianon left over three million ethnic Hungarians living outside Hungary’s reduced borders."
+            "tier": "schema",
+            "question": "Why did peace settlements beyond Germany face fierce backlash from both voters and defeated nations?",
+            "answer": "Senates rejected treaties and voters ousted leaders while Turkish nationalists forced fairer peace",
+            "explanation": "Clemenceau was voted out, the US Senate rejected Versailles, and Mustafa Kemal’s rebellion replaced Sèvres with the 1923 Treaty of Lausanne."
           },
           {
             "stage": 5,
-            "question": "Roughly how many German speakers were placed inside Czechoslovakia’s Sudetenland border in 1919?",
-            "answer": "Over three million German speakers",
-            "explanation": "Giving Czechoslovakia defensible mountain frontiers placed over three million Sudeten Germans inside its borders."
+            "tier": "schema",
+            "question": "Why did newly created central European states remain dangerously fragile between 1919 and the late 1930s?",
+            "answer": "German-speaking minorities, weak economies, and tariff walls left new nations exposed between great powers",
+            "explanation": "Placing millions of Germans inside new states like Czechoslovakia alongside tariff barriers left young democracies vulnerable to German and Soviet pressure."
           }
         ]
       },
@@ -5093,19 +5137,23 @@
           "explanation": "Keynes published The Economic Consequences of the Peace in December 1919 warning of economic ruin."
         },
         {
-          "id": "aqa_conflict_interwar_l4_q2",
           "stage": 1,
-          "question": "What harsh label did John Maynard Keynes give to the Treaty of Versailles?",
-          "q": "What harsh label did John Maynard Keynes give to the Treaty of Versailles?",
-          "options": [
-            "A Carthaginian peace",
-            "A Golden Age peace",
-            "A Locarno peace",
-            "A Collective peace"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "A Carthaginian peace",
-          "a": "A Carthaginian peace",
-          "explanation": "Keynes called Versailles a \"Carthaginian peace\" intended to destroy Germany’s economic vitality."
+          "tier": "schema",
+          "question": "How does comparing Paris terms with March 1918 eastern terms challenge Keynes’s critique of Versailles?",
+          "options": [
+            "Germany kept eighty-seven per cent of land, whereas Russia lost far more industry",
+            "Keynes proved Versailles took eighty-nine per cent of German coalmines like Brest-Litovsk had",
+            "Retreating German armies rebuilt Belgian factories before Treasury advisers resigned from Paris talks",
+            "Russia kept ninety per cent of its European population after signing terms in March 1918"
+          ],
+          "answer": "Germany kept eighty-seven per cent of land, whereas Russia lost far more industry",
+          "explanation": "Against Brest-Litovsk’s seizure of 54% of Russian industry and 89% of coal, Germany retained 87% of its land and its Ruhr heartland.",
+          "q": "How does comparing Paris terms with March 1918 eastern terms challenge Keynes’s critique of Versailles?",
+          "a": "Germany kept eighty-seven per cent of land, whereas Russia lost far more industry"
         },
         {
           "id": "aqa_conflict_interwar_l4_q3",
@@ -5153,19 +5201,23 @@
           "explanation": "Brest-Litovsk stripped Russia of massive land, people, and industry fifteen months before Versailles."
         },
         {
-          "id": "aqa_conflict_interwar_l4_q6",
           "stage": 2,
-          "question": "What percentage of Russia’s industrial capacity did Germany seize under Brest-Litovsk?",
-          "q": "What percentage of Russia’s industrial capacity did Germany seize under Brest-Litovsk?",
-          "options": [
-            "54 per cent",
-            "13 per cent",
-            "5 per cent",
-            "10 per cent"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "54 per cent",
-          "a": "54 per cent",
-          "explanation": "Germany seized 54% of Russia’s industry, 34% of its population, and 89% of its coalmines."
+          "tier": "schema",
+          "question": "Why do 1924–1929 events challenge claims that the 1919 peace made another war inevitable?",
+          "options": [
+            "American loans lifted output past 1913 levels while extremist seats fell to twelve",
+            "Mass democratic voters forced peacemakers to rewrite all five treaties within five months",
+            "Germany paid off the entire original reparations bill before Wall Street crashed in 1929",
+            "Communist revolts in Berlin and Budapest prevented Gustav Stresemann from joining the League"
+          ],
+          "answer": "American loans lifted output past 1913 levels while extremist seats fell to twelve",
+          "explanation": "Dawes Plan recovery, Locarno reconciliation, and Nazi collapse to 12 seats in 1928 suggest the Great Depression—not Versailles alone—broke peace.",
+          "q": "Why do 1924–1929 events challenge claims that the 1919 peace made another war inevitable?",
+          "a": "American loans lifted output past 1913 levels while extremist seats fell to twelve"
         },
         {
           "id": "aqa_conflict_interwar_l4_q7",
@@ -5363,19 +5415,22 @@
           "explanation": "Modern historians emphasise the extreme chaos of 1919 and note that 1930s failures—not Versailles alone—caused WWII."
         },
         {
-          "id": "aqa_conflict_interwar_l4_q20",
           "stage": 5,
-          "question": "Which two pillars did lasting European peace depend on after 1919?",
-          "q": "Which two pillars did lasting European peace depend on after 1919?",
-          "options": [
-            "Steady economic growth and firm Allied enforcement",
-            "German nuclear weapons and US isolationism",
-            "Restoring the Kaiser and abolishing Poland",
-            "Ending the League of Nations immediately"
+          "stages": [
+            5
           ],
-          "answer": "Steady economic growth and firm Allied enforcement",
-          "a": "Steady economic growth and firm Allied enforcement",
-          "explanation": "When the 1929 Depression ruined economic growth and Allies split over enforcement, peace collapsed."
+          "tier": "schema",
+          "question": "Why did lasting European peace after 1919 depend equally on economic stability and Allied resolve?",
+          "options": [
+            "Reconciliation rested on steady growth and firm enforcement until economic depression cracked both pillars",
+            "Mild enough to win instant German friendship yet harsh enough to ruin French industry",
+            "Too slow to stop 1919 food shortages yet strong enough to enforce disarmament forever",
+            "Fair enough to satisfy British critics while stripping Germany of its Ruhr heartland completely"
+          ],
+          "answer": "Reconciliation rested on steady growth and firm enforcement until economic depression cracked both pillars",
+          "explanation": "Leaving Germany intact yet resentful meant peace rested on steady economic growth and firm Allied enforcement—both broken after 1929.",
+          "q": "Why did lasting European peace after 1919 depend equally on economic stability and Allied resolve?",
+          "a": "Reconciliation rested on steady growth and firm enforcement until economic depression cracked both pillars"
         }
       ],
       "exam_practice": {
@@ -6425,22 +6480,16 @@
             "explanation": "US loans under the 1924 Dawes Plan helped German industrial output surpass 1913 levels."
           },
           {
+            "stage": 4,
+            "question": "Which 1929 plan slashed Germany’s total reparations bill from £6.6 billion to £2 billion?",
+            "answer": "The Young Plan",
+            "explanation": "The 1929 Young Plan reduced Germany’s overall reparations total dramatically before the Depression struck."
+          },
+          {
             "stage": 5,
             "question": "What structural flaw in Versailles do many historians identify as sitting awkwardly in the middle?",
             "answer": "Too harsh to win German forgiveness, yet too mild to destroy German power",
             "explanation": "Versailles infuriated Germans while leaving Germany Europe’s strongest industrial nation."
-          },
-          {
-            "stage": 1,
-            "question": "What harsh label did John Maynard Keynes give to the Treaty of Versailles?",
-            "answer": "A Carthaginian peace",
-            "explanation": "Keynes called Versailles a \"Carthaginian peace\" intended to destroy Germany’s economic vitality."
-          },
-          {
-            "stage": 2,
-            "question": "What percentage of Russia’s industrial capacity did Germany seize under Brest-Litovsk?",
-            "answer": "54 per cent",
-            "explanation": "Germany seized 54% of Russia’s industry, 34% of its population, and 89% of its coalmines."
           },
           {
             "stage": 3,
@@ -6449,16 +6498,25 @@
             "explanation": "Democratic voters mourning millions of dead pressured leaders to deliver visible justice."
           },
           {
-            "stage": 4,
-            "question": "Which 1929 plan slashed Germany’s total reparations bill from £6.6 billion to £2 billion?",
-            "answer": "The Young Plan",
-            "explanation": "The 1929 Young Plan reduced Germany’s overall reparations total dramatically before the Depression struck."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How does comparing Paris terms with March 1918 eastern terms challenge Keynes’s critique of Versailles?",
+            "answer": "Germany kept eighty-seven per cent of land, whereas Russia lost far more industry",
+            "explanation": "Against Brest-Litovsk’s seizure of 54% of Russian industry and 89% of coal, Germany retained 87% of its land and its Ruhr heartland."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why do 1924–1929 events challenge claims that the 1919 peace made another war inevitable?",
+            "answer": "American loans lifted output past 1913 levels while extremist seats fell to twelve",
+            "explanation": "Dawes Plan recovery, Locarno reconciliation, and Nazi collapse to 12 seats in 1928 suggest the Great Depression—not Versailles alone—broke peace."
           },
           {
             "stage": 5,
-            "question": "Which global economic shock ten years after 1919 shattered the fragile stability of the 1920s?",
-            "answer": "The Great Depression",
-            "explanation": "The 1929 Great Depression ended US loans, revived German extremism, and wrecked international cooperation."
+            "tier": "schema",
+            "question": "Why did lasting European peace after 1919 depend equally on economic stability and Allied resolve?",
+            "answer": "Reconciliation rested on steady growth and firm enforcement until economic depression cracked both pillars",
+            "explanation": "Leaving Germany intact yet resentful meant peace rested on steady economic growth and firm Allied enforcement—both broken after 1929."
           }
         ]
       },
@@ -6479,19 +6537,23 @@
           "explanation": "Forty-two founding nations opened the League of Nations in neutral Geneva in January 1920."
         },
         {
-          "id": "aqa_conflict_interwar_l5_q2",
           "stage": 1,
-          "question": "What was the name of the founding charter setting out the League’s rules and aims?",
-          "q": "What was the name of the founding charter setting out the League’s rules and aims?",
-          "options": [
-            "The Covenant",
-            "The Fourteen Points",
-            "The Locarno Pact",
-            "The Lytton Report"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "The Covenant",
-          "a": "The Covenant",
-          "explanation": "The 26-article League Covenant formed the opening section of the Treaty of Versailles."
+          "tier": "schema",
+          "question": "Why could the League’s enforcement ladder struggle to deter determined aggressors from 1920 onward?",
+          "options": [
+            "Lacking a standing army left moral pressure and trade bans relying on reluctant members",
+            "Article 16 allowed Assembly delegates to deploy international troops without consulting great powers",
+            "Secret alliances forced neutral Switzerland to fund standing peacekeeping armies along European borders",
+            "War-weary British and French voters enthusiastically volunteered soldiers for every distant border dispute"
+          ],
+          "answer": "Lacking a standing army left moral pressure and trade bans relying on reluctant members",
+          "explanation": "Without its own armed force, Geneva relied on moral condemnation, trade sanctions, and war-weary democracies volunteering troops.",
+          "q": "Why could the League’s enforcement ladder struggle to deter determined aggressors from 1920 onward?",
+          "a": "Lacking a standing army left moral pressure and trade bans relying on reluctant members"
         },
         {
           "id": "aqa_conflict_interwar_l5_q3",
@@ -6689,19 +6751,23 @@
           "explanation": "Western distrust of Communism kept the USSR out until 1934—after Hitler came to power."
         },
         {
-          "id": "aqa_conflict_interwar_l5_q16",
           "stage": 4,
-          "question": "Which two war-weary European powers were left carrying the main burden of leading the League?",
-          "q": "Which two war-weary European powers were left carrying the main burden of leading the League?",
-          "options": [
-            "Britain and France",
-            "Italy and Germany",
-            "Spain and Portugal",
-            "Poland and Greece"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Britain and France",
-          "a": "Britain and France",
-          "explanation": "With the USA, Germany, and USSR absent in 1920, exhausted Britain and France led the League."
+          "tier": "schema",
+          "question": "Why did excluding major world powers cripple the League’s economic and political authority from birth?",
+          "options": [
+            "Sanctioned states traded with America while absent European giants left exhausted rivals leading alone",
+            "German and Soviet membership in 1920 gave the Council an unstoppable peacetime army",
+            "Republican senators funded League sanctions even after refusing to join Geneva in 1920",
+            "Having four permanent Council powers eliminated every disagreement between London and Paris"
+          ],
+          "answer": "Sanctioned states traded with America while absent European giants left exhausted rivals leading alone",
+          "explanation": "Without the USA, economic sanctions failed, while barring Germany and the USSR left divided Britain and France carrying the League.",
+          "q": "Why did excluding major world powers cripple the League’s economic and political authority from birth?",
+          "a": "Sanctioned states traded with America while absent European giants left exhausted rivals leading alone"
         },
         {
           "id": "aqa_conflict_interwar_l5_q17",
@@ -6734,19 +6800,23 @@
           "explanation": "Permanent Council vetoes later prevented strong action when Japan and Italy became aggressors."
         },
         {
-          "id": "aqa_conflict_interwar_l5_q19",
           "stage": 5,
-          "question": "How did the Assembly’s schedule slow the League during sudden international crises?",
-          "q": "How did the Assembly’s schedule slow the League during sudden international crises?",
-          "options": [
-            "It met only once a year, letting aggressors seize land rapidly",
-            "It held secret closed sessions in New York far from Geneva",
-            "It required several months simply to translate and print notes",
-            "It was barred by Article 10 from discussing border disputes"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "It met only once a year, letting aggressors seize land rapidly",
-          "a": "It met only once a year, letting aggressors seize land rapidly",
-          "explanation": "Slow annual sessions and an underfunded Secretariat left Geneva trailing behind fast-moving crises."
+          "tier": "schema",
+          "question": "How did the League’s own voting rules and meeting timetable delay urgent action in crises?",
+          "options": [
+            "Infrequent Assembly meetings, unanimity rules, and Council vetoes let aggressors seize territory",
+            "Hague judges could override Council vetoes instantly whenever fifteen small states agreed",
+            "Daily Assembly votes allowed the well-funded Secretariat to deploy peacekeepers within hours",
+            "Britain and France surrendered their Council vetoes so small powers could enforce security"
+          ],
+          "answer": "Infrequent Assembly meetings, unanimity rules, and Council vetoes let aggressors seize territory",
+          "explanation": "Needing total agreement, facing great-power vetoes, and meeting once a year left the Assembly and underfunded Secretariat too slow.",
+          "q": "How did the League’s own voting rules and meeting timetable delay urgent action in crises?",
+          "a": "Infrequent Assembly meetings, unanimity rules, and Council vetoes let aggressors seize territory"
         },
         {
           "id": "aqa_conflict_interwar_l5_q20",
@@ -7773,10 +7843,22 @@
             "explanation": "Meeting only once a year made the Assembly far too slow for sudden international crises."
           },
           {
+            "stage": 2,
+            "question": "Which four countries were the original permanent members of the League Council in 1920?",
+            "answer": "Britain, France, Italy, and Japan",
+            "explanation": "The four victorious Allied powers Britain, France, Italy, and Japan held permanent Council seats."
+          },
+          {
             "stage": 3,
             "question": "Which Article of the Covenant authorised economic sanctions against an aggressor?",
             "answer": "Article 16",
             "explanation": "Article 16 empowered members to sever trade and finance with any state resorting to war."
+          },
+          {
+            "stage": 3,
+            "question": "What was the League’s first non-violent weapon intended to shame an aggressive government?",
+            "answer": "Moral condemnation",
+            "explanation": "The Council issued formal moral condemnation hoping world opinion would force aggressors to stop."
           },
           {
             "stage": 4,
@@ -7792,33 +7874,24 @@
           },
           {
             "stage": 1,
-            "question": "What was the name of the founding charter setting out the League’s rules and aims?",
-            "answer": "The Covenant",
-            "explanation": "The 26-article League Covenant formed the opening section of the Treaty of Versailles."
-          },
-          {
-            "stage": 2,
-            "question": "Which four countries were the original permanent members of the League Council in 1920?",
-            "answer": "Britain, France, Italy, and Japan",
-            "explanation": "The four victorious Allied powers Britain, France, Italy, and Japan held permanent Council seats."
-          },
-          {
-            "stage": 3,
-            "question": "What was the League’s first non-violent weapon intended to shame an aggressive government?",
-            "answer": "Moral condemnation",
-            "explanation": "The Council issued formal moral condemnation hoping world opinion would force aggressors to stop."
+            "tier": "schema",
+            "question": "Why could the League’s enforcement ladder struggle to deter determined aggressors from 1920 onward?",
+            "answer": "Lacking a standing army left moral pressure and trade bans relying on reluctant members",
+            "explanation": "Without its own armed force, Geneva relied on moral condemnation, trade sanctions, and war-weary democracies volunteering troops."
           },
           {
             "stage": 4,
-            "question": "Until which year was defeated Germany excluded from joining the League of Nations?",
-            "answer": "1926",
-            "explanation": "Germany was kept out until 1926 after the Locarno Treaties, feeding claims of a \"victors’ club\"."
+            "tier": "schema",
+            "question": "Why did excluding major world powers cripple the League’s economic and political authority from birth?",
+            "answer": "Sanctioned states traded with America while absent European giants left exhausted rivals leading alone",
+            "explanation": "Without the USA, economic sanctions failed, while barring Germany and the USSR left divided Britain and France carrying the League."
           },
           {
             "stage": 5,
-            "question": "What special voting power did permanent Council members like Britain, France, Italy, and Japan hold?",
-            "answer": "A veto that could block resolutions threatening their interests",
-            "explanation": "Permanent Council vetoes later prevented strong action when Japan and Italy became aggressors."
+            "tier": "schema",
+            "question": "How did the League’s own voting rules and meeting timetable delay urgent action in crises?",
+            "answer": "Infrequent Assembly meetings, unanimity rules, and Council vetoes let aggressors seize territory",
+            "explanation": "Needing total agreement, facing great-power vetoes, and meeting once a year left the Assembly and underfunded Secretariat too slow."
           }
         ]
       },
@@ -7869,19 +7942,23 @@
           "explanation": "Demilitarisation and cultural autonomy satisfied both Stockholm and Helsinki."
         },
         {
-          "id": "aqa_conflict_interwar_l6_q4",
           "stage": 1,
-          "question": "For roughly how many years did the 1921 Upper Silesia border settlement hold peacefully?",
-          "q": "For roughly how many years did the 1921 Upper Silesia border settlement hold peacefully?",
-          "options": [
-            "Eighteen years",
-            "Six months",
-            "Two years",
-            "Fifty years"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Eighteen years",
-          "a": "Eighteen years",
-          "explanation": "Both Germany and Poland accepted the League’s Upper Silesia settlement until 1939."
+          "tier": "schema",
+          "question": "Why did the League succeed in Upper Silesia yet fail over Vilna during 1920–1921?",
+          "options": [
+            "Rivals accepted arbitration in Silesia, whereas French backing for Warsaw blocked action over Vilna",
+            "British troops fought Polish armies out of Vilna while plebiscites failed in Upper Silesia",
+            "Lithuania refused to appeal under Article 10 after Polish armies entered its capital",
+            "Sweden and Finland used Vilna borders to settle their Baltic dispute peacefully"
+          ],
+          "answer": "Rivals accepted arbitration in Silesia, whereas French backing for Warsaw blocked action over Vilna",
+          "explanation": "Geneva settled disputes like Upper Silesia when both sides cooperated, but great-power self-interest protected Poland’s illegal seizure of Vilna.",
+          "q": "Why did the League succeed in Upper Silesia yet fail over Vilna during 1920–1921?",
+          "a": "Rivals accepted arbitration in Silesia, whereas French backing for Warsaw blocked action over Vilna"
         },
         {
           "id": "aqa_conflict_interwar_l6_q5",
@@ -7929,19 +8006,23 @@
           "explanation": "Without French support, Britain refused to risk soldiers in eastern Europe."
         },
         {
-          "id": "aqa_conflict_interwar_l6_q8",
           "stage": 2,
-          "question": "Until which year did Poland remain in control of Vilna despite League protests?",
-          "q": "Until which year did Poland remain in control of Vilna despite League protests?",
-          "options": [
-            "1939",
-            "1921",
-            "1925",
-            "1931"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "1939",
-          "a": "1939",
-          "explanation": "Poland kept Vilna throughout the entire inter-war era, marking the League’s first political failure."
+          "tier": "schema",
+          "question": "How did both Vilna and Corfu expose the same fundamental flaw in early League peacekeeping?",
+          "options": [
+            "Allied self-interest overrode the Covenant, forcing apologies or letting Warsaw keep captured Vilna",
+            "Secretariat judges ordered economic sanctions that forced Italian warships out of Corfu immediately",
+            "Small Balkan countries refused to pay compensation whenever British troops policed Mediterranean islands",
+            "French occupation of Berlin forced Mussolini to obey League Council rulings without complaint"
+          ],
+          "answer": "Allied self-interest overrode the Covenant, forcing apologies or letting Warsaw keep captured Vilna",
+          "explanation": "Whether France shielded Poland or Paris diplomats bowed to Mussolini over Corfu, national priorities overrode collective security.",
+          "q": "How did both Vilna and Corfu expose the same fundamental flaw in early League peacekeeping?",
+          "a": "Allied self-interest overrode the Covenant, forcing apologies or letting Warsaw keep captured Vilna"
         },
         {
           "id": "aqa_conflict_interwar_l6_q9",
@@ -8004,19 +8085,23 @@
           "explanation": "France’s Ruhr occupation left Paris unwilling to alienate Mussolini over a small Greek island."
         },
         {
-          "id": "aqa_conflict_interwar_l6_q13",
           "stage": 4,
-          "question": "Which country invaded Bulgaria in October 1925 after a fatal border shooting?",
-          "q": "Which country invaded Bulgaria in October 1925 after a fatal border shooting?",
-          "options": [
-            "Greece",
-            "Italy",
-            "Poland",
-            "Japan"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Greece",
-          "a": "Greece",
-          "explanation": "Greek troops crossed into Bulgaria before Geneva intervened swiftly."
+          "tier": "schema",
+          "question": "Why did Athens complain of double standards after obeying the League’s swift 1925 ceasefire order?",
+          "options": [
+            "Geneva threatened sanctions on small states yet remained timid toward great powers",
+            "Italian troops helped Bulgarian sentries defeat invading regiments along the frontier in 1925",
+            "The Conference of Ambassadors ordered Bulgaria to pay fifty million lire compensation instead",
+            "League observers arrived too late after Athenian forces annexed Sofia in October 1925"
+          ],
+          "answer": "Geneva threatened sanctions on small states yet remained timid toward great powers",
+          "explanation": "Fast League intervention stopped the 1925 Bulgarian clash, highlighting how firmly Geneva policed small states compared with great powers.",
+          "q": "Why did Athens complain of double standards after obeying the League’s swift 1925 ceasefire order?",
+          "a": "Geneva threatened sanctions on small states yet remained timid toward great powers"
         },
         {
           "id": "aqa_conflict_interwar_l6_q14",
@@ -9160,10 +9245,10 @@
             "explanation": "Mussolini blamed Greece without proof for an Italian general’s murder and shelled Corfu."
           },
           {
-            "stage": 4,
-            "question": "Which country invaded Bulgaria in October 1925 after a fatal border shooting?",
-            "answer": "Greece",
-            "explanation": "Greek troops crossed into Bulgaria before Geneva intervened swiftly."
+            "stage": 3,
+            "question": "Which separate Paris body did Mussolini use to bypass the League of Nations during the Corfu Crisis?",
+            "answer": "The Conference of Ambassadors",
+            "explanation": "Mussolini pressured Britain and France through the Conference of Ambassadors to overrule Geneva."
           },
           {
             "stage": 5,
@@ -9178,28 +9263,31 @@
             "explanation": "Rural districts went mainly to Germany and industrial areas to Poland with shared utility safeguards."
           },
           {
-            "stage": 2,
-            "question": "Why did France refuse to support League action against Poland over Vilna?",
-            "answer": "France wanted a strong Poland as an eastern ally against Germany",
-            "explanation": "Strategic French self-interest overrode collective security in Vilna."
-          },
-          {
-            "stage": 3,
-            "question": "Which separate Paris body did Mussolini use to bypass the League of Nations during the Corfu Crisis?",
-            "answer": "The Conference of Ambassadors",
-            "explanation": "Mussolini pressured Britain and France through the Conference of Ambassadors to overrule Geneva."
-          },
-          {
             "stage": 4,
             "question": "How did the League swiftly stop the October 1925 Bulgarian border conflict?",
             "answer": "Ordered a ceasefire, sent observers, and threatened economic sanctions",
             "explanation": "Rapid League diplomacy forced Greece to withdraw and pay £45,000 compensation."
           },
           {
-            "stage": 5,
-            "question": "Who was the highest-ranking female official in the League Secretariat tackling trafficking and opium?",
-            "answer": "Dame Rachel Crowdy",
-            "explanation": "Dame Rachel Crowdy led the Social Questions and Opium Traffic Section from 1919 to 1931."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did the League succeed in Upper Silesia yet fail over Vilna during 1920–1921?",
+            "answer": "Rivals accepted arbitration in Silesia, whereas French backing for Warsaw blocked action over Vilna",
+            "explanation": "Geneva settled disputes like Upper Silesia when both sides cooperated, but great-power self-interest protected Poland’s illegal seizure of Vilna."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did both Vilna and Corfu expose the same fundamental flaw in early League peacekeeping?",
+            "answer": "Allied self-interest overrode the Covenant, forcing apologies or letting Warsaw keep captured Vilna",
+            "explanation": "Whether France shielded Poland or Paris diplomats bowed to Mussolini over Corfu, national priorities overrode collective security."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Athens complain of double standards after obeying the League’s swift 1925 ceasefire order?",
+            "answer": "Geneva threatened sanctions on small states yet remained timid toward great powers",
+            "explanation": "Fast League intervention stopped the 1925 Bulgarian clash, highlighting how firmly Geneva policed small states compared with great powers."
           }
         ]
       },
@@ -9265,19 +9353,23 @@
           "explanation": "Refusing to guarantee eastern borders left Poland and Czechoslovakia vulnerable to later German revision."
         },
         {
-          "id": "aqa_conflict_interwar_l7_q5",
           "stage": 2,
-          "question": "How many nations signed the Kellogg-Briand Pact in August 1928?",
-          "q": "How many nations signed the Kellogg-Briand Pact in August 1928?",
-          "options": [
-            "Sixty-five nations",
-            "Only three nations",
-            "Ten nations",
-            "Twelve nations"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Sixty-five nations",
-          "a": "Sixty-five nations",
-          "explanation": "Sixty-five countries, including the USA, Germany, Japan, and Italy, signed the 1928 pact."
+          "tier": "schema",
+          "question": "Why did the 1925 and 1928 agreements hide serious weaknesses beneath Europe’s apparent calm?",
+          "options": [
+            "Eastern borders lacked guarantees, war bans had zero sanctions, and talks bypassed Geneva",
+            "Sixty-five countries handed military enforcement powers directly to the League Council at Locarno",
+            "Stresemann guaranteed Poland’s western frontier permanently before Germany entered the League",
+            "American senators joined the League of Nations after signing Frank Kellogg’s peace pact"
+          ],
+          "answer": "Eastern borders lacked guarantees, war bans had zero sanctions, and talks bypassed Geneva",
+          "explanation": "Locarno left Poland and Czechoslovakia unprotected, Kellogg-Briand lacked penalties, and both side-lined the League.",
+          "q": "Why did the 1925 and 1928 agreements hide serious weaknesses beneath Europe’s apparent calm?",
+          "a": "Eastern borders lacked guarantees, war bans had zero sanctions, and talks bypassed Geneva"
         },
         {
           "id": "aqa_conflict_interwar_l7_q6",
@@ -9430,19 +9522,23 @@
           "explanation": "Mussolini used rearmament and empire-building in Abyssinia to distract citizens from poverty."
         },
         {
-          "id": "aqa_conflict_interwar_l7_q16",
           "stage": 4,
-          "question": "How did the Great Depression simultaneously weaken the democratic powers defending peace?",
-          "q": "How did the Great Depression simultaneously weaken the democratic powers defending peace?",
-          "options": [
-            "Depression-struck democracies grew weaker and more inward-looking",
-            "European democracies immediately doubled military budgets in 1930",
-            "Britain and France prepared a joint pre-emptive invasion of Berlin",
-            "Voters forced the United States into full membership of the League"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Depression-struck democracies grew weaker and more inward-looking",
-          "a": "Depression-struck democracies grew weaker and more inward-looking",
-          "explanation": "Economic cuts left Britain and France militarily weak and politically cautious just as dictators grew bold."
+          "tier": "schema",
+          "question": "How did the 1929 New York stock collapse transform international politics in favour of aggressive dictators?",
+          "options": [
+            "Recalled loans and tariffs fuelled extremism abroad while democracies cut defence and sanctions",
+            "Rising world trade persuaded Japan and Italy to abandon arms spending during 1931",
+            "Dawes Plan loans expanded rapidly after 1929 to keep six million Germans employed",
+            "Britain and France doubled military budgets immediately to enforce League trade bans worldwide"
+          ],
+          "answer": "Recalled loans and tariffs fuelled extremism abroad while democracies cut defence and sanctions",
+          "explanation": "The Depression drove Japan, Italy, and Germany toward conquest while inward-looking democracies feared sanctions would worsen job losses.",
+          "q": "How did the 1929 New York stock collapse transform international politics in favour of aggressive dictators?",
+          "a": "Recalled loans and tariffs fuelled extremism abroad while democracies cut defence and sanctions"
         },
         {
           "id": "aqa_conflict_interwar_l7_q17",
@@ -9490,19 +9586,22 @@
           "explanation": "Hitler exploited Allied refusal to disarm as a pretext to leave Geneva and rearm rapidly."
         },
         {
-          "id": "aqa_conflict_interwar_l7_q20",
           "stage": 5,
-          "question": "What major trend across Europe followed the collapse of the World Disarmament Conference?",
-          "q": "What major trend across Europe followed the collapse of the World Disarmament Conference?",
-          "options": [
-            "An unstoppable 1930s arms race",
-            "Complete European disarmament",
-            "Immediate American entry into the League",
-            "The end of Fascism in Italy"
+          "stages": [
+            5
           ],
-          "answer": "An unstoppable 1930s arms race",
-          "a": "An unstoppable 1930s arms race",
-          "explanation": "Once Germany left the conference and began rearming, European powers abandoned disarmament completely."
+          "tier": "schema",
+          "question": "Why did twelve years of preparation fail to produce disarmament at the 1932–1933 Geneva conference?",
+          "options": [
+            "France refused to disarm, giving Hitler an excuse to leave Geneva in October 1933",
+            "Delegates refused to ban chemical warfare or civilian bombing during polite February sessions",
+            "Britain and Japan scrapped half their warships before Germany walked out in October 1933",
+            "American tariffs stopped delegates from meeting inside Switzerland after Japan entered Manchuria"
+          ],
+          "answer": "France refused to disarm, giving Hitler an excuse to leave Geneva in October 1933",
+          "explanation": "When France refused to disarm to Germany’s 100,000-man level, Hitler stormed out of Geneva and launched open rearmament.",
+          "q": "Why did twelve years of preparation fail to produce disarmament at the 1932–1933 Geneva conference?",
+          "a": "France refused to disarm, giving Hitler an excuse to leave Geneva in October 1933"
         }
       ],
       "exam_practice": {
@@ -10488,30 +10587,6 @@
             "explanation": "German, French, and British foreign ministers forged the 1925 Locarno reconciliation."
           },
           {
-            "stage": 2,
-            "question": "How many nations signed the Kellogg-Briand Pact in August 1928?",
-            "answer": "Sixty-five nations",
-            "explanation": "Sixty-five countries, including the USA, Germany, Japan, and Italy, signed the 1928 pact."
-          },
-          {
-            "stage": 3,
-            "question": "Which October 1929 financial disaster triggered the global Great Depression?",
-            "answer": "The Wall Street Crash",
-            "explanation": "The collapse of the New York stock market sent shockwaves across Europe and Asia."
-          },
-          {
-            "stage": 4,
-            "question": "How did US tariffs during the Great Depression push Japanese army leaders toward aggression?",
-            "answer": "American tariffs destroyed vital silk exports, pushing officers toward China",
-            "explanation": "Collapsing silk trade convinced Japanese militarists that conquering Manchuria was vital for survival."
-          },
-          {
-            "stage": 5,
-            "question": "In which year did the League’s long-delayed World Disarmament Conference finally open in Geneva?",
-            "answer": "February 1932",
-            "explanation": "Twelve years after the Covenant promised disarmament, sixty nations met in Geneva in February 1932."
-          },
-          {
             "stage": 1,
             "question": "Which borders did Germany voluntarily accept under the Locarno Treaties of 1925?",
             "answer": "Its western borders with France and Belgium",
@@ -10525,21 +10600,48 @@
           },
           {
             "stage": 3,
+            "question": "Which October 1929 financial disaster triggered the global Great Depression?",
+            "answer": "The Wall Street Crash",
+            "explanation": "The collapse of the New York stock market sent shockwaves across Europe and Asia."
+          },
+          {
+            "stage": 3,
             "question": "What immediate action by panicked American banks crippled European economies after October 1929?",
             "answer": "They recalled short-term Dawes Plan loans",
             "explanation": "Calling back US loans shut German factories and triggered widespread European bank failures."
           },
           {
+            "stage": 5,
+            "question": "In which year did the League’s long-delayed World Disarmament Conference finally open in Geneva?",
+            "answer": "February 1932",
+            "explanation": "Twelve years after the Covenant promised disarmament, sixty nations met in Geneva in February 1932."
+          },
+          {
             "stage": 4,
-            "question": "Roughly how many Germans were unemployed by 1932, helping propel Adolf Hitler to power?",
-            "answer": "Six million Germans",
-            "explanation": "Six million jobless Germans shattered moderate Weimar parties and brought Hitler to office in January 1933."
+            "question": "How did US tariffs during the Great Depression push Japanese army leaders toward aggression?",
+            "answer": "American tariffs destroyed vital silk exports, pushing officers toward China",
+            "explanation": "Collapsing silk trade convinced Japanese militarists that conquering Manchuria was vital for survival."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did the 1925 and 1928 agreements hide serious weaknesses beneath Europe’s apparent calm?",
+            "answer": "Eastern borders lacked guarantees, war bans had zero sanctions, and talks bypassed Geneva",
+            "explanation": "Locarno left Poland and Czechoslovakia unprotected, Kellogg-Briand lacked penalties, and both side-lined the League."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the 1929 New York stock collapse transform international politics in favour of aggressive dictators?",
+            "answer": "Recalled loans and tariffs fuelled extremism abroad while democracies cut defence and sanctions",
+            "explanation": "The Depression drove Japan, Italy, and Germany toward conquest while inward-looking democracies feared sanctions would worsen job losses."
           },
           {
             "stage": 5,
-            "question": "What deadlock paralysed the World Disarmament Conference in 1932–1933?",
-            "answer": "Germany demanded equal armaments while France refused to disarm without security",
-            "explanation": "France feared German revival and would not cut its army to Germany’s 100,000-man Versailles cap."
+            "tier": "schema",
+            "question": "Why did twelve years of preparation fail to produce disarmament at the 1932–1933 Geneva conference?",
+            "answer": "France refused to disarm, giving Hitler an excuse to leave Geneva in October 1933",
+            "explanation": "When France refused to disarm to Germany’s 100,000-man level, Hitler stormed out of Geneva and launched open rearmament."
           }
         ]
       },
@@ -10620,19 +10722,23 @@
           "explanation": "British nobleman Lord Lytton sailed to Manchuria and published his report in October 1932."
         },
         {
-          "id": "aqa_conflict_interwar_l8_q6",
           "stage": 2,
-          "question": "How long did the League take to publish the Lytton Report after the Mukden Incident?",
-          "q": "How long did the League take to publish the Lytton Report after the Mukden Incident?",
-          "options": [
-            "A whole year",
-            "One week",
-            "Three days",
-            "Five years"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "A whole year",
-          "a": "A whole year",
-          "explanation": "The twelve-month delay let Japan tighten total military control over Manchukuo."
+          "tier": "schema",
+          "question": "Why did the League fail to reverse Japan’s conquest of Manchuria despite a 42–1 condemnation vote?",
+          "options": [
+            "Slow reporting, absent America, and fear of losing Asian trade blocked economic sanctions",
+            "Lord Lytton’s report concluded that Chinese saboteurs had legally provoked Kwantung troops",
+            "Soviet fleets blocked British warships from sailing toward Singapore and Hong Kong",
+            "Japanese delegate Matsuoka signed an immediate withdrawal pledge before leaving the Assembly"
+          ],
+          "answer": "Slow reporting, absent America, and fear of losing Asian trade blocked economic sanctions",
+          "explanation": "Taking a year to investigate and lacking US backing or British appetite for Pacific war left Geneva powerless when Japan walked out.",
+          "q": "Why did the League fail to reverse Japan’s conquest of Manchuria despite a 42–1 condemnation vote?",
+          "a": "Slow reporting, absent America, and fear of losing Asian trade blocked economic sanctions"
         },
         {
           "id": "aqa_conflict_interwar_l8_q7",
@@ -10740,19 +10846,23 @@
           "explanation": "Samuel Hoare and Pierre Laval secretly tried to buy Mussolini off behind the League’s back."
         },
         {
-          "id": "aqa_conflict_interwar_l8_q14",
           "stage": 4,
-          "question": "Why did Britain and France want so badly to keep Mussolini as a partner in 1935?",
-          "q": "Why did Britain and France want so badly to keep Mussolini as a partner in 1935?",
-          "options": [
-            "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
-            "Italian naval squadrons controlled British shipping through the Suez Canal",
-            "Mussolini had offered to bring Italy into an imperial customs union",
-            "Italy possessed a stronger industrial economy than the United States"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
-          "a": "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
-          "explanation": "Fear of Nazi rearmament made London and Paris sacrifice Ethiopia to try to keep Italy friendly."
+          "tier": "schema",
+          "question": "How did Anglo-French attempts to keep Mussolini as an ally destroy both the Stresa Front and League prestige?",
+          "options": [
+            "Withholding oil sanctions and leaking a secret deal drove Mussolini into the Axis",
+            "Closing the Suez Canal forced Italian troopships to surrender Addis Ababa by May 1936",
+            "Public fury forced Samuel Hoare and Pierre Laval to send troops into Abyssinia immediately",
+            "Mussolini halted mustard gas attacks once Britain and France offered two-thirds of northern land"
+          ],
+          "answer": "Withholding oil sanctions and leaking a secret deal drove Mussolini into the Axis",
+          "explanation": "Half-hearted sanctions plus the leaked Hoare-Laval betrayal wrecked League credibility and drove Mussolini into the Rome-Berlin Axis.",
+          "q": "How did Anglo-French attempts to keep Mussolini as an ally destroy both the Stresa Front and League prestige?",
+          "a": "Withholding oil sanctions and leaking a secret deal drove Mussolini into the Axis"
         },
         {
           "id": "aqa_conflict_interwar_l8_q15",
@@ -10830,19 +10940,22 @@
           "explanation": "While political peacekeeping died in 1936, League agencies kept tackling health and refugee needs."
         },
         {
-          "id": "aqa_conflict_interwar_l8_q20",
           "stage": 5,
-          "question": "What stark diplomatic reality faced Europe’s democracies after Geneva broke down in 1936?",
-          "q": "What stark diplomatic reality faced Europe’s democracies after Geneva broke down in 1936?",
-          "options": [
-            "Europe’s democracies were left facing Hitler alone",
-            "An immediate Anglo-French invasion of western Germany",
-            "Total European disarmament led by Germany and Italy",
-            "A formal defensive alliance with the Soviet Union"
+          "stages": [
+            5
           ],
-          "answer": "Europe’s democracies were left facing Hitler alone",
-          "a": "Europe’s democracies were left facing Hitler alone",
-          "explanation": "With collective security dead, Britain and France faced Hitler directly without Geneva’s support."
+          "tier": "schema",
+          "question": "Why did the League’s peacekeeping credibility collapse completely by July 1936?",
+          "options": [
+            "Depression aggression met British and French self-interest, driving small states back into neutrality",
+            "Geneva closed its humanitarian health and refugee committees permanently after lifting Italian sanctions",
+            "Britain and France used Article 16 troops to repel Hitler from the Rhineland instead",
+            "Unanimity rules were abolished in 1936, leaving smaller European states powerless inside the Council"
+          ],
+          "answer": "Depression aggression met British and French self-interest, driving small states back into neutrality",
+          "explanation": "Structural flaws might have held in calm years, but putting national self-interest above collective security killed trust in Geneva.",
+          "q": "Why did the League’s peacekeeping credibility collapse completely by July 1936?",
+          "a": "Depression aggression met British and French self-interest, driving small states back into neutrality"
         }
       ],
       "exam_practice": {
@@ -11865,6 +11978,12 @@
             "explanation": "Japanese officers blew up a stretch of the South Manchuria Railway and blamed Chinese saboteurs."
           },
           {
+            "stage": 1,
+            "question": "What name did Japan give the puppet state it established in conquered Manchuria in 1932?",
+            "answer": "Manchukuo",
+            "explanation": "Japan installed deposed Chinese emperor Pu Yi as puppet ruler of Manchukuo."
+          },
+          {
             "stage": 2,
             "question": "Who chaired the League commission that investigated the Japanese invasion of Manchuria?",
             "answer": "Lord Victor Lytton",
@@ -11875,6 +11994,12 @@
             "question": "Which border clash in December 1934 did Mussolini exploit to prepare his invasion of Abyssinia?",
             "answer": "The Walwal clash",
             "explanation": "Mussolini used a skirmish at the desert oasis of Walwal to demand territory before invading in October 1935."
+          },
+          {
+            "stage": 3,
+            "question": "What illegal weapons did Mussolini’s forces deploy against Ethiopian defenders in 1935–36?",
+            "answer": "Mustard gas alongside modern bombers and tanks",
+            "explanation": "Italy violated international law by spraying mustard gas on Ethiopian troops and villages."
           },
           {
             "stage": 4,
@@ -11889,34 +12014,25 @@
             "explanation": "Abandoning sanctions in July 1936 signalled the death of the League as a peacekeeping body."
           },
           {
-            "stage": 1,
-            "question": "What name did Japan give the puppet state it established in conquered Manchuria in 1932?",
-            "answer": "Manchukuo",
-            "explanation": "Japan installed deposed Chinese emperor Pu Yi as puppet ruler of Manchukuo."
-          },
-          {
             "stage": 2,
-            "question": "How long did the League take to publish the Lytton Report after the Mukden Incident?",
-            "answer": "A whole year",
-            "explanation": "The twelve-month delay let Japan tighten total military control over Manchukuo."
-          },
-          {
-            "stage": 3,
-            "question": "What illegal weapons did Mussolini’s forces deploy against Ethiopian defenders in 1935–36?",
-            "answer": "Mustard gas alongside modern bombers and tanks",
-            "explanation": "Italy violated international law by spraying mustard gas on Ethiopian troops and villages."
+            "tier": "schema",
+            "question": "Why did the League fail to reverse Japan’s conquest of Manchuria despite a 42–1 condemnation vote?",
+            "answer": "Slow reporting, absent America, and fear of losing Asian trade blocked economic sanctions",
+            "explanation": "Taking a year to investigate and lacking US backing or British appetite for Pacific war left Geneva powerless when Japan walked out."
           },
           {
             "stage": 4,
-            "question": "Why did Britain and France want so badly to keep Mussolini as a partner in 1935?",
-            "answer": "They dreaded losing Italy as an anti-Hitler partner from the Stresa Front",
-            "explanation": "Fear of Nazi rearmament made London and Paris sacrifice Ethiopia to try to keep Italy friendly."
+            "tier": "schema",
+            "question": "How did Anglo-French attempts to keep Mussolini as an ally destroy both the Stresa Front and League prestige?",
+            "answer": "Withholding oil sanctions and leaking a secret deal drove Mussolini into the Axis",
+            "explanation": "Half-hearted sanctions plus the leaked Hoare-Laval betrayal wrecked League credibility and drove Mussolini into the Rome-Berlin Axis."
           },
           {
             "stage": 5,
-            "question": "How did smaller European states like Belgium and Switzerland react after the League failed in 1936?",
-            "answer": "They scrambled back into neutrality rather than trusting Article 16",
-            "explanation": "Small states saw Ethiopia betrayed and concluded Geneva could never protect them."
+            "tier": "schema",
+            "question": "Why did the League’s peacekeeping credibility collapse completely by July 1936?",
+            "answer": "Depression aggression met British and French self-interest, driving small states back into neutrality",
+            "explanation": "Structural flaws might have held in calm years, but putting national self-interest above collective security killed trust in Geneva."
           }
         ]
       },
@@ -12042,19 +12158,23 @@
           "explanation": "In 1934 German rearmament had barely begun, proving firm resistance still deterred Hitler."
         },
         {
-          "id": "aqa_conflict_interwar_l9_q9",
           "stage": 3,
-          "question": "What percentage of voters chose to rejoin Germany in the legal January 1935 Saar Plebiscite?",
-          "q": "What percentage of voters chose to rejoin Germany in the legal January 1935 Saar Plebiscite?",
-          "options": [
-            "90 per cent",
-            "40 per cent",
-            "51 per cent",
-            "15 per cent"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "90 per cent",
-          "a": "90 per cent",
-          "explanation": "International observers confirmed a 90% vote restoring the vital Saar coalfields to Germany."
+          "tier": "schema",
+          "question": "Why did Hitler’s bold rearmament succeed in March 1935 whereas his 1934 Austrian gamble failed?",
+          "options": [
+            "Weak Germany backed down before Italian divisions in 1934, whereas 1935 faced protests",
+            "Legal plebiscite victory in 1935 convinced Mussolini to join Germany’s Austrian coup immediately",
+            "Britain and France sent troops across the Brenner Pass to enforce Stresa Front protests",
+            "Secret flying clubs disbanded once Hermann Göring unveiled Germany’s air force in 1935"
+          ],
+          "answer": "Weak Germany backed down before Italian divisions in 1934, whereas 1935 faced protests",
+          "explanation": "In 1934 Mussolini’s border troops deterred a weak Germany, whereas by 1935 the Stresa powers answered open rearmament only with words.",
+          "q": "Why did Hitler’s bold rearmament succeed in March 1935 whereas his 1934 Austrian gamble failed?",
+          "a": "Weak Germany backed down before Italian divisions in 1934, whereas 1935 faced protests"
         },
         {
           "id": "aqa_conflict_interwar_l9_q10",
@@ -12117,19 +12237,23 @@
           "explanation": "Britain allowed Germany 35% of Royal Navy surface ships and 45% of submarine tonnage."
         },
         {
-          "id": "aqa_conflict_interwar_l9_q14",
           "stage": 4,
-          "question": "Which major allies did Britain fail to consult before signing the June 1935 Naval Agreement?",
-          "q": "Which major allies did Britain fail to consult before signing the June 1935 Naval Agreement?",
-          "options": [
-            "France and Italy",
-            "Japan and China",
-            "Poland and Austria",
-            "USA and Sweden"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "France and Italy",
-          "a": "France and Italy",
-          "explanation": "Acting unilaterally infuriated Paris and shattered the two-month-old Stresa Front."
+          "tier": "schema",
+          "question": "How did Britain’s June 1935 naval pact weaken European unity against German treaty-breaking?",
+          "options": [
+            "Negotiating naval caps unilaterally undermined Versailles, angered Paris, and wrecked the Stresa Front",
+            "Banning German submarines convinced Italy to blockade British warships entering Mediterranean ports",
+            "Allowing Germany thirty-five battleships matched Royal Navy strength and triggered a dreadnought race",
+            "Consulting Rome privately before signing persuaded Mussolini to defend Austrian borders indefinitely"
+          ],
+          "answer": "Negotiating naval caps unilaterally undermined Versailles, angered Paris, and wrecked the Stresa Front",
+          "explanation": "Signed without consulting France or Italy, Britain’s Naval Agreement fractured anti-Hitler unity just months before Abyssinia.",
+          "q": "How did Britain’s June 1935 naval pact weaken European unity against German treaty-breaking?",
+          "a": "Negotiating naval caps unilaterally undermined Versailles, angered Paris, and wrecked the Stresa Front"
         },
         {
           "id": "aqa_conflict_interwar_l9_q15",
@@ -12162,19 +12286,22 @@
           "explanation": "By allowing German submarines and large warships, Britain itself consented to breaking Versailles."
         },
         {
-          "id": "aqa_conflict_interwar_l9_q17",
           "stage": 5,
-          "question": "In which month and year did Adolf Hitler order the Remilitarisation of the Rhineland?",
-          "q": "In which month and year did Adolf Hitler order the Remilitarisation of the Rhineland?",
-          "options": [
-            "March 1936",
-            "January 1933",
-            "September 1938",
-            "August 1939"
+          "stages": [
+            5
           ],
-          "answer": "March 1936",
-          "a": "March 1936",
-          "explanation": "Hitler sent troops across the Rhine bridges on 7 March 1936."
+          "tier": "schema",
+          "question": "Why was Hitler’s March 1936 Rhineland gamble a decisive turning point despite orders to retreat?",
+          "options": [
+            "Allied inaction let lightly armed troops fortify the frontier and silenced doubting German generals",
+            "French troops crossed Rhine bridges immediately, forcing Hitler to sign a defensive pact",
+            "Britain sent twenty-two thousand soldiers into the Rhineland to enforce Locarno guarantees",
+            "League sanctions halted German iron deliveries until France held spring parliamentary elections"
+          ],
+          "answer": "Allied inaction let lightly armed troops fortify the frontier and silenced doubting German generals",
+          "explanation": "With Paris divided and London sympathetic, Hitler’s gamble went unchallenged—fortifying Germany’s west and proving democracies would not fight.",
+          "q": "Why was Hitler’s March 1936 Rhineland gamble a decisive turning point despite orders to retreat?",
+          "a": "Allied inaction let lightly armed troops fortify the frontier and silenced doubting German generals"
         },
         {
           "id": "aqa_conflict_interwar_l9_q18",
@@ -13206,34 +13333,16 @@
             "explanation": "Hitler laid out his goals of overturning Versailles, Lebensraum, and anti-Communism in Mein Kampf."
           },
           {
-            "stage": 2,
-            "question": "What step did Hitler take in October 1933 to free Germany for secret rearmament?",
-            "answer": "He walked out of the Disarmament Conference and the League of Nations",
-            "explanation": "Blaming France for refusing equal rights, Hitler quit Geneva and secretly expanded the army."
-          },
-          {
-            "stage": 3,
-            "question": "What percentage of voters chose to rejoin Germany in the legal January 1935 Saar Plebiscite?",
-            "answer": "90 per cent",
-            "explanation": "International observers confirmed a 90% vote restoring the vital Saar coalfields to Germany."
-          },
-          {
-            "stage": 4,
-            "question": "What percentage of Britain’s Royal Navy did the June 1935 Anglo-German Naval Agreement permit Germany to build?",
-            "answer": "35 per cent of surface warships",
-            "explanation": "Britain allowed Germany 35% of Royal Navy surface ships and 45% of submarine tonnage."
-          },
-          {
-            "stage": 5,
-            "question": "In which month and year did Adolf Hitler order the Remilitarisation of the Rhineland?",
-            "answer": "March 1936",
-            "explanation": "Hitler sent troops across the Rhine bridges on 7 March 1936."
-          },
-          {
             "stage": 1,
             "question": "What did Hitler’s foreign policy aim of \"Grossdeutschland\" mean?",
             "answer": "Uniting all ethnic German speakers inside one Greater Germany",
             "explanation": "Grossdeutschland aimed to absorb ethnic Germans in Austria, Czechoslovakia, and Poland."
+          },
+          {
+            "stage": 2,
+            "question": "What step did Hitler take in October 1933 to free Germany for secret rearmament?",
+            "answer": "He walked out of the Disarmament Conference and the League of Nations",
+            "explanation": "Blaming France for refusing equal rights, Hitler quit Geneva and secretly expanded the army."
           },
           {
             "stage": 2,
@@ -13249,15 +13358,36 @@
           },
           {
             "stage": 4,
-            "question": "Which major allies did Britain fail to consult before signing the June 1935 Naval Agreement?",
-            "answer": "France and Italy",
-            "explanation": "Acting unilaterally infuriated Paris and shattered the two-month-old Stresa Front."
+            "question": "What percentage of Britain’s Royal Navy did the June 1935 Anglo-German Naval Agreement permit Germany to build?",
+            "answer": "35 per cent of surface warships",
+            "explanation": "Britain allowed Germany 35% of Royal Navy surface ships and 45% of submarine tonnage."
           },
           {
             "stage": 5,
             "question": "What secret orders did Hitler’s 22,000 troops carry if France marched into the Rhineland in March 1936?",
             "answer": "To retreat immediately without fighting",
             "explanation": "Hitler later admitted his tiny force would have retreated in humiliation had France resisted."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Hitler’s bold rearmament succeed in March 1935 whereas his 1934 Austrian gamble failed?",
+            "answer": "Weak Germany backed down before Italian divisions in 1934, whereas 1935 faced protests",
+            "explanation": "In 1934 Mussolini’s border troops deterred a weak Germany, whereas by 1935 the Stresa powers answered open rearmament only with words."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Britain’s June 1935 naval pact weaken European unity against German treaty-breaking?",
+            "answer": "Negotiating naval caps unilaterally undermined Versailles, angered Paris, and wrecked the Stresa Front",
+            "explanation": "Signed without consulting France or Italy, Britain’s Naval Agreement fractured anti-Hitler unity just months before Abyssinia."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why was Hitler’s March 1936 Rhineland gamble a decisive turning point despite orders to retreat?",
+            "answer": "Allied inaction let lightly armed troops fortify the frontier and silenced doubting German generals",
+            "explanation": "With Paris divided and London sympathetic, Hitler’s gamble went unchallenged—fortifying Germany’s west and proving democracies would not fight."
           }
         ]
       },
@@ -13293,19 +13423,23 @@
           "explanation": "The April 1937 bombing of Guernica demonstrated terrifying Blitzkrieg aerial destruction."
         },
         {
-          "id": "aqa_conflict_interwar_l10_q3",
           "stage": 1,
-          "question": "What was the name of the German Luftwaffe air unit sent to fight in Spain?",
-          "q": "What was the name of the German Luftwaffe air unit sent to fight in Spain?",
-          "options": [
-            "The Condor Legion",
-            "The High Seas Fleet",
-            "The Kwantung Army",
-            "The Freikorps"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Condor Legion",
-          "a": "The Condor Legion",
-          "explanation": "The Condor Legion used Spain as a live testing ground for dive-bombing and civilian terror."
+          "tier": "schema",
+          "question": "How did German and Italian intervention in Spain alter Europe’s military and diplomatic balance by 1937?",
+          "options": [
+            "Combat bombing shocked London and Paris while fighting side by side forged an Axis",
+            "Non-intervention pacts forced German and Italian pilots to withdraw from Spanish skies quickly",
+            "Pablo Picasso’s painting persuaded Britain and France to send tanks to defend Madrid",
+            "Fighting in Spain pushed Mussolini to renew his 1934 pledge defending Austrian independence"
+          ],
+          "answer": "Combat bombing shocked London and Paris while fighting side by side forged an Axis",
+          "explanation": "Guernica’s bombing terrified democracies, while joint war efforts cemented the Rome-Berlin Axis and Anti-Comintern Pact.",
+          "q": "How did German and Italian intervention in Spain alter Europe’s military and diplomatic balance by 1937?",
+          "a": "Combat bombing shocked London and Paris while fighting side by side forged an Axis"
         },
         {
           "id": "aqa_conflict_interwar_l10_q4",
@@ -13368,19 +13502,23 @@
           "explanation": "Once allied with Hitler, Mussolini gave Germany a green light to absorb Austria."
         },
         {
-          "id": "aqa_conflict_interwar_l10_q8",
           "stage": 2,
-          "question": "Why did the three-power Axis bloc alarm British military chiefs in 1937?",
-          "q": "Why did the three-power Axis bloc alarm British military chiefs in 1937?",
-          "options": [
-            "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
-            "Imperial Japan had already deployed expeditionary forces to the Mediterranean Sea",
-            "Fascist Italy possessed a stronger battleship fleet than the entire British Royal Navy",
-            "The United States Congress had voted to join the Anti-Comintern Pact with Tokyo"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
-          "a": "Britain could not simultaneously fight Germany, Italy, and Japan across three theatres",
-          "explanation": "Facing three global aggressors simultaneously stretched Britain’s defences dangerously thin."
+          "tier": "schema",
+          "question": "Why did the Austrian Chancellor resign on 11 March 1938 rather than defending independence by force?",
+          "options": [
+            "German troops massed and Britain, France, and Axis partners abandoned Austria to avoid bloodshed",
+            "Austrian voters rejected independence in a free national plebiscite held on 9 March",
+            "Berchtesgaden talks had already disbanded Austria’s hundred-thousand-man army in February 1938",
+            "British military chiefs promised immediate air support only if Schuschnigg stepped down first"
+          ],
+          "answer": "German troops massed and Britain, France, and Axis partners abandoned Austria to avoid bloodshed",
+          "explanation": "Without Mussolini’s 1934 protection or Anglo-French backing, Schuschnigg stood down to avoid bloodshed when German troops massed.",
+          "q": "Why did the Austrian Chancellor resign on 11 March 1938 rather than defending independence by force?",
+          "a": "German troops massed and Britain, France, and Axis partners abandoned Austria to avoid bloodshed"
         },
         {
           "id": "aqa_conflict_interwar_l10_q9",
@@ -13443,19 +13581,23 @@
           "explanation": "Abandoned internationally, Schuschnigg yielded to force rather than fight Germany alone."
         },
         {
-          "id": "aqa_conflict_interwar_l10_q13",
           "stage": 4,
-          "question": "On what date did German troops cross the border to complete Anschluss with Austria?",
-          "q": "On what date did German troops cross the border to complete Anschluss with Austria?",
-          "options": [
-            "12 March 1938",
-            "7 March 1936",
-            "30 September 1938",
-            "1 September 1939"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "12 March 1938",
-          "a": "12 March 1938",
-          "explanation": "Wehrmacht columns rolled unopposed into Vienna on 12 March 1938."
+          "tier": "schema",
+          "question": "Why did absorbing Austria immediately put Czechoslovakia in far greater peril than before March 1938?",
+          "options": [
+            "German territory now surrounded Czech borders on three sides while adding soldiers and gold",
+            "Britain and France cancelled their mutual defence treaties with Prague during March 1938",
+            "French prime ministers sent soldiers across the Rhine to defend Vienna’s Heldenplatz",
+            "Austrian tank breakdowns forced Hitler to abandon plans against central European democracies"
+          ],
+          "answer": "German territory now surrounded Czech borders on three sides while adding soldiers and gold",
+          "explanation": "Anschluss handed Hitler Austrian manpower and reserves while flanking Czechoslovakia’s fortified borders from the south.",
+          "q": "Why did absorbing Austria immediately put Czechoslovakia in far greater peril than before March 1938?",
+          "a": "German territory now surrounded Czech borders on three sides while adding soldiers and gold"
         },
         {
           "id": "aqa_conflict_interwar_l10_q14",
@@ -14560,30 +14702,6 @@
             "explanation": "Hitler and Mussolini ignored non-intervention pledges to arm Franco’s fascist nationalists."
           },
           {
-            "stage": 2,
-            "question": "Which two dictators forged the Rome-Berlin Axis in autumn 1936 after cooperating in Spain?",
-            "answer": "Hitler and Mussolini",
-            "explanation": "Fighting together in Spain united Nazi Germany and Fascist Italy in the Rome-Berlin Axis."
-          },
-          {
-            "stage": 3,
-            "question": "Who was the Austrian Chancellor bullied by Hitler at Berchtesgaden in February 1938?",
-            "answer": "Kurt Schuschnigg",
-            "explanation": "Hitler intimidated Schuschnigg into appointing Austrian Nazi Arthur Seyss-Inquart as Interior Minister."
-          },
-          {
-            "stage": 4,
-            "question": "On what date did German troops cross the border to complete Anschluss with Austria?",
-            "answer": "12 March 1938",
-            "explanation": "Wehrmacht columns rolled unopposed into Vienna on 12 March 1938."
-          },
-          {
-            "stage": 5,
-            "question": "Who was the democratic President of Czechoslovakia threatened by Hitler after Anschluss?",
-            "answer": "Edvard Beneš",
-            "explanation": "President Beneš led central Europe’s last surviving parliamentary democracy."
-          },
-          {
             "stage": 1,
             "question": "Which undefended Basque market town was flattened by Germany’s Condor Legion in April 1937?",
             "answer": "Guernica",
@@ -14594,6 +14712,12 @@
             "question": "Which three powers were united by the Anti-Comintern Pact by November 1937?",
             "answer": "Germany, Japan, and Italy",
             "explanation": "Signed by Germany and Japan in 1936 and joined by Italy in 1937, the pact opposed Communism."
+          },
+          {
+            "stage": 3,
+            "question": "Who was the Austrian Chancellor bullied by Hitler at Berchtesgaden in February 1938?",
+            "answer": "Kurt Schuschnigg",
+            "explanation": "Hitler intimidated Schuschnigg into appointing Austrian Nazi Arthur Seyss-Inquart as Interior Minister."
           },
           {
             "stage": 3,
@@ -14609,9 +14733,30 @@
           },
           {
             "stage": 5,
-            "question": "Which famous Czechoslovak armaments factories did Hitler covet inside Czechoslovakia?",
-            "answer": "The Škoda armaments works",
-            "explanation": "Czechoslovakia possessed modern mountain fortifications and the massive Škoda arms works."
+            "question": "Who was the democratic President of Czechoslovakia threatened by Hitler after Anschluss?",
+            "answer": "Edvard Beneš",
+            "explanation": "President Beneš led central Europe’s last surviving parliamentary democracy."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did German and Italian intervention in Spain alter Europe’s military and diplomatic balance by 1937?",
+            "answer": "Combat bombing shocked London and Paris while fighting side by side forged an Axis",
+            "explanation": "Guernica’s bombing terrified democracies, while joint war efforts cemented the Rome-Berlin Axis and Anti-Comintern Pact."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did the Austrian Chancellor resign on 11 March 1938 rather than defending independence by force?",
+            "answer": "German troops massed and Britain, France, and Axis partners abandoned Austria to avoid bloodshed",
+            "explanation": "Without Mussolini’s 1934 protection or Anglo-French backing, Schuschnigg stood down to avoid bloodshed when German troops massed."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did absorbing Austria immediately put Czechoslovakia in far greater peril than before March 1938?",
+            "answer": "German territory now surrounded Czech borders on three sides while adding soldiers and gold",
+            "explanation": "Anschluss handed Hitler Austrian manpower and reserves while flanking Czechoslovakia’s fortified borders from the south."
           }
         ]
       },
@@ -14662,19 +14807,23 @@
           "explanation": "Fear of Bolshevik Communism made some British politicians prefer compromising with Hitler over allying with Stalin."
         },
         {
-          "id": "aqa_conflict_interwar_l11_q4",
           "stage": 1,
-          "question": "How did British Empire Dominions such as Canada and Australia influence Chamberlain in 1938?",
-          "q": "How did British Empire Dominions such as Canada and Australia influence Chamberlain in 1938?",
-          "options": [
-            "They warned London they were reluctant to fight over central European borders",
-            "They demanded immediate British military intervention against Germany in 1938",
-            "They threatened to withdraw from the British Commonwealth unless war began",
-            "They signed separate trade and security pacts with the Rome-Berlin Axis"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "They warned London they were reluctant to fight over central European borders",
-          "a": "They warned London they were reluctant to fight over central European borders",
-          "explanation": "Without confident Empire backing in 1938, Chamberlain hesitated to risk a global war."
+          "tier": "schema",
+          "question": "Why did supporters and critics reach opposite conclusions over Chamberlain’s \"buy time\" defence in 1938?",
+          "options": [
+            "Supporters valued twelve months for fighters and radar, while critics saw Germany rearming faster",
+            "Supporters wanted immediate war over central Europe while critics feared British bomber losses",
+            "Empire Dominions promised millions of troops in 1938 while Winston Churchill urged concessions",
+            "Foreign Secretary Eden backed delaying rearmament until air-raid trenches finished in Hyde Park"
+          ],
+          "answer": "Supporters valued twelve months for fighters and radar, while critics saw Germany rearming faster",
+          "explanation": "Chamberlain argued Britain needed time for Spitfires and radar, whereas Churchill and Rathbone warned Hitler gained more strength from captured arms works.",
+          "q": "Why did supporters and critics reach opposite conclusions over Chamberlain’s \"buy time\" defence in 1938?",
+          "a": "Supporters valued twelve months for fighters and radar, while critics saw Germany rearming faster"
         },
         {
           "id": "aqa_conflict_interwar_l11_q5",
@@ -14842,34 +14991,41 @@
           "explanation": "Snubbed at Munich, Stalin began quietly considering a direct deal with Berlin."
         },
         {
-          "id": "aqa_conflict_interwar_l11_q16",
           "stage": 4,
-          "question": "Where were Czechoslovak diplomats forced to wait during the September 1938 Munich Conference?",
-          "q": "Where were Czechoslovak diplomats forced to wait during the September 1938 Munich Conference?",
-          "options": [
-            "Helplessly in a Munich hotel",
-            "In the chair of the conference",
-            "Inside Moscow’s Kremlin",
-            "In Geneva’s League Assembly"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Helplessly in a Munich hotel",
-          "a": "Helplessly in a Munich hotel",
-          "explanation": "Britain and France decided Prague’s borders behind closed doors while Czech representatives waited outside."
+          "tier": "schema",
+          "question": "Why did excluding Prague and Moscow at Munich prove disastrous for Czechoslovakia and British security?",
+          "options": [
+            "Czechoslovakia lost mountain fortifications while snubbing Stalin steered Soviet talks toward Berlin",
+            "President Beneš rejected the Munich borders and marched Czech armies into Bad Godesberg",
+            "Daladier invited Soviet diplomats into Munich talks to guarantee Polish eastern frontiers",
+            "Handing over border mines strengthened Czech defences against future German tank invasions"
+          ],
+          "answer": "Czechoslovakia lost mountain fortifications while snubbing Stalin steered Soviet talks toward Berlin",
+          "explanation": "Munich stripped Czechoslovakia’s natural defences and convinced Stalin that Western powers wanted Hitler to turn east.",
+          "q": "Why did excluding Prague and Moscow at Munich prove disastrous for Czechoslovakia and British security?",
+          "a": "Czechoslovakia lost mountain fortifications while snubbing Stalin steered Soviet talks toward Berlin"
         },
         {
-          "id": "aqa_conflict_interwar_l11_q17",
           "stage": 5,
-          "question": "On what date did German tanks roll into Prague in the occupation of the rest of Czechoslovakia?",
-          "q": "On what date did German tanks roll into Prague in the occupation of the rest of Czechoslovakia?",
-          "options": [
-            "15 March 1939",
-            "30 September 1938",
-            "12 March 1938",
-            "1 September 1939"
+          "stages": [
+            5
           ],
-          "answer": "15 March 1939",
-          "a": "15 March 1939",
-          "explanation": "Less than six months after Munich, Hitler tore up his word and occupied Prague on 15 March 1939."
+          "tier": "schema",
+          "question": "Why did German tanks entering Prague in March 1939 destroy Britain’s policy of Appeasement overnight?",
+          "options": [
+            "Conquering non-German people broke Munich pledges, proving Hitler sought domination not border fairness",
+            "German forces suffered heavy resistance from fortified mountain bunkers around western Prague",
+            "Chamberlain signed a fresh Anglo-German declaration at Birmingham accepting Prague’s occupation",
+            "French troops occupied Škoda arms factories before German divisions could cross the border"
+          ],
+          "answer": "Conquering non-German people broke Munich pledges, proving Hitler sought domination not border fairness",
+          "explanation": "For the first time, Hitler seized non-German territory with zero Versailles excuse, vindicating Churchill and forcing British war preparation.",
+          "q": "Why did German tanks entering Prague in March 1939 destroy Britain’s policy of Appeasement overnight?",
+          "a": "Conquering non-German people broke Munich pledges, proving Hitler sought domination not border fairness"
         },
         {
           "id": "aqa_conflict_interwar_l11_q18",
@@ -15912,34 +16068,16 @@
             "explanation": "Chamberlain took office in May 1937 convinced that personal diplomacy could prevent another world war."
           },
           {
-            "stage": 2,
-            "question": "Which British Foreign Secretary resigned in February 1938 in protest at Chamberlain’s Appeasement?",
-            "answer": "Anthony Eden",
-            "explanation": "Eden resigned over Chamberlain’s willingness to court dictators without firm guarantees."
-          },
-          {
-            "stage": 3,
-            "question": "Which four leaders signed the Munich Agreement on 29–30 September 1938?",
-            "answer": "Hitler, Mussolini, Chamberlain, and Daladier",
-            "explanation": "Britain, France, Germany, and Italy decided Czechoslovakia’s fate without Prague or Moscow."
-          },
-          {
-            "stage": 4,
-            "question": "Which two directly affected countries were deliberately excluded from the Munich Conference?",
-            "answer": "Czechoslovakia and the USSR",
-            "explanation": "Czech diplomats waited in a hotel room while Soviet Russia—Prague’s treaty ally—was not even invited."
-          },
-          {
-            "stage": 5,
-            "question": "On what date did German tanks roll into Prague in the occupation of the rest of Czechoslovakia?",
-            "answer": "15 March 1939",
-            "explanation": "Less than six months after Munich, Hitler tore up his word and occupied Prague on 15 March 1939."
-          },
-          {
             "stage": 1,
             "question": "What vital military hardware did Appeasement buy Britain twelve months to build after 1938?",
             "answer": "Radar stations and modern Spitfire and Hurricane fighters",
             "explanation": "Defence chiefs warned Britain was unready in 1938, making RAF fighters and radar crucial by 1939–40."
+          },
+          {
+            "stage": 2,
+            "question": "Which British Foreign Secretary resigned in February 1938 in protest at Chamberlain’s Appeasement?",
+            "answer": "Anthony Eden",
+            "explanation": "Eden resigned over Chamberlain’s willingness to court dictators without firm guarantees."
           },
           {
             "stage": 2,
@@ -15949,21 +16087,42 @@
           },
           {
             "stage": 3,
+            "question": "Which four leaders signed the Munich Agreement on 29–30 September 1938?",
+            "answer": "Hitler, Mussolini, Chamberlain, and Daladier",
+            "explanation": "Britain, France, Germany, and Italy decided Czechoslovakia’s fate without Prague or Moscow."
+          },
+          {
+            "stage": 3,
             "question": "What territory did the Munich Conference hand directly to Nazi Germany?",
             "answer": "The Sudetenland",
             "explanation": "Munich ceded Czechoslovakia’s mountainous Sudetenland border zone to Germany."
           },
           {
             "stage": 4,
-            "question": "What crucial military strength did Czechoslovakia lose overnight because of the Munich deal?",
-            "answer": "Its mountain fortifications, vital railways, and coalmines",
-            "explanation": "Losing the Sudetenland stripped Czechoslovakia of its defensive wall, leaving Prague helpless."
+            "question": "Which two directly affected countries were deliberately excluded from the Munich Conference?",
+            "answer": "Czechoslovakia and the USSR",
+            "explanation": "Czech diplomats waited in a hotel room while Soviet Russia—Prague’s treaty ally—was not even invited."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did supporters and critics reach opposite conclusions over Chamberlain’s \"buy time\" defence in 1938?",
+            "answer": "Supporters valued twelve months for fighters and radar, while critics saw Germany rearming faster",
+            "explanation": "Chamberlain argued Britain needed time for Spitfires and radar, whereas Churchill and Rathbone warned Hitler gained more strength from captured arms works."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did excluding Prague and Moscow at Munich prove disastrous for Czechoslovakia and British security?",
+            "answer": "Czechoslovakia lost mountain fortifications while snubbing Stalin steered Soviet talks toward Berlin",
+            "explanation": "Munich stripped Czechoslovakia’s natural defences and convinced Stalin that Western powers wanted Hitler to turn east."
           },
           {
             "stage": 5,
-            "question": "Why did the March 1939 occupation of Prague shatter every remaining excuse for Appeasement?",
-            "answer": "Hitler conquered non-German Czechs with zero Versailles justification",
-            "explanation": "Conquering non-Germans proved Hitler aimed at total European domination, not fair revision of Versailles."
+            "tier": "schema",
+            "question": "Why did German tanks entering Prague in March 1939 destroy Britain’s policy of Appeasement overnight?",
+            "answer": "Conquering non-German people broke Munich pledges, proving Hitler sought domination not border fairness",
+            "explanation": "For the first time, Hitler seized non-German territory with zero Versailles excuse, vindicating Churchill and forcing British war preparation."
           }
         ]
       },
@@ -16029,19 +16188,23 @@
           "explanation": "Historic Polish distrust of Russia blocked any agreement allowing the Red Army into Poland."
         },
         {
-          "id": "aqa_conflict_interwar_l12_q5",
           "stage": 2,
-          "question": "On what date did Nazi Germany and the Soviet Union stun the world by signing the Nazi-Soviet Pact?",
-          "q": "On what date did Nazi Germany and the Soviet Union stun the world by signing the Nazi-Soviet Pact?",
-          "options": [
-            "23 August 1939",
-            "15 March 1939",
-            "30 September 1938",
-            "3 September 1939"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "23 August 1939",
-          "a": "23 August 1939",
-          "explanation": "Molotov and Ribbentrop signed the pact in the Kremlin on 23 August 1939—eight days before war."
+          "tier": "schema",
+          "question": "Why did Moscow choose an agreement with Berlin in August 1939 rather than allying with London and Paris?",
+          "options": [
+            "Slow boat talks and Polish refusal contrasted with eastern land and rearmament time",
+            "Chamberlain signed a ten-year non-aggression treaty with Germany before sending boats to Moscow",
+            "Polish generals invited German tanks into Danzig to stop Soviet officers entering eastern provinces",
+            "Red Army purges left Stalin eager to fight Germany immediately on a two-front line"
+          ],
+          "answer": "Slow boat talks and Polish refusal contrasted with eastern land and rearmament time",
+          "explanation": "Distrustful Anglo-French talks and Polish refusal of Red Army transit contrasted with Hitler’s secret offer of eastern Poland and time to rearm.",
+          "q": "Why did Moscow choose an agreement with Berlin in August 1939 rather than allying with London and Paris?",
+          "a": "Slow boat talks and Polish refusal contrasted with eastern land and rearmament time"
         },
         {
           "id": "aqa_conflict_interwar_l12_q6",
@@ -16089,19 +16252,23 @@
           "explanation": "Stalin bought eighteen months to rebuild his army and hoped Germany and the West would exhaust each other."
         },
         {
-          "id": "aqa_conflict_interwar_l12_q9",
           "stage": 3,
-          "question": "On what exact date did Germany launch the Invasion of Poland?",
-          "q": "On what exact date did Germany launch the Invasion of Poland?",
-          "options": [
-            "1 September 1939",
-            "23 August 1939",
-            "15 March 1939",
-            "3 September 1939"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "1 September 1939",
-          "a": "1 September 1939",
-          "explanation": "German forces invaded Poland at dawn on 1 September 1939."
+          "tier": "schema",
+          "question": "How did the secret August 1939 agreement doom Polish resistance within three weeks of invasion?",
+          "options": [
+            "Avoiding a two-front war let Panzer divisions strike west before Soviet forces entered east",
+            "Britain and France ordered Polish forces to surrender Danzig before warships shelled Westerplatte",
+            "Stalin sent Red Army divisions to defend Warsaw against Stuka dive-bombers on 17 September",
+            "Fake radio raids at Gleiwitz prevented Polish troops from crossing into Baltic states"
+          ],
+          "answer": "Avoiding a two-front war let Panzer divisions strike west before Soviet forces entered east",
+          "explanation": "Freed from Soviet intervention, Germany unleashed Blitzkrieg from the west on 1 September before the Red Army struck from the east on 17 September.",
+          "q": "How did the secret August 1939 agreement doom Polish resistance within three weeks of invasion?",
+          "a": "Avoiding a two-front war let Panzer divisions strike west before Soviet forces entered east"
         },
         {
           "id": "aqa_conflict_interwar_l12_q10",
@@ -16149,19 +16316,23 @@
           "explanation": "Soviet troops crossed Poland’s eastern frontier on 17 September, sealing Poland’s partition."
         },
         {
-          "id": "aqa_conflict_interwar_l12_q13",
           "stage": 4,
-          "question": "On what date did Britain and France declare war on Nazi Germany?",
-          "q": "On what date did Britain and France declare war on Nazi Germany?",
-          "options": [
-            "3 September 1939",
-            "1 September 1939",
-            "23 August 1939",
-            "15 March 1939"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "3 September 1939",
-          "a": "3 September 1939",
-          "explanation": "After Hitler ignored Britain’s 11:00 a.m. ultimatum, Britain and France declared war on 3 September 1939."
+          "tier": "schema",
+          "question": "Why did Britain and France finally declare war in September 1939, shattering Hitler’s diplomatic gamble?",
+          "options": [
+            "Angry MPs demanded action when Germany ignored Britain’s ultimatum, shocking Berlin’s Chancellery",
+            "Chamberlain resigned immediately on Sunday morning so Winston Churchill could issue the ultimatum",
+            "Ribbentrop warned Hitler that British warships had already sunk German fleets near Danzig",
+            "Stalin demanded London declare war immediately to honour the March 1939 Anglo-French guarantee"
+          ],
+          "answer": "Angry MPs demanded action when Germany ignored Britain’s ultimatum, shocking Berlin’s Chancellery",
+          "explanation": "Expecting another Munich climbdown, Hitler ignored Britain’s 9:00 a.m. ultimatum—leaving Berlin stunned when Chamberlain and France declared war.",
+          "q": "Why did Britain and France finally declare war in September 1939, shattering Hitler’s diplomatic gamble?",
+          "a": "Angry MPs demanded action when Germany ignored Britain’s ultimatum, shocking Berlin’s Chancellery"
         },
         {
           "id": "aqa_conflict_interwar_l12_q14",

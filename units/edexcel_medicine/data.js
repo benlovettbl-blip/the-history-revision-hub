@@ -1235,7 +1235,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Official BBC classroom summary explaining why medieval people believed illness was divine punishment or astrological misalignment, and why the Catholic Church endorsed Galen. Recommended Watch Window: 00:00–05:00 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What supernatural explanations did medieval Christians give for sudden epidemic disease?</li><li><strong>[02:10] Hinge Question:</strong> Why did the medieval Catholic Church actively protect the medical writings of ancient physician Galen for over a thousand years?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Divine punishment for sin, a test of faith sent by God, or astrological alignment of the planets.</li><li><strong>Hinge Question:</strong> Galen wrote that the body was designed by one purposeful Creator; because this fitted Christian belief in God, the Church treated Galenic texts as unchallengeable authority.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Divine punishment for sin, a test of faith sent by God, or astrological alignment of the planets.</li><li><strong>Hinge Question:</strong> Galen wrote that the body was designed by one purposeful Creator; because this fitted Christian belief in God, the Church treated Galenic texts as unchallengeable authority.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -1245,7 +1248,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Authoritative BBC History File documentary examining pilgrimages, saintly relics, astrology, and the spiritual authority of the medieval Church. Recommended Watch Window: 01:15–06:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:50] Recall:</strong> Name two religious actions medieval pilgrims undertook at shrines to seek miraculous healing.</li><li><strong>[03:40] Explain:</strong> Why did medieval physicians consult astrological charts like the 'Zodiac Man' before diagnosing or bleeding a patient?</li><li><strong>[05:45] Challenge:</strong> How far did the Church's focus on saving the immortal soul hold back investigation into physical causes of disease?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Praying before saintly relics, fasting, lighting candles, and leaving wax votive models of afflicted limbs.</li><li><strong>Explain:</strong> Physicians believed planetary movements governed the body's organs and humours, meaning bleeding at the wrong astrological hour could prove fatal.</li><li><strong>Challenge:</strong> Viewing sickness as God's will discouraged questioning ancient texts or dissecting corpses, though monasteries preserved medical manuscripts and funded infirmaries.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Praying before saintly relics, fasting, lighting candles, and leaving wax votive models of afflicted limbs.</li><li><strong>Explain:</strong> Physicians believed planetary movements governed the body's organs and humours, meaning bleeding at the wrong astrological hour could prove fatal.</li><li><strong>Challenge:</strong> Viewing sickness as God's will discouraged questioning ancient texts or dissecting corpses, though monasteries preserved medical manuscripts and funded infirmaries.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -1667,17 +1671,22 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "Which institution held supreme authority over medieval thought and daily life between 1250 and 1500?",
-          "q": "Which institution held supreme authority over medieval thought and daily life between 1250 and 1500?",
-          "options": [
-            "The Royal College of Physicians",
-            "The Roman Catholic Church",
-            "The Company of Barber-Surgeons",
-            "The Royal Society of London"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "The Roman Catholic Church",
-          "a": "The Roman Catholic Church",
-          "explanation": "Between 1250 and 1500, the Roman Catholic Church governed medieval education, belief, and explanations of illness."
+          "tier": "schema",
+          "question": "Why did medieval sufferers turn first to churches and pilgrimage shrines when epidemics struck?",
+          "q": "Why did medieval sufferers turn first to churches and pilgrimage shrines when epidemics struck?",
+          "options": [
+            "Bodily suffering was viewed as spiritual judgment, making Christian devotion stronger than earthly medicine",
+            "Parish priests banned herbal remedies because plants only grew in monastery gardens",
+            "University physicians refused to visit rural villages unless kings paid royal gold",
+            "Town councils believed fasting lowered blood pressure before seasonal spring bleeding"
+          ],
+          "answer": "Bodily suffering was viewed as spiritual judgment, making Christian devotion stronger than earthly medicine",
+          "a": "Bodily suffering was viewed as spiritual judgment, making Christian devotion stronger than earthly medicine",
+          "explanation": "Because Christian teaching linked bodily suffering to original sin and Purgatory, appeasing God through repentance and saintly intercession took priority over physical medicine."
         },
         {
           "stage": 1,
@@ -1765,17 +1774,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What warning items were medieval lepers compelled to wear and sound along parish roads?",
-          "q": "What warning items were medieval lepers compelled to wear and sound along parish roads?",
-          "options": [
-            "Red crosses and brass trumpets",
-            "White linen gowns and silver whistles",
-            "Grey cloaks, wooden clappers, and hand-bells",
-            "Yellow badges and iron drums"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Grey cloaks, wooden clappers, and hand-bells",
-          "a": "Grey cloaks, wooden clappers, and hand-bells",
-          "explanation": "Lepers wore distinctive grey cloaks and sounded wooden clappers or hand-bells to warn travellers away."
+          "tier": "schema",
+          "question": "How did medieval Christian beliefs about sin justify isolating people with disfiguring skin sores?",
+          "q": "How did medieval Christian beliefs about sin justify isolating people with disfiguring skin sores?",
+          "options": [
+            "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
+            "Bishops discovered microscopic bacteria on grey cloaks and ordered strict household quarantine",
+            "Parish doctors feared skin sores spread through contaminated water from public town wells",
+            "Royal sheriffs exiled sufferers so monastic scriptoria could claim their family land"
+          ],
+          "answer": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
+          "a": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
+          "explanation": "Fusing physical disease with moral guilt led communities to treat leprosy as visible proof of sin, enforcing burial-style separation rites and exile to Lazar houses."
         },
         {
           "stage": 3,
@@ -1877,17 +1891,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What sacred containers did monasteries carry through crowded streets during outbreaks of pestilence?",
-          "q": "What sacred containers did monasteries carry through crowded streets during outbreaks of pestilence?",
-          "options": [
-            "Glass uroscopy matulas",
-            "Pewter cupping vessels",
-            "Jeweled reliquaries",
-            "Carbolic spray canisters"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Jeweled reliquaries",
-          "a": "Jeweled reliquaries",
-          "explanation": "Monasteries and cathedrals carried jeweled reliquaries in solemn street processions as collective religious devotion."
+          "tier": "schema",
+          "question": "How did monastic control over shrines and manuscript libraries reinforce religious authority in medicine?",
+          "q": "How did monastic control over shrines and manuscript libraries reinforce religious authority in medicine?",
+          "options": [
+            "Monks promoted saintly healing grace while condemning scholars who questioned approved Latin books",
+            "Monastic libraries translated Arabic surgery guides so villagers could dissect bodies at shrines",
+            "Cathedral pilgrims paid monks to burn classical Roman texts that mentioned planetary alignments",
+            "Abbots encouraged Franciscan friars to replace holy relics with laboratory experiments in 1277"
+          ],
+          "answer": "Monks promoted saintly healing grace while condemning scholars who questioned approved Latin books",
+          "a": "Monks promoted saintly healing grace while condemning scholars who questioned approved Latin books",
+          "explanation": "By controlling both miraculous relic shrines and hand-copied Latin scriptoria, the Church kept healing rooted in devotion while suppressing independent scientific observation."
         },
         {
           "stage": 5,
@@ -2366,7 +2385,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Humoral Plant Qualities in the Tacuinum Sanitatis (late 14th century). Derived from an eleventh-century Arabic medical treatise by Ibn Butlan, the Latin Tacuinum Sanitatis graded herbs, foods, and seasons by their Galenic humoral degrees so wealthy households could preserve humoral balance. **Hinge Question:** Why did the logical, symmetrical neatness of classifying every symptom and plant into four humours convince medieval doctors that no new medical theories were needed?",
+          "Source A": "Compiled around 1240 by an English scholar, this textbook shows how medieval clergy and physicians synthesised ancient humoral medicine with Christian learning. **Hinge Question:** Why did rational humoral explanations feel convincing to educated people in Medieval England?",
           "Source B": "Galen of Pergamon, Method of Medicine, on the Theory of Opposites (c.1280 translation). Latin university textbook text of Galen's Method of Medicine. Galen taught that diseases should be cured by opposites. **Hinge Question:** Why did Galen’s logical Theory of Opposites often prevent medieval physicians from investigating whether germs or bacteria caused infections?",
           "Source C": "Uroscopy Consultation from Johannes de Ketham’s Fasciculo de medicina (1493/1494). Published in Venice in 1493–1494, Ketham’s Fasciculo de medicina was the first printed book to contain anatomical and diagnostic illustrations. The glass matula became the universal professional emblem of the university-educated physician. **Hinge Question:** How could a medieval physician diagnose a wealthy patient’s humours from a glass matula flask brought by a servant without ever meeting the patient?",
           "Source D": "Statutes of the Faculty of Medicine, University of Paris (1270). University of Paris medical regulations, 1270. University medical faculties trained scholars by rote recitation of Galen and Galen. **Hinge Question:** How did the Church's control over medieval universities prevent young physicians from making genuine anatomical discoveries?",
@@ -2451,9 +2470,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which institution held supreme authority over medieval thought and daily life between 1250 and 1500?",
-            "answer": "The Roman Catholic Church",
-            "explanation": "Between 1250 and 1500, the Roman Catholic Church governed medieval education, belief, and explanations of illness."
+            "question": "In medieval Christian teaching rooted in original sin, why did people believe God sent sickness?",
+            "answer": "Divine punishment for sin or to test faith",
+            "explanation": "Medieval Christians viewed disease as divine punishment for sin or a spiritual trial sent by God."
           },
           {
             "stage": 2,
@@ -2462,10 +2481,22 @@ export default {
             "explanation": "Biblical moral stigma portrayed leprosy as visible physical proof of inner spiritual corruption and sin."
           },
           {
+            "stage": 2,
+            "question": "Who diagnosed medieval leprosy sufferers and conducted formal religious separation ceremonies?",
+            "answer": "Parish priests or bishops",
+            "explanation": "Parish priests or bishops diagnosed lepers and performed separation rites declaring them legally dead to society."
+          },
+          {
             "stage": 3,
             "question": "What illustrated parchment diagrams mapped zodiac constellations directly onto specific human organs?",
             "answer": "Zodiac Man parchment charts",
             "explanation": "Zodiac Man parchment charts linked constellations and planets to specific internal organs and blood circulation."
+          },
+          {
+            "stage": 3,
+            "question": "Which translated body of scholarship helped spread astrological medicine into medieval Europe?",
+            "answer": "Translated Arabic scholarship",
+            "explanation": "Medieval physicians drew heavily on translated Arabic scholarship when applying astrology to human anatomy and illness."
           },
           {
             "stage": 4,
@@ -2481,33 +2512,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "In medieval Christian teaching rooted in original sin, why did people believe God sent sickness?",
-            "answer": "Divine punishment for sin or to test faith",
-            "explanation": "Medieval Christians viewed disease as divine punishment for sin or a spiritual trial sent by God."
+            "tier": "schema",
+            "question": "Why did medieval sufferers turn first to churches and pilgrimage shrines when epidemics struck?",
+            "answer": "Bodily suffering was viewed as spiritual judgment, making Christian devotion stronger than earthly medicine",
+            "explanation": "Because Christian teaching linked bodily suffering to original sin and Purgatory, appeasing God through repentance and saintly intercession took priority over physical medicine."
           },
           {
             "stage": 2,
-            "question": "Who diagnosed medieval leprosy sufferers and conducted formal religious separation ceremonies?",
-            "answer": "Parish priests or bishops",
-            "explanation": "Parish priests or bishops diagnosed lepers and performed separation rites declaring them legally dead to society."
-          },
-          {
-            "stage": 3,
-            "question": "Which translated body of scholarship helped spread astrological medicine into medieval Europe?",
-            "answer": "Translated Arabic scholarship",
-            "explanation": "Medieval physicians drew heavily on translated Arabic scholarship when applying astrology to human anatomy and illness."
+            "tier": "schema",
+            "question": "How did medieval Christian beliefs about sin justify isolating people with disfiguring skin sores?",
+            "answer": "Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead",
+            "explanation": "Fusing physical disease with moral guilt led communities to treat leprosy as visible proof of sin, enforcing burial-style separation rites and exile to Lazar houses."
           },
           {
             "stage": 4,
-            "question": "How did medieval pilgrims physically interact with saints' relics to seek miraculous healing?",
-            "answer": "Kissing or touching holy relics of saints",
-            "explanation": "Pilgrims kissed or touched holy bones, dried blood, or fragments of the True Cross to channel divine grace."
-          },
-          {
-            "stage": 5,
-            "question": "Why did Catholic Church authorities enthusiastically endorse the medical writings of the pagan physician Galen?",
-            "answer": "Galen's doctrine promoted a single purposeful creator",
-            "explanation": "Galen's 'purposeful creator' doctrine taught that the body was designed by one creator, fitting Christian theology."
+            "tier": "schema",
+            "question": "How did monastic control over shrines and manuscript libraries reinforce religious authority in medicine?",
+            "answer": "Monks promoted saintly healing grace while condemning scholars who questioned approved Latin books",
+            "explanation": "By controlling both miraculous relic shrines and hand-copied Latin scriptoria, the Church kept healing rooted in devotion while suppressing independent scientific observation."
           }
         ]
       },
@@ -2537,8 +2559,8 @@ export default {
               },
               "question_badge": "Change & Continuity",
               "question_type": "Change & Continuity",
-              "question": "What does Source A reveal about how educated scholars in Medieval England explained the natural causes of illness?",
-              "model_answer": "Source A shows that medieval English scholars understood sickness rationally as an imbalance or corruption of the four bodily humours caused by poor diet, bad air, or excess heat, drawing heavily on classical Greek and Galenic books rather than relying solely on magic.",
+              "question": "Why does Bartholomew’s c.1240 textbook focus on pulse, urine, diet, and foul air rather than blaming sickness on magic or witchcraft?",
+              "model_answer": "Bartholomew presents illness as a natural imbalance of the four bodily humours triggered by poor diet, bad air, or excess heat and cold. This reflects how educated medieval scholars synthesised classical Greek and Galenic books with Christian learning to explain disease rationally.",
               "text": "Sickness cometh of the failing or of the distemperance of the four humours—blood, phlegm, choler, and melancholy—which govern the whole body. When these fluids become corrupt through evil diet, foul smoky air, or overmuch heat and cold, fevers and imposthumes arise. Therefore the wise physician seeketh first to know the natural complexion of the sick man by his pulse and urine.",
               "content": "Sickness cometh of the failing or of the distemperance of the four humours—blood, phlegm, choler, and melancholy—which govern the whole body. When these fluids become corrupt through evil diet, foul smoky air, or overmuch heat and cold, fevers and imposthumes arise. Therefore the wise physician seeketh first to know the natural complexion of the sick man by his pulse and urine.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_1_2_sA.mp3",
@@ -2737,8 +2759,8 @@ export default {
           },
           "question_badge": "Change & Continuity",
           "question_type": "Change & Continuity",
-          "question": "What does Source A reveal about how educated scholars in Medieval England explained the natural causes of illness?",
-          "model_answer": "Source A shows that medieval English scholars understood sickness rationally as an imbalance or corruption of the four bodily humours caused by poor diet, bad air, or excess heat, drawing heavily on classical Greek and Galenic books rather than relying solely on magic.",
+          "question": "Why does Bartholomew’s c.1240 textbook focus on pulse, urine, diet, and foul air rather than blaming sickness on magic or witchcraft?",
+          "model_answer": "Bartholomew presents illness as a natural imbalance of the four bodily humours triggered by poor diet, bad air, or excess heat and cold. This reflects how educated medieval scholars synthesised classical Greek and Galenic books with Christian learning to explain disease rationally.",
           "text": "Sickness cometh of the failing or of the distemperance of the four humours—blood, phlegm, choler, and melancholy—which govern the whole body. When these fluids become corrupt through evil diet, foul smoky air, or overmuch heat and cold, fevers and imposthumes arise. Therefore the wise physician seeketh first to know the natural complexion of the sick man by his pulse and urine.",
           "content": "Sickness cometh of the failing or of the distemperance of the four humours—blood, phlegm, choler, and melancholy—which govern the whole body. When these fluids become corrupt through evil diet, foul smoky air, or overmuch heat and cold, fevers and imposthumes arise. Therefore the wise physician seeketh first to know the natural complexion of the sick man by his pulse and urine.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_1_2_sA.mp3",
@@ -3008,7 +3030,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Focused GCSE revision explainer on Hippocrates, the Hippocratic Oath, clinical observation, and rejecting supernatural explanations in favour of natural humoral balance. Recommended Watch Window: 00:00–04:50 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:00] Quick Check:</strong> Why is Hippocrates regarded as a turning point toward rational, natural explanations of illness?</li><li><strong>[03:10] Hinge Question:</strong> How did medieval university physicians use Hippocratic clinical observation alongside urine charts without discovering the true cause of disease?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> He rejected blaming the gods for sickness and insisted illness had physical, bodily causes that doctors should record carefully.</li><li><strong>Hinge Question:</strong> Medieval physicians checked pulse and inspected urine colour, smell, and taste to judge humoral balance rather than testing for infection.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> He rejected blaming the gods for sickness and insisted illness had physical, bodily causes that doctors should record carefully.</li><li><strong>Hinge Question:</strong> Medieval physicians checked pulse and inspected urine colour, smell, and taste to judge humoral balance rather than testing for infection.</li></ol>",
+          "channel": "MrClokeHistory"
         },
         {
           "type": "youtube",
@@ -3019,7 +3042,10 @@ export default {
           "pathway": "Scientific Theory",
           "teacher_guidance": "Clear breakdown of Blood, Phlegm, Yellow Bile, and Black Bile, seasons and elements, and Galen's Theory of Opposites. Recommended Watch Window: 00:00–04:50 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> Name the Four Humours and the seasonal properties linked with each.</li><li><strong>[02:30] Hinge Question:</strong> Explain Galen's 'Theory of Opposites' using the example of a patient suffering from a cold, wet winter fever.</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Blood (hot/wet, spring), Yellow Bile (hot/dry, summer), Black Bile (cold/dry, autumn), and Phlegm (cold/wet, winter).</li><li><strong>Hinge Question:</strong> Galen taught that excess phlegm (cold and wet) should be counterbalanced with hot, dry remedies such as fiery pepper or warming draughts.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Blood (hot/wet, spring), Yellow Bile (hot/dry, summer), Black Bile (cold/dry, autumn), and Phlegm (cold/wet, winter).</li><li><strong>Hinge Question:</strong> Galen taught that excess phlegm (cold and wet) should be counterbalanced with hot, dry remedies such as fiery pepper or warming draughts.</li></ol>",
+          "channel": "MrClokeHistory",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -3029,7 +3055,10 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Dr Adam Rutherford examines Galen's animal dissections and why nobody overturned his anatomical mistakes for over 1,300 years. Recommended Watch Window: 00:15–04:55 • Lesson Phase: Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Which animals did Galen dissect because Roman law forbade human dissection?</li><li><strong>[02:30] Explain:</strong> Identify two anatomical mistakes Galen made when applying animal anatomy to humans.</li><li><strong>[04:00] Challenge:</strong> Why did medieval university dissections reinforce Galen's texts rather than expose his mistakes?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Barbary macaques (apes), pigs, and dogs.</li><li><strong>Explain:</strong> He claimed the human lower jaw was two joined bones rather than one solid mandible, and that blood passed through invisible pores in the heart's septum.</li><li><strong>Challenge:</strong> Professors read Galen aloud from a high lectern while barber-surgeons cut below simply to illustrate—never to test—the ancient text.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Barbary macaques (apes), pigs, and dogs.</li><li><strong>Explain:</strong> He claimed the human lower jaw was two joined bones rather than one solid mandible, and that blood passed through invisible pores in the heart's septum.</li><li><strong>Challenge:</strong> Professors read Galen aloud from a high lectern while barber-surgeons cut below simply to illustrate—never to test—the ancient text.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "era",
@@ -3039,7 +3068,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 04:00–15:30 | Lesson Phase: Hippocratic & Galenic Theory vs Church Authority | Tone Alert: BBC Two History File tracing the shift from supernatural explanations to Hippocrates’ Four Humours, Galen, and how Christian and Islamic scholars preserved classical medicine.",
           "viewing_task": "[05:00] Recall: How did Hippocrates’ theory of the Four Humours challenge purely supernatural explanations of illness?\n[11:30] Hinge Question: Why did the medieval Catholic Church champion Galen’s writings for over 1,000 years while discouraging doctors from questioning his anatomical errors?",
-          "model_answer": "Hippocrates argued disease had natural physical causes rooted in an imbalance of blood, phlegm, yellow bile, and black bile, encouraging clinical observation rather than blaming angry gods. The medieval Church endorsed Galen because his belief that the human body was designed by a single Creator fitted Christian theology, turning Galenic texts into unquestionable dogma."
+          "model_answer": "Hippocrates argued disease had natural physical causes rooted in an imbalance of blood, phlegm, yellow bile, and black bile, encouraging clinical observation rather than blaming angry gods. The medieval Church endorsed Galen because his belief that the human body was designed by a single Creator fitted Christian theology, turning Galenic texts into unquestionable dogma.",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -3504,17 +3534,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which ancient authority’s influence ensured medieval English physicians rarely questioned humoral theory?",
-          "q": "Which ancient authority’s influence ensured medieval English physicians rarely questioned humoral theory?",
-          "options": [
-            "Edwin Chadwick",
-            "Claudius Galen",
-            "Louis Pasteur",
-            "James Simpson"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Claudius Galen",
-          "a": "Claudius Galen",
-          "explanation": "The Catholic Church endorsed Claudius Galen’s books as confirming a divine Creator, cementing his authority for over a millennium."
+          "tier": "schema",
+          "question": "Why did medieval university doctors fail to spot anatomical mistakes in classical Roman texts?",
+          "q": "Why did medieval university doctors fail to spot anatomical mistakes in classical Roman texts?",
+          "options": [
+            "Professors treated ancient books as fixed truth rather than testing ideas in dissections",
+            "Monastic libraries accidentally burned every Greek manuscript detailing human jaws and hearts",
+            "English universities taught anatomy solely through inspecting twenty-shade urine wheels outdoors",
+            "Town barber-surgeons hid executed corpses so university scholars could never inspect organs"
+          ],
+          "answer": "Professors treated ancient books as fixed truth rather than testing ideas in dissections",
+          "a": "Professors treated ancient books as fixed truth rather than testing ideas in dissections",
+          "explanation": "University training revolved around debating hand-copied Latin books rather than practical cutting, leaving centuries-old animal dissection errors unchallenged."
         },
         {
           "stage": 2,
@@ -3574,17 +3609,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What active humoral treatment theory, inherited from Claudius Galen, did medieval English physicians follow?",
-          "q": "What active humoral treatment theory, inherited from Claudius Galen, did medieval English physicians follow?",
-          "options": [
-            "The Theory of Opposites",
-            "Germ Theory",
-            "Spontaneous Generation",
-            "The Theory of Contagion"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Theory of Opposites",
-          "a": "The Theory of Opposites",
-          "explanation": "Medieval English physicians obeyed Galen's inherited Theory of Opposites, arguing that contraries cure contraries."
+          "tier": "schema",
+          "question": "How did medieval doctors decide whether to prescribe warming spices or cooling herbs?",
+          "q": "How did medieval doctors decide whether to prescribe warming spices or cooling herbs?",
+          "options": [
+            "They matched hot or cold remedies to rebalance excess seasonal bodily humours",
+            "They tasted boiling street tar to test which planet poisoned the summer air",
+            "They used compound microscopes to count germs inside winter mucus and summer vomit",
+            "They relied solely on parish priests choosing herbs linked to each saint's feast"
+          ],
+          "answer": "They matched hot or cold remedies to rebalance excess seasonal bodily humours",
+          "a": "They matched hot or cold remedies to rebalance excess seasonal bodily humours",
+          "explanation": "Combining the Four Humours with the Theory of Opposites meant doctors treated excess winter phlegm with hot pepper and hot summer fevers with cooling cucumber."
         },
         {
           "stage": 3,
@@ -3658,17 +3698,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "How many distinct shades of urine were shown on a medieval physician's urine diagnostic wheel?",
-          "q": "How many distinct shades of urine were shown on a medieval physician's urine diagnostic wheel?",
-          "options": [
-            "Four distinct shades",
-            "Seven distinct shades",
-            "Twenty distinct shades",
-            "Fifty distinct shades"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Twenty distinct shades",
-          "a": "Twenty distinct shades",
-          "explanation": "Physicians matched samples against a colourful urine diagnostic wheel displaying twenty shades from white to black."
+          "tier": "schema",
+          "question": "Why did learned doctors' diagnostic tools and town street fires fail to stop epidemics?",
+          "q": "Why did learned doctors' diagnostic tools and town street fires fail to stop epidemics?",
+          "options": [
+            "Doctors knew nothing of microscopic germs and blamed foul air from open sewage",
+            "Glass urine flasks shattered whenever winter frost froze stagnant town cesspools solid",
+            "Town councils refused to clear rotting offal because butchers paid steep royal taxes",
+            "Star charts banned doctors from prescribing cooling herbs during warm autumn months"
+          ],
+          "answer": "Doctors knew nothing of microscopic germs and blamed foul air from open sewage",
+          "a": "Doctors knew nothing of microscopic germs and blamed foul air from open sewage",
+          "explanation": "Without germ theory, uroscopy flasks and miasma-clearing tar barrels targeted symptoms and bad smells rather than real microscopic pathogens."
         },
         {
           "stage": 4,
@@ -4234,34 +4279,16 @@ export default {
             "explanation": "Translated into Latin and copied in monasteries, Claudius Galen’s works formed the unquestioned authority in medieval English universities."
           },
           {
-            "stage": 2,
-            "question": "What were the four essential bodily fluids in the classical Theory of the Four Humours?",
-            "answer": "Blood, phlegm, yellow bile, and black bile",
-            "explanation": "Humoral theory taught that the human body comprised blood, phlegm, yellow bile, and black bile in delicate balance."
-          },
-          {
-            "stage": 3,
-            "question": "What active humoral treatment theory, inherited from Claudius Galen, did medieval English physicians follow?",
-            "answer": "The Theory of Opposites",
-            "explanation": "Medieval English physicians obeyed Galen's inherited Theory of Opposites, arguing that contraries cure contraries."
-          },
-          {
-            "stage": 4,
-            "question": "What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?",
-            "answer": "A matula (uroscopy urine flask)",
-            "explanation": "Physicians held the glass matula up to the light to inspect a patient's urine without touching the patient."
-          },
-          {
-            "stage": 5,
-            "question": "What did the classical and medieval miasma theory blame for widespread epidemic outbreaks?",
-            "answer": "Poisonous bad air rising from decaying organic waste",
-            "explanation": "Miasma theory taught that foul vapours rising from rotting corpses, swamps, and waste poisoned the air."
-          },
-          {
             "stage": 1,
             "question": "What did classical rational explanations emphasise instead of attributing every sickness purely to angry spirits?",
             "answer": "Physical natural causes and bodily fluid imbalances",
             "explanation": "Rational explanations taught that illnesses arose from physical causes inside the human body rather than supernatural forces alone."
+          },
+          {
+            "stage": 2,
+            "question": "What were the four essential bodily fluids in the classical Theory of the Four Humours?",
+            "answer": "Blood, phlegm, yellow bile, and black bile",
+            "explanation": "Humoral theory taught that the human body comprised blood, phlegm, yellow bile, and black bile in delicate balance."
           },
           {
             "stage": 2,
@@ -4277,15 +4304,36 @@ export default {
           },
           {
             "stage": 4,
-            "question": "How did medieval physicians examine urine samples inside a matula to detect internal imbalances?",
-            "answer": "Inspecting clarity, sediment, density, and tasting drops",
-            "explanation": "Doctors scrutinised urine clarity, sediment, and colour, and even tasted drops to detect sweet or acidic humours."
+            "question": "What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?",
+            "answer": "A matula (uroscopy urine flask)",
+            "explanation": "Physicians held the glass matula up to the light to inspect a patient's urine without touching the patient."
           },
           {
             "stage": 5,
-            "question": "What features of medieval town streets intensified fears of corrupt miasmatic stenches?",
-            "answer": "Open sewage, cesspools, and rotting butchery offal",
-            "explanation": "Unpaved medieval streets clogged with open sewage, cesspools, and animal offal created overpowering stenches feared as miasma."
+            "question": "What did the classical and medieval miasma theory blame for widespread epidemic outbreaks?",
+            "answer": "Poisonous bad air rising from decaying organic waste",
+            "explanation": "Miasma theory taught that foul vapours rising from rotting corpses, swamps, and waste poisoned the air."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did medieval university doctors fail to spot anatomical mistakes in classical Roman texts?",
+            "answer": "Professors treated ancient books as fixed truth rather than testing ideas in dissections",
+            "explanation": "University training revolved around debating hand-copied Latin books rather than practical cutting, leaving centuries-old animal dissection errors unchallenged."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did medieval doctors decide whether to prescribe warming spices or cooling herbs?",
+            "answer": "They matched hot or cold remedies to rebalance excess seasonal bodily humours",
+            "explanation": "Combining the Four Humours with the Theory of Opposites meant doctors treated excess winter phlegm with hot pepper and hot summer fevers with cooling cucumber."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did learned doctors' diagnostic tools and town street fires fail to stop epidemics?",
+            "answer": "Doctors knew nothing of microscopic germs and blamed foul air from open sewage",
+            "explanation": "Without germ theory, uroscopy flasks and miasma-clearing tar barrels targeted symptoms and bad smells rather than real microscopic pathogens."
           }
         ]
       },
@@ -4437,15 +4485,15 @@ export default {
               "caption": "Extract from a medieval guild pharmacopoeia describing the compounding, maturation, and civic inspection of the universal antidote Theriac.",
               "desc": "Guild recipe book detailing the 64 ingredients and ten-year maturation of Theriac (Venice Treacle) to expel poison from the body.",
               "question_badge": "Continuity & Wealth Divide",
-              "question_type": "Change & Continuity",
-              "question": "What does Source D reveal about how wealth shaped access to remedies like Theriac compared to everyday herbal simples?",
-              "model_answer": "Compounding 64 imported spices, opium, and viper flesh into Theriac made it an exotic luxury reserved for nobles and rich merchants, whereas ordinary peasants relied on affordable local remedies like honey, plantain, garlic, and chamomile—which often worked better as mild natural antiseptics.",
+              "question_type": "Continuity & Wealth Divide",
+              "question": "Why would requiring sixty-four imported ingredients and ten years of maturation put Theriac completely beyond the reach of ordinary medieval villagers?",
+              "model_answer": "Importing spices such as cinnamon, saffron, and Theban opium and storing the mixture for ten years made Theriac an enormously expensive luxury reserved for nobles and rich merchants. Ordinary peasants instead relied on affordable local herbs like honey, garlic, and plantain, which often had gentler antiseptic benefits.",
               "citation": "The Wellcome Library, London (MS 547, fol. 44r).",
               "provenance": "Apothecary Guild Compendium on Electuaries and Antidotes, Northern Italy, c.1400. Wellcome MS 547.",
               "source_context": "Compendium on the Preparation of Theriac, Guild of Apothecaries (c.1400). Apothecary guild treatise on compounding Theriac, c.1400. Believed to purge poison and corrupt humours from vital organs. **Hinge Question:** How did the reliance on exotic foreign ingredients in Theriac demonstrate medieval Europe’s connection to global trade networks?",
               "content": "Theriac is the sovereign preservative against all poisons and corrupt pestilences. It must be compounded of sixty-four chosen simples, including the flesh of dried vipers, opium of Thebes, cinnamon, saffron, and asphaltum, boiled together in aged white wine and clarified honey. It must mature in earthen vessels for ten years before it attaineth its full virtue to expel corrupt poisons from the heart. The public compounding shall be inspected by the city magistrates to ensure no false ingredients are substituted.",
               "teacher_notes": {
-                "source_context": "Apothecary guild treatise on compounding Theriac, c.1400. Believed to purge poison and corrupt humours from vital organs."
+                "source_context": "Compendium on the Preparation of Theriac, Guild of Apothecaries (c.1400). Apothecary guild treatise on compounding Theriac, c.1400. Believed to purge poison and corrupt humours from vital organs. **Hinge Question:** How did the reliance on exotic foreign ingredients in Theriac demonstrate medieval Europe’s connection to global trade networks?"
               },
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_1_3_sD.mp3",
               "studio_voice_label": "Compendium on the Preparation of…",
@@ -4580,9 +4628,9 @@ export default {
           "caption": "Extract from a medieval guild pharmacopoeia describing the compounding, maturation, and civic inspection of the universal antidote Theriac.",
           "desc": "Guild recipe book detailing the 64 ingredients and ten-year maturation of Theriac (Venice Treacle) to expel poison from the body.",
           "question_badge": "Continuity & Wealth Divide",
-          "question_type": "Change & Continuity",
-          "question": "What does Source D reveal about how wealth shaped access to remedies like Theriac compared to everyday herbal simples?",
-          "model_answer": "Compounding 64 imported spices, opium, and viper flesh into Theriac made it an exotic luxury reserved for nobles and rich merchants, whereas ordinary peasants relied on affordable local remedies like honey, plantain, garlic, and chamomile—which often worked better as mild natural antiseptics.",
+          "question_type": "Continuity & Wealth Divide",
+          "question": "Why would requiring sixty-four imported ingredients and ten years of maturation put Theriac completely beyond the reach of ordinary medieval villagers?",
+          "model_answer": "Importing spices such as cinnamon, saffron, and Theban opium and storing the mixture for ten years made Theriac an enormously expensive luxury reserved for nobles and rich merchants. Ordinary peasants instead relied on affordable local herbs like honey, garlic, and plantain, which often had gentler antiseptic benefits.",
           "citation": "The Wellcome Library, London (MS 547, fol. 44r).",
           "provenance": "Apothecary Guild Compendium on Electuaries and Antidotes, Northern Italy, c.1400. Wellcome MS 547.",
           "source_context": "Compendium on the Preparation of Theriac, Guild of Apothecaries (c.1400). Apothecary guild treatise on compounding Theriac, c.1400. Believed to purge poison and corrupt humours from vital organs. **Hinge Question:** How did the reliance on exotic foreign ingredients in Theriac demonstrate medieval Europe’s connection to global trade networks?",
@@ -4788,7 +4836,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise Edexcel GCSE overview of phlebotomy (venesection, leeches, cupping), emetics/laxatives, herbal remedies like theriaca, and bathing. Recommended Watch Window: 00:00–02:35 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> Identify the three methods medieval practitioners used to bleed a patient.</li><li><strong>[01:45] Hinge Question:</strong> What was 'theriaca', and why did both rich and poor patients trust herbal mixtures even when humoral theory was flawed?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Cutting a vein (venesection), applying leeches, and heated brass cupping glasses.</li><li><strong>Hinge Question:</strong> Theriaca was a prestigious multi-ingredient spice and herb compound; herbal remedies such as aloe vera, mint, honey, and willow bark genuinely soothed symptoms or mildly reduced infection.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Cutting a vein (venesection), applying leeches, and heated brass cupping glasses.</li><li><strong>Hinge Question:</strong> Theriaca was a prestigious multi-ingredient spice and herb compound; herbal remedies such as aloe vera, mint, honey, and willow bark genuinely soothed symptoms or mildly reduced infection.</li></ol>",
+          "channel": "The Home Ed Portal"
         },
         {
           "type": "youtube",
@@ -4799,7 +4848,10 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Animated English Heritage overview of humour balancing, urine charts, bloodletting, and medieval apothecary recipes. Recommended Watch Window: 00:00–03:45 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:05] Quick Check:</strong> Why was bloodletting dangerous even when performed carefully using vein charts?</li><li><strong>[02:35] Hinge Question:</strong> How did medieval herbal remedies blend practical plant lore with religious prayers and astrological timing?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Excessive blood loss weakened patients already fighting disease, and unsterilised lancets introduced fatal bacterial sepsis.</li><li><strong>Hinge Question:</strong> Healers used genuinely soothing herbs like poppy and honey, yet harvested them under specific planets while reciting prayers because they believed God placed healing powers inside plants.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Excessive blood loss weakened patients already fighting disease, and unsterilised lancets introduced fatal bacterial sepsis.</li><li><strong>Hinge Question:</strong> Healers used genuinely soothing herbs like poppy and honey, yet harvested them under specific planets while reciting prayers because they believed God placed healing powers inside plants.</li></ol>",
+          "channel": "English Heritage",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -4810,7 +4862,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Structured BBC Bitesize GCSE walkthrough connecting preventative Regimen Sanitatis, street-cleaning laws against miasma, and humoral treatments. Recommended Watch Window: 00:30–06:00 • Lesson Phase: Synthesis.",
           "viewing_task": "<ol><li><strong>[01:40] Recall:</strong> What was the <em>Regimen Sanitatis</em> prescribed to wealthy patients to prevent illness?</li><li><strong>[04:15] Explain:</strong> How did medieval towns try to prevent miasma (bad air), and why could only wealthy households follow full preventative advice?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> A personalised daily hygiene, diet, exercise, sleep, and bathing routine designed to keep the Four Humours balanced.</li><li><strong>Hinge/Explain:</strong> Towns hired rakers, fined butchers for dumping offal, and burned sweet herbs, while tailored diets and private scented baths remained affordable only for nobles and merchants.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> A personalised daily hygiene, diet, exercise, sleep, and bathing routine designed to keep the Four Humours balanced.</li><li><strong>Hinge/Explain:</strong> Towns hired rakers, fined butchers for dumping offal, and burned sweet herbs, while tailored diets and private scented baths remained affordable only for nobles and merchants.</li></ol>",
+          "channel": "BBC Bitesize - GCSE Revision Support"
         }
       ],
       "workbook_stages": [
@@ -5330,17 +5383,21 @@ export default {
         },
         {
           "stage": 2,
-          "question": "How often was bloodletting routinely administered as preventative healthcare, often weakening patients?",
-          "q": "How often was bloodletting routinely administered as preventative healthcare, often weakening patients?",
-          "options": [
-            "Every spring",
-            "Only once in childhood",
-            "Every hour during winter",
-            "Only after battlefield amputations"
+          "stages": [
+            2
           ],
-          "answer": "Every spring",
-          "a": "Every spring",
-          "explanation": "Routine preventative bloodletting every spring left millions of medieval patients pale and dangerously weakened."
+          "tier": "schema",
+          "question": "Why did heavy medieval bloodletting often leave sick patients weaker instead of cured?",
+          "q": "Why did heavy medieval bloodletting often leave sick patients weaker instead of cured?",
+          "options": [
+            "Doctors drained fluid from frail bodies believing excess blood caused fevers and inflammation",
+            "Barber-surgeons mixed caustic antimony potions into pewter bowls before closing cut veins",
+            "Freshwater leeches injected foul miasma vapours straight into patients' inflamed lungs",
+            "Routine spring bleeding stopped patients from eating boiled herbs or soothing honey syrups"
+          ],
+          "answer": "Doctors drained fluid from frail bodies believing excess blood caused fevers and inflammation",
+          "a": "Doctors drained fluid from frail bodies believing excess blood caused fevers and inflammation",
+          "explanation": "Guided by humoral theory, practitioners cut veins or applied heated cupping vessels even to weak patients, causing dangerous blood loss."
         },
         {
           "stage": 3,
@@ -5386,17 +5443,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which humour was lower-intestinal purging with laxatives and clysters designed to evacuate?",
-          "q": "Which humour was lower-intestinal purging with laxatives and clysters designed to evacuate?",
-          "options": [
-            "Black bile",
-            "Yellow bile",
-            "Pure arterial blood",
-            "Vital lung spirits"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Black bile",
-          "a": "Black bile",
-          "explanation": "Laxatives and clysters evacuated putrid matter and black bile to restore internal humoral harmony."
+          "tier": "schema",
+          "question": "Why did violent vomiting and purging convince medieval healers that bodily harmony was returning?",
+          "q": "Why did violent vomiting and purging convince medieval healers that bodily harmony was returning?",
+          "options": [
+            "Dramatic evacuation of stomach and gut fluids seemed clear proof of internal cleansing",
+            "Bitter hellebore potions destroyed bacterial infections inside the bloodstream within hours",
+            "Warm chamomile enemas cooled planetary fevers without causing painful abdominal cramps",
+            "Purging replaced all spiritual fasting and Latin prayers during the 1348 pestilence"
+          ],
+          "answer": "Dramatic evacuation of stomach and gut fluids seemed clear proof of internal cleansing",
+          "a": "Dramatic evacuation of stomach and gut fluids seemed clear proof of internal cleansing",
+          "explanation": "Because healers judged treatments by visible fluid loss, forceful emetics and clysters appeared to flush out excess yellow or black bile."
         },
         {
           "stage": 4,
@@ -5470,17 +5532,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which six lifestyle factors did the Regimen Sanitatis instruct people to keep in moderation?",
-          "q": "Which six lifestyle factors did the Regimen Sanitatis instruct people to keep in moderation?",
-          "options": [
-            "Prayer, fasting, pilgrimage, church tithes, Latin study, and penance",
-            "Bloodletting, wet cupping, purging, cautery, sweating, and spiced cordials",
-            "Diet, exercise, sleep, digestion, fresh air, and emotional tranquility",
-            "Astrology, uroscopy wheels, alchemy, herbalism, surgery, and rest"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Diet, exercise, sleep, digestion, fresh air, and emotional tranquility",
-          "a": "Diet, exercise, sleep, digestion, fresh air, and emotional tranquility",
-          "explanation": "Moderation across diet, exercise, sleep, digestion, fresh air, and calm emotions kept the humours balanced."
+          "tier": "schema",
+          "question": "Why could wealthy nobles follow preventative lifestyle rules and buy exotic antidotes more easily?",
+          "q": "Why could wealthy nobles follow preventative lifestyle rules and buy exotic antidotes more easily?",
+          "options": [
+            "Expensive apothecary antidotes and moderate daily habits demanded wealth beyond peasant families",
+            "Monastic hospitals banned poor villagers from growing mint, sage, or chamomile in cottages",
+            "Italian medical schools translated health verses exclusively into secret languages for barons",
+            "Town councils confiscated silver pomanders from rural labourers during plague outbreaks"
+          ],
+          "answer": "Expensive apothecary antidotes and moderate daily habits demanded wealth beyond peasant families",
+          "a": "Expensive apothecary antidotes and moderate daily habits demanded wealth beyond peasant families",
+          "explanation": "Luxury 70-ingredient theriac, silver pomanders, and balanced leisure under Salerno's health rules were far out of reach for working peasants."
         },
         {
           "stage": 5,
@@ -5908,7 +5975,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Medieval Surgeon Treating a Head Wound, Chirurgia of Roger Frugardi (c.1300). Created around 1300 (BL MS Sloane 1977), this illumination illustrates practical wound care taught through craft apprenticeship. Unlike élite physicians who studied theoretical Latin texts, barber-surgeons carried out bloodletting, tooth extraction, lancing boils, and wound suturing. **Hinge Question:** Why did medieval society grant lower social status to practical surgeons who stitched wounds than to university physicians who only inspected urine?",
+          "Source A": "Geoffrey Chaucer, Description of the 'Doctour of Phisik', The Canterbury Tales (c.1387). Chaucer’s satirical portrait reflects contemporary scepticism towards university-trained physicians who quoted Galen and astrology while charging steep fees alongside partnered apothecaries. **Hinge Question:** Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?",
           "Source B": "Guild Ordinances of the Barber-Surgeons of London (1368). London Barber-Surgeons' Guild Ordinances, 1368. Urban craft guilds strictly controlled apprenticeships and prosecuted untrained practitioners. **Hinge Question:** How did guild regulations protect patients from dangerous quackery while simultaneously restricting access to affordable healthcare?",
           "Source C": "Tomb of Prior Rahere, Founder of St Bartholomew’s Hospital (Founded 1123; Etching 1818). Founded in 1123 by courtier-turned-monk Rahere after a fever vision on pilgrimage to Rome, St Bartholomew’s Hospital was staffed by Augustinian canons and sisters whose primary duty was Christian hospitality and prayer (\"care not cure\"). **Hinge Question:** Why did medieval monastic hospitals refuse to admit patients suffering from contagious pestilence or leprosy?",
           "Source D": "Statutes of St Bartholomew’s Hospital, London (1123 / 1316 revision). Statutes of St Bartholomew’s Hospital, 1316 revision. Monastic hospitals were designed for rest and spiritual preparation for death. **Hinge Question:** Why did medieval monastic hospitals refuse admission to pregnant women, lepers, and those suffering from infectious pestilence?",
@@ -5993,15 +6060,21 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why were religious treatments considered mandatory before physical medicines in medieval England?",
-            "answer": "Sickness was interpreted as a trial or punishment from God",
-            "explanation": "Because illness was viewed as God's punishment or spiritual test, patients first sought divine reconciliation."
+            "question": "What bedside religious practices did communities and monastic clergy perform for sick patients?",
+            "answer": "Penance, fasting, chanted Latin prayers, and intercessory masses",
+            "explanation": "Communities fasted in penance while clergy recited Latin prayers and intercessory masses imploring saints for healing."
           },
           {
             "stage": 2,
             "question": "What was the most widespread rational physical treatment in medieval medicine to remove excess blood?",
             "answer": "Phlebotomy (bloodletting)",
             "explanation": "Phlebotomy, or bloodletting, was the universal physical treatment intended to remove hot, corrupted blood."
+          },
+          {
+            "stage": 2,
+            "question": "What specialised metal blade or living creature did surgeons use to draw blood during phlebotomy?",
+            "answer": "Specialised iron fleams or freshwater leeches",
+            "explanation": "Surgeons incised veins with iron fleams or placed blood-sucking freshwater leeches onto delicate skin."
           },
           {
             "stage": 3,
@@ -6023,33 +6096,30 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What bedside religious practices did communities and monastic clergy perform for sick patients?",
-            "answer": "Penance, fasting, chanted Latin prayers, and intercessory masses",
-            "explanation": "Communities fasted in penance while clergy recited Latin prayers and intercessory masses imploring saints for healing."
+            "question": "Why were religious treatments considered mandatory before physical medicines in medieval England?",
+            "answer": "Sickness was interpreted as a trial or punishment from God",
+            "explanation": "Because illness was viewed as God's punishment or spiritual test, patients first sought divine reconciliation."
           },
           {
             "stage": 2,
-            "question": "What specialised metal blade or living creature did surgeons use to draw blood during phlebotomy?",
-            "answer": "Specialised iron fleams or freshwater leeches",
-            "explanation": "Surgeons incised veins with iron fleams or placed blood-sucking freshwater leeches onto delicate skin."
+            "tier": "schema",
+            "question": "Why did heavy medieval bloodletting often leave sick patients weaker instead of cured?",
+            "answer": "Doctors drained fluid from frail bodies believing excess blood caused fevers and inflammation",
+            "explanation": "Guided by humoral theory, practitioners cut veins or applied heated cupping vessels even to weak patients, causing dangerous blood loss."
           },
           {
             "stage": 3,
-            "question": "Which corrupt humour were emetic vomiting potions specifically intended to expel from the stomach?",
-            "answer": "Yellow bile",
-            "explanation": "Physicians induced vomiting with caustic emetics to purge excess toxic yellow bile from the upper digestive tract."
-          },
-          {
-            "stage": 4,
-            "question": "Which common local medicinal plants did healers brew into teas, honey syrups, and poultices?",
-            "answer": "Mint, chamomile, sage, and plantain",
-            "explanation": "Peasant households relied on affordable remedies made from local mint, chamomile, sage, and plantain."
+            "tier": "schema",
+            "question": "Why did violent vomiting and purging convince medieval healers that bodily harmony was returning?",
+            "answer": "Dramatic evacuation of stomach and gut fluids seemed clear proof of internal cleansing",
+            "explanation": "Because healers judged treatments by visible fluid loss, forceful emetics and clysters appeared to flush out excess yellow or black bile."
           },
           {
             "stage": 5,
-            "question": "Which six lifestyle factors did the Regimen Sanitatis instruct people to keep in moderation?",
-            "answer": "Diet, exercise, sleep, digestion, fresh air, and emotional tranquility",
-            "explanation": "Moderation across diet, exercise, sleep, digestion, fresh air, and calm emotions kept the humours balanced."
+            "tier": "schema",
+            "question": "Why could wealthy nobles follow preventative lifestyle rules and buy exotic antidotes more easily?",
+            "answer": "Expensive apothecary antidotes and moderate daily habits demanded wealth beyond peasant families",
+            "explanation": "Luxury 70-ingredient theriac, silver pomanders, and balanced leisure under Salerno's health rules were far out of reach for working peasants."
           }
         ]
       },
@@ -6072,19 +6142,19 @@ export default {
               "citation": "Geoffrey Chaucer, General Prologue to The Canterbury Tales, lines 411–444 (c.1387).",
               "caption": "Fourteenth-century English literary portrait highlighting a university physician’s training in astronomy and Claudius Galen—and his high fees in gold.",
               "desc": "Fourteenth-century English literary portrait highlighting a university physician’s training in astronomy and Claudius Galen—and his high fees in gold.",
-              "source_context": "Medieval Surgeon Treating a Head Wound, Chirurgia of Roger Frugardi (c.1300). Created around 1300 (BL MS Sloane 1977), this illumination illustrates practical wound care taught through craft apprenticeship. Unlike élite physicians who studied theoretical Latin texts, barber-surgeons carried out bloodletting, tooth extraction, lancing boils, and wound suturing. **Hinge Question:** Why did medieval society grant lower social status to practical surgeons who stitched wounds than to university physicians who only inspected urine?",
+              "source_context": "Geoffrey Chaucer, Description of the 'Doctour of Phisik', The Canterbury Tales (c.1387). Chaucer’s satirical portrait reflects contemporary scepticism towards university-trained physicians who quoted Galen and astrology while charging steep fees alongside partnered apothecaries. **Hinge Question:** Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?",
               "teacher_notes": {
-                "source_context": "Fewer than 100 university-trained physicians practised across all of 14th-century England after seven to ten years studying Latin authorities at Oxford, Cambridge, or continental universities."
+                "source_context": "Geoffrey Chaucer, Description of the 'Doctour of Phisik', The Canterbury Tales (c.1387). Chaucer’s satirical portrait reflects contemporary scepticism towards university-trained physicians who quoted Galen and astrology while charging steep fees alongside partnered apothecaries. **Hinge Question:** Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?"
               },
               "question_badge": "Social Hierarchy in Care",
-              "question_type": "Change & Continuity",
-              "question": "What does Source A reveal about both the book-based training of medieval physicians and why ordinary peasants rarely saw one?",
-              "model_answer": "Source A shows that elite physicians grounded their authority in astrological hours, humoral theory, and ancient authorities (such as Claudius Galen and Dioscorides) rather than hands-on surgery—and charged lucrative fees in gold (\"he loved gold in special\"), pricing them out of reach for 90% of the population.",
+              "question_type": "Social Hierarchy in Care",
+              "question": "Why does Chaucer describe his university physician as knowing 'old Galen' and astronomy—yet immediately link him to apothecaries and say 'he loved gold in special'?",
+              "model_answer": "Chaucer highlights that elite university physicians based their prestige on ancient authorities and astrology rather than hands-on treatment, while profiting alongside apothecaries from costly prescriptions. His sharp jab at their love of gold suggests that ordinary peasants could neither afford nor easily trust such expensive doctors.",
               "text": "With us there was a Doctour of Phisik; / In all this world ne was there none him lik, / To speke of phisik and of surgerye, / For he was grounded in astronomye... / Well knew he the olde Esculapius, / And Deyscorides, and eek Rufus, / And olde Galyen [Galen], authoritee supreme... / Ready he had his apothecaries / To send him drugs and his letuaries; / For each of them made other for to winne... / Therefore he loved gold in special.",
               "content": "With us there was a Doctour of Phisik; / In all this world ne was there none him lik, / To speke of phisik and of surgerye, / For he was grounded in astronomye... / Well knew he the olde Esculapius, / And Deyscorides, and eek Rufus, / And olde Galyen [Galen], authoritee supreme... / Ready he had his apothecaries / To send him drugs and his letuaries; / For each of them made other for to winne... / Therefore he loved gold in special.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_1_4_sA.mp3",
               "studio_voice_label": "Geoffrey Chaucer (c.1387)",
-              "hinge_question": "Why did medieval society grant lower social status to practical surgeons who stitched wounds than to university physicians who only inspected urine?"
+              "hinge_question": "Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?"
             }
           ],
           "paragraphs": [
@@ -6310,19 +6380,19 @@ export default {
           "citation": "Geoffrey Chaucer, General Prologue to The Canterbury Tales, lines 411–444 (c.1387).",
           "caption": "Fourteenth-century English literary portrait highlighting a university physician’s training in astronomy and Claudius Galen—and his high fees in gold.",
           "desc": "Fourteenth-century English literary portrait highlighting a university physician’s training in astronomy and Claudius Galen—and his high fees in gold.",
-          "source_context": "Medieval Surgeon Treating a Head Wound, Chirurgia of Roger Frugardi (c.1300). Created around 1300 (BL MS Sloane 1977), this illumination illustrates practical wound care taught through craft apprenticeship. Unlike élite physicians who studied theoretical Latin texts, barber-surgeons carried out bloodletting, tooth extraction, lancing boils, and wound suturing. **Hinge Question:** Why did medieval society grant lower social status to practical surgeons who stitched wounds than to university physicians who only inspected urine?",
+          "source_context": "Geoffrey Chaucer, Description of the 'Doctour of Phisik', The Canterbury Tales (c.1387). Chaucer’s satirical portrait reflects contemporary scepticism towards university-trained physicians who quoted Galen and astrology while charging steep fees alongside partnered apothecaries. **Hinge Question:** Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?",
           "teacher_notes": {
             "source_context": "Fewer than 100 university-trained physicians practised across all of 14th-century England after seven to ten years studying Latin authorities at Oxford, Cambridge, or continental universities."
           },
           "question_badge": "Social Hierarchy in Care",
-          "question_type": "Change & Continuity",
-          "question": "What does Source A reveal about both the book-based training of medieval physicians and why ordinary peasants rarely saw one?",
-          "model_answer": "Source A shows that elite physicians grounded their authority in astrological hours, humoral theory, and ancient authorities (such as Claudius Galen and Dioscorides) rather than hands-on surgery—and charged lucrative fees in gold (\"he loved gold in special\"), pricing them out of reach for 90% of the population.",
+          "question_type": "Social Hierarchy in Care",
+          "question": "Why does Chaucer describe his university physician as knowing 'old Galen' and astronomy—yet immediately link him to apothecaries and say 'he loved gold in special'?",
+          "model_answer": "Chaucer highlights that elite university physicians based their prestige on ancient authorities and astrology rather than hands-on treatment, while profiting alongside apothecaries from costly prescriptions. His sharp jab at their love of gold suggests that ordinary peasants could neither afford nor easily trust such expensive doctors.",
           "text": "With us there was a Doctour of Phisik; / In all this world ne was there none him lik, / To speke of phisik and of surgerye, / For he was grounded in astronomye... / Well knew he the olde Esculapius, / And Deyscorides, and eek Rufus, / And olde Galyen [Galen], authoritee supreme... / Ready he had his apothecaries / To send him drugs and his letuaries; / For each of them made other for to winne... / Therefore he loved gold in special.",
           "content": "With us there was a Doctour of Phisik; / In all this world ne was there none him lik, / To speke of phisik and of surgerye, / For he was grounded in astronomye... / Well knew he the olde Esculapius, / And Deyscorides, and eek Rufus, / And olde Galyen [Galen], authoritee supreme... / Ready he had his apothecaries / To send him drugs and his letuaries; / For each of them made other for to winne... / Therefore he loved gold in special.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_1_4_sA.mp3",
           "studio_voice_label": "Geoffrey Chaucer (c.1387)",
-          "hinge_question": "Why did medieval society grant lower social status to practical surgeons who stitched wounds than to university physicians who only inspected urine?"
+          "hinge_question": "Why did medieval society grant higher status and pay to university physicians who never touched wounds than to practical barber-surgeons?"
         },
         {
           "id": "med_l4_source_apothecary_ordinance",
@@ -6591,7 +6661,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Targeted Edexcel GCSE clip explaining why over 1,100 medieval hospitals in England prioritised warmth, clean linen, food, and prayer ('Care Not Cure') while excluding infectious patients. Recommended Watch Window: 00:00–03:10 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> Why did medieval monastic hospitals focus on 'care' rather than 'cure'?</li><li><strong>[02:10] Hinge Question:</strong> Which groups of sick people were refused entry to general monastic hospitals, and why?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Monks and nuns believed God sent illness and cured souls through prayer, so wards offered rest, clean sheets, nourishing broth, and daily Mass rather than surgery.</li><li><strong>Hinge Question:</strong> Victims of contagious diseases (leprosy, plague), pregnant women, and the insane were turned away to protect residents; lepers went to isolated lazar houses outside town walls.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Monks and nuns believed God sent illness and cured souls through prayer, so wards offered rest, clean sheets, nourishing broth, and daily Mass rather than surgery.</li><li><strong>Hinge Question:</strong> Victims of contagious diseases (leprosy, plague), pregnant women, and the insane were turned away to protect residents; lepers went to isolated lazar houses outside town walls.</li></ol>",
+          "channel": "The Home Ed Portal",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -6602,7 +6675,8 @@ export default {
           "pathway": "Case Study",
           "teacher_guidance": "Archaeological investigation of the medieval Augustinian hospital at Soutra, examining medical waste pits, bloodletting quantities, and imported medicinal seeds. Recommended Watch Window: 00:15–05:00 • Lesson Phase: Archival Evidence.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> What physical evidence did archaeologists uncover in the drainage pits of Soutra medieval hospital?</li><li><strong>[03:30] Explain:</strong> What does Soutra reveal about the balance between spiritual hospitality and practical herbal/surgical care in larger medieval infirmaries?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Large deposits of human blood waste, amputated bone fragments, and seeds of pain-relieving plants such as opium poppy, hemlock, and henbane.</li><li><strong>Explain:</strong> While most monastic hospitals offered rest and prayer, archaeological remains show some infirmaries also practised extensive bloodletting and mixed potent herbal painkillers.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Large deposits of human blood waste, amputated bone fragments, and seeds of pain-relieving plants such as opium poppy, hemlock, and henbane.</li><li><strong>Explain:</strong> While most monastic hospitals offered rest and prayer, archaeological remains show some infirmaries also practised extensive bloodletting and mixed potent herbal painkillers.</li></ol>",
+          "channel": "CB Secondary History Videos"
         },
         {
           "type": "era",
@@ -6612,7 +6686,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "BBC History File investigation into who actually treated ordinary people in medieval England—university-trained male physicians, apothecaries, barber-surgeons, and unpaid female healers. Recommended Watch Window: 01:30–08:00 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[02:45] Recall:</strong> Why were women barred from qualifying as licensed physicians in medieval England?</li><li><strong>[05:30] Explain:</strong> Why did almost all ordinary peasants and townspeople rely on local wise women, apothecaries, and barber-surgeons instead of university physicians?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Physician licences required a 7-to-10-year university degree, and medieval universities strictly excluded women from enrolment.</li><li><strong>Explain:</strong> Fewer than 100 university physicians practised across England and charged high fees affordable only to royalty and nobles, whereas wise women and apothecaries lived locally and charged modest sums.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Physician licences required a 7-to-10-year university degree, and medieval universities strictly excluded women from enrolment.</li><li><strong>Explain:</strong> Fewer than 100 university physicians practised across England and charged high fees affordable only to royalty and nobles, whereas wise women and apothecaries lived locally and charged modest sums.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -7117,17 +7192,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Alongside herbal remedies, what everyday goods were commonly sold in medieval apothecary shops?",
-          "q": "Alongside herbal remedies, what everyday goods were commonly sold in medieval apothecary shops?",
-          "options": [
-            "Spices, preserved fruits, and scented candles",
-            "Forged iron horseshoes, ploughshares, and armour",
-            "Woollen cloth, leather boots, and saddles",
-            "Illuminated Latin Bibles and church bells"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Spices, preserved fruits, and scented candles",
-          "a": "Spices, preserved fruits, and scented candles",
-          "explanation": "Apothecaries and spicers sold medicinal syrups and electuaries alongside imported spices, preserved fruits, and scented candles."
+          "tier": "schema",
+          "question": "Why did ordinary townspeople visit guild apothecaries rather than elite university physicians?",
+          "q": "Why did ordinary townspeople visit guild apothecaries rather than elite university physicians?",
+          "options": [
+            "Town shop mixers blended local garden herbs without charging a physician's exorbitant diagnostic fee",
+            "Apothecaries trained for ten years at Paris and Bologna before opening town stalls",
+            "University physicians only treated contagious leprosy patients inside isolated rural charity hospitals",
+            "Town laws banned royal court doctors from selling herbal simples or chest cordials"
+          ],
+          "answer": "Town shop mixers blended local garden herbs without charging a physician's exorbitant diagnostic fee",
+          "a": "Town shop mixers blended local garden herbs without charging a physician's exorbitant diagnostic fee",
+          "explanation": "With fewer than one hundred university physicians in England charging steep fees, urban merchants relied on guild-trained apothecaries for affordable access."
         },
         {
           "stage": 2,
@@ -7201,17 +7281,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "By 1500, over how many charity hospitals existed across England, nearly all run by religious orders?",
-          "q": "By 1500, over how many charity hospitals existed across England, nearly all run by religious orders?",
-          "options": [
-            "Fewer than twenty royal city hospitals",
-            "Exactly fifty guild hospitals",
-            "Over 1,100 monastic charity hospitals",
-            "Over ten thousand state hospitals"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Over 1,100 monastic charity hospitals",
-          "a": "Over 1,100 monastic charity hospitals",
-          "explanation": "By 1500, England had over 1,100 hospitals founded and run by Catholic monks and nuns."
+          "tier": "schema",
+          "question": "Why did medieval monastic hospitals offer warmth and broth instead of bold surgical cures?",
+          "q": "Why did medieval monastic hospitals offer warmth and broth instead of bold surgical cures?",
+          "options": [
+            "Religious orders valued immortal souls above physical cures and barred contagious plague victims",
+            "Nuns lacked copper boilers to heat elderberry oil or cautery irons on wards",
+            "Monastic hospitals sent every weary traveller straight to barber-surgeons for emergency amputations",
+            "Charity wards banned prayer and chapel services so inmates could sleep in silence"
+          ],
+          "answer": "Religious orders valued immortal souls above physical cures and barred contagious plague victims",
+          "a": "Religious orders valued immortal souls above physical cures and barred contagious plague victims",
+          "explanation": "Guided by 'care not cure', monastic hospitals focused on clean linen, wholesome broth, and viewing the chapel Mass rather than risky operations."
         },
         {
           "stage": 4,
@@ -7257,17 +7342,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Over what percentage of medieval England's population lived in rural villages far from town physicians?",
-          "q": "Over what percentage of medieval England's population lived in rural villages far from town physicians?",
-          "options": [
-            "Roughly twenty percent",
-            "Just under fifty percent",
-            "Over ninety percent",
-            "Around ten percent"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Over ninety percent",
-          "a": "Over ninety percent",
-          "explanation": "Over ninety percent of medieval people lived in rural villages and relied on household care rather than town guilds."
+          "tier": "schema",
+          "question": "Why did rural English villagers rely on mothers and wise women for everyday nursing?",
+          "q": "Why did rural English villagers rely on mothers and wise women for everyday nursing?",
+          "options": [
+            "Most people lived in rural villages far from town guilds and costly doctors",
+            "Village wise women held university degrees in midwifery from Oxford and Cambridge",
+            "Parish priests forbade peasants from using chamomile, mint, or sage grown at home",
+            "Town apothecaries delivered free handwritten recipe books to every country cottage annually"
+          ],
+          "answer": "Most people lived in rural villages far from town guilds and costly doctors",
+          "a": "Most people lived in rural villages far from town guilds and costly doctors",
+          "explanation": "With over ninety percent of the population living in the countryside and male physicians avoiding childbirth, free household care fell to village women."
         },
         {
           "stage": 5,
@@ -7816,40 +7906,16 @@ export default {
             "explanation": "Elite university physicians studied classical Latin medical texts and astrology for up to ten years at Oxford, Cambridge, Paris, or Bologna."
           },
           {
-            "stage": 2,
-            "question": "How did medieval guild apothecaries train instead of attending university medical faculties?",
-            "answer": "Through rigorous guild apprenticeships",
-            "explanation": "Operating under strict guild regulations, apothecaries learned botanical compounding through practical apprenticeships."
-          },
-          {
-            "stage": 3,
-            "question": "What everyday practical procedures did medieval guild barber-surgeons perform in towns?",
-            "answer": "Bloodletting, tooth extraction, lancing boils, and stitching wounds",
-            "explanation": "Ranked below physicians as craftsmen, barber-surgeons handled bloodletting, pulling teeth, lancing boils, and stitching wounds."
-          },
-          {
-            "stage": 4,
-            "question": "By 1500, over how many charity hospitals existed across England, nearly all run by religious orders?",
-            "answer": "Over 1,100 monastic charity hospitals",
-            "explanation": "By 1500, England had over 1,100 hospitals founded and run by Catholic monks and nuns."
-          },
-          {
-            "stage": 5,
-            "question": "Over what percentage of medieval England's population lived in rural villages far from town physicians?",
-            "answer": "Over ninety percent",
-            "explanation": "Over ninety percent of medieval people lived in rural villages and relied on household care rather than town guilds."
-          },
-          {
             "stage": 1,
             "question": "Roughly how many university-trained physicians practised across all of England by 1300?",
             "answer": "Fewer than one hundred",
             "explanation": "Because training took up to a decade, fewer than one hundred university physicians practised in England by 1300."
           },
           {
-            "stage": 2,
-            "question": "Why were apothecary shops the first port of call for ordinary urban merchants and craftspeople?",
-            "answer": "They provided cheaper urban access without a physician's fee",
-            "explanation": "Townspeople consulted apothecaries directly to buy affordable herbal purgatives and cordials without paying physician fees."
+            "stage": 3,
+            "question": "What everyday practical procedures did medieval guild barber-surgeons perform in towns?",
+            "answer": "Bloodletting, tooth extraction, lancing boils, and stitching wounds",
+            "explanation": "Ranked below physicians as craftsmen, barber-surgeons handled bloodletting, pulling teeth, lancing boils, and stitching wounds."
           },
           {
             "stage": 3,
@@ -7864,10 +7930,37 @@ export default {
             "explanation": "Institutions such as St Bartholomew's and St Thomas' in London offered Christian charity to the poor and travellers."
           },
           {
+            "stage": 2,
+            "question": "How did medieval guild apothecaries train instead of attending university medical faculties?",
+            "answer": "Through rigorous guild apprenticeships",
+            "explanation": "Operating under strict guild regulations, apothecaries learned botanical compounding through practical apprenticeships."
+          },
+          {
+            "stage": 2,
+            "question": "Why were apothecary shops the first port of call for ordinary urban merchants and craftspeople?",
+            "answer": "They provided cheaper urban access without a physician's fee",
+            "explanation": "Townspeople consulted apothecaries directly to buy affordable herbal purgatives and cordials without paying physician fees."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did ordinary townspeople visit guild apothecaries rather than elite university physicians?",
+            "answer": "Town shop mixers blended local garden herbs without charging a physician's exorbitant diagnostic fee",
+            "explanation": "With fewer than one hundred university physicians in England charging steep fees, urban merchants relied on guild-trained apothecaries for affordable access."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did medieval monastic hospitals offer warmth and broth instead of bold surgical cures?",
+            "answer": "Religious orders valued immortal souls above physical cures and barred contagious plague victims",
+            "explanation": "Guided by 'care not cure', monastic hospitals focused on clean linen, wholesome broth, and viewing the chapel Mass rather than risky operations."
+          },
+          {
             "stage": 5,
-            "question": "Who delivered almost all everyday healthcare, nursing, and childbirth support in rural medieval villages?",
-            "answer": "Domestic women healers, mothers, and village wise women",
-            "explanation": "Mothers, grandmothers, and local village wise women provided household remedies, domestic nursing, and midwifery."
+            "tier": "schema",
+            "question": "Why did rural English villagers rely on mothers and wise women for everyday nursing?",
+            "answer": "Most people lived in rural villages far from town guilds and costly doctors",
+            "explanation": "With over ninety percent of the population living in the countryside and male physicians avoiding childbirth, free household care fell to village women."
           }
         ]
       },
@@ -8455,7 +8548,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Concise BBC Two clip from Simon Schama's 'A History of Britain' examining what 14th-century Britons believed caused the Black Death and why every preventative measure failed. Recommended Watch Window: 00:00–02:12 • Lesson Phase: Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> Which two main explanations—one religious, one environmental—did people in 1348 blame for the arrival of the Black Death?</li><li><strong>[01:35] Explain:</strong> Why did lighting street fires, carrying sweet herbs, and public penance all fail to halt the epidemic?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> God's wrath punishing human sin, and corrupt miasma released by planetary alignments or earthquakes.</li><li><strong>Explain:</strong> Neither prayers nor sweet-smelling smoke killed <em>Yersinia pestis</em> bacteria or stopped infected fleas jumping from black rats onto humans in crowded homes.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> God's wrath punishing human sin, and corrupt miasma released by planetary alignments or earthquakes.</li><li><strong>Explain:</strong> Neither prayers nor sweet-smelling smoke killed <em>Yersinia pestis</em> bacteria or stopped infected fleas jumping from black rats onto humans in crowded homes.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -8466,7 +8562,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Visual examination of plague doctors, pomanders, and miasma protection (noting for students that the full beaked leather suit became standardised in the early modern era, built on medieval miasma beliefs). Recommended Watch Window: 00:00–03:00 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> Why were plague masks and pomanders stuffed with camphor, mint, cloves, and dried flowers?</li><li><strong>[01:55] Hinge Question:</strong> What historical distinction must Edexcel students remember between 1348 apothecary nosegays and the full 17th-century beaked leather costume?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Doctors believed sweet aromas neutralised poisonous miasma ('bad air') before it could be breathed in.</li><li><strong>Hinge Question:</strong> While 1348 healers carried herbal pomanders and sponges soaked in vinegar against miasma, the famous head-to-toe waxed coat and bird beak was designed later by Charles de Lorme in 1619 (used in the 1665 Great Plague).</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Doctors believed sweet aromas neutralised poisonous miasma ('bad air') before it could be breathed in.</li><li><strong>Hinge Question:</strong> While 1348 healers carried herbal pomanders and sponges soaked in vinegar against miasma, the famous head-to-toe waxed coat and bird beak was designed later by Charles de Lorme in 1619 (used in the 1665 Great Plague).</li></ol>",
+          "channel": "Simple History"
         },
         {
           "type": "youtube",
@@ -8477,7 +8574,10 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Andrew Chater's on-location documentary tracing the plague's entry at Melcombe Regis in Dorset (June 1348), bubonic symptoms, flagellants, and demographic collapse. Recommended Watch Window: 00:00–06:20 • Lesson Phase: Historical Synthesis.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> Roughly what proportion of England's population perished during the 1348–1349 Black Death outbreak?</li><li><strong>[04:30] Challenge:</strong> Why were King Edward III's orders to clear filthy London streets unable to save the capital despite improving cleanliness?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Between one-third and one-half of England's population (around 1.5 to 2 million people).</li><li><strong>Challenge:</strong> Town bailiffs lacked manpower as rakers died, and because the council targeted foul smells (miasma) rather than rats and fleas, bubonic and pneumonic transmission continued unchecked.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Between one-third and one-half of England's population (around 1.5 to 2 million people).</li><li><strong>Challenge:</strong> Town bailiffs lacked manpower as rakers died, and because the council targeted foul smells (miasma) rather than rats and fleas, bubonic and pneumonic transmission continued unchecked.</li></ol>",
+          "channel": "timelinesTV",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "era",
@@ -8487,7 +8587,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 04:30–11:30 | Lesson Phase: Medieval Urban Sanitation & Plague Bylaws | Tone Alert: BBC Two History File examining medieval town cesspits, muck-raking bylaws, and royal/municipal responses to the 1348–49 Black Death.",
           "viewing_task": "[05:15] Recall: Why did open gutters, overflowing cesspits, and butcher offal make medieval English towns ideal breeding grounds for plague rats?\n[08:30] Hinge Question: Were medieval town councils completely indifferent to filth during the Black Death, or crippled by a lack of Germ Theory and tax revenue?",
-          "model_answer": "Unpaved lanes, leaking cesspits, and butcher offal attracted black rats carrying plague fleas into crowded timber homes. Yet medieval authorities were not indifferent: boroughs passed muck-raking bylaws and King Edward III ordered London’s streets cleaned in 1349 to disperse 'miasma', proving they acted against filth despite lacking Germ Theory."
+          "model_answer": "Unpaved lanes, leaking cesspits, and butcher offal attracted black rats carrying plague fleas into crowded timber homes. Yet medieval authorities were not indifferent: boroughs passed muck-raking bylaws and King Edward III ordered London’s streets cleaned in 1349 to disperse 'miasma', proving they acted against filth despite lacking Germ Theory.",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -8950,17 +9051,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What were the agonising blackened swellings in the groin, neck, and armpits of bubonic plague victims called?",
-          "q": "What were the agonising blackened swellings in the groin, neck, and armpits of bubonic plague victims called?",
-          "options": [
-            "Pustules",
-            "Buboes",
-            "Clysters",
-            "Carbuncles"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Buboes",
-          "a": "Buboes",
-          "explanation": "Flea bites injected plague bacteria into the lymphatic system, producing painful pus-filled swellings called buboes."
+          "tier": "schema",
+          "question": "Why did coughing lung infection wipe out whole rural households faster than groin swellings?",
+          "q": "Why did coughing lung infection wipe out whole rural households faster than groin swellings?",
+          "options": [
+            "Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites",
+            "Pneumonic victims only caught infection from drinking river water polluted with butchery offal",
+            "Swollen groin lumps cured patients naturally within three days unless lanced with knives",
+            "Merchant cogs from Gascony only carried airborne lung infections to coastal port cities"
+          ],
+          "answer": "Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites",
+          "a": "Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites",
+          "explanation": "While bubonic plague depended on flea bites from shipborne black rats, pneumonic plague attacked the lungs and passed directly from person to person through breathing."
         },
         {
           "stage": 2,
@@ -9020,17 +9126,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What risky minor surgical action on swollen buboes frequently caused fatal septicaemia?",
-          "q": "What risky minor surgical action on swollen buboes frequently caused fatal septicaemia?",
-          "options": [
-            "Lancing swollen buboes",
-            "Applying a Thomas splint",
-            "Inserting perforated rubber tubes",
-            "Performing keyhole endoscopy"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Lancing swollen buboes",
-          "a": "Lancing swollen buboes",
-          "explanation": "Cutting or lancing swollen buboes without antiseptics introduced secondary infection and fatal septicaemia."
+          "tier": "schema",
+          "question": "Why did desperate medieval treatments and locking houses shut fail to stop mortality?",
+          "q": "Why did desperate medieval treatments and locking houses shut fail to stop mortality?",
+          "options": [
+            "Healers targeted divine wrath and foul air while boarding homes shut doomed healthy relatives",
+            "Flagellants spread rat fleas between Gloucester and London by marching barefoot in summer",
+            "Burning sweet herbs and sulphur forced healthy relatives to dig mass burial trenches",
+            "Apothecaries refused to sell dissolved gemstones to royal officials during the autumn peak"
+          ],
+          "answer": "Healers targeted divine wrath and foul air while boarding homes shut doomed healthy relatives",
+          "a": "Healers targeted divine wrath and foul air while boarding homes shut doomed healthy relatives",
+          "explanation": "Every remedy targeted divine wrath or foul air instead of Yersinia pestis, and boarding up timber homes kept people shut inside with plague-carrying rodents."
         },
         {
           "stage": 3,
@@ -9104,17 +9215,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What materials did town councils burn at crossroads day and night to create smoke barriers against miasma?",
-          "q": "What materials did town councils burn at crossroads day and night to create smoke barriers against miasma?",
-          "options": [
-            "Sea coal and damp river reeds",
-            "Crushed poppy heads and barley ash",
-            "Pitch, sulphur, and sweet herbs",
-            "Dried oak bark and salted tallow fat"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Pitch, sulphur, and sweet herbs",
-          "a": "Pitch, sulphur, and sweet herbs",
-          "explanation": "Councils kept street fires of pitch, sulphur, and sweet herbs burning at crossroads to purify the air."
+          "tier": "schema",
+          "question": "How did massive plague death tolls transform surviving peasants' bargaining power after 1349?",
+          "q": "How did massive plague death tolls transform surviving peasants' bargaining power after 1349?",
+          "options": [
+            "Acute farm labour shortages enabled surviving villagers to demand higher wages and leave manors",
+            "Parliament rewarded surviving farm workers with free land outside London's East Smithfield walls",
+            "Town councils abolished all street cleansing rules because few butchers remained alive",
+            "Surviving peasants moved into royal palaces after lords perished during winter 1349"
+          ],
+          "answer": "Acute farm labour shortages enabled surviving villagers to demand higher wages and leave manors",
+          "a": "Acute farm labour shortages enabled surviving villagers to demand higher wages and leave manors",
+          "explanation": "Killing between one-third and one-half of England's population left manors short of workers, driving wage demands that Parliament tried to cap in 1351."
         },
         {
           "stage": 5,
@@ -9659,10 +9775,16 @@ export default {
             "explanation": "In June 1348, a merchant ship from Gascony docked at Melcombe Regis in Dorset, bringing the Black Death to England."
           },
           {
+            "stage": 1,
+            "question": "From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?",
+            "answer": "Gascony",
+            "explanation": "International maritime trade carried the plague across the Channel aboard a merchant cog sailing from Gascony."
+          },
+          {
             "stage": 2,
-            "question": "What were the agonising blackened swellings in the groin, neck, and armpits of bubonic plague victims called?",
-            "answer": "Buboes",
-            "explanation": "Flea bites injected plague bacteria into the lymphatic system, producing painful pus-filled swellings called buboes."
+            "question": "Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?",
+            "answer": "Pneumonic plague",
+            "explanation": "Pneumonic plague infected the lungs, causing victims to cough blood and aerosolise bacteria into shared air."
           },
           {
             "stage": 3,
@@ -9683,34 +9805,31 @@ export default {
             "explanation": "When churchyards overflowed in winter 1349, authorities dug mass burial trenches at East Smithfield."
           },
           {
-            "stage": 1,
-            "question": "From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?",
-            "answer": "Gascony",
-            "explanation": "International maritime trade carried the plague across the Channel aboard a merchant cog sailing from Gascony."
-          },
-          {
-            "stage": 2,
-            "question": "Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?",
-            "answer": "Pneumonic plague",
-            "explanation": "Pneumonic plague infected the lungs, causing victims to cough blood and aerosolise bacteria into shared air."
-          },
-          {
-            "stage": 3,
-            "question": "What risky minor surgical action on swollen buboes frequently caused fatal septicaemia?",
-            "answer": "Lancing swollen buboes",
-            "explanation": "Cutting or lancing swollen buboes without antiseptics introduced secondary infection and fatal septicaemia."
-          },
-          {
             "stage": 4,
             "question": "Why did locking infected medieval families inside timber houses fail to save them from the plague?",
             "answer": "Trapped families remained shut inside with flea-infested rats",
             "explanation": "Because authorities knew nothing of rat fleas, quarantining families inside flea-infested timber homes doomed whole households."
           },
           {
-            "stage": 5,
-            "question": "What proportion of England's population perished during the Black Death between 1348 and 1350?",
-            "answer": "Between one-third and one-half (1.5 to 2 million people)",
-            "explanation": "Between one-third and one-half of England's people—around 1.5 to 2 million—died during the Black Death."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did coughing lung infection wipe out whole rural households faster than groin swellings?",
+            "answer": "Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites",
+            "explanation": "While bubonic plague depended on flea bites from shipborne black rats, pneumonic plague attacked the lungs and passed directly from person to person through breathing."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did desperate medieval treatments and locking houses shut fail to stop mortality?",
+            "answer": "Healers targeted divine wrath and foul air while boarding homes shut doomed healthy relatives",
+            "explanation": "Every remedy targeted divine wrath or foul air instead of Yersinia pestis, and boarding up timber homes kept people shut inside with plague-carrying rodents."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did massive plague death tolls transform surviving peasants' bargaining power after 1349?",
+            "answer": "Acute farm labour shortages enabled surviving villagers to demand higher wages and leave manors",
+            "explanation": "Killing between one-third and one-half of England's population left manors short of workers, driving wage demands that Parliament tried to cap in 1351."
           }
         ]
       },
@@ -10033,17 +10152,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "In what year did William Caxton establish England's first commercial printing press at Westminster?",
-          "q": "In what year did William Caxton establish England's first commercial printing press at Westminster?",
-          "options": [
-            "1348",
-            "1543",
-            "1660",
-            "1476"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1476",
-          "a": "1476",
-          "explanation": "William Caxton set up England's first commercial printing press at Westminster in 1476."
+          "tier": "schema",
+          "question": "How did movable metal-type printing combine with critical scholar inquiry to challenge old medical dogma?",
+          "q": "How did movable metal-type printing combine with critical scholar inquiry to challenge old medical dogma?",
+          "options": [
+            "Error-free printed texts spread Greek recoveries and urged doctors to test claims directly",
+            "Westminster printers translated monastic Latin chants to ban human dissection in Italian faculties",
+            "Woodcut diagrams proved ancient Greek scrolls had been forged by medieval monk scribes",
+            "Affordable books let country villagers perform blood transfusions without royal society training"
+          ],
+          "answer": "Error-free printed texts spread Greek recoveries and urged doctors to test claims directly",
+          "a": "Error-free printed texts spread Greek recoveries and urged doctors to test claims directly",
+          "explanation": "Eliminating monk copyist errors while recovering original Greek texts exposed medieval translation distortions and sparked direct anatomical testing."
         },
         {
           "stage": 1,
@@ -10201,17 +10325,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which Royal Society secretary established Philosophical Transactions in 1665?",
-          "q": "Which Royal Society secretary established Philosophical Transactions in 1665?",
-          "options": [
-            "Thomas Geminus",
-            "Nicholas Udall",
-            "Christopher Wren",
-            "Henry Oldenburg"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Henry Oldenburg",
-          "a": "Henry Oldenburg",
-          "explanation": "Royal Society secretary Henry Oldenburg created Philosophical Transactions to share European experimental findings rapidly."
+          "tier": "schema",
+          "question": "How did the Royal Society's monthly journal strengthen scientific reliability across Europe?",
+          "q": "How did the Royal Society's monthly journal strengthen scientific reliability across Europe?",
+          "options": [
+            "Expert committees checked papers before printing so distant scholars could replicate laboratory trials",
+            "Monthly pamphlets banned foreign researchers from challenging classical Galenic or Aristotelian texts",
+            "Royal charters forced English universities to abandon dissection in favour of heavy folios",
+            "Printing presses censored transfusion reports unless approved by monastic scriptoria in London"
+          ],
+          "answer": "Expert committees checked papers before printing so distant scholars could replicate laboratory trials",
+          "a": "Expert committees checked papers before printing so distant scholars could replicate laboratory trials",
+          "explanation": "Peer evaluation filtered out unverified claims and fast English and Latin publishing let scientists replicate experiments within weeks."
         },
         {
           "stage": 4,
@@ -10285,17 +10414,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What name did Leeuwenhoek give to the tiny microorganisms he observed, and why couldn't doctors link them to disease yet?",
-          "q": "What name did Leeuwenhoek give to the tiny microorganisms he observed, and why couldn't doctors link them to disease yet?",
-          "options": [
-            "Spores; compound microscopes were banned by King Charles II in 1665",
-            "Animalcules; early glass lenses suffered from chromatic blurring",
-            "Miasmas; the Royal Society forbade peering at filthy water",
-            "Humours; seventeenth-century lenses could only magnify dry cork"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Animalcules; early glass lenses suffered from chromatic blurring",
-          "a": "Animalcules; early glass lenses suffered from chromatic blurring",
-          "explanation": "Leeuwenhoek called them 'animalcules', but chromatic blurring in early lenses prevented doctors from linking microbes to disease."
+          "tier": "schema",
+          "question": "Why did discovering microscopic organisms in the 1670s fail to change bedside medical cures?",
+          "q": "Why did discovering microscopic organisms in the 1670s fail to change bedside medical cures?",
+          "options": [
+            "Blurred glass lenses prevented tracking microbes in tissue and doctors missed any disease link",
+            "Royal Society fellows banned Dutch merchants from publishing tooth plaque drawings in Latin",
+            "Magnified flea engravings convinced physicians that tiny insects caused the Four Humours directly",
+            "Compound microscopes were too heavy for London surgeons to carry inside parish pest houses"
+          ],
+          "answer": "Blurred glass lenses prevented tracking microbes in tissue and doctors missed any disease link",
+          "a": "Blurred glass lenses prevented tracking microbes in tissue and doctors missed any disease link",
+          "explanation": "Chromatic blurring hid microbial detail inside tissue, and nobody yet connected pond and plaque animalcules with causing human illness."
         }
       ],
       "flashcards": [
@@ -10586,7 +10720,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Sharp 2-minute introduction by Bill Bryson at Gresham College on the founding of the Royal Society in 1660, King Charles II's royal charter, and 'Nullius in Verba'. Recommended Watch Window: 00:00–01:50 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:35] Quick Check:</strong> Where and in what year did natural philosophers meet to found the Royal Society?</li><li><strong>[01:15] Hinge Question:</strong> Why was the Royal Society's motto <em>Nullius in Verba</em> ('Take nobody's word for it') a direct challenge to medieval Galenic authority?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Gresham College, London, in 1660 (receiving King Charles II's Royal Charter in 1662).</li><li><strong>Hinge Question:</strong> It demanded that medical and scientific claims be proven through live physical experiments and peer review in <em>Philosophical Transactions</em> rather than accepted from ancient books.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Gresham College, London, in 1660 (receiving King Charles II's Royal Charter in 1662).</li><li><strong>Hinge Question:</strong> It demanded that medical and scientific claims be proven through live physical experiments and peer review in <em>Philosophical Transactions</em> rather than accepted from ancient books.</li></ol>",
+          "channel": "Gresham College",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -10597,7 +10734,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Animated TED-Ed history showing how Johannes Gutenberg's movable-type press (c.1440) broke the monastery's monopoly over copying books and enabled accurate anatomical plates. Recommended Watch Window: 01:30–04:05 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:55] Recall:</strong> Who controlled the copying of manuscripts in medieval Europe before Johannes Gutenberg's printing press?</li><li><strong>[03:10] Explain:</strong> How did movable-type printing accelerate medical progress across Renaissance universities?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Monastic scribes working by hand for the Catholic Church.</li><li><strong>Explain:</strong> Printing took text production out of Church control and allowed hundreds of identical, accurate copies of Vesalius's and Harvey's anatomical books and woodcuts to spread rapidly across Europe without scribe copying errors.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Monastic scribes working by hand for the Catholic Church.</li><li><strong>Explain:</strong> Printing took text production out of Church control and allowed hundreds of identical, accurate copies of Vesalius's and Harvey's anatomical books and woodcuts to spread rapidly across Europe without scribe copying errors.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -10608,7 +10748,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Visual explainer on the mechanics of oil-based ink, metal movable type, and screw presses, showing why Renaissance humanism flourished alongside cheap print. Recommended Watch Window: 00:30–04:30 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> Around what decade did Johannes Gutenberg develop his mechanical movable-type press in Mainz, Germany?</li><li><strong>[03:30] Challenge:</strong> Why did better communication of ideas in c.1500–c.1700 transform medical knowledge of anatomy long before it improved everyday treatments?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Around 1440 (mid-15th century).</li><li><strong>Challenge:</strong> Printing spread accurate anatomical drawings and debate, but without microscopes powerful enough to link germs to disease, physicians still relied on humoral bleeding and herbal remedies.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Around 1440 (mid-15th century).</li><li><strong>Challenge:</strong> Printing spread accurate anatomical drawings and debate, but without microscopes powerful enough to link germs to disease, physicians still relied on humoral bleeding and herbal remedies.</li></ol>",
+          "channel": "See U in History / Mythology"
         },
         {
           "type": "era",
@@ -10618,7 +10759,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–11:00 | Lesson Phase: Renaissance Scientific Enquiry | Tone Alert: BBC Two History File (1998) examining how Renaissance dissection, printing, microscopy, and experimental science challenged ancient authority.",
           "viewing_task": "[02:30] Recall: How did Johannes Gutenberg’s printing press and Renaissance anatomical illustrations help Andreas Vesalius challenge Galen?\n[08:30] Hinge Question: Why did groundbreaking Renaissance discoveries in anatomy and blood circulation produce almost zero improvement in everyday patient survival before 1700?",
-          "model_answer": "Printing allowed Vesalius’s detailed woodcuts in De Humani Corporis Fabrica (1543) to be copied identically across European universities, letting doctors verify Galen’s errors through human dissection. Yet knowing how blood circulated or what organs looked like could not cure infectious disease when physicians still lacked knowledge of microbes or antibiotics."
+          "model_answer": "Printing allowed Vesalius’s detailed woodcuts in De Humani Corporis Fabrica (1543) to be copied identically across European universities, letting doctors verify Galen’s errors through human dissection. Yet knowing how blood circulated or what organs looked like could not cure infectious disease when physicians still lacked knowledge of microbes or antibiotics.",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -11251,7 +11393,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original painting tour of Joseph Wright of Derby’s An Experiment on a Bird in the Air Pump (1768), examining Enlightenment curiosity alongside human anxiety.",
           "viewing_task": "How do the contrasting reactions of the figures around the table reveal mixed attitudes toward 18th-century scientific progress?",
           "model_answer": "While the boys stare in fascination and a man calmly times the vacuum experiment, the young girls recoil in distress, showing that Enlightenment science inspired both excitement and moral unease.",
-          "publish_at": "2026-12-10T18:00:00Z"
+          "publish_at": "2026-12-10T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -11392,7 +11535,7 @@ export default {
           "Source B": "Thomas Sydenham on Treating Malarial \"Agues\" with Peruvian Bark (1676). Sydenham on Cinchona bark, 1676. Peruvian bark directly treated malaria without purging humours. **Hinge Question:** Why were conservative English physicians reluctant to adopt Peruvian Bark, disparagingly calling it the \"Jesuit’s Powder\"?",
           "Source C": "Thomas Sydenham on the \"Cool Regimen\" for Smallpox (1676). Sydenham’s smallpox chapter, 1676. He abolished the harmful sweating method in favour of fresh air and light covers. **Hinge Question:** Why did contemporary doctors resist Sydenham's cool treatment for smallpox even when it visibly reduced patient deaths?",
           "Source D": "Thomas Sydenham, Observationes Medicae, on Bedside Observation (1676). Preface to Sydenham’s Observationes Medicae, 1676. Sydenham argued diseases were distinct biological entities. **Hinge Question:** Why was classifying diseases into distinct species an essential stepping stone toward discovering specific cures for illnesses?",
-          "Source E": "Jan Steen, The Quack (De Kwakzalver, c.1650–1660). Jan Steen’s satirical painting (Rijksmuseum SK-A-387) depicts the classic early modern \"stone operation\" fraud, in which a travelling quack palmed a pebble and claimed to have excised it from a gullible patient’s neck while pickpockets worked the crowd. **Hinge Question:** Why did unlicensed quacks and travelling mountebanks continue to attract huge crowds in the seventeenth century despite the rise of the Royal Society and Sydenham’s clinical method?"
+          "Source E": "In seventeenth-century towns and villages, licensed physicians were expensive and scarce, leaving ordinary people reliant on travelling charlatans, cunning folk, and apothecaries. Jan Steen satirised this gap in De Kwakzalver (c.1650–1660), highlighting why Thomas Sydenham urged English doctors to test remedies through honest bedside observation. **Hinge Question:** Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?"
         },
         "delivery_plan": {
           "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
@@ -11484,10 +11627,22 @@ export default {
             "explanation": "Beginning in fifteenth-century Italy, Renaissance Humanism championed independent critical inquiry and observation."
           },
           {
+            "stage": 2,
+            "question": "Which major event in 1453 helped scatter classical Greek manuscripts into Western European scholarship?",
+            "answer": "The fall of Constantinople",
+            "explanation": "Following the fall of Constantinople in 1453, humanists studied newly recovered original Greek medical texts."
+          },
+          {
             "stage": 3,
             "question": "In what year was the Royal Society founded at Gresham College in London?",
             "answer": "1660",
             "explanation": "Natural philosophers including Christopher Wren, Robert Boyle, and John Wilkins founded the Royal Society in November 1660."
+          },
+          {
+            "stage": 3,
+            "question": "Which monarch granted the Royal Society its official Royal Charter in 1662?",
+            "answer": "King Charles II",
+            "explanation": "King Charles II granted the Royal Society its Royal Charter in 1662, giving royal patronage to experimental science."
           },
           {
             "stage": 4,
@@ -11503,33 +11658,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "In what year did William Caxton establish England's first commercial printing press at Westminster?",
-            "answer": "1476",
-            "explanation": "William Caxton set up England's first commercial printing press at Westminster in 1476."
-          },
-          {
-            "stage": 2,
-            "question": "Which major event in 1453 helped scatter classical Greek manuscripts into Western European scholarship?",
-            "answer": "The fall of Constantinople",
-            "explanation": "Following the fall of Constantinople in 1453, humanists studied newly recovered original Greek medical texts."
-          },
-          {
-            "stage": 3,
-            "question": "Which monarch granted the Royal Society its official Royal Charter in 1662?",
-            "answer": "King Charles II",
-            "explanation": "King Charles II granted the Royal Society its Royal Charter in 1662, giving royal patronage to experimental science."
+            "tier": "schema",
+            "question": "How did movable metal-type printing combine with critical scholar inquiry to challenge old medical dogma?",
+            "answer": "Error-free printed texts spread Greek recoveries and urged doctors to test claims directly",
+            "explanation": "Eliminating monk copyist errors while recovering original Greek texts exposed medieval translation distortions and sparked direct anatomical testing."
           },
           {
             "stage": 4,
-            "question": "Which Royal Society secretary established Philosophical Transactions in 1665?",
-            "answer": "Henry Oldenburg",
-            "explanation": "Royal Society secretary Henry Oldenburg created Philosophical Transactions to share European experimental findings rapidly."
+            "tier": "schema",
+            "question": "How did the Royal Society's monthly journal strengthen scientific reliability across Europe?",
+            "answer": "Expert committees checked papers before printing so distant scholars could replicate laboratory trials",
+            "explanation": "Peer evaluation filtered out unverified claims and fast English and Latin publishing let scientists replicate experiments within weeks."
           },
           {
             "stage": 5,
-            "question": "What fundamental biological term did Robert Hooke coin after examining slivers of cork tree bark?",
-            "answer": "Cell",
-            "explanation": "Hooke coined the biological term 'cell' in Micrographia after observing tiny box-like chambers in cork bark."
+            "tier": "schema",
+            "question": "Why did discovering microscopic organisms in the 1670s fail to change bedside medical cures?",
+            "answer": "Blurred glass lenses prevented tracking microbes in tissue and doctors missed any disease link",
+            "explanation": "Chromatic blurring hid microbial detail inside tissue, and nobody yet connected pond and plaque animalcules with causing human illness."
           }
         ]
       },
@@ -11732,25 +11878,25 @@ export default {
             {
               "id": "med_l7_source_c",
               "letter": "E",
-              "type": "written",
-              "title": "Source E (Written Extract): Nicholas Culpeper, The English Physician (Herbal Remedy & Planetary Guide, London, 1652)",
-              "provenance": "Mid-seventeenth-century English vernacular herbal published in London for apothecaries, wise women, and ordinary households.",
-              "citation": "Nicholas Culpeper, The English Physician, London (1652).",
-              "caption": "Contemporary English herbal textbook showing how ordinary households still relied on herbal simples and planetary humours despite Royal Society debates.",
-              "desc": "Contemporary English herbal textbook showing how ordinary households still relied on herbal simples and planetary humours despite Royal Society debates.",
-              "question_badge": "Continuity in Everyday Care",
-              "question_type": "Change & Continuity",
-              "question": "What does Culpeper’s popular English handbook (Source E) reveal about why ordinary families’ daily treatments barely changed between 1500 and 1700?",
-              "model_answer": "Printed cheaply in plain English for ordinary readers, Culpeper’s handbook relied on familiar garden herbs, planetary sympathies, and clearing phlegmatic or bilious humours—showing that outside elite physicians and the Royal Society, everyday bedside care in England stayed deeply traditional.",
+              "type": "visual",
+              "title": "Source E: Jan Steen, The Quack (De Kwakzalver, c.1650–1660)",
+              "image": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+              "src": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+              "source": "/images/edexcel_medicine/kt12/med_l2_2_s4_jan_steen_quack_rijksmuseum.jpg",
+              "image_alt": "Oil painting by Jan Steen showing a tall-hatted quack on a wooden market stage under a tree holding up a fake stone cut from a patient’s neck while an assistant, red-wax-sealed diploma, perched monkey, watching villagers, and another patient arriving in a wheelbarrow appear around him.",
+              "provenance": "Jan Steen, De Kwakzalver (The Quack), oil on panel, c.1650–1660, Rijksmuseum, Amsterdam (SK-A-387).",
+              "citation": "Jan Steen, The Quack (c.1650–1660), Rijksmuseum, Amsterdam (SK-A-387).",
+              "caption": "Jan Steen’s seventeenth-century satirical painting mocking theatrical market charlatans who sold bogus diplomas, remedies, and fake \"folly stone\" operations to gullible crowds.",
+              "desc": "Jan Steen’s seventeenth-century satirical painting mocking theatrical market charlatans selling bogus remedies to ordinary villagers.",
+              "question_badge": "Source Inference",
+              "question_type": "Source Inference",
+              "question": "What does Jan Steen’s painting (Source E) suggest about why many seventeenth-century patients relied on unlicensed quacks—and why Thomas Sydenham demanded honest clinical observation?",
+              "model_answer": "The crowded market stage, bogus wax-sealed parchment, and wheelbarrow patient show that desperate rural families lacking educated doctors were easily fooled by theatrical promises. Thomas Sydenham rejected both charlatan cure-alls and blind Galenic guesswork, insisting instead on carefully recording each patient’s real bedside symptoms.",
               "teacher_notes": {
-                "source_context": "While Sydenham challenged Galenic textbooks in London, Nicholas Culpeper’s cheap English herbals sold in huge numbers, keeping household herbalism, apothecary mixtures, and humoral logic dominant in English homes. Class Discussion: Why did most English families keep using traditional herbals even after Vesalius and Harvey?"
+                "source_context": "In seventeenth-century towns and villages, licensed physicians were expensive and scarce, leaving ordinary people reliant on travelling charlatans, cunning folk, and apothecaries. Jan Steen satirised this gap in De Kwakzalver (c.1650–1660), highlighting why Thomas Sydenham urged English doctors to test remedies through honest bedside observation. Class Discussion: Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?"
               },
-              "source_context": "While Sydenham challenged Galenic textbooks in London, Nicholas Culpeper’s cheap English herbals sold in huge numbers, keeping household herbalism, apothecary mixtures, and humoral logic dominant in English homes. Class Discussion: Why did most English families keep using traditional herbals even after Vesalius and Harvey?",
-              "hinge_question": "Why did most English families keep using traditional herbals even after Vesalius and Harvey?",
-              "text": "Borage and Bugloss are herbs of Jupiter, hot and moist in degree, and therefore serve most excellently to comfort the heart, expel pensiveness and melancholy humours, and clarify the blood. Let every plain household gather the leaves in summer, boil them cleanly in small beer or posset ale, and drink them warm at the sickbed to drive corrupt vapours from the breast without paying a physician’s fee.",
-              "content": "Borage and Bugloss are herbs of Jupiter, hot and moist in degree, and therefore serve most excellently to comfort the heart, expel pensiveness and melancholy humours, and clarify the blood. Let every plain household gather the leaves in summer, boil them cleanly in small beer or posset ale, and drink them warm at the sickbed to drive corrupt vapours from the breast without paying a physician’s fee.",
-              "studio_audio": "/audio/sources/edexcel_medicine/lesson_2_2_sE.mp3",
-              "studio_voice_label": "Nicholas Culpeper"
+              "source_context": "In seventeenth-century towns and villages, licensed physicians were expensive and scarce, leaving ordinary people reliant on travelling charlatans, cunning folk, and apothecaries. Jan Steen satirised this gap in De Kwakzalver (c.1650–1660), highlighting why Thomas Sydenham urged English doctors to test remedies through honest bedside observation. Class Discussion: Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?",
+              "hinge_question": "Which visual clues in Steen’s painting show both the quack’s deceit and the villagers’ desperation?"
             }
           ],
           "text": "<p><span class=\"para-ref\">[5.1]</span> Nevertheless, Sydenham's outspoken attacks on bookish Latin tradition provoked stubborn opposition inside the **Royal College of Physicians**, London's elite doctors' guild. Conservative Fellows repeatedly blocked Sydenham's senior fellowship while Oxford and Cambridge kept examining Galenic texts. Conservative university resistance caused a very slow professional shift, leaving provincial English doctors wedded to **classical Latin** authorities.</p><p><span class=\"para-ref\">[5.2]</span> Lacking any microscope proof of bacteria, Sydenham himself still blamed **atmospheric miasma** for epidemic outbreaks and could not identify microbial causes. For non-feverish complaints, he even continued prescribing traditional **purging**, so everyday British healers kept bleeding and purging patients for another century. Sydenham had taught doctors to watch the sickbed closely, even if everyday cures barely changed.</p>",
@@ -11828,17 +11974,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Where did Thomas Sydenham insist true medical knowledge had to be gained instead of university libraries?",
-          "q": "Where did Thomas Sydenham insist true medical knowledge had to be gained instead of university libraries?",
-          "options": [
-            "Inside monastic scriptoria",
-            "From astrological star almanacs",
-            "Directly at the patient's bedside",
-            "Through animal vivisection alone"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Directly at the patient's bedside",
-          "a": "Directly at the patient's bedside",
-          "explanation": "Sydenham rejected library book-learning and astrological charts, insisting doctors learn directly at the patient's bedside."
+          "tier": "schema",
+          "question": "How did careful daily sickbed case notes overturn ancient beliefs about individual humoral mixes?",
+          "q": "How did careful daily sickbed case notes overturn ancient beliefs about individual humoral mixes?",
+          "options": [
+            "Tracking pulse and fever patterns proved patients with the same disease shared core symptoms",
+            "Daily pulse records showed every patient possessed a wholly unique personal humoral imbalance",
+            "Comparing bedside fevers proved winter phlegm and summer bile never caused human illness",
+            "Botanical plant grouping convinced London doctors to abandon observing patients in sickrooms"
+          ],
+          "answer": "Tracking pulse and fever patterns proved patients with the same disease shared core symptoms",
+          "a": "Tracking pulse and fever patterns proved patients with the same disease shared core symptoms",
+          "explanation": "Logging hundreds of cases allowed Sydenham to classify illnesses as uniform species rather than unique personal fluid imbalances."
         },
         {
           "stage": 1,
@@ -11954,17 +12105,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Why did traditional Galenic physicians initially object to Sydenham prescribing cinchona bark?",
-          "q": "Why did traditional Galenic physicians initially object to Sydenham prescribing cinchona bark?",
-          "options": [
-            "Imported Peruvian bark cost over three gold sovereigns per grain",
-            "The foreign bark fit into no classical humoral category",
-            "Apothecaries claimed the bitter bark turned blood into black bile",
-            "Royal Society fellows refused to test South American herbal cures"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The foreign bark fit into no classical humoral category",
-          "a": "The foreign bark fit into no classical humoral category",
-          "explanation": "Orthodox Galenists distrusted cinchona bark because it worked as a specific cure rather than rebalancing the four humours."
+          "tier": "schema",
+          "question": "Why did South American tree bark and cool bedroom ventilation undermine traditional humoral treatments?",
+          "q": "Why did South American tree bark and cool bedroom ventilation undermine traditional humoral treatments?",
+          "options": [
+            "Practical clinical outcomes halted shivering malaria and smallpox fevers without bleeding or sweating",
+            "Foreign bark fit neatly inside Galenic hot-and-cold rules when mixed with heavy blankets",
+            "Opening shuttered windows trapped body heat so sweating cured delirious smallpox patients safely",
+            "Spanish sherry cured bacterial fevers faster than natural immunity or cool barley water"
+          ],
+          "answer": "Practical clinical outcomes halted shivering malaria and smallpox fevers without bleeding or sweating",
+          "a": "Practical clinical outcomes halted shivering malaria and smallpox fevers without bleeding or sweating",
+          "explanation": "Cinchona bark stopped malaria without fitting classical categories, while cool therapy saved smallpox patients whom Galenic sweating killed by heatstroke."
         },
         {
           "stage": 2,
@@ -12066,17 +12222,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which traditional humoral treatment did Sydenham continue using for non-feverish illnesses?",
-          "q": "Which traditional humoral treatment did Sydenham continue using for non-feverish illnesses?",
-          "options": [
-            "Trepanning skulls",
-            "Purging",
-            "Strapping live hens to sores",
-            "Cauterising with boiling oil"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Purging",
-          "a": "Purging",
-          "explanation": "Constrained by seventeenth-century knowledge, Sydenham still relied on traditional purging in non-feverish cases."
+          "tier": "schema",
+          "question": "Why did everyday bleeding and purging persist for a century despite bedside clinical breakthroughs?",
+          "q": "Why did everyday bleeding and purging persist for a century despite bedside clinical breakthroughs?",
+          "options": [
+            "Conservative university resistance and ignorance of bacteria kept doctors blaming atmospheric miasma",
+            "Oxford and Cambridge professors banned doctors from opening bedroom windows during smallpox outbreaks",
+            "English apothecaries stopped importing Peruvian bark after 1676 clinical textbooks were published",
+            "Bedside observation proved bloodletting cured measles and scarlet fever better than rest"
+          ],
+          "answer": "Conservative university resistance and ignorance of bacteria kept doctors blaming atmospheric miasma",
+          "a": "Conservative university resistance and ignorance of bacteria kept doctors blaming atmospheric miasma",
+          "explanation": "Medical elites clung to Galenic exams, and without microscope proof of bacteria even reformers still blamed epidemics on miasma and purged non-feverish patients."
         },
         {
           "stage": 5,
@@ -12380,7 +12541,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise Edexcel-specific profile of 'The English Hippocrates', <em>Observationes Medicae</em> (1676), bedside symptom recording, and classifying diseases into distinct species. Recommended Watch Window: 00:00–03:30 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What nickname did Thomas Sydenham earn, and what landmark book did he publish in 1676?</li><li><strong>[02:15] Hinge Question:</strong> How did Sydenham's idea of classifying diseases like plant species break away from medieval humoral diagnosis?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> 'The English Hippocrates'; <em>Observationes Medicae</em> (1676).</li><li><strong>Hinge Question:</strong> Medieval doctors thought every illness was unique to the individual patient's humours; Sydenham proved diseases like measles and scarlet fever were separate external conditions with consistent symptoms in every sufferer.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> 'The English Hippocrates'; <em>Observationes Medicae</em> (1676).</li><li><strong>Hinge Question:</strong> Medieval doctors thought every illness was unique to the individual patient's humours; Sydenham proved diseases like measles and scarlet fever were separate external conditions with consistent symptoms in every sufferer.</li></ol>",
+          "channel": "The Home Ed Portal",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -12391,7 +12555,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Official BBC Bitesize clip showing the coexistence of empirical observation, new imported remedies (cinchona bark/quinine), and persistent humoral treatments. Recommended Watch Window: 00:00–04:20 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Why did ordinary people continue buying traditional remedies and quack medicines alongside new scientific ideas?</li><li><strong>[03:00] Explain:</strong> How did trade and empire introduce effective new plant remedies like cinchona bark (quinine) for malaria?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Scientific inquiry had not yet identified germs, so patients still sought familiar purges, tonics, and affordable patent medicines.</li><li><strong>Explain:</strong> Voyages to the Americas brought back New World plants such as Peruvian cinchona bark, which Sydenham popularised to treat intermittent malaria fevers effectively.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Scientific inquiry had not yet identified germs, so patients still sought familiar purges, tonics, and affordable patent medicines.</li><li><strong>Explain:</strong> Voyages to the Americas brought back New World plants such as Peruvian cinchona bark, which Sydenham popularised to treat intermittent malaria fevers effectively.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "youtube",
@@ -12402,7 +12567,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Detailed GCSE assessment of Sydenham's short-term limits versus long-term clinical legacy, including his 'cool therapy' for smallpox and influence on 18th-century medical training. Recommended Watch Window: 00:30–06:00 • Lesson Phase: Exam Synthesis.",
           "viewing_task": "<ol><li><strong>[01:50] Recall:</strong> How did Sydenham treat smallpox patients differently from traditional sweating regimens?</li><li><strong>[04:30] Challenge:</strong> Why was Sydenham's method of grouping diseases into distinct species essential for the later discovery of targeted vaccines and cures?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Instead of piling heavy blankets near roaring fires to 'sweat out' humours, he prescribed cool airy rooms, light sheets, and fluids.</li><li><strong>Challenge:</strong> Doctors could only search for a single specific cause or vaccine (such as Jenner's smallpox vaccine or Koch's bacteria) once Sydenham established that each disease was a separate entity.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Instead of piling heavy blankets near roaring fires to 'sweat out' humours, he prescribed cool airy rooms, light sheets, and fluids.</li><li><strong>Challenge:</strong> Doctors could only search for a single specific cause or vaccine (such as Jenner's smallpox vaccine or Koch's bacteria) once Sydenham established that each disease was a separate entity.</li></ol>",
+          "channel": "MrClokeHistory"
         }
       ],
       "workbook_stages": [
@@ -13230,22 +13396,28 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "How did Dr Thomas Sydenham urge seventeenth-century physicians to learn about illness?",
-            "answer": "From observing patients directly at the bedside and recording symptoms",
-            "explanation": "Sydenham insisted true medical skill came from close bedside observation and detailed case notes rather than blindly repeating ancient books."
-          },
-          {
             "stage": 2,
             "question": "By what common name was malaria known in seventeenth-century England?",
             "answer": "Ague",
             "explanation": "In seventeenth-century England, recurring malarial fever was commonly called ague."
           },
           {
+            "stage": 2,
+            "question": "Which imported South American remedy did Sydenham popularise as a specific cure for malaria (ague)?",
+            "answer": "Cinchona bark (quinine)",
+            "explanation": "Sydenham championed South American cinchona bark (containing quinine) because bedside results proved it broke malarial fevers."
+          },
+          {
             "stage": 3,
             "question": "What dangerous traditional treatment did Galenic doctors prescribe for smallpox fevers before Sydenham?",
             "answer": "The sweating method in sealed rooms under heavy blankets",
             "explanation": "Orthodox doctors trapped feverish smallpox patients in shuttered rooms under thick blankets with hot cordials, causing fatal heatstroke."
+          },
+          {
+            "stage": 3,
+            "question": "What was the key method of Sydenham's 'cool therapy' for smallpox patients?",
+            "answer": "Fresh bedroom ventilation, removing heavy quilts, and serving light broths",
+            "explanation": "Sydenham opened bedroom windows, removed thick blankets, and gave barley water and light broths, lowering smallpox deaths."
           },
           {
             "stage": 4,
@@ -13261,33 +13433,30 @@ export default {
           },
           {
             "stage": 1,
-            "question": "Where did Thomas Sydenham insist true medical knowledge had to be gained instead of university libraries?",
-            "answer": "Directly at the patient's bedside",
-            "explanation": "Sydenham rejected library book-learning and astrological charts, insisting doctors learn directly at the patient's bedside."
+            "question": "How did Dr Thomas Sydenham urge seventeenth-century physicians to learn about illness?",
+            "answer": "From observing patients directly at the bedside and recording symptoms",
+            "explanation": "Sydenham insisted true medical skill came from close bedside observation and detailed case notes rather than blindly repeating ancient books."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did careful daily sickbed case notes overturn ancient beliefs about individual humoral mixes?",
+            "answer": "Tracking pulse and fever patterns proved patients with the same disease shared core symptoms",
+            "explanation": "Logging hundreds of cases allowed Sydenham to classify illnesses as uniform species rather than unique personal fluid imbalances."
           },
           {
             "stage": 2,
-            "question": "Which imported South American remedy did Sydenham popularise as a specific cure for malaria (ague)?",
-            "answer": "Cinchona bark (quinine)",
-            "explanation": "Sydenham championed South American cinchona bark (containing quinine) because bedside results proved it broke malarial fevers."
-          },
-          {
-            "stage": 3,
-            "question": "What was the key method of Sydenham's 'cool therapy' for smallpox patients?",
-            "answer": "Fresh bedroom ventilation, removing heavy quilts, and serving light broths",
-            "explanation": "Sydenham opened bedroom windows, removed thick blankets, and gave barley water and light broths, lowering smallpox deaths."
-          },
-          {
-            "stage": 4,
-            "question": "What ancient belief about illness did Sydenham overturn by proving patients with the same disease shared core symptoms?",
-            "answer": "That every patient had a wholly unique personal humoral imbalance",
-            "explanation": "Classifying diseases as uniform species overturned the Galenic view that every illness was unique to each individual's humours."
+            "tier": "schema",
+            "question": "Why did South American tree bark and cool bedroom ventilation undermine traditional humoral treatments?",
+            "answer": "Practical clinical outcomes halted shivering malaria and smallpox fevers without bleeding or sweating",
+            "explanation": "Cinchona bark stopped malaria without fitting classical categories, while cool therapy saved smallpox patients whom Galenic sweating killed by heatstroke."
           },
           {
             "stage": 5,
-            "question": "Because seventeenth-century doctors knew nothing of bacteria, what did Sydenham still blame for epidemic outbreaks?",
-            "answer": "Atmospheric miasma",
-            "explanation": "Without knowledge of microscopic germs, even Sydenham attributed epidemic outbreaks to corrupt atmospheric miasma."
+            "tier": "schema",
+            "question": "Why did everyday bleeding and purging persist for a century despite bedside clinical breakthroughs?",
+            "answer": "Conservative university resistance and ignorance of bacteria kept doctors blaming atmospheric miasma",
+            "explanation": "Medical elites clung to Galenic exams, and without microscope proof of bacteria even reformers still blamed epidemics on miasma and purged non-feverish patients."
           }
         ]
       },
@@ -13688,17 +13857,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Which master printer in Basel printed De Humani Corporis Fabrica in 1543?",
-          "q": "Which master printer in Basel printed De Humani Corporis Fabrica in 1543?",
-          "options": [
-            "Johannes Gutenberg",
-            "Johannes Oporinus",
-            "William Caxton",
-            "Thomas Geminus"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Johannes Oporinus",
-          "a": "Johannes Oporinus",
-          "explanation": "Vesalius oversaw the printing of the Fabrica in Basel with master printer Johannes Oporinus."
+          "tier": "schema",
+          "question": "How did combining personal human dissection with Basel printing reshape Renaissance medical training?",
+          "q": "How did combining personal human dissection with Basel printing reshape Renaissance medical training?",
+          "options": [
+            "Identical numbered woodcut plates let students anywhere study accurate organs beyond Padua's theatre",
+            "Swiss printers hired high-chair professors to copy ancient animal drawings without cutting corpses",
+            "Venetian judges banned students from entering dissection halls once printed diagrams reached Basel",
+            "Artistic plates proved Roman emperors had allowed human dissection across medieval universities"
+          ],
+          "answer": "Identical numbered woodcut plates let students anywhere study accurate organs beyond Padua's theatre",
+          "a": "Identical numbered woodcut plates let students anywhere study accurate organs beyond Padua's theatre",
+          "explanation": "Stepping down to dissect personally corrected around 300 animal-based errors, while Oporinus's error-free printing spread Titian-studio woodcuts across Europe."
         },
         {
           "stage": 2,
@@ -13800,17 +13974,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "How did Jacobus Sylvius explain away the anatomical differences between Vesalius's human corpses and Galen's books?",
-          "q": "How did Jacobus Sylvius explain away the anatomical differences between Vesalius's human corpses and Galen's books?",
-          "options": [
-            "He claimed Vesalius had dissected apes in secret",
-            "He claimed human anatomy had degenerated since Roman times",
-            "He argued Basel woodcuts had been printed upside down",
-            "He blamed atmospheric miasma for shrinking bones"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "He claimed human anatomy had degenerated since Roman times",
-          "a": "He claimed human anatomy had degenerated since Roman times",
-          "explanation": "Rather than admit Galen erred, Sylvius claimed human bodies had physically degenerated since antiquity."
+          "tier": "schema",
+          "question": "Why did proving the heart's dividing wall solid provoke fierce hostility from Paris professors?",
+          "q": "Why did proving the heart's dividing wall solid provoke fierce hostility from Paris professors?",
+          "options": [
+            "Exposing animal-based errors threatened fifteen centuries of revered classical texts taught as untouchable",
+            "Paris tutors feared proving solid heart walls would immediately stop doctors bleeding patients",
+            "Proving three-segment breastbones proved Venetian judges had supplied ape bodies by mistake",
+            "Traditionalist professors wanted Vesalius to publish new research notes in Madrid instead"
+          ],
+          "answer": "Exposing animal-based errors threatened fifteen centuries of revered classical texts taught as untouchable",
+          "a": "Exposing animal-based errors threatened fifteen centuries of revered classical texts taught as untouchable",
+          "explanation": "Traditionalists treated Galen as infallible, so proving human jawbones, sternums, and septums differed from animal books provoked bitter accusations of arrogance."
         },
         {
           "stage": 4,
@@ -13856,17 +14035,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What printing technique did Thomas Geminus use in 1545 to reproduce Vesalius's anatomical plates?",
-          "q": "What printing technique did Thomas Geminus use in 1545 to reproduce Vesalius's anatomical plates?",
-          "options": [
-            "X-ray crystallography",
-            "Engraved copperplates",
-            "High-resolution microphotography",
-            "Movable wooden stamps"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Engraved copperplates",
-          "a": "Engraved copperplates",
-          "explanation": "Geminus transferred Vesalius's woodcuts onto finely engraved copperplates in London."
+          "tier": "schema",
+          "question": "How did Vesalian discoveries still advance Tudor surgery after the anatomist resigned in 1544?",
+          "q": "How did Vesalian discoveries still advance Tudor surgery after the anatomist resigned in 1544?",
+          "options": [
+            "London engravings and English translations guided public felon dissections for non-Latinate barber-surgeons",
+            "Imperial courtiers in Madrid forced Tudor monarchs to ban ancient Latin books in 1545",
+            "Affordable copperplates allowed London barber-surgeons to cure infectious fevers without cutting skin",
+            "Tudor doctors abandoned human dissection because burning unpublished notes halted anatomical study"
+          ],
+          "answer": "London engravings and English translations guided public felon dissections for non-Latinate barber-surgeons",
+          "a": "London engravings and English translations guided public felon dissections for non-Latinate barber-surgeons",
+          "explanation": "Even after Vesalius left academia, Geminus's 1545 engravings and Udall's 1553 English edition trained London surgeons during annual public dissections."
         },
         {
           "stage": 5,
@@ -14198,7 +14382,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Visual and historical analysis of the woodcut plates from <em>De Humani Corporis Fabrica</em> (1543). Recommended Watch Window: 00:00–03:08 • Lesson Phase: Primary Plate Analysis.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> What was the title of Vesalius's 1543 anatomical atlas, and where did he perform his dissections?</li><li><strong>[01:30] Explain:</strong> How did dissecting human criminal cadavers personally enable Vesalius to overturn more than 300 of Galen's anatomical claims?</li><li><strong>[02:20] Challenge:</strong> Why were Renaissance artists and Basel printing presses just as vital to Vesalius's impact as his scalpel?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> <em>De Humani Corporis Fabrica</em> ('On the Fabric of the Human Body'), researched at the University of Padua.</li><li><strong>Explain:</strong> Stepping down from the professor's chair to dissect human corpses himself proved Galen had described ape and pig organs (e.g. a five-lobed liver and two-bone jaw) that do not exist in humans.</li><li><strong>Challenge:</strong> Lifelike woodcut engravings allowed doctors across Europe—including in Britain via Geminus's 1545 <em>Compendiosa</em>—to verify human anatomy visually.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> <em>De Humani Corporis Fabrica</em> ('On the Fabric of the Human Body'), researched at the University of Padua.</li><li><strong>Explain:</strong> Stepping down from the professor's chair to dissect human corpses himself proved Galen had described ape and pig organs (e.g. a five-lobed liver and two-bone jaw) that do not exist in humans.</li><li><strong>Challenge:</strong> Lifelike woodcut engravings allowed doctors across Europe—including in Britain via Geminus's 1545 <em>Compendiosa</em>—to verify human anatomy visually.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -14209,7 +14396,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Official BBC Bitesize Secondary History film placing Andreas Vesalius's 1543 dissections alongside Renaissance surgical and anatomical breakthroughs. Recommended Watch Window: 00:00–04:35 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:55] Quick Check:</strong> Name two specific errors in Galen's anatomy that Vesalius disproved through human dissection.</li><li><strong>[02:30] Hinge Question:</strong> Why did traditional professors like Jacobus Sylvius fiercely attack Vesalius instead of welcoming his corrections?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Humans have a single lower jawbone (not two), a three-part breastbone (not seven), and no invisible holes in the septum of the heart.</li><li><strong>Hinge Question:</strong> Admitting Galen was wrong undermined the authority of conservative university professors; Sylvius even claimed the human body had degenerated since Roman times rather than fault Galen.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Humans have a single lower jawbone (not two), a three-part breastbone (not seven), and no invisible holes in the septum of the heart.</li><li><strong>Hinge Question:</strong> Admitting Galen was wrong undermined the authority of conservative university professors; Sylvius even claimed the human body had degenerated since Roman times rather than fault Galen.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -14220,7 +14410,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Engaging medical-history deep dive by physician-educator Patrick Kelly examining the Paduan execution judge who supplied cadavers and the famous frontispiece of the 1543 <em>Fabrica</em>. Recommended Watch Window: 01:00–08:30 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> How did a sympathetic Paduan judge help solve Vesalius's shortage of human bodies for dissection?</li><li><strong>[06:10] Challenge:</strong> Did Vesalius's accurate maps of human bones, nerves, and muscles immediately make sick people healthier in the 1540s?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Judge Marcantonio Contarini scheduled executions around Vesalius's lecture timetable and released criminal corpses directly to his anatomy theatre.</li><li><strong>Challenge:</strong> Not immediately for medical illness—accurate anatomy could not cure plague or infection—but it laid the essential foundation for William Harvey's circulation breakthrough and safer future surgery.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Judge Marcantonio Contarini scheduled executions around Vesalius's lecture timetable and released criminal corpses directly to his anatomy theatre.</li><li><strong>Challenge:</strong> Not immediately for medical illness—accurate anatomy could not cure plague or infection—but it laid the essential foundation for William Harvey's circulation breakthrough and safer future surgery.</li></ol>",
+          "channel": "Patrick Kelly"
         }
       ],
       "workbook_stages": [
@@ -15065,6 +15256,12 @@ export default {
             "explanation": "Direct human dissection proved the human lower jawbone is one fused bone, unlike the two-part jawbone of a dog."
           },
           {
+            "stage": 3,
+            "question": "How many segments did Vesalius prove the human breastbone (sternum) has, correcting Galen's monkey-based claim of seven?",
+            "answer": "Three segments",
+            "explanation": "Vesalius showed the human sternum consists of three segments rather than the seven Galen observed in monkeys."
+          },
+          {
             "stage": 4,
             "question": "Which conservative Paris anatomy professor fiercely attacked Vesalius out of loyalty to Galen?",
             "answer": "Jacobus Sylvius",
@@ -15084,27 +15281,24 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Which master printer in Basel printed De Humani Corporis Fabrica in 1543?",
-            "answer": "Johannes Oporinus",
-            "explanation": "Vesalius oversaw the printing of the Fabrica in Basel with master printer Johannes Oporinus."
-          },
-          {
-            "stage": 3,
-            "question": "How many segments did Vesalius prove the human breastbone (sternum) has, correcting Galen's monkey-based claim of seven?",
-            "answer": "Three segments",
-            "explanation": "Vesalius showed the human sternum consists of three segments rather than the seven Galen observed in monkeys."
+            "tier": "schema",
+            "question": "How did combining personal human dissection with Basel printing reshape Renaissance medical training?",
+            "answer": "Identical numbered woodcut plates let students anywhere study accurate organs beyond Padua's theatre",
+            "explanation": "Stepping down to dissect personally corrected around 300 animal-based errors, while Oporinus's error-free printing spread Titian-studio woodcuts across Europe."
           },
           {
             "stage": 4,
-            "question": "How did Jacobus Sylvius explain away the anatomical differences between Vesalius's human corpses and Galen's books?",
-            "answer": "He claimed human anatomy had degenerated since Roman times",
-            "explanation": "Rather than admit Galen erred, Sylvius claimed human bodies had physically degenerated since antiquity."
+            "tier": "schema",
+            "question": "Why did proving the heart's dividing wall solid provoke fierce hostility from Paris professors?",
+            "answer": "Exposing animal-based errors threatened fifteen centuries of revered classical texts taught as untouchable",
+            "explanation": "Traditionalists treated Galen as infallible, so proving human jawbones, sternums, and septums differed from animal books provoked bitter accusations of arrogance."
           },
           {
             "stage": 5,
-            "question": "What printing technique did Thomas Geminus use in 1545 to reproduce Vesalius's anatomical plates?",
-            "answer": "Engraved copperplates",
-            "explanation": "Geminus transferred Vesalius's woodcuts onto finely engraved copperplates in London."
+            "tier": "schema",
+            "question": "How did Vesalian discoveries still advance Tudor surgery after the anatomist resigned in 1544?",
+            "answer": "London engravings and English translations guided public felon dissections for non-Latinate barber-surgeons",
+            "explanation": "Even after Vesalius left academia, Geminus's 1545 engravings and Udall's 1553 English edition trained London surgeons during annual public dissections."
           }
         ]
       },
@@ -15457,17 +15651,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "In Harvey's quantitative calculation, how much blood did each beat of the heart expel?",
-          "q": "In Harvey's quantitative calculation, how much blood did each beat of the heart expel?",
-          "options": [
-            "Two pints of blood",
-            "Two ounces of blood",
-            "Half a gallon of blood",
-            "Ten drops of blood"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Two ounces of blood",
-          "a": "Two ounces of blood",
-          "explanation": "Measuring cardiac ventricles, Harvey calculated that each heartbeat expelled roughly two ounces of blood."
+          "tier": "schema",
+          "question": "How did measuring heart output mathematically disprove the classical organ model of fresh blood?",
+          "q": "How did measuring heart output mathematically disprove the classical organ model of fresh blood?",
+          "options": [
+            "Expelling three times adult body weight hourly exceeded food capacity, proving continuous blood circulation",
+            "Slow-beating frog hearts showed digested food turned into fresh blood every seventy beats",
+            "Measuring ventricles proved arteries held three times adult body weight in stored fluid",
+            "Venous valves forced blood backward into the liver to cool excess bodily heat"
+          ],
+          "answer": "Expelling three times adult body weight hourly exceeded food capacity, proving continuous blood circulation",
+          "a": "Expelling three times adult body weight hourly exceeded food capacity, proving continuous blood circulation",
+          "explanation": "Calculating that two ounces per beat equalled over 500 pints per hour showed food could never generate so much new blood, proving continuous circulation."
         },
         {
           "stage": 2,
@@ -15597,17 +15796,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Roughly how long did conservative medical schools in Paris and London take to teach Harvey's circulation theory?",
-          "q": "Roughly how long did conservative medical schools in Paris and London take to teach Harvey's circulation theory?",
-          "options": [
-            "Less than six months",
-            "Exactly two years",
-            "Over three centuries",
-            "Nearly fifty years"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Nearly fifty years",
-          "a": "Nearly fifty years",
-          "explanation": "Academic conservatism slowed university adoption, with Paris and London faculties taking nearly fifty years to teach circulation."
+          "tier": "schema",
+          "question": "Why did repeatable arm-ligature proofs fail to change everyday fever treatments across England for generations?",
+          "q": "Why did repeatable arm-ligature proofs fail to change everyday fever treatments across England for generations?",
+          "options": [
+            "Doctors feared rejecting classical books and lacked germ or blood-group knowledge to replace bleeding",
+            "London aristocrats banned tight forearm cords after tourniquet tests caused swollen arm veins",
+            "Medical schools in Paris proved venous valves only carried blood away from the heart",
+            "Patients demanded daily bloodletting because cold hands proved circulation stopped during fevers"
+          ],
+          "answer": "Doctors feared rejecting classical books and lacked germ or blood-group knowledge to replace bleeding",
+          "a": "Doctors feared rejecting classical books and lacked germ or blood-group knowledge to replace bleeding",
+          "explanation": "Conservative distrust cost Harvey private clients and delayed university adoption for fifty years, while ignorance of germs and blood groups left bedside cures untouched."
         },
         {
           "stage": 4,
@@ -15653,17 +15857,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What living animal tissue did Marcello Malpighi examine under a compound microscope to discover capillaries?",
-          "q": "What living animal tissue did Marcello Malpighi examine under a compound microscope to discover capillaries?",
-          "options": [
-            "Cork tree bark",
-            "Sheep anthrax blood",
-            "Dog jawbones",
-            "Living frog lungs"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Living frog lungs",
-          "a": "Living frog lungs",
-          "explanation": "Examining living frog lungs under a compound microscope, Malpighi saw tiny capillaries linking arteries directly to veins."
+          "tier": "schema",
+          "question": "How did a 1661 compound microscope discovery finally resolve conservative doubts about blood circulation?",
+          "q": "How did a 1661 compound microscope discovery finally resolve conservative doubts about blood circulation?",
+          "options": [
+            "Observing microscopic vessels linking arteries to veins proved circulation worked inside continuous tubes",
+            "Strong lenses revealed sponge-like flesh soaking up blood inside warm-blooded human lungs",
+            "Microscopes showed germs carrying blood groups across the solid heart wall in 1661",
+            "Observing frog arteries convinced Paris doctors to stop bleeding feverish patients straight away"
+          ],
+          "answer": "Observing microscopic vessels linking arteries to veins proved circulation worked inside continuous tubes",
+          "a": "Observing microscopic vessels linking arteries to veins proved circulation worked inside continuous tubes",
+          "explanation": "Harvey could only guess how blood crossed from arteries to veins, until Malpighi observed tiny capillaries in thin frog lungs completing the closed circuit."
         },
         {
           "stage": 5,
@@ -15982,7 +16191,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Produced by the Royal College of Physicians (where Harvey lectured), recreating his 1628 ligature experiments on arm veins and cold-blooded reptiles. Recommended Watch Window: 00:00–06:00 • Lesson Phase: Starter Hook & Demonstration.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What false Galenic belief about the liver and blood did William Harvey disprove in 1628?</li><li><strong>[03:20] Hinge Question:</strong> How did Harvey use tight and medium arm ligatures plus mathematical calculation of pump volume to prove blood circulates in a closed loop?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Galen taught that the liver constantly manufactured new blood from food to be burned up like fuel in the organs.</li><li><strong>Hinge Question:</strong> Pressing on arm veins showed valves only let blood flow one way back toward the heart, and calculating stroke volume proved the heart pumped far more blood each hour than the body could ever make from food.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Galen taught that the liver constantly manufactured new blood from food to be burned up like fuel in the organs.</li><li><strong>Hinge Question:</strong> Pressing on arm veins showed valves only let blood flow one way back toward the heart, and calculating stroke volume proved the heart pumped far more blood each hour than the body could ever make from food.</li></ol>",
+          "channel": "Royal College of Physicians",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -15992,7 +16204,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "BBC History File documentary assessing why Harvey's <em>De Motu Cordis</em> (1628) was a revolutionary scientific turning point despite limited immediate impact on 17th-century treatments. Recommended Watch Window: 01:30–08:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[02:30] Recall:</strong> Which technological invention (referencing mechanical fire-engine water pumps) inspired Harvey to see the heart as a muscular pump?</li><li><strong>[06:00] Challenge:</strong> Why did doctors continue bloodletting patients even after accepting Harvey's proof that blood circulated?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Mechanical two-valve water pumps used in firefighting and mining.</li><li><strong>Challenge:</strong> Knowing blood circulated did not explain what caused fevers or infections, and blood transfusions failed dangerously until blood groups were discovered in 1901.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Mechanical two-valve water pumps used in firefighting and mining.</li><li><strong>Challenge:</strong> Knowing blood circulated did not explain what caused fevers or infections, and blood transfusions failed dangerously until blood groups were discovered in 1901.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "era",
@@ -16002,7 +16215,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Classic BBC broadcast celebrating the 400th anniversary of Harvey's birth, in which Dr Jonathan Miller demonstrates how Harvey's 1628 insight underpins modern cardiology (Note: Marcello Malpighi observed capillaries by microscope in 1661, completing Harvey's loop). Recommended Watch Window: 04:00–12:00 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[05:30] Recall:</strong> Why could William Harvey not see the microscopic capillaries linking arteries to veins in 1628?</li><li><strong>[09:45] Explain:</strong> Why did Harvey lose patients in his private London practice immediately after publishing <em>De Motu Cordis</em>?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Early 1620s magnifying lenses were too weak; Italian anatomist Marcello Malpighi confirmed capillaries in 1661 using an improved microscope.</li><li><strong>Explain:</strong> Conservative physicians and wealthy patients distrusted anyone who contradicted Galen, mocking Harvey until universities gradually adopted his experimental proof over the next 50 years.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Early 1620s magnifying lenses were too weak; Italian anatomist Marcello Malpighi confirmed capillaries in 1661 using an improved microscope.</li><li><strong>Explain:</strong> Conservative physicians and wealthy patients distrusted anyone who contradicted Galen, mocking Harvey until universities gradually adopted his experimental proof over the next 50 years.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -16853,16 +17067,28 @@ export default {
             "explanation": "At Padua, William Harvey studied under Girolamo Fabricius, who had identified one-way flap valves in human veins."
           },
           {
+            "stage": 1,
+            "question": "What true mechanical purpose did Harvey suspect venous valves served inside human veins?",
+            "answer": "Ensuring one-way blood flow toward the heart",
+            "explanation": "Whereas Fabricius thought valves merely slowed blood down, Harvey deduced they enforced one-way flow back to the heart."
+          },
+          {
             "stage": 2,
-            "question": "In Harvey's quantitative calculation, how much blood did each beat of the heart expel?",
-            "answer": "Two ounces of blood",
-            "explanation": "Measuring cardiac ventricles, Harvey calculated that each heartbeat expelled roughly two ounces of blood."
+            "question": "At seventy beats per minute, over how many pints of blood did Harvey calculate the heart pumped per hour?",
+            "answer": "Over five hundred pints of blood",
+            "explanation": "Pumping over five hundred pints an hour—three times an adult's weight—proved blood had to be recycled continuously."
           },
           {
             "stage": 3,
             "question": "In what year and city did William Harvey publish his masterpiece De Motu Cordis?",
             "answer": "1628 in Frankfurt",
             "explanation": "In 1628, Harvey published De Motu Cordis (On the Motion of the Heart and Blood) in Frankfurt."
+          },
+          {
+            "stage": 3,
+            "question": "What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?",
+            "answer": "The forearm tight-ligature (tourniquet) test",
+            "explanation": "Using a cord tied around a volunteer's upper arm, Harvey demonstrated arterial inflow and one-way venous return."
           },
           {
             "stage": 4,
@@ -16877,34 +17103,25 @@ export default {
             "explanation": "Without microscopes, Harvey could not see capillaries and guessed blood soaked through sponge-like flesh between arteries and veins."
           },
           {
-            "stage": 1,
-            "question": "What true mechanical purpose did Harvey suspect venous valves served inside human veins?",
-            "answer": "Ensuring one-way blood flow toward the heart",
-            "explanation": "Whereas Fabricius thought valves merely slowed blood down, Harvey deduced they enforced one-way flow back to the heart."
-          },
-          {
             "stage": 2,
-            "question": "At seventy beats per minute, over how many pints of blood did Harvey calculate the heart pumped per hour?",
-            "answer": "Over five hundred pints of blood",
-            "explanation": "Pumping over five hundred pints an hour—three times an adult's weight—proved blood had to be recycled continuously."
-          },
-          {
-            "stage": 3,
-            "question": "What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?",
-            "answer": "The forearm tight-ligature (tourniquet) test",
-            "explanation": "Using a cord tied around a volunteer's upper arm, Harvey demonstrated arterial inflow and one-way venous return."
+            "tier": "schema",
+            "question": "How did measuring heart output mathematically disprove the classical organ model of fresh blood?",
+            "answer": "Expelling three times adult body weight hourly exceeded food capacity, proving continuous blood circulation",
+            "explanation": "Calculating that two ounces per beat equalled over 500 pints per hour showed food could never generate so much new blood, proving continuous circulation."
           },
           {
             "stage": 4,
-            "question": "How did conservative distrust of Harvey's anti-Galenic ideas affect his private London medical practice?",
-            "answer": "He lost wealthy private clients",
-            "explanation": "Many wealthy London patients deserted Harvey's private clinic because they feared a doctor who rejected Galen."
+            "tier": "schema",
+            "question": "Why did repeatable arm-ligature proofs fail to change everyday fever treatments across England for generations?",
+            "answer": "Doctors feared rejecting classical books and lacked germ or blood-group knowledge to replace bleeding",
+            "explanation": "Conservative distrust cost Harvey private clients and delayed university adoption for fifty years, while ignorance of germs and blood groups left bedside cures untouched."
           },
           {
             "stage": 5,
-            "question": "Which Italian anatomist finally observed microscopic capillary vessels in 1661, four years after Harvey's death?",
-            "answer": "Marcello Malpighi",
-            "explanation": "In 1661, Italian anatomist Marcello Malpighi used a compound microscope to observe capillaries, completing Harvey's proof."
+            "tier": "schema",
+            "question": "How did a 1661 compound microscope discovery finally resolve conservative doubts about blood circulation?",
+            "answer": "Observing microscopic vessels linking arteries to veins proved circulation worked inside continuous tubes",
+            "explanation": "Harvey could only guess how blood crossed from arteries to veins, until Malpighi observed tiny capillaries in thin frog lungs completing the closed circuit."
           }
         ]
       },
@@ -17342,17 +17559,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Over how many poor Londoners were left behind in the capital with minimal medical support in 1665?",
-          "q": "Over how many poor Londoners were left behind in the capital with minimal medical support in 1665?",
-          "options": [
-            "Fewer than ten thousand poorest Londoners",
-            "Over four hundred thousand poor Londoners",
-            "Roughly fifty thousand city parish residents",
-            "Over three million terrified British citizens"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Over four hundred thousand poor Londoners",
-          "a": "Over four hundred thousand poor Londoners",
-          "explanation": "As wealthy merchants and over thirty physicians fled, more than 400,000 poor Londoners remained trapped in the epidemic."
+          "tier": "schema",
+          "question": "How did royal flight and strict quarantine rules deepen hardship for London's poor in 1665?",
+          "q": "How did royal flight and strict quarantine rules deepen hardship for London's poor in 1665?",
+          "options": [
+            "Wealthy physicians fled while poor residents stayed locked inside crowded tenements guarded by watchmen",
+            "City aldermen forced merchants to move sick servants into wooden rural estates in Oxford",
+            "Armed street watchmen nailed royal palaces shut for forty days before parish searchers arrived",
+            "Parish pest houses held all four hundred thousand poor Londoners safely outside city walls"
+          ],
+          "answer": "Wealthy physicians fled while poor residents stayed locked inside crowded tenements guarded by watchmen",
+          "a": "Wealthy physicians fled while poor residents stayed locked inside crowded tenements guarded by watchmen",
+          "explanation": "As the court and over thirty doctors escaped to rural estates, trapped poor families faced forty-day household shutdowns with severe pest-house bed shortages."
         },
         {
           "stage": 2,
@@ -17482,17 +17704,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Why did slaughtering London's dogs and cats accelerate the spread of the 1665 Great Plague?",
-          "q": "Why did slaughtering London's dogs and cats accelerate the spread of the 1665 Great Plague?",
-          "options": [
-            "Rotting stray carcases immediately doubled toxic urban miasma",
-            "Paid street watchmen abandoned quarantine doors to hunt pet dogs",
-            "Plague-infected fleas migrated onto London carriage horses instead",
-            "It eliminated the natural predators of flea-carrying black rats"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "It eliminated the natural predators of flea-carrying black rats",
-          "a": "It eliminated the natural predators of flea-carrying black rats",
-          "explanation": "Killing cats and dogs wiped out the natural predators of black rats, allowing plague-bearing rats to multiply unchecked."
+          "tier": "schema",
+          "question": "Why did municipal faith in foul-air miasma accidentally accelerate the 1665 plague outbreak?",
+          "q": "Why did municipal faith in foul-air miasma accidentally accelerate the 1665 plague outbreak?",
+          "options": [
+            "Blaming pet fur wiped out urban rat-hunters, letting rodent populations multiply unchecked across parishes",
+            "Burning coal, pitch, and sulphur at crossroads attracted swarms of infected pigeons into homes",
+            "Tobacco clay pipes poisoned children's lungs faster than blackened buboes in St Giles parish",
+            "Plague water and herbal pomanders bred deadly bacteria inside wooden parish pest houses"
+          ],
+          "answer": "Blaming pet fur wiped out urban rat-hunters, letting rodent populations multiply unchecked across parishes",
+          "a": "Blaming pet fur wiped out urban rat-hunters, letting rodent populations multiply unchecked across parishes",
+          "explanation": "Ordering the cull of 200,000 dogs and cats to fight miasma and pet fur eliminated natural predators, allowing flea-infested rodents to thrive."
         },
         {
           "stage": 4,
@@ -17552,17 +17779,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Roughly how many Londoners died in total during the 1665 Great Plague—nearly a quarter of the city?",
-          "q": "Roughly how many Londoners died in total during the 1665 Great Plague—nearly a quarter of the city?",
-          "options": [
-            "Around 5,000 plague deaths",
-            "Roughly 25,000 plague deaths",
-            "Over 100,000 plague deaths",
-            "Over 1.5 million plague deaths"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Over 100,000 plague deaths",
-          "a": "Over 100,000 plague deaths",
-          "explanation": "Cold winter weather finally curbed the fleas after over 100,000 Londoners—nearly a quarter of the capital—had perished."
+          "tier": "schema",
+          "question": "Why did the Great Plague only subside in winter despite months of remedies and prayers?",
+          "q": "Why did the Great Plague only subside in winter despite months of remedies and prayers?",
+          "options": [
+            "Freezing December weather finally killed off fleas, proving Renaissance medicine remained powerless against epidemics",
+            "Mass burial trenches at Aldgate trapped underground miasma before September's weekly peak passed",
+            "Beaked masks and pigeon cures eventually gave survivors lasting immunity by autumn 1665",
+            "Weekly parish mortality bills scared city residents into abandoning tobacco pipes by winter"
+          ],
+          "answer": "Freezing December weather finally killed off fleas, proving Renaissance medicine remained powerless against epidemics",
+          "a": "Freezing December weather finally killed off fleas, proving Renaissance medicine remained powerless against epidemics",
+          "explanation": "Despite Vesalius and Harvey's anatomical breakthroughs, neither prayer, pomanders, nor street braziers halted plague until winter frost killed the flea vectors."
         },
         {
           "stage": 5,
@@ -17878,7 +18110,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Clear animated comparison point with 1348: King Charles II and the Lord Mayor's 1665 Plague Orders, watchmen locking quarantined houses for 28–40 days, culling cats and dogs, and tar barrels. Recommended Watch Window: 00:00–02:55 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> What paint mark and words were placed on the doors of quarantined London houses in 1665?</li><li><strong>[02:00] Hinge Question:</strong> Why was the Lord Mayor's order to slaughter 40,000 dogs and 200,000 cats across London disastrously counterproductive?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> A large red cross with the warning 'Lord have mercy upon us', guarded by watchmen.</li><li><strong>Hinge Question:</strong> Authorities thought stray pets spread miasma, but killing cats and terriers removed the natural predators of the black rats whose fleas actually carried <em>Yersinia pestis</em>.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> A large red cross with the warning 'Lord have mercy upon us', guarded by watchmen.</li><li><strong>Hinge Question:</strong> Authorities thought stray pets spread miasma, but killing cats and terriers removed the natural predators of the black rats whose fleas actually carried <em>Yersinia pestis</em>.</li></ol>",
+          "channel": "Simple History"
         },
         {
           "type": "era",
@@ -17888,7 +18121,8 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Dramatised documentary drawing on London Bills of Mortality, Samuel Pepys's diary, and parish records near Fleet Street to compare 1665 civic organisation against 1348. Recommended Watch Window: 03:00–10:30 • Lesson Phase: Case Study Comparison.",
           "viewing_task": "<ol><li><strong>[04:15] Recall:</strong> What job did female 'Searchers of the Dead' perform for London parishes in 1665, and how was their data published?</li><li><strong>[08:30] Compare:</strong> Identify one major improvement in government public-health organisation between 1348 and 1665, alongside one continuity in medical treatment.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Searchers inspected corpses to confirm plague buboes so parishes could print weekly <em>Bills of Mortality</em> tracking deaths street by street.</li><li><strong>Compare:</strong> Improvement: stricter civic enforcement—paid watchmen, banned public gatherings/theatres, and systematic street fires. Continuity: zero effective cure, persisting miasma beliefs, transference remedies (strapping live chickens to buboes), and fasting days.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Searchers inspected corpses to confirm plague buboes so parishes could print weekly <em>Bills of Mortality</em> tracking deaths street by street.</li><li><strong>Compare:</strong> Improvement: stricter civic enforcement—paid watchmen, banned public gatherings/theatres, and systematic street fires. Continuity: zero effective cure, persisting miasma beliefs, transference remedies (strapping live chickens to buboes), and fasting days.</li></ol>",
+          "channel": "ERA"
         }
       ],
       "workbook_stages": [
@@ -18740,10 +18974,22 @@ export default {
             "explanation": "Originating in overcrowded St Giles parish in spring 1665, bubonic plague spread rapidly through London's timber slums."
           },
           {
+            "stage": 1,
+            "question": "What rodents and parasites multiplied in 1665 London's raw sewage and rubbish heaps to spread plague?",
+            "answer": "Black rats carrying plague-infected fleas",
+            "explanation": "Overcrowded timber slums and rubbish heaps fostered thousands of black rats harbouring plague-infected fleas."
+          },
+          {
             "stage": 2,
             "question": "What two causes did most citizens blame for the 1665 Great Plague, showing continuity with medieval beliefs?",
             "answer": "The wrath of God and poisonous miasma",
             "explanation": "Despite Renaissance anatomy, most 1665 Londoners still blamed divine wrath and foul miasmatic vapours."
+          },
+          {
+            "stage": 2,
+            "question": "Which celestial events were interpreted in 1665 as signs of God's vengeance upon sinful London?",
+            "answer": "Planetary alignments, comets, and solar eclipses",
+            "explanation": "Citizens viewed planetary alignments, comets, and eclipses as supernatural warnings of divine judgment."
           },
           {
             "stage": 3,
@@ -18765,33 +19011,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What rodents and parasites multiplied in 1665 London's raw sewage and rubbish heaps to spread plague?",
-            "answer": "Black rats carrying plague-infected fleas",
-            "explanation": "Overcrowded timber slums and rubbish heaps fostered thousands of black rats harbouring plague-infected fleas."
-          },
-          {
-            "stage": 2,
-            "question": "Which celestial events were interpreted in 1665 as signs of God's vengeance upon sinful London?",
-            "answer": "Planetary alignments, comets, and solar eclipses",
-            "explanation": "Citizens viewed planetary alignments, comets, and eclipses as supernatural warnings of divine judgment."
-          },
-          {
-            "stage": 3,
-            "question": "Who guarded nailed-shut plague houses in 1665 to stop trapped families from escaping?",
-            "answer": "Appointed armed street watchmen",
-            "explanation": "Armed parish watchmen stood guard outside locked plague houses, trapping healthy relatives inside with the dying."
+            "tier": "schema",
+            "question": "How did royal flight and strict quarantine rules deepen hardship for London's poor in 1665?",
+            "answer": "Wealthy physicians fled while poor residents stayed locked inside crowded tenements guarded by watchmen",
+            "explanation": "As the court and over thirty doctors escaped to rural estates, trapped poor families faced forty-day household shutdowns with severe pest-house bed shortages."
           },
           {
             "stage": 4,
-            "question": "Why did slaughtering London's dogs and cats accelerate the spread of the 1665 Great Plague?",
-            "answer": "It eliminated the natural predators of flea-carrying black rats",
-            "explanation": "Killing cats and dogs wiped out the natural predators of black rats, allowing plague-bearing rats to multiply unchecked."
+            "tier": "schema",
+            "question": "Why did municipal faith in foul-air miasma accidentally accelerate the 1665 plague outbreak?",
+            "answer": "Blaming pet fur wiped out urban rat-hunters, letting rodent populations multiply unchecked across parishes",
+            "explanation": "Ordering the cull of 200,000 dogs and cats to fight miasma and pet fur eliminated natural predators, allowing flea-infested rodents to thrive."
           },
           {
             "stage": 5,
-            "question": "How were unclaimed plague corpses collected at midnight after churchyards overflowed in 1665?",
-            "answer": "Municipal London dead carts with tolling handbells",
-            "explanation": "Midnight dead carts accompanied by bells and cries of 'Bring out your dead!' tipped bodies into mass pits at Holywell Mount and Aldgate."
+            "tier": "schema",
+            "question": "Why did the Great Plague only subside in winter despite months of remedies and prayers?",
+            "answer": "Freezing December weather finally killed off fleas, proving Renaissance medicine remained powerless against epidemics",
+            "explanation": "Despite Vesalius and Harvey's anatomical breakthroughs, neither prayer, pomanders, nor street braziers halted plague until winter frost killed the flea vectors."
           }
         ]
       },
@@ -19418,7 +19655,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Crisp animated explainer tracing how Louis Pasteur overturned Spontaneous Generation (1861) and Robert Koch proved specific microbes cause specific human diseases. Recommended Watch Window: 00:00–04:30 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> What was the flawed theory of 'Spontaneous Generation' that scientists like Charlton Bastian defended before Pasteur?</li><li><strong>[02:55] Hinge Question:</strong> How did Pasteur's swan-necked flask experiment (1861) prove that airborne microbes cause decay rather than decaying matter creating microbes?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> The belief that rotting meat or stale broth magically generated microscopic bacteria out of decay itself.</li><li><strong>Hinge Question:</strong> Boiled broth stayed completely sterile while dust and microbes were trapped in the curved glass neck, spoiling only when tilted—proving invisible germs in the air caused putrefaction.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> The belief that rotting meat or stale broth magically generated microscopic bacteria out of decay itself.</li><li><strong>Hinge Question:</strong> Boiled broth stayed completely sterile while dust and microbes were trapped in the curved glass neck, spoiling only when tilted—proving invisible germs in the air caused putrefaction.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -19429,7 +19669,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Official BBC Edexcel GCSE film comparing Pasteur's 1861 Germ Theory with Robert Koch's solid agar plates, chemical dyes, microphotography, and identification of anthrax (1876), TB (1882), and cholera (1883). Recommended Watch Window: 00:00–04:40 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:25] Recall:</strong> Which three deadly bacteria did German doctor Robert Koch isolate and identify between 1876 and 1883?</li><li><strong>[03:15] Explain:</strong> How did Franco-Prussian national rivalry (after the 1870–71 war) accelerate government funding for Pasteur and Koch?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Anthrax (1876), Tuberculosis (1882), and Cholera (1883).</li><li><strong>Explain:</strong> France and newly unified Germany funded competing state research institutes to win national scientific prestige, turning microbiology into a government-backed race.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Anthrax (1876), Tuberculosis (1882), and Cholera (1883).</li><li><strong>Explain:</strong> France and newly unified Germany funded competing state research institutes to win national scientific prestige, turning microbiology into a government-backed race.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -19439,7 +19682,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Verified 5-minute BBC Four clip exploring why British doctors like Henry Charlton Bastian initially resisted Germ Theory until Robert Koch's stained agar cultures made specific bacteria undeniable, leading to John Tyndall's lectures. Recommended Watch Window: 00:00–05:00 • Lesson Phase: Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[01:30] Explain:</strong> Why were British doctors reluctant to accept Pasteur's 1861 beer-and-silkworm experiments as proof of human disease?</li><li><strong>[03:45] Challenge:</strong> Why do historians call Robert Koch 'the father of bacteriology' even though Pasteur published Germ Theory first?</li></ol>",
-          "model_answer": "<ol><li><strong>Explain:</strong> Pasteur was a French chemist studying food spoilage, not a physician, and healthy humans carried harmless bacteria, leading critics like Bastian to doubt germs caused illness.</li><li><strong>Challenge:</strong> Koch created the practical laboratory toolkit—agar jelly in Petri dishes, aniline chemical stains, and microphotography—that enabled scientists worldwide to hunt down individual human pathogens.</li></ol>"
+          "model_answer": "<ol><li><strong>Explain:</strong> Pasteur was a French chemist studying food spoilage, not a physician, and healthy humans carried harmless bacteria, leading critics like Bastian to doubt germs caused illness.</li><li><strong>Challenge:</strong> Koch created the practical laboratory toolkit—agar jelly in Petri dishes, aniline chemical stains, and microphotography—that enabled scientists worldwide to hunt down individual human pathogens.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "era",
@@ -19449,7 +19693,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:00 | Lesson Phase: Factors Driving Germ Theory | Tone Alert: BBC Two History File investigating how individual genius (Pasteur and Koch), improved microscopes, and Franco-German rivalry combined to overthrow Spontaneous Generation.",
           "viewing_task": "[03:15] Recall: What experiment did Louis Pasteur use in 1861 to prove that airborne microbes—not spontaneous generation—caused decay?\n[10:30] Hinge Question: Could individual geniuses like Pasteur and Robert Koch have proved Germ Theory without 19th-century industrial technology such as high-powered Joseph Jackson Lister microscopes and chemical dyes?",
-          "model_answer": "Pasteur used swan-necked glass flasks showing boiled broth stayed sterile until tilted to touch trapped dust and microbes. Individual brilliance depended heavily on technology: without distortion-free glass lenses, solid agar culture plates, industrial aniline dyes, and micro-photography, Koch could never have isolated specific bacteria like anthrax (1876) and tuberculosis (1882)."
+          "model_answer": "Pasteur used swan-necked glass flasks showing boiled broth stayed sterile until tilted to touch trapped dust and microbes. Individual brilliance depended heavily on technology: without distortion-free glass lenses, solid agar culture plates, industrial aniline dyes, and micro-photography, Koch could never have isolated specific bacteria like anthrax (1876) and tuberculosis (1882).",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -19812,17 +20057,22 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "Which flawed scientific orthodoxy before 1861 claimed decaying matter created microscopic organisms?",
-          "q": "Which flawed scientific orthodoxy before 1861 claimed decaying matter created microscopic organisms?",
-          "options": [
-            "Germ Theory of fermentation",
-            "The Theory of Opposites",
-            "Mendelian genetics",
-            "Spontaneous generation theory"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Spontaneous generation theory",
-          "a": "Spontaneous generation theory",
-          "explanation": "Spontaneous generation taught that microbes and maggots arose spontaneously from rotting matter rather than causing decay."
+          "tier": "schema",
+          "question": "How did curved glass necks in French laboratory experiments overturn the older medical view of rotting tissue?",
+          "q": "How did curved glass necks in French laboratory experiments overturn the older medical view of rotting tissue?",
+          "options": [
+            "Trapping airborne dust kept broth sterile, proving external germs caused decay rather than rot",
+            "Boiling nutrient broth created living yeast spontaneously whenever sealed flasks cooled down indoors",
+            "Sour beetroot vats proved rotting flesh produced harmless microbes without needing airborne dust",
+            "Municipal limewash destroyed all microscopic pathogens inside stagnant cesspools before heating liquid"
+          ],
+          "answer": "Trapping airborne dust kept broth sterile, proving external germs caused decay rather than rot",
+          "a": "Trapping airborne dust kept broth sterile, proving external germs caused decay rather than rot",
+          "explanation": "Curved swan-neck flasks let air enter while trapping dust, proving decay only occurred when external airborne germs reached sterile broth."
         },
         {
           "stage": 1,
@@ -19994,17 +20244,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which livestock disease did Robert Koch track through its bacterial life cycle in 1876?",
-          "q": "Which livestock disease did Robert Koch track through its bacterial life cycle in 1876?",
-          "options": [
-            "Cowpox in dairy cattle",
-            "Plague in black rats",
-            "Anthrax in sheep",
-            "Rabies in hounds"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "Anthrax in sheep",
-          "a": "Anthrax in sheep",
-          "explanation": "In 1876, Koch traced the life cycle of anthrax bacteria in sheep, proving a specific microbe caused a specific disease."
+          "tier": "schema",
+          "question": "How did breeding microbes on solid jelly and using dyes advance medical science beyond fermentation?",
+          "q": "How did breeding microbes on solid jelly and using dyes advance medical science beyond fermentation?",
+          "options": [
+            "Isolating pure single-strain cultures and staining transparent walls linked specific bacteria to specific diseases",
+            "Liquid broths prevented cross-contamination so wine chemists could photograph transparent viruses in sheep",
+            "Gentle heating killed anthrax bacteria inside dead mice without needing flat glass Petri dishes",
+            "Aniline dyes cured bacterial blood infections inside human patients before 1882 laboratory trials"
+          ],
+          "answer": "Isolating pure single-strain cultures and staining transparent walls linked specific bacteria to specific diseases",
+          "a": "Isolating pure single-strain cultures and staining transparent walls linked specific bacteria to specific diseases",
+          "explanation": "Koch's agar plates separated individual bacterial strains and chemical stains revealed microbes clearly, proving one bacterium caused one specific illness."
         },
         {
           "stage": 4,
@@ -20036,17 +20291,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which deadly lung bacterium killing one in seven Europeans did Robert Koch isolate in 1882?",
-          "q": "Which deadly lung bacterium killing one in seven Europeans did Robert Koch isolate in 1882?",
-          "options": [
-            "Comma-shaped waterborne bacterium (Vibrio cholerae)",
-            "Bubonic plague bacillus (Yersinia pestis)",
-            "Wound-infecting staphylococcus cluster bacterium",
-            "Tuberculosis bacillus (Mycobacterium tuberculosis)"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Tuberculosis bacillus (Mycobacterium tuberculosis)",
-          "a": "Tuberculosis bacillus (Mycobacterium tuberculosis)",
-          "explanation": "In 1882, Koch isolated Mycobacterium tuberculosis, shocking doctors who had thought tuberculosis was hereditary."
+          "tier": "schema",
+          "question": "How did isolating waterborne bacilli in 1883 resolve the long debate over atmospheric miasma?",
+          "q": "How did isolating waterborne bacilli in 1883 resolve the long debate over atmospheric miasma?",
+          "options": [
+            "Microscope photographs of stained bacteria from polluted water gave visual proof against bad air",
+            "Travelling to Egypt and India proved lung tuberculosis was an inherited family weakness",
+            "British doctors accepted spontaneous generation after Dr Charlton Bastian photographed comma-shaped bacilli",
+            "Solid jelly plates showed miasma smells travelled through air beams rather than dirty water"
+          ],
+          "answer": "Microscope photographs of stained bacteria from polluted water gave visual proof against bad air",
+          "a": "Microscope photographs of stained bacteria from polluted water gave visual proof against bad air",
+          "explanation": "Photographing stained Vibrio cholerae bacilli in polluted water vindicated waterborne transmission and gave indisputable visual evidence silencing miasma sceptics."
         },
         {
           "stage": 5,
@@ -20562,15 +20822,21 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which flawed scientific orthodoxy before 1861 claimed decaying matter created microscopic organisms?",
-            "answer": "Spontaneous generation theory",
-            "explanation": "Spontaneous generation taught that microbes and maggots arose spontaneously from rotting matter rather than causing decay."
+            "question": "Alongside spontaneous generation, what environmental cause did early-19th-century doctors blame for cholera and typhus?",
+            "answer": "Foul miasma stenches rising from cesspools",
+            "explanation": "Medical authorities insisted foul miasmatic vapours from cesspools poisoned human blood and caused epidemics."
           },
           {
             "stage": 2,
             "question": "In what year did French chemist Louis Pasteur publish his foundational Germ Theory?",
             "answer": "1861",
             "explanation": "Louis Pasteur published his Germ Theory in France in 1861, proving living airborne microbes caused fermentation and decay."
+          },
+          {
+            "stage": 2,
+            "question": "What industrial problem in Lille first led Louis Pasteur to investigate microscopic fermentation?",
+            "answer": "Vats of beetroot alcohol turning sour",
+            "explanation": "Distillers in Lille commissioned Pasteur to find out why vats of beetroot alcohol soured, revealing living yeast microbes."
           },
           {
             "stage": 3,
@@ -20586,21 +20852,9 @@ export default {
           },
           {
             "stage": 5,
-            "question": "Which deadly lung bacterium killing one in seven Europeans did Robert Koch isolate in 1882?",
-            "answer": "Tuberculosis bacillus (Mycobacterium tuberculosis)",
-            "explanation": "In 1882, Koch isolated Mycobacterium tuberculosis, shocking doctors who had thought tuberculosis was hereditary."
-          },
-          {
-            "stage": 1,
-            "question": "Alongside spontaneous generation, what environmental cause did early-19th-century doctors blame for cholera and typhus?",
-            "answer": "Foul miasma stenches rising from cesspools",
-            "explanation": "Medical authorities insisted foul miasmatic vapours from cesspools poisoned human blood and caused epidemics."
-          },
-          {
-            "stage": 2,
-            "question": "What industrial problem in Lille first led Louis Pasteur to investigate microscopic fermentation?",
-            "answer": "Vats of beetroot alcohol turning sour",
-            "explanation": "Distillers in Lille commissioned Pasteur to find out why vats of beetroot alcohol soured, revealing living yeast microbes."
+            "question": "What false traditional assumption about tuberculosis did Koch's 1882 discovery overturn?",
+            "answer": "That tuberculosis was an inherited hereditary family weakness",
+            "explanation": "Koch proved tuberculosis was an infectious bacterial disease rather than an inherited family trait."
           },
           {
             "stage": 3,
@@ -20609,16 +20863,25 @@ export default {
             "explanation": "Critics argued a laboratory chemist studying wine fermentation held no relevance for human pathology."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did curved glass necks in French laboratory experiments overturn the older medical view of rotting tissue?",
+            "answer": "Trapping airborne dust kept broth sterile, proving external germs caused decay rather than rot",
+            "explanation": "Curved swan-neck flasks let air enter while trapping dust, proving decay only occurred when external airborne germs reached sterile broth."
+          },
+          {
             "stage": 4,
-            "question": "Which livestock disease did Robert Koch track through its bacterial life cycle in 1876?",
-            "answer": "Anthrax in sheep",
-            "explanation": "In 1876, Koch traced the life cycle of anthrax bacteria in sheep, proving a specific microbe caused a specific disease."
+            "tier": "schema",
+            "question": "How did breeding microbes on solid jelly and using dyes advance medical science beyond fermentation?",
+            "answer": "Isolating pure single-strain cultures and staining transparent walls linked specific bacteria to specific diseases",
+            "explanation": "Koch's agar plates separated individual bacterial strains and chemical stains revealed microbes clearly, proving one bacterium caused one specific illness."
           },
           {
             "stage": 5,
-            "question": "What false traditional assumption about tuberculosis did Koch's 1882 discovery overturn?",
-            "answer": "That tuberculosis was an inherited hereditary family weakness",
-            "explanation": "Koch proved tuberculosis was an infectious bacterial disease rather than an inherited family trait."
+            "tier": "schema",
+            "question": "How did isolating waterborne bacilli in 1883 resolve the long debate over atmospheric miasma?",
+            "answer": "Microscope photographs of stained bacteria from polluted water gave visual proof against bad air",
+            "explanation": "Photographing stained Vibrio cholerae bacilli in polluted water vindicated waterborne transmission and gave indisputable visual evidence silencing miasma sceptics."
           }
         ]
       },
@@ -21234,7 +21497,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Punchy 3-minute BBC Four clip reconstructing Gloucestershire doctor Edward Jenner testing Sarah Nelmes's cowpox pus on 8-year-old James Phipps in May 1796. Recommended Watch Window: 00:00–03:11 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> Why was older smallpox 'inoculation' (variolation) risky compared to Jenner's cowpox 'vaccination'?</li><li><strong>[02:10] Hinge Question:</strong> Even though Jenner proved vaccination worked across 23 cases in 1798, what crucial scientific fact could he NOT explain?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Inoculation infected patients with live smallpox matter, which could kill the patient or trigger a local smallpox epidemic, whereas mild cowpox could not cause smallpox.</li><li><strong>Hinge Question:</strong> Writing over 60 years before Pasteur's Germ Theory, Jenner had no idea viruses or antibodies existed and could not explain <em>why</em> cowpox conferred immunity, making the Royal Society sceptical.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Inoculation infected patients with live smallpox matter, which could kill the patient or trigger a local smallpox epidemic, whereas mild cowpox could not cause smallpox.</li><li><strong>Hinge Question:</strong> Writing over 60 years before Pasteur's Germ Theory, Jenner had no idea viruses or antibodies existed and could not explain <em>why</em> cowpox conferred immunity, making the Royal Society sceptical.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "youtube",
@@ -21245,7 +21509,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Animated global history from Lady Mary Wortley Montagu's variolation to Jenner's 1796 cowpox vaccine, compulsory British legislation, and WHO global eradication (1980). Recommended Watch Window: 00:30–04:20 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> Where did the word 'vaccine' originate?</li><li><strong>[03:10] Challenge:</strong> Why was Jenner's smallpox breakthrough a 'one-off' dead end for nearly 80 years until Pasteur developed chicken cholera and rabies vaccines in the 1880s?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> From the Latin <em>vacca</em> ('cow'), reflecting cowpox (<em>Variolae vaccinae</em>).</li><li><strong>Challenge:</strong> No other deadly human disease happened to have a harmless animal twin like cowpox; further vaccines became possible only after Pasteur and Koch isolated specific microbes and weakened them artificially in laboratories.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> From the Latin <em>vacca</em> ('cow'), reflecting cowpox (<em>Variolae vaccinae</em>).</li><li><strong>Challenge:</strong> No other deadly human disease happened to have a harmless animal twin like cowpox; further vaccines became possible only after Pasteur and Koch isolated specific microbes and weakened them artificially in laboratories.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -21256,7 +21523,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "BBC True Stories dramatisation examining Gloucestershire dairymaids, fierce opposition from anti-vaccine cartoonists, inoculator doctors losing fees, and Parliamentary grants (£10,000 in 1802; £20,000 in 1807) leading to the 1853 Compulsory Vaccination Act (enforced 1871). Recommended Watch Window: 04:00–10:30 • Lesson Phase: Opposition & Government Role.",
           "viewing_task": "<ol><li><strong>[05:30] Recall:</strong> Identify three groups who opposed Jenner's vaccination in the early 1800s.</li><li><strong>[09:00] Explain:</strong> How did British government intervention change between 1802, 1840, 1853, and 1871 regarding smallpox vaccination?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Churchmen calling animal matter 'ungodly', wealthy inoculator doctors protecting lucrative fees, and the Anti-Vaccine Society publishing cartoons of cow-headed patients.</li><li><strong>Explain:</strong> Parliament funded Jenner's research (1802/1807), banned risky inoculation (1840), made infant vaccination compulsory (1853), and appointed Vaccination Officers to fine non-compliant parents in 1871.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Churchmen calling animal matter 'ungodly', wealthy inoculator doctors protecting lucrative fees, and the Anti-Vaccine Society publishing cartoons of cow-headed patients.</li><li><strong>Explain:</strong> Parliament funded Jenner's research (1802/1807), banned risky inoculation (1840), made infant vaccination compulsory (1853), and appointed Vaccination Officers to fine non-compliant parents in 1871.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "workbook_stages": [
@@ -21716,17 +21984,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "From which Latin word meaning 'cow' did Edward Jenner coin the medical term 'vaccination'?",
-          "q": "From which Latin word meaning 'cow' did Edward Jenner coin the medical term 'vaccination'?",
-          "options": [
-            "Verba",
-            "Vibrio",
-            "Vena",
-            "Vacca"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Vacca",
-          "a": "Vacca",
-          "explanation": "Jenner derived 'vaccination' from vacca, the Latin word for cow, publishing his findings in 1798."
+          "tier": "schema",
+          "question": "Why was using mild cowpox matter safer for communities than rubbing live smallpox pus into skin?",
+          "q": "Why was using mild cowpox matter safer for communities than rubbing live smallpox pus into skin?",
+          "options": [
+            "Cowpox conferred lasting immunity without making patients contagious or sparking fresh urban epidemics",
+            "Suttonian doctors isolated cowpox patients for weeks so working-class parents paid lower fees",
+            "Dairymaid blisters killed only 2–3% of patients while protecting townspeople against bacterial fevers",
+            "Live smallpox pus failed to stop blinding scars unless mixed with fresh Gloucestershire milk"
+          ],
+          "answer": "Cowpox conferred lasting immunity without making patients contagious or sparking fresh urban epidemics",
+          "a": "Cowpox conferred lasting immunity without making patients contagious or sparking fresh urban epidemics",
+          "explanation": "Traditional variolation kept patients dangerously contagious in crowded slums, whereas cowpox protected individuals safely without spreading smallpox."
         },
         {
           "stage": 3,
@@ -21828,17 +22101,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which dangerous older practice was legally banned as a criminal offence under the 1840 Vaccination Act?",
-          "q": "Which dangerous older practice was legally banned as a criminal offence under the 1840 Vaccination Act?",
-          "options": [
-            "Routine humoral spring bloodletting",
-            "Compounding herbal apothecary theriac",
-            "Domestic rural village midwifery",
-            "Smallpox variolation (inoculation)"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Smallpox variolation (inoculation)",
-          "a": "Smallpox variolation (inoculation)",
-          "explanation": "Parliament outlawed live smallpox variolation in 1840 to stop inoculators sparking deadly outbreaks."
+          "tier": "schema",
+          "question": "Why did Parliament grant public funds and outlaw older inoculation methods despite early Royal Society doubts?",
+          "q": "Why did Parliament grant public funds and outlaw older inoculation methods despite early Royal Society doubts?",
+          "options": [
+            "Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks",
+            "Gloucestershire doctors discovered bacterial Germ Theory sixty-three years early to win parliamentary grants",
+            "Satirical cartoons convinced religious preachers to endorse mixing beast matter with human blood",
+            "Private inoculators asked Parliament to outlaw live smallpox pus to protect poor-rate clinics"
+          ],
+          "answer": "Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks",
+          "a": "Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks",
+          "explanation": "Even before Germ Theory explained immunity, dramatic declines in deaths and army successes convinced MPs to fund free clinics and criminalise variolation."
         },
         {
           "stage": 5,
@@ -21884,17 +22162,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "In what year did the World Health Organization officially declare global smallpox eradication?",
-          "q": "In what year did the World Health Organization officially declare global smallpox eradication?",
-          "options": [
-            "1948",
-            "1953",
-            "2003",
-            "1980"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "1980",
-          "a": "1980",
-          "explanation": "Building on Jenner's vaccine, the World Health Organization achieved complete global eradication of smallpox in 1980."
+          "tier": "schema",
+          "question": "How did parliamentary law shift from offering free infant jabs in 1840 to sparking street protests?",
+          "q": "How did parliamentary law shift from offering free infant jabs in 1840 to sparking street protests?",
+          "options": [
+            "Fines and prosecuting non-compliant parents turned voluntary free care into compulsory state overreach",
+            "Local poor-rate taxes forced working-class parents to pay steep commercial fees for clinics",
+            "Vaccination officers closed free London clinics in 1872 so inoculators could resume trade",
+            "Parliament banned dirty lancets only after the 1853 law sparked riots in Gloucestershire"
+          ],
+          "answer": "Fines and prosecuting non-compliant parents turned voluntary free care into compulsory state overreach",
+          "a": "Fines and prosecuting non-compliant parents turned voluntary free care into compulsory state overreach",
+          "explanation": "While the 1840 Act funded free voluntary vaccination, the 1853 compulsion and 1871 prosecutions triggered fierce opposition from parents defending bodily liberty."
         }
       ],
       "banner_position": "center 34%",
@@ -22287,7 +22570,7 @@ export default {
           "Source B": "Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854). Nightingale arrived at Scutari with thirty-eight nurses following shocking dispatches in The Times by war correspondent William Howard Russell. Military medical officers initially resented her intrusion and tried to block her work. **Hinge Question:** Why did the British military establishment fail to provide basic sanitary supplies until civilian pressure was exerted?",
           "Source C": "Studio Portrait Photograph of trained Nightingale matrons Wearing Her Crimean Medals (c.1873). Born in Kingston, Jamaica, trained Nightingale matrons combined Creole herbal remedies for cholera and dysentery with frontline battlefield first aid in London and across Britain. Photographed by Maull & Co. around 1873 (NPG x137391), she had been rescued from post-war bankruptcy by a giant benefit festival supported by British veterans and royalty. **Hinge Question:** Why did Florence Nightingale’s institutional reforms transform British hospital design permanently, whereas trained Nightingale matrons’s celebrated work was largely forgotten for a century after her death?",
           "Source D": "trained Nightingale matrons, 'Wonderful Adventures of Mrs. Seacole in Many Lands' (1857). Seacole possessed extensive experience treating cholera outbreaks in Panama and yellow fever in Jamaica before travelling to London. Her practical herbal medicines often proved more effective than the bleeding and calomel administered by army surgeons. **Hinge Question:** Why did the British War Office reject experienced non-white nurses like Seacole during an acute military healthcare crisis?",
-          "Source E": "Florence Nightingale, 'Notes on Hospitals' (1859). Although Nightingale based her design on miasma theory (believing bad air carried disease), her insistence on fresh airflow, strict cleanliness, washable tiled walls, and wide bed spacing achieved the exact conditions needed to stop bacterial cross-contamination. **Hinge Question:** Can a medical theory that is scientifically incorrect (miasma) still produce hygienic practices that save lives?"
+          "Source E": "Backed by £44,000 in public donations, Nightingale’s Training School at St Thomas’ Hospital admitted probationers onto supervised wards from June 1860. Graduates became senior matrons across England and Scotland. **Hinge Question:** Why was elevating the moral and technical status of nursing just as important for hospital survival as pavilion architecture?"
         },
         "delivery_plan": {
           "format": "2-Lesson Enquiry Sequence (2x 50 mins) or 100-min Double Period",
@@ -22373,16 +22656,22 @@ export default {
             "explanation": "Smallpox was eighteenth-century Britain's most terrifying epidemic killer, claiming around 40,000 lives each year."
           },
           {
+            "stage": 1,
+            "question": "Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?",
+            "answer": "Lady Mary Wortley Montagu",
+            "explanation": "Aristocratic traveller Lady Mary Wortley Montagu brought variolation to England in 1721."
+          },
+          {
             "stage": 2,
             "question": "In what year and county did country physician Edward Jenner carry out the first cowpox vaccination?",
             "answer": "1796 in Gloucestershire",
             "explanation": "In May 1796 in rural Gloucestershire, Edward Jenner empirically tested dairy folklore linking cowpox to smallpox immunity."
           },
           {
-            "stage": 3,
-            "question": "Why did the Royal Society refuse to publish Edward Jenner's vaccination paper in 1798?",
-            "answer": "Jenner could not explain biologically how cowpox vaccination worked",
-            "explanation": "Because Germ Theory was unknown, Jenner could not explain the biological mechanism behind immunity."
+            "stage": 2,
+            "question": "From which dairymaid's cowpox pustules did Edward Jenner extract fresh pus in May 1796?",
+            "answer": "Sarah Nelmes",
+            "explanation": "Jenner took cowpox pus from blisters on dairymaid Sarah Nelmes to vaccinate eight-year-old James Phipps."
           },
           {
             "stage": 4,
@@ -22397,34 +22686,31 @@ export default {
             "explanation": "The 1853 Compulsory Vaccination Act mandated infant vaccination within three months, backed by legal fines."
           },
           {
-            "stage": 1,
-            "question": "Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?",
-            "answer": "Lady Mary Wortley Montagu",
-            "explanation": "Aristocratic traveller Lady Mary Wortley Montagu brought variolation to England in 1721."
+            "stage": 3,
+            "question": "Why did the Royal Society refuse to publish Edward Jenner's vaccination paper in 1798?",
+            "answer": "Jenner could not explain biologically how cowpox vaccination worked",
+            "explanation": "Because Germ Theory was unknown, Jenner could not explain the biological mechanism behind immunity."
           },
           {
             "stage": 2,
-            "question": "From which dairymaid's cowpox pustules did Edward Jenner extract fresh pus in May 1796?",
-            "answer": "Sarah Nelmes",
-            "explanation": "Jenner took cowpox pus from blisters on dairymaid Sarah Nelmes to vaccinate eight-year-old James Phipps."
-          },
-          {
-            "stage": 3,
-            "question": "Which two groups mounted fierce public campaigns against Jenner's cowpox vaccine?",
-            "answer": "Inoculators whose lucrative businesses were threatened and religious preachers",
-            "explanation": "Inoculators protecting lucrative fees and preachers condemning animal matter in humans attacked vaccination."
+            "tier": "schema",
+            "question": "Why was using mild cowpox matter safer for communities than rubbing live smallpox pus into skin?",
+            "answer": "Cowpox conferred lasting immunity without making patients contagious or sparking fresh urban epidemics",
+            "explanation": "Traditional variolation kept patients dangerously contagious in crowded slums, whereas cowpox protected individuals safely without spreading smallpox."
           },
           {
             "stage": 4,
-            "question": "Which European military leader vaccinated his entire army and praised Jenner as humanity's benefactor?",
-            "answer": "Napoleon Bonaparte",
-            "explanation": "Across the Channel, Napoleon Bonaparte ordered the French army vaccinated and honoured Jenner's discovery."
+            "tier": "schema",
+            "question": "Why did Parliament grant public funds and outlaw older inoculation methods despite early Royal Society doubts?",
+            "answer": "Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks",
+            "explanation": "Even before Germ Theory explained immunity, dramatic declines in deaths and army successes convinced MPs to fund free clinics and criminalise variolation."
           },
           {
             "stage": 5,
-            "question": "Why did working-class parents and the Anti-Vaccination League resist the 1853 compulsory law?",
-            "answer": "They viewed fines and compulsion as tyrannical state overreach",
-            "explanation": "Resisters condemned mandatory infant vaccination and fines as an unjust state intrusion into family liberty."
+            "tier": "schema",
+            "question": "How did parliamentary law shift from offering free infant jabs in 1840 to sparking street protests?",
+            "answer": "Fines and prosecuting non-compliant parents turned voluntary free care into compulsory state overreach",
+            "explanation": "While the 1840 Act funded free voluntary vaccination, the 1853 compulsion and 1871 prosecutions triggered fierce opposition from parents defending bodily liberty."
           }
         ]
       },
@@ -23001,7 +23287,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Sharp 85-second BBC Four analysis of Nightingale's famous polar-area ('coxcomb' / rose) statistical diagram proving typhus, cholera, and dysentery killed far more British soldiers at Scutari than Russian bullets. Recommended Watch Window: 00:00–01:25 • Lesson Phase: Primary Source Hook.",
           "viewing_task": "<ol><li><strong>[00:30] Quick Check:</strong> What shocking ratio did Nightingale's rose diagram prove about deaths at Scutari military hospital?</li><li><strong>[01:05] Hinge Question:</strong> Why did Nightingale design a visual statistical diagram rather than simply sending tables of numbers to government ministers?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Preventable hospital infections (typhus, cholera, dysentery) killed roughly seven times more soldiers than battlefield wounds—until sanitary cleaning slashed mortality from ~42% to ~2%.</li><li><strong>Hinge Question:</strong> Striking colour wedges made preventable hospital deaths visually undeniable to busy MPs and Queen Victoria, winning backing for pavilion-style hospital design.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Preventable hospital infections (typhus, cholera, dysentery) killed roughly seven times more soldiers than battlefield wounds—until sanitary cleaning slashed mortality from ~42% to ~2%.</li><li><strong>Hinge Question:</strong> Striking colour wedges made preventable hospital deaths visually undeniable to busy MPs and Queen Victoria, winning backing for pavilion-style hospital design.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -23012,7 +23301,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Animated BBC Teach overview connecting 19th-century hospital filth, Florence Nightingale's Scutari ward reforms, nursing professionalisation, and changing attitudes toward clean hospital environments. Recommended Watch Window: 00:00–04:41 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> Why were early 19th-century hospitals often nick-named 'gateways to death' before nursing and sanitary reforms?</li><li><strong>[02:15] Explain:</strong> Explain how Florence Nightingale transformed ward hygiene, ventilation, and mortality rates during and after the Crimean War.</li><li><strong>[03:45] Challenge:</strong> How did 19th-century improvements in hospital cleanliness succeed practically even when reformers like Nightingale still believed in miasma?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Overcrowded wards, unwashed bedding, overflowing chamber pots, and surgeons operating in blood-stained coats spread lethal cross-infections rapidly among patients.</li><li><strong>Explain:</strong> Nightingale scrubbed wards, separated infectious patients, improved ventilation and clean water supplies, and founded the Nightingale School for Nurses (1860) to turn nursing into a trained medical profession.</li><li><strong>Challenge:</strong> Although Nightingale aimed to banish 'foul air' (miasma), scrubbing wards, boiling laundry, and spacing beds physically removed deadly bacteria, cutting hospital mortality before Germ Theory was universally accepted.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Overcrowded wards, unwashed bedding, overflowing chamber pots, and surgeons operating in blood-stained coats spread lethal cross-infections rapidly among patients.</li><li><strong>Explain:</strong> Nightingale scrubbed wards, separated infectious patients, improved ventilation and clean water supplies, and founded the Nightingale School for Nurses (1860) to turn nursing into a trained medical profession.</li><li><strong>Challenge:</strong> Although Nightingale aimed to banish 'foul air' (miasma), scrubbing wards, boiling laundry, and spacing beds physically removed deadly bacteria, cutting hospital mortality before Germ Theory was universally accepted.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "youtube",
@@ -23023,7 +23313,10 @@ export default {
           "pathway": "Case Study",
           "teacher_guidance": "BBC Teach examination of Jamaican-Scottish healer Mary Seacole self-funding her 'British Hotel' near Balaclava after the War Office rejected her nursing application. Recommended Watch Window: 00:00–05:10 • Lesson Phase: Comparative Significance.",
           "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> How did Mary Seacole care for wounded and sick soldiers on the Crimean frontline?</li><li><strong>[03:45] Compare:</strong> Why did Florence Nightingale have a far greater long-term institutional impact on British hospital reform than Mary Seacole?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> She built the British Hotel near Balaclava and rode onto battlefields under fire with herbal remedies for cholera/dysentery, clean bandages, and hot food.</li><li><strong>Compare:</strong> Nightingale returned with £44,000 in the Nightingale Fund to open her Training School for Nurses at St Thomas' Hospital (1860) and published <em>Notes on Nursing</em> (1859) and <em>Notes on Hospitals</em> (1863), transforming nursing into a trained profession nationwide.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> She built the British Hotel near Balaclava and rode onto battlefields under fire with herbal remedies for cholera/dysentery, clean bandages, and hot food.</li><li><strong>Compare:</strong> Nightingale returned with £44,000 in the Nightingale Fund to open her Training School for Nurses at St Thomas' Hospital (1860) and published <em>Notes on Nursing</em> (1859) and <em>Notes on Hospitals</em> (1863), transforming nursing into a trained profession nationwide.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -23034,7 +23327,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "BBC True Stories dramatisation covering conditions at Scutari in 1854, scrubbing wards, separating beds, pavilion ventilation, and professionalising nursing at St Thomas' Hospital. Recommended Watch Window: 03:30–09:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[04:30] Recall:</strong> Describe three appalling unsanitary conditions Nightingale and her 38 nurses confronted at Scutari in 1854.</li><li><strong>[08:00] Challenge:</strong> How did Nightingale's belief in <em>miasma</em> (rather than Germ Theory) ironically still produce dramatic improvements in hospital survival?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Blocked sewers oozing filth beneath floorboards, blood-soaked bandages reused without washing, polluted water, and vermin-infested wards.</li><li><strong>Challenge:</strong> Determined to banish 'foul air', she demanded scrubbed floors, boiled laundry, flushed drains, spaced beds, and tall airy 'pavilion' windows—which physically removed bacteria even before germs were understood.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Blocked sewers oozing filth beneath floorboards, blood-soaked bandages reused without washing, polluted water, and vermin-infested wards.</li><li><strong>Challenge:</strong> Determined to banish 'foul air', she demanded scrubbed floors, boiled laundry, flushed drains, spaced beds, and tall airy 'pavilion' windows—which physically removed bacteria even before germs were understood.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "workbook_stages": [
@@ -23453,17 +23747,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "Whose dispatches in The Times exposed medical negligence during the 1854 Crimean War?",
-          "q": "Whose dispatches in The Times exposed medical negligence during the 1854 Crimean War?",
-          "options": [
-            "Edwin Chadwick",
-            "William Howard Russell",
-            "Henry Oldenburg",
-            "Sir Robert Peel"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "William Howard Russell",
-          "a": "William Howard Russell",
-          "explanation": "War correspondent William Howard Russell's reports in The Times outraged the British public in 1854."
+          "tier": "schema",
+          "question": "How did overseas wartime hospital experience force parliamentary action on British civilian infirmaries?",
+          "q": "How did overseas wartime hospital experience force parliamentary action on British civilian infirmaries?",
+          "options": [
+            "Statistical tables proved bad sanitation in overcrowded infirmaries killed more patients than operations",
+            "Scutari laundries proved dirty unwashed bedding protected patients better than private family homes",
+            "Parliament refused to reform Victorian wards until military doctors stopped washing blood-encrusted coats",
+            "Cabinet ministers sent trained matrons abroad only after Crimean army mortality climbed higher"
+          ],
+          "answer": "Statistical tables proved bad sanitation in overcrowded infirmaries killed more patients than operations",
+          "a": "Statistical tables proved bad sanitation in overcrowded infirmaries killed more patients than operations",
+          "explanation": "Returning from Scutari in 1856, Nightingale used Royal Commission statistics to prove foul sanitation inside British hospitals was killing avoidable numbers."
         },
         {
           "stage": 2,
@@ -23607,17 +23906,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What floor and wall materials were used in pavilion wards so surfaces could be scrubbed with disinfectant?",
-          "q": "What floor and wall materials were used in pavilion wards so surfaces could be scrubbed with disinfectant?",
-          "options": [
-            "Unpaved clay floors and limewashed wattle walls",
-            "Straw rushes and woollen wall tapestries",
-            "Polished hardwood floors and tiled washable wall surfaces",
-            "Granite cobblestones and timber panelling"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "Polished hardwood floors and tiled washable wall surfaces",
-          "a": "Polished hardwood floors and tiled washable wall surfaces",
-          "explanation": "Polished hardwood floors and washable tiled walls made thorough scrubbing with carbolic disinfectant practical."
+          "tier": "schema",
+          "question": "How did Victorian brick hospital design directly counter the cross-infection that plagued earlier pauper wards?",
+          "q": "How did Victorian brick hospital design directly counter the cross-infection that plagued earlier pauper wards?",
+          "options": [
+            "Spaced single-storey brick wings with opposite windows and washable tiles blocked fever spread",
+            "Cramped wooden cots and porous plaster walls trapped warm air to speed surgical recovery",
+            "Covered walkways moved infectious fever cases straight into surgical wards for cross-ventilation",
+            "Removing high windows stopped cold breezes blowing airborne droplets into clean hardwood corridors"
+          ],
+          "answer": "Spaced single-storey brick wings with opposite windows and washable tiles blocked fever spread",
+          "a": "Spaced single-storey brick wings with opposite windows and washable tiles blocked fever spread",
+          "explanation": "Detached airy wings, cross-ventilation breezes, and non-porous tiled surfaces prevented contagious fevers from sweeping into surgical wards."
         },
         {
           "stage": 5,
@@ -23663,17 +23967,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "By 1900, how had public attitudes toward nursing in Britain changed compared with Dickens’s “Betsy Prig” era?",
-          "q": "By 1900, how had public attitudes toward nursing in Britain changed compared with Dickens’s “Betsy Prig” era?",
-          "options": [
-            "Nursing was legally restricted solely to parish monks",
-            "Nursing had become a respected, skilled scientific profession for women",
-            "Nurses were paid less than pauper cleaners in workhouses",
-            "Trained nurses worked only abroad on battlefields"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Nursing had become a respected, skilled scientific profession for women",
-          "a": "Nursing had become a respected, skilled scientific profession for women",
-          "explanation": "Formal probationer training at St Thomas’ Hospital transformed nursing from an untrained chore into a respected vocation."
+          "tier": "schema",
+          "question": "Why did middle-class women increasingly view hospital nursing as a respected vocation by 1900?",
+          "q": "Why did middle-class women increasingly view hospital nursing as a respected vocation by 1900?",
+          "options": [
+            "Funded clinical training under disciplined matrons replaced untrained poorhouse cleaners with skilled care",
+            "Parliament passed laws forcing illiterate workhouse cleaners to pass university exams in 1860",
+            "Surgeons stopped performing operations so nurses only had to open windows and serve broth",
+            "Voluntary infirmaries banned carbolic disinfectant to make nursing attractive to wealthy London families"
+          ],
+          "answer": "Funded clinical training under disciplined matrons replaced untrained poorhouse cleaners with skilled care",
+          "a": "Funded clinical training under disciplined matrons replaced untrained poorhouse cleaners with skilled care",
+          "explanation": "Backed by the £44,000 Nightingale Fund, structured training at St Thomas' transformed nursing from drunken unskilled labour into a scientific profession."
         }
       ],
       "banner": {
@@ -24154,15 +24463,21 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Whose dispatches in The Times exposed medical negligence during the 1854 Crimean War?",
-            "answer": "William Howard Russell",
-            "explanation": "War correspondent William Howard Russell's reports in The Times outraged the British public in 1854."
+            "question": "Which Minister for War invited Florence Nightingale to lead thirty-eight volunteer nurses to Scutari?",
+            "answer": "Sidney Herbert",
+            "explanation": "Minister for War Sidney Herbert asked Florence Nightingale to take thirty-eight nurses to Scutari in late 1854."
           },
           {
             "stage": 3,
             "question": "What bestselling plain-English handbook did Florence Nightingale publish in 1859 for ordinary homemakers?",
             "answer": "Notes on Nursing",
             "explanation": "Published in 1859, Notes on Nursing set out practical rules of hygiene and fresh air in plain English."
+          },
+          {
+            "stage": 3,
+            "question": "Which five essential environmental conditions did Nightingale state were required for patients to heal?",
+            "answer": "Clean air, pure water, efficient drainage, cleanliness, and natural light",
+            "explanation": "Nightingale emphasised clean air, pure water, efficient drainage, absolute cleanliness, and natural daylight."
           },
           {
             "stage": 4,
@@ -24184,27 +24499,24 @@ export default {
           },
           {
             "stage": 2,
-            "question": "Which Minister for War invited Florence Nightingale to lead thirty-eight volunteer nurses to Scutari?",
-            "answer": "Sidney Herbert",
-            "explanation": "Minister for War Sidney Herbert asked Florence Nightingale to take thirty-eight nurses to Scutari in late 1854."
-          },
-          {
-            "stage": 3,
-            "question": "Which five essential environmental conditions did Nightingale state were required for patients to heal?",
-            "answer": "Clean air, pure water, efficient drainage, cleanliness, and natural light",
-            "explanation": "Nightingale emphasised clean air, pure water, efficient drainage, absolute cleanliness, and natural daylight."
+            "tier": "schema",
+            "question": "How did overseas wartime hospital experience force parliamentary action on British civilian infirmaries?",
+            "answer": "Statistical tables proved bad sanitation in overcrowded infirmaries killed more patients than operations",
+            "explanation": "Returning from Scutari in 1856, Nightingale used Royal Commission statistics to prove foul sanitation inside British hospitals was killing avoidable numbers."
           },
           {
             "stage": 4,
-            "question": "How did Nightingale's 'pavilion plan' arrange hospital wards to prevent infection spreading?",
-            "answer": "Detached single-story pavilion wings connected by covered walkways",
-            "explanation": "Separate pavilion wards isolated infectious cases from surgical wards to minimise cross-infection."
+            "tier": "schema",
+            "question": "How did Victorian brick hospital design directly counter the cross-infection that plagued earlier pauper wards?",
+            "answer": "Spaced single-storey brick wings with opposite windows and washable tiles blocked fever spread",
+            "explanation": "Detached airy wings, cross-ventilation breezes, and non-porous tiled surfaces prevented contagious fevers from sweeping into surgical wards."
           },
           {
             "stage": 5,
-            "question": "Who enforced strict hygiene, discipline, and compassionate care over trainee nurses at St Thomas'?",
-            "answer": "Professional disciplined matrons",
-            "explanation": "Trainee nurses underwent a year of practical and scientific instruction under disciplined hospital matrons."
+            "tier": "schema",
+            "question": "Why did middle-class women increasingly view hospital nursing as a respected vocation by 1900?",
+            "answer": "Funded clinical training under disciplined matrons replaced untrained poorhouse cleaners with skilled care",
+            "explanation": "Backed by the £44,000 Nightingale Fund, structured training at St Thomas' transformed nursing from drunken unskilled labour into a scientific profession."
           }
         ]
       },
@@ -24832,7 +25144,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Official BBC Edexcel GCSE video directly comparing James Simpson's discovery of chloroform anaesthesia (1847) and Joseph Lister's carbolic acid antiseptic spray (1865), including the 'Black Period' of surgery. Recommended Watch Window: 00:00–04:45 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> Why did Simpson's 1847 chloroform breakthrough trigger a 20-year 'Black Period' of rising surgical death rates?</li><li><strong>[03:05] Hinge Question:</strong> How did Joseph Lister apply Louis Pasteur's Germ Theory in 1865 to slash compound-fracture ward mortality from ~46% to ~15%?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Pain-free unconscious patients allowed surgeons to attempt longer, deeper operations inside the body while still wearing filthy frock coats with unwashed hands, driving deep bacterial sepsis sky-high (plus overdoses like Hannah Greener in 1848).</li><li><strong>Hinge Question:</strong> Reading Pasteur, Lister realised airborne microbes—not miasma or oxygen—caused wound rot, so he soaked bandages, instruments, hands, and air with carbolic acid spray to kill germs before they entered wounds.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Pain-free unconscious patients allowed surgeons to attempt longer, deeper operations inside the body while still wearing filthy frock coats with unwashed hands, driving deep bacterial sepsis sky-high (plus overdoses like Hannah Greener in 1848).</li><li><strong>Hinge Question:</strong> Reading Pasteur, Lister realised airborne microbes—not miasma or oxygen—caused wound rot, so he soaked bandages, instruments, hands, and air with carbolic acid spray to kill germs before they entered wounds.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -24843,7 +25158,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Animated TED-Ed history by medical historian Dr Sally Frampton covering Robert Liston's lightning amputations, Humphry Davy's nitrous oxide, ether's flammability/lung irritation, Simpson's 1847 chloroform dinner party, and Queen Victoria's 1853 endorsement. Recommended Watch Window: 00:30–05:15 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> Name two drawbacks of ether (1846) that prompted James Simpson to test chloroform in Edinburgh in November 1847.</li><li><strong>[04:15] Explain:</strong> Why did some Victorian army surgeons and clergymen oppose chloroform, and how did Queen Victoria's childbirth in 1853 silence religious critics?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Ether irritated the lungs (causing violent coughing during eye/chest operations) and was highly flammable near operating-room gas lamps.</li><li><strong>Explain:</strong> Critics claimed pain aided survival or fulfilled biblical childbirth sorrow, and feared fatal overdoses after 15-year-old Hannah Greener died in 1848; when John Snow administered 'blessed chloroform' to Queen Victoria in 1853, royal approval won over the public.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Ether irritated the lungs (causing violent coughing during eye/chest operations) and was highly flammable near operating-room gas lamps.</li><li><strong>Explain:</strong> Critics claimed pain aided survival or fulfilled biblical childbirth sorrow, and feared fatal overdoses after 15-year-old Hannah Greener died in 1848; when John Snow administered 'blessed chloroform' to Queen Victoria in 1853, royal approval won over the public.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -24853,7 +25171,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "BBC History File documentary tracing why surgeons initially resisted Lister's carbolic spray (cracked skin, slow messy equipment, disbelief in germs) and how antiseptic methods evolved by 1900 into fully <em>aseptic</em> germ-free theatres (steam sterilisation, rubber gloves, surgical gowns). Recommended Watch Window: 03:00–11:00 • Lesson Phase: Enquiry Synthesis.",
           "viewing_task": "<ol><li><strong>[04:30] Recall:</strong> Give two practical reasons why British surgeons complained about using Lister's carbolic acid spray.</li><li><strong>[08:45] Explain:</strong> Distinguish clearly between Lister's <em>antiseptic</em> surgery (1860s) and late-1890s <em>aseptic</em> surgery.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Carbolic acid burned and cracked surgeons' hands, smelled unpleasant, slowed rapid amputations, and failed when rivals copied the spray carelessly.</li><li><strong>Explain:</strong> Antiseptic surgery used harsh chemicals to kill germs <em>inside and around</em> the wound; aseptic surgery excluded germs from the operating theatre altogether using steam autoclaves (1887), scrubbed theatres, sterile gowns, masks, and Halsted's rubber gloves.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Carbolic acid burned and cracked surgeons' hands, smelled unpleasant, slowed rapid amputations, and failed when rivals copied the spray carelessly.</li><li><strong>Explain:</strong> Antiseptic surgery used harsh chemicals to kill germs <em>inside and around</em> the wound; aseptic surgery excluded germs from the operating theatre altogether using steam autoclaves (1887), scrubbed theatres, sterile gowns, masks, and Halsted's rubber gloves.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -25285,17 +25604,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "How did James Young Simpson and his colleagues discover chloroform's rapid anaesthetic effect?",
-          "q": "How did James Young Simpson and his colleagues discover chloroform's rapid anaesthetic effect?",
-          "options": [
-            "They injected liquid chloroform straight into a volunteer's forearm vein at Edinburgh",
-            "They swabbed surgical steel knives with pure chloroform to sterilise deep leg wounds",
-            "They sealed feverish maternity patients inside hot chloroform tents for twelve hours",
-            "They inhaled chloroform vapour and knocked themselves unconscious under a dining table"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "They inhaled chloroform vapour and knocked themselves unconscious under a dining table",
-          "a": "They inhaled chloroform vapour and knocked themselves unconscious under a dining table",
-          "explanation": "Testing chemical vapours at home in November 1847, Simpson and friends awoke beneath his dining table."
+          "tier": "schema",
+          "question": "Why did chloroform replace earlier ether anaesthetic despite frightening early overdose deaths?",
+          "q": "Why did chloroform replace earlier ether anaesthetic despite frightening early overdose deaths?",
+          "options": [
+            "Smooth vapour avoided lung irritation and fire, while royal childbirth use ended moral doubts",
+            "Ether caused immediate heart failure in every patient, whereas chloroform had zero cardiac risk",
+            "Conservative clergy recommended ether for childbirth until Hannah Greener died under vapour in 1848",
+            "Dr John Snow invented chloroform after ether burned Queen Victoria's Edinburgh dining table"
+          ],
+          "answer": "Smooth vapour avoided lung irritation and fire, while royal childbirth use ended moral doubts",
+          "a": "Smooth vapour avoided lung irritation and fire, while royal childbirth use ended moral doubts",
+          "explanation": "Unlike lung-irritating, flammable ether, chloroform induced smooth sleep, and Queen Victoria's endorsement in 1853 overcame religious and safety resistance."
         },
         {
           "stage": 2,
@@ -25327,17 +25651,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What name do historians give to the high-mortality surgical era between 1847 and 1865?",
-          "q": "What name do historians give to the high-mortality surgical era between 1847 and 1865?",
-          "options": [
-            "The Black Period of Surgery",
-            "The Golden Age of Antibiotics",
-            "The Sanitary Revolution",
-            "The Great Stink Era"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Black Period of Surgery",
-          "a": "The Black Period of Surgery",
-          "explanation": "Paradoxically, painless anaesthesia ushered in the 'Black Period' of surgery (1847–1865) as infection deaths surged."
+          "tier": "schema",
+          "question": "Why did painless unconscious surgery paradoxically drive post-operative hospital mortality upward between 1847 and 1865?",
+          "q": "Why did painless unconscious surgery paradoxically drive post-operative hospital mortality upward between 1847 and 1865?",
+          "options": [
+            "Extra operating time encouraged deeper internal incisions with unsterilised tools, pushing bacteria inside wounds",
+            "Unconscious patients breathed fatal chloroform fumes throughout thirty-second surface limb amputations",
+            "Surgeons stopped wearing frock coats so cold theatre air triggered pyaemia and shock",
+            "Relieving pain prevented immune cells from clotting blood inside clean abdominal incisions"
+          ],
+          "answer": "Extra operating time encouraged deeper internal incisions with unsterilised tools, pushing bacteria inside wounds",
+          "a": "Extra operating time encouraged deeper internal incisions with unsterilised tools, pushing bacteria inside wounds",
+          "explanation": "Because relaxed patients no longer screamed, surgeons attempted slower, deeper operations before accepting Germ Theory, driving hospital gangrene up to 50%."
         },
         {
           "stage": 3,
@@ -25467,17 +25796,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "How did pressurised steam autoclaves sterilise surgical instruments in aseptic theatres?",
-          "q": "How did pressurised steam autoclaves sterilise surgical instruments in aseptic theatres?",
-          "options": [
-            "Soaking scalpels in cold river water",
-            "Wiping blades with whale oil",
-            "Using pressurised steam at 140°C",
-            "Baking iron saws in coal fireplaces"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Using pressurised steam at 140°C",
-          "a": "Using pressurised steam at 140°C",
-          "explanation": "Autoclaves used high-pressure steam at 140°C to destroy all microbes on surgical instruments."
+          "tier": "schema",
+          "question": "Why did surgical teams replace continuous carbolic acid misting with theatre sterilisation by the 1890s?",
+          "q": "Why did surgical teams replace continuous carbolic acid misting with theatre sterilisation by the 1890s?",
+          "options": [
+            "Harsh spray cracked hands, whereas pressurised steam and sterile gloves excluded microbes beforehand",
+            "Carbolic acid failed to cut compound-fracture mortality below fifty percent inside Glasgow wards",
+            "Steam autoclaves mixed carbolic solution into patient bandages during long abdominal operations",
+            "White gowns and surgical masks let surgeons operate without boiling tools or washing hands"
+          ],
+          "answer": "Harsh spray cracked hands, whereas pressurised steam and sterile gloves excluded microbes beforehand",
+          "a": "Harsh spray cracked hands, whereas pressurised steam and sterile gloves excluded microbes beforehand",
+          "explanation": "Although Lister's antiseptic spray slashed mortality to 15%, its skin and lung irritation led 1890s surgeons to adopt germ-free aseptic theatres."
         },
         {
           "stage": 5,
@@ -25965,9 +26299,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why were surgeons before 1846 judged almost entirely on raw operating speed?",
-            "answer": "Patients were fully conscious and suffered unimaginable pain",
-            "explanation": "Without effective anaesthesia, surgeons raced against time while orderlies pinned conscious patients down."
+            "question": "Which renowned pre-anaesthetic surgeon could amputate a human leg in under thirty seconds?",
+            "answer": "Robert Liston",
+            "explanation": "Renowned for lightning surgical speed, Robert Liston could amputate a leg in under thirty seconds."
           },
           {
             "stage": 2,
@@ -25976,40 +26310,10 @@ export default {
             "explanation": "Seeking a safer childbirth anaesthetic than ether, James Young Simpson discovered chloroform's power in Edinburgh in 1847."
           },
           {
-            "stage": 3,
-            "question": "What name do historians give to the high-mortality surgical era between 1847 and 1865?",
-            "answer": "The Black Period of Surgery",
-            "explanation": "Paradoxically, painless anaesthesia ushered in the 'Black Period' of surgery (1847–1865) as infection deaths surged."
-          },
-          {
             "stage": 4,
             "question": "At which Scottish hospital did Joseph Lister pioneer antiseptic surgery in 1865?",
             "answer": "Glasgow Royal Infirmary",
             "explanation": "In 1865 at Glasgow Royal Infirmary, Joseph Lister set out to conquer post-operative wound sepsis."
-          },
-          {
-            "stage": 5,
-            "question": "What practical drawbacks made surgeons dislike Joseph Lister's continuous carbolic acid spray?",
-            "answer": "It cracked surgeons' hands, irritated lungs, and made instruments slippery",
-            "explanation": "Caustic carbolic acid cracked skin, irritated lungs, and made tools slippery, prompting the search for aseptic methods."
-          },
-          {
-            "stage": 1,
-            "question": "Which renowned pre-anaesthetic surgeon could amputate a human leg in under thirty seconds?",
-            "answer": "Robert Liston",
-            "explanation": "Renowned for lightning surgical speed, Robert Liston could amputate a leg in under thirty seconds."
-          },
-          {
-            "stage": 2,
-            "question": "How did James Young Simpson and his colleagues discover chloroform's rapid anaesthetic effect?",
-            "answer": "They inhaled chloroform vapour and knocked themselves unconscious under a dining table",
-            "explanation": "Testing chemical vapours at home in November 1847, Simpson and friends awoke beneath his dining table."
-          },
-          {
-            "stage": 3,
-            "question": "Why did surgical infections increase immediately after anaesthetics allowed pain-free operations?",
-            "answer": "Surgeons attempted longer, deeper invasive abdominal operations with unsterilised tools",
-            "explanation": "With patients unconscious, surgeons operated deeper inside the abdomen for longer while still using dirty hands and tools."
           },
           {
             "stage": 4,
@@ -26019,9 +26323,42 @@ export default {
           },
           {
             "stage": 5,
-            "question": "How did late-1880s 'aseptic surgery' differ from Lister's earlier 'antiseptic surgery'?",
-            "answer": "Aseptic surgery excluded all microbes from the theatre before operating began",
-            "explanation": "Instead of killing germs already in wounds, aseptic theatres created a germ-free surgical environment beforehand."
+            "question": "What practical drawbacks made surgeons dislike Joseph Lister's continuous carbolic acid spray?",
+            "answer": "It cracked surgeons' hands, irritated lungs, and made instruments slippery",
+            "explanation": "Caustic carbolic acid cracked skin, irritated lungs, and made tools slippery, prompting the search for aseptic methods."
+          },
+          {
+            "stage": 1,
+            "question": "Why were surgeons before 1846 judged almost entirely on raw operating speed?",
+            "answer": "Patients were fully conscious and suffered unimaginable pain",
+            "explanation": "Without effective anaesthesia, surgeons raced against time while orderlies pinned conscious patients down."
+          },
+          {
+            "stage": 3,
+            "question": "Why did surgical infections increase immediately after anaesthetics allowed pain-free operations?",
+            "answer": "Surgeons attempted longer, deeper invasive abdominal operations with unsterilised tools",
+            "explanation": "With patients unconscious, surgeons operated deeper inside the abdomen for longer while still using dirty hands and tools."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did chloroform replace earlier ether anaesthetic despite frightening early overdose deaths?",
+            "answer": "Smooth vapour avoided lung irritation and fire, while royal childbirth use ended moral doubts",
+            "explanation": "Unlike lung-irritating, flammable ether, chloroform induced smooth sleep, and Queen Victoria's endorsement in 1853 overcame religious and safety resistance."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did painless unconscious surgery paradoxically drive post-operative hospital mortality upward between 1847 and 1865?",
+            "answer": "Extra operating time encouraged deeper internal incisions with unsterilised tools, pushing bacteria inside wounds",
+            "explanation": "Because relaxed patients no longer screamed, surgeons attempted slower, deeper operations before accepting Germ Theory, driving hospital gangrene up to 50%."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did surgical teams replace continuous carbolic acid misting with theatre sterilisation by the 1890s?",
+            "answer": "Harsh spray cracked hands, whereas pressurised steam and sterile gloves excluded microbes beforehand",
+            "explanation": "Although Lister's antiseptic spray slashed mortality to 15%, its skin and lung irritation led 1890s surgeons to adopt germ-free aseptic theatres."
           }
         ]
       },
@@ -26729,7 +27066,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Official BBC Edexcel GCSE video contrasting Edwin Chadwick's 1842 Sanitary Report and the voluntary 1848 Public Health Act with John Snow's 1854 cholera breakthrough and the compulsory 1875 Public Health Act. Recommended Watch Window: 00:00–04:55 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:05] Quick Check:</strong> What did Edwin Chadwick recommend in his 1842 report, even though he wrongly blamed miasma?</li><li><strong>[03:15] Hinge Question:</strong> Why was the 1875 Public Health Act far more effective than the earlier 1848 Public Health Act?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Clean piped water, underground glazed-pipe sewers, regular street refuse collection, and local Medical Officers of Health.</li><li><strong>Hinge Question:</strong> The 1848 Act was permissive (voluntary) so ratepayer-dominated councils ignored it due to laissez-faire attitudes; the 1875 Act (after working-class men gained the vote in 1867 and Germ Theory proved waterborne infection) made clean water and sewers legally compulsory.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Clean piped water, underground glazed-pipe sewers, regular street refuse collection, and local Medical Officers of Health.</li><li><strong>Hinge Question:</strong> The 1848 Act was permissive (voluntary) so ratepayer-dominated councils ignored it due to laissez-faire attitudes; the 1875 Act (after working-class men gained the vote in 1867 and Germ Theory proved waterborne infection) made clean water and sewers legally compulsory.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "youtube",
@@ -26740,7 +27078,10 @@ export default {
           "pathway": "Engineering Breakthrough",
           "teacher_guidance": "Produced by the Institution of Civil Engineers examining the scorching summer of 1858 ('The Great Stink'), Parliament granting £3 million in 18 days, and Sir Joseph Bazalgette's 1,300 miles of sewers and 82 miles of intercepting tunnels (completed 1865–1875). Recommended Watch Window: 00:00–05:05 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> Why did the July 1858 'Great Stink' suddenly force MPs at Westminster to abandon laissez-faire inaction?</li><li><strong>[03:30] Explain:</strong> Why did cholera never return to areas served by Bazalgette's intercepting sewers even though MPs funded them to stop foul smells?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Heatwaves turned the sewage-choked River Thames right outside the Houses of Parliament into a stenching hazard that soaked lime curtains could not mask, making MPs fear miasma directly threatened their own lives.</li><li><strong>Explain:</strong> By piping human sewage miles downstream away from London's drinking-water intakes, Bazalgette broke the faecal-oral transmission of <em>Vibrio cholerae</em> bacteria.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Heatwaves turned the sewage-choked River Thames right outside the Houses of Parliament into a stenching hazard that soaked lime curtains could not mask, making MPs fear miasma directly threatened their own lives.</li><li><strong>Explain:</strong> By piping human sewage miles downstream away from London's drinking-water intakes, Bazalgette broke the faecal-oral transmission of <em>Vibrio cholerae</em> bacteria.</li></ol>",
+          "channel": "Institution of Civil Engineers",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -26751,7 +27092,10 @@ export default {
           "pathway": "Case Study",
           "teacher_guidance": "Detailed epidemiological walkthrough of Dr John Snow mapping 500+ Soho deaths in 10 days around the Broad Street water pump, investigating anomalies (Lion Brewery workers & Hampstead widow Frances Lewis), and uncovering the cracked cesspit 3 feet from the well. Recommended Watch Window: 00:30–07:30 • Lesson Phase: Case Study Investigation.",
           "viewing_task": "<ol><li><strong>[02:10] Recall:</strong> How did zero deaths at the Broad Street brewery and the death of a widow miles away in Hampstead clinch John Snow's waterborne proof?</li><li><strong>[05:45] Challenge:</strong> Why did the General Board of Health reject Snow's explanation in 1855 even after removing the pump handle halted the Soho outbreak?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Brewery men drank their free beer ration instead of pump water and survived, while widow Frances Lewis had bottles of Broad Street water delivered to Hampstead for its taste and died of cholera.</li><li><strong>Challenge:</strong> Before Pasteur's 1861 Germ Theory and Koch isolating the cholera bacterium in 1883, Snow had no microbial proof of <em>what</em> was in the water, and admitting London's entire Thames supply was poisoned meant spending millions on sewers.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Brewery men drank their free beer ration instead of pump water and survived, while widow Frances Lewis had bottles of Broad Street water delivered to Hampstead for its taste and died of cholera.</li><li><strong>Challenge:</strong> Before Pasteur's 1861 Germ Theory and Koch isolating the cholera bacterium in 1883, Snow had no microbial proof of <em>what</em> was in the water, and admitting London's entire Thames supply was poisoned meant spending millions on sewers.</li></ol>",
+          "channel": "Harvard Online",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -26761,7 +27105,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "BBC Two historical drama-documentary bringing to life Victorian Soho, the 1858 Great Stink, pumping stations at Crossness and Abbey Mills, and the 1866 East London cholera proof where only the one district not yet connected to Bazalgette's sewers suffered an outbreak. Recommended Watch Window: 02:00–10:00 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[03:30] Recall:</strong> How did Bazalgette future-proof London's brick intercepting sewers for population growth?</li><li><strong>[08:15] Explain:</strong> How did the final 1866 East London cholera outbreak vindicate both John Snow's theory and Bazalgette's engineering?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> He doubled the pipe diameters beyond maximum projected Victorian waste volumes and used waterproof Portland cement.</li><li><strong>Explain:</strong> Cholera struck exclusively in the single East End zone not yet linked into Bazalgette's new sewer network, proving beyond doubt that sewage-contaminated water spread the disease.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> He doubled the pipe diameters beyond maximum projected Victorian waste volumes and used waterproof Portland cement.</li><li><strong>Explain:</strong> Cholera struck exclusively in the single East End zone not yet linked into Bazalgette's new sewer network, proving beyond doubt that sewage-contaminated water spread the disease.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "era",
@@ -26771,7 +27116,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–13:30 | Lesson Phase: 1848 vs 1875 Public Health Acts | Tone Alert: BBC Two History File (1998) tracing why Victorian governments abandoned laissez-faire non-intervention to pass the compulsory 1875 Public Health Act and build modern welfare.",
           "viewing_task": "[03:00] Recall: Why was the 1848 Public Health Act largely ineffective compared with the compulsory 1875 Public Health Act?\n[10:00] Hinge Question: Which factor forced Parliament to abandon laissez-faire in 1875 more decisively: Pasteur’s 1861 Germ Theory, or the 1867 Reform Act enfranchising working-class male voters?",
-          "model_answer": "The 1848 Act was permissive (optional), allowing ratepayer-dominated councils to ignore sanitary reform to save money, whereas the 1875 Act forced every local authority to provide clean water, sewers, and Medical Officers of Health. Both combined: working-class voters gave Disraeli’s government political motivation, while Germ Theory and John Snow’s cholera evidence destroyed miasma excuses."
+          "model_answer": "The 1848 Act was permissive (optional), allowing ratepayer-dominated councils to ignore sanitary reform to save money, whereas the 1875 Act forced every local authority to provide clean water, sewers, and Medical Officers of Health. Both combined: working-class voters gave Disraeli’s government political motivation, while Germ Theory and John Snow’s cholera evidence destroyed miasma excuses.",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -27161,17 +27507,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What political attitude resisted state public health spending and local sanitary taxation in the 1840s?",
-          "q": "What political attitude resisted state public health spending and local sanitary taxation in the 1840s?",
-          "options": [
-            "Universal welfare socialism",
-            "Laissez-faire government policy",
-            "Compulsory quarantine absolutism",
-            "Renaissance Humanism"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "Laissez-faire government policy",
-          "a": "Laissez-faire government policy",
-          "explanation": "Laissez-faire ('leave alone') ideology led politicians and ratepayers to oppose government intervention and local taxes."
+          "tier": "schema",
+          "question": "Why did Parliament's permissive 1848 health law fail while its 1875 law compelled nationwide drainage?",
+          "q": "Why did Parliament's permissive 1848 health law fail while its 1875 law compelled nationwide drainage?",
+          "options": [
+            "Voluntary rules let councils ignore costs, whereas working-class votes and germ science forced duty",
+            "Landlords welcomed higher council taxes in 1848 before cholera epidemics hit industrial slums",
+            "Edwin Chadwick's 1842 report proved atmospheric smells never caused fatal urban fever outbreaks",
+            "The 1867 Reform Act removed medical officers of health so ratepayers could save money"
+          ],
+          "answer": "Voluntary rules let councils ignore costs, whereas working-class votes and germ science forced duty",
+          "a": "Voluntary rules let councils ignore costs, whereas working-class votes and germ science forced duty",
+          "explanation": "Without compulsion or germ proof, 1848 ratepayers stalled drainage, until newly enfranchised urban voters and Pasteur's Germ Theory ended laissez-faire in 1875."
         },
         {
           "stage": 1,
@@ -27287,17 +27638,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Despite Snow's statistical proof in 1854, how long did conservative miasma supporters resist his theory?",
-          "q": "Despite Snow's statistical proof in 1854, how long did conservative miasma supporters resist his theory?",
-          "options": [
-            "For another thirty years",
-            "Only until Christmas 1854",
-            "For exactly two years",
-            "Until the 1948 NHS Act"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "For another thirty years",
-          "a": "For another thirty years",
-          "explanation": "Because Snow could not yet show the cholera bacterium, authorities clung to miasma theory until Koch's 1883 discovery."
+          "tier": "schema",
+          "question": "How did comparing two south London water companies prove cholera spread through drinking water rather than air?",
+          "q": "How did comparing two south London water companies prove cholera spread through drinking water rather than air?",
+          "options": [
+            "Neighbours breathing identical street air suffered eightfold higher deaths when drinking sewage-polluted river supplies",
+            "Beer-drinking brewery workers breathed cleaner air upstream at Thames Ditton than Soho families",
+            "Removing pump handles across south London forced both companies to filter water through chalk",
+            "Leaking cesspits poisoned atmospheric clouds equally above both Lambeth and Southwark terraced houses"
+          ],
+          "answer": "Neighbours breathing identical street air suffered eightfold higher deaths when drinking sewage-polluted river supplies",
+          "a": "Neighbours breathing identical street air suffered eightfold higher deaths when drinking sewage-polluted river supplies",
+          "explanation": "Piping different water supplies into identical streets eliminated miasma as a variable and proved contaminated Thames water caused the 8x mortality spike."
         },
         {
           "stage": 4,
@@ -27315,17 +27671,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "In what chemical did MPs soak Parliament's curtains during the 1858 Great Stink?",
-          "q": "In what chemical did MPs soak Parliament's curtains during the 1858 Great Stink?",
-          "options": [
-            "Carbolic acid",
-            "Sodium citrate",
-            "Chloride of lime",
-            "Methyl violet"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Chloride of lime",
-          "a": "Chloride of lime",
-          "explanation": "Suffocating MPs soaked Parliamentary curtains in chloride of lime before voting funds for underground sewers."
+          "tier": "schema",
+          "question": "Why did Parliament rush through £3 million for London sewers in 1858 despite resisting medical proof earlier?",
+          "q": "Why did Parliament rush through £3 million for London sewers in 1858 despite resisting medical proof earlier?",
+          "options": [
+            "Summer heat baked untreated sewage until suffocating stench filled Parliament, rushing emergency sewer funding",
+            "MPs accepted Dr John Snow's waterborne statistics after inspecting leaking cesspits in Soho",
+            "Southwark water customers marched into Parliament demanding upstream pipes from Thames Ditton",
+            "Benjamin Disraeli threatened to resign unless Sir Joseph Bazalgette built 82 miles of sewers"
+          ],
+          "answer": "Summer heat baked untreated sewage until suffocating stench filled Parliament, rushing emergency sewer funding",
+          "a": "Summer heat baked untreated sewage until suffocating stench filled Parliament, rushing emergency sewer funding",
+          "explanation": "Ironically, politicians who ignored Snow's scientific evidence funded Bazalgette's giant sewer network within eighteen days because the Thames stank inside Parliament."
         },
         {
           "stage": 4,
@@ -28443,10 +28804,22 @@ export default {
             "explanation": "Rapidly growing industrial slums lacking sewers or clean water suffered lethal cholera waves between 1831 and 1854."
           },
           {
+            "stage": 1,
+            "question": "Which social reformer published an influential 1842 report linking urban squalor to disease?",
+            "answer": "Edwin Chadwick",
+            "explanation": "Edwin Chadwick's 1842 sanitary report highlighted the link between filthy urban living conditions and high mortality."
+          },
+          {
             "stage": 2,
             "question": "How many people died within ten days when cholera struck London's Soho district in August 1854?",
             "answer": "Over five hundred people",
             "explanation": "In August 1854, a ferocious Soho cholera outbreak killed over 500 residents within ten days."
+          },
+          {
+            "stage": 2,
+            "question": "Rejecting miasma theory, how did Dr John Snow argue cholera entered and attacked the human body?",
+            "answer": "As an ingested waterborne poison attacking the digestive intestines",
+            "explanation": "Snow deduced that cholera was swallowed in contaminated drinking water, attacking the intestines rather than the lungs."
           },
           {
             "stage": 3,
@@ -28468,33 +28841,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "Which social reformer published an influential 1842 report linking urban squalor to disease?",
-            "answer": "Edwin Chadwick",
-            "explanation": "Edwin Chadwick's 1842 sanitary report highlighted the link between filthy urban living conditions and high mortality."
-          },
-          {
-            "stage": 2,
-            "question": "Rejecting miasma theory, how did Dr John Snow argue cholera entered and attacked the human body?",
-            "answer": "As an ingested waterborne poison attacking the digestive intestines",
-            "explanation": "Snow deduced that cholera was swallowed in contaminated drinking water, attacking the intestines rather than the lungs."
+            "tier": "schema",
+            "question": "Why did Parliament's permissive 1848 health law fail while its 1875 law compelled nationwide drainage?",
+            "answer": "Voluntary rules let councils ignore costs, whereas working-class votes and germ science forced duty",
+            "explanation": "Without compulsion or germ proof, 1848 ratepayers stalled drainage, until newly enfranchised urban voters and Pasteur's Germ Theory ended laissez-faire in 1875."
           },
           {
             "stage": 3,
-            "question": "Why did Southwark and Vauxhall customers suffer over eight times more cholera deaths than Lambeth customers?",
-            "answer": "Southwark and Vauxhall drew sewage-polluted Thames water from central London",
-            "explanation": "Whereas Lambeth drew clean water upstream at Thames Ditton, Southwark and Vauxhall pumped sewage-laden water from central London."
+            "tier": "schema",
+            "question": "How did comparing two south London water companies prove cholera spread through drinking water rather than air?",
+            "answer": "Neighbours breathing identical street air suffered eightfold higher deaths when drinking sewage-polluted river supplies",
+            "explanation": "Piping different water supplies into identical streets eliminated miasma as a variable and proved contaminated Thames water caused the 8x mortality spike."
           },
           {
             "stage": 4,
-            "question": "In what chemical did MPs soak Parliament's curtains during the 1858 Great Stink?",
-            "answer": "Chloride of lime",
-            "explanation": "Suffocating MPs soaked Parliamentary curtains in chloride of lime before voting funds for underground sewers."
-          },
-          {
-            "stage": 5,
-            "question": "Whose Conservative government passed the landmark compulsory 1875 Public Health Act?",
-            "answer": "Benjamin Disraeli",
-            "explanation": "Prime Minister Benjamin Disraeli's Conservative administration enacted the compulsory 1875 Public Health Act."
+            "tier": "schema",
+            "question": "Why did Parliament rush through £3 million for London sewers in 1858 despite resisting medical proof earlier?",
+            "answer": "Summer heat baked untreated sewage until suffocating stench filled Parliament, rushing emergency sewer funding",
+            "explanation": "Ironically, politicians who ignored Snow's scientific evidence funded Bazalgette's giant sewer network within eighteen days because the Thames stank inside Parliament."
           }
         ]
       },
@@ -28508,7 +28872,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Examines Rosalind Franklin and Raymond Gosling's X-ray crystallography Photograph 51 at King's College London, Maurice Wilkins, and Watson & Crick's 1953 double-helix model at Cambridge. Recommended Watch Window: 00:00–04:05 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What specialist technology did Rosalind Franklin use at King's College London to capture Photograph 51?</li><li><strong>[03:15] Hinge Question:</strong> How did Photograph 51 enable James Watson and Francis Crick to solve the 3D double-helix structure of DNA in 1953?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> X-ray crystallography (X-ray diffraction imaging).</li><li><strong>Hinge Question:</strong> Maurice Wilkins showed Franklin's sharp X-shaped diffraction image to Watson without her permission, giving Watson and Crick the crucial helical measurements needed to complete their physical molecular model.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> X-ray crystallography (X-ray diffraction imaging).</li><li><strong>Hinge Question:</strong> Maurice Wilkins showed Franklin's sharp X-shaped diffraction image to Watson without her permission, giving Watson and Crick the crucial helical measurements needed to complete their physical molecular model.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -28519,7 +28886,8 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "BBC Earth Science account of the 1953 Cambridge-London race to model DNA, illustrating multidisciplinary teamwork alongside scientific rivalry. Recommended Watch Window: 00:00–04:35 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Why was teamwork across physics, chemistry, and biology essential to discovering the structure of DNA?</li><li><strong>[03:30] Explain:</strong> Why did discovering the structure of DNA in 1953 improve understanding of hereditary <em>causes</em> of disease long before it produced routine cures?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Biologists Watson and physicist Crick relied on X-ray diffraction technology developed by physicists Wilkins and physical chemist Franklin to map microscopic molecules.</li><li><strong>Explain:</strong> Knowing DNA carried genetic instructions explained inherited conditions like cystic fibrosis, sickle-cell anaemia, and Down's syndrome, yet doctors still cannot easily rewrite faulty genes across billions of adult body cells.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Biologists Watson and physicist Crick relied on X-ray diffraction technology developed by physicists Wilkins and physical chemist Franklin to map microscopic molecules.</li><li><strong>Explain:</strong> Knowing DNA carried genetic instructions explained inherited conditions like cystic fibrosis, sickle-cell anaemia, and Down's syndrome, yet doctors still cannot easily rewrite faulty genes across billions of adult body cells.</li></ol>",
+          "channel": "BBC Earth Science"
         },
         {
           "type": "youtube",
@@ -28530,7 +28898,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Dynamic breakdown of the 13-year international Human Genome Project mapping all ~3 billion DNA base pairs across 18 countries using high-speed supercomputing. Recommended Watch Window: 00:20–04:45 • Lesson Phase: Big Science & Technology.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> Roughly how many chemical base pairs make up the complete human genome mapped between 1990 and 2003?</li><li><strong>[03:45] Challenge:</strong> Why was making Human Genome Project data freely public—rather than privately patented—vital for modern diagnostics?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Around 3 billion base pairs (~20,000–25,000 human genes).</li><li><strong>Challenge:</strong> Open public access allowed hospitals and scientists worldwide to identify hereditary disease markers—such as faulty <em>BRCA1</em> and <em>BRCA2</em> breast-cancer genes—without commercial patent barriers.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Around 3 billion base pairs (~20,000–25,000 human genes).</li><li><strong>Challenge:</strong> Open public access allowed hospitals and scientists worldwide to identify hereditary disease markers—such as faulty <em>BRCA1</em> and <em>BRCA2</em> breast-cancer genes—without commercial patent barriers.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -28541,7 +28912,8 @@ export default {
           "pathway": "Case Study",
           "teacher_guidance": "Produced by the Wellcome Sanger Institute near Cambridge, showing how genomic sequencing pinpoints rare genetic disorders in NHS patients and guides preventative screening. Recommended Watch Window: 00:00–05:30 • Lesson Phase: Clinical Application.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> How does whole-genome sequencing transform diagnosis for families affected by rare inherited disorders?</li><li><strong>[03:40] Hinge Question:</strong> Using the example of faulty <em>BRCA1/BRCA2</em> genes (as publicised by Angelina Jolie), how has genetics shifted modern medicine toward <em>prevention</em> rather than cure?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Instead of years of inconclusive symptom tests, reading a patient's DNA sequence identifies the exact mutated gene causing the condition.</li><li><strong>Hinge Question:</strong> While gene therapy cannot yet cure most genetic diseases, screening identifies high-risk carriers early so they can choose regular scans or preventative surgery (such as a prophylactic mastectomy) before cancer develops.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Instead of years of inconclusive symptom tests, reading a patient's DNA sequence identifies the exact mutated gene causing the condition.</li><li><strong>Hinge Question:</strong> While gene therapy cannot yet cure most genetic diseases, screening identifies high-risk carriers early so they can choose regular scans or preventative surgery (such as a prophylactic mastectomy) before cancer develops.</li></ol>",
+          "channel": "Wellcome"
         }
       ],
       "workbook_stages": [
@@ -28973,17 +29345,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What scientific imaging technique did Rosalind Franklin and PhD student Raymond Gosling use on DNA fibres?",
-          "q": "What scientific imaging technique did Rosalind Franklin and PhD student Raymond Gosling use on DNA fibres?",
-          "options": [
-            "High-resolution microphotography",
-            "X-ray crystallography",
-            "PET-CT tracer imaging",
-            "Fibre-optic endoscopy"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "X-ray crystallography",
-          "a": "X-ray crystallography",
-          "explanation": "Exposing crystallised DNA fibres to 62 hours of radiation, Franklin and Gosling captured X-ray diffraction patterns."
+          "tier": "schema",
+          "question": "How did King's College basement X-ray beams solve a problem ordinary microscopes could not crack?",
+          "q": "How did King's College basement X-ray beams solve a problem ordinary microscopes could not crack?",
+          "options": [
+            "Atomic shadow patterns revealed DNA's double-stranded spiral backbone where early glass lenses failed",
+            "Compounds microscopes proved bodily proteins carried genetic instructions inside pea-plant chromosomes",
+            "High-speed beams photographed base-pairing rungs without needing sixty-two hours of laboratory exposure",
+            "Basement X-rays proved haemophilia was caused by airborne bacteria rather than faulty heredity"
+          ],
+          "answer": "Atomic shadow patterns revealed DNA's double-stranded spiral backbone where early glass lenses failed",
+          "a": "Atomic shadow patterns revealed DNA's double-stranded spiral backbone where early glass lenses failed",
+          "explanation": "While light microscopes only showed whole chromosomes, X-ray crystallography captured atomic diffraction shadows proving DNA's helical structure."
         },
         {
           "stage": 2,
@@ -29113,17 +29490,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Over how many faulty disease genes—such as cystic fibrosis and sickle cell anaemia—were pinpointed?",
-          "q": "Over how many faulty disease genes—such as cystic fibrosis and sickle cell anaemia—were pinpointed?",
-          "options": [
-            "Exactly twelve faulty genes",
-            "Fewer than one hundred faulty genes",
-            "Roughly three hundred faulty genes",
-            "Over four thousand faulty genes"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Over four thousand faulty genes",
-          "a": "Over four thousand faulty genes",
-          "explanation": "Researchers pinpointed the chromosomal locations of over 4,000 faulty genes linked to inherited conditions."
+          "tier": "schema",
+          "question": "How did solving DNA's base-pairing blueprint enable the international sequencing project completed in 2003?",
+          "q": "How did solving DNA's base-pairing blueprint enable the international sequencing project completed in 2003?",
+          "options": [
+            "Automated supercomputers read all three billion paired letters, publishing sequences nightly to speed research",
+            "Cambridge wire models replaced wet test-tube trials so private monopolies could patent human genes",
+            "Six nations kept decoded sequences secret until automated machines repaired faulty genes inside adults",
+            "Sharing 25,000 protein codes ended hereditary breast cancers before genetic testing existed"
+          ],
+          "answer": "Automated supercomputers read all three billion paired letters, publishing sequences nightly to speed research",
+          "a": "Automated supercomputers read all three billion paired letters, publishing sequences nightly to speed research",
+          "explanation": "Understanding the four-base copying code enabled automated computers to map all three billion base pairs and share faulty-gene data freely worldwide."
         },
         {
           "stage": 5,
@@ -29141,17 +29523,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What preventative operation can high-risk women elect to undergo after positive BRCA1/2 gene testing?",
-          "q": "What preventative operation can high-risk women elect to undergo after positive BRCA1/2 gene testing?",
-          "options": [
-            "VATS keyhole lobectomy",
-            "Preventative mastectomy",
-            "Low-friction hip replacement",
-            "Exploratory laparotomy"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Preventative mastectomy",
-          "a": "Preventative mastectomy",
-          "explanation": "Knowing their genetic risk enables some BRCA1/2 carriers to choose preventative mastectomies before cancer forms."
+          "tier": "schema",
+          "question": "Why does modern genetics transform cancer prevention more easily than it cures inherited illnesses?",
+          "q": "Why does modern genetics transform cancer prevention more easily than it cures inherited illnesses?",
+          "options": [
+            "Spotting faulty genes guides early risk choices, whereas rewriting defective adult tissue remains difficult",
+            "Saliva swabs destroy malignant tumours automatically before high-risk women need hospital operations",
+            "Replacing defective genes inside billions of adult cells costs less than routine blood screening",
+            "Supercomputers can only read three thousand base pairs from cystic fibrosis patients safely"
+          ],
+          "answer": "Spotting faulty genes guides early risk choices, whereas rewriting defective adult tissue remains difficult",
+          "a": "Spotting faulty genes guides early risk choices, whereas rewriting defective adult tissue remains difficult",
+          "explanation": "Cheap DNA screening enables proactive risk management long before tumours form, whereas repairing faulty DNA inside living adult organs remains technically hard."
         },
         {
           "stage": 5,
@@ -30204,6 +30591,12 @@ export default {
             "explanation": "Conditions like haemophilia ran in families without any bacterial infection, pointing to hereditary causes."
           },
           {
+            "stage": 1,
+            "question": "Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?",
+            "answer": "Gregor Mendel",
+            "explanation": "Gregor Mendel's pea-plant experiments proved traits were inherited in predictable mathematical ratios via genes."
+          },
+          {
             "stage": 2,
             "question": "Which physical chemist joined King's College London in 1951 to study DNA's molecular structure?",
             "answer": "Rosalind Franklin",
@@ -30214,6 +30607,12 @@ export default {
             "question": "At which Cambridge laboratory did James Watson and Francis Crick build their wire-and-metal DNA model?",
             "answer": "The Cavendish Laboratory",
             "explanation": "Using crystallography measurements, Watson and Crick constructed their upright wire-and-metal model at Cambridge's Cavendish Laboratory."
+          },
+          {
+            "stage": 3,
+            "question": "What three-dimensional shape did Watson and Crick prove DNA formed in 1953?",
+            "answer": "A twisting double helix structure resembling a spiralling ladder",
+            "explanation": "Watson and Crick showed DNA forms a twisting double helix held together by paired chemical bases."
           },
           {
             "stage": 4,
@@ -30228,34 +30627,25 @@ export default {
             "explanation": "BRCA1/2 screening identifies inherited breast cancer risk before any tumour symptoms develop."
           },
           {
-            "stage": 1,
-            "question": "Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?",
-            "answer": "Gregor Mendel",
-            "explanation": "Gregor Mendel's pea-plant experiments proved traits were inherited in predictable mathematical ratios via genes."
-          },
-          {
             "stage": 2,
-            "question": "What scientific imaging technique did Rosalind Franklin and PhD student Raymond Gosling use on DNA fibres?",
-            "answer": "X-ray crystallography",
-            "explanation": "Exposing crystallised DNA fibres to 62 hours of radiation, Franklin and Gosling captured X-ray diffraction patterns."
-          },
-          {
-            "stage": 3,
-            "question": "What three-dimensional shape did Watson and Crick prove DNA formed in 1953?",
-            "answer": "A twisting double helix structure resembling a spiralling ladder",
-            "explanation": "Watson and Crick showed DNA forms a twisting double helix held together by paired chemical bases."
+            "tier": "schema",
+            "question": "How did King's College basement X-ray beams solve a problem ordinary microscopes could not crack?",
+            "answer": "Atomic shadow patterns revealed DNA's double-stranded spiral backbone where early glass lenses failed",
+            "explanation": "While light microscopes only showed whole chromosomes, X-ray crystallography captured atomic diffraction shadows proving DNA's helical structure."
           },
           {
             "stage": 4,
-            "question": "Which British organisations helped coordinate the Human Genome Project alongside American laboratories?",
-            "answer": "The Wellcome Trust and the Medical Research Council",
-            "explanation": "Britain's Wellcome Trust and Medical Research Council collaborated internationally and published genomic data freely online."
+            "tier": "schema",
+            "question": "How did solving DNA's base-pairing blueprint enable the international sequencing project completed in 2003?",
+            "answer": "Automated supercomputers read all three billion paired letters, publishing sequences nightly to speed research",
+            "explanation": "Understanding the four-base copying code enabled automated computers to map all three billion base pairs and share faulty-gene data freely worldwide."
           },
           {
             "stage": 5,
-            "question": "What preventative operation can high-risk women elect to undergo after positive BRCA1/2 gene testing?",
-            "answer": "Preventative mastectomy",
-            "explanation": "Knowing their genetic risk enables some BRCA1/2 carriers to choose preventative mastectomies before cancer forms."
+            "tier": "schema",
+            "question": "Why does modern genetics transform cancer prevention more easily than it cures inherited illnesses?",
+            "answer": "Spotting faulty genes guides early risk choices, whereas rewriting defective adult tissue remains difficult",
+            "explanation": "Cheap DNA screening enables proactive risk management long before tumours form, whereas repairing faulty DNA inside living adult organs remains technically hard."
           }
         ]
       },
@@ -30269,7 +30659,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Produced by London's Science Museum explaining how Magnetic Resonance Imaging (MRI) uses powerful magnets and radio waves—without ionising X-ray radiation—to image soft tissues, ligaments, and brain tumours. Recommended Watch Window: 00:00–03:05 • Lesson Phase: Diagnostic Technology.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> What major clinical advantage does an MRI scan hold over traditional X-rays?</li><li><strong>[02:15] Hinge Question:</strong> Alongside blood tests, ECGs, endoscopes, and CT scans, how have MRI scanners reduced the need for risky exploratory surgery?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> MRI produces detailed 3D images of soft tissues, organs, and tumours without exposing patients to harmful ionising radiation.</li><li><strong>Hinge Question:</strong> Doctors can now locate internal tumours, blocked arteries, or organ damage accurately from outside the body before deciding whether or exactly where to operate.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> MRI produces detailed 3D images of soft tissues, organs, and tumours without exposing patients to harmful ionising radiation.</li><li><strong>Hinge Question:</strong> Doctors can now locate internal tumours, blocked arteries, or organ damage accurately from outside the body before deciding whether or exactly where to operate.</li></ol>",
+          "channel": "Science Museum",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -30280,7 +30673,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Official Medical Research Council film on Sir Richard Doll and Austin Bradford Hill's landmark 1950s British Doctors Study tracking 40,000 physicians to prove smoking causes lung cancer and heart disease. Recommended Watch Window: 00:00–04:30 • Lesson Phase: Lifestyle Factors.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> How did Richard Doll and Austin Bradford Hill prove statistically in the 1950s that smoking—rather than car fumes or tarmac—caused soaring lung cancer rates?</li><li><strong>[03:10] Explain:</strong> Beyond smoking, name three other modern lifestyle factors now recognised as major causes of illness in Britain.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> They surveyed 40,000 British doctors on their smoking habits and tracked their death certificates over decades, proving heavy smokers died of lung cancer at far higher rates than non-smokers.</li><li><strong>Explain:</strong> Poor high-sugar/saturated-fat diet (linked to Type 2 diabetes and heart disease), excessive alcohol consumption (liver cirrhosis), physical inactivity, and UV sun/tanning exposure (skin cancer).</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> They surveyed 40,000 British doctors on their smoking habits and tracked their death certificates over decades, proving heavy smokers died of lung cancer at far higher rates than non-smokers.</li><li><strong>Explain:</strong> Poor high-sugar/saturated-fat diet (linked to Type 2 diabetes and heart disease), excessive alcohol consumption (liver cirrhosis), physical inactivity, and UV sun/tanning exposure (skin cancer).</li></ol>",
+          "channel": "Medical Research Council",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -30291,7 +30687,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Animated TED-Ed explainer tracing Wilhelm Röntgen's 1895 discovery of X-rays through to Godfrey Hounsfield's computerised CT (CAT) scanners combining cross-sectional X-ray slices. Recommended Watch Window: 00:00–04:35 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> Why do bones show up bright white on an X-ray plate while skin and muscle look dark?</li><li><strong>[03:20] Hinge Question:</strong> How does a modern CT (CAT) scanner improve upon a flat single X-ray image?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Dense calcium in bones absorbs X-ray beams, whereas softer tissues allow X-rays to pass straight through onto the detector.</li><li><strong>Hinge Question:</strong> A CT scanner rotates an X-ray beam around the patient and uses a computer to assemble hundreds of cross-sectional slices into a detailed 3D internal view.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Dense calcium in bones absorbs X-ray beams, whereas softer tissues allow X-rays to pass straight through onto the detector.</li><li><strong>Hinge Question:</strong> A CT scanner rotates an X-ray beam around the patient and uses a computer to assemble hundreds of cross-sectional slices into a detailed 3D internal view.</li></ol>",
+          "channel": "TED-Ed",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -30302,7 +30701,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Animated BBC Teach synthesis of 20th-century medical transformation, tracing how science, lifestyle epidemiology, diagnostic scanning (X-rays, CT, MRI), and state healthcare reshaped modern diagnosis and treatment. Recommended Watch Window: 00:00–04:57 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> Name two non-invasive diagnostic technologies introduced in the 20th century that allowed doctors to examine inside the living body without surgery.</li><li><strong>[02:25] Explain:</strong> Explain why lifestyle factors such as smoking, diet, and inactivity became major medical concerns during the second half of the 20th century.</li><li><strong>[03:55] Challenge:</strong> To what extent has technology become more important than individual genius in driving medical breakthroughs since 1900?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> X-rays, ultrasound scans, CT scans, endoscopes, or MRI scanners.</li><li><strong>Explain:</strong> Once antibiotics, vaccines, and clean water conquered major infectious killers like tuberculosis and diphtheria, longer life expectancy exposed chronic non-communicable diseases linked to smoking, diet, and alcohol.</li><li><strong>Challenge:</strong> Modern medicine relies heavily on multi-disciplinary teams, massive government funding, and precision engineering (such as MRI magnets and DNA sequencers), meaning breakthroughs now depend on institutional technology rather than lone pioneers.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> X-rays, ultrasound scans, CT scans, endoscopes, or MRI scanners.</li><li><strong>Explain:</strong> Once antibiotics, vaccines, and clean water conquered major infectious killers like tuberculosis and diphtheria, longer life expectancy exposed chronic non-communicable diseases linked to smoking, diet, and alcohol.</li><li><strong>Challenge:</strong> Modern medicine relies heavily on multi-disciplinary teams, massive government funding, and precision engineering (such as MRI magnets and DNA sequencers), meaning breakthroughs now depend on institutional technology rather than lone pioneers.</li></ol>",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "workbook_stages": [
@@ -30693,17 +31093,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What was the subject of Wilhelm Röntgen's very first diagnostic X-ray radiograph in 1895?",
-          "q": "What was the subject of Wilhelm Röntgen's very first diagnostic X-ray radiograph in 1895?",
-          "options": [
-            "His wife's hand",
-            "A soldier's fractured femur",
-            "A living frog's lung",
-            "A crystallised DNA fibre"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "His wife's hand",
-          "a": "His wife's hand",
-          "explanation": "Röntgen demonstrated bone imaging by taking the first diagnostic radiograph of his wife's hand."
+          "tier": "schema",
+          "question": "Why did twentieth-century hospitals add computerised 3D scanners alongside traditional flat X-ray plates?",
+          "q": "Why did twentieth-century hospitals add computerised 3D scanners alongside traditional flat X-ray plates?",
+          "options": [
+            "Flat radiographs missed soft organs behind bone shadows, whereas rotating beams built 3D slices",
+            "Mobile frontline vans overheated too slowly to scan bullets inside broken limb bones",
+            "Flat X-ray plates used strong magnetic fields that damaged delicate skull and rib tissue",
+            "Rotating beams eliminated all ionising radiation from Glasgow Royal Infirmary by 1918"
+          ],
+          "answer": "Flat radiographs missed soft organs behind bone shadows, whereas rotating beams built 3D slices",
+          "a": "Flat radiographs missed soft organs behind bone shadows, whereas rotating beams built 3D slices",
+          "explanation": "Conventional X-rays showed bone and metal well, but CT and MRI scanners were required to image soft organs hidden behind ribs and skulls."
         },
         {
           "stage": 1,
@@ -30777,17 +31182,21 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What dangerous diagnostic procedure did flexible fibre-optic endoscopes largely eliminate?",
-          "q": "What dangerous diagnostic procedure did flexible fibre-optic endoscopes largely eliminate?",
-          "options": [
-            "Routine childhood vaccination",
-            "Keyhole hip replacement",
-            "Open-cavity exploratory surgery",
-            "Blood pressure monitoring"
+          "stages": [
+            2
           ],
-          "answer": "Open-cavity exploratory surgery",
-          "a": "Open-cavity exploratory surgery",
-          "explanation": "Endoscopes visualised internal bleeding, ulcers, and tumours directly without risky open exploratory surgery."
+          "tier": "schema",
+          "question": "How did slim optical tubes and blood tests reduce post-operative infection in post-war hospitals?",
+          "q": "How did slim optical tubes and blood tests reduce post-operative infection in post-war hospitals?",
+          "options": [
+            "Inspecting organs through natural openings and microscopic biopsies largely ended open-cavity exploratory surgery",
+            "High-speed centrifuges sterilised stomach incisions so surgeons could cut open chests safely",
+            "Blood-group typing killed cancer cells inside living patients without needing hospital laboratory scans",
+            "Optical threads replaced routine blood tests and bedside monitors across every post-war ward"
+          ],
+          "answer": "Inspecting organs through natural openings and microscopic biopsies largely ended open-cavity exploratory surgery",
+          "a": "Inspecting organs through natural openings and microscopic biopsies largely ended open-cavity exploratory surgery",
+          "explanation": "Flexible fibre-optic endoscopes with tiny biopsy clips let clinicians inspect internal airways and guts without cutting open body cavities."
         },
         {
           "stage": 3,
@@ -30889,17 +31298,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Past what age did average British life expectancy rise for men and women in the mid-to-late twentieth century?",
-          "q": "Past what age did average British life expectancy rise for men and women in the mid-to-late twentieth century?",
-          "options": [
-            "Past forty-five years",
-            "Past fifty-five years",
-            "Past seventy-five years",
-            "Past thirty-five years"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Past seventy-five years",
-          "a": "Past seventy-five years",
-          "explanation": "Curbing infectious epidemics pushed average British life expectancy past seventy-five years."
+          "tier": "schema",
+          "question": "Why did rising life expectancy shift Whitehall's health strategy toward taxes and public bans?",
+          "q": "Why did rising life expectancy shift Whitehall's health strategy toward taxes and public bans?",
+          "options": [
+            "Longer lives multiplied chronic lifestyle illnesses, draining NHS budgets unless prevented before hospitalisation",
+            "Antibiotics and clean water failed to curb bacterial epidemics after average lifespans passed seventy-five",
+            "Mandatory seatbelt laws eliminated coronary heart disease without needing nutrition guidance or bans",
+            "Hospital scanners cured advanced diabetes cheaply once enclosed workplace smoking ended in 2007"
+          ],
+          "answer": "Longer lives multiplied chronic lifestyle illnesses, draining NHS budgets unless prevented before hospitalisation",
+          "a": "Longer lives multiplied chronic lifestyle illnesses, draining NHS budgets unless prevented before hospitalisation",
+          "explanation": "Defeating infectious killers left an older population prone to heart disease, stroke, and cancer, making state prevention vital to protect NHS budgets."
         },
         {
           "stage": 5,
@@ -31303,7 +31717,7 @@ export default {
         "source_context": {
           "Source A": "Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913). Ehrlich had worked with Robert Koch on staining bacterial cells with chemical dyes, noticing that certain dyes only bound to specific microbes. He reasoned that if a dye could be chemically bonded with a poison like arsenic, it would kill the microbe while sparing the human host. **Hinge Question:** Why was Salvarsan 606 called a 'magic bullet' rather than an antibiotic?",
           "Source B": "Gerhard Domagk, Discoverer of Prontosil (c.1935). Domagk famously tested Prontosil on his own six-year-old daughter Hildegard when she developed a severe, life-threatening streptococcal blood infection from an accidental needle prick, completely curing her. He was awarded the 1939 Nobel Prize. **Hinge Question:** Why did sulphonamide drugs like Prontosil save thousands of lives in the 1930s before penicillin was ever mass-produced?",
-          "Source C": "Sir William Beveridge, 'Social Insurance and Allied Services' (The wartime Emergency Medical Service & unequal pre-1948 access, November 1942). Published during the darkest days of the Second World War, the wartime Emergency Medical Service & unequal pre-1948 access became an instant sensation, selling over 600,000 copies with queues stretching around bookshops. It unified wartime British society around the promise of a fairer society after victory. **Hinge Question:** Why did the shared collective sacrifice of total war make British citizens demand free healthcare for all?",
+          "Source C": "Sent to every home in Britain ahead of 5 July 1948, this Ministry of Health leaflet explained universal tax-funded access following the wartime Emergency Medical Service. **Hinge Question:** Why was replacing 'charity' and limited worker insurance with universal taxpayer funding such a decisive break with pre-war care?",
           "Source D": "Ministry of Health Household Leaflet, \"The New National Health Service\" (1948). Delivered to British homes ahead of 5 July 1948, this leaflet reassured working-class families—who hated the humiliating stigma of Victorian Poor Law charity—that free GP, hospital, dental, and nursing care was now a universal civic right paid for through general taxation. **Hinge Question:** Why did the Ministry of Health deliberately print \"It is not a 'charity'. You are all paying for it, mainly as taxpayers\" in bold on Source D?",
           "Source E": "Aneurin Bevan, Minister of Health, House of Commons Speech on the NHS Bill (30 April 1946). Aneurin Bevan was a former Welsh coal miner who famously overcame bitter opposition from doctors by 'stuffing their mouths with gold'—allowing hospital consultants to retain lucrative private patients within NHS pay beds. **Hinge Question:** Why was hospital nationalisation in 1948 considered the most radical element of the post-war welfare reforms?"
         },
@@ -32035,10 +32449,22 @@ export default {
             "explanation": "Routine blood tests and ABO blood-group typing enabled chemical diagnosis and safe compatible donor transfusions."
           },
           {
+            "stage": 2,
+            "question": "Which laboratory techniques enabled pathologists to detect cancerous cellular changes without major surgery?",
+            "answer": "Centrifuges and tissue biopsies",
+            "explanation": "Spinning samples in centrifuges and examining tissue biopsies identified abnormal cancer cells without major open surgery."
+          },
+          {
             "stage": 3,
             "question": "What major limitation prevented conventional X-rays from diagnosing brain tumours or soft-organ bleeding?",
             "answer": "Conventional X-rays could not depict soft internal organs hidden behind bone shadows",
             "explanation": "Dense bone shadows hid soft internal tissues on flat 2D X-rays, prompting the invention of CT scanning."
+          },
+          {
+            "stage": 3,
+            "question": "Which British electrical engineer invented the CT body scanner at EMI in 1971?",
+            "answer": "Godfrey Hounsfield",
+            "explanation": "In 1971, British engineer Godfrey Hounsfield developed Computerised Tomography (CT) scanning systems at EMI."
           },
           {
             "stage": 4,
@@ -32054,33 +32480,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What was the subject of Wilhelm Röntgen's very first diagnostic X-ray radiograph in 1895?",
-            "answer": "His wife's hand",
-            "explanation": "Röntgen demonstrated bone imaging by taking the first diagnostic radiograph of his wife's hand."
+            "tier": "schema",
+            "question": "Why did twentieth-century hospitals add computerised 3D scanners alongside traditional flat X-ray plates?",
+            "answer": "Flat radiographs missed soft organs behind bone shadows, whereas rotating beams built 3D slices",
+            "explanation": "Conventional X-rays showed bone and metal well, but CT and MRI scanners were required to image soft organs hidden behind ribs and skulls."
           },
           {
             "stage": 2,
-            "question": "Which laboratory techniques enabled pathologists to detect cancerous cellular changes without major surgery?",
-            "answer": "Centrifuges and tissue biopsies",
-            "explanation": "Spinning samples in centrifuges and examining tissue biopsies identified abnormal cancer cells without major open surgery."
-          },
-          {
-            "stage": 3,
-            "question": "Which British electrical engineer invented the CT body scanner at EMI in 1971?",
-            "answer": "Godfrey Hounsfield",
-            "explanation": "In 1971, British engineer Godfrey Hounsfield developed Computerised Tomography (CT) scanning systems at EMI."
+            "tier": "schema",
+            "question": "How did slim optical tubes and blood tests reduce post-operative infection in post-war hospitals?",
+            "answer": "Inspecting organs through natural openings and microscopic biopsies largely ended open-cavity exploratory surgery",
+            "explanation": "Flexible fibre-optic endoscopes with tiny biopsy clips let clinicians inspect internal airways and guts without cutting open body cavities."
           },
           {
             "stage": 4,
-            "question": "As infectious epidemics declined and people lived past 75, which chronic illnesses dominated British mortality?",
-            "answer": "Cancer, stroke, and coronary heart disease",
-            "explanation": "Longer lifespans shifted modern British mortality toward chronic cancer, stroke, and coronary heart disease."
-          },
-          {
-            "stage": 5,
-            "question": "Which government campaign and public health levy were launched to improve family nutrition and cut childhood obesity?",
-            "answer": "The Change4Life campaign and the Soft Drinks Industry Levy (sugar tax)",
-            "explanation": "Change4Life education and the Soft Drinks Industry Levy targeted high-sugar diets and childhood obesity."
+            "tier": "schema",
+            "question": "Why did rising life expectancy shift Whitehall's health strategy toward taxes and public bans?",
+            "answer": "Longer lives multiplied chronic lifestyle illnesses, draining NHS budgets unless prevented before hospitalisation",
+            "explanation": "Defeating infectious killers left an older population prone to heart disease, stroke, and cancer, making state prevention vital to protect NHS budgets."
           }
         ]
       },
@@ -32094,7 +32511,10 @@ export default {
           "pathway": "High-Tech Medicine",
           "teacher_guidance": "BBC Click report demonstrating robotic-assisted laparoscopic (keyhole) surgery using miniature fibre-optic cameras and tremor-free micro-instruments. Recommended Watch Window: 00:00–03:00 • Lesson Phase: High-Tech Surgical Advances.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> How does keyhole (laparoscopic) and robotic surgery reduce patient recovery time and infection risk compared with open surgery?</li><li><strong>[02:10] Hinge Question:</strong> Name two other high-tech modern medical or surgical treatments specified in Edexcel GCSE Modern Medicine.</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Operating through tiny centimetre incisions using fibre-optic endoscopes avoids cutting large muscle walls, minimising blood loss, hospital stay, and post-operative wound infection.</li><li><strong>Hinge Question:</strong> Kidney dialysis machines, heart pacemakers/bypass surgery, organ transplants (kidney 1954, heart 1967), and targeted radiotherapy/chemotherapy for cancer.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Operating through tiny centimetre incisions using fibre-optic endoscopes avoids cutting large muscle walls, minimising blood loss, hospital stay, and post-operative wound infection.</li><li><strong>Hinge Question:</strong> Kidney dialysis machines, heart pacemakers/bypass surgery, organ transplants (kidney 1954, heart 1967), and targeted radiotherapy/chemotherapy for cancer.</li></ol>",
+          "channel": "BBC Click",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -32105,7 +32525,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Targeted Edexcel GCSE explainer covering Paul Ehrlich and Sahachiro Hata discovering Salvarsan 606 (1909) for syphilis, Gerhard Domagk discovering Prontosil (1932), and French researchers isolating sulphonamides. Recommended Watch Window: 00:00–04:15 • Lesson Phase: Starter Hook & Chemical Cures.",
           "viewing_task": "<ol><li><strong>[00:55] Quick Check:</strong> Why did Paul Ehrlich call Salvarsan 606 (1909) a 'magic bullet', and what role did Japanese bacteriologist Sahachiro Hata play?</li><li><strong>[02:35] Hinge Question:</strong> How did Gerhard Domagk's 1932 discovery of the red dye Prontosil widen the magic-bullet breakthrough?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Like a bullet seeking a single target, Salvarsan 606 selectively killed <em>Treponema pallidum</em> syphilis bacteria inside the bloodstream without destroying healthy cells; Hata re-tested rejected arsenic compounds and proved the 606th compound worked.</li><li><strong>Hinge Question:</strong> Domagk proved Prontosil cured deadly blood poisoning (<em>Streptococcus</em>, saving his own daughter), enabling Pasteur Institute scientists to identify its active ingredient—sulphonamides—used against scarlet fever, meningitis, and maternal puerperal fever.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Like a bullet seeking a single target, Salvarsan 606 selectively killed <em>Treponema pallidum</em> syphilis bacteria inside the bloodstream without destroying healthy cells; Hata re-tested rejected arsenic compounds and proved the 606th compound worked.</li><li><strong>Hinge Question:</strong> Domagk proved Prontosil cured deadly blood poisoning (<em>Streptococcus</em>, saving his own daughter), enabling Pasteur Institute scientists to identify its active ingredient—sulphonamides—used against scarlet fever, meningitis, and maternal puerperal fever.</li></ol>",
+          "channel": "MrClokeHistory",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -32115,7 +32538,8 @@ export default {
           "pathway": "Turning Point",
           "teacher_guidance": "Verified BBC Two ERA documentary aligned directly to Edexcel Medicine c.1900–present, tracing how the 1948 NHS transformed access to GP care, hospitals, maternity services, and mass TB X-ray screening. Recommended Watch Window: 00:30–06:30 • Lesson Phase: Primary Case Study.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> Why were women, children, and the elderly frequently left without medical care under the earlier 1911 National Insurance Act?</li><li><strong>[04:45] Explain:</strong> Using the family tuberculosis case study in the clip, explain how universal tax-funded NHS care saved lives across working-class Britain after 5 July 1948.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> The 1911 National Insurance Act covered only employed wage-earners (mostly men), leaving wives, children, pensioners, and the unemployed having to pay doctor fees they could not afford.</li><li><strong>Explain:</strong> Free NHS access at the point of need meant diseases like tuberculosis were caught early by routine mobile X-rays and treated in hospital without bankrupting working-class families.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> The 1911 National Insurance Act covered only employed wage-earners (mostly men), leaving wives, children, pensioners, and the unemployed having to pay doctor fees they could not afford.</li><li><strong>Explain:</strong> Free NHS access at the point of need meant diseases like tuberculosis were caught early by routine mobile X-rays and treated in hospital without bankrupting working-class families.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "youtube",
@@ -32126,7 +32550,10 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Official BBC Bitesize Secondary History film covering wartime evacuation shock, Sir William Beveridge's 1942 Report ('Five Giants'), Health Minister Aneurin Bevan's battle with the BMA, and the launch at Park Hospital, Manchester on 5 July 1948. Recommended Watch Window: 01:00–08:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> What were the three core principles of the NHS launched by Aneurin Bevan in July 1948?</li><li><strong>[06:10] Hinge Question:</strong> Why did over 40,000 BMA doctors initially vote against joining the NHS, and what compromises did Bevan offer to win them over?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Comprehensive healthcare, universal access for every citizen, and free at the point of delivery funded out of general taxation.</li><li><strong>Hinge Question:</strong> Doctors feared losing income and clinical independence as state employees; Bevan compromised by paying GPs a capitation fee per patient and allowing hospital consultants to continue treating lucrative private patients alongside NHS wards.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Comprehensive healthcare, universal access for every citizen, and free at the point of delivery funded out of general taxation.</li><li><strong>Hinge Question:</strong> Doctors feared losing income and clinical independence as state employees; Bevan compromised by paying GPs a capitation fee per patient and allowing hospital consultants to continue treating lucrative private patients alongside NHS wards.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "workbook_stages": [
@@ -32517,17 +32944,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which Japanese bacteriologist worked with Paul Ehrlich testing hundreds of arsenic compounds?",
-          "q": "Which Japanese bacteriologist worked with Paul Ehrlich testing hundreds of arsenic compounds?",
-          "options": [
-            "Raymond Gosling",
-            "Maurice Wilkins",
-            "Sahachiro Hata",
-            "Oswald Robertson"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Sahachiro Hata",
-          "a": "Sahachiro Hata",
-          "explanation": "Working with Ehrlich, Sahachiro Hata tested arsenic derivatives and identified the 606th compound in 1909."
+          "tier": "schema",
+          "question": "How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?",
+          "q": "How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?",
+          "options": [
+            "Selective dyes inspired synthetic arsenic compounds, then red leather dyes yielded mass-produced sulphonamide tablets",
+            "Carbolic acid washes cured maternal fever once doctors dissolved arsenic inside Spanish sherry",
+            "Microscope dyes proved syphilis and pneumonia were identical streptococcal infections inside the bloodstream",
+            "French researchers extracted arsenic from Bayer leather dyes to cure syphilis in 1935"
+          ],
+          "answer": "Selective dyes inspired synthetic arsenic compounds, then red leather dyes yielded mass-produced sulphonamide tablets",
+          "a": "Selective dyes inspired synthetic arsenic compounds, then red leather dyes yielded mass-produced sulphonamide tablets",
+          "explanation": "Ehrlich's dye-inspired arsenic compound targeted syphilis, and Domagk's screening of industrial dyes led to sulphonamides against pneumonia and childbed fever."
         },
         {
           "stage": 1,
@@ -32629,17 +33061,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which groups in Britain remained excluded from free GP cover under the 1911 National Insurance Act before 1948?",
-          "q": "Which groups in Britain remained excluded from free GP cover under the 1911 National Insurance Act before 1948?",
-          "options": [
-            "Only employed industrial coalminers",
-            "Uninsured wives, children, and the elderly",
-            "Senior British Medical Association fellows",
-            "Cabinet ministers and civil servants"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Uninsured wives, children, and the elderly",
-          "a": "Uninsured wives, children, and the elderly",
-          "explanation": "The 1911 National Insurance Act covered only low-paid employed workers, leaving women, children, and pensioners to pay fees or rely on charity."
+          "tier": "schema",
+          "question": "How did wartime state hospital coordination overcome the inequalities of Britain's 1911 insurance scheme?",
+          "q": "How did wartime state hospital coordination overcome the inequalities of Britain's 1911 insurance scheme?",
+          "options": [
+            "Uniting voluntary and council wards without fees proved universal tax-funded care could work nationwide",
+            "Panel GP fees expanded in 1942 so wives and children paid reduced charity-ward charges",
+            "Doctors abandoned private pay beds voluntarily once evacuation ended across industrial cities in 1945",
+            "Wartime rationing forced municipal hospitals to close specialist wards to cut chronic debt"
+          ],
+          "answer": "Uniting voluntary and council wards without fees proved universal tax-funded care could work nationwide",
+          "a": "Uniting voluntary and council wards without fees proved universal tax-funded care could work nationwide",
+          "explanation": "The Emergency Medical Service broke the patchwork of means-tested wards and uninsured families, laying the practical groundwork for the 1948 NHS."
         },
         {
           "stage": 3,
@@ -32755,17 +33192,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What structural financial dilemma has high-tech success created for the modern NHS?",
-          "q": "What structural financial dilemma has high-tech success created for the modern NHS?",
-          "options": [
-            "A huge unspent annual surplus of central healthcare taxation revenue",
-            "Rising cost pressures from an aging population and expensive drugs and technology",
-            "The complete nationwide disappearance of chronic non-infectious heart illnesses",
-            "The permanent closure of all local GP family surgeries across Britain since 1962"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Rising cost pressures from an aging population and expensive drugs and technology",
-          "a": "Rising cost pressures from an aging population and expensive drugs and technology",
-          "explanation": "Balancing escalating costs of an aging population and high-tech care with free universal access remains the NHS's central challenge."
+          "tier": "schema",
+          "question": "Why did the post-war health service's own clinical success create relentless financial strain by 2000?",
+          "q": "Why did the post-war health service's own clinical success create relentless financial strain by 2000?",
+          "options": [
+            "Free vaccinations and high-tech operations extended lifespans, swelling costly care demand among ageing citizens",
+            "Per-patient GP fees fell sharply once mass immunisation wiped out diphtheria and polio",
+            "Orthopaedic joint replacements and keyhole surgery kept pensioners away from hospitals permanently",
+            "Private hospital beds drained central taxation before dialysis units reached British health trusts"
+          ],
+          "answer": "Free vaccinations and high-tech operations extended lifespans, swelling costly care demand among ageing citizens",
+          "a": "Free vaccinations and high-tech operations extended lifespans, swelling costly care demand among ageing citizens",
+          "explanation": "Keeping people alive into their eighties through universal free care and expensive new technology steadily increased chronic treatment costs."
         }
       ],
       "key_individual": {
@@ -33092,7 +33534,7 @@ export default {
         ],
         "source_context": {
           "Source A": "Penicillium and Staphylococcus Inhibition-Zone Culture Plate (Wellcome Collection). Fleming had returned from a two-week family holiday in Suffolk to find mould growing on culture dishes left on his bench. While others might have scrubbed the dirty dish, Fleming investigated the clear halo. **Hinge Question:** Why was Fleming unable to turn this dramatic petri dish observation into a usable medicine in the 1930s?",
-          "Source B": "Alexander Fleming, 'On the Antibacterial Action of Cultures of a Penicillium' (June 1929). Despite writing this landmark paper in 1929, Fleming lacked the biochemical training and laboratory funding to purify penicillin, which broke down rapidly in liquid form, leaving it largely neglected for a decade. **Hinge Question:** What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?",
+          "Source B": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic culture vessels and back-extraction apparatus to produce the first pure penicillin doses in wartime Oxford. **Hinge Question:** Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?",
           "Source C": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944). By D-Day in June 1944, Allied pharmaceutical plants were producing 300 billion units of penicillin a month—enough to treat every single Allied casualty of the Normandy invasion, cutting bacterial wound deaths by 85%. **Hinge Question:** Would penicillin have been industrialised in the 1940s without the wartime financial backing of the American and British governments?",
           "Source D": "Howard Florey, Ernst Chain, and Norman Heatley, 'Further Observations on Penicillin', 'The Lancet' (16 August 1941). Albert Alexander's tragic death galvanised Florey and Heatley to travel to the United States in July 1941, where they convinced the US Department of Agriculture Northern Regional Research Laboratory in Peoria, Illinois, to develop deep-tank corn steep liquor fermentation. **Hinge Question:** Why was recycling penicillin out of the patient's urine necessary in the 1941 Oxford trials?",
           "Source E": "Sir Alexander Fleming, Nobel Prize Acceptance Lecture, Stockholm (11 December 1945). Fleming's 1945 warning proved remarkably prescient: by the late twentieth century, over-prescription of antibiotics and widespread agricultural use led to the emergence of MRSA and pan-resistant 'superbugs', creating one of modern medicine's greatest global crises. **Hinge Question:** How does the rise of antibiotic resistance prove that medical progress is an ongoing battle rather than a permanent victory?"
@@ -33275,19 +33717,19 @@ export default {
               "citation": "Sir William Dunn School of Pathology Archives, Oxford Penicillin Project Notes (1940).",
               "caption": "How Howard Florey, Ernst Chain, Norman Heatley, and the six \"Penicillin Girls\" brewed mould broth in ceramic hospital bedpans and milk churns during the Blitz.",
               "desc": "How Howard Florey, Ernst Chain, Norman Heatley, and the six \"Penicillin Girls\" brewed mould broth in ceramic hospital bedpans and milk churns during the Blitz.",
-              "source_context": "Alexander Fleming, 'On the Antibacterial Action of Cultures of a Penicillium' (June 1929). Despite writing this landmark paper in 1929, Fleming lacked the biochemical training and laboratory funding to purify penicillin, which broke down rapidly in liquid form, leaving it largely neglected for a decade. **Hinge Question:** What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?",
+              "source_context": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic culture vessels and back-extraction apparatus to produce the first pure penicillin doses in wartime Oxford. **Hinge Question:** Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?",
               "teacher_notes": {
-                "source_context": "The British government initially gave Florey just £25, followed by Rockefeller Foundation grants, forcing Heatley to build a Heath-Robinson counter-current extraction rig from bath-racks and doorbell alarms."
+                "source_context": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic culture vessels and back-extraction apparatus to produce the first pure penicillin doses in wartime Oxford. **Hinge Question:** Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?"
               },
               "question_badge": "Factor: Teamwork & Science",
-              "question_type": "Factor Analysis",
-              "question": "What does Source B reveal about how the Oxford team overcame chemical barriers that had defeated Fleming—and why Britain still could not mass-produce penicillin alone in 1940?",
-              "model_answer": "Unlike Fleming working solo, Florey led an interdisciplinary team: Chain freeze-dried purified penicillin while Heatley designed back-extraction apparatus and ceramic culture vessels tended round-the-clock by technician \"Penicillin Girls\". Yet growing surface mould in hundreds of bedpans yielded tiny milligram amounts while German bombing tied up British chemical factories.",
+              "question_type": "Factor: Teamwork & Science",
+              "question": "Why does Norman Heatley’s account of brewing mould in hospital bedpans and milk churns show both the ingenuity and the severe limits of Oxford’s wartime penicillin effort?",
+              "model_answer": "Improvising with bedpans, biscuit tins, and chilled ether columns proved the Oxford team could purify penicillin where Fleming had failed, overcoming wartime glassware shortages. Yet needing 500 litres of broth to treat one patient shows why Britain lacked the industrial capacity to mass-produce penicillin alone under German bombing.",
               "text": "Because conventional laboratory glassware was unobtainable in wartime Britain, we grew Penicillium notatum in shallow layers across hundreds of glazed ceramic hospital bedpans, biscuit tins, and milk churns, extracting the fragile acid through chilled ether and amyl acetate columns—yet five hundred litres of mould broth yielded barely enough pure brown powder to treat a single patient.",
               "content": "Because conventional laboratory glassware was unobtainable in wartime Britain, we grew Penicillium notatum in shallow layers across hundreds of glazed ceramic hospital bedpans, biscuit tins, and milk churns, extracting the fragile acid through chilled ether and amyl acetate columns—yet five hundred litres of mould broth yielded barely enough pure brown powder to treat a single patient.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_4_4_sB.mp3",
               "studio_voice_label": "Dr Norman Heatley’s Recollection…",
-              "hinge_question": "What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?"
+              "hinge_question": "Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?"
             }
           ],
           "content": "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian pathologist **Howard Florey** and German-Jewish refugee biochemist **Ernst Chain** revived Fleming's research at Oxford University. Their Oxford team united biochemists and pathologists possessing the chemical skills Fleming lacked to develop **penicillin** as a medicine. Grants from the British Medical Research Council and American Rockefeller Foundation funded trials in purifying active penicillin in usable therapeutic quantities.</p><p><span class=\"para-ref\">[2.2]</span> Improvising wartime laboratory apparatus in Oxford basements, biochemist Norman Heatley rigged milk churns, hospital bedpans, and glass flasks to brew mould broth in bulk. Using careful chemical back-extraction, Heatley **freeze-dried** the fragile liquid into a stable brown therapeutic powder. Tiny purified brown vials were finally ready for safe clinical injection into living human patients.</p>",
@@ -33749,19 +34191,19 @@ export default {
           "citation": "Sir William Dunn School of Pathology Archives, Oxford Penicillin Project Notes (1940).",
           "caption": "How Howard Florey, Ernst Chain, Norman Heatley, and the six \"Penicillin Girls\" brewed mould broth in ceramic hospital bedpans and milk churns during the Blitz.",
           "desc": "How Howard Florey, Ernst Chain, Norman Heatley, and the six \"Penicillin Girls\" brewed mould broth in ceramic hospital bedpans and milk churns during the Blitz.",
-          "source_context": "Alexander Fleming, 'On the Antibacterial Action of Cultures of a Penicillium' (June 1929). Despite writing this landmark paper in 1929, Fleming lacked the biochemical training and laboratory funding to purify penicillin, which broke down rapidly in liquid form, leaving it largely neglected for a decade. **Hinge Question:** What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?",
+          "source_context": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic culture vessels and back-extraction apparatus to produce the first pure penicillin doses in wartime Oxford. **Hinge Question:** Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?",
           "teacher_notes": {
             "source_context": "The British government initially gave Florey just £25, followed by Rockefeller Foundation grants, forcing Heatley to build a Heath-Robinson counter-current extraction rig from bath-racks and doorbell alarms."
           },
           "question_badge": "Factor: Teamwork & Science",
-          "question_type": "Factor Analysis",
-          "question": "What does Source B reveal about how the Oxford team overcame chemical barriers that had defeated Fleming—and why Britain still could not mass-produce penicillin alone in 1940?",
-          "model_answer": "Unlike Fleming working solo, Florey led an interdisciplinary team: Chain freeze-dried purified penicillin while Heatley designed back-extraction apparatus and ceramic culture vessels tended round-the-clock by technician \"Penicillin Girls\". Yet growing surface mould in hundreds of bedpans yielded tiny milligram amounts while German bombing tied up British chemical factories.",
+          "question_type": "Factor: Teamwork & Science",
+          "question": "Why does Norman Heatley’s account of brewing mould in hospital bedpans and milk churns show both the ingenuity and the severe limits of Oxford’s wartime penicillin effort?",
+          "model_answer": "Improvising with bedpans, biscuit tins, and chilled ether columns proved the Oxford team could purify penicillin where Fleming had failed, overcoming wartime glassware shortages. Yet needing 500 litres of broth to treat one patient shows why Britain lacked the industrial capacity to mass-produce penicillin alone under German bombing.",
           "text": "Because conventional laboratory glassware was unobtainable in wartime Britain, we grew Penicillium notatum in shallow layers across hundreds of glazed ceramic hospital bedpans, biscuit tins, and milk churns, extracting the fragile acid through chilled ether and amyl acetate columns—yet five hundred litres of mould broth yielded barely enough pure brown powder to treat a single patient.",
           "content": "Because conventional laboratory glassware was unobtainable in wartime Britain, we grew Penicillium notatum in shallow layers across hundreds of glazed ceramic hospital bedpans, biscuit tins, and milk churns, extracting the fragile acid through chilled ether and amyl acetate columns—yet five hundred litres of mould broth yielded barely enough pure brown powder to treat a single patient.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_4_4_sB.mp3",
           "studio_voice_label": "Dr Norman Heatley’s Recollection…",
-          "hinge_question": "What factors prevented Fleming from isolating pure penicillin himself between 1929 and 1939?"
+          "hinge_question": "Why did turning Oxford’s laboratory breakthrough into a life-saving drug for millions depend on US government funding and pharmaceutical factories?"
         },
         {
           "id": "source_d_oxford_lancet_1941",
@@ -33837,6 +34279,12 @@ export default {
             "explanation": "Paul Ehrlich sought synthetic chemical 'magic bullets' that killed specific microbes without harming human tissues."
           },
           {
+            "stage": 1,
+            "question": "What was a 'magic bullet' designed to do inside a living patient's body?",
+            "answer": "Seek out and destroy specific microbes while leaving body tissues unharmed",
+            "explanation": "Unlike toxic antiseptics, a magic bullet targeted specific disease bacteria internally without poisoning the patient."
+          },
+          {
             "stage": 2,
             "question": "Which German pathologist discovered in 1932 that the bright-red dye Prontosil killed streptococcal bacteria?",
             "answer": "Gerhard Domagk",
@@ -33844,9 +34292,9 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Why did Britain's 1911 National Insurance Act leave healthcare deeply unequal before 1948?",
-            "answer": "Only insured male workers received GP care, excluding wives, children, and the elderly",
-            "explanation": "Wives, children, and elderly citizens lacked cover under the 1911 Act and relied on charity or personal savings."
+            "question": "Which shared Second World War home-front experiences built public solidarity for universal welfare reform?",
+            "answer": "The Blitz, mass evacuation, and food rationing",
+            "explanation": "Shared wartime sacrifice during the Blitz, evacuation, and rationing fuelled demand for egalitarian post-war healthcare."
           },
           {
             "stage": 4,
@@ -33861,34 +34309,31 @@ export default {
             "explanation": "In 1962, Sir John Charnley perfected low-friction hip replacement surgery, restoring mobility to elderly patients."
           },
           {
-            "stage": 1,
-            "question": "What was a 'magic bullet' designed to do inside a living patient's body?",
-            "answer": "Seek out and destroy specific microbes while leaving body tissues unharmed",
-            "explanation": "Unlike toxic antiseptics, a magic bullet targeted specific disease bacteria internally without poisoning the patient."
+            "stage": 3,
+            "question": "Why did Britain's 1911 National Insurance Act leave healthcare deeply unequal before 1948?",
+            "answer": "Only insured male workers received GP care, excluding wives, children, and the elderly",
+            "explanation": "Wives, children, and elderly citizens lacked cover under the 1911 Act and relied on charity or personal savings."
           },
           {
-            "stage": 2,
-            "question": "Whom did Gerhard Domagk famously save with Prontosil in 1935 from fatal blood poisoning?",
-            "answer": "His own daughter after an infected embroidery needle prick",
-            "explanation": "Facing his daughter's fatal blood poisoning from an embroidery needle in 1935, Domagk cured her with Prontosil."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?",
+            "answer": "Selective dyes inspired synthetic arsenic compounds, then red leather dyes yielded mass-produced sulphonamide tablets",
+            "explanation": "Ehrlich's dye-inspired arsenic compound targeted syphilis, and Domagk's screening of industrial dyes led to sulphonamides against pneumonia and childbed fever."
           },
           {
             "stage": 3,
-            "question": "Which shared Second World War home-front experiences built public solidarity for universal welfare reform?",
-            "answer": "The Blitz, mass evacuation, and food rationing",
-            "explanation": "Shared wartime sacrifice during the Blitz, evacuation, and rationing fuelled demand for egalitarian post-war healthcare."
-          },
-          {
-            "stage": 4,
-            "question": "On what core financial principle was the National Health Service launched on 5 July 1948?",
-            "answer": "Funded through central taxation and completely free at the point of delivery",
-            "explanation": "Launching on 5 July 1948, the NHS provided comprehensive universal care funded by central taxation without patient fees."
+            "tier": "schema",
+            "question": "How did wartime state hospital coordination overcome the inequalities of Britain's 1911 insurance scheme?",
+            "answer": "Uniting voluntary and council wards without fees proved universal tax-funded care could work nationwide",
+            "explanation": "The Emergency Medical Service broke the patchwork of means-tested wards and uninsured families, laying the practical groundwork for the 1948 NHS."
           },
           {
             "stage": 5,
-            "question": "What mechanical hospital machines cleansed toxic blood in patients suffering renal failure?",
-            "answer": "Kidney dialysis units",
-            "explanation": "Mechanical kidney dialysis units filtered toxins from the blood of renal failure patients inside NHS hospitals."
+            "tier": "schema",
+            "question": "Why did the post-war health service's own clinical success create relentless financial strain by 2000?",
+            "answer": "Free vaccinations and high-tech operations extended lifespans, swelling costly care demand among ageing citizens",
+            "explanation": "Keeping people alive into their eighties through universal free care and expensive new technology steadily increased chronic treatment costs."
           }
         ]
       },
@@ -33902,7 +34347,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Official BBC Edexcel GCSE video tracing Alexander Fleming's 1928 Petri-dish observation at St Mary's Hospital and Howard Florey & Ernst Chain's Oxford purification and US wartime mass production. Recommended Watch Window: 00:00–04:20 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:05] Quick Check:</strong> What did Alexander Fleming observe on his unwashed <em>Staphylococcus</em> culture plate in September 1928?</li><li><strong>[02:40] Hinge Question:</strong> Why did Fleming stop researching penicillin after 1929, and how did Florey and Chain turn it into a working antibiotic in 1940–1941?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Spores of <em>Penicillium notatum</em> mould had killed the surrounding deadly <em>Staphylococcus</em> bacteria.</li><li><strong>Hinge Question:</strong> Mould juice was unstable and hard to purify without skilled biochemists, and Fleming lacked funding for animal trials; in 1939–1940 Florey and Chain assembled an Oxford team, freeze-dried pure penicillin, cured infected mice, and proved it worked in humans.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Spores of <em>Penicillium notatum</em> mould had killed the surrounding deadly <em>Staphylococcus</em> bacteria.</li><li><strong>Hinge Question:</strong> Mould juice was unstable and hard to purify without skilled biochemists, and Fleming lacked funding for animal trials; in 1939–1940 Florey and Chain assembled an Oxford team, freeze-dried pure penicillin, cured infected mice, and proved it worked in humans.</li></ol>",
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -33912,7 +34360,8 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Dedicated 6-minute BBC Four ERA clip extracted specifically on penicillin, showing Dr Michael Mosley examining Fleming's original mould sample and why wartime industrial fermentation in the USA was decisive. Recommended Watch Window: 00:00–05:55 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> Why was penicillin far more versatile than earlier chemical 'magic bullets' like Salvarsan 606?</li><li><strong>[04:15] Explain:</strong> Why was US government funding after Pearl Harbor (1941) the turning point for mass-producing 2.3 million doses in time for D-Day (June 1944)?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Unlike Salvarsan (which only treated syphilis and carried toxic arsenic side-effects), penicillin was the first true antibiotic capable of curing a wide spectrum of lethal bacterial infections safely.</li><li><strong>Explain:</strong> Bombed wartime British chemical plants could not spare vats, whereas the US government gave interest-free loans to 21 pharmaceutical firms (like Pfizer) using deep-tank corn-steep fermentation to produce billions of units.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Unlike Salvarsan (which only treated syphilis and carried toxic arsenic side-effects), penicillin was the first true antibiotic capable of curing a wide spectrum of lethal bacterial infections safely.</li><li><strong>Explain:</strong> Bombed wartime British chemical plants could not spare vats, whereas the US government gave interest-free loans to 21 pharmaceutical firms (like Pfizer) using deep-tank corn-steep fermentation to produce billions of units.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "era",
@@ -33922,7 +34371,8 @@ export default {
           "pathway": "Cinematic",
           "teacher_guidance": "Acclaimed BBC Four drama starring Dominic West as Howard Florey, dramatising Norman Heatley's improvised bedpan/bath fermentation rig in Oxford and the February 1941 trial on Policeman Albert Alexander. Recommended Watch Window: 28:00–36:00 (Albert Alexander trial) • Lesson Phase: Case Study Empathy.",
           "viewing_task": "<ol><li><strong>[29:30] Recall:</strong> Who was Policeman Albert Alexander (February 1941), and why did he tragically die despite a dramatic initial recovery?</li><li><strong>[34:30] Challenge:</strong> Evaluate the claim that 'Fleming got the fame, while Florey, Chain, Heatley, and US industry did the real work.'</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> An Oxford Reserve Constable dying of sepsis after a scratch; penicillin cleared his fever within days, even after doctors recycled it from his urine, but Oxford ran out of supplies and the infection relapsed fatally.</li><li><strong>Challenge:</strong> Fleming made the vital initial observation and published in 1929, yet without Florey and Chain's biochemistry, Heatley's purification apparatus, and US deep-tank factories, penicillin would have remained a laboratory curiosity.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> An Oxford Reserve Constable dying of sepsis after a scratch; penicillin cleared his fever within days, even after doctors recycled it from his urine, but Oxford ran out of supplies and the infection relapsed fatally.</li><li><strong>Challenge:</strong> Fleming made the vital initial observation and published in 1929, yet without Florey and Chain's biochemistry, Heatley's purification apparatus, and US deep-tank factories, penicillin would have remained a laboratory curiosity.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -34326,17 +34776,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What did Fleming see on his contaminated petri dish that proved the mould killed staphylococcus bacteria?",
-          "q": "What did Fleming see on his contaminated petri dish that proved the mould killed staphylococcus bacteria?",
-          "options": [
-            "A clear halo where bacteria had dissolved completely",
-            "Bright-red chemical dye staining the entire glass lid",
-            "Bright blue aniline rings circling living bacterial spores",
-            "Thick yellow bacterial pus covering every side of the dish"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "A clear halo where bacteria had dissolved completely",
-          "a": "A clear halo where bacteria had dissolved completely",
-          "explanation": "Colonies of staphylococcus bacteria had dissolved completely in a clear ring around the mould spore."
+          "tier": "schema",
+          "question": "Why did ten years pass before mould broth became a usable clinical injection?",
+          "q": "Why did ten years pass before mould broth became a usable clinical injection?",
+          "options": [
+            "Crude broth stayed unstable until Oxford chemists purified and freeze-dried it into stable powder",
+            "Alexander Fleming hid his 1928 culture dish until American Rockefeller grants funded London trials",
+            "Carbolic acid destroyed staphylococcus halos whenever St Mary's bacteriologists brewed mould inside churns",
+            "Early mouse trials in 1929 failed because crude liquid killed white blood cells quickly"
+          ],
+          "answer": "Crude broth stayed unstable until Oxford chemists purified and freeze-dried it into stable powder",
+          "a": "Crude broth stayed unstable until Oxford chemists purified and freeze-dried it into stable powder",
+          "explanation": "Fleming lacked the chemical expertise to extract stable active antibiotic, so penicillin stayed a lab curiosity until Florey, Chain, and Heatley purified it."
         },
         {
           "stage": 2,
@@ -34438,17 +34893,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Why did policeman Albert Alexander die in 1941 even though penicillin initially made him recover?",
-          "q": "Why did policeman Albert Alexander die in 1941 even though penicillin initially made him recover?",
-          "options": [
-            "German Luftwaffe bombers destroyed his Oxford Radcliffe ward",
-            "His fatal fever was caused by an untreatable virus rather than bacteria",
-            "Scarce supplies of penicillin ran out before his infection cleared",
-            "He suffered an unexpected fatal chloroform overdose during drainage"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Scarce supplies of penicillin ran out before his infection cleared",
-          "a": "Scarce supplies of penicillin ran out before his infection cleared",
-          "explanation": "Even after doctors recycled penicillin from his urine, Oxford stocks ran out and his fatal infection returned."
+          "tier": "schema",
+          "question": "Why did saving patients after 1941 require relocating mould production across the Atlantic?",
+          "q": "Why did saving patients after 1941 require relocating mould production across the Atlantic?",
+          "options": [
+            "Scarce Oxford doses ran out while Illinois corn-steep liquor boosted mould yields two hundredfold",
+            "Oxford milk churns killed cantaloupe mould strains whenever technicians freeze-dried brown powder",
+            "American soldiers refused British penicillin until Peoria researchers isolated streptococci bacteria in 1941",
+            "Recycling drug traces from patient urine kept British factories from needing sterile air"
+          ],
+          "answer": "Scarce Oxford doses ran out while Illinois corn-steep liquor boosted mould yields two hundredfold",
+          "a": "Scarce Oxford doses ran out while Illinois corn-steep liquor boosted mould yields two hundredfold",
+          "explanation": "Losing Albert Alexander when scarce supplies ran out showed bedpan brewing was inadequate, while wartime Britain lacked capacity for industrial mass production."
         },
         {
           "stage": 4,
@@ -34508,17 +34968,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "In what year were Fleming, Florey, and Chain jointly awarded the Nobel Prize for penicillin?",
-          "q": "In what year were Fleming, Florey, and Chain jointly awarded the Nobel Prize for penicillin?",
-          "options": [
-            "1948",
-            "1945",
-            "1928",
-            "1938"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "1945",
-          "a": "1945",
-          "explanation": "At the end of the Second World War in 1945, Fleming, Florey, and Chain shared the Nobel Prize."
+          "tier": "schema",
+          "question": "Why did penicillin's triumph against battlefield sepsis still fail to end bacterial threats permanently?",
+          "q": "Why did penicillin's triumph against battlefield sepsis still fail to end bacterial threats permanently?",
+          "options": [
+            "Clinical over-prescription and agricultural misuse later exposed microbes to non-lethal doses, breeding resistant superbugs",
+            "Post-war NHS clinics stopped prescribing penicillin after D-Day doses expired in June 1944",
+            "Harsh carbolic antiseptics returned to hospital wards because penicillin damaged healthy white blood cells",
+            "Allied troops brought mutated staphylococci strains back from Normandy inside freeze-dried brown vials"
+          ],
+          "answer": "Clinical over-prescription and agricultural misuse later exposed microbes to non-lethal doses, breeding resistant superbugs",
+          "a": "Clinical over-prescription and agricultural misuse later exposed microbes to non-lethal doses, breeding resistant superbugs",
+          "explanation": "Just as Fleming warned in his 1945 Nobel lecture, misusing antibiotics allowed surviving bacteria to evolve genetic defences like MRSA."
         },
         {
           "stage": 5,
@@ -35605,34 +36070,16 @@ export default {
             "explanation": "Returning from holiday to St Mary's Hospital in September 1928, Fleming spotted mould dissolving bacteria on a petri dish."
           },
           {
-            "stage": 2,
-            "question": "Which two scientists at Oxford University revived Fleming's penicillin research in 1938?",
-            "answer": "Howard Florey and Ernst Chain",
-            "explanation": "Pathologist Howard Florey and biochemist Ernst Chain assembled a research team at Oxford in 1938 to develop penicillin."
-          },
-          {
-            "stage": 3,
-            "question": "In May 1940, how did the Oxford team test whether purified penicillin worked in living animals?",
-            "answer": "Eight mice were injected with bacteria and four were treated with penicillin",
-            "explanation": "In their May 1940 mouse-protection trial, the Oxford team injected eight mice with lethal bacteria and gave penicillin to four of them."
-          },
-          {
-            "stage": 4,
-            "question": "Why did Florey and Heatley travel to the United States in July 1941 to mass-produce penicillin?",
-            "answer": "British chemical plants were making explosives and faced Luftwaffe bombing",
-            "explanation": "Wartime explosives production and German air raids meant British chemical factories could not scale up penicillin manufacture."
-          },
-          {
-            "stage": 5,
-            "question": "In what year were Fleming, Florey, and Chain jointly awarded the Nobel Prize for penicillin?",
-            "answer": "1945",
-            "explanation": "At the end of the Second World War in 1945, Fleming, Florey, and Chain shared the Nobel Prize."
-          },
-          {
             "stage": 1,
             "question": "From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?",
             "answer": "They damaged white blood cells without reaching deep bacterial infections",
             "explanation": "Fleming saw in World War I that harsh chemical antiseptics destroyed white blood cells while failing to clear deep wound infections."
+          },
+          {
+            "stage": 2,
+            "question": "Which two scientists at Oxford University revived Fleming's penicillin research in 1938?",
+            "answer": "Howard Florey and Ernst Chain",
+            "explanation": "Pathologist Howard Florey and biochemist Ernst Chain assembled a research team at Oxford in 1938 to develop penicillin."
           },
           {
             "stage": 2,
@@ -35642,21 +36089,42 @@ export default {
           },
           {
             "stage": 3,
+            "question": "In May 1940, how did the Oxford team test whether purified penicillin worked in living animals?",
+            "answer": "Eight mice were injected with bacteria and four were treated with penicillin",
+            "explanation": "In their May 1940 mouse-protection trial, the Oxford team injected eight mice with lethal bacteria and gave penicillin to four of them."
+          },
+          {
+            "stage": 3,
             "question": "What happened in the May 1940 Oxford mouse trial within twenty-four hours?",
             "answer": "The four penicillin-treated mice recovered while the four untreated mice died",
             "explanation": "All four untreated mice died within a day, while all four mice given penicillin recovered completely."
           },
           {
             "stage": 4,
-            "question": "What crucial backing in the United States enabled drug companies to mass-produce penicillin during World War II?",
-            "answer": "Substantial US government funding",
-            "explanation": "Substantial US government funding paid major American pharmaceutical companies to build giant mass-production plants."
+            "question": "Why did Florey and Heatley travel to the United States in July 1941 to mass-produce penicillin?",
+            "answer": "British chemical plants were making explosives and faced Luftwaffe bombing",
+            "explanation": "Wartime explosives production and German air raids meant British chemical factories could not scale up penicillin manufacture."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did ten years pass before mould broth became a usable clinical injection?",
+            "answer": "Crude broth stayed unstable until Oxford chemists purified and freeze-dried it into stable powder",
+            "explanation": "Fleming lacked the chemical expertise to extract stable active antibiotic, so penicillin stayed a lab curiosity until Florey, Chain, and Heatley purified it."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did saving patients after 1941 require relocating mould production across the Atlantic?",
+            "answer": "Scarce Oxford doses ran out while Illinois corn-steep liquor boosted mould yields two hundredfold",
+            "explanation": "Losing Albert Alexander when scarce supplies ran out showed bedpan brewing was inadequate, while wartime Britain lacked capacity for industrial mass production."
           },
           {
             "stage": 5,
-            "question": "Which deadly bacterial illnesses did free NHS penicillin help wipe out in post-war Britain?",
-            "answer": "Throat infections, pneumonia, and syphilis",
-            "explanation": "Available free on the NHS after 1948, penicillin cured bacterial throat infections, pneumonia, and syphilis."
+            "tier": "schema",
+            "question": "Why did penicillin's triumph against battlefield sepsis still fail to end bacterial threats permanently?",
+            "answer": "Clinical over-prescription and agricultural misuse later exposed microbes to non-lethal doses, breeding resistant superbugs",
+            "explanation": "Just as Fleming warned in his 1945 Nobel lecture, misusing antibiotics allowed surviving bacteria to evolve genetic defences like MRSA."
           }
         ]
       },
@@ -35670,7 +36138,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Contemporary BBC News report on Parliament voting to phase out legal tobacco sales for anyone born after 2008, providing a sharp modern hook into state intervention versus personal liberty. Recommended Watch Window: 00:00–02:55 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> Why is lung cancer the second most common cancer in the UK and so difficult to cure once symptoms appear?</li><li><strong>[02:00] Hinge Question:</strong> How does banning tobacco sales to future generations show the complete reversal of 19th-century <em>laissez-faire</em> attitudes?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Roughly 85% of cases are caused by smoking, and patients rarely notice persistent coughs or weight loss until tumours have already spread (metastasised) beyond the lung.</li><li><strong>Hinge Question:</strong> Whereas Victorian governments refused to interfere in private habits or trade, modern British governments use compulsory laws, heavy taxation, and age bans to prevent avoidable NHS cancer deaths.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Roughly 85% of cases are caused by smoking, and patients rarely notice persistent coughs or weight loss until tumours have already spread (metastasised) beyond the lung.</li><li><strong>Hinge Question:</strong> Whereas Victorian governments refused to interfere in private habits or trade, modern British governments use compulsory laws, heavy taxation, and age bans to prevent avoidable NHS cancer deaths.</li></ol>",
+          "channel": "BBC News",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -35681,7 +36152,8 @@ export default {
           "pathway": "Case Study",
           "teacher_guidance": "Complete Edexcel GCSE Paper 1 walkthrough covering high-tech lung cancer diagnosis (low-dose CT scans, bronchoscopy biopsy), treatments (lobectomy, radiotherapy, chemotherapy, immunotherapy), and government milestones (1965 TV ad ban, 2007 indoor smoking ban, 2015 car ban with children, plain packaging). Recommended Watch Window: 01:00–09:30 • Lesson Phase: Exam Case Study.",
           "viewing_task": "<ol><li><strong>[02:30] Recall:</strong> Name two modern technologies used by NHS specialists to diagnose lung cancer accurately (distinguishing tumours from harmless shadows).</li><li><strong>[06:45] Explain:</strong> List three specific laws or campaigns the UK government has introduced since 1965 to drive down smoking rates.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> CT/PET-CT 3D scans injected with radioactive tracer dye, and bronchoscopy (passing a thin fibre-optic camera down the windpipe to take a tissue biopsy).</li><li><strong>Explain:</strong> Banning cigarette adverts on television (1965) and all media/sport sponsorship (2002–2005), banning smoking in enclosed workplaces/pubs (2007) and cars carrying under-18s (2015), raising legal purchase age from 16 to 18 (2007), graphic health-warning plain packs, and NHS Stoptober/nicotine-replacement campaigns.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> CT/PET-CT 3D scans injected with radioactive tracer dye, and bronchoscopy (passing a thin fibre-optic camera down the windpipe to take a tissue biopsy).</li><li><strong>Explain:</strong> Banning cigarette adverts on television (1965) and all media/sport sponsorship (2002–2005), banning smoking in enclosed workplaces/pubs (2007) and cars carrying under-18s (2015), raising legal purchase age from 16 to 18 (2007), graphic health-warning plain packs, and NHS Stoptober/nicotine-replacement campaigns.</li></ol>",
+          "channel": "Gerard O'Toole GCSE History Revision"
         },
         {
           "type": "era",
@@ -35691,7 +36163,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Peter Taylor's investigative BBC Two documentary examining why governments were slow to restrict cigarettes between the 1950s and 1990s—tax revenues from tobacco duty, mass employment, cultural glamour, and tobacco-industry lobbying. Recommended Watch Window: 02:00–08:30 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[03:15] Explain:</strong> Why did British governments hesitate to pass tough anti-smoking laws immediately after Doll and Hill's 1950s lung-cancer studies?</li><li><strong>[07:00] Challenge:</strong> Compare the relative importance of <em>science/technology</em> versus <em>government action</em> in reducing lung cancer deaths in modern Britain.</li></ol>",
-          "model_answer": "<ol><li><strong>Explain:</strong> Most adults (including MPs and doctors) smoked in the 1950s, tobacco duty generated billions in Treasury tax revenue, and tobacco companies funded slick advertising denying harm.</li><li><strong>Challenge:</strong> Science and technology proved the causal link and improved survival via CT screening and targeted radiotherapy/immunotherapy, but because late-stage lung cancer remains hard to cure, government laws and taxation preventing smoking saved the greatest number of lives.</li></ol>"
+          "model_answer": "<ol><li><strong>Explain:</strong> Most adults (including MPs and doctors) smoked in the 1950s, tobacco duty generated billions in Treasury tax revenue, and tobacco companies funded slick advertising denying harm.</li><li><strong>Challenge:</strong> Science and technology proved the causal link and improved survival via CT screening and targeted radiotherapy/immunotherapy, but because late-stage lung cancer remains hard to cure, government laws and taxation preventing smoking saved the greatest number of lives.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -36091,17 +36564,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What minor everyday symptoms do people often mistake early lung cancer for?",
-          "q": "What minor everyday symptoms do people often mistake early lung cancer for?",
-          "options": [
-            "Swollen ankles or aching shins",
-            "Sudden high fever and skin rashes",
-            "A harmless smoker's cough or mild breathlessness",
-            "Toothache or mild indigestion"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "A harmless smoker's cough or mild breathlessness",
-          "a": "A harmless smoker's cough or mild breathlessness",
-          "explanation": "Because early lung cancer causes little pain, sufferers often dismiss early signs as an ordinary smoker's cough or mild breathlessness."
+          "tier": "schema",
+          "question": "Why do patients often miss curable early lung tumours until scans detect silent nodules?",
+          "q": "Why do patients often miss curable early lung tumours until scans detect silent nodules?",
+          "options": [
+            "Lungs lack pain receptors so mild coughing mimics smoking until cancer reaches lymph nodes",
+            "Flat chest X-rays show harmless coughs brightly while hiding coughed blood behind ribcages",
+            "Family GPs forbid smokers from taking tissue biopsies until Stage 3 fatigue begins",
+            "Fast-dividing cells absorb radioactive sugar cleanly without causing any breathlessness or fatigue"
+          ],
+          "answer": "Lungs lack pain receptors so mild coughing mimics smoking until cancer reaches lymph nodes",
+          "a": "Lungs lack pain receptors so mild coughing mimics smoking until cancer reaches lymph nodes",
+          "explanation": "Symptom-free growth inside pain-insensitive lung tissue delays GP visits until spread makes curative surgery impossible, making CT screening vital."
         },
         {
           "stage": 1,
@@ -36217,17 +36695,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "How does CyberKnife radiotherapy destroy a lung tumour while sparing healthy lung tissue around it?",
-          "q": "How does CyberKnife radiotherapy destroy a lung tumour while sparing healthy lung tissue around it?",
-          "options": [
-            "Firing targeted beams of high-dose radiation from hundreds of angles while tracking breathing",
-            "Flooding the patient's entire chest cavity continuously using steady high-dose X-ray radiation",
-            "Chilling the cancerous lung lobe inside insulated ice chests during daily radiotherapy",
-            "Flushing delicate airway tubes continuously with diluted sodium hypochlorite solution"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Firing targeted beams of high-dose radiation from hundreds of angles while tracking breathing",
-          "a": "Firing targeted beams of high-dose radiation from hundreds of angles while tracking breathing",
-          "explanation": "By tracking the patient’s breathing and aiming pinpoint beams from hundreds of angles, CyberKnife hits the tumour while sparing healthy tissue."
+          "tier": "schema",
+          "question": "How do modern hospitals diagnose and treat frail lung patients without painful open-chest surgery?",
+          "q": "How do modern hospitals diagnose and treat frail lung patients without painful open-chest surgery?",
+          "options": [
+            "Flexible airway cameras sample tumours while keyhole tools and robotic radiation spare healthy tissue",
+            "Flat 2D radiographs remove early lung nodules without sliding slim cameras down airways",
+            "Open-chest rib spreading lets frail elderly patients heal within days under local anaesthetic",
+            "Injecting radioactive glucose destroys inoperable lung tumours without tracking subtle breathing movements"
+          ],
+          "answer": "Flexible airway cameras sample tumours while keyhole tools and robotic radiation spare healthy tissue",
+          "a": "Flexible airway cameras sample tumours while keyhole tools and robotic radiation spare healthy tissue",
+          "explanation": "Combining bronchoscopy biopsies with VATS keyhole operations and breathing-tracked radiotherapy avoids traumatic rib spreading and speeds recovery."
         },
         {
           "stage": 4,
@@ -36315,17 +36798,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What law did Parliament introduce in 2016 to make cigarette packets less attractive to new smokers?",
-          "q": "What law did Parliament introduce in 2016 to make cigarette packets less attractive to new smokers?",
-          "options": [
-            "Banning all cigarette sales inside British supermarkets",
-            "Printing personal GP prescriptions on every cigarette carton",
-            "Standardised plain tobacco packaging covered in graphic health warnings",
-            "Rationing adult smokers strictly to one small cigarette packet per month"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Standardised plain tobacco packaging covered in graphic health warnings",
-          "a": "Standardised plain tobacco packaging covered in graphic health warnings",
-          "explanation": "Since 2016, cigarettes must be sold in drab olive plain packaging without brand logos and covered in graphic health warnings."
+          "tier": "schema",
+          "question": "Why has Parliament reinforced high-tech genetic oncology with strict bans on public smoking and packaging?",
+          "q": "Why has Parliament reinforced high-tech genetic oncology with strict bans on public smoking and packaging?",
+          "options": [
+            "Preventing young people starting smoking proved far more effective than curing spread tumours later",
+            "Tumour DNA sequencing failed to match targeted daily tablets to specific genetic mutations",
+            "Immunotherapy drips caused worse side effects than blunt chemotherapy on NHS oncology wards",
+            "Graphic packet warnings funded automated robotic radiation arms across twenty-first-century hospital clinics"
+          ],
+          "answer": "Preventing young people starting smoking proved far more effective than curing spread tumours later",
+          "a": "Preventing young people starting smoking proved far more effective than curing spread tumours later",
+          "explanation": "Even with precision genetic drugs and immunotherapy extending survival, preventing smoking uptake remains Britain's most effective defence against lung cancer mortality."
         },
         {
           "stage": 5,
@@ -36642,7 +37130,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Royal Flying Corps Reconnaissance of Frontline Trench Lines near Ypres (1917). Royal Flying Corps aerial reconnaissance photograph, 1917. Aerial photography was vital for artillery spotting and mapping trench systems. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create catastrophic delays for stretcher bearers evacuating wounded soldiers?",
+          "Source A": "Belgian Military Aviation Reconnaissance of Frontline Trench Lines near Ypres (3 January 1918). Vertical aerial reconnaissance photograph (altitude 1,500m, 'Tranchée du Cimetière') showing how artillery obliterated drainage and communication trenches in Flanders. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?",
           "Source B": "From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917). RAMC War Diary, October 1917. The Third Battle of Ypres (Passchendaele) saw the destruction of all drainage dykes, creating unprecedented mud. **Hinge Question:** Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?",
           "Source C": "Troops Crossing Chateau Wood on a Duckboard Track, Ypres Salient (29 October 1917). Taken on 29 October 1917 during the Battle of Passchendaele (Third Ypres), Frank Hurley’s photograph captures how shattered Flanders drainage turned the battlefield into a sea of flooded craters bridged only by narrow wooden duckboard ribbons. **Hinge Question:** Why did evacuating a single stretcher case across duckboard tracks like Source C at Passchendaele often require six to eight bearers instead of the standard two?",
           "Source D": "From an Account by a British Army Medical Officer at the Underground Hospital, Arras (April 1917). Account of Thompson's Cave, Arras, 1917. Over 24,000 British and Commonwealth troops sheltered in the Arras caves before zero hour. **Hinge Question:** Why was the subterranean chalk geology of Arras impossible to replicate in the mud and high water table of the Ypres Salient?",
@@ -36755,12 +37243,6 @@ export default {
             "explanation": "The mass popularity of cigarette smoking drove a dramatic twentieth-century rise in fatal lung cancer across Britain."
           },
           {
-            "stage": 2,
-            "question": "Why did standard flat 2D chest X-rays often miss early lung cancer?",
-            "answer": "Small tumours remained hidden behind the heart and ribcage shadows",
-            "explanation": "On flat 2D chest X-rays, tiny early lung tumours were easily hidden behind dense shadows of the heart and ribs."
-          },
-          {
             "stage": 3,
             "question": "What modern surgical method removes early lung tumours through tiny cuts using miniature cameras?",
             "answer": "Keyhole surgery",
@@ -36773,16 +37255,16 @@ export default {
             "explanation": "Decoding the human genome enabled doctors to move beyond one-size-fits-all chemotherapy toward personalised genetic cancer treatments."
           },
           {
-            "stage": 5,
-            "question": "Why did the British government pass anti-smoking laws alongside funding high-tech hospital treatments?",
-            "answer": "Prevention was vastly more effective than attempting to cure advanced disease",
-            "explanation": "Because advanced lung cancer remains very hard to cure, preventing people from smoking saves far more lives."
-          },
-          {
             "stage": 1,
             "question": "Why do patients rarely feel early lung cancer tumours growing inside their chests?",
             "answer": "Human lungs possess few pain receptors",
             "explanation": "Because human lungs have very few pain receptors, early tumours expand silently for months without causing pain."
+          },
+          {
+            "stage": 2,
+            "question": "Why did standard flat 2D chest X-rays often miss early lung cancer?",
+            "answer": "Small tumours remained hidden behind the heart and ribcage shadows",
+            "explanation": "On flat 2D chest X-rays, tiny early lung tumours were easily hidden behind dense shadows of the heart and ribs."
           },
           {
             "stage": 2,
@@ -36791,22 +37273,31 @@ export default {
             "explanation": "CT scanners rotate around the chest to assemble hundreds of detailed 3D cross-section images that reveal tiny tumours early."
           },
           {
-            "stage": 3,
-            "question": "Why do patients recover much faster after keyhole lung surgery than after traditional open-chest surgery?",
-            "answer": "Open-chest rib spreading was avoided",
-            "explanation": "Avoiding cutting through major chest muscles and spreading the ribs open dramatically reduces pain and hospital recovery time."
+            "stage": 5,
+            "question": "Why did the British government pass anti-smoking laws alongside funding high-tech hospital treatments?",
+            "answer": "Prevention was vastly more effective than attempting to cure advanced disease",
+            "explanation": "Because advanced lung cancer remains very hard to cure, preventing people from smoking saves far more lives."
           },
           {
-            "stage": 4,
-            "question": "Why do doctors test the DNA of a patient’s lung tumour biopsy before choosing drug treatment?",
-            "answer": "To identify specific genetic mutations that stimulate tumour growth",
-            "explanation": "Sequencing tumour DNA identifies the specific genetic mutations driving that patient’s cancer so doctors can match targeted drugs."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why do patients often miss curable early lung tumours until scans detect silent nodules?",
+            "answer": "Lungs lack pain receptors so mild coughing mimics smoking until cancer reaches lymph nodes",
+            "explanation": "Symptom-free growth inside pain-insensitive lung tissue delays GP visits until spread makes curative surgery impossible, making CT screening vital."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How do modern hospitals diagnose and treat frail lung patients without painful open-chest surgery?",
+            "answer": "Flexible airway cameras sample tumours while keyhole tools and robotic radiation spare healthy tissue",
+            "explanation": "Combining bronchoscopy biopsies with VATS keyhole operations and breathing-tracked radiotherapy avoids traumatic rib spreading and speeds recovery."
           },
           {
             "stage": 5,
-            "question": "What did England's landmark 2007 smoking ban make illegal?",
-            "answer": "Smoking in all enclosed workplaces, restaurants, and public transport",
-            "explanation": "The 2007 law banned smoking in all enclosed workplaces, pubs, restaurants, and public transport, cutting secondhand smoke."
+            "tier": "schema",
+            "question": "Why has Parliament reinforced high-tech genetic oncology with strict bans on public smoking and packaging?",
+            "answer": "Preventing young people starting smoking proved far more effective than curing spread tumours later",
+            "explanation": "Even with precision genetic drugs and immunotherapy extending survival, preventing smoking uptake remains Britain's most effective defence against lung cancer mortality."
           }
         ]
       },
@@ -36827,18 +37318,18 @@ export default {
               "image_url": "/images/aerial_trench_ypres.jpg",
               "caption": "Belgian Military Aviation vertical aerial reconnaissance photograph of the Flanders front (\"Tranchée du Cimetière\", 3 January 1918, altitude 1,500m), clearly revealing zig-zagging communication trenches (upper right), a bisected railway embankment, and thousands of water-filled artillery shell craters across the Ypres sector.",
               "citation": "Belgian State Archives / Aviation Militaire Belge Aerial Reconnaissance Plate Z 2842 (3 January 1918, Public Domain).",
-              "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-              "question_type": "Source Utility",
-              "question": "Study Source A. How useful is this January 1918 aerial reconnaissance photograph for an enquiry into the challenges of trench terrain and medical evacuation in the Ypres Salient?",
-              "model_answer": "Source A shows the zig-zagging fire-bays and traverses designed to stop shell blasts travelling down a trench, surrounded by overlapping water-filled shell craters where communication trenches were blown away—forcing four bearers to inch stretchers around narrow right-angled corners.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "question": "Looking at the zig-zag trenches and flooded shell craters in Source A, what can this 1,500-metre aerial reconnaissance photograph show about evacuation obstacles near Ypres—and what human realities does its altitude hide?",
+              "model_answer": "Taken from 1,500 metres for tactical mapping, the photograph clearly shows narrow right-angled trench corners and dense waterlogged shell craters blocking direct routes behind the line. However, its height hides the waist-deep liquid clay, stretcher-bearer exhaustion, and enemy fire experienced inside the trenches.",
               "teacher_notes": {
-                "source_context": "Belgian Military Aviation (Aviation Militaire Belge) aerial reconnaissance photograph over Flanders near Ypres, 3 January 1918. Overhead photography was vital for mapping trench traverses and artillery damage."
+                "source_context": "Belgian Military Aviation Reconnaissance of Frontline Trench Lines near Ypres (3 January 1918). Vertical aerial reconnaissance photograph (altitude 1,500m, 'Tranchée du Cimetière') showing how artillery obliterated drainage and communication trenches in Flanders. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?"
               },
-              "source_context": "Royal Flying Corps Reconnaissance of Frontline Trench Lines near Ypres (1917). Royal Flying Corps aerial reconnaissance photograph, 1917. Aerial photography was vital for artillery spotting and mapping trench systems. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create catastrophic delays for stretcher bearers evacuating wounded soldiers?",
+              "source_context": "Belgian Military Aviation Reconnaissance of Frontline Trench Lines near Ypres (3 January 1918). Vertical aerial reconnaissance photograph (altitude 1,500m, 'Tranchée du Cimetière') showing how artillery obliterated drainage and communication trenches in Flanders. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?",
               "src": "/images/aerial_trench_ypres.jpg",
               "source": "/images/aerial_trench_ypres.jpg",
               "provenance": "Official vertical aerial reconnaissance photograph taken at 1,500 metres altitude over the Belgian Flanders sector, 3 January 1918.",
-              "hinge_question": "Why did the zig-zag design of trenches, while essential for blast protection, create catastrophic delays for stretcher bearers evacuating wounded soldiers?",
+              "hinge_question": "Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?",
               "provenance_clue": "Shot from 1,500m by Belgian Military Aviation for tactical mapping (3 Jan 1918): accurate for zig-zag traverses and flooded shell craters, but too high to show waist-deep mud or stretcher-bearer exhaustion inside the trenches."
             }
           ],
@@ -36946,15 +37437,16 @@ export default {
               "citation": "RAMC Field Ambulance War Diaries, Ypres Sector, The National Archives, Kew (WO 95).",
               "content": "The state of the ground defies description. The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to convey a single severely wounded casualty over a distance of barely two miles from the frontline aid post to the dressing station. Four bearers carried the stretcher while two accompanied them with poles to haul the bearers out when they sank to their waists. Several walking wounded fell into water-filled shell craters in the dark and were drowned before assistance could reach them.",
               "teacher_notes": {
-                "source_context": "RAMC War Diary, October 1917. The Third Battle of Ypres (Passchendaele) saw the destruction of all drainage dykes, creating unprecedented mud."
+                "source_context": "From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917). RAMC War Diary, October 1917. The Third Battle of Ypres (Passchendaele) saw the destruction of all drainage dykes, creating unprecedented mud. **Hinge Question:** Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?"
               },
               "text": "The state of the ground defies description. The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to convey a single severely wounded casualty over a distance of barely two miles from the frontline aid post to the dressing station. Four bearers carried the stretcher while two accompanied them with poles to haul the bearers out when they sank to their waists. Several walking wounded fell into water-filled shell craters in the dark and were drowned before assistance could reach them.",
               "source_context": "From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917). RAMC War Diary, October 1917. The Third Battle of Ypres (Passchendaele) saw the destruction of all drainage dykes, creating unprecedented mud. **Hinge Question:** Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?",
-              "question": "Study Source B. How useful is Source B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient in 1917?",
-              "model_answer": "Source B is highly useful because this October 1917 RAMC Field Ambulance war diary gives candid eyewitness detail of how Passchendaele shelling obliterated communication trenches and turned Flanders clay into waist-deep liquid mud, forcing six bearers to take six hours to carry one casualty two miles. However, it records only one waterlogged Ypres sector during severe autumn rains and cannot show firmer chalk evacuation conditions at Arras or Cambrai.",
+              "question": "Why does this RAMC officer’s October 1917 war diary stress that relieving squads took six hours to carry one wounded man barely two miles—and why might conditions have differed in other sectors?",
+              "model_answer": "His candid operational diary shows how Passchendaele shelling destroyed drainage and communication trenches, turning Flanders clay into deep liquid mud that exhausted six-man stretcher teams. Because it records one waterlogged autumn sector at Ypres, it does not represent firmer chalk terrain at Arras or Cambrai.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_1_sB.mp3",
               "studio_voice_label": "From the Official War Diary of a…",
-              "hinge_question": "Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?"
+              "hinge_question": "Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?",
+              "question_badge": "Source Inference"
             }
           ],
           "content": "<p><span class=\"para-ref\">[2.1]</span> Across the **theatre of war** in Flanders and northern France, careful organisation of the **trench system** structured British defences in depth. Three parallel trench lines—frontline, **support**, and **reserve**—ran roughly parallel behind No Man’s Land. Frontline battalions held positions closest to enemy shelling, while relief companies waited in deeper support and reserve lines ready to reinforce.</p><p><span class=\"para-ref\">[2.2]</span> Narrow **communication trenches** ran backward between those parallel lines so fresh infantry, ammunition, and stretchers could move under earth cover. Because ditches stayed tight, muddy, and sharp-angled to limit blast damage, carrying six-foot-long canvas stretchers around narrow bends proved intensely difficult. Trench organisation shaped every step of medical evacuation before casualties reached rear dressing posts.</p>",
@@ -37089,12 +37581,12 @@ export default {
               "title": "Source E: From an Official Report by the Director-General of Army Medical Services on Casualties at the Somme (1916)",
               "citation": "The National Archives, Kew (WO 222/RAMC Official Histories / Crown Copyright).",
               "content": "The scale of casualties on the opening day of the Somme offensive (1 July 1916) completely overwhelmed all pre-arranged medical calculations. Over 57,000 British casualties occurred in twenty-four hours, of whom nearly 20,000 were killed. Casualty Clearing Stations, designed to accommodate a maximum of 200 to 300 patients, were engulfed by upwards of a thousand casualties each before midday. Operating surgeons worked forty-eight hours without sleep, performing emergency amputations and wound dressings in tent corridors as stretchers covered acres of open farmland awaiting evacuation trains.",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source E. How could you follow up Source E to find out more about how the RAMC coped with mass casualties during the Battle of the Somme in 1916?",
-              "model_answer": "To follow up Source E’s statement that over 57,000 first-day Somme casualties overwhelmed Casualty Clearing Stations built for 200–300 men, a historian could ask how quickly extra surgical teams and ambulance trains cleared the backlog in early July 1916. Consulting Fourth Army Casualty Clearing Station admission registers and war diaries at Heilly (TNA WO 95) would provide daily patient tallies and evacuation times to test this.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "question": "What does the Director-General’s 1916 report suggest about why pre-war RAMC casualty plans broke down so rapidly on the first day of the Somme?",
+              "model_answer": "Over 57,000 British casualties in twenty-four hours—nearly 20,000 killed—swamped Casualty Clearing Stations designed for only 200 to 300 patients with over a thousand wounded each before midday. This unprecedented industrial casualty scale forced the RAMC to rethink surgical capacity and evacuation speed.",
               "teacher_notes": {
-                "source_context": "Report by DGAMS on Somme casualties, 1916. The Somme marked the bloodiest day in British military history."
+                "source_context": "From an Official Report by the Director-General of Army Medical Services on Casualties at the Somme (1916). Report by DGAMS on Somme casualties, 1916. The Somme marked the bloodiest day in British military history. **Hinge Question:** How did the medical catastrophe of 1 July 1916 compel the RAMC to expand Casualty Clearing Stations into major surgical hospitals?"
               },
               "text": "The scale of casualties on the opening day of the Somme offensive (1 July 1916) completely overwhelmed all pre-arranged medical calculations. Over 57,000 British casualties occurred in twenty-four hours, of whom nearly 20,000 were killed. Casualty Clearing Stations, designed to accommodate a maximum of 200 to 300 patients, were engulfed by upwards of a thousand casualties each before midday. Operating surgeons worked forty-eight hours without sleep, performing emergency amputations and wound dressings in tent corridors as stretchers covered acres of open farmland awaiting evacuation trains.",
               "source_context": "From an Official Report by the Director-General of Army Medical Services on Casualties at the Somme (1916). Report by DGAMS on Somme casualties, 1916. The Somme marked the bloodiest day in British military history. **Hinge Question:** How did the medical catastrophe of 1 July 1916 compel the RAMC to expand Casualty Clearing Stations into major surgical hospitals?",
@@ -37124,18 +37616,18 @@ export default {
           "image_url": "/images/aerial_trench_ypres.jpg",
           "caption": "Belgian Military Aviation vertical aerial reconnaissance photograph of the Flanders front (\"Tranchée du Cimetière\", 3 January 1918, altitude 1,500m), clearly revealing zig-zagging communication trenches (upper right), a bisected railway embankment, and thousands of water-filled artillery shell craters across the Ypres sector.",
           "citation": "Belgian State Archives / Aviation Militaire Belge Aerial Reconnaissance Plate Z 2842 (3 January 1918, Public Domain).",
-          "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-          "question_type": "Source Utility",
-          "question": "Study Source A. How useful is this January 1918 aerial reconnaissance photograph for an enquiry into the challenges of trench terrain and medical evacuation in the Ypres Salient?",
-          "model_answer": "Source A shows the zig-zagging fire-bays and traverses designed to stop shell blasts travelling down a trench, surrounded by overlapping water-filled shell craters where communication trenches were blown away—forcing four bearers to inch stretchers around narrow right-angled corners.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Looking at the zig-zag trenches and flooded shell craters in Source A, what can this 1,500-metre aerial reconnaissance photograph show about evacuation obstacles near Ypres—and what human realities does its altitude hide?",
+          "model_answer": "Taken from 1,500 metres for tactical mapping, the photograph clearly shows narrow right-angled trench corners and dense waterlogged shell craters blocking direct routes behind the line. However, its height hides the waist-deep liquid clay, stretcher-bearer exhaustion, and enemy fire experienced inside the trenches.",
           "teacher_notes": {
             "source_context": "Belgian Military Aviation (Aviation Militaire Belge) aerial reconnaissance photograph over Flanders near Ypres, 3 January 1918. Overhead photography was vital for mapping trench traverses and artillery damage."
           },
-          "source_context": "Royal Flying Corps Reconnaissance of Frontline Trench Lines near Ypres (1917). Royal Flying Corps aerial reconnaissance photograph, 1917. Aerial photography was vital for artillery spotting and mapping trench systems. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create catastrophic delays for stretcher bearers evacuating wounded soldiers?",
+          "source_context": "Belgian Military Aviation Reconnaissance of Frontline Trench Lines near Ypres (3 January 1918). Vertical aerial reconnaissance photograph (altitude 1,500m, 'Tranchée du Cimetière') showing how artillery obliterated drainage and communication trenches in Flanders. **Hinge Question:** Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?",
           "src": "/images/aerial_trench_ypres.jpg",
           "source": "/images/aerial_trench_ypres.jpg",
           "provenance": "Official vertical aerial reconnaissance photograph taken at 1,500 metres altitude over the Belgian Flanders sector, 3 January 1918.",
-          "hinge_question": "Why did the zig-zag design of trenches, while essential for blast protection, create catastrophic delays for stretcher bearers evacuating wounded soldiers?",
+          "hinge_question": "Why did the zig-zag design of trenches, while essential for blast protection, create severe delays for stretcher bearers evacuating wounded soldiers?",
           "provenance_clue": "Shot from 1,500m by Belgian Military Aviation for tactical mapping (3 Jan 1918): accurate for zig-zag traverses and flooded shell craters, but too high to show waist-deep mud or stretcher-bearer exhaustion inside the trenches."
         },
         {
@@ -37150,11 +37642,12 @@ export default {
           },
           "text": "The state of the ground defies description. The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to convey a single severely wounded casualty over a distance of barely two miles from the frontline aid post to the dressing station. Four bearers carried the stretcher while two accompanied them with poles to haul the bearers out when they sank to their waists. Several walking wounded fell into water-filled shell craters in the dark and were drowned before assistance could reach them.",
           "source_context": "From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917). RAMC War Diary, October 1917. The Third Battle of Ypres (Passchendaele) saw the destruction of all drainage dykes, creating unprecedented mud. **Hinge Question:** Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?",
-          "question": "Study Source B. How useful is Source B for an enquiry into the problems of evacuating wounded soldiers in the Ypres Salient in 1917?",
-          "model_answer": "Source B is highly useful because this October 1917 RAMC Field Ambulance war diary gives candid eyewitness detail of how Passchendaele shelling obliterated communication trenches and turned Flanders clay into waist-deep liquid mud, forcing six bearers to take six hours to carry one casualty two miles. However, it records only one waterlogged Ypres sector during severe autumn rains and cannot show firmer chalk evacuation conditions at Arras or Cambrai.",
+          "question": "Why does this RAMC officer’s October 1917 war diary stress that relieving squads took six hours to carry one wounded man barely two miles—and why might conditions have differed in other sectors?",
+          "model_answer": "His candid operational diary shows how Passchendaele shelling destroyed drainage and communication trenches, turning Flanders clay into deep liquid mud that exhausted six-man stretcher teams. Because it records one waterlogged autumn sector at Ypres, it does not represent firmer chalk terrain at Arras or Cambrai.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_1_sB.mp3",
           "studio_voice_label": "From the Official War Diary of a…",
-          "hinge_question": "Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?"
+          "hinge_question": "Why did delay in casualty evacuation directly increase the risk of wounded men dying from shock and gas gangrene?",
+          "question_badge": "Source Inference"
         },
         {
           "id": "med_l21_source_c",
@@ -37206,10 +37699,10 @@ export default {
           "title": "Source E: From an Official Report by the Director-General of Army Medical Services on Casualties at the Somme (1916)",
           "citation": "The National Archives, Kew (WO 222/RAMC Official Histories / Crown Copyright).",
           "content": "The scale of casualties on the opening day of the Somme offensive (1 July 1916) completely overwhelmed all pre-arranged medical calculations. Over 57,000 British casualties occurred in twenty-four hours, of whom nearly 20,000 were killed. Casualty Clearing Stations, designed to accommodate a maximum of 200 to 300 patients, were engulfed by upwards of a thousand casualties each before midday. Operating surgeons worked forty-eight hours without sleep, performing emergency amputations and wound dressings in tent corridors as stretchers covered acres of open farmland awaiting evacuation trains.",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source E. How could you follow up Source E to find out more about how the RAMC coped with mass casualties during the Battle of the Somme in 1916?",
-          "model_answer": "To follow up Source E’s statement that over 57,000 first-day Somme casualties overwhelmed Casualty Clearing Stations built for 200–300 men, a historian could ask how quickly extra surgical teams and ambulance trains cleared the backlog in early July 1916. Consulting Fourth Army Casualty Clearing Station admission registers and war diaries at Heilly (TNA WO 95) would provide daily patient tallies and evacuation times to test this.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "What does the Director-General’s 1916 report suggest about why pre-war RAMC casualty plans broke down so rapidly on the first day of the Somme?",
+          "model_answer": "Over 57,000 British casualties in twenty-four hours—nearly 20,000 killed—swamped Casualty Clearing Stations designed for only 200 to 300 patients with over a thousand wounded each before midday. This unprecedented industrial casualty scale forced the RAMC to rethink surgical capacity and evacuation speed.",
           "teacher_notes": {
             "source_context": "Report by DGAMS on Somme casualties, 1916. The Somme marked the bloodiest day in British military history."
           },
@@ -37420,7 +37913,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "BBC History File documentary using original RAMC war diaries and film from Ypres (1914, 1915, 1917), the Somme (1916), Arras (1917), and Cambrai (1917). Recommended Watch Window: 02:00–09:00 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[03:30] Recall:</strong> Name four major battle zones in the British sector of the Western Front studied in Paper 1 Section A.</li><li><strong>[07:15] Explain:</strong> How did chalk geology at Arras (1917) contrast sharply with waterlogged clay at Ypres (Passchendaele, 1917) for medical care?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> The Ypres Salient (1914, 1915, 1917), the Somme (1916), Arras (1917), and Cambrai (1917).</li><li><strong>Explain:</strong> Soft porous chalk at Arras let tunnellers carve Thompson's Cave—an underground hospital for 700 patients with electric light and operating theatres—whereas flat waterlogged Flanders clay around Ypres flooded trenches and drowned stretcher routes in liquid mud.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> The Ypres Salient (1914, 1915, 1917), the Somme (1916), Arras (1917), and Cambrai (1917).</li><li><strong>Explain:</strong> Soft porous chalk at Arras let tunnellers carve Thompson's Cave—an underground hospital for 700 patients with electric light and operating theatres—whereas flat waterlogged Flanders clay around Ypres flooded trenches and drowned stretcher routes in liquid mud.</li></ol>",
+          "channel": "BBC / ERA"
         },
         {
           "type": "era",
@@ -37430,7 +37924,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "On-location battlefield geography analysis in northern France examining destroyed road networks, motor ambulances versus horse-drawn wagons, and narrow-gauge light railways. Recommended Watch Window: 03:00–09:00 • Lesson Phase: Transport Context.",
           "viewing_task": "<ol><li><strong>[04:30] Recall:</strong> Why did the RAMC have to retain horse-drawn ambulance wagons alongside new motor ambulances in 1914–1918?</li><li><strong>[07:45] Explain:</strong> How did ambulance trains and canal barges improve survival for men suffering compound fractures or chest wounds?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Artillery bombardment churned Flanders roads into deep mud where heavy motor ambulance wheels sank and stalled, forcing six-horse teams to haul wagons forward.</li><li><strong>Explain:</strong> Smooth-gliding canal barges and purpose-built ambulance trains avoided the violent jolting of shell-pocked roads that worsened internal bleeding and shock.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Artillery bombardment churned Flanders roads into deep mud where heavy motor ambulance wheels sank and stalled, forcing six-horse teams to haul wagons forward.</li><li><strong>Explain:</strong> Smooth-gliding canal barges and purpose-built ambulance trains avoided the violent jolting of shell-pocked roads that worsened internal bleeding and shock.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -38088,17 +38583,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "How did heavy autumn rain transform Flanders clay around Passchendaele, hindering casualty rescue?",
-          "q": "How did heavy autumn rain transform Flanders clay around Passchendaele, hindering casualty rescue?",
-          "options": [
-            "It froze Flanders soil into smooth ice roads suitable for fast motor ambulances",
-            "It washed away rusted barbed wire entanglements and buried high-explosive shell splinters",
-            "It turned clay into deep liquid mud that filled craters and swallowed wounded men",
-            "It filtered stagnant rainwater inside battlefield shell holes safe for drinking"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "It turned clay into deep liquid mud that filled craters and swallowed wounded men",
-          "a": "It turned clay into deep liquid mud that filled craters and swallowed wounded men",
-          "explanation": "Relentless rain turned low-lying Flanders clay into waist-deep Passchendaele mud that paralysed stretcher evacuation."
+          "tier": "schema",
+          "question": "Why did Flanders clay and sharp trench bends turn casualty rescue into an agonising ordeal?",
+          "q": "Why did Flanders clay and sharp trench bends turn casualty rescue into an agonising ordeal?",
+          "options": [
+            "Shellfire shattered farmland drains into liquid mud while tight corners blocked long canvas stretchers",
+            "German observers on high ridges banned British squads from carrying wooden duckboards at night",
+            "Dry white chalk trenches collapsed easily whenever reserve battalions marched forward through Flanders",
+            "Hospital trains sank waist-deep in mire before reaching parallel support lines behind No Man's Land"
+          ],
+          "answer": "Shellfire shattered farmland drains into liquid mud while tight corners blocked long canvas stretchers",
+          "a": "Shellfire shattered farmland drains into liquid mud while tight corners blocked long canvas stretchers",
+          "explanation": "Waterlogged shell craters bogged down bearers while blast-angled ditches made manoeuvring six-foot stretchers intensely slow and exhausting."
         },
         {
           "stage": 2,
@@ -38158,17 +38658,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What were the three parallel trench networks making up a British defensive sector?",
-          "q": "What were the three parallel trench networks making up a British defensive sector?",
-          "options": [
-            "The aid post, dressing station, and clearing trenches",
-            "The frontline, support, and reserve trenches",
-            "The salient, ridge, and quarry trenches",
-            "The communication, railway, and canal trenches"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The frontline, support, and reserve trenches",
-          "a": "The frontline, support, and reserve trenches",
-          "explanation": "British sectors arranged defence in depth across frontline, support, and rear reserve trenches."
+          "tier": "schema",
+          "question": "Why did narrow zig-zag links between parallel trenches create severe evacuation bottlenecks during heavy shelling?",
+          "q": "Why did narrow zig-zag links between parallel trenches create severe evacuation bottlenecks during heavy shelling?",
+          "options": [
+            "Incoming relief troops and supply teams choked muddy ditches, colliding directly with outgoing stretchers",
+            "Frontline battalions sealed support trenches off to protect hot rations from artillery splinters",
+            "Motor ambulances blocked narrow earth ditches when rescuing casualties 800 yards behind Arras",
+            "Reinforced reserve dugouts collapsed across paved French roads outside every rear dressing post"
+          ],
+          "answer": "Incoming relief troops and supply teams choked muddy ditches, colliding directly with outgoing stretchers",
+          "a": "Incoming relief troops and supply teams choked muddy ditches, colliding directly with outgoing stretchers",
+          "explanation": "Because communication trenches were the sole sheltered route for moving troops, supplies, and wounded men, two-way traffic stalled stretcher carries for hours."
         },
         {
           "stage": 3,
@@ -38228,17 +38733,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What specialist medical facilities operated inside Thompson’s Cave beneath Arras?",
-          "q": "What specialist medical facilities operated inside Thompson’s Cave beneath Arras?",
-          "options": [
-            "700 hospital beds, operating theatres, electric lights, and piped running water",
-            "Only wooden stretchers with candle lanterns",
-            "Twenty mobile French radiological vans",
-            "Open canvas tents in flooded craters"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "700 hospital beds, operating theatres, electric lights, and piped running water",
-          "a": "700 hospital beds, operating theatres, electric lights, and piped running water",
-          "explanation": "Thompson’s Cave housed 700 beds, surgical operating rooms, electricity, and running water sheltered below ground."
+          "tier": "schema",
+          "question": "How did geography at Arras and mass battles at Cambrai reshape frontline medical care?",
+          "q": "How did geography at Arras and mass battles at Cambrai reshape frontline medical care?",
+          "options": [
+            "Dry white chalk sheltered bombproof surgical caves while tank assaults spurred stored blood depots",
+            "Flanders clay allowed engineers to dig 700-bed generator-lit operating theatres under Passchendaele Ridge",
+            "Prolonged artillery warnings on 1 July 1916 prevented heavy casualty surges on the Somme",
+            "Muddy underground tunnels forced British commanders to abandon motor transport ahead of Cambrai"
+          ],
+          "answer": "Dry white chalk sheltered bombproof surgical caves while tank assaults spurred stored blood depots",
+          "a": "Dry white chalk sheltered bombproof surgical caves while tank assaults spurred stored blood depots",
+          "explanation": "Solid Arras chalk enabled protected subterranean surgery, while massive sudden casualty floods on the Somme and at Cambrai drove transport and blood-storage advances."
         },
         {
           "stage": 4,
@@ -38591,6 +39101,17 @@ export default {
       "spine_mode": "thematic",
       "extra_videos": [
         {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=9E7xYLv8N2E",
+          "title": "Life in the Trenches WW1 | Trench Warfare Explained",
+          "channel": "Imperial War Museums",
+          "duration": "8 mins 43 secs",
+          "pathway": "Core Overview",
+          "moment": "After Block 2",
+          "block_index": 2,
+          "teacher_guidance": "Imperial War Museums curatorial introduction to Western Front trench warfare. Official IWM chapters: [01:11] Why were trenches used?, [02:19] Trench layouts, [03:08] Life in a trench, [04:04] Food in the trenches, [04:50] Mental health, and [05:50] Breaking the deadlock. Ideal early orientation for KT5.1 trench design and layout."
+        },
+        {
           "type": "era",
           "url": "https://era.org.uk/streaming-service-resource/what-happened-at-the-somme-what-happened-at/",
           "title": "BBC / ERA: What Happened at the Somme (Jordan Dunbar)",
@@ -38643,7 +39164,7 @@ export default {
         "source_context": {
           "Source A": "Bilateral Trench Foot in a British Soldier (c.1915). RAMC clinical photograph of trench foot, c.1915. Trench foot was caused by standing in cold water/mud between 0 and 15°C for prolonged hours. **Hinge Question:** Why did the British Army make battalion officers legally responsible for the foot health of their men, treating trench foot as a disciplinary offence rather than merely a medical illness?",
           "Source B": "From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915). 2nd Battalion Standing Orders, 1915. Whale oil created a waterproof barrier over the skin. **Hinge Question:** Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?",
-          "Source C": "British Wounded at an Advanced Dressing Station near Boesinghe, Battle of Pilckem Ridge (31 July 1917). IWM photograph Q 5730, Battle of Pilckem Ridge (Third Battle of Ypres), 31 July 1917. **Hinge Question:** Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?",
+          "Source C": "Report by the British War Office Committee on Trench Fever (February 1918). Laboratory research in 1918 finally proved that body-louse excreta scratched into skin spread Trench Fever, prompting the army to expand Divisional Baths and steam delousing plants. **Hinge Question:** Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?",
           "Source D": "From a Report by the British War Office Committee on Trench Fever (February 1918). War Office Trench Fever Committee Report, 1918. Over 1 million British soldiers contracted trench fever during WW1. **Hinge Question:** Why did it take until 1918 for scientists to definitively prove that body lice were the vector of trench fever?",
           "Source E": "From Medical Case Notes of an RAMC Medical Officer on Shellshock (Recorded as NYDN, 1917). RAMC Case Notes on NYDN, 1917. Over 80,000 British soldiers were treated for shellshock during the war. **Hinge Question:** Why did the British high command introduce the neutral term 'NYDN' instead of allowing medical officers to diagnose 'shellshock' at the frontline?"
         },
@@ -38755,18 +39276,6 @@ export default {
             "explanation": "Jutting into German-held territory in Flanders, the Ypres Salient exposed British troops on three sides."
           },
           {
-            "stage": 2,
-            "question": "How were British trenches organised in depth across the Western Front?",
-            "answer": "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
-            "explanation": "British defensive sectors organised parallel frontline, support, and reserve lines linked by narrow communication trenches."
-          },
-          {
-            "stage": 3,
-            "question": "What were the three parallel trench networks making up a British defensive sector?",
-            "answer": "The frontline, support, and reserve trenches",
-            "explanation": "British sectors arranged defence in depth across frontline, support, and rear reserve trenches."
-          },
-          {
             "stage": 4,
             "question": "What natural geological feature made Arras well suited for a sheltered underground hospital?",
             "answer": "Dry, firm white chalk beneath the town",
@@ -38779,10 +39288,22 @@ export default {
             "explanation": "Sustaining 57,470 casualties on 1 July 1916 alone swamped frontline aid posts and stretcher teams."
           },
           {
+            "stage": 5,
+            "question": "What logistical weaknesses did the massive casualty surge on the Somme expose?",
+            "answer": "Exhausted stretcher bearers and overwhelmed frontline evacuation networks",
+            "explanation": "Tens of thousands of casualties overwhelmed stretcher bearers and bottlenecked evacuation routes."
+          },
+          {
             "stage": 1,
-            "question": "Why could German artillery bombard British trenches in the Ypres Salient so accurately day and night?",
-            "answer": "German forces occupied surrounding high ground like Passchendaele Ridge on three sides",
-            "explanation": "Holding higher ground such as Passchendaele Ridge let German observers direct artillery fire straight down into British trenches."
+            "question": "What impact did autumn rain and shattered drainage have on Flanders clay around Ypres?",
+            "answer": "It turned shell craters into liquid mud that bogged stretchers down",
+            "explanation": "Shattered drainage and autumn rain turned Flanders clay into thick liquid mud that trapped wounded men and stalled stretchers."
+          },
+          {
+            "stage": 2,
+            "question": "How were British trenches organised in depth across the Western Front?",
+            "answer": "In three parallel lines—frontline, support, and reserve—linked by communication trenches",
+            "explanation": "British defensive sectors organised parallel frontline, support, and reserve lines linked by narrow communication trenches."
           },
           {
             "stage": 2,
@@ -38791,22 +39312,25 @@ export default {
             "explanation": "Narrow trenches with sharp angles made manoeuvring long, heavy stretchers agonisingly slow."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Flanders clay and sharp trench bends turn casualty rescue into an agonising ordeal?",
+            "answer": "Shellfire shattered farmland drains into liquid mud while tight corners blocked long canvas stretchers",
+            "explanation": "Waterlogged shell craters bogged down bearers while blast-angled ditches made manoeuvring six-foot stretchers intensely slow and exhausting."
+          },
+          {
             "stage": 3,
-            "question": "How were food rations, ammunition, and medical supplies moved between the parallel trench lines?",
-            "answer": "Along narrow zig-zag communication trenches",
-            "explanation": "Narrow zig-zag communication trenches were the sole corridors linking reserve, support, and frontline ditches."
+            "tier": "schema",
+            "question": "Why did narrow zig-zag links between parallel trenches create severe evacuation bottlenecks during heavy shelling?",
+            "answer": "Incoming relief troops and supply teams choked muddy ditches, colliding directly with outgoing stretchers",
+            "explanation": "Because communication trenches were the sole sheltered route for moving troops, supplies, and wounded men, two-way traffic stalled stretcher carries for hours."
           },
           {
             "stage": 4,
-            "question": "What specialist medical facilities operated inside Thompson’s Cave beneath Arras?",
-            "answer": "700 hospital beds, operating theatres, electric lights, and piped running water",
-            "explanation": "Thompson’s Cave housed 700 beds, surgical operating rooms, electricity, and running water sheltered below ground."
-          },
-          {
-            "stage": 5,
-            "question": "What logistical weaknesses did the massive casualty surge on the Somme expose?",
-            "answer": "Exhausted stretcher bearers and overwhelmed frontline evacuation networks",
-            "explanation": "Tens of thousands of casualties overwhelmed stretcher bearers and bottlenecked evacuation routes."
+            "tier": "schema",
+            "question": "How did geography at Arras and mass battles at Cambrai reshape frontline medical care?",
+            "answer": "Dry white chalk sheltered bombproof surgical caves while tank assaults spurred stored blood depots",
+            "explanation": "Solid Arras chalk enabled protected subterranean surgery, while massive sudden casualty floods on the Somme and at Cambrai drove transport and blood-storage advances."
           }
         ]
       },
@@ -38868,15 +39392,16 @@ export default {
               "citation": "The National Archives, Kew (WO 95/Infantry Battalion Standing Orders / Crown Copyright).",
               "content": "1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores.\n2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twelve hours, and the wet pair dried around the neck inside the tunic.\n3. Platoon officers will hold a daily foot inspection in the firebays. Every soldier will remove his boots and puttees in the presence of an officer or NCO, rub his feet with oil, and rub his comrade's feet. Any officer whose platoon reports preventable cases of trench foot will be required to explain why disciplinary standing orders were neglected.",
               "teacher_notes": {
-                "source_context": "2nd Battalion Standing Orders, 1915. Whale oil created a waterproof barrier over the skin."
+                "source_context": "From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915). 2nd Battalion Standing Orders, 1915. Whale oil created a waterproof barrier over the skin. **Hinge Question:** Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?"
               },
               "text": "1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores.\n2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twelve hours, and the wet pair dried around the neck inside the tunic.\n3. Platoon officers will hold a daily foot inspection in the firebays. Every soldier will remove his boots and puttees in the presence of an officer or NCO, rub his feet with oil, and rub his comrade's feet. Any officer whose platoon reports preventable cases of trench foot will be required to explain why disciplinary standing orders were neglected.",
               "source_context": "From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915). 2nd Battalion Standing Orders, 1915. Whale oil created a waterproof barrier over the skin. **Hinge Question:** Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?",
-              "question": "Study Source B. How useful is Source B for an enquiry into attempts by the British Army to prevent trench foot on the Western Front?",
-              "model_answer": "Source B is very useful as binding December 1915 battalion standing orders showing official preventative discipline: daily whale-oil rubbing using ten gallons per battalion, carrying two spare pairs of dry socks, and paired foot inspections. However, military orders only show what officers commanded rather than whether soldiers pinned down under heavy shelling could actually remove wet boots in flooded trenches.",
+              "question": "Why did battalion commanders issue strict written orders covering whale oil, spare socks, and daily inspections in December 1915—and what can military orders alone NOT prove about trench life?",
+              "model_answer": "Issuing binding standing orders shows commanders treated trench foot as a preventable drain on fighting strength requiring daily officer supervision rather than waiting for hospital treatment. However, official orders only show what officers commanded, not whether soldiers pinned under shelling could actually remove wet boots.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sB.mp3",
               "studio_voice_label": "From 2nd Battalion Routine Stand…",
-              "hinge_question": "Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?"
+              "hinge_question": "Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?",
+              "question_badge": "Author’s Purpose"
             }
           ],
           "content": "<p><span class=\"para-ref\">[2.1]</span> Alarmed that preventable cold injuries drained frontline rifle strength, army commanders enforced strict daily discipline from spring 1915. Battalions issued ten gallons of **whale oil** daily so every soldier rubbed his skin with a thick water-repellent barrier. Officers also supplied three pairs of dry socks per man and ran twice-daily **foot inspections** and changing into dry socks along duckboarded ditches.</p><p><span class=\"para-ref\">[2.2]</span> Under a mandatory **buddy system**, paired soldiers examined, dried, and massaged each other's feet daily to restore warm circulation and spot early numbness before frostbite started. Commanding officers faced disciplinary **court-martial** whenever unit trench-foot rates spiked. Strict daily officer inspections slashed trench foot dramatically across the British sector by 1917.</p>",
@@ -38900,18 +39425,18 @@ export default {
               "title": "Source C: From a Report by the British War Office Committee on Trench Fever (February 1918)",
               "citation": "British Medical Journal / War Office Trench Fever Investigation (Public Domain).",
               "content": "Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high pyrexia, and agonising pain in the shins and back.\nOur laboratory investigations confirm beyond doubt that the disease is transmitted by the body louse (Pediculus humanus). The infection is not inoculated by the bite of the insect itself, but by the soldier scratching louse excreta into broken skin. Complete eradication depends entirely on regular steam delousing of uniforms in Divisional de-lousing plants and the frequent provision of clean clothing.",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source C. How could you follow up Source C to find out more about the impact of Trench Fever and delousing measures on British frontline strength?",
-              "model_answer": "To follow up Source C’s finding that body-louse excreta caused Trench Fever and accounted for over 15% of non-combat hospital admissions, a historian could ask whether opening Divisional Baths and steam delousing plants in 1918 measurably cut frontline sickness. Checking RAMC Divisional Sanitary Officer monthly sickness returns for 1917–1918 would show whether fever admissions fell once steam disinfestation began.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "question": "Why did the War Office Committee’s February 1918 finding on body lice mark a major turning point in fighting Trench Fever—and what further evidence would show whether delousing actually worked?",
+              "model_answer": "Identifying body lice as the transmitter of a five-day relapsing fever causing over 15% of non-combat hospital admissions meant the army could finally target lice through Divisional Baths and steam disinfestation. Monthly RAMC sanitary sickness returns from 1917–1918 would be needed to test whether fever rates actually fell.",
               "teacher_notes": {
-                "source_context": "War Office Trench Fever Committee Report, 1918. Over 1 million British soldiers contracted trench fever during WW1."
+                "source_context": "Report by the British War Office Committee on Trench Fever (February 1918). Laboratory research in 1918 finally proved that body-louse excreta scratched into skin spread Trench Fever, prompting the army to expand Divisional Baths and steam delousing plants. **Hinge Question:** Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?"
               },
               "text": "Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high pyrexia, and agonising pain in the shins and back.\nOur laboratory investigations confirm beyond doubt that the disease is transmitted by the body louse (Pediculus humanus). The infection is not inoculated by the bite of the insect itself, but by the soldier scratching louse excreta into broken skin. Complete eradication depends entirely on regular steam delousing of uniforms in Divisional de-lousing plants and the frequent provision of clean clothing.",
-              "source_context": "British Wounded at an Advanced Dressing Station near Boesinghe, Battle of Pilckem Ridge (31 July 1917). IWM photograph Q 5730, Battle of Pilckem Ridge (Third Battle of Ypres), 31 July 1917. **Hinge Question:** Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?",
+              "source_context": "Report by the British War Office Committee on Trench Fever (February 1918). Laboratory research in 1918 finally proved that body-louse excreta scratched into skin spread Trench Fever, prompting the army to expand Divisional Baths and steam delousing plants. **Hinge Question:** Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sC.mp3",
               "studio_voice_label": "From a Report by the British War…",
-              "hinge_question": "Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?"
+              "hinge_question": "Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?"
             }
           ],
           "content": "<p><span class=\"para-ref\">[3.1]</span> Crowded earth dugouts also bred relentless **body lice** in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed <em>Bartonella quintana</em> bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p><p><span class=\"para-ref\">[3.2]</span> Initially labelled Pyrexia of Unknown Origin (PUO), **trench fever** triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile **delousing steam baths** and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>",
@@ -39035,11 +39560,12 @@ export default {
           },
           "text": "1. Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores.\n2. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack. A dry pair must be put on every twelve hours, and the wet pair dried around the neck inside the tunic.\n3. Platoon officers will hold a daily foot inspection in the firebays. Every soldier will remove his boots and puttees in the presence of an officer or NCO, rub his feet with oil, and rub his comrade's feet. Any officer whose platoon reports preventable cases of trench foot will be required to explain why disciplinary standing orders were neglected.",
           "source_context": "From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915). 2nd Battalion Standing Orders, 1915. Whale oil created a waterproof barrier over the skin. **Hinge Question:** Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?",
-          "question": "Study Source B. How useful is Source B for an enquiry into attempts by the British Army to prevent trench foot on the Western Front?",
-          "model_answer": "Source B is very useful as binding December 1915 battalion standing orders showing official preventative discipline: daily whale-oil rubbing using ten gallons per battalion, carrying two spare pairs of dry socks, and paired foot inspections. However, military orders only show what officers commanded rather than whether soldiers pinned down under heavy shelling could actually remove wet boots in flooded trenches.",
+          "question": "Why did battalion commanders issue strict written orders covering whale oil, spare socks, and daily inspections in December 1915—and what can military orders alone NOT prove about trench life?",
+          "model_answer": "Issuing binding standing orders shows commanders treated trench foot as a preventable drain on fighting strength requiring daily officer supervision rather than waiting for hospital treatment. However, official orders only show what officers commanded, not whether soldiers pinned under shelling could actually remove wet boots.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sB.mp3",
           "studio_voice_label": "From 2nd Battalion Routine Stand…",
-          "hinge_question": "Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?"
+          "hinge_question": "Why did the British Army rely on strict military discipline and officer inspections rather than relying solely on medical treatment by doctors to eliminate trench foot?",
+          "question_badge": "Author’s Purpose"
         },
         {
           "id": "med_l22_source_d",
@@ -39048,18 +39574,18 @@ export default {
           "title": "Source C: From a Report by the British War Office Committee on Trench Fever (February 1918)",
           "citation": "British Medical Journal / War Office Trench Fever Investigation (Public Domain).",
           "content": "Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high pyrexia, and agonising pain in the shins and back.\nOur laboratory investigations confirm beyond doubt that the disease is transmitted by the body louse (Pediculus humanus). The infection is not inoculated by the bite of the insect itself, but by the soldier scratching louse excreta into broken skin. Complete eradication depends entirely on regular steam delousing of uniforms in Divisional de-lousing plants and the frequent provision of clean clothing.",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source C. How could you follow up Source C to find out more about the impact of Trench Fever and delousing measures on British frontline strength?",
-          "model_answer": "To follow up Source C’s finding that body-louse excreta caused Trench Fever and accounted for over 15% of non-combat hospital admissions, a historian could ask whether opening Divisional Baths and steam delousing plants in 1918 measurably cut frontline sickness. Checking RAMC Divisional Sanitary Officer monthly sickness returns for 1917–1918 would show whether fever admissions fell once steam disinfestation began.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why did the War Office Committee’s February 1918 finding on body lice mark a major turning point in fighting Trench Fever—and what further evidence would show whether delousing actually worked?",
+          "model_answer": "Identifying body lice as the transmitter of a five-day relapsing fever causing over 15% of non-combat hospital admissions meant the army could finally target lice through Divisional Baths and steam disinfestation. Monthly RAMC sanitary sickness returns from 1917–1918 would be needed to test whether fever rates actually fell.",
           "teacher_notes": {
             "source_context": "War Office Trench Fever Committee Report, 1918. Over 1 million British soldiers contracted trench fever during WW1."
           },
           "text": "Trench Fever (Pyrexia of Unknown Origin) has been responsible for the loss of more rifle strength than any other single disease on the Western Front. Over 15% of all non-combat hospital admissions are due to this relapsing 5-day fever, which causes severe headaches, high pyrexia, and agonising pain in the shins and back.\nOur laboratory investigations confirm beyond doubt that the disease is transmitted by the body louse (Pediculus humanus). The infection is not inoculated by the bite of the insect itself, but by the soldier scratching louse excreta into broken skin. Complete eradication depends entirely on regular steam delousing of uniforms in Divisional de-lousing plants and the frequent provision of clean clothing.",
-          "source_context": "British Wounded at an Advanced Dressing Station near Boesinghe, Battle of Pilckem Ridge (31 July 1917). IWM photograph Q 5730, Battle of Pilckem Ridge (Third Battle of Ypres), 31 July 1917. **Hinge Question:** Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?",
+          "source_context": "Report by the British War Office Committee on Trench Fever (February 1918). Laboratory research in 1918 finally proved that body-louse excreta scratched into skin spread Trench Fever, prompting the army to expand Divisional Baths and steam delousing plants. **Hinge Question:** Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_2_sC.mp3",
           "studio_voice_label": "From a Report by the British War…",
-          "hinge_question": "Why did the concentration of hundreds of stretcher cases in the open outside dressing stations during major offensives make them so vulnerable to enemy long-range artillery?"
+          "hinge_question": "Why did Trench Fever take nearly four years of war to trace back to body lice, even though lice infested almost every dugout?"
         },
         {
           "id": "med_l22_source_dysentery_water_1916",
@@ -39301,12 +39827,15 @@ export default {
           "type": "youtube",
           "id": "x8OazQml0gw",
           "url": "https://www.youtube.com/watch?v=x8OazQml0gw",
-          "title": "BBC: WW1 Uncut (Dan Snow) – Trench Infections, Body Lice & Trench Fever",
+          "title": "BBC: WW1 Uncut (Dr Saleyha Ahsan) – Trench Foot & Wound Infections",
           "duration": "4 mins 49 secs",
           "pathway": "Primary Evidence",
-          "teacher_guidance": "BBC presenter Dan Snow demonstrates how body lice nested in warm woollen uniform seams to spread debilitating trench fever (proved in 1918), alongside gangrene spores in manured farmland soil. Recommended Watch Window: 00:00–04:45 • Lesson Phase: Starter Hook.",
+          "teacher_guidance": "BBC WW1 Uncut presenter Dr Saleyha Ahsan examines trench foot and battlefield wound infections on the Western Front, explaining why mud, cold, and poor wound cleansing created severe medical emergencies.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What symptoms did 'trench fever' cause, and what finally proved in 1918 how it was transmitted?</li><li><strong>[03:10] Hinge Question:</strong> Why did the British Army set up delousing bathhouses, Thresh steam disinfectors, and ironing details behind the lines?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Severe migraine headaches, shivering, aching bones/shins, and relapsing five-day fevers; in 1918 commissions proved body lice droppings rubbed into scratched skin transmitted it.</li><li><strong>Hinge Question:</strong> Trench fever sidelined roughly 15% of frontline fighting strength for weeks at a time, so killing lice and eggs in uniforms directly preserved battalion manpower.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Severe migraine headaches, shivering, aching bones/shins, and relapsing five-day fevers; in 1918 commissions proved body lice droppings rubbed into scratched skin transmitted it.</li><li><strong>Hinge Question:</strong> Trench fever sidelined roughly 15% of frontline fighting strength for weeks at a time, so killing lice and eggs in uniforms directly preserved battalion manpower.</li></ol>",
+          "channel": "BBC",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -39317,7 +39846,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Detailed animated reconstruction of daily frontline trench routines, waterlogged sumps, duckboards, whale-oil foot inspections against trench foot, and NYDN ('Not Yet Diagnosed, Nervous' / shell shock). Recommended Watch Window: 00:00–06:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:45] Recall:</strong> What caused 'trench foot' during the winter of 1914–1915, and why could severe cases end in amputation?</li><li><strong>[04:30] Explain:</strong> List four practical preventative measures introduced by British Army command to cut trench foot cases.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Standing for days in freezing, waterlogged mud in tight boots and puttees restricted circulation, causing painful swelling, blisters, numbness, and gangrene.</li><li><strong>Explain:</strong> Issuing three pairs of dry wool socks, rubbing up to 10 gallons of whale oil per battalion daily onto feet, laying raised wooden duckboards with mechanical trench pumps, and issuing waterproof gumboots.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Standing for days in freezing, waterlogged mud in tight boots and puttees restricted circulation, causing painful swelling, blisters, numbness, and gangrene.</li><li><strong>Explain:</strong> Issuing three pairs of dry wool socks, rubbing up to 10 gallons of whale oil per battalion daily onto feet, laying raised wooden duckboards with mechanical trench pumps, and issuing waterproof gumboots.</li></ol>",
+          "channel": "Simple History"
         }
       ],
       "workbook_stages": [
@@ -39919,17 +40449,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Over how many British soldiers were hospitalised with trench foot during the first winter of the war?",
-          "q": "Over how many British soldiers were hospitalised with trench foot during the first winter of the war?",
-          "options": [
-            "Fewer than five hundred soldiers",
-            "Over eighty thousand soldiers",
-            "Over twenty thousand British soldiers",
-            "Exactly two thousand soldiers"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Over twenty thousand British soldiers",
-          "a": "Over twenty thousand British soldiers",
-          "explanation": "More than 20,000 British soldiers were hospitalised with trench foot during the winter of 1914–1915."
+          "tier": "schema",
+          "question": "How did strict battalion foot routines cut cold-weather gangrene rates dramatically by 1917?",
+          "q": "How did strict battalion foot routines cut cold-weather gangrene rates dramatically by 1917?",
+          "options": [
+            "Waterproof grease, dry socks, and daily buddy massages kept warm circulation flowing in boots",
+            "Loosening woollen puttees cured gangrene without needing three pairs of dry socks or oil",
+            "Steam fumigation wagons heated frozen duckboards so soldiers never stood in winter mud",
+            "Commanding officers ordered surgical amputations early to stop numbness spreading up soldiers' legs"
+          ],
+          "answer": "Waterproof grease, dry socks, and daily buddy massages kept warm circulation flowing in boots",
+          "a": "Waterproof grease, dry socks, and daily buddy massages kept warm circulation flowing in boots",
+          "explanation": "Countering wet constriction with whale oil barriers, dry socks, and paired foot rubs restored blood flow before tissue rotted."
         },
         {
           "stage": 1,
@@ -39989,17 +40524,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What disciplinary punishment threatened commanding officers if men in their unit contracted trench foot?",
-          "q": "What disciplinary punishment threatened commanding officers if men in their unit contracted trench foot?",
-          "options": [
-            "Loss of private hospital beds",
-            "Disciplinary court-martial",
-            "Fines under the Vaccination Act",
-            "Transfer to coastal barges"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Disciplinary court-martial",
-          "a": "Disciplinary court-martial",
-          "explanation": "Holding battalion officers personally accountable under threat of court-martial caused trench foot cases to plummet by 1917."
+          "tier": "schema",
+          "question": "Why did frontline army hygiene require strict officer inspections and steam fumigation wagons?",
+          "q": "Why did frontline army hygiene require strict officer inspections and steam fumigation wagons?",
+          "options": [
+            "Waterlogged mud and lice in woollen seams caused cold rot and fever, draining strength",
+            "Unwashed latrines spread Bartonella bacteria whenever soldiers forgot to rub whale oil daily",
+            "High-temperature steam baths cured shooting shin pains inside six to eight weeks at base",
+            "Woollen uniforms kept soldiers warm enough that body lice eggs died during winter"
+          ],
+          "answer": "Waterlogged mud and lice in woollen seams caused cold rot and fever, draining strength",
+          "a": "Waterlogged mud and lice in woollen seams caused cold rot and fever, draining strength",
+          "explanation": "Both preventable trench foot and lice-borne trench fever knocked huge numbers of infantrymen off the firing line until strict daily routines and delousing were enforced."
         },
         {
           "stage": 3,
@@ -40101,17 +40641,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What dangerous source of water were soldiers strictly forbidden from drinking on the battlefield?",
-          "q": "What dangerous source of water were soldiers strictly forbidden from drinking on the battlefield?",
-          "options": [
-            "Piped drinking water supplied inside Thompson's Cave beneath Arras",
-            "Contaminated puddle water collected inside battlefield shell holes",
-            "Freshly boiled hot tea carried forward up communication trenches",
-            "Sterilised bottled water carried aboard heated ambulance trains"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Contaminated puddle water collected inside battlefield shell holes",
-          "a": "Contaminated puddle water collected inside battlefield shell holes",
-          "explanation": "Shell-hole puddles were fouled by corpses, sewage, and gas, making chlorination rules vital."
+          "tier": "schema",
+          "question": "How did army medical care adapt differently to physical trench diseases versus psychological breakdowns?",
+          "q": "How did army medical care adapt differently to physical trench diseases versus psychological breakdowns?",
+          "options": [
+            "Disinfected pits and chlorinated water curbed dysentery, while rest centres later eased mental breakdowns",
+            "Commanders court-martialled dysentery patients while issuing chlorine tablets to treat shell shock",
+            "Talking therapies inside Edinburgh hospitals eradicated bacterial dysentery across warm summer frontline sectors",
+            "Shell-hole puddle water cured concussive tremors once sanitary sections sealed five-foot latrine pits"
+          ],
+          "answer": "Disinfected pits and chlorinated water curbed dysentery, while rest centres later eased mental breakdowns",
+          "a": "Disinfected pits and chlorinated water curbed dysentery, while rest centres later eased mental breakdowns",
+          "explanation": "Physical gut infections yielded quickly to RAMC sanitary engineering, whereas unseen mental trauma faced harsh punishment before rest centres and therapy emerged."
         },
         {
           "stage": 5,
@@ -40429,19 +40974,7 @@ export default {
       "prologue_audio": "/audio/lessons/edexcel_medicine/lesson_5_2_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
       "spine_mode": "thematic",
-      "extra_videos": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=9E7xYLv8N2E",
-          "title": "Life in the Trenches WW1 | Trench Warfare Explained",
-          "channel": "Imperial War Museums",
-          "duration": "8 mins 43 secs",
-          "pathway": "Core Overview",
-          "moment": "After Block 1",
-          "block_index": 1,
-          "teacher_guidance": "Imperial War Museums curatorial guide detailing flooded Western Front trenches, sanitation hazards, body lice, trench fever, and preventative measures against trench foot."
-        }
-      ]
+      "extra_videos": []
     },
     {
       "id": "lesson_5_3",
@@ -40491,7 +41024,7 @@ export default {
           "Source B": "From an RAMC Surgical Report on Wound Infections in Flanders (1916). RAMC Report on Gas Gangrene, 1916. Clostridium perfringens flourishes without oxygen. **Hinge Question:** Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?",
           "Source C": "From an Account by an RAMC Medical Officer of the First Chlorine Gas Attack at Second Ypres (22 April 1915). First chlorine attack at Second Ypres, 22 April 1915. The Germans released 168 tons of chlorine from 5,730 cylinders. **Hinge Question:** Why did ammonia in human urine help neutralise chlorine gas as a desperate temporary expedient?",
           "Source D": "Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916). Before autumn 1915, British soldiers wore soft peaked cloth caps in trenches under constant overhead shrapnel air-bursts. John Leopold Brodie’s steel helmet cut fatal head wounds by around 80%, turning previously instant deaths into survivable hospital admissions. **Hinge Question:** Why did the number of wounded soldiers admitted to hospitals with head injuries initially go UP after the Brodie steel helmet was issued, and why was that actually proof of success?",
-          "Source E": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** What clues in Source E suggest this photograph was posed behind the immediate firing line, and what later 1917 gas weapon made these flannel hoods obsolete?"
+          "Source E": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -40601,34 +41134,16 @@ export default {
             "explanation": "Flooded, freezing Flanders trenches kept soldiers' lower limbs submerged in icy mud for days on end."
           },
           {
-            "stage": 2,
-            "question": "What waterproof grease was every British soldier ordered to rub into his feet daily against trench foot?",
-            "answer": "Whale oil",
-            "explanation": "Daily whale-oil foot rubs formed a protective water-repellent barrier over soldiers' skin."
-          },
-          {
-            "stage": 3,
-            "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
-            "answer": "In warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin",
-            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice faeces into skin abrasions."
-          },
-          {
-            "stage": 4,
-            "question": "How did poor trench hygiene trigger outbreaks of bacterial dysentery?",
-            "answer": "Overflowing latrines, unwashed hands, and flies feeding on excrement and corpses",
-            "explanation": "Latrine contamination and flies spread bacterial gastroenteritis, causing severe dysentery diarrhoea, vomiting, and dehydration."
-          },
-          {
-            "stage": 5,
-            "question": "Over how many British soldiers were formally diagnosed with psychological shell shock during the war?",
-            "answer": "Over eighty thousand British soldiers",
-            "explanation": "Relentless artillery blasts and trauma left over 80,000 British troops formally diagnosed with shell shock."
-          },
-          {
             "stage": 1,
             "question": "Which items of uniform soaked up icy water and tightly constricted blood flow in soldiers' lower legs?",
             "answer": "Heavy leather boots and tightly wound woollen puttees",
             "explanation": "Wet leather boots and tight woollen puttees restricted circulation, leaving feet white, swollen, and numb."
+          },
+          {
+            "stage": 2,
+            "question": "What waterproof grease was every British soldier ordered to rub into his feet daily against trench foot?",
+            "answer": "Whale oil",
+            "explanation": "Daily whale-oil foot rubs formed a protective water-repellent barrier over soldiers' skin."
           },
           {
             "stage": 2,
@@ -40638,21 +41153,42 @@ export default {
           },
           {
             "stage": 3,
-            "question": "Which bacterium transmitted by body lice incapacitated up to 15% of Western Front troops?",
-            "answer": "Bartonella quintana",
-            "explanation": "Bartonella quintana caused debilitating trench fever across frontline battalions."
-          },
-          {
-            "stage": 4,
-            "question": "How did the RAMC construct and maintain trench latrine pits to prevent epidemic dysentery?",
-            "answer": "Dug five feet deep, disinfected daily with chloride of lime, and sealed when left",
-            "explanation": "Strict sanitary discipline mandated five-foot latrine pits disinfected daily with chloride of lime."
+            "question": "Where did body lice multiply on frontline soldiers, and how did they transmit trench fever?",
+            "answer": "In warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin",
+            "explanation": "Body lice bred in warm uniform seams; scratching rubbed infected lice faeces into skin abrasions."
           },
           {
             "stage": 5,
-            "question": "What cautious medical label did the British Army initially use for shell shock to avoid spreading panic?",
-            "answer": "Not Yet Diagnosed (Nervous)",
-            "explanation": "Army doctors recorded cases as 'Not Yet Diagnosed (Nervous)' (NYDN) while assessing psychological breakdown."
+            "question": "Over how many British soldiers were formally diagnosed with psychological shell shock during the war?",
+            "answer": "Over eighty thousand British soldiers",
+            "explanation": "Relentless artillery blasts and trauma left over 80,000 British troops formally diagnosed with shell shock."
+          },
+          {
+            "stage": 4,
+            "question": "How did poor trench hygiene trigger outbreaks of bacterial dysentery?",
+            "answer": "Overflowing latrines, unwashed hands, and flies feeding on excrement and corpses",
+            "explanation": "Latrine contamination and flies spread bacterial gastroenteritis, causing severe dysentery diarrhoea, vomiting, and dehydration."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did strict battalion foot routines cut cold-weather gangrene rates dramatically by 1917?",
+            "answer": "Waterproof grease, dry socks, and daily buddy massages kept warm circulation flowing in boots",
+            "explanation": "Countering wet constriction with whale oil barriers, dry socks, and paired foot rubs restored blood flow before tissue rotted."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did frontline army hygiene require strict officer inspections and steam fumigation wagons?",
+            "answer": "Waterlogged mud and lice in woollen seams caused cold rot and fever, draining strength",
+            "explanation": "Both preventable trench foot and lice-borne trench fever knocked huge numbers of infantrymen off the firing line until strict daily routines and delousing were enforced."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did army medical care adapt differently to physical trench diseases versus psychological breakdowns?",
+            "answer": "Disinfected pits and chlorinated water curbed dysentery, while rest centres later eased mental breakdowns",
+            "explanation": "Physical gut infections yielded quickly to RAMC sanitary engineering, whereas unseen mental trauma faced harsh punishment before rest centres and therapy emerged."
           }
         ]
       },
@@ -40714,15 +41250,16 @@ export default {
               "citation": "The National Archives, Kew (WO 222/RAMC Medical History Series / Crown Copyright).",
               "content": "Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli (Clostridium perfringens). When a shell splinter tears into a thigh or buttock, it drives fragments of mud-caked serge uniform deep into the lacerated muscle.\nIn the deep, oxygen-deprived wound track, the anaerobic bacteria proliferate with terrifying speed, fermenting muscle tissue and producing foul gas bubbles beneath the skin within twelve hours. The limb turns purple, cold, and crackles like dry parchment under the surgeon's touch (crepitation). Antiseptics poured onto the surface are completely useless; unless the entire wound track is widely excised (debridement) or the limb amputated immediately, the soldier dies of systemic toxaemia.",
               "teacher_notes": {
-                "source_context": "RAMC Report on Gas Gangrene, 1916. Clostridium perfringens flourishes without oxygen."
+                "source_context": "From an RAMC Surgical Report on Wound Infections in Flanders (1916). RAMC Report on Gas Gangrene, 1916. Clostridium perfringens flourishes without oxygen. **Hinge Question:** Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?"
               },
               "text": "Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli (Clostridium perfringens). When a shell splinter tears into a thigh or buttock, it drives fragments of mud-caked serge uniform deep into the lacerated muscle.\nIn the deep, oxygen-deprived wound track, the anaerobic bacteria proliferate with terrifying speed, fermenting muscle tissue and producing foul gas bubbles beneath the skin within twelve hours. The limb turns purple, cold, and crackles like dry parchment under the surgeon's touch (crepitation). Antiseptics poured onto the surface are completely useless; unless the entire wound track is widely excised (debridement) or the limb amputated immediately, the soldier dies of systemic toxaemia.",
               "source_context": "From an RAMC Surgical Report on Wound Infections in Flanders (1916). RAMC Report on Gas Gangrene, 1916. Clostridium perfringens flourishes without oxygen. **Hinge Question:** Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?",
-              "question": "Study Source B. How useful is Source B for an enquiry into why wound infection and gas gangrene were such serious medical problems on the Western Front?",
-              "model_answer": "Source B is highly useful because an experienced RAMC surgeon explains in 1916 how shell splinters drove manured Flanders soil and dirty uniform cloth into deep, oxygen-starved wounds where anaerobic Clostridium perfringens bacteria caused fatal gas gangrene within hours. While it shows clearly why surface antiseptics failed and immediate debridement or amputation was vital, this single 1916 report does not cover later Carrel-Dakin tube irrigation.",
+              "question": "Why does this 1916 RAMC surgical report argue that Flanders farmland and shell splinters made deep war wounds uniquely deadly compared with peacetime injuries?",
+              "model_answer": "Shell splinters tore muddy uniform cloth packed with manure-borne tetanus and Clostridium perfringens spores deep into bruised muscle where oxygen could not reach. In these oxygen-starved pockets, anaerobic gas gangrene multiplied rapidly beyond the reach of traditional surface antiseptics.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sB.mp3",
               "studio_voice_label": "From an RAMC Surgical Report on…",
-              "hinge_question": "Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?"
+              "hinge_question": "Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?",
+              "question_badge": "Cause & Consequence"
             }
           ],
           "content": "<p><span class=\"para-ref\">[2.1]</span> Even survivable shrapnel cuts rapidly turned lethal through **wound infection** because centuries of crop farming had enriched the farmland with animal manure fertiliser across northern France and Flanders. Heavily fertilised damp clay soil teemed with <em>Clostridium tetani</em>, causing **tetanus**, and <em>Clostridium perfringens</em>, causing **gas gangrene**, in every muddy crater.</p><p><span class=\"para-ref\">[2.2]</span> Driven deep into blood-starved wounds alongside manured mud and khaki wool, those bacilli multiplied fast because they were **anaerobic microbes** thriving inside oxygen-deprived muscle pockets. Foul-smelling gas bubbles and toxins rotted living flesh black within forty-eight hours. Simple surface dressings could not stop them, forcing surgeons to perform radical emergency **debridement** of dead and infected tissue or limb amputation.</p>",
@@ -40816,12 +41353,12 @@ export default {
               "title": "Source D: Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916)",
               "caption": "Extract from a 1916 British Army medical assessment evaluating changes in cranial shrapnel casualties at Casualty Clearing Stations following the general issue of the Brodie steel helmet.",
               "citation": "History of the Great War: Medical Services, Surgery of the War, Vol. I, HMSO, London, 1922 (reporting 1916 War Office statistics).",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source D. How could you follow up Source D to find out more about the effectiveness of the Brodie steel helmet in reducing fatal head wounds from 1916?",
-              "model_answer": "To follow up Source D’s claim that equipping frontline battalions with Brodie manganese-steel helmets in spring 1916 sharply reduced fatal shrapnel skull fractures, a historian could ask by what exact percentage lethal head wounds fell across the BEF. Comparing Casualty Clearing Station cranial-wound admission and fatality statistics from 1915 against late 1916 in the Official Medical History of the War would test the surgeons’ claim.",
+              "question_badge": "Cross-Referencing",
+              "question_type": "Cross-Referencing",
+              "question": "What does the 1916 RAMC surgeons’ report reveal about how soft cloth caps had increased brain trauma—and what hospital data would test how much the Brodie helmet actually cut deaths?",
+              "model_answer": "The surgeons explain that low-velocity shrapnel easily pierced cloth caps, driving infected wool and skull bone into the brain, whereas manganese-steel helmets sharply reduced penetrating skull fractures. Comparing 1915 and late-1916 Casualty Clearing Station head-wound admission and fatality tables would test the exact scale of improvement.",
               "teacher_notes": {
-                "source_context": "Before autumn 1915, British soldiers wore soft peaked cloth caps in trenches under constant overhead shrapnel air-bursts. John Leopold Brodie’s steel helmet cut fatal head wounds by around 80%, turning previously instant deaths into survivable hospital admissions."
+                "source_context": "Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916). Before autumn 1915, British soldiers wore soft peaked cloth caps in trenches under constant overhead shrapnel air-bursts. John Leopold Brodie’s steel helmet cut fatal head wounds by around 80%, turning previously instant deaths into survivable hospital admissions. **Hinge Question:** Why did the number of wounded soldiers admitted to hospitals with head injuries initially go UP after the Brodie steel helmet was issued, and why was that actually proof of success?"
               },
               "source_context": "Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916). Before autumn 1915, British soldiers wore soft peaked cloth caps in trenches under constant overhead shrapnel air-bursts. John Leopold Brodie’s steel helmet cut fatal head wounds by around 80%, turning previously instant deaths into survivable hospital admissions. **Hinge Question:** Why did the number of wounded soldiers admitted to hospitals with head injuries initially go UP after the Brodie steel helmet was issued, and why was that actually proof of success?",
               "provenance": "Official medical report submitted by RAMC Consulting Surgeons in France to the War Office Medical Department, 1916.",
@@ -40855,14 +41392,14 @@ export default {
               "type": "visual",
               "title": "Source E (Photograph): British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916)",
               "citation": "Imperial War Museum, London, IWM Q 4002 (Public Domain).",
-              "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-              "question_type": "Source Utility",
-              "question": "Study Source E. How useful is this July 1916 War Office photograph for an enquiry into British anti-gas protection on the Western Front?",
-              "model_answer": "Chemical-soaked **Hypo/PH flannel hoods** (1915–16) and the superior charcoal-canister **Small Box Respirator** (issued from August 1916) protected lungs effectively against chlorine and phosgene—but odourless, oily **Mustard Gas** (July 1917) soaked straight through clothing to blister damp skin and eyes, requiring immediate Stripping/Washing tents at Dressing Stations.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "question": "Looking closely at the unmasked soldier standing upright in the top-right background of Source E, why should historians treat this July 1916 War Office photograph with caution as evidence of live gas warfare?",
+              "model_answer": "While the photograph accurately records how Phenate-Hexamine flannel hoods tucked into tunic collars with goggles and mouthpieces, the calm unmasked soldier standing openly behind the shell hole proves it was posed behind the firing line to reassure the British public. It also cannot show how easily 1917 mustard gas bypassed cloth uniforms to blister skin.",
               "teacher_notes": {
-                "source_context": "Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister."
+                "source_context": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?"
               },
-              "source_context": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** What clues in Source E suggest this photograph was posed behind the immediate firing line, and what later 1917 gas weapon made these flannel hoods obsolete?",
+              "source_context": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?",
               "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
               "image_alt": "Two British soldiers crewing a tripod-mounted Vickers machine gun in a shell-torn trench near Ovillers in July 1916 while wearing chemical-dipped flannel PH anti-gas helmets with glass eyepieces and rubber exhaust valves",
               "caption": "Official British photograph by Lieutenant John Warwick Brooke near Ovillers during the Battle of the Somme (July 1916, IWM Q 3995), showing a Vickers machine-gun crew wearing Phenate-Hexamine (PH) flannel anti-gas helmets tucked into their tunics.",
@@ -40870,8 +41407,8 @@ export default {
               "image_url": "/images/british_ph_gas_helmet.jpg",
               "src": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
               "source": "/images/british_ph_gas_helmet.jpg",
-              "hinge_question": "What clues in Source E suggest this photograph was posed behind the immediate firing line, and what later 1917 gas weapon made these flannel hoods obsolete?",
-              "provenance_clue": "Official War Office photograph by Ernest Brooks (July 1916) intended to reassure the British public—notice the unmasked soldier standing calmly in the top-right background, proving it was posed rather than taken under live gas."
+              "hinge_question": "Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?",
+              "provenance_clue": "Official War Office photograph (IWM Q 3995, July 1916) intended to reassure the British public—notice the unmasked soldier standing calmly in the top-right background, proving it was posed behind the firing line rather than taken under live gas."
             }
           ],
           "content": "<p><span class=\"para-ref\">[5.1]</span> In **July 1917** at Ypres, German artillery escalated chemical warfare again with **mustard gas**. Exploding rounds scattered an oily liquid in shells that soaked uniforms, blistering skin and blinding eyes while searing airways. Odourless oily droplets lingered in muddy craters for days, forcing medical units to set up special washing and uniform decontamination posts.</p><p><span class=\"para-ref\">[5.2]</span> Issued from **1916**, the **Small Box Respirator** linked a tight rubber mask by hose to a chest tin filled with charcoal and chemical neutralisers to protect soldiers' lungs. All poison gas caused under three percent of total British wartime fatalities. Steel helmets and respirators blunted gas and overhead shrapnel, yet deep manure-contaminated wounds kept every casualty racing fatal infection.</p>",
@@ -40923,11 +41460,12 @@ export default {
           },
           "text": "Flanders farmland is saturated with animal manure through centuries of intensive cultivation, containing dense spores of tetanus and anaerobic gas gangrene bacilli (Clostridium perfringens). When a shell splinter tears into a thigh or buttock, it drives fragments of mud-caked serge uniform deep into the lacerated muscle.\nIn the deep, oxygen-deprived wound track, the anaerobic bacteria proliferate with terrifying speed, fermenting muscle tissue and producing foul gas bubbles beneath the skin within twelve hours. The limb turns purple, cold, and crackles like dry parchment under the surgeon's touch (crepitation). Antiseptics poured onto the surface are completely useless; unless the entire wound track is widely excised (debridement) or the limb amputated immediately, the soldier dies of systemic toxaemia.",
           "source_context": "From an RAMC Surgical Report on Wound Infections in Flanders (1916). RAMC Report on Gas Gangrene, 1916. Clostridium perfringens flourishes without oxygen. **Hinge Question:** Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?",
-          "question": "Study Source B. How useful is Source B for an enquiry into why wound infection and gas gangrene were such serious medical problems on the Western Front?",
-          "model_answer": "Source B is highly useful because an experienced RAMC surgeon explains in 1916 how shell splinters drove manured Flanders soil and dirty uniform cloth into deep, oxygen-starved wounds where anaerobic Clostridium perfringens bacteria caused fatal gas gangrene within hours. While it shows clearly why surface antiseptics failed and immediate debridement or amputation was vital, this single 1916 report does not cover later Carrel-Dakin tube irrigation.",
+          "question": "Why does this 1916 RAMC surgical report argue that Flanders farmland and shell splinters made deep war wounds uniquely deadly compared with peacetime injuries?",
+          "model_answer": "Shell splinters tore muddy uniform cloth packed with manure-borne tetanus and Clostridium perfringens spores deep into bruised muscle where oxygen could not reach. In these oxygen-starved pockets, anaerobic gas gangrene multiplied rapidly beyond the reach of traditional surface antiseptics.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_3_sB.mp3",
           "studio_voice_label": "From an RAMC Surgical Report on…",
-          "hinge_question": "Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?"
+          "hinge_question": "Why did traditional antiseptic methods like carbolic acid fail against deep war wounds, requiring revolutionary surgical excision?",
+          "question_badge": "Cause & Consequence"
         },
         {
           "id": "med_l23_source_b",
@@ -40956,10 +41494,10 @@ export default {
           "title": "Source D: Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916)",
           "caption": "Extract from a 1916 British Army medical assessment evaluating changes in cranial shrapnel casualties at Casualty Clearing Stations following the general issue of the Brodie steel helmet.",
           "citation": "History of the Great War: Medical Services, Surgery of the War, Vol. I, HMSO, London, 1922 (reporting 1916 War Office statistics).",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source D. How could you follow up Source D to find out more about the effectiveness of the Brodie steel helmet in reducing fatal head wounds from 1916?",
-          "model_answer": "To follow up Source D’s claim that equipping frontline battalions with Brodie manganese-steel helmets in spring 1916 sharply reduced fatal shrapnel skull fractures, a historian could ask by what exact percentage lethal head wounds fell across the BEF. Comparing Casualty Clearing Station cranial-wound admission and fatality statistics from 1915 against late 1916 in the Official Medical History of the War would test the surgeons’ claim.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "What does the 1916 RAMC surgeons’ report reveal about how soft cloth caps had increased brain trauma—and what hospital data would test how much the Brodie helmet actually cut deaths?",
+          "model_answer": "The surgeons explain that low-velocity shrapnel easily pierced cloth caps, driving infected wool and skull bone into the brain, whereas manganese-steel helmets sharply reduced penetrating skull fractures. Comparing 1915 and late-1916 Casualty Clearing Station head-wound admission and fatality tables would test the exact scale of improvement.",
           "teacher_notes": {
             "source_context": "Before autumn 1915, British soldiers wore soft peaked cloth caps in trenches under constant overhead shrapnel air-bursts. John Leopold Brodie’s steel helmet cut fatal head wounds by around 80%, turning previously instant deaths into survivable hospital admissions."
           },
@@ -40977,14 +41515,14 @@ export default {
           "type": "visual",
           "title": "Source E (Photograph): British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916)",
           "citation": "Imperial War Museum, London, IWM Q 4002 (Public Domain).",
-          "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-          "question_type": "Source Utility",
-          "question": "Study Source E. How useful is this July 1916 War Office photograph for an enquiry into British anti-gas protection on the Western Front?",
-          "model_answer": "Chemical-soaked **Hypo/PH flannel hoods** (1915–16) and the superior charcoal-canister **Small Box Respirator** (issued from August 1916) protected lungs effectively against chlorine and phosgene—but odourless, oily **Mustard Gas** (July 1917) soaked straight through clothing to blister damp skin and eyes, requiring immediate Stripping/Washing tents at Dressing Stations.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Looking closely at the unmasked soldier standing upright in the top-right background of Source E, why should historians treat this July 1916 War Office photograph with caution as evidence of live gas warfare?",
+          "model_answer": "While the photograph accurately records how Phenate-Hexamine flannel hoods tucked into tunic collars with goggles and mouthpieces, the calm unmasked soldier standing openly behind the shell hole proves it was posed behind the firing line to reassure the British public. It also cannot show how easily 1917 mustard gas bypassed cloth uniforms to blister skin.",
           "teacher_notes": {
             "source_context": "Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister."
           },
-          "source_context": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** What clues in Source E suggest this photograph was posed behind the immediate firing line, and what later 1917 gas weapon made these flannel hoods obsolete?",
+          "source_context": "British Vickers Machine-Gun Crew Wearing PH Anti-Gas Helmets near Ovillers, Battle of the Somme (July 1916). Issued in millions during 1915–1916 to counter German phosgene and chlorine clouds, the PH helmet had to be tucked tightly inside the tunic collar. From August 1916 onward, it was superseded by Edward Harrison’s Small Box Respirator with a charcoal filter canister. **Hinge Question:** Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
           "image_alt": "Two British soldiers crewing a tripod-mounted Vickers machine gun in a shell-torn trench near Ovillers in July 1916 while wearing chemical-dipped flannel PH anti-gas helmets with glass eyepieces and rubber exhaust valves",
           "caption": "Official British photograph by Lieutenant John Warwick Brooke near Ovillers during the Battle of the Somme (July 1916, IWM Q 3995), showing a Vickers machine-gun crew wearing Phenate-Hexamine (PH) flannel anti-gas helmets tucked into their tunics.",
@@ -40992,8 +41530,8 @@ export default {
           "image_url": "/images/british_ph_gas_helmet.jpg",
           "src": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
           "source": "/images/british_ph_gas_helmet.jpg",
-          "hinge_question": "What clues in Source E suggest this photograph was posed behind the immediate firing line, and what later 1917 gas weapon made these flannel hoods obsolete?",
-          "provenance_clue": "Official War Office photograph by Ernest Brooks (July 1916) intended to reassure the British public—notice the unmasked soldier standing calmly in the top-right background, proving it was posed rather than taken under live gas."
+          "hinge_question": "Why did the British Army replace chemical-soaked PH flannel hoods with Edward Harrison’s charcoal-filter Small Box Respirator from August 1916?",
+          "provenance_clue": "Official War Office photograph (IWM Q 3995, July 1916) intended to reassure the British public—notice the unmasked soldier standing calmly in the top-right background, proving it was posed behind the firing line rather than taken under live gas."
         }
       ],
       "vocab": [
@@ -41197,7 +41735,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise visual breakdown of the first German chlorine gas attack at Second Ypres (April 1915), phosgene (late 1915), mustard gas (1917), urine-soaked cotton pads, Hypo helmets, and the Small Box Respirator (1916). Recommended Watch Window: 00:00–02:10 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> Distinguish between the effects of suffocating chlorine/phosgene gas (1915) and blistering mustard gas (1917).</li><li><strong>[01:35] Hinge Question:</strong> Why was poison gas one of the most feared weapons on the Western Front despite causing fewer than 6,000 British deaths?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Chlorine and faster-acting phosgene destroyed lung tissue causing victims to drown in fluid, whereas odourless mustard gas lingered on soil for days, burning skin into huge blisters and causing temporary blindness.</li><li><strong>Hinge Question:</strong> Gas caused agonising blindness and suffocation dread, though Britain's Small Box Respirator (issued from August 1916) gave highly effective lung protection.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Chlorine and faster-acting phosgene destroyed lung tissue causing victims to drown in fluid, whereas odourless mustard gas lingered on soil for days, burning skin into huge blisters and causing temporary blindness.</li><li><strong>Hinge Question:</strong> Gas caused agonising blindness and suffocation dread, though Britain's Small Box Respirator (issued from August 1916) gave highly effective lung protection.</li></ol>",
+          "channel": "Simple History",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -41208,7 +41749,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Examines John Leopold Brodie's pressed manganese-steel helmet introduced from autumn 1915 after soft cloth service caps left trench troops defenceless against overhead airburst shrapnel. Recommended Watch Window: 00:00–02:45 • Lesson Phase: Preventative Innovation.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> What headgear did British soldiers wear in 1914 before steel helmets were issued?</li><li><strong>[01:55] Explain:</strong> By what percentage did the Brodie steel helmet reduce fatal head wounds on the Western Front?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Soft cloth peaked service caps offering zero protection against falling shell fragments.</li><li><strong>Explain:</strong> Its shallow steel bowl and wide brim deflected overhead shrapnel balls away from the skull and neck, cutting fatal head injuries by roughly 80%.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Soft cloth peaked service caps offering zero protection against falling shell fragments.</li><li><strong>Explain:</strong> Its shallow steel bowl and wide brim deflected overhead shrapnel balls away from the skull and neck, cutting fatal head injuries by roughly 80%.</li></ol>",
+          "channel": "Simple History",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "workbook_stages": [
@@ -41833,17 +42377,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What contaminated material did high-velocity shrapnel carry deep into torn muscle beds?",
-          "q": "What contaminated material did high-velocity shrapnel carry deep into torn muscle beds?",
-          "options": [
-            "Clean sterile gauze",
-            "Muddy uniform fabric",
-            "Chlorinated lime powder",
-            "Sawdust from ice boxes"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Muddy uniform fabric",
-          "a": "Muddy uniform fabric",
-          "explanation": "Jagged fragments dragged dirty, bacteria-laden woollen uniform cloth deep inside open wounds."
+          "tier": "schema",
+          "question": "Why did jagged artillery shells cause far deadlier infections than clean civilian injuries?",
+          "q": "Why did jagged artillery shells cause far deadlier infections than clean civilian injuries?",
+          "options": [
+            "Supersonic metal splinters dragged manure-soaked uniform cloth deep inside oxygen-starved muscle pockets",
+            "Rifle bullets moved too slowly to tear femoral arteries or cause hypovolaemic shock",
+            "Simple surface dressings trapped aerobic germs inside clean bone fractures above ground",
+            "Oily mustard droplets infected shallow trouser cuts with tetanus inside forty-eight hours"
+          ],
+          "answer": "Supersonic metal splinters dragged manure-soaked uniform cloth deep inside oxygen-starved muscle pockets",
+          "a": "Supersonic metal splinters dragged manure-soaked uniform cloth deep inside oxygen-starved muscle pockets",
+          "explanation": "Richly manured Flanders soil carried tetanus and gas gangrene bacilli, which thrived anaerobically once shrapnel drove dirty cloth deep into torn muscle."
         },
         {
           "stage": 1,
@@ -41931,17 +42480,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Which protective helmet did the British Army introduce in late 1915 to combat head trauma?",
-          "q": "Which protective helmet did the British Army introduce in late 1915 to combat head trauma?",
-          "options": [
-            "The Small Box helmet",
-            "The Thomas cranial frame",
-            "The pressed-steel Brodie helmet",
-            "The Sidcup visor"
+          "stages": [
+            1,
+            4
           ],
-          "answer": "The pressed-steel Brodie helmet",
-          "a": "The pressed-steel Brodie helmet",
-          "explanation": "Issued from late 1915, the circular rimmed Brodie helmet deflected descending shrapnel balls and debris."
+          "tier": "schema",
+          "question": "Why did static trench warfare require issuing wide-rimmed steel headgear by late 1915?",
+          "q": "Why did static trench warfare require issuing wide-rimmed steel headgear by late 1915?",
+          "options": [
+            "Sandbagged trenches shielded torsos while exposed heads suffered fatal skull fractures from falling shrapnel",
+            "Soft cloth caps deflected heavy shell splinters until German troops deployed chlorine gas cylinders",
+            "Manganese steel helmets protected soldiers' lungs against phosgene gas inside frontline firebays",
+            "High-explosive shells caused thirty-nine percent of wounds whenever troops charged across open fields"
+          ],
+          "answer": "Sandbagged trenches shielded torsos while exposed heads suffered fatal skull fractures from falling shrapnel",
+          "a": "Sandbagged trenches shielded torsos while exposed heads suffered fatal skull fractures from falling shrapnel",
+          "explanation": "Peering over protective earthworks exposed troops' heads to descending fragments, prompting the War Office's Brodie helmet which cut fatal head trauma by 80%."
         },
         {
           "stage": 4,
@@ -42071,17 +42625,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Roughly what proportion of total British wartime deaths was actually caused by poison gas?",
-          "q": "Roughly what proportion of total British wartime deaths was actually caused by poison gas?",
-          "options": [
-            "Under three percent of total British wartime fatalities",
-            "Nearly fifty-eight percent of fatalities",
-            "Around thirty-nine percent of fatalities",
-            "Roughly twenty-five percent of fatalities"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Under three percent of total British wartime fatalities",
-          "a": "Under three percent of total British wartime fatalities",
-          "explanation": "Thanks to effective respirators like the Small Box Respirator, gas caused terrifying panic and blindness but under 3% of deaths."
+          "tier": "schema",
+          "question": "Why did poison gas cause under three percent of wartime deaths despite terrifying chemical escalations?",
+          "q": "Why did poison gas cause under three percent of wartime deaths despite terrifying chemical escalations?",
+          "options": [
+            "Rapid protective respirators and decontamination posts countered chlorine, phosgene, and blistering liquid mustard droplets",
+            "Urine-soaked cloth pads neutralised oily liquid mustard gas permanently at Ypres in July 1917",
+            "Phosgene gas killed six times fewer soldiers than chlorine because men collapsed within minutes",
+            "Charcoal canisters dissolved artillery shrapnel fragments before deep wound infections reached the lungs"
+          ],
+          "answer": "Rapid protective respirators and decontamination posts countered chlorine, phosgene, and blistering liquid mustard droplets",
+          "a": "Rapid protective respirators and decontamination posts countered chlorine, phosgene, and blistering liquid mustard droplets",
+          "explanation": "From improvised urine pads in 1915 to the 1916 Small Box Respirator and 1917 washing posts, rapid countermeasures blunted gas lethality."
         }
       ],
       "guided_reading": [
@@ -42346,7 +42905,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original painting tour of John Singer Sargent’s Gassed (1919, IWM ART 1460), exploring mustard gas casualties on the Western Front and the unsettling background details.",
           "viewing_task": "What does Sargent’s contrast between the line of blindfolded casualties and the tiny background football match suggest about the Western Front?",
           "model_answer": "Placing an ordinary football game behind a line of mustard-gas casualties highlights how mass suffering had become a routine, almost unnoticed part of daily life behind the front lines.",
-          "publish_at": "2026-12-13T18:00:00Z"
+          "publish_at": "2026-12-13T18:00:00Z",
+          "channel": "The History Revision Hub"
         },
         {
           "type": "youtube",
@@ -42355,7 +42915,8 @@ export default {
           "channel": "MrClokeHistory",
           "pathway": "Core Overview",
           "moment": "Lesson Recap",
-          "teacher_guidance": "Edexcel Western Front historic environment revision overview covering high-explosive shrapnel wounds, soil-borne gas gangrene, Brodie steel helmets, and chlorine, phosgene, and mustard gas."
+          "teacher_guidance": "Edexcel Western Front historic environment revision overview covering high-explosive shrapnel wounds, soil-borne gas gangrene, Brodie steel helmets, and chlorine, phosgene, and mustard gas.",
+          "duration": "12 mins 30 secs"
         }
       ]
     },
@@ -42406,8 +42967,8 @@ export default {
           "Source A": "Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917). IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF. **Hinge Question:** Why did the difficulty of stretcher transport across mud directly lead to the decentralisation of surgical units closer to the front line?",
           "Source B": "From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916). Captain J. C. Dunn, 2nd Royal Welch Fusiliers. RAPs were located in dugouts, ruined cellars, or communication trenches. **Hinge Question:** Why was it vital that major surgical operations were NOT attempted at Regimental Aid Posts?",
           "Source C": "RAMC Stretcher-Bearers Removing a Wounded Soldier Under Fire by Gilbert Rogers (1919). Commissioned in 1919 to record the wartime work of the Royal Army Medical Corps, Gilbert Rogers drew on his own frontline service in Flanders to depict unarmed Red Cross brassard-wearing bearers hoisting casualties out of narrow trenches when traverses were blocked. **Hinge Question:** How does knowing that artist Gilbert Rogers served as an RAMC officer on the Western Front affect the historical value of Source C?",
-          "Source D": "From the Memoir of an Ambulance Driver in the QAIMNS and VAD nurses, Calais Sector (1917). QAIMNS and VAD nurses driver memoir, 1917. QAIMNS and VAD nurses was founded in 1907; the British Army formally accepted female ambulance drivers in January 1916. **Hinge Question:** Why was motor ambulance transport so critical to bridging the gap between dressing stations and Casualty Clearing Stations?",
-          "Source E": "From an Inspection Report on Advanced Dressing Stations in the Somme Sector (August 1916). Inspection Report on ADS Becourt, Somme, 1916. ADS facilities were typically 1,000–2,000 yards behind the front line. **Hinge Question:** Why was administering hot fluids and treating surgical shock at dressing stations essential before moving casualties by motor ambulance?"
+          "Source D": "Four clustered Casualty Clearing Stations at Remy Siding (Lijssenthoek) treated over 150,000 casualties during the 1917 Flanders offensives beside the railway to Boulogne and Calais. **Hinge Question:** Why was quick three-way triage at railhead CCSs essential during mass battles like Third Ypres?",
+          "Source E": "Trained Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) sisters and Volunteer Aid Detachment (VAD) nurses worked close to the front at CCSs, inside coastal Base Hospitals, and aboard railway ambulance trains—providing continuous dressing, feeding, and bedside monitoring. **Hinge Question:** Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -42516,10 +43077,16 @@ export default {
             "explanation": "Industrial artillery dominated Western Front trauma, inflicting about 58% of all wounds."
           },
           {
+            "stage": 1,
+            "question": "What lethal projectiles did exploding shrapnel shells hurl into trenches at supersonic speed?",
+            "answer": "Jagged metal casing fragments and hundreds of steel or lead balls",
+            "explanation": "Shrapnel bursts sprayed jagged casing shards and balls that shattered bones into compound fractures."
+          },
+          {
             "stage": 2,
-            "question": "Why was the damp clay soil of northern France and Flanders heavily saturated with lethal bacteria?",
-            "answer": "Centuries of crop farming had enriched the farmland with animal manure fertiliser",
-            "explanation": "Heavily manured agricultural soil teemed with spore-forming anaerobic bacteria."
+            "question": "Which two deadly anaerobic bacterial species lived in manured Flanders mud and infected deep wounds?",
+            "answer": "Clostridium tetani (tetanus) and Clostridium perfringens (gas gangrene)",
+            "explanation": "Manured soil injected tetanus and gas gangrene bacilli straight into torn shrapnel wounds."
           },
           {
             "stage": 3,
@@ -42534,6 +43101,12 @@ export default {
             "explanation": "Soft cloth caps left soldiers' skulls completely exposed when looking over trench parapets in 1914."
           },
           {
+            "stage": 2,
+            "question": "Why was the damp clay soil of northern France and Flanders heavily saturated with lethal bacteria?",
+            "answer": "Centuries of crop farming had enriched the farmland with animal manure fertiliser",
+            "explanation": "Heavily manured agricultural soil teemed with spore-forming anaerobic bacteria."
+          },
+          {
             "stage": 5,
             "question": "How was mustard gas—deployed at Ypres in July 1917—different in form and injury from earlier gases?",
             "answer": "An oily liquid in shells that soaked uniforms, blistering skin and blinding eyes",
@@ -42541,33 +43114,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What lethal projectiles did exploding shrapnel shells hurl into trenches at supersonic speed?",
-            "answer": "Jagged metal casing fragments and hundreds of steel or lead balls",
-            "explanation": "Shrapnel bursts sprayed jagged casing shards and balls that shattered bones into compound fractures."
-          },
-          {
-            "stage": 2,
-            "question": "Which two deadly anaerobic bacterial species lived in manured Flanders mud and infected deep wounds?",
-            "answer": "Clostridium tetani (tetanus) and Clostridium perfringens (gas gangrene)",
-            "explanation": "Manured soil injected tetanus and gas gangrene bacilli straight into torn shrapnel wounds."
-          },
-          {
-            "stage": 3,
-            "question": "How did inhaled chlorine gas kill soldiers inside their respiratory airways?",
-            "answer": "Reacting with bodily water to form hydrochloric acid so lungs flooded with fluid",
-            "explanation": "Chlorine formed corrosive hydrochloric acid on wet bronchial linings, causing victims to drown in lung fluid."
+            "tier": "schema",
+            "question": "Why did jagged artillery shells cause far deadlier infections than clean civilian injuries?",
+            "answer": "Supersonic metal splinters dragged manure-soaked uniform cloth deep inside oxygen-starved muscle pockets",
+            "explanation": "Richly manured Flanders soil carried tetanus and gas gangrene bacilli, which thrived anaerobically once shrapnel drove dirty cloth deep into torn muscle."
           },
           {
             "stage": 4,
-            "question": "Which protective helmet did the British Army introduce in late 1915 to combat head trauma?",
-            "answer": "The pressed-steel Brodie helmet",
-            "explanation": "Issued from late 1915, the circular rimmed Brodie helmet deflected descending shrapnel balls and debris."
+            "tier": "schema",
+            "question": "Why did static trench warfare require issuing wide-rimmed steel headgear by late 1915?",
+            "answer": "Sandbagged trenches shielded torsos while exposed heads suffered fatal skull fractures from falling shrapnel",
+            "explanation": "Peering over protective earthworks exposed troops' heads to descending fragments, prompting the War Office's Brodie helmet which cut fatal head trauma by 80%."
           },
           {
             "stage": 5,
-            "question": "Which effective protective gas mask did Britain issue to troops in 1916?",
-            "answer": "The Small Box Respirator",
-            "explanation": "Issued in 1916, the Small Box Respirator linked a rubber mask via corrugated hose to a chemical-charcoal chest canister."
+            "tier": "schema",
+            "question": "Why did poison gas cause under three percent of wartime deaths despite terrifying chemical escalations?",
+            "answer": "Rapid protective respirators and decontamination posts countered chlorine, phosgene, and blistering liquid mustard droplets",
+            "explanation": "From improvised urine pads in 1915 to the 1916 Small Box Respirator and 1917 washing posts, rapid countermeasures blunted gas lethality."
           }
         ]
       },
@@ -42585,14 +43149,14 @@ export default {
               "title": "Source A (Photograph): Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917)",
               "image": "/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
               "image_url": "/images/stretcher_bearers_passchendaele_1917.jpg",
-              "caption": "Official British photograph by Lieutenant John Warwick Brooke during the Third Battle of Ypres (Passchendaele, August 1917, IWM Q 5935), showing seven mud-splattered stretcher-bearers struggling up to their knees in liquid clay to evacuate a single wounded comrade.",
+              "caption": "Official British photograph by Lieutenant John Warwick Brooke during the Third Battle of Ypres (Passchendaele, August 1917, IWM Q 5935), showing six mud-splattered stretcher-bearers struggling up to their knees in liquid clay to evacuate a single wounded comrade.",
               "citation": "Imperial War Museum, London (IWM Q 5935 / Public Domain).",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Archival Follow-Up",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source A. How could you follow up this 1917 Passchendaele photograph to find out more about the difficulties stretcher-bearers faced evacuating casualties from the front line?",
-              "model_answer": "Seven exhausted bearers are wading knee-deep through shell-churned mud to carry a single stretcher in the open without trench cover—showing how terrain multiplied manpower needs and delayed wounded men reaching surgical care within the crucial \"golden hours\".",
+              "question_badge": "Source Inference",
+              "question_type": "Source Inference",
+              "question": "Looking closely at the six bearers wading knee-deep across open shell-churned mud in Source A, what can you infer about the strain this placed on both stretcher squads and wounded men?",
+              "model_answer": "Needing six men instead of the usual two or four to haul a single stretcher across open, cratered mud exposed unarmed bearers to exhaustion and shellfire while multiplying manpower demands. It also meant severely wounded soldiers risked dying of blood loss or shock before reaching surgery.",
               "teacher_notes": {
-                "source_context": "IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF."
+                "source_context": "Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917). IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF. **Hinge Question:** Why did the difficulty of stretcher transport across mud directly lead to the decentralisation of surgical units closer to the front line?"
               },
               "source_context": "Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917). IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF. **Hinge Question:** Why did the difficulty of stretcher transport across mud directly lead to the decentralisation of surgical units closer to the front line?",
               "src": "/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
@@ -42710,12 +43274,12 @@ export default {
               "title": "Source B: From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916)",
               "citation": "The War the Infantry Knew 1914–1919 (Jane's Publishing / Public Domain).",
               "content": "The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, administer morphine to ease agony, and label each man with a coloured tag.\nThe slightly wounded are bandaged and sent back to the firing line; men with severe shrapnel lacerations or fractured limbs are tagged for immediate stretcher transport to the Advanced Dressing Station; for the hopeless, dying cases with massive brain trauma, we can only provide morphine and a quiet corner to die.",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source B. How could you follow up Source B to find out more about the work and limitations of Regimental Aid Posts (RAPs) during heavy bombardments?",
-              "model_answer": "To follow up Captain Dunn’s account that his dugout Regimental Aid Post could not operate and focused on rapid triage, tourniquets, dressings, morphine, and coloured tags, a historian could ask whether these equipment limits were standard across all frontline battalions. Examining official RAMC Field Service Regulations and Regimental Medical Officer pannier inventories (1914–1916) would confirm what supplies every RAP carried.",
+              "question_badge": "Author’s Purpose",
+              "question_type": "Author’s Purpose",
+              "question": "Why does Captain Dunn emphasise that his job in a collapsed dugout 200 yards from the front was 'not to perform operations'—and what priorities guided a Regimental Aid Post instead?",
+              "model_answer": "Under continuous bombardment in a cramped, dirty dugout, major surgery would have been fatal and jammed the evacuation queue. Dunn instead focused on rapid triage—stopping arterial bleeding with tourniquets, dressing wounds, giving antitetanic serum and morphine, and tagging casualties for faster movement to the rear.",
               "teacher_notes": {
-                "source_context": "Captain J. C. Dunn, 2nd Royal Welch Fusiliers. RAPs were located in dugouts, ruined cellars, or communication trenches."
+                "source_context": "From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916). Captain J. C. Dunn, 2nd Royal Welch Fusiliers. RAPs were located in dugouts, ruined cellars, or communication trenches. **Hinge Question:** Why was it vital that major surgical operations were NOT attempted at Regimental Aid Posts?"
               },
               "text": "The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, administer morphine to ease agony, and label each man with a coloured tag.\nThe slightly wounded are bandaged and sent back to the firing line; men with severe shrapnel lacerations or fractured limbs are tagged for immediate stretcher transport to the Advanced Dressing Station; for the hopeless, dying cases with massive brain trauma, we can only provide morphine and a quiet corner to die.",
               "source_context": "From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916). Captain J. C. Dunn, 2nd Royal Welch Fusiliers. RAPs were located in dugouts, ruined cellars, or communication trenches. **Hinge Question:** Why was it vital that major surgical operations were NOT attempted at Regimental Aid Posts?",
@@ -42789,12 +43353,12 @@ export default {
               "desc": "Eyewitness account of three-way triage, pre-op resuscitation (\"pre-op shock wards\"), and round-the-clock surgical teams at a major railhead CCS.",
               "source_context": "Four clustered Casualty Clearing Stations at Remy Siding (Lijssenthoek) treated over 150,000 casualties during the 1917 Flanders offensives beside the railway to Boulogne and Calais. Class Discussion: Why was quick three-way triage at railhead CCSs essential during mass battles like Third Ypres?",
               "teacher_notes": {
-                "source_context": "Four clustered Casualty Clearing Stations at Remy Siding (Lijssenthoek) treated over 150,000 casualties during the 1917 Flanders offensives right beside the standard-gauge railway to Boulogne and Calais."
+                "source_context": "Four clustered Casualty Clearing Stations at Remy Siding (Lijssenthoek) treated over 150,000 casualties during the 1917 Flanders offensives beside the railway to Boulogne and Calais. Class Discussion: Why was quick three-way triage at railhead CCSs essential during mass battles like Third Ypres?"
               },
-              "question_badge": "Western Front Evidence Analysis",
-              "question_type": "Evidence Analysis",
-              "question": "How useful is Source D for showing the role of nurses and triage inside a Casualty Clearing Station?",
-              "model_answer": "Source D gives direct eyewitness detail of how a QAIMNS surgical sister worked within a CCS three-way triage system—routing light cases to trains, rushing emergency shock/abdominal wounds to operating tables, and easing moribund casualties with morphine. It also reflects wider practice at railhead CCSs before severe non-emergency cases moved on to coastal Base Hospitals for major operations.",
+              "question_badge": "Cross-Referencing",
+              "question_type": "Cross-Referencing",
+              "question": "How does the Surgical Sister’s account of sorting ambulance loads into three streams explain the critical role Casualty Clearing Stations played during the 1917 Flanders offensives?",
+              "model_answer": "Her eyewitness account shows how three-way triage protected scarce surgical teams by sending lightly wounded men straight to ambulance trains, rushing urgent abdominal and compound-fracture cases to warmed shock wards and six operating tables, and keeping hopeless moribund cases comfortable with morphia.",
               "text": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and six operating tables; and hopeless moribund cases made peaceful with morphia by VAD nurses.",
               "content": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and six operating tables; and hopeless moribund cases made peaceful with morphia by VAD nurses.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sD.mp3",
@@ -42829,17 +43393,17 @@ export default {
               "image": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
               "src": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
               "image_alt": "Archival black-and-white photograph showing a British nurse in white veil and apron tending wounded soldiers in double-decked beds inside a railway ambulance train in France.",
-              "caption": "British military and Red Cross nurses tending casualties aboard a double-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
+              "caption": "British military and Red Cross nurses tending casualties aboard a three-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
               "desc": "British military and Red Cross nurses tending casualties aboard a double-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
               "source_context": "Trained Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) sisters and Volunteer Aid Detachment (VAD) nurses worked close to the front at CCSs, inside coastal Base Hospitals, and aboard railway ambulance trains—providing continuous dressing, feeding, and bedside monitoring. Class Discussion: Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?",
               "teacher_notes": {
                 "source_context": "Trained Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) sisters and Volunteer Aid Detachment (VAD) nurses worked close to the front at CCSs, inside coastal Base Hospitals, and aboard railway ambulance trains—providing continuous dressing, feeding, and bedside monitoring. Class Discussion: Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?"
               },
               "hinge_question": "Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?",
-              "question_badge": "RAMC & Nursing Evidence",
-              "question_type": "Source Utility",
-              "question": "Study Source E. How useful is Source E for an enquiry into the work of nurses and medical transport on the Western Front?",
-              "model_answer": "Source E is highly useful visual evidence showing trained British nurses caring directly for severely wounded men in suspended double-tier bunks aboard a heated ambulance train running from CCSs to Base Hospitals. However, as a posed train-ward photograph, it focuses on railway transit rather than the exhausting surgical wards inside CCSs or coastal Base Hospitals.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "question": "What does this posed photograph of nurses tending patients in three-tier carriage bunks reveal about medical transport to Base Hospitals—and which tougher realities of wartime nursing does it leave out?",
+              "model_answer": "The narrow curved carriage with three-tier stacked metal bunks, ceiling fans, and electric lamps shows how ambulance trains turned railway transit into mobile hospital wards staffed by trained nurses. Because it was posed calmly during transit, it omits the blood, exhaustion, and night-shift emergencies inside Casualty Clearing Stations.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sE.mp3",
               "studio_voice_label": "British Ambulance Train Photograph (c.1917)"
             }
@@ -42943,12 +43507,12 @@ export default {
           "title": "Source A (Photograph): Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917)",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l54_s0_passchendaele_bearers_q5935.jpg",
           "image_url": "/images/stretcher_bearers_passchendaele_1917.jpg",
-          "caption": "Official British photograph by Lieutenant John Warwick Brooke during the Third Battle of Ypres (Passchendaele, August 1917, IWM Q 5935), showing seven mud-splattered stretcher-bearers struggling up to their knees in liquid clay to evacuate a single wounded comrade.",
+          "caption": "Official British photograph by Lieutenant John Warwick Brooke during the Third Battle of Ypres (Passchendaele, August 1917, IWM Q 5935), showing six mud-splattered stretcher-bearers struggling up to their knees in liquid clay to evacuate a single wounded comrade.",
           "citation": "Imperial War Museum, London (IWM Q 5935 / Public Domain).",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Archival Follow-Up",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source A. How could you follow up this 1917 Passchendaele photograph to find out more about the difficulties stretcher-bearers faced evacuating casualties from the front line?",
-          "model_answer": "Seven exhausted bearers are wading knee-deep through shell-churned mud to carry a single stretcher in the open without trench cover—showing how terrain multiplied manpower needs and delayed wounded men reaching surgical care within the crucial \"golden hours\".",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Looking closely at the six bearers wading knee-deep across open shell-churned mud in Source A, what can you infer about the strain this placed on both stretcher squads and wounded men?",
+          "model_answer": "Needing six men instead of the usual two or four to haul a single stretcher across open, cratered mud exposed unarmed bearers to exhaustion and shellfire while multiplying manpower demands. It also meant severely wounded soldiers risked dying of blood loss or shock before reaching surgery.",
           "teacher_notes": {
             "source_context": "IWM photograph Q 5935, Third Battle of Ypres. Stretcher bearers were unarmed and sustained some of the highest casualty rates in the BEF."
           },
@@ -42966,10 +43530,10 @@ export default {
           "title": "Source B: From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916)",
           "citation": "The War the Infantry Knew 1914–1919 (Jane's Publishing / Public Domain).",
           "content": "The Regimental Aid Post was set up in a collapsed German dugout 200 yards behind the frontline trench. Throughout the bombardment, casualties poured in in an unending stream. My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, administer morphine to ease agony, and label each man with a coloured tag.\nThe slightly wounded are bandaged and sent back to the firing line; men with severe shrapnel lacerations or fractured limbs are tagged for immediate stretcher transport to the Advanced Dressing Station; for the hopeless, dying cases with massive brain trauma, we can only provide morphine and a quiet corner to die.",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source B. How could you follow up Source B to find out more about the work and limitations of Regimental Aid Posts (RAPs) during heavy bombardments?",
-          "model_answer": "To follow up Captain Dunn’s account that his dugout Regimental Aid Post could not operate and focused on rapid triage, tourniquets, dressings, morphine, and coloured tags, a historian could ask whether these equipment limits were standard across all frontline battalions. Examining official RAMC Field Service Regulations and Regimental Medical Officer pannier inventories (1914–1916) would confirm what supplies every RAP carried.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why does Captain Dunn emphasise that his job in a collapsed dugout 200 yards from the front was 'not to perform operations'—and what priorities guided a Regimental Aid Post instead?",
+          "model_answer": "Under continuous bombardment in a cramped, dirty dugout, major surgery would have been fatal and jammed the evacuation queue. Dunn instead focused on rapid triage—stopping arterial bleeding with tourniquets, dressing wounds, giving antitetanic serum and morphine, and tagging casualties for faster movement to the rear.",
           "teacher_notes": {
             "source_context": "Captain J. C. Dunn, 2nd Royal Welch Fusiliers. RAPs were located in dugouts, ruined cellars, or communication trenches."
           },
@@ -43012,10 +43576,10 @@ export default {
           "teacher_notes": {
             "source_context": "Four clustered Casualty Clearing Stations at Remy Siding (Lijssenthoek) treated over 150,000 casualties during the 1917 Flanders offensives right beside the standard-gauge railway to Boulogne and Calais."
           },
-          "question_badge": "Western Front Evidence Analysis",
-          "question_type": "Evidence Analysis",
-          "question": "How useful is Source D for showing the role of nurses and triage inside a Casualty Clearing Station?",
-          "model_answer": "Source D gives direct eyewitness detail of how a QAIMNS surgical sister worked within a CCS three-way triage system—routing light cases to trains, rushing emergency shock/abdominal wounds to operating tables, and easing moribund casualties with morphine. It also reflects wider practice at railhead CCSs before severe non-emergency cases moved on to coastal Base Hospitals for major operations.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How does the Surgical Sister’s account of sorting ambulance loads into three streams explain the critical role Casualty Clearing Stations played during the 1917 Flanders offensives?",
+          "model_answer": "Her eyewitness account shows how three-way triage protected scarce surgical teams by sending lightly wounded men straight to ambulance trains, rushing urgent abdominal and compound-fracture cases to warmed shock wards and six operating tables, and keeping hopeless moribund cases comfortable with morphia.",
           "text": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and six operating tables; and hopeless moribund cases made peaceful with morphia by VAD nurses.",
           "content": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and six operating tables; and hopeless moribund cases made peaceful with morphia by VAD nurses.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sD.mp3",
@@ -43032,17 +43596,17 @@ export default {
           "image": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
           "src": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
           "image_alt": "Archival black-and-white photograph showing a British nurse in white veil and apron tending wounded soldiers in double-decked beds inside a railway ambulance train in France.",
-          "caption": "British military and Red Cross nurses tending casualties aboard a double-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
+          "caption": "British military and Red Cross nurses tending casualties aboard a three-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
           "desc": "British military and Red Cross nurses tending casualties aboard a double-tiered railway ambulance train moving wounded men from Casualty Clearing Stations to coastal Base Hospitals.",
           "source_context": "Trained Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) sisters and Volunteer Aid Detachment (VAD) nurses worked close to the front at CCSs, inside coastal Base Hospitals, and aboard railway ambulance trains—providing continuous dressing, feeding, and bedside monitoring. Class Discussion: Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?",
           "teacher_notes": {
             "source_context": "Trained Queen Alexandra’s Imperial Military Nursing Service (QAIMNS) sisters and Volunteer Aid Detachment (VAD) nurses worked close to the front at CCSs, inside coastal Base Hospitals, and aboard railway ambulance trains—providing continuous dressing, feeding, and bedside monitoring. Class Discussion: Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?"
           },
           "hinge_question": "Why did moving trained women nurses onto CCS wards and ambulance trains improve patient survival compared with 1914?",
-          "question_badge": "RAMC & Nursing Evidence",
-          "question_type": "Source Utility",
-          "question": "Study Source E. How useful is Source E for an enquiry into the work of nurses and medical transport on the Western Front?",
-          "model_answer": "Source E is highly useful visual evidence showing trained British nurses caring directly for severely wounded men in suspended double-tier bunks aboard a heated ambulance train running from CCSs to Base Hospitals. However, as a posed train-ward photograph, it focuses on railway transit rather than the exhausting surgical wards inside CCSs or coastal Base Hospitals.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "What does this posed photograph of nurses tending patients in three-tier carriage bunks reveal about medical transport to Base Hospitals—and which tougher realities of wartime nursing does it leave out?",
+          "model_answer": "The narrow curved carriage with three-tier stacked metal bunks, ceiling fans, and electric lamps shows how ambulance trains turned railway transit into mobile hospital wards staffed by trained nurses. Because it was posed calmly during transit, it omits the blood, exhaustion, and night-shift emergencies inside Casualty Clearing Stations.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_4_sE.mp3",
           "studio_voice_label": "British Ambulance Train Photograph (c.1917)"
         }
@@ -43247,7 +43811,10 @@ export default {
           "pathway": "Primary Evidence",
           "teacher_guidance": "Verified BBC Two archival newsreel clip tracing wounded soldiers along the RAMC triage system from frontline trenches back to hospital wards. Recommended Watch Window: 00:00–02:34 • Lesson Phase: Archival Source Analysis.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> Who staffed the frontline Regimental Aid Post (RAP) within 200 metres of the firing line, and what was its main purpose?</li><li><strong>[01:50] Explain:</strong> How did triage ('sorting' casualties into three priority groups) save more lives at Dressing Stations and Casualty Clearing Stations?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> A single Regimental Medical Officer (RMO) assisted by stretcher bearers, giving immediate bandages, splints, and morphine before sending serious cases back.</li><li><strong>Explain:</strong> Separating the 'walking wounded' and those beyond help allowed exhausted surgical teams at the CCS to operate immediately on critically wounded men who could survive with urgent surgery.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> A single Regimental Medical Officer (RMO) assisted by stretcher bearers, giving immediate bandages, splints, and morphine before sending serious cases back.</li><li><strong>Explain:</strong> Separating the 'walking wounded' and those beyond help allowed exhausted surgical teams at the CCS to operate immediately on critically wounded men who could survive with urgent surgery.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -43258,7 +43825,10 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Authoritative Imperial War Museums historian guide through every link of the Chain of Evacuation—Stretcher Bearers, RAP, Field Ambulance (ADS/MDS), Casualty Clearing Station (CCS), and Base Hospitals on the French coast—including FANY and RAMC/QAIMNS nurses. Recommended Watch Window: 01:00–10:30 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[03:00] Recall:</strong> List the four main stages of the Chain of Evacuation in correct order from the frontline to the French coast.</li><li><strong>[07:30] Explain:</strong> Why did Casualty Clearing Stations (CCS) overtake Base Hospitals as the most important site for life-saving surgery by 1916–1917?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> 1) Regimental Aid Post (RAP); 2) Dressing Stations (ADS & MDS run by Field Ambulances); 3) Casualty Clearing Station (CCS); 4) Base Hospitals (e.g. Boulogne/Étaples).</li><li><strong>Explain:</strong> Waiting until men reached coastal Base Hospitals allowed gas gangrene and blood loss to turn fatal; moving X-rays, operating theatres, and specialist surgeons forward to CCSs ~7–10 miles behind the front enabled urgent surgery within hours, plus women volunteers in FANY drove motor ambulances and nurses staffed CCS/Base wards.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> 1) Regimental Aid Post (RAP); 2) Dressing Stations (ADS & MDS run by Field Ambulances); 3) Casualty Clearing Station (CCS); 4) Base Hospitals (e.g. Boulogne/Étaples).</li><li><strong>Explain:</strong> Waiting until men reached coastal Base Hospitals allowed gas gangrene and blood loss to turn fatal; moving X-rays, operating theatres, and specialist surgeons forward to CCSs ~7–10 miles behind the front enabled urgent surgery within hours, plus women volunteers in FANY drove motor ambulances and nurses staffed CCS/Base wards.</li></ol>",
+          "channel": "Imperial War Museums",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "workbook_stages": [
@@ -43878,17 +44448,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "To which frontline medical post 200 yards behind the frontline did stretcher bearers carry casualties first?",
-          "q": "To which frontline medical post 200 yards behind the frontline did stretcher bearers carry casualties first?",
-          "options": [
-            "The Base Hospital at Boulogne",
-            "The Casualty Clearing Station",
-            "The Advanced Dressing Station",
-            "The Regimental Aid Post (RAP)"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "The Regimental Aid Post (RAP)",
-          "a": "The Regimental Aid Post (RAP)",
-          "explanation": "Located roughly 200 yards behind the firing line, the Regimental Aid Post was the first link in the Chain of Evacuation."
+          "tier": "schema",
+          "question": "Why could frontline medical posts within 200 yards of fighting trenches not perform internal surgery?",
+          "q": "Why could frontline medical posts within 200 yards of fighting trenches not perform internal surgery?",
+          "options": [
+            "Dugouts lacked electric lighting and running water, so teams stopped blood loss before evacuation",
+            "Battalion stretcher bearers refused to carry morphine or field dressings across No Man's Land",
+            "Regimental Aid Posts sent lightly wounded soldiers directly to hospital ships in Britain",
+            "Sandbagged bunkers held 1,000 beds reserved exclusively for anti-tetanus serum injections"
+          ],
+          "answer": "Dugouts lacked electric lighting and running water, so teams stopped blood loss before evacuation",
+          "a": "Dugouts lacked electric lighting and running water, so teams stopped blood loss before evacuation",
+          "explanation": "Shuddering under shellfire without sterile theatres, Regimental Aid Posts focused on tourniquets, splints, and morphine to prevent fatal shock before transport."
         },
         {
           "stage": 2,
@@ -43948,17 +44523,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Roughly half a mile behind the frontline, what was the next stage in the Chain of Evacuation?",
-          "q": "Roughly half a mile behind the frontline, what was the next stage in the Chain of Evacuation?",
-          "options": [
-            "Base Hospitals at Le Havre",
-            "Casualty Clearing Stations",
-            "Advanced Dressing Stations (ADS)",
-            "Blighty hospital ships"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Advanced Dressing Stations (ADS)",
-          "a": "Advanced Dressing Stations (ADS)",
-          "explanation": "Casualties moved half a mile back from the RAP to canvas tents at Advanced Dressing Stations."
+          "tier": "schema",
+          "question": "How did rear transport and forward medical posts work together to prevent deadly wound shock?",
+          "q": "How did rear transport and forward medical posts work together to prevent deadly wound shock?",
+          "options": [
+            "Motor ambulances sped anti-tetanus casualties smoothly over paved roads to specialist surgical clearing stations",
+            "Six-horse wagons carried critical chest cases faster across muddy craters than motor convoys",
+            "Field Ambulances performed major reconstructive jaw surgery inside tented marquees half a mile back",
+            "QAIMNS nurses drove heated ambulance trains directly into frontline communication trenches"
+          ],
+          "answer": "Motor ambulances sped anti-tetanus casualties smoothly over paved roads to specialist surgical clearing stations",
+          "a": "Motor ambulances sped anti-tetanus casualties smoothly over paved roads to specialist surgical clearing stations",
+          "explanation": "Dressing stations redressed wounds and injected anti-tetanus serum, while smooth motor ambulances cut transit time to surgical Casualty Clearing Stations."
         },
         {
           "stage": 3,
@@ -44032,17 +44612,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "Within what crucial time window did CCS surgeons aim to debride wounds to stop gas gangrene?",
-          "q": "Within what crucial time window did CCS surgeons aim to debride wounds to stop gas gangrene?",
-          "options": [
-            "Within the crucial 24-hour infection window",
-            "Within ten days of wounding",
-            "After six to eight weeks of rest",
-            "Within two minutes of shellfire"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Within the crucial 24-hour infection window",
-          "a": "Within the crucial 24-hour infection window",
-          "explanation": "Excising contaminated tissue within 24 hours prevented lethal anaerobic gas gangrene taking hold."
+          "tier": "schema",
+          "question": "How did three-way triage at railhead stations connect emergency surgery with coastal Base Hospitals?",
+          "q": "How did three-way triage at railhead stations connect emergency surgery with coastal Base Hospitals?",
+          "options": [
+            "Clearing teams operated on critical wounds while stabilised patients rode ambulance trains to ports",
+            "Walking wounded soldiers were sent aboard coastal hospital ships before seeing battalion medical officers",
+            "Base hospitals at Boulogne refused orthopaedic cases unless cleared by frontline stretcher squads",
+            "Canal barges transported unstabilised critical shock cases straight across No Man's Land"
+          ],
+          "answer": "Clearing teams operated on critical wounds while stabilised patients rode ambulance trains to ports",
+          "a": "Clearing teams operated on critical wounds while stabilised patients rode ambulance trains to ports",
+          "explanation": "Triage at Casualty Clearing Stations prioritised urgent life-saving operations first, transferring stabilised casualties onward to specialist coastal wards."
         },
         {
           "stage": 4,
@@ -44546,34 +45131,16 @@ export default {
             "explanation": "Sixteen stretcher bearers per battalion worked in four-man squads to haul heavy canvas stretchers out of danger."
           },
           {
-            "stage": 2,
-            "question": "Where was a frontline Regimental Aid Post typically sheltered?",
-            "answer": "Inside a reinforced dugout, ruined farm cellar, or sandbagged bunker",
-            "explanation": "Positioned within frontline communication trenches, the RAP sheltered in dugouts, cellars, or sandbagged bunkers."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly half a mile behind the frontline, what was the next stage in the Chain of Evacuation?",
-            "answer": "Advanced Dressing Stations (ADS)",
-            "explanation": "Casualties moved half a mile back from the RAP to canvas tents at Advanced Dressing Stations."
-          },
-          {
-            "stage": 4,
-            "question": "Where were Casualty Clearing Stations (CCS) positioned along the Chain of Evacuation?",
-            "answer": "Seven to twelve miles behind the front near railway junctions",
-            "explanation": "Located 7–12 miles back beside railway lines, Casualty Clearing Stations were out of range of light field guns."
-          },
-          {
-            "stage": 5,
-            "question": "Near which French coastal ports were giant multi-thousand-bed Base Hospitals located?",
-            "answer": "Boulogne, Le Havre, and Rouen",
-            "explanation": "Base Hospitals near ports like Boulogne, Le Havre, and Rouen offered specialist wards and thousands of beds."
-          },
-          {
             "stage": 1,
             "question": "What battlefield hazards did stretcher bearers brave to recover wounded soldiers from No Man's Land?",
             "answer": "Machine-gun and artillery fire across muddy shell craters and barbed wire",
             "explanation": "Bearers ventured into shell-cratered mud and wire under fire to retrieve fallen comrades."
+          },
+          {
+            "stage": 2,
+            "question": "Where was a frontline Regimental Aid Post typically sheltered?",
+            "answer": "Inside a reinforced dugout, ruined farm cellar, or sandbagged bunker",
+            "explanation": "Positioned within frontline communication trenches, the RAP sheltered in dugouts, cellars, or sandbagged bunkers."
           },
           {
             "stage": 2,
@@ -44589,15 +45156,36 @@ export default {
           },
           {
             "stage": 4,
-            "question": "Why were Casualty Clearing Stations the most vital surgical hubs on the Western Front?",
-            "answer": "Specialist teams performed round-the-clock emergency surgery in operating huts",
-            "explanation": "Surgeons, anaesthetists, and military nurses carried out life-saving operations inside CCS huts and tents."
+            "question": "Where were Casualty Clearing Stations (CCS) positioned along the Chain of Evacuation?",
+            "answer": "Seven to twelve miles behind the front near railway junctions",
+            "explanation": "Located 7–12 miles back beside railway lines, Casualty Clearing Stations were out of range of light field guns."
           },
           {
             "stage": 5,
-            "question": "What specialist medical departments operated inside large coastal Base Hospitals?",
-            "answer": "Chest wounds, head trauma, and orthopaedic surgery departments",
-            "explanation": "Base Hospitals grouped patients into specialist departments for chest, head, and orthopaedic injuries."
+            "question": "Near which French coastal ports were giant multi-thousand-bed Base Hospitals located?",
+            "answer": "Boulogne, Le Havre, and Rouen",
+            "explanation": "Base Hospitals near ports like Boulogne, Le Havre, and Rouen offered specialist wards and thousands of beds."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why could frontline medical posts within 200 yards of fighting trenches not perform internal surgery?",
+            "answer": "Dugouts lacked electric lighting and running water, so teams stopped blood loss before evacuation",
+            "explanation": "Shuddering under shellfire without sterile theatres, Regimental Aid Posts focused on tourniquets, splints, and morphine to prevent fatal shock before transport."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did rear transport and forward medical posts work together to prevent deadly wound shock?",
+            "answer": "Motor ambulances sped anti-tetanus casualties smoothly over paved roads to specialist surgical clearing stations",
+            "explanation": "Dressing stations redressed wounds and injected anti-tetanus serum, while smooth motor ambulances cut transit time to surgical Casualty Clearing Stations."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did three-way triage at railhead stations connect emergency surgery with coastal Base Hospitals?",
+            "answer": "Clearing teams operated on critical wounds while stabilised patients rode ambulance trains to ports",
+            "explanation": "Triage at Casualty Clearing Stations prioritised urgent life-saving operations first, transferring stabilised casualties onward to specialist coastal wards."
           }
         ]
       },
@@ -44617,12 +45205,12 @@ export default {
               "image_url": "/images/casualty_clearing_station_ww1.jpg",
               "caption": "Official British photograph of the interior of the prefabricated wooden operating theatre hut at No. 23 Casualty Clearing Station at Lozinghem behind the Western Front (IWM Q 33441), equipped with multiple parallel operating tables, electric ceiling lights, instrument trollies, and suspended glass antiseptic reservoirs.",
               "citation": "Imperial War Museum, London, IWM Q 33441 (Public Domain).",
-              "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-              "question_type": "Source Utility",
-              "question": "Study Source A. How useful is this July 1916 photograph of No. 23 Casualty Clearing Station for an enquiry into surgical conditions on the Western Front?",
-              "model_answer": "Unlike muddy dugouts or canvas tents, this prefabricated wooden Nissen/operating hut features washable floors, bright skylights and electric lamps, steam autoclaves, and gowned surgeons—allowing careful **debridement** (cutting away all bruised, soil-contaminated muscle and cloth before stitching the wound).",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "question": "Looking at the empty, spotless operating hut with multiple parallel tables and hanging glass reservoirs in Source A, what can this July 1916 photograph show about CCS surgical standards—and why is it an incomplete picture of Somme surgery?",
+              "model_answer": "The whitewashed timber walls, bright overhead electric lamps, parallel operating tables, and suspended antiseptic reservoirs show how forward CCS huts were purpose-built for rapid sterile debridement close to the front. However, because it was photographed completely empty between casualty surges, it hides the overcrowding, blood, and 18-hour surgical shifts of a Somme offensive.",
               "teacher_notes": {
-                "source_context": "Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front."
+                "source_context": "Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916). Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front. **Hinge Question:** Why was moving emergency debridement forward into wooden CCS huts like Source A—rather than waiting until wounded men reached coastal Base Hospitals—the decisive factor in stopping gas gangrene?"
               },
               "source_context": "Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916). Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front. **Hinge Question:** Why was moving emergency debridement forward into wooden CCS huts like Source A—rather than waiting until wounded men reached coastal Base Hospitals—the decisive factor in stopping gas gangrene?",
               "src": "/images/casualty_clearing_station_ww1.jpg",
@@ -44630,7 +45218,7 @@ export default {
               "provenance": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q 33441).",
               "source": "/images/casualty_clearing_station_ww1.jpg",
               "hinge_question": "Why was moving emergency debridement forward into wooden CCS huts like Source A—rather than waiting until wounded men reached coastal Base Hospitals—the decisive factor in stopping gas gangrene?",
-              "provenance_clue": "Official photograph taken inside a prefabricated CCS operating hut at Lozinghem (July 1916): shows sterile gowns, overhead lighting, and dual operating tables, though posed between casualty surges rather than during a Somme rush."
+              "provenance_clue": "Official photograph taken inside an empty prefabricated CCS operating hut at Lozinghem (July 1916, IWM Q 33441): accurately records electric lighting, multiple parallel operating tables, and hanging glass reservoirs, though photographed spotless between casualty surges rather than during a Somme rush."
             }
           ],
           "content": "<p><span class=\"para-ref\">[1.1]</span> By the early **twentieth century**, civilian hospitals understood bacterial infection and had moved towards **aseptic surgery**, yet sterile city habits failed inside manure-soaked Flanders trenches. In **1914**, carbolic acid burned healthy tissue, and stitching trapped anaerobic bacteria inside deep wounds, harming protective white blood cells without reaching deep shrapnel pockets.</p><p><span class=\"para-ref\">[1.2]</span> Forced into urgent experiments in surgery and medicine, frontline surgeons pioneered new techniques in the treatment of wounds and infection. Operating under general anaesthetic, teams adopted deep **surgical debridement**, excising necrotic (dead) muscle and contaminated fragments of dirty uniform. Keeping wounds unstitched, surgeons left them open to **atmospheric oxygen** for forty-eight hours before delayed closure.</p>",
@@ -44657,12 +45245,12 @@ export default {
               "title": "Source B: From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916)",
               "citation": "The Lancet / British Medical Journal (Public Domain).",
               "content": "Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells and coagulated proteins without reaching bacteria sheltered in deep muscle crevices.\nOur method involves two vital steps: first, the complete surgical debridement of all devitalised tissue, dead muscle, and accessible foreign matter; second, the continuous or intermittent instillation of a non-irritating antiseptic solution (buffered sodium hypochlorite, 0.5%) through a network of perforated rubber tubes embedded directly into the recesses of the wound.\nThe solution dissolves dead tissue without injuring healthy granulation cells and rapidly sterilises the wound. Cultures taken from the wound track show that bacteria drop to zero within five to eight days, allowing us to perform secondary delayed closure without fear of gangrene.",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source B. How could you follow up Source B to find out more about how effectively the Carrel-Dakin method prevented fatal wound infection at Casualty Clearing Stations and Base Hospitals?",
-              "model_answer": "To follow up Carrel and Dakin’s claim that surgical debridement followed by buffered sodium hypochlorite tube irrigation sterilised deep wounds within five to eight days, a historian could ask whether this method lowered sepsis and amputation rates in busy British hospitals. Comparing surgical ward case-books and amputation statistics from Boulogne Base Hospitals or Casualty Clearing Stations trialling Carrel-Dakin tubes in 1916–1917 (TNA MH 106) would test its practical effectiveness.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "question": "Why do Carrel and Dakin argue in 1916 that traditional carbolic antiseptics failed in deep war wounds—and why did their tube irrigation have to follow surgical debridement?",
+              "model_answer": "They explain that strong antiseptics damaged healthy white blood cells while failing to reach anaerobic bacteria buried inside dead muscle pockets. Removing all bruised, contaminated tissue first allowed buffered sodium hypochlorite tubes to flush the entire wound track safely and continuously.",
               "teacher_notes": {
-                "source_context": "Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours."
+                "source_context": "From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916). Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours. **Hinge Question:** Why did the Carrel-Dakin method require complete surgical debridement before chemical irrigation could be effective?"
               },
               "text": "Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells and coagulated proteins without reaching bacteria sheltered in deep muscle crevices.\nOur method involves two vital steps: first, the complete surgical debridement of all devitalised tissue, dead muscle, and accessible foreign matter; second, the continuous or intermittent instillation of a non-irritating antiseptic solution (buffered sodium hypochlorite, 0.5%) through a network of perforated rubber tubes embedded directly into the recesses of the wound.\nThe solution dissolves dead tissue without injuring healthy granulation cells and rapidly sterilises the wound. Cultures taken from the wound track show that bacteria drop to zero within five to eight days, allowing us to perform secondary delayed closure without fear of gangrene.",
               "source_context": "From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916). Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours. **Hinge Question:** Why did the Carrel-Dakin method require complete surgical debridement before chemical irrigation could be effective?",
@@ -44695,15 +45283,16 @@ export default {
               "citation": "British Medical Journal / RAMC Historical Records (Public Domain).",
               "content": "In 1914 and 1915, fractured thigh bones (compound fractures of the femur) resulted in a mortality rate exceeding 80 per cent. The jagged bone ends, vibrating freely in transit over rutted roads, lacerated muscles, severed the femoral artery causing fatal internal haemorrhage, and pierced the skin, allowing lethal soil bacteria into the wound.\nSince the universal introduction of my late uncle Hugh Owen Thomas's knee splint to field ambulances in 1916, this appalling figure has been transformed. Every stretcher bearer is trained to apply the splint before moving a man from the battlefield. The rigid steel side bars and traction stirrup keep the broken bone completely immobilised and under continuous extension. Today, the mortality rate for compound femur fractures stands at less than 20 per cent, and thousands of men are restored to functional limbs.",
               "teacher_notes": {
-                "source_context": "Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics."
+                "source_context": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917). Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics. **Hinge Question:** Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?"
               },
               "text": "In 1914 and 1915, fractured thigh bones (compound fractures of the femur) resulted in a mortality rate exceeding 80 per cent. The jagged bone ends, vibrating freely in transit over rutted roads, lacerated muscles, severed the femoral artery causing fatal internal haemorrhage, and pierced the skin, allowing lethal soil bacteria into the wound.\nSince the universal introduction of my late uncle Hugh Owen Thomas's knee splint to field ambulances in 1916, this appalling figure has been transformed. Every stretcher bearer is trained to apply the splint before moving a man from the battlefield. The rigid steel side bars and traction stirrup keep the broken bone completely immobilised and under continuous extension. Today, the mortality rate for compound femur fractures stands at less than 20 per cent, and thousands of men are restored to functional limbs.",
               "source_context": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917). Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics. **Hinge Question:** Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?",
-              "question": "Study Source C. How useful is Source C for an enquiry into the impact of the Thomas Splint on survival rates on the Western Front?",
-              "model_answer": "Source C is highly useful because Sir Robert Jones—Inspector of Military Orthopaedics who oversaw RAMC training from late 1915—provides army-wide figures showing that immobilising compound femur fractures with the Thomas traction splint slashed mortality from over 80% in 1914–15 to under 20% by 1917. Even though Jones championed his uncle’s invention and focused solely on thigh fractures, his clinical explanation of stopping bone ends severing the femoral artery is authoritative.",
+              "question": "Why did Sir Robert Jones link the Thomas Splint’s drop in thigh-fracture deaths—from over 80% to under 20%—directly to stopping vibration during evacuation?",
+              "model_answer": "Before traction splints were issued, jagged femur ends rattled over rutted roads, severing the femoral artery and dragging soil bacteria deeper into the thigh. Holding the leg taut on the battlefield prevented fatal haemorrhage and shock before the patient ever reached a surgical table, though as Hugh Owen Thomas’s nephew Jones also had personal pride in championing it.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_5_sC.mp3",
               "studio_voice_label": "From an Official Report by Sir R…",
-              "hinge_question": "Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?"
+              "hinge_question": "Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?",
+              "question_badge": "Historical Significance"
             }
           ],
           "content": "<p><span class=\"para-ref\">[3.1]</span> Compound fractures of the thigh bone proved catastrophically deadly early in the war: **eighty percent** of British soldiers with broken femurs died in 1914–1915 from blood loss and shock. During bumpy stretcher carries down zig-zag ditches, powerful thigh muscle spasms pulled jagged bone ends past each other, tearing the **femoral artery** and triggering massive haemorrhage.</p><p><span class=\"para-ref\">[3.2]</span> In December **1915**, Welsh orthopaedic surgeon **Robert Jones** mandated the **Thomas splint** across Western Front medical units. Designed earlier by his uncle Hugh Owen Thomas, the rigid steel frame pulled the injured leg taut via traction. Immobilising sharp bone ends in transit stopped arterial tearing, and survival surged from 20% up to 82% by 1916.</p>",
@@ -44803,10 +45392,10 @@ export default {
           "image_url": "/images/casualty_clearing_station_ww1.jpg",
           "caption": "Official British photograph of the interior of the prefabricated wooden operating theatre hut at No. 23 Casualty Clearing Station at Lozinghem behind the Western Front (IWM Q 33441), equipped with multiple parallel operating tables, electric ceiling lights, instrument trollies, and suspended glass antiseptic reservoirs.",
           "citation": "Imperial War Museum, London, IWM Q 33441 (Public Domain).",
-          "question_badge": "Edexcel Paper 1 • Q2(a) Source Utility",
-          "question_type": "Source Utility",
-          "question": "Study Source A. How useful is this July 1916 photograph of No. 23 Casualty Clearing Station for an enquiry into surgical conditions on the Western Front?",
-          "model_answer": "Unlike muddy dugouts or canvas tents, this prefabricated wooden Nissen/operating hut features washable floors, bright skylights and electric lamps, steam autoclaves, and gowned surgeons—allowing careful **debridement** (cutting away all bruised, soil-contaminated muscle and cloth before stitching the wound).",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Looking at the empty, spotless operating hut with multiple parallel tables and hanging glass reservoirs in Source A, what can this July 1916 photograph show about CCS surgical standards—and why is it an incomplete picture of Somme surgery?",
+          "model_answer": "The whitewashed timber walls, bright overhead electric lamps, parallel operating tables, and suspended antiseptic reservoirs show how forward CCS huts were purpose-built for rapid sterile debridement close to the front. However, because it was photographed completely empty between casualty surges, it hides the overcrowding, blood, and 18-hour surgical shifts of a Somme offensive.",
           "teacher_notes": {
             "source_context": "Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front."
           },
@@ -44816,7 +45405,7 @@ export default {
           "provenance": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q 33441).",
           "source": "/images/casualty_clearing_station_ww1.jpg",
           "hinge_question": "Why was moving emergency debridement forward into wooden CCS huts like Source A—rather than waiting until wounded men reached coastal Base Hospitals—the decisive factor in stopping gas gangrene?",
-          "provenance_clue": "Official photograph taken inside a prefabricated CCS operating hut at Lozinghem (July 1916): shows sterile gowns, overhead lighting, and dual operating tables, though posed between casualty surges rather than during a Somme rush."
+          "provenance_clue": "Official photograph taken inside an empty prefabricated CCS operating hut at Lozinghem (July 1916, IWM Q 33441): accurately records electric lighting, multiple parallel operating tables, and hanging glass reservoirs, though photographed spotless between casualty surges rather than during a Somme rush."
         },
         {
           "id": "med_l25_source_d",
@@ -44825,10 +45414,10 @@ export default {
           "title": "Source B: From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916)",
           "citation": "The Lancet / British Medical Journal (Public Domain).",
           "content": "Traditional antiseptic treatment failed completely in war wounds because chemical agents like carbolic acid killed healthy white blood cells and coagulated proteins without reaching bacteria sheltered in deep muscle crevices.\nOur method involves two vital steps: first, the complete surgical debridement of all devitalised tissue, dead muscle, and accessible foreign matter; second, the continuous or intermittent instillation of a non-irritating antiseptic solution (buffered sodium hypochlorite, 0.5%) through a network of perforated rubber tubes embedded directly into the recesses of the wound.\nThe solution dissolves dead tissue without injuring healthy granulation cells and rapidly sterilises the wound. Cultures taken from the wound track show that bacteria drop to zero within five to eight days, allowing us to perform secondary delayed closure without fear of gangrene.",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source B. How could you follow up Source B to find out more about how effectively the Carrel-Dakin method prevented fatal wound infection at Casualty Clearing Stations and Base Hospitals?",
-          "model_answer": "To follow up Carrel and Dakin’s claim that surgical debridement followed by buffered sodium hypochlorite tube irrigation sterilised deep wounds within five to eight days, a historian could ask whether this method lowered sepsis and amputation rates in busy British hospitals. Comparing surgical ward case-books and amputation statistics from Boulogne Base Hospitals or Casualty Clearing Stations trialling Carrel-Dakin tubes in 1916–1917 (TNA MH 106) would test its practical effectiveness.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why do Carrel and Dakin argue in 1916 that traditional carbolic antiseptics failed in deep war wounds—and why did their tube irrigation have to follow surgical debridement?",
+          "model_answer": "They explain that strong antiseptics damaged healthy white blood cells while failing to reach anaerobic bacteria buried inside dead muscle pockets. Removing all bruised, contaminated tissue first allowed buffered sodium hypochlorite tubes to flush the entire wound track safely and continuously.",
           "teacher_notes": {
             "source_context": "Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours."
           },
@@ -44850,11 +45439,12 @@ export default {
           },
           "text": "In 1914 and 1915, fractured thigh bones (compound fractures of the femur) resulted in a mortality rate exceeding 80 per cent. The jagged bone ends, vibrating freely in transit over rutted roads, lacerated muscles, severed the femoral artery causing fatal internal haemorrhage, and pierced the skin, allowing lethal soil bacteria into the wound.\nSince the universal introduction of my late uncle Hugh Owen Thomas's knee splint to field ambulances in 1916, this appalling figure has been transformed. Every stretcher bearer is trained to apply the splint before moving a man from the battlefield. The rigid steel side bars and traction stirrup keep the broken bone completely immobilised and under continuous extension. Today, the mortality rate for compound femur fractures stands at less than 20 per cent, and thousands of men are restored to functional limbs.",
           "source_context": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917). Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics. **Hinge Question:** Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?",
-          "question": "Study Source C. How useful is Source C for an enquiry into the impact of the Thomas Splint on survival rates on the Western Front?",
-          "model_answer": "Source C is highly useful because Sir Robert Jones—Inspector of Military Orthopaedics who oversaw RAMC training from late 1915—provides army-wide figures showing that immobilising compound femur fractures with the Thomas traction splint slashed mortality from over 80% in 1914–15 to under 20% by 1917. Even though Jones championed his uncle’s invention and focused solely on thigh fractures, his clinical explanation of stopping bone ends severing the femoral artery is authoritative.",
+          "question": "Why did Sir Robert Jones link the Thomas Splint’s drop in thigh-fracture deaths—from over 80% to under 20%—directly to stopping vibration during evacuation?",
+          "model_answer": "Before traction splints were issued, jagged femur ends rattled over rutted roads, severing the femoral artery and dragging soil bacteria deeper into the thigh. Holding the leg taut on the battlefield prevented fatal haemorrhage and shock before the patient ever reached a surgical table, though as Hugh Owen Thomas’s nephew Jones also had personal pride in championing it.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_5_sC.mp3",
           "studio_voice_label": "From an Official Report by Sir R…",
-          "hinge_question": "Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?"
+          "hinge_question": "Why was applying mechanical traction on the battlefield more effective at preventing death than treating shock after arrival at hospital?",
+          "question_badge": "Historical Significance"
         },
         {
           "id": "med_l25_source_c",
@@ -45099,7 +45689,10 @@ export default {
           "pathway": "Cinematic",
           "teacher_guidance": "Short 43-second BBC One dramatic clip visually demonstrating how Alexis Carrel and Henry Dakin's rubber tubes irrigated deep contaminated wounds continuously with sterilised sodium hypochlorite solution. Recommended Watch Window: 00:00–00:43 • Lesson Phase: Visual Mechanism Hook.",
           "viewing_task": "<ol><li><strong>[00:15] Quick Check:</strong> Why did simple surface swabs of carbolic or iodine fail on deep shrapnel wounds, and how did the Carrel-Dakin method solve this?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Surface antiseptics could not penetrate deep lacerated muscle pockets and burned healthy tissue; Carrel-Dakin pumped a precisely measured, mild Dakin's salt-antiseptic solution continuously through perforated rubber tubes right into the base of the open wound.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Surface antiseptics could not penetrate deep lacerated muscle pockets and burned healthy tissue; Carrel-Dakin pumped a precisely measured, mild Dakin's salt-antiseptic solution continuously through perforated rubber tubes right into the base of the open wound.</li></ol>",
+          "channel": "BBC / ERA",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -45110,7 +45703,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Fast-paced 100-second profile of Marie Curie equipping mobile radiology vans and training X-ray operators on the Western Front (alongside British RAMC mobile X-ray vans stationed at CCSs). Recommended Watch Window: 00:00–01:40 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[00:35] Quick Check:</strong> Why was taking two X-rays from different angles before operating vital on the Western Front?</li><li><strong>[01:15] Hinge Question:</strong> Name two technical drawbacks of WWI X-ray machines at Casualty Clearing Stations.</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Two angled X-rays pinpointed exact 3D depth of metal bullets and shrapnel without blind probing that spread bacteria.</li><li><strong>Hinge Question:</strong> Glass X-ray tubes overheated quickly (requiring three machines in rotation), could not detect cloth uniform scraps inside wounds, and exposed patients and operators to long unshielded radiation doses.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Two angled X-rays pinpointed exact 3D depth of metal bullets and shrapnel without blind probing that spread bacteria.</li><li><strong>Hinge Question:</strong> Glass X-ray tubes overheated quickly (requiring three machines in rotation), could not detect cloth uniform scraps inside wounds, and exposed patients and operators to long unshielded radiation doses.</li></ol>",
+          "channel": "HISTORY",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -45121,7 +45717,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Clear 2-minute medical demonstration of Hugh Owen Thomas and Sir Robert Jones's traction splint immobilising compound femur (thighbone) fractures from December 1915 onwards. Recommended Watch Window: 00:00–02:05 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> Why did ~80% of soldiers suffering a compound fracture of the femur die in 1914–1915 before the Thomas Splint was issued widely?</li><li><strong>[01:30] Explain:</strong> To what level did mortality plummet after Robert Jones trained stretcher bearers and CCS teams to fit the Thomas Splint?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Unsplinted jagged thighbones ground together during bumpy stretcher journeys, slicing the femoral artery (massive blood loss), piercing skin (gas gangrene), and causing fatal shock.</li><li><strong>Explain:</strong> Pulling and holding the leg rigid in traction cut compound-femur death rates from ~80% down to below 20% by 1916–1918.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Unsplinted jagged thighbones ground together during bumpy stretcher journeys, slicing the femoral artery (massive blood loss), piercing skin (gas gangrene), and causing fatal shock.</li><li><strong>Explain:</strong> Pulling and holding the leg rigid in traction cut compound-femur death rates from ~80% down to below 20% by 1916–1918.</li></ol>",
+          "channel": "The Dyslexic Medic",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -45132,7 +45731,8 @@ export default {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Edexcel GCSE synthesis connecting wound excision (debridement), the Carrel-Dakin method, the Thomas Splint, and mobile X-ray vans—highlighting why excision remained the gold standard before antibiotics. Recommended Watch Window: 00:00–04:55 • Lesson Phase: Exam Synthesis.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> Define surgical 'wound excision' (debridement) and Delayed Primary Suture.</li><li><strong>[03:30] Challenge:</strong> Why was Carrel-Dakin antiseptic irrigation sometimes impractical during huge offensives like the Somme, making surgical debridement essential?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Cutting away all dead, bruised, and soil-contaminated tissue around a wound and leaving it open to drain until proven infection-free before stitching closed days later.</li><li><strong>Challenge:</strong> Dakin's chemical solution went stale within hours so it had to be mixed fresh on site and flushed every two hours through complex tubing—difficult when thousands of casualties flooded a CCS simultaneously.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Cutting away all dead, bruised, and soil-contaminated tissue around a wound and leaving it open to drain until proven infection-free before stitching closed days later.</li><li><strong>Challenge:</strong> Dakin's chemical solution went stale within hours so it had to be mixed fresh on site and flushed every two hours through complex tubing—difficult when thousands of casualties flooded a CCS simultaneously.</li></ol>",
+          "channel": "MrClokeHistory"
         }
       ],
       "workbook_stages": [
@@ -45777,17 +46377,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What contaminated foreign material had to be cut away alongside dead muscle around bullet tracks?",
-          "q": "What contaminated foreign material had to be cut away alongside dead muscle around bullet tracks?",
-          "options": [
-            "Wool that dissolved into hydrochloric acid",
-            "Cloth that blocked X-ray beams completely",
-            "Contaminated fragments of dirty uniform",
-            "Uniform dye that poisoned blood groups"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Contaminated fragments of dirty uniform",
-          "a": "Contaminated fragments of dirty uniform",
-          "explanation": "Fragments of dirty uniform harboured anaerobic bacteria inside deep lacerations and had to be excised."
+          "tier": "schema",
+          "question": "Why did leaving wounds unstitched or irrigating with diluted bleach outperform 1914 carbolic acid?",
+          "q": "Why did leaving wounds unstitched or irrigating with diluted bleach outperform 1914 carbolic acid?",
+          "options": [
+            "Oxygen and gentle chemical washes killed anaerobic bacteria without burning healthy white blood cells",
+            "Immediate wound stitching starved gas gangrene bacilli by sealing out atmospheric oxygen cleanly",
+            "Strong carbolic acid flowed through perforated tubes to flush dead uniform fragments automatically",
+            "Mild bleach turned deep shrapnel pockets completely sterile without needing surgical excision"
+          ],
+          "answer": "Oxygen and gentle chemical washes killed anaerobic bacteria without burning healthy white blood cells",
+          "a": "Oxygen and gentle chemical washes killed anaerobic bacteria without burning healthy white blood cells",
+          "explanation": "Leaving debrided wounds open let oxygen fight anaerobic microbes, while Dakin's neutral sodium hypochlorite destroyed bacteria while sparing immune cells."
         },
         {
           "stage": 2,
@@ -45805,17 +46410,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What sterilised chemical solution did the Carrel-Dakin method use to flush deep shrapnel wounds?",
-          "q": "What sterilised chemical solution did the Carrel-Dakin method use to flush deep shrapnel wounds?",
-          "options": [
-            "Mild sodium hypochlorite antiseptic solution",
-            "Concentrated carbolic acid spray",
-            "0.2% sodium citrate solution",
-            "Chloroform liquid"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Mild sodium hypochlorite antiseptic solution",
-          "a": "Mild sodium hypochlorite antiseptic solution",
-          "explanation": "Sterilised sodium hypochlorite (mild bleach) killed anaerobic bacteria without burning living white blood cells."
+          "tier": "schema",
+          "question": "How did wartime orthopaedics and wound irrigation both reduce fatal shock and gangrene in transit?",
+          "q": "How did wartime orthopaedics and wound irrigation both reduce fatal shock and gangrene in transit?",
+          "options": [
+            "Taut leg traction stopped bones tearing arteries while perforated tubes flushed deep wound toxins",
+            "Rigid steel splints injected diluted bleach into broken thigh bones during stretcher carries",
+            "Cutting deep lacerations near femoral arteries eliminated arterial bleeding during bumpy trench evacuations",
+            "Perforated rubber tubes pulled shattered femurs straight to raise survival to eighty percent"
+          ],
+          "answer": "Taut leg traction stopped bones tearing arteries while perforated tubes flushed deep wound toxins",
+          "a": "Taut leg traction stopped bones tearing arteries while perforated tubes flushed deep wound toxins",
+          "explanation": "The Thomas splint immobilised broken femurs to lift survival from 20% to 82%, while Carrel-Dakin irrigation continuously washed toxins from jagged cavities."
         },
         {
           "stage": 2,
@@ -45987,17 +46597,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What operational bottleneck did long photographic exposure times cause at busy Clearing Stations?",
-          "q": "What operational bottleneck did long photographic exposure times cause at busy Clearing Stations?",
-          "options": [
-            "Instant radiation burns that forced emergency leg amputations",
-            "Total loss of dynamo electric lighting inside Arras underground caves",
-            "Chemical contamination of chlorinated Battalion drinking water",
-            "Screening delays while thousands of wounded men arrived under fire"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Screening delays while thousands of wounded men arrived under fire",
-          "a": "Screening delays while thousands of wounded men arrived under fire",
-          "explanation": "Long exposure times slowed radiographic screening when mass offensives flooded Clearing Stations."
+          "tier": "schema",
+          "question": "Why did surgeons still have to explore shrapnel wounds manually even after mobile X-ray vans arrived?",
+          "q": "Why did surgeons still have to explore shrapnel wounds manually even after mobile X-ray vans arrived?",
+          "options": [
+            "Beams passed straight through soil and cloth scraps that bred gangrene while tubes overheated",
+            "Engine dynamo generators lacked enough power to reveal dense buried steel fragments on plates",
+            "Blind probing with metal forceps located non-metallic wood splinters faster than dual shadow plates",
+            "Radiographers banned manual debridement whenever glass photographic plates survived bumpy French roads"
+          ],
+          "answer": "Beams passed straight through soil and cloth scraps that bred gangrene while tubes overheated",
+          "a": "Beams passed straight through soil and cloth scraps that bred gangrene while tubes overheated",
+          "explanation": "While dual-angle X-rays pinpointed metal shrapnel cleanly, invisible soil and khaki wool still required manual surgical exploration."
         },
         {
           "stage": 5,
@@ -46438,9 +47053,9 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?",
-            "answer": "Carbolic burned healthy tissue, and stitching trapped anaerobic bacteria inside deep wounds",
-            "explanation": "Surface antiseptics could not reach deep shrapnel tracks, while closing dirty wounds sealed gas gangrene inside."
+            "question": "What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?",
+            "answer": "Deep surgical debridement excising necrotic muscle and dirty uniform cloth",
+            "explanation": "Under general anaesthetic, surgeons cut away all dead, bruised muscle and contaminated uniform fragments."
           },
           {
             "stage": 2,
@@ -46453,6 +47068,18 @@ export default {
             "question": "In 1914, what percentage of British soldiers suffering compound femur fractures died?",
             "answer": "Eighty percent",
             "explanation": "In 1914, 80% of men with compound thigh-bone fractures died from blood loss and surgical shock."
+          },
+          {
+            "stage": 1,
+            "question": "Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?",
+            "answer": "Carbolic burned healthy tissue, and stitching trapped anaerobic bacteria inside deep wounds",
+            "explanation": "Surface antiseptics could not reach deep shrapnel tracks, while closing dirty wounds sealed gas gangrene inside."
+          },
+          {
+            "stage": 3,
+            "question": "Why did compound fractures of the thigh bone (femur) prove so lethal during stretcher evacuation?",
+            "answer": "Muscle spasms pulled jagged bone ends past each other, tearing the femoral artery",
+            "explanation": "Jolting transit made powerful thigh muscles pull sharp bone ends across the femoral artery, causing massive haemorrhage."
           },
           {
             "stage": 4,
@@ -46468,33 +47095,24 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?",
-            "answer": "Deep surgical debridement excising necrotic muscle and dirty uniform cloth",
-            "explanation": "Under general anaesthetic, surgeons cut away all dead, bruised muscle and contaminated uniform fragments."
+            "tier": "schema",
+            "question": "Why did leaving wounds unstitched or irrigating with diluted bleach outperform 1914 carbolic acid?",
+            "answer": "Oxygen and gentle chemical washes killed anaerobic bacteria without burning healthy white blood cells",
+            "explanation": "Leaving debrided wounds open let oxygen fight anaerobic microbes, while Dakin's neutral sodium hypochlorite destroyed bacteria while sparing immune cells."
           },
           {
             "stage": 2,
-            "question": "What sterilised chemical solution did the Carrel-Dakin method use to flush deep shrapnel wounds?",
-            "answer": "Mild sodium hypochlorite antiseptic solution",
-            "explanation": "Sterilised sodium hypochlorite (mild bleach) killed anaerobic bacteria without burning living white blood cells."
-          },
-          {
-            "stage": 3,
-            "question": "Why did compound fractures of the thigh bone (femur) prove so lethal during stretcher evacuation?",
-            "answer": "Muscle spasms pulled jagged bone ends past each other, tearing the femoral artery",
-            "explanation": "Jolting transit made powerful thigh muscles pull sharp bone ends across the femoral artery, causing massive haemorrhage."
-          },
-          {
-            "stage": 4,
-            "question": "How did the RAMC bring diagnostic radiology directly to frontline Casualty Clearing Stations?",
-            "answer": "Deploying fleets of mobile X-ray vans mounted in light trucks",
-            "explanation": "Mobile X-ray vans brought radiographic imaging right up to Casualty Clearing Stations across northern France."
+            "tier": "schema",
+            "question": "How did wartime orthopaedics and wound irrigation both reduce fatal shock and gangrene in transit?",
+            "answer": "Taut leg traction stopped bones tearing arteries while perforated tubes flushed deep wound toxins",
+            "explanation": "The Thomas splint immobilised broken femurs to lift survival from 20% to 82%, while Carrel-Dakin irrigation continuously washed toxins from jagged cavities."
           },
           {
             "stage": 5,
-            "question": "What frequently happened to fragile radiographic equipment when driven over shell-pitted roads?",
-            "answer": "Delicate glass photographic plates shattered in transit",
-            "explanation": "Rough battlefield roads often smashed fragile glass X-ray tubes and photographic plates."
+            "tier": "schema",
+            "question": "Why did surgeons still have to explore shrapnel wounds manually even after mobile X-ray vans arrived?",
+            "answer": "Beams passed straight through soil and cloth scraps that bred gangrene while tubes overheated",
+            "explanation": "While dual-angle X-rays pinpointed metal shrapnel cleanly, invisible soil and khaki wool still required manual surgical exploration."
           }
         ]
       },
@@ -46601,15 +47219,16 @@ export default {
               "citation": "British Medical Journal (June 1918) / Wellcome Collection (Public Domain).",
               "content": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
               "teacher_notes": {
-                "source_context": "Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army."
+                "source_context": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. **Hinge Question:** Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?"
               },
               "text": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
               "source_context": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. **Hinge Question:** Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
-              "question": "Study Source C. How useful is Source C for an enquiry into the development of blood transfusions on the Western Front by 1917?",
-              "model_answer": "Source C is highly useful clinical evidence from US Army doctor Captain Oswald Robertson recording the world’s first battlefield blood depot at Cambrai in November 1917, where 22 ice-packed bottles of citrate-dextrose Group O blood stored up to 26 days saved 11 of 20 shock-stricken casualties. However, it documents one experimental trial at Casualty Clearing Station No. 48 and does not by itself show how widely blood banks spread across the Western Front in 1918.",
+              "question": "Why did Captain Robertson’s ice-packed Cambrai 'blood depot' solve a critical battlefield problem in November 1917—and why is this single report not enough to prove blood banks were universal by 1918?",
+              "model_answer": "Collecting universal Group O blood in advance with sodium citrate and dextrose in ice chests let surgeons transfuse shocked men immediately without needing a live donor beside the table. However, because it records one 22-bottle trial at CCS No. 48, wider 1918 RAMC records are needed to judge how far stored blood spread across the Western Front.",
               "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
               "studio_voice_label": "From a Report by Captain Oswald…",
-              "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?"
+              "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
+              "question_badge": "Reliability & Provenance"
             }
           ],
           "content": "<p><span class=\"para-ref\">[3.1]</span> In autumn **1917**, Canadian-American RAMC medical officer **Captain Oswald Robertson** combined Lewisohn's citrate and Rous-Turner glucose for the creation of a **blood bank** for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p><p><span class=\"para-ref\">[3.2]</span> Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside **iced ammunition boxes** insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, **eleven of the twenty** severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>",
@@ -46667,12 +47286,12 @@ export default {
               "title": "Source D: From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
               "citation": "Harvey Cushing, 'From a Surgeon's Journal: 1915–1918' (Little, Brown and Company / Public Domain).",
               "content": "At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue and introduced sepsis.\nWe have instituted a new operating technique: using local novocaine anaesthesia rather than general ether to prevent cerebral venous congestion, we excise the scalp wound, elevate fractured skull fragments with trephines, and use a small rubber catheter attached to a suction bulb to extract macerated brain tissue, bone chips, and shrapnel fragments. A small electromagnet is then introduced to draw out deep steel splinters. In our last series of 219 consecutive cranial operations, mortality dropped to 28.8 per cent.",
-              "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-              "question_type": "Q2(b) Archival Follow-Up",
-              "question": "Study Source D. How could you follow up Source D to find out more about Major Harvey Cushing’s improvements to brain surgery on the Western Front in 1917?",
-              "model_answer": "To follow up Major Cushing’s diary entry that local novocaine anaesthetic, suction catheters, and electromagnets cut cranial surgery mortality from 50–60% down to 28.8% at Mendinghem CCS, a historian could ask how consistently survival improved across his patients during Third Ypres. Consulting the operative case registers of Casualty Clearing Station No. 46 (July–November 1917) or Cushing’s 1918 British Journal of Surgery clinical series would verify these survival rates.",
+              "question_badge": "Change & Continuity",
+              "question_type": "Change & Continuity",
+              "question": "Why did Major Harvey Cushing replace rough probing and general ether with local novocaine, suction, and electromagnets when operating on brain wounds at Mendinghem CCS in 1917?",
+              "model_answer": "Rough probing had torn healthy brain tissue and driven sepsis deeper, causing 50–60% mortality, while general ether increased dangerous cranial bleeding. Local anaesthetic, gentle suction, and electromagnets let Cushing remove deep metal splinters safely and cut mortality roughly in half.",
               "teacher_notes": {
-                "source_context": "Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern neurosurgery."
+                "source_context": "From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917). Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern neurosurgery. **Hinge Question:** Why did Cushing insist on operating under local anaesthesia rather than general anaesthesia for brain injuries?"
               },
               "text": "At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue and introduced sepsis.\nWe have instituted a new operating technique: using local novocaine anaesthesia rather than general ether to prevent cerebral venous congestion, we excise the scalp wound, elevate fractured skull fragments with trephines, and use a small rubber catheter attached to a suction bulb to extract macerated brain tissue, bone chips, and shrapnel fragments. A small electromagnet is then introduced to draw out deep steel splinters. In our last series of 219 consecutive cranial operations, mortality dropped to 28.8 per cent.",
               "source_context": "From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917). Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern neurosurgery. **Hinge Question:** Why did Cushing insist on operating under local anaesthesia rather than general anaesthesia for brain injuries?",
@@ -46800,11 +47419,12 @@ export default {
           },
           "text": "During the Battle of Cambrai in November 1917, we established an experimental 'blood depot' at Casualty Clearing Station No. 48. Twenty-two units of universal Group O blood were collected in advance from healthy walking-wounded donors into glass bottles containing sodium citrate to prevent clotting and dextrose (glucose) to nourish the red blood cells. The bottles were packed in wooden chests insulated with sawdust and ice.\nOver the next fortnight, twenty patients suffering from severe shock, pallor, and imperceptible pulses due to massive haemorrhage were transfused with blood stored for up to twenty-six days. In eleven cases, the transfusions produced an immediate resurrection: blood pressure rose steadily, colour returned to the lips, and the men survived extensive emergency operations who would otherwise have perished of collapse on the table.",
           "source_context": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. **Hinge Question:** Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
-          "question": "Study Source C. How useful is Source C for an enquiry into the development of blood transfusions on the Western Front by 1917?",
-          "model_answer": "Source C is highly useful clinical evidence from US Army doctor Captain Oswald Robertson recording the world’s first battlefield blood depot at Cambrai in November 1917, where 22 ice-packed bottles of citrate-dextrose Group O blood stored up to 26 days saved 11 of 20 shock-stricken casualties. However, it documents one experimental trial at Casualty Clearing Station No. 48 and does not by itself show how widely blood banks spread across the Western Front in 1918.",
+          "question": "Why did Captain Robertson’s ice-packed Cambrai 'blood depot' solve a critical battlefield problem in November 1917—and why is this single report not enough to prove blood banks were universal by 1918?",
+          "model_answer": "Collecting universal Group O blood in advance with sodium citrate and dextrose in ice chests let surgeons transfuse shocked men immediately without needing a live donor beside the table. However, because it records one 22-bottle trial at CCS No. 48, wider 1918 RAMC records are needed to judge how far stored blood spread across the Western Front.",
           "studio_audio": "/audio/sources/edexcel_medicine/lesson_5_6_sC.mp3",
           "studio_voice_label": "From a Report by Captain Oswald…",
-          "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?"
+          "hinge_question": "Why was universal Group O blood essential for frontline emergency transfusions where laboratory cross-matching was impossible?",
+          "question_badge": "Reliability & Provenance"
         },
         {
           "id": "med_l26_source_d",
@@ -46813,10 +47433,10 @@ export default {
           "title": "Source D: From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
           "citation": "Harvey Cushing, 'From a Surgeon's Journal: 1915–1918' (Little, Brown and Company / Public Domain).",
           "content": "At Casualty Clearing Station 46 near Ypres, the influx of head injuries during the Passchendaele offensive is continuous. Hitherto, penetrating wounds of the skull carried a mortality of over 50 to 60 per cent, largely because rough probing tore healthy brain tissue and introduced sepsis.\nWe have instituted a new operating technique: using local novocaine anaesthesia rather than general ether to prevent cerebral venous congestion, we excise the scalp wound, elevate fractured skull fragments with trephines, and use a small rubber catheter attached to a suction bulb to extract macerated brain tissue, bone chips, and shrapnel fragments. A small electromagnet is then introduced to draw out deep steel splinters. In our last series of 219 consecutive cranial operations, mortality dropped to 28.8 per cent.",
-          "question_badge": "Edexcel Paper 1 • Q2(b) Follow-Up [4 Marks]",
-          "question_type": "Q2(b) Archival Follow-Up",
-          "question": "Study Source D. How could you follow up Source D to find out more about Major Harvey Cushing’s improvements to brain surgery on the Western Front in 1917?",
-          "model_answer": "To follow up Major Cushing’s diary entry that local novocaine anaesthetic, suction catheters, and electromagnets cut cranial surgery mortality from 50–60% down to 28.8% at Mendinghem CCS, a historian could ask how consistently survival improved across his patients during Third Ypres. Consulting the operative case registers of Casualty Clearing Station No. 46 (July–November 1917) or Cushing’s 1918 British Journal of Surgery clinical series would verify these survival rates.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Why did Major Harvey Cushing replace rough probing and general ether with local novocaine, suction, and electromagnets when operating on brain wounds at Mendinghem CCS in 1917?",
+          "model_answer": "Rough probing had torn healthy brain tissue and driven sepsis deeper, causing 50–60% mortality, while general ether increased dangerous cranial bleeding. Local anaesthetic, gentle suction, and electromagnets let Cushing remove deep metal splinters safely and cut mortality roughly in half.",
           "teacher_notes": {
             "source_context": "Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern neurosurgery."
           },
@@ -47054,7 +47674,10 @@ export default {
           "pathway": "Scientific Breakthrough",
           "teacher_guidance": "Edexcel-aligned chronological trace from Karl Landsteiner's ABO blood groups (1901) and Albert Hustin / Richard Lewisohn's sodium citrate anticoagulant (1914–1915), through Richard Weil's refrigeration and Rous & Turner's citrate-glucose solution (1916), to Captain Oswald Robertson's first blood bank before the Battle of Cambrai (November 1917). Recommended Watch Window: 00:00–06:15 • Lesson Phase: Guided Instruction.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> Why could blood only be transfused 'arm-to-arm' via syringe/tube (Geoffrey Keynes's portable kit) in 1914–1915, and which chemicals solved clotting and cell decay?</li><li><strong>[04:15] Explain:</strong> Describe Captain Oswald Robertson's pioneering blood depot at the Battle of Cambrai in November 1917.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Blood clotted within minutes outside the body; Lewisohn added <em>sodium citrate</em> (1915) to stop clotting, and Rous & Turner added <em>citrate-glucose</em> solution (1916) so refrigerated blood stayed viable for up to four weeks.</li><li><strong>Explain:</strong> Before the attack even began, US Army doctor Oswald Robertson bottled 22 units of Type O ('universal donor') blood in citrate-glucose, packed them on ice in ammunition boxes, and treated 20 severely shocked casualties (11 survived).</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Blood clotted within minutes outside the body; Lewisohn added <em>sodium citrate</em> (1915) to stop clotting, and Rous & Turner added <em>citrate-glucose</em> solution (1916) so refrigerated blood stayed viable for up to four weeks.</li><li><strong>Explain:</strong> Before the attack even began, US Army doctor Oswald Robertson bottled 22 units of Type O ('universal donor') blood in citrate-glucose, packed them on ice in ammunition boxes, and treated 20 severely shocked casualties (11 survived).</li></ol>",
+          "channel": "MrClokeHistory",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -47065,7 +47688,10 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Focused GCSE case study of New Zealand-born RAMC surgeon Major Harold Gillies establishing the specialist facial reconstruction hospital at Queen's Hospital, Sidcup (opened June 1917, performing over 11,000 operations on 5,000 men), plus Harvey Cushing's brain surgery magnet/local-anaesthetic advances. Recommended Watch Window: 00:00–06:00 • Lesson Phase: Starter Hook.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> Why did trench warfare produce an unprecedented number of horrific jaw and facial injuries?</li><li><strong>[03:30] Hinge Question:</strong> How did Harold Gillies's 'tubed pedicle' skin graft prevent newly grafted facial skin from rotting with infection?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Soldiers peering above trench parapets exposed their faces to sniper bullets and exploding shrapnel.</li><li><strong>Hinge Question:</strong> Stitching a flap of healthy chest/shoulder skin into a sealed tube kept its living blood vessels intact and sealed out bacteria while the graft grew onto the face before the base was cut free.</li></ol>"
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Soldiers peering above trench parapets exposed their faces to sniper bullets and exploding shrapnel.</li><li><strong>Hinge Question:</strong> Stitching a flap of healthy chest/shoulder skin into a sealed tube kept its living blood vessels intact and sealed out bacteria while the graft grew onto the face before the base was cut free.</li></ol>",
+          "channel": "worcesterjonny",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -47076,7 +47702,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Historical exploration of facial trauma, mirror-free recovery wards and blue hospital benches at Sidcup, sculptor Francis Derwent Wood's 'Tin Noses Shop' masks, and Gillies's multi-stage reconstructions (Tone Alert: sensitive archival photographs of facial injury—preview first). Recommended Watch Window: 02:00–09:00 • Lesson Phase: Historical Empathy.",
           "viewing_task": "<ol><li><strong>[03:00] Recall:</strong> Why were mirrors removed from wards at Queen's Hospital, Sidcup?</li><li><strong>[06:30] Explain:</strong> Alongside plastic surgery, note two key innovations American neurosurgeon Harvey Cushing introduced to cut brain-surgery mortality from ~50% to ~28% by 1917.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> To spare severely disfigured soldiers sudden psychological trauma before staged reconstructive operations restored their features.</li><li><strong>Explain:</strong> Cushing used powerful surgical electromagnets to draw metal fragments cleanly from brain tissue and operated slowly under <em>local</em> anaesthetic instead of general anaesthetic (which dangerously swelled brain pressure).</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> To spare severely disfigured soldiers sudden psychological trauma before staged reconstructive operations restored their features.</li><li><strong>Explain:</strong> Cushing used powerful surgical electromagnets to draw metal fragments cleanly from brain tissue and operated slowly under <em>local</em> anaesthetic instead of general anaesthetic (which dangerously swelled brain pressure).</li></ol>",
+          "channel": "Into the Shadows"
         },
         {
           "type": "era",
@@ -47086,7 +47713,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Official BBC Four ERA documentary in which Dr Michael Mosley visits Sidcup archives to examine Gillies's case notes, pastel surgical paintings by Henry Tonks, and Sailor Walter Yeo's pioneering 1917 eyelid tubed-pedicle reconstruction. Recommended Watch Window: 16:00–25:00 • Lesson Phase: Extension.",
           "viewing_task": "<ol><li><strong>[18:00] Recall:</strong> Why did surgeon-artist Henry Tonks draw pastel portraits of facial-injury patients before and during operations at Sidcup?</li><li><strong>[22:30] Challenge:</strong> How far did the First World War accelerate surgical innovation compared with peacetime medicine?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Colour pastel drawings helped surgical teams map blood-supply tone, scar tissue, and multi-stage reconstruction plans more clearly than black-and-white photographs.</li><li><strong>Challenge:</strong> Mass industrial casualties, government military funding, and shared international medical conferences compressed decades of trial-and-error in blood banking, splinting, X-rays, and plastic surgery into just four years.</li></ol>"
+          "model_answer": "<ol><li><strong>Recall:</strong> Colour pastel drawings helped surgical teams map blood-supply tone, scar tissue, and multi-stage reconstruction plans more clearly than black-and-white photographs.</li><li><strong>Challenge:</strong> Mass industrial casualties, government military funding, and shared international medical conferences compressed decades of trial-and-error in blood banking, splinting, X-rays, and plastic surgery into just four years.</li></ol>",
+          "channel": "BBC / ERA"
         }
       ],
       "workbook_stages": [
@@ -47668,17 +48296,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What exact chemical concentration did Richard Lewisohn establish to stop blood clotting without toxicity?",
-          "q": "What exact chemical concentration did Richard Lewisohn establish to stop blood clotting without toxicity?",
-          "options": [
-            "42% carbolic acid",
-            "10% chloride of lime",
-            "0.2% sodium citrate",
-            "50% liquid glucose"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "0.2% sodium citrate",
-          "a": "0.2% sodium citrate",
-          "explanation": "A non-toxic 0.2% sodium citrate concentration stopped coagulation outside the body safely."
+          "tier": "schema",
+          "question": "How did combining anticoagulants with glucose nourishment make blood stockpiling possible before big offensives?",
+          "q": "How did combining anticoagulants with glucose nourishment make blood stockpiling possible before big offensives?",
+          "options": [
+            "Anticoagulants stopped clotting while chilled glucose nourished red blood cells for four weeks",
+            "Direct syringe-and-tube connections let donors stand beside casualties inside cold insulated iceboxes",
+            "Refrigerated glass flasks kept citrated blood safe for four weeks without needing added sugar",
+            "High chemical concentrations dissolved blood clots inside metal needles within forty-eight hours"
+          ],
+          "answer": "Anticoagulants stopped clotting while chilled glucose nourished red blood cells for four weeks",
+          "a": "Anticoagulants stopped clotting while chilled glucose nourished red blood cells for four weeks",
+          "explanation": "Lewisohn's sodium citrate stopped clotting outside veins for 48 hours, and Rous-Turner citrate-dextrose extended safe chilled storage to four weeks."
         },
         {
           "stage": 1,
@@ -47766,17 +48399,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Ahead of which November 1917 battle did Captain Oswald Robertson stockpile universal donor blood?",
-          "q": "Ahead of which November 1917 battle did Captain Oswald Robertson stockpile universal donor blood?",
-          "options": [
-            "The First Battle of Ypres",
-            "The opening day of the Somme",
-            "The Crimean siege",
-            "The Battle of Cambrai"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "The Battle of Cambrai",
-          "a": "The Battle of Cambrai",
-          "explanation": "Robertson deployed his stored blood bank to support casualties at the November 1917 Battle of Cambrai."
+          "tier": "schema",
+          "question": "How did pre-stored universal blood depots transform resuscitation during the November 1917 tank offensive?",
+          "q": "How did pre-stored universal blood depots transform resuscitation during the November 1917 tank offensive?",
+          "options": [
+            "Chilled Type O bottles in iced boxes saved eleven of twenty critically shocked casualties",
+            "Medics hunted walking-wounded donors mid-battle because Type O bottles broke down within hours",
+            "Twenty-two glass flasks failed to save hopeless blood-loss cases during surprise tank assaults",
+            "Warm sawdust boxes extended shelf life beyond four weeks without needing chilled iceboxes"
+          ],
+          "answer": "Chilled Type O bottles in iced boxes saved eleven of twenty critically shocked casualties",
+          "a": "Chilled Type O bottles in iced boxes saved eleven of twenty critically shocked casualties",
+          "explanation": "Stockpiling 22 universal donor bottles ahead of battle proved pre-stored blood banks could rescue shock casualties previously deemed beyond help."
         },
         {
           "stage": 3,
@@ -47864,17 +48502,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which New Zealand surgeon established Britain's specialist facial reconstruction centre in 1917?",
-          "q": "Which New Zealand surgeon established Britain's specialist facial reconstruction centre in 1917?",
-          "options": [
-            "Harold Gillies",
-            "Harvey Cushing",
-            "Robert Jones",
-            "Howard Florey"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Harold Gillies",
-          "a": "Harold Gillies",
-          "explanation": "In 1917, New Zealand plastic surgeon Harold Gillies founded a specialist centre for horrifically disfigured servicemen."
+          "tier": "schema",
+          "question": "How did specialised reconstruction and neurosurgery preserve both life and dignity for mutilated servicemen?",
+          "q": "How did specialised reconstruction and neurosurgery preserve both life and dignity for mutilated servicemen?",
+          "options": [
+            "Electromagnets removed brain splinters while hollow skin tubes kept facial graft blood vessels alive",
+            "General chloroform anaesthesia prevented brain swelling during over eleven thousand Sidcup facial grafts",
+            "Severing skin tubes early let dental surgeons extract deep steel fragments from cranial wounds",
+            "Silver clips sealed disfigured jaws cleanly without needing living tissue grafts from the forehead"
+          ],
+          "answer": "Electromagnets removed brain splinters while hollow skin tubes kept facial graft blood vessels alive",
+          "a": "Electromagnets removed brain splinters while hollow skin tubes kept facial graft blood vessels alive",
+          "explanation": "Cushing's magnet neurosurgery halved skull-wound mortality, while Gillies' tubed pedicles prevented graft rot to restore faces, speech, and eating."
         },
         {
           "stage": 5,

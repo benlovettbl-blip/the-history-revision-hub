@@ -1026,17 +1026,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l01_q7",
           "stage": 2,
-          "q": "Roughly how old was Edgar Ætheling when Edward died in January 1066?",
-          "question": "Roughly how old was Edgar Ætheling when Edward died in January 1066?",
-          "options": [
-            "Around fourteen",
-            "Forty-five",
-            "Twenty-eight",
-            "Seventy"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Around fourteen",
-          "answer": "Around fourteen",
-          "explanation": "As a boy of around fourteen, Edgar could not command armies against invasion."
+          "tier": "schema",
+          "question": "Why did England's royal council pass over young Edgar Ætheling despite his pure royal blood?",
+          "q": "Why did England's royal council pass over young Edgar Ætheling despite his pure royal blood?",
+          "options": [
+            "Lacking estates, loyal thegns, or battle experience, the boy could not command armies",
+            "Edgar refused the English throne to stay permanently at the royal court in Hungary",
+            "Archbishop Stigand forbade any nephew of King Edward from claiming the Westminster crown",
+            "Northern earls promised full military support to Norway unless Harold Godwinson took power"
+          ],
+          "answer": "Lacking estates, loyal thegns, or battle experience, the boy could not command armies",
+          "a": "Lacking estates, loyal thegns, or battle experience, the boy could not command armies",
+          "explanation": "Facing imminent Norse and Norman invasions, the Witan needed an experienced commander rather than an untested teenager."
         },
         {
           "id": "aqa_norman_england_l01_q8",
@@ -1086,17 +1091,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l01_q11",
           "stage": 3,
-          "q": "Why did Normans accuse Harold Godwinson of perjury in 1066?",
-          "question": "Why did Normans accuse Harold Godwinson of perjury in 1066?",
-          "options": [
-            "They claimed he swore a 1064 oath on relics to back William",
-            "He stole coins from Caen",
-            "He closed Westminster Abbey",
-            "He refused to fight Harald Hardrada"
+          "stages": [
+            3,
+            5
           ],
-          "a": "They claimed he swore a 1064 oath on relics to back William",
-          "answer": "They claimed he swore a 1064 oath on relics to back William",
-          "explanation": "Norman accounts argued Harold broke a sacred vow made in Normandy in 1064."
+          "tier": "schema",
+          "question": "Why did William of Normandy portray his invasion as a holy crusade rather than mere conquest?",
+          "q": "Why did William of Normandy portray his invasion as a holy crusade rather than mere conquest?",
+          "options": [
+            "Claiming Harold broke a sacred relic oath won a papal banner and knights",
+            "English bishops asked Rome to replace Saxon parish priests with Breton castle garrisons",
+            "Pope Alexander II offered seven hundred transport ships if Normandy conquered Norway first",
+            "Edward the Confessor left written wills in Rome naming Normandy his rightful heir"
+          ],
+          "answer": "Claiming Harold broke a sacred relic oath won a papal banner and knights",
+          "a": "Claiming Harold broke a sacred relic oath won a papal banner and knights",
+          "explanation": "Presenting Harold as an oath-breaker gained papal backing and attracted knights across Normandy, Brittany, and Flanders."
         },
         {
           "id": "aqa_norman_england_l01_q12",
@@ -1161,17 +1171,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l01_q16",
           "stage": 4,
-          "q": "How did Hardrada’s northern invasion help Duke William across the Channel?",
-          "question": "How did Hardrada’s northern invasion help Duke William across the Channel?",
-          "options": [
-            "Drawing Harold’s elite troops away from the south coast",
-            "It burned William’s ships at St-Valery",
-            "It crowned Edgar Ætheling in York",
-            "It flooded Pevensey harbour"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Drawing Harold’s elite troops away from the south coast",
-          "answer": "Drawing Harold’s elite troops away from the south coast",
-          "explanation": "Harold had to march north to meet Hardrada, leaving Sussex unguarded."
+          "tier": "schema",
+          "question": "How did family rivalry inside the House of Godwin aid foreign invasions against King Harold?",
+          "q": "How did family rivalry inside the House of Godwin aid foreign invasions against King Harold?",
+          "options": [
+            "Exiled Tostig joined Hardrada's longships, drawing Harold's elite troops away from southern coasts",
+            "Tostig surrendered southern English castles to Breton knights before Harold reached London",
+            "Northumbrian thegns paid Danish ships to guard Sussex against Norman landing fleets",
+            "Harold banished loyal earls from Wessex, leaving northern coastlines completely undefended in summer"
+          ],
+          "answer": "Exiled Tostig joined Hardrada's longships, drawing Harold's elite troops away from southern coasts",
+          "a": "Exiled Tostig joined Hardrada's longships, drawing Harold's elite troops away from southern coasts",
+          "explanation": "Backing Tostig's expulsion turned Harold's brother into a bitter ally who guided Norway's invasion north."
         },
         {
           "id": "aqa_norman_england_l01_q17",
@@ -2086,15 +2101,15 @@ const unitData = {
           },
           {
             "stage": 2,
-            "question": "Why did Edgar Ætheling possess the strongest hereditary royal bloodline in 1066?",
-            "answer": "He was grandson of Edmund Ironside and Edward’s great-nephew",
-            "explanation": "Edgar belonged directly to the ancient royal House of Wessex."
+            "question": "Where had young Edgar Ætheling grown up far from English politics?",
+            "answer": "Hungary",
+            "explanation": "Exiled as a child, Edgar returned to England without estates or loyal warriors."
           },
           {
             "stage": 3,
-            "question": "On what date was Earl Harold Godwinson crowned King Harold II?",
-            "answer": "6 January 1066",
-            "explanation": "Harold moved rapidly to be crowned the very day after Edward’s death."
+            "question": "Which vital English advantages supported Harold Godwinson’s claim?",
+            "answer": "More land than Edward, crushed Welsh raiders, and Witan backing",
+            "explanation": "Harold was England’s richest earl and most proven commander."
           },
           {
             "stage": 4,
@@ -2116,27 +2131,30 @@ const unitData = {
           },
           {
             "stage": 2,
-            "question": "Where had young Edgar Ætheling grown up far from English politics?",
-            "answer": "Hungary",
-            "explanation": "Exiled as a child, Edgar returned to England without estates or loyal warriors."
+            "question": "Why did Edgar Ætheling possess the strongest hereditary royal bloodline in 1066?",
+            "answer": "He was grandson of Edmund Ironside and Edward’s great-nephew",
+            "explanation": "Edgar belonged directly to the ancient royal House of Wessex."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did England's royal council pass over young Edgar Ætheling despite his pure royal blood?",
+            "answer": "Lacking estates, loyal thegns, or battle experience, the boy could not command armies",
+            "explanation": "Facing imminent Norse and Norman invasions, the Witan needed an experienced commander rather than an untested teenager."
           },
           {
             "stage": 3,
-            "question": "Which vital English advantages supported Harold Godwinson’s claim?",
-            "answer": "More land than Edward, crushed Welsh raiders, and Witan backing",
-            "explanation": "Harold was England’s richest earl and most proven commander."
+            "tier": "schema",
+            "question": "Why did William of Normandy portray his invasion as a holy crusade rather than mere conquest?",
+            "answer": "Claiming Harold broke a sacred relic oath won a papal banner and knights",
+            "explanation": "Presenting Harold as an oath-breaker gained papal backing and attracted knights across Normandy, Brittany, and Flanders."
           },
           {
             "stage": 4,
-            "question": "Why had Northumbrian thegns driven out Earl Tostig in 1065?",
-            "answer": "Harsh taxes",
-            "explanation": "Harold supported the northern rebels’ choice of Morcar, turning Tostig against him."
-          },
-          {
-            "stage": 5,
-            "question": "How did William win Pope Alexander II’s consecrated papal banner?",
-            "answer": "By promising to reform the English Church and remove Stigand",
-            "explanation": "Papal blessing turned William’s invasion into a morally endorsed crusade."
+            "tier": "schema",
+            "question": "How did family rivalry inside the House of Godwin aid foreign invasions against King Harold?",
+            "answer": "Exiled Tostig joined Hardrada's longships, drawing Harold's elite troops away from southern coasts",
+            "explanation": "Backing Tostig's expulsion turned Harold's brother into a bitter ally who guided Norway's invasion north."
           }
         ]
       },
@@ -2249,17 +2267,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l02_q8",
           "stage": 2,
-          "q": "On what elevated ridge did Harold’s tired army deploy on the evening of 13 October?",
-          "question": "On what elevated ridge did Harold’s tired army deploy on the evening of 13 October?",
-          "options": [
-            "Senlac Ridge",
-            "Telham Hill",
-            "Clifford’s Mound",
-            "New Forest"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Senlac Ridge",
-          "answer": "Senlac Ridge",
-          "explanation": "Senlac Ridge blocked the dry road from Hastings north toward London."
+          "tier": "schema",
+          "question": "How did events in northern England and coastal Sussex leave King Harold's army dangerously vulnerable?",
+          "q": "How did events in northern England and coastal Sussex leave King Harold's army dangerously vulnerable?",
+          "options": [
+            "Stamford Bridge cost elite warriors while Sussex burning goaded weary troops straight south",
+            "Gate Fulford wiped out all southern fyrd levies before William built timber forts",
+            "Harold left his housecarls behind in York and marched south with untrained fishermen",
+            "Norse ships trapped English transports at Pevensey until Norman horsemen encircled London"
+          ],
+          "answer": "Stamford Bridge cost elite warriors while Sussex burning goaded weary troops straight south",
+          "a": "Stamford Bridge cost elite warriors while Sussex burning goaded weary troops straight south",
+          "explanation": "Fighting two major campaigns within three weeks drained Harold's best troops and denied him northern reinforcements."
         },
         {
           "id": "aqa_norman_england_l02_q9",
@@ -2309,17 +2332,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l02_q12",
           "stage": 3,
-          "q": "Why did morning Norman infantry and Breton cavalry fail to break the ridge?",
-          "question": "Why did morning Norman infantry and Breton cavalry fail to break the ridge?",
-          "options": [
-            "Slick slope, locked timber shields, and Danish battle-axes",
-            "William left his horses in Normandy",
-            "Rain flooded all bows at dawn",
-            "Hardrada attacked the Normans from behind"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Slick slope, locked timber shields, and Danish battle-axes",
-          "answer": "Slick slope, locked timber shields, and Danish battle-axes",
-          "explanation": "For roughly six hours, downhill momentum favoured the defenders."
+          "tier": "schema",
+          "question": "Why did Anglo-Saxon shieldwall tactics hold all morning before collapsing in the afternoon?",
+          "q": "Why did Anglo-Saxon shieldwall tactics hold all morning before collapsing in the afternoon?",
+          "options": [
+            "Steep slopes and battle-axes repelled early charges until feigned retreats and plunging arrows struck",
+            "Norman cavalry lacked chainmail armour until afternoon supply ships landed at Pevensey Bay",
+            "Breton knights surrendered at midday before fresh Flemish troops joined the battle",
+            "Thick forest mud forced housecarls to abandon axes and fight bare-handed down the hill"
+          ],
+          "answer": "Steep slopes and battle-axes repelled early charges until feigned retreats and plunging arrows struck",
+          "a": "Steep slopes and battle-axes repelled early charges until feigned retreats and plunging arrows struck",
+          "explanation": "Hilltop cohesion resisted uphill assaults until disciplined fake retreats and high-angle archery thinned the line."
         },
         {
           "id": "aqa_norman_england_l02_q13",
@@ -2414,17 +2442,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l02_q19",
           "stage": 5,
-          "q": "Why did Earls Edwin and Morcar hesitate to mount a new English army after Hastings?",
-          "question": "Why did Earls Edwin and Morcar hesitate to mount a new English army after Hastings?",
-          "options": [
-            "England lost its crowned king and experienced warriors in one battle",
-            "William already signed Domesday Book",
-            "Normans surrendered Dover",
-            "The Pope banned English earls"
+          "stages": [
+            4,
+            5
           ],
-          "a": "England lost its crowned king and experienced warriors in one battle",
-          "answer": "England lost its crowned king and experienced warriors in one battle",
-          "explanation": "Heavy casualties among the housecarls shattered English central coordination."
+          "tier": "schema",
+          "question": "Why did surviving English earls submit to William in late 1066 instead of raising new armies?",
+          "q": "Why did surviving English earls submit to William in late 1066 instead of raising new armies?",
+          "options": [
+            "Losing king and experienced warriors left surviving earls hesitant while William encircled London",
+            "King Harold escaped north by sea and ordered Edwin and Morcar to yield London",
+            "Pope Alexander II threatened to excommunicate any English noble resisting Norman cavalry",
+            "Three hundred Viking longships returned to Dover and joined Duke William's siege army"
+          ],
+          "answer": "Losing king and experienced warriors left surviving earls hesitant while William encircled London",
+          "a": "Losing king and experienced warriors left surviving earls hesitant while William encircled London",
+          "explanation": "Hastings wiped out England's leadership and elite housecarls in a single day, leaving resistance fragmented."
         },
         {
           "id": "aqa_norman_england_l02_q20",
@@ -3291,10 +3324,22 @@ const unitData = {
             "explanation": "Harold’s forced march caught the Vikings completely off guard on 25 September."
           },
           {
+            "stage": 1,
+            "question": "Which two leaders died during the Battle of Stamford Bridge on 25 September 1066?",
+            "answer": "Harald Hardrada and Tostig",
+            "explanation": "Both the Norwegian king and Harold’s exiled brother fell beside the Derwent."
+          },
+          {
             "stage": 2,
             "question": "Where did Duke William’s fleet land unopposed on 28 September 1066?",
             "answer": "Pevensey Bay",
             "explanation": "Because Harold had stood down his southern fleet on 8 September, Sussex lay unguarded."
+          },
+          {
+            "stage": 2,
+            "question": "What sharp military innovation did Normans erect immediately inside Pevensey and at Hastings?",
+            "answer": "Pre-cut timber castles",
+            "explanation": "Anglo-Saxon England lacked rapid-build motte-and-bailey castles before 1066."
           },
           {
             "stage": 3,
@@ -3315,34 +3360,25 @@ const unitData = {
             "explanation": "Harold and both loyal brothers fell fighting near the summit at dusk."
           },
           {
-            "stage": 1,
-            "question": "Which two leaders died during the Battle of Stamford Bridge on 25 September 1066?",
-            "answer": "Harald Hardrada and Tostig",
-            "explanation": "Both the Norwegian king and Harold’s exiled brother fell beside the Derwent."
-          },
-          {
             "stage": 2,
-            "question": "What sharp military innovation did Normans erect immediately inside Pevensey and at Hastings?",
-            "answer": "Pre-cut timber castles",
-            "explanation": "Anglo-Saxon England lacked rapid-build motte-and-bailey castles before 1066."
+            "tier": "schema",
+            "question": "How did events in northern England and coastal Sussex leave King Harold's army dangerously vulnerable?",
+            "answer": "Stamford Bridge cost elite warriors while Sussex burning goaded weary troops straight south",
+            "explanation": "Fighting two major campaigns within three weeks drained Harold's best troops and denied him northern reinforcements."
           },
           {
             "stage": 3,
-            "question": "Which natural features guarded Harold’s rear and flanks on Senlac Ridge?",
-            "answer": "Anderida forest and muddy valleys",
-            "explanation": "Marshy flanks prevented easy Norman cavalry encirclements."
-          },
-          {
-            "stage": 4,
-            "question": "How did Norman feigned retreats break the Anglo-Saxon shieldwall?",
-            "answer": "Cavalry pretended to flee until fyrd troops broke line, then wheeled back",
-            "explanation": "Repeated fake retreats stripped soldiers from the crest and opened fatal gaps."
+            "tier": "schema",
+            "question": "Why did Anglo-Saxon shieldwall tactics hold all morning before collapsing in the afternoon?",
+            "answer": "Steep slopes and battle-axes repelled early charges until feigned retreats and plunging arrows struck",
+            "explanation": "Hilltop cohesion resisted uphill assaults until disciplined fake retreats and high-angle archery thinned the line."
           },
           {
             "stage": 5,
-            "question": "How did part-time fyrd troops react once news spread that King Harold II was dead?",
-            "answer": "They fled into Anderida forest while housecarls fought on",
-            "explanation": "Without a living royal leader, the surviving fyrd dissolved into the dusk."
+            "tier": "schema",
+            "question": "Why did surviving English earls submit to William in late 1066 instead of raising new armies?",
+            "answer": "Losing king and experienced warriors left surviving earls hesitant while William encircled London",
+            "explanation": "Hastings wiped out England's leadership and elite housecarls in a single day, leaving resistance fragmented."
           }
         ]
       },
@@ -3395,17 +3431,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l03_q4",
           "stage": 1,
-          "q": "Roughly how long did it take forced local labourers to throw up a timber motte-and-bailey fort?",
-          "question": "Roughly how long did it take forced local labourers to throw up a timber motte-and-bailey fort?",
-          "options": [
-            "One to two weeks",
-            "Five years",
-            "Six months",
-            "Two centuries"
+          "stages": [
+            1,
+            2
           ],
-          "a": "One to two weeks",
-          "answer": "One to two weeks",
-          "explanation": "Speed made timber motte-and-bailey forts ideal for rapid occupation."
+          "tier": "schema",
+          "question": "Why did fewer than ten thousand Normans build timber motte-and-bailey forts so rapidly across England?",
+          "q": "Why did fewer than ten thousand Normans build timber motte-and-bailey forts so rapidly across England?",
+          "options": [
+            "Timber forts planted across strategic river crossings and restless towns secured royal control",
+            "Anglo-Saxon stone burhs collapsed during storms and left English villages without wooden shelters",
+            "Marcher earls refused to collect Danegeld silver unless every village erected a stone keep",
+            "Norman horsemen preferred sleeping inside steep earth ditches rather than walled towns"
+          ],
+          "answer": "Timber forts planted across strategic river crossings and restless towns secured royal control",
+          "a": "Timber forts planted across strategic river crossings and restless towns secured royal control",
+          "explanation": "Raised in one or two weeks by forced labour, timber castles projected armed control over two million English."
         },
         {
           "id": "aqa_norman_england_l03_q5",
@@ -3515,17 +3556,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l03_q12",
           "stage": 3,
-          "q": "How did William persuade King Sweyn’s Danish fleet to abandon York in 1069?",
-          "question": "How did William persuade King Sweyn’s Danish fleet to abandon York in 1069?",
-          "options": [
-            "He paid the Danes silver to leave",
-            "He burned all two hundred longships",
-            "He married Sweyn’s daughter",
-            "He handed Northumbria to Denmark"
+          "stages": [
+            2,
+            3
           ],
-          "a": "He paid the Danes silver to leave",
-          "answer": "He paid the Danes silver to leave",
-          "explanation": "Paying silver stripped northern rebels of crucial naval support."
+          "tier": "schema",
+          "question": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
+          "q": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
+          "options": [
+            "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+            "Exeter citizens refused to pay Danegeld after Gytha returned from Flanders with Scottish armies",
+            "Archbishop Lanfranc urged royal columns to clear Yorkshire farmland for royal deer forests",
+            "Norman earls in Durham asked William to burn northern farms so Domesday values fell"
+          ],
+          "answer": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+          "a": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+          "explanation": "Repeated revolts backed by foreign fleets convinced William that only destroying northern survival could prevent invasion."
         },
         {
           "id": "aqa_norman_england_l03_q13",
@@ -3635,17 +3681,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l03_q20",
           "stage": 5,
-          "q": "What did the collapse of the 1075 Revolt of the Earls prove about William’s rule?",
-          "question": "What did the collapse of the 1075 Revolt of the Earls prove about William’s rule?",
-          "options": [
-            "English fyrd troops and Norman bishops backed William against greedy earls",
-            "Normans had lost control of London",
-            "Danes conquered Norfolk permanently",
-            "Castles were abandoned across England"
+          "stages": [
+            4,
+            5
           ],
-          "a": "English fyrd troops and Norman bishops backed William against greedy earls",
-          "answer": "English fyrd troops and Norman bishops backed William against greedy earls",
-          "explanation": "With English fyrd support behind Lanfranc, rebels found zero public backing."
+          "tier": "schema",
+          "question": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
+          "q": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
+          "options": [
+            "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+            "Every surviving Anglo-Saxon thegn fled to Norfolk and handed estates peacefully to Roger",
+            "Two hundred Danish ships sank off Cambridgeshire before Hereward could reach Ely marshes",
+            "Breton and Marcher earls surrendered voluntarily once William pardoned Waltheof at Winchester"
+          ],
+          "answer": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+          "a": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+          "explanation": "By 1075 English levies and Norman clergy actively defended William's throne against rebellious great earls."
         }
       ],
       "exam_practice": [
@@ -4500,6 +4551,12 @@ const unitData = {
             "explanation": "Timber motte-and-bailey forts could rise in one to two weeks at key crossings."
           },
           {
+            "stage": 1,
+            "question": "Which three borderland counties formed William’s heavily fortified Marcher earldoms?",
+            "answer": "Chester, Shrewsbury, and Hereford",
+            "explanation": "Marcher earls enjoyed special tax and castle powers to guard the Welsh frontier."
+          },
+          {
             "stage": 2,
             "question": "Who rallied citizens inside Exeter against William’s taxes during early 1068?",
             "answer": "Harold’s mother Gytha Thorkelsdóttir",
@@ -4524,34 +4581,31 @@ const unitData = {
             "explanation": "Ralph and Roger resented losing royal patronage while William stayed in Normandy."
           },
           {
-            "stage": 1,
-            "question": "Which three borderland counties formed William’s heavily fortified Marcher earldoms?",
-            "answer": "Chester, Shrewsbury, and Hereford",
-            "explanation": "Marcher earls enjoyed special tax and castle powers to guard the Welsh frontier."
-          },
-          {
             "stage": 2,
             "question": "How did William treat Exeter’s citizens once they surrendered after an eighteen-day siege?",
             "answer": "The city yielded on generous terms after eighteen days",
             "explanation": "Measured mercy encouraged peaceful submission while a new castle secured future loyalty."
           },
           {
-            "stage": 3,
-            "question": "What did William’s soldiers systematically destroy during the 1069–70 Harrying of the North?",
-            "answer": "Barns, iron ploughs, cattle, and seed grain",
-            "explanation": "Scorched-earth destruction caused mass winter starvation across Yorkshire and Durham."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did fewer than ten thousand Normans build timber motte-and-bailey forts so rapidly across England?",
+            "answer": "Timber forts planted across strategic river crossings and restless towns secured royal control",
+            "explanation": "Raised in one or two weeks by forced labour, timber castles projected armed control over two million English."
           },
           {
-            "stage": 4,
-            "question": "Which rich abbey did Hereward and Danish allies raid before Norman Abbot Turold arrived?",
-            "answer": "Peterborough Abbey",
-            "explanation": "Hereward carried off golden abbey treasures before Norman soldiers seized them."
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
+            "answer": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+            "explanation": "Repeated revolts backed by foreign fleets convinced William that only destroying northern survival could prevent invasion."
           },
           {
             "stage": 5,
-            "question": "Who stepped in as regent during 1075 to excommunicate and block the rebellious earls?",
-            "answer": "Archbishop Lanfranc",
-            "explanation": "Lanfranc worked alongside English fyrd forces to trap Roger behind the River Severn."
+            "tier": "schema",
+            "question": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
+            "answer": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+            "explanation": "By 1075 English levies and Norman clergy actively defended William's throne against rebellious great earls."
           }
         ]
       },
@@ -4649,17 +4703,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l04_q7",
           "stage": 2,
-          "q": "Why did King William personally arrest his half-brother Bishop Odo of Bayeux in 1082?",
-          "question": "Why did King William personally arrest his half-brother Bishop Odo of Bayeux in 1082?",
-          "options": [
-            "Odo hired knights to chase the papacy without permission",
-            "Odo backed Hereward at Ely",
-            "Odo surrendered Normandy to Scotland",
-            "Odo refused to build Dover Castle"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Odo hired knights to chase the papacy without permission",
-          "answer": "Odo hired knights to chase the papacy without permission",
-          "explanation": "William claimed he arrested the Earl of Kent rather than the Bishop of Bayeux."
+          "tier": "schema",
+          "question": "How did King William prevent even his richest barons from building rival power bases?",
+          "q": "How did King William prevent even his richest barons from building rival power bases?",
+          "options": [
+            "Keeping silver taxes at Winchester, scattering fiefs, and jailing ambitious kin preserved authority",
+            "William banned all Marcher barons from building castles or holding shire courts anywhere",
+            "Royal writs ordered English bishops to seize every baron's estate after twelve months",
+            "Only native Anglo-Saxon earls were permitted to hold compact lands outside Sussex"
+          ],
+          "answer": "Keeping silver taxes at Winchester, scattering fiefs, and jailing ambitious kin preserved authority",
+          "a": "Keeping silver taxes at Winchester, scattering fiefs, and jailing ambitious kin preserved authority",
+          "explanation": "Splitting estates across shires, controlling treasury silver, and arresting Odo proved no noble stood above the king."
         },
         {
           "id": "aqa_norman_england_l04_q8",
@@ -4724,17 +4783,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l04_q12",
           "stage": 3,
-          "q": "Why did dividing Normandy and England upset cross-Channel Norman barons in 1087?",
-          "question": "Why did dividing Normandy and England upset cross-Channel Norman barons in 1087?",
-          "options": [
-            "It forced barons into divided cross-Channel allegiance",
-            "They wanted England ruled from Norway",
-            "They hated having silver coinage",
-            "They wished to join the peasants"
+          "stages": [
+            3,
+            4
           ],
-          "a": "It forced barons into divided cross-Channel allegiance",
-          "answer": "It forced barons into divided cross-Channel allegiance",
-          "explanation": "Nobles owning estates in both realms feared losing one set if war broke out."
+          "tier": "schema",
+          "question": "Why did William I's 1087 division of England and Normandy immediately spark baronial rebellion?",
+          "q": "Why did William I's 1087 division of England and Normandy immediately spark baronial rebellion?",
+          "options": [
+            "Cross-Channel barons hated serving two rival brothers and plotted to unite both lands",
+            "Robert Curthose ordered English sheriffs to arrest bishops loyal to Archbishop Lanfranc",
+            "Prince Henry spent his five thousand pounds hiring Pevensey soldiers to invade France",
+            "Norman law barred any English knight from holding land unless Normandy ruled London"
+          ],
+          "answer": "Cross-Channel barons hated serving two rival brothers and plotted to unite both lands",
+          "a": "Cross-Channel barons hated serving two rival brothers and plotted to unite both lands",
+          "explanation": "Holding estates on both sides of the Channel made divided allegiance dangerous whenever Robert and Rufus quarrelled."
         },
         {
           "id": "aqa_norman_england_l04_q13",
@@ -4814,17 +4878,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l04_q18",
           "stage": 5,
-          "q": "How did William II Rufus gain control of Normandy from Robert Curthose in 1096?",
-          "question": "How did William II Rufus gain control of Normandy from Robert Curthose in 1096?",
-          "options": [
-            "Paying ten thousand marks to lease Normandy while Robert went on crusade",
-            "Invading Paris with Danish fleets",
-            "Marrying Robert’s sister",
-            "Trading London for Caen"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Paying ten thousand marks to lease Normandy while Robert went on crusade",
-          "answer": "Paying ten thousand marks to lease Normandy while Robert went on crusade",
-          "explanation": "Heavy Danegeld taxes funded Rufus’s huge loan securing Normandy."
+          "tier": "schema",
+          "question": "How did William I's second son keep England united in 1088 yet lose monastic goodwill by 1100?",
+          "q": "How did William I's second son keep England united in 1088 yet lose monastic goodwill by 1100?",
+          "options": [
+            "English soldiers crushed baronial rebels, yet heavy Danegeld and empty bishoprics angered monks",
+            "Norman mercenaries abolished royal taxes permanently while handing Winchester treasury rents to abbeys",
+            "Scottish King Malcolm III defended Rochester against rebels while Flambard built parish schools",
+            "Pevensey castle surrendered to Robert Curthose in return for mild forest hunting rights"
+          ],
+          "answer": "English soldiers crushed baronial rebels, yet heavy Danegeld and empty bishoprics angered monks",
+          "a": "English soldiers crushed baronial rebels, yet heavy Danegeld and empty bishoprics angered monks",
+          "explanation": "Rufus kept promises long enough to beat Odo, then taxed heavily and exploited vacant churches to fund wars."
         },
         {
           "id": "aqa_norman_england_l04_q19",
@@ -5709,10 +5778,16 @@ const unitData = {
             "explanation": "Winchester served as England’s traditional royal treasury and tax hub."
           },
           {
+            "stage": 1,
+            "question": "What official documents stamped with the Great Seal carried William’s orders across England?",
+            "answer": "Royal writs",
+            "explanation": "William kept England’s crisp Old English and Latin writ system working smoothly."
+          },
+          {
             "stage": 2,
-            "question": "Why did William I scatter newly granted English estates across several counties outside the Marches?",
-            "answer": "Scattered estates across counties rather than giant compact duchies",
-            "explanation": "Fragmented estates reduced the chance of baronial civil war."
+            "question": "In which three towns did William I hold his grand annual crown-wearings?",
+            "answer": "Winchester, Westminster, and Gloucester",
+            "explanation": "Wearing his crown at Easter, Whitsun, and Christmas displayed majestic royal authority."
           },
           {
             "stage": 3,
@@ -5733,34 +5808,31 @@ const unitData = {
             "explanation": "Flambard pioneered aggressive feudal reliefs and seized Church vacancy revenues."
           },
           {
-            "stage": 1,
-            "question": "What official documents stamped with the Great Seal carried William’s orders across England?",
-            "answer": "Royal writs",
-            "explanation": "William kept England’s crisp Old English and Latin writ system working smoothly."
+            "stage": 2,
+            "question": "Why did William I scatter newly granted English estates across several counties outside the Marches?",
+            "answer": "Scattered estates across counties rather than giant compact duchies",
+            "explanation": "Fragmented estates reduced the chance of baronial civil war."
           },
           {
             "stage": 2,
-            "question": "In which three towns did William I hold his grand annual crown-wearings?",
-            "answer": "Winchester, Westminster, and Gloucester",
-            "explanation": "Wearing his crown at Easter, Whitsun, and Christmas displayed majestic royal authority."
+            "tier": "schema",
+            "question": "How did King William prevent even his richest barons from building rival power bases?",
+            "answer": "Keeping silver taxes at Winchester, scattering fiefs, and jailing ambitious kin preserved authority",
+            "explanation": "Splitting estates across shires, controlling treasury silver, and arresting Odo proved no noble stood above the king."
           },
           {
             "stage": 3,
-            "question": "Which second son raced to Winchester to claim England’s crown and silver treasury in 1087?",
-            "answer": "William II Rufus",
-            "explanation": "William carried his dying father’s letter to Archbishop Lanfranc in September 1087."
-          },
-          {
-            "stage": 4,
-            "question": "How did William II Rufus persuade ordinary English fyrd troops to fight for him in 1088?",
-            "answer": "Promising mild laws, lower taxes, and hunting rights",
-            "explanation": "Thousands of English soldiers preferred Rufus’s royal promises over cruel barons."
+            "tier": "schema",
+            "question": "Why did William I's 1087 division of England and Normandy immediately spark baronial rebellion?",
+            "answer": "Cross-Channel barons hated serving two rival brothers and plotted to unite both lands",
+            "explanation": "Holding estates on both sides of the Channel made divided allegiance dangerous whenever Robert and Rufus quarrelled."
           },
           {
             "stage": 5,
-            "question": "How did William II Rufus gain control of Normandy from Robert Curthose in 1096?",
-            "answer": "Paying ten thousand marks to lease Normandy while Robert went on crusade",
-            "explanation": "Heavy Danegeld taxes funded Rufus’s huge loan securing Normandy."
+            "tier": "schema",
+            "question": "How did William I's second son keep England united in 1088 yet lose monastic goodwill by 1100?",
+            "answer": "English soldiers crushed baronial rebels, yet heavy Danegeld and empty bishoprics angered monks",
+            "explanation": "Rufus kept promises long enough to beat Odo, then taxed heavily and exploited vacant churches to fund wars."
           }
         ]
       },
@@ -5873,17 +5945,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l05_q8",
           "stage": 2,
-          "q": "What cash payment increasingly replaced physical knight service by the 1090s under Rufus?",
-          "question": "What cash payment increasingly replaced physical knight service by the 1090s under Rufus?",
-          "options": [
-            "Scutage",
-            "Murdrum",
-            "Wergild",
-            "Relief"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Scutage",
-          "answer": "Scutage",
-          "explanation": "Barons paid shield money (scutage) so the king could hire mercenary troops."
+          "tier": "schema",
+          "question": "How did feudal landholding and subinfeudation turn conquered English soil into an army?",
+          "q": "How did feudal landholding and subinfeudation turn conquered English soil into an army?",
+          "options": [
+            "Barons carved estates into manors for knights owing unpaid cavalry and castle guard",
+            "Peasants paid annual silver scutage instead of working on any baron's demesne farm",
+            "King William divided royal estates evenly among native ceorls who guarded Dover Castle",
+            "Tenants-in-chief abolished mounted warriors and relied solely on part-time village spearmen"
+          ],
+          "answer": "Barons carved estates into manors for knights owing unpaid cavalry and castle guard",
+          "a": "Barons carved estates into manors for knights owing unpaid cavalry and castle guard",
+          "explanation": "Passing land down the feudal pyramid funded warhorses and chainmail in exchange for reliable military service."
         },
         {
           "id": "aqa_norman_england_l05_q9",
@@ -5903,17 +5980,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l05_q10",
           "stage": 3,
-          "q": "How many days a week did an unfree villein typically owe unpaid work on the lord’s demesne?",
-          "question": "How many days a week did an unfree villein typically owe unpaid work on the lord’s demesne?",
-          "options": [
-            "Two or three days",
-            "Seven days",
-            "One day a year",
-            "Zero days"
+          "stages": [
+            3,
+            5
           ],
-          "a": "Two or three days",
-          "answer": "Two or three days",
-          "explanation": "Villeins worked two to three days weekly plus extra harvest boon-days."
+          "tier": "schema",
+          "question": "Why did conquest worsen daily freedom for English villagers even while chattel slavery declined?",
+          "q": "Why did conquest worsen daily freedom for English villagers even while chattel slavery declined?",
+          "options": [
+            "Once-free ceorls sank into unfree villeins bound to manors, owing unpaid labour and fees",
+            "Norman barons forced surviving English earls to plough lordly strips alongside cottars",
+            "Villagers lost all scattered farm strips and lived permanently inside crowded stone castles",
+            "Sheriffs barred rural peasants from baking bread or grinding wheat anywhere in England"
+          ],
+          "answer": "Once-free ceorls sank into unfree villeins bound to manors, owing unpaid labour and fees",
+          "a": "Once-free ceorls sank into unfree villeins bound to manors, owing unpaid labour and fees",
+          "explanation": "Standardised manorial duties restricted movement and marriage while imposing compulsory labour and lordly tolls."
         },
         {
           "id": "aqa_norman_england_l05_q11",
@@ -5993,17 +6075,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l05_q16",
           "stage": 4,
-          "q": "What happened to a baron’s fiefs under forfeiture if he broke homage or rebelled?",
-          "question": "What happened to a baron’s fiefs under forfeiture if he broke homage or rebelled?",
-          "options": [
-            "Instant forfeiture to the king",
-            "They passed straight to his eldest brother",
-            "Peasants divided the manor",
-            "The Pope sold them in Rome"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Instant forfeiture to the king",
-          "answer": "Instant forfeiture to the king",
-          "explanation": "Forfeiture gave the king fresh land patronage to reward loyal knights."
+          "tier": "schema",
+          "question": "How did inheritance customs and treason forfeitures strengthen the Norman Crown over barons?",
+          "q": "How did inheritance customs and treason forfeitures strengthen the Norman Crown over barons?",
+          "options": [
+            "Primogeniture kept estates intact while heavy reliefs, wardship, and forfeitures enriched the king",
+            "Dividing estates among younger sons prevented tenants-in-chief from affording iron chainmail",
+            "Royal wardship allowed underage heirs to sell manor lands freely without royal permission",
+            "Treason fines passed automatically to local parish priests instead of the Winchester treasury"
+          ],
+          "answer": "Primogeniture kept estates intact while heavy reliefs, wardship, and forfeitures enriched the king",
+          "a": "Primogeniture kept estates intact while heavy reliefs, wardship, and forfeitures enriched the king",
+          "explanation": "Feudal succession rules preserved wealthy knight-supplying estates while giving kings lucrative leverage over heirs."
         },
         {
           "id": "aqa_norman_england_l05_q17",
@@ -6913,34 +7000,16 @@ const unitData = {
             "explanation": "William retained roughly 20% for the Crown and granted the rest to barons and the Church."
           },
           {
-            "stage": 2,
-            "question": "How many days of unpaid military knight service did a knight normally owe each year?",
-            "answer": "Forty days",
-            "explanation": "Forty days’ cavalry service plus castle-guard formed the backbone of Norman defence."
-          },
-          {
-            "stage": 3,
-            "question": "Roughly what share of England’s population were peasants working at the base of feudalism?",
-            "answer": "Over ninety per cent",
-            "explanation": "Nine out of ten people farmed the countryside as villeins, bordars, or cottars."
-          },
-          {
-            "stage": 4,
-            "question": "How did Norman primogeniture differ from older Anglo-Saxon inheritance custom?",
-            "answer": "The eldest son inherited the entire estate intact",
-            "explanation": "Keeping estates whole preserved enough income to afford knights and castles."
-          },
-          {
-            "stage": 5,
-            "question": "By 1086, roughly how much of England’s land remained in native Anglo-Saxon hands?",
-            "answer": "Less than five per cent",
-            "explanation": "Within twenty years, almost the entire native aristocracy was swept away."
-          },
-          {
             "stage": 1,
             "question": "Roughly how many Norman tenants-in-chief held land directly from the king?",
             "answer": "Around two hundred",
             "explanation": "About 200 barons and bishops received vast scattered estates."
+          },
+          {
+            "stage": 2,
+            "question": "How many days of unpaid military knight service did a knight normally owe each year?",
+            "answer": "Forty days",
+            "explanation": "Forty days’ cavalry service plus castle-guard formed the backbone of Norman defence."
           },
           {
             "stage": 2,
@@ -6950,21 +7019,42 @@ const unitData = {
           },
           {
             "stage": 3,
-            "question": "How many days a week did an unfree villein typically owe unpaid work on the lord’s demesne?",
-            "answer": "Two or three days",
-            "explanation": "Villeins worked two to three days weekly plus extra harvest boon-days."
-          },
-          {
-            "stage": 4,
-            "question": "What was a feudal \"relief\" paid to the Norman king?",
-            "answer": "A cash tax paid by an heir before receiving land",
-            "explanation": "William II Rufus and Flambard raised inheritance reliefs steeply for revenue."
+            "question": "Roughly what share of England’s population were peasants working at the base of feudalism?",
+            "answer": "Over ninety per cent",
+            "explanation": "Nine out of ten people farmed the countryside as villeins, bordars, or cottars."
           },
           {
             "stage": 5,
-            "question": "Which two native Englishmen remained the sole notable lay tenants-in-chief in 1086?",
-            "answer": "Thurkill of Arden and Colswein of Lincoln",
-            "explanation": "Only two small English-born tenants-in-chief survived alongside Norman magnates."
+            "question": "By 1086, roughly how much of England’s land remained in native Anglo-Saxon hands?",
+            "answer": "Less than five per cent",
+            "explanation": "Within twenty years, almost the entire native aristocracy was swept away."
+          },
+          {
+            "stage": 4,
+            "question": "How did Norman primogeniture differ from older Anglo-Saxon inheritance custom?",
+            "answer": "The eldest son inherited the entire estate intact",
+            "explanation": "Keeping estates whole preserved enough income to afford knights and castles."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did feudal landholding and subinfeudation turn conquered English soil into an army?",
+            "answer": "Barons carved estates into manors for knights owing unpaid cavalry and castle guard",
+            "explanation": "Passing land down the feudal pyramid funded warhorses and chainmail in exchange for reliable military service."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did conquest worsen daily freedom for English villagers even while chattel slavery declined?",
+            "answer": "Once-free ceorls sank into unfree villeins bound to manors, owing unpaid labour and fees",
+            "explanation": "Standardised manorial duties restricted movement and marriage while imposing compulsory labour and lordly tolls."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did inheritance customs and treason forfeitures strengthen the Norman Crown over barons?",
+            "answer": "Primogeniture kept estates intact while heavy reliefs, wardship, and forfeitures enriched the king",
+            "explanation": "Feudal succession rules preserved wealthy knight-supplying estates while giving kings lucrative leverage over heirs."
           }
         ]
       },
@@ -7017,17 +7107,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l06_q4",
           "stage": 1,
-          "q": "In trial by ordeal with blessed cold water, what signalled a suspect was guilty?",
-          "question": "In trial by ordeal with blessed cold water, what signalled a suspect was guilty?",
-          "options": [
-            "Floating on the surface",
-            "Sinking straight down",
-            "Walking ten paces",
-            "Praying in Latin"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Floating on the surface",
-          "answer": "Floating on the surface",
-          "explanation": "Pure holy water was thought to reject sinful people by refusing to let them sink."
+          "tier": "schema",
+          "question": "How did Norman rulers blend Anglo-Saxon village policing with their own warrior legal customs?",
+          "q": "How did Norman rulers blend Anglo-Saxon village policing with their own warrior legal customs?",
+          "options": [
+            "Sheriffs kept hundred courts and ordeals while Normans added duels, royal fines, and hanging",
+            "William abolished all shire and hundred courts and replaced priests with knightly juries",
+            "Victims' families still received traditional wergild compensation instead of paying royal treasury fines",
+            "Norman barons ended red-hot iron tests immediately because Church councils banned ordeals"
+          ],
+          "answer": "Sheriffs kept hundred courts and ordeals while Normans added duels, royal fines, and hanging",
+          "a": "Sheriffs kept hundred courts and ordeals while Normans added duels, royal fines, and hanging",
+          "explanation": "Preserving Saxon local policing kept order cheaply while martial duels and harsh royal fines protected Norman conquerors."
         },
         {
           "id": "aqa_norman_england_l06_q5",
@@ -7137,17 +7232,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l06_q12",
           "stage": 3,
-          "q": "Why did Forest laws also generate major income for Norman kings besides hunting pleasure?",
-          "question": "Why did Forest laws also generate major income for Norman kings besides hunting pleasure?",
-          "options": [
-            "Through heavy woodland fines",
-            "Monks paid rent to hunt boar",
-            "Danes paid toll to sail through Hampshire",
-            "Knights bought deer antlers"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Through heavy woodland fines",
-          "answer": "Through heavy woodland fines",
-          "explanation": "Royal foresters enforced stiff monetary fines over ordinary woodland use."
+          "tier": "schema",
+          "question": "Why did royal Forest laws deepen hatred between Norman kings and ordinary English villagers?",
+          "q": "Why did royal Forest laws deepen hatred between Norman kings and ordinary English villagers?",
+          "options": [
+            "Kings cleared hamlets for deer hunting, banned village weapons, and imposed cruel mutilation",
+            "Forest officials forced every villager over twelve to raise wild boars without wages",
+            "Normans fenced off southern arable fields so sheep could no longer graze summer fallow",
+            "Hundred courts fined peasants forty-six marks whenever royal hounds crossed manor boundaries"
+          ],
+          "answer": "Kings cleared hamlets for deer hunting, banned village weapons, and imposed cruel mutilation",
+          "a": "Kings cleared hamlets for deer hunting, banned village weapons, and imposed cruel mutilation",
+          "explanation": "Turning nearly a third of England into protected royal hunting reserves stripped peasants of food, firewood, and safety."
         },
         {
           "id": "aqa_norman_england_l06_q13",
@@ -7257,17 +7357,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l06_q20",
           "stage": 5,
-          "q": "How did the Domesday Book help William I and William II Rufus squeeze maximum revenue?",
-          "question": "How did the Domesday Book help William I and William II Rufus squeeze maximum revenue?",
-          "options": [
-            "Spotting under-taxed manors to raise Danegeld and feudal reliefs",
-            "Selling Domesday books to merchants",
-            "Ending all land taxes permanently",
-            "Closing Winchester mints"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Spotting under-taxed manors to raise Danegeld and feudal reliefs",
-          "answer": "Spotting under-taxed manors to raise Danegeld and feudal reliefs",
-          "explanation": "Exact counts of ploughs and villagers stopped barons dodging royal tax."
+          "tier": "schema",
+          "question": "How did a feared 1085 Danish invasion scare produce permanent royal financial and political control?",
+          "q": "How did a feared 1085 Danish invasion scare produce permanent royal financial and political control?",
+          "options": [
+            "Commissioners counted manors and ploughs to raise Danegeld while knights swore direct loyalty",
+            "King Cnut IV invaded Gloucester and forced English sheriffs to pay tribute in silver",
+            "Barons burned sheepskin tax rolls at Salisbury so Danegeld rates could never rise",
+            "Seven royal circuits excused northern counties permanently from paying feudal reliefs or rents"
+          ],
+          "answer": "Commissioners counted manors and ploughs to raise Danegeld while knights swore direct loyalty",
+          "a": "Commissioners counted manors and ploughs to raise Danegeld while knights swore direct loyalty",
+          "explanation": "Surveying every plough and holding eliminated hidden revenues, while Salisbury oaths bound knights directly to the Crown."
         }
       ],
       "exam_practice": [
@@ -8111,10 +8216,22 @@ const unitData = {
             "explanation": "Every male over twelve belonged to a tithing responsible for court attendance."
           },
           {
+            "stage": 1,
+            "question": "Which two physical tests were used in Anglo-Saxon and Norman trial by ordeal?",
+            "answer": "Red-hot iron and cold water",
+            "explanation": "Priests blessed iron or water believing God healed the innocent or rejected the guilty."
+          },
+          {
             "stage": 2,
             "question": "Which new form of judicial proof did Normans introduce for serious disputes?",
             "answer": "Trial by battle",
             "explanation": "Normans settled disputed land or treason accusations via combat, trusting God to back truth."
+          },
+          {
+            "stage": 2,
+            "question": "What was the murdrum fine imposed by William I?",
+            "answer": "A collective fine on a hundred if a murdered Norman’s killer escaped",
+            "explanation": "Paying up to 46 marks forced communities to surrender guerrilla attackers within five days."
           },
           {
             "stage": 3,
@@ -8136,33 +8253,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "Which two physical tests were used in Anglo-Saxon and Norman trial by ordeal?",
-            "answer": "Red-hot iron and cold water",
-            "explanation": "Priests blessed iron or water believing God healed the innocent or rejected the guilty."
-          },
-          {
-            "stage": 2,
-            "question": "What was the murdrum fine imposed by William I?",
-            "answer": "A collective fine on a hundred if a murdered Norman’s killer escaped",
-            "explanation": "Paying up to 46 marks forced communities to surrender guerrilla attackers within five days."
+            "tier": "schema",
+            "question": "How did Norman rulers blend Anglo-Saxon village policing with their own warrior legal customs?",
+            "answer": "Sheriffs kept hundred courts and ordeals while Normans added duels, royal fines, and hanging",
+            "explanation": "Preserving Saxon local policing kept order cheaply while martial duels and harsh royal fines protected Norman conquerors."
           },
           {
             "stage": 3,
-            "question": "Which famous Hampshire hunting reserve saw villages cleared under William I’s Forest laws?",
-            "answer": "The New Forest",
-            "explanation": "Located conveniently near Winchester treasury, the New Forest angered local peasants deeply."
-          },
-          {
-            "stage": 4,
-            "question": "How many settlements across England did Domesday commissioners inspect in roughly eight months?",
-            "answer": "13,418 settlements",
-            "explanation": "Seven circuits of royal inspectors questioned sworn juries across the country."
+            "tier": "schema",
+            "question": "Why did royal Forest laws deepen hatred between Norman kings and ordinary English villagers?",
+            "answer": "Kings cleared hamlets for deer hunting, banned village weapons, and imposed cruel mutilation",
+            "explanation": "Turning nearly a third of England into protected royal hunting reserves stripped peasants of food, firewood, and safety."
           },
           {
             "stage": 5,
-            "question": "Where were the completed Great and Little Domesday volumes stored securely?",
-            "answer": "Winchester royal treasury",
-            "explanation": "Treasury clerks guarded the volumes inside a triple-locked oak chest at Winchester."
+            "tier": "schema",
+            "question": "How did a feared 1085 Danish invasion scare produce permanent royal financial and political control?",
+            "answer": "Commissioners counted manors and ploughs to raise Danegeld while knights swore direct loyalty",
+            "explanation": "Surveying every plough and holding eliminated hidden revenues, while Salisbury oaths bound knights directly to the Crown."
           }
         ]
       },
@@ -8215,17 +8323,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l07_q4",
           "stage": 1,
-          "q": "Why did Norman barons keep Anglo-Saxon farming rhythms largely intact?",
-          "question": "Why did Norman barons keep Anglo-Saxon farming rhythms largely intact?",
-          "options": [
-            "They wanted profitable manors rather than broken harvests",
-            "They did not know what wheat looked like",
-            "Pope Alexander forbade new crops",
-            "Every Norman baron farmed his own strips"
+          "stages": [
+            1,
+            3
           ],
-          "a": "They wanted profitable manors rather than broken harvests",
-          "answer": "They wanted profitable manors rather than broken harvests",
-          "explanation": "Manor wealth funded knights, castles, and church patronage."
+          "tier": "schema",
+          "question": "Why did open-field farming and peasant cottages alter so little after 1066?",
+          "q": "Why did open-field farming and peasant cottages alter so little after 1066?",
+          "options": [
+            "Barons wanted profitable harvests, leaving traditional open strips, wooden ploughs, and cottages intact",
+            "Norman knights spoke fluent Old English and rebuilt every wooden cottage in Caen limestone",
+            "King William outlawed horse ploughing and ordered every village to abolish crop rotation",
+            "Peasants earned high cash wages that allowed families to replace earth floors with glass"
+          ],
+          "answer": "Barons wanted profitable harvests, leaving traditional open strips, wooden ploughs, and cottages intact",
+          "a": "Barons wanted profitable harvests, leaving traditional open strips, wooden ploughs, and cottages intact",
+          "explanation": "New lords depended on uninterrupted food production, changing village ownership and rents rather than farming techniques."
         },
         {
           "id": "aqa_norman_england_l07_q5",
@@ -8365,17 +8478,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l07_q14",
           "stage": 4,
-          "q": "What extra fee did Norman lords force villagers to pay when grinding corn or baking bread?",
-          "question": "What extra fee did Norman lords force villagers to pay when grinding corn or baking bread?",
-          "options": [
-            "Mill and bread-oven fees",
-            "Papal banner taxes",
-            "Scutage fees",
-            "Shipbuilding levies"
+          "stages": [
+            2,
+            4
           ],
-          "a": "Mill and bread-oven fees",
-          "answer": "Mill and bread-oven fees",
-          "explanation": "Lords monopolised local mills and ovens to extract extra grain and cash."
+          "tier": "schema",
+          "question": "Why did surviving peasants in peaceful southern shires still experience bitter economic hardship under Normans?",
+          "q": "Why did surviving peasants in peaceful southern shires still experience bitter economic hardship under Normans?",
+          "options": [
+            "To fund Normandy wars and castles, lords raised rents and drained wealth abroad",
+            "Southern harvests failed every autumn because French bailiffs banned barley and rye cultivation",
+            "William I scorched every peaceful Hampshire village during his Christmas march to Winchester",
+            "Peasants stopped brewing weak ale after local parish priests closed village watermills"
+          ],
+          "answer": "To fund Normandy wars and castles, lords raised rents and drained wealth abroad",
+          "a": "To fund Normandy wars and castles, lords raised rents and drained wealth abroad",
+          "explanation": "Even outside war zones, steeper rents, compulsory fees, and loss of freedom squeezed rural livelihoods."
         },
         {
           "id": "aqa_norman_england_l07_q15",
@@ -8455,17 +8573,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l07_q20",
           "stage": 5,
-          "q": "Why do historians stress comparing regions carefully when judging rural change?",
-          "question": "Why do historians stress comparing regions carefully when judging rural change?",
-          "options": [
-            "Peaceful Hampshire hamlets contrasted with scarred Yorkshire valleys",
-            "Every county stayed identical",
-            "Only towns existed in 1086",
-            "Peasants moved entirely into priories"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Peaceful Hampshire hamlets contrasted with scarred Yorkshire valleys",
-          "answer": "Peaceful Hampshire hamlets contrasted with scarred Yorkshire valleys",
-          "explanation": "Regional contrast between untouched manors and harried Yorkshire is essential."
+          "tier": "schema",
+          "question": "Why must historians compare different English regions when evaluating how much rural life changed?",
+          "q": "Why must historians compare different English regions when evaluating how much rural life changed?",
+          "options": [
+            "Peaceful Hampshire hamlets kept open strips while Yorkshire valleys carried 1069 war devastation",
+            "Northern Yorkshire manors grew richer after 1070 while Hampshire villages lay completely waste",
+            "Only coastal towns experienced feudal rents whereas inland counties stayed free of Forest laws",
+            "Welsh border villages avoided war damage while Cambridgeshire Fens welcomed stone manor towers"
+          ],
+          "answer": "Peaceful Hampshire hamlets kept open strips while Yorkshire valleys carried 1069 war devastation",
+          "a": "Peaceful Hampshire hamlets kept open strips while Yorkshire valleys carried 1069 war devastation",
+          "explanation": "Continuity in quiet counties contrasted sharply with scorched march routes and decades of northern waste."
         }
       ],
       "exam_practice": [
@@ -9304,9 +9427,9 @@ const unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "How were village arable fields arranged under the open-field system before and after 1066?",
-            "answer": "Two or three huge shared fields split into narrow strips",
-            "explanation": "Open-field strip farming rotated wheat, barley, and fallow land unchanged."
+            "question": "Who usually directed daily ploughing and village tasks on a Norman manor?",
+            "answer": "An English village reeve or bailiff",
+            "explanation": "Norman knights relied on experienced English reeves to keep farming productive."
           },
           {
             "stage": 2,
@@ -9334,9 +9457,9 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "Who usually directed daily ploughing and village tasks on a Norman manor?",
-            "answer": "An English village reeve or bailiff",
-            "explanation": "Norman knights relied on experienced English reeves to keep farming productive."
+            "question": "How were village arable fields arranged under the open-field system before and after 1066?",
+            "answer": "Two or three huge shared fields split into narrow strips",
+            "explanation": "Open-field strip farming rotated wheat, barley, and fallow land unchanged."
           },
           {
             "stage": 2,
@@ -9345,22 +9468,25 @@ const unitData = {
             "explanation": "Weak small beer stayed fresh and avoided dirty pond sickness."
           },
           {
-            "stage": 3,
-            "question": "How did peasant cottages stay warm inside during freezing winters without chimneys?",
-            "answer": "Smoke from a central hearth drifted out through roof thatch",
-            "explanation": "Cottages were cramped, dark, smoky one- or two-room shelters."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did open-field farming and peasant cottages alter so little after 1066?",
+            "answer": "Barons wanted profitable harvests, leaving traditional open strips, wooden ploughs, and cottages intact",
+            "explanation": "New lords depended on uninterrupted food production, changing village ownership and rents rather than farming techniques."
           },
           {
             "stage": 4,
-            "question": "What extra fee did Norman lords force villagers to pay when grinding corn or baking bread?",
-            "answer": "Mill and bread-oven fees",
-            "explanation": "Lords monopolised local mills and ovens to extract extra grain and cash."
+            "tier": "schema",
+            "question": "Why did surviving peasants in peaceful southern shires still experience bitter economic hardship under Normans?",
+            "answer": "To fund Normandy wars and castles, lords raised rents and drained wealth abroad",
+            "explanation": "Even outside war zones, steeper rents, compulsory fees, and loss of freedom squeezed rural livelihoods."
           },
           {
             "stage": 5,
-            "question": "What visible change loomed over many Norman villages compared with Edward’s reign?",
-            "answer": "French-speaking bailiff, stone tower, and steeper rents",
-            "explanation": "New French lords extracted steeper dues backed by nearby fortifications."
+            "tier": "schema",
+            "question": "Why must historians compare different English regions when evaluating how much rural life changed?",
+            "answer": "Peaceful Hampshire hamlets kept open strips while Yorkshire valleys carried 1069 war devastation",
+            "explanation": "Continuity in quiet counties contrasted sharply with scorched march routes and decades of northern waste."
           }
         ]
       },
@@ -9413,17 +9539,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l08_q4",
           "stage": 1,
-          "q": "In which towns did Normans plant separate \"French boroughs\" beside older English streets?",
-          "question": "In which towns did Normans plant separate \"French boroughs\" beside older English streets?",
-          "options": [
-            "Norwich, Nottingham, and Hereford",
-            "Edinburgh and Paris",
-            "Cluny and Caen",
-            "Stamford Bridge only"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Norwich, Nottingham, and Hereford",
-          "answer": "Norwich, Nottingham, and Hereford",
-          "explanation": "New French boroughs enjoyed special trading privileges beside castle gates."
+          "tier": "schema",
+          "question": "How did early post-1066 castle destruction give way to booming urban growth by the 1090s?",
+          "q": "How did early post-1066 castle destruction give way to booming urban growth by the 1090s?",
+          "options": [
+            "Domestic peace, stone building sites, new markets, and cross-Channel trade attracted fresh settlers",
+            "King William banned rural farming so villagers had to move inside walled trading burhs",
+            "Danish fleets reopened northern shipping lanes that flooded London with Norwegian timber",
+            "French knights abandoned wooden castles and dismantled urban markets across coastal ports"
+          ],
+          "answer": "Domestic peace, stone building sites, new markets, and cross-Channel trade attracted fresh settlers",
+          "a": "Domestic peace, stone building sites, new markets, and cross-Channel trade attracted fresh settlers",
+          "explanation": "Once castles secured order, construction work, licensed markets, and Channel trade turned towns into thriving hubs."
         },
         {
           "id": "aqa_norman_england_l08_q5",
@@ -9533,17 +9664,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l08_q12",
           "stage": 3,
-          "q": "Who were the urban middle class of \"burgesses\" in Norman England?",
-          "question": "Who were the urban middle class of \"burgesses\" in Norman England?",
-          "options": [
-            "Free townsfolk paying fixed annual cash rent",
-            "Royal foresters",
-            "Armed Viking housecarls",
-            "Unfree manor slaves"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Free townsfolk paying fixed annual cash rent",
-          "answer": "Free townsfolk paying fixed annual cash rent",
-          "explanation": "Burgesses bridged the gap between rural peasants and landed knights."
+          "tier": "schema",
+          "question": "Why did chartered boroughs and royal protection attract both runaway peasants and Jewish financiers?",
+          "q": "Why did chartered boroughs and royal protection attract both runaway peasants and Jewish financiers?",
+          "options": [
+            "Towns granted burgage freedom after a year while kings protected vital Jewish moneylenders",
+            "Guilds offered peasants free stone houses while Christian bishops ran urban lending banks",
+            "Chartered boroughs abolished annual cash rents and outlawed all cross-Channel wool merchants",
+            "Runaway villeins gained baronial fiefs if they financed abbey repairs in Lincoln"
+          ],
+          "answer": "Towns granted burgage freedom after a year while kings protected vital Jewish moneylenders",
+          "a": "Towns granted burgage freedom after a year while kings protected vital Jewish moneylenders",
+          "explanation": "Borough charters promised legal freedom for fled villeins, while royal protection enabled Jewish credit to fund stone projects."
         },
         {
           "id": "aqa_norman_england_l08_q13",
@@ -9653,17 +9789,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l08_q20",
           "stage": 5,
-          "q": "Which townspeople benefited most from Norman commercial and architectural shifts by c1100?",
-          "question": "Which townspeople benefited most from Norman commercial and architectural shifts by c1100?",
-          "options": [
-            "Port burgesses, French artisans, and royal treasurers",
-            "Yorkshire farmers in harried valleys",
-            "Poachers inside royal forests",
-            "Ousted Saxon earls"
+          "stages": [
+            2,
+            5
           ],
-          "a": "Port burgesses, French artisans, and royal treasurers",
-          "answer": "Port burgesses, French artisans, and royal treasurers",
-          "explanation": "Channel commerce and stone building booms created thriving town opportunities."
+          "tier": "schema",
+          "question": "How did Norman rule deepen both economic wealth and cultural divides across English society?",
+          "q": "How did Norman rule deepen both economic wealth and cultural divides across English society?",
+          "options": [
+            "Channel wool exports enriched urban traders while rulers spoke a different court language",
+            "Peasants abandoned Old English entirely to speak French at village sheep markets",
+            "Royal treasurers outlawed Gascon wine imports so silver stayed inside rural shires",
+            "Stone building projects paid high wages that ended inequality between villeins and barons"
+          ],
+          "answer": "Channel wool exports enriched urban traders while rulers spoke a different court language",
+          "a": "Channel wool exports enriched urban traders while rulers spoke a different court language",
+          "explanation": "Urban commerce thrived on southern trade, yet bilingual rule separated French-speaking elites from English peasants."
         }
       ],
       "exam_practice": [
@@ -10518,6 +10659,12 @@ const unitData = {
             "explanation": "Linking England to Normandy pivoted commerce south across the English Channel."
           },
           {
+            "stage": 2,
+            "question": "What raw English product surged as the chief export to Flemish cloth-making towns?",
+            "answer": "Raw sheep wool",
+            "explanation": "English wool fed booming looms in Ghent, Bruges, and Ypres."
+          },
+          {
             "stage": 3,
             "question": "What key privilege defined \"burgage tenure\" for free town burgesses?",
             "answer": "Paying fixed cash rent with zero forced farm labour",
@@ -10542,28 +10689,25 @@ const unitData = {
             "explanation": "Urban motte-and-bailey forts demolished dense English neighbourhoods."
           },
           {
-            "stage": 2,
-            "question": "What raw English product surged as the chief export to Flemish cloth-making towns?",
-            "answer": "Raw sheep wool",
-            "explanation": "English wool fed booming looms in Ghent, Bruges, and Ypres."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did early post-1066 castle destruction give way to booming urban growth by the 1090s?",
+            "answer": "Domestic peace, stone building sites, new markets, and cross-Channel trade attracted fresh settlers",
+            "explanation": "Once castles secured order, construction work, licensed markets, and Channel trade turned towns into thriving hubs."
           },
           {
             "stage": 3,
-            "question": "What were the main functions of craft and merchant guilds in Norman towns?",
-            "answer": "Inspected weights, cloth quality, and trained young apprentices",
-            "explanation": "Guilds guarded local traders from undercutting while maintaining honest weights."
-          },
-          {
-            "stage": 4,
-            "question": "From which Norman city did King William I invite Jewish financiers to settle in England?",
-            "answer": "Rouen",
-            "explanation": "Jewish merchants moved from Rouen into London, Lincoln, and Norwich under royal protection."
+            "tier": "schema",
+            "question": "Why did chartered boroughs and royal protection attract both runaway peasants and Jewish financiers?",
+            "answer": "Towns granted burgage freedom after a year while kings protected vital Jewish moneylenders",
+            "explanation": "Borough charters promised legal freedom for fled villeins, while royal protection enabled Jewish credit to fund stone projects."
           },
           {
             "stage": 5,
-            "question": "Which tongue continued to be spoken daily by over ninety per cent of England’s population?",
-            "answer": "Old English",
-            "explanation": "Ordinary villagers and street traders spoke English, gradually absorbing French loanwords."
+            "tier": "schema",
+            "question": "How did Norman rule deepen both economic wealth and cultural divides across English society?",
+            "answer": "Channel wool exports enriched urban traders while rulers spoke a different court language",
+            "explanation": "Urban commerce thrived on southern trade, yet bilingual rule separated French-speaking elites from English peasants."
           }
         ]
       },
@@ -10616,17 +10760,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l09_q4",
           "stage": 1,
-          "q": "Which native English bishop was widely respected for personal devotion before and after 1066?",
-          "question": "Which native English bishop was widely respected for personal devotion before and after 1066?",
-          "options": [
-            "Wulfstan of Worcester",
-            "Bishop Odo",
-            "Ranulf Flambard",
-            "Roger of Montgomery"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Wulfstan of Worcester",
-          "answer": "Wulfstan of Worcester",
-          "explanation": "Wulfstan survived 1070s Normanisation thanks to spotless piety and care."
+          "tier": "schema",
+          "question": "Why did Rome back William's 1066 invasion and rapid removal of senior English clergy after 1070?",
+          "q": "Why did Rome back William's 1066 invasion and rapid removal of senior English clergy after 1070?",
+          "options": [
+            "Rome condemned pluralism and unrecognised Archbishop Stigand, welcoming Norman monks to reform bishops",
+            "Anglo-Saxon parishes refused to baptise children or hold Mass in local villages",
+            "English bishops demanded higher taxes from continental monasteries before Hastings",
+            "King William promised to move England's chief cathedral from Canterbury to Caen"
+          ],
+          "answer": "Rome condemned pluralism and unrecognised Archbishop Stigand, welcoming Norman monks to reform bishops",
+          "a": "Rome condemned pluralism and unrecognised Archbishop Stigand, welcoming Norman monks to reform bishops",
+          "explanation": "Papal reformers saw Stigand's irregular appointment and clerical abuses as urgent reasons to support Norman renewal."
         },
         {
           "id": "aqa_norman_england_l09_q5",
@@ -10736,17 +10885,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l09_q12",
           "stage": 3,
-          "q": "Where had Archbishop Lanfranc previously served as abbot before coming to England?",
-          "question": "Where had Archbishop Lanfranc previously served as abbot before coming to England?",
-          "options": [
-            "Caen in Normandy",
-            "Cluny in Burgundy",
-            "Durham in Northumbria",
-            "Exeter in Devon"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Caen in Normandy",
-          "answer": "Caen in Normandy",
-          "explanation": "Lanfranc ran William’s flagship Saint-Étienne abbey at Caen."
+          "tier": "schema",
+          "question": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
+          "q": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
+          "options": [
+            "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+            "Lanfranc expelled every married village priest immediately and replaced them with Italian novices",
+            "Bishops allowed future cathedral canons to pass parish lands freely to their eldest sons",
+            "Sheriffs fined unmarried rural priests inside shire courts until diocesan synods intervened"
+          ],
+          "answer": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+          "a": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+          "explanation": "By grandfathering existing rural wives while banning new marriages, Lanfranc achieved lasting reform peacefully."
         },
         {
           "id": "aqa_norman_england_l09_q13",
@@ -10796,17 +10950,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l09_q16",
           "stage": 4,
-          "q": "Why did creating separate Church courts later risk tension between Crown and Church?",
-          "question": "Why did creating separate Church courts later risk tension between Crown and Church?",
-          "options": [
-            "Separate Church courts under Canon Law planted crown disputes",
-            "Priests stopped paying town tolls",
-            "Kings wanted to become abbots",
-            "Sheriffs banned Latin"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Separate Church courts under Canon Law planted crown disputes",
-          "answer": "Separate Church courts under Canon Law planted crown disputes",
-          "explanation": "Separate Church courts sharpened debates over royal versus papal authority."
+          "tier": "schema",
+          "question": "How did separating Church courts and shifting bishoprics to castles reshape English authority?",
+          "q": "How did separating Church courts and shifting bishoprics to castles reshape English authority?",
+          "options": [
+            "Canon Law boosted clerical independence while urban cathedrals united bishops with royal sheriffs",
+            "Village hundred courts gained power to try bishops accused of heresy or disputed wills",
+            "Moving sees into sleepy villages isolated Canterbury from royal supervision and northern threats",
+            "Archbishop Thomas of York broke away from Canterbury to form an independent northern court"
+          ],
+          "answer": "Canon Law boosted clerical independence while urban cathedrals united bishops with royal sheriffs",
+          "a": "Canon Law boosted clerical independence while urban cathedrals united bishops with royal sheriffs",
+          "explanation": "Separate courts strengthened Church autonomy, while urban sees aligned episcopal prestige with fortified royal centres."
         },
         {
           "id": "aqa_norman_england_l09_q17",
@@ -11716,15 +11875,21 @@ const unitData = {
         "items": [
           {
             "stage": 1,
-            "question": "Why did continental Church reformers criticise many pre-1066 English village priests?",
-            "answer": "They married openly and passed parish jobs to sons",
-            "explanation": "Clerical marriage clashed sharply with Rome’s eleventh-century reform movement."
+            "question": "What corrupt Church abuse meant buying or selling sacred offices for money?",
+            "answer": "Simony",
+            "explanation": "Simony treated spiritual offices like marketable goods."
           },
           {
             "stage": 2,
             "question": "In which year did papal legates depose Archbishop Stigand at Winchester?",
             "answer": "1070",
             "explanation": "Once rebellions faded, William invited Roman legates to purge English bishops in 1070."
+          },
+          {
+            "stage": 2,
+            "question": "Which native bishop remained the sole surviving Anglo-Saxon bishop by 1080?",
+            "answer": "Bishop Wulfstan of Worcester",
+            "explanation": "Normanisation replaced almost every Saxon bishop and abbot within a decade."
           },
           {
             "stage": 3,
@@ -11739,6 +11904,12 @@ const unitData = {
             "explanation": "National Church councils kept bishops disciplined across all dioceses."
           },
           {
+            "stage": 1,
+            "question": "Why did continental Church reformers criticise many pre-1066 English village priests?",
+            "answer": "They married openly and passed parish jobs to sons",
+            "explanation": "Clerical marriage clashed sharply with Rome’s eleventh-century reform movement."
+          },
+          {
             "stage": 5,
             "question": "Why did Lanfranc move bishoprics from villages like Elmham and Sherborne into towns like Norwich and Old Sarum?",
             "answer": "To base bishops in larger fortified urban centres beside royal sheriffs",
@@ -11746,33 +11917,24 @@ const unitData = {
           },
           {
             "stage": 1,
-            "question": "What corrupt Church abuse meant buying or selling sacred offices for money?",
-            "answer": "Simony",
-            "explanation": "Simony treated spiritual offices like marketable goods."
-          },
-          {
-            "stage": 2,
-            "question": "Which native bishop remained the sole surviving Anglo-Saxon bishop by 1080?",
-            "answer": "Bishop Wulfstan of Worcester",
-            "explanation": "Normanisation replaced almost every Saxon bishop and abbot within a decade."
+            "tier": "schema",
+            "question": "Why did Rome back William's 1066 invasion and rapid removal of senior English clergy after 1070?",
+            "answer": "Rome condemned pluralism and unrecognised Archbishop Stigand, welcoming Norman monks to reform bishops",
+            "explanation": "Papal reformers saw Stigand's irregular appointment and clerical abuses as urgent reasons to support Norman renewal."
           },
           {
             "stage": 3,
-            "question": "What wise compromise did Lanfranc strike over married village priests in 1076?",
-            "answer": "Existing rural married priests kept wives, yet no new priests could marry",
-            "explanation": "Lanfranc balanced papal celibacy ideals against practical parish survival."
+            "tier": "schema",
+            "question": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
+            "answer": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+            "explanation": "By grandfathering existing rural wives while banning new marriages, Lanfranc achieved lasting reform peacefully."
           },
           {
             "stage": 4,
-            "question": "Which separate courts did William and Lanfranc create in 1072–76 for spiritual and clergy cases?",
-            "answer": "Church courts",
-            "explanation": "Dedicated Church courts judged clergy crimes, heresy, adultery, and wills under Canon Law."
-          },
-          {
-            "stage": 5,
-            "question": "Which 1072 agreement forced Archbishop Thomas of York to swear obedience to Canterbury?",
-            "answer": "The Accord of Winchester",
-            "explanation": "Lanfranc secured Canterbury primacy so northern bishops stayed loyal to the Crown."
+            "tier": "schema",
+            "question": "How did separating Church courts and shifting bishoprics to castles reshape English authority?",
+            "answer": "Canon Law boosted clerical independence while urban cathedrals united bishops with royal sheriffs",
+            "explanation": "Separate courts strengthened Church autonomy, while urban sees aligned episcopal prestige with fortified royal centres."
           }
         ]
       },
@@ -11825,17 +11987,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l10_q4",
           "stage": 1,
-          "q": "Why did King William guard bishopric appointments so carefully?",
-          "question": "Why did King William guard bishopric appointments so carefully?",
-          "options": [
-            "Bishops controlled huge wealth, knights, and border loyalty",
-            "Bishops led Danish fleets",
-            "Kings needed monks to farm forests",
-            "Bishops collected zero taxes"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Bishops controlled huge wealth, knights, and border loyalty",
-          "answer": "Bishops controlled huge wealth, knights, and border loyalty",
-          "explanation": "A disloyal bishop could raise castles and knights as Odo proved in 1088."
+          "tier": "schema",
+          "question": "Why did Norman kings combine vast land wealth with towering Romanesque cathedrals beside royal castles?",
+          "q": "Why did Norman kings combine vast land wealth with towering Romanesque cathedrals beside royal castles?",
+          "options": [
+            "Bishops supplied knights and taxes while stone towers reminded townsfolk of Norman power",
+            "Anglo-Saxon stone minsters had all burned down during the 1066 battle at Hastings",
+            "Parishioners stopped paying compulsory tithes unless bishops built castles inside monastery grounds",
+            "Cathedral vaults housed royal treasuries because Winchester Castle lacked stone defence walls"
+          ],
+          "answer": "Bishops supplied knights and taxes while stone towers reminded townsfolk of Norman power",
+          "a": "Bishops supplied knights and taxes while stone towers reminded townsfolk of Norman power",
+          "explanation": "Controlling a quarter of England's land made bishops vital military and political pillars alongside monumental stone architecture."
         },
         {
           "id": "aqa_norman_england_l10_q5",
@@ -11945,17 +12112,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l10_q12",
           "stage": 3,
-          "q": "Which famous Normandy abbey at Caen served as prototype for Norman church design?",
-          "question": "Which famous Normandy abbey at Caen served as prototype for Norman church design?",
-          "options": [
-            "Saint-Étienne at Caen",
-            "Cluny Abbey",
-            "Westminster Hall",
-            "Lewes Priory"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Saint-Étienne at Caen",
-          "answer": "Saint-Étienne at Caen",
-          "explanation": "Lanfranc had led Saint-Étienne at Caen before becoming Archbishop of Canterbury."
+          "tier": "schema",
+          "question": "How did Romanesque masonry differ dramatically from smaller pre-1066 English stone churches?",
+          "q": "How did Romanesque masonry differ dramatically from smaller pre-1066 English stone churches?",
+          "options": [
+            "Massive stone walls, galleries, carved doorways, and stone rib vaults towered skyward",
+            "Masons built pointed Gothic spires out of local oak beams and wattle-and-daub walls",
+            "Norman builders replaced stone churches with wide open timber halls lacking interior arches",
+            "Plain whitewashed walls without carved geometric patterns replaced ornate Anglo-Saxon vaults"
+          ],
+          "answer": "Massive stone walls, galleries, carved doorways, and stone rib vaults towered skyward",
+          "a": "Massive stone walls, galleries, carved doorways, and stone rib vaults towered skyward",
+          "explanation": "Monumental three-storey Romanesque naves, thick masonry, and sculpted portals projected confidence and permanence."
         },
         {
           "id": "aqa_norman_england_l10_q13",
@@ -12065,17 +12237,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l10_q20",
           "stage": 5,
-          "q": "Why did Norman rulers value expanding Latin cathedral schools?",
-          "question": "Why did Norman rulers value expanding Latin cathedral schools?",
-          "options": [
-            "Schools supplied literate clerks for royal writs, Domesday audits, and Church courts",
-            "Schools taught French cavalry tactics",
-            "Schools replaced sheep farming",
-            "Schools eliminated taxes"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Schools supplied literate clerks for royal writs, Domesday audits, and Church courts",
-          "answer": "Schools supplied literate clerks for royal writs, Domesday audits, and Church courts",
-          "explanation": "Written administration depended on trained Latin scribes."
+          "tier": "schema",
+          "question": "How did parish reform and cathedral schools serve practical Norman government needs?",
+          "q": "How did parish reform and cathedral schools serve practical Norman government needs?",
+          "options": [
+            "Archdeacons inspected rural parishes while cathedral schools trained literate clerks for royal writs",
+            "Village priests taught every peasant family grammar so sheriffs could abolish Old English",
+            "Cathedral masters banned Domesday audits and replaced royal judges with monastic novices",
+            "Rural deaneries funded Caen Abbey instead of supporting local parish church repairs"
+          ],
+          "answer": "Archdeacons inspected rural parishes while cathedral schools trained literate clerks for royal writs",
+          "a": "Archdeacons inspected rural parishes while cathedral schools trained literate clerks for royal writs",
+          "explanation": "Tighter diocesan inspection and booming Latin education supplied reliable administrators for both Church and Crown."
         }
       ],
       "exam_practice": [
@@ -12924,6 +13101,12 @@ const unitData = {
             "explanation": "Bishops and monasteries held roughly a quarter of England’s wealth."
           },
           {
+            "stage": 1,
+            "question": "What annual compulsory tax did villagers pay to support their local church?",
+            "answer": "Tithes (one-tenth of produce)",
+            "explanation": "Every household gave a tenth of yearly grain, wool, and lambs."
+          },
+          {
             "stage": 2,
             "question": "What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?",
             "answer": "Swept away and replaced in stone within one generation",
@@ -12936,22 +13119,10 @@ const unitData = {
             "explanation": "Romanesque buildings copied classical Roman round arches on massive piers."
           },
           {
-            "stage": 4,
-            "question": "How did Norman bishops subdivide large English dioceses for tighter supervision?",
-            "answer": "Into archdeaconries and rural deaneries",
-            "explanation": "Archdeacons inspected parish buildings, books, and priests’ morals yearly."
-          },
-          {
             "stage": 5,
             "question": "Which language replaced Old English across Norman cathedral and abbey classrooms?",
             "answer": "Latin",
             "explanation": "Continental masters taught Latin grammar, theology, and Canon Law."
-          },
-          {
-            "stage": 1,
-            "question": "What annual compulsory tax did villagers pay to support their local church?",
-            "answer": "Tithes (one-tenth of produce)",
-            "explanation": "Every household gave a tenth of yearly grain, wool, and lambs."
           },
           {
             "stage": 2,
@@ -12960,22 +13131,31 @@ const unitData = {
             "explanation": "Castle and cathedral worked as twin monuments of Norman supremacy."
           },
           {
-            "stage": 3,
-            "question": "What bold carved zigzag decoration often framed Romanesque doorways and arches?",
-            "answer": "Chevron patterns",
-            "explanation": "Deep chevron zigzags and carved beasts showcased skilled Norman masonry."
+            "stage": 4,
+            "question": "How did Norman bishops subdivide large English dioceses for tighter supervision?",
+            "answer": "Into archdeaconries and rural deaneries",
+            "explanation": "Archdeacons inspected parish buildings, books, and priests’ morals yearly."
           },
           {
-            "stage": 4,
-            "question": "What background did most rural parish priests share across England under Norman rule?",
-            "answer": "Native-born Englishmen sharing peasant hardships",
-            "explanation": "While bishops turned French, local parish priests stayed mostly English."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Norman kings combine vast land wealth with towering Romanesque cathedrals beside royal castles?",
+            "answer": "Bishops supplied knights and taxes while stone towers reminded townsfolk of Norman power",
+            "explanation": "Controlling a quarter of England's land made bishops vital military and political pillars alongside monumental stone architecture."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Romanesque masonry differ dramatically from smaller pre-1066 English stone churches?",
+            "answer": "Massive stone walls, galleries, carved doorways, and stone rib vaults towered skyward",
+            "explanation": "Monumental three-storey Romanesque naves, thick masonry, and sculpted portals projected confidence and permanence."
           },
           {
             "stage": 5,
-            "question": "Where did urban grammar and cathedral schools flourish under Norman bishops?",
-            "answer": "Canterbury, York, Lincoln, and Winchester",
-            "explanation": "Cathedral cloisters trained literate boys for Church and royal clerkships."
+            "tier": "schema",
+            "question": "How did parish reform and cathedral schools serve practical Norman government needs?",
+            "answer": "Archdeacons inspected rural parishes while cathedral schools trained literate clerks for royal writs",
+            "explanation": "Tighter diocesan inspection and booming Latin education supplied reliable administrators for both Church and Crown."
           }
         ]
       },
@@ -13028,17 +13208,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l11_q4",
           "stage": 1,
-          "q": "Why did Pope Gregory VII tolerate William I’s independence without launching war?",
-          "question": "Why did Pope Gregory VII tolerate William I’s independence without launching war?",
-          "options": [
-            "William and Lanfranc delivered genuine moral Church reforms",
-            "Normandy invaded Rome",
-            "England had zero wealth",
-            "Lanfranc resigned in 1075"
+          "stages": [
+            1,
+            2
           ],
-          "a": "William and Lanfranc delivered genuine moral Church reforms",
-          "answer": "William and Lanfranc delivered genuine moral Church reforms",
-          "explanation": "Pragmatic cooperation brought real progress against simony and married clergy."
+          "tier": "schema",
+          "question": "Why did relations between Crown and Papacy stay calm under William I yet shatter under his son?",
+          "q": "Why did relations between Crown and Papacy stay calm under William I yet shatter under his son?",
+          "options": [
+            "William I delivered church reform without kneeling, whereas Rufus exploited vacant abbeys greedily",
+            "Pope Gregory VII ruled England directly until Rufus banished papal legates from Winchester",
+            "Archbishop Lanfranc refused to pay Peter's Pence while Flambard welcomed Gregorian reform",
+            "William I handed over lay investiture rights completely while Rufus restored Saxon bishops"
+          ],
+          "answer": "William I delivered church reform without kneeling, whereas Rufus exploited vacant abbeys greedily",
+          "a": "William I delivered church reform without kneeling, whereas Rufus exploited vacant abbeys greedily",
+          "explanation": "William I paired firm boundaries with genuine moral reform, whereas Rufus's blatant financial exploitation provoked clashes."
         },
         {
           "id": "aqa_norman_england_l11_q5",
@@ -13088,17 +13273,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l11_q8",
           "stage": 2,
-          "q": "Which rich bishopric did Rufus grant to despised minister Ranulf Flambard in 1099?",
-          "question": "Which rich bishopric did Rufus grant to despised minister Ranulf Flambard in 1099?",
-          "options": [
-            "Durham",
-            "Winchester",
-            "Canterbury",
-            "Exeter"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Durham",
-          "answer": "Durham",
-          "explanation": "Flambard bought Durham for massive cash before Henry I jailed him in 1100."
+          "tier": "schema",
+          "question": "Why did William Rufus's sudden 1093 recovery turn Anselm's appointment into immediate conflict?",
+          "q": "Why did William Rufus's sudden 1093 recovery turn Anselm's appointment into immediate conflict?",
+          "options": [
+            "Recovered Rufus rejected Anselm's gift, refused reform synods, and disputed papal recognition",
+            "Anselm demanded ten thousand marks from Winchester treasury before entering Canterbury Cathedral",
+            "Pope Urban II ordered English barons to depose Rufus immediately after Gloucester illness",
+            "Ranulf Flambard resigned from royal service and joined Anselm in Normandy against Rufus"
+          ],
+          "answer": "Recovered Rufus rejected Anselm's gift, refused reform synods, and disputed papal recognition",
+          "a": "Recovered Rufus rejected Anselm's gift, refused reform synods, and disputed papal recognition",
+          "explanation": "Once healthy again, Rufus abandoned his deathbed promises and clashed with Anselm over reform and papal loyalty."
         },
         {
           "id": "aqa_norman_england_l11_q9",
@@ -13208,17 +13398,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l11_q16",
           "stage": 4,
-          "q": "What core principle did Anselm declare at the 1095 Council of Rockingham?",
-          "question": "What core principle did Anselm declare at the 1095 Council of Rockingham?",
-          "options": [
-            "Taxes to Caesar, yet spiritual obedience straight to Rome",
-            "Bishops should pay zero taxes ever",
-            "Monks should govern castles",
-            "Latin must replace French"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Taxes to Caesar, yet spiritual obedience straight to Rome",
-          "answer": "Taxes to Caesar, yet spiritual obedience straight to Rome",
-          "explanation": "Anselm separated earthly feudal service from higher spiritual loyalty to Rome."
+          "tier": "schema",
+          "question": "Why did Anselm eventually sail into exile in 1097 after defending Rome's spiritual authority?",
+          "q": "Why did Anselm eventually sail into exile in 1097 after defending Rome's spiritual authority?",
+          "options": [
+            "Lay barons blocked dismissal, yet constant royal bullying and papal investiture bans forced departure",
+            "Norman bishops unanimously excommunicated Anselm and handed Canterbury back to Ranulf Flambard",
+            "Anselm raised poorly equipped knights to invade Normandy on behalf of Robert Curthose",
+            "King Henry I recalled Anselm to Rome immediately after the New Forest hunting death"
+          ],
+          "answer": "Lay barons blocked dismissal, yet constant royal bullying and papal investiture bans forced departure",
+          "a": "Lay barons blocked dismissal, yet constant royal bullying and papal investiture bans forced departure",
+          "explanation": "Though Rockingham ended in stalemate, ongoing harassment and wider Church rulings against lay investiture drove Anselm abroad."
         },
         {
           "id": "aqa_norman_england_l11_q17",
@@ -14134,6 +14329,12 @@ const unitData = {
             "explanation": "Rufus kept Canterbury vacant until 1093 to pocket its vast revenues."
           },
           {
+            "stage": 2,
+            "question": "Who orchestrated William II Rufus’s exploitation of vacant bishoprics and abbeys?",
+            "answer": "Ranulf Flambard",
+            "explanation": "Flambard left posts empty or sold them to fund Rufus’s armies."
+          },
+          {
             "stage": 3,
             "question": "What event frightened Rufus into appointing Anselm Archbishop of Canterbury in March 1093?",
             "answer": "Falling desperately ill at Gloucester and fearing hell",
@@ -14158,28 +14359,25 @@ const unitData = {
             "explanation": "William rejected unprecedented papal vassalage while staying an orthodox reformer."
           },
           {
-            "stage": 2,
-            "question": "Who orchestrated William II Rufus’s exploitation of vacant bishoprics and abbeys?",
-            "answer": "Ranulf Flambard",
-            "explanation": "Flambard left posts empty or sold them to fund Rufus’s armies."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did relations between Crown and Papacy stay calm under William I yet shatter under his son?",
+            "answer": "William I delivered church reform without kneeling, whereas Rufus exploited vacant abbeys greedily",
+            "explanation": "William I paired firm boundaries with genuine moral reform, whereas Rufus's blatant financial exploitation provoked clashes."
           },
           {
-            "stage": 3,
-            "question": "Where had Italian scholar Anselm served as abbot before becoming Archbishop of Canterbury?",
-            "answer": "Bec Abbey in Normandy",
-            "explanation": "Anselm succeeded Lanfranc as renowned scholar and abbot at Bec."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did William Rufus's sudden 1093 recovery turn Anselm's appointment into immediate conflict?",
+            "answer": "Recovered Rufus rejected Anselm's gift, refused reform synods, and disputed papal recognition",
+            "explanation": "Once healthy again, Rufus abandoned his deathbed promises and clashed with Anselm over reform and papal loyalty."
           },
           {
             "stage": 4,
-            "question": "How did royal-appointed Norman bishops react toward Anselm at Rockingham in 1095?",
-            "answer": "They urged Anselm to submit to King William II",
-            "explanation": "Bishops owed their wealth and lands to royal patronage and feared Rufus."
-          },
-          {
-            "stage": 5,
-            "question": "What central European dispute did Anselm embrace while exiled in Rome between 1097 and 1100?",
-            "answer": "The Investiture Controversy",
-            "explanation": "Rome banned kings from investing bishops with ring and staff or taking clerical homage."
+            "tier": "schema",
+            "question": "Why did Anselm eventually sail into exile in 1097 after defending Rome's spiritual authority?",
+            "answer": "Lay barons blocked dismissal, yet constant royal bullying and papal investiture bans forced departure",
+            "explanation": "Though Rockingham ended in stalemate, ongoing harassment and wider Church rulings against lay investiture drove Anselm abroad."
           }
         ]
       },
@@ -14232,17 +14430,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l12_q4",
           "stage": 1,
-          "q": "How did King William punish Norman Abbot Thurstan after the 1083 Glastonbury bloodshed?",
-          "question": "How did King William punish Norman Abbot Thurstan after the 1083 Glastonbury bloodshed?",
-          "options": [
-            "William banished him",
-            "He promoted him to Canterbury",
-            "He crowned him earl of Devon",
-            "He executed the surviving monks"
+          "stages": [
+            1,
+            2
           ],
-          "a": "William banished him",
-          "answer": "William banished him",
-          "explanation": "Even William refused to tolerate violent slaughter inside a monastic altar."
+          "tier": "schema",
+          "question": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
+          "q": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
+          "options": [
+            "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+            "Benedictine monks burned sixty Saxon cloisters so Cluniac builders could raise stone halls",
+            "Abbot Thurstan welcomed Gregorian chant while English barons banned gifts to monasteries",
+            "King William closed every continental priory and forbade prayers for fallen Hastings knights"
+          ],
+          "answer": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+          "a": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+          "explanation": "Imposing Norman leadership caused friction like Glastonbury's riot, while penance for conquest drove huge patronage."
         },
         {
           "id": "aqa_norman_england_l12_q5",
@@ -14367,17 +14570,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l12_q13",
           "stage": 4,
-          "q": "Around what early morning hour did bells summon monks down night stairs for Matins?",
-          "question": "Around what early morning hour did bells summon monks down night stairs for Matins?",
-          "options": [
-            "Around 2 a.m.",
-            "Noon",
-            "9 p.m.",
-            "7 a.m."
+          "stages": [
+            3,
+            4
           ],
-          "a": "Around 2 a.m.",
-          "answer": "Around 2 a.m.",
-          "explanation": "Eight daily Latin services punctuated monks’ waking and sleeping hours."
+          "tier": "schema",
+          "question": "How did Lanfranc's Monastic Constitutions reshape daily life inside English abbey walls?",
+          "q": "How did Lanfranc's Monastic Constitutions reshape daily life inside English abbey walls?",
+          "options": [
+            "Strict cloister silence, eight daily prayer offices, and shared charity replaced private comforts",
+            "Monks abandoned Benedictine discipline to keep hunting dogs, pocket money, and meat feasts",
+            "Reformed cloisters ended daily Chapter meetings and silenced candlelit abbey bells at night",
+            "Abbots stopped helping hungry villagers so communities could focus solely on copyists"
+          ],
+          "answer": "Strict cloister silence, eight daily prayer offices, and shared charity replaced private comforts",
+          "a": "Strict cloister silence, eight daily prayer offices, and shared charity replaced private comforts",
+          "explanation": "Standardised rules stripped personal luxuries and enforced rigorous worship, obedience, and gatehouse hospitality."
         },
         {
           "id": "aqa_norman_england_l12_q14",
@@ -14472,17 +14680,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l12_q20",
           "stage": 5,
-          "q": "How did Norman monasticism transform literacy and language across England by c1100?",
-          "question": "How did Norman monasticism transform literacy and language across England by c1100?",
-          "options": [
-            "Rich libraries, abbey schools, and universal Latin usage",
-            "Taught every peasant child French",
-            "Burned all European books",
-            "Replaced Latin with Norse"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Rich libraries, abbey schools, and universal Latin usage",
-          "answer": "Rich libraries, abbey schools, and universal Latin usage",
-          "explanation": "Universal Latin usage tied English scholarship straight into Europe."
+          "tier": "schema",
+          "question": "How did reformed monasteries serve wider English society beyond silent cloister prayer?",
+          "q": "How did reformed monasteries serve wider English society beyond silent cloister prayer?",
+          "options": [
+            "Almoners fed villagers, infirmaries healed sick travellers, and Latin scriptoria trained future bishops",
+            "Monasteries closed their gates to poor widows and sent every manuscript abroad to Burgundy",
+            "Peterborough scribes abolished English histories while infirmaries treated only aristocratic abbey patrons",
+            "Nuns banned local girls from abbey schools and replaced herbal gardens with vineyards"
+          ],
+          "answer": "Almoners fed villagers, infirmaries healed sick travellers, and Latin scriptoria trained future bishops",
+          "a": "Almoners fed villagers, infirmaries healed sick travellers, and Latin scriptoria trained future bishops",
+          "explanation": "Abbeys acted as welfare hubs, hospitals, schools, and centres of historical writing across Norman England."
         }
       ],
       "exam_practice": [
@@ -15344,16 +15557,22 @@ const unitData = {
             "explanation": "Norman royal and baronial patronage multiplied monastic foundations fourfold."
           },
           {
+            "stage": 2,
+            "question": "Where was England’s first Cluniac priory founded in 1077 by William de Warenne and Gundrada?",
+            "answer": "Lewes Priory in Sussex",
+            "explanation": "Lewes soon birthed daughter houses including Norfolk’s Castle Acre Priory."
+          },
+          {
             "stage": 3,
             "question": "Around what year did Archbishop Lanfranc issue his Monastic Constitutions from Canterbury?",
             "answer": "Around 1077",
             "explanation": "Lanfranc’s handbook unified English Benedictine discipline on French lines."
           },
           {
-            "stage": 4,
-            "question": "Around what early morning hour did bells summon monks down night stairs for Matins?",
-            "answer": "Around 2 a.m.",
-            "explanation": "Eight daily Latin services punctuated monks’ waking and sleeping hours."
+            "stage": 3,
+            "question": "Which three core monastic vows did Lanfranc’s Constitutions enforce strictly?",
+            "answer": "Poverty, chastity, and obedience",
+            "explanation": "Monks surrendered private property, marriage, and personal independence."
           },
           {
             "stage": 5,
@@ -15368,28 +15587,25 @@ const unitData = {
             "explanation": "Ely and Peterborough resistance convinced William abbeys needed French superiors."
           },
           {
-            "stage": 2,
-            "question": "Where was England’s first Cluniac priory founded in 1077 by William de Warenne and Gundrada?",
-            "answer": "Lewes Priory in Sussex",
-            "explanation": "Lewes soon birthed daughter houses including Norfolk’s Castle Acre Priory."
-          },
-          {
-            "stage": 3,
-            "question": "Which three core monastic vows did Lanfranc’s Constitutions enforce strictly?",
-            "answer": "Poverty, chastity, and obedience",
-            "explanation": "Monks surrendered private property, marriage, and personal independence."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
+            "answer": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+            "explanation": "Imposing Norman leadership caused friction like Glastonbury's riot, while penance for conquest drove huge patronage."
           },
           {
             "stage": 4,
-            "question": "Which monastic official handed daily leftover bread and old clothes to poor villagers at the gate?",
-            "answer": "The almoner",
-            "explanation": "Gatehouse almsgiving provided essential charity for widows and hungry poor."
+            "tier": "schema",
+            "question": "How did Lanfranc's Monastic Constitutions reshape daily life inside English abbey walls?",
+            "answer": "Strict cloister silence, eight daily prayer offices, and shared charity replaced private comforts",
+            "explanation": "Standardised rules stripped personal luxuries and enforced rigorous worship, obedience, and gatehouse hospitality."
           },
           {
             "stage": 5,
-            "question": "Which major English abbey famously kept writing the Anglo-Saxon Chronicle in Old English up to 1154?",
-            "answer": "Peterborough Abbey",
-            "explanation": "Peterborough preserved native Old English annals long after other cloisters switched to Latin."
+            "tier": "schema",
+            "question": "How did reformed monasteries serve wider English society beyond silent cloister prayer?",
+            "answer": "Almoners fed villagers, infirmaries healed sick travellers, and Latin scriptoria trained future bishops",
+            "explanation": "Abbeys acted as welfare hubs, hospitals, schools, and centres of historical writing across Norman England."
           }
         ]
       },
@@ -15442,17 +15658,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l13_q4",
           "stage": 1,
-          "q": "Which wider Norman themes do Part 4 site features illuminate?",
-          "question": "Which wider Norman themes do Part 4 site features illuminate?",
-          "options": [
-            "Conquest, feudal control, architecture, or monasticism",
-            "Tudor sea voyages only",
-            "Industrial cotton mills",
-            "Modern politics"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Conquest, feudal control, architecture, or monasticism",
-          "answer": "Conquest, feudal control, architecture, or monasticism",
-          "explanation": "Every prescribed site connects directly to core Part 1–3 themes."
+          "tier": "schema",
+          "question": "How did physical terrain on Senlac Ridge shape both fighting and later commemorative building?",
+          "q": "How did physical terrain on Senlac Ridge shape both fighting and later commemorative building?",
+          "options": [
+            "Steep muddy flanks guarded the shieldwall until feigned retreats decided Battle Abbey's altar site",
+            "Flat coastal sand let Norman horses encircle Harold's flank before midday archery began",
+            "William built Pevensey's wooden fort directly over the crest where Harold died fighting",
+            "Telham Hill's limestone cliffs blocked English housecarls from retreating into Anderida forest"
+          ],
+          "answer": "Steep muddy flanks guarded the shieldwall until feigned retreats decided Battle Abbey's altar site",
+          "a": "Steep muddy flanks guarded the shieldwall until feigned retreats decided Battle Abbey's altar site",
+          "explanation": "Terrain dictated battle tactics and later fixed the symbolic placement of Battle Abbey's high altar."
         },
         {
           "id": "aqa_norman_england_l13_q5",
@@ -15622,17 +15843,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l13_q16",
           "stage": 4,
-          "q": "How did Castle Acre’s River Nar valley location support monastic life?",
-          "question": "How did Castle Acre’s River Nar valley location support monastic life?",
-          "options": [
-            "Sheltered monks outside the castle with a piped river reredorter (latrines)",
-            "It kept all ships out of Norfolk",
-            "It flooded the West Front yearly",
-            "It powered iron weapons forges"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Sheltered monks outside the castle with a piped river reredorter (latrines)",
-          "answer": "Sheltered monks outside the castle with a piped river reredorter (latrines)",
-          "explanation": "Smart valley siting provided clean hygiene, water drainage, and peace outside the castle."
+          "tier": "schema",
+          "question": "How did the White Tower and Castle Acre Priory express different faces of Norman power?",
+          "q": "How did the White Tower and Castle Acre Priory express different faces of Norman power?",
+          "options": [
+            "London's royal fortress projected siege control while Norfolk's ornate priory showcased baronial patronage",
+            "Both buildings served primarily as isolated royal hunting lodges along southern river valleys",
+            "Castle Acre defended Thames shipping while the White Tower housed Cluniac daughter monks",
+            "William de Warenne built London's keep before moving royal council chambers into rural Norfolk"
+          ],
+          "answer": "London's royal fortress projected siege control while Norfolk's ornate priory showcased baronial patronage",
+          "a": "London's royal fortress projected siege control while Norfolk's ornate priory showcased baronial patronage",
+          "explanation": "Together they demonstrate how stone keeps enforced military dominance while Cluniac priories displayed aristocratic wealth and faith."
         },
         {
           "id": "aqa_norman_england_l13_q17",
@@ -15682,17 +15908,22 @@ const unitData = {
         {
           "id": "aqa_norman_england_l13_q20",
           "stage": 5,
-          "q": "What can pupils practise inside the Historic Environment Studio below Lesson 13?",
-          "question": "What can pupils practise inside the Historic Environment Studio below Lesson 13?",
-          "options": [
-            "Interactive practice across the 2027, 2028, and 2029 prescribed sites",
-            "Only KS3 quizzes",
-            "Only blank pages",
-            "Unrelated twentieth-century maps"
+          "stages": [
+            1,
+            5
           ],
-          "a": "Interactive practice across the 2027, 2028, and 2029 prescribed sites",
-          "answer": "Interactive practice across the 2027, 2028, and 2029 prescribed sites",
-          "explanation": "Pupils can switch exam years and drill site-to-context links interactively."
+          "tier": "schema",
+          "question": "Why does listing architectural features alone cap Paper 2B Question 4 answers at low marks?",
+          "q": "Why does listing architectural features alone cap Paper 2B Question 4 answers at low marks?",
+          "options": [
+            "Tour-guide descriptions fail unless candidates link physical site evidence to wider Norman society",
+            "Examiners award all sixteen marks strictly for analysing source provenance and author bias",
+            "Question 4 deducts SPaG marks whenever essays mention specific stones, rooms, or dates",
+            "Historic Environment essays must avoid comparing alternative factors or reaching a final judgement"
+          ],
+          "answer": "Tour-guide descriptions fail unless candidates link physical site evidence to wider Norman society",
+          "a": "Tour-guide descriptions fail unless candidates link physical site evidence to wider Norman society",
+          "explanation": "Top-level answers use physical evidence selectively to evaluate historical factors rather than reciting guidebook facts."
         }
       ],
       "exam_practice": [

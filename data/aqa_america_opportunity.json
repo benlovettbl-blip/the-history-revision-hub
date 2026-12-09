@@ -956,19 +956,23 @@
           "explanation": "Car manufacturing consumed vast shares of national steel, plate glass, rubber, and petrol."
         },
         {
-          "id": "aqa_america_opportunity_l1_q4",
           "stage": 1,
-          "q": "Where were Henry Ford’s giant Highland Park and River Rouge car plants located?",
-          "question": "Where were Henry Ford’s giant Highland Park and River Rouge car plants located?",
-          "options": [
-            "Detroit, Michigan",
-            "Atlanta, Georgia",
-            "Seattle, Washington",
-            "Topeka, Kansas"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Detroit, Michigan",
-          "answer": "Detroit, Michigan",
-          "explanation": "Detroit became the world capital of mass-produced automobiles in the 1920s."
+          "tier": "schema",
+          "question": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
+          "options": [
+            "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+            "High farm tariffs lowered food costs while federal grants wired rural cottages for free",
+            "Trade union campaigns doubled industrial wages while banning credit sales on family radios",
+            "European banks lent money directly to Detroit workshops to replace electric home appliances"
+          ],
+          "answer": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+          "explanation": "Ford’s assembly line made cars affordable, while wired homes, glossy adverts, and hire purchase plans fuelled booming consumer demand.",
+          "q": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
+          "a": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying"
         },
         {
           "id": "aqa_america_opportunity_l1_q5",
@@ -1001,19 +1005,23 @@
           "explanation": "Rapid urban electrification fuelled surging sales of household electric appliances."
         },
         {
-          "id": "aqa_america_opportunity_l1_q7",
           "stage": 2,
-          "q": "How much were US firms spending annually on advertising by 1929?",
-          "question": "How much were US firms spending annually on advertising by 1929?",
-          "options": [
-            "Around $50 million",
-            "Around $300 million",
-            "Around $3 billion",
-            "Advertising was banned on radio"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Around $3 billion",
-          "answer": "Around $3 billion",
-          "explanation": "Billboards, glossy magazines, and radio commercials drove mass consumerism."
+          "tier": "schema",
+          "question": "Why did Republican economic policies alongside easy credit create dangerous financial fragility by 1929?",
+          "options": [
+            "Tax cuts pushed spare cash into Wall Street while instalment buying masked debt",
+            "Strict government inspections closed northern banks while tariffs halted all domestic car factories",
+            "Rising income taxes forced factory owners to borrow European cash to pay union wages",
+            "Federal welfare payments drained Wall Street funds away from modern electrical home industries"
+          ],
+          "answer": "Tax cuts pushed spare cash into Wall Street while instalment buying masked debt",
+          "explanation": "Mellon’s tax cuts and laissez-faire rules fuelled speculative Wall Street buying while hire purchase disguised mounting household debt.",
+          "q": "Why did Republican economic policies alongside easy credit create dangerous financial fragility by 1929?",
+          "a": "Tax cuts pushed spare cash into Wall Street while instalment buying masked debt"
         },
         {
           "id": "aqa_america_opportunity_l1_q8",
@@ -1166,19 +1174,23 @@
           "explanation": "Extreme inequalities of wealth concentrated boom profits in top households."
         },
         {
-          "id": "aqa_america_opportunity_l1_q18",
           "stage": 5,
-          "q": "Roughly how many American families earned under $1,500 a year (below the poverty line) in 1929?",
-          "question": "Roughly how many American families earned under $1,500 a year (below the poverty line) in 1929?",
-          "options": [
-            "Five per cent",
-            "Fifteen per cent",
-            "Forty-two per cent",
-            "Seventy-five per cent"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Forty-two per cent",
-          "answer": "Forty-two per cent",
-          "explanation": "Nearly half of all US households lacked enough spare money to sustain consumer demand."
+          "tier": "schema",
+          "question": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
+          "options": [
+            "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+            "Strong southern labour unions forced northern car plants to cut output during summer 1929",
+            "European wheat shortages drove American farm prices so high that city workers stopped shopping",
+            "Coal mines expanded too rapidly, leaving electrical factories short of steel and skilled workers"
+          ],
+          "answer": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+          "explanation": "With farm incomes halved and forty-two per cent of families earning under $1,500, consumer demand dried up beneath overproducing factories.",
+          "q": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
+          "a": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy"
         },
         {
           "id": "aqa_america_opportunity_l1_q19",
@@ -2046,34 +2058,16 @@
             "explanation": "Standardised assembly-line mass production cut Model T prices by nearly two-thirds."
           },
           {
-            "stage": 2,
-            "question": "What did \"hire purchase\" allow 1920s American shoppers to do?",
-            "answer": "Take goods home for a small deposit and pay monthly instalments",
-            "explanation": "Hire purchase credit enabled wage earners to buy cars, radios, and appliances immediately."
-          },
-          {
-            "stage": 3,
-            "question": "What did President Coolidge’s Republican policy of \"laissez-faire\" mean in practice?",
-            "answer": "Kept government rules, trade unions, and inspectors weak",
-            "explanation": "Republican presidents believed business thrived best with minimal federal interference."
-          },
-          {
-            "stage": 4,
-            "question": "Why did American farmers suffer severe overproduction after 1920?",
-            "answer": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
-            "explanation": "Lost export markets left huge grain and cotton surpluses that halved farm prices."
-          },
-          {
-            "stage": 5,
-            "question": "What share of total personal income did the richest five per cent of Americans hold by 1929?",
-            "answer": "Around one-third (33%)",
-            "explanation": "Extreme inequalities of wealth concentrated boom profits in top households."
-          },
-          {
             "stage": 1,
             "question": "Approximately how many motor cars were registered on American roads by 1929?",
             "answer": "Twenty-six million",
             "explanation": "Car ownership surged from under eight million in 1919 to twenty-six million by 1929."
+          },
+          {
+            "stage": 2,
+            "question": "What did \"hire purchase\" allow 1920s American shoppers to do?",
+            "answer": "Take goods home for a small deposit and pay monthly instalments",
+            "explanation": "Hire purchase credit enabled wage earners to buy cars, radios, and appliances immediately."
           },
           {
             "stage": 2,
@@ -2083,21 +2077,42 @@
           },
           {
             "stage": 3,
-            "question": "What was the main purpose of the 1922 Fordney-McCumber Tariff?",
-            "answer": "Taxed foreign imports to protect American makers",
-            "explanation": "High protective tariffs sheltered domestic firms while making foreign trade harder."
-          },
-          {
-            "stage": 4,
-            "question": "Roughly how many American farm families lost their land to foreclosure during the 1920s?",
-            "answer": "Six hundred thousand",
-            "explanation": "Falling crop prices left debt-laden farmers unable to repay wartime bank loans."
+            "question": "What did President Coolidge’s Republican policy of \"laissez-faire\" mean in practice?",
+            "answer": "Kept government rules, trade unions, and inspectors weak",
+            "explanation": "Republican presidents believed business thrived best with minimal federal interference."
           },
           {
             "stage": 5,
-            "question": "Roughly how many American families earned under $1,500 a year (below the poverty line) in 1929?",
-            "answer": "Forty-two per cent",
-            "explanation": "Nearly half of all US households lacked enough spare money to sustain consumer demand."
+            "question": "What share of total personal income did the richest five per cent of Americans hold by 1929?",
+            "answer": "Around one-third (33%)",
+            "explanation": "Extreme inequalities of wealth concentrated boom profits in top households."
+          },
+          {
+            "stage": 4,
+            "question": "Why did American farmers suffer severe overproduction after 1920?",
+            "answer": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
+            "explanation": "Lost export markets left huge grain and cotton surpluses that halved farm prices."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
+            "answer": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+            "explanation": "Ford’s assembly line made cars affordable, while wired homes, glossy adverts, and hire purchase plans fuelled booming consumer demand."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Republican economic policies alongside easy credit create dangerous financial fragility by 1929?",
+            "answer": "Tax cuts pushed spare cash into Wall Street while instalment buying masked debt",
+            "explanation": "Mellon’s tax cuts and laissez-faire rules fuelled speculative Wall Street buying while hire purchase disguised mounting household debt."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
+            "answer": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+            "explanation": "With farm incomes halved and forty-two per cent of families earning under $1,500, consumer demand dried up beneath overproducing factories."
           }
         ]
       },
@@ -2193,19 +2208,23 @@
           "explanation": "Yankees home-run king Babe Ruth thrilled stadium crowds and radio listeners alike."
         },
         {
-          "id": "aqa_america_opportunity_l2_q7",
           "stage": 2,
-          "q": "What was the name of the first major commercial US radio station launched in Pittsburgh in 1920?",
-          "question": "What was the name of the first major commercial US radio station launched in Pittsburgh in 1920?",
-          "options": [
-            "NBC",
-            "KDKA",
-            "BBC",
-            "WGAZ"
+          "stages": [
+            1,
+            2
           ],
-          "a": "KDKA",
-          "answer": "KDKA",
-          "explanation": "KDKA’s 1920 election broadcast sparked a boom of over six hundred stations."
+          "tier": "schema",
+          "question": "How did new mass entertainment technologies reshape American youth culture during the 1920s?",
+          "options": [
+            "Sound talkies, radio networks, and motor cars transformed leisure beyond strict parental supervision",
+            "Rural church leagues banned jazz records from northern dance halls until talkies arrived",
+            "Federal radio censorship restricted live broadcasts to daytime sermons and classical symphonies",
+            "Rising ticket prices kept working families away from baseball parks and suburban drive-ins"
+          ],
+          "answer": "Sound talkies, radio networks, and motor cars transformed leisure beyond strict parental supervision",
+          "explanation": "Hollywood talkies, NBC radio broadcasts, and motor cars linked youth nationwide into shared slang, jazz music, and unsupervised leisure.",
+          "q": "How did new mass entertainment technologies reshape American youth culture during the 1920s?",
+          "a": "Sound talkies, radio networks, and motor cars transformed leisure beyond strict parental supervision"
         },
         {
           "id": "aqa_america_opportunity_l2_q8",
@@ -2298,19 +2317,23 @@
           "explanation": "Flappers rejected pre-war modesty rules to assert social and personal freedom."
         },
         {
-          "id": "aqa_america_opportunity_l2_q14",
           "stage": 4,
-          "q": "Which Hollywood actress became the famous screen symbol of the 1920s ‘flapper’?",
-          "question": "Which Hollywood actress became the famous screen symbol of the 1920s ‘flapper’?",
-          "options": [
-            "Clara Bow",
-            "Dorothea Lange",
-            "Betty Friedan",
-            "Rosa Parks"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Clara Bow",
-          "answer": "Clara Bow",
-          "explanation": "Clara Bow’s energetic roles turned flapper fashion into a national youth craze."
+          "tier": "schema",
+          "question": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
+          "options": [
+            "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+            "Southern state laws barred educated women from teaching or working inside city stores",
+            "Women’s voting campaigns demanded closing all jazz clubs and banning cigarette sales nationwide",
+            "Factory owners refused to hire unmarried typists once short skirts became fashionable in cities"
+          ],
+          "answer": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+          "explanation": "Office pay let flappers reject corsets, chaperones, and traditional expectations, provoking moral outrage from rural ministers and conservative leagues.",
+          "q": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
+          "a": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life"
         },
         {
           "id": "aqa_america_opportunity_l2_q15",
@@ -2388,19 +2411,23 @@
           "explanation": "Hard manual or domestic labour left little money or time for jazz clubs."
         },
         {
-          "id": "aqa_america_opportunity_l2_q20",
           "stage": 5,
-          "q": "What basic home comforts did eighty-five per cent of rural farms still lack in 1929?",
-          "question": "What basic home comforts did eighty-five per cent of rural farms still lack in 1929?",
-          "options": [
-            "Telephones and garages",
-            "Electricity and indoor plumbing",
-            "Wooden barns and wells",
-            "Kitchen wood stoves"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Electricity and indoor plumbing",
-          "answer": "Electricity and indoor plumbing",
-          "explanation": "Farm wives still hauled well water and scrubbed laundry over wood stoves."
+          "tier": "schema",
+          "question": "Why did the flapper lifestyle fail to reflect reality for most rural and working-class women?",
+          "options": [
+            "Lacking electricity, cash, or leisure, farm and mill women remained bound to hard chores",
+            "Rural councils banned women from entering textile mills or wearing store-bought coats",
+            "Nineteenth Amendment rules prohibited married farm wives from earning wages or voting locally",
+            "City department stores fired female clerks as soon as Wall Street shares peaked"
+          ],
+          "answer": "Lacking electricity, cash, or leisure, farm and mill women remained bound to hard chores",
+          "explanation": "Without spare money, city anonymity, or wired homes, rural farm wives and working-class mothers spent days hauling water or working low-paid shifts.",
+          "q": "Why did the flapper lifestyle fail to reflect reality for most rural and working-class women?",
+          "a": "Lacking electricity, cash, or leisure, farm and mill women remained bound to hard chores"
         }
       ],
       "exam_practice": {
@@ -3388,10 +3415,22 @@
             "explanation": "African American musicians carried jazz from New Orleans up the Mississippi to Chicago and New York."
           },
           {
+            "stage": 1,
+            "question": "Which 1927 Hollywood film introduced synchronised spoken dialogue and launched the era of \"talkies\"?",
+            "answer": "The Jazz Singer",
+            "explanation": "Warner Bros.’ The Jazz Singer (1927) ended the silent era and boosted cinema attendance."
+          },
+          {
             "stage": 2,
             "question": "Approximately how many American households owned a radio set by 1929?",
             "answer": "Ten million",
             "explanation": "Radio exploded from a handful of sets in 1920 to ten million homes by 1929."
+          },
+          {
+            "stage": 2,
+            "question": "Which baseball superstar helped turn spectator sport into a nationwide 1920s obsession?",
+            "answer": "Babe Ruth",
+            "explanation": "Yankees home-run king Babe Ruth thrilled stadium crowds and radio listeners alike."
           },
           {
             "stage": 3,
@@ -3412,34 +3451,25 @@
             "explanation": "Rural electrification did not reach most farmsteads until the 1930s New Deal."
           },
           {
-            "stage": 1,
-            "question": "Which 1927 Hollywood film introduced synchronised spoken dialogue and launched the era of \"talkies\"?",
-            "answer": "The Jazz Singer",
-            "explanation": "Warner Bros.’ The Jazz Singer (1927) ended the silent era and boosted cinema attendance."
-          },
-          {
             "stage": 2,
-            "question": "Which baseball superstar helped turn spectator sport into a nationwide 1920s obsession?",
-            "answer": "Babe Ruth",
-            "explanation": "Yankees home-run king Babe Ruth thrilled stadium crowds and radio listeners alike."
-          },
-          {
-            "stage": 3,
-            "question": "By how much did the number of women in paid employment grow during the 1920s?",
-            "answer": "It grew by 25% to 10.6 million workers",
-            "explanation": "Expanding offices and shops created 2 million new clerical and retail jobs for women."
+            "tier": "schema",
+            "question": "How did new mass entertainment technologies reshape American youth culture during the 1920s?",
+            "answer": "Sound talkies, radio networks, and motor cars transformed leisure beyond strict parental supervision",
+            "explanation": "Hollywood talkies, NBC radio broadcasts, and motor cars linked youth nationwide into shared slang, jazz music, and unsupervised leisure."
           },
           {
             "stage": 4,
-            "question": "Which Hollywood actress became the famous screen symbol of the 1920s ‘flapper’?",
-            "answer": "Clara Bow",
-            "explanation": "Clara Bow’s energetic roles turned flapper fashion into a national youth craze."
+            "tier": "schema",
+            "question": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
+            "answer": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+            "explanation": "Office pay let flappers reject corsets, chaperones, and traditional expectations, provoking moral outrage from rural ministers and conservative leagues."
           },
           {
             "stage": 5,
-            "question": "Why could most rural and working-class women not live like magazine flappers?",
-            "answer": "Lacked spare cash, leisure hours, and city anonymity",
-            "explanation": "Low wages and manual housework kept poorer and rural women tied to daily survival."
+            "tier": "schema",
+            "question": "Why did the flapper lifestyle fail to reflect reality for most rural and working-class women?",
+            "answer": "Lacking electricity, cash, or leisure, farm and mill women remained bound to hard chores",
+            "explanation": "Without spare money, city anonymity, or wired homes, rural farm wives and working-class mothers spent days hauling water or working low-paid shifts."
           }
         ]
       },
@@ -3520,19 +3550,23 @@
           "explanation": "Customers spoke softly at locked doors using passwords to buy illegal liquor inside speakeasies."
         },
         {
-          "id": "aqa_america_opportunity_l3_q6",
           "stage": 2,
-          "q": "Roughly how many speakeasies operated in New York City during Prohibition?",
-          "question": "Roughly how many speakeasies operated in New York City during Prohibition?",
-          "options": [
-            "Around five hundred",
-            "Around three thousand",
-            "Around thirty-two thousand",
-            "Over five hundred thousand"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Around thirty-two thousand",
-          "answer": "Around thirty-two thousand",
-          "explanation": "New York held roughly twice as many illegal speakeasies as legal saloons before 1920."
+          "tier": "schema",
+          "question": "Why did the 1920 alcohol ban drive drinking underground rather than ending consumption?",
+          "options": [
+            "City dwellers ignored prohibition, entering secret bars and brewing dangerous homemade moonshine",
+            "German-American brewers flooded rural churches with legal beer exempted under the Volstead Act",
+            "State governors closed all ports, forcing factories to replace grain with industrial wood alcohol",
+            "Women’s temperance groups ended patrols once wartime bread rationing ceased in November 1918"
+          ],
+          "answer": "City dwellers ignored prohibition, entering secret bars and brewing dangerous homemade moonshine",
+          "explanation": "Millions rejected Prohibition, sustaining thirty-two thousand New York speakeasies, rum-runner smuggling networks, and dangerous homemade moonshine.",
+          "q": "Why did the 1920 alcohol ban drive drinking underground rather than ending consumption?",
+          "a": "City dwellers ignored prohibition, entering secret bars and brewing dangerous homemade moonshine"
         },
         {
           "id": "aqa_america_opportunity_l3_q7",
@@ -3625,19 +3659,23 @@
           "explanation": "Huge liquor profits bought protection across major cities."
         },
         {
-          "id": "aqa_america_opportunity_l3_q13",
           "stage": 4,
-          "q": "Which notorious Chicago gang boss built a $60 million yearly empire on bootlegging and rackets?",
-          "question": "Which notorious Chicago gang boss built a $60 million yearly empire on bootlegging and rackets?",
-          "options": [
-            "Al Capone",
-            "Huey Long",
-            "Henry Ford",
-            "Stokely Carmichael"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Al Capone",
-          "answer": "Al Capone",
-          "explanation": "Al Capone used bribes, intimidation, and violence to dominate Chicago crime."
+          "tier": "schema",
+          "question": "How did weak enforcement and huge illegal profits allow violent gangsters to dominate cities?",
+          "options": [
+            "Underpaid agents took bribes while armed gangs fought bloody turf wars for racket wealth",
+            "Federal marshals supplied submachine guns to city mayors to eliminate small neighbourhood saloons",
+            "Chicago judges banned witness testimony whenever police captains arrested wealthy bootleggers",
+            "Coast Guard patrols shut Canadian borders, leaving rival gangs fighting over legal cider farms"
+          ],
+          "answer": "Underpaid agents took bribes while armed gangs fought bloody turf wars for racket wealth",
+          "explanation": "With too few poorly paid agents and bribed mayors or police, crime bosses amassed $60 million empires and waged lethal gang wars.",
+          "q": "How did weak enforcement and huge illegal profits allow violent gangsters to dominate cities?",
+          "a": "Underpaid agents took bribes while armed gangs fought bloody turf wars for racket wealth"
         },
         {
           "id": "aqa_america_opportunity_l3_q14",
@@ -3715,19 +3753,23 @@
           "explanation": "Legalising alcohol restored work and tax income instead of funding crime."
         },
         {
-          "id": "aqa_america_opportunity_l3_q19",
           "stage": 5,
-          "q": "Which amendment ratified in December 1933 repealed the 18th Amendment and ended Prohibition?",
-          "question": "Which amendment ratified in December 1933 repealed the 18th Amendment and ended Prohibition?",
-          "options": [
-            "16th Amendment",
-            "19th Amendment",
-            "21st Amendment",
-            "24th Amendment"
+          "stages": [
+            4,
+            5
           ],
-          "a": "21st Amendment",
-          "answer": "21st Amendment",
-          "explanation": "The 21st Amendment restored legal alcohol nationwide in December 1933."
+          "tier": "schema",
+          "question": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
+          "options": [
+            "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+            "Federal prisons ran out of room after jailing millions of ordinary speakeasy customers",
+            "Convicting Chicago’s top gang boss ended all illegal moonshine brewing across southern states",
+            "Coast Guard patrols sank every Canadian rum-runner boat, making enforcement pointless by 1932"
+          ],
+          "answer": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+          "explanation": "With the law widely discredited and tax receipts collapsing in the Depression, repeal offered jobs, federal revenue, and a blow to organised crime.",
+          "q": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
+          "a": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits"
         },
         {
           "id": "aqa_america_opportunity_l3_q20",
@@ -4574,6 +4616,12 @@
             "explanation": "The 18th Amendment introduced National Prohibition across the United States."
           },
           {
+            "stage": 1,
+            "question": "What was the name of the 1919 law that defined intoxicating liquor as any drink above 0.5% alcohol?",
+            "answer": "The Volstead Act",
+            "explanation": "The Volstead Act put the 18th Amendment into legal practice with strict limits."
+          },
+          {
             "stage": 2,
             "question": "What were the secret, unlicensed bars that thrived across 1920s cities called?",
             "answer": "Speakeasies",
@@ -4584,30 +4632,6 @@
             "question": "Approximately how many federal Prohibition agents guarded nineteen thousand miles of borders?",
             "answer": "Fifteen hundred to three thousand agents",
             "explanation": "Tiny budgets left the Prohibition Bureau severely outmanned across the country."
-          },
-          {
-            "stage": 4,
-            "question": "Which notorious Chicago gang boss built a $60 million yearly empire on bootlegging and rackets?",
-            "answer": "Al Capone",
-            "explanation": "Al Capone used bribes, intimidation, and violence to dominate Chicago crime."
-          },
-          {
-            "stage": 5,
-            "question": "On what charge did federal prosecutors finally convict and imprison Al Capone in 1931?",
-            "answer": "Tax evasion",
-            "explanation": "Clean jurors proved Capone owed taxes on millions in illegal earnings."
-          },
-          {
-            "stage": 1,
-            "question": "What was the name of the 1919 law that defined intoxicating liquor as any drink above 0.5% alcohol?",
-            "answer": "The Volstead Act",
-            "explanation": "The Volstead Act put the 18th Amendment into legal practice with strict limits."
-          },
-          {
-            "stage": 2,
-            "question": "Roughly how many speakeasies operated in New York City during Prohibition?",
-            "answer": "Around thirty-two thousand",
-            "explanation": "New York held roughly twice as many illegal speakeasies as legal saloons before 1920."
           },
           {
             "stage": 3,
@@ -4623,9 +4647,30 @@
           },
           {
             "stage": 5,
-            "question": "How did the Great Depression accelerate the end of Prohibition by 1933?",
-            "answer": "Reviving brewery jobs and federal tax revenues",
-            "explanation": "Legalising alcohol restored work and tax income instead of funding crime."
+            "question": "On what charge did federal prosecutors finally convict and imprison Al Capone in 1931?",
+            "answer": "Tax evasion",
+            "explanation": "Clean jurors proved Capone owed taxes on millions in illegal earnings."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did the 1920 alcohol ban drive drinking underground rather than ending consumption?",
+            "answer": "City dwellers ignored prohibition, entering secret bars and brewing dangerous homemade moonshine",
+            "explanation": "Millions rejected Prohibition, sustaining thirty-two thousand New York speakeasies, rum-runner smuggling networks, and dangerous homemade moonshine."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did weak enforcement and huge illegal profits allow violent gangsters to dominate cities?",
+            "answer": "Underpaid agents took bribes while armed gangs fought bloody turf wars for racket wealth",
+            "explanation": "With too few poorly paid agents and bribed mayors or police, crime bosses amassed $60 million empires and waged lethal gang wars."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
+            "answer": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+            "explanation": "With the law widely discredited and tax receipts collapsing in the Depression, repeal offered jobs, federal revenue, and a blow to organised crime."
           }
         ]
       },
@@ -4661,19 +4706,23 @@
           "explanation": "The Palmer Raids arrested thousands and deported over 500 immigrants aboard the Buford."
         },
         {
-          "id": "aqa_america_opportunity_l4_q3",
           "stage": 1,
-          "q": "Roughly how many American workers took part in postwar strikes during 1919?",
-          "question": "Roughly how many American workers took part in postwar strikes during 1919?",
-          "options": [
-            "Fifty thousand",
-            "Four hundred thousand",
-            "Four million",
-            "Thirty million"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Four million",
-          "answer": "Four million",
-          "explanation": "Rising prices and union demands led four million workers to strike in 1919."
+          "tier": "schema",
+          "question": "How did postwar radical fears between 1919 and 1924 reshape American immigration policy?",
+          "options": [
+            "Parcel bombs and strikes sparked warrantless raids before quotas choked eastern European visas",
+            "Congress opened borders wider to European anarchists once wartime factory strikes ended peacefully",
+            "British and German quotas were cut to zero while Asian migration expanded across western cities",
+            "Federal courts banned deportation ships after five hundred detainees proved innocent of any plot"
+          ],
+          "answer": "Parcel bombs and strikes sparked warrantless raids before quotas choked eastern European visas",
+          "explanation": "Fear of Bolshevism fuelled the 1919–20 Palmer Raids and hardened into the 1921 and 1924 Quota Acts restricting Catholic and Jewish arrivals.",
+          "q": "How did postwar radical fears between 1919 and 1924 reshape American immigration policy?",
+          "a": "Parcel bombs and strikes sparked warrantless raids before quotas choked eastern European visas"
         },
         {
           "id": "aqa_america_opportunity_l4_q4",
@@ -4781,19 +4830,23 @@
           "explanation": "Judge Thayer’s hostility and unconvincing forensic proof made the trial deeply unfair."
         },
         {
-          "id": "aqa_america_opportunity_l4_q11",
           "stage": 3,
-          "q": "In which year were Sacco and Vanzetti executed in Massachusetts?",
-          "question": "In which year were Sacco and Vanzetti executed in Massachusetts?",
-          "options": [
-            "1920",
-            "1923",
-            "1927",
-            "1933"
+          "stages": [
+            1,
+            3
           ],
-          "a": "1927",
-          "answer": "1927",
-          "explanation": "Despite global protests and appeals, they were executed in August 1927."
+          "tier": "schema",
+          "question": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
+          "options": [
+            "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+            "Federal agents planted anarchist parcel bombs inside Massachusetts factories to secure rapid guilty verdicts",
+            "State governors pardoned the killers after another criminal confessed during the 1927 appeal",
+            "All-immigrant juries convicted the defendants without hearing any eyewitness or ballistic evidence"
+          ],
+          "answer": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+          "explanation": "Despite weak evidence and strong alibis, Judge Thayer’s prejudice against foreigners and radicals sealed Sacco and Vanzetti’s electric-chair execution.",
+          "q": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
+          "a": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs"
         },
         {
           "id": "aqa_america_opportunity_l4_q12",
@@ -4886,19 +4939,23 @@
           "explanation": "D.W. Griffith’s racist film glorified the original Klan and sparked its 1915 revival."
         },
         {
-          "id": "aqa_america_opportunity_l4_q18",
           "stage": 5,
-          "q": "Approximately how many members did the Ku Klux Klan reach at its 1920s peak?",
-          "question": "Approximately how many members did the Ku Klux Klan reach at its 1920s peak?",
-          "options": [
-            "Fifty thousand",
-            "Five hundred thousand",
-            "Nearly five million",
-            "Twenty million"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Nearly five million",
-          "answer": "Nearly five million",
-          "explanation": "By 1925 the Klan boasted up to five million members across southern and northern states."
+          "tier": "schema",
+          "question": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
+          "options": [
+            "The Klan spread beyond the South until a murder conviction made millions abandon it",
+            "Hooded groups stayed confined to southern farms until northern police joined their Washington march",
+            "Congress passed tough federal anti-lynching laws that disbanded Indiana branches before 1925",
+            "Black northern migration ended racist housing riots and wiped out Klan membership by 1922"
+          ],
+          "answer": "The Klan spread beyond the South until a murder conviction made millions abandon it",
+          "explanation": "Reborn in 1915, the second Klan reached Indiana and Oregon targeting Black citizens, Catholics, Jews, and immigrants before collapsing after Stephenson’s 1925 conviction.",
+          "q": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
+          "a": "The Klan spread beyond the South until a murder conviction made millions abandon it"
         },
         {
           "id": "aqa_america_opportunity_l4_q19",
@@ -5902,10 +5959,16 @@
             "explanation": "Bolshevik victory in Russia alarmed US leaders when 1919 strikes and bombings erupted."
           },
           {
+            "stage": 1,
+            "question": "Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?",
+            "answer": "Attorney General A. Mitchell Palmer",
+            "explanation": "The Palmer Raids arrested thousands and deported over 500 immigrants aboard the Buford."
+          },
+          {
             "stage": 2,
-            "question": "How did the Emergency Quota Act of 1921 limit European immigration?",
-            "answer": "Capped arrivals at 357,000 and 3% of 1910 population",
-            "explanation": "The 1921 Act imposed the first strict nationality quota."
+            "question": "Which migrants did the 1924 National Origins Act deliberately starve of visas?",
+            "answer": "Migrants from Italy, Poland, and Russia",
+            "explanation": "Using the older 1890 census sharply reduced Catholic and Jewish visas."
           },
           {
             "stage": 3,
@@ -5926,34 +5989,31 @@
             "explanation": "D.W. Griffith’s racist film glorified the original Klan and sparked its 1915 revival."
           },
           {
-            "stage": 1,
-            "question": "Who led the 1919–1920 federal raids arresting around 6,000 suspected radicals without warrants?",
-            "answer": "Attorney General A. Mitchell Palmer",
-            "explanation": "The Palmer Raids arrested thousands and deported over 500 immigrants aboard the Buford."
+            "stage": 2,
+            "question": "How did the Emergency Quota Act of 1921 limit European immigration?",
+            "answer": "Capped arrivals at 357,000 and 3% of 1910 population",
+            "explanation": "The 1921 Act imposed the first strict nationality quota."
           },
           {
-            "stage": 2,
-            "question": "Which migrants did the 1924 National Origins Act deliberately starve of visas?",
-            "answer": "Migrants from Italy, Poland, and Russia",
-            "explanation": "Using the older 1890 census sharply reduced Catholic and Jewish visas."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did postwar radical fears between 1919 and 1924 reshape American immigration policy?",
+            "answer": "Parcel bombs and strikes sparked warrantless raids before quotas choked eastern European visas",
+            "explanation": "Fear of Bolshevism fuelled the 1919–20 Palmer Raids and hardened into the 1921 and 1924 Quota Acts restricting Catholic and Jewish arrivals."
           },
           {
             "stage": 3,
-            "question": "Why did critics doubt Sacco and Vanzetti’s murder conviction?",
-            "answer": "Eyewitnesses disagreed and ballistics failed to match Sacco’s gun",
-            "explanation": "Judge Thayer’s hostility and unconvincing forensic proof made the trial deeply unfair."
-          },
-          {
-            "stage": 4,
-            "question": "Roughly how many African Americans were murdered by racist mob lynchings during the 1920s?",
-            "answer": "Over four hundred",
-            "explanation": "Mob violence terrorised southern communities while Congress blocked federal anti-lynching laws."
+            "tier": "schema",
+            "question": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
+            "answer": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+            "explanation": "Despite weak evidence and strong alibis, Judge Thayer’s prejudice against foreigners and radicals sealed Sacco and Vanzetti’s electric-chair execution."
           },
           {
             "stage": 5,
-            "question": "Approximately how many members did the Ku Klux Klan reach at its 1920s peak?",
-            "answer": "Nearly five million",
-            "explanation": "By 1925 the Klan boasted up to five million members across southern and northern states."
+            "tier": "schema",
+            "question": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
+            "answer": "The Klan spread beyond the South until a murder conviction made millions abandon it",
+            "explanation": "Reborn in 1915, the second Klan reached Indiana and Oregon targeting Black citizens, Catholics, Jews, and immigrants before collapsing after Stephenson’s 1925 conviction."
           }
         ]
       },
@@ -5974,19 +6034,23 @@
           "explanation": "Margin buying created enormous debt that collapsed as soon as share prices fell."
         },
         {
-          "id": "aqa_america_opportunity_l5_q2",
           "stage": 1,
-          "q": "How many Americans were actively speculating in the stock market by 1929?",
-          "question": "How many Americans were actively speculating in the stock market by 1929?",
-          "options": [
-            "Around fifty thousand",
-            "Over one and a half million",
-            "Fifty million",
-            "Only licensed New York bankers"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Over one and a half million",
-          "answer": "Over one and a half million",
-          "explanation": "Ordinary savers and banks alike poured cash into speculative shares."
+          "tier": "schema",
+          "question": "Why did hidden industrial weaknesses before October 1929 help trigger five thousand bank closures?",
+          "options": [
+            "Overflowing warehouses met crashing share values, wiping out nine million local savings accounts",
+            "Brokers paid ninety per cent cash up front, protecting small savers when share values fell",
+            "Federal inspectors closed five thousand sound banks before Black Tuesday panic even began",
+            "European factories recalled American loans, forcing Wall Street brokers to freeze car production"
+          ],
+          "answer": "Overflowing warehouses met crashing share values, wiping out nine million local savings accounts",
+          "explanation": "Slowing factories and reckless margin credit collapsed in October 1929, causing bank failures that wiped out nine million family savings accounts.",
+          "q": "Why did hidden industrial weaknesses before October 1929 help trigger five thousand bank closures?",
+          "a": "Overflowing warehouses met crashing share values, wiping out nine million local savings accounts"
         },
         {
           "id": "aqa_america_opportunity_l5_q3",
@@ -6109,19 +6173,23 @@
           "explanation": "Private charities and city relief budgets were quickly overwhelmed by millions of jobless families."
         },
         {
-          "id": "aqa_america_opportunity_l5_q11",
           "stage": 3,
-          "q": "Roughly how many homeless Americans rode freight trains across the country searching for work?",
-          "question": "Roughly how many homeless Americans rode freight trains across the country searching for work?",
-          "options": [
-            "Around two million",
-            "Around twenty thousand",
-            "Nearly thirty million",
-            "None after 1930"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Around two million",
-          "answer": "Around two million",
-          "explanation": "Hobo camps sprang up beside railway yards as drifters crossed states seeking odd jobs."
+          "tier": "schema",
+          "question": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
+          "options": [
+            "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+            "Federal troops demolished tenement blocks across Chicago to build emergency railway camps instead",
+            "Charities refused to serve unemployed factory hands unless they moved to midwestern farms",
+            "State governments banned apple selling and charity soup kitchens to keep workers seeking jobs"
+          ],
+          "answer": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+          "explanation": "With zero federal safety net, wiped-out bank accounts and bankrupt city relief budgets forced evicted households into breadlines and Hoovervilles.",
+          "q": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
+          "a": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute"
         },
         {
           "id": "aqa_america_opportunity_l5_q12",
@@ -6184,19 +6252,23 @@
           "explanation": "Dust Bowl migrants packed broken cars and travelled west along highways seeking farm work."
         },
         {
-          "id": "aqa_america_opportunity_l5_q16",
           "stage": 4,
-          "q": "How did some desperate midwestern dairy farmers react when food prices fell below harvest costs?",
-          "question": "How did some desperate midwestern dairy farmers react when food prices fell below harvest costs?",
-          "options": [
-            "Tipped milk onto roads in despair",
-            "Milk was banned under the 18th Amendment",
-            "Started working on Detroit car lines",
-            "Gave cows away to banks"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Tipped milk onto roads in despair",
-          "answer": "Tipped milk onto roads in despair",
-          "explanation": "Desperate farmers tried to protest plunging crop and dairy prices."
+          "tier": "schema",
+          "question": "How did prolonged rural hardship and government inaction reshape American politics by November 1932?",
+          "options": [
+            "Fierce drought, foreclosed farms, and evicted veterans helped Franklin Roosevelt crush Hoover in 1932",
+            "High crop prices from the 1930 tariff kept midwestern dairy growers loyal to Republican leaders",
+            "Dust storms forced California voters to reject federal aid in favour of rugged individualism",
+            "Armed bailiffs backed the Bonus Army inside Washington until the Senate paid wartime bonuses early"
+          ],
+          "answer": "Fierce drought, foreclosed farms, and evicted veterans helped Franklin Roosevelt crush Hoover in 1932",
+          "explanation": "Crushing crop prices, Dust Bowl ruin, and MacArthur’s bayonet eviction of the Bonus Army doomed Hoover and delivered Roosevelt a 42-state landslide.",
+          "q": "How did prolonged rural hardship and government inaction reshape American politics by November 1932?",
+          "a": "Fierce drought, foreclosed farms, and evicted veterans helped Franklin Roosevelt crush Hoover in 1932"
         },
         {
           "id": "aqa_america_opportunity_l5_q17",
@@ -7231,28 +7303,10 @@
             "explanation": "Black Tuesday marked the catastrophic peak of the Wall Street Crash."
           },
           {
-            "stage": 3,
-            "question": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
-            "answer": "Evicted families mocked the President with shanty towns",
-            "explanation": "Tin and cardboard shacks reflected bitter anger at Hoover’s perceived coldness."
-          },
-          {
             "stage": 4,
             "question": "Which states suffered most fiercely from the 1930s Dust Bowl?",
             "answer": "Oklahoma, Kansas, Texas, and Colorado",
             "explanation": "Severe drought and stripped prairie soil turned southern Great Plains farmland into dust."
-          },
-          {
-            "stage": 5,
-            "question": "How did President Herbert Hoover apply \"rugged individualism\" during the crisis?",
-            "answer": "Urged churches and mayors to manage relief",
-            "explanation": "Hoover feared federal dole handouts would weaken initiative and balanced budgets."
-          },
-          {
-            "stage": 1,
-            "question": "How many Americans were actively speculating in the stock market by 1929?",
-            "answer": "Over one and a half million",
-            "explanation": "Ordinary savers and banks alike poured cash into speculative shares."
           },
           {
             "stage": 2,
@@ -7262,21 +7316,42 @@
           },
           {
             "stage": 3,
+            "question": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
+            "answer": "Evicted families mocked the President with shanty towns",
+            "explanation": "Tin and cardboard shacks reflected bitter anger at Hoover’s perceived coldness."
+          },
+          {
+            "stage": 3,
             "question": "How did unemployed city workers try to survive without federal dole money?",
             "answer": "Through charity breadlines, apple selling, and municipal soup kitchens",
             "explanation": "Private charities and city relief budgets were quickly overwhelmed by millions of jobless families."
           },
           {
-            "stage": 4,
-            "question": "What human farming practice helped cause the Dust Bowl alongside drought?",
-            "answer": "Deep tractor ploughing stripped away natural prairie grass that held soil in place",
-            "explanation": "Removing hardy prairie grass exposed dry topsoil to fierce plains winds."
+            "stage": 5,
+            "question": "How did President Herbert Hoover apply \"rugged individualism\" during the crisis?",
+            "answer": "Urged churches and mayors to manage relief",
+            "explanation": "Hoover feared federal dole handouts would weaken initiative and balanced budgets."
           },
           {
-            "stage": 5,
-            "question": "Who formed the Bonus Army that camped in Washington DC in summer 1932?",
-            "answer": "Twenty thousand unemployed First World War veterans demanding early bonus pay",
-            "explanation": "Destitute war veterans asked Congress for early payment of service certificates due in 1945."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did hidden industrial weaknesses before October 1929 help trigger five thousand bank closures?",
+            "answer": "Overflowing warehouses met crashing share values, wiping out nine million local savings accounts",
+            "explanation": "Slowing factories and reckless margin credit collapsed in October 1929, causing bank failures that wiped out nine million family savings accounts."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
+            "answer": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+            "explanation": "With zero federal safety net, wiped-out bank accounts and bankrupt city relief budgets forced evicted households into breadlines and Hoovervilles."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did prolonged rural hardship and government inaction reshape American politics by November 1932?",
+            "answer": "Fierce drought, foreclosed farms, and evicted veterans helped Franklin Roosevelt crush Hoover in 1932",
+            "explanation": "Crushing crop prices, Dust Bowl ruin, and MacArthur’s bayonet eviction of the Bonus Army doomed Hoover and delivered Roosevelt a 42-state landslide."
           }
         ]
       },
@@ -7312,19 +7387,22 @@
           "explanation": "Warm radio addresses reassured nervous savers across sixty million listeners."
         },
         {
-          "id": "aqa_america_opportunity_l6_q3",
           "stage": 1,
-          "q": "How many major pieces of legislation did Congress pass during FDR’s Hundred Days?",
-          "question": "How many major pieces of legislation did Congress pass during FDR’s Hundred Days?",
-          "options": [
-            "Two laws",
-            "Fifteen major laws",
-            "Fifty-five laws",
-            "None until 1935"
+          "stages": [
+            1
           ],
-          "a": "Fifteen major laws",
-          "answer": "Fifteen major laws",
-          "explanation": "The emergency spring session launched banking, relief, farm, and industrial agencies."
+          "tier": "schema",
+          "question": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
+          "options": [
+            "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+            "Printing unlimited paper dollars let troubled local banks double interest rates on family savings",
+            "Ordering soldiers to guard bank doors stopped frightened customers from entering Wall Street halls",
+            "Replacing private bankers with Brain Trust professors cancelled every household mortgage debt overnight"
+          ],
+          "answer": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+          "explanation": "The four-day bank holiday reopened only sound banks while FDR’s first Fireside Chat restored confidence, bringing over a billion dollars back.",
+          "q": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
+          "a": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash"
         },
         {
           "id": "aqa_america_opportunity_l6_q4",
@@ -7357,19 +7435,22 @@
           "explanation": "Nearly three million young men planted two billion trees and mailed wages home."
         },
         {
-          "id": "aqa_america_opportunity_l6_q6",
           "stage": 2,
-          "q": "How much of a CCC recruit’s $30 monthly pay was automatically sent home to his family?",
-          "question": "How much of a CCC recruit’s $30 monthly pay was automatically sent home to his family?",
-          "options": [
-            "$5",
-            "$15",
-            "$25",
-            "Nothing"
+          "stages": [
+            2
           ],
-          "a": "$25",
-          "answer": "$25",
-          "explanation": "Automatic family allotments spread youth wages across struggling households."
+          "tier": "schema",
+          "question": "How did early relief agencies balance immediate survival needs with disciplined work for the jobless?",
+          "options": [
+            "States rushed blankets and soup kitchens while army forest camps fed desperate families",
+            "Army officers ran soup kitchens inside big cities while teenagers built suburban housing estates",
+            "States repaid five hundred million federal dollars within ninety days using timber sales",
+            "Unemployed industrial managers received monthly pensions to teach tree planting in national parks"
+          ],
+          "answer": "States rushed blankets and soup kitchens while army forest camps fed desperate families",
+          "explanation": "FERA kept urgent relief and soup kitchens open while the CCC gave three million young men useful conservation work and family wages.",
+          "q": "How did early relief agencies balance immediate survival needs with disciplined work for the jobless?",
+          "a": "States rushed blankets and soup kitchens while army forest camps fed desperate families"
         },
         {
           "id": "aqa_america_opportunity_l6_q7",
@@ -7447,19 +7528,23 @@
           "explanation": "The TVA brought modern electric power and jobs to one of America’s poorest regions."
         },
         {
-          "id": "aqa_america_opportunity_l6_q12",
           "stage": 3,
-          "q": "Which workers suffered badly when the AAA paid plantation owners to leave cotton fields unplanted?",
-          "question": "Which workers suffered badly when the AAA paid plantation owners to leave cotton fields unplanted?",
-          "options": [
-            "Evicted sharecroppers suffered badly",
-            "Detroit car designers",
-            "Wall Street stockbrokers",
-            "Hollywood actors"
+          "stages": [
+            3,
+            5
           ],
-          "a": "Evicted sharecroppers suffered badly",
-          "answer": "Evicted sharecroppers suffered badly",
-          "explanation": "Many landlords pocketed government cheques while turning tenant families off the land."
+          "tier": "schema",
+          "question": "Why did early recovery schemes and later social laws still leave many southern Black workers behind?",
+          "options": [
+            "Crop cuts evicted sharecroppers while southern politicians excluded farmhands and maids from pensions",
+            "Twenty-one southern dams flooded Black farms while blocking rural homes from receiving cheap electricity",
+            "Blue Eagle industrial codes raised farmhands’ pay so high that plantation owners hired machinery",
+            "Frances Perkins refused to let agricultural labourers pay payroll taxes into retirement accounts"
+          ],
+          "answer": "Crop cuts evicted sharecroppers while southern politicians excluded farmhands and maids from pensions",
+          "explanation": "AAA crop-reduction payments pushed Black sharecroppers off land, and Social Security initially omitted farm and domestic workers to pass Congress.",
+          "q": "Why did early recovery schemes and later social laws still leave many southern Black workers behind?",
+          "a": "Crop cuts evicted sharecroppers while southern politicians excluded farmhands and maids from pensions"
         },
         {
           "id": "aqa_america_opportunity_l6_q13",
@@ -8413,6 +8498,12 @@
             "explanation": "Inspecting banks halted panic runs and restored over $1 billion in deposits."
           },
           {
+            "stage": 1,
+            "question": "What were FDR’s \"Fireside Chats\"?",
+            "answer": "Calm radio talks explaining why savings were safe",
+            "explanation": "Warm radio addresses reassured nervous savers across sixty million listeners."
+          },
+          {
             "stage": 2,
             "question": "Who were hired by the Civilian Conservation Corps (CCC)?",
             "answer": "Unemployed unmarried young men aged 18–25 for forest and conservation work",
@@ -8420,9 +8511,9 @@
           },
           {
             "stage": 3,
-            "question": "How did the Agricultural Adjustment Administration (AAA) push farm prices back up?",
-            "answer": "Paid farmers subsidies to plough up cotton",
-            "explanation": "Cutting surplus supply doubled farm incomes, though some evicted tenants suffered."
+            "question": "What symbol did companies display when following the NRA’s fair-wage and hour rules?",
+            "answer": "The Blue Eagle",
+            "explanation": "Shoppers were urged to buy only from businesses displaying the NRA Blue Eagle."
           },
           {
             "stage": 4,
@@ -8437,34 +8528,31 @@
             "explanation": "As \"Secretary of Labor\", Perkins championed pensions, minimum wages, and child-labour bans."
           },
           {
+            "stage": 3,
+            "question": "How did the Agricultural Adjustment Administration (AAA) push farm prices back up?",
+            "answer": "Paid farmers subsidies to plough up cotton",
+            "explanation": "Cutting surplus supply doubled farm incomes, though some evicted tenants suffered."
+          },
+          {
             "stage": 1,
-            "question": "What were FDR’s \"Fireside Chats\"?",
-            "answer": "Calm radio talks explaining why savings were safe",
-            "explanation": "Warm radio addresses reassured nervous savers across sixty million listeners."
+            "tier": "schema",
+            "question": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
+            "answer": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+            "explanation": "The four-day bank holiday reopened only sound banks while FDR’s first Fireside Chat restored confidence, bringing over a billion dollars back."
           },
           {
             "stage": 2,
-            "question": "How much of a CCC recruit’s $30 monthly pay was automatically sent home to his family?",
-            "answer": "$25",
-            "explanation": "Automatic family allotments spread youth wages across struggling households."
+            "tier": "schema",
+            "question": "How did early relief agencies balance immediate survival needs with disciplined work for the jobless?",
+            "answer": "States rushed blankets and soup kitchens while army forest camps fed desperate families",
+            "explanation": "FERA kept urgent relief and soup kitchens open while the CCC gave three million young men useful conservation work and family wages."
           },
           {
             "stage": 3,
-            "question": "What symbol did companies display when following the NRA’s fair-wage and hour rules?",
-            "answer": "The Blue Eagle",
-            "explanation": "Shoppers were urged to buy only from businesses displaying the NRA Blue Eagle."
-          },
-          {
-            "stage": 4,
-            "question": "Apart from manual builders, whom did the WPA employ?",
-            "answer": "Writers, musicians, actors, teachers, and documentary photographers",
-            "explanation": "Federal arts, theatre, and writer projects preserved cultural livelihoods."
-          },
-          {
-            "stage": 5,
-            "question": "What two major protections did the 1935 Social Security Act introduce?",
-            "answer": "Old-age retirement pensions and unemployment insurance",
-            "explanation": "Payroll contributions funded America’s first national welfare safety net."
+            "tier": "schema",
+            "question": "Why did early recovery schemes and later social laws still leave many southern Black workers behind?",
+            "answer": "Crop cuts evicted sharecroppers while southern politicians excluded farmhands and maids from pensions",
+            "explanation": "AAA crop-reduction payments pushed Black sharecroppers off land, and Social Security initially omitted farm and domestic workers to pass Congress."
           }
         ]
       },
@@ -8485,19 +8573,22 @@
           "explanation": "Union membership roughly tripled across mass-production factories."
         },
         {
-          "id": "aqa_america_opportunity_l7_q2",
           "stage": 1,
-          "q": "How long did General Motors workers stage their 1937 sit-down strike in Flint?",
-          "question": "How long did General Motors workers stage their 1937 sit-down strike in Flint?",
-          "options": [
-            "Forty-four-day sit-down strike winning recognition",
-            "Two-hour walkout before police stopped it",
-            "Congress bought General Motors",
-            "Strikers left after one day"
+          "stages": [
+            1
           ],
-          "a": "Forty-four-day sit-down strike winning recognition",
-          "answer": "Forty-four-day sit-down strike winning recognition",
-          "explanation": "Occupying the plant stopped scabs from entering until GM recognised the union."
+          "tier": "schema",
+          "question": "Why did industrial workers experience both historic gains and bitter setbacks under the New Deal?",
+          "options": [
+            "Union membership tripled, yet armed guards and 1937 spending cuts kept ten million jobless",
+            "Flint sit-down strikes won higher pay before Congress repealed the Wagner Act in 1938",
+            "Armed company guards joined the CIO after Roosevelt balanced the federal budget in 1937",
+            "Nine million workers lost union recognition once steelmakers banned picket lines in Chicago"
+          ],
+          "answer": "Union membership tripled, yet armed guards and 1937 spending cuts kept ten million jobless",
+          "explanation": "The Wagner Act helped union membership reach nine million, yet Memorial Day violence and the 1937 Roosevelt Recession left ten million jobless.",
+          "q": "Why did industrial workers experience both historic gains and bitter setbacks under the New Deal?",
+          "a": "Union membership tripled, yet armed guards and 1937 spending cuts kept ten million jobless"
         },
         {
           "id": "aqa_america_opportunity_l7_q3",
@@ -8545,19 +8636,23 @@
           "explanation": "She directed Black affairs inside the National Youth Administration."
         },
         {
-          "id": "aqa_america_opportunity_l7_q6",
           "stage": 2,
-          "q": "Why did New Deal reforms leave most Black southern workers outside Social Security?",
-          "question": "Why did New Deal reforms leave most Black southern workers outside Social Security?",
-          "options": [
-            "Farmhands and maids were left out",
-            "Black citizens refused to fill out pension forms",
-            "Only factory owners received pensions",
-            "Social Security applied solely to New York"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Farmhands and maids were left out",
-          "answer": "Farmhands and maids were left out",
-          "explanation": "Southern Democrats forced exclusions that left millions of Black workers uncovered."
+          "tier": "schema",
+          "question": "How did New Deal policies deliver genuine support yet clear limits for minority groups?",
+          "options": [
+            "Training and tribal lands helped millions, yet anti-lynching failed and reservations stayed poor",
+            "Northern Black voters rejected Democratic relief because Indian boarding schools received larger grants",
+            "Commissioner Collier forced seventy tribes onto collective farms while banning sacred tribal ceremonies",
+            "NRA industrial codes guaranteed equal minimum wages for married women and southern Black sharecroppers"
+          ],
+          "answer": "Training and tribal lands helped millions, yet anti-lynching failed and reservations stayed poor",
+          "explanation": "WPA/NYA aid and the 1934 tribal land act brought real advances, yet southern racism blocked anti-lynching bills and reservations stayed poor.",
+          "q": "How did New Deal policies deliver genuine support yet clear limits for minority groups?",
+          "a": "Training and tribal lands helped millions, yet anti-lynching failed and reservations stayed poor"
         },
         {
           "id": "aqa_america_opportunity_l7_q7",
@@ -8620,19 +8715,23 @@
           "explanation": "The Act stopped sixty years of steady reservation land losses."
         },
         {
-          "id": "aqa_america_opportunity_l7_q11",
           "stage": 3,
-          "q": "Roughly how many Indigenous Americans gained paid conservation jobs through special New Deal CCC projects?",
-          "question": "Roughly how many Indigenous Americans gained paid conservation jobs through special New Deal CCC projects?",
-          "options": [
-            "Seventy-five thousand",
-            "Five hundred",
-            "Ten million",
-            "None until 1945"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Seventy-five thousand",
-          "answer": "Seventy-five thousand",
-          "explanation": "Indigenous CCC camps paid vital wages on reservation infrastructure."
+          "tier": "schema",
+          "question": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
+          "options": [
+            "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+            "Business leaders in the Liberty League bribed elderly judges to strike down Social Security",
+            "Huey Long’s Share Our Wealth followers demanded firing all nine judges before the 1936 vote",
+            "Father Coughlin’s radio broadcasts persuaded voters to impeach Roosevelt for banning the NRA"
+          ],
+          "answer": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+          "explanation": "Even after winning 46 states, FDR’s \"court-packing\" plan alarmed Congress allies as meddling with constitutional checks and split his Democratic coalition.",
+          "q": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
+          "a": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks"
         },
         {
           "id": "aqa_america_opportunity_l7_q12",
@@ -9773,6 +9872,12 @@
             "explanation": "Collier championed cultural preservation and tribal self-rule."
           },
           {
+            "stage": 3,
+            "question": "What crucial change did the 1934 \"Indian Reorganization Act\" bring to Indigenous tribes?",
+            "answer": "Abolished the Dawes system and backed tribal constitutions",
+            "explanation": "The Act stopped sixty years of steady reservation land losses."
+          },
+          {
             "stage": 4,
             "question": "What did Senator Huey Long’s \"Share Our Wealth\" movement propose?",
             "answer": "Tax fortunes above five million to fund every family",
@@ -9785,34 +9890,31 @@
             "explanation": "Conservative justices ruled both breached constitutional limits on federal commerce and taxing powers."
           },
           {
-            "stage": 1,
-            "question": "How long did General Motors workers stage their 1937 sit-down strike in Flint?",
-            "answer": "Forty-four-day sit-down strike winning recognition",
-            "explanation": "Occupying the plant stopped scabs from entering until GM recognised the union."
-          },
-          {
-            "stage": 2,
-            "question": "Why did New Deal reforms leave most Black southern workers outside Social Security?",
-            "answer": "Farmhands and maids were left out",
-            "explanation": "Southern Democrats forced exclusions that left millions of Black workers uncovered."
-          },
-          {
-            "stage": 3,
-            "question": "What crucial change did the 1934 \"Indian Reorganization Act\" bring to Indigenous tribes?",
-            "answer": "Abolished the Dawes system and backed tribal constitutions",
-            "explanation": "The Act stopped sixty years of steady reservation land losses."
-          },
-          {
             "stage": 4,
             "question": "How did Father Charles Coughlin reach roughly thirty million Americans each week?",
             "answer": "As a Detroit radio priest attacking bankers",
             "explanation": "Coughlin accused Roosevelt on radio of being too soft on Wall Street banks."
           },
           {
-            "stage": 5,
-            "question": "How did FDR try to overcome Supreme Court opposition in February 1937?",
-            "answer": "Proposed adding up to six extra, younger justices to outvote conservative judges",
-            "explanation": "Critics condemned the \"court-packing\" bill as tampering with constitutional independence."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did industrial workers experience both historic gains and bitter setbacks under the New Deal?",
+            "answer": "Union membership tripled, yet armed guards and 1937 spending cuts kept ten million jobless",
+            "explanation": "The Wagner Act helped union membership reach nine million, yet Memorial Day violence and the 1937 Roosevelt Recession left ten million jobless."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did New Deal policies deliver genuine support yet clear limits for minority groups?",
+            "answer": "Training and tribal lands helped millions, yet anti-lynching failed and reservations stayed poor",
+            "explanation": "WPA/NYA aid and the 1934 tribal land act brought real advances, yet southern racism blocked anti-lynching bills and reservations stayed poor."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
+            "answer": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+            "explanation": "Even after winning 46 states, FDR’s \"court-packing\" plan alarmed Congress allies as meddling with constitutional checks and split his Democratic coalition."
           }
         ]
       },
@@ -9863,19 +9965,23 @@
           "explanation": "Affordable 25-cent films let audiences briefly forget harsh daily worries."
         },
         {
-          "id": "aqa_america_opportunity_l8_q4",
           "stage": 1,
-          "q": "Roughly how much did an average 1930s cinema ticket cost for a double bill?",
-          "question": "Roughly how much did an average 1930s cinema ticket cost for a double bill?",
-          "options": [
-            "Twenty-five cents",
-            "Five dollars",
-            "Ten dollars",
-            "Free under the AAA"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Twenty-five cents",
-          "answer": "Twenty-five cents",
-          "explanation": "Low admission prices kept Hollywood booming even in hard times."
+          "tier": "schema",
+          "question": "How did 1930s cinema, comics, and radio help Americans cope with the Depression while challenging prejudice?",
+          "options": [
+            "Affordable musicals, superhero comics, wireless broadcasts, and integrated bands brought bright fantasy",
+            "High ticket prices kept radio sets rare while comic heroes defended wealthy landlords",
+            "Government censorship banned jazz bands from dancehalls until wartime Lend-Lease began",
+            "Sound films cost far more than live baseball, forcing families to abandon Hollywood theatres"
+          ],
+          "answer": "Affordable musicals, superhero comics, wireless broadcasts, and integrated bands brought bright fantasy",
+          "explanation": "Quarter-dollar films, Superman’s defence of ordinary people, free wireless entertainment, and Benny Goodman’s integrated band lifted morale.",
+          "q": "How did 1930s cinema, comics, and radio help Americans cope with the Depression while challenging prejudice?",
+          "a": "Affordable musicals, superhero comics, wireless broadcasts, and integrated bands brought bright fantasy"
         },
         {
           "id": "aqa_america_opportunity_l8_q5",
@@ -10028,19 +10134,23 @@
           "explanation": "Despite doing identical skilled welding and assembly, pay inequality remained stark."
         },
         {
-          "id": "aqa_america_opportunity_l8_q15",
           "stage": 4,
-          "q": "How many women served in uniformed non-combat armed service auxiliaries like the WAAC and WAVES?",
-          "question": "How many women served in uniformed non-combat armed service auxiliaries like the WAAC and WAVES?",
-          "options": [
-            "Around three hundred and fifty thousand",
-            "Ten thousand",
-            "Five million",
-            "Zero until 1965"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Around three hundred and fifty thousand",
-          "answer": "Around three hundred and fifty thousand",
-          "explanation": "Women served as clerks, mechanics, nurses, and Ferry Command pilots."
+          "tier": "schema",
+          "question": "How did wartime production transform employment yet expose sharp limits for female workers by 1945?",
+          "options": [
+            "Shipyards created seventeen million jobs, yet female welders earned less and faced dismissal",
+            "Equal hourly wages stayed protected after 1945 because seventy-five per cent kept shipyard jobs",
+            "Kaiser’s shipyards hired only male veterans once Lend-Lease orders reached Britain and Russia",
+            "Abundant factory nurseries prevented married mothers from working double shifts during the war"
+          ],
+          "answer": "Shipyards created seventeen million jobs, yet female welders earned less and faced dismissal",
+          "explanation": "War jobs cut unemployment to 1.2% and drew six million more women into work, but employers paid around 60% of male rates and laid women off first in 1945.",
+          "q": "How did wartime production transform employment yet expose sharp limits for female workers by 1945?",
+          "a": "Shipyards created seventeen million jobs, yet female welders earned less and faced dismissal"
         },
         {
           "id": "aqa_america_opportunity_l8_q16",
@@ -10088,19 +10198,22 @@
           "explanation": "Black citizens linked the anti-Nazi struggle directly to ending American Jim Crow."
         },
         {
-          "id": "aqa_america_opportunity_l8_q19",
           "stage": 5,
-          "q": "Who were the famed Tuskegee Airmen during the Second World War?",
-          "question": "Who were the famed Tuskegee Airmen during the Second World War?",
-          "options": [
-            "Heroic Black fighter pilots in segregated units",
-            "A swing band led by Benny Goodman",
-            "White textile strikers in Tennessee",
-            "Secret HUAC investigators"
+          "stages": [
+            5
           ],
-          "a": "Heroic Black fighter pilots in segregated units",
-          "answer": "Heroic Black fighter pilots in segregated units",
-          "explanation": "Their outstanding combat record undermined racist myths about Black servicemen."
+          "tier": "schema",
+          "question": "How did the Second World War strengthen Black Americans’ resolve to challenge domestic discrimination?",
+          "options": [
+            "Fighting fascism, winning defence orders, and northern race riots hardened veterans against segregation",
+            "Executive Order 8802 immediately integrated every southern school and ended segregated army regiments",
+            "Detroit housing builders welcomed Black shipbuilders peacefully, ending NAACP membership drives by 1943",
+            "Tuskegee pilots refused to fly combat missions until Congress abolished southern Jim Crow laws"
+          ],
+          "answer": "Fighting fascism, winning defence orders, and northern race riots hardened veterans against segregation",
+          "explanation": "Randolph’s march threat won Order 8802, wartime migration and the Double V campaign grew activism, and 1943 riots sharpened resistance to Jim Crow.",
+          "q": "How did the Second World War strengthen Black Americans’ resolve to challenge domestic discrimination?",
+          "a": "Fighting fascism, winning defence orders, and northern race riots hardened veterans against segregation"
         },
         {
           "id": "aqa_america_opportunity_l8_q20",
@@ -10952,10 +11065,22 @@
             "explanation": "For twenty-five cents, families spent hours in warm theatres escaping Depression stress."
           },
           {
+            "stage": 1,
+            "question": "Which famous superhero comic character debuted in 1938 defending ordinary citizens?",
+            "answer": "Superman",
+            "explanation": "Created by Jerry Siegel and Joe Shuster in Cleveland, Superman captured youth fantasy."
+          },
+          {
             "stage": 2,
             "question": "What proportion of American homes owned a radio by 1939?",
             "answer": "Over eighty per cent",
             "explanation": "Free radio broadcasts entertained families nightly without ticket costs."
+          },
+          {
+            "stage": 2,
+            "question": "Which 1938 radio drama famously frightened listeners into believing Martians had invaded New Jersey?",
+            "answer": "Orson Welles’s \"The War of the Worlds\"",
+            "explanation": "Realistic news-bulletin style drama showed radio’s astonishing grip on households."
           },
           {
             "stage": 3,
@@ -10977,33 +11102,24 @@
           },
           {
             "stage": 1,
-            "question": "Which famous superhero comic character debuted in 1938 defending ordinary citizens?",
-            "answer": "Superman",
-            "explanation": "Created by Jerry Siegel and Joe Shuster in Cleveland, Superman captured youth fantasy."
-          },
-          {
-            "stage": 2,
-            "question": "Which 1938 radio drama famously frightened listeners into believing Martians had invaded New Jersey?",
-            "answer": "Orson Welles’s \"The War of the Worlds\"",
-            "explanation": "Realistic news-bulletin style drama showed radio’s astonishing grip on households."
-          },
-          {
-            "stage": 3,
-            "question": "Which event in December 1941 pulled the United States fully into the Second World War?",
-            "answer": "Japan’s surprise attack on the US fleet at Pearl Harbor",
-            "explanation": "Full mobilisation transformed US factories into the world’s largest war machine."
+            "tier": "schema",
+            "question": "How did 1930s cinema, comics, and radio help Americans cope with the Depression while challenging prejudice?",
+            "answer": "Affordable musicals, superhero comics, wireless broadcasts, and integrated bands brought bright fantasy",
+            "explanation": "Quarter-dollar films, Superman’s defence of ordinary people, free wireless entertainment, and Benny Goodman’s integrated band lifted morale."
           },
           {
             "stage": 4,
-            "question": "What gap persisted in wages for \"Rosie the Riveter\" female factory workers?",
-            "answer": "Most employers paid women around sixty per cent of male hourly rates",
-            "explanation": "Despite doing identical skilled welding and assembly, pay inequality remained stark."
+            "tier": "schema",
+            "question": "How did wartime production transform employment yet expose sharp limits for female workers by 1945?",
+            "answer": "Shipyards created seventeen million jobs, yet female welders earned less and faced dismissal",
+            "explanation": "War jobs cut unemployment to 1.2% and drew six million more women into work, but employers paid around 60% of male rates and laid women off first in 1945."
           },
           {
             "stage": 5,
-            "question": "What did the \"Double V\" campaign launched by Black newspapers in 1942 stand for?",
-            "answer": "Victory over fascism abroad and victory over racism at home",
-            "explanation": "Black citizens linked the anti-Nazi struggle directly to ending American Jim Crow."
+            "tier": "schema",
+            "question": "How did the Second World War strengthen Black Americans’ resolve to challenge domestic discrimination?",
+            "answer": "Fighting fascism, winning defence orders, and northern race riots hardened veterans against segregation",
+            "explanation": "Randolph’s march threat won Order 8802, wartime migration and the Double V campaign grew activism, and 1943 riots sharpened resistance to Jim Crow."
           }
         ]
       },
@@ -11054,19 +11170,23 @@
           "explanation": "Prosperity bypassed millions on neglected farms and inner cities."
         },
         {
-          "id": "aqa_america_opportunity_l9_q4",
           "stage": 1,
-          "q": "How much in unspent wartime savings did US households hold by 1945?",
-          "question": "How much in unspent wartime savings did US households hold by 1945?",
-          "options": [
-            "Over $140 billion",
-            "$500 million",
-            "$2 billion",
-            "Nothing due to inflation"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Over $140 billion",
-          "answer": "Over $140 billion",
-          "explanation": "Years of wartime rationing left savings ready to flood shops once peace returned."
+          "tier": "schema",
+          "question": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
+          "options": [
+            "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
+            "Unspent savings funded inner-city apartments while federal rules banned white clerks from buying homes",
+            "Builder William Levitt sold half of Long Island’s Cape Cod homes exclusively to Black veterans",
+            "High television prices forced three-quarters of suburban families into neglected rural farmhouses"
+          ],
+          "answer": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
+          "explanation": "GI Bill mortgages and Levitt’s fast building delivered suburban wealth to white families while discriminatory deeds excluded African Americans.",
+          "q": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
+          "a": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans"
         },
         {
           "id": "aqa_america_opportunity_l9_q5",
@@ -11114,19 +11234,23 @@
           "explanation": "Magazine adverts presented nuclear family suburban life as the ideal standard."
         },
         {
-          "id": "aqa_america_opportunity_l9_q8",
           "stage": 2,
-          "q": "How many identical Cape Cod homes did William Levitt build across Levittown on Long Island?",
-          "question": "How many identical Cape Cod homes did William Levitt build across Levittown on Long Island?",
-          "options": [
-            "Seventeen thousand four hundred homes",
-            "Five hundred homes",
-            "Fifty homes",
-            "One million homes"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Seventeen thousand four hundred homes",
-          "answer": "Seventeen thousand four hundred homes",
-          "explanation": "Assembly-line building turned farmland into sprawling middle-class suburbs."
+          "tier": "schema",
+          "question": "How did 1950s prosperity transform teenagers into a distinct social group that alarmed older generations?",
+          "options": [
+            "Longer schooling, pocket money, cars, and rock music united teens while pastors feared immorality",
+            "Youths dropped out at fifteen to buy suburban homes, leaving milk bars empty by 1955",
+            "Radio stations refused to broadcast rhythm and blues so Black and white teens stayed separated",
+            "Parents welcomed drive-in cinemas and leather-jacket films as promoting disciplined suburban conformity"
+          ],
+          "answer": "Longer schooling, pocket money, cars, and rock music united teens while pastors feared immorality",
+          "explanation": "Ten billion dollars in teen spending, high school culture, and mixed-race rock ’n’ roll created generational independence that shocked conservative elders.",
+          "q": "How did 1950s prosperity transform teenagers into a distinct social group that alarmed older generations?",
+          "a": "Longer schooling, pocket money, cars, and rock music united teens while pastors feared immorality"
         },
         {
           "id": "aqa_america_opportunity_l9_q9",
@@ -11294,19 +11418,23 @@
           "explanation": "Live cameras exposed his reckless accusations and bullying."
         },
         {
-          "id": "aqa_america_opportunity_l9_q20",
           "stage": 5,
-          "q": "What action did the US Senate take against Joseph McCarthy in December 1954?",
-          "question": "What action did the US Senate take against Joseph McCarthy in December 1954?",
-          "options": [
-            "Censured by the Senate",
-            "Made him Secretary of State",
-            "Extended HUAC power forever",
-            "Pardoned Julius Rosenberg"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Censured by the Senate",
-          "answer": "Censured by the Senate",
-          "explanation": "Isolated after formal censure, McCarthy faded rapidly in disgrace."
+          "tier": "schema",
+          "question": "Why did anti-communist panic empower smear politics from 1950 until its sudden collapse in 1954?",
+          "options": [
+            "Cold War spy scares silenced critics until live televised army hearings exposed bullying tactics",
+            "Proving two hundred and five real spies inside government won Senate praise for Wisconsin smears",
+            "Senator Margaret Chase Smith led HUAC blacklists against Hollywood writers after 1954 broadcasts",
+            "Executing the Rosenbergs convinced twenty million television viewers that the US Army hid traitors"
+          ],
+          "answer": "Cold War spy scares silenced critics until live televised army hearings exposed bullying tactics",
+          "explanation": "Soviet atomic tests, Mao’s victory, and the Hiss and Rosenberg trials let McCarthyism thrive until live 1954 Army-McCarthy broadcasts broke his spell.",
+          "q": "Why did anti-communist panic empower smear politics from 1950 until its sudden collapse in 1954?",
+          "a": "Cold War spy scares silenced critics until live televised army hearings exposed bullying tactics"
         }
       ],
       "exam_practice": {
@@ -12137,15 +12265,9 @@
         "items": [
           {
             "stage": 1,
-            "question": "How did the 1944 GI Bill help spark America’s post-war economic boom?",
-            "answer": "College tuition and cheap mortgages for eight million veterans",
-            "explanation": "Trained graduates and veteran homeowners poured money into suburbs and goods."
-          },
-          {
-            "stage": 2,
-            "question": "How did builder William Levitt make suburban houses in Levittown affordable?",
-            "answer": "Applied Henry Ford’s assembly-line division of labour to finish thirty houses a day",
-            "explanation": "Standardised construction built 17,400 Long Island homes rapidly for $8,000 each."
+            "question": "Roughly what proportion of American households owned a television set by 1960?",
+            "answer": "Nearly ninety per cent",
+            "explanation": "Television adverts fuelled consumer desires across almost every living room."
           },
           {
             "stage": 3,
@@ -12160,16 +12282,16 @@
             "explanation": "Losing the nuclear monopoly fed fears of hidden traitors inside Washington."
           },
           {
-            "stage": 5,
-            "question": "How did Senator Joseph McCarthy launch his anti-Communist crusade in February 1950?",
-            "answer": "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
-            "explanation": "Though his figures constantly changed, dramatic claims kept him in headlines."
+            "stage": 1,
+            "question": "How did the 1944 GI Bill help spark America’s post-war economic boom?",
+            "answer": "College tuition and cheap mortgages for eight million veterans",
+            "explanation": "Trained graduates and veteran homeowners poured money into suburbs and goods."
           },
           {
-            "stage": 1,
-            "question": "Roughly what proportion of American households owned a television set by 1960?",
-            "answer": "Nearly ninety per cent",
-            "explanation": "Television adverts fuelled consumer desires across almost every living room."
+            "stage": 2,
+            "question": "How did builder William Levitt make suburban houses in Levittown affordable?",
+            "answer": "Applied Henry Ford’s assembly-line division of labour to finish thirty houses a day",
+            "explanation": "Standardised construction built 17,400 Long Island homes rapidly for $8,000 each."
           },
           {
             "stage": 2,
@@ -12178,22 +12300,31 @@
             "explanation": "Whites-only deeds excluded Black veterans from accumulating suburban home wealth."
           },
           {
-            "stage": 3,
-            "question": "Which musical style electrified 1950s teenage culture by blending Black rhythm and blues with country guitar?",
-            "answer": "Rock ’n’ roll",
-            "explanation": "Stars like Little Richard, Chuck Berry, and Elvis Presley drew fierce adult criticism."
+            "stage": 5,
+            "question": "How did Senator Joseph McCarthy launch his anti-Communist crusade in February 1950?",
+            "answer": "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
+            "explanation": "Though his figures constantly changed, dramatic claims kept him in headlines."
           },
           {
-            "stage": 4,
-            "question": "What did HUAC do to suspected left-wing film artists from 1947?",
-            "answer": "Jailed the Hollywood Ten and blacklisted hundreds",
-            "explanation": "Over three hundred film workers lost their careers to studio blacklists."
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
+            "answer": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
+            "explanation": "GI Bill mortgages and Levitt’s fast building delivered suburban wealth to white families while discriminatory deeds excluded African Americans."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did 1950s prosperity transform teenagers into a distinct social group that alarmed older generations?",
+            "answer": "Longer schooling, pocket money, cars, and rock music united teens while pastors feared immorality",
+            "explanation": "Ten billion dollars in teen spending, high school culture, and mixed-race rock ’n’ roll created generational independence that shocked conservative elders."
           },
           {
             "stage": 5,
-            "question": "Who bravely challenged McCarthyism inside the US Senate as early as June 1950?",
-            "answer": "Republican Senator Margaret Chase Smith in her \"Declaration of Conscience\"",
-            "explanation": "She warned against turning Washington into a forum of smear and hate."
+            "tier": "schema",
+            "question": "Why did anti-communist panic empower smear politics from 1950 until its sudden collapse in 1954?",
+            "answer": "Cold War spy scares silenced critics until live televised army hearings exposed bullying tactics",
+            "explanation": "Soviet atomic tests, Mao’s victory, and the Hiss and Rosenberg trials let McCarthyism thrive until live 1954 Army-McCarthy broadcasts broke his spell."
           }
         ]
       },
@@ -12304,19 +12435,23 @@
           "explanation": "Federal troops guarded nine Black pupils safely into Central High School."
         },
         {
-          "id": "aqa_america_opportunity_l10_q8",
           "stage": 2,
-          "q": "Who helped print leaflets overnight to launch the Montgomery Bus Boycott?",
-          "question": "Who helped print leaflets overnight to launch the Montgomery Bus Boycott?",
-          "options": [
-            "Jo Ann Robinson of the Women’s Political Council",
-            "Ethel Rosenberg",
-            "Betty Friedan",
-            "Margaret Chase Smith"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Jo Ann Robinson of the Women’s Political Council",
-          "answer": "Jo Ann Robinson of the Women’s Political Council",
-          "explanation": "Black female organisers built the essential backbone of the Montgomery protest."
+          "tier": "schema",
+          "question": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
+          "options": [
+            "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+            "Supreme Court judges reversed Brown v. Board after Mississippi juries acquitted Emmett Till’s killers",
+            "Governor Orval Faubus invited nine Black teenagers to integrate Little Rock schools peacefully",
+            "Supreme Court rulings automatically integrated every southern bus without any community boycott effort"
+          ],
+          "answer": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+          "explanation": "Because white Citizens’ Councils defied Brown v. Board, activists proved disciplined boycotts (Montgomery) and televised pressure (Little Rock) forced action.",
+          "q": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
+          "a": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed"
         },
         {
           "id": "aqa_america_opportunity_l10_q9",
@@ -12364,19 +12499,23 @@
           "explanation": "Near Anniston, Alabama, a Klan mob firebombed a bus, yet Diane Nash led replacements onward until Robert Kennedy sent federal marshals."
         },
         {
-          "id": "aqa_america_opportunity_l10_q12",
           "stage": 3,
-          "q": "Roughly how many students participated in Sit-Ins across southern cities during 1960?",
-          "question": "Roughly how many students participated in Sit-Ins across southern cities during 1960?",
-          "options": [
-            "Seventy thousand students",
-            "Five hundred students",
-            "Two million students",
-            "Only four students"
+          "stages": [
+            3,
+            4
           ],
-          "a": "Seventy thousand students",
-          "answer": "Seventy thousand students",
-          "explanation": "Student discipline integrated public counters in over one hundred towns."
+          "tier": "schema",
+          "question": "How did student-led nonviolent protests between 1960 and 1963 force Washington to back civil rights laws?",
+          "options": [
+            "Peaceful sit-ins, Freedom Rides, and televised Birmingham brutality shocked northern viewers into demanding action",
+            "Armed student defenders chased Klan mobs away from southern lunch counters without federal marshals",
+            "Police chief Bull Connor integrated Birmingham parks peacefully before the August 1963 March assembled",
+            "President Kennedy immediately signed voting laws in 1960 after four freshmen sat in Greensboro"
+          ],
+          "answer": "Peaceful sit-ins, Freedom Rides, and televised Birmingham brutality shocked northern viewers into demanding action",
+          "explanation": "Disciplined nonviolent direct action provoked ugly racist violence on television, building moral pressure behind Kennedy’s bill and the March on Washington.",
+          "q": "How did student-led nonviolent protests between 1960 and 1963 force Washington to back civil rights laws?",
+          "a": "Peaceful sit-ins, Freedom Rides, and televised Birmingham brutality shocked northern viewers into demanding action"
         },
         {
           "id": "aqa_america_opportunity_l10_q13",
@@ -12484,19 +12623,22 @@
           "explanation": "Black voter registration in Mississippi leaped from 7% to nearly 60% by 1968."
         },
         {
-          "id": "aqa_america_opportunity_l10_q20",
           "stage": 5,
-          "q": "What problem remained unresolved across southern and northern cities even after 1965 laws?",
-          "question": "What problem remained unresolved across southern and northern cities even after 1965 laws?",
-          "options": [
-            "Legal Jim Crow ended, though poverty lingered",
-            "The 1964 Civil Rights Act was repealed in 1966",
-            "Brown v. Board applied only to colleges",
-            "Martin Luther King Jr. retired in 1965"
+          "stages": [
+            5
           ],
-          "a": "Legal Jim Crow ended, though poverty lingered",
-          "answer": "Legal Jim Crow ended, though poverty lingered",
-          "explanation": "De facto northern segregation and poverty soon triggered sharper militant protests."
+          "tier": "schema",
+          "question": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
+          "options": [
+            "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+            "Southern hotels ignored the 1964 law until Alabama troopers marched peacefully across Edmund Pettus Bridge",
+            "President Johnson vetoed voting protections in 1964 to win Mississippi white citizens’ support",
+            "Fair workplace rules automatically lifted Black voter registration in Mississippi to sixty per cent first"
+          ],
+          "answer": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+          "explanation": "The 1964 Act ended public segregation, but it took Selma’s \"Bloody Sunday\" outrage and the 1965 Act to outlaw literacy tests and enrol Black voters.",
+          "q": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
+          "a": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened"
         }
       ],
       "exam_practice": {
@@ -13496,10 +13638,10 @@
             "explanation": "Marshall later became America’s first African American Supreme Court justice."
           },
           {
-            "stage": 2,
-            "question": "Why was Rosa Parks arrested in Montgomery on 1 December 1955?",
-            "answer": "Refused to yield her bus seat",
-            "explanation": "Her calm refusal sparked the planned 381-day Montgomery Bus Boycott."
+            "stage": 1,
+            "question": "What did the 1954 Brown v. Board of Education judgment declare?",
+            "answer": "Segregated public schools were \"inherently unequal\" and unconstitutional",
+            "explanation": "It overturned the 1896 Plessy \"separate but equal\" doctrine in education."
           },
           {
             "stage": 3,
@@ -13508,22 +13650,16 @@
             "explanation": "Within weeks, Sit-Ins spread across dozens of southern towns."
           },
           {
-            "stage": 4,
-            "question": "Why did television footage from Birmingham in May 1963 shock the nation?",
-            "answer": "Bull Connor blasted youngsters with water cannons and police dogs",
-            "explanation": "Vivid pictures convinced President Kennedy to demand a tough civil rights bill."
-          },
-          {
             "stage": 5,
             "question": "What did President Johnson’s July 1964 Civil Rights Act ban?",
             "answer": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
             "explanation": "Title VII of the 1964 Act outlawed both racial and sex discrimination in jobs."
           },
           {
-            "stage": 1,
-            "question": "What did the 1954 Brown v. Board of Education judgment declare?",
-            "answer": "Segregated public schools were \"inherently unequal\" and unconstitutional",
-            "explanation": "It overturned the 1896 Plessy \"separate but equal\" doctrine in education."
+            "stage": 2,
+            "question": "Why was Rosa Parks arrested in Montgomery on 1 December 1955?",
+            "answer": "Refused to yield her bus seat",
+            "explanation": "Her calm refusal sparked the planned 381-day Montgomery Bus Boycott."
           },
           {
             "stage": 2,
@@ -13532,22 +13668,31 @@
             "explanation": "Boycotters walked or shared cars until the Supreme Court outlawed bus segregation."
           },
           {
-            "stage": 3,
-            "question": "Which student civil rights organisation grew out of the 1960 Sit-Ins?",
-            "answer": "SNCC (Student Nonviolent Coordinating Committee)",
-            "explanation": "Youth leaders like Diane Nash and John Lewis organised grassroots voter drives."
+            "stage": 4,
+            "question": "Why did television footage from Birmingham in May 1963 shock the nation?",
+            "answer": "Bull Connor blasted youngsters with water cannons and police dogs",
+            "explanation": "Vivid pictures convinced President Kennedy to demand a tough civil rights bill."
           },
           {
-            "stage": 4,
-            "question": "How many people gathered for the August 1963 March on Washington?",
-            "answer": "Around two hundred and fifty thousand citizens",
-            "explanation": "It stood as the largest peaceful civil rights demonstration in US history."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
+            "answer": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+            "explanation": "Because white Citizens’ Councils defied Brown v. Board, activists proved disciplined boycotts (Montgomery) and televised pressure (Little Rock) forced action."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did student-led nonviolent protests between 1960 and 1963 force Washington to back civil rights laws?",
+            "answer": "Peaceful sit-ins, Freedom Rides, and televised Birmingham brutality shocked northern viewers into demanding action",
+            "explanation": "Disciplined nonviolent direct action provoked ugly racist violence on television, building moral pressure behind Kennedy’s bill and the March on Washington."
           },
           {
             "stage": 5,
-            "question": "What tragic attack on Edmund Pettus Bridge in March 1965 became known as \"Bloody Sunday\"?",
-            "answer": "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
-            "explanation": "John Lewis suffered a fractured skull; public revulsion sped up the Voting Rights Act."
+            "tier": "schema",
+            "question": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
+            "answer": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+            "explanation": "The 1964 Act ended public segregation, but it took Selma’s \"Bloody Sunday\" outrage and the 1965 Act to outlaw literacy tests and enrol Black voters."
           }
         ]
       },
@@ -13628,19 +13773,23 @@
           "explanation": "Thirty-four people died over six days just five days after the Voting Rights Act passed."
         },
         {
-          "id": "aqa_america_opportunity_l11_q6",
           "stage": 2,
-          "q": "Which northern industrial city saw the deadliest single 1967 riot with forty-three deaths?",
-          "question": "Which northern industrial city saw the deadliest single 1967 riot with forty-three deaths?",
-          "options": [
-            "Detroit, Michigan",
-            "Seattle, Washington",
-            "Topeka, Kansas",
-            "Montgomery, Alabama"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Detroit, Michigan",
-          "answer": "Detroit, Michigan",
-          "explanation": "Tanks patrolled burned streets on Twelfth Street during five days of chaos."
+          "tier": "schema",
+          "question": "Why did urban riots erupt across northern and western cities immediately after major civil rights laws passed?",
+          "options": [
+            "Voting laws left slum housing, youth joblessness, and harsh policing untouched in segregated ghettos",
+            "Outside agitators from southern Klan groups bribed unemployed youths to burn Oakland stores",
+            "Nation of Islam ministers ordered forty-three deaths in Detroit to protest integrated schools",
+            "Federal voting registrars cancelled welfare payments across Watts five days after August 1965"
+          ],
+          "answer": "Voting laws left slum housing, youth joblessness, and harsh policing untouched in segregated ghettos",
+          "explanation": "As the 1968 Kerner Report confirmed, southern voting gains did not cure northern poverty, high ghetto unemployment, or police brutality.",
+          "q": "Why did urban riots erupt across northern and western cities immediately after major civil rights laws passed?",
+          "a": "Voting laws left slum housing, youth joblessness, and harsh policing untouched in segregated ghettos"
         },
         {
           "id": "aqa_america_opportunity_l11_q7",
@@ -13718,19 +13867,23 @@
           "explanation": "This shift alienated many white liberal allies."
         },
         {
-          "id": "aqa_america_opportunity_l11_q12",
           "stage": 3,
-          "q": "What cultural slogan reflected growing pride in Afro hair, African dress, and Black history?",
-          "question": "What cultural slogan reflected growing pride in Afro hair, African dress, and Black history?",
-          "options": [
-            "\"Black is Beautiful\"",
-            "\"Rugged Individualism\"",
-            "\"Share Our Wealth\"",
-            "\"Double V\""
+          "stages": [
+            3,
+            4
           ],
-          "a": "\"Black is Beautiful\"",
-          "answer": "\"Black is Beautiful\"",
-          "explanation": "Cultural pride reshaped university curricula, fashion, and music nationwide."
+          "tier": "schema",
+          "question": "How did the Black Power movement of 1966–1969 combine cultural pride with community organising and backlash?",
+          "options": [
+            "Panthers ran free breakfasts and health clinics while patrols drew FBI spying and backlash",
+            "Expelling white leaders united Congress behind funding Oakland’s Ten-Point Programme immediately",
+            "Stokely Carmichael joined federal police patrols in Chicago to protect Fred Hampton from raids",
+            "Black History courses convinced white suburban voters to expand civil rights funding in 1968"
+          ],
+          "answer": "Panthers ran free breakfasts and health clinics while patrols drew FBI spying and backlash",
+          "explanation": "Black Power boosted cultural pride and Panther survival programmes, yet separatist slogans and armed patrols alarmed white voters and drew FBI COINTELPRO raids.",
+          "q": "How did the Black Power movement of 1966–1969 combine cultural pride with community organising and backlash?",
+          "a": "Panthers ran free breakfasts and health clinics while patrols drew FBI spying and backlash"
         },
         {
           "id": "aqa_america_opportunity_l11_q13",
@@ -13793,19 +13946,22 @@
           "explanation": "Californian open-carry laws allowed Panthers to monitor police arrests legally."
         },
         {
-          "id": "aqa_america_opportunity_l11_q17",
           "stage": 5,
-          "q": "Why did Tommie Smith and John Carlos stand barefoot raising black-gloved fists in 1968?",
-          "question": "Why did Tommie Smith and John Carlos stand barefoot raising black-gloved fists in 1968?",
-          "options": [
-            "For Black poverty and raised fists",
-            "Because their running shoes broke in the final",
-            "To celebrate Levittown mortgages",
-            "In protest against Australian rules"
+          "stages": [
+            5
           ],
-          "a": "For Black poverty and raised fists",
-          "answer": "For Black poverty and raised fists",
-          "explanation": "Their silent Mexico podium protest beamed Black Power worldwide."
+          "tier": "schema",
+          "question": "How did the final months of 1968 capture both tragedy and global defiance in the Black struggle?",
+          "options": [
+            "King’s murder sparked riots and fair housing law before Olympic sprinters raised black-gloved fists",
+            "Poor People’s Campaign marches stopped Congress from passing fair housing rules after April 1968",
+            "Olympic officials stripped Peter Norman’s citizenship while awarding Tommie Smith a second gold medal",
+            "Memphis dustmen abandoned non-violence permanently before the 1968 Fair Housing Act was signed"
+          ],
+          "answer": "King’s murder sparked riots and fair housing law before Olympic sprinters raised black-gloved fists",
+          "explanation": "Assassination in April 1968 rocked cities and nudged through the Fair Housing Act, while Smith and Carlos’s Mexico podium protest broadcast Black Power globally.",
+          "q": "How did the final months of 1968 capture both tragedy and global defiance in the Black struggle?",
+          "a": "King’s murder sparked riots and fair housing law before Olympic sprinters raised black-gloved fists"
         },
         {
           "id": "aqa_america_opportunity_l11_q18",
@@ -14681,12 +14837,6 @@
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did Malcolm X replace his surname \"Little\" with an \"X\"?",
-            "answer": "Shed his \"slave name\" in prison",
-            "explanation": "Shedding slave surnames became a hallmark of Nation of Islam pride."
-          },
-          {
             "stage": 2,
             "question": "What sparked the August 1965 Watts urban riots in Los Angeles?",
             "answer": "Police arrest amid unemployment and tension",
@@ -14699,16 +14849,28 @@
             "explanation": "After James Meredith was shot, Carmichael’s \"Black Power\" chants electrified younger crowds."
           },
           {
+            "stage": 3,
+            "question": "What did Stokely Carmichael mean by \"Black Power\"?",
+            "answer": "African Americans controlling their own schools, businesses, and politics",
+            "explanation": "He urged Black communities to build self-determination rather than beg for white sympathy."
+          },
+          {
             "stage": 4,
             "question": "Who co-founded the Black Panther Party in Oakland, California in October 1966?",
             "answer": "Huey Newton and Bobby Seale",
             "explanation": "They formed the Black Panther Party to monitor Oakland police brutality."
           },
           {
-            "stage": 5,
-            "question": "Why did Tommie Smith and John Carlos stand barefoot raising black-gloved fists in 1968?",
-            "answer": "For Black poverty and raised fists",
-            "explanation": "Their silent Mexico podium protest beamed Black Power worldwide."
+            "stage": 4,
+            "question": "Which practical community \"survival programme\" did the Black Panthers famously run for poor city families?",
+            "answer": "Free hot breakfasts for twenty thousand children plus neighbourhood health clinics",
+            "explanation": "Community services built grassroots respect alongside armed patrol headlines."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Malcolm X replace his surname \"Little\" with an \"X\"?",
+            "answer": "Shed his \"slave name\" in prison",
+            "explanation": "Shedding slave surnames became a hallmark of Nation of Islam pride."
           },
           {
             "stage": 1,
@@ -14718,27 +14880,24 @@
           },
           {
             "stage": 2,
-            "question": "Which northern industrial city saw the deadliest single 1967 riot with forty-three deaths?",
-            "answer": "Detroit, Michigan",
-            "explanation": "Tanks patrolled burned streets on Twelfth Street during five days of chaos."
+            "tier": "schema",
+            "question": "Why did urban riots erupt across northern and western cities immediately after major civil rights laws passed?",
+            "answer": "Voting laws left slum housing, youth joblessness, and harsh policing untouched in segregated ghettos",
+            "explanation": "As the 1968 Kerner Report confirmed, southern voting gains did not cure northern poverty, high ghetto unemployment, or police brutality."
           },
           {
             "stage": 3,
-            "question": "What did Stokely Carmichael mean by \"Black Power\"?",
-            "answer": "African Americans controlling their own schools, businesses, and politics",
-            "explanation": "He urged Black communities to build self-determination rather than beg for white sympathy."
-          },
-          {
-            "stage": 4,
-            "question": "Which practical community \"survival programme\" did the Black Panthers famously run for poor city families?",
-            "answer": "Free hot breakfasts for twenty thousand children plus neighbourhood health clinics",
-            "explanation": "Community services built grassroots respect alongside armed patrol headlines."
+            "tier": "schema",
+            "question": "How did the Black Power movement of 1966–1969 combine cultural pride with community organising and backlash?",
+            "answer": "Panthers ran free breakfasts and health clinics while patrols drew FBI spying and backlash",
+            "explanation": "Black Power boosted cultural pride and Panther survival programmes, yet separatist slogans and armed patrols alarmed white voters and drew FBI COINTELPRO raids."
           },
           {
             "stage": 5,
-            "question": "How did white Australian silver medallist Peter Norman show solidarity at the 1968 Mexico Olympics?",
-            "answer": "Wore an Olympic Project for Human Rights badge on the podium beside Smith and Carlos",
-            "explanation": "Norman backed their protest and later endured sporting ostracism in Australia too."
+            "tier": "schema",
+            "question": "How did the final months of 1968 capture both tragedy and global defiance in the Black struggle?",
+            "answer": "King’s murder sparked riots and fair housing law before Olympic sprinters raised black-gloved fists",
+            "explanation": "Assassination in April 1968 rocked cities and nudged through the Fair Housing Act, while Smith and Carlos’s Mexico podium protest broadcast Black Power globally."
           }
         ]
       },
@@ -14789,19 +14948,23 @@
           "explanation": "Conservative lawmakers feared federal interference in local states and hospitals."
         },
         {
-          "id": "aqa_america_opportunity_l12_q4",
           "stage": 1,
-          "q": "What happened to most of John F. Kennedy’s New Frontier bills by November 1963?",
-          "question": "What happened to most of John F. Kennedy’s New Frontier bills by November 1963?",
-          "options": [
-            "Conservative opposition kept most New Frontier reforms stalled",
-            "All civil rights bills were dropped forever",
-            "Social Security ended immediately",
-            "Congress banned Medicare permanently"
+          "stages": [
+            1,
+            2
           ],
-          "a": "Conservative opposition kept most New Frontier reforms stalled",
-          "answer": "Conservative opposition kept most New Frontier reforms stalled",
-          "explanation": "Southern Democrats and Republicans blocked school and health bills until 1964."
+          "tier": "schema",
+          "question": "Why did Lyndon Johnson pass far more anti-poverty and healthcare laws than John F. Kennedy had achieved?",
+          "options": [
+            "A 1964 landslide let Johnson overcome conservative blocks that had stalled New Frontier bills",
+            "Southern Democrats supported Medicare in 1965 because Kennedy had already raised the minimum wage",
+            "Appalachian voters threatened a general strike unless Congress abolished all private hospital insurance",
+            "Republican leaders merged the Peace Corps with Medicaid before the November 1963 Dallas tragedy"
+          ],
+          "answer": "A 1964 landslide let Johnson overcome conservative blocks that had stalled New Frontier bills",
+          "explanation": "Whereas JFK’s narrow 1960 margin left conservative Republicans and southern Democrats blocking bills, LBJ’s 1964 landslide unlocked Medicare, Medicaid, and the War on Poverty.",
+          "q": "Why did Lyndon Johnson pass far more anti-poverty and healthcare laws than John F. Kennedy had achieved?",
+          "a": "A 1964 landslide let Johnson overcome conservative blocks that had stalled New Frontier bills"
         },
         {
           "id": "aqa_america_opportunity_l12_q5",
@@ -14894,19 +15057,23 @@
           "explanation": "Sending a billion dollars conditionally finally unlocked southern school boards."
         },
         {
-          "id": "aqa_america_opportunity_l12_q11",
           "stage": 3,
-          "q": "What drained billions away from War on Poverty schemes after 1966?",
-          "question": "What drained billions away from War on Poverty schemes after 1966?",
-          "options": [
-            "Rising overseas defence bills after 1966",
-            "Bank failures on Wall Street",
-            "Collapse of all American television stations",
-            "Prohibition returning in Washington"
+          "stages": [
+            2,
+            3
           ],
-          "a": "Rising overseas defence bills after 1966",
-          "answer": "Rising overseas defence bills after 1966",
-          "explanation": "Competing military budgets and Republican critiques limited Great Society expansion."
+          "tier": "schema",
+          "question": "Why did Great Society anti-poverty programmes achieve huge early gains yet narrow sharply after 1966?",
+          "options": [
+            "Healthcare and schooling aid cut poverty sharply before defence bills and critics drained funds",
+            "Project Head Start failed to help deprived children read, convincing Congress to close all schools",
+            "Southern districts returned one billion education dollars rather than integrate public classrooms by 1969",
+            "President Richard Nixon expanded Job Corps funding while slashing overseas military budgets after 1969"
+          ],
+          "answer": "Healthcare and schooling aid cut poverty sharply before defence bills and critics drained funds",
+          "explanation": "Medicare, Medicaid, Head Start, and the Education Act nearly halved poverty by 1973, but Vietnam-era defence spending and conservative backlash stalled expansion.",
+          "q": "Why did Great Society anti-poverty programmes achieve huge early gains yet narrow sharply after 1966?",
+          "a": "Healthcare and schooling aid cut poverty sharply before defence bills and critics drained funds"
         },
         {
           "id": "aqa_america_opportunity_l12_q12",
@@ -14984,19 +15151,23 @@
           "explanation": "Wide gender pay gaps fuelled demands for the 1963 Equal Pay Act."
         },
         {
-          "id": "aqa_america_opportunity_l12_q17",
           "stage": 5,
-          "q": "How many women marched down Fifth Avenue in New York during the August 1970 Women’s Strike for Equality?",
-          "question": "How many women marched down Fifth Avenue in New York during the August 1970 Women’s Strike for Equality?",
-          "options": [
-            "Around fifty thousand marchers",
-            "Five hundred marchers",
-            "Two million marchers",
-            "None, as police banned it"
+          "stages": [
+            4,
+            5
           ],
-          "a": "Around fifty thousand marchers",
-          "answer": "Around fifty thousand marchers",
-          "explanation": "The march demanded equal employment, free childcare, and reproductive rights."
+          "tier": "schema",
+          "question": "How did second-wave feminism transform legal rights after 1963 yet leave equality unfinished by 1973?",
+          "options": [
+            "Campaigns won university equality and abortion rights, yet wage gaps endured and amendments stalled",
+            "Enforcing the 1963 Equal Pay Act immediately closed the gap from fifty-nine cents to equal pay",
+            "Phyllis Schlafly led Fifth Avenue marches to pass the Equal Rights Amendment across all states",
+            "Supreme Court justices struck down Title IX in 1973 while expanding executive exemptions in workplaces"
+          ],
+          "answer": "Campaigns won university equality and abortion rights, yet wage gaps endured and amendments stalled",
+          "explanation": "Betty Friedan, NOW, Title IX, and Roe v. Wade reshaped women’s rights, yet STOP ERA blocked the Equal Rights Amendment and pay inequality persisted.",
+          "q": "How did second-wave feminism transform legal rights after 1963 yet leave equality unfinished by 1973?",
+          "a": "Campaigns won university equality and abortion rights, yet wage gaps endured and amendments stalled"
         },
         {
           "id": "aqa_america_opportunity_l12_q18",

@@ -1837,17 +1837,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Whom did the Witan elect as the new King of England following Edward's burial?",
-          "q": "Whom did the Witan elect as the new King of England following Edward's burial?",
-          "options": [
-            "Harold Godwinson, Earl of Wessex",
-            "Duke William of Normandy",
-            "Harald Hardrada",
-            "Edgar the Aetheling"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Harold Godwinson, Earl of Wessex",
-          "a": "Harold Godwinson, Earl of Wessex",
-          "explanation": "The Witan elected England's wealthiest nobleman, Harold Godwinson, crowning him King Harold II."
+          "tier": "schema",
+          "question": "Why did King Harold II face a dangerous two-front crisis soon after taking the throne?",
+          "q": "Why did King Harold II face a dangerous two-front crisis soon after taking the throne?",
+          "options": [
+            "Two foreign rulers in Normandy and Scandinavia claimed the English crown",
+            "Northern English earls rebelled after he refused to pay Viking Danegeld",
+            "Pope Alexander II excommunicated him before his coronation in Westminster Abbey",
+            "Scottish cavalry crossed the Yorkshire border while southern ships stayed idle"
+          ],
+          "answer": "Two foreign rulers in Normandy and Scandinavia claimed the English crown",
+          "a": "Two foreign rulers in Normandy and Scandinavia claimed the English crown",
+          "explanation": "Harold had barely taken the throne when both Duke William of Normandy and the Norwegian king challenged his right to rule."
         },
         {
           "stage": 2,
@@ -1977,17 +1982,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "What defensive formation did the Anglo-Saxons maintain across the ridge of Senlac Hill?",
-          "q": "What defensive formation did the Anglo-Saxons maintain across the ridge of Senlac Hill?",
-          "options": [
-            "A hollow square",
-            "A cavalry wedge",
-            "Dispersed skirmish lines",
-            "A dense, interlocking shield wall"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "A dense, interlocking shield wall",
-          "a": "A dense, interlocking shield wall",
-          "explanation": "The Saxons locked their heavy shields together to form an impenetrable wall along the ridge."
+          "tier": "schema",
+          "question": "How did Duke William finally break the Saxon line after five hours of failure?",
+          "q": "How did Duke William finally break the Saxon line after five hours of failure?",
+          "options": [
+            "Pretending to flee lured Saxon fighters down onto flat ground",
+            "Nighttime burning arrows forced the English archers to abandon their ridge",
+            "Fresh Viking reinforcements landed behind the Saxon camp at dusk",
+            "Heavy Norman siege towers rolled uphill to crush the wooden shields"
+          ],
+          "answer": "Pretending to flee lured Saxon fighters down onto flat ground",
+          "a": "Pretending to flee lured Saxon fighters down onto flat ground",
+          "explanation": "William's fake retreats tempted defenders away from their strong ridge position, allowing Norman horsemen to encircle them."
         },
         {
           "stage": 4,
@@ -2005,17 +2015,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "How was Harald Hardrada killed during the Battle of Stamford Bridge?",
-          "q": "How was Harald Hardrada killed during the Battle of Stamford Bridge?",
-          "options": [
-            "By a battleaxe blow to the head",
-            "With an arrow through the throat",
-            "In a single-combat sword duel",
-            "By drowning in the River Derwent"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "With an arrow through the throat",
-          "a": "With an arrow through the throat",
-          "explanation": "Harald Hardrada was killed during the fighting when an arrow struck him through the throat."
+          "tier": "schema",
+          "question": "Why did victory in Yorkshire leave King Harold's army vulnerable in Sussex?",
+          "q": "Why did victory in Yorkshire leave King Harold's army vulnerable in Sussex?",
+          "options": [
+            "Heavy northern losses and a 250-mile forced march exhausted his troops",
+            "Most English foot soldiers sailed back to London aboard captured longships",
+            "Winter snowstorms blocked southern roads and froze his cavalry horses",
+            "Norman archers burned his wooden shields before the troops left Yorkshire"
+          ],
+          "answer": "Heavy northern losses and a 250-mile forced march exhausted his troops",
+          "a": "Heavy northern losses and a 250-mile forced march exhausted his troops",
+          "explanation": "Fighting a fierce battle in Yorkshire and marching south without rest depleted Harold's best warriors before Hastings."
         },
         {
           "stage": 5,
@@ -2573,39 +2588,15 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Why did the death of King Edward the Confessor in January 1066 plunge England into a dangerous succession crisis?",
-            "answer": "He died childless with no direct heir, leaving rival claimants to fight over the throne",
-            "explanation": "Because Edward the Confessor died childless, the Witan's election of Harold Godwinson was immediately challenged by foreign rivals Duke William and Harald Hardrada."
+            "question": "Which Anglo-Saxon royal council held the constitutional right to elect the next monarch?",
+            "answer": "The Witan",
+            "explanation": "In Anglo-Saxon England, the Witan (council of leading nobles and churchmen) elected the next king."
           },
           {
             "stage": 2,
             "question": "In what year did Duke William of Normandy claim Edward the Confessor had promised him the throne?",
             "answer": "1051",
             "explanation": "Duke William claimed that Edward the Confessor had formally promised him the English crown in 1051."
-          },
-          {
-            "stage": 3,
-            "question": "Who was the Viking King of Norway who invaded northern England in September 1066?",
-            "answer": "Harald Hardrada",
-            "explanation": "The fearsome Norwegian Viking king Harald Hardrada staked a claim and invaded Yorkshire."
-          },
-          {
-            "stage": 4,
-            "question": "How did fighting the Battle of Stamford Bridge weaken King Harold's army before the Battle of Hastings?",
-            "answer": "Harold force-marched his exhausted troops 250 miles south without resting in London",
-            "explanation": "Two days after crushing the Vikings at Stamford Bridge, William landed at Pevensey Bay, forcing Harold to march his weary men 250 miles south straight into battle at Hastings."
-          },
-          {
-            "stage": 5,
-            "question": "On what hill near Hastings did King Harold deploy his Anglo-Saxon army on 14 October 1066?",
-            "answer": "Senlac Hill",
-            "explanation": "Harold took up a defensive ridge position atop Senlac Hill, approximately six miles north of Hastings."
-          },
-          {
-            "stage": 1,
-            "question": "Which Anglo-Saxon royal council held the constitutional right to elect the next monarch?",
-            "answer": "The Witan",
-            "explanation": "In Anglo-Saxon England, the Witan (council of leading nobles and churchmen) elected the next king."
           },
           {
             "stage": 2,
@@ -2615,21 +2606,48 @@ export default {
           },
           {
             "stage": 3,
-            "question": "How many Viking longships brought Harald Hardrada's invasion army to the Yorkshire coast?",
-            "answer": "300 longships",
-            "explanation": "Harald Hardrada landed along the Yorkshire coast with a massive fleet of 300 Viking longships."
-          },
-          {
-            "stage": 4,
-            "question": "What defensive formation did the Anglo-Saxons maintain across the ridge of Senlac Hill?",
-            "answer": "A dense, interlocking shield wall",
-            "explanation": "The Saxons locked their heavy shields together to form an impenetrable wall along the ridge."
+            "question": "Who was the Viking King of Norway who invaded northern England in September 1066?",
+            "answer": "Harald Hardrada",
+            "explanation": "The fearsome Norwegian Viking king Harald Hardrada staked a claim and invaded Yorkshire."
           },
           {
             "stage": 5,
-            "question": "What military tactic did Duke William order after observing Saxon soldiers pursuing retreating Normans downhill?",
-            "answer": "Feigned retreats",
-            "explanation": "William ordered feigned retreats, tempting undisciplined Saxon militia to break ranks and charge downhill."
+            "question": "On what hill near Hastings did King Harold deploy his Anglo-Saxon army on 14 October 1066?",
+            "answer": "Senlac Hill",
+            "explanation": "Harold took up a defensive ridge position atop Senlac Hill, approximately six miles north of Hastings."
+          },
+          {
+            "stage": 1,
+            "question": "Why did the death of King Edward the Confessor in January 1066 plunge England into a dangerous succession crisis?",
+            "answer": "He died childless with no direct heir, leaving rival claimants to fight over the throne",
+            "explanation": "Because Edward the Confessor died childless, the Witan's election of Harold Godwinson was immediately challenged by foreign rivals Duke William and Harald Hardrada."
+          },
+          {
+            "stage": 4,
+            "question": "How did fighting the Battle of Stamford Bridge weaken King Harold's army before the Battle of Hastings?",
+            "answer": "Harold force-marched his exhausted troops 250 miles south without resting in London",
+            "explanation": "Two days after crushing the Vikings at Stamford Bridge, William landed at Pevensey Bay, forcing Harold to march his weary men 250 miles south straight into battle at Hastings."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did King Harold II face a dangerous two-front crisis soon after taking the throne?",
+            "answer": "Two foreign rulers in Normandy and Scandinavia claimed the English crown",
+            "explanation": "Harold had barely taken the throne when both Duke William of Normandy and the Norwegian king challenged his right to rule."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did victory in Yorkshire leave King Harold's army vulnerable in Sussex?",
+            "answer": "Heavy northern losses and a 250-mile forced march exhausted his troops",
+            "explanation": "Fighting a fierce battle in Yorkshire and marching south without rest depleted Harold's best warriors before Hastings."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Duke William finally break the Saxon line after five hours of failure?",
+            "answer": "Pretending to flee lured Saxon fighters down onto flat ground",
+            "explanation": "William's fake retreats tempted defenders away from their strong ridge position, allowing Norman horsemen to encircle them."
           }
         ]
       },
@@ -3684,17 +3702,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "What type of early fortress did the Normans construct across England to police the population?",
-          "q": "What type of early fortress did the Normans construct across England to police the population?",
-          "options": [
-            "Stone concentric castles",
-            "Iron Age hillforts",
-            "Roman stone forts",
-            "Motte and Bailey castles"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Motte and Bailey castles",
-          "a": "Motte and Bailey castles",
-          "explanation": "The Normans constructed hundreds of timber Motte and Bailey castles to enforce military control."
+          "tier": "schema",
+          "question": "Why were quick timber castles not enough on their own to stop northern rebellion?",
+          "q": "Why were quick timber castles not enough on their own to stop northern rebellion?",
+          "options": [
+            "Rebels joined Danish allies in 1069 and slaughtered a northern garrison",
+            "Timber mounds collapsed during heavy autumn rains across every northern shire",
+            "Local Anglo-Saxon bishops bought the wooden forts back from Norman knights",
+            "Scottish ships sailed up the River Thames to burn London Bridge"
+          ],
+          "answer": "Rebels joined Danish allies in 1069 and slaughtered a northern garrison",
+          "a": "Rebels joined Danish allies in 1069 and slaughtered a northern garrison",
+          "explanation": "Even with hundreds of timber forts, rebels backed by Denmark overran a northern stronghold, driving William to scorched-earth terror."
         },
         {
           "stage": 1,
@@ -3810,17 +3833,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "Which deep south-coast harbour did Portchester Castle guard to protect William's supply lines to Normandy?",
-          "q": "Which deep south-coast harbour did Portchester Castle guard to protect William's supply lines to Normandy?",
-          "options": [
-            "Dover Harbour",
-            "Bristol Harbour",
-            "Portsmouth Harbour",
-            "Plymouth Sound"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Portsmouth Harbour",
-          "a": "Portsmouth Harbour",
-          "explanation": "Portchester's stone keep guarded Portsmouth Harbour, securing cross-Channel links to Normandy and deterring French fleets."
+          "tier": "schema",
+          "question": "Why did Norman builders replace timber watchtowers with limestone keeps between 1070 and 1100?",
+          "q": "Why did Norman builders replace timber watchtowers with limestone keeps between 1070 and 1100?",
+          "options": [
+            "Damp rain rotted wood and fires burned early fences easily",
+            "Earth mounds sank beneath the weight of heavy iron cannons",
+            "Timber forests vanished completely after King William banned tree felling",
+            "Anglo-Saxon masons demanded higher wages to repair wooden palisades"
+          ],
+          "answer": "Damp rain rotted wood and fires burned early fences easily",
+          "a": "Damp rain rotted wood and fires burned early fences easily",
+          "explanation": "Stone keeps resisted rot and rebel arson, turning temporary invasion forts into permanent symbols of Norman control."
         },
         {
           "stage": 3,
@@ -3922,17 +3950,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which Anglo-Saxon landowning class was systematically dispossessed of its manors after 1066?",
-          "q": "Which Anglo-Saxon landowning class was systematically dispossessed of its manors after 1066?",
-          "options": [
-            "Norman barons",
-            "Flemish weavers",
-            "Anglo-Saxon thegns",
-            "Papal legates"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Anglo-Saxon thegns",
-          "a": "Anglo-Saxon thegns",
-          "explanation": "Virtually all Anglo-Saxon thegns lost their estates as William redistributed English manors to roughly 200 Norman tenants-in-chief."
+          "tier": "schema",
+          "question": "How did William's great shire survey strengthen both royal taxes and land control?",
+          "q": "How did William's great shire survey strengthen both royal taxes and land control?",
+          "options": [
+            "It stopped lords hiding wealth while confirming Norman barons held English manors",
+            "It freed all tied villagers from farming duties in return for silver",
+            "It divided coastal ports equally between Danish knights and Saxon earls",
+            "It cancelled feudal knight service so barons could pay church tithes"
+          ],
+          "answer": "It stopped lords hiding wealth while confirming Norman barons held English manors",
+          "a": "It stopped lords hiding wealth while confirming Norman barons held English manors",
+          "explanation": "The survey prevented tax evasion during a Viking scare while sealing the massive transfer of English estates to Norman followers."
         },
         {
           "stage": 5,
@@ -4445,22 +4478,28 @@ export default {
         "derived_from_prev": true,
         "items": [
           {
-            "stage": 1,
-            "question": "Why did William the Conqueror launch an immediate blitz of over 500 Motte and Bailey castles after his coronation?",
-            "answer": "To let fewer than 10,000 Normans control two million hostile Anglo-Saxons",
-            "explanation": "Heavily outnumbered by two million Anglo-Saxons, William used forced Saxon labour to throw up over 500 timber Motte and Bailey fortresses to impose instant military control."
-          },
-          {
             "stage": 2,
             "question": "Which northern city was captured by English rebels and Danish allies in 1069, slaughtering its Norman garrison?",
             "answer": "York",
             "explanation": "Northern rebels and Danish invaders seized York in 1069, slaughtering the 3,000-man Norman garrison."
           },
           {
+            "stage": 2,
+            "question": "What was the brutal military campaign launched by William in the winter of 1069–1070 called?",
+            "answer": "The Harrying of the North",
+            "explanation": "William launched the Harrying of the North, burning villages and crops between the Humber and the Tees."
+          },
+          {
             "stage": 3,
             "question": "Which 3rd-century Roman Saxon Shore fort was adapted by Norman engineers to construct a stone castle keep?",
             "answer": "Portchester Castle",
             "explanation": "Norman builders placed a massive four-storey stone keep inside the Roman walls of Portchester Castle."
+          },
+          {
+            "stage": 3,
+            "question": "How many storeys high was the thick limestone keep built inside the Roman walls at Portchester?",
+            "answer": "Four storeys",
+            "explanation": "Norman engineers constructed a formidable four-storey limestone keep inside the 3rd-century Roman fort enclosure."
           },
           {
             "stage": 4,
@@ -4476,33 +4515,30 @@ export default {
           },
           {
             "stage": 1,
-            "question": "What type of early fortress did the Normans construct across England to police the population?",
-            "answer": "Motte and Bailey castles",
-            "explanation": "The Normans constructed hundreds of timber Motte and Bailey castles to enforce military control."
+            "question": "Why did William the Conqueror launch an immediate blitz of over 500 Motte and Bailey castles after his coronation?",
+            "answer": "To let fewer than 10,000 Normans control two million hostile Anglo-Saxons",
+            "explanation": "Heavily outnumbered by two million Anglo-Saxons, William used forced Saxon labour to throw up over 500 timber Motte and Bailey fortresses to impose instant military control."
           },
           {
-            "stage": 2,
-            "question": "What was the brutal military campaign launched by William in the winter of 1069–1070 called?",
-            "answer": "The Harrying of the North",
-            "explanation": "William launched the Harrying of the North, burning villages and crops between the Humber and the Tees."
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why were quick timber castles not enough on their own to stop northern rebellion?",
+            "answer": "Rebels joined Danish allies in 1069 and slaughtered a northern garrison",
+            "explanation": "Even with hundreds of timber forts, rebels backed by Denmark overran a northern stronghold, driving William to scorched-earth terror."
           },
           {
             "stage": 3,
-            "question": "How many storeys high was the thick limestone keep built inside the Roman walls at Portchester?",
-            "answer": "Four storeys",
-            "explanation": "Norman engineers constructed a formidable four-storey limestone keep inside the 3rd-century Roman fort enclosure."
-          },
-          {
-            "stage": 4,
-            "question": "Fear of a Viking invasion led by which Danish king prompted William to order the Domesday survey in 1085?",
-            "answer": "King Cnut IV of Denmark",
-            "explanation": "Fearing an invasion by King Cnut IV of Denmark at Midwinter 1085, William ordered an exhaustive tax audit of England."
+            "tier": "schema",
+            "question": "Why did Norman builders replace timber watchtowers with limestone keeps between 1070 and 1100?",
+            "answer": "Damp rain rotted wood and fires burned early fences easily",
+            "explanation": "Stone keeps resisted rot and rebel arson, turning temporary invasion forts into permanent symbols of Norman control."
           },
           {
             "stage": 5,
-            "question": "According to the Domesday Book of 1086, how many watermills were recorded in adjacent Fareham along the River Meon?",
-            "answer": "Two watermills",
-            "explanation": "The 1086 Domesday survey recorded that Fareham manor possessed two watermills along the River Meon."
+            "tier": "schema",
+            "question": "How did William's great shire survey strengthen both royal taxes and land control?",
+            "answer": "It stopped lords hiding wealth while confirming Norman barons held English manors",
+            "explanation": "The survey prevented tax evasion during a Viking scare while sealing the massive transfer of English estates to Norman followers."
           }
         ]
       },
@@ -5478,17 +5514,22 @@ export default {
         },
         {
           "stage": 2,
-          "question": "In what year was Thomas Becket consecrated as Archbishop of Canterbury?",
-          "q": "In what year was Thomas Becket consecrated as Archbishop of Canterbury?",
-          "options": [
-            "1154",
-            "1170",
-            "1164",
-            "1162"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "1162",
-          "a": "1162",
-          "explanation": "Henry II secured Becket's election as Archbishop of Canterbury in June 1162."
+          "tier": "schema",
+          "question": "Why did Thomas Becket's appointment in 1162 backfire on King Henry II?",
+          "q": "Why did Thomas Becket's appointment in 1162 backfire on King Henry II?",
+          "options": [
+            "Becket resigned his royal post and placed Catholic Church authority above the crown",
+            "Becket secretly invited French knights to seize Canterbury Cathedral from royal control",
+            "English bishops refused to consecrate Becket unless he cancelled all royal taxes",
+            "Pope Alexander III ordered Becket to disband every monastery across southern England"
+          ],
+          "answer": "Becket resigned his royal post and placed Catholic Church authority above the crown",
+          "a": "Becket resigned his royal post and placed Catholic Church authority above the crown",
+          "explanation": "Henry expected his old friend to obey royal wishes, yet Becket transformed into a fierce defender of independent Church power."
         },
         {
           "stage": 2,
@@ -5562,17 +5603,21 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What was the harshest punishment typically imposed by Church courts for serious crimes?",
-          "q": "What was the harshest punishment typically imposed by Church courts for serious crimes?",
-          "options": [
-            "Hanging at Tyburn",
-            "Defrocking or a pilgrimage",
-            "Burning at the stake",
-            "Life imprisonment in irons"
+          "stages": [
+            3
           ],
-          "answer": "Defrocking or a pilgrimage",
-          "a": "Defrocking or a pilgrimage",
-          "explanation": "Canon Law forbade the shedding of blood; the most severe penalties were losing Holy Orders or going on pilgrimage."
+          "tier": "schema",
+          "question": "Why did Henry II view separate Church courts as a threat to royal justice?",
+          "q": "Why did Henry II view separate Church courts as a threat to royal justice?",
+          "options": [
+            "Literate clergy escaped royal hanging simply by reading a Latin psalm",
+            "Church bishops arrested royal judges whenever taxes rose above ancient levels",
+            "Monastic juries sentenced innocent landowners to exile in France without trials",
+            "Pope Alexander III banned the King from entering any parish courtroom"
+          ],
+          "answer": "Literate clergy escaped royal hanging simply by reading a Latin psalm",
+          "a": "Literate clergy escaped royal hanging simply by reading a Latin psalm",
+          "explanation": "Because Church courts could not shed blood, clergymen accused of violent crimes avoided royal execution through Benefit of Clergy."
         },
         {
           "stage": 3,
@@ -5688,17 +5733,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "What happened to the privileges of Church courts in the compromise that followed Becket's martyrdom?",
-          "q": "What happened to the privileges of Church courts in the compromise that followed Becket's martyrdom?",
-          "options": [
-            "Church courts kept their privileges intact",
-            "All Church courts were permanently abolished",
-            "Bishops were placed on trial before barons",
-            "Latin trials were banned across England"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Church courts kept their privileges intact",
-          "a": "Church courts kept their privileges intact",
-          "explanation": "Outrage over Becket's murder forced Henry II to compromise, leaving Church courts and clerical immunity intact for centuries."
+          "tier": "schema",
+          "question": "How did Becket's murder in Canterbury Cathedral reshape the power struggle between Crown and Church?",
+          "q": "How did Becket's murder in Canterbury Cathedral reshape the power struggle between Crown and Church?",
+          "options": [
+            "Horror across Europe forced Henry into humble penance while Church courts kept privileges",
+            "Parliament immediately abolished Canon Law and transferred all bishops to royal prisons",
+            "French armies invaded Kent to crown Becket's brother as Archbishop of Canterbury",
+            "Four royal knights were canonised as saints for defending royal courts"
+          ],
+          "answer": "Horror across Europe forced Henry into humble penance while Church courts kept privileges",
+          "a": "Horror across Europe forced Henry into humble penance while Church courts kept privileges",
+          "explanation": "Outrage at the killing turned Becket into a saint, forcing Henry to do public penance and leave Church court privileges intact."
         }
       ],
       "workbook_stages": [
@@ -6203,16 +6253,28 @@ export default {
             "explanation": "Thomas Becket was King Henry II's brilliant Lord Chancellor and closest personal friend."
           },
           {
+            "stage": 1,
+            "question": "In what year did young King Henry II appoint his close friend Thomas Becket as Chancellor of England?",
+            "answer": "1154",
+            "explanation": "Henry II appointed his brilliant courtier and hunting companion Thomas Becket as Chancellor in 1154."
+          },
+          {
             "stage": 2,
-            "question": "In what year was Thomas Becket consecrated as Archbishop of Canterbury?",
-            "answer": "1162",
-            "explanation": "Henry II secured Becket's election as Archbishop of Canterbury in June 1162."
+            "question": "What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?",
+            "answer": "A scratchy goat hairshirt infested with lice",
+            "explanation": "Throwing off silk robes, Becket wore a lice-infested goat hairshirt as a sign of strict spiritual penance."
           },
           {
             "stage": 3,
             "question": "What legal code governed the Catholic Church courts in medieval England?",
             "answer": "Canon Law",
             "explanation": "Church courts operated under international Catholic Canon Law, answering to the Pope in Rome."
+          },
+          {
+            "stage": 3,
+            "question": "What legal privilege allowed literate churchmen to be tried in Church courts rather than royal courts?",
+            "answer": "Benefit of Clergy",
+            "explanation": "Benefit of Clergy allowed any literate tonsured churchman to escape royal hanging and be tried by bishops."
           },
           {
             "stage": 4,
@@ -6227,34 +6289,25 @@ export default {
             "explanation": "Amid international outrage and reports of miracles, Becket was canonised just three years later."
           },
           {
-            "stage": 1,
-            "question": "In what year did young King Henry II appoint his close friend Thomas Becket as Chancellor of England?",
-            "answer": "1154",
-            "explanation": "Henry II appointed his brilliant courtier and hunting companion Thomas Becket as Chancellor in 1154."
-          },
-          {
             "stage": 2,
-            "question": "What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?",
-            "answer": "A scratchy goat hairshirt infested with lice",
-            "explanation": "Throwing off silk robes, Becket wore a lice-infested goat hairshirt as a sign of strict spiritual penance."
+            "tier": "schema",
+            "question": "Why did Thomas Becket's appointment in 1162 backfire on King Henry II?",
+            "answer": "Becket resigned his royal post and placed Catholic Church authority above the crown",
+            "explanation": "Henry expected his old friend to obey royal wishes, yet Becket transformed into a fierce defender of independent Church power."
           },
           {
             "stage": 3,
-            "question": "What legal privilege allowed literate churchmen to be tried in Church courts rather than royal courts?",
-            "answer": "Benefit of Clergy",
-            "explanation": "Benefit of Clergy allowed any literate tonsured churchman to escape royal hanging and be tried by bishops."
-          },
-          {
-            "stage": 4,
-            "question": "What did King Henry II famously scream in Normandy when told of Becket's latest excommunications?",
-            "answer": "\"What miserable drones and traitors have I nourished in my household...\"",
-            "explanation": "Henry flew into a rage at Bures Castle, shouting his fatal words about ungrateful household drones."
+            "tier": "schema",
+            "question": "Why did Henry II view separate Church courts as a threat to royal justice?",
+            "answer": "Literate clergy escaped royal hanging simply by reading a Latin psalm",
+            "explanation": "Because Church courts could not shed blood, clergymen accused of violent crimes avoided royal execution through Benefit of Clergy."
           },
           {
             "stage": 5,
-            "question": "What public penance did King Henry II perform at Canterbury in July 1174?",
-            "answer": "He walked barefoot and allowed monks to scourge his bare back with rods",
-            "explanation": "Henry walked barefoot in haircloth through Canterbury and was whipped by monks at Becket's tomb."
+            "tier": "schema",
+            "question": "How did Becket's murder in Canterbury Cathedral reshape the power struggle between Crown and Church?",
+            "answer": "Horror across Europe forced Henry into humble penance while Church courts kept privileges",
+            "explanation": "Outrage at the killing turned Becket into a saint, forcing Henry to do public penance and leave Church court privileges intact."
           }
         ]
       },
@@ -7206,17 +7259,22 @@ export default {
         },
         {
           "stage": 1,
-          "question": "Which heroic crusading elder brother did King John succeed on the English throne in 1199?",
-          "q": "Which heroic crusading elder brother did King John succeed on the English throne in 1199?",
-          "options": [
-            "Henry II",
-            "Richard the Lionheart",
-            "William Marshal",
-            "Geoffrey of Anjou"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Richard the Lionheart",
-          "a": "Richard the Lionheart",
-          "explanation": "King John inherited the Angevin Empire in 1199 following the death of his celebrated warrior brother, Richard the Lionheart."
+          "tier": "schema",
+          "question": "How did losing lands in France directly trigger King John's quarrel with English barons?",
+          "q": "How did losing lands in France directly trigger King John's quarrel with English barons?",
+          "options": [
+            "John squeezed nobles with ruthless taxes to finance an invasion army",
+            "John handed half of southern England to French lords as peace gifts",
+            "English barons demanded higher pay for guarding coastal castles in Sussex",
+            "French knights sailed across the Channel to burn royal palaces in London"
+          ],
+          "answer": "John squeezed nobles with ruthless taxes to finance an invasion army",
+          "a": "John squeezed nobles with ruthless taxes to finance an invasion army",
+          "explanation": "After defeat in France, John taxed barons mercilessly to pay for new campaigns, turning noble humiliation into open rebellion."
         },
         {
           "stage": 1,
@@ -7304,17 +7362,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "What ancestral continental territory was lost to King Philip II of France in 1204?",
-          "q": "What ancestral continental territory was lost to King Philip II of France in 1204?",
-          "options": [
-            "Aquitaine",
-            "Gascony",
-            "Normandy",
-            "Brittany"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Normandy",
-          "a": "Normandy",
-          "explanation": "In 1204, French armies conquered Normandy, stripping the English Crown of its ancestral homeland."
+          "tier": "schema",
+          "question": "How did defeat at Bouvines in 1214 lead straight to the sealing of Magna Carta?",
+          "q": "How did defeat at Bouvines in 1214 lead straight to the sealing of Magna Carta?",
+          "options": [
+            "Broke after defeat, John kept taxing nobles until armed rebels cornered him",
+            "King Philip II crossed the Channel and forced John to sign terms",
+            "French merchants bought Runnymede from English bishops to stop royal tolls",
+            "Victorious barons crowned Prince Louis in Westminster before John returned home"
+          ],
+          "answer": "Broke after defeat, John kept taxing nobles until armed rebels cornered him",
+          "a": "Broke after defeat, John kept taxing nobles until armed rebels cornered him",
+          "explanation": "Defeat in Flanders bankrupted John; his continued tax demands united angry barons in armed revolt, forcing him to accept the charter."
         },
         {
           "stage": 3,
@@ -7444,17 +7507,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Which French prince was invited to London by the rebel barons to take the English crown in 1216?",
-          "q": "Which French prince was invited to London by the rebel barons to take the English crown in 1216?",
-          "options": [
-            "Prince Louis of France",
-            "Prince Philip of Valois",
-            "Prince Charles of Anjou",
-            "Prince Henry of Navarre"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Prince Louis of France",
-          "a": "Prince Louis of France",
-          "explanation": "Rebel barons invited Prince Louis (later King Louis VIII) to England, proclaiming him king in London."
+          "tier": "schema",
+          "question": "Why did Magna Carta survive as a lasting limit on kings after collapsing into war in 1215?",
+          "q": "Why did Magna Carta survive as a lasting limit on kings after collapsing into war in 1215?",
+          "options": [
+            "John died in 1216 and a wise regent reissued it for peace",
+            "Pope Innocent III changed his mind and ordered bishops to enforce every clause",
+            "King Henry III marched into France and forced barons to swear loyalty",
+            "Peasant archers surrounded Runnymede until royal judges locked away the charter"
+          ],
+          "answer": "John died in 1216 and a wise regent reissued it for peace",
+          "a": "John died in 1216 and a wise regent reissued it for peace",
+          "explanation": "Although John had the 1215 charter annulled, his death in 1216 allowed Henry III's regent to reissue it and win rebel support."
         },
         {
           "stage": 5,
@@ -7989,34 +8057,16 @@ export default {
             "explanation": "King John succeeded his elder brother Richard I as King of England in 1199."
           },
           {
+            "stage": 1,
+            "question": "Which King of France outmanoeuvred King John and captured Normandy in 1204?",
+            "answer": "King Philip II of France",
+            "explanation": "In 1204, King Philip II of France seized Normandy, earning John the humiliating baronial nickname \"John Softsword\"."
+          },
+          {
             "stage": 2,
             "question": "Whom did Pope Innocent III appoint as Archbishop of Canterbury, provoking a bitter feud with King John?",
             "answer": "Stephen Langton",
             "explanation": "Pope Innocent III consecrated scholar Stephen Langton, whom John fiercely refused to accept."
-          },
-          {
-            "stage": 3,
-            "question": "What ancestral continental territory was lost to King Philip II of France in 1204?",
-            "answer": "Normandy",
-            "explanation": "In 1204, French armies conquered Normandy, stripping the English Crown of its ancestral homeland."
-          },
-          {
-            "stage": 4,
-            "question": "What foundational principle of English common law was established by Clause 39 of Magna Carta?",
-            "answer": "No free man could be imprisoned without lawful judgement of his equals",
-            "explanation": "Clause 39 of Magna Carta limited arbitrary royal power by guaranteeing that no free man could be imprisoned without lawful judgement or due process under the law of the land."
-          },
-          {
-            "stage": 5,
-            "question": "Which Pope annulled Magna Carta shortly after it was signed, declaring it null and void?",
-            "answer": "Pope Innocent III",
-            "explanation": "Pope Innocent III declared the charter illegal and shameful, plunging England into civil war."
-          },
-          {
-            "stage": 1,
-            "question": "Which heroic crusading elder brother did King John succeed on the English throne in 1199?",
-            "answer": "Richard the Lionheart",
-            "explanation": "King John inherited the Angevin Empire in 1199 following the death of his celebrated warrior brother, Richard the Lionheart."
           },
           {
             "stage": 2,
@@ -8032,15 +8082,36 @@ export default {
           },
           {
             "stage": 4,
+            "question": "What foundational principle of English common law was established by Clause 39 of Magna Carta?",
+            "answer": "No free man could be imprisoned without lawful judgement of his equals",
+            "explanation": "Clause 39 of Magna Carta limited arbitrary royal power by guaranteeing that no free man could be imprisoned without lawful judgement or due process under the law of the land."
+          },
+          {
+            "stage": 4,
             "question": "Beside which river is the water-meadow of Runnymede located?",
             "answer": "The River Thames",
             "explanation": "Runnymede is a meadow situated beside the River Thames near Windsor."
           },
           {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did losing lands in France directly trigger King John's quarrel with English barons?",
+            "answer": "John squeezed nobles with ruthless taxes to finance an invasion army",
+            "explanation": "After defeat in France, John taxed barons mercilessly to pay for new campaigns, turning noble humiliation into open rebellion."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did defeat at Bouvines in 1214 lead straight to the sealing of Magna Carta?",
+            "answer": "Broke after defeat, John kept taxing nobles until armed rebels cornered him",
+            "explanation": "Defeat in Flanders bankrupted John; his continued tax demands united angry barons in armed revolt, forcing him to accept the charter."
+          },
+          {
             "stage": 5,
-            "question": "Which French prince was invited to London by the rebel barons to take the English crown in 1216?",
-            "answer": "Prince Louis of France",
-            "explanation": "Rebel barons invited Prince Louis (later King Louis VIII) to England, proclaiming him king in London."
+            "tier": "schema",
+            "question": "Why did Magna Carta survive as a lasting limit on kings after collapsing into war in 1215?",
+            "answer": "John died in 1216 and a wise regent reissued it for peace",
+            "explanation": "Although John had the 1215 charter annulled, his death in 1216 allowed Henry III's regent to reissue it and win rebel support."
           }
         ]
       },
@@ -9193,17 +9264,22 @@ export default {
         },
         {
           "stage": 3,
-          "question": "At what level did the 1351 Statute of Labourers decree that peasant wages must be frozen?",
-          "q": "At what level did the 1351 Statute of Labourers decree that peasant wages must be frozen?",
-          "options": [
-            "At double the 1347 rate",
-            "At twelve pence per hour",
-            "Strictly at pre-plague levels",
-            "At whatever rate local priests chose"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "Strictly at pre-plague levels",
-          "a": "Strictly at pre-plague levels",
-          "explanation": "Dominated by angry landlords, Parliament passed the 1351 Statute of Labourers to freeze wages at pre-plague levels."
+          "tier": "schema",
+          "question": "Why did Parliament pass strict wage and clothing laws in the decades after 1348?",
+          "q": "Why did Parliament pass strict wage and clothing laws in the decades after 1348?",
+          "options": [
+            "Wealthy lords struck back against rising wages and peasants dressing above rank",
+            "Poor village priests begged Parliament to double daily pay for skilled weavers",
+            "King Richard II wanted every farmhand to move from countryside to London",
+            "Landlords hoped lower wages would stop foreign ships docking in Dorset"
+          ],
+          "answer": "Wealthy lords struck back against rising wages and peasants dressing above rank",
+          "a": "Wealthy lords struck back against rising wages and peasants dressing above rank",
+          "explanation": "After plague deaths gave workers rare bargaining power, landowners used Parliament to freeze pay and enforce traditional class boundaries."
         },
         {
           "stage": 4,
@@ -9221,17 +9297,22 @@ export default {
         },
         {
           "stage": 4,
-          "question": "How much was demanded from every individual over age fifteen under the 1381 Poll Tax?",
-          "q": "How much was demanded from every individual over age fifteen under the 1381 Poll Tax?",
-          "options": [
-            "Twelve pence (one shilling)",
-            "One penny",
-            "Five pounds",
-            "Six pence"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Twelve pence (one shilling)",
-          "a": "Twelve pence (one shilling)",
-          "explanation": "The 1381 poll tax demanded 12 pence (one shilling) from everyone over fifteen—two weeks' wages."
+          "tier": "schema",
+          "question": "Why did the flat-rate head taxes of 1377 to 1381 anger ordinary villagers across southern England?",
+          "q": "Why did the flat-rate head taxes of 1377 to 1381 anger ordinary villagers across southern England?",
+          "options": [
+            "Each flat tax charged poor farmhands the same amount as a rich duke",
+            "Foreign tax collectors seized every village wheat field to feed French troops",
+            "Only landowners over forty were excused from paying any royal war tax",
+            "Village churches were locked unless farmers paid wages in fine silk cloth"
+          ],
+          "answer": "Each flat tax charged poor farmhands the same amount as a rich duke",
+          "a": "Each flat tax charged poor farmhands the same amount as a rich duke",
+          "explanation": "Because the tax ignored wealth, struggling rural families saw it as deeply unjust on top of decades of frozen wages."
         },
         {
           "stage": 4,
@@ -9305,17 +9386,22 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Where did King Richard II meet Wat Tyler for open negotiations on 15 June 1381?",
-          "q": "Where did King Richard II meet Wat Tyler for open negotiations on 15 June 1381?",
-          "options": [
-            "Mile End",
-            "Blackheath",
-            "Smithfield",
-            "Tower Hill"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Smithfield",
-          "a": "Smithfield",
-          "explanation": "The young King agreed to meet Wat Tyler in the open fields of Smithfield outside London's walls."
+          "tier": "schema",
+          "question": "How did the Peasants' Revolt still reshape English society even after rebel leaders were hanged?",
+          "q": "How did the Peasants' Revolt still reshape English society even after rebel leaders were hanged?",
+          "options": [
+            "Unfair head taxes ended permanently and English serfdom slowly withered away",
+            "Parliament immediately granted every male villager the right to elect judges",
+            "Crown officials handed London estates back to rebel archers from Kent",
+            "Fourteen-year-old nobles banned all future wool taxes across southern shires"
+          ],
+          "answer": "Unfair head taxes ended permanently and English serfdom slowly withered away",
+          "a": "Unfair head taxes ended permanently and English serfdom slowly withered away",
+          "explanation": "Though the Crown broke its promises and executed leaders, landlords stopped pushing flat head taxes and unfree serfdom faded."
         }
       ],
       "workbook_stages": [

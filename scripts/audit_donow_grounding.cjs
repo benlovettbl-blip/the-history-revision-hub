@@ -279,7 +279,7 @@ function auditUnit(unitId, deriveDoNow = false) {
     const numStages = blocks.length || 5;
     const quiz = Array.isArray(lesson.quiz) ? lesson.quiz : [];
 
-    const minQuizCount = unitId === 'ks2_ww2' ? 15 : 20;
+    const minQuizCount = unitId.startsWith('ks2_') ? 15 : 20;
     if (quiz.length < minQuizCount) {
       errors.push(`[${unitId} L${lNum}] quiz has ${quiz.length} items (expected >= ${minQuizCount}).`);
     }
@@ -364,7 +364,7 @@ function auditUnit(unitId, deriveDoNow = false) {
       }
     });
 
-    const minPerStage = unitId === 'ks2_ww2' ? 4 : 3;
+    const minPerStage = unitId.startsWith('ks2_') ? 4 : 3;
     for (let s = 1; s <= numStages; s++) {
       if ((stageCounts[s] || 0) < minPerStage) {
         errors.push(`[${unitId} L${lNum}] Stage ${s} only has ${stageCounts[s] || 0} quiz items (expected >= ${minPerStage}).`);

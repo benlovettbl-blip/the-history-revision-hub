@@ -73,9 +73,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** Why did all four earliest civilisations grow beside giant rivers that provided both water and soft mud?",
-          "Source B": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** How did the heavy mud weight on the back end of a shaduf save an Egyptian farmer’s strength?",
-          "Source C": "Found inside an ancient temple in southern Egypt, the carved stone Narmer Palette celebrates King Narmer joining Upper and Lower Egypt into one country. **Hinge Question:** Why did the sculptor carve King Narmer much taller than every other soldier and servant on the stone?"
+          "Source A": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?",
+          "Source B": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?",
+          "Source C": "Carved around 3100 BC to celebrate King Narmer uniting Upper and Lower Egypt, the Narmer Palette even includes his trusted sandal-bearer walking right behind him. **Hinge Question:** Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -224,14 +224,15 @@
               "author": "Sumerian Temple Scribe (Mesopotamia)",
               "date": "c. 3000 BC",
               "context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests.",
-              "source_context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** Why did all four earliest civilisations grow beside giant rivers that provided both water and soft mud?",
-              "question_badge": "SUMERIAN CLAY TABLET",
-              "question": "Inspect Source A. How did great rivers help early cities in Sumer and Egypt grow?",
-              "model_answer": "Great rivers like the Tigris, Euphrates, and Nile gave early cities fresh drinking water, rich flood mud for grain crops, soft clay for bricks and tablets, and easy travel by boat.",
+              "source_context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the stamped figures and wedge marks pressed into damp clay on Source A. Why did early river cities need to invent writing on mud tablets?",
+              "model_answer": "Growing rich river harvests meant temple scribes had to keep track of barley sacks, workers, and taxes. Pressing reed marks into free, soft riverbank clay gave them a lasting receipt that could not be forgotten or argued over.",
               "provenance": "Early dynastic Sumerian clay cuneiform accounting tablet from southern Mesopotamia (c. 3000 BC, museum collection).",
               "text": "Artefact note: Look closely at the horizontal bands across this cracked tan tablet. A temple scribe rolled tiny standing figures across damp mud and pressed neat wedge-shaped reed marks to count barley.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sA.mp3",
-              "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…"
+              "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…",
+              "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?"
             }
           ]
         },
@@ -258,14 +259,15 @@
               "author": "Egyptian Tomb Painter for Sculptor Ipuy",
               "date": "New Kingdom painting showing timeless Nile irrigation",
               "context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season.",
-              "source_context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** How did the heavy mud weight on the back end of a shaduf save an Egyptian farmer’s strength?",
-              "question_badge": "SHADUF WATER LEVER",
-              "question": "Look closely at the wooden pole in Source B. How did this shaduf water dry fields?",
-              "model_answer": "The farmer pulled the rope down to dip a bucket into the canal, and the heavy mud weight on the back swung the full bucket up into field ditches.",
+              "source_context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?",
+              "question_badge": "Cause & Consequence",
+              "question": "Follow the long wooden pole from the gardener's hands to the rounded lump on the right of Source B. Why did adding that heavy counterweight change farming beside the Nile?",
+              "model_answer": "Pulling the rope dipped the bucket into the canal, and the heavy mud weight on the other end swung the full water bucket up effortlessly. That clever lever let farmers keep fruit trees and crops growing even after the Nile floodwaters sank.",
               "provenance": "Wall painting of a shaduf irrigating a riverside garden, Tomb of Ipuy (TT217), Deir el-Medina, Luxor.",
               "text": "Artefact note: Follow the long sloping wooden beam from the gardener's hands up past the leafy fruit trees to its rounded back end. Below his bare feet sits a collared brown dog beside lotus-filled water.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3",
-              "studio_voice_label": "Tomb of Ipuy Wall Painting of an…"
+              "studio_voice_label": "Tomb of Ipuy Wall Painting of an…",
+              "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?"
             }
           ]
         },
@@ -287,19 +289,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
               "image": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
-              "title": "Source C: Carved Siltstone Narmer Palette Showing Egypt’s Unification (c. 3100 BC)",
-              "caption": "Shield-shaped green stone Narmer Palette carved on one side with King Narmer in the White Crown of Upper Egypt and on the other in the Red Crown of Lower Egypt.",
+              "title": "Source C: Detail of King Narmer’s Royal Sandal-Bearer from the Narmer Palette (c. 3100 BC)",
+              "caption": "Close-up carving on dark green siltstone from the Narmer Palette showing the king's barefoot sandal-bearer carrying a water pot and woven sandals behind his ruler.",
               "author": "Royal Egyptian Court Sculptor at Hierakonpolis",
               "date": "c. 3100 BC",
               "context": "Found inside an ancient temple in southern Egypt, the carved stone Narmer Palette celebrates King Narmer joining Upper and Lower Egypt into one country.",
-              "source_context": "Found inside an ancient temple in southern Egypt, the carved stone Narmer Palette celebrates King Narmer joining Upper and Lower Egypt into one country. **Hinge Question:** Why did the sculptor carve King Narmer much taller than every other soldier and servant on the stone?",
-              "question_badge": "THE NARMER PALETTE",
-              "question": "Examine King Narmer in Source C. How does this carving show he united two lands?",
-              "model_answer": "Source C carves King Narmer larger than everyone else and wearing the crowns of both southern Upper Egypt and northern Lower Egypt, showing he united them around 3100 BC.",
+              "source_context": "Carved around 3100 BC to celebrate King Narmer uniting Upper and Lower Egypt, the Narmer Palette even includes his trusted sandal-bearer walking right behind him. **Hinge Question:** Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?",
+              "question_badge": "Author’s Purpose",
+              "question": "Look closely at what the barefoot servant in Source C is carrying in both hands — a pair of sandals and a little water pot. What does having a special servant just for the king's feet tell us about Egypt's first pharaoh?",
+              "model_answer": "Having a dedicated attendant carry his sandals and foot-washing pot shows King Narmer was treated as sacred and far above ordinary people. It also hints that the king stood barefoot on holy ground during solemn ceremonies after uniting Egypt.",
               "provenance": "Ceremonial carved green siltstone Narmer Palette from Hierakonpolis (c. 3100 BC, Egyptian Museum, Cairo).",
               "text": "Artefact note: This close-up carving on dark green siltstone shows a barefoot royal attendant carrying a small washing pot and woven sandals beneath a flower sign, walking right behind the giant figure on the palette.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sC.mp3",
-              "studio_voice_label": "Carved Siltstone Narmer Palette…"
+              "studio_voice_label": "Carved Siltstone Narmer Palette…",
+              "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?"
             }
           ]
         }
@@ -317,14 +320,15 @@
           "author": "Sumerian Temple Scribe (Mesopotamia)",
           "date": "c. 3000 BC",
           "context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests.",
-          "source_context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** Why did all four earliest civilisations grow beside giant rivers that provided both water and soft mud?",
-          "question_badge": "SUMERIAN CLAY TABLET",
-          "question": "Inspect Source A. How did great rivers help early cities in Sumer and Egypt grow?",
-          "model_answer": "Great rivers like the Tigris, Euphrates, and Nile gave early cities fresh drinking water, rich flood mud for grain crops, soft clay for bricks and tablets, and easy travel by boat.",
+          "source_context": "Around the same time as early Egypt, river farmers in Ancient Sumer pressed reed sticks into soft Tigris and Euphrates mud to count barley harvests. **Hinge Question:** If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the stamped figures and wedge marks pressed into damp clay on Source A. Why did early river cities need to invent writing on mud tablets?",
+          "model_answer": "Growing rich river harvests meant temple scribes had to keep track of barley sacks, workers, and taxes. Pressing reed marks into free, soft riverbank clay gave them a lasting receipt that could not be forgotten or argued over.",
           "provenance": "Early dynastic Sumerian clay cuneiform accounting tablet from southern Mesopotamia (c. 3000 BC, museum collection).",
           "text": "Artefact note: Look closely at the horizontal bands across this cracked tan tablet. A temple scribe rolled tiny standing figures across damp mud and pressed neat wedge-shaped reed marks to count barley.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sA.mp3",
-          "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…"
+          "studio_voice_label": "Mesopotamian Clay Cuneiform Tabl…",
+          "hinge_question": "If clay tablets survived for 5,000 years after baking hard in the sun, what clues about everyday Sumerian life might have rotted away without leaving a trace?"
         },
         {
           "id": "ks2_ancient_egypt_l1_src_b",
@@ -338,14 +342,15 @@
           "author": "Egyptian Tomb Painter for Sculptor Ipuy",
           "date": "New Kingdom painting showing timeless Nile irrigation",
           "context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season.",
-          "source_context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** How did the heavy mud weight on the back end of a shaduf save an Egyptian farmer’s strength?",
-          "question_badge": "SHADUF WATER LEVER",
-          "question": "Look closely at the wooden pole in Source B. How did this shaduf water dry fields?",
-          "model_answer": "The farmer pulled the rope down to dip a bucket into the canal, and the heavy mud weight on the back swung the full bucket up into field ditches.",
+          "source_context": "Painted inside Sculptor Ipuy’s tomb near Luxor, this colourful wall scene shows an Egyptian gardener watering plants beside a Nile canal in the dry season. **Hinge Question:** Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?",
+          "question_badge": "Cause & Consequence",
+          "question": "Follow the long wooden pole from the gardener's hands to the rounded lump on the right of Source B. Why did adding that heavy counterweight change farming beside the Nile?",
+          "model_answer": "Pulling the rope dipped the bucket into the canal, and the heavy mud weight on the other end swung the full water bucket up effortlessly. That clever lever let farmers keep fruit trees and crops growing even after the Nile floodwaters sank.",
           "provenance": "Wall painting of a shaduf irrigating a riverside garden, Tomb of Ipuy (TT217), Deir el-Medina, Luxor.",
           "text": "Artefact note: Follow the long sloping wooden beam from the gardener's hands up past the leafy fruit trees to its rounded back end. Below his bare feet sits a collared brown dog beside lotus-filled water.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sB.mp3",
-          "studio_voice_label": "Tomb of Ipuy Wall Painting of an…"
+          "studio_voice_label": "Tomb of Ipuy Wall Painting of an…",
+          "hinge_question": "Notice the shady fruit trees, lotus pool, and pet dog beside the gardener — why did Sculptor Ipuy want a busy gardening scene painted inside his own tomb?"
         },
         {
           "id": "ks2_ancient_egypt_l1_src_c",
@@ -354,19 +359,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
           "image": "/units/ks2_ancient_egypt/assets/narmer_palette_unification.jpg",
-          "title": "Source C: Carved Siltstone Narmer Palette Showing Egypt’s Unification (c. 3100 BC)",
-          "caption": "Shield-shaped green stone Narmer Palette carved on one side with King Narmer in the White Crown of Upper Egypt and on the other in the Red Crown of Lower Egypt.",
+          "title": "Source C: Detail of King Narmer’s Royal Sandal-Bearer from the Narmer Palette (c. 3100 BC)",
+          "caption": "Close-up carving on dark green siltstone from the Narmer Palette showing the king's barefoot sandal-bearer carrying a water pot and woven sandals behind his ruler.",
           "author": "Royal Egyptian Court Sculptor at Hierakonpolis",
           "date": "c. 3100 BC",
           "context": "Found inside an ancient temple in southern Egypt, the carved stone Narmer Palette celebrates King Narmer joining Upper and Lower Egypt into one country.",
-          "source_context": "Found inside an ancient temple in southern Egypt, the carved stone Narmer Palette celebrates King Narmer joining Upper and Lower Egypt into one country. **Hinge Question:** Why did the sculptor carve King Narmer much taller than every other soldier and servant on the stone?",
-          "question_badge": "THE NARMER PALETTE",
-          "question": "Examine King Narmer in Source C. How does this carving show he united two lands?",
-          "model_answer": "Source C carves King Narmer larger than everyone else and wearing the crowns of both southern Upper Egypt and northern Lower Egypt, showing he united them around 3100 BC.",
+          "source_context": "Carved around 3100 BC to celebrate King Narmer uniting Upper and Lower Egypt, the Narmer Palette even includes his trusted sandal-bearer walking right behind him. **Hinge Question:** Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?",
+          "question_badge": "Author’s Purpose",
+          "question": "Look closely at what the barefoot servant in Source C is carrying in both hands — a pair of sandals and a little water pot. What does having a special servant just for the king's feet tell us about Egypt's first pharaoh?",
+          "model_answer": "Having a dedicated attendant carry his sandals and foot-washing pot shows King Narmer was treated as sacred and far above ordinary people. It also hints that the king stood barefoot on holy ground during solemn ceremonies after uniting Egypt.",
           "provenance": "Ceremonial carved green siltstone Narmer Palette from Hierakonpolis (c. 3100 BC, Egyptian Museum, Cairo).",
           "text": "Artefact note: This close-up carving on dark green siltstone shows a barefoot royal attendant carrying a small washing pot and woven sandals beneath a flower sign, walking right behind the giant figure on the palette.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_1_sC.mp3",
-          "studio_voice_label": "Carved Siltstone Narmer Palette…"
+          "studio_voice_label": "Carved Siltstone Narmer Palette…",
+          "hinge_question": "Why did the ancient artist carve a small flower sign right above this servant's head even though he was not the king?"
         }
       ],
       "causal_domino_spine": {
@@ -519,7 +525,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Inspect Source A. How did great rivers help early cities in Sumer and Egypt grow?",
+          "question": "Using the clues from Source A and the story of the Nile, explain how great rivers helped early cities in Sumer and Egypt grow.",
           "starter": "Looking closely at Source A, great rivers like the Tigris, Euphrates, and Nile helped early cities grow by...",
           "word_bank": [
             "River Nile",
@@ -718,48 +724,50 @@
         },
         {
           "stage": 2,
-          "question": "What tall marsh plant growing beside the Nile was woven into boats, sandals, ropes, and writing sheets?",
-          "q": "What tall marsh plant growing beside the Nile was woven into boats, sandals, ropes, and writing sheets?",
-          "options": [
-            "Papyrus reeds",
-            "Pine needles",
-            "Heather bushes",
-            "Bamboo canes"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Papyrus reeds",
-          "a": "Papyrus reeds",
-          "explanation": "Tall triangular papyrus reeds grew thickly in Nile marshes and were used for scrolls, sandals, ropes, and skiffs."
+          "tier": "schema",
+          "question": "Why did Egyptian farmers dig irrigation ditches and swing wooden levers after the flood?",
+          "q": "Why did Egyptian farmers dig irrigation ditches and swing wooden levers after the flood?",
+          "options": [
+            "As mud dried, farmers watered higher gardens easily",
+            "Sinking river currents blocked wooden cargo boats completely",
+            "Dry desert winds buried every wheat field in sand",
+            "Southern rains flooded flax crops all through winter"
+          ],
+          "answer": "As mud dried, farmers watered higher gardens easily",
+          "a": "As mud dried, farmers watered higher gardens easily",
+          "explanation": "Once summer floodwaters sank back into the Nile, ditches and wooden shaduf levers lifted water onto higher gardens so crops kept growing."
         },
         {
           "stage": 2,
           "question": "How could wooden boats travel BOTH north and south easily along the River Nile?",
           "q": "How could wooden boats travel BOTH north and south easily along the River Nile?",
           "options": [
-            "Teams of oxen walked along muddy towpaths pulling wooden grain barges in both directions",
-            "Boats drifted north on the river current and raised sails to blow south with the wind",
-            "The River Nile changed direction between winter floods and dry summer months",
-            "Strong Mediterranean sea tides pushed wooden barges upstream past Luxor"
+            "Boats drifted north on the current and sailed south with wind",
+            "Oarsmen pulled heavy barges north against strong desert storms",
+            "Farmers dragged wooden ferries along mud irrigation ditches",
+            "Sailors waited for winter snow to freeze river channels"
           ],
-          "correct": 1,
-          "answer": "Boats drifted north on the river current and raised sails to blow south with the wind",
-          "a": "Boats drifted north on the river current and raised sails to blow south with the wind",
-          "explanation": "Because the Nile flows north while steady winds blow south, boats drifted downstream north and sailed upstream south!"
+          "answer": "Boats drifted north on the current and sailed south with wind",
+          "a": "Boats drifted north on the current and sailed south with wind",
+          "explanation": "The Nile current carried boats steadily northwards, while raising square sails caught winds blowing boats back south."
         },
         {
           "stage": 3,
           "question": "Why was \"Upper Egypt\" in the south and \"Lower Egypt\" in the north near the sea?",
           "q": "Why was \"Upper Egypt\" in the south and \"Lower Egypt\" in the north near the sea?",
           "options": [
-            "Ancient Egyptian scribes always drew south at the top of their papyrus maps",
-            "Northern Egypt had taller rocky mountains than the flat southern river hills",
-            "The River Nile flows downhill northwards from high southern hills to the low marshy delta",
-            "King Narmer swapped the northern and southern names after his great victory"
+            "The Nile flows downhill northwards from high southern hills",
+            "Southern kings forced mapmakers to turn scrolls upside down",
+            "Desert winds pushed sea water south into mountain valleys",
+            "Lower Egypt lay higher than Upper Egypt beside the Red Land"
           ],
-          "correct": 2,
-          "answer": "The River Nile flows downhill northwards from high southern hills to the low marshy delta",
-          "a": "The River Nile flows downhill northwards from high southern hills to the low marshy delta",
-          "explanation": "\"Upper\" and \"Lower\" match land height along the river: high southern hills down to the low northern delta."
+          "answer": "The Nile flows downhill northwards from high southern hills",
+          "a": "The Nile flows downhill northwards from high southern hills",
+          "explanation": "Because the River Nile flows northwards downhill from high southern hills to the low northern marshes, south was called Upper Egypt."
         },
         {
           "stage": 3,
@@ -808,18 +816,23 @@
         },
         {
           "stage": 3,
-          "question": "In Source A, what did Sumerian temple scribes press reed sticks into to count barley harvests?",
-          "q": "In Source A, what did Sumerian temple scribes press reed sticks into to count barley harvests?",
-          "options": [
-            "Sheets of plastic",
-            "Blocks of frozen ice",
-            "Soft river-clay tablets",
-            "Wooden shields"
+          "stages": [
+            1,
+            2,
+            3
           ],
-          "correct": 2,
-          "answer": "Soft river-clay tablets",
-          "a": "Soft river-clay tablets",
-          "explanation": "Like Egyptians using Nile papyrus, Sumerians used soft river clay from the Tigris and Euphrates for writing tablets."
+          "tier": "schema",
+          "question": "How did the River Nile help Egypt grow into one strong, united kingdom?",
+          "q": "How did the River Nile help Egypt grow into one strong, united kingdom?",
+          "options": [
+            "Fertile black mud fed towns while boats carried grain between them",
+            "Deep desert canyons stopped southern warriors from marching north",
+            "Salty sea marshes blocked farmers from growing wheat and flax",
+            "Rival kings banned wooden sailing boats along the delta"
+          ],
+          "answer": "Fertile black mud fed towns while boats carried grain between them",
+          "a": "Fertile black mud fed towns while boats carried grain between them",
+          "explanation": "Yearly floods left fertile Kemet silt for farming, and river currents plus winds carried grain boats between Upper and Lower Egypt."
         }
       ],
       "video": [
@@ -832,7 +845,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:58 | Lesson Phase: Act 1–2 Geographical Hook | Explore how the annual Nile flood, black silt, shaduf irrigation, papyrus reeds, and river boats sustained Egyptian life.",
           "viewing_task": "[01:15] Quick Check: What happened each summer during the inundation, and what did it leave on the fields?\n[03:10] Hinge Question: How did farmers lift Nile water onto higher gardens once flood levels dropped?",
-          "model_answer": "Quick Check: Each summer the River Nile flooded the valley and left behind a thick layer of dark, fertile black silt (Kemet).\nHinge Question: Farmers swung a wooden bucket-lever called a shaduf with a heavy counterweight to hoist water into field canals."
+          "model_answer": "Quick Check: Each summer the River Nile flooded the valley and left behind a thick layer of dark, fertile black silt (Kemet).\nHinge Question: Farmers swung a wooden bucket-lever called a shaduf with a heavy counterweight to hoist water into field canals.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1027,9 +1041,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Look at the people standing beside the stones in Source A — why couldn’t workers simply carry these blocks on their shoulders?",
-          "Source B": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** Why did toolsmiths have to keep heating and hammering copper chisels sharp again every single day at the quarry?",
-          "Source C": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** What message did placing the falcon god Horus right behind Khafre’s head send to ordinary Egyptians?"
+          "Source A": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?",
+          "Source B": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?",
+          "Source C": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -1087,38 +1101,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Name the four earliest river civilisations that grew across Africa and Asia from around 3500 BC.",
-            "answer": "Ancient Sumer, the Indus Valley, the Shang Dynasty, and Ancient Egypt",
-            "explanation": "All four flourished beside great rivers: Tigris/Euphrates, Indus, Yellow River, and the River Nile!"
+            "question": "Which four earliest civilisations grew beside great rivers across Africa and Asia around 3500 BC?",
+            "answer": "Ancient Sumer, Indus Valley, Shang Dynasty, and Ancient Egypt",
+            "explanation": "All four earliest river civilisations grew beside giant rivers: the Tigris/Euphrates, Indus, Yellow River, and River Nile."
           },
           {
             "stage": 1,
-            "question": "What was the \"inundation\", and what did the Egyptian names \"Kemet\" and \"Deshret\" mean?",
-            "answer": "The annual summer Nile flood; Kemet meant fertile Black Land and Deshret meant hot Red Land desert",
-            "explanation": "Every summer the inundation left rich dark Kemet mud right beside the scorching red Sahara sands."
+            "question": "Between which two rivers did farmers build cities in Ancient Sumer?",
+            "answer": "The Tigris and the Euphrates",
+            "explanation": "Ancient Sumer grew in fertile Mesopotamia between the Tigris and Euphrates rivers."
+          },
+          {
+            "stage": 1,
+            "question": "Beside which winding river did China’s early Shang Dynasty grow?",
+            "answer": "The Yellow River",
+            "explanation": "Far to the east in China, the early Shang Dynasty flourished beside the Yellow River."
           },
           {
             "stage": 2,
-            "question": "How did an Ancient Egyptian farmer use a wooden \"shaduf\"?",
-            "answer": "Swung its weighted wooden pole to lift buckets of Nile water up into field canals",
-            "explanation": "A heavy mud counterweight on the back end helped farmers hoist full buckets onto higher gardens."
+            "question": "What clever wooden lever tool helped Egyptian farmers lift Nile water onto higher fields?",
+            "answer": "A shaduf",
+            "explanation": "A shaduf used a bucket on one end of a pole and a heavy mud weight on the other to hoist river water easily."
           },
           {
             "stage": 2,
-            "question": "Name three useful crops or marsh plants grown by farmers in the damp soil along the River Nile.",
-            "answer": "Wheat, barley, flax (for linen), and papyrus reeds",
-            "explanation": "Wheat and barley fed Egypt, flax gave cool linen cloth, and papyrus made boats, sandals, and writing sheets."
+            "question": "Which two main grain crops grew in Egypt’s rich Kemet mud to make bread and soup?",
+            "answer": "Wheat and barley",
+            "explanation": "Fertile black Nile silt grew bumper harvests of golden wheat for bread and barley for soup and drinks."
+          },
+          {
+            "stage": 2,
+            "question": "Which blue-flowered plant did Egyptian villagers harvest to weave cool linen clothes?",
+            "answer": "Flax",
+            "explanation": "Farmers pulled flax plants and spun their fibres into light, airy linen cloth suited to hot weather."
           },
           {
             "stage": 3,
-            "question": "Which ruler united Upper and Lower Egypt around 3100 BC, and what special crown symbolised both lands?",
-            "answer": "King Narmer, celebrated on the Narmer Palette, wearing the red-and-white Double Crown",
-            "explanation": "Uniting southern Upper Egypt and northern Lower Egypt created one strong kingdom along the Nile."
+            "question": "Around 3100 BC, which warrior ruler marched north to unite Upper and Lower Egypt?",
+            "answer": "King Narmer",
+            "explanation": "Around 3100 BC, southern ruler King Narmer united Upper and Lower Egypt into one royal kingdom."
+          },
+          {
+            "stage": 3,
+            "question": "Why was \"Upper Egypt\" in the south and \"Lower Egypt\" in the north near the sea?",
+            "answer": "The Nile flows downhill northwards from high southern hills",
+            "explanation": "Because the River Nile flows northwards downhill from high southern hills to the low northern marshes, south was called Upper Egypt."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did Egyptian farmers dig irrigation ditches and swing wooden levers after the flood?",
+            "answer": "As mud dried, farmers watered higher gardens easily",
+            "explanation": "Once summer floodwaters sank back into the Nile, ditches and wooden shaduf levers lifted water onto higher gardens so crops kept growing."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the River Nile help Egypt grow into one strong, united kingdom?",
+            "answer": "Fertile black mud fed towns while boats carried grain between them",
+            "explanation": "Yearly floods left fertile Kemet silt for farming, and river currents plus winds carried grain boats between Upper and Lower Egypt."
           }
         ]
       },
@@ -1179,19 +1224,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg",
               "image": "/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg",
-              "title": "Source A: Giant Stepped Core Limestone Blocks of Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC)",
-              "caption": "Close-up photograph showing huge cut yellow-brown limestone blocks stacked high on Khufu’s Great Pyramid beside tiny modern visitors.",
+              "title": "Source A: Single Cut Limestone Block from Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC)",
+              "caption": "A single rough-sided, flat-topped limestone block from Khufu's Great Pyramid at Giza — one of roughly 2.3 million stones weighing around 2.5 tonnes each.",
               "author": "Old Kingdom Royal Quarrymen & Masons of Pharaoh Khufu",
               "date": "c. 2560 BC",
               "context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone.",
-              "source_context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Look at the people standing beside the stones in Source A — why couldn’t workers simply carry these blocks on their shoulders?",
-              "question_badge": "GREAT PYRAMID BLOCKS",
-              "question": "Compare the visitors and blocks in Source A. What makes building this pyramid astonishing?",
-              "model_answer": "Each chest-high limestone block weighed around 2.5 tonnes, yet builders cut, floated, and stacked 2.3 million stones 146 metres high without cranes or wheels!",
+              "source_context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?",
+              "question_badge": "Source Inference",
+              "question": "Look at the smooth, flat top and rough, shell-speckled sides of this single 2.5-tonne block in Source A. Why did pyramid builders smooth the top flat while leaving the rough side hidden inside?",
+              "model_answer": "Smoothing the top dead-flat let builders stack the next 2.5-tonne block cleanly without the pyramid wobbling or cracking. Leaving inner faces rougher saved precious time because gleaming white casing stones once covered the outside.",
               "provenance": "Close-up view of the stepped core nummulitic limestone masonry courses of the Great Pyramid of Khufu, Giza Plateau (c. 2560 BC).",
               "text": "Artefact note: Notice the flat, pale top surface and rough, shell-speckled sides of this thick yellow-brown Giza limestone block. Even one single stone from Khufu's tomb weighs as much as a family car.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sA.mp3",
-              "studio_voice_label": "Giant Stepped Core Limestone Blo…"
+              "studio_voice_label": "Giant Stepped Core Limestone Blo…",
+              "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?"
             }
           ]
         },
@@ -1218,14 +1264,15 @@
               "author": "Ancient Egyptian Royal Metalworker & Stonemason",
               "date": "Old to Middle Kingdom stone-dressing tool",
               "context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly.",
-              "source_context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** Why did toolsmiths have to keep heating and hammering copper chisels sharp again every single day at the quarry?",
-              "question_badge": "STONEMASON’S CHISEL",
-              "question": "Inspect Source B. How did masons shape millions of limestone blocks using simple tools?",
-              "model_answer": "Masons tapped copper chisels like Source B with wooden mallets to smooth limestone, while quarry crews soaked wooden wedges in cracks until stones split cleanly.",
+              "source_context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?",
+              "question_badge": "Cause & Consequence",
+              "question": "Study the simple metal bar in Source B, with a flattened tapping end on the left and a curved cutting edge on the right. What does this small tool suggest about the daily grind of building Giza?",
+              "model_answer": "Shaping millions of huge limestone blocks with a hand-held copper chisel like Source B shows building the Great Pyramid took thousands of skilled masons tapping patiently day after day. Because copper blunts fast against rock, quarry teams also needed smiths constantly reheating and sharpening tools.",
               "provenance": "Ancient Egyptian cast copper-alloy stonemason’s chisel (archaeological museum collection).",
               "text": "Artefact note: Trace this solid metal bar from its narrow, flattened striking end on the left to its gently curved cutting edge on the right, now speckled green after thousands of years.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sB.mp3",
-              "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…"
+              "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…",
+              "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?"
             }
           ]
         },
@@ -1252,14 +1299,15 @@
               "author": "Royal Old Kingdom Temple Sculptor at Giza",
               "date": "c. 2520 BC",
               "context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head.",
-              "source_context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** What message did placing the falcon god Horus right behind Khafre’s head send to ordinary Egyptians?",
-              "question_badge": "STATUE OF KHAFRE",
-              "question": "Spot the falcon behind Khafre’s head in Source C. Why did Egyptians obey Pharaohs?",
-              "model_answer": "The falcon god Horus wrapping wings behind Khafre’s head reminded Egyptians that their Pharaoh ruled as a living god who kept Egypt safe.",
+              "source_context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?",
+              "question_badge": "Author’s Purpose",
+              "question": "Spot the falcon wrapping its wings behind Pharaoh Khafre's head in Source C. Why did the sculptor carve the god Horus right behind the king's neck instead of in front of him?",
+              "model_answer": "Tucking the sacred falcon behind Khafre's head meant visitors standing in front saw a calm, fearless human king, while viewing from the side revealed the god Horus guarding him. That clever design reminded Egyptians that disobeying Khafre meant disobeying the gods.",
               "provenance": "Diorite statue of Pharaoh Khafre with the Horus falcon, from the Valley Temple of Khafre at Giza (c. 2520 BC, Egyptian Museum, Cairo).",
               "text": "Artefact note: Carved from glossy dark diorite stone, Pharaoh Khafre sits bolt upright wearing a pleated kilt and royal headcloth. Look right behind his neck, where carved bird wings curve around his head.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sC.mp3",
-              "studio_voice_label": "Carved Diorite Statue of Pharaoh…"
+              "studio_voice_label": "Carved Diorite Statue of Pharaoh…",
+              "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?"
             }
           ]
         }
@@ -1272,19 +1320,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg",
           "image": "/units/ks2_ancient_egypt/assets/great_pyramid_limestone_blocks.jpg",
-          "title": "Source A: Giant Stepped Core Limestone Blocks of Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC)",
-          "caption": "Close-up photograph showing huge cut yellow-brown limestone blocks stacked high on Khufu’s Great Pyramid beside tiny modern visitors.",
+          "title": "Source A: Single Cut Limestone Block from Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC)",
+          "caption": "A single rough-sided, flat-topped limestone block from Khufu's Great Pyramid at Giza — one of roughly 2.3 million stones weighing around 2.5 tonnes each.",
           "author": "Old Kingdom Royal Quarrymen & Masons of Pharaoh Khufu",
           "date": "c. 2560 BC",
           "context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone.",
-          "source_context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Look at the people standing beside the stones in Source A — why couldn’t workers simply carry these blocks on their shoulders?",
-          "question_badge": "GREAT PYRAMID BLOCKS",
-          "question": "Compare the visitors and blocks in Source A. What makes building this pyramid astonishing?",
-          "model_answer": "Each chest-high limestone block weighed around 2.5 tonnes, yet builders cut, floated, and stacked 2.3 million stones 146 metres high without cranes or wheels!",
+          "source_context": "Pharaoh Khufu’s Great Pyramid used roughly 2.3 million limestone blocks weighing around 2.5 tonnes each, once wrapped in gleaming white Tura limestone. **Hinge Question:** Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?",
+          "question_badge": "Source Inference",
+          "question": "Look at the smooth, flat top and rough, shell-speckled sides of this single 2.5-tonne block in Source A. Why did pyramid builders smooth the top flat while leaving the rough side hidden inside?",
+          "model_answer": "Smoothing the top dead-flat let builders stack the next 2.5-tonne block cleanly without the pyramid wobbling or cracking. Leaving inner faces rougher saved precious time because gleaming white casing stones once covered the outside.",
           "provenance": "Close-up view of the stepped core nummulitic limestone masonry courses of the Great Pyramid of Khufu, Giza Plateau (c. 2560 BC).",
           "text": "Artefact note: Notice the flat, pale top surface and rough, shell-speckled sides of this thick yellow-brown Giza limestone block. Even one single stone from Khufu's tomb weighs as much as a family car.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sA.mp3",
-          "studio_voice_label": "Giant Stepped Core Limestone Blo…"
+          "studio_voice_label": "Giant Stepped Core Limestone Blo…",
+          "hinge_question": "Without cranes, iron tools, or wheeled lorries, what kind of teamwork and organisation did Egypt need to cut and move 2.3 million stones like Source A?"
         },
         {
           "id": "ks2_ancient_egypt_l2_src_b",
@@ -1298,14 +1347,15 @@
           "author": "Ancient Egyptian Royal Metalworker & Stonemason",
           "date": "Old to Middle Kingdom stone-dressing tool",
           "context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly.",
-          "source_context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** Why did toolsmiths have to keep heating and hammering copper chisels sharp again every single day at the quarry?",
-          "question_badge": "STONEMASON’S CHISEL",
-          "question": "Inspect Source B. How did masons shape millions of limestone blocks using simple tools?",
-          "model_answer": "Masons tapped copper chisels like Source B with wooden mallets to smooth limestone, while quarry crews soaked wooden wedges in cracks until stones split cleanly.",
+          "source_context": "Old Kingdom quarry workers had no hard steel saws, so they tapped copper chisels with wooden mallets and soaked dry wooden wedges to split rock neatly. **Hinge Question:** If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?",
+          "question_badge": "Cause & Consequence",
+          "question": "Study the simple metal bar in Source B, with a flattened tapping end on the left and a curved cutting edge on the right. What does this small tool suggest about the daily grind of building Giza?",
+          "model_answer": "Shaping millions of huge limestone blocks with a hand-held copper chisel like Source B shows building the Great Pyramid took thousands of skilled masons tapping patiently day after day. Because copper blunts fast against rock, quarry teams also needed smiths constantly reheating and sharpening tools.",
           "provenance": "Ancient Egyptian cast copper-alloy stonemason’s chisel (archaeological museum collection).",
           "text": "Artefact note: Trace this solid metal bar from its narrow, flattened striking end on the left to its gently curved cutting edge on the right, now speckled green after thousands of years.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sB.mp3",
-          "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…"
+          "studio_voice_label": "Ancient Egyptian Metal Stone-Wor…",
+          "hinge_question": "If soft copper chisels went blunt after just minutes of hammering stone, why were metal-sharpeners just as important at Giza as the stone-cutters?"
         },
         {
           "id": "ks2_ancient_egypt_l2_src_c",
@@ -1319,14 +1369,15 @@
           "author": "Royal Old Kingdom Temple Sculptor at Giza",
           "date": "c. 2520 BC",
           "context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head.",
-          "source_context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** What message did placing the falcon god Horus right behind Khafre’s head send to ordinary Egyptians?",
-          "question_badge": "STATUE OF KHAFRE",
-          "question": "Spot the falcon behind Khafre’s head in Source C. Why did Egyptians obey Pharaohs?",
-          "model_answer": "The falcon god Horus wrapping wings behind Khafre’s head reminded Egyptians that their Pharaoh ruled as a living god who kept Egypt safe.",
+          "source_context": "Carved from hard dark stone around 2520 BC, this statue shows Khufu’s son Pharaoh Khafre sitting calmly while the sacred falcon god Horus protects his head. **Hinge Question:** Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?",
+          "question_badge": "Author’s Purpose",
+          "question": "Spot the falcon wrapping its wings behind Pharaoh Khafre's head in Source C. Why did the sculptor carve the god Horus right behind the king's neck instead of in front of him?",
+          "model_answer": "Tucking the sacred falcon behind Khafre's head meant visitors standing in front saw a calm, fearless human king, while viewing from the side revealed the god Horus guarding him. That clever design reminded Egyptians that disobeying Khafre meant disobeying the gods.",
           "provenance": "Diorite statue of Pharaoh Khafre with the Horus falcon, from the Valley Temple of Khafre at Giza (c. 2520 BC, Egyptian Museum, Cairo).",
           "text": "Artefact note: Carved from glossy dark diorite stone, Pharaoh Khafre sits bolt upright wearing a pleated kilt and royal headcloth. Look right behind his neck, where carved bird wings curve around his head.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_2_sC.mp3",
-          "studio_voice_label": "Carved Diorite Statue of Pharaoh…"
+          "studio_voice_label": "Carved Diorite Statue of Pharaoh…",
+          "hinge_question": "Why did Khafre's sculptors choose ultra-hard black diorite stone from distant desert quarries rather than soft local limestone?"
         }
       ],
       "causal_domino_spine": {
@@ -1479,7 +1530,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Compare the visitors and blocks in Source A. What makes building this pyramid astonishing?",
+          "question": "Using the limestone block in Source A and what you know about Giza, explain what makes building Pharaoh Khufu's Great Pyramid so astonishing.",
           "starter": "Looking closely at Source A, the giant stepped limestone blocks of Khufu’s Great Pyramid are astonishing because...",
           "word_bank": [
             "2.3 million blocks",
@@ -1494,7 +1545,7 @@
             "no cranes or wheels"
           ],
           "hints": [
-            "Compare the tiny human visitors at the bottom with each chest-high limestone block.",
+            "Start with the 2.5-tonne, rough-sided limestone block in Source A as a clue to how heavy every single stone was.",
             "Include key numbers: roughly 2.3 million blocks weighing 2.5 tonnes each, stacked 146 metres high!",
             "Explain why achieving this without iron tools, cranes, or wheeled trucks amazes engineers."
           ],
@@ -1618,18 +1669,22 @@
         },
         {
           "stage": 1,
-          "question": "Before Imhotep stacked stone layers at Saqqara, what covered early Egyptian royal tombs?",
-          "q": "Before Imhotep stacked stone layers at Saqqara, what covered early Egyptian royal tombs?",
-          "options": [
-            "Low mud-brick tombs",
-            "Glass domes",
-            "Tall steel towers",
-            "Wooden windmills"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Low mud-brick tombs",
-          "a": "Low mud-brick tombs",
-          "explanation": "Early Egyptian kings rested beneath low mud-brick bench tombs before Imhotep pioneered stacked stone."
+          "tier": "schema",
+          "question": "How did Egyptian builders raise giant stone pyramids without iron tools or cranes?",
+          "q": "How did Egyptian builders raise giant stone pyramids without iron tools or cranes?",
+          "options": [
+            "Masons tapped wooden mallets and crews hauled blocks up ramps",
+            "Unpaid foreign armies rolled boulders on iron-tyred carts",
+            "Workers carved soft mud-brick towers using steel saws",
+            "Priests floated heavy blocks down dry desert valleys"
+          ],
+          "answer": "Masons tapped wooden mallets and crews hauled blocks up ramps",
+          "a": "Masons tapped wooden mallets and crews hauled blocks up ramps",
+          "explanation": "Old Kingdom masons split limestone with copper tools and wooden mallets, then moved blocks on river barges, wet-sand sledges, and sloping ramps."
         },
         {
           "stage": 2,
@@ -1693,18 +1748,17 @@
         },
         {
           "stage": 2,
-          "question": "How did rope teams raise heavy limestone blocks higher and higher up the growing pyramid?",
-          "q": "How did rope teams raise heavy limestone blocks higher and higher up the growing pyramid?",
+          "question": "How did rope teams raise heavy limestone blocks higher up the growing pyramid?",
+          "q": "How did rope teams raise heavy limestone blocks higher up the growing pyramid?",
           "options": [
-            "Lifting blocks with tall wooden pulley cranes from boats",
-            "Crews hauled wooden sledges smoothly up sloping ramps",
-            "Teams of twenty masons threw stones up steps by hand",
-            "Floating blocks upwards inside flooded stone shafts"
+            "Crews hauled heavy blocks smoothly up sloping ramps",
+            "Iron steam cranes lifted stones straight up the sides",
+            "Wooden wheels rolled huge granite pillars along paved roads",
+            "River barges floated limestone blocks to the top layer"
           ],
-          "correct": 1,
-          "answer": "Crews hauled wooden sledges smoothly up sloping ramps",
-          "a": "Crews hauled wooden sledges smoothly up sloping ramps",
-          "explanation": "Teams hauled wooden sledges steadily up sloping mud, brick, and rubble ramps wrapped around or beside the pyramid."
+          "answer": "Crews hauled heavy blocks smoothly up sloping ramps",
+          "a": "Crews hauled heavy blocks smoothly up sloping ramps",
+          "explanation": "Teams pulled two-tonne blocks over wet sand and hauled them steadily up sloping ramps built beside the rising pyramid."
         },
         {
           "stage": 3,
@@ -1768,18 +1822,22 @@
         },
         {
           "stage": 3,
-          "question": "Which two creatures are combined in the Great Sphinx, and which falcon god protects Khafre in Source C?",
-          "q": "Which two creatures are combined in the Great Sphinx, and which falcon god protects Khafre in Source C?",
-          "options": [
-            "A Nile crocodile body and jackal head; tomb guardian Anubis",
-            "A desert ram body and ibis head; wisdom god Thoth",
-            "A lion’s body and a royal human head; the falcon god Horus",
-            "A hippopotamus body and cat head; monster Ammit"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 2,
-          "answer": "A lion’s body and a royal human head; the falcon god Horus",
-          "a": "A lion’s body and a royal human head; the falcon god Horus",
-          "explanation": "The Great Sphinx combines a lion’s strong body with a pharaoh’s head, while Source C shows the falcon god Horus behind Khafre."
+          "tier": "schema",
+          "question": "Why does archaeological evidence at Giza disprove the old myth about slave builders?",
+          "q": "Why does archaeological evidence at Giza disprove the old myth about slave builders?",
+          "options": [
+            "Diggers found walled villages, bakeries, fish rations, and healed bones",
+            "Hieroglyphs record giant iron cranes built by royal priests",
+            "Khafre closed every pyramid quarry and fired all stonemasons",
+            "Carved sphinx statues show unpaid prisoners hauling dry sand"
+          ],
+          "answer": "Diggers found walled villages, bakeries, fish rations, and healed bones",
+          "a": "Diggers found walled villages, bakeries, fish rations, and healed bones",
+          "explanation": "Excavated builders villages revealed bread bakeries, cattle and fish rations, and medical care for broken bones, proving paid teams worked with pride."
         }
       ],
       "video": [
@@ -1792,7 +1850,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:34 | Lesson Phase: Act 2–3 Living History Hook | Step onto an Egyptian building site with royal engineer Rames to see how stone blocks, ramps, plumb lines, and organised paid crews raised monuments.",
           "viewing_task": "[01:20] Quick Check: How do Egyptian masons and engineers check stone blocks are level and move them without cranes?\n[03:15] Hinge Question: How are the Egyptian workers treated, fed, and organised on site?",
-          "model_answer": "Quick Check: Engineers measure carefully with cords and wooden tools while crews haul blocks on wooden sledges up earth ramps.\nHinge Question: Workers are respected, skilled, paid crews fed generous rations of bread, fish, and beer rather than mistreated slaves."
+          "model_answer": "Quick Check: Engineers measure carefully with cords and wooden tools while crews haul blocks on wooden sledges up earth ramps.\nHinge Question: Workers are respected, skilled, paid crews fed generous rations of bread, fish, and beer rather than mistreated slaves.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1982,8 +2041,8 @@
           }
         ],
         "source_context": {
-          "Source A": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Why was having Ancient Greek carved at the bottom of the Rosetta Stone the vital clue that unlocked hieroglyphs?",
-          "Source B": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why did scribes paint important new headings in bright red ink while writing main sentences in black ink?",
+          "Source A": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+          "Source B": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
           "Source C": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
         },
         "delivery_plan": {
@@ -2042,38 +2101,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "In Lesson 1, what was the difference between \"Kemet\" and \"Deshret\" in Ancient Egypt?",
-            "answer": "Kemet was the fertile Black Land of Nile flood silt; Deshret was the hot dry Red Land desert",
-            "explanation": "Every summer, the Nile inundation left dark Kemet mud where farmers watered crops with shadufs."
+            "question": "During Egypt’s Old Kingdom, how did ordinary people view their Pharaoh?",
+            "answer": "As a living god on Earth who kept order and good Nile floods",
+            "explanation": "Old Kingdom Egyptians honoured each Pharaoh as a living god whose rule kept harmony with the gods."
           },
           {
             "stage": 1,
-            "question": "Who united Upper and Lower Egypt around 3100 BC, and which stone artefact records his victory?",
-            "answer": "King Narmer, shown wearing both crowns on the carved siltstone Narmer Palette",
-            "explanation": "Uniting southern Upper Egypt and northern Lower Egypt created the red-and-white Double Crown."
-          },
-          {
-            "stage": 2,
-            "question": "In Lesson 2, which architect built Pharaoh Djoser’s Step Pyramid at Saqqara around 2670 BC?",
+            "question": "Which royal builder designed Pharaoh Djoser’s six-layered Step Pyramid at Saqqara around 2670 BC?",
             "answer": "Imhotep",
-            "explanation": "Imhotep stacked six shrinking stone platforms at Saqqara — Egypt’s earliest giant stone tomb!"
+            "explanation": "Around 2670 BC, royal architect Imhotep stacked six stone layers at Saqqara to build the Step Pyramid."
+          },
+          {
+            "stage": 1,
+            "question": "Which Pharaoh ordered the tallest smooth-sided Great Pyramid on the plateau at Giza?",
+            "answer": "Pharaoh Khufu",
+            "explanation": "Pharaoh Khufu ordered the Great Pyramid at Giza around a century after Djoser’s Step Pyramid."
           },
           {
             "stage": 2,
-            "question": "How did Egyptian builders float white Tura limestone and slide two-tonne blocks smoothly across Giza’s sand?",
-            "answer": "Floated blocks on Nile barges during the flood and poured water onto sand ahead of wooden sledges",
-            "explanation": "Wet sand cut friction in half so rope teams could haul heavy limestone blocks up sloping ramps."
+            "question": "Which metal tools did Old Kingdom masons tap with wooden mallets to shape limestone in a quarry?",
+            "answer": "Copper chisels",
+            "explanation": "Centuries before iron saws existed in Egypt, masons shaped limestone blocks with copper chisels and wooden mallets."
+          },
+          {
+            "stage": 2,
+            "question": "What did Egyptian crews tie two-tonne stone blocks onto so they could pull them over desert ground?",
+            "answer": "Wooden sledges",
+            "explanation": "Workers lashed stone blocks tightly with ropes onto sturdy flat-runner wooden sledges."
           },
           {
             "stage": 3,
-            "question": "What clues dug up beside the pyramids prove paid workers — not slaves — built Giza and Khafre’s Great Sphinx?",
-            "answer": "Walled builders’ villages with giant bread bakeries, beef and salted fish rations, and healed bones",
-            "explanation": "Paid craftworkers and off-season farmers were well fed and treated by royal doctors."
+            "question": "What did modern archaeology beside Giza prove about the old story that slaves built the pyramids?",
+            "answer": "It proved paid skilled workers and farmers built the tombs",
+            "explanation": "Excavated workers’ towns, bakeries, meat and fish rations, and medical care proved paid crews — not slaves — built Giza."
+          },
+          {
+            "stage": 3,
+            "question": "What food clues did archaeologists dig up inside Giza’s walled builders’ villages?",
+            "answer": "Giant bread bakeries, cattle bones, and daily fish rations",
+            "explanation": "Workers were fed nourishing loaves from giant bakeries alongside roasted beef and generous daily fish rations."
+          },
+          {
+            "stage": 2,
+            "question": "How did builders move gleaming white Tura limestone across the River Nile to Giza?",
+            "answer": "On wooden barges across the flooded Nile",
+            "explanation": "During the annual flood, heavy Tura limestone casing blocks floated right up to Giza’s harbour on wooden barges."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Egyptian builders raise giant stone pyramids without iron tools or cranes?",
+            "answer": "Masons tapped wooden mallets and crews hauled blocks up ramps",
+            "explanation": "Old Kingdom masons split limestone with copper tools and wooden mallets, then moved blocks on river barges, wet-sand sledges, and sloping ramps."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why does archaeological evidence at Giza disprove the old myth about slave builders?",
+            "answer": "Diggers found walled villages, bakeries, fish rations, and healed bones",
+            "explanation": "Excavated builders villages revealed bread bakeries, cattle and fish rations, and medical care for broken bones, proving paid teams worked with pride."
           }
         ]
       },
@@ -2139,14 +2229,15 @@
               "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
               "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
               "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
-              "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Why was having Ancient Greek carved at the bottom of the Rosetta Stone the vital clue that unlocked hieroglyphs?",
-              "question_badge": "THE ROSETTA STONE",
-              "question": "Look at the three bands on Source A. How did Champollion crack hieroglyphs in 1822?",
-              "model_answer": "Scholars could already read the Ancient Greek band at the bottom, so Champollion matched Greek royal names like Ptolemy and Cleopatra to oval cartouches in the hieroglyphs!",
+              "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the three bands of writing on Source A. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
+              "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
               "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
               "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
-              "studio_voice_label": "The Rosetta Stone Carved in Thre…"
+              "studio_voice_label": "The Rosetta Stone Carved in Thre…",
+              "hinge_question": "Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
             }
           ],
           "concept_widget": {
@@ -2203,14 +2294,15 @@
               "author": "Trained Egyptian Medical Scribe",
               "date": "c. 1600 BC (copying even older Old Kingdom notes)",
               "context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink.",
-              "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why did scribes paint important new headings in bright red ink while writing main sentences in black ink?",
-              "question_badge": "INK PAPYRUS SCROLL",
-              "question": "Study the neat red and black ink on Source B. Why were scribes respected?",
-              "model_answer": "Very few Egyptians could read or write over 700 signs, so trained scribes wrote medical guides, tax lists, and royal letters on papyrus scrolls.",
+              "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
+              "question_badge": "Author’s Purpose",
+              "question": "Look at the neat columns of black writing broken up by bright red lines on Source B. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
+              "model_answer": "Switching to bright red ink marked new injuries and key headings so a busy doctor could spot the right treatment instantly without scanning every black line. The neat columns show scribes were highly trained organisers, not just temple artists.",
               "provenance": "Columns of black and red ink script on the Edwin Smith surgical papyrus scroll (c. 1600 BC, New York Academy of Medicine).",
               "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
-              "studio_voice_label": "Ancient Egyptian Medical Papyrus…"
+              "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
+              "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?"
             }
           ]
         },
@@ -2238,13 +2330,14 @@
               "date": "c. 1390 BC (New Kingdom)",
               "context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares!",
               "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?",
-              "question_badge": "SENET BOARD GAME",
-              "question": "Count the squares on Source C. What does Senet show about everyday Egyptian fun?",
-              "model_answer": "Source C’s thirty-square Senet board shows Egyptians loved board games after work — rich families owned glazed boxes while farmers scratched Senet squares into stone steps!",
+              "question_badge": "Reliability & Provenance",
+              "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source C. What can we work out about the person who owned this Senet board?",
+              "model_answer": "A shiny glazed faience box with a built-in drawer and matching counters belonged to a wealthy or royal family, not a poor farmer. The special signs on the last squares show Senet was a game of skill and luck — and even linked to a soul's journey to the afterlife.",
               "provenance": "Blue glazed composition (faience) 30-square Senet game board with drawer and playing pieces (New Kingdom, Brooklyn Museum).",
               "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
-              "studio_voice_label": "Glazed Blue Faience Senet Game B…"
+              "studio_voice_label": "Glazed Blue Faience Senet Game B…",
+              "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
             }
           ]
         }
@@ -2262,14 +2355,15 @@
           "author": "Egyptian Temple Priests of Memphis (for King Ptolemy V)",
           "date": "196 BC (unearthed at Rashid/Rosetta in AD 1799)",
           "context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822!",
-          "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Why was having Ancient Greek carved at the bottom of the Rosetta Stone the vital clue that unlocked hieroglyphs?",
-          "question_badge": "THE ROSETTA STONE",
-          "question": "Look at the three bands on Source A. How did Champollion crack hieroglyphs in 1822?",
-          "model_answer": "Scholars could already read the Ancient Greek band at the bottom, so Champollion matched Greek royal names like Ptolemy and Cleopatra to oval cartouches in the hieroglyphs!",
+          "source_context": "For over 1,400 years nobody could read Egyptian hieroglyphs — until soldiers dug up the Rosetta Stone in 1799 and Jean-François Champollion cracked the code in 1822! **Hinge Question:** Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the three bands of writing on Source A. Why would Egyptian priests carve the exact same royal rule in sacred picture signs, everyday writing, AND Ancient Greek?",
+          "model_answer": "Carving three scripts meant temple priests, ordinary Egyptians, and Greek-speaking rulers could all read and respect the same royal decree. Centuries later, those matching bands gave scholars like Champollion a code-key by matching known Greek names to oval hieroglyph cartouches.",
           "provenance": "The Rosetta Stone, dark granodiorite stele inscribed in hieroglyphic, Demotic, and Ancient Greek scripts (196 BC, British Museum, London).",
           "text": "Artefact note: Three bands cross this broken dark grey slab — tiny picture signs at the top, quick everyday script in the middle, and capital letters below. Its final carved line orders: \"Set up this hard stone in three scripts.\"",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sA.mp3",
-          "studio_voice_label": "The Rosetta Stone Carved in Thre…"
+          "studio_voice_label": "The Rosetta Stone Carved in Thre…",
+          "hinge_question": "Look at the broken top corners of Source A — what clues about the decree might historians still be missing because the top hieroglyph lines snapped off?"
         },
         {
           "id": "ks2_ancient_egypt_l3_src_b",
@@ -2283,14 +2377,15 @@
           "author": "Trained Egyptian Medical Scribe",
           "date": "c. 1600 BC (copying even older Old Kingdom notes)",
           "context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink.",
-          "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why did scribes paint important new headings in bright red ink while writing main sentences in black ink?",
-          "question_badge": "INK PAPYRUS SCROLL",
-          "question": "Study the neat red and black ink on Source B. Why were scribes respected?",
-          "model_answer": "Very few Egyptians could read or write over 700 signs, so trained scribes wrote medical guides, tax lists, and royal letters on papyrus scrolls.",
+          "source_context": "Scribes sliced sticky strips from Nile papyrus reeds, pressed them flat into smooth scrolls, and wrote with chewed reed brushes dipped in black soot and red ink. **Hinge Question:** Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?",
+          "question_badge": "Author’s Purpose",
+          "question": "Look at the neat columns of black writing broken up by bright red lines on Source B. Why did Egyptian medical scribes switch between black and red ink on a working guide?",
+          "model_answer": "Switching to bright red ink marked new injuries and key headings so a busy doctor could spot the right treatment instantly without scanning every black line. The neat columns show scribes were highly trained organisers, not just temple artists.",
           "provenance": "Columns of black and red ink script on the Edwin Smith surgical papyrus scroll (c. 1600 BC, New York Academy of Medicine).",
           "text": "Artefact note: Look closely at the criss-cross plant fibres on this golden-tan papyrus sheet. Two neat columns of flowing ink signs run from right to left, switching smoothly between dark black soot and bright red headings.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sB.mp3",
-          "studio_voice_label": "Ancient Egyptian Medical Papyrus…"
+          "studio_voice_label": "Ancient Egyptian Medical Papyrus…",
+          "hinge_question": "Why have dry Egyptian deserts preserved delicate papyrus scrolls like Source B for over 3,500 years when paper from wetter countries rotted away?"
         },
         {
           "id": "ks2_ancient_egypt_l3_src_c",
@@ -2305,13 +2400,14 @@
           "date": "c. 1390 BC (New Kingdom)",
           "context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares!",
           "source_context": "Rich and poor Egyptians alike loved playing Senet: two players tossed flat throwing sticks like dice to race counters across thirty squares! **Hinge Question:** How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?",
-          "question_badge": "SENET BOARD GAME",
-          "question": "Count the squares on Source C. What does Senet show about everyday Egyptian fun?",
-          "model_answer": "Source C’s thirty-square Senet board shows Egyptians loved board games after work — rich families owned glazed boxes while farmers scratched Senet squares into stone steps!",
+          "question_badge": "Reliability & Provenance",
+          "question": "Notice the gleaming turquoise glaze, sliding drawer for counters, and carved symbols on the final squares of Source C. What can we work out about the person who owned this Senet board?",
+          "model_answer": "A shiny glazed faience box with a built-in drawer and matching counters belonged to a wealthy or royal family, not a poor farmer. The special signs on the last squares show Senet was a game of skill and luck — and even linked to a soul's journey to the afterlife.",
           "provenance": "Blue glazed composition (faience) 30-square Senet game board with drawer and playing pieces (New Kingdom, Brooklyn Museum).",
           "text": "Artefact note: Three neat rows of ten turquoise-blue glazed squares run across the top of this hollow game box. Notice the open sliding drawer at the back left and the cone-shaped and spool-shaped playing pieces.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_3_sC.mp3",
-          "studio_voice_label": "Glazed Blue Faience Senet Game B…"
+          "studio_voice_label": "Glazed Blue Faience Senet Game B…",
+          "hinge_question": "How do historians know ordinary farmers played Senet too if fancy glazed boards like Source C came from wealthy tombs?"
         }
       ],
       "causal_domino_spine": {
@@ -2470,7 +2566,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look at the three bands on Source A. How did Champollion crack hieroglyphs in 1822?",
+          "question": "Using the three script bands on Source A and our lesson story, explain how Jean-François Champollion cracked Egyptian hieroglyphs in 1822.",
           "starter": "Looking closely at Source A, the three different scripts carved onto the Rosetta Stone allowed Champollion to...",
           "word_bank": [
             "Rosetta Stone",
@@ -2567,15 +2663,14 @@
           "question": "Why were Egyptian scribes so highly respected in palaces and temples?",
           "q": "Why were Egyptian scribes so highly respected in palaces and temples?",
           "options": [
-            "They led the Pharaoh’s fastest two-wheeled war chariots in battle",
-            "They were rare officials who read, wrote, and counted taxes",
-            "They guarded the river against fierce Nile crocodiles and hippos",
-            "They owned every wooden grain barge sailing to the Mediterranean"
+            "They were trained to read, count taxes, and measure grain",
+            "They led royal armies across deserts during summer floods",
+            "They carved every giant limestone block at Giza alone",
+            "They ruled Upper Egypt whenever the Pharaoh fell ill"
           ],
-          "correct": 1,
-          "answer": "They were rare officials who read, wrote, and counted taxes",
-          "a": "They were rare officials who read, wrote, and counted taxes",
-          "explanation": "Because reading over 700 hieroglyphs took years of training, literate scribes kept all of Egypt’s records running."
+          "answer": "They were trained to read, count taxes, and measure grain",
+          "a": "They were trained to read, count taxes, and measure grain",
+          "explanation": "Because few Egyptians could read or write, trained scribes held vital jobs recording grain harvests and counting taxes for the Pharaoh."
         },
         {
           "stage": 1,
@@ -2609,18 +2704,22 @@
         },
         {
           "stage": 1,
-          "question": "Which skilled workers sat just above peasant farmers on the Egyptian social pyramid?",
-          "q": "Which skilled workers sat just above peasant farmers on the Egyptian social pyramid?",
-          "options": [
-            "Craftworkers such as potters, weavers, and glaze makers",
-            "High temple priests who guarded golden statues of Ra",
-            "Royal viziers who judged court cases and ran grain stores",
-            "Trained palace scribes who wrote papyrus tax scrolls"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "Craftworkers such as potters, weavers, and glaze makers",
-          "a": "Craftworkers such as potters, weavers, and glaze makers",
-          "explanation": "Skilled craftworkers shaped pottery, wove fine linen, and made jewellery and blue glazed models."
+          "tier": "schema",
+          "question": "Why did years of strict schooling place Egyptian boys high above ordinary workers?",
+          "q": "Why did years of strict schooling place Egyptian boys high above ordinary workers?",
+          "options": [
+            "Trained scribes counted grain taxes and read sacred signs",
+            "Every peasant farmer became a vizier after weaving white linen",
+            "Potters and jewellers outranked priests inside every stone temple",
+            "Villagers voted for new palace ministers on pottery boards"
+          ],
+          "answer": "Trained scribes counted grain taxes and read sacred signs",
+          "a": "Trained scribes counted grain taxes and read sacred signs",
+          "explanation": "Mastering sacred signs took years of strict schooling, placing trained scribes far above craftworkers and peasant farmers on the social pyramid."
         },
         {
           "stage": 2,
@@ -2639,18 +2738,21 @@
         },
         {
           "stage": 2,
-          "question": "Where did many Egyptian families climb stairs to sleep on hot summer nights?",
-          "q": "Where did many Egyptian families climb stairs to sleep on hot summer nights?",
-          "options": [
-            "Inside deep underground cellars dug beneath stone temples",
-            "Inside cool limestone chambers beneath Giza’s pyramids",
-            "Up onto cool flat roofs to catch evening river breezes",
-            "Aboard moored wooden papyrus boats anchored in the reeds"
+          "stages": [
+            2
           ],
-          "correct": 2,
-          "answer": "Up onto cool flat roofs to catch evening river breezes",
-          "a": "Up onto cool flat roofs to catch evening river breezes",
-          "explanation": "Flat house roofs worked as airy extra rooms for cooking and sleeping in cool night breezes."
+          "tier": "schema",
+          "question": "How did ordinary Egyptian families design their mud-brick homes for hot desert weather?",
+          "q": "How did ordinary Egyptian families design their mud-brick homes for hot desert weather?",
+          "options": [
+            "White walls bounced heat while high windows kept rooms shady",
+            "Thick stone roofs trapped summer sun inside dark cellars",
+            "Wide glass windows let cool river spray blow across floors",
+            "Wooden shutters sealed families underground until cool winter arrived"
+          ],
+          "answer": "White walls bounced heat while high windows kept rooms shady",
+          "a": "White walls bounced heat while high windows kept rooms shady",
+          "explanation": "Painting Nile mud bricks white reflected glaring sunlight, small high windows kept rooms cool, and flat roofs offered breezy sleeping spaces."
         },
         {
           "stage": 2,
@@ -2783,7 +2885,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:45 | Lesson Phase: Act 1–2 Everyday Life Hook | Investigate jobs across Egyptian society, marketplace trade, mud-brick village homes, linen clothing, and scribes keeping written records.",
           "viewing_task": "[01:10] Quick Check: How did jobs differ between farmers, craftworkers, and scribes in Ancient Egypt?\n[03:20] Hinge Question: Why were scribes so important in markets, temples, and royal storehouses?",
-          "model_answer": "Quick Check: Farmers grew grain along the Nile, craftworkers made pots, cloth, and jewellery, and scribes recorded everything in writing.\nHinge Question: Very few people could read or write hieroglyphs, so scribes measured harvests, recorded trades, and kept official state records."
+          "model_answer": "Quick Check: Farmers grew grain along the Nile, craftworkers made pots, cloth, and jewellery, and scribes recorded everything in writing.\nHinge Question: Very few people could read or write hieroglyphs, so scribes measured harvests, recorded trades, and kept official state records.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -2991,9 +3094,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a black jackal with gold ears who protected tombs and guided mummy-makers. **Hinge Question:** Why did Ancient Egyptians choose a watchful desert jackal to represent Anubis, their god of mummification and tomb protection?",
-          "Source B": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptian embalmers store four organs inside Canopic jars, yet carefully leave the heart inside the mummy?",
-          "Source C": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What do painted farming hoes on shabti figures prove about how Egyptians imagined paradise in the Field of Reeds?"
+          "Source A": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a watchful jackal-headed god who protected tombs and guided souls. **Hinge Question:** Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?",
+          "Source B": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?",
+          "Source C": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -3051,38 +3154,68 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "What did Ancient Egyptians call the fertile \"Black Land\" beside the Nile and the hot \"Red Land\" desert beyond?",
-            "answer": "Kemet (the fertile Black Land) and Deshret (the hot Red Land desert)",
-            "explanation": "Every summer, River Nile floods spread rich dark silt over Kemet while dry Deshret desert stretched on both sides."
+            "question": "Right beneath the Pharaoh on Egypt’s social pyramid, what were the chief royal ministers called?",
+            "answer": "Viziers",
+            "explanation": "Viziers served directly beneath the Pharaoh as top ministers overseeing taxes, courts, and grain stores."
           },
           {
             "stage": 1,
-            "question": "Which clever bucket-and-lever tool lifted Nile water onto fields, and which early king united Upper and Lower Egypt around 3100 BC?",
-            "answer": "A shaduf lifted water onto fields, and King Narmer united Upper and Lower Egypt",
-            "explanation": "Farmers swung heavy water buckets effortlessly with a shaduf, while King Narmer joined the Red and White Crowns."
+            "question": "Which cheerful blue glazed animal model did an Egyptian craftworker paint with Nile lotus flowers?",
+            "answer": "A blue hippopotamus nicknamed \"William\"",
+            "explanation": "Skilled Egyptian glaze makers crafted \"William\", a famous bright blue hippopotamus decorated with lotus plants."
+          },
+          {
+            "stage": 1,
+            "question": "Which group formed the widest base of Egypt’s social pyramid and paid grain taxes that fed everyone?",
+            "answer": "Peasant farmers",
+            "explanation": "Millions of peasant farmers ploughed fields, dug canals, and grew the grain harvests that fed Egypt."
           },
           {
             "stage": 2,
-            "question": "Who designed the world's first stone Step Pyramid at Saqqara, and which pharaoh built the tallest Great Pyramid at Giza?",
-            "answer": "Architect Imhotep designed the Step Pyramid, and Pharaoh Khufu built the Great Pyramid at Giza",
-            "explanation": "Imhotep stacked six limestone steps for King Djoser before Khufu raised his 146-metre Great Pyramid at Giza."
+            "question": "What clothes and footwear suited Ancient Egypt’s hot, sunny weather best?",
+            "answer": "Airy white linen clothes and woven reed sandals",
+            "explanation": "Light white linen woven from flax reflected heat, while papyrus and palm-leaf sandals protected soles on hot paths."
           },
           {
             "stage": 3,
-            "question": "What Nile reed did scribes press into writing sheets, and how did Jean-François Champollion crack hieroglyphs in 1822?",
-            "answer": "Papyrus reeds made smooth scrolls, and Champollion matched Greek to hieroglyphs on the Rosetta Stone",
-            "explanation": "Because the Rosetta Stone carved one decree in three scripts, Champollion finally unlocked Egyptian hieroglyphs!"
+            "question": "Roughly how many hieroglyphic signs did pupils at Egyptian scribe school practise with reed brushes?",
+            "answer": "Over 700 hieroglyphs",
+            "explanation": "Scribe pupils practised over 700 sacred picture and sound signs on pottery scraps before using precious papyrus."
           },
           {
             "stage": 3,
-            "question": "What popular thirty-square board game did Ancient Egyptian families love playing in their spare time?",
-            "answer": "Senet",
-            "explanation": "Both pharaohs and ordinary villagers threw painted sticks to race counters across thirty squares in Senet!"
+            "question": "When was the Rosetta Stone carved, and in what year did soldiers dig it up in Egypt?",
+            "answer": "Carved in 196 BC, found in 1799",
+            "explanation": "Temple priests carved the Rosetta Stone in 196 BC, and French soldiers rediscovered it in Egypt in 1799."
+          },
+          {
+            "stage": 3,
+            "question": "Which readable script at the bottom of the Rosetta Stone helped scholars unlock hieroglyphs?",
+            "answer": "Ancient Greek",
+            "explanation": "Because scholars could still read the Ancient Greek band at the bottom, they could compare it against the hieroglyphs above."
+          },
+          {
+            "stage": 1,
+            "question": "Why were Egyptian scribes so highly respected in palaces and temples?",
+            "answer": "They were trained to read, count taxes, and measure grain",
+            "explanation": "Because few Egyptians could read or write, trained scribes held vital jobs recording grain harvests and counting taxes for the Pharaoh."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Egyptian villagers paint their mud-brick houses white and build small high windows?",
+            "answer": "To bounce back desert sun and keep rooms cool and shady",
+            "explanation": "Whitewashed mud-brick walls reflected fierce sunlight while small high windows let warm air escape."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did ordinary Egyptian families design their mud-brick homes for hot desert weather?",
+            "answer": "White walls bounced heat while high windows kept rooms shady",
+            "explanation": "Painting Nile mud bricks white reflected glaring sunlight, small high windows kept rooms cool, and flat roofs offered breezy sleeping spaces."
           }
         ]
       },
@@ -3143,19 +3276,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
               "image": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
-              "title": "Source A: Black & Gold Jackal Shrine Statue of Anubis (New Kingdom)",
-              "caption": "A sleek black jackal statue of Anubis with gold-covered ears and collar, resting on top of a wooden tomb chest to guard treasures.",
+              "title": "Source A: Bronze & Gold-Leaf Statue of Anubis Facing a Kneeling Worshipper (New Kingdom)",
+              "caption": "Dark bronze statue with traces of gold leaf showing tall jackal-headed Anubis standing on a hieroglyph-carved base facing two upright cobras and a tiny kneeling worshipper.",
               "author": "Royal Tomb Sculptors of Thebes",
               "date": "c. 1330 BC (New Kingdom)",
               "context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a black jackal with gold ears who protected tombs and guided mummy-makers.",
-              "source_context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a black jackal with gold ears who protected tombs and guided mummy-makers. **Hinge Question:** Why did Ancient Egyptians choose a watchful desert jackal to represent Anubis, their god of mummification and tomb protection?",
-              "question_badge": "ANUBIS GUARDIAN SHRINE",
-              "question": "Look closely at Source A. Why was jackal-shaped Anubis placed inside royal tombs?",
-              "model_answer": "Egyptians saw sharp-eared jackals prowling desert graveyards, so they honoured Anubis as a watchful guardian who protected mummies and scared tomb robbers away.",
+              "source_context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a watchful jackal-headed god who protected tombs and guided souls. **Hinge Question:** Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?",
+              "question_badge": "Source Inference",
+              "question": "Compare the tall, gold-trimmed jackal god Anubis with the tiny kneeling person raising both hands in Source A. What does this size difference tell us about how Egyptians felt toward the god of the dead?",
+              "model_answer": "Carving Anubis towering over the small kneeling worshipper shows deep awe and respect for the guardian of tombs and mummification. The worshipper's raised palms suggest praying for safe passage through the Weighing of the Heart.",
               "provenance": "Painted and gilded wooden jackal statue of Anubis mounted on a portable shrine pole tomb chest (New Kingdom, Egypt).",
               "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
-              "studio_voice_label": "Black & Gold Jackal Shrine Statu…"
+              "studio_voice_label": "Black & Gold Jackal Shrine Statu…",
+              "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?"
             }
           ]
         },
@@ -3177,19 +3311,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg",
               "image": "/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg",
-              "title": "Source B: Set of Four Carved Limestone Canopic Jars (c. 1400–1000 BC)",
-              "caption": "Four smooth limestone Canopic jars topped with carved lids showing human, baboon, jackal, and falcon guardian heads.",
+              "title": "Source B: Carved Limestone Canopic Jar with Human-Headed Lid of Imsety (c. 1400–1000 BC)",
+              "caption": "Hollowed cream-white limestone Canopic jar sealed with a snug carved human-headed lid representing Imsety, guardian of the liver.",
               "author": "Egyptian Stone-Vessel Craftworker & Embalmers",
               "date": "c. 1400–1000 BC",
               "context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest!",
-              "source_context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptian embalmers store four organs inside Canopic jars, yet carefully leave the heart inside the mummy?",
-              "question_badge": "FOUR CANOPIC JARS",
-              "question": "Examine the four carved lids on Source B. What went inside, and which organ stayed out?",
-              "model_answer": "Mummy-makers placed the dried liver, lungs, stomach, and intestines safely inside Source B’s four jars, but kept the heart inside the chest so Anubis could weigh it.",
+              "source_context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?",
+              "question_badge": "Author’s Purpose",
+              "question": "Look closely at the calm human face carved onto the heavy stone lid of Source B. Why did embalmers seal organs inside stone jars topped with guardian gods instead of throwing them away?",
+              "model_answer": "Egyptians believed a person needed their preserved liver, lungs, stomach, and intestines in the afterlife, so priests dried them in natron salt and sealed each inside a stone jar guarded by one of Horus's four sons like Imsety. Only the heart stayed inside the chest so Anubis could weigh it.",
               "provenance": "Set of four carved limestone Canopic jars with stoppers depicting Imsety, Hapy, Duamutef, and Qebehsenuef (Ancient Egypt).",
               "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
-              "studio_voice_label": "Set of Four Carved Limestone Can…"
+              "studio_voice_label": "Set of Four Carved Limestone Can…",
+              "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?"
             }
           ]
         },
@@ -3211,19 +3346,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
               "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
-              "title": "Source C: Bright Blue Glazed Faience Shabti Servant Figurines (c. 1100 BC)",
-              "caption": "Small bright-blue glazed clay shabti figures painted with black hieroglyphs and holding tiny farming hoes ready for the Field of Reeds.",
+              "title": "Source C: Bright Blue Glazed Faience Shabti Servant Figurine (c. 1100 BC)",
+              "caption": "Hand-sized turquoise glazed clay shabti shaped like a tiny wrapped mummy with crossed arms and two columns of black hieroglyph spells.",
               "author": "Egyptian Faience Kiln Makers",
               "date": "c. 1100 BC",
               "context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them.",
-              "source_context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What do painted farming hoes on shabti figures prove about how Egyptians imagined paradise in the Field of Reeds?",
-              "question_badge": "BLUE SHABTI SERVANTS",
-              "question": "Inspect the tiny tools painted on Source C. What job were shabtis meant to do?",
-              "model_answer": "Shabti figures held tiny painted hoes so they could wake up in the afterlife, answer \"Here I am!\", and plough fields for their owner in the Field of Reeds.",
+              "source_context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?",
+              "question_badge": "Source Inference",
+              "question": "Notice how Source C is shaped like a tiny wrapped mummy covered in two neat columns of hieroglyphs. Why did rich Egyptians bury hundreds of these inscribed figures inside their tombs?",
+              "model_answer": "The black hieroglyphs are a magic spell commanding the shabti to wake up in the afterlife, answer 'Here I am!', and plough fields in the Field of Reeds. Burying hundreds of them meant wealthy owners hoped never to do hard farm labour in paradise.",
               "provenance": "Blue glazed faience shabti funerary servant figurines inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
               "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
-              "studio_voice_label": "Bright Blue Glazed Faience Shabt…"
+              "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
+              "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?"
             }
           ],
           "concept_widget": {
@@ -3265,19 +3401,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
           "image": "/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg",
-          "title": "Source A: Black & Gold Jackal Shrine Statue of Anubis (New Kingdom)",
-          "caption": "A sleek black jackal statue of Anubis with gold-covered ears and collar, resting on top of a wooden tomb chest to guard treasures.",
+          "title": "Source A: Bronze & Gold-Leaf Statue of Anubis Facing a Kneeling Worshipper (New Kingdom)",
+          "caption": "Dark bronze statue with traces of gold leaf showing tall jackal-headed Anubis standing on a hieroglyph-carved base facing two upright cobras and a tiny kneeling worshipper.",
           "author": "Royal Tomb Sculptors of Thebes",
           "date": "c. 1330 BC (New Kingdom)",
           "context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a black jackal with gold ears who protected tombs and guided mummy-makers.",
-          "source_context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a black jackal with gold ears who protected tombs and guided mummy-makers. **Hinge Question:** Why did Ancient Egyptians choose a watchful desert jackal to represent Anubis, their god of mummification and tomb protection?",
-          "question_badge": "ANUBIS GUARDIAN SHRINE",
-          "question": "Look closely at Source A. Why was jackal-shaped Anubis placed inside royal tombs?",
-          "model_answer": "Egyptians saw sharp-eared jackals prowling desert graveyards, so they honoured Anubis as a watchful guardian who protected mummies and scared tomb robbers away.",
+          "source_context": "Wild desert jackals prowled sandy graves at night, so Egyptians pictured Anubis as a watchful jackal-headed god who protected tombs and guided souls. **Hinge Question:** Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?",
+          "question_badge": "Source Inference",
+          "question": "Compare the tall, gold-trimmed jackal god Anubis with the tiny kneeling person raising both hands in Source A. What does this size difference tell us about how Egyptians felt toward the god of the dead?",
+          "model_answer": "Carving Anubis towering over the small kneeling worshipper shows deep awe and respect for the guardian of tombs and mummification. The worshipper's raised palms suggest praying for safe passage through the Weighing of the Heart.",
           "provenance": "Painted and gilded wooden jackal statue of Anubis mounted on a portable shrine pole tomb chest (New Kingdom, Egypt).",
           "text": "Artefact note: Cast in dark bronze with gleaming touches of gold leaf on his wig and kilt, tall prick-eared Anubis strides forward on a hieroglyph-carved base towards two cobras and a tiny kneeling worshipper.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sA.mp3",
-          "studio_voice_label": "Black & Gold Jackal Shrine Statu…"
+          "studio_voice_label": "Black & Gold Jackal Shrine Statu…",
+          "hinge_question": "Why did Ancient Egyptians turn a wild desert animal they saw prowling graves at night into a protective god instead of a monster?"
         },
         {
           "id": "ks2_ancient_egypt_l4_src_b",
@@ -3286,19 +3423,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg",
           "image": "/units/ks2_ancient_egypt/assets/four_limestone_canopic_jars.jpg",
-          "title": "Source B: Set of Four Carved Limestone Canopic Jars (c. 1400–1000 BC)",
-          "caption": "Four smooth limestone Canopic jars topped with carved lids showing human, baboon, jackal, and falcon guardian heads.",
+          "title": "Source B: Carved Limestone Canopic Jar with Human-Headed Lid of Imsety (c. 1400–1000 BC)",
+          "caption": "Hollowed cream-white limestone Canopic jar sealed with a snug carved human-headed lid representing Imsety, guardian of the liver.",
           "author": "Egyptian Stone-Vessel Craftworker & Embalmers",
           "date": "c. 1400–1000 BC",
           "context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest!",
-          "source_context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptian embalmers store four organs inside Canopic jars, yet carefully leave the heart inside the mummy?",
-          "question_badge": "FOUR CANOPIC JARS",
-          "question": "Examine the four carved lids on Source B. What went inside, and which organ stayed out?",
-          "model_answer": "Mummy-makers placed the dried liver, lungs, stomach, and intestines safely inside Source B’s four jars, but kept the heart inside the chest so Anubis could weigh it.",
+          "source_context": "During 70-day mummification, priests dried the liver, lungs, stomach, and intestines in natron salt and sealed them inside four Canopic jars — while leaving the heart inside the chest! **Hinge Question:** Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?",
+          "question_badge": "Author’s Purpose",
+          "question": "Look closely at the calm human face carved onto the heavy stone lid of Source B. Why did embalmers seal organs inside stone jars topped with guardian gods instead of throwing them away?",
+          "model_answer": "Egyptians believed a person needed their preserved liver, lungs, stomach, and intestines in the afterlife, so priests dried them in natron salt and sealed each inside a stone jar guarded by one of Horus's four sons like Imsety. Only the heart stayed inside the chest so Anubis could weigh it.",
           "provenance": "Set of four carved limestone Canopic jars with stoppers depicting Imsety, Hapy, Duamutef, and Qebehsenuef (Ancient Egypt).",
           "text": "Artefact note: Fine tool marks still show down the tall, hollowed cream-white limestone body of this tomb jar, topped by a snug stone lid carved with the calm human face of guardian Imsety.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sB.mp3",
-          "studio_voice_label": "Set of Four Carved Limestone Can…"
+          "studio_voice_label": "Set of Four Carved Limestone Can…",
+          "hinge_question": "Why did Egyptians think the heart — rather than the brain — held every good and bad deed a person had done in life?"
         },
         {
           "id": "ks2_ancient_egypt_l4_src_c",
@@ -3307,19 +3445,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
           "image": "/units/ks2_ancient_egypt/assets/blue_faience_shabti_servants.jpg",
-          "title": "Source C: Bright Blue Glazed Faience Shabti Servant Figurines (c. 1100 BC)",
-          "caption": "Small bright-blue glazed clay shabti figures painted with black hieroglyphs and holding tiny farming hoes ready for the Field of Reeds.",
+          "title": "Source C: Bright Blue Glazed Faience Shabti Servant Figurine (c. 1100 BC)",
+          "caption": "Hand-sized turquoise glazed clay shabti shaped like a tiny wrapped mummy with crossed arms and two columns of black hieroglyph spells.",
           "author": "Egyptian Faience Kiln Makers",
           "date": "c. 1100 BC",
           "context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them.",
-          "source_context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What do painted farming hoes on shabti figures prove about how Egyptians imagined paradise in the Field of Reeds?",
-          "question_badge": "BLUE SHABTI SERVANTS",
-          "question": "Inspect the tiny tools painted on Source C. What job were shabtis meant to do?",
-          "model_answer": "Shabti figures held tiny painted hoes so they could wake up in the afterlife, answer \"Here I am!\", and plough fields for their owner in the Field of Reeds.",
+          "source_context": "Even rich Egyptians expected Osiris to ask everyone to plough and sow wheat in the Field of Reeds — so tombs held shabti figures to shout \"Here I am!\" and work for them. **Hinge Question:** What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?",
+          "question_badge": "Source Inference",
+          "question": "Notice how Source C is shaped like a tiny wrapped mummy covered in two neat columns of hieroglyphs. Why did rich Egyptians bury hundreds of these inscribed figures inside their tombs?",
+          "model_answer": "The black hieroglyphs are a magic spell commanding the shabti to wake up in the afterlife, answer 'Here I am!', and plough fields in the Field of Reeds. Burying hundreds of them meant wealthy owners hoped never to do hard farm labour in paradise.",
           "provenance": "Blue glazed faience shabti funerary servant figurines inscribed with hieroglyphic spells (New Kingdom / Third Intermediate Period).",
           "text": "Artefact note: Shaped like a tiny wrapped mummy in shiny turquoise glaze, this hand-sized clay figure wears a black-striped wig, crosses both arms over its chest, and carries two columns of ink hieroglyphs.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_4_sC.mp3",
-          "studio_voice_label": "Bright Blue Glazed Faience Shabt…"
+          "studio_voice_label": "Bright Blue Glazed Faience Shabt…",
+          "hinge_question": "What does burying shabti servants tell us about whether Ancient Egyptians expected the afterlife to be fair and equal for rich and poor?"
         }
       ],
       "causal_domino_spine": {
@@ -3478,7 +3617,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at Source A. Why was jackal-shaped Anubis placed inside royal tombs?",
+          "question": "Using Source A and what you learned about Egyptian beliefs, explain why jackal-headed Anubis was so important inside royal tombs.",
           "starter": "Looking closely at Source A, the black-and-gold jackal shrine of Anubis was placed inside royal tombs because...",
           "word_bank": [
             "Anubis",
@@ -3617,18 +3756,22 @@
         },
         {
           "stage": 1,
-          "question": "Which Egyptian sun god sailed across the sky each day bringing warmth and light?",
-          "q": "Which Egyptian sun god sailed across the sky each day bringing warmth and light?",
-          "options": [
-            "Ra",
-            "Ammit",
-            "Anubis",
-            "Thoth"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 0,
-          "answer": "Ra",
-          "a": "Ra",
-          "explanation": "Golden sun god Ra sailed his sky boat overhead every day before journeying through the night underworld."
+          "tier": "schema",
+          "question": "Why did Ancient Egyptians take such care to preserve a dead body after death?",
+          "q": "Why did Ancient Egyptians take such care to preserve a dead body after death?",
+          "options": [
+            "Twin spirits needed a lasting body to live forever",
+            "Priests buried four jars so storms stayed away",
+            "Families sold natron salt to pay desert tomb guards",
+            "Anubis ordered every citizen to keep royal scrolls indoors"
+          ],
+          "answer": "Twin spirits needed a lasting body to live forever",
+          "a": "Twin spirits needed a lasting body to live forever",
+          "explanation": "Egyptians believed the ka and ba spirits returned to the tomb, so mummification with natron salt and linen preserved the body forever."
         },
         {
           "stage": 2,
@@ -3767,18 +3910,22 @@
         },
         {
           "stage": 3,
-          "question": "In Source C, what tiny tools are painted in the hands of blue shabti figures?",
-          "q": "In Source C, what tiny tools are painted in the hands of blue shabti figures?",
-          "options": [
-            "Heavy bronze swords and shields to fight tomb robbers",
-            "Reed brushes and ink palettes for writing papyrus scrolls",
-            "Tiny farming hoes ready to plough afterlife fields",
-            "Long wooden oars for rowing Ra’s boat across the sky"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 2,
-          "answer": "Tiny farming hoes ready to plough afterlife fields",
-          "a": "Tiny farming hoes ready to plough afterlife fields",
-          "explanation": "Shabti figures hold tiny farming hoes so they could magically plough and harvest grain in the Field of Reeds."
+          "tier": "schema",
+          "question": "How did mummification and Weighing the Heart work together in Egyptian beliefs?",
+          "q": "How did mummification and Weighing the Heart work together in Egyptian beliefs?",
+          "options": [
+            "Leaving the heart inside let Anubis weigh it against truth",
+            "Packing lungs in linen hid bad deeds from Thoth",
+            "Burying shabti dolls stopped Ammit from guarding the hall",
+            "Rubbing sweet oils erased heavy memories before the scales"
+          ],
+          "answer": "Leaving the heart inside let Anubis weigh it against truth",
+          "a": "Leaving the heart inside let Anubis weigh it against truth",
+          "explanation": "Priests sealed four organs in Canopic jars but kept the heart inside the chest because Anubis weighed it against Ma’at’s feather of truth."
         }
       ],
       "video": [
@@ -3791,7 +3938,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:26 | Lesson Phase: Act 2 Embalming Investigation | Egyptologist Dr Joann Fletcher examines real museum mummies, Canopic jars, natron salt drying, and protective linen amulets.",
           "viewing_task": "[01:15] Quick Check: Why did embalmers dry the body out completely using natron salt?\n[03:05] Hinge Question: Why were amulets like the heart scarab tucked inside layers of linen bandages?",
-          "model_answer": "Quick Check: Removing moisture with natron salt stopped bacteria rotting the body so the ka and ba spirits kept a lasting home.\nHinge Question: Protective amulets carried Book of the Dead spells to guard the mummy and help the heart pass judgement."
+          "model_answer": "Quick Check: Removing moisture with natron salt stopped bacteria rotting the body so the ka and ba spirits kept a lasting home.\nHinge Question: Protective amulets carried Book of the Dead spells to guard the mummy and help the heart pass judgement.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner_image": "/units/ks2_ancient_egypt/assets/hunefer_weighing_of_the_heart.jpg",
@@ -3983,9 +4131,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard! **Hinge Question:** Why did female Pharaoh Hatshepsut ask sculptors to carve her wearing the traditional royal false beard and lion body?",
-          "Source B": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** What does Queen Nefertiti’s unique tall blue crown and lifelike portrait suggest about her importance at Amarna?",
-          "Source C": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Why do historians consider Source C just as impressive an achievement for Ramesses II as his giant war carvings?"
+          "Source A": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king! **Hinge Question:** Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
+          "Source B": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?",
+          "Source C": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -4043,38 +4191,69 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did almost all Ancient Egyptians live along the narrow green strip of Kemet beside the River Nile?",
-            "answer": "Annual Nile floods left fertile black silt for crops while hot Deshret desert lay beyond",
-            "explanation": "Without River Nile floodwaters and dark silt, wheat and barley could not grow in Egypt's dry climate."
+            "question": "What does the word \"polytheistic\" mean when describing Ancient Egyptian religion?",
+            "answer": "Worshipping many different gods and goddesses",
+            "explanation": "Polytheistic means believing in and worshipping many gods and goddesses, such as Ra, Osiris, Isis, Horus, Anubis, and Thoth."
           },
           {
             "stage": 1,
-            "question": "Which Old Kingdom pharaoh built the Great Pyramid at Giza, and what lion-bodied stone guardian stands nearby?",
-            "answer": "Pharaoh Khufu built the Great Pyramid, and the Great Sphinx stands nearby at Giza",
-            "explanation": "Carved from limestone bedrock beside Khafre's causeway, the Great Sphinx guarded the Giza pyramid plateau."
+            "question": "Which green-skinned god ruled the underworld beside magic goddess Isis, and who was their falcon-headed son?",
+            "answer": "Osiris and their falcon-headed son Horus",
+            "explanation": "Green-skinned Osiris ruled the underworld beside Isis, while their falcon-headed son Horus protected living pharaohs."
+          },
+          {
+            "stage": 1,
+            "question": "Which jackal-headed god watched over tombs and mummification, and which ibis-headed god wrote sacred wisdom?",
+            "answer": "Anubis (jackal-headed) and Thoth (ibis-headed)",
+            "explanation": "Jackal-headed Anubis guarded graveyards and mummification, while ibis-headed Thoth recorded wisdom and judgement results."
           },
           {
             "stage": 2,
-            "question": "Why was the Rosetta Stone (found in 1799) the key clue that let Champollion read Egyptian hieroglyphs?",
-            "answer": "It carved the exact same royal decree in three scripts, including Greek that scholars already knew",
-            "explanation": "Matching royal names in Greek to cartouches in hieroglyphs unlocked 3,000 years of Egyptian writing in 1822."
+            "question": "How many days did full Egyptian mummification take from start to finish?",
+            "answer": "Seventy days",
+            "explanation": "Careful mummification by priests took seventy days, including forty days drying under natron salt."
           },
           {
             "stage": 2,
-            "question": "During 70-day mummification, what did embalmers use dry natron salt and four Canopic jars for?",
-            "answer": "Natron salt dried out the body, and Canopic jars stored the lungs, stomach, liver, and intestines",
-            "explanation": "Drying the body stopped decay while the heart stayed inside the chest ready for Anubis's scales."
+            "question": "Which four organs were dried and sealed safely inside four carved Canopic jars?",
+            "answer": "Lungs, stomach, liver, and intestines",
+            "explanation": "Priests stored the lungs, stomach, liver, and intestines inside four guardian-lid Canopic jars."
           },
           {
             "stage": 3,
-            "question": "In the Weighing of the Heart ceremony, why did Egyptians hope their heart weighed no more than Ma'at's feather?",
-            "answer": "A light, honest heart entered Osiris's Field of Reeds, while monster Ammit devoured heavy hearts",
-            "explanation": "Weighing the Heart encouraged Egyptians to live truthful, kind lives under the harmony of Ma'at."
+            "question": "What painted papyrus scrolls held spells to guide spirits safely into the Hall of Two Truths?",
+            "answer": "The Book of the Dead",
+            "explanation": "Painted Book of the Dead scrolls were buried in tombs to guide spirits safely past underworld dangers."
+          },
+          {
+            "stage": 3,
+            "question": "During Weighing the Heart, what did Anubis balance a person’s heart against on golden scales?",
+            "answer": "The light feather of truth from Ma’at",
+            "explanation": "Anubis weighed the heart against Ma’at’s light feather of truth while Thoth stood ready to write the result."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Egyptian priests carefully leave the HEART inside the mummy’s chest?",
+            "answer": "They believed the heart held memories and had to be weighed in the afterlife",
+            "explanation": "Egyptians believed a person’s memories, feelings, and deeds lived in the heart, ready for Anubis’s scales."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Ancient Egyptians take such care to preserve a dead body after death?",
+            "answer": "Twin spirits needed a lasting body to live forever",
+            "explanation": "Egyptians believed the ka and ba spirits returned to the tomb, so mummification with natron salt and linen preserved the body forever."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did mummification and Weighing the Heart work together in Egyptian beliefs?",
+            "answer": "Leaving the heart inside let Anubis weigh it against truth",
+            "explanation": "Priests sealed four organs in Canopic jars but kept the heart inside the chest because Anubis weighed it against Ma’at’s feather of truth."
           }
         ]
       },
@@ -4135,19 +4314,20 @@
               "type": "artefact",
               "src": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
               "image": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
-              "title": "Source A: Red Granite Sphinx Statue of Female Pharaoh Hatshepsut (c. 1470 BC)",
-              "caption": "A red granite sphinx from Deir el-Bahari showing female Pharaoh Hatshepsut with a strong lion’s body and a traditional king’s false beard.",
+              "title": "Source A: Seated Limestone Statue of Female Pharaoh Hatshepsut Wearing Kingly Regalia (c. 1470 BC)",
+              "caption": "Pale limestone statue showing female Pharaoh Hatshepsut seated calmly on a hieroglyph-carved throne wearing the striped nemes headcloth, brow cobra, and pleated kilt of an Egyptian king.",
               "author": "Royal Sculptors at Deir el-Bahari, Thebes",
               "date": "c. 1479–1458 BC",
               "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard!",
-              "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard! **Hinge Question:** Why did female Pharaoh Hatshepsut ask sculptors to carve her wearing the traditional royal false beard and lion body?",
-              "question_badge": "HATSHEPSUT SPHINX",
-              "question": "Look closely at Hatshepsut’s chin and body in Source A. Why was she carved like this?",
-              "model_answer": "Hatshepsut asked sculptors to carve her with a strong lion’s body and kingly false beard to show she held full royal power just like any male pharaoh.",
+              "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king! **Hinge Question:** Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
+              "question_badge": "Author’s Purpose",
+              "question": "Look closely at what Hatshepsut is wearing in Source A — the striped royal headcloth, brow cobra, and pleated kilt usually worn by male kings. Why did a female pharaoh choose to be sculpted in a king's clothes?",
+              "model_answer": "Egyptians were used to male rulers, so wearing the striped headcloth, cobra, and royal kilt sent a clear public message that Hatshepsut held full pharaoh power, not just the role of a queen. Notice the sculptor still kept her calm female features while claiming a king's authority.",
               "provenance": "Carved red granite sphinx of Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art).",
               "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
-              "studio_voice_label": "Red Granite Sphinx Statue of Fem…"
+              "studio_voice_label": "Red Granite Sphinx Statue of Fem…",
+              "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?"
             }
           ]
         },
@@ -4174,14 +4354,15 @@
               "author": "Royal Court Sculptor Thutmose at Amarna",
               "date": "c. 1345 BC",
               "context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti.",
-              "source_context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** What does Queen Nefertiti’s unique tall blue crown and lifelike portrait suggest about her importance at Amarna?",
-              "question_badge": "NEFERTITI ROYAL BUST",
-              "question": "Inspect Queen Nefertiti’s tall crown and collar in Source B. What shows her high status?",
-              "model_answer": "Nefertiti wears a unique tall royal blue crown with a golden cobra front and rich jewelled collar, showing she ruled beside Akhenaten with huge royal authority.",
+              "source_context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?",
+              "question_badge": "Historical Significance",
+              "question": "Look closely at the tall flat-topped blue crown, painted floral collar, and lifelike face on Source B. What clues tell us Queen Nefertiti was far more than an ordinary royal wife?",
+              "model_answer": "Her unique tall blue crown — worn by no other Egyptian queen — plus the glowing painted collar and master-sculptor realism show Nefertiti shared huge political and religious power beside Pharaoh Akhenaten at Amarna.",
               "provenance": "Painted limestone and stucco bust of Queen Nefertiti from the workshop of Thutmose at Tell el-Amarna (c. 1345 BC).",
               "text": "Artefact note: Original mineral paint still glows after three thousand years on this sculpted limestone portrait, from the red-and-green ribbon around her tall flat-topped crown down to the rows of petals across her shoulders.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sB.mp3",
-              "studio_voice_label": "Painted Limestone Bust of Queen…"
+              "studio_voice_label": "Painted Limestone Bust of Queen…",
+              "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?"
             }
           ]
         },
@@ -4208,14 +4389,15 @@
               "author": "Royal Scribes of Egypt & the Hittite Empire",
               "date": "c. 1259 BC",
               "context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty!",
-              "source_context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Why do historians consider Source C just as impressive an achievement for Ramesses II as his giant war carvings?",
-              "question_badge": "KADESH PEACE TREATY",
-              "question": "What makes Source C (from around 1259 BC) famous across world history today?",
-              "model_answer": "Source C is the world’s oldest surviving written peace treaty, proving Egypt and the Hittites ended years of chariot fighting through peaceful promises and friendship.",
+              "source_context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?",
+              "question_badge": "Historical Significance",
+              "question": "Look at the cracked clay pieces filled with tiny wedge writing in Source C — where Ramesses II and the Hittite king call each other 'brother'. Why was writing this promise down such a big moment in world history?",
+              "model_answer": "Source C is the world's oldest surviving written peace treaty, proving two mighty empires chose diplomacy and mutual defence over endless chariot wars. Writing the agreement down in both kingdoms made it harder for either ruler to break his word.",
               "provenance": "Clay cuneiform tablet of the Egyptian–Hittite Kadesh Peace Treaty excavated at Hattusa / Boğazköy (c. 1259 BC, Istanbul Archaeology Museums).",
               "text": "Artefact note: Tiny wedge-shaped signs fill this cracked terracotta clay tablet and its smaller matching corner fragment below. Its carved lines record King Hattusili and Pharaoh Ramesses promising: \"He is a brother to me, and I am a brother to him.\"",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sC.mp3",
-              "studio_voice_label": "Baked Clay Tablet of the Kadesh…"
+              "studio_voice_label": "Baked Clay Tablet of the Kadesh…",
+              "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?"
             }
           ]
         }
@@ -4228,19 +4410,20 @@
           "type": "artefact",
           "src": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
           "image": "/units/ks2_ancient_egypt/assets/queen_hatshepsut_granite_sphinx.jpg",
-          "title": "Source A: Red Granite Sphinx Statue of Female Pharaoh Hatshepsut (c. 1470 BC)",
-          "caption": "A red granite sphinx from Deir el-Bahari showing female Pharaoh Hatshepsut with a strong lion’s body and a traditional king’s false beard.",
+          "title": "Source A: Seated Limestone Statue of Female Pharaoh Hatshepsut Wearing Kingly Regalia (c. 1470 BC)",
+          "caption": "Pale limestone statue showing female Pharaoh Hatshepsut seated calmly on a hieroglyph-carved throne wearing the striped nemes headcloth, brow cobra, and pleated kilt of an Egyptian king.",
           "author": "Royal Sculptors at Deir el-Bahari, Thebes",
           "date": "c. 1479–1458 BC",
           "context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard!",
-          "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered granite statues showing herself with a lion’s body, royal headcloth, and false beard! **Hinge Question:** Why did female Pharaoh Hatshepsut ask sculptors to carve her wearing the traditional royal false beard and lion body?",
-          "question_badge": "HATSHEPSUT SPHINX",
-          "question": "Look closely at Hatshepsut’s chin and body in Source A. Why was she carved like this?",
-          "model_answer": "Hatshepsut asked sculptors to carve her with a strong lion’s body and kingly false beard to show she held full royal power just like any male pharaoh.",
+          "source_context": "Egyptians were used to male kings, so when Hatshepsut ruled as full pharaoh she ordered royal statues showing herself in the striped headcloth, brow cobra, and pleated kilt of a king! **Hinge Question:** Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?",
+          "question_badge": "Author’s Purpose",
+          "question": "Look closely at what Hatshepsut is wearing in Source A — the striped royal headcloth, brow cobra, and pleated kilt usually worn by male kings. Why did a female pharaoh choose to be sculpted in a king's clothes?",
+          "model_answer": "Egyptians were used to male rulers, so wearing the striped headcloth, cobra, and royal kilt sent a clear public message that Hatshepsut held full pharaoh power, not just the role of a queen. Notice the sculptor still kept her calm female features while claiming a king's authority.",
           "provenance": "Carved red granite sphinx of Pharaoh Hatshepsut from Deir el-Bahari, Thebes (c. 1479–1458 BC, Metropolitan Museum of Art).",
           "text": "Artefact note: Seated calmly on a solid stone throne carved with royal hieroglyphs beside her legs, female ruler Hatshepsut wears the wide striped headcloth, brow cobra, and pleated kilt usually reserved for Egypt's male kings.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sA.mp3",
-          "studio_voice_label": "Red Granite Sphinx Statue of Fem…"
+          "studio_voice_label": "Red Granite Sphinx Statue of Fem…",
+          "hinge_question": "Why did later rulers smash or chisel away many of Hatshepsut's statues and names after her death?"
         },
         {
           "id": "ks2_ancient_egypt_l5_src_b",
@@ -4254,14 +4437,15 @@
           "author": "Royal Court Sculptor Thutmose at Amarna",
           "date": "c. 1345 BC",
           "context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti.",
-          "source_context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** What does Queen Nefertiti’s unique tall blue crown and lifelike portrait suggest about her importance at Amarna?",
-          "question_badge": "NEFERTITI ROYAL BUST",
-          "question": "Inspect Queen Nefertiti’s tall crown and collar in Source B. What shows her high status?",
-          "model_answer": "Nefertiti wears a unique tall royal blue crown with a golden cobra front and rich jewelled collar, showing she ruled beside Akhenaten with huge royal authority.",
+          "source_context": "Found inside sculptor Thutmose’s workshop in desert Amarna, this painted limestone bust was the master model for portraits of Queen Nefertiti. **Hinge Question:** Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?",
+          "question_badge": "Historical Significance",
+          "question": "Look closely at the tall flat-topped blue crown, painted floral collar, and lifelike face on Source B. What clues tell us Queen Nefertiti was far more than an ordinary royal wife?",
+          "model_answer": "Her unique tall blue crown — worn by no other Egyptian queen — plus the glowing painted collar and master-sculptor realism show Nefertiti shared huge political and religious power beside Pharaoh Akhenaten at Amarna.",
           "provenance": "Painted limestone and stucco bust of Queen Nefertiti from the workshop of Thutmose at Tell el-Amarna (c. 1345 BC).",
           "text": "Artefact note: Original mineral paint still glows after three thousand years on this sculpted limestone portrait, from the red-and-green ribbon around her tall flat-topped crown down to the rows of petals across her shoulders.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sB.mp3",
-          "studio_voice_label": "Painted Limestone Bust of Queen…"
+          "studio_voice_label": "Painted Limestone Bust of Queen…",
+          "hinge_question": "Look closely at Nefertiti's two eyes in Source B — why do historians think the missing left eye inlay shows this bust was a sculptor's workshop model rather than a finished tomb statue?"
         },
         {
           "id": "ks2_ancient_egypt_l5_src_c",
@@ -4275,14 +4459,15 @@
           "author": "Royal Scribes of Egypt & the Hittite Empire",
           "date": "c. 1259 BC",
           "context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty!",
-          "source_context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Why do historians consider Source C just as impressive an achievement for Ramesses II as his giant war carvings?",
-          "question_badge": "KADESH PEACE TREATY",
-          "question": "What makes Source C (from around 1259 BC) famous across world history today?",
-          "model_answer": "Source C is the world’s oldest surviving written peace treaty, proving Egypt and the Hittites ended years of chariot fighting through peaceful promises and friendship.",
+          "source_context": "Fifteen years after their fierce chariot battle at Kadesh, Pharaoh Ramesses II and the Hittite king exchanged silver and clay copies of the world’s oldest surviving written peace treaty! **Hinge Question:** Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?",
+          "question_badge": "Historical Significance",
+          "question": "Look at the cracked clay pieces filled with tiny wedge writing in Source C — where Ramesses II and the Hittite king call each other 'brother'. Why was writing this promise down such a big moment in world history?",
+          "model_answer": "Source C is the world's oldest surviving written peace treaty, proving two mighty empires chose diplomacy and mutual defence over endless chariot wars. Writing the agreement down in both kingdoms made it harder for either ruler to break his word.",
           "provenance": "Clay cuneiform tablet of the Egyptian–Hittite Kadesh Peace Treaty excavated at Hattusa / Boğazköy (c. 1259 BC, Istanbul Archaeology Museums).",
           "text": "Artefact note: Tiny wedge-shaped signs fill this cracked terracotta clay tablet and its smaller matching corner fragment below. Its carved lines record King Hattusili and Pharaoh Ramesses promising: \"He is a brother to me, and I am a brother to him.\"",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_5_sC.mp3",
-          "studio_voice_label": "Baked Clay Tablet of the Kadesh…"
+          "studio_voice_label": "Baked Clay Tablet of the Kadesh…",
+          "hinge_question": "Ramesses II still carved giant boastful victory scenes of Kadesh on his temple walls — why do historians trust the quiet peace treaty in Source C more than his temple boasts?"
         }
       ],
       "causal_domino_spine": {
@@ -4435,26 +4620,26 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at Hatshepsut’s chin and body in Source A. Why was she carved like this?",
-          "starter": "Looking closely at Source A, carving female Pharaoh Hatshepsut as a royal granite sphinx with a beard shows...",
+          "question": "Using the royal statue in Source A and what you know about Hatshepsut, explain how she proved she ruled Egypt as a full pharaoh.",
+          "starter": "Looking closely at Source A, sculpting female Pharaoh Hatshepsut in a king's striped headcloth and pleated kilt shows...",
           "word_bank": [
             "Pharaoh Hatshepsut",
-            "lion sphinx",
-            "false beard",
+            "striped headcloth",
+            "pleated kilt",
             "royal authority"
           ],
           "key_terms": [
             "Pharaoh Hatshepsut",
-            "lion sphinx",
-            "false beard",
+            "striped headcloth",
+            "pleated kilt",
             "royal authority"
           ],
           "hints": [
-            "Spot the two traditional symbols of kingship combined on Source A (lion body and strapped-on beard).",
-            "Explain that Egyptians were used to male kings wearing the nemes headdress and royal beard.",
-            "Show why Female Pharaoh Hatshepsut used these symbols to prove her full royal authority."
+            "Spot the traditional kingly regalia carved on Source A (striped nemes headcloth, brow cobra, and pleated kilt).",
+            "Explain that Egyptians were used to male kings wearing these royal symbols (and some statues even added a ceremonial false beard).",
+            "Show why female Pharaoh Hatshepsut used these symbols to prove her full royal authority."
           ],
-          "model_answer": "Looking closely at Source A, carving female Pharaoh Hatshepsut as a royal granite sphinx with a beard shows she ruled as full king rather than merely a queen consort. Combining a mighty lion’s body with the traditional pharaoh’s beard proved she held the exact same divine authority as any male ruler."
+          "model_answer": "Looking closely at Source A, sculpting female Pharaoh Hatshepsut in a king’s striped headcloth, brow cobra, and pleated kilt shows she ruled as full pharaoh rather than merely a queen. Wearing traditional kingly symbols proved she held the exact same divine authority as any male ruler."
         },
         {
           "id": "ks2_ancient_egypt_l5_t2",
@@ -4619,8 +4804,8 @@
         },
         {
           "stage": 2,
-          "question": "Which royal sculptor at Amarna carved the famous painted limestone bust of Queen Nefertiti in her tall blue crown?",
-          "q": "Which royal sculptor at Amarna carved the famous painted limestone bust of Queen Nefertiti in her tall blue crown?",
+          "question": "Which royal sculptor carved the famous painted limestone bust of Queen Nefertiti in her tall blue crown?",
+          "q": "Which royal sculptor carved the famous painted limestone bust of Queen Nefertiti in her tall blue crown?",
           "options": [
             "Imhotep",
             "Ipuy",
@@ -4649,18 +4834,22 @@
         },
         {
           "stage": 2,
-          "question": "What do Amarna carvings and Source B show about Queen Nefertiti’s power beside Akhenaten?",
-          "q": "What do Amarna carvings and Source B show about Queen Nefertiti’s power beside Akhenaten?",
-          "options": [
-            "She was forbidden from entering temples or driving royal chariots",
-            "She rode fast chariots, led offerings, and wore a tall blue crown",
-            "She stayed hidden in palace gardens while priests led offerings",
-            "She dressed like an ordinary village potter without any royal crown"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "She rode fast chariots, led offerings, and wore a tall blue crown",
-          "a": "She rode fast chariots, led offerings, and wore a tall blue crown",
-          "explanation": "Carvings and Thutmose’s famous bust in her tall blue crown show Queen Nefertiti ruling with huge royal authority."
+          "tier": "schema",
+          "question": "How did Pharaoh Akhenaten’s religious rule differ from Hatshepsut’s reign in Egypt?",
+          "q": "How did Pharaoh Akhenaten’s religious rule differ from Hatshepsut’s reign in Egypt?",
+          "options": [
+            "Akhenaten worshipped one sun-disc while Hatshepsut honoured traditional gods",
+            "Hatshepsut built desert Amarna while Akhenaten sailed to Punt",
+            "Akhenaten carved limestone cliffs while Hatshepsut closed Karnak temple",
+            "Hatshepsut banned chariot riding while Akhenaten fought the Hittites"
+          ],
+          "answer": "Akhenaten worshipped one sun-disc while Hatshepsut honoured traditional gods",
+          "a": "Akhenaten worshipped one sun-disc while Hatshepsut honoured traditional gods",
+          "explanation": "Hatshepsut ruled from Thebes beside Karnak temple using traditional royal symbols, whereas Akhenaten built Amarna to worship only the sun-disc Aten."
         },
         {
           "stage": 3,
@@ -4724,33 +4913,25 @@
         },
         {
           "stage": 3,
-          "question": "What clever sunlight trick did Egyptian temple builders design inside Abu Simbel?",
-          "q": "What clever sunlight trick did Egyptian temple builders design inside Abu Simbel?",
-          "options": [
-            "Polished bronze mirrors flashed bright signals all the way down to Thebes",
-            "Hidden priests lit giant oil lamps behind the statues every summer dusk",
-            "Twice each year, sunbeams shone deep inside onto the king’s stone face",
-            "Floodwaters from the Nile flowed straight inside to cool the stone hall"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 2,
-          "answer": "Twice each year, sunbeams shone deep inside onto the king’s stone face",
-          "a": "Twice each year, sunbeams shone deep inside onto the king’s stone face",
-          "explanation": "Twice a year, morning sunbeams reached deep into Abu Simbel’s inner hall to light up Ramesses II’s carved face!"
+          "tier": "schema",
+          "question": "How did Ramesses II end years of inconclusive chariot fighting against the Hittites?",
+          "q": "How did Ramesses II end years of inconclusive chariot fighting against the Hittites?",
+          "options": [
+            "Both rulers signed the oldest surviving written peace treaty",
+            "Egyptian ships sailed down the Red Sea to trade ebony",
+            "Hittite armies built four sandstone statues at Abu Simbel",
+            "Priests moved Egypt’s capital from Thebes to desert Amarna"
+          ],
+          "answer": "Both rulers signed the oldest surviving written peace treaty",
+          "a": "Both rulers signed the oldest surviving written peace treaty",
+          "explanation": "After neither side won outright at Kadesh in 1274 BC, Ramesses II and the Hittite king agreed a lasting written peace treaty around 1259 BC."
         }
       ],
-      "video": [
-        {
-          "id": "ks2_ancient_egypt_l5_vid_1",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=SgCIS8jJoBY",
-          "title": "The Pharaoh That Wouldn't Be Forgotten (Hatshepsut) | TED-Ed",
-          "duration": "4 mins 31 secs",
-          "pathway": "Enquiry Evidence",
-          "teacher_guidance": "Recommended Watch Window: 00:00–04:20 | Lesson Phase: Act 1 Significance Hook | Animated Primary-friendly history of how Hatshepsut ruled peacefully as female pharaoh, traded with Punt, built Deir el-Bahari, and survived later attempts to chisel out her name.",
-          "viewing_task": "[01:10] Quick Check: How did Hatshepsut use statues and royal clothing to show she was full pharaoh?\n[02:45] Hinge Question: Why did later pharaohs chisel Hatshepsut's name off monuments, and how did archaeologists still rediscover her?",
-          "model_answer": "Quick Check: She had herself carved wearing the traditional kingly kilt, striped headcloth, and ceremonial false beard.\nHinge Question: Later rulers wanted a neat father-to-son king list without a female pharaoh, yet surviving hidden blocks and Deir el-Bahari reliefs preserved her story!"
-        }
-      ],
+      "video": [],
       "banner_image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
       "banner": {
         "image": "/units/ks2_ancient_egypt/assets/abu_simbel_ramesses_temples.jpg",
@@ -4952,9 +5133,9 @@
           }
         ],
         "source_context": {
-          "Source A": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Why did Howard Carter’s team spend ten slow years photographing and numbering over 5,000 objects instead of rushing them out?",
+          "Source A": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
           "Source B": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
-          "Source C": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why is a coin minted by Cleopatra VII herself (Source C) fairer evidence of how she ruled than stories written by her Roman enemies?"
+          "Source C": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -5012,38 +5193,68 @@
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which early king united Upper and Lower Egypt around 3100 BC, and why did Old Kingdom pyramids attract tomb robbers?",
-            "answer": "King Narmer united Egypt; giant stone pyramids stood out for miles across the desert, tempting thieves",
-            "explanation": "Every ancient thief knew rich royal treasures lay hidden inside towering Giza and Saqqara pyramids!"
+            "question": "From which glorious southern city beside Karnak temple did New Kingdom pharaohs rule from around 1550 BC?",
+            "answer": "Thebes",
+            "explanation": "Around 1550 BC, New Kingdom pharaohs ruled Egypt’s golden age from Thebes beside great Karnak temple."
           },
           {
             "stage": 1,
-            "question": "Which tall Nile reed gave Egyptians smooth scrolls, sandals, and boats, and which stone unlocked hieroglyphs?",
-            "answer": "Papyrus reeds gave scrolls and boats, and the Rosetta Stone unlocked hieroglyphs in 1822",
-            "explanation": "Dry Egyptian sand preserved thousands of papyrus scrolls that scholars could read once Champollion cracked hieroglyphs."
+            "question": "Where did Hatshepsut send five Red Sea ships on a famous peaceful trading expedition?",
+            "answer": "To the Land of Punt",
+            "explanation": "Hatshepsut launched five ships down the Red Sea to trade peacefully with the Land of Punt."
           },
           {
             "stage": 2,
-            "question": "Why did Egyptian priests leave the heart inside a mummy while placing four other organs into Canopic jars?",
-            "answer": "They believed Anubis weighed the heart against Ma'at's feather of truth in the afterlife",
-            "explanation": "Only a light, truthful heart passed monster Ammit and entered Osiris's Field of Reeds."
+            "question": "What brand-new desert capital city did Akhenaten and Nefertiti build beside the Nile?",
+            "answer": "Amarna",
+            "explanation": "They built a brand-new desert capital at Amarna dedicated to the sun-disc Aten."
           },
           {
             "stage": 2,
-            "question": "How did female Pharaoh Hatshepsut enrich Egypt peacefully, and where did she build her terraced cliff temple?",
-            "answer": "She sent Red Sea trading ships to Punt for frankincense trees and gold, and built Deir el-Bahari",
-            "explanation": "Carved reliefs at Deir el-Bahari proudly record Hatshepsut's peaceful trading voyage to Punt."
+            "question": "Which royal sculptor carved the famous painted limestone bust of Queen Nefertiti in her tall blue crown?",
+            "answer": "Thutmose",
+            "explanation": "Archaeologists found Queen Nefertiti’s lifelike painted bust inside royal sculptor Thutmose’s workshop at Amarna."
           },
           {
             "stage": 3,
-            "question": "Which battle did Ramesses II fight in chariots, and what world-first agreement did he sign around 1259 BC?",
-            "answer": "He fought the Hittites at Kadesh and agreed the world's oldest surviving written peace treaty",
-            "explanation": "Ruling for 66 years, Ramesses II combined giant cliff statues at Abu Simbel with lasting peace diplomacy."
+            "question": "For how many years did Pharaoh Ramesses II (\"Ramesses the Great\") rule Egypt?",
+            "answer": "Sixty-six years",
+            "explanation": "Ramesses II reigned for an astonishing sixty-six years (1279–1213 BC), building temples and statues across Egypt."
+          },
+          {
+            "stage": 3,
+            "question": "Against which rival empire did Ramesses II charge horse-drawn chariots at the Battle of Kadesh in 1274 BC?",
+            "answer": "The Hittites",
+            "explanation": "In 1274 BC, Ramesses II fought a giant chariot battle against the Hittites at Kadesh, where neither side won outright."
+          },
+          {
+            "stage": 3,
+            "question": "What world-famous agreement did Ramesses II and the Hittite king sign around 1259 BC?",
+            "answer": "The world’s oldest surviving written peace treaty",
+            "explanation": "Carved onto silver and clay tablets around 1259 BC, their Kadesh agreement is the oldest surviving written peace treaty!"
+          },
+          {
+            "stage": 1,
+            "question": "Why did female Pharaoh Hatshepsut appear on statues wearing a striped headcloth and royal false beard?",
+            "answer": "To show she held full traditional kingly power as pharaoh",
+            "explanation": "Egyptians linked the striped headcloth and false beard with kingship, so Hatshepsut used them to show full royal power."
+          },
+          {
+            "stage": 2,
+            "question": "How did Pharaoh Akhenaten and Queen Nefertiti shock Egypt’s traditional temple priests?",
+            "answer": "They turned away from old gods to worship one golden sun-disc called Aten",
+            "explanation": "Akhenaten and Nefertiti closed old temples and worshipped one shining sun-disc god named Aten."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Pharaoh Akhenaten’s religious rule differ from Hatshepsut’s reign in Egypt?",
+            "answer": "Akhenaten worshipped one sun-disc while Hatshepsut honoured traditional gods",
+            "explanation": "Hatshepsut ruled from Thebes beside Karnak temple using traditional royal symbols, whereas Akhenaten built Amarna to worship only the sun-disc Aten."
           }
         ]
       },
@@ -5109,14 +5320,15 @@
               "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
               "date": "AD 1923 (following the November 1922 discovery)",
               "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
-              "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Why did Howard Carter’s team spend ten slow years photographing and numbering over 5,000 objects instead of rushing them out?",
-              "question_badge": "CARTER AT KV62 SHRINE",
-              "question": "Look at Howard Carter working in Source A. Why did recording KV62 take ten patient years?",
-              "model_answer": "Over 5,000 fragile 3,200-year-old treasures filled KV62, so Carter’s team photographed, numbered, and protected every single item before lifting it out.",
+              "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source A. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
+              "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
               "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
               "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
-              "studio_voice_label": "1923 Photograph of Howard Carter…"
+              "studio_voice_label": "1923 Photograph of Howard Carter…",
+              "hinge_question": "Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
             }
           ]
         },
@@ -5143,14 +5355,15 @@
               "author": "Royal Mint Official under Queen Cleopatra VII",
               "date": "c. 37–32 BC",
               "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores!",
-              "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why is a coin minted by Cleopatra VII herself (Source C) fairer evidence of how she ruled than stories written by her Roman enemies?",
-              "question_badge": "CLEOPATRA SILVER COIN",
-              "question": "Why do historians compare Cleopatra’s own coin (Source C) against later Roman stories?",
-              "model_answer": "Roman writers defeated Cleopatra in 30 BC and wrote biased tales to praise Rome, whereas Source C shows how Cleopatra presented herself as a strong ruling queen.",
+              "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source C. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
+              "model_answer": "A ruler's coin travelled across busy markets and harbours, so Cleopatra wanted merchants and soldiers to see a powerful, capable Greek-Egyptian monarch like her royal ancestors. Comparing her own coin against hostile Roman tales helps historians spot Roman bias.",
               "provenance": "Silver tetradrachm coin bearing the diademed portrait and Greek inscription of Queen Cleopatra VII (c. 37–32 BC).",
               "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
-              "studio_voice_label": "Silver Coin Stamped with Queen C…"
+              "studio_voice_label": "Silver Coin Stamped with Queen C…",
+              "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
             }
           ]
         },
@@ -5178,13 +5391,14 @@
               "date": "c. 1332–1323 BC",
               "context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams!",
               "source_context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
-              "question_badge": "TUTANKHAMUN GOLDEN THRONE",
-              "question": "Why did dazzling treasures like Source B survive untouched inside Tutankhamun’s small tomb?",
-              "model_answer": "Tutankhamun died suddenly aged nineteen and was buried in a small rock tomb whose steps were hidden under limestone rubble from later digging, keeping robbers out.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the gentle scene on Source B — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
+              "model_answer": "Instead of a fierce warrior crushing enemies, the throne shows a young royal couple sharing a quiet, affectionate moment blessed by the sun's rays. Because Tutankhamun's small tomb was hidden under later rubble, everyday human details like this survived for over 3,000 years.",
               "provenance": "Gilded and inlaid wooden throne of Pharaoh Tutankhamun from tomb KV62, Valley of the Kings (c. 1332–1323 BC, Cairo).",
               "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
               "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
-              "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…"
+              "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
+              "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
             }
           ]
         }
@@ -5202,14 +5416,15 @@
           "author": "Harry Burton (Expedition Photographer in Tomb KV62)",
           "date": "AD 1923 (following the November 1922 discovery)",
           "context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it.",
-          "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Why did Howard Carter’s team spend ten slow years photographing and numbering over 5,000 objects instead of rushing them out?",
-          "question_badge": "CARTER AT KV62 SHRINE",
-          "question": "Look at Howard Carter working in Source A. Why did recording KV62 take ten patient years?",
-          "model_answer": "Over 5,000 fragile 3,200-year-old treasures filled KV62, so Carter’s team photographed, numbered, and protected every single item before lifting it out.",
+          "source_context": "After Howard Carter and Egyptian diggers uncovered KV62’s buried steps in November 1922, Carter photographed and numbered every treasure carefully before moving it. **Hinge Question:** Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the four men steadying padded wooden beams beneath the curved golden roof in Source A. Why didn't Howard Carter and his Egyptian team simply lift the treasures straight out of the tomb?",
+          "model_answer": "Inside the cramped rock chamber, 3,200-year-old gilded wood could crumble at a single careless knock, so Egyptian specialists and Carter braced every panel with padded beams and photographed each layer carefully. Taking ten patient years protected over 5,000 fragile clues.",
           "provenance": "Archival glass-plate expedition photograph by Harry Burton inside tomb KV62, Valley of the Kings (1923).",
           "text": "Artefact note: Under a bright lamp inside the rock-cut burial chamber, two turbaned Egyptian specialists, a colleague, and Howard Carter on the right steady wooden beams and padded blocks beneath the curved golden shrine roof.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sA.mp3",
-          "studio_voice_label": "1923 Photograph of Howard Carter…"
+          "studio_voice_label": "1923 Photograph of Howard Carter…",
+          "hinge_question": "Look at who is doing the delicate hands-on work in Source A — why is it unfair when history books mention only Howard Carter and forget the skilled Egyptian team beside him?"
         },
         {
           "id": "ks2_ancient_egypt_l6_src_b",
@@ -5224,13 +5439,14 @@
           "date": "c. 1332–1323 BC",
           "context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams!",
           "source_context": "Found gleaming inside tomb KV62, Tutankhamun’s golden throne shows a gentle scene of his young queen rubbing sweet oil onto the boy-king’s shoulder beneath sunbeams! **Hinge Question:** Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?",
-          "question_badge": "TUTANKHAMUN GOLDEN THRONE",
-          "question": "Why did dazzling treasures like Source B survive untouched inside Tutankhamun’s small tomb?",
-          "model_answer": "Tutankhamun died suddenly aged nineteen and was buried in a small rock tomb whose steps were hidden under limestone rubble from later digging, keeping robbers out.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the gentle scene on Source B — Queen Ankhesenamun touching Tutankhamun's shoulder while golden sunbeams shine down from above. What does this tender backrest show that giant battle carvings hide?",
+          "model_answer": "Instead of a fierce warrior crushing enemies, the throne shows a young royal couple sharing a quiet, affectionate moment blessed by the sun's rays. Because Tutankhamun's small tomb was hidden under later rubble, everyday human details like this survived for over 3,000 years.",
           "provenance": "Gilded and inlaid wooden throne of Pharaoh Tutankhamun from tomb KV62, Valley of the Kings (c. 1332–1323 BC, Cairo).",
           "text": "Artefact note: Sheet gold, deep-blue glass, and polished stones still shine brightly on this royal backrest, where Queen Ankhesenamun holds a tiny perfume cup and gently touches young Tutankhamun's collar beneath golden sunbeams.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sB.mp3",
-          "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…"
+          "studio_voice_label": "Tutankhamun’s Gilded Wooden Thro…",
+          "hinge_question": "Why had giant pharaohs like Ramesses II lost all their gold to ancient robbers, whereas young Tutankhamun’s golden throne survived?"
         },
         {
           "id": "ks2_ancient_egypt_l6_src_c",
@@ -5244,14 +5460,15 @@
           "author": "Royal Mint Official under Queen Cleopatra VII",
           "date": "c. 37–32 BC",
           "context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores!",
-          "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why is a coin minted by Cleopatra VII herself (Source C) fairer evidence of how she ruled than stories written by her Roman enemies?",
-          "question_badge": "CLEOPATRA SILVER COIN",
-          "question": "Why do historians compare Cleopatra’s own coin (Source C) against later Roman stories?",
-          "model_answer": "Roman writers defeated Cleopatra in 30 BC and wrote biased tales to praise Rome, whereas Source C shows how Cleopatra presented herself as a strong ruling queen.",
+          "source_context": "Roman writers later spread unfair stories about Cleopatra VII, whereas her own stamped silver coins (Source C) show a wise, determined queen running fleets and grain stores! **Hinge Question:** Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at Queen Cleopatra's firm chin, strong nose, and Greek royal headband stamped into solid silver on Source C. Why did Cleopatra choose to show herself looking serious and determined rather than glamorous?",
+          "model_answer": "A ruler's coin travelled across busy markets and harbours, so Cleopatra wanted merchants and soldiers to see a powerful, capable Greek-Egyptian monarch like her royal ancestors. Comparing her own coin against hostile Roman tales helps historians spot Roman bias.",
           "provenance": "Silver tetradrachm coin bearing the diademed portrait and Greek inscription of Queen Cleopatra VII (c. 37–32 BC).",
           "text": "Artefact note: Struck into solid silver inside a dotted border, Queen Cleopatra VII faces right wearing her wavy hair in a neat braided bun bound with the broad cloth headband of Greek monarchs.",
           "studio_audio": "/audio/sources/ks2_ancient_egypt/lesson_6_sC.mp3",
-          "studio_voice_label": "Silver Coin Stamped with Queen C…"
+          "studio_voice_label": "Silver Coin Stamped with Queen C…",
+          "hinge_question": "Why might a coin minted by Cleopatra herself ALSO be one-sided — even though it is fairer than stories written by her Roman enemies?"
         }
       ],
       "causal_domino_spine": {
@@ -5404,7 +5621,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look at Howard Carter working in Source A. Why did recording KV62 take ten patient years?",
+          "question": "Using Source A and what you learned about KV62, explain why Howard Carter and his Egyptian team spent ten patient years recording Tutankhamun's tomb.",
           "starter": "Looking closely at Source A, Howard Carter and his team spent ten patient years cataloguing KV62 because...",
           "word_bank": [
             "Howard Carter",
@@ -5543,18 +5760,22 @@
         },
         {
           "stage": 1,
-          "question": "What religious change did young Pharaoh Tutankhamun make after taking the throne around 1332 BC?",
-          "q": "What religious change did young Pharaoh Tutankhamun make after taking the throne around 1332 BC?",
-          "options": [
-            "He restored Egypt’s traditional gods",
-            "He banned all temples along the Nile",
-            "He built a Roman temple in Alexandria",
-            "He ordered everyone to speak Latin"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 0,
-          "answer": "He restored Egypt’s traditional gods",
-          "a": "He restored Egypt’s traditional gods",
-          "explanation": "After the Amarna years, young Tutankhamun restored traditional Egyptian gods and temples."
+          "tier": "schema",
+          "question": "Why did Howard Carter find Tutankhamun’s tomb nearly intact three thousand years later?",
+          "q": "Why did Howard Carter find Tutankhamun’s tomb nearly intact three thousand years later?",
+          "options": [
+            "Heavy limestone rubble hid the entrance steps from tomb robbers",
+            "Giant desert pyramids frightened greedy thieves away from Giza",
+            "Greek armies sealed the Valley of the Kings in stone",
+            "Flooding from the Nile covered KV62 beneath thick silt"
+          ],
+          "answer": "Heavy limestone rubble hid the entrance steps from tomb robbers",
+          "a": "Heavy limestone rubble hid the entrance steps from tomb robbers",
+          "explanation": "Because New Kingdom builders dumped limestone rubble over KV62’s steps, robbers missed it until Hussein Abdel Rassoul spotted a step in 1922."
         },
         {
           "stage": 2,
@@ -5618,18 +5839,22 @@
         },
         {
           "stage": 2,
-          "question": "Why do historians study Cleopatra VII’s own stamped silver coin (Source C) alongside Roman accounts?",
-          "q": "Why do historians study Cleopatra VII’s own stamped silver coin (Source C) alongside Roman accounts?",
-          "options": [
-            "Because Roman writers never visited Egypt or wrote about Alexandria",
-            "Because coins stamped in Alexandria give exact dates unlike Roman stories",
-            "Because her own coin shows how she ruled fairly without enemy Roman bias",
-            "Because her coins list all nine languages carved in neat Greek letters"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 2,
-          "answer": "Because her own coin shows how she ruled fairly without enemy Roman bias",
-          "a": "Because her own coin shows how she ruled fairly without enemy Roman bias",
-          "explanation": "Roman enemies exaggerated stories after 30 BC, whereas Source C shows Cleopatra presenting herself as a strong monarch."
+          "tier": "schema",
+          "question": "How did Egypt’s royal leadership change between Tutankhamun’s era and 30 BC?",
+          "q": "How did Egypt’s royal leadership change between Tutankhamun’s era and 30 BC?",
+          "options": [
+            "Pharaohs gave way to Ptolemaic rulers and Roman armies",
+            "Roman legions crowned Tutankhamun in the Valley of Kings",
+            "Alexander built Alexandria before New Kingdom kings ruled Thebes",
+            "Cleopatra united Upper and Lower Egypt with Greek ships"
+          ],
+          "answer": "Pharaohs gave way to Ptolemaic rulers and Roman armies",
+          "a": "Pharaohs gave way to Ptolemaic rulers and Roman armies",
+          "explanation": "Centuries after native New Kingdom pharaohs like Tutankhamun, Alexander’s general founded the Greek-speaking Ptolemaic dynasty, which fell to Rome in 30 BC."
         },
         {
           "stage": 3,
@@ -5717,7 +5942,8 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:38 | Lesson Phase: Act 1–2 Discovery Hook | Explore boy-pharaoh Tutankhamun's short reign, why over 5,000 grave goods were packed into KV62, and what Howard Carter's 1922 excavation revealed.",
           "viewing_task": "[01:05] Quick Check: How old was Tutankhamun when he became pharaoh, and how old when he died?\n[02:55] Hinge Question: Why was Tutankhamun's tiny tomb KV62 still full of gold in 1922 when bigger tombs lay empty?",
-          "model_answer": "Quick Check: Tutankhamun became pharaoh aged around nine and died suddenly aged nineteen in 1323 BC.\nHinge Question: Rubble from digging later tombs covered KV62's steps in the Valley of the Kings, hiding it from ancient tomb robbers!"
+          "model_answer": "Quick Check: Tutankhamun became pharaoh aged around nine and died suddenly aged nineteen in 1323 BC.\nHinge Question: Rubble from digging later tombs covered KV62's steps in the Valley of the Kings, hiding it from ancient tomb robbers!",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner_image": "/images/upgraded/ks2-world/egypt_l6_banner_valley_of_the_kings.jpg",

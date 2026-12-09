@@ -934,17 +934,22 @@
         },
         {
           "stage": 1,
-          "question": "Roughly what proportion of Anglo-Saxon England’s population in c1060 lived as unfree enslaved people?",
-          "q": "Roughly what proportion of Anglo-Saxon England’s population in c1060 lived as unfree enslaved people?",
-          "options": [
-            "Around one per cent",
-            "Around ten per cent",
-            "Around forty per cent",
-            "Around seventy-five per cent"
+          "stages": [
+            1,
+            3
           ],
-          "answer": "Around ten per cent",
-          "a": "Around ten per cent",
-          "explanation": "Approximately ten per cent of people were enslaved thralls who owned no land and could be bought or sold."
+          "tier": "schema",
+          "question": "How did Anglo-Saxon social status and earldoms both strengthen and endanger royal authority?",
+          "q": "How did Anglo-Saxon social status and earldoms both strengthen and endanger royal authority?",
+          "options": [
+            "Mighty earls judged shires and led housecarls, yet could dangerously rival royal authority",
+            "Peasant ceorls commanded regional fyrd armies whenever kings levied heavy silver geld taxes",
+            "Enslaved workers held five hides of land and sat beside bishops on the Witan",
+            "County sheriffs appointed hereditary earls to collect every third penny from royal writs"
+          ],
+          "answer": "Mighty earls judged shires and led housecarls, yet could dangerously rival royal authority",
+          "a": "Mighty earls judged shires and led housecarls, yet could dangerously rival royal authority",
+          "explanation": "Great earls and warrior thegns policed shires for the Crown, yet overly rich earldoms could overshadow the monarch himself."
         },
         {
           "stage": 2,
@@ -1102,17 +1107,22 @@
         },
         {
           "stage": 4,
-          "question": "Under trial by hot iron, what indicated after three days that God judged the accused guilty?",
-          "q": "Under trial by hot iron, what indicated after three days that God judged the accused guilty?",
-          "options": [
-            "If the iron failed to glow red in the fire",
-            "If the bandaged burn was infected and festering",
-            "If four neighbours refused to attend mass",
-            "If the iron weighed more than three pounds"
+          "stages": [
+            2,
+            4
           ],
-          "answer": "If the bandaged burn was infected and festering",
-          "a": "If the bandaged burn was infected and festering",
-          "explanation": "Priests unwrapped the bandaged hand after three days; clean healing meant innocence, while festering meant guilt."
+          "tier": "schema",
+          "question": "How did Anglo-Saxon monarchs enforce justice across shires without a paid police force?",
+          "q": "How did Anglo-Saxon monarchs enforce justice across shires without a paid police force?",
+          "options": [
+            "Tithings, village chases, wergild payments, and church ordeals relied on collective community duty",
+            "Royal mercenaries patrolled every hundred court weekly to arrest thieves inside village markets",
+            "County earls abolished blood feuds by paying silver fines out of royal mints directly",
+            "Parish priests sentenced all suspected criminals to enslavement without consulting oath-helpers"
+          ],
+          "answer": "Tithings, village chases, wergild payments, and church ordeals relied on collective community duty",
+          "a": "Tithings, village chases, wergild payments, and church ordeals relied on collective community duty",
+          "explanation": "Local communities policed themselves through ten-man tithings, raising the hue and cry, fixed compensation, and trial by ordeal."
         },
         {
           "stage": 5,
@@ -1158,17 +1168,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did reform-minded popes in Rome criticise many rural Anglo-Saxon parish priests?",
-          "q": "Why did reform-minded popes in Rome criticise many rural Anglo-Saxon parish priests?",
-          "options": [
-            "They refused to conduct infant baptisms, hear confessions, or perform burials",
-            "Many were married, poorly educated in Latin, or appointed by local thegns",
-            "They rejected local saints’ relics, closed monasteries, and burnt Latin gospels",
-            "They insisted mass be sung in Norman French and barred peasants from church"
+          "stages": [
+            2,
+            5
           ],
-          "answer": "Many were married, poorly educated in Latin, or appointed by local thegns",
-          "a": "Many were married, poorly educated in Latin, or appointed by local thegns",
-          "explanation": "Local thegns built estate churches and appointed married local priests, clashing with new Roman celibacy reforms."
+          "tier": "schema",
+          "question": "Why did England’s wealthy economy and Church make the kingdom both strong and vulnerable?",
+          "q": "Why did England’s wealthy economy and Church make the kingdom both strong and vulnerable?",
+          "options": [
+            "Bustling markets and silver pennies enriched England while married local priests invited critics",
+            "Plentiful silver coins kept foreign raiders away because Rome praised married Saxon priests",
+            "Sixty royal mints funded fortified towns that stopped bishops sitting on the Witan",
+            "Strict papal reforms ended English wool exports to Flanders during Edward’s final years"
+          ],
+          "answer": "Bustling markets and silver pennies enriched England while married local priests invited critics",
+          "a": "Bustling markets and silver pennies enriched England while married local priests invited critics",
+          "explanation": "Prosperous farming, wool exports, and efficient silver taxation made England rich, while local religious habits gave invaders a moral pretext."
         }
       ],
       "exam_practice": {
@@ -2173,33 +2188,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "How many hides of land did a prosperous ceorl normally need to hold to become a warrior thegn?",
+            "question": "Roughly how many people lived in Anglo-Saxon England around c1060?",
+            "answer": "Around two million",
+            "explanation": "Historians estimate England’s population in c1060 stood at roughly two million people."
+          },
+          {
+            "stage": 1,
+            "question": "How much land did a prosperous ceorl normally need to qualify as a warrior thegn?",
             "answer": "Five hides of land",
-            "explanation": "From KT 1.1: Holding five hides of land with a gated hall and church enabled promotion to thegn."
+            "explanation": "Holding five hides of tax-assessed land alongside a church and gated hall enabled social promotion to thegn."
           },
           {
             "stage": 2,
-            "question": "What was the name of the advisory council of earls and bishops consulted by Anglo-Saxon kings?",
-            "answer": "The Witan",
-            "explanation": "From KT 1.1: The Witan advised the king on major affairs and confirmed royal successions."
+            "question": "Which monarch ruled England from 1042 until January 1066?",
+            "answer": "Edward the Confessor",
+            "explanation": "Edward the Confessor reigned from 1042 to 5 January 1066 and was famed for deep religious piety."
+          },
+          {
+            "stage": 2,
+            "question": "What were the short, wax-sealed Old English parchment commands sent out by royal clerks?",
+            "answer": "Royal writs",
+            "explanation": "Sealed royal writs carried the king’s direct instructions rapidly to earls, bishops, and shire reeves."
           },
           {
             "stage": 3,
-            "question": "Which royal official ran local shire courts, enforced writs, and collected geld taxes for the king?",
-            "answer": "The shire reeve (sheriff)",
-            "explanation": "From KT 1.1: Shire reeves represented direct royal authority across England’s forty shires."
+            "question": "Which four great earldoms dominated late Anglo-Saxon politics around c1060?",
+            "answer": "Wessex, Mercia, Northumbria, and East Anglia",
+            "explanation": "Wessex, Mercia, Northumbria, and East Anglia formed the four major regional earldoms."
           },
           {
             "stage": 4,
-            "question": "What cash compensation system replaced violent family blood feuds under Anglo-Saxon law?",
-            "answer": "Wergild",
-            "explanation": "From KT 1.1: Wergild set fixed blood-price payments according to social rank (e.g. 1,200s for a thegn)."
+            "question": "At what age did every free Anglo-Saxon male have to join a ten-man tithing?",
+            "answer": "Age twelve",
+            "explanation": "Every free male aged twelve or older had to belong to a tithing of ten men."
           },
           {
             "stage": 5,
-            "question": "Roughly what percentage of late Anglo-Saxon England’s population lived in fortified burh towns?",
+            "question": "Roughly what share of England’s population around c1060 lived in fortified burh towns?",
             "answer": "Around ten per cent",
-            "explanation": "From KT 1.1: Around ten per cent lived in burhs where royal mints operated and witnessed trade took place."
+            "explanation": "Roughly ten per cent of Anglo-Saxon England’s population lived in towns (burhs), unusually urbanised for northern Europe."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "How did Anglo-Saxon social status and earldoms both strengthen and endanger royal authority?",
+            "answer": "Mighty earls judged shires and led housecarls, yet could dangerously rival royal authority",
+            "explanation": "Great earls and warrior thegns policed shires for the Crown, yet overly rich earldoms could overshadow the monarch himself."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Anglo-Saxon monarchs enforce justice across shires without a paid police force?",
+            "answer": "Tithings, village chases, wergild payments, and church ordeals relied on collective community duty",
+            "explanation": "Local communities policed themselves through ten-man tithings, raising the hue and cry, fixed compensation, and trial by ordeal."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did England’s wealthy economy and Church make the kingdom both strong and vulnerable?",
+            "answer": "Bustling markets and silver pennies enriched England while married local priests invited critics",
+            "explanation": "Prosperous farming, wool exports, and efficient silver taxation made England rich, while local religious habits gave invaders a moral pretext."
           }
         ]
       },
@@ -2346,17 +2394,22 @@
         },
         {
           "stage": 3,
-          "question": "Why was Harold’s 1064 oath so valuable to Duke William in 1066?",
-          "q": "Why was Harold’s 1064 oath so valuable to Duke William in 1066?",
-          "options": [
-            "It legally abolished the English Witan and transferred Wessex to Rouen",
-            "It enabled William to condemn Harold as an oath-breaker and win papal support",
-            "It granted William immediate lordship over York and the northern fyrd",
-            "It compelled King Harald Hardrada to place his Norwegian fleet under Norman command"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "It enabled William to condemn Harold as an oath-breaker and win papal support",
-          "a": "It enabled William to condemn Harold as an oath-breaker and win papal support",
-          "explanation": "Accusing Harold of breaking an oath sworn on saints’ relics helped William win Pope Alexander II’s papal banner."
+          "tier": "schema",
+          "question": "Why did Harold Godwinson’s coastal shipwreck in Normandy create lasting political danger for England?",
+          "q": "Why did Harold Godwinson’s coastal shipwreck in Normandy create lasting political danger for England?",
+          "options": [
+            "Accepting weapons as a vassal and swearing on relics meant breaking oaths later",
+            "Count Guy imprisoned Harold permanently in Ponthieu until Duke William seized Wessex lands",
+            "English chroniclers forced Harold to surrender his brother Wulfnoth as a Breton hostage",
+            "Norman knights refused to fight beside Harold during the 1064 Breton campaign"
+          ],
+          "answer": "Accepting weapons as a vassal and swearing on relics meant breaking oaths later",
+          "a": "Accepting weapons as a vassal and swearing on relics meant breaking oaths later",
+          "explanation": "Receiving arms as William’s vassal and swearing a solemn relic oath at Bayeux handed Normandy a potent propaganda weapon in 1066."
         },
         {
           "stage": 3,
@@ -2458,31 +2511,41 @@
         },
         {
           "stage": 5,
-          "question": "Why did the Witan pass over Edward’s closest royal blood relative, Edgar Aethling, in January 1066?",
-          "q": "Why did the Witan pass over Edward’s closest royal blood relative, Edgar Aethling, in January 1066?",
-          "options": [
-            "Edgar remained permanently exiled in Normandy under Duke William’s personal royal wardship",
-            "Edgar was an inexperienced teenager with no army or estates while invasion loomed",
-            "Edgar had backed Tostig’s Northumbrian rebels against King Edward in late 1065",
-            "Edgar had already sworn lifelong monastic vows at newly built Westminster Abbey"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Edgar was an inexperienced teenager with no army or estates while invasion loomed",
-          "a": "Edgar was an inexperienced teenager with no army or estates while invasion loomed",
-          "explanation": "Facing imminent foreign threats, the Witan needed a battle-tested adult general rather than a boy."
+          "tier": "schema",
+          "question": "Why did the northern rising of 1065 leave England divided on the eve of invasion?",
+          "q": "Why did the northern rising of 1065 leave England divided on the eve of invasion?",
+          "options": [
+            "Confirming rebel demands and ordering exile avoided civil war yet sparked plotting revenge",
+            "King Edward crushed two hundred Northumbrian rebels at York to keep Tostig in power",
+            "Mercian earls refused to accept rebel demands at Oxford and invaded southern Wessex",
+            "Archbishop Stigand exiled Queen Edith to Flanders after Tostig’s guards died in York"
+          ],
+          "answer": "Confirming rebel demands and ordering exile avoided civil war yet sparked plotting revenge",
+          "a": "Confirming rebel demands and ordering exile avoided civil war yet sparked plotting revenge",
+          "explanation": "Backing northern rebels over Tostig prevented civil war in 1065, but created an embittered exile eager to bring foreign invaders."
         },
         {
           "stage": 5,
-          "question": "What did the Anglo-Saxon legal principle of novissima verba mean on 5 January 1066?",
-          "q": "What did the Anglo-Saxon legal principle of novissima verba mean on 5 January 1066?",
-          "options": [
-            "The king’s eldest son must inherit the crown automatically",
-            "A dying ruler’s final witnessed words carried decisive weight",
-            "The Pope in Rome held sole power over disputed royal wills",
-            "Only an adult earl born inside Wessex could command the fyrd"
+          "stages": [
+            1,
+            5
           ],
-          "answer": "A dying ruler’s final witnessed words carried decisive weight",
-          "a": "A dying ruler’s final witnessed words carried decisive weight",
-          "explanation": "Novissima verba (‘last words’) treated Edward’s deathbed commendation to Harold as legally decisive."
+          "tier": "schema",
+          "question": "Why could Harold Godwinson claim the English throne ahead of royal-blooded Edgar Aethling after Edward’s death?",
+          "q": "Why could Harold Godwinson claim the English throne ahead of royal-blooded Edgar Aethling after Edward’s death?",
+          "options": [
+            "Godwin estates, sub-regulus fame, and Edward’s dying hand outweighed a young landless nephew",
+            "Harold held closer royal descent from King Cnut than Edgar’s West Saxon bloodline",
+            "Queen Edith forced the Witan to crown Harold despite Edward naming William heir",
+            "Edgar Aethling sailed to Flanders with Tostig before Westminster Abbey was consecrated"
+          ],
+          "answer": "Godwin estates, sub-regulus fame, and Edward’s dying hand outweighed a young landless nephew",
+          "a": "Godwin estates, sub-regulus fame, and Edward’s dying hand outweighed a young landless nephew",
+          "explanation": "Anglo-Saxon succession favoured proven warrior leadership and dying royal nomination over a landless teenage claimant during crisis."
         }
       ],
       "exam_practice": {
@@ -3487,33 +3550,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "In what year did Harold Godwinson become Earl of Wessex after his father’s death?",
+            "question": "In what year did Harold Godwinson succeed his father as Earl of Wessex?",
             "answer": "1053",
-            "explanation": "From KT 1.2: Harold succeeded Earl Godwin as Earl of Wessex in spring 1053."
+            "explanation": "Earl Godwin died in April 1053 and Harold succeeded him as Earl of Wessex."
+          },
+          {
+            "stage": 1,
+            "question": "Which sister of Harold Godwinson was married to King Edward the Confessor?",
+            "answer": "Queen Edith",
+            "explanation": "Edward the Confessor married Godwin’s daughter Edith in 1045, though the marriage remained childless."
           },
           {
             "stage": 2,
-            "question": "Which local French count seized Harold Godwinson when storms blew him ashore in 1064?",
+            "question": "In what year did Harold Godwinson undertake his controversial embassy to Normandy?",
+            "answer": "1064",
+            "explanation": "Harold sailed from Bosham on his embassy across the Channel in 1064."
+          },
+          {
+            "stage": 2,
+            "question": "Which local ruler seized Harold for ransom when Channel winds drove his ship ashore?",
             "answer": "Count Guy of Ponthieu",
-            "explanation": "From KT 1.2: Count Guy of Ponthieu imprisoned Harold until Duke William secured his release."
+            "explanation": "Count Guy of Ponthieu imprisoned Harold at Beaurain until Duke William demanded his release."
           },
           {
             "stage": 3,
-            "question": "Who did the Northumbrian rebels invite in October 1065 to replace Tostig as Earl of Northumbria?",
-            "answer": "Morcar",
-            "explanation": "From KT 1.2: Rebels invited Mercian noble Morcar, leading to Tostig’s exile in November 1065."
+            "question": "Against which rival territory did Harold campaign alongside Duke William during 1064?",
+            "answer": "Brittany",
+            "explanation": "Harold fought alongside William against Duke Conan II of Brittany, including the siege of Dinan."
           },
           {
             "stage": 4,
-            "question": "On what exact date did King Edward the Confessor die?",
-            "answer": "5 January 1066",
-            "explanation": "From KT 1.2: Edward the Confessor died childless on 5 January 1066."
+            "question": "When did the Northumbrian rising against Earl Tostig break out in York?",
+            "answer": "October 1065",
+            "explanation": "Rebel northern thegns marched into York in October 1065 while Tostig was hunting in Wiltshire with the King."
           },
           {
             "stage": 5,
-            "question": "What was the blood-price wergild of an Anglo-Saxon warrior thegn?",
-            "answer": "1,200 shillings",
-            "explanation": "From KT 1.1: A thegn’s wergild stood at 1,200 shillings compared with 200 shillings for a ceorl."
+            "question": "On what exact date did King Edward the Confessor die?",
+            "answer": "5 January 1066",
+            "explanation": "Edward the Confessor died on 5 January 1066, triggering the succession crisis."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Harold Godwinson’s coastal shipwreck in Normandy create lasting political danger for England?",
+            "answer": "Accepting weapons as a vassal and swearing on relics meant breaking oaths later",
+            "explanation": "Receiving arms as William’s vassal and swearing a solemn relic oath at Bayeux handed Normandy a potent propaganda weapon in 1066."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did the northern rising of 1065 leave England divided on the eve of invasion?",
+            "answer": "Confirming rebel demands and ordering exile avoided civil war yet sparked plotting revenge",
+            "explanation": "Backing northern rebels over Tostig prevented civil war in 1065, but created an embittered exile eager to bring foreign invaders."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why could Harold Godwinson claim the English throne ahead of royal-blooded Edgar Aethling after Edward’s death?",
+            "answer": "Godwin estates, sub-regulus fame, and Edward’s dying hand outweighed a young landless nephew",
+            "explanation": "Anglo-Saxon succession favoured proven warrior leadership and dying royal nomination over a landless teenage claimant during crisis."
           }
         ]
       },
@@ -3580,12 +3676,12 @@
           "q": "Where was Harold Godwinson crowned King on 6 January 1066?",
           "options": [
             "Winchester Cathedral",
-            "Westminster Abbey",
+            "In London right after Edward’s burial",
             "Canterbury Cathedral",
             "York Minster"
           ],
-          "answer": "Westminster Abbey",
-          "a": "Westminster Abbey",
+          "answer": "In London right after Edward’s burial",
+          "a": "In London right after Edward’s burial",
           "explanation": "Harold was crowned at newly consecrated Westminster Abbey on 6 January 1066."
         },
         {
@@ -3618,17 +3714,22 @@
         },
         {
           "stage": 2,
-          "question": "Why did King Harold have to disband his southern fyrd and fleet on 8 September 1066?",
-          "q": "Why did King Harold have to disband his southern fyrd and fleet on 8 September 1066?",
-          "options": [
-            "A formal truce had been signed with Duke William until the following spring",
-            "Provisions had run out and men needed to bring in the autumn harvest",
-            "Early September gales had wrecked William’s transports along the French coast",
-            "The Witan ordered Harold to dismiss coastal levies and sail straight for Norway"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Provisions had run out and men needed to bring in the autumn harvest",
-          "a": "Provisions had run out and men needed to bring in the autumn harvest",
-          "explanation": "After four months under arms, food supplies were exhausted and fyrd service limits had expired."
+          "tier": "schema",
+          "question": "How did Harold prepare against multiple overseas rivals before September 1066 undid his plans?",
+          "q": "How did Harold prepare against multiple overseas rivals before September 1066 undid his plans?",
+          "options": [
+            "Northern marriage alliances and coastal watch held strong until exhausted food disbanded troops",
+            "Harold bribed Pope Alexander II with Wessex silver to cancel William’s consecrated banner",
+            "English warships raided Normandy all summer after Halley’s Comet appeared in April 1066",
+            "Southern shire levies stayed mobilised through October harvesting crops along coastal forts"
+          ],
+          "answer": "Northern marriage alliances and coastal watch held strong until exhausted food disbanded troops",
+          "a": "Northern marriage alliances and coastal watch held strong until exhausted food disbanded troops",
+          "explanation": "Marrying Ealdgyth secured northern backing and guarding the Channel checked invasion until harvest needs and empty rations forced disbandment."
         },
         {
           "stage": 3,
@@ -3716,17 +3817,22 @@
         },
         {
           "stage": 4,
-          "question": "Why were Hardrada and Tostig’s Vikings vulnerable when Harold attacked at Stamford Bridge?",
-          "q": "Why were Hardrada and Tostig’s Vikings vulnerable when Harold attacked at Stamford Bridge?",
-          "options": [
-            "They had marched out without wooden shields, spears, or two-handed battleaxes",
-            "They had left their chainmail shirts and a third of their men back at their ships",
-            "Their longships had drifted down the Humber estuary leaving no retreat route",
-            "Earl Tostig switched sides mid-morning and ordered his own men to lay down their arms"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "They had left their chainmail shirts and a third of their men back at their ships",
-          "a": "They had left their chainmail shirts and a third of their men back at their ships",
-          "explanation": "Expecting peaceful hostage handovers on a warm day, the Vikings had left their mail armour at Riccall."
+          "tier": "schema",
+          "question": "Why did Viking invaders triumph outside York yet suffer total defeat five days later?",
+          "q": "Why did Viking invaders triumph outside York yet suffer total defeat five days later?",
+          "options": [
+            "Deep marshland drowned English earls before Harold marched from London past lightly armed troops",
+            "York’s Roman walls collapsed during the siege, leaving Norwegian warriors trapped inside towers",
+            "Northern levies arrived in time at Stamford Bridge wearing fresh chainmail from London",
+            "Harald Hardrada sent two hundred warships home to Norway before marching toward Riccall"
+          ],
+          "answer": "Deep marshland drowned English earls before Harold marched from London past lightly armed troops",
+          "a": "Deep marshland drowned English earls before Harold marched from London past lightly armed troops",
+          "explanation": "Leaving York’s walls doomed Edwin and Morcar at Gate Fulford, yet overconfidence led Hardrada to leave mail shirts behind at Stamford Bridge."
         },
         {
           "stage": 4,
@@ -3772,17 +3878,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did Earls Edwin and Morcar fail to fight alongside Harold at Hastings on 14 October?",
-          "q": "Why did Earls Edwin and Morcar fail to fight alongside Harold at Hastings on 14 October?",
-          "options": [
-            "Both brothers were captured at Gate Fulford and held prisoner inside Hardrada’s Riccall camp",
-            "Their northern levies were badly mauled at Gate Fulford and lagged behind Harold’s rapid march south",
-            "They sailed across the North Sea to Flanders with Tostig’s surviving fleet after 25 September",
-            "King Harold dismissed the northern earls in York because he doubted their loyalty to Wessex"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Their northern levies were badly mauled at Gate Fulford and lagged behind Harold’s rapid march south",
-          "a": "Their northern levies were badly mauled at Gate Fulford and lagged behind Harold’s rapid march south",
-          "explanation": "Heavy casualties at Gate Fulford and Harold’s refusal to wait in London meant northern troops never arrived at Senlac."
+          "tier": "schema",
+          "question": "How did defeating Norway in Yorkshire help clear Duke William’s path in southern England?",
+          "q": "How did defeating Norway in Yorkshire help clear Duke William’s path in southern England?",
+          "options": [
+            "Drained housecarls, shattered northern levies, and southern winds let William land completely unopposed",
+            "Viking survivors sailed straight south to join Norman knights landing along Sussex shores",
+            "Northern armies marched swiftly beside Harold to hold southern ports throughout late September",
+            "Stamford Bridge convinced King Harold to wait quietly inside London for fresh levies"
+          ],
+          "answer": "Drained housecarls, shattered northern levies, and southern winds let William land completely unopposed",
+          "a": "Drained housecarls, shattered northern levies, and southern winds let William land completely unopposed",
+          "explanation": "Hard fighting drained elite troops and northern allies while wind shifts let William’s 700 ships cross unopposed—and bred fatal overconfidence."
         },
         {
           "stage": 5,
@@ -4801,33 +4912,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "On what date did Harald Hardrada and Tostig defeat Edwin and Morcar at the Battle of Gate Fulford?",
-            "answer": "20 September 1066",
-            "explanation": "From KT 1.3: Gate Fulford was fought outside York on 20 September 1066."
+            "question": "Which of the four 1066 claimants was the teenage grandson of King Edmund Ironside?",
+            "answer": "Edgar Aethling",
+            "explanation": "Edgar Aethling (~14) held the direct royal Wessex bloodline."
+          },
+          {
+            "stage": 1,
+            "question": "Upon what basis did Norwegian King Harald Hardrada claim the English crown in 1066?",
+            "answer": "A 1038 succession pact between King Magnus of Norway and King Harthacnut",
+            "explanation": "Hardrada claimed he inherited Magnus’s 1038 mutual-succession agreement with Danish-English King Harthacnut."
           },
           {
             "stage": 2,
-            "question": "On what date did King Harold defeat and kill Hardrada and Tostig at Stamford Bridge?",
-            "answer": "25 September 1066",
-            "explanation": "From KT 1.3: Five days after Fulford, Harold won Stamford Bridge on 25 September 1066."
+            "question": "Where was Harold Godwinson crowned King on 6 January 1066?",
+            "answer": "In London right after Edward’s burial",
+            "explanation": "Harold was crowned at newly consecrated Westminster Abbey on 6 January 1066."
+          },
+          {
+            "stage": 2,
+            "question": "Whose sister, Ealdgyth, did King Harold marry in early 1066 to cement northern loyalty?",
+            "answer": "Earls Edwin and Morcar’s sister",
+            "explanation": "Marrying Ealdgyth bound the powerful Mercian and Northumbrian earls to Harold’s new reign."
           },
           {
             "stage": 3,
-            "question": "Why did Harold disband his southern coastal fyrd and fleet on 8 September 1066?",
-            "answer": "Food supplies ran out and harvest service expired",
-            "explanation": "From KT 1.3: Four months on watch exhausted provisions and forty-day fyrd obligations."
+            "question": "Roughly how many warships carried Harald Hardrada’s army to Yorkshire in September 1066?",
+            "answer": "Around 300 ships",
+            "explanation": "Hardrada sailed with roughly 300 longships carrying around 8,000–10,000 warriors."
           },
           {
             "stage": 4,
-            "question": "Who sent Duke William a consecrated papal banner to bless the 1066 Norman invasion?",
-            "answer": "Pope Alexander II",
-            "explanation": "From KT 1.3: Pope Alexander II backed William’s claim to punish perjury and reform the English Church."
+            "question": "Roughly how far did King Harold march from London to Yorkshire in five days?",
+            "answer": "Around 185 miles",
+            "explanation": "Harold’s army covered roughly 185 miles up Roman Ermine Street in five days."
           },
           {
             "stage": 5,
-            "question": "Upon what sacred objects at Bayeux had Harold sworn his 1064 oath to Duke William?",
-            "answer": "Two reliquaries of saints’ relics",
-            "explanation": "From KT 1.2: Bayeux Tapestry Scene 23 shows Harold touching two reliquaries."
+            "question": "Why had William’s fleet remained stuck in northern France throughout August and most of September?",
+            "answer": "Unfavourable northerly winds across the English Channel",
+            "explanation": "Adverse Channel winds pinned William’s fleet at Dives and Saint-Valery until 27 September—luckily after Harold disbanded his fleet."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Harold prepare against multiple overseas rivals before September 1066 undid his plans?",
+            "answer": "Northern marriage alliances and coastal watch held strong until exhausted food disbanded troops",
+            "explanation": "Marrying Ealdgyth secured northern backing and guarding the Channel checked invasion until harvest needs and empty rations forced disbandment."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Viking invaders triumph outside York yet suffer total defeat five days later?",
+            "answer": "Deep marshland drowned English earls before Harold marched from London past lightly armed troops",
+            "explanation": "Leaving York’s walls doomed Edwin and Morcar at Gate Fulford, yet overconfidence led Hardrada to leave mail shirts behind at Stamford Bridge."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did defeating Norway in Yorkshire help clear Duke William’s path in southern England?",
+            "answer": "Drained housecarls, shattered northern levies, and southern winds let William land completely unopposed",
+            "explanation": "Hard fighting drained elite troops and northern allies while wind shifts let William’s 700 ships cross unopposed—and bred fatal overconfidence."
           }
         ]
       },
@@ -4848,17 +4992,22 @@
         },
         {
           "stage": 1,
-          "question": "Why did William order his soldiers to burn and pillage surrounding Sussex villages before 14 October?",
-          "q": "Why did William order his soldiers to burn and pillage surrounding Sussex villages before 14 October?",
-          "options": [
-            "His fleet had run short of timber and iron nails needed to repair damaged transport ships",
-            "Sussex lay in Harold’s personal earldom of Wessex, provoking Harold into rapid open battle",
-            "He intended to scorch Pevensey Bay and sail his whole army straight back to Normandy",
-            "Pope Alexander II had ordered every English coastal shire burnt as penance for perjury"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Sussex lay in Harold’s personal earldom of Wessex, provoking Harold into rapid open battle",
-          "a": "Sussex lay in Harold’s personal earldom of Wessex, provoking Harold into rapid open battle",
-          "explanation": "Ravaging Harold’s own Wessex estates challenged his lordly honour and lured him toward Hastings."
+          "tier": "schema",
+          "question": "Why did Duke William’s Sussex strategy force a decisive battle despite Gyrth’s warning to wait?",
+          "q": "Why did Duke William’s Sussex strategy force a decisive battle despite Gyrth’s warning to wait?",
+          "options": [
+            "Every torched manor challenged Harold’s honour and brought his army south before fresh archers",
+            "Norman ships blocked the River Thames so English levies could never gather near London",
+            "Gyrth marched northern archers toward Caldbec Hill before King Harold left Yorkshire",
+            "William marched swiftly inland toward Winchester to seize England’s royal silver treasury first"
+          ],
+          "answer": "Every torched manor challenged Harold’s honour and brought his army south before fresh archers",
+          "a": "Every torched manor challenged Harold’s honour and brought his army south before fresh archers",
+          "explanation": "Ravaging Harold’s home earldom stung his pride as king and lured him into rushing south after barely five days in London."
         },
         {
           "stage": 1,
@@ -5016,17 +5165,22 @@
         },
         {
           "stage": 4,
-          "question": "How did Norman archers change their shooting late in the afternoon to weaken the thinned shield wall?",
-          "q": "How did Norman archers change their shooting late in the afternoon to weaken the thinned shield wall?",
-          "options": [
-            "They soaked arrow tips in burning pitch to set the defenders’ limewood shields ablaze",
-            "They lofted high-angled volleys steep into the air to plunge onto English heads and faces",
-            "They dropped their short bows and charged straight uphill armed only with swords",
-            "They aimed flat low shots exclusively at Harold’s standard bearers behind the crest of the hill"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "They lofted high-angled volleys steep into the air to plunge onto English heads and faces",
-          "a": "They lofted high-angled volleys steep into the air to plunge onto English heads and faces",
-          "explanation": "High-arching volleys forced defenders to raise shields overhead, exposing bodies to cavalry charges."
+          "tier": "schema",
+          "question": "How did Norman knights finally crack the unbroken English shield wall late on 14 October?",
+          "q": "How did Norman knights finally crack the unbroken English shield wall late on 14 October?",
+          "options": [
+            "Deliberate feigned retreats thinned defenders while plunging high arrows exposed flanks before dusk",
+            "Breton horsemen rode straight uphill through two-handed Danish axes to capture the royal standard",
+            "English housecarls charged down Senlac Hill at dawn to pursue fleeing archers",
+            "Bishop Odo led Flemish infantry around Tramecourt woods before noon to surround Harold"
+          ],
+          "answer": "Deliberate feigned retreats thinned defenders while plunging high arrows exposed flanks before dusk",
+          "a": "Deliberate feigned retreats thinned defenders while plunging high arrows exposed flanks before dusk",
+          "explanation": "Pretending to flee drew overeager defenders out of the shield wall, while overhead archery forced raised shields and opened lethal gaps."
         },
         {
           "stage": 4,
@@ -5086,17 +5240,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did William loop west via Wallingford to Berkhamsted instead of storming London Bridge head-on?",
-          "q": "Why did William loop west via Wallingford to Berkhamsted instead of storming London Bridge head-on?",
-          "options": [
-            "Autumn Thames floods had swept away London Bridge, forcing his cavalry to search upstream for shallow fords",
-            "Burning a wide ring of manors cut London’s food supplies and intimidated the earls without costly street fighting",
-            "He hoped to hold an ancient Saxon coronation inside Oxford before marching on Winchester’s royal treasury",
-            "Two hundred Danish warships blocked the Thames estuary, preventing Norman supply vessels from reaching Southwark"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Burning a wide ring of manors cut London’s food supplies and intimidated the earls without costly street fighting",
-          "a": "Burning a wide ring of manors cut London’s food supplies and intimidated the earls without costly street fighting",
-          "explanation": "Scorched-earth encirclement isolated London and threatened nobles’ estates until they submitted."
+          "tier": "schema",
+          "question": "How did Duke William turn battlefield victory into London’s bloodless December surrender?",
+          "q": "How did Duke William turn battlefield victory into London’s bloodless December surrender?",
+          "options": [
+            "Looping west across the Thames and burning manors cut London’s vital food supplies",
+            "Norman horsemen stormed fortified London Bridge directly on the day after Hastings",
+            "Edgar Aethling fled to Scotland while Bishop Odo bribed London burgesses with gold",
+            "Archbishop Ealdred crowned Duke William inside Canterbury Cathedral before the Witan submitted"
+          ],
+          "answer": "Looping west across the Thames and burning manors cut London’s vital food supplies",
+          "a": "Looping west across the Thames and burning manors cut London’s vital food supplies",
+          "explanation": "Instead of costly street fighting at London Bridge, William isolated the capital by seizing Winchester, ravaging shires, and circling to Berkhamsted."
         },
         {
           "stage": 5,
@@ -6290,33 +6449,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "On what exact date did Duke William win the Battle of Hastings?",
-            "answer": "14 October 1066",
-            "explanation": "From KT 1.4: The Battle of Hastings was fought on Saturday 14 October 1066."
+            "question": "Where did Duke William build an immediate timber castle after landing at Pevensey on 28 September 1066?",
+            "answer": "Pevensey and Hastings",
+            "explanation": "William fortified Roman Pevensey and erected a prefabricated timber motte castle at Hastings."
           },
           {
             "stage": 2,
-            "question": "What cavalry tactic did William use twice in the afternoon at Hastings to lure English troops off Senlac Hill?",
-            "answer": "The feigned retreat",
-            "explanation": "From KT 1.4: Pretending to flee drew fyrd defenders onto flatter ground where knights encircled them."
+            "question": "On what exact date was the Battle of Hastings fought?",
+            "answer": "14 October 1066",
+            "explanation": "The Battle of Hastings lasted from roughly 9 a.m. until dusk on Saturday 14 October 1066."
+          },
+          {
+            "stage": 2,
+            "question": "What major troop type was virtually absent from King Harold’s army on Senlac Hill?",
+            "answer": "Archers and mounted cavalry",
+            "explanation": "Harold’s hasty march left him with virtually no archers and an all-infantry force fighting on foot."
           },
           {
             "stage": 3,
-            "question": "Which royal treasury city surrendered to William alongside Queen Edith during the March on London?",
-            "answer": "Winchester",
-            "explanation": "From KT 1.4: Securing Winchester gave William control of late Anglo-Saxon royal tax reserves."
-          },
-          {
-            "stage": 4,
-            "question": "Who did the Witan in London briefly proclaim king immediately after Harold’s death?",
-            "answer": "Edgar Aethling",
-            "explanation": "From KT 1.4: Teenage prince Edgar Aethling was proclaimed in London before submitting in December."
+            "question": "Which wing of William’s army panicked and fled down Senlac Hill around midday?",
+            "answer": "The Breton left wing",
+            "explanation": "Breton troops on William’s left wing broke down the slope, triggering rumours of William’s death."
           },
           {
             "stage": 5,
-            "question": "What were fortified Anglo-Saxon market and mint towns called before 1066?",
-            "answer": "Burhs",
-            "explanation": "From KT 1.1: Anglo-Saxon burhs sheltered whole town communities behind earth ramparts."
+            "question": "Who did the Witan in London initially proclaim king after hearing of Harold’s death at Hastings?",
+            "answer": "Edgar Aethling",
+            "explanation": "Surviving English earls, bishops, and Londoners rallied briefly around fourteen-year-old Edgar Aethling."
+          },
+          {
+            "stage": 3,
+            "question": "How did Duke William halt the midday panic when rumours spread that he had been killed?",
+            "answer": "He rode across his lines pushing back his nasal helmet so men could see his face",
+            "explanation": "Depicted in Bayeux Scene 55, William lifted his helmet shouting that he lived and would conquer with God’s help."
+          },
+          {
+            "stage": 4,
+            "question": "How did William adapt his afternoon tactics after seeing what happened to pursuing English fyrd men?",
+            "answer": "He ordered two deliberate feigned cavalry retreats to lure more defenders off the ridge",
+            "explanation": "Deliberate feigned retreats repeatedly stripped away sections of Harold’s shield wall."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Duke William’s Sussex strategy force a decisive battle despite Gyrth’s warning to wait?",
+            "answer": "Every torched manor challenged Harold’s honour and brought his army south before fresh archers",
+            "explanation": "Ravaging Harold’s home earldom stung his pride as king and lured him into rushing south after barely five days in London."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did Norman knights finally crack the unbroken English shield wall late on 14 October?",
+            "answer": "Deliberate feigned retreats thinned defenders while plunging high arrows exposed flanks before dusk",
+            "explanation": "Pretending to flee drew overeager defenders out of the shield wall, while overhead archery forced raised shields and opened lethal gaps."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Duke William turn battlefield victory into London’s bloodless December surrender?",
+            "answer": "Looping west across the Thames and burning manors cut London’s vital food supplies",
+            "explanation": "Instead of costly street fighting at London Bridge, William isolated the capital by seizing Winchester, ravaging shires, and circling to Berkhamsted."
           }
         ]
       },
@@ -6383,12 +6575,12 @@
           "q": "On what legal pretext did William confiscate all estates belonging to the Godwin family and Hastings fighters?",
           "options": [
             "They had withheld annual church tithes and Peter’s Pence payments due to Rome",
-            "Anyone taking up arms against Edward’s rightful heir had committed treason",
+            "Anyone fighting beside Harold on Senlac Hill committed treason",
             "Pope Alexander II had transferred legal ownership of all English soil to Normandy",
             "Ancient Wessex custom forfeited every earl’s estates whenever a dynasty changed"
           ],
-          "answer": "Anyone taking up arms against Edward’s rightful heir had committed treason",
-          "a": "Anyone taking up arms against Edward’s rightful heir had committed treason",
+          "answer": "Anyone fighting beside Harold on Senlac Hill committed treason",
+          "a": "Anyone fighting beside Harold on Senlac Hill committed treason",
           "explanation": "Backdating his rightful reign to 5 January 1066 turned everyone who fought at Hastings into a traitor."
         },
         {
@@ -6421,17 +6613,22 @@
         },
         {
           "stage": 2,
-          "question": "Which two trusted Normans did William leave behind as regents in England during 1067?",
-          "q": "Which two trusted Normans did William leave behind as regents in England during 1067?",
-          "options": [
-            "Lanfranc and Robert Curthose",
-            "Bishop Odo of Bayeux and William FitzOsbern",
-            "Ralph de Gael and Roger de Breteuil",
-            "Robert Cumin and Walkelin"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Bishop Odo of Bayeux and William FitzOsbern",
-          "a": "Bishop Odo of Bayeux and William FitzOsbern",
-          "explanation": "Half-brother Bishop Odo in Kent and friend William FitzOsbern governed harshly during William’s absence."
+          "tier": "schema",
+          "question": "How did King William balance punishment and conciliation immediately after his Christmas coronation?",
+          "q": "How did King William balance punishment and conciliation immediately after his Christmas coronation?",
+          "options": [
+            "Confiscating Hastings rebel estates rewarded followers while hostages and titles kept earls quiet",
+            "William stripped Edwin and Morcar immediately and executed all English thegns in London",
+            "Absent English warriors lost every acre without any chance to redeem lands for cash",
+            "Norman barons paid heavy geld taxes so London citizens could receive Godwin manors"
+          ],
+          "answer": "Confiscating Hastings rebel estates rewarded followers while hostages and titles kept earls quiet",
+          "a": "Confiscating Hastings rebel estates rewarded followers while hostages and titles kept earls quiet",
+          "explanation": "Treating Harold’s allies as traitors funded baronial rewards while confirming cooperative earls—and taking gilded hostages to Normandy—bought time."
         },
         {
           "stage": 3,
@@ -6477,17 +6674,22 @@
         },
         {
           "stage": 3,
-          "question": "Which special privilege distinguished Marcher earls from earls elsewhere in Norman England?",
-          "q": "Which special privilege distinguished Marcher earls from earls elsewhere in Norman England?",
-          "options": [
-            "Right to mint silver and gold pennies carrying their own image across western England",
-            "Exemption from royal geld tax and freedom to build castles and run courts without royal licence",
-            "Automatic hereditary command over the King’s southern fleet and all Cinque Ports",
-            "Power to appoint or depose Welsh and English bishops freely without seeking royal or papal permission"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Exemption from royal geld tax and freedom to build castles and run courts without royal licence",
-          "a": "Exemption from royal geld tax and freedom to build castles and run courts without royal licence",
-          "explanation": "Retaining taxes locally and building castles freely let Marcher earls react instantly to border raids."
+          "tier": "schema",
+          "question": "Why did King William grant Marcher earls sweeping powers he denied lords inside central England?",
+          "q": "Why did King William grant Marcher earls sweeping powers he denied lords inside central England?",
+          "options": [
+            "Welsh borderlands needed trusted Marcher earls paying zero geld while building frontier castles",
+            "Marcher earls promised to pay double geld taxes into Winchester’s royal treasury yearly",
+            "English shire sheriffs refused to serve in western Mercia along the Welsh border",
+            "King William wanted Marcher earls to protect Anglo-Saxon burhs from Norman castle builders"
+          ],
+          "answer": "Welsh borderlands needed trusted Marcher earls paying zero geld while building frontier castles",
+          "a": "Welsh borderlands needed trusted Marcher earls paying zero geld while building frontier castles",
+          "explanation": "Volatile Welsh frontiers required trusted companions with full local authority, retained revenues, and castle-building speed to contain cross-border raids."
         },
         {
           "stage": 4,
@@ -6561,17 +6763,22 @@
         },
         {
           "stage": 5,
-          "question": "How did the core purpose of a Norman castle differ from an Anglo-Saxon burh?",
-          "q": "How did the core purpose of a Norman castle differ from an Anglo-Saxon burh?",
-          "options": [
-            "Burhs were small private prisons built by earls to intimidate nearby villages, whereas castles sheltered whole townsfolk from coastal raids",
-            "Burhs protected the whole local community against outside raiders, whereas castles were private strongholds controlling a hostile local population",
-            "Burhs featured tall stone keeps on raised earth mottes with removable bridges, whereas castles had only wide earthen banks around open markets",
-            "Burhs were erected solely along the mountainous Welsh borderlands, whereas castles were unfortified royal hunting lodges inside southern forests"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Burhs protected the whole local community against outside raiders, whereas castles were private strongholds controlling a hostile local population",
-          "a": "Burhs protected the whole local community against outside raiders, whereas castles were private strongholds controlling a hostile local population",
-          "explanation": "Burhs were public refuges; castles projected lordly military domination over conquered towns and shires."
+          "tier": "schema",
+          "question": "Why did Norman motte-and-bailey castles change local control more deeply than Anglo-Saxon burhs?",
+          "q": "Why did Norman motte-and-bailey castles change local control more deeply than Anglo-Saxon burhs?",
+          "options": [
+            "Unlike communal walled burhs, small private forts housed mounted knights dominating conquered shires",
+            "Motte-and-bailey castles sheltered whole town populations peacefully against foreign Viking raids",
+            "Norman engineers built stone keeps outside towns without ever demolishing English houses",
+            "Royal burhs kept thirty mounted knights ready inside elevated timber towers to police villages"
+          ],
+          "answer": "Unlike communal walled burhs, small private forts housed mounted knights dominating conquered shires",
+          "a": "Unlike communal walled burhs, small private forts housed mounted knights dominating conquered shires",
+          "explanation": "Whereas burhs defended whole English communities against outside attack, castles projected intimidating Norman cavalry power over rebellious locals."
         },
         {
           "stage": 5,
@@ -7596,33 +7803,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "Where did Edgar Aethling, Edwin, Morcar, and Ealdred submit to William in December 1066?",
+            "question": "Where did Edgar Aethling, Edwin, Morcar, and Archbishop Ealdred submit to William in December 1066?",
             "answer": "Berkhamsted",
-            "explanation": "From KT 2.1: English leaders swore loyalty at Berkhamsted before Christmas 1066."
+            "explanation": "Key surviving secular and church leaders submitted to William at Berkhamsted."
           },
           {
             "stage": 2,
-            "question": "Name the three Marcher earldoms created by William along the Welsh borderlands.",
-            "answer": "Chester, Shrewsbury, and Hereford",
-            "explanation": "From KT 2.1: Granted to Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern."
+            "question": "On what legal pretext did William confiscate all estates belonging to the Godwin family and Hastings fighters?",
+            "answer": "Anyone fighting beside Harold on Senlac Hill committed treason",
+            "explanation": "Backdating his rightful reign to 5 January 1066 turned everyone who fought at Hastings into a traitor."
           },
           {
             "stage": 3,
-            "question": "What was the steep artificial earth mound of an early Norman castle called?",
-            "answer": "The motte",
-            "explanation": "From KT 2.1: The earth motte supported the elevated wooden keep above the bailey."
+            "question": "Which three Marcher earldoms did William establish along the Welsh borderlands?",
+            "answer": "Chester, Shrewsbury, and Hereford",
+            "explanation": "Chester, Shrewsbury, and Hereford formed an armed buffer along the Welsh frontier."
+          },
+          {
+            "stage": 3,
+            "question": "Which Shropshire Anglo-Saxon thegn allied with Welsh princes to raid Herefordshire in 1067?",
+            "answer": "Eadric the Wild",
+            "explanation": "Dispossessed Shropshire landowner Eadric the Wild allied with Welsh rulers Bleddyn and Rhiwallon to burn Hereford."
           },
           {
             "stage": 4,
-            "question": "Roughly how many castles were built across England during William’s reign?",
+            "question": "Roughly how many castles were constructed across England during William’s reign?",
             "answer": "Around 500 castles",
-            "explanation": "From KT 2.1: Around 500 castles secured towns, roads, and borderlands."
+            "explanation": "Historians estimate roughly 500 castles—mostly earth-and-timber motte-and-baileys—studded Norman England."
           },
           {
             "stage": 5,
-            "question": "Which two Normans served as regents in England during William’s 1067 visit to Normandy?",
-            "answer": "Bishop Odo of Bayeux and William FitzOsbern",
-            "explanation": "From KT 2.1: Their harsh rule and tolerance of looting fuelled English resentment."
+            "question": "How many urban homes were demolished in Lincoln to clear space for William’s royal castle?",
+            "answer": "166 houses",
+            "explanation": "Domesday Book records 166 houses demolished for Lincoln Castle (and 113 in Norwich)."
+          },
+          {
+            "stage": 2,
+            "question": "How did William raise urgent cash in early 1067 to pay off his foreign mercenaries?",
+            "answer": "By levying a heavy nationwide geld tax across England",
+            "explanation": "William immediately used England’s efficient Anglo-Saxon geld machinery to raise heavy cash sums."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did King William balance punishment and conciliation immediately after his Christmas coronation?",
+            "answer": "Confiscating Hastings rebel estates rewarded followers while hostages and titles kept earls quiet",
+            "explanation": "Treating Harold’s allies as traitors funded baronial rewards while confirming cooperative earls—and taking gilded hostages to Normandy—bought time."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did King William grant Marcher earls sweeping powers he denied lords inside central England?",
+            "answer": "Welsh borderlands needed trusted Marcher earls paying zero geld while building frontier castles",
+            "explanation": "Volatile Welsh frontiers required trusted companions with full local authority, retained revenues, and castle-building speed to contain cross-border raids."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Norman motte-and-bailey castles change local control more deeply than Anglo-Saxon burhs?",
+            "answer": "Unlike communal walled burhs, small private forts housed mounted knights dominating conquered shires",
+            "explanation": "Whereas burhs defended whole English communities against outside attack, castles projected intimidating Norman cavalry power over rebellious locals."
           }
         ]
       },
@@ -7783,17 +8023,22 @@
         },
         {
           "stage": 3,
-          "question": "How did William split the dangerous Anglo-Danish alliance in Yorkshire during winter 1069–70?",
-          "q": "How did William split the dangerous Anglo-Danish alliance in Yorkshire during winter 1069–70?",
-          "options": [
-            "He assembled a southern English fleet and sank the Danish warships off the Humber mouth",
-            "He paid Osbjorn and the Danes silver to leave in spring while allowing coastal foraging",
-            "He granted all of Yorkshire permanently to King Sweyn as an independent Danish earldom",
-            "He pardoned Edgar Aethling and offered him the whole Earldom of Northumbria to desert Sweyn"
+          "stages": [
+            2,
+            3
           ],
-          "answer": "He paid Osbjorn and the Danes silver to leave in spring while allowing coastal foraging",
-          "a": "He paid Osbjorn and the Danes silver to leave in spring while allowing coastal foraging",
-          "explanation": "Paying off the Danes isolated English rebels so William could crush Yorkshire unimpeded."
+          "tier": "schema",
+          "question": "Why did northern defiance in 1069 pose a far graver threat than Exeter or Edwin’s revolt?",
+          "q": "Why did northern defiance in 1069 pose a far graver threat than Exeter or Edwin’s revolt?",
+          "options": [
+            "Slaughtering Cumin’s men and 240 Danish warships united northern rebels across York",
+            "Exeter’s citizens sailed north to join Countess Gytha inside Durham against Robert Cumin",
+            "King Sweyn Estrithson marched straight from York to besiege London with Scottish forces",
+            "Edwin and Morcar held Warwick Castle throughout 1069 while Welsh princes burned Winchester"
+          ],
+          "answer": "Slaughtering Cumin’s men and 240 Danish warships united northern rebels across York",
+          "a": "Slaughtering Cumin’s men and 240 Danish warships united northern rebels across York",
+          "explanation": "In 1069, slaughtering Cumin at Durham and 3,000 Normans at York combined native nobles with a massive Danish invasion fleet."
         },
         {
           "stage": 4,
@@ -7801,12 +8046,12 @@
           "q": "What personal grievance drove Lincolnshire thegn Hereward the Wake into rebellion in 1070?",
           "options": [
             "King William passed him over for Archbishop of Canterbury in favour of Abbot Lanfranc of Caen",
-            "Returning from exile, he found his Bourne family lands given to a Norman and his brother killed",
+            "His Lincolnshire estates were given to a Norman lord",
             "William broke an earlier promise to grant him the Marcher Earldom of Chester along the Welsh border",
             "He tried to expel King Sweyn’s Danish raiders after they burned his Fenland monastery at Ely"
           ],
-          "answer": "Returning from exile, he found his Bourne family lands given to a Norman and his brother killed",
-          "a": "Returning from exile, he found his Bourne family lands given to a Norman and his brother killed",
+          "answer": "His Lincolnshire estates were given to a Norman lord",
+          "a": "His Lincolnshire estates were given to a Norman lord",
           "explanation": "Expropriation of his Lincolnshire patrimony and Norman Abbot Turold’s appointment sparked Hereward’s revolt."
         },
         {
@@ -7839,17 +8084,23 @@
         },
         {
           "stage": 4,
-          "question": "How did William’s forces finally break onto the marsh-ringed Isle of Ely in 1071?",
-          "q": "How did William’s forces finally break onto the marsh-ringed Isle of Ely in 1071?",
-          "options": [
-            "Waiting until midwinter ice froze the Fenland waters solid enough to carry heavy cavalry across",
-            "Local Ely monks showed Norman troops secret dry paths across the marshes to save their abbey estates",
-            "Floating wooden siege towers and stone-throwing catapults up the River Ouse directly against Ely’s walls",
-            "Promising Earl Morcar his old Northumbrian earldom back if he opened the western marsh causeway"
+          "stages": [
+            1,
+            2,
+            4
           ],
-          "answer": "Local Ely monks showed Norman troops secret dry paths across the marshes to save their abbey estates",
-          "a": "Local Ely monks showed Norman troops secret dry paths across the marshes to save their abbey estates",
-          "explanation": "Fearful of losing all off-island abbey manors, Ely’s monks guided William’s soldiers onto the island."
+          "tier": "schema",
+          "question": "How did William repeatedly break stubborn English strongholds from Exeter in 1068 to Ely in 1071?",
+          "q": "How did William repeatedly break stubborn English strongholds from Exeter in 1068 to Ely in 1071?",
+          "options": [
+            "Undermining city walls, planting castles, paying Danes off, and crossing secret marsh paths",
+            "Starving every English city with royal fleets until local bishops surrendered all hostages",
+            "Granting generous tax cuts and marrying Norman princesses to every rebel leader",
+            "Relying exclusively on French mercenaries while disbanding all southern English fyrd levies"
+          ],
+          "answer": "Undermining city walls, planting castles, paying Danes off, and crossing secret marsh paths",
+          "a": "Undermining city walls, planting castles, paying Danes off, and crossing secret marsh paths",
+          "explanation": "Relentless winter marches, strategic castle-building, diplomatic silver payoffs to Denmark, and exploiting local betrayals defeated each isolated rising."
         },
         {
           "stage": 5,
@@ -7857,12 +8108,12 @@
           "q": "What happened to Earl Edwin in 1071 while trying to reach Scotland to seek help?",
           "options": [
             "He married King Malcolm III’s sister and spent the rest of his life at the Scottish court",
-            "He was betrayed and killed by his own followers while trapped by a high tide",
+            "He was killed fleeing north in 1071",
             "He rallied Northumbrian rebels to capture Durham Castle before sailing safely to Denmark",
             "He escaped via Scarborough with English housecarls to join the Byzantine imperial guard"
           ],
-          "answer": "He was betrayed and killed by his own followers while trapped by a high tide",
-          "a": "He was betrayed and killed by his own followers while trapped by a high tide",
+          "answer": "He was killed fleeing north in 1071",
+          "a": "He was killed fleeing north in 1071",
           "explanation": "Edwin’s death and Morcar’s imprisonment eliminated the two Mercian brother-earls."
         },
         {
@@ -7881,17 +8132,22 @@
         },
         {
           "stage": 5,
-          "question": "Which structural weakness crippled Anglo-Saxon resistance across 1068–71?",
-          "q": "Which structural weakness crippled Anglo-Saxon resistance across 1068–71?",
-          "options": [
-            "Royal arsenals at Winchester held all English iron weapons, leaving rebels armed only with wooden farm tools",
-            "Rebellions flared sequentially in separate regions with divided aims rather than uniting behind one strong leader",
-            "Every Anglo-Saxon bishop including Wulfstan and Ealdred excommunicated Edgar Aethling inside Westminster Abbey",
-            "King Malcolm III of Scotland signed a mutual alliance with King William and returned Edgar Aethling in chains to London"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Rebellions flared sequentially in separate regions with divided aims rather than uniting behind one strong leader",
-          "a": "Rebellions flared sequentially in separate regions with divided aims rather than uniting behind one strong leader",
-          "explanation": "Uncoordinated regional risings let William march rapidly from south-west to midlands, north, and Fens in turn."
+          "tier": "schema",
+          "question": "Why did regional English rebellions between 1068 and 1071 ultimately fail to unseat King William?",
+          "q": "Why did regional English rebellions between 1068 and 1071 ultimately fail to unseat King William?",
+          "options": [
+            "English rebels lacked one united leader while silver-seeking Danish fleets deserted local allies",
+            "Anglo-Saxon rebels had far too many knights who refused to fight in winter mud",
+            "Scottish King Malcolm arrested Edgar Aethling and handed Hereward’s Fenland army to William",
+            "Pope Alexander II sent fresh Italian mercenaries to garrison Rougemont and Warwick castles"
+          ],
+          "answer": "English rebels lacked one united leader while silver-seeking Danish fleets deserted local allies",
+          "a": "English rebels lacked one united leader while silver-seeking Danish fleets deserted local allies",
+          "explanation": "Disjointed regional risings never coalesced under one commander, letting William crush or buy off threats one by one."
         },
         {
           "stage": 5,
@@ -8914,33 +9170,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "Who led the eighteen-day defiance of Exeter against King William in early 1068?",
-            "answer": "Countess Gytha (King Harold’s mother)",
-            "explanation": "From KT 2.2: Gytha rallied Exeter before escaping by sea as William built Rougemont Castle."
+            "question": "Which member of the House of Godwin rallied resistance inside walled Exeter in early 1068?",
+            "answer": "Countess Gytha (Harold’s mother)",
+            "explanation": "Grieving Countess Gytha rallied Exeter and south-western thegns against geld taxes and fealty."
+          },
+          {
+            "stage": 1,
+            "question": "How long did King William’s winter siege of Exeter last in early 1068?",
+            "answer": "Eighteen days",
+            "explanation": "Exeter negotiated surrender after an eighteen-day siege in early 1068."
           },
           {
             "stage": 2,
-            "question": "Where were Norman Earl Robert Cumin and 700 soldiers burned and slain in January 1069?",
-            "answer": "Durham",
-            "explanation": "From KT 2.2: Cumin’s looting provoked a dawn uprising in Durham."
+            "question": "What personal promise did Earl Edwin accuse King William of breaking before the 1068 revolt?",
+            "answer": "Allowing Edwin to marry William’s daughter",
+            "explanation": "William withheld his promised daughter while carving Marcher lands out of Edwin’s Mercia."
+          },
+          {
+            "stage": 2,
+            "question": "Which new castle built by William on his march north in 1068 caused Edwin and Morcar to surrender immediately?",
+            "answer": "Warwick Castle",
+            "explanation": "Building Warwick Castle straight across Mercia broke Edwin and Morcar’s nerve without a battle."
           },
           {
             "stage": 3,
-            "question": "Which King of Denmark sent 240 ships up the Humber in September 1069?",
-            "answer": "King Sweyn Estrithson",
-            "explanation": "From KT 2.2: Sweyn’s fleet joined Edgar Aethling at York before accepting William’s silver."
+            "question": "Where were Norman Earl Robert Cumin and hundreds of his soldiers killed in January 1069?",
+            "answer": "Durham",
+            "explanation": "After Cumin’s troops looted Durham, Northumbrians burned him inside the bishop’s house."
           },
           {
             "stage": 4,
-            "question": "On which marsh-ringed Cambridgeshire island did Hereward the Wake make his 1070–71 stand?",
-            "answer": "The Isle of Ely",
-            "explanation": "From KT 2.2: Hereward and Earl Morcar held Ely until monks revealed secret marsh paths."
+            "question": "What personal grievance drove Lincolnshire thegn Hereward the Wake into rebellion in 1070?",
+            "answer": "His Lincolnshire estates were given to a Norman lord",
+            "explanation": "Expropriation of his Lincolnshire patrimony and Norman Abbot Turold’s appointment sparked Hereward’s revolt."
           },
           {
             "stage": 5,
-            "question": "How many houses were demolished in Lincoln to clear space for William’s royal castle?",
-            "answer": "166 houses",
-            "explanation": "From KT 2.1: Urban house clearances made castles resented symbols of conquest."
+            "question": "What happened to Earl Edwin in 1071 while trying to reach Scotland to seek help?",
+            "answer": "He was killed fleeing north in 1071",
+            "explanation": "Edwin’s death and Morcar’s imprisonment eliminated the two Mercian brother-earls."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did northern defiance in 1069 pose a far graver threat than Exeter or Edwin’s revolt?",
+            "answer": "Slaughtering Cumin’s men and 240 Danish warships united northern rebels across York",
+            "explanation": "In 1069, slaughtering Cumin at Durham and 3,000 Normans at York combined native nobles with a massive Danish invasion fleet."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did William repeatedly break stubborn English strongholds from Exeter in 1068 to Ely in 1071?",
+            "answer": "Undermining city walls, planting castles, paying Danes off, and crossing secret marsh paths",
+            "explanation": "Relentless winter marches, strategic castle-building, diplomatic silver payoffs to Denmark, and exploiting local betrayals defeated each isolated rising."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did regional English rebellions between 1068 and 1071 ultimately fail to unseat King William?",
+            "answer": "English rebels lacked one united leader while silver-seeking Danish fleets deserted local allies",
+            "explanation": "Disjointed regional risings never coalesced under one commander, letting William crush or buy off threats one by one."
           }
         ]
       },
@@ -8965,27 +9254,32 @@
           "q": "What key strategic aim—beyond revenge for York—drove William to burn northern farms and seed-corn?",
           "options": [
             "Clearing ancient northern woodland to expand royal sheep pastures for Flemish wool exporters",
-            "Making Yorkshire uninhabitable so future Danish fleets and northern guerrillas could never live off the land",
+            "Strip future Danish fleets and rebels of any northern food base",
             "Forcing surviving Yorkshire villagers to migrate south onto royal demesne manors in Normandy",
             "Intimidating Wales and Scotland by permanently cutting garrison costs across every northern stone castle in England"
           ],
-          "answer": "Making Yorkshire uninhabitable so future Danish fleets and northern guerrillas could never live off the land",
-          "a": "Making Yorkshire uninhabitable so future Danish fleets and northern guerrillas could never live off the land",
+          "answer": "Strip future Danish fleets and rebels of any northern food base",
+          "a": "Strip future Danish fleets and rebels of any northern food base",
           "explanation": "Scorched earth permanently denied Danish raiders and Scottish-backed rebels a northern supply base."
         },
         {
           "stage": 1,
-          "question": "Why did carrying out the Harrying during midwinter (December 1069–March 1070) maximise its lethality?",
-          "q": "Why did carrying out the Harrying during midwinter (December 1069–March 1070) maximise its lethality?",
-          "options": [
-            "Rivers were frozen solid so Norman cavalry could cross the Humber without waiting for English ferries",
-            "Destroying stored grain, livestock, and spring seed-corn in freezing weather guaranteed both immediate death and multi-year famine",
-            "All northern English fyrd levies had been sent across the Channel to defend Normandy against France",
-            "Freezing December gales trapped Danish longships inside Humber ice while enabling royal patrols to march swiftly across frozen Pennine hills"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Destroying stored grain, livestock, and spring seed-corn in freezing weather guaranteed both immediate death and multi-year famine",
-          "a": "Destroying stored grain, livestock, and spring seed-corn in freezing weather guaranteed both immediate death and multi-year famine",
-          "explanation": "With no stored winter food and no seed or oxen for spring ploughing, famine lasted for years."
+          "tier": "schema",
+          "question": "Why did William’s midwinter devastation across Yorkshire break northern resistance permanently?",
+          "q": "Why did William’s midwinter devastation across Yorkshire break northern resistance permanently?",
+          "options": [
+            "Burning winter barns, plough-oxen, and spring seed-corn starved families and left vast estates waste",
+            "Building three stone castles along the River Tees prevented Scottish traders entering York markets",
+            "Exiling every surviving northern priest stopped monasteries from sheltering Danish fleets in summer",
+            "Freezing weather drowned 100,000 rebels crossing flooded marshes between Cheshire and Evesham Abbey"
+          ],
+          "answer": "Burning winter barns, plough-oxen, and spring seed-corn starved families and left vast estates waste",
+          "a": "Burning winter barns, plough-oxen, and spring seed-corn starved families and left vast estates waste",
+          "explanation": "Systematically destroying stored food, livestock, and next year’s seed in winter caused multi-year famine and lasting demographic collapse."
         },
         {
           "stage": 1,
@@ -9021,12 +9315,12 @@
           "q": "What desperate measure did some starving Yorkshire survivors take simply to obtain bread in 1070?",
           "options": [
             "Joined King William’s household knights as paid scouts",
-            "Bowed their heads into perpetual slavery on wealthier estates",
+            "Sold themselves into slavery for bread",
             "Crossed the Humber in seized Danish longships to settle Flanders",
             "Traded buried silver coin hoards to Scottish raiders for salted fish"
           ],
-          "answer": "Bowed their heads into perpetual slavery on wealthier estates",
-          "a": "Bowed their heads into perpetual slavery on wealthier estates",
+          "answer": "Sold themselves into slavery for bread",
+          "a": "Sold themselves into slavery for bread",
           "explanation": "Chronicler Simeon of Durham recorded free families selling themselves into slavery for food."
         },
         {
@@ -9087,17 +9381,22 @@
         },
         {
           "stage": 3,
-          "question": "Roughly what share of England’s total landed wealth did King William keep directly in royal hands by 1086?",
-          "q": "Roughly what share of England’s total landed wealth did King William keep directly in royal hands by 1086?",
-          "options": [
-            "Around 2 per cent",
-            "Around 20 per cent (one-fifth)",
-            "Around 65 per cent",
-            "Around 90 per cent"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Around 20 per cent (one-fifth)",
-          "a": "Around 20 per cent (one-fifth)",
-          "explanation": "William held roughly 20% as royal demesne—double Edward’s share—alongside 25% Church and ~50% barons."
+          "tier": "schema",
+          "question": "How did post-rebellion land confiscations replace English owners while strengthening royal authority over Normans?",
+          "q": "How did post-rebellion land confiscations replace English owners while strengthening royal authority over Normans?",
+          "options": [
+            "Compact baronies replaced four thousand thegns while conditional tenure forced reliefs and loyalty",
+            "Norman barons kept permanent bookland charters that freed their heirs from paying inheritance reliefs",
+            "Surviving English earls retained twenty-five per cent of estates exempt from royal forfeiture laws",
+            "King William gave away all royal demesne manors so Church abbeys held half England"
+          ],
+          "answer": "Compact baronies replaced four thousand thegns while conditional tenure forced reliefs and loyalty",
+          "a": "Compact baronies replaced four thousand thegns while conditional tenure forced reliefs and loyalty",
+          "explanation": "Forfeiture concentrated land among roughly 190 tenants-in-chief who held estates only conditionally from the Crown on sworn loyalty."
         },
         {
           "stage": 3,
@@ -9199,17 +9498,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did King William travel constantly around England with his royal court rather than staying in one palace?",
-          "q": "Why did King William travel constantly around England with his royal court rather than staying in one palace?",
-          "options": [
-            "Westminster Abbey’s royal apartments had burned down during the chaotic 1066 Christmas coronation",
-            "Personal royal progresses let subjects see the King’s majesty, supervised sheriffs, and lived off royal manors across the shires",
-            "Constant travel avoided Danish sea raids on London while recruiting Anglo-Saxon levies from rural shires",
-            "Royal writs and land charters were only legally valid when sealed personally inside local shire courts rather than at Winchester"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Personal royal progresses let subjects see the King’s majesty, supervised sheriffs, and lived off royal manors across the shires",
-          "a": "Personal royal progresses let subjects see the King’s majesty, supervised sheriffs, and lived off royal manors across the shires",
-          "explanation": "Itinerant kingship projected personal royal authority directly into regional shires."
+          "tier": "schema",
+          "question": "How did William blend military terror with traditional English kingship to secure twenty-one years of rule?",
+          "q": "How did William blend military terror with traditional English kingship to secure twenty-one years of rule?",
+          "options": [
+            "Latin writs, royal crown-wearings, and silver pennies backed unbeaten force with lawful kingship",
+            "Abolishing Anglo-Saxon laws and mints allowed Norman sheriffs to rule without royal writs",
+            "Staying permanently inside Winchester Castle kept barons fearful of sudden royal inspections",
+            "Replacing Latin charters with Old English made conquered villagers accept Norman knights willingly"
+          ],
+          "answer": "Latin writs, royal crown-wearings, and silver pennies backed unbeaten force with lawful kingship",
+          "a": "Latin writs, royal crown-wearings, and silver pennies backed unbeaten force with lawful kingship",
+          "explanation": "Alongside conquest force, William legitimised his crown through traditional crown-wearings, sealed writs, royal coinage, and Church anointing."
         },
         {
           "stage": 5,
@@ -10218,33 +10522,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "In which winter did William carry out the Harrying of the North?",
-            "answer": "Winter 1069–70",
-            "explanation": "From KT 2.3: Royal detachments devastated Yorkshire between December 1069 and spring 1070."
+            "question": "Between which two northern rivers was the core devastation of the Harrying of the North concentrated in winter 1069–70?",
+            "answer": "Humber and Tees",
+            "explanation": "Yorkshire between the Humber and River Tees suffered systematic destruction, alongside marches into Cheshire and Staffordshire."
+          },
+          {
+            "stage": 1,
+            "question": "What key strategic aim—beyond revenge for York—drove William to burn northern farms and seed-corn?",
+            "answer": "Strip future Danish fleets and rebels of any northern food base",
+            "explanation": "Scorched earth permanently denied Danish raiders and Scottish-backed rebels a northern supply base."
           },
           {
             "stage": 2,
-            "question": "Roughly what percentage of Yorkshire holdings were recorded as waste (wasta) in 1086?",
-            "answer": "Around 60 per cent",
-            "explanation": "From KT 2.3: Domesday Book recorded roughly 60% of Yorkshire holdings as uncultivated waste."
+            "question": "How many people did Anglo-Norman chronicler Orderic Vitalis estimate died of famine after the Harrying?",
+            "answer": "More than 100,000",
+            "explanation": "Orderic wrote that over 100,000 perished from starvation and cold."
+          },
+          {
+            "stage": 2,
+            "question": "What desperate measure did some starving Yorkshire survivors take simply to obtain bread in 1070?",
+            "answer": "Sold themselves into slavery for bread",
+            "explanation": "Chronicler Simeon of Durham recorded free families selling themselves into slavery for food."
           },
           {
             "stage": 3,
-            "question": "Under 5% of English land remained in Anglo-Saxon hands by 1086—roughly how many thegns had been dispossessed?",
-            "answer": "Over 4,000 Anglo-Saxon thegns",
-            "explanation": "From KT 2.3: Over 4,000 thegns were replaced by ~190 mostly Norman tenants-in-chief."
+            "question": "Roughly how many Anglo-Saxon thegns lost their independent estates between 1066 and 1086?",
+            "answer": "Over 4,000 thegns",
+            "explanation": "Over 4,000 pre-Conquest English landholders were replaced by fewer than 200 major tenants-in-chief."
           },
           {
             "stage": 4,
-            "question": "What cash inheritance payment did an heir pay King William to reclaim a deceased baron’s fief?",
-            "answer": "A feudal relief",
-            "explanation": "From KT 2.3: Reliefs gave the King direct financial leverage over baronial succession."
+            "question": "What fundamental new legal principle governed ALL landownership across Norman England?",
+            "answer": "King William owned every acre of land in England directly or indirectly",
+            "explanation": "Ending permanent Saxon bookland, all land was held conditionally from the King in return for service."
           },
           {
             "stage": 5,
-            "question": "Who received the Marcher Earldom of Hereford in 1067 before dying in Flanders in 1071?",
-            "answer": "William FitzOsbern",
-            "explanation": "From KT 2.1: FitzOsbern was the father of 1075 rebel Roger de Breteuil."
+            "question": "At which three cities did King William stage his grand annual royal crown-wearings?",
+            "answer": "Winchester (Easter), Westminster (Whitsun), and Gloucester (Christmas)",
+            "explanation": "The Anglo-Saxon Chronicle highlighted these three sacred seasonal crown-wearings."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did William’s midwinter devastation across Yorkshire break northern resistance permanently?",
+            "answer": "Burning winter barns, plough-oxen, and spring seed-corn starved families and left vast estates waste",
+            "explanation": "Systematically destroying stored food, livestock, and next year’s seed in winter caused multi-year famine and lasting demographic collapse."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did post-rebellion land confiscations replace English owners while strengthening royal authority over Normans?",
+            "answer": "Compact baronies replaced four thousand thegns while conditional tenure forced reliefs and loyalty",
+            "explanation": "Forfeiture concentrated land among roughly 190 tenants-in-chief who held estates only conditionally from the Crown on sworn loyalty."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did William blend military terror with traditional English kingship to secure twenty-one years of rule?",
+            "answer": "Latin writs, royal crown-wearings, and silver pennies backed unbeaten force with lawful kingship",
+            "explanation": "Alongside conquest force, William legitimised his crown through traditional crown-wearings, sealed writs, royal coinage, and Church anointing."
           }
         ]
       },
@@ -10293,17 +10630,22 @@
         },
         {
           "stage": 1,
-          "question": "Why was recruiting Earl Waltheof of Northumbria so attractive to Ralph and Roger?",
-          "q": "Why was recruiting Earl Waltheof of Northumbria so attractive to Ralph and Roger?",
-          "options": [
-            "Waltheof commanded two hundred Danish longships moored off the coast of Norfolk",
-            "As England’s last great Anglo-Saxon earl, Waltheof offered potential English support and links to Denmark",
-            "Waltheof controlled Dover Castle and the vital Kent landing ports along the Channel",
-            "Waltheof served as Archbishop of York with sacred authority to crown a rival northern king inside York Minster"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "As England’s last great Anglo-Saxon earl, Waltheof offered potential English support and links to Denmark",
-          "a": "As England’s last great Anglo-Saxon earl, Waltheof offered potential English support and links to Denmark",
-          "explanation": "Married to William’s niece Judith, Waltheof was the sole surviving senior Saxon earl with Anglo-Danish prestige."
+          "tier": "schema",
+          "question": "Why did disgruntled Anglo-Norman earls fail to spark wider English rebellion in 1075?",
+          "q": "Why did disgruntled Anglo-Norman earls fail to spark wider English rebellion in 1075?",
+          "options": [
+            "Confession alerted regents early while English bishops and fyrd levies defended royal peace loyally",
+            "Danish ships arrived too early in spring and burned Cambridgeshire villages before earls met",
+            "William rushed back from Normandy in May to besiege Norwich Castle before summer began",
+            "Roger de Breteuil surrendered Hereford Castle voluntarily after Ralph sailed away to Brittany"
+          ],
+          "answer": "Confession alerted regents early while English bishops and fyrd levies defended royal peace loyally",
+          "a": "Confession alerted regents early while English bishops and fyrd levies defended royal peace loyally",
+          "explanation": "Waltheof’s swift confession let Lanfranc alert castellans while ordinary English shires backed the Crown over baronial civil war."
         },
         {
           "stage": 2,
@@ -10311,12 +10653,12 @@
           "q": "Where was King William when the Revolt of the Earls broke out in spring 1075?",
           "options": [
             "Besieging Ely",
-            "Across the Channel in Normandy",
+            "In Normandy",
             "In Scotland fighting Malcolm III",
             "On pilgrimage to Rome"
           ],
-          "answer": "Across the Channel in Normandy",
-          "a": "Across the Channel in Normandy",
+          "answer": "In Normandy",
+          "a": "In Normandy",
           "explanation": "The plotters timed their rising to exploit William’s absence in Normandy."
         },
         {
@@ -10367,12 +10709,12 @@
           "q": "Who commanded the three-month defence of Norwich Castle after Earl Ralph sailed away to seek Danish aid?",
           "options": [
             "Earl Waltheof",
-            "Ralph’s new bride Countess Emma",
+            "Countess Emma",
             "Countess Gytha",
             "Hereward the Wake"
           ],
-          "answer": "Ralph’s new bride Countess Emma",
-          "a": "Ralph’s new bride Countess Emma",
+          "answer": "Countess Emma",
+          "a": "Countess Emma",
           "explanation": "Countess Emma held Norwich Castle until negotiating safe passage to Brittany for herself and her garrison."
         },
         {
@@ -10447,17 +10789,22 @@
         },
         {
           "stage": 4,
-          "question": "What happened when William pursued Ralph de Gael to besiege Dol Castle in Brittany in 1076?",
-          "q": "What happened when William pursued Ralph de Gael to besiege Dol Castle in Brittany in 1076?",
-          "options": [
-            "William stormed Dol within three weeks and annexed all of Brittany to Normandy",
-            "King Philip I of France marched up to relieve Dol, forcing William into a rare continental retreat",
-            "Ralph de Gael surrendered his garrison and returned under safe conduct to Norwich",
-            "King Philip I marched alongside Prince Cnut’s Danish fleet to burn Rouen while William camped at Dol"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "King Philip I of France marched up to relieve Dol, forcing William into a rare continental retreat",
-          "a": "King Philip I of France marched up to relieve Dol, forcing William into a rare continental retreat",
-          "explanation": "Defeat at Dol in 1076 showed that while England was secure, William’s continental rivals were uniting against him."
+          "tier": "schema",
+          "question": "Why did William’s harsh punishment of Waltheof differ sharply from Roger de Breteuil’s fate?",
+          "q": "Why did William’s harsh punishment of Waltheof differ sharply from Roger de Breteuil’s fate?",
+          "options": [
+            "Anglo-Saxon treason law allowed beheading England’s last Saxon earl while Normans spared barons’ lives",
+            "Waltheof refused to confess his role in the wedding feast plot to Archbishop Lanfranc",
+            "Roger de Breteuil escaped to Brittany and won protection from King Philip I of France",
+            "Bishop Odo persuaded William that Marcher earls enjoyed complete immunity from royal courts"
+          ],
+          "answer": "Anglo-Saxon treason law allowed beheading England’s last Saxon earl while Normans spared barons’ lives",
+          "a": "Anglo-Saxon treason law allowed beheading England’s last Saxon earl while Normans spared barons’ lives",
+          "explanation": "While Norman custom favoured lifelong imprisonment for barons, William used English treason law to remove the last major Anglo-Saxon earl."
         },
         {
           "stage": 4,
@@ -10479,12 +10826,12 @@
           "q": "How did the social background of the 1075 rebel leaders differ fundamentally from the 1068–71 rebels?",
           "options": [
             "The 1075 revolt was led by enslaved Anglo-Saxon thralls rather than landowning barons",
-            "1075 was led primarily by second-generation Anglo-Norman earls rather than dispossessed Anglo-Saxons",
+            "Two rebel earls replaced earlier popular English uprisings",
             "The 1075 revolt was led by independent Welsh border princes uniting with Scottish kings rather than nobles",
             "The 1075 revolt was led by married Anglo-Saxon parish priests defending old church customs"
           ],
-          "answer": "1075 was led primarily by second-generation Anglo-Norman earls rather than dispossessed Anglo-Saxons",
-          "a": "1075 was led primarily by second-generation Anglo-Norman earls rather than dispossessed Anglo-Saxons",
+          "answer": "Two rebel earls replaced earlier popular English uprisings",
+          "a": "Two rebel earls replaced earlier popular English uprisings",
           "explanation": "Ralph and Roger belonged to William’s own victorious elite."
         },
         {
@@ -10517,17 +10864,22 @@
         },
         {
           "stage": 5,
-          "question": "Why did ordinary Anglo-Saxon shires back Lanfranc rather than joining the 1075 rebel earls?",
-          "q": "Why did ordinary Anglo-Saxon shires back Lanfranc rather than joining the 1075 rebel earls?",
-          "options": [
-            "Archbishop Lanfranc promised to abolish all unpaid feudal labour services if English shires defended royal castles",
-            "War-weary English communities feared baronial anarchy, Danish looting, and another royal Harrying far more than royal peace",
-            "Earl Ralph promised to double nationwide geld taxes and grant East Anglian ports to Prince Cnut’s Danish captains",
-            "Every surviving Anglo-Saxon thegn had already recovered all his pre-1066 estates and feared losing them during a baronial war"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "War-weary English communities feared baronial anarchy, Danish looting, and another royal Harrying far more than royal peace",
-          "a": "War-weary English communities feared baronial anarchy, Danish looting, and another royal Harrying far more than royal peace",
-          "explanation": "English bishops and shire levies saw centralised royal order as preferable to predatory rebel barons."
+          "tier": "schema",
+          "question": "How did defeating the 1075 revolt mark a decisive turning point in Anglo-Norman stability?",
+          "q": "How did defeating the 1075 revolt mark a decisive turning point in Anglo-Norman stability?",
+          "options": [
+            "Vacant earldoms, loyal sheriffs, and Lanfranc’s regency ended internal English rebellions until 1087",
+            "Executing Count Ralph at Winchester ended French rivalry along Normandy’s borders permanently",
+            "King William abandoned Normandy for ten years to rule exclusively from Crowland Abbey",
+            "Lanfranc abolished shire fyrd militias across Worcestershire because local bishops supported rebels"
+          ],
+          "answer": "Vacant earldoms, loyal sheriffs, and Lanfranc’s regency ended internal English rebellions until 1087",
+          "a": "Vacant earldoms, loyal sheriffs, and Lanfranc’s regency ended internal English rebellions until 1087",
+          "explanation": "Crushing 1075 without William crossing the Channel proved castles, sheriffs, and Lanfranc’s administration could hold England peacefully."
         }
       ],
       "exam_practice": {
@@ -11648,33 +12000,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which three earls plotted the Revolt of the Earls at Exning in spring 1075?",
-            "answer": "Ralph de Gael, Roger de Breteuil, and Earl Waltheof",
-            "explanation": "From KT 2.4: Two Anglo-Norman/Breton earls and the last major Anglo-Saxon earl."
+            "question": "Where did the 1075 conspirators hatch their plot during an unauthorised wedding feast?",
+            "answer": "Exning in Cambridgeshire",
+            "explanation": "Ralph de Gael married Roger de Breteuil’s sister Emma at Exning in spring 1075."
           },
           {
             "stage": 2,
-            "question": "Which regent coordinated the defeat of the 1075 revolt while William remained in Normandy?",
-            "answer": "Archbishop Lanfranc of Canterbury",
-            "explanation": "From KT 2.4: Lanfranc alerted castellans and excommunicated Roger de Breteuil."
+            "question": "Where was King William when the Revolt of the Earls broke out in spring 1075?",
+            "answer": "In Normandy",
+            "explanation": "The plotters timed their rising to exploit William’s absence in Normandy."
           },
           {
             "stage": 3,
-            "question": "Which Anglo-Saxon bishop helped block Roger de Breteuil from crossing the River Severn in 1075?",
-            "answer": "Bishop Wulfstan of Worcester",
-            "explanation": "From KT 2.4: Wulfstan and English fyrd troops fought loyally alongside Sheriff Urse."
+            "question": "Who commanded the three-month defence of Norwich Castle after Earl Ralph sailed away to seek Danish aid?",
+            "answer": "Countess Emma",
+            "explanation": "Countess Emma held Norwich Castle until negotiating safe passage to Brittany for herself and her garrison."
           },
           {
             "stage": 4,
-            "question": "What happened to Earl Waltheof outside Winchester on 31 May 1076?",
-            "answer": "He was executed (beheaded)",
-            "explanation": "From KT 2.4: Waltheof was the only senior noble executed by William I."
+            "question": "Where was Earl Waltheof’s body reburied, becoming a shrine for English pilgrims?",
+            "answer": "Crowland Abbey in Lincolnshire",
+            "explanation": "Waltheof had been a generous patron of Crowland Abbey, whose monks recorded healing miracles at his tomb."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Earls Ralph de Gael and Roger de Breteuil resent King William in 1075?",
+            "answer": "They inherited smaller estates and weaker powers than their fathers while royal sheriffs interfered in their shires",
+            "explanation": "Once England calmed after 1071, William trimmed second-generation earldoms and expanded sheriff oversight."
+          },
+          {
+            "stage": 2,
+            "question": "How did Regent Archbishop Lanfranc learn the details of the 1075 conspiracy so quickly?",
+            "answer": "Uneasy Earl Waltheof lost his nerve and confessed the plot directly to Lanfranc",
+            "explanation": "Waltheof confessed to Lanfranc (and possibly after his wife Judith grew suspicious) and sailed to ask William’s pardon."
           },
           {
             "stage": 5,
-            "question": "How many days’ notice or service had Anglo-Saxon select fyrd levies owed from every five hides?",
-            "answer": "One fighter per five hides (normally for forty days)",
-            "explanation": "From KT 1.1 & 1.3: William kept the fyrd alongside his new feudal knight quotas."
+            "question": "How did the social background of the 1075 rebel leaders differ fundamentally from the 1068–71 rebels?",
+            "answer": "Two rebel earls replaced earlier popular English uprisings",
+            "explanation": "Ralph and Roger belonged to William’s own victorious elite."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did disgruntled Anglo-Norman earls fail to spark wider English rebellion in 1075?",
+            "answer": "Confession alerted regents early while English bishops and fyrd levies defended royal peace loyally",
+            "explanation": "Waltheof’s swift confession let Lanfranc alert castellans while ordinary English shires backed the Crown over baronial civil war."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did William’s harsh punishment of Waltheof differ sharply from Roger de Breteuil’s fate?",
+            "answer": "Anglo-Saxon treason law allowed beheading England’s last Saxon earl while Normans spared barons’ lives",
+            "explanation": "While Norman custom favoured lifelong imprisonment for barons, William used English treason law to remove the last major Anglo-Saxon earl."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did defeating the 1075 revolt mark a decisive turning point in Anglo-Norman stability?",
+            "answer": "Vacant earldoms, loyal sheriffs, and Lanfranc’s regency ended internal English rebellions until 1087",
+            "explanation": "Crushing 1075 without William crossing the Channel proved castles, sheriffs, and Lanfranc’s administration could hold England peacefully."
           }
         ]
       },
@@ -11779,17 +12164,22 @@
         },
         {
           "stage": 2,
-          "question": "Why did the number of enslaved thralls fall by roughly 25% between 1066 and 1086?",
-          "q": "Why did the number of enslaved thralls fall by roughly 25% between 1066 and 1086?",
-          "options": [
-            "King William issued a binding royal statute at Winchester in 1067 outlawing enslaved person markets in exchange for higher nationwide geld taxes",
-            "Church disapproval (such as Lanfranc and Wulfstan) combined with lords finding tied villeins cheaper than feeding enslaved people year-round",
-            "Almost all enslaved Anglo-Saxon thralls sailed across the Channel to join Norman building gangs in Rouen",
-            "Most former thralls purchased five-hide estates and qualified as mounted Norman knights under feudal tenure"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Church disapproval (such as Lanfranc and Wulfstan) combined with lords finding tied villeins cheaper than feeding enslaved people year-round",
-          "a": "Church disapproval (such as Lanfranc and Wulfstan) combined with lords finding tied villeins cheaper than feeding enslaved people year-round",
-          "explanation": "Feeding full-time enslaved people cost lords money, whereas tied villeins grew their own food while still working free for the lord."
+          "tier": "schema",
+          "question": "How did Norman knight service link royal military power directly to everyday peasant labour?",
+          "q": "How did Norman knight service link royal military power directly to everyday peasant labour?",
+          "options": [
+            "Knights performed campaign or castle-guard duty funded by tied villeins’ unpaid week-work",
+            "Free ceorls doubled in number because monasteries fed mounted knights without peasant labour",
+            "Knights paid forty days of silver wages directly to enslaved thralls during harvest months",
+            "Tenants-in-chief freed all rural villeins so peasants could buy chainmail hauberks and warhorses"
+          ],
+          "answer": "Knights performed campaign or castle-guard duty funded by tied villeins’ unpaid week-work",
+          "a": "Knights performed campaign or castle-guard duty funded by tied villeins’ unpaid week-work",
+          "explanation": "Funding expensive warhorses and armour for feudal knight quotas drove lords to squeeze free ceorls into tied villeinage owing week-work."
         },
         {
           "stage": 3,
@@ -11797,12 +12187,12 @@
           "q": "What was the ‘royal demesne’ in Norman England?",
           "options": [
             "Roughly one-quarter of all English land granted permanently tax-free to Archbishop Lanfranc’s Canterbury church",
-            "Roughly one-fifth of all English land retained directly by King William for his own income and castles",
+            "One-fifth of England kept personally by King William",
             "Common village woodland and pasture shared equally by free ceorls inside every royal hundred",
             "Unconquered northern border territory lying north of the River Tees beyond Durham Cathedral"
           ],
-          "answer": "Roughly one-fifth of all English land retained directly by King William for his own income and castles",
-          "a": "Roughly one-fifth of all English land retained directly by King William for his own income and castles",
+          "answer": "One-fifth of England kept personally by King William",
+          "a": "One-fifth of England kept personally by King William",
           "explanation": "Holding ~20% of England directly across nearly every shire made William vastly richer than any baron."
         },
         {
@@ -11835,17 +12225,22 @@
         },
         {
           "stage": 3,
-          "question": "Which regent governed England smoothly during 1075 and much of William’s later absences?",
-          "q": "Which regent governed England smoothly during 1075 and much of William’s later absences?",
-          "options": [
-            "Earl Roger de Breteuil",
-            "Archbishop Lanfranc of Canterbury",
-            "Robert Curthose",
-            "Edgar Aethling"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Archbishop Lanfranc of Canterbury",
-          "a": "Archbishop Lanfranc of Canterbury",
-          "explanation": "After FitzOsbern’s death (1071) and especially from 1075 (and Odo’s arrest in 1082), Lanfranc was William’s chief regent."
+          "tier": "schema",
+          "question": "How did William prevent Norman earls and barons from challenging the Crown across his realm?",
+          "q": "How did William prevent Norman earls and barons from challenging the Crown across his realm?",
+          "options": [
+            "Dismantling great earldoms, scattering estates, and empowering castle-holding sheriffs centralised royal authority",
+            "Granting huge compact blocks of land in Wessex and Mercia to every loyal baron",
+            "Letting Anglo-Saxon shire reeves arrest Norman barons whenever royal regents sailed abroad",
+            "Abolishing fixed county farm payments so sheriffs kept all royal demesne lands permanently"
+          ],
+          "answer": "Dismantling great earldoms, scattering estates, and empowering castle-holding sheriffs centralised royal authority",
+          "a": "Dismantling great earldoms, scattering estates, and empowering castle-holding sheriffs centralised royal authority",
+          "explanation": "Shrinking earldoms, fragmenting baronial fiefs across shires, and appointing trusted sheriffs plus Lanfranc’s regency concentrated power centrally."
         },
         {
           "stage": 4,
@@ -11853,12 +12248,12 @@
           "q": "By c1071, who had replaced almost every Anglo-Saxon shire reeve across England?",
           "options": [
             "Elected English burgesses chosen by local hundred courts",
-            "Ambitious Norman barons loyal directly to King William",
+            "Tough Normans like Urse d’Abetot and Picot",
             "Wealthy Flemish cloth merchants settling in English ports",
             "Benedictine monks appointed by Archbishop Lanfranc"
           ],
-          "answer": "Ambitious Norman barons loyal directly to King William",
-          "a": "Ambitious Norman barons loyal directly to King William",
+          "answer": "Tough Normans like Urse d’Abetot and Picot",
+          "a": "Tough Normans like Urse d’Abetot and Picot",
           "explanation": "After the 1068–71 risings, virtually every sheriff was a Norman baron answering solely to the King."
         },
         {
@@ -11919,17 +12314,22 @@
         },
         {
           "stage": 5,
-          "question": "What was the 46-mark murdrum fine introduced by King William?",
-          "q": "What was the 46-mark murdrum fine introduced by King William?",
-          "options": [
-            "A royal customs duty charged on every sack of raw English sheep’s wool shipped to Flemish weavers",
-            "A collective fine on an entire hundred if a Norman was found slain and the killer was not caught within five days",
-            "An inheritance relief paid by an earl’s eldest heir before kneeling in homage for his fief",
-            "A collective parish fine levied on villages whose villeins missed Sunday mass or withheld annual church tithes"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "A collective fine on an entire hundred if a Norman was found slain and the killer was not caught within five days",
-          "a": "A collective fine on an entire hundred if a Norman was found slain and the killer was not caught within five days",
-          "explanation": "Collective financial ruin deterred communities from sheltering assassins of Normans."
+          "tier": "schema",
+          "question": "How did Norman government combine surviving Anglo-Saxon local policing with new continental controls?",
+          "q": "How did Norman government combine surviving Anglo-Saxon local policing with new continental controls?",
+          "options": [
+            "Hundred courts and geld taxes stayed alongside Latin writs, combat trials, and murdrum fines",
+            "William scrapped ten-man tithings and hue and cry in favour of French parish sheriffs",
+            "Old English remained the sole language of royal charters alongside trial by combat",
+            "Primogeniture split baronies among all sons while abolishing silver geld taxation completely"
+          ],
+          "answer": "Hundred courts and geld taxes stayed alongside Latin writs, combat trials, and murdrum fines",
+          "a": "Hundred courts and geld taxes stayed alongside Latin writs, combat trials, and murdrum fines",
+          "explanation": "Shrewdly preserving profitable English machinery like hundred courts and the geld, Normans layered Latin records, primogeniture, and protective fines."
         },
         {
           "stage": 5,
@@ -12961,33 +13361,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "Roughly how many mounted knights owed feudal service across Norman England?",
-            "answer": "Around 5,000 knights",
-            "explanation": "From KT 3.1: Lay and church tenants-in-chief owed ~5,000 knights for forty days a year."
+            "question": "Roughly how many major lay and church tenants-in-chief held land directly from King William by 1086?",
+            "answer": "Around 190",
+            "explanation": "Roughly 190 tenants-in-chief replaced over 4,000 pre-Conquest Anglo-Saxon landholders."
+          },
+          {
+            "stage": 1,
+            "question": "What ritual act saw a vassal kneel bareheaded with clasped hands placed between his lord’s hands?",
+            "answer": "Homage",
+            "explanation": "Homage publicly declared personal submission (\"I become your man\") before swearing fealty on the Bible."
           },
           {
             "stage": 2,
-            "question": "Roughly what proportion of English land did William keep directly as his royal demesne?",
-            "answer": "Around one-fifth (20 per cent)",
-            "explanation": "From KT 3.1: Double Edward’s royal share, spread across almost every shire."
+            "question": "Roughly how many knights could King William summon across England through feudal quotas?",
+            "answer": "Around 5,000 knights",
+            "explanation": "Combined lay and church quotas (servitium debitum) totalled roughly 5,000 mounted knights."
+          },
+          {
+            "stage": 2,
+            "question": "For how many days each year was a feudal knight obliged to serve the King at his own expense?",
+            "answer": "Forty days",
+            "explanation": "Knights owed forty days of unpaid campaign or castle-guard service yearly; longer campaigns required royal pay."
           },
           {
             "stage": 3,
-            "question": "What was the 46-mark collective fine imposed on a hundred if a Norman was secretly killed?",
-            "answer": "The murdrum fine",
-            "explanation": "From KT 3.1: Protected the small Norman minority against ambushes."
+            "question": "What was the ‘royal demesne’ in Norman England?",
+            "answer": "One-fifth of England kept personally by King William",
+            "explanation": "Holding ~20% of England directly across nearly every shire made William vastly richer than any baron."
           },
           {
             "stage": 4,
-            "question": "What inheritance custom passed a Norman baron’s entire fief undivided to his eldest son?",
-            "answer": "Primogeniture",
-            "explanation": "From KT 3.1: Kept baronies whole so knight quotas did not fragment."
+            "question": "By c1071, who had replaced almost every Anglo-Saxon shire reeve across England?",
+            "answer": "Tough Normans like Urse d’Abetot and Picot",
+            "explanation": "After the 1068–71 risings, virtually every sheriff was a Norman baron answering solely to the King."
           },
           {
             "stage": 5,
-            "question": "Which silver coin issue of the 1080s stamped the Latin word for ‘Peace’ on the reverse?",
-            "answer": "The PAXS penny",
-            "explanation": "From KT 3.1: Struck across royal mints to uniform weight."
+            "question": "Which profitable Anglo-Saxon tax did William retain and levy repeatedly at higher rates?",
+            "answer": "The geld (land tax)",
+            "explanation": "Assessed in hides, the geld remained Europe’s most lucrative land tax—raised steeply in 1067, 1070, and 1084."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Norman knight service link royal military power directly to everyday peasant labour?",
+            "answer": "Knights performed campaign or castle-guard duty funded by tied villeins’ unpaid week-work",
+            "explanation": "Funding expensive warhorses and armour for feudal knight quotas drove lords to squeeze free ceorls into tied villeinage owing week-work."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did William prevent Norman earls and barons from challenging the Crown across his realm?",
+            "answer": "Dismantling great earldoms, scattering estates, and empowering castle-holding sheriffs centralised royal authority",
+            "explanation": "Shrinking earldoms, fragmenting baronial fiefs across shires, and appointing trusted sheriffs plus Lanfranc’s regency concentrated power centrally."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did Norman government combine surviving Anglo-Saxon local policing with new continental controls?",
+            "answer": "Hundred courts and geld taxes stayed alongside Latin writs, combat trials, and murdrum fines",
+            "explanation": "Shrewdly preserving profitable English machinery like hundred courts and the geld, Normans layered Latin records, primogeniture, and protective fines."
           }
         ]
       },
@@ -13054,12 +13487,12 @@
           "q": "Why did Lanfranc’s 1075 Council of London relocate rural bishoprics to cities like Lincoln, Salisbury, and Norwich?",
           "options": [
             "Rural Anglo-Saxon abbey churches had repeatedly flooded along low coastal marshes in Norfolk and Kent",
-            "Cities were centres of population, trade, and royal castles where bishops could enforce authority effectively",
+            "Fortified cities let bishops supervise trade and order",
             "Pope Gregory VII had issued a strict Latin decree forbidding bishops from residing inside unfortified villages",
             "Norman Benedictine monks refused to conduct daily prayers near peasant open fields and livestock farms"
           ],
-          "answer": "Cities were centres of population, trade, and royal castles where bishops could enforce authority effectively",
-          "a": "Cities were centres of population, trade, and royal castles where bishops could enforce authority effectively",
+          "answer": "Fortified cities let bishops supervise trade and order",
+          "a": "Fortified cities let bishops supervise trade and order",
           "explanation": "Continental practice placed cathedrals inside strategic fortified cities."
         },
         {
@@ -13068,12 +13501,12 @@
           "q": "Which architectural features characterised the new Norman Romanesque cathedrals at Durham, Winchester, and Ely?",
           "options": [
             "Soaring pointed Gothic spires, flying buttresses, and vast stained-glass walls",
-            "Massive stone walls, thick cylindrical pillars, and rounded semicircular arches",
+            "Thick stone walls, heavy round arches, and twin towers",
             "Modest Anglo-Saxon timber halls with thatched roofs and thin pilaster strips",
             "Low Byzantine brick domes, marble courtyards, and open wooden cloisters"
           ],
-          "answer": "Massive stone walls, thick cylindrical pillars, and rounded semicircular arches",
-          "a": "Massive stone walls, thick cylindrical pillars, and rounded semicircular arches",
+          "answer": "Thick stone walls, heavy round arches, and twin towers",
+          "a": "Thick stone walls, heavy round arches, and twin towers",
           "explanation": "Romanesque architecture projected awe-inspiring stone permanence and Roman imperial grandeur."
         },
         {
@@ -13092,17 +13525,22 @@
         },
         {
           "stage": 2,
-          "question": "How did Lanfranc’s celibacy rules treat existing married rural village priests versus new city/cathedral clergy?",
-          "q": "How did Lanfranc’s celibacy rules treat existing married rural village priests versus new city/cathedral clergy?",
-          "options": [
-            "Rural parish priests were stripped of their livings immediately, while cathedral canons kept wives upon paying an annual royal fine",
-            "Cathedral canons had to give up wives immediately, existing rural parish priests could keep wives, and all future priests were barred from marrying",
-            "All married English priests were encouraged to pass parish churches directly to their sons under hereditary Norman tenure",
-            "Every rural English church was locked for three years until newly ordained French celibate priests arrived from Benedictine abbeys across the Duchy of Normandy"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Cathedral canons had to give up wives immediately, existing rural parish priests could keep wives, and all future priests were barred from marrying",
-          "a": "Cathedral canons had to give up wives immediately, existing rural parish priests could keep wives, and all future priests were barred from marrying",
-          "explanation": "Pragmatic phasing avoided leaving thousands of English villages without priests overnight."
+          "tier": "schema",
+          "question": "How did Lanfranc’s reforms strengthen both Church discipline and Norman political control across England?",
+          "q": "How did Lanfranc’s reforms strengthen both Church discipline and Norman political control across England?",
+          "options": [
+            "Separate church courts, urban cathedrals beside royal castles, and Norman prelates enforced continental discipline",
+            "Keeping rural Anglo-Saxon bishops allowed married parish priests to judge lay crimes in hundreds",
+            "Banning Cluniac monasteries stopped French priors from building stone churches inside English towns",
+            "Archbishop Stigand retained Canterbury primacy over York to preserve traditional Saxon saintly relics"
+          ],
+          "answer": "Separate church courts, urban cathedrals beside royal castles, and Norman prelates enforced continental discipline",
+          "a": "Separate church courts, urban cathedrals beside royal castles, and Norman prelates enforced continental discipline",
+          "explanation": "Normanising bishops, moving sees into fortified towns, banning simony, and building grand cathedrals aligned Church and Crown power."
         },
         {
           "stage": 3,
@@ -13120,17 +13558,21 @@
         },
         {
           "stage": 3,
-          "question": "How did King William respond to Pope Gregory VII’s 1080 demand for fealty and Peter’s Pence?",
-          "q": "How did King William respond to Pope Gregory VII’s 1080 demand for fealty and Peter’s Pence?",
-          "options": [
-            "He swore full feudal fealty at Rome immediately in return for papal support against King Philip I of France",
-            "He agreed to pay traditional Peter’s Pence alms yet flatly refused to swear fealty because no predecessor had done so",
-            "He launched a Norman expedition into central Italy to pressure Gregory VII into dropping his demand for homage",
-            "He defied Rome by crowning Bishop Odo of Bayeux as an English antipope loyal solely to King William’s Winchester treasury"
+          "stages": [
+            3
           ],
-          "answer": "He agreed to pay traditional Peter’s Pence alms yet flatly refused to swear fealty because no predecessor had done so",
-          "a": "He agreed to pay traditional Peter’s Pence alms yet flatly refused to swear fealty because no predecessor had done so",
-          "explanation": "William upheld royal sovereignty while maintaining polite financial piety."
+          "tier": "schema",
+          "question": "Why could King William cooperate with papal Church reforms yet still reject Pope Gregory’s 1080 demand?",
+          "q": "Why could King William cooperate with papal Church reforms yet still reject Pope Gregory’s 1080 demand?",
+          "options": [
+            "Devout royal customs vetted bishops and barred fealty because no predecessor had sworn homage",
+            "Pope Gregory VII deposed Archbishop Lanfranc in 1076 for refusing Peter’s Pence payments",
+            "Bishops held zero land in England and owed no military knight quotas to William",
+            "German emperors invaded Rome in 1080 and forced William to arrest English abbots"
+          ],
+          "answer": "Devout royal customs vetted bishops and barred fealty because no predecessor had sworn homage",
+          "a": "Devout royal customs vetted bishops and barred fealty because no predecessor had sworn homage",
+          "explanation": "While William backed moral reform and paid Peter’s Pence, he fiercely guarded royal supremacy over bishops, laws, and English sovereignty."
         },
         {
           "stage": 3,
@@ -13260,17 +13702,22 @@
         },
         {
           "stage": 5,
-          "question": "How did King William overcome his soldiers’ fear of arresting an anointed bishop when seizing Odo in 1082?",
-          "q": "How did King William overcome his soldiers’ fear of arresting an anointed bishop when seizing Odo in 1082?",
-          "options": [
-            "He petitioned Pope Gregory VII to send Italian papal legates across the Channel to arrest Odo inside Bayeux",
-            "William seized Odo with his own hands, declaring he arrested the secular \"Earl of Kent\", not the Bishop of Bayeux",
-            "He lured Odo unarmed aboard a royal merchant ship at Dover and sailed him into permanent exile in northern Norway",
-            "He waited patiently until Odo formally resigned his Norman bishopric before ordering royal knights to seize him"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "William seized Odo with his own hands, declaring he arrested the secular \"Earl of Kent\", not the Bishop of Bayeux",
-          "a": "William seized Odo with his own hands, declaring he arrested the secular \"Earl of Kent\", not the Bishop of Bayeux",
-          "explanation": "Suggested by Lanfranc, this sharp legal distinction kept Odo imprisoned in Rouen until William’s deathbed in 1087."
+          "tier": "schema",
+          "question": "Why did Bishop Odo’s dramatic 1082 arrest show the strict limits of Norman baronial power?",
+          "q": "Why did Bishop Odo’s dramatic 1082 arrest show the strict limits of Norman baronial power?",
+          "options": [
+            "Even William’s richest half-brother fell when recruiting royal knights without permission for foreign ambition",
+            "Archbishop Lanfranc excommunicated William I until Odo returned twenty-five estates in 1076",
+            "Odo lost Kent permanently after refusing to fund the seventy-metre Bayeux Tapestry",
+            "Soldiers arrested Odo solely because Church courts banned bishops from owning falconry woods"
+          ],
+          "answer": "Even William’s richest half-brother fell when recruiting royal knights without permission for foreign ambition",
+          "a": "Even William’s richest half-brother fell when recruiting royal knights without permission for foreign ambition",
+          "explanation": "Once Odo crossed royal authority by diverting feudal knights abroad, William imprisoned his own half-brother as Earl of Kent."
         }
       ],
       "exam_practice": {
@@ -14277,33 +14724,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "In what year did Archbishop Lanfranc replace deposed pluralist Stigand at Canterbury?",
+            "question": "In what year was Archbishop Stigand deposed and replaced by Lanfranc as Archbishop of Canterbury?",
             "answer": "1070",
-            "explanation": "From KT 3.2: Stigand was deposed in Easter 1070 and Lanfranc consecrated in August 1070."
+            "explanation": "Papal legates deposed Stigand at Easter 1070 and Lanfranc was consecrated in August 1070."
+          },
+          {
+            "stage": 1,
+            "question": "What corrupt practice was Stigand guilty of by holding both Winchester and Canterbury simultaneously?",
+            "answer": "Pluralism",
+            "explanation": "Holding multiple bishoprics at once to collect both revenues was condemned as pluralism."
           },
           {
             "stage": 2,
-            "question": "What was the name of the monumental round-arched continental stone building style brought by the Normans?",
-            "answer": "Romanesque architecture",
-            "explanation": "From KT 3.2: Seen at Durham, Winchester, Ely, Canterbury, and the White Tower."
+            "question": "Which architectural features characterised the new Norman Romanesque cathedrals at Durham, Winchester, and Ely?",
+            "answer": "Thick stone walls, heavy round arches, and twin towers",
+            "explanation": "Romanesque architecture projected awe-inspiring stone permanence and Roman imperial grandeur."
           },
           {
             "stage": 3,
-            "question": "Which Pope’s 1080 demand for fealty did King William politely yet firmly refuse?",
+            "question": "Which assertive reformist Pope demanded in 1080 that King William swear fealty to Rome?",
             "answer": "Pope Gregory VII",
-            "explanation": "From KT 3.2: William paid Peter’s Pence yet refused to swear fealty."
+            "explanation": "Pope Gregory VII (r. 1073–85) claimed papal authority over kings and emperors across Europe."
           },
           {
             "stage": 4,
-            "question": "On what clever legal distinction did William personally arrest his half-brother Odo in 1082?",
-            "answer": "He arrested him as secular ‘Earl of Kent’, not as Bishop of Bayeux",
-            "explanation": "From KT 3.2: Suggested by Lanfranc to avoid violating clerical immunity."
+            "question": "Which spoken language became the everyday badge of elite status inside Norman castles and royal courts?",
+            "answer": "Anglo-Norman French",
+            "explanation": "Anglo-Norman French separated the ruling aristocracy from Old English-speaking villagers."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Lanfranc’s 1075 Council of London relocate rural bishoprics to cities like Lincoln, Salisbury, and Norwich?",
+            "answer": "Fortified cities let bishops supervise trade and order",
+            "explanation": "Continental practice placed cathedrals inside strategic fortified cities."
           },
           {
             "stage": 5,
-            "question": "Which two languages dominated Norman elite castles and written law above spoken Old English?",
-            "answer": "Anglo-Norman French and Latin",
-            "explanation": "From KT 3.2: French at court and Latin in writs, charters, and church courts."
+            "question": "How was Bishop Odo of Bayeux related to King William I?",
+            "answer": "They were maternal half-brothers (sons of Herleva)",
+            "explanation": "William’s mother Herleva married Herluin de Conteville, bearing Odo of Bayeux and Robert of Mortain."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Lanfranc’s reforms strengthen both Church discipline and Norman political control across England?",
+            "answer": "Separate church courts, urban cathedrals beside royal castles, and Norman prelates enforced continental discipline",
+            "explanation": "Normanising bishops, moving sees into fortified towns, banning simony, and building grand cathedrals aligned Church and Crown power."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why could King William cooperate with papal Church reforms yet still reject Pope Gregory’s 1080 demand?",
+            "answer": "Devout royal customs vetted bishops and barred fealty because no predecessor had sworn homage",
+            "explanation": "While William backed moral reform and paid Peter’s Pence, he fiercely guarded royal supremacy over bishops, laws, and English sovereignty."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "Why did Bishop Odo’s dramatic 1082 arrest show the strict limits of Norman baronial power?",
+            "answer": "Even William’s richest half-brother fell when recruiting royal knights without permission for foreign ambition",
+            "explanation": "Once Odo crossed royal authority by diverting feudal knights abroad, William imprisoned his own half-brother as Earl of Kent."
           }
         ]
       },
@@ -14314,12 +14794,12 @@
           "q": "What did the legal word ‘Forest’ mean in Norman England?",
           "options": [
             "Only dense, uninhabited royal pine woods containing zero peasant villages, farms, or open pastures",
-            "Any area of woods, heath, or farmland placed under special royal hunting law outside ordinary common law",
+            "Special legal zone encompassing heaths, farms, and villages",
             "Private hunting parks donated exclusively to Benedictine monasteries by thegns before the Conquest",
             "Newly conquered Welsh border uplands ruled independently by Marcher earls outside royal shire administration"
           ],
-          "answer": "Any area of woods, heath, or farmland placed under special royal hunting law outside ordinary common law",
-          "a": "Any area of woods, heath, or farmland placed under special royal hunting law outside ordinary common law",
+          "answer": "Special legal zone encompassing heaths, farms, and villages",
+          "a": "Special legal zone encompassing heaths, farms, and villages",
           "explanation": "‘Forest’ was a legal jurisdiction protecting royal hunting rather than purely dense woodland."
         },
         {
@@ -14380,17 +14860,22 @@
         },
         {
           "stage": 2,
-          "question": "Why did wealthy Norman barons—not just poor English peasants—resent the Forest laws?",
-          "q": "Why did wealthy Norman barons—not just poor English peasants—resent the Forest laws?",
-          "options": [
-            "Barons were banned from riding warhorses or carrying lances anywhere in England without paying heavy annual royal fines",
-            "Barons whose own estates lay inside Forest bounds could not hunt, fell trees, or clear land without paying the King for a licence",
-            "Every Norman baron inside Forest bounds had to serve personally as an unpaid royal forester patrolling village lanes",
-            "Royal Forest laws cancelled baronial court profits and forced neighbouring tenants-in-chief to surrender their private hunting dogs"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Barons whose own estates lay inside Forest bounds could not hunt, fell trees, or clear land without paying the King for a licence",
-          "a": "Barons whose own estates lay inside Forest bounds could not hunt, fell trees, or clear land without paying the King for a licence",
-          "explanation": "Forest law overrode feudal baronial rights on private estates inside Forest boundaries."
+          "tier": "schema",
+          "question": "Why did William’s Forest laws anger both poor English villagers and proud Norman barons?",
+          "q": "Why did William’s Forest laws anger both poor English villagers and proud Norman barons?",
+          "options": [
+            "Depriving peasants of firewood starved homes while forcing nobles to buy costly hunting licences",
+            "Clearing thirty settlements in Hampshire ended all deer hunting for King William himself",
+            "Royal foresters let villagers keep bows and unclipped dogs inside private baronial woods",
+            "Heavy Forest fines went straight to monasteries instead of entering Winchester’s royal treasury"
+          ],
+          "answer": "Depriving peasants of firewood starved homes while forcing nobles to buy costly hunting licences",
+          "a": "Depriving peasants of firewood starved homes while forcing nobles to buy costly hunting licences",
+          "explanation": "Forest zones stripped villagers of fuel and food while subjecting even great Norman landlords to royal foresters and fees."
         },
         {
           "stage": 2,
@@ -14426,12 +14911,12 @@
           "q": "What external military crisis in 1085 directly prompted William to order the Domesday survey at Gloucester at Christmas 1085?",
           "options": [
             "A joint Scottish and Northumbrian siege of York led by King Malcolm III",
-            "A threatened invasion by King Knut IV of Denmark allied with Count Robert of Flanders",
+            "King Knut IV of Denmark threatened invasion",
             "Pope Gregory VII’s threat to launch a continental crusade against England",
             "A fierce Welsh coalition invasion across the Marches threatening Shrewsbury and Chester"
           ],
-          "answer": "A threatened invasion by King Knut IV of Denmark allied with Count Robert of Flanders",
-          "a": "A threatened invasion by King Knut IV of Denmark allied with Count Robert of Flanders",
+          "answer": "King Knut IV of Denmark threatened invasion",
+          "a": "King Knut IV of Denmark threatened invasion",
           "explanation": "Billeting thousands of paid mercenaries across England in 1085 exposed the Crown’s need for exact land and tax records."
         },
         {
@@ -14464,17 +14949,22 @@
         },
         {
           "stage": 3,
-          "question": "Why did Domesday hundred juries include BOTH three Frenchmen AND three Anglo-Saxon villagers alongside the priest and reeve?",
-          "q": "Why did Domesday hundred juries include BOTH three Frenchmen AND three Anglo-Saxon villagers alongside the priest and reeve?",
-          "options": [
-            "So English villagers could reclaim 1066 land charters while Frenchmen recorded 1086 church tithes",
-            "So local English pre-1066 memory cross-checked Norman landlords’ claims openly on oath, preventing tax fraud",
-            "Because Norman commissioners could not read pre-1066 Old English rolls without local translators",
-            "So equal numbers of English villagers and Frenchmen could elect new shire reeves inside each 1086 hundred court"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "So local English pre-1066 memory cross-checked Norman landlords’ claims openly on oath, preventing tax fraud",
-          "a": "So local English pre-1066 memory cross-checked Norman landlords’ claims openly on oath, preventing tax fraud",
-          "explanation": "Balancing English villagers and Frenchmen under public oath stopped landlords concealing ploughs or stolen plots."
+          "tier": "schema",
+          "question": "How did the 1086 Domesday survey strengthen both Crown taxes and Norman legal authority?",
+          "q": "How did the 1086 Domesday survey strengthen both Crown taxes and Norman legal authority?",
+          "options": [
+            "Mixed juries audited shire wealth to cancel tax exemptions while settling manor disputes permanently",
+            "Commissioners surveyed London and Winchester first to collect voluntary gifts from merchants",
+            "English villagers lost all voice on hundred juries so barons kept unlawful exemptions",
+            "Written Domesday verdicts allowed wealthy landlords to appeal manor claims yearly at Gloucester"
+          ],
+          "answer": "Mixed juries audited shire wealth to cancel tax exemptions while settling manor disputes permanently",
+          "a": "Mixed juries audited shire wealth to cancel tax exemptions while settling manor disputes permanently",
+          "explanation": "Equal Anglo-Norman local testimony exposed under-assessed taxes and resolved twenty years of messy Conquest land disputes without appeal."
         },
         {
           "stage": 4,
@@ -14548,17 +15038,22 @@
         },
         {
           "stage": 5,
-          "question": "What made the 1 August 1086 Oath of Salisbury constitutionally significant for Norman feudalism?",
-          "q": "What made the 1 August 1086 Oath of Salisbury constitutionally significant for Norman feudalism?",
-          "options": [
-            "Only bishops and Benedictine abbots had to attend Old Sarum and swear fealty for their cathedral lands",
-            "Not just tenants-in-chief, but all significant sub-tenant knights swore direct overriding fealty to King William above their own baron",
-            "King William promised to repeal the harsh Forest laws across England if tenants-in-chief doubled their annual feudal knight service quotas",
-            "Robert Curthose was proclaimed joint king beside his father while barons swore allegiance to both rulers"
+          "stages": [
+            3,
+            5
           ],
-          "answer": "Not just tenants-in-chief, but all significant sub-tenant knights swore direct overriding fealty to King William above their own baron",
-          "a": "Not just tenants-in-chief, but all significant sub-tenant knights swore direct overriding fealty to King William above their own baron",
-          "explanation": "Sub-tenants could no longer claim duty to a rebel baron excused fighting against the King."
+          "tier": "schema",
+          "question": "How did the 1085 invasion threat reshape both English finance and feudal loyalty by August 1086?",
+          "q": "How did the 1085 invasion threat reshape both English finance and feudal loyalty by August 1086?",
+          "options": [
+            "Domesday mapped mercenary resources before knights swore direct loyalty above barons at Old Sarum",
+            "King Knut IV’s fleet landed in Yorkshire and forced barons to pay double scutage",
+            "William disbanded French mercenaries at Christmas 1085 and cancelled the Gloucester wealth audit",
+            "Sub-tenant knights swore loyalty solely to their immediate feudal barons rather than William"
+          ],
+          "answer": "Domesday mapped mercenary resources before knights swore direct loyalty above barons at Old Sarum",
+          "a": "Domesday mapped mercenary resources before knights swore direct loyalty above barons at Old Sarum",
+          "explanation": "Fearing Danish invasion drove both the nationwide resource audit and the Salisbury oath binding every knight personally to the King."
         },
         {
           "stage": 5,
@@ -15591,33 +16086,66 @@
         "items": [
           {
             "stage": 1,
-            "question": "Which southern county’s royal hunting reserve did William create around 1079, clearing roughly thirty settlements?",
-            "answer": "The New Forest in Hampshire",
-            "explanation": "From KT 3.3: Protected venison (deer/boar) and vert (woodland greenery)."
+            "question": "What did the legal word ‘Forest’ mean in Norman England?",
+            "answer": "Special legal zone encompassing heaths, farms, and villages",
+            "explanation": "‘Forest’ was a legal jurisdiction protecting royal hunting rather than purely dense woodland."
+          },
+          {
+            "stage": 1,
+            "question": "Where and roughly when did William create his most famous new royal hunting reserve in southern England?",
+            "answer": "The New Forest in Hampshire around 1079",
+            "explanation": "Conveniently close to William’s royal capital and treasury at Winchester, Hampshire’s New Forest was designated c1079."
           },
           {
             "stage": 2,
-            "question": "What harsh punishment did Forest law impose on anyone caught killing one of the King’s stags?",
-            "answer": "Blinding",
-            "explanation": "From KT 3.3: Condemned by the Anglo-Saxon Chronicle poem."
+            "question": "What harsh physical punishment did William’s Forest laws prescribe for anyone caught killing a royal stag?",
+            "answer": "Blinding (putting out the eyes)",
+            "explanation": "The Anglo-Saxon Chronicle lamented that whoever slew hart or hind was to be blinded."
           },
           {
             "stage": 3,
-            "question": "Where did William hold ‘deep speech’ at Christmas 1085 to order the compilation of Domesday Book?",
-            "answer": "Gloucester",
-            "explanation": "From KT 3.3: Prompted by Knut IV of Denmark’s 1085 invasion threat."
+            "question": "What external military crisis in 1085 directly prompted William to order the Domesday survey at Gloucester at Christmas 1085?",
+            "answer": "King Knut IV of Denmark threatened invasion",
+            "explanation": "Billeting thousands of paid mercenaries across England in 1085 exposed the Crown’s need for exact land and tax records."
+          },
+          {
+            "stage": 3,
+            "question": "Into how many regional circuits was England divided so outsider commissioners could audit every shire?",
+            "answer": "Seven circuits",
+            "explanation": "Teams of four commissioners toured seven regional circuits where they owned no personal estates."
           },
           {
             "stage": 4,
-            "question": "Into how many regional circuits was England divided to compile Domesday Book in 1086?",
-            "answer": "Seven circuits",
-            "explanation": "From KT 3.3: Audited 13,418 settlements in under nine months."
+            "question": "Roughly how many individual settlements across England were recorded in Domesday Book?",
+            "answer": "13,418 settlements",
+            "explanation": "Domesday audited 13,418 named settlements south of the River Tees in just eight months."
           },
           {
             "stage": 5,
-            "question": "Where did both tenants-in-chief and sub-tenant knights swear direct fealty to William on 1 August 1086?",
-            "answer": "Salisbury (Old Sarum)",
-            "explanation": "From KT 3.3: The Oath of Salisbury bound sub-tenants directly to the King."
+            "question": "Where and on what exact date did William summon England’s landholders to swear direct loyalty as Domesday neared completion?",
+            "answer": "Salisbury (Old Sarum) on 1 August 1086",
+            "explanation": "The Oath of Salisbury took place at Old Sarum on 1 August 1086."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did William’s Forest laws anger both poor English villagers and proud Norman barons?",
+            "answer": "Depriving peasants of firewood starved homes while forcing nobles to buy costly hunting licences",
+            "explanation": "Forest zones stripped villagers of fuel and food while subjecting even great Norman landlords to royal foresters and fees."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did the 1086 Domesday survey strengthen both Crown taxes and Norman legal authority?",
+            "answer": "Mixed juries audited shire wealth to cancel tax exemptions while settling manor disputes permanently",
+            "explanation": "Equal Anglo-Norman local testimony exposed under-assessed taxes and resolved twenty years of messy Conquest land disputes without appeal."
+          },
+          {
+            "stage": 5,
+            "tier": "schema",
+            "question": "How did the 1085 invasion threat reshape both English finance and feudal loyalty by August 1086?",
+            "answer": "Domesday mapped mercenary resources before knights swore direct loyalty above barons at Old Sarum",
+            "explanation": "Fearing Danish invasion drove both the nationwide resource audit and the Salisbury oath binding every knight personally to the King."
           }
         ]
       },
@@ -15666,17 +16194,22 @@
         },
         {
           "stage": 1,
-          "question": "What serious moral flaw did the 1087 Anglo-Saxon Chronicle condemn above all in William’s character?",
-          "q": "What serious moral flaw did the 1087 Anglo-Saxon Chronicle condemn above all in William’s character?",
-          "options": [
-            "Personal cowardice on the battlefield whenever rival French kings or Danish fleets threatened his borders",
-            "Neglecting daily Mass and refusing to fund Benedictine abbey building programmes across England or Normandy",
-            "Extreme sternness and greedy avarice—renting lands to the highest bidder regardless of poor people’s suffering",
-            "Reckless feasting and drunken banqueting at royal crown-wearings that emptied Winchester’s silver treasury by 1086"
+          "stages": [
+            1,
+            2
           ],
-          "answer": "Extreme sternness and greedy avarice—renting lands to the highest bidder regardless of poor people’s suffering",
-          "a": "Extreme sternness and greedy avarice—renting lands to the highest bidder regardless of poor people’s suffering",
-          "explanation": "Chroniclers agreed avarice (love of gold and silver) darkened William’s later years."
+          "tier": "schema",
+          "question": "How did William I’s ruthless refusal to share power spark conflict inside his own family?",
+          "q": "How did William I’s ruthless refusal to share power spark conflict inside his own family?",
+          "options": [
+            "Denying sworn heir Robert castles or income provoked French-backed rebellion from 1077 to 1080",
+            "Queen Matilda left Normandy in 1079 to crown William Rufus king inside Westminster Abbey",
+            "Younger brothers dumped water at L’Aigle because Robert seized Mantes against Philip I",
+            "Childhood guardians forced William to split Normandy equally between his three eldest sons"
+          ],
+          "answer": "Denying sworn heir Robert castles or income provoked French-backed rebellion from 1077 to 1080",
+          "a": "Denying sworn heir Robert castles or income provoked French-backed rebellion from 1077 to 1080",
+          "explanation": "Keeping Robert landless despite his status as heir drove the resentful prince into open war backed by France and Matilda."
         },
         {
           "stage": 2,
@@ -15684,12 +16217,12 @@
           "q": "What did King William’s mocking nickname ‘Curthose’ for his eldest son Robert mean?",
           "options": [
             "Red-Face",
-            "Short-Boots / Dumpy-Legs",
+            "Short-Boots",
             "Fine-Scholar",
             "Iron-Arm"
           ],
-          "answer": "Short-Boots / Dumpy-Legs",
-          "a": "Short-Boots / Dumpy-Legs",
+          "answer": "Short-Boots",
+          "a": "Short-Boots",
           "explanation": "William mocked stocky, short-legged Robert as ‘Curthose’ or ‘Brevis-Ocrea’."
         },
         {
@@ -15740,12 +16273,12 @@
           "q": "How did King William suffer his fatal internal injury in July 1087?",
           "options": [
             "Struck through his nasal helmet by a French crossbow bolt while inspecting Rochester Castle’s outer ditch",
-            "Thrown forward onto his high iron saddle pommel when his horse stepped on hot embers at burning Mantes",
+            "Injured against his iron saddle pommel while burning Mantes",
             "Shipwrecked in violent autumn gales while sailing between Pevensey Bay and Caen’s harbour",
             "Poisoned during a reconciliation banquet hosted by King Philip I’s envoys outside Rouen"
           ],
-          "answer": "Thrown forward onto his high iron saddle pommel when his horse stepped on hot embers at burning Mantes",
-          "a": "Thrown forward onto his high iron saddle pommel when his horse stepped on hot embers at burning Mantes",
+          "answer": "Injured against his iron saddle pommel while burning Mantes",
+          "a": "Injured against his iron saddle pommel while burning Mantes",
           "explanation": "Sacking Mantes in the Vexin against Philip I caused internal ruptures from which William died six weeks later."
         },
         {
@@ -15778,17 +16311,22 @@
         },
         {
           "stage": 3,
-          "question": "Which awkward disasters marred William’s deathbed and funeral at Saint-Étienne in Caen in September 1087?",
-          "q": "Which awkward disasters marred William’s deathbed and funeral at Saint-Étienne in Caen in September 1087?",
-          "options": [
-            "King Philip I’s French knights ambushed the funeral cortege outside Rouen and stole the royal regalia",
-            "Servants looted his body at Rouen, fire broke out in Caen, a knight claimed the grave plot was stolen, and the swollen corpse burst",
-            "Duke Robert Curthose barred Westminster monks from Caen and ordered his father buried in an unmarked grave",
-            "Violent Channel storms sank the escort vessels, drenched Caen’s abbey church, and shattered the carved stone sarcophagus at Saint-Étienne"
+          "stages": [
+            3,
+            4
           ],
-          "answer": "Servants looted his body at Rouen, fire broke out in Caen, a knight claimed the grave plot was stolen, and the swollen corpse burst",
-          "a": "Servants looted his body at Rouen, fire broke out in Caen, a knight claimed the grave plot was stolen, and the swollen corpse burst",
-          "explanation": "Orderic Vitalis used the chaotic funeral as a moral lesson on the fleeting vanity of earthly power."
+          "tier": "schema",
+          "question": "Why did William I’s September 1087 deathbed split instantly threaten England’s wealthiest barons?",
+          "q": "Why did William I’s September 1087 deathbed split instantly threaten England’s wealthiest barons?",
+          "options": [
+            "Splitting England from Normandy forced barons holding dual estates to serve rival brothers",
+            "Dying William left all royal silver to Robert while granting Normandy to William Rufus",
+            "Bishop Odo remained imprisoned at Caen while Prince Henry seized Winchester’s royal treasury",
+            "Archbishop Lanfranc refused to crown Rufus unless barons surrendered their Norman estates first"
+          ],
+          "answer": "Splitting England from Normandy forced barons holding dual estates to serve rival brothers",
+          "a": "Splitting England from Normandy forced barons holding dual estates to serve rival brothers",
+          "explanation": "Magnates holding lands on both sides of the Channel feared forfeiting half their wealth if Robert and Rufus clashed."
         },
         {
           "stage": 4,
@@ -15890,17 +16428,22 @@
         },
         {
           "stage": 5,
-          "question": "What happened to Bishop Odo after heat, flies, and disease forced Rochester Castle to surrender in summer 1088?",
-          "q": "What happened to Bishop Odo after heat, flies, and disease forced Rochester Castle to surrender in summer 1088?",
-          "options": [
-            "He was tried under Anglo-Saxon treason law and beheaded beside Waltheof’s tomb outside Winchester",
-            "Stripped of all English lands and titles, he was banished from England forever amid jeering English fyrd soldiers",
-            "He paid a heavy cash relief and was restored as loyal Regent of Kent and Rochester Castle",
-            "He escaped across the Channel disguised as a Benedictine monk and persuaded Rome to restore him over all English bishoprics"
+          "stages": [
+            4,
+            5
           ],
-          "answer": "Stripped of all English lands and titles, he was banished from England forever amid jeering English fyrd soldiers",
-          "a": "Stripped of all English lands and titles, he was banished from England forever amid jeering English fyrd soldiers",
-          "explanation": "Rufus spared his uncle’s life at barons’ pleading yet exiled Odo from England permanently, securing his throne."
+          "tier": "schema",
+          "question": "How did young William Rufus defeat England’s richest barons during the Easter 1088 rebellion?",
+          "q": "How did young William Rufus defeat England’s richest barons during the Easter 1088 rebellion?",
+          "options": [
+            "Bishops backed Rufus, English fyrd levies rallied, and lethargic Robert never sailed from Normandy",
+            "Duke Robert landed sixty warships at Pevensey before Bishop Odo surrendered Rochester Castle",
+            "William Rufus promised Bishop Odo new Kentish lands if Roger de Montgomery fled abroad",
+            "Rebellious English fyrd soldiers helped Robert of Mortain hold Bristol and Norwich all summer"
+          ],
+          "answer": "Bishops backed Rufus, English fyrd levies rallied, and lethargic Robert never sailed from Normandy",
+          "a": "Bishops backed Rufus, English fyrd levies rallied, and lethargic Robert never sailed from Normandy",
+          "explanation": "Winning English bishops, dividing barons, rallying the fyrd with fair-rule pledges, and decisive sieges broke Odo while Robert stayed idle."
         }
       ],
       "exam_practice": {

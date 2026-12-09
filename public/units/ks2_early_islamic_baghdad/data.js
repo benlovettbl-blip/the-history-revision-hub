@@ -701,8 +701,8 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Roughly how many bricklayers, diggers, and craftworkers did Caliph al-Mansur gather to build Baghdad?",
-          "q": "Roughly how many bricklayers, diggers, and craftworkers did Caliph al-Mansur gather to build Baghdad?",
+          "question": "Roughly how many bricklayers and diggers were gathered to build the Round City of Baghdad?",
+          "q": "Roughly how many bricklayers and diggers were gathered to build the Round City of Baghdad?",
           "options": [
             "About 500 workers",
             "100,000 workers",
@@ -761,18 +761,22 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Why did Baghdad’s builders make millions of baked river-clay bricks instead of cutting stone blocks?",
-          "q": "Why did Baghdad’s builders make millions of baked river-clay bricks instead of cutting stone blocks?",
-          "options": [
-            "Baked clay bricks were light enough to float smoothly down the Tigris on reed rafts",
-            "Little stone lay near the River Tigris, whereas rich river clay was plentiful",
-            "Caliph al-Mansur banned stone chisels so builders had to bake soft river mud instead",
-            "Baghdad's masons believed sun-baked river clay turned as hard as iron after rainfall"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Little stone lay near the River Tigris, whereas rich river clay was plentiful",
-          "a": "Little stone lay near the River Tigris, whereas rich river clay was plentiful",
-          "explanation": "Because rocky quarries were scarce along Iraq’s flat river plains, builders baked millions of strong mud bricks in kilns."
+          "tier": "schema",
+          "question": "Why did Caliph al-Mansur build his Round City beside the River Tigris?",
+          "q": "Why did Caliph al-Mansur build his Round City beside the River Tigris?",
+          "options": [
+            "Canals fed crops while boats brought trade and mud bricks",
+            "Tall mountain cliffs guarded the Round City from every storm",
+            "Anglo-Saxon merchants shipped oak timber down the River Tigris",
+            "Desert sand stopped rival armies from crossing dry river beds"
+          ],
+          "answer": "Canals fed crops while boats brought trade and mud bricks",
+          "a": "Canals fed crops while boats brought trade and mud bricks",
+          "explanation": "Choosing a fertile bend on the River Tigris connected Baghdad to the Euphrates by canal, fed date and wheat fields, and supplied trade and mud bricks."
         },
         {
           "stage": 3,
@@ -809,45 +813,47 @@ window.UNIT_DATA = {
           "question": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
           "q": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
           "options": [
-            "Most British families lived in smoky thatched timber huts along muddy lanes rather than paved brick streets",
-            "Anglo-Saxon towns boasted wide paved avenues, domed brick bathhouses, and busy libraries for half a million people",
-            "Families in Baghdad sheltered inside smoky thatched wooden huts while Anglo-Saxon towns built grand brick canals",
-            "Both Baghdad and Anglo-Saxon towns looked much the same, with quiet muddy lanes and small clusters of timber cottages"
+            "British families lived in smoky thatched huts along muddy lanes",
+            "London held one million citizens inside double brick walls",
+            "Winchester built four iron gates leading to grand mosques",
+            "English towns dug deep canals lined with date palms"
           ],
-          "correct": 0,
-          "answer": "Most British families lived in smoky thatched timber huts along muddy lanes rather than paved brick streets",
-          "a": "Most British families lived in smoky thatched timber huts along muddy lanes rather than paved brick streets",
-          "explanation": "While Baghdad boasted paved streets, canals, bathhouses, and libraries, most families in Britain lived in smoky thatched timber huts."
+          "answer": "British families lived in smoky thatched huts along muddy lanes",
+          "a": "British families lived in smoky thatched huts along muddy lanes",
+          "explanation": "Around AD 900, most families in Anglo-Saxon Britain lived in smoky thatched timber huts along muddy lanes while Baghdad shone with paved streets."
         },
         {
           "stage": 3,
-          "question": "Inspect Source A. In which city and year was the gilded Dome of the Rock completed?",
-          "q": "Inspect Source A. In which city and year was the gilded Dome of the Rock completed?",
+          "question": "What spread beyond the Round City walls as Baghdad grew by AD 900?",
+          "q": "What spread beyond the Round City walls as Baghdad grew by AD 900?",
           "options": [
-            "In Winchester in AD 900",
-            "In Jerusalem in AD 691",
-            "In Fez in AD 859",
-            "In Samarkand in AD 1258"
+            "Busy markets, bathhouses, gardens, and grand libraries",
+            "Smoky timber huts with thatched roofs along muddy lanes",
+            "Flaming cotton seeds traced by royal architects",
+            "Four guarded iron gates pointing toward Anglo-Saxon villages"
           ],
-          "correct": 1,
-          "answer": "In Jerusalem in AD 691",
-          "a": "In Jerusalem in AD 691",
-          "explanation": "Completed in Jerusalem in AD 691, the Dome of the Rock showcased early Islamic geometric artistry decades before Baghdad."
+          "answer": "Busy markets, bathhouses, gardens, and grand libraries",
+          "a": "Busy markets, bathhouses, gardens, and grand libraries",
+          "explanation": "By AD 900, nearly one million people lived in Baghdad, strolling down paved streets beside cool canals, bathhouses, markets, and grand libraries."
         },
         {
           "stage": 3,
-          "question": "Look at Source C. Why did Abbasid gold dinar coins carry neat Arabic writing instead of a king’s portrait?",
-          "q": "Look at Source C. Why did Abbasid gold dinar coins carry neat Arabic writing instead of a king’s portrait?",
-          "options": [
-            "Metalworkers in Baghdad lacked fine engraving chisels small enough to carve a ruler's face",
-            "Pure yellow gold was too soft to hold the stamped outline of a Caliph's crown or beard",
-            "Islamic coins honoured God with sacred Arabic inscriptions rather than ruler portraits",
-            "Only Anglo-Saxon and Viking kings stamped round metal coins, while Baghdad used square seals"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 2,
-          "answer": "Islamic coins honoured God with sacred Arabic inscriptions rather than ruler portraits",
-          "a": "Islamic coins honoured God with sacred Arabic inscriptions rather than ruler portraits",
-          "explanation": "Abbasid mints stamped pure gold dinars with crisp Arabic religious inscriptions rather than portraits of rulers."
+          "tier": "schema",
+          "question": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
+          "q": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
+          "options": [
+            "Paved streets and grand libraries contrasted with smoky thatched huts",
+            "Both cities held five thousand people inside thatched timber huts",
+            "London and Winchester built larger brick walls than Baghdad",
+            "Muddy English lanes held more libraries than Baghdad’s city centre"
+          ],
+          "answer": "Paved streets and grand libraries contrasted with smoky thatched huts",
+          "a": "Paved streets and grand libraries contrasted with smoky thatched huts",
+          "explanation": "While nearly one million people enjoyed paved streets and libraries in Baghdad, London and Winchester held just 5,000 to 10,000 people in thatched huts."
         }
       ],
       "video": [
@@ -860,7 +866,8 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:09 | Lesson Phase: Act 2–3 Living History Hook | Follow a young narrator arriving in AD 900 Baghdad to spot the circular Round City walls, River Tigris boats, Silk Road markets, and contrast with early medieval Europe.",
           "viewing_task": "[01:15] Quick Check: How was Caliph al-Mansur’s Round City laid out, and what stood at its centre?\n[03:30] Hinge Question: Why did merchants and travellers from so many countries meet in Baghdad around AD 900?",
-          "model_answer": "Quick Check: Baghdad was built as a neat two-kilometre circle with double brick walls, four gates, and the Great Mosque and Caliph’s palace at the centre.\nHinge Question: Baghdad sat on the River Tigris linked to the Euphrates and Silk Roads, uniting safe river shipping and camel caravans from Asia, Africa, and Europe."
+          "model_answer": "Quick Check: Baghdad was built as a neat two-kilometre circle with double brick walls, four gates, and the Great Mosque and Caliph’s palace at the centre.\nHinge Question: Baghdad sat on the River Tigris linked to the Euphrates and Silk Roads, uniting safe river shipping and camel caravans from Asia, Africa, and Europe.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -1114,38 +1121,68 @@ window.UNIT_DATA = {
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "In what year did Abbasid Caliph al-Mansur found Baghdad, and beside which major river did he build it?",
-            "answer": "AD 762, on a fertile bend of the River Tigris (linked by canals to the River Euphrates)",
-            "explanation": "Deep canals connected the Tigris and Euphrates, watering crops and linking river boats to Silk Road caravans."
+            "question": "In which year did the Abbasid family take charge of the Islamic Empire before founding Baghdad?",
+            "answer": "AD 750",
+            "explanation": "In AD 750, the Abbasid ruling family took charge of the vast Islamic Empire led by a Caliph."
+          },
+          {
+            "stage": 1,
+            "question": "Which Abbasid Caliph chose a fertile bend on the River Tigris in AD 762 to build Baghdad?",
+            "answer": "Caliph al-Mansur",
+            "explanation": "Twelve years after AD 750, in AD 762, Caliph al-Mansur founded his new capital beside the River Tigris."
+          },
+          {
+            "stage": 1,
+            "question": "Which second great river was linked to the River Tigris by deep human-made canals?",
+            "answer": "The River Euphrates",
+            "explanation": "Deep canals connected the River Tigris straight to the nearby River Euphrates, watering wheat fields and date palms."
           },
           {
             "stage": 2,
-            "question": "How many workers built the two-kilometre Round City of Baghdad, and what did Madinat al-Salam mean?",
-            "answer": "100,000 workers built it, and Madinat al-Salam meant the \"City of Peace\"",
-            "explanation": "Bricklayers baked millions of mud bricks to raise thick double walls and a deep moat around the circular city."
+            "question": "Roughly how many bricklayers and diggers were gathered to build the Round City of Baghdad?",
+            "answer": "100,000 workers",
+            "explanation": "Caliph al-Mansur brought together 100,000 bricklayers, diggers, and craftworkers from many lands to raise the Round City."
           },
           {
             "stage": 2,
-            "question": "Name two of the Round City’s four gates and the two grand buildings right in the middle.",
-            "answer": "Any two of Kufa, Basra, Khorasan, or Syria (towards Damascus); the Great Mosque and Green Dome Palace stood in the centre",
-            "explanation": "Straight covered streets led from the four outer gates into the central park around the palace and mosque."
+            "question": "What did Baghdad’s official Arabic name, \"Madinat al-Salam\", mean in English?",
+            "answer": "City of Peace",
+            "explanation": "Caliph al-Mansur named his circular capital Madinat al-Salam, which means \"City of Peace\" in Arabic."
           },
           {
             "stage": 3,
-            "question": "Around AD 900, how did Baghdad’s population compare with major towns in Anglo-Saxon Britain like London or Winchester?",
-            "answer": "Baghdad had nearly one million people, while big Anglo-Saxon towns held only 5,000 to 10,000 people",
-            "explanation": "Most families in Anglo-Saxon Britain lived in thatched timber huts, while Baghdad boasted paved streets, canals, and libraries."
+            "question": "By around AD 900, roughly how many people lived in bustling Baghdad?",
+            "answer": "Nearly one million people",
+            "explanation": "By AD 900, Baghdad had grown far beyond its original round walls to hold nearly one million residents!"
           },
           {
             "stage": 3,
-            "question": "What were round woven-reed quffa boats and Abbasid gold dinars used for in Baghdad?",
-            "answer": "Quffa boats carried goods along the River Tigris, and pure gold dinars paid merchants across long-distance trade routes",
-            "explanation": "Reliable river transport and trusted gold coins helped turn Baghdad into the Crossroads of the World."
+            "question": "Around AD 900, how many people lived in major Anglo-Saxon English towns like London or Winchester?",
+            "answer": "Only 5,000 to 10,000 people",
+            "explanation": "Even big Anglo-Saxon burh towns like London or Winchester held only 5,000 to 10,000 residents around AD 900."
+          },
+          {
+            "stage": 2,
+            "question": "How did architects trace the two-kilometre circular outline of Baghdad on the ground before building?",
+            "answer": "With a ring of flaming cotton seeds",
+            "explanation": "Architects traced a giant two-kilometre circle in cotton seeds and lit them at night so Caliph al-Mansur could see the exact plan!"
+          },
+          {
+            "stage": 3,
+            "question": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
+            "answer": "British families lived in smoky thatched huts along muddy lanes",
+            "explanation": "Around AD 900, most families in Anglo-Saxon Britain lived in smoky thatched timber huts along muddy lanes while Baghdad shone with paved streets."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
+            "answer": "Paved streets and grand libraries contrasted with smoky thatched huts",
+            "explanation": "While nearly one million people enjoyed paved streets and libraries in Baghdad, London and Winchester held just 5,000 to 10,000 people in thatched huts."
           }
         ]
       },
@@ -1714,30 +1751,33 @@ window.UNIT_DATA = {
           "question": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "q": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "options": [
-            "They burned every damaged Greek scroll as soon as a copy was finished",
-            "They tested every claim, fixed mistakes, and added new discoveries",
-            "They locked the ancient books in stone vaults so ordinary citizens stayed away",
-            "They translated old medical scrolls straight into Norse runes for Viking traders"
+            "They tested every claim and fixed mistakes",
+            "They burned Greek and Sanskrit scrolls after reading them",
+            "They paid pilgrims to carry books along the Hajj road",
+            "They banned Christian and Jewish doctors from translating books"
           ],
-          "correct": 1,
-          "answer": "They tested every claim, fixed mistakes, and added new discoveries",
-          "a": "They tested every claim, fixed mistakes, and added new discoveries",
-          "explanation": "As al-Sufi’s star chart (Source C) shows, Golden Age thinkers checked nature with their own eyes and corrected errors."
+          "answer": "They tested every claim and fixed mistakes",
+          "a": "They tested every claim and fixed mistakes",
+          "explanation": "Scholars in the House of Wisdom did not accept old ideas without checking; they tested claims carefully and corrected errors."
         },
         {
           "stage": 2,
-          "question": "Inspect Source C from AD 964. How did astronomer Abd al-Rahman al-Sufi improve ancient Greek star maps?",
-          "q": "Inspect Source C from AD 964. How did astronomer Abd al-Rahman al-Sufi improve ancient Greek star maps?",
-          "options": [
-            "By copying ancient Greek star tables word for word without checking",
-            "By measuring shadows indoors at midday instead of watching the night sky",
-            "By observing the night sky himself and recording the Andromeda Galaxy",
-            "By erasing old constellation lines and inventing brand-new animal shapes"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 2,
-          "answer": "By observing the night sky himself and recording the Andromeda Galaxy",
-          "a": "By observing the night sky himself and recording the Andromeda Galaxy",
-          "explanation": "Al-Sufi checked star brightnesses and positions first-hand in AD 964 and wrote the earliest record of the Andromeda Galaxy."
+          "tier": "schema",
+          "question": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
+          "q": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
+          "options": [
+            "Cheap paper replaced costly parchment so bookshops and translations boomed",
+            "Watermills printed Greek scrolls without needing any human translators",
+            "Hunayn ibn Ishaq banned old cattle parchment across Samarkand",
+            "Christian scholars copied books onto stone walls along the Silk Road"
+          ],
+          "answer": "Cheap paper replaced costly parchment so bookshops and translations boomed",
+          "a": "Cheap paper replaced costly parchment so bookshops and translations boomed",
+          "explanation": "Learning Chinese rag paper-making via Samarkand gave Baghdad cheap paper, fuelling over 100 bookshops and the rescue of Greek, Persian, and Sanskrit texts."
         },
         {
           "stage": 3,
@@ -1774,45 +1814,47 @@ window.UNIT_DATA = {
           "question": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "q": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "options": [
-            "By paying shipwrights at Basra to build faster stitched wooden ocean dhows",
-            "By funding stone wells and water pools along the hot desert Hajj road to Mecca",
-            "By hiring Aleppo craftsmen to engrave brass astrolabes for camel caravans",
-            "By paying Baghdad carpenters to haul oak water barrels along every desert trail"
+            "Funding stone wells and pools along the hot Hajj road",
+            "Building rag paper mills along the River Tigris",
+            "Opening grand colleges across Fez in Morocco",
+            "Translating Greek star charts into Latin and Sanskrit"
           ],
-          "correct": 1,
-          "answer": "By funding stone wells and water pools along the hot desert Hajj road to Mecca",
-          "a": "By funding stone wells and water pools along the hot desert Hajj road to Mecca",
-          "explanation": "Queen Zubayda paid stonemasons to dig deep wells and reservoirs right across the scorching desert pilgrimage trail to Mecca."
+          "answer": "Funding stone wells and pools along the hot Hajj road",
+          "a": "Funding stone wells and pools along the hot Hajj road",
+          "explanation": "Queen Zubayda funded stone wells and water pools along the scorching desert Hajj road to Mecca, saving thousands of thirsty pilgrims."
         },
         {
           "stage": 3,
-          "question": "While Baghdad made rag paper, what expensive writing material did scribes in medieval Europe still use?",
-          "q": "While Baghdad made rag paper, what expensive writing material did scribes in medieval Europe still use?",
+          "question": "How did Queen Zubayda’s desert building project protect travellers walking to Mecca?",
+          "q": "How did Queen Zubayda’s desert building project protect travellers walking to Mecca?",
           "options": [
-            "Kiln-baked clay writing tablets",
-            "Woven Chinese silk cloth scrolls",
-            "Scraped calfskin parchment",
-            "Pressed palm and banana leaves"
+            "She paid masons to dig stone wells and pools",
+            "She built watermills to beat cotton rags into paper",
+            "She opened over one hundred bookshops in Fez, Morocco",
+            "She paid translators the weight of every book in gold"
           ],
-          "correct": 2,
-          "answer": "Scraped calfskin parchment",
-          "a": "Scraped calfskin parchment",
-          "explanation": "European monasteries still scraped animal hides to make costly parchment, needing a whole herd of calves for one large book."
+          "answer": "She paid masons to dig stone wells and pools",
+          "a": "She paid masons to dig stone wells and pools",
+          "explanation": "Along the scorching Hajj desert road to Mecca, Queen Zubayda funded stone wells and water pools that saved thousands of thirsty pilgrims."
         },
         {
           "stage": 3,
-          "question": "Which subjects travelled students study at Fatima al-Fihri’s college in Fez?",
-          "q": "Which subjects travelled students study at Fatima al-Fihri’s college in Fez?",
-          "options": [
-            "Chariot racing and spear throwing",
-            "Viking ship-building and runes",
-            "Coal mining and steam engines",
-            "Mathematics, star maps, grammar, and law"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 3,
-          "answer": "Mathematics, star maps, grammar, and law",
-          "a": "Mathematics, star maps, grammar, and law",
-          "explanation": "Learners came from far and wide to al-Qarawiyyin in Fez to study mathematics, astronomy, grammar, and Islamic law."
+          "tier": "schema",
+          "question": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
+          "q": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
+          "options": [
+            "They spent royal wealth funding libraries, colleges, and water lifelines",
+            "Both groups stopped travellers from studying maths and star maps",
+            "Only caliphs built mosques while women worked inside paper watermills",
+            "Patrons in Morocco closed bookshops across Baghdad’s Paper Sellers’ Market"
+          ],
+          "answer": "They spent royal wealth funding libraries, colleges, and water lifelines",
+          "a": "They spent royal wealth funding libraries, colleges, and water lifelines",
+          "explanation": "Just as caliphs expanded the House of Wisdom, visionary women like Fatima al-Fihri and Queen Zubayda used their wealth to fund learning and public works."
         }
       ],
       "video": [],
@@ -2078,38 +2120,69 @@ window.UNIT_DATA = {
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did Abbasid Caliph al-Mansur build the Round City of Baghdad (Madinat al-Salam) on the River Tigris in AD 762?",
-            "answer": "Canals linked the Tigris and Euphrates for fertile farming and boat trade right where Silk Road routes met",
-            "explanation": "100,000 workers raised a circular brick capital with four gates and the Great Mosque and Green Dome Palace at its heart."
+            "question": "Which two Abbasid Caliphs expanded Baghdad’s royal library into the famous House of Wisdom?",
+            "answer": "Harun al-Rashid and his son al-Ma’mun",
+            "explanation": "Caliph Harun al-Rashid and his son Caliph al-Ma’mun expanded Baghdad’s royal collection into the world-famous House of Wisdom."
           },
           {
             "stage": 1,
-            "question": "How did Baghdad around AD 900 contrast with towns in Anglo-Saxon Britain?",
-            "answer": "Baghdad had nearly one million people with paved streets and libraries, while Anglo-Saxon towns held 5,000–10,000 in timber huts",
-            "explanation": "Baghdad was the largest city in the western world at a time when British settlements were much smaller farming towns."
+            "question": "What was the House of Wisdom called in Arabic?",
+            "answer": "Bayt al-Hikma",
+            "explanation": "In Arabic, Baghdad’s famous library and research centre was called Bayt al-Hikma (\"House of Wisdom\")."
+          },
+          {
+            "stage": 1,
+            "question": "Through which Central Asian Silk Road city did Chinese paper-making reach the Islamic world?",
+            "answer": "Samarkand",
+            "explanation": "Craftworkers learned the Chinese secret of rag paper-making through the Silk Road oasis city of Samarkand."
           },
           {
             "stage": 2,
-            "question": "Through which Silk Road city did paper-making reach Baghdad, and how did rag paper beat European parchment?",
-            "answer": "Via Samarkand; cotton-and-rag paper was smooth and cheap compared with costly scraped calfskin parchment",
-            "explanation": "Affordable rag paper sparked over 100 bustling bookshops in Baghdad’s Paper Sellers’ Market."
+            "question": "Which three ancient languages were translated into Arabic during the House of Wisdom’s Translation Movement?",
+            "answer": "Greek, Persian, and Sanskrit",
+            "explanation": "Scholars translated rare ancient Greek, Persian, and Indian Sanskrit manuscripts into one shared Arabic scientific language."
           },
           {
             "stage": 2,
-            "question": "Which faiths worked together in the House of Wisdom’s Translation Movement, led by medical translator Hunayn ibn Ishaq?",
-            "answer": "Muslim, Christian, and Jewish scholars worked side by side translating Greek, Persian, and Sanskrit books into Arabic",
-            "explanation": "Hunayn ibn Ishaq was a Christian physician whose clear Arabic medical translations were prized by Caliph al-Ma’mun."
+            "question": "Scholars of which faiths worked side by side inside Baghdad’s House of Wisdom?",
+            "answer": "Muslim, Christian, and Jewish scholars together",
+            "explanation": "Caliph al-Ma’mun welcomed Muslim, Christian, and Jewish scholars to translate and debate side by side."
+          },
+          {
+            "stage": 2,
+            "question": "Who was Baghdad’s star Christian doctor and translator, said to be paid the weight of his books in gold?",
+            "answer": "Hunayn ibn Ishaq",
+            "explanation": "Christian physician Hunayn ibn Ishaq mastered Greek, Syriac, and Arabic to translate vital medical texts."
           },
           {
             "stage": 3,
-            "question": "How did women patrons Fatima al-Fihri (AD 859) and Queen Zubayda leave lasting legacies?",
-            "answer": "Fatima al-Fihri founded al-Qarawiyyin in Fez, and Queen Zubayda funded stone wells along the desert Hajj road to Mecca",
-            "explanation": "Both women used their wealth to support education, travellers, and public welfare across the Islamic world."
+            "question": "What word describes a generous person who funds schools, libraries, hospitals, or public works?",
+            "answer": "A patron",
+            "explanation": "Visionary women and rulers across the Islamic world acted as patrons who paid for mosques, colleges, and water supplies."
+          },
+          {
+            "stage": 3,
+            "question": "What famous centre of learning did Fatima al-Fihri found in Fez, Morocco, in AD 859?",
+            "answer": "Al-Qarawiyyin mosque and teaching college",
+            "explanation": "In AD 859, Fatima al-Fihri used her inheritance to found al-Qarawiyyin in Fez, which still teaches students today!"
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
+            "answer": "Cheap paper replaced costly parchment so bookshops and translations boomed",
+            "explanation": "Learning Chinese rag paper-making via Samarkand gave Baghdad cheap paper, fuelling over 100 bookshops and the rescue of Greek, Persian, and Sanskrit texts."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
+            "answer": "They spent royal wealth funding libraries, colleges, and water lifelines",
+            "explanation": "Just as caliphs expanded the House of Wisdom, visionary women like Fatima al-Fihri and Queen Zubayda used their wealth to fund learning and public works."
           }
         ]
       },
@@ -2613,15 +2686,14 @@ window.UNIT_DATA = {
           "question": "Who was Mariam al-Asturlabi, and what precision brass instrument did she craft?",
           "q": "Who was Mariam al-Asturlabi, and what precision brass instrument did she craft?",
           "options": [
-            "A royal silk weaver in Baghdad who stitched bright tiraz robes",
-            "A master potter in Basra who painted snowy cobalt-blue bowls",
-            "A skilled woman astronomer-maker who crafted brass astrolabes",
-            "A brave Viking sea captain who steered wooden longships by oars"
+            "A maker who crafted brass astrolabes to map bright stars",
+            "A chief doctor who hung fresh meat across Baghdad",
+            "A royal surgeon who drew two hundred tools in Spain",
+            "A clockmaker who built the Elephant Water Clock"
           ],
-          "correct": 2,
-          "answer": "A skilled woman astronomer-maker who crafted brass astrolabes",
-          "a": "A skilled woman astronomer-maker who crafted brass astrolabes",
-          "explanation": "Tenth-century craftworker Mariam al-Asturlabi made intricate brass astrolabes used to map stars, check prayer times, and navigate."
+          "answer": "A maker who crafted brass astrolabes to map bright stars",
+          "a": "A maker who crafted brass astrolabes to map bright stars",
+          "explanation": "Mariam al-Asturlabi crafted brass astrolabes that helped travellers map stars, check prayer times, sail seas, and locate Mecca."
         },
         {
           "stage": 1,
@@ -2715,33 +2787,36 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Which modern inventions owe a debt to Ibn al-Haytham’s pinhole camera obscura and optics experiments?",
-          "q": "Which modern inventions owe a debt to Ibn al-Haytham’s pinhole camera obscura and optics experiments?",
-          "options": [
-            "Steam locomotives and iron bridges",
-            "Modern cameras, eyeglasses, and microscopes",
-            "Wooden trebuchets and bronze rams",
-            "Windcatcher towers and waterwheels"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Modern cameras, eyeglasses, and microscopes",
-          "a": "Modern cameras, eyeglasses, and microscopes",
-          "explanation": "Understanding how light enters lenses in straight lines paved the way for spectacles, microscopes, and modern cameras."
+          "tier": "schema",
+          "question": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
+          "q": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
+          "options": [
+            "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
+            "Both scholars proved invisible rays shot out of human eyes",
+            "Roman numerals replaced Hindu-Arabic digits inside every free hospital",
+            "Bimaristans used brass astrolabes to cure patients without pharmacies"
+          ],
+          "answer": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
+          "a": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
+          "explanation": "Al-Khwarizmi replaced clumsy Roman numerals with 0–9 and algebra, while Ibn al-Haytham tested Greek sight claims with his dark-room pinhole experiment."
         },
         {
           "stage": 3,
           "question": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "q": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "options": [
-            "To feed hunting falcons kept on the flat mud-brick roofs around the Green Dome Palace",
-            "To dry spiced camel and lamb strips for Silk Road caravans heading towards Samarkand",
-            "To find where meat rotted slowest so he could build the hospital in the cleanest air",
-            "To measure which market street had the hottest bakeries and brick kilns in Baghdad"
+            "To pick the cleanest air where meat rotted slowest",
+            "To feed stray cats guarding the hospital pharmacy",
+            "To dry meat rations for travelling Silk Road caravans",
+            "To test how straight light rays warmed dark rooms"
           ],
-          "correct": 2,
-          "answer": "To find where meat rotted slowest so he could build the hospital in the cleanest air",
-          "a": "To find where meat rotted slowest so he could build the hospital in the cleanest air",
-          "explanation": "Al-Razi cleverly picked the neighbourhood where fresh meat stayed fresh longest, proving the air there was cleanest for patients!"
+          "answer": "To pick the cleanest air where meat rotted slowest",
+          "a": "To pick the cleanest air where meat rotted slowest",
+          "explanation": "Al-Razi hung fresh meat around Baghdad and built the new hospital where meat rotted slowest because the air was cleanest."
         },
         {
           "stage": 3,
@@ -2764,14 +2839,13 @@ window.UNIT_DATA = {
           "q": "Around AD 1000 in Spain, how many surgical tools did royal surgeon al-Zahrawi draw in his medical guide?",
           "options": [
             "Over 200 surgical tools, including forceps, scalpels, and bone saws",
-            "Just three simple wooden spoons for stirring herbal syrup mixtures",
-            "Exactly twelve bronze hammers for setting broken legs and shoulders",
-            "Fifty gilded mosque glass lamps for lighting operating rooms at night"
+            "Only twelve bronze knives carved from cedar wood",
+            "Fifty brass astrolabes used to map bright stars",
+            "Thirty water clocks powered by hidden floats"
           ],
-          "correct": 0,
           "answer": "Over 200 surgical tools, including forceps, scalpels, and bone saws",
           "a": "Over 200 surgical tools, including forceps, scalpels, and bone saws",
-          "explanation": "Al-Zahrawi illustrated over 200 precision surgical tools in Source B so trainee surgeons could recognise and use each safely."
+          "explanation": "In Spain around AD 1000, royal surgeon al-Zahrawi drew over 200 medical tools—including forceps, scalpels, and bone saws—in his illustrated surgical guide."
         },
         {
           "stage": 3,
@@ -2790,18 +2864,22 @@ window.UNIT_DATA = {
         },
         {
           "stage": 3,
-          "question": "Inspect Source C from AD 1224. Who worked inside a bimaristan’s pharmacy?",
-          "q": "Inspect Source C from AD 1224. Who worked inside a bimaristan’s pharmacy?",
-          "options": [
-            "Travelling market storytellers reciting poems for recovering patients",
-            "Armoured cavalry guards protecting royal gold coins in iron chests",
-            "Trained pharmacists measuring herbal syrups and remedies in clean jars",
-            "Master stonemasons carving fresh marble water fountains for the courtyard"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 2,
-          "answer": "Trained pharmacists measuring herbal syrups and remedies in clean jars",
-          "a": "Trained pharmacists measuring herbal syrups and remedies in clean jars",
-          "explanation": "Inspected hospital pharmacies employed trained pharmacists who measured exact doses of syrups and herbal medicines."
+          "tier": "schema",
+          "question": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
+          "q": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
+          "options": [
+            "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
+            "Patients paid gold coins before nurses served healthy hospital meals",
+            "Al-Zahrawi built water clocks instead of writing medical tool guides",
+            "Free hospitals turned away poor citizens and treated royal soldiers only"
+          ],
+          "answer": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
+          "a": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
+          "explanation": "Bimaristans treated rich and poor in clean wards, al-Razi picked clean air and wrote bedside notes, and al-Zahrawi created dissolving catgut stitches."
         }
       ],
       "video": [
@@ -2814,7 +2892,8 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:48 | Lesson Phase: Act 1–3 Science & Medicine Hook | Explore Golden Age breakthroughs from al-Khwarizmi’s algebra and zero to brass astrolabes, pinhole optics, and free bimaristan hospitals.",
           "viewing_task": "[01:10] Quick Check: How did al-Khwarizmi’s numbers and book al-Jabr make maths easier?\n[03:20] Hinge Question: Why were Islamic bimaristan hospitals and surgical tools so advanced around AD 900–1000?",
-          "model_answer": "Quick Check: Using 0–9 with zero (sifr) and balanced algebra steps made big calculations much faster than Roman numerals.\nHinge Question: Bimaristans treated rich and poor patients free in clean separate wards with inspected pharmacies, bedside notes, and precision surgical tools."
+          "model_answer": "Quick Check: Using 0–9 with zero (sifr) and balanced algebra steps made big calculations much faster than Roman numerals.\nHinge Question: Bimaristans treated rich and poor patients free in clean separate wards with inspected pharmacies, bedside notes, and precision surgical tools.",
+          "channel": "1001Inventions"
         }
       ],
       "banner": {
@@ -3067,38 +3146,69 @@ window.UNIT_DATA = {
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "In AD 762, which Abbasid caliph founded the Round City of Baghdad beside the River Tigris?",
-            "answer": "Caliph al-Mansur",
-            "explanation": "Caliph al-Mansur chose a fertile bend on the River Tigris linked by canals to the Euphrates to build his circular City of Peace."
+            "question": "Which number system (including zero, called sifr) did Baghdad mathematician Muhammad al-Khwarizmi champion?",
+            "answer": "Hindu-Arabic numerals (0 to 9)",
+            "explanation": "Al-Khwarizmi championed Hindu-Arabic numerals from 0 to 9, including zero (sifr), making big calculations clear and fast."
           },
           {
             "stage": 1,
-            "question": "Which famous library and translation academy stood at the heart of Golden Age Baghdad?",
-            "answer": "The House of Wisdom (Bayt al-Hikma)",
-            "explanation": "Expanded by Caliphs Harun al-Rashid and al-Ma’mun, the House of Wisdom gathered scholars and manuscripts from across the known world."
+            "question": "Which two modern words come from al-Khwarizmi’s book al-Jabr and his own name?",
+            "answer": "Algebra and algorithm",
+            "explanation": "His book al-Jabr gave us \"algebra\", and the Latin form of al-Khwarizmi’s name gave us \"algorithm\"."
+          },
+          {
+            "stage": 1,
+            "question": "Who was Mariam al-Asturlabi, and what precision brass instrument did she craft?",
+            "answer": "A maker who crafted brass astrolabes to map bright stars",
+            "explanation": "Mariam al-Asturlabi crafted brass astrolabes that helped travellers map stars, check prayer times, sail seas, and locate Mecca."
           },
           {
             "stage": 2,
-            "question": "Via which Central Asian city did cotton-and-rag paper-making reach Baghdad, and who was Baghdad’s star medical translator?",
-            "answer": "Paper-making arrived via Samarkand, and Christian scholar Hunayn ibn Ishaq led medical translations into Arabic",
-            "explanation": "Cheap Samarkand paper sparked over 100 Baghdad bookshops while Hunayn ibn Ishaq translated Greek medical works accurately."
+            "question": "What wrong ancient Greek idea about human eyesight did scientist Ibn al-Haytham challenge?",
+            "answer": "That invisible rays shot out of human eyes to touch objects",
+            "explanation": "For centuries ancient writers claimed rays beamed out of our eyes, until Ibn al-Haytham tested light experimentally."
+          },
+          {
+            "stage": 2,
+            "question": "What did Ibn al-Haytham prove inside his dark-room pinhole \"camera obscura\"?",
+            "answer": "That light travels in straight lines directly into our eyes",
+            "explanation": "Inside a pitch-dark room with a tiny pinhole, Ibn al-Haytham proved light travels in straight lines into the eye."
+          },
+          {
+            "stage": 2,
+            "question": "What was a \"bimaristan\" in Baghdad and other Golden Age Islamic cities?",
+            "answer": "A free teaching hospital welcoming both rich and poor patients",
+            "explanation": "Islamic bimaristans were clean, free teaching hospitals where rich and poor citizens alike received medical care."
           },
           {
             "stage": 3,
-            "question": "Which House of Wisdom mathematician championed zero (0–9) and gave us the words \"algebra\" and \"algorithm\"?",
-            "answer": "Muhammad ibn Musa al-Khwarizmi",
-            "explanation": "His book Kitab al-Jabr gave us algebra, while the Latin spelling of al-Khwarizmi gave us algorithm!"
+            "question": "Which two dangerous childhood illnesses was Baghdad doctor al-Razi the first to tell apart clearly?",
+            "answer": "Measles and smallpox",
+            "explanation": "By keeping careful bedside notes on patient rashes and fevers, al-Razi wrote the first medical guide distinguishing measles from smallpox."
           },
           {
             "stage": 3,
-            "question": "What was a bimaristan in Golden Age Baghdad, and who had to pay to be treated there?",
-            "answer": "A clean teaching hospital with separate wards and a pharmacy where rich and poor patients were treated free of charge",
-            "explanation": "Doctors like al-Razi ran free bimaristan wards funded by charitable endowments long before modern hospitals existed in Europe."
+            "question": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
+            "answer": "To pick the cleanest air where meat rotted slowest",
+            "explanation": "Al-Razi hung fresh meat around Baghdad and built the new hospital where meat rotted slowest because the air was cleanest."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
+            "answer": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
+            "explanation": "Al-Khwarizmi replaced clumsy Roman numerals with 0–9 and algebra, while Ibn al-Haytham tested Greek sight claims with his dark-room pinhole experiment."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
+            "answer": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
+            "explanation": "Bimaristans treated rich and poor in clean wards, al-Razi picked clean air and wrote bedside notes, and al-Zahrawi created dissolving catgut stitches."
           }
         ]
       },
@@ -3592,30 +3702,28 @@ window.UNIT_DATA = {
           "question": "How did a roadside caravanserai protect merchants and their camels overnight?",
           "q": "How did a roadside caravanserai protect merchants and their camels overnight?",
           "options": [
-            "Thick brick walls and locked gates kept desert bandits out while camels drank well water",
-            "Armed wooden war galleys patrolled deep stone moats built around every desert stopping post",
-            "Underground ice cellars hid merchants and pack camels safely out of sight until sunrise",
-            "Guards hoisted merchants and heavy silk bales high into tall date-palm treetops overnight"
+            "Locked brick gates kept traders safe from desert bandits",
+            "Armed warships patrolled along dry Silk Road desert trails",
+            "Paper cheques stopped thieves from stealing camel caravans",
+            "Brass astrolabes warned travellers whenever storms approached"
           ],
-          "correct": 0,
-          "answer": "Thick brick walls and locked gates kept desert bandits out while camels drank well water",
-          "a": "Thick brick walls and locked gates kept desert bandits out while camels drank well water",
-          "explanation": "Each fortified caravanserai surrounded a central courtyard with high brick walls, sturdy gates, stables, and fresh water."
+          "answer": "Locked brick gates kept traders safe from desert bandits",
+          "a": "Locked brick gates kept traders safe from desert bandits",
+          "explanation": "Built every thirty kilometres along the Silk Road, walled caravanserais locked their brick gates at night so bandits could not attack merchants."
         },
         {
           "stage": 1,
-          "question": "Why could Silk Road camel drivers and sailors earn big profits carrying spices like pepper and cinnamon?",
-          "q": "Why could Silk Road camel drivers and sailors earn big profits carrying spices like pepper and cinnamon?",
+          "question": "What aromatic spices and luxury goods arrived in Baghdad’s shaded bazaars?",
+          "q": "What aromatic spices and luxury goods arrived in Baghdad’s shaded bazaars?",
           "options": [
-            "Spice sacks weighed ten tonnes each so only the strongest royal camels could haul them",
-            "Spices were light to carry yet grew only in distant tropical lands like India",
-            "Peppercorns and cinnamon bark grew wild in every rainy English garden and woodland",
-            "Baghdad's builders mixed crushed pepper and cloves into kiln-baked river-clay bricks"
+            "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
+            "Scandinavian furs, walrus ivory, and Anglo-Saxon silver pennies",
+            "Coconut-rope dhow planks and heavy gold chests from York",
+            "Sweet rosewater syrups and glazed bowls from Basra’s mosques"
           ],
-          "correct": 1,
-          "answer": "Spices were light to carry yet grew only in distant tropical lands like India",
-          "a": "Spices were light to carry yet grew only in distant tropical lands like India",
-          "explanation": "Lightweight sacks of tropical spices took little cargo space yet fetched high silver prices for feasts, perfumes, and remedies."
+          "answer": "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
+          "a": "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
+          "explanation": "Sitting where Asia, Africa, and Europe met, Baghdad’s souks sold spices from India alongside silk, porcelain, Persian rugs, and blown glass."
         },
         {
           "stage": 2,
@@ -3634,18 +3742,17 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held tightly together?",
-          "q": "How were the wooden hull planks of an Arab \"dhow\" trading ship held tightly together?",
+          "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
+          "q": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
           "options": [
-            "Bolted firmly together with heavy forged steel plates",
-            "Welded together using glowing molten brass and iron bars",
-            "Cemented tightly together with crushed marble and lime mortar",
-            "Stitched tightly together with strong coconut-husk rope"
+            "Stitched tightly with coconut rope",
+            "Pinned together with heavy brass rivets",
+            "Glued using melted beeswax from caravans",
+            "Locked inside stone river canals"
           ],
-          "correct": 3,
-          "answer": "Stitched tightly together with strong coconut-husk rope",
-          "a": "Stitched tightly together with strong coconut-husk rope",
-          "explanation": "Shipbuilders stitched wooden dhow planks together with flexible coconut-husk cord and hoisted tall triangular sails!"
+          "answer": "Stitched tightly with coconut rope",
+          "a": "Stitched tightly with coconut rope",
+          "explanation": "At Basra, shipbuilders stitched wooden dhow planks tightly together with coconut rope and raised tall triangular sails for the Indian Ocean."
         },
         {
           "stage": 2,
@@ -3679,18 +3786,22 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Look at Source C. What does this 9th-century carved glass flask prove about workshops in Iraq and Persia?",
-          "q": "Look at Source C. What does this 9th-century carved glass flask prove about workshops in Iraq and Persia?",
-          "options": [
-            "Baghdad merchants only bought foreign goods and never made crafts themselves",
-            "Glassblowing had not yet been invented anywhere in the Islamic world",
-            "Skilled local glassmakers crafted luxury flasks and bowls exported abroad",
-            "Scent bottles were carved from clear rock salt brought from desert caves"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 2,
-          "answer": "Skilled local glassmakers crafted luxury flasks and bowls exported abroad",
-          "a": "Skilled local glassmakers crafted luxury flasks and bowls exported abroad",
-          "explanation": "Baghdad and nearby workshops exported blown and cut glass flasks, lustreware bowls, and woven textiles across Asia and Europe."
+          "tier": "schema",
+          "question": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
+          "q": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
+          "options": [
+            "Locked inns protected caravans while paper slips replaced heavy coins",
+            "Two-humped camels swam across the Indian Ocean carrying gold sacks",
+            "Desert bandits guarded Silk Road trails every thirty kilometres safely",
+            "Brass astrolabes locked brick gates inside every Baghdad bazaar"
+          ],
+          "answer": "Locked inns protected caravans while paper slips replaced heavy coins",
+          "a": "Locked inns protected caravans while paper slips replaced heavy coins",
+          "explanation": "Walled caravanserais sheltered Silk Road caravans overnight from bandits, while signed sakk cheques saved sea merchants from carrying heavy coin sacks."
         },
         {
           "stage": 3,
@@ -3709,18 +3820,22 @@ window.UNIT_DATA = {
         },
         {
           "stage": 3,
-          "question": "How did thousands of Baghdad’s silver dirhams reach Viking Scandinavia and Jorvik (modern York)?",
-          "q": "How did thousands of Baghdad’s silver dirhams reach Viking Scandinavia and Jorvik (modern York)?",
-          "options": [
-            "Traded north along Russian rivers by fur and amber merchants",
-            "Carried west across the Alps by silk camel caravans to York",
-            "Brought home by Roman legionaries marching north in 146 BC",
-            "Minted secretly inside Anglo-Saxon timber halls in Kent"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "Traded north along Russian rivers by fur and amber merchants",
-          "a": "Traded north along Russian rivers by fur and amber merchants",
-          "explanation": "Viking traders swapped northern furs and amber along Russian rivers for pure Islamic silver dirhams, burying hoards near York!"
+          "tier": "schema",
+          "question": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
+          "q": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
+          "options": [
+            "Islamic coins and designs travelled north to Scandinavia and Britain",
+            "Anglo-Saxon kings sailed wooden dhows straight into Basra’s harbour",
+            "Vikings taught Baghdad bankers how to write Arabic paper cheques",
+            "King Offa banned Russian river merchants from trading silver hoards"
+          ],
+          "answer": "Islamic coins and designs travelled north to Scandinavia and Britain",
+          "a": "Islamic coins and designs travelled north to Scandinavia and Britain",
+          "explanation": "Pure Abbasid dirhams travelled up Russian rivers to Viking Jorvik, and King Offa even copied an Abbasid Arabic gold dinar around AD 774."
         },
         {
           "stage": 3,
@@ -3778,7 +3893,8 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:16 | Lesson Phase: Act 1–2 Trade & Markets Hook | Follow young Moussa through AD 900 Baghdad to spot bustling river trade, global market goods, and why wealth funded great scholarship.",
           "viewing_task": "[01:15] Quick Check: Which goods from distant lands can you spot arriving along Baghdad’s rivers and roads?\n[03:30] Hinge Question: How did busy Silk Road and sea trade help make Baghdad the richest city of its age?",
-          "model_answer": "Quick Check: Silk, spices, porcelain, paper, glass, and precious metals arrive along river canals and caravan roads.\nHinge Question: Taxes and profits from global trade filled Baghdad’s markets and paid for grand libraries, palaces, and schools."
+          "model_answer": "Quick Check: Silk, spices, porcelain, paper, glass, and precious metals arrive along river canals and caravan roads.\nHinge Question: Taxes and profits from global trade filled Baghdad’s markets and paid for grand libraries, palaces, and schools.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -4035,38 +4151,69 @@ window.UNIT_DATA = {
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Around AD 900, roughly how many people lived in Baghdad compared with small Anglo-Saxon towns in Britain?",
-            "answer": "Nearly one million people lived in Baghdad, while Anglo-Saxon towns held around 5,000 to 10,000 people",
-            "explanation": "Baghdad’s paved streets, brick palaces, canals, and libraries made it one of the largest cities anywhere on Earth."
+            "question": "What were Baghdad’s shaded covered marketplaces called?",
+            "answer": "Bazaars (or souks)",
+            "explanation": "Baghdad’s shaded covered market streets were called bazaars or souks, fragrant with spices and stacked with silk and glass."
           },
           {
             "stage": 1,
-            "question": "How did cheap paper-making from Samarkand change book-making in Baghdad compared with European parchment?",
-            "answer": "Cotton-and-rag paper was far cheaper and quicker to make than scraping animal skins, sparking over 100 bookshops",
-            "explanation": "Affordable paper allowed translators and scientists in the House of Wisdom to copy and share books rapidly."
+            "question": "Which luxury goods arrived in Baghdad’s bazaars along overland Silk Road trails?",
+            "answer": "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
+            "explanation": "Two-humped camel caravans trekked across Asia carrying Indian spices, Chinese silk and white porcelain, and Persian carpets."
+          },
+          {
+            "stage": 1,
+            "question": "Roughly how far apart were walled roadside caravanserai inns built along the Silk Road?",
+            "answer": "Every thirty kilometres (about one day’s camel march)",
+            "explanation": "Spacing walled caravanserais 30 km apart meant camel caravans could reach locked gates, water wells, and hot food before nightfall."
           },
           {
             "stage": 2,
-            "question": "Name one surgical breakthrough made by al-Zahrawi or one optical discovery made by Ibn al-Haytham.",
-            "answer": "Al-Zahrawi designed 200 surgical tools and dissolving catgut stitches; Ibn al-Haytham proved light travels in straight lines into our eyes",
-            "explanation": "Golden Age scientists tested ideas with careful experiments rather than guessing."
+            "question": "From which busy southern Iraqi port did wooden ships sail out towards the Indian Ocean?",
+            "answer": "Basra",
+            "explanation": "River boats carried goods down the Tigris to the port of Basra, where ocean-going ships loaded cargo for India and China."
+          },
+          {
+            "stage": 2,
+            "question": "Which instrument did dhow captains hold up to the night stars to steer safely across the Indian Ocean?",
+            "answer": "A brass astrolabe",
+            "explanation": "Measuring star heights above the horizon with a brass astrolabe told sea captains their latitude across open water."
           },
           {
             "stage": 3,
-            "question": "What name was given to walled Silk Road inns built every 30 km, and what was an Abbasid paper sakk?",
-            "answer": "Roadside inns were caravanserais, and a sakk was a signed paper payment slip (ancestor of our cheque)",
-            "explanation": "Caravanserais sheltered camel caravans from bandits while paper sakk notes avoided carrying heavy sacks of gold."
+            "question": "What were pure silver Abbasid coins stamped with Arabic script called?",
+            "answer": "Silver dirhams",
+            "explanation": "Pure Abbasid silver coins stamped in Arabic calligraphy were called dirhams."
+          },
+          {
+            "stage": 2,
+            "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
+            "answer": "Stitched tightly with coconut rope",
+            "explanation": "At Basra, shipbuilders stitched wooden dhow planks tightly together with coconut rope and raised tall triangular sails for the Indian Ocean."
           },
           {
             "stage": 3,
-            "question": "What two coin clues link Abbasid trade directly to Viking and Anglo-Saxon Britain?",
-            "answer": "Abbasid silver dirhams buried in Viking hoards near Jorvik (York) and King Offa of Mercia’s AD 774 gold imitation dinar",
-            "explanation": "Pure Islamic coins travelled thousands of miles across rivers and seas right into medieval Britain!"
+            "question": "Why did Vikings in Jorvik and Scandinavia prize Abbasid dirhams even though they could not read Arabic?",
+            "answer": "They trusted the high, pure silver weight of Abbasid coins",
+            "explanation": "Viking silver traders weighed silver on folding scales and trusted the reliable purity of Abbasid dirhams."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
+            "answer": "Locked inns protected caravans while paper slips replaced heavy coins",
+            "explanation": "Walled caravanserais sheltered Silk Road caravans overnight from bandits, while signed sakk cheques saved sea merchants from carrying heavy coin sacks."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
+            "answer": "Islamic coins and designs travelled north to Scandinavia and Britain",
+            "explanation": "Pure Abbasid dirhams travelled up Russian rivers to Viking Jorvik, and King Offa even copied an Abbasid Arabic gold dinar around AD 774."
           }
         ]
       },
@@ -4602,18 +4749,17 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "What shimmering glazed pottery did Iraqi potters invent to gleam like precious metal on dinner tables?",
-          "q": "What shimmering glazed pottery did Iraqi potters invent to gleam like precious metal on dinner tables?",
+          "question": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
+          "q": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
           "options": [
-            "Black-figure terracotta amphorae from ancient Greece",
-            "Plain unbaked river-mud trays dried on rooftops",
-            "Metallic lustreware and cobalt-blue-on-white bowls",
-            "Thick carved oak trenchers bound with iron bands"
+            "Shiny metallic lustreware bowls",
+            "Heavy clay crucibles from Basra",
+            "Rough unglazed reed baskets",
+            "Carved stone trays from Samarkand"
           ],
-          "correct": 2,
-          "answer": "Metallic lustreware and cobalt-blue-on-white bowls",
-          "a": "Metallic lustreware and cobalt-blue-on-white bowls",
-          "explanation": "Inspired by white Chinese porcelain, Iraqi potters invented snowy tin-glazed cobalt bowls (Source A) and metallic lustreware."
+          "answer": "Shiny metallic lustreware bowls",
+          "a": "Shiny metallic lustreware bowls",
+          "explanation": "Families served spiced stews simmered with almonds and cane sugar on shiny metallic lustreware bowls crafted by Baghdad’s potters."
         },
         {
           "stage": 2,
@@ -4647,33 +4793,36 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Look at Source B. Why was Arabic calligraphy honoured as such a high art form?",
-          "q": "Look at Source B. Why was Arabic calligraphy honoured as such a high art form?",
-          "options": [
-            "It was used only for secret spy codes",
-            "Arabic was the sacred language in which the Qur’an was revealed",
-            "Only one person in Baghdad knew how to hold a reed pen",
-            "Ink was made from melted diamonds"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 1,
-          "answer": "Arabic was the sacred language in which the Qur’an was revealed",
-          "a": "Arabic was the sacred language in which the Qur’an was revealed",
-          "explanation": "Because the Qur’an was revealed in Arabic, calligraphers shaped harmonious Kufic and cursive scripts on pages, walls, and bowls."
+          "tier": "schema",
+          "question": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
+          "q": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
+          "options": [
+            "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
+            "Courtyard fountains heated winter baths while statues filled mosque walls",
+            "Orange orchards replaced stone bathhouses across every city neighbourhood",
+            "Olive-oil soap bars were painted with eight-pointed stars for kings"
+          ],
+          "answer": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
+          "a": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
+          "explanation": "Practical badgir windcatchers and courtyards cooled blazing Iraqi summers, while mosque art used geometric stars, arabesques, and calligraphy without statues."
         },
         {
           "stage": 3,
           "question": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "q": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "options": [
-            "Heavy overlapping bronze armour plates protecting soldiers in battle",
-            "Tooled leather camel bridles fitted for long Silk Road desert marches",
-            "Embroidered bands of Arabic calligraphy gifted as marks of honour",
-            "Thick felted woollen winter boots worn by mountain caravan guides"
+            "Embroidered Arabic name bands woven on royal looms",
+            "Tall rooftop windcatcher towers facing evening breezes",
+            "Eight-pointed geometric stars carved on mosque fountains",
+            "Sweet fruit syrups served with rosewater on woven carpets"
           ],
-          "correct": 2,
-          "answer": "Embroidered bands of Arabic calligraphy gifted as marks of honour",
-          "a": "Embroidered bands of Arabic calligraphy gifted as marks of honour",
-          "explanation": "Royal looms wove fine silk garments trimmed with embroidered Arabic name and blessing bands called tiraz."
+          "answer": "Embroidered Arabic name bands woven on royal looms",
+          "a": "Embroidered Arabic name bands woven on royal looms",
+          "explanation": "Royal Baghdad looms wove shimmering silk robes trimmed with embroidered Arabic name bands called tiraz."
         },
         {
           "stage": 3,
@@ -4710,30 +4859,33 @@ window.UNIT_DATA = {
           "question": "Where does our English chess word \"checkmate\" come from?",
           "q": "Where does our English chess word \"checkmate\" come from?",
           "options": [
-            "From the ancient Greek battle cry for a bronze shield wall",
-            "From the phrase \"Shah mat\", meaning \"the King is helpless\"",
-            "From the Old Norse Viking word for a buried silver coin hoard",
-            "From the Latin sailors' word for a harbour stone lighthouse"
+            "From winners crying Shah mat during evening shatranj games",
+            "From astronomers naming bright stars inside the House of Wisdom",
+            "From glassblowers sealing enamelled mosque lamps with oil",
+            "From canal waterwheels turning beside Baghdad citrus orchards"
           ],
-          "correct": 1,
-          "answer": "From the phrase \"Shah mat\", meaning \"the King is helpless\"",
-          "a": "From the phrase \"Shah mat\", meaning \"the King is helpless\"",
-          "explanation": "When a player trapped the opponent’s king in shatranj, they called \"Shah mat\" — giving English \"checkmate\"!"
+          "answer": "From winners crying Shah mat during evening shatranj games",
+          "a": "From winners crying Shah mat during evening shatranj games",
+          "explanation": "Playing shatranj—the ancestor of modern chess—on evening courtyard carpets, winning players cried Shah mat, giving English the word checkmate."
         },
         {
           "stage": 3,
-          "question": "Inspect the turquoise ceramic shatranj chess set in Source C. Why are the pieces smooth geometric shapes?",
-          "q": "Inspect the turquoise ceramic shatranj chess set in Source C. Why are the pieces smooth geometric shapes?",
-          "options": [
-            "The workshop potter ran out of time and left all thirty-two clay chess pieces unfinished",
-            "Rough river waves tumbled and wore the clay chess pieces smooth on a sandy Tigris bank",
-            "Islamic craftworkers favoured neat abstract geometric forms rather than tiny human statues",
-            "Smooth rounded pieces could glide and roll faster across wooden boards during speed matches"
+          "stages": [
+            1,
+            3
           ],
-          "correct": 2,
-          "answer": "Islamic craftworkers favoured neat abstract geometric forms rather than tiny human statues",
-          "a": "Islamic craftworkers favoured neat abstract geometric forms rather than tiny human statues",
-          "explanation": "Shaping kings, elephants, and riders as sleek abstract forms matched Islamic artistic traditions while staying easy to grip."
+          "tier": "schema",
+          "question": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
+          "q": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
+          "options": [
+            "Breezy courtyards let families gather on carpets for shatranj chess",
+            "Steamed hammams locked guests indoors away from cool evening breezes",
+            "Royal looms wove silk robes to block moonlight from mosque lamps",
+            "Waterwheels flooded inner courtyards so families sailed wooden boats"
+          ],
+          "answer": "Breezy courtyards let families gather on carpets for shatranj chess",
+          "a": "Breezy courtyards let families gather on carpets for shatranj chess",
+          "explanation": "Thick walls, fountains, and windcatchers kept courtyards comfortable so families could relax on carpets at dusk sipping syrups and playing shatranj."
         }
       ],
       "video": [
@@ -4746,7 +4898,8 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–04:38 | Lesson Phase: Act 1–3 Everyday Life Hook | Meet everyday workers, craftmakers, doctors, and market sellers living inside bustling AD 900 Baghdad.",
           "viewing_task": "[01:10] Quick Check: Which skilled jobs and workshops can you spot operating inside AD 900 Baghdad?\n[03:20] Hinge Question: How did clean water, busy markets, and skilled crafts make daily life in Baghdad stand out?",
-          "model_answer": "Quick Check: Potters, weavers, calligraphers, doctors, perfumes-makers, and market traders all work across the city.\nHinge Question: Piped canal water, bathhouses, rich orchard foods, and thriving craft guilds gave ordinary citizens high standards of daily life."
+          "model_answer": "Quick Check: Potters, weavers, calligraphers, doctors, perfumes-makers, and market traders all work across the city.\nHinge Question: Piped canal water, bathhouses, rich orchard foods, and thriving craft guilds gave ordinary citizens high standards of daily life.",
+          "channel": "BBC Bitesize for Teachers"
         }
       ],
       "banner": {
@@ -5000,38 +5153,69 @@ window.UNIT_DATA = {
       },
       "do_now": {
         "type": "questions",
-        "is_baseline": false,
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Why did Caliph al-Mansur choose the River Tigris in AD 762 for his Round City of Baghdad?",
-            "answer": "Fertile land watered by canals to the Euphrates placed Baghdad right at the crossroads of land and sea routes",
-            "explanation": "Boats sailed down to the Persian Gulf and Indian Ocean while Silk Road caravans arrived overland from Asia."
+            "question": "What stood at the centre of a traditional Baghdad family courtyard home to keep the air pleasant?",
+            "answer": "Stone fountains and fragrant orange trees",
+            "explanation": "Thick outer brick walls shaded peaceful inner courtyards cooled by splashing fountains and citrus trees."
           },
           {
             "stage": 1,
-            "question": "How did Muslim, Christian, and Jewish scholars like Hunayn ibn Ishaq work together inside the House of Wisdom?",
-            "answer": "They translated Greek, Persian, and Sanskrit books into Arabic onto affordable Samarkand paper",
-            "explanation": "The Translation Movement rescued ancient texts and allowed Golden Age scientists to test and improve them."
+            "question": "What were Baghdad’s steamed neighbourhood public bathhouses called?",
+            "answer": "Hammams",
+            "explanation": "Every Baghdad neighbourhood had steamed tiled public bathhouses called hammams with hot and cool washing rooms."
           },
           {
             "stage": 2,
-            "question": "How did al-Khwarizmi and free bimaristan hospitals improve maths and healthcare?",
-            "answer": "Al-Khwarizmi championed 0–9 numerals and algebra, while bimaristans treated rich and poor patients free in clean wards",
-            "explanation": "Doctors like al-Razi and surgeon al-Zahrawi turned Golden Age hospitals into centres of careful medical training."
+            "question": "Which delicious crops watered by canal wheels flourished in orchards around Baghdad?",
+            "answer": "Lemons, oranges, aubergines, spinach, and pomegranates",
+            "explanation": "Canal waterwheels irrigated orchards bursting with lemons, oranges, aubergines, spinach, and ruby pomegranates introduced across Asia."
           },
           {
             "stage": 2,
-            "question": "How did Silk Road merchants carry money safely, and where in England were Abbasid silver dirhams buried?",
-            "answer": "Merchants carried signed paper sakk cheques, and Abbasid silver dirhams were buried in Viking hoards near Jorvik (York)",
-            "explanation": "Pure Islamic silver coins and King Offa’s gold imitation dinar prove trade linked Baghdad all the way to Britain."
+            "question": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
+            "answer": "Shiny metallic lustreware bowls",
+            "explanation": "Families served spiced stews simmered with almonds and cane sugar on shiny metallic lustreware bowls crafted by Baghdad’s potters."
           },
           {
             "stage": 3,
-            "question": "Name one way Baghdad families cooled their homes and two art forms used instead of statues in mosques.",
-            "answer": "Tall windcatcher (badgir) towers cooled shaded courtyards; mosques used geometric star mosaics, arabesque vines, and Arabic calligraphy",
-            "explanation": "Evening life also featured lustreware bowls, silk tiraz robes, and strategy matches of shatranj (chess)!"
+            "question": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
+            "answer": "Embroidered Arabic name bands woven on royal looms",
+            "explanation": "Royal Baghdad looms wove shimmering silk robes trimmed with embroidered Arabic name bands called tiraz."
+          },
+          {
+            "stage": 1,
+            "question": "How did a tall rooftop windcatcher tower (badgir) cool a Baghdad house without electricity?",
+            "answer": "It scooped cool high breezes down indoors while pushing hot air out",
+            "explanation": "Facing into the breeze above the roof, badgir windcatcher towers funnelled cool air down into shaded courtyard rooms."
+          },
+          {
+            "stage": 2,
+            "question": "Why did artists avoid placing human or animal statues inside mosques?",
+            "answer": "So worshippers honoured God alone without idol statues",
+            "explanation": "To focus worship solely on God, mosque decoration celebrated mathematical geometry, plant patterns, and sacred script instead of statues."
+          },
+          {
+            "stage": 3,
+            "question": "How were mosques and grand rooms lit softly in the evening?",
+            "answer": "By gilded and enamelled glass lamps lit with oil and inscribed with verses",
+            "explanation": "Master glassblowers crafted enamelled glass mosque lamps inscribed with verses about light that glowed warmly when lit with oil."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
+            "answer": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
+            "explanation": "Practical badgir windcatchers and courtyards cooled blazing Iraqi summers, while mosque art used geometric stars, arabesques, and calligraphy without statues."
+          },
+          {
+            "stage": 3,
+            "tier": "schema",
+            "question": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
+            "answer": "Breezy courtyards let families gather on carpets for shatranj chess",
+            "explanation": "Thick walls, fountains, and windcatchers kept courtyards comfortable so families could relax on carpets at dusk sipping syrups and playing shatranj."
           }
         ]
       },
@@ -5507,8 +5691,8 @@ window.UNIT_DATA = {
         },
         {
           "stage": 1,
-          "question": "What giant wooden siege machines in Source A did Mongol engineers build to smash Baghdad’s brick walls?",
-          "q": "What giant wooden siege machines in Source A did Mongol engineers build to smash Baghdad’s brick walls?",
+          "question": "What giant wooden siege machines did Mongol engineers build to smash Baghdad’s brick walls?",
+          "q": "What giant wooden siege machines did Mongol engineers build to smash Baghdad’s brick walls?",
           "options": [
             "Heavy bronze battering rams mounted on wooden triremes",
             "Mobile iron cannons fired using gunpowder and steam",
@@ -5555,15 +5739,14 @@ window.UNIT_DATA = {
           "question": "Why did Golden Age knowledge NOT vanish when Baghdad’s House of Wisdom burned in 1258?",
           "q": "Why did Golden Age knowledge NOT vanish when Baghdad’s House of Wisdom burned in 1258?",
           "options": [
-            "Mongol horsemen carefully packed every Arabic scroll onto fast camels and carried them safely back to China",
-            "Paper copies of thousands of Arabic books already sat safely in cities like Cairo, Damascus, Samarkand, and Córdoba",
-            "Baghdad's scribes had carved every science book onto thick bronze shields that survived the city fires",
-            "Scholar-monks in tiny Anglo-Saxon timber villages had already translated and locked away every Baghdad book in AD 900"
+            "Paper copies sat safely in Cairo, Damascus, and Samarkand",
+            "Hulagu Khan carried every scroll safely back to Central Asia",
+            "Mongol trebuchets threw library books across the River Tigris",
+            "Abbasid caliphs buried parchment chests under desert caravanserais"
           ],
-          "correct": 1,
-          "answer": "Paper copies of thousands of Arabic books already sat safely in cities like Cairo, Damascus, Samarkand, and Córdoba",
-          "a": "Paper copies of thousands of Arabic books already sat safely in cities like Cairo, Damascus, Samarkand, and Córdoba",
-          "explanation": "Thanks to Samarkand rag paper, copies of Baghdad’s books were already stored safely across libraries from Central Asia to Egypt and Spain!"
+          "answer": "Paper copies sat safely in Cairo, Damascus, and Samarkand",
+          "a": "Paper copies sat safely in Cairo, Damascus, and Samarkand",
+          "explanation": "Copies of Baghdad’s books already sat safely in cities such as Cairo, Damascus, Samarkand, and Córdoba in Islamic Spain."
         },
         {
           "stage": 2,
@@ -5582,18 +5765,22 @@ window.UNIT_DATA = {
         },
         {
           "stage": 2,
-          "question": "Why did the Spanish city of Toledo (Source B) become famous across medieval Europe?",
-          "q": "Why did the Spanish city of Toledo (Source B) become famous across medieval Europe?",
-          "options": [
-            "Its harbour engineers raised a towering marble lighthouse guiding ships across the Spanish sea",
-            "Its rulers hosted international chariot races and athletic games every four summers",
-            "Its royal mint struck pure gold dinars copied by Anglo-Saxon kings across Britain",
-            "Muslim, Jewish, and Christian translators turned Arabic science books into Latin there"
+          "stages": [
+            1,
+            2
           ],
-          "correct": 3,
-          "answer": "Muslim, Jewish, and Christian translators turned Arabic science books into Latin there",
-          "a": "Muslim, Jewish, and Christian translators turned Arabic science books into Latin there",
-          "explanation": "In Toledo, scholars of three faiths worked together translating Arabic maths, optics, and medicine books into Latin for European universities."
+          "tier": "schema",
+          "question": "How did cities in Islamic Spain help save Baghdad’s science after the 1258 siege?",
+          "q": "How did cities in Islamic Spain help save Baghdad’s science after the 1258 siege?",
+          "options": [
+            "Translators in Córdoba and Toledo turned Arabic books into Latin",
+            "Hulagu Khan saved every House of Wisdom scroll before marching away",
+            "Mongol trebuchets carried Arabic paper books straight into western Europe",
+            "Al-Andalus banned Latin translators from reading Ibn Sina and al-Khwarizmi"
+          ],
+          "answer": "Translators in Córdoba and Toledo turned Arabic books into Latin",
+          "a": "Translators in Córdoba and Toledo turned Arabic books into Latin",
+          "explanation": "Although Baghdad’s library burned in 1258, seventy libraries in Córdoba and multi-faith translators in Toledo turned Arabic science into Latin."
         },
         {
           "stage": 2,
@@ -5627,18 +5814,17 @@ window.UNIT_DATA = {
         },
         {
           "stage": 3,
-          "question": "What do fine brass spherical astrolabes crafted around AD 1480 prove about science in the Islamic world?",
-          "q": "What do fine brass spherical astrolabes crafted around AD 1480 prove about science in the Islamic world?",
+          "question": "Which everyday school maths skills in our classrooms today build on Baghdad’s scholars?",
+          "q": "Which everyday school maths skills in our classrooms today build on Baghdad’s scholars?",
           "options": [
-            "No brass astrolabes had ever been invented anywhere in the world before AD 1480",
-            "Roman legionaries carried brass sky globes back to Britain after AD 1480",
-            "Islamic astronomy and instrument-making kept thriving for centuries after 1258",
-            "All brass star tools melted during the 1258 siege and were forgotten for good"
+            "Writing digits 0 to 9, solving algebra, and running phone algorithms",
+            "Reading clumsy Roman numerals without any symbol for zero",
+            "Building wooden catapults to protect medieval European brick walls",
+            "Translating Spanish poetry inside Córdoba’s street-lit libraries"
           ],
-          "correct": 2,
-          "answer": "Islamic astronomy and instrument-making kept thriving for centuries after 1258",
-          "a": "Islamic astronomy and instrument-making kept thriving for centuries after 1258",
-          "explanation": "Crafted more than 200 years after 1258, Musa’s rare spherical astrolabe proves Islamic astronomy kept advancing in other cities."
+          "answer": "Writing digits 0 to 9, solving algebra, and running phone algorithms",
+          "a": "Writing digits 0 to 9, solving algebra, and running phone algorithms",
+          "explanation": "Modern schoolchildren still use Hindu-Arabic digits 0 to 9, algebra, and step-by-step computer algorithms rooted in Baghdad’s Golden Age."
         },
         {
           "stage": 3,
@@ -5657,48 +5843,50 @@ window.UNIT_DATA = {
         },
         {
           "stage": 3,
-          "question": "Inspect Source C. How did Arabic diagrams of the eye’s lens and optic nerves shape modern technology?",
-          "q": "Inspect Source C. How did Arabic diagrams of the eye’s lens and optic nerves shape modern technology?",
-          "options": [
-            "They laid vital foundations for reading glasses, microscopes, telescopes, and smartphone cameras",
-            "They proved ancient Greek claims that invisible rays shoot straight out of human eyes to touch objects",
-            "They taught Baghdad potters how to fire snowy-white tin glazes and cobalt-blue patterns onto bowls",
-            "They showed Arab shipbuilders at Basra how to stitch wooden dhow planks with coconut-husk cord"
+          "stages": [
+            2,
+            3
           ],
-          "correct": 0,
-          "answer": "They laid vital foundations for reading glasses, microscopes, telescopes, and smartphone cameras",
-          "a": "They laid vital foundations for reading glasses, microscopes, telescopes, and smartphone cameras",
-          "explanation": "Mapping how light passes through the eye’s lens inspired corrective spectacles, microscopes, telescopes, and digital cameras."
+          "tier": "schema",
+          "question": "How did work in cities like Toledo still shape our daily lives centuries after 1258?",
+          "q": "How did work in cities like Toledo still shape our daily lives centuries after 1258?",
+          "options": [
+            "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
+            "Christian rulers erased Arabic numerals so Europe returned to Roman letters",
+            "Toledo closed its seventy libraries and sent translators back to Baghdad",
+            "Modern smartphone cameras stopped using straight-line optics after 1480"
+          ],
+          "answer": "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
+          "a": "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
+          "explanation": "Translating Arabic science into Latin at Toledo helped ignite Europe’s Renaissance, passing on 0–9 maths, optics, hospital care, and everyday Arabic words."
         },
         {
           "stage": 3,
-          "question": "Whenever a computer or phone follows step-by-step code instructions today, which Baghdad thinker’s name is echoed?",
-          "q": "Whenever a computer or phone follows step-by-step code instructions today, which Baghdad thinker’s name is echoed?",
+          "question": "Which everyday inventions trace back to Ibn al-Haytham’s light tests in Baghdad?",
+          "q": "Which everyday inventions trace back to Ibn al-Haytham’s light tests in Baghdad?",
           "options": [
-            "Caliph Harun al-Rashid (\"calculator\")",
-            "Muhammad al-Khwarizmi (\"algorithm\")",
-            "Yahya al-Wasiti (\"keyboard\")",
-            "Hunayn ibn Ishaq (\"computer\")"
+            "Glasses, microscopes, and smartphone cameras",
+            "Steam railway engines and electric telegraphs",
+            "Cast-iron aqueducts and hot-air balloons",
+            "Two-humped Silk Road caravans and trebuchets"
           ],
-          "correct": 1,
-          "answer": "Muhammad al-Khwarizmi (\"algorithm\")",
-          "a": "Muhammad al-Khwarizmi (\"algorithm\")",
-          "explanation": "Every modern computer algorithm carries the Latinised name of House of Wisdom mathematician Muhammad al-Khwarizmi!"
+          "answer": "Glasses, microscopes, and smartphone cameras",
+          "a": "Glasses, microscopes, and smartphone cameras",
+          "explanation": "Ibn al-Haytham’s discovery that light travels in straight lines into our eyes led straight to eyeglasses, microscopes, and cameras."
         },
         {
           "stage": 3,
-          "question": "Which architectural masterpiece in Granada, Spain, shows Islamic art and courtyard design thriving even after 1258?",
-          "q": "Which architectural masterpiece in Granada, Spain, shows Islamic art and courtyard design thriving even after 1258?",
+          "question": "Which cosy household words arrived in English through Arabic trade and scholarship?",
+          "q": "Which cosy household words arrived in English through Arabic trade and scholarship?",
           "options": [
-            "The Lion Gate",
-            "The Parthenon",
-            "The Alhambra palace",
-            "The Erechtheion"
+            "Sofa and cotton",
+            "Burh and ceorl",
+            "Vellum and stylus",
+            "Aqueduct and forum"
           ],
-          "correct": 2,
-          "answer": "The Alhambra palace",
-          "a": "The Alhambra palace",
-          "explanation": "Built in Al-Andalus with slender marble columns and carved arches, Granada’s Alhambra palace shows Islamic artistry shining on after 1258."
+          "answer": "Sofa and cotton",
+          "a": "Sofa and cotton",
+          "explanation": "Alongside food and science words like sugar, lemon, and chemistry, everyday home words like sofa and cotton entered English via Arabic."
         }
       ],
       "video": [
@@ -5711,7 +5899,8 @@ window.UNIT_DATA = {
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Recommended Watch Window: 00:00–05:19 | Lesson Phase: Act 2–3 Global Legacy Review | Trace how overland and maritime networks carried not only silk and spices, but paper, numbers, medical ideas, and languages that outlasted single empires.",
           "viewing_task": "[01:40] Quick Check: Why did ideas, inventions, and books travel just as far as silk and spices along trade routes?\n[04:10] Hinge Question: Why did Golden Age science survive even after single capitals like Baghdad were attacked?",
-          "model_answer": "Quick Check: Merchants, translators, and scholars carried paper books, numerals, and technologies from city to city.\nHinge Question: Because manuscripts had already spread to Cairo, Samarkand, Córdoba, and Toledo, no single siege could erase world knowledge."
+          "model_answer": "Quick Check: Merchants, translators, and scholars carried paper books, numerals, and technologies from city to city.\nHinge Question: Because manuscripts had already spread to Cairo, Samarkand, Córdoba, and Toledo, no single siege could erase world knowledge.",
+          "channel": "TED-Ed"
         }
       ],
       "banner": {
