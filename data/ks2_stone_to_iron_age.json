@@ -73,7 +73,7 @@
           }
         ],
         "source_context": {
-          "Source A": "Found in Ice Age river gravels in southern Britain, this tear-drop flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a tear-drop flint handaxe need a rounded base as well as a sharp pointed tip?",
+          "Source A": "Found in Ice Age river gravels in southern Britain, this oval flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a flint handaxe need a smooth rounded base as well as a rounded cutting tip?",
           "Source B": "Found in 1903 inside cool limestone Gough's Cave in Somerset, Cheddar Man is Britain's oldest nearly complete human skeleton from around 8000 BC. **Hinge Question:** Why did cool limestone caves like Gough's Cave keep Cheddar Man's bones safe for 10,000 years?",
           "Source C": "Archaeologists digging wet peat at Star Carr in North Yorkshire uncovered twenty-one carved red-deer skull caps pierced with holes for leather straps. **Hinge Question:** Do you think Star Carr's antler headdresses were worn as sneaky hunting disguises or for campfire dances?"
         },
@@ -224,14 +224,15 @@
               "author": "Palaeolithic Stone Age Toolmaker",
               "date": "c. 400,000 BC",
               "context": "Found in Ice Age river gravels in southern Britain, this tear-drop flint handaxe was shaped around 400,000 BC before anyone knew how to make metal.",
-              "source_context": "Found in Ice Age river gravels in southern Britain, this tear-drop flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a tear-drop flint handaxe need a rounded base as well as a sharp pointed tip?",
-              "question_badge": "CHIPPED FLINT HANDAXE",
-              "question": "Look closely at the chipped edges on Source A. How was it made, and what jobs did it do?",
-              "model_answer": "Toolmakers shaped Source A by flint knapping, striking off sharp stone flakes. Hunters held the smooth base in their palm to cut meat, crack bones, scrape hides, and chop wood.",
+              "source_context": "Found in Ice Age river gravels in southern Britain, this oval flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a flint handaxe need a smooth rounded base as well as a rounded cutting tip?",
+              "question_badge": "Source Inference",
+              "question": "Compare both white side-slice shapes with the ruler beside Source A. Why is this flint thickest near its centre?",
+              "model_answer": "A thick rounded middle helped hunters grip the stone safely without hurting their palm. Thin chipped edges sliced meat and wood.",
               "provenance": "Old Stone Age chipped flint handaxe from southern Britain (c. 400,000 BC).",
               "text": "Artefact note: A toolmaker struck this hard flint stone with a hammerstone to chip off razor-sharp flakes, leaving a rounded base to grip safely in one hand.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sA.mp3",
-              "studio_voice_label": "Tear-Drop Chipped Flint Handaxe…"
+              "studio_voice_label": "Tear-Drop Chipped Flint Handaxe…",
+              "image_alt": "Front and back views of a pale grey chipped flint handaxe with two white side-slice shapes and centimetre scale bars."
             }
           ]
         },
@@ -259,13 +260,14 @@
               "date": "c. 8000 BC (10,000 years old)",
               "context": "Found in 1903 inside cool limestone Gough's Cave in Somerset, Cheddar Man is Britain's oldest nearly complete human skeleton from around 8000 BC.",
               "source_context": "Found in 1903 inside cool limestone Gough's Cave in Somerset, Cheddar Man is Britain's oldest nearly complete human skeleton from around 8000 BC. **Hinge Question:** Why did cool limestone caves like Gough's Cave keep Cheddar Man's bones safe for 10,000 years?",
-              "question_badge": "CHEDDAR MAN SKULL",
-              "question": "What did scientists discover about Cheddar Man by studying his 10,000-year-old skull in Source B?",
-              "model_answer": "By testing ancient DNA inside Cheddar Man's skull from Gough's Cave, scientists learned he lived around 8000 BC and had dark skin, dark curly hair, and bright blue eyes.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the cracks and missing parts on Source B. What can a skull tell us, and what is missing?",
+              "model_answer": "The skull, teeth, and ancient DNA show his age and looks. However, bare bones cannot show his clothes, voice, or wooden tools.",
               "provenance": "Middle Stone Age human skull of Cheddar Man from Gough's Cave, Somerset (c. 8000 BC).",
               "text": "Artefact note: Preserved in a cool Somerset cave for 10,000 years, tiny clues inside this ancient bone let scientists see what Cheddar Man looked like.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sB.mp3",
-              "studio_voice_label": "10"
+              "studio_voice_label": "10",
+              "image_alt": "Front view of Cheddar Man's 10,000-year-old mottled brown skull and lower teeth resting on a museum stand."
             }
           ]
         },
@@ -293,13 +295,14 @@
               "date": "c. 9000 BC (11,000 years old)",
               "context": "Archaeologists digging wet peat at Star Carr in North Yorkshire uncovered twenty-one carved red-deer skull caps pierced with holes for leather straps.",
               "source_context": "Archaeologists digging wet peat at Star Carr in North Yorkshire uncovered twenty-one carved red-deer skull caps pierced with holes for leather straps. **Hinge Question:** Do you think Star Carr's antler headdresses were worn as sneaky hunting disguises or for campfire dances?",
-              "question_badge": "STAR CARR ANTLER MASK",
-              "question": "Look at the holes and antlers on Source C. Give two reasons Middle Stone Age people may have worn it.",
-              "model_answer": "Hunters at Star Carr may have tied Source C onto their heads as a disguise when stalking shy red deer, or worn it during special seasonal dances round the campfire.",
+              "question_badge": "Author’s Purpose",
+              "question": "Look at the two round holes bored through Source C. Why did a maker shape this antler cap to wear?",
+              "model_answer": "The two holes held leather straps to tie the antlers onto a person's head. People wore it as a deer hunting disguise or for special dances.",
               "provenance": "Carved Middle Stone Age red-deer antler headdress from Star Carr, North Yorkshire (c. 9000 BC).",
               "text": "Artefact note: Middle Stone Age makers hollowed out this real deer skull and drilled two side holes so leather laces could tie the antlers onto someone's head.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sC.mp3",
-              "studio_voice_label": "Carved Red-Deer Antler Headdress…"
+              "studio_voice_label": "Carved Red-Deer Antler Headdress…",
+              "image_alt": "Carved dark red-deer skull cap with spreading antlers and two round strap holes in a glass museum display case."
             }
           ],
           "concept_widget": {
@@ -344,14 +347,15 @@
           "author": "Palaeolithic Stone Age Toolmaker",
           "date": "c. 400,000 BC",
           "context": "Found in Ice Age river gravels in southern Britain, this tear-drop flint handaxe was shaped around 400,000 BC before anyone knew how to make metal.",
-          "source_context": "Found in Ice Age river gravels in southern Britain, this tear-drop flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a tear-drop flint handaxe need a rounded base as well as a sharp pointed tip?",
-          "question_badge": "CHIPPED FLINT HANDAXE",
-          "question": "Look closely at the chipped edges on Source A. How was it made, and what jobs did it do?",
-          "model_answer": "Toolmakers shaped Source A by flint knapping, striking off sharp stone flakes. Hunters held the smooth base in their palm to cut meat, crack bones, scrape hides, and chop wood.",
+          "source_context": "Found in Ice Age river gravels in southern Britain, this oval flint handaxe was shaped around 400,000 BC before anyone knew how to make metal. **Hinge Question:** Why did a flint handaxe need a smooth rounded base as well as a rounded cutting tip?",
+          "question_badge": "Source Inference",
+          "question": "Compare both white side-slice shapes with the ruler beside Source A. Why is this flint thickest near its centre?",
+          "model_answer": "A thick rounded middle helped hunters grip the stone safely without hurting their palm. Thin chipped edges sliced meat and wood.",
           "provenance": "Old Stone Age chipped flint handaxe from southern Britain (c. 400,000 BC).",
           "text": "Artefact note: A toolmaker struck this hard flint stone with a hammerstone to chip off razor-sharp flakes, leaving a rounded base to grip safely in one hand.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sA.mp3",
-          "studio_voice_label": "Tear-Drop Chipped Flint Handaxe…"
+          "studio_voice_label": "Tear-Drop Chipped Flint Handaxe…",
+          "image_alt": "Front and back views of a pale grey chipped flint handaxe with two white side-slice shapes and centimetre scale bars."
         },
         {
           "id": "ks2_stone_to_iron_age_l1_src_b",
@@ -366,13 +370,14 @@
           "date": "c. 8000 BC (10,000 years old)",
           "context": "Found in 1903 inside cool limestone Gough's Cave in Somerset, Cheddar Man is Britain's oldest nearly complete human skeleton from around 8000 BC.",
           "source_context": "Found in 1903 inside cool limestone Gough's Cave in Somerset, Cheddar Man is Britain's oldest nearly complete human skeleton from around 8000 BC. **Hinge Question:** Why did cool limestone caves like Gough's Cave keep Cheddar Man's bones safe for 10,000 years?",
-          "question_badge": "CHEDDAR MAN SKULL",
-          "question": "What did scientists discover about Cheddar Man by studying his 10,000-year-old skull in Source B?",
-          "model_answer": "By testing ancient DNA inside Cheddar Man's skull from Gough's Cave, scientists learned he lived around 8000 BC and had dark skin, dark curly hair, and bright blue eyes.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the cracks and missing parts on Source B. What can a skull tell us, and what is missing?",
+          "model_answer": "The skull, teeth, and ancient DNA show his age and looks. However, bare bones cannot show his clothes, voice, or wooden tools.",
           "provenance": "Middle Stone Age human skull of Cheddar Man from Gough's Cave, Somerset (c. 8000 BC).",
           "text": "Artefact note: Preserved in a cool Somerset cave for 10,000 years, tiny clues inside this ancient bone let scientists see what Cheddar Man looked like.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sB.mp3",
-          "studio_voice_label": "10"
+          "studio_voice_label": "10",
+          "image_alt": "Front view of Cheddar Man's 10,000-year-old mottled brown skull and lower teeth resting on a museum stand."
         },
         {
           "id": "ks2_stone_to_iron_age_l1_src_c",
@@ -387,13 +392,14 @@
           "date": "c. 9000 BC (11,000 years old)",
           "context": "Archaeologists digging wet peat at Star Carr in North Yorkshire uncovered twenty-one carved red-deer skull caps pierced with holes for leather straps.",
           "source_context": "Archaeologists digging wet peat at Star Carr in North Yorkshire uncovered twenty-one carved red-deer skull caps pierced with holes for leather straps. **Hinge Question:** Do you think Star Carr's antler headdresses were worn as sneaky hunting disguises or for campfire dances?",
-          "question_badge": "STAR CARR ANTLER MASK",
-          "question": "Look at the holes and antlers on Source C. Give two reasons Middle Stone Age people may have worn it.",
-          "model_answer": "Hunters at Star Carr may have tied Source C onto their heads as a disguise when stalking shy red deer, or worn it during special seasonal dances round the campfire.",
+          "question_badge": "Author’s Purpose",
+          "question": "Look at the two round holes bored through Source C. Why did a maker shape this antler cap to wear?",
+          "model_answer": "The two holes held leather straps to tie the antlers onto a person's head. People wore it as a deer hunting disguise or for special dances.",
           "provenance": "Carved Middle Stone Age red-deer antler headdress from Star Carr, North Yorkshire (c. 9000 BC).",
           "text": "Artefact note: Middle Stone Age makers hollowed out this real deer skull and drilled two side holes so leather laces could tie the antlers onto someone's head.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_1_sC.mp3",
-          "studio_voice_label": "Carved Red-Deer Antler Headdress…"
+          "studio_voice_label": "Carved Red-Deer Antler Headdress…",
+          "image_alt": "Carved dark red-deer skull cap with spreading antlers and two round strap holes in a glass museum display case."
         }
       ],
       "causal_domino_spine": {
@@ -1253,13 +1259,14 @@
               "date": "c. 3100–2500 BC (Uncovered 1850)",
               "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
               "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
-              "question_badge": "SKARA BRAE STONE HOME",
-              "question": "Spot three pieces of indoor stone furniture in Source A. How did families stay warm inside?",
-              "model_answer": "Source A shows stone box beds, a square central hearth fireplace, and flat stone walls and shelves. Families stuffed the beds with soft heather and sheepskins and lit warm fires on the hearth.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the thick stacked walls and bare seaside grass in Source A. Why did villagers build with stone, not wood?",
+              "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
               "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
               "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sA.mp3",
-              "studio_voice_label": "Stone Box Beds"
+              "studio_voice_label": "Stone Box Beds",
+              "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
             }
           ]
         },
@@ -1287,13 +1294,14 @@
               "date": "c. 3500–2500 BC",
               "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C.",
               "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
-              "question_badge": "CURVED FLINT SICKLE",
-              "question": "What job did the curved blade in Source C do at harvest time on a Neolithic farm?",
-              "model_answer": "Mounted in a wooden handle, Source C sliced ripe stalks of wheat and barley cleanly at harvest time. Stored grain gave families flour for bread right through winter.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Source C shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
+              "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
               "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
               "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sC.mp3",
-              "studio_voice_label": "Curved Neolithic Flint Sickle Bl…"
+              "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
+              "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
             }
           ]
         },
@@ -1321,13 +1329,14 @@
               "date": "c. 3800–3000 BC",
               "context": "Roughly chipped flint could shatter against thick oak trunks, so Neolithic makers ground and polished tough stone smooth on wet sandstone.",
               "source_context": "Roughly chipped flint could shatter against thick oak trunks, so Neolithic makers ground and polished tough stone smooth on wet sandstone. **Hinge Question:** Why did Neolithic farmers spend days polishing a stone axe smooth instead of leaving rough chipped edges?",
-              "question_badge": "POLISHED STONE AXEHEAD",
+              "question_badge": "Change & Continuity",
               "question": "Compare smooth Source B with older chipped tools. Why did early farmers need tough polished axes?",
               "model_answer": "Polishing the stone smooth stopped the blade cracking when hitting thick oak trunks. Fitted into a wooden handle, Source B helped farmers clear forests for sunny wheat fields.",
               "provenance": "Ground and polished Neolithic stone axehead from Britain (c. 3800–3000 BC).",
               "text": "Artefact note: A craftworker rubbed this hard rock back and forth on wet gritty sandstone for hours until its cutting edge felt as smooth as glass.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sB.mp3",
-              "studio_voice_label": "Ground-and-Polished Neolithic St…"
+              "studio_voice_label": "Ground-and-Polished Neolithic St…",
+              "image_alt": "Smooth dark Neolithic polished stone axehead resting on a white table with slight wear marks along its curved blade."
             }
           ]
         }
@@ -1346,13 +1355,14 @@
           "date": "c. 3100–2500 BC (Uncovered 1850)",
           "context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs.",
           "source_context": "Trees barely grew on windswept Orkney off northern Scotland, so Skara Brae villagers built snug furniture from flat beach flagstones and tucked turf over their roofs. **Hinge Question:** Why can we still see the beds and shelves inside Skara Brae when wooden Stone Age houses rotted away?",
-          "question_badge": "SKARA BRAE STONE HOME",
-          "question": "Spot three pieces of indoor stone furniture in Source A. How did families stay warm inside?",
-          "model_answer": "Source A shows stone box beds, a square central hearth fireplace, and flat stone walls and shelves. Families stuffed the beds with soft heather and sheepskins and lit warm fires on the hearth.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the thick stacked walls and bare seaside grass in Source A. Why did villagers build with stone, not wood?",
+          "model_answer": "Almost no trees grew on windy Orkney beside the sea. Villagers stacked flat beach flagstones into thick walls and beds that lasted.",
           "provenance": "Interior of a preserved Neolithic stone house at Skara Brae, Orkney, Scotland (c. 3100–2500 BC).",
           "text": "Artefact note: Because windy Orkney had almost no trees, villagers stacked flat beach stones to build cosy indoor beds, shelves, and fireplaces that never rotted.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sA.mp3",
-          "studio_voice_label": "Stone Box Beds"
+          "studio_voice_label": "Stone Box Beds",
+          "image_alt": "Excavated Neolithic stone house at Skara Brae beside the sea, showing stacked flagstone walls, stone hearth slabs, and a box bed."
         },
         {
           "id": "ks2_stone_to_iron_age_l2_src_b",
@@ -1367,13 +1377,14 @@
           "date": "c. 3800–3000 BC",
           "context": "Roughly chipped flint could shatter against thick oak trunks, so Neolithic makers ground and polished tough stone smooth on wet sandstone.",
           "source_context": "Roughly chipped flint could shatter against thick oak trunks, so Neolithic makers ground and polished tough stone smooth on wet sandstone. **Hinge Question:** Why did Neolithic farmers spend days polishing a stone axe smooth instead of leaving rough chipped edges?",
-          "question_badge": "POLISHED STONE AXEHEAD",
+          "question_badge": "Change & Continuity",
           "question": "Compare smooth Source B with older chipped tools. Why did early farmers need tough polished axes?",
           "model_answer": "Polishing the stone smooth stopped the blade cracking when hitting thick oak trunks. Fitted into a wooden handle, Source B helped farmers clear forests for sunny wheat fields.",
           "provenance": "Ground and polished Neolithic stone axehead from Britain (c. 3800–3000 BC).",
           "text": "Artefact note: A craftworker rubbed this hard rock back and forth on wet gritty sandstone for hours until its cutting edge felt as smooth as glass.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sB.mp3",
-          "studio_voice_label": "Ground-and-Polished Neolithic St…"
+          "studio_voice_label": "Ground-and-Polished Neolithic St…",
+          "image_alt": "Smooth dark Neolithic polished stone axehead resting on a white table with slight wear marks along its curved blade."
         },
         {
           "id": "ks2_stone_to_iron_age_l2_src_c",
@@ -1388,13 +1399,14 @@
           "date": "c. 3500–2500 BC",
           "context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C.",
           "source_context": "Cutting thousands of wheat and barley stalks left a tell-tale glossy shine called \"sickle gloss\" along the sharp flint edge of blades like Source C. **Hinge Question:** How did harvesting grain with flint sickles let families stay in one village all winter?",
-          "question_badge": "CURVED FLINT SICKLE",
-          "question": "What job did the curved blade in Source C do at harvest time on a Neolithic farm?",
-          "model_answer": "Mounted in a wooden handle, Source C sliced ripe stalks of wheat and barley cleanly at harvest time. Stored grain gave families flour for bread right through winter.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source C shows only the curved flint blade. What missing wooden part do experts need to guess how farmers held it?",
+          "model_answer": "The wooden handle rotted away long ago, leaving only hard flint. Experts study shiny polish along the blade to see how farmers cut wheat.",
           "provenance": "Curved Neolithic flint sickle blade from Britain (c. 3500–2500 BC).",
           "text": "Artefact note: Slotted into a wooden handle like a curved claw, this sharp flint blade still gleams with a shiny polish from slicing thousands of wheat stalks!",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_2_sC.mp3",
-          "studio_voice_label": "Curved Neolithic Flint Sickle Bl…"
+          "studio_voice_label": "Curved Neolithic Flint Sickle Bl…",
+          "image_alt": "Three views of a curved grey Neolithic flint sickle blade above a black-and-white centimetre scale bar."
         }
       ],
       "causal_domino_spine": {
@@ -2266,13 +2278,14 @@
               "date": "c. 3000 BC earthwork (1928 photograph)",
               "context": "Long before the giant stones arrived, Neolithic workers chipped into solid white chalk using red-deer antler picks to dig this outer circle around 3000 BC.",
               "source_context": "Long before the giant stones arrived, Neolithic workers chipped into solid white chalk using red-deer antler picks to dig this outer circle around 3000 BC. **Hinge Question:** Why is a photograph taken from high in the sky so helpful for spotting Stonehenge's oldest earth ring?",
-              "question_badge": "1928 HENGE AERIAL VIEW",
-              "question": "Look beyond the centre stones in Source A. What giant outer shape can you spot in the grass?",
-              "model_answer": "From the sky, Source A shows a wide circular ditch and chalk bank — called a henge — ringing the whole site, plus a straight path leading towards the Heel Stone.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Spot the 1928 date stamp, road cars, and hangars in Source A. Why must we separate modern clues from ancient ones?",
+              "model_answer": "The photo was taken from an aeroplane in 1928, showing modern cars, roads, and huts. Only the stone circle, white path, and outer bank are ancient.",
               "provenance": "1928 aerial photograph of Stonehenge and its circular Neolithic henge ditch on Salisbury Plain, Wiltshire.",
               "text": "Artefact note: From high in the sky, you can spot the giant outer ring dug into white Wiltshire chalk 500 years before the tall stones arrived!",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sA.mp3",
-              "studio_voice_label": "1928 Aeroplane Photograph of Sto…"
+              "studio_voice_label": "1928 Aeroplane Photograph of Sto…",
+              "image_alt": "1928 black-and-white aeroplane photograph of Stonehenge, showing the inner circle of white dots, outer chalk henge ring, straight path, and nearby roads."
             }
           ]
         },
@@ -2300,13 +2313,14 @@
               "date": "c. 2500 BC village",
               "context": "Just two miles from Stonehenge at Durrington Walls, archaeologists uncovered hundreds of chalk house floors alongside 80,000 pig and cattle bones from Midwinter feasts.",
               "source_context": "Just two miles from Stonehenge at Durrington Walls, archaeologists uncovered hundreds of chalk house floors alongside 80,000 pig and cattle bones from Midwinter feasts. **Hinge Question:** What do thousands of roast pig and cattle bones at Durrington Walls prove about the builders of Stonehenge?",
-              "question_badge": "BUILDERS’ COSY HOUSE",
-              "question": "Inspect the builders' house in Source B. Where did Stonehenge's workers live, and how did they celebrate?",
-              "model_answer": "Source B shows builders lived two miles away at Durrington Walls inside cosy chalk-walled homes with central fires. Huge piles of animal bones prove families feasted together in winter!",
+              "question_badge": "Source Inference",
+              "question": "Look closely at the clay firepit, wicker baskets, and stick rack in Source B. How did Stonehenge's builders use this room?",
+              "model_answer": "Families sat round the clay firepit to cook and stay warm. They stored food in woven baskets and slept on wooden frames beside chalk walls.",
               "provenance": "Reconstructed Late Neolithic house based on c. 2500 BC excavations at Durrington Walls near Stonehenge, Wiltshire.",
               "text": "Artefact note: Two miles from Stonehenge, hundreds of cosy square houses stood beside huge heaps of 80,000 roasted pig and cattle bones from winter feasts!",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sB.mp3",
-              "studio_voice_label": "Reconstructed Stonehenge Builder…"
+              "studio_voice_label": "Reconstructed Stonehenge Builder…",
+              "image_alt": "Inside a reconstructed Neolithic house with white chalk walls, a clay hearth piled with sticks, woven baskets, and a stick bed frame."
             }
           ]
         },
@@ -2334,13 +2348,14 @@
               "date": "c. 2850–2500 BC",
               "context": "Stonehenge was not alone: twenty miles north in Wiltshire, Neolithic communities raised an even wider ring of giant standing stones around deep ditches at Avebury.",
               "source_context": "Stonehenge was not alone: twenty miles north in Wiltshire, Neolithic communities raised an even wider ring of giant standing stones around deep ditches at Avebury. **Hinge Question:** What does finding another giant circle at Avebury prove about sacred stone rings in Neolithic Britain?",
-              "question_badge": "AVEBURY GIANT STONE",
-              "question": "Look at the huge standing stone at Avebury in Source C. What does it show about Neolithic Wiltshire?",
-              "model_answer": "Source C proves Stonehenge belonged to a wider sacred landscape across Wiltshire. Thousands of farming families worked peacefully together to raise giant stone circles for ceremonies.",
+              "question_badge": "Cross-Referencing",
+              "question": "Compare this rough, uncarved Avebury boulder in Source C with Stonehenge's shaped stones. What do both giant circles prove?",
+              "model_answer": "Stonehenge was not the only huge circle in Wiltshire. Both sites prove thousands of farmers worked together to raise giant stones.",
               "provenance": "Neolithic sarsen standing stone at Avebury Stone Circle, Wiltshire (c. 2850–2500 BC).",
               "text": "Artefact note: Just twenty miles north of Stonehenge, farming families hauled nearly a hundred huge unshaped boulders to ring an enormous grassy henge at Avebury.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sC.mp3",
-              "studio_voice_label": "Giant Standing Stone at Nearby A…"
+              "studio_voice_label": "Giant Standing Stone at Nearby A…",
+              "image_alt": "Tall uncarved grey sarsen boulder covered in lichen standing upright in green grass at Avebury under a clear blue sky."
             }
           ]
         }
@@ -2359,13 +2374,14 @@
           "date": "c. 3000 BC earthwork (1928 photograph)",
           "context": "Long before the giant stones arrived, Neolithic workers chipped into solid white chalk using red-deer antler picks to dig this outer circle around 3000 BC.",
           "source_context": "Long before the giant stones arrived, Neolithic workers chipped into solid white chalk using red-deer antler picks to dig this outer circle around 3000 BC. **Hinge Question:** Why is a photograph taken from high in the sky so helpful for spotting Stonehenge's oldest earth ring?",
-          "question_badge": "1928 HENGE AERIAL VIEW",
-          "question": "Look beyond the centre stones in Source A. What giant outer shape can you spot in the grass?",
-          "model_answer": "From the sky, Source A shows a wide circular ditch and chalk bank — called a henge — ringing the whole site, plus a straight path leading towards the Heel Stone.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Spot the 1928 date stamp, road cars, and hangars in Source A. Why must we separate modern clues from ancient ones?",
+          "model_answer": "The photo was taken from an aeroplane in 1928, showing modern cars, roads, and huts. Only the stone circle, white path, and outer bank are ancient.",
           "provenance": "1928 aerial photograph of Stonehenge and its circular Neolithic henge ditch on Salisbury Plain, Wiltshire.",
           "text": "Artefact note: From high in the sky, you can spot the giant outer ring dug into white Wiltshire chalk 500 years before the tall stones arrived!",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sA.mp3",
-          "studio_voice_label": "1928 Aeroplane Photograph of Sto…"
+          "studio_voice_label": "1928 Aeroplane Photograph of Sto…",
+          "image_alt": "1928 black-and-white aeroplane photograph of Stonehenge, showing the inner circle of white dots, outer chalk henge ring, straight path, and nearby roads."
         },
         {
           "id": "ks2_stone_to_iron_age_l3_src_b",
@@ -2380,13 +2396,14 @@
           "date": "c. 2500 BC village",
           "context": "Just two miles from Stonehenge at Durrington Walls, archaeologists uncovered hundreds of chalk house floors alongside 80,000 pig and cattle bones from Midwinter feasts.",
           "source_context": "Just two miles from Stonehenge at Durrington Walls, archaeologists uncovered hundreds of chalk house floors alongside 80,000 pig and cattle bones from Midwinter feasts. **Hinge Question:** What do thousands of roast pig and cattle bones at Durrington Walls prove about the builders of Stonehenge?",
-          "question_badge": "BUILDERS’ COSY HOUSE",
-          "question": "Inspect the builders' house in Source B. Where did Stonehenge's workers live, and how did they celebrate?",
-          "model_answer": "Source B shows builders lived two miles away at Durrington Walls inside cosy chalk-walled homes with central fires. Huge piles of animal bones prove families feasted together in winter!",
+          "question_badge": "Source Inference",
+          "question": "Look closely at the clay firepit, wicker baskets, and stick rack in Source B. How did Stonehenge's builders use this room?",
+          "model_answer": "Families sat round the clay firepit to cook and stay warm. They stored food in woven baskets and slept on wooden frames beside chalk walls.",
           "provenance": "Reconstructed Late Neolithic house based on c. 2500 BC excavations at Durrington Walls near Stonehenge, Wiltshire.",
           "text": "Artefact note: Two miles from Stonehenge, hundreds of cosy square houses stood beside huge heaps of 80,000 roasted pig and cattle bones from winter feasts!",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sB.mp3",
-          "studio_voice_label": "Reconstructed Stonehenge Builder…"
+          "studio_voice_label": "Reconstructed Stonehenge Builder…",
+          "image_alt": "Inside a reconstructed Neolithic house with white chalk walls, a clay hearth piled with sticks, woven baskets, and a stick bed frame."
         },
         {
           "id": "ks2_stone_to_iron_age_l3_src_c",
@@ -2401,13 +2418,14 @@
           "date": "c. 2850–2500 BC",
           "context": "Stonehenge was not alone: twenty miles north in Wiltshire, Neolithic communities raised an even wider ring of giant standing stones around deep ditches at Avebury.",
           "source_context": "Stonehenge was not alone: twenty miles north in Wiltshire, Neolithic communities raised an even wider ring of giant standing stones around deep ditches at Avebury. **Hinge Question:** What does finding another giant circle at Avebury prove about sacred stone rings in Neolithic Britain?",
-          "question_badge": "AVEBURY GIANT STONE",
-          "question": "Look at the huge standing stone at Avebury in Source C. What does it show about Neolithic Wiltshire?",
-          "model_answer": "Source C proves Stonehenge belonged to a wider sacred landscape across Wiltshire. Thousands of farming families worked peacefully together to raise giant stone circles for ceremonies.",
+          "question_badge": "Cross-Referencing",
+          "question": "Compare this rough, uncarved Avebury boulder in Source C with Stonehenge's shaped stones. What do both giant circles prove?",
+          "model_answer": "Stonehenge was not the only huge circle in Wiltshire. Both sites prove thousands of farmers worked together to raise giant stones.",
           "provenance": "Neolithic sarsen standing stone at Avebury Stone Circle, Wiltshire (c. 2850–2500 BC).",
           "text": "Artefact note: Just twenty miles north of Stonehenge, farming families hauled nearly a hundred huge unshaped boulders to ring an enormous grassy henge at Avebury.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_3_sC.mp3",
-          "studio_voice_label": "Giant Standing Stone at Nearby A…"
+          "studio_voice_label": "Giant Standing Stone at Nearby A…",
+          "image_alt": "Tall uncarved grey sarsen boulder covered in lichen standing upright in green grass at Avebury under a clear blue sky."
         }
       ],
       "causal_domino_spine": {
@@ -3249,19 +3267,20 @@
           "type": "artefact",
           "src": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
           "image": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
-          "title": "Source A: Decorated Bell Beaker Clay Pots & Early Bronze Blades (c. 2400–1900 BC)",
-          "caption": "Bronze Age Bell Beaker clay drinking pots stamped with comb patterns alongside early flat metal blades.",
+          "title": "Source A: Bronze Age Pots, Weapons & Stone Axe in a Museum Case (c. 2400–1000 BC)",
+          "caption": "Bronze Age clay pots—including a large urn and one repaired pinkish Beaker—displayed beside a bronze sword, spearheads, and a stone axe.",
           "author": "Early Bronze Age Beaker Potters & Smiths in Britain",
           "date": "c. 2400–1900 BC",
           "context": "Around 2400 BC, newcomers from Europe arrived in Britain bringing bell-shaped clay drinking pots called beakers and the secret of working metal.",
           "source_context": "Around 2400 BC, newcomers from Europe arrived in Britain bringing bell-shaped clay drinking pots called beakers and the secret of working metal. **Hinge Question:** What two major new skills did the Beaker newcomers bring to Britain around 2400 BC?",
-          "question_badge": "BELL BEAKER CLUES",
-          "question": "Look closely at Source A. What clues show how skilled Beaker craftworkers were with both clay and metal?",
-          "model_answer": "Source A shows tall clay beaker cups stamped with neat rows of patterns beside flat metal blades. They prove Beaker makers could shape fine pottery and cast strong metal tools.",
+          "question_badge": "Change & Continuity",
+          "question": "Spot the mounted stone axe beside the bronze sword in Source A. Why did stone tools still get used?",
+          "model_answer": "Bronze stayed rare and costly for many years, so people still used tough stone axes. Slowly, cast bronze spearheads and swords replaced flint.",
           "text": "Artefact note: Potters pressed a toothed bone comb into soft wet clay to stamp neat zig-zag stripes around these bell-shaped drinking cups before baking them.",
-          "provenance": "Early Bronze Age Bell Beaker clay pots and bronze blades from Britain (c. 2400–1900 BC).",
+          "provenance": "Bronze Age pottery, bronze spearheads, leaf-shaped sword, and hafted stone axe displayed in a museum case (c. 3000–1000 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_4_sA.mp3",
-          "studio_voice_label": "Decorated Bell Beaker Clay Pots…"
+          "studio_voice_label": "Decorated Bell Beaker Clay Pots…",
+          "image_alt": "Museum display case of Bronze Age artefacts including a large cracked urn, a pinkish Beaker pot, a bronze sword, spearheads, and a hafted stone axe."
         },
         {
           "id": "ks2_stone_to_iron_age_l4_src_b",
@@ -3271,18 +3290,19 @@
           "src": "/units/ks2_stone_to_iron_age/assets/bronze_age_gold_lunula_collar.jpg",
           "image": "/units/ks2_stone_to_iron_age/assets/bronze_age_gold_lunula_collar.jpg",
           "title": "Source B: Hammered Gold Crescent Neck Collar (Lunula, c. 2100 BC)",
-          "caption": "Early Bronze Age crescent-moon neck collar (lunula) beaten from thin sheet gold and traced with tiny triangles.",
+          "caption": "Early Bronze Age crescent-moon neck collar (lunula) beaten from thin sheet gold with grooved edge lines and twisted flat clasps.",
           "author": "Early Bronze Age Goldworker",
           "date": "c. 2200–2000 BC",
           "context": "Bronze Age goldsmiths hammered river gold into gleaming thin sheets shaped like crescent moons called lunulae for ceremonies.",
           "source_context": "Bronze Age goldsmiths hammered river gold into gleaming thin sheets shaped like crescent moons called lunulae for ceremonies. **Hinge Question:** What does wearing a shining gold lunula collar suggest about leaders in Bronze Age Britain?",
-          "question_badge": "CRESCENT MOON GOLD",
+          "question_badge": "Author’s Purpose",
           "question": "Look at the shining gold collar in Source B. Why did Bronze Age leaders wear treasures like this?",
           "model_answer": "Source B is beaten from gleaming gold into a crescent-moon collar with neat patterns. Because gold was rare and never rusted, wearing it showed everyone a powerful, respected leader.",
           "text": "Artefact note: A goldsmith hammered river gold thinner than cardboard to curve like a shining crescent moon around an important leader's shoulders.",
           "provenance": "Early Bronze Age hammered sheet-gold lunula neck collar (c. 2200–2000 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_4_sB.mp3",
-          "studio_voice_label": "Hammered Gold Crescent Neck Coll…"
+          "studio_voice_label": "Hammered Gold Crescent Neck Coll…",
+          "image_alt": "Thin hammered sheet-gold crescent-moon neck collar with grooved border lines and twisted flat clasps at both ends."
         },
         {
           "id": "ks2_stone_to_iron_age_l4_src_c",
@@ -3297,13 +3317,14 @@
           "date": "c. 1900 BC",
           "context": "Dug up from a round burial mound called Bush Barrow less than a mile from Stonehenge, this gold diamond lay on a chieftain's chest beside bronze daggers.",
           "source_context": "Dug up from a round burial mound called Bush Barrow less than a mile from Stonehenge, this gold diamond lay on a chieftain's chest beside bronze daggers. **Hinge Question:** Why did powerful Bronze Age chieftains choose to be buried in round barrows right beside Stonehenge?",
-          "question_badge": "CHIEFTAIN OF STONEHENGE",
-          "question": "Study Source C from Bush Barrow near Stonehenge. What does this burial prove about Bronze Age society?",
-          "model_answer": "Source C is a gleaming gold chest plate buried with one powerful man beside Stonehenge. Unlike shared Neolithic tombs, single rich graves show Bronze Age Britain now had wealthy chieftains.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source C came from one rich chieftain's grave. Why cannot a royal treasure tell us how ordinary farmers lived?",
+          "model_answer": "Rare gold chest plates belonged only to the richest leaders. To learn about everyday farmers, historians also study plain pots, houses, and farm tools.",
           "text": "Artefact note: Buried on a tall chieftain's chest right beside Stonehenge, this shining gold diamond was pressed with neat zig-zag lines using a smooth bone tool.",
           "provenance": "Sheet-gold diamond breastplate from Bush Barrow near Stonehenge, Wiltshire (c. 1900 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_4_sC.mp3",
-          "studio_voice_label": "Gold Breastplate Lozenge from Bu…"
+          "studio_voice_label": "Gold Breastplate Lozenge from Bu…",
+          "image_alt": "Diamond-shaped sheet-gold breastplate from Bush Barrow engraved with nested diamond lines and a cross-hatched centre."
         }
       ],
       "causal_domino_spine": {
@@ -3444,7 +3465,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at Source A. What clues show how skilled Beaker craftworkers were with both clay and metal?",
+          "question": "Look at the pinkish pot and bronze weapons in Source A. How skilled were Bronze Age makers with clay and metal?",
           "starter": "Looking closely at Source A, the patterned clay beakers and metal blades prove Beaker craftworkers could...",
           "word_bank": [
             "Bell Beaker pots",
@@ -3948,7 +3969,7 @@
           }
         ],
         "source_context": {
-          "Source A": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes. **Hinge Question:** Why did wooden axe handles survive for 3,000 years at Must Farm when wood usually rots away?",
+          "Source A": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep Late Bronze Age sockets. **Hinge Question:** Why are the wooden handles missing from these four ancient bronze blades?",
           "Source B": "Living on stilts right above a slow Cambridgeshire river gave Must Farm families fresh fish and eels right underneath their floorboards. **Hinge Question:** How did Must Farm families turn living above wet Fenland rivers into a clever advantage for food?",
           "Source C": "At wetlands like Rhyd-y-Gorse in Wales and Flag Fen near Must Farm, Bronze Age people carefully lowered gleaming shields and swords into sacred waters. **Hinge Question:** Why did Bronze Age people deliberately place valuable bronze shields and swords into wet bogs and rivers?"
         },
@@ -4131,19 +4152,20 @@
               "type": "artefact",
               "src": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
               "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
-              "title": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
-              "caption": "Bronze Age axe blades and a spearhead dug up at Must Farm in Cambridgeshire, including axes whose wooden handles survived in wet mud.",
+              "title": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
+              "caption": "Four bare bronze blades from the Flag Fen Basin: three changing axe styles and a socketed spearhead from different centuries.",
               "author": "Late Bronze Age Smiths & Carpenters at Must Farm",
               "date": "c. 900 BC",
               "context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes.",
-              "source_context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes. **Hinge Question:** Why did wooden axe handles survive for 3,000 years at Must Farm when wood usually rots away?",
-              "question_badge": "HANDLES IN THE MUD",
-              "question": "Look closely at Source A. Why was finding wooden handles still attached to bronze blades so exciting?",
-              "model_answer": "In dry soil, wooden handles rot away and leave bare metal blades. At Must Farm, airless wet mud preserved the carved wooden handles inside their bronze sockets!",
+              "source_context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep Late Bronze Age sockets. **Hinge Question:** Why are the wooden handles missing from these four ancient bronze blades?",
+              "question_badge": "Change & Continuity",
+              "question": "Spot the side loop on axe 4 in Source A. Why did smiths switch to hollow sockets?",
+              "model_answer": "A hollow socket let a wooden handle slip deep inside the metal head. The side loop let leather cords tie it tightly.",
               "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
-              "provenance": "Late Bronze Age axes and spearhead excavated from Must Farm, Cambridgeshire (c. 900 BC).",
+              "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
-              "studio_voice_label": "Bronze Axes with Wooden Handles…"
+              "studio_voice_label": "Bronze Axes with Wooden Handles…",
+              "image_alt": "Four dark bronze axe heads and a spearhead on an orange museum shelf above a Flag Fen Basin label at Peterborough Museum."
             }
           ]
         },
@@ -4171,13 +4193,14 @@
               "date": "c. 900 BC",
               "context": "Living on stilts right above a slow Cambridgeshire river gave Must Farm families fresh fish and eels right underneath their floorboards.",
               "source_context": "Living on stilts right above a slow Cambridgeshire river gave Must Farm families fresh fish and eels right underneath their floorboards. **Hinge Question:** How did Must Farm families turn living above wet Fenland rivers into a clever advantage for food?",
-              "question_badge": "WOVEN WILLOW TRAP",
-              "question": "Look at the woven willow basket in Source B. How did river families use this clever design?",
-              "model_answer": "Families lowered this cone-shaped willow basket into the slow river beneath their stilt homes. Eels swam into the wide funnel mouth after bait and stayed trapped inside for supper!",
+              "question_badge": "Reliability & Provenance",
+              "question": "Source B looks like squashed sticks in mud. Why did airless river silt save wood that normally rots?",
+              "model_answer": "Dry earth lets air and bacteria rot wood within years. Airless wet mud sealed out oxygen, keeping the woven willow twigs safe for 3,000 years.",
               "text": "Artefact note: Woven by hand from springy willow sticks like a funnel basket, hungry river eels swam easily in through the wide mouth but could not swim back out.",
               "provenance": "Late Bronze Age woven willow fish and eel trap from Must Farm, Cambridgeshire (c. 900 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sB.mp3",
-              "studio_voice_label": "3"
+              "studio_voice_label": "3",
+              "image_alt": "Waterlogged dark woven willow sticks of a flattened Bronze Age eel trap preserved inside brown river mud behind glass."
             }
           ]
         },
@@ -4205,13 +4228,14 @@
               "date": "c. 1100–900 BC",
               "context": "At wetlands like Rhyd-y-Gorse in Wales and Flag Fen near Must Farm, Bronze Age people carefully lowered gleaming shields and swords into sacred waters.",
               "source_context": "At wetlands like Rhyd-y-Gorse in Wales and Flag Fen near Must Farm, Bronze Age people carefully lowered gleaming shields and swords into sacred waters. **Hinge Question:** Why did Bronze Age people deliberately place valuable bronze shields and swords into wet bogs and rivers?",
-              "question_badge": "GIFTS TO THE WATERS",
-              "question": "Study the shining bronze shield in Source C. Why was it placed carefully into a wetland bog?",
-              "model_answer": "Source C is a gleaming round bronze shield with zero battle dents. Bronze Age people believed rivers and bogs were sacred, so they offered precious metalwork into the water to thank spirits.",
+              "question_badge": "Historical Significance",
+              "question": "Look at the spotless raised rings and central dome on Source C. Why did people drop precious bronze shields into bogs?",
+              "model_answer": "The thin shield has zero sword dents or battle cuts. Bronze Age people offered costly treasures into sacred waters to thank spirits.",
               "text": "Artefact note: Hammered from thin golden bronze with twenty neat rings of raised bumps, this spotless shield was lowered gently into a watery bog as a special gift.",
               "provenance": "Late Bronze Age circular sheet-bronze shield from a Welsh wetland bog (c. 1100–900 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sC.mp3",
-              "studio_voice_label": "Circular Sheet-Bronze Shield Pla…"
+              "studio_voice_label": "Circular Sheet-Bronze Shield Pla…",
+              "image_alt": "Circular Bronze Age sheet-bronze shield with a smooth central dome surrounded by concentric raised ridges and neat rows of studs."
             }
           ]
         }
@@ -4224,19 +4248,20 @@
           "type": "artefact",
           "src": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
           "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
-          "title": "Source A: Bronze Axes with Wooden Handles from Must Farm (c. 900 BC)",
-          "caption": "Bronze Age axe blades and a spearhead dug up at Must Farm in Cambridgeshire, including axes whose wooden handles survived in wet mud.",
+          "title": "Source A: Bronze Age Axes and Spearhead from Flag Fen Basin (c. 2000–800 BC)",
+          "caption": "Four bare bronze blades from the Flag Fen Basin: three changing axe styles and a socketed spearhead from different centuries.",
           "author": "Late Bronze Age Smiths & Carpenters at Must Farm",
           "date": "c. 900 BC",
           "context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes.",
-          "source_context": "Normally wooden handles rot away in dry soil, but at Must Farm in Cambridgeshire, airless river mud preserved complete handles still fitted onto bronze axes. **Hinge Question:** Why did wooden axe handles survive for 3,000 years at Must Farm when wood usually rots away?",
-          "question_badge": "HANDLES IN THE MUD",
-          "question": "Look closely at Source A. Why was finding wooden handles still attached to bronze blades so exciting?",
-          "model_answer": "In dry soil, wooden handles rot away and leave bare metal blades. At Must Farm, airless wet mud preserved the carved wooden handles inside their bronze sockets!",
+          "source_context": "Excavated from the wet Flag Fen Basin in Cambridgeshire, these bare bronze blades show how axe designs improved from flat Early Bronze Age styles to deep Late Bronze Age sockets. **Hinge Question:** Why are the wooden handles missing from these four ancient bronze blades?",
+          "question_badge": "Change & Continuity",
+          "question": "Spot the side loop on axe 4 in Source A. Why did smiths switch to hollow sockets?",
+          "model_answer": "A hollow socket let a wooden handle slip deep inside the metal head. The side loop let leather cords tie it tightly.",
           "text": "Artefact note: Thick river mud kept the carved ash and oak handles still slotted tightly inside these shiny bronze axe blades for 3,000 years!",
-          "provenance": "Late Bronze Age axes and spearhead excavated from Must Farm, Cambridgeshire (c. 900 BC).",
+          "provenance": "Early, Middle, and Late Bronze Age bronze axes and spearhead from the Flag Fen Basin, Peterborough Museum.",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sA.mp3",
-          "studio_voice_label": "Bronze Axes with Wooden Handles…"
+          "studio_voice_label": "Bronze Axes with Wooden Handles…",
+          "image_alt": "Four dark bronze axe heads and a spearhead on an orange museum shelf above a Flag Fen Basin label at Peterborough Museum."
         },
         {
           "id": "ks2_stone_to_iron_age_l5_src_b",
@@ -4251,13 +4276,14 @@
           "date": "c. 900 BC",
           "context": "Living on stilts right above a slow Cambridgeshire river gave Must Farm families fresh fish and eels right underneath their floorboards.",
           "source_context": "Living on stilts right above a slow Cambridgeshire river gave Must Farm families fresh fish and eels right underneath their floorboards. **Hinge Question:** How did Must Farm families turn living above wet Fenland rivers into a clever advantage for food?",
-          "question_badge": "WOVEN WILLOW TRAP",
-          "question": "Look at the woven willow basket in Source B. How did river families use this clever design?",
-          "model_answer": "Families lowered this cone-shaped willow basket into the slow river beneath their stilt homes. Eels swam into the wide funnel mouth after bait and stayed trapped inside for supper!",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source B looks like squashed sticks in mud. Why did airless river silt save wood that normally rots?",
+          "model_answer": "Dry earth lets air and bacteria rot wood within years. Airless wet mud sealed out oxygen, keeping the woven willow twigs safe for 3,000 years.",
           "text": "Artefact note: Woven by hand from springy willow sticks like a funnel basket, hungry river eels swam easily in through the wide mouth but could not swim back out.",
           "provenance": "Late Bronze Age woven willow fish and eel trap from Must Farm, Cambridgeshire (c. 900 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sB.mp3",
-          "studio_voice_label": "3"
+          "studio_voice_label": "3",
+          "image_alt": "Waterlogged dark woven willow sticks of a flattened Bronze Age eel trap preserved inside brown river mud behind glass."
         },
         {
           "id": "ks2_stone_to_iron_age_l5_src_c",
@@ -4272,13 +4298,14 @@
           "date": "c. 1100–900 BC",
           "context": "At wetlands like Rhyd-y-Gorse in Wales and Flag Fen near Must Farm, Bronze Age people carefully lowered gleaming shields and swords into sacred waters.",
           "source_context": "At wetlands like Rhyd-y-Gorse in Wales and Flag Fen near Must Farm, Bronze Age people carefully lowered gleaming shields and swords into sacred waters. **Hinge Question:** Why did Bronze Age people deliberately place valuable bronze shields and swords into wet bogs and rivers?",
-          "question_badge": "GIFTS TO THE WATERS",
-          "question": "Study the shining bronze shield in Source C. Why was it placed carefully into a wetland bog?",
-          "model_answer": "Source C is a gleaming round bronze shield with zero battle dents. Bronze Age people believed rivers and bogs were sacred, so they offered precious metalwork into the water to thank spirits.",
+          "question_badge": "Historical Significance",
+          "question": "Look at the spotless raised rings and central dome on Source C. Why did people drop precious bronze shields into bogs?",
+          "model_answer": "The thin shield has zero sword dents or battle cuts. Bronze Age people offered costly treasures into sacred waters to thank spirits.",
           "text": "Artefact note: Hammered from thin golden bronze with twenty neat rings of raised bumps, this spotless shield was lowered gently into a watery bog as a special gift.",
           "provenance": "Late Bronze Age circular sheet-bronze shield from a Welsh wetland bog (c. 1100–900 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_5_sC.mp3",
-          "studio_voice_label": "Circular Sheet-Bronze Shield Pla…"
+          "studio_voice_label": "Circular Sheet-Bronze Shield Pla…",
+          "image_alt": "Circular Bronze Age sheet-bronze shield with a smooth central dome surrounded by concentric raised ridges and neat rows of studs."
         }
       ],
       "causal_domino_spine": {
@@ -4425,7 +4452,7 @@
           "type": "source_clues",
           "title": "1. Primary Evidence Detective",
           "topic": "1. Primary Evidence Detective",
-          "question": "Look closely at Source A. Why was finding wooden handles still attached to bronze blades so exciting?",
+          "question": "Look closely at the museum label and bronze shapes in Source A. How did axe blades change across the Bronze Age?",
           "starter": "Looking closely at Source A, finding wooden handles still attached to Must Farm’s bronze axes was exciting because...",
           "word_bank": [
             "wooden handles",
@@ -5112,13 +5139,14 @@
               "date": "c. 200 BC–AD 43",
               "context": "Earlier families knelt for hours rubbing grain back and forth on flat stones before Iron Age makers invented spinning rotary querns like Source A.",
               "source_context": "Earlier families knelt for hours rubbing grain back and forth on flat stones before Iron Age makers invented spinning rotary querns like Source A. **Hinge Question:** How did spinning a round rotary quern stone make daily life easier for Iron Age farming families?",
-              "question_badge": "SPINNING STONE MILL",
-              "question": "Look closely at the round stone with a hole in Source A. How did families use it?",
-              "model_answer": "Families poured wheat or barley into the top hole and turned a wooden side handle to spin Source A round and round, grinding flour much faster than rubbing stones.",
+              "question_badge": "Cause & Consequence",
+              "question": "Spot the side socket in the bottom view of Source A. How did a wooden peg speed up making bread?",
+              "model_answer": "A wooden handle fitted into that side socket to spin the heavy top stone. Families ground flour much faster than rubbing grain by hand.",
               "text": "Artefact note: Children poured golden wheat into the top hole and pushed a wooden peg handle in a circle, spinning this heavy stone to crush grain into soft flour!",
               "provenance": "Iron Age beehive-shaped rotary quern stone from Lincolnshire (c. 300–50 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sA.mp3",
-              "studio_voice_label": "Spinning Iron Age Rotary Quern S…"
+              "studio_voice_label": "Spinning Iron Age Rotary Quern S…",
+              "image_alt": "Three views of a broken pale grey Iron Age rotary quern stone showing its top grain hole, flat base, and side handle socket."
             }
           ],
           "concept_widget": {
@@ -5166,18 +5194,19 @@
               "src": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
               "image": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
               "title": "Source B: The Waterloo Bridge Bronze Horned Helmet (c. 150–50 BC)",
-              "caption": "Thin sheet-bronze Iron Age horned helmet decorated with swirling Celtic curves and red glass studs, found in the River Thames.",
+              "caption": "Thin sheet-bronze Iron Age horned helmet decorated with swirling Celtic curves and three round patterned studs that once held red glass.",
               "author": "Celtic Master Bronzesmith in Southern Britain",
               "date": "c. 150–50 BC",
               "context": "Dredged from the muddy bed of the River Thames near Waterloo Bridge in 1868, this unique horned helmet is made of wafer-thin bronze sheets.",
               "source_context": "Dredged from the muddy bed of the River Thames near Waterloo Bridge in 1868, this unique horned helmet is made of wafer-thin bronze sheets. **Hinge Question:** If the Waterloo Helmet's bronze sheet was too thin for real sword fights, why was it made and placed in the River Thames?",
-              "question_badge": "HORNED RIVER TREASURE",
-              "question": "Inspect Source B. Why do historians think this horned helmet was made for ceremonies or sacred offerings?",
-              "model_answer": "Source B is made of wafer-thin bronze with tall horns and red glass studs that would dent against an iron sword. Instead, it was worn in parades or offered to water gods in the River Thames!",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the thin bronze and wide horns on Source B. Why could warriors not fight wearing it?",
+              "model_answer": "Heavy iron swords would smash the thin bronze, and wide horns could easily be grabbed. Found in the River Thames, it was for parades or offerings.",
               "text": "Artefact note: Made from thin shiny bronze with two pointed horns and bright red glass dots, this fancy helmet was placed into the River Thames as a sacred gift.",
               "provenance": "The Waterloo Bridge Iron Age bronze horned helmet from the River Thames, London (c. 150–50 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sB.mp3",
-              "studio_voice_label": "The Waterloo Bridge Bronze Horne…"
+              "studio_voice_label": "The Waterloo Bridge Bronze Horne…",
+              "image_alt": "Waterloo Bridge Iron Age bronze helmet with two tall pointed horns, raised Celtic scrolls, and three round patterned studs."
             }
           ]
         },
@@ -5205,13 +5234,14 @@
               "date": "c. 100–75 BC",
               "context": "Ploughed up by a farmer at Snettisham in Norfolk in 1950, this heavy gold neck ring (torc) was twisted from sixty-four fine gold-and-silver threads.",
               "source_context": "Ploughed up by a farmer at Snettisham in Norfolk in 1950, this heavy gold neck ring (torc) was twisted from sixty-four fine gold-and-silver threads. **Hinge Question:** What does the Snettisham Great Torc prove about the skill and wealth of Iron Age Britain BEFORE the Romans invaded?",
-              "question_badge": "TWISTED CELTIC GOLD",
+              "question_badge": "Historical Significance",
               "question": "Look closely at the twisted gold ropes in Source C. What does this torc prove about Celtic craftworkers?",
               "model_answer": "Source C twists sixty-four fine gold wires into eight neat ropes weighing over a kilogram! It proves Iron Age Celtic Britons were brilliant artists and wealthy rulers before Rome invaded.",
               "text": "Artefact note: Weighing as much as a full bag of sugar, sixty-four thin gold wires were twisted into eight shining ropes for a Celtic king or queen's neck!",
               "provenance": "The Snettisham Great Torc, Late Iron Age gold neck ring from Norfolk (c. 100 BC).",
               "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sC.mp3",
-              "studio_voice_label": "The Snettisham Great Torc"
+              "studio_voice_label": "The Snettisham Great Torc",
+              "image_alt": "The Snettisham Great Torc made of twisted gold ropes ending in two heavy ring-shaped terminals with swirling Celtic patterns."
             }
           ]
         }
@@ -5230,13 +5260,14 @@
           "date": "c. 200 BC–AD 43",
           "context": "Earlier families knelt for hours rubbing grain back and forth on flat stones before Iron Age makers invented spinning rotary querns like Source A.",
           "source_context": "Earlier families knelt for hours rubbing grain back and forth on flat stones before Iron Age makers invented spinning rotary querns like Source A. **Hinge Question:** How did spinning a round rotary quern stone make daily life easier for Iron Age farming families?",
-          "question_badge": "SPINNING STONE MILL",
-          "question": "Look closely at the round stone with a hole in Source A. How did families use it?",
-          "model_answer": "Families poured wheat or barley into the top hole and turned a wooden side handle to spin Source A round and round, grinding flour much faster than rubbing stones.",
+          "question_badge": "Cause & Consequence",
+          "question": "Spot the side socket in the bottom view of Source A. How did a wooden peg speed up making bread?",
+          "model_answer": "A wooden handle fitted into that side socket to spin the heavy top stone. Families ground flour much faster than rubbing grain by hand.",
           "text": "Artefact note: Children poured golden wheat into the top hole and pushed a wooden peg handle in a circle, spinning this heavy stone to crush grain into soft flour!",
           "provenance": "Iron Age beehive-shaped rotary quern stone from Lincolnshire (c. 300–50 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sA.mp3",
-          "studio_voice_label": "Spinning Iron Age Rotary Quern S…"
+          "studio_voice_label": "Spinning Iron Age Rotary Quern S…",
+          "image_alt": "Three views of a broken pale grey Iron Age rotary quern stone showing its top grain hole, flat base, and side handle socket."
         },
         {
           "id": "ks2_stone_to_iron_age_l6_src_b",
@@ -5246,18 +5277,19 @@
           "src": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
           "image": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
           "title": "Source B: The Waterloo Bridge Bronze Horned Helmet (c. 150–50 BC)",
-          "caption": "Thin sheet-bronze Iron Age horned helmet decorated with swirling Celtic curves and red glass studs, found in the River Thames.",
+          "caption": "Thin sheet-bronze Iron Age horned helmet decorated with swirling Celtic curves and three round patterned studs that once held red glass.",
           "author": "Celtic Master Bronzesmith in Southern Britain",
           "date": "c. 150–50 BC",
           "context": "Dredged from the muddy bed of the River Thames near Waterloo Bridge in 1868, this unique horned helmet is made of wafer-thin bronze sheets.",
           "source_context": "Dredged from the muddy bed of the River Thames near Waterloo Bridge in 1868, this unique horned helmet is made of wafer-thin bronze sheets. **Hinge Question:** If the Waterloo Helmet's bronze sheet was too thin for real sword fights, why was it made and placed in the River Thames?",
-          "question_badge": "HORNED RIVER TREASURE",
-          "question": "Inspect Source B. Why do historians think this horned helmet was made for ceremonies or sacred offerings?",
-          "model_answer": "Source B is made of wafer-thin bronze with tall horns and red glass studs that would dent against an iron sword. Instead, it was worn in parades or offered to water gods in the River Thames!",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the thin bronze and wide horns on Source B. Why could warriors not fight wearing it?",
+          "model_answer": "Heavy iron swords would smash the thin bronze, and wide horns could easily be grabbed. Found in the River Thames, it was for parades or offerings.",
           "text": "Artefact note: Made from thin shiny bronze with two pointed horns and bright red glass dots, this fancy helmet was placed into the River Thames as a sacred gift.",
           "provenance": "The Waterloo Bridge Iron Age bronze horned helmet from the River Thames, London (c. 150–50 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sB.mp3",
-          "studio_voice_label": "The Waterloo Bridge Bronze Horne…"
+          "studio_voice_label": "The Waterloo Bridge Bronze Horne…",
+          "image_alt": "Waterloo Bridge Iron Age bronze helmet with two tall pointed horns, raised Celtic scrolls, and three round patterned studs."
         },
         {
           "id": "ks2_stone_to_iron_age_l6_src_c",
@@ -5272,13 +5304,14 @@
           "date": "c. 100–75 BC",
           "context": "Ploughed up by a farmer at Snettisham in Norfolk in 1950, this heavy gold neck ring (torc) was twisted from sixty-four fine gold-and-silver threads.",
           "source_context": "Ploughed up by a farmer at Snettisham in Norfolk in 1950, this heavy gold neck ring (torc) was twisted from sixty-four fine gold-and-silver threads. **Hinge Question:** What does the Snettisham Great Torc prove about the skill and wealth of Iron Age Britain BEFORE the Romans invaded?",
-          "question_badge": "TWISTED CELTIC GOLD",
+          "question_badge": "Historical Significance",
           "question": "Look closely at the twisted gold ropes in Source C. What does this torc prove about Celtic craftworkers?",
           "model_answer": "Source C twists sixty-four fine gold wires into eight neat ropes weighing over a kilogram! It proves Iron Age Celtic Britons were brilliant artists and wealthy rulers before Rome invaded.",
           "text": "Artefact note: Weighing as much as a full bag of sugar, sixty-four thin gold wires were twisted into eight shining ropes for a Celtic king or queen's neck!",
           "provenance": "The Snettisham Great Torc, Late Iron Age gold neck ring from Norfolk (c. 100 BC).",
           "studio_audio": "/audio/sources/ks2_stone_to_iron_age/lesson_6_sC.mp3",
-          "studio_voice_label": "The Snettisham Great Torc"
+          "studio_voice_label": "The Snettisham Great Torc",
+          "image_alt": "The Snettisham Great Torc made of twisted gold ropes ending in two heavy ring-shaped terminals with swirling Celtic patterns."
         }
       ],
       "causal_domino_spine": {

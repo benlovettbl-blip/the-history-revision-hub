@@ -219,19 +219,20 @@ window.UNIT_DATA = {
               "type": "artefact",
               "src": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
-              "title": "Source A: Folded Roman Lead Curse Tablet From Aquae Sulis (Bath, c. AD 150–300)",
-              "caption": "Thin grey Roman lead sheet (defixio) scratched with Latin letters and folded before being dropped into Sulis Minerva’s spring at Bath.",
+              "title": "Source A: Roman Lead Curse Tablet From Aquae Sulis (Bath, c. AD 150–300)",
+              "caption": "Thin grey Roman lead sheet (defixio) scratched with Latin letters, once folded and dropped into Sulis Minerva’s spring at Bath.",
               "author": "Robbed Bather at Aquae Sulis (Roman Baths Museum)",
               "date": "c. AD 150–300",
               "context": "Archaeologists found over 130 scratched lead curse tablets in Bath’s spring complaining about stolen cloaks, gloves, rings, and coins! **Hinge Question:** Why did Roman bathers drop secret curses to Sulis Minerva instead of reporting stolen cloaks to a town detective?",
               "source_context": "Archaeologists found over 130 scratched lead curse tablets in Bath’s spring complaining about stolen cloaks, gloves, rings, and coins! **Hinge Question:** Why did Roman bathers drop secret curses to Sulis Minerva instead of reporting stolen cloaks to a town detective?",
-              "question_badge": "BATH CURSE TABLET",
-              "question": "Inspect Source A. Why did Roman Britons scratch curses onto lead sheets at Bath?",
-              "model_answer": "Because Roman Britain had no police detectives to trace unseen thieves, victims begged the goddess Sulis Minerva to make guilty thieves ill or sleepless until they returned stolen clothes.",
+              "question_badge": "Source Inference",
+              "question": "Look at this bent, scratched metal sheet. Why do you think someone hid it deep in a dark spring?",
+              "model_answer": "Deep creases show the soft metal was folded shut so nobody else could read it. Dropping it in the spring sent a private plea to the goddess for help.",
               "provenance": "Excavated from the Sacred Spring at Aquae Sulis; displayed at the Roman Baths Museum, Bath.",
               "text": "Artefact note: Faint scratched Latin letters run across this thin, bent sheet of dull grey Roman lead. Notice the deep crease lines where its angry writer folded the secret curse before dropping it into Bath’s hot spring.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sA.mp3",
-              "studio_voice_label": "Folded Roman Lead Curse Tablet F…"
+              "studio_voice_label": "Folded Roman Lead Curse Tablet F…",
+              "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case."
             }
           ]
         },
@@ -259,13 +260,14 @@ window.UNIT_DATA = {
               "date": "1st–3rd Century AD",
               "context": "Cheating shoppers with light bread loaves or fake weights was a common town offence checked by Roman market officials! **Hinge Question:** How did accurate bronze scales help stop arguments and cheating in a noisy Roman marketplace?",
               "source_context": "Cheating shoppers with light bread loaves or fake weights was a common town offence checked by Roman market officials! **Hinge Question:** How did accurate bronze scales help stop arguments and cheating in a noisy Roman marketplace?",
-              "question_badge": "MARKET JUSTICE",
-              "question": "Look at Source B. How did bronze steelyard scales help Roman officials keep markets honest?",
-              "model_answer": "Sliding a fixed weight along the notched bronze beam proved straight away if a merchant was cheating customers with short weights, letting magistrates fine dishonest traders.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the three rings and long bronze arm in Source B. How did this tool stop market cheating?",
+              "model_answer": "Officials hung goods from the rings and slid a weight along the bar to check fairness. Fair weights meant dishonest traders could be caught and fined quickly.",
               "provenance": "Roman bronze steelyard balance beam preserved in an archaeological museum collection.",
               "text": "Artefact note: Three bronze suspension loops hang on the thicker left end of this green-aged Roman balance bar, while a long straight measuring arm stretches right to a round terminal knob.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sB.mp3",
-              "studio_voice_label": "Roman Bronze Steelyard Balance B…"
+              "studio_voice_label": "Roman Bronze Steelyard Balance B…",
+              "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other."
             }
           ]
         },
@@ -288,18 +290,19 @@ window.UNIT_DATA = {
               "src": "/units/ks2_crime_and_punishment/assets/caerleon_roman_amphitheatre_wales.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/caerleon_roman_amphitheatre_wales.jpg",
               "title": "Source C: Roman Legionary Amphitheatre at Caerleon (South Wales)",
-              "caption": "Oval stone-and-earth banks and arched entrance passages of the Roman amphitheatre outside the legionary fortress at Caerleon.",
+              "caption": "Grass-covered stone-and-earth banks and entrance gaps of the Roman amphitheatre viewed across a green field at Caerleon.",
               "author": "Second Augustan Legion Builders (Isca Augusta)",
               "date": "c. AD 90",
               "context": "While wealthy Roman citizens paid fines for many crimes, condemned rebels or enslaved prisoners could face deadly public spectacles as harsh deterrence. **Hinge Question:** What does punishing enslaved people far more harshly than wealthy citizens reveal about fairness in Roman law?",
               "source_context": "While wealthy Roman citizens paid fines for many crimes, condemned rebels or enslaved prisoners could face deadly public spectacles as harsh deterrence. **Hinge Question:** What does punishing enslaved people far more harshly than wealthy citizens reveal about fairness in Roman law?",
-              "question_badge": "DETERRENCE AND RANK",
-              "question": "Study Source C. Why did Roman rulers stage harsh punishments in public places like amphitheatres?",
-              "model_answer": "Public punishments were meant to terrify watching crowds so nobody dared rebel against Rome or copy serious crimes, especially among non-citizens and enslaved people.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at these empty grass banks in Source C. What can this site tell us, and what is missing?",
+              "model_answer": "The wide oval banks show how many people could watch public punishments together. However, empty grass ruins cannot tell us who was punished or what crowds felt.",
               "provenance": "Roman amphitheatre ruins at Caerleon (Isca Augusta), Newport, South Wales.",
               "text": "Artefact note: Steep grassy seating banks curve around a wide sandy oval arena in South Wales, pierced by stone-walled entrance passages where Roman crowds and guards once entered.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sC.mp3",
-              "studio_voice_label": "Roman Legionary Amphitheatre at…"
+              "studio_voice_label": "Roman Legionary Amphitheatre at…",
+              "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills."
             }
           ]
         }
@@ -312,19 +315,20 @@ window.UNIT_DATA = {
           "type": "artefact",
           "src": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/bath_roman_lead_curse_tablet.jpg",
-          "title": "Source A: Folded Roman Lead Curse Tablet From Aquae Sulis (Bath, c. AD 150–300)",
-          "caption": "Thin grey Roman lead sheet (defixio) scratched with Latin letters and folded before being dropped into Sulis Minerva’s spring at Bath.",
+          "title": "Source A: Roman Lead Curse Tablet From Aquae Sulis (Bath, c. AD 150–300)",
+          "caption": "Thin grey Roman lead sheet (defixio) scratched with Latin letters, once folded and dropped into Sulis Minerva’s spring at Bath.",
           "author": "Robbed Bather at Aquae Sulis (Roman Baths Museum)",
           "date": "c. AD 150–300",
           "context": "Archaeologists found over 130 scratched lead curse tablets in Bath’s spring complaining about stolen cloaks, gloves, rings, and coins! **Hinge Question:** Why did Roman bathers drop secret curses to Sulis Minerva instead of reporting stolen cloaks to a town detective?",
           "source_context": "Archaeologists found over 130 scratched lead curse tablets in Bath’s spring complaining about stolen cloaks, gloves, rings, and coins! **Hinge Question:** Why did Roman bathers drop secret curses to Sulis Minerva instead of reporting stolen cloaks to a town detective?",
-          "question_badge": "BATH CURSE TABLET",
-          "question": "Inspect Source A. Why did Roman Britons scratch curses onto lead sheets at Bath?",
-          "model_answer": "Because Roman Britain had no police detectives to trace unseen thieves, victims begged the goddess Sulis Minerva to make guilty thieves ill or sleepless until they returned stolen clothes.",
+          "question_badge": "Source Inference",
+          "question": "Look at this bent, scratched metal sheet. Why do you think someone hid it deep in a dark spring?",
+          "model_answer": "Deep creases show the soft metal was folded shut so nobody else could read it. Dropping it in the spring sent a private plea to the goddess for help.",
           "provenance": "Excavated from the Sacred Spring at Aquae Sulis; displayed at the Roman Baths Museum, Bath.",
           "text": "Artefact note: Faint scratched Latin letters run across this thin, bent sheet of dull grey Roman lead. Notice the deep crease lines where its angry writer folded the secret curse before dropping it into Bath’s hot spring.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sA.mp3",
-          "studio_voice_label": "Folded Roman Lead Curse Tablet F…"
+          "studio_voice_label": "Folded Roman Lead Curse Tablet F…",
+          "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case."
         },
         {
           "id": "ks2_crime_and_punishment_l1_src_b",
@@ -339,13 +343,14 @@ window.UNIT_DATA = {
           "date": "1st–3rd Century AD",
           "context": "Cheating shoppers with light bread loaves or fake weights was a common town offence checked by Roman market officials! **Hinge Question:** How did accurate bronze scales help stop arguments and cheating in a noisy Roman marketplace?",
           "source_context": "Cheating shoppers with light bread loaves or fake weights was a common town offence checked by Roman market officials! **Hinge Question:** How did accurate bronze scales help stop arguments and cheating in a noisy Roman marketplace?",
-          "question_badge": "MARKET JUSTICE",
-          "question": "Look at Source B. How did bronze steelyard scales help Roman officials keep markets honest?",
-          "model_answer": "Sliding a fixed weight along the notched bronze beam proved straight away if a merchant was cheating customers with short weights, letting magistrates fine dishonest traders.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the three rings and long bronze arm in Source B. How did this tool stop market cheating?",
+          "model_answer": "Officials hung goods from the rings and slid a weight along the bar to check fairness. Fair weights meant dishonest traders could be caught and fined quickly.",
           "provenance": "Roman bronze steelyard balance beam preserved in an archaeological museum collection.",
           "text": "Artefact note: Three bronze suspension loops hang on the thicker left end of this green-aged Roman balance bar, while a long straight measuring arm stretches right to a round terminal knob.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sB.mp3",
-          "studio_voice_label": "Roman Bronze Steelyard Balance B…"
+          "studio_voice_label": "Roman Bronze Steelyard Balance B…",
+          "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other."
         },
         {
           "id": "ks2_crime_and_punishment_l1_src_c",
@@ -355,18 +360,19 @@ window.UNIT_DATA = {
           "src": "/units/ks2_crime_and_punishment/assets/caerleon_roman_amphitheatre_wales.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/caerleon_roman_amphitheatre_wales.jpg",
           "title": "Source C: Roman Legionary Amphitheatre at Caerleon (South Wales)",
-          "caption": "Oval stone-and-earth banks and arched entrance passages of the Roman amphitheatre outside the legionary fortress at Caerleon.",
+          "caption": "Grass-covered stone-and-earth banks and entrance gaps of the Roman amphitheatre viewed across a green field at Caerleon.",
           "author": "Second Augustan Legion Builders (Isca Augusta)",
           "date": "c. AD 90",
           "context": "While wealthy Roman citizens paid fines for many crimes, condemned rebels or enslaved prisoners could face deadly public spectacles as harsh deterrence. **Hinge Question:** What does punishing enslaved people far more harshly than wealthy citizens reveal about fairness in Roman law?",
           "source_context": "While wealthy Roman citizens paid fines for many crimes, condemned rebels or enslaved prisoners could face deadly public spectacles as harsh deterrence. **Hinge Question:** What does punishing enslaved people far more harshly than wealthy citizens reveal about fairness in Roman law?",
-          "question_badge": "DETERRENCE AND RANK",
-          "question": "Study Source C. Why did Roman rulers stage harsh punishments in public places like amphitheatres?",
-          "model_answer": "Public punishments were meant to terrify watching crowds so nobody dared rebel against Rome or copy serious crimes, especially among non-citizens and enslaved people.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at these empty grass banks in Source C. What can this site tell us, and what is missing?",
+          "model_answer": "The wide oval banks show how many people could watch public punishments together. However, empty grass ruins cannot tell us who was punished or what crowds felt.",
           "provenance": "Roman amphitheatre ruins at Caerleon (Isca Augusta), Newport, South Wales.",
           "text": "Artefact note: Steep grassy seating banks curve around a wide sandy oval arena in South Wales, pierced by stone-walled entrance passages where Roman crowds and guards once entered.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sC.mp3",
-          "studio_voice_label": "Roman Legionary Amphitheatre at…"
+          "studio_voice_label": "Roman Legionary Amphitheatre at…",
+          "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills."
         }
       ],
       "causal_domino_spine": {
@@ -1241,13 +1247,14 @@ window.UNIT_DATA = {
               "date": "Laws c. AD 600 (Copied c. 1123)",
               "context": "King Aethelberht of Kent listed exact shilling fines for everything from a broken tooth to a bruised thumb so families stopped fighting blood feuds! **Hinge Question:** Why was a written price list of silver fines much safer for a small village than letting angry families take revenge?",
               "source_context": "King Aethelberht of Kent listed exact shilling fines for everything from a broken tooth to a bruised thumb so families stopped fighting blood feuds! **Hinge Question:** Why was a written price list of silver fines much safer for a small village than letting angry families take revenge?",
-              "question_badge": "WRITTEN WERGILD LAWS",
-              "question": "Study Source A. Why did Anglo-Saxon kings write down exact shilling fines for every injury?",
-              "model_answer": "Listing exact silver fines in Old English meant injured families received agreed compensation at court instead of launching violent revenge blood feuds.",
+              "question_badge": "Historical Significance",
+              "question": "Look at the big red letter G and neat lines in Source A. Why was keeping this book so important?",
+              "model_answer": "Careful copying preserved Britain’s oldest English law list in one safe place. Judges could check the exact rules instead of guessing or fighting.",
               "provenance": "Textus Roffensis manuscript preserving King Aethelberht’s Old English law code (Rochester Cathedral Library / Wikimedia Commons).",
               "text": "Artefact note: Neat lines of dark Old English script cross creamy animal-skin parchment, opening with a large red-and-gold initial reading GODES FEOH (\"God’s property\") at the top of the royal fine list.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sA.mp3",
-              "studio_voice_label": "Old English Royal Law Code in Te…"
+              "studio_voice_label": "Old English Royal Law Code in Te…",
+              "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G."
             }
           ]
         },
@@ -1269,19 +1276,20 @@ window.UNIT_DATA = {
               "type": "visual",
               "src": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
-              "title": "Source B: Medieval Illumination of Sounding a Horn Alarm (c. 1270)",
-              "caption": "Illuminated manuscript painting showing a man in a tunic blowing a curved horn with two hounds to summon help across the countryside.",
+              "title": "Source B: Medieval Bestiary Illumination of a Hunter Sounding a Horn (c. 1270)",
+              "caption": "Thirteenth-century bestiary page showing a man in a yellow tunic blowing a curved horn with two hounds — like the horns used for the Hue and Cry.",
               "author": "Thirteenth-Century Manuscript Illuminator",
               "date": "c. AD 1270 (Illustrating Traditional Horn Alarms)",
               "context": "Before phones or sirens, a single blast on an animal horn carried across fields to raise the compulsory Hue and Cry! **Hinge Question:** Why did the law fine neighbours who heard the Hue and Cry horn yet stayed indoors?",
               "source_context": "Before phones or sirens, a single blast on an animal horn carried across fields to raise the compulsory Hue and Cry! **Hinge Question:** Why did the law fine neighbours who heard the Hue and Cry horn yet stayed indoors?",
-              "question_badge": "THE HUE AND CRY",
-              "question": "Look at Source B. How did blowing a horn help an Anglo-Saxon village catch a thief?",
-              "model_answer": "A loud horn blast alerted everyone working in nearby fields to drop their tools at once and chase the suspect together under the Hue and Cry.",
+              "question_badge": "Source Inference",
+              "question": "Look at the horn and racing hounds in Source B. How did loud horn blasts bring helpers together fast?",
+              "model_answer": "A horn blast carried far across open fields where people worked. Hearing the call meant neighbours had to drop their tools and join the chase.",
               "provenance": "Thirteenth-century illuminated manuscript miniature (Public Domain via Google Art Project / Wikimedia Commons).",
               "text": "Artefact note: Dressed in a bright yellow tunic and red hose inside a blue-and-gold border, a horn-blower raises a curved white horn to his lips while two hounds leap forward.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sB.mp3",
-              "studio_voice_label": "Medieval Illumination of Soundin…"
+              "studio_voice_label": "Medieval Illumination of Soundin…",
+              "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver."
             }
           ],
           "concept_widget": {
@@ -1328,18 +1336,19 @@ window.UNIT_DATA = {
               "src": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
               "title": "Source C: Woodcut of the Cold-Water Ordeal (\"Swimming\" a Bound Suspect, 1584)",
-              "caption": "Historical woodcut by Hermann Neuwalt showing a bound suspect lowered on a control rope into river water to test whether water accepted or rejected them.",
+              "caption": "1584 woodcut from Hermann Neuwalt’s German book showing a bound suspect on a rope in water to test whether water accepted or rejected them.",
               "author": "Hermann Neuwalt (Helmstadt Title-Page Woodcut)",
               "date": "1584 (Depicting the Traditional Cold-Water Ordeal)",
               "context": "In the early medieval cold-water ordeal, priests blessed the pool believing pure water would accept an innocent person who sank and reject a guilty liar who floated! **Hinge Question:** Why do modern courts reject Trial by Ordeal and demand real physical clues instead?",
               "source_context": "In the early medieval cold-water ordeal, priests blessed the pool believing pure water would accept an innocent person who sank and reject a guilty liar who floated! **Hinge Question:** Why do modern courts reject Trial by Ordeal and demand real physical clues instead?",
-              "question_badge": "TRIAL BY ORDEAL",
-              "question": "Inspect Source C. Why was Trial by Cold Water or Hot Iron an unreliable way to prove guilt?",
-              "model_answer": "Floating in water or getting an infected burn after three days depended on body buoyancy and germs rather than real proof that someone committed the crime.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the floating woman and 1584 date in Source C. Why cannot this picture prove Anglo-Saxon guilt fairly?",
+              "model_answer": "This woodcut was printed centuries later in Germany, not in Anglo-Saxon England. Also, floating depended on luck and air, not on real evidence.",
               "provenance": "Title-page woodcut from Hermann Neuwalt’s treatise on the cold-water ordeal (1584, Public Domain).",
               "text": "Artefact note: Beneath bold black-letter German print, two men stand on a wooden riverside jetty holding guide ropes tied to a bound suspect floating on his back in rippling water.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sC.mp3",
-              "studio_voice_label": "Woodcut of the Cold-Water Ordeal…"
+              "studio_voice_label": "Woodcut of the Cold-Water Ordeal…",
+              "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty."
             }
           ]
         }
@@ -1358,13 +1367,14 @@ window.UNIT_DATA = {
           "date": "Laws c. AD 600 (Copied c. 1123)",
           "context": "King Aethelberht of Kent listed exact shilling fines for everything from a broken tooth to a bruised thumb so families stopped fighting blood feuds! **Hinge Question:** Why was a written price list of silver fines much safer for a small village than letting angry families take revenge?",
           "source_context": "King Aethelberht of Kent listed exact shilling fines for everything from a broken tooth to a bruised thumb so families stopped fighting blood feuds! **Hinge Question:** Why was a written price list of silver fines much safer for a small village than letting angry families take revenge?",
-          "question_badge": "WRITTEN WERGILD LAWS",
-          "question": "Study Source A. Why did Anglo-Saxon kings write down exact shilling fines for every injury?",
-          "model_answer": "Listing exact silver fines in Old English meant injured families received agreed compensation at court instead of launching violent revenge blood feuds.",
+          "question_badge": "Historical Significance",
+          "question": "Look at the big red letter G and neat lines in Source A. Why was keeping this book so important?",
+          "model_answer": "Careful copying preserved Britain’s oldest English law list in one safe place. Judges could check the exact rules instead of guessing or fighting.",
           "provenance": "Textus Roffensis manuscript preserving King Aethelberht’s Old English law code (Rochester Cathedral Library / Wikimedia Commons).",
           "text": "Artefact note: Neat lines of dark Old English script cross creamy animal-skin parchment, opening with a large red-and-gold initial reading GODES FEOH (\"God’s property\") at the top of the royal fine list.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sA.mp3",
-          "studio_voice_label": "Old English Royal Law Code in Te…"
+          "studio_voice_label": "Old English Royal Law Code in Te…",
+          "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G."
         },
         {
           "id": "ks2_crime_and_punishment_l2_src_b",
@@ -1373,19 +1383,20 @@ window.UNIT_DATA = {
           "type": "visual",
           "src": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/medieval_horn_hue_and_cry.jpg",
-          "title": "Source B: Medieval Illumination of Sounding a Horn Alarm (c. 1270)",
-          "caption": "Illuminated manuscript painting showing a man in a tunic blowing a curved horn with two hounds to summon help across the countryside.",
+          "title": "Source B: Medieval Bestiary Illumination of a Hunter Sounding a Horn (c. 1270)",
+          "caption": "Thirteenth-century bestiary page showing a man in a yellow tunic blowing a curved horn with two hounds — like the horns used for the Hue and Cry.",
           "author": "Thirteenth-Century Manuscript Illuminator",
           "date": "c. AD 1270 (Illustrating Traditional Horn Alarms)",
           "context": "Before phones or sirens, a single blast on an animal horn carried across fields to raise the compulsory Hue and Cry! **Hinge Question:** Why did the law fine neighbours who heard the Hue and Cry horn yet stayed indoors?",
           "source_context": "Before phones or sirens, a single blast on an animal horn carried across fields to raise the compulsory Hue and Cry! **Hinge Question:** Why did the law fine neighbours who heard the Hue and Cry horn yet stayed indoors?",
-          "question_badge": "THE HUE AND CRY",
-          "question": "Look at Source B. How did blowing a horn help an Anglo-Saxon village catch a thief?",
-          "model_answer": "A loud horn blast alerted everyone working in nearby fields to drop their tools at once and chase the suspect together under the Hue and Cry.",
+          "question_badge": "Source Inference",
+          "question": "Look at the horn and racing hounds in Source B. How did loud horn blasts bring helpers together fast?",
+          "model_answer": "A horn blast carried far across open fields where people worked. Hearing the call meant neighbours had to drop their tools and join the chase.",
           "provenance": "Thirteenth-century illuminated manuscript miniature (Public Domain via Google Art Project / Wikimedia Commons).",
           "text": "Artefact note: Dressed in a bright yellow tunic and red hose inside a blue-and-gold border, a horn-blower raises a curved white horn to his lips while two hounds leap forward.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sB.mp3",
-          "studio_voice_label": "Medieval Illumination of Soundin…"
+          "studio_voice_label": "Medieval Illumination of Soundin…",
+          "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver."
         },
         {
           "id": "ks2_crime_and_punishment_l2_src_c",
@@ -1395,18 +1406,19 @@ window.UNIT_DATA = {
           "src": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
           "title": "Source C: Woodcut of the Cold-Water Ordeal (\"Swimming\" a Bound Suspect, 1584)",
-          "caption": "Historical woodcut by Hermann Neuwalt showing a bound suspect lowered on a control rope into river water to test whether water accepted or rejected them.",
+          "caption": "1584 woodcut from Hermann Neuwalt’s German book showing a bound suspect on a rope in water to test whether water accepted or rejected them.",
           "author": "Hermann Neuwalt (Helmstadt Title-Page Woodcut)",
           "date": "1584 (Depicting the Traditional Cold-Water Ordeal)",
           "context": "In the early medieval cold-water ordeal, priests blessed the pool believing pure water would accept an innocent person who sank and reject a guilty liar who floated! **Hinge Question:** Why do modern courts reject Trial by Ordeal and demand real physical clues instead?",
           "source_context": "In the early medieval cold-water ordeal, priests blessed the pool believing pure water would accept an innocent person who sank and reject a guilty liar who floated! **Hinge Question:** Why do modern courts reject Trial by Ordeal and demand real physical clues instead?",
-          "question_badge": "TRIAL BY ORDEAL",
-          "question": "Inspect Source C. Why was Trial by Cold Water or Hot Iron an unreliable way to prove guilt?",
-          "model_answer": "Floating in water or getting an infected burn after three days depended on body buoyancy and germs rather than real proof that someone committed the crime.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the floating woman and 1584 date in Source C. Why cannot this picture prove Anglo-Saxon guilt fairly?",
+          "model_answer": "This woodcut was printed centuries later in Germany, not in Anglo-Saxon England. Also, floating depended on luck and air, not on real evidence.",
           "provenance": "Title-page woodcut from Hermann Neuwalt’s treatise on the cold-water ordeal (1584, Public Domain).",
           "text": "Artefact note: Beneath bold black-letter German print, two men stand on a wooden riverside jetty holding guide ropes tied to a bound suspect floating on his back in rippling water.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sC.mp3",
-          "studio_voice_label": "Woodcut of the Cold-Water Ordeal…"
+          "studio_voice_label": "Woodcut of the Cold-Water Ordeal…",
+          "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty."
         }
       ],
       "causal_domino_spine": {
@@ -2246,13 +2258,14 @@ window.UNIT_DATA = {
               "date": "c. AD 1140–1180",
               "context": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?",
               "source_context": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?",
-              "question_badge": "CHURCH SANCTUARY",
-              "question": "Inspect Source A. What happened when a medieval fugitive grasped Durham Cathedral’s Sanctuary Knocker?",
-              "model_answer": "Monks let the fugitive inside for 37 days of safe Church sanctuary where no sheriff could seize them, giving tempers time to cool before they chose lawful trial or exile.",
+              "question_badge": "Source Inference",
+              "question": "Look at the big bronze ring and fierce face on this door. Why did runners grab this ring?",
+              "model_answer": "Grabbing the heavy ring showed everyone a runner claimed Church safety. Monks then gave 37 days of shelter from angry crowds before trial or exile.",
               "provenance": "Twelfth-century bronze Sanctuary Knocker design on the north door of Durham Cathedral.",
               "text": "Artefact note: Cast in dark bronze against weathered cathedral oak, a fierce lion face with deeply grooved mane flames holds a thick ring inside its jaws, with hollow eye sockets that once glowed.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
-              "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…"
+              "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…",
+              "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door."
             }
           ]
         },
@@ -2280,13 +2293,14 @@ window.UNIT_DATA = {
               "date": "June 1215",
               "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
               "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
-              "question_badge": "FAIR TRIAL RIGHTS",
-              "question": "Study Source B. Why was sealing Magna Carta in 1215 such a landmark for British justice?",
-              "model_answer": "Magna Carta proved that even the King had to obey the law and promised free citizens a fair lawful trial rather than sudden arrest at a ruler’s whim.",
+              "question_badge": "Historical Significance",
+              "question": "Look closely at this worn 1215 parchment in Source B. Why do people still celebrate its written promises today?",
+              "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
               "provenance": "British Library Cotton MS Augustus II.106 (1215 Runnymede exemplar of Magna Carta, Public Domain).",
               "text": "Artefact note: Tiny, tightly packed rows of brown Latin ink cover every centimetre of this pale rectangular sheepskin parchment, written over eight hundred years ago beside the River Thames.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
-              "studio_voice_label": "Original 1215 Sheepskin Exemplar…"
+              "studio_voice_label": "Original 1215 Sheepskin Exemplar…",
+              "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting."
             }
           ]
         },
@@ -2309,18 +2323,19 @@ window.UNIT_DATA = {
               "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
               "title": "Source C: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
-              "caption": "Historical engraving after Eyre Crowe showing writer Daniel Defoe locked upright by neck and wrists in a tall wooden street pillory.",
+              "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
               "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
               "date": "Depicting Traditional English Pillory Punishment",
               "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
               "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-              "question_badge": "PUBLIC SHAMING",
-              "question": "Look closely at Source C. How did a wooden pillory differ from village ankle stocks—and how did crowds react here?",
-              "model_answer": "A pillory locked a standing prisoner’s neck and wrists high on a platform rather than locking ankles low down—and here sympathetic Londoners tossed flowers instead of pelting him!",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the people with flowers and the date in Source C. Why should we check this picture carefully?",
+              "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
               "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
               "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sC.mp3",
-              "studio_voice_label": "Engraving of a Prisoner Standing…"
+              "studio_voice_label": "Engraving of a Prisoner Standing…",
+              "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers."
             }
           ]
         }
@@ -2339,13 +2354,14 @@ window.UNIT_DATA = {
           "date": "c. AD 1140–1180",
           "context": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?",
           "source_context": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?",
-          "question_badge": "CHURCH SANCTUARY",
-          "question": "Inspect Source A. What happened when a medieval fugitive grasped Durham Cathedral’s Sanctuary Knocker?",
-          "model_answer": "Monks let the fugitive inside for 37 days of safe Church sanctuary where no sheriff could seize them, giving tempers time to cool before they chose lawful trial or exile.",
+          "question_badge": "Source Inference",
+          "question": "Look at the big bronze ring and fierce face on this door. Why did runners grab this ring?",
+          "model_answer": "Grabbing the heavy ring showed everyone a runner claimed Church safety. Monks then gave 37 days of shelter from angry crowds before trial or exile.",
           "provenance": "Twelfth-century bronze Sanctuary Knocker design on the north door of Durham Cathedral.",
           "text": "Artefact note: Cast in dark bronze against weathered cathedral oak, a fierce lion face with deeply grooved mane flames holds a thick ring inside its jaws, with hollow eye sockets that once glowed.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
-          "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…"
+          "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…",
+          "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door."
         },
         {
           "id": "ks2_crime_and_punishment_l3_src_b",
@@ -2360,13 +2376,14 @@ window.UNIT_DATA = {
           "date": "June 1215",
           "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
-          "question_badge": "FAIR TRIAL RIGHTS",
-          "question": "Study Source B. Why was sealing Magna Carta in 1215 such a landmark for British justice?",
-          "model_answer": "Magna Carta proved that even the King had to obey the law and promised free citizens a fair lawful trial rather than sudden arrest at a ruler’s whim.",
+          "question_badge": "Historical Significance",
+          "question": "Look closely at this worn 1215 parchment in Source B. Why do people still celebrate its written promises today?",
+          "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
           "provenance": "British Library Cotton MS Augustus II.106 (1215 Runnymede exemplar of Magna Carta, Public Domain).",
           "text": "Artefact note: Tiny, tightly packed rows of brown Latin ink cover every centimetre of this pale rectangular sheepskin parchment, written over eight hundred years ago beside the River Thames.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
-          "studio_voice_label": "Original 1215 Sheepskin Exemplar…"
+          "studio_voice_label": "Original 1215 Sheepskin Exemplar…",
+          "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting."
         },
         {
           "id": "ks2_crime_and_punishment_l3_src_c",
@@ -2376,18 +2393,19 @@ window.UNIT_DATA = {
           "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
           "title": "Source C: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
-          "caption": "Historical engraving after Eyre Crowe showing writer Daniel Defoe locked upright by neck and wrists in a tall wooden street pillory.",
+          "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
           "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
           "date": "Depicting Traditional English Pillory Punishment",
           "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
           "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-          "question_badge": "PUBLIC SHAMING",
-          "question": "Look closely at Source C. How did a wooden pillory differ from village ankle stocks—and how did crowds react here?",
-          "model_answer": "A pillory locked a standing prisoner’s neck and wrists high on a platform rather than locking ankles low down—and here sympathetic Londoners tossed flowers instead of pelting him!",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the people with flowers and the date in Source C. Why should we check this picture carefully?",
+          "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
           "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
           "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sC.mp3",
-          "studio_voice_label": "Engraving of a Prisoner Standing…"
+          "studio_voice_label": "Engraving of a Prisoner Standing…",
+          "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers."
         }
       ],
       "causal_domino_spine": {
@@ -3264,13 +3282,14 @@ window.UNIT_DATA = {
               "date": "AD 1567 (Reign of Elizabeth I)",
               "context": "Printed pamphlets stirred panic about \"sturdy beggars\", backing Tudor laws that whipped jobless strangers through the streets behind a horse cart! **Hinge Question:** Why was whipping hungry, unemployed farmworkers an unfair way to tackle Tudor poverty?",
               "source_context": "Printed pamphlets stirred panic about \"sturdy beggars\", backing Tudor laws that whipped jobless strangers through the streets behind a horse cart! **Hinge Question:** Why was whipping hungry, unemployed farmworkers an unfair way to tackle Tudor poverty?",
-              "question_badge": "TUDOR VAGRANCY",
-              "question": "Inspect Source A. How does this 1567 woodcut show Tudor attitudes toward \"sturdy beggars\"?",
-              "model_answer": "It shows two bound vagabonds tied behind a horse-drawn cart while an officer raises a birch whip, proving Tudor towns used painful public shame to drive jobless strangers away.",
+              "question_badge": "Author’s Purpose",
+              "question": "Look at the forked birch rod and title 'Warning' in Source A. Why did Thomas Harman print this book?",
+              "model_answer": "Harman wanted readers to fear poor wanderers and back harsh Tudor laws. The raised birch rod shows towns punished jobless people instead of helping them.",
               "provenance": "Title page of Thomas Harman’s A Caveat or Warning for Common Cursetors (London, 1567, Public Domain).",
               "text": "Artefact note: Below bold Tudor print dated 1567 (\"Vagabones, set forth by Thomas Harman\"), a woodcut shows a big-wheeled horse cart pulling two tied men while a guard behind raises a branched birch rod.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sA.mp3",
-              "studio_voice_label": "Elizabethan Title-Page Woodcut o…"
+              "studio_voice_label": "Elizabethan Title-Page Woodcut o…",
+              "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod."
             }
           ]
         },
@@ -3298,13 +3317,14 @@ window.UNIT_DATA = {
               "date": "5 November 1605",
               "context": "Twist the inner iron cylinder and the candle light disappears completely—keeping guards from spotting Fawkes AND shielding sparks from 36 gunpowder barrels! **Hinge Question:** Why is this real iron lantern in Oxford stronger historical proof of the 1605 plot than a later storybook picture?",
               "source_context": "Twist the inner iron cylinder and the candle light disappears completely—keeping guards from spotting Fawkes AND shielding sparks from 36 gunpowder barrels! **Hinge Question:** Why is this real iron lantern in Oxford stronger historical proof of the 1605 plot than a later storybook picture?",
-              "question_badge": "1605 TREASON ARTEFACT",
-              "question": "Look closely at Source B. Why did Guy Fawkes carry a shuttered \"dark lantern\" rather than a burning torch?",
-              "model_answer": "Its sliding metal cover hid the candle glow from patrolling guards in the dark cellar and kept open flames safely enclosed beside thirty-six barrels of explosive gunpowder.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the iron shutter and 1641 plaque on Source B. Why can historians trust this object?",
+              "model_answer": "It is a real object from 1605 given to Oxford in 1641, not a later drawing. Its sliding metal cover also matches how Fawkes hid candlelight near gunpowder.",
               "provenance": "Preserved since 1641 at the University of Oxford / Ashmolean Museum (Public Domain archival photograph).",
               "text": "Artefact note: Made of dark riveted sheet iron with a domed chimney cap, this tall hand lantern carries a curved Latin brass plaque recording its capture with Guy Fawkes beneath Parliament in 1605.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sB.mp3",
-              "studio_voice_label": "Sheet-Iron Dark Lantern Carried…"
+              "studio_voice_label": "Sheet-Iron Dark Lantern Carried…",
+              "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque."
             }
           ]
         },
@@ -3332,13 +3352,14 @@ window.UNIT_DATA = {
               "date": "AD 1647 (English Civil War)",
               "context": "During 1645–1647 Civil War chaos in East Anglia, Hopkins printed this pamphlet to defend himself after critics exposed his cruel sleep-deprivation methods and greedy fees! **Hinge Question:** Why did witchcraft trials flourish when Civil War disrupted proper royal judges, then collapse once peace and science returned?",
               "source_context": "During 1645–1647 Civil War chaos in East Anglia, Hopkins printed this pamphlet to defend himself after critics exposed his cruel sleep-deprivation methods and greedy fees! **Hinge Question:** Why did witchcraft trials flourish when Civil War disrupted proper royal judges, then collapse once peace and science returned?",
-              "question_badge": "WITCHCRAFT PANIC",
-              "question": "Study Source C. How did Matthew Hopkins stir up witchcraft fear in East Anglia between 1645 and 1647?",
-              "model_answer": "Hopkins called himself \"Witch Finder Generall\", charged frightened wartime towns heavy fees, and kept isolated women awake for nights until exhaustion made them confess to nonsense.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at Hopkins’s grand title and the strange animals in Source C. How did he scare villages into paying him?",
+              "model_answer": "He called himself 'Witch Finder Generall' and printed pictures of weird animal spirits to frighten towns. Scared councils paid high fees while he forced tired women to confess.",
               "provenance": "Frontispiece woodcut to Matthew Hopkins’s The Discovery of Witches (1647, Public Domain).",
               "text": "Artefact note: Wearing a wide Stuart hat, cape, and collared boots, Matthew Hopkins stands beneath the banner \"Witch Finder Generall\" while two seated women point at odd little creatures labelled Pyewackett and Vinegar Tom.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sC.mp3",
-              "studio_voice_label": "Woodcut Frontispiece From Matthe…"
+              "studio_voice_label": "Woodcut Frontispiece From Matthe…",
+              "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom."
             }
           ]
         }
@@ -3357,13 +3378,14 @@ window.UNIT_DATA = {
           "date": "AD 1567 (Reign of Elizabeth I)",
           "context": "Printed pamphlets stirred panic about \"sturdy beggars\", backing Tudor laws that whipped jobless strangers through the streets behind a horse cart! **Hinge Question:** Why was whipping hungry, unemployed farmworkers an unfair way to tackle Tudor poverty?",
           "source_context": "Printed pamphlets stirred panic about \"sturdy beggars\", backing Tudor laws that whipped jobless strangers through the streets behind a horse cart! **Hinge Question:** Why was whipping hungry, unemployed farmworkers an unfair way to tackle Tudor poverty?",
-          "question_badge": "TUDOR VAGRANCY",
-          "question": "Inspect Source A. How does this 1567 woodcut show Tudor attitudes toward \"sturdy beggars\"?",
-          "model_answer": "It shows two bound vagabonds tied behind a horse-drawn cart while an officer raises a birch whip, proving Tudor towns used painful public shame to drive jobless strangers away.",
+          "question_badge": "Author’s Purpose",
+          "question": "Look at the forked birch rod and title 'Warning' in Source A. Why did Thomas Harman print this book?",
+          "model_answer": "Harman wanted readers to fear poor wanderers and back harsh Tudor laws. The raised birch rod shows towns punished jobless people instead of helping them.",
           "provenance": "Title page of Thomas Harman’s A Caveat or Warning for Common Cursetors (London, 1567, Public Domain).",
           "text": "Artefact note: Below bold Tudor print dated 1567 (\"Vagabones, set forth by Thomas Harman\"), a woodcut shows a big-wheeled horse cart pulling two tied men while a guard behind raises a branched birch rod.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sA.mp3",
-          "studio_voice_label": "Elizabethan Title-Page Woodcut o…"
+          "studio_voice_label": "Elizabethan Title-Page Woodcut o…",
+          "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod."
         },
         {
           "id": "ks2_crime_and_punishment_l4_src_b",
@@ -3378,13 +3400,14 @@ window.UNIT_DATA = {
           "date": "5 November 1605",
           "context": "Twist the inner iron cylinder and the candle light disappears completely—keeping guards from spotting Fawkes AND shielding sparks from 36 gunpowder barrels! **Hinge Question:** Why is this real iron lantern in Oxford stronger historical proof of the 1605 plot than a later storybook picture?",
           "source_context": "Twist the inner iron cylinder and the candle light disappears completely—keeping guards from spotting Fawkes AND shielding sparks from 36 gunpowder barrels! **Hinge Question:** Why is this real iron lantern in Oxford stronger historical proof of the 1605 plot than a later storybook picture?",
-          "question_badge": "1605 TREASON ARTEFACT",
-          "question": "Look closely at Source B. Why did Guy Fawkes carry a shuttered \"dark lantern\" rather than a burning torch?",
-          "model_answer": "Its sliding metal cover hid the candle glow from patrolling guards in the dark cellar and kept open flames safely enclosed beside thirty-six barrels of explosive gunpowder.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the iron shutter and 1641 plaque on Source B. Why can historians trust this object?",
+          "model_answer": "It is a real object from 1605 given to Oxford in 1641, not a later drawing. Its sliding metal cover also matches how Fawkes hid candlelight near gunpowder.",
           "provenance": "Preserved since 1641 at the University of Oxford / Ashmolean Museum (Public Domain archival photograph).",
           "text": "Artefact note: Made of dark riveted sheet iron with a domed chimney cap, this tall hand lantern carries a curved Latin brass plaque recording its capture with Guy Fawkes beneath Parliament in 1605.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sB.mp3",
-          "studio_voice_label": "Sheet-Iron Dark Lantern Carried…"
+          "studio_voice_label": "Sheet-Iron Dark Lantern Carried…",
+          "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque."
         },
         {
           "id": "ks2_crime_and_punishment_l4_src_c",
@@ -3399,13 +3422,14 @@ window.UNIT_DATA = {
           "date": "AD 1647 (English Civil War)",
           "context": "During 1645–1647 Civil War chaos in East Anglia, Hopkins printed this pamphlet to defend himself after critics exposed his cruel sleep-deprivation methods and greedy fees! **Hinge Question:** Why did witchcraft trials flourish when Civil War disrupted proper royal judges, then collapse once peace and science returned?",
           "source_context": "During 1645–1647 Civil War chaos in East Anglia, Hopkins printed this pamphlet to defend himself after critics exposed his cruel sleep-deprivation methods and greedy fees! **Hinge Question:** Why did witchcraft trials flourish when Civil War disrupted proper royal judges, then collapse once peace and science returned?",
-          "question_badge": "WITCHCRAFT PANIC",
-          "question": "Study Source C. How did Matthew Hopkins stir up witchcraft fear in East Anglia between 1645 and 1647?",
-          "model_answer": "Hopkins called himself \"Witch Finder Generall\", charged frightened wartime towns heavy fees, and kept isolated women awake for nights until exhaustion made them confess to nonsense.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at Hopkins’s grand title and the strange animals in Source C. How did he scare villages into paying him?",
+          "model_answer": "He called himself 'Witch Finder Generall' and printed pictures of weird animal spirits to frighten towns. Scared councils paid high fees while he forced tired women to confess.",
           "provenance": "Frontispiece woodcut to Matthew Hopkins’s The Discovery of Witches (1647, Public Domain).",
           "text": "Artefact note: Wearing a wide Stuart hat, cape, and collared boots, Matthew Hopkins stands beneath the banner \"Witch Finder Generall\" while two seated women point at odd little creatures labelled Pyewackett and Vinegar Tom.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sC.mp3",
-          "studio_voice_label": "Woodcut Frontispiece From Matthe…"
+          "studio_voice_label": "Woodcut Frontispiece From Matthe…",
+          "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom."
         }
       ],
       "causal_domino_spine": {
@@ -4269,18 +4293,19 @@ window.UNIT_DATA = {
               "src": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
               "title": "Source A: Eighteenth-Century Flintlock Horse Pistol (Metropolitan Museum of Art)",
-              "caption": "Silver-mounted 18th-century flintlock pistol — compact enough to tuck inside a highwayman’s saddle holster or greatcoat pocket.",
+              "caption": "Ornate silver-covered 18th-century flintlock holster pistol (Metropolitan Museum of Art), showing the flintlock mechanism used by mounted riders.",
               "author": "Eighteenth-Century European Gunsmith",
               "date": "c. AD 1740–1760",
               "context": "Before flintlock pistols, bows and heavy matchlocks were clumsy on horseback; pocket flintlocks let lone highwaymen threaten stagecoach passengers in seconds! **Hinge Question:** Why were real highwaymen like Dick Turpin feared violent robbers rather than polite storybook heroes?",
               "source_context": "Before flintlock pistols, bows and heavy matchlocks were clumsy on horseback; pocket flintlocks let lone highwaymen threaten stagecoach passengers in seconds! **Hinge Question:** Why were real highwaymen like Dick Turpin feared violent robbers rather than polite storybook heroes?",
-              "question_badge": "HIGHWAY ROBBERY",
-              "question": "Inspect Source A. How did new technology and travel habits help highwaymen in the 1700s—and what stopped them?",
-              "model_answer": "Compact flintlock pistols let mounted robbers hold up cash-carrying stagecoaches on unlit roads, until armed Royal Mail guards, paper banknotes, and horse patrols stopped them.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the flint mechanism and long barrel in Source A. Why did pistols like this make 1700s stagecoaches easy targets?",
+              "model_answer": "Flintlock pistols were light enough to aim with one hand from horseback. Robbers held up lonely coaches carrying gold coins until armed guards and patrols arrived.",
               "provenance": "Eighteenth-century flintlock pistol (Metropolitan Museum of Art, New York, CC0 Public Domain).",
               "text": "Artefact note: Polished walnut wood and chased silver mounts frame a steel flint-jaw cock and priming pan on this single-shot horse pistol carried in saddle holsters.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sA.mp3",
-              "studio_voice_label": "Eighteenth-Century Flintlock Hor…"
+              "studio_voice_label": "Eighteenth-Century Flintlock Hor…",
+              "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock."
             }
           ]
         },
@@ -4308,13 +4333,14 @@ window.UNIT_DATA = {
               "date": "Early Modern / Georgian Newgate",
               "context": "Inside Newgate, debtors, unconvicted suspects, and children shivered on dirty straw unless they could pay greedy gaolers for food and blankets! **Hinge Question:** Why did locking unconvicted mothers and children beside hardened criminals shock Elizabeth Fry in 1813?",
               "source_context": "Inside Newgate, debtors, unconvicted suspects, and children shivered on dirty straw unless they could pay greedy gaolers for food and blankets! **Hinge Question:** Why did locking unconvicted mothers and children beside hardened criminals shock Elizabeth Fry in 1813?",
-              "question_badge": "INSIDE NEWGATE",
-              "question": "Look at Source B. What did Quaker reformer Elizabeth Fry change inside London’s Newgate Prison?",
-              "model_answer": "Elizabeth Fry brought clean clothes, separated women under female matrons, opened a school for prison children, and taught sewing skills to rehabilitate prisoners.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the thick walls and barred windows in Source B. What can this 1655 engraving show, and what is hidden?",
+              "model_answer": "The tall stone towers and iron bars show how Newgate looked strong and scary from the street. However, an outside view hides the dirty, crowded rooms inside.",
               "provenance": "Archival London frontispiece engraving of Newgate Prison gatehouse (Public Domain).",
               "text": "Artefact note: Heavy crenellated stone towers with small iron-barred windows flank a dark arched roadway beneath the carved banner \"Prison of London Called NEW GATE\".",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sB.mp3",
-              "studio_voice_label": "Historical Gatehouse Engraving o…"
+              "studio_voice_label": "Historical Gatehouse Engraving o…",
+              "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway."
             }
           ]
         },
@@ -4342,13 +4368,14 @@ window.UNIT_DATA = {
               "date": "19th Century (Port Arthur / Tasmania Era)",
               "context": "Between 1787 and 1868, an eight-month sea voyage to Australia tore over 160,000 convicts—some as young as twelve—away from family forever! **Hinge Question:** Was transportation to Australia a merciful escape from hanging, or an extraordinarily harsh punishment of its own?",
               "source_context": "Between 1787 and 1868, an eight-month sea voyage to Australia tore over 160,000 convicts—some as young as twelve—away from family forever! **Hinge Question:** Was transportation to Australia a merciful escape from hanging, or an extraordinarily harsh punishment of its own?",
-              "question_badge": "TRANSPORTATION",
-              "question": "Study Source C. Why did British judges transport over 160,000 convicts to Australia between 1787 and 1868?",
-              "model_answer": "Transportation gave judges a tough punishment short of hanging that removed convicts from Britain and supplied unpaid labour to build roads and farms in Australia.",
+              "question_badge": "Source Inference",
+              "question": "Look at the heavy ankle chains and rough wool clothes in Source C. What was daily life like for convicts?",
+              "model_answer": "The thick iron chains and coarse wool clothes show life in Tasmania was grim and tightly controlled. Prisoners did hard physical work far from home.",
               "provenance": "Tasmanian convict archival photograph of Bill Thompson in leg irons (Public Domain).",
               "text": "Artefact note: Seated in a coarse prison cap and jacket, an elderly convict holds up the leather waist strap supporting heavy iron chains shackled around both ankles.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sC.mp3",
-              "studio_voice_label": "Transported Tasmanian Convict Bi…"
+              "studio_voice_label": "Transported Tasmanian Convict Bi…",
+              "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains."
             }
           ]
         }
@@ -4362,18 +4389,19 @@ window.UNIT_DATA = {
           "src": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/flintlock_highwayman_pistol.jpg",
           "title": "Source A: Eighteenth-Century Flintlock Horse Pistol (Metropolitan Museum of Art)",
-          "caption": "Silver-mounted 18th-century flintlock pistol — compact enough to tuck inside a highwayman’s saddle holster or greatcoat pocket.",
+          "caption": "Ornate silver-covered 18th-century flintlock holster pistol (Metropolitan Museum of Art), showing the flintlock mechanism used by mounted riders.",
           "author": "Eighteenth-Century European Gunsmith",
           "date": "c. AD 1740–1760",
           "context": "Before flintlock pistols, bows and heavy matchlocks were clumsy on horseback; pocket flintlocks let lone highwaymen threaten stagecoach passengers in seconds! **Hinge Question:** Why were real highwaymen like Dick Turpin feared violent robbers rather than polite storybook heroes?",
           "source_context": "Before flintlock pistols, bows and heavy matchlocks were clumsy on horseback; pocket flintlocks let lone highwaymen threaten stagecoach passengers in seconds! **Hinge Question:** Why were real highwaymen like Dick Turpin feared violent robbers rather than polite storybook heroes?",
-          "question_badge": "HIGHWAY ROBBERY",
-          "question": "Inspect Source A. How did new technology and travel habits help highwaymen in the 1700s—and what stopped them?",
-          "model_answer": "Compact flintlock pistols let mounted robbers hold up cash-carrying stagecoaches on unlit roads, until armed Royal Mail guards, paper banknotes, and horse patrols stopped them.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the flint mechanism and long barrel in Source A. Why did pistols like this make 1700s stagecoaches easy targets?",
+          "model_answer": "Flintlock pistols were light enough to aim with one hand from horseback. Robbers held up lonely coaches carrying gold coins until armed guards and patrols arrived.",
           "provenance": "Eighteenth-century flintlock pistol (Metropolitan Museum of Art, New York, CC0 Public Domain).",
           "text": "Artefact note: Polished walnut wood and chased silver mounts frame a steel flint-jaw cock and priming pan on this single-shot horse pistol carried in saddle holsters.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sA.mp3",
-          "studio_voice_label": "Eighteenth-Century Flintlock Hor…"
+          "studio_voice_label": "Eighteenth-Century Flintlock Hor…",
+          "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock."
         },
         {
           "id": "ks2_crime_and_punishment_l5_src_b",
@@ -4388,13 +4416,14 @@ window.UNIT_DATA = {
           "date": "Early Modern / Georgian Newgate",
           "context": "Inside Newgate, debtors, unconvicted suspects, and children shivered on dirty straw unless they could pay greedy gaolers for food and blankets! **Hinge Question:** Why did locking unconvicted mothers and children beside hardened criminals shock Elizabeth Fry in 1813?",
           "source_context": "Inside Newgate, debtors, unconvicted suspects, and children shivered on dirty straw unless they could pay greedy gaolers for food and blankets! **Hinge Question:** Why did locking unconvicted mothers and children beside hardened criminals shock Elizabeth Fry in 1813?",
-          "question_badge": "INSIDE NEWGATE",
-          "question": "Look at Source B. What did Quaker reformer Elizabeth Fry change inside London’s Newgate Prison?",
-          "model_answer": "Elizabeth Fry brought clean clothes, separated women under female matrons, opened a school for prison children, and taught sewing skills to rehabilitate prisoners.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the thick walls and barred windows in Source B. What can this 1655 engraving show, and what is hidden?",
+          "model_answer": "The tall stone towers and iron bars show how Newgate looked strong and scary from the street. However, an outside view hides the dirty, crowded rooms inside.",
           "provenance": "Archival London frontispiece engraving of Newgate Prison gatehouse (Public Domain).",
           "text": "Artefact note: Heavy crenellated stone towers with small iron-barred windows flank a dark arched roadway beneath the carved banner \"Prison of London Called NEW GATE\".",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sB.mp3",
-          "studio_voice_label": "Historical Gatehouse Engraving o…"
+          "studio_voice_label": "Historical Gatehouse Engraving o…",
+          "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway."
         },
         {
           "id": "ks2_crime_and_punishment_l5_src_c",
@@ -4409,13 +4438,14 @@ window.UNIT_DATA = {
           "date": "19th Century (Port Arthur / Tasmania Era)",
           "context": "Between 1787 and 1868, an eight-month sea voyage to Australia tore over 160,000 convicts—some as young as twelve—away from family forever! **Hinge Question:** Was transportation to Australia a merciful escape from hanging, or an extraordinarily harsh punishment of its own?",
           "source_context": "Between 1787 and 1868, an eight-month sea voyage to Australia tore over 160,000 convicts—some as young as twelve—away from family forever! **Hinge Question:** Was transportation to Australia a merciful escape from hanging, or an extraordinarily harsh punishment of its own?",
-          "question_badge": "TRANSPORTATION",
-          "question": "Study Source C. Why did British judges transport over 160,000 convicts to Australia between 1787 and 1868?",
-          "model_answer": "Transportation gave judges a tough punishment short of hanging that removed convicts from Britain and supplied unpaid labour to build roads and farms in Australia.",
+          "question_badge": "Source Inference",
+          "question": "Look at the heavy ankle chains and rough wool clothes in Source C. What was daily life like for convicts?",
+          "model_answer": "The thick iron chains and coarse wool clothes show life in Tasmania was grim and tightly controlled. Prisoners did hard physical work far from home.",
           "provenance": "Tasmanian convict archival photograph of Bill Thompson in leg irons (Public Domain).",
           "text": "Artefact note: Seated in a coarse prison cap and jacket, an elderly convict holds up the leather waist strap supporting heavy iron chains shackled around both ankles.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sC.mp3",
-          "studio_voice_label": "Transported Tasmanian Convict Bi…"
+          "studio_voice_label": "Transported Tasmanian Convict Bi…",
+          "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains."
         }
       ],
       "causal_domino_spine": {
@@ -5255,19 +5285,20 @@ window.UNIT_DATA = {
               "type": "artefact",
               "src": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-              "title": "Source A: Nineteenth-Century Painted Wooden Police Truncheons and Alarm Tool",
-              "caption": "Museum display of painted 19th-century wooden police truncheons stamped with royal crowns and V.R. alongside a wooden alarm tool.",
+              "title": "Source A: Painted Wooden Police Truncheons (19th–Early 20th Century) and Alarm Tool",
+              "caption": "Museum display of painted wooden police truncheons — including Victorian 'V.R.' batons and 1914–1918 Special Constable batons — beside a wooden alarm tool.",
               "author": "Nineteenth-Century British Police Equipment Makers (Museum of Edinburgh)",
               "date": "19th Century (Victorian Constabulary Era)",
               "context": "Early Peelers hid their wooden truncheon inside a long coat tail pocket so citizens saw a helpful neighbour, not an armed soldier! **Hinge Question:** Why did Sir Robert Peel insist his 1829 London police carry wooden truncheons and rattles instead of muskets and swords?",
               "source_context": "Early Peelers hid their wooden truncheon inside a long coat tail pocket so citizens saw a helpful neighbour, not an armed soldier! **Hinge Question:** Why did Sir Robert Peel insist his 1829 London police carry wooden truncheons and rattles instead of muskets and swords?",
-              "question_badge": "POLICING BY CONSENT",
-              "question": "Inspect Source A. Why were wooden truncheons and rattles chosen for Britain’s early police instead of guns?",
-              "model_answer": "Carrying defensive wooden batons and alarm rattles instead of army firearms reassured citizens that Bobbies kept peace by public consent rather than military force.",
+              "question_badge": "Author’s Purpose",
+              "question": "Look at the painted gold crowns and royal letters on these batons. Why were those symbols painted on them?",
+              "model_answer": "The royal crowns showed officers worked under the law for the monarch, not for themselves. Carrying painted wooden sticks instead of guns also looked calmer and fairer.",
               "provenance": "Museum of Edinburgh collection of 19th-century police truncheons and alarm equipment (CC BY-SA 3.0).",
               "text": "Artefact note: Six turned hardwood batons painted with gold royal crowns and V.R. cyphers hang in a row beside a wooden alarm rattle-bell used before metal whistles.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sA.mp3",
-              "studio_voice_label": "Nineteenth-Century Painted Woode…"
+              "studio_voice_label": "Nineteenth-Century Painted Woode…",
+              "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board."
             }
           ]
         },
@@ -5290,18 +5321,19 @@ window.UNIT_DATA = {
               "src": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
               "title": "Source B: Broadside Engraving of Prisoners Climbing the Brixton Prison Tread-Mill (1822)",
-              "caption": "Original 1822 London broadside printed by J. Catnach showing rows of prisoners stepping endlessly up the wooden tread-mill wheel at Brixton.",
+              "caption": "1822 London penny broadside printed by J. Catnach showing a row of prisoners stepping up Brixton’s tread-mill beside a comic song.",
               "author": "J. Catnach, Seven Dials Printer, London",
               "date": "AD 1822",
               "context": "Invented by Sir William Cubitt, prison treadwheels forced inmates to climb wooden steps for hours—sometimes grinding corn, often turning nothing but air! **Hinge Question:** Did exhausting, silent treadwheel labour actually teach prisoners skills to live honestly after release?",
               "source_context": "Invented by Sir William Cubitt, prison treadwheels forced inmates to climb wooden steps for hours—sometimes grinding corn, often turning nothing but air! **Hinge Question:** Did exhausting, silent treadwheel labour actually teach prisoners skills to live honestly after release?",
-              "question_badge": "HARD LABOUR DEBATE",
-              "question": "Look at Source B. Why did many Victorians support prison treadwheels—and why were they later abolished?",
-              "model_answer": "Supporters hoped exhausting treadwheel labour would deter crime, but reformers showed pointless exhaustion broke health without teaching honest job skills like rehabilitation.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the comic song and 'Price One Penny' on Source B. Why did Catnach print this sheet?",
+              "model_answer": "He wanted to sell cheap entertainment to London crowds, not write a careful official report. Even so, the drawing shows how tiring and endless treadwheel labour looked.",
               "provenance": "1822 London broadside \"A Description of The Tread-Mill\" at Brixton Prison (Public Domain).",
               "text": "Artefact note: Divided by narrow wooden stalls under a top-hatted warder’s gaze, eighteen prisoners grip a handrail while stepping up the paddles of a wide horizontal cylinder.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sB.mp3",
-              "studio_voice_label": "Broadside Engraving of Prisoners…"
+              "studio_voice_label": "Broadside Engraving of Prisoners…",
+              "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text."
             }
           ]
         },
@@ -5329,13 +5361,14 @@ window.UNIT_DATA = {
               "date": "Post-1984 DNA Forensics Era",
               "context": "Every person (except identical twins!) has unique DNA—allowing scientists since Sir Alec Jeffreys’s 1984 Leicester discovery to match microscopic crime-scene traces! **Hinge Question:** How does Source C show the giant leap from Anglo-Saxon hot-iron bandages to modern forensic courts?",
               "source_context": "Every person (except identical twins!) has unique DNA—allowing scientists since Sir Alec Jeffreys’s 1984 Leicester discovery to match microscopic crime-scene traces! **Hinge Question:** How does Source C show the giant leap from Anglo-Saxon hot-iron bandages to modern forensic courts?",
-              "question_badge": "1984 DNA FORENSICS",
-              "question": "Study Source C. How did Sir Alec Jeffreys’s 1984 DNA discovery change crime solving forever?",
-              "model_answer": "DNA profiling lets scientists match microscopic traces of blood, hair, or saliva with pinpoint accuracy, both catching guilty offenders and proving innocent suspects free.",
+              "question_badge": "Change & Continuity",
+              "question": "Look at the tiny tubes and lab machines in Source C. How did DNA testing change how police catch criminals?",
+              "model_answer": "Scientists can now match tiny drops of blood or hair from a crime scene to one person. This scientific proof replaced old guesswork and helps free innocent people.",
               "provenance": "Modern genetics micropipette and gel electrophoresis tank photograph (CC BY-SA 4.0).",
               "text": "Artefact note: Beside a digital power pack and tiny capped sample tubes sits a clear plastic gel tank wired with red and black electrodes alongside a precision white micropipette.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sC.mp3",
-              "studio_voice_label": "Modern Forensic DNA Micropipette…"
+              "studio_voice_label": "Modern Forensic DNA Micropipette…",
+              "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank."
             }
           ],
           "concept_widget": {
@@ -5374,19 +5407,20 @@ window.UNIT_DATA = {
           "type": "artefact",
           "src": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
-          "title": "Source A: Nineteenth-Century Painted Wooden Police Truncheons and Alarm Tool",
-          "caption": "Museum display of painted 19th-century wooden police truncheons stamped with royal crowns and V.R. alongside a wooden alarm tool.",
+          "title": "Source A: Painted Wooden Police Truncheons (19th–Early 20th Century) and Alarm Tool",
+          "caption": "Museum display of painted wooden police truncheons — including Victorian 'V.R.' batons and 1914–1918 Special Constable batons — beside a wooden alarm tool.",
           "author": "Nineteenth-Century British Police Equipment Makers (Museum of Edinburgh)",
           "date": "19th Century (Victorian Constabulary Era)",
           "context": "Early Peelers hid their wooden truncheon inside a long coat tail pocket so citizens saw a helpful neighbour, not an armed soldier! **Hinge Question:** Why did Sir Robert Peel insist his 1829 London police carry wooden truncheons and rattles instead of muskets and swords?",
           "source_context": "Early Peelers hid their wooden truncheon inside a long coat tail pocket so citizens saw a helpful neighbour, not an armed soldier! **Hinge Question:** Why did Sir Robert Peel insist his 1829 London police carry wooden truncheons and rattles instead of muskets and swords?",
-          "question_badge": "POLICING BY CONSENT",
-          "question": "Inspect Source A. Why were wooden truncheons and rattles chosen for Britain’s early police instead of guns?",
-          "model_answer": "Carrying defensive wooden batons and alarm rattles instead of army firearms reassured citizens that Bobbies kept peace by public consent rather than military force.",
+          "question_badge": "Author’s Purpose",
+          "question": "Look at the painted gold crowns and royal letters on these batons. Why were those symbols painted on them?",
+          "model_answer": "The royal crowns showed officers worked under the law for the monarch, not for themselves. Carrying painted wooden sticks instead of guns also looked calmer and fairer.",
           "provenance": "Museum of Edinburgh collection of 19th-century police truncheons and alarm equipment (CC BY-SA 3.0).",
           "text": "Artefact note: Six turned hardwood batons painted with gold royal crowns and V.R. cyphers hang in a row beside a wooden alarm rattle-bell used before metal whistles.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sA.mp3",
-          "studio_voice_label": "Nineteenth-Century Painted Woode…"
+          "studio_voice_label": "Nineteenth-Century Painted Woode…",
+          "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board."
         },
         {
           "id": "ks2_crime_and_punishment_l6_src_b",
@@ -5396,18 +5430,19 @@ window.UNIT_DATA = {
           "src": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/victorian_prison_treadwheel_engraving.jpg",
           "title": "Source B: Broadside Engraving of Prisoners Climbing the Brixton Prison Tread-Mill (1822)",
-          "caption": "Original 1822 London broadside printed by J. Catnach showing rows of prisoners stepping endlessly up the wooden tread-mill wheel at Brixton.",
+          "caption": "1822 London penny broadside printed by J. Catnach showing a row of prisoners stepping up Brixton’s tread-mill beside a comic song.",
           "author": "J. Catnach, Seven Dials Printer, London",
           "date": "AD 1822",
           "context": "Invented by Sir William Cubitt, prison treadwheels forced inmates to climb wooden steps for hours—sometimes grinding corn, often turning nothing but air! **Hinge Question:** Did exhausting, silent treadwheel labour actually teach prisoners skills to live honestly after release?",
           "source_context": "Invented by Sir William Cubitt, prison treadwheels forced inmates to climb wooden steps for hours—sometimes grinding corn, often turning nothing but air! **Hinge Question:** Did exhausting, silent treadwheel labour actually teach prisoners skills to live honestly after release?",
-          "question_badge": "HARD LABOUR DEBATE",
-          "question": "Look at Source B. Why did many Victorians support prison treadwheels—and why were they later abolished?",
-          "model_answer": "Supporters hoped exhausting treadwheel labour would deter crime, but reformers showed pointless exhaustion broke health without teaching honest job skills like rehabilitation.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the comic song and 'Price One Penny' on Source B. Why did Catnach print this sheet?",
+          "model_answer": "He wanted to sell cheap entertainment to London crowds, not write a careful official report. Even so, the drawing shows how tiring and endless treadwheel labour looked.",
           "provenance": "1822 London broadside \"A Description of The Tread-Mill\" at Brixton Prison (Public Domain).",
           "text": "Artefact note: Divided by narrow wooden stalls under a top-hatted warder’s gaze, eighteen prisoners grip a handrail while stepping up the paddles of a wide horizontal cylinder.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sB.mp3",
-          "studio_voice_label": "Broadside Engraving of Prisoners…"
+          "studio_voice_label": "Broadside Engraving of Prisoners…",
+          "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text."
         },
         {
           "id": "ks2_crime_and_punishment_l6_src_c",
@@ -5422,13 +5457,14 @@ window.UNIT_DATA = {
           "date": "Post-1984 DNA Forensics Era",
           "context": "Every person (except identical twins!) has unique DNA—allowing scientists since Sir Alec Jeffreys’s 1984 Leicester discovery to match microscopic crime-scene traces! **Hinge Question:** How does Source C show the giant leap from Anglo-Saxon hot-iron bandages to modern forensic courts?",
           "source_context": "Every person (except identical twins!) has unique DNA—allowing scientists since Sir Alec Jeffreys’s 1984 Leicester discovery to match microscopic crime-scene traces! **Hinge Question:** How does Source C show the giant leap from Anglo-Saxon hot-iron bandages to modern forensic courts?",
-          "question_badge": "1984 DNA FORENSICS",
-          "question": "Study Source C. How did Sir Alec Jeffreys’s 1984 DNA discovery change crime solving forever?",
-          "model_answer": "DNA profiling lets scientists match microscopic traces of blood, hair, or saliva with pinpoint accuracy, both catching guilty offenders and proving innocent suspects free.",
+          "question_badge": "Change & Continuity",
+          "question": "Look at the tiny tubes and lab machines in Source C. How did DNA testing change how police catch criminals?",
+          "model_answer": "Scientists can now match tiny drops of blood or hair from a crime scene to one person. This scientific proof replaced old guesswork and helps free innocent people.",
           "provenance": "Modern genetics micropipette and gel electrophoresis tank photograph (CC BY-SA 4.0).",
           "text": "Artefact note: Beside a digital power pack and tiny capped sample tubes sits a clear plastic gel tank wired with red and black electrodes alongside a precision white micropipette.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sC.mp3",
-          "studio_voice_label": "Modern Forensic DNA Micropipette…"
+          "studio_voice_label": "Modern Forensic DNA Micropipette…",
+          "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank."
         }
       ],
       "causal_domino_spine": {

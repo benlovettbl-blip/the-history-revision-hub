@@ -296,18 +296,9 @@
           "teacher_guidance": "Yad Vashem’s foundational documentary exploring the vibrant diversity of European Jewish life before 1939: religious, secular, Yiddish culture in the shtetls of Poland, and urban integration in Berlin, Vienna, and Paris. Recommended Watch Window: 00:30–04:45 • Lesson Phase: Guided Instruction & Historical Grounding. Tone Alert: Solemn, dignified educational documentary honouring pre-war Jewish culture and human dignity.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Approximately how many Jewish people lived in Europe prior to the Second World War in 1939, and in which country was the largest Jewish population concentrated?</li><li><strong>[02:40] Explain:</strong> Contrast the lifestyle of Jews living in the rural <em>shtetls</em> of Eastern Europe with that of integrated, secular Jewish communities in Western European capitals like Berlin, Vienna, and Paris.</li><li><strong>[04:15] Challenge:</strong> Why is it historically essential to study pre-war Jewish life, culture, and achievements before studying the Holocaust: why must victims not be defined solely by their destruction?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Approximately 9.5 million Jewish people; the largest population was in Poland (over 3.3 million Jews, comprising 10% of the Polish population).</li><li><strong>Explain:</strong> In Eastern Europe, millions lived in small market towns (<em>shtetls</em>) where daily life was deeply steeped in traditional Orthodox Judaism, communal religious study, and vibrant Yiddish language and literature. In contrast, many German, Austrian, and French Jews were thoroughly assimilated, secular citizens who served decorated in WWI, worked as university professors, doctors, lawyers, artists, and viewed themselves proudly as patriotic Germans or Frenchmen first.</li><li><strong>Challenge:</strong> Defining European Jews solely as passive victims of Nazi murder dehumanises them a second time, stripping them of their rich agency, cultural complexity, and centuries of artistic, religious, and scientific contributions. Understanding the diverse richness of Jewish life before 1939 makes students comprehend the catastrophic, irreplaceable scale of the civilizational void left by the genocide.</li></ol>",
-          "channel": "Yad Vashem"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=kOIHRQlQqwU",
-          "title": "Liberators and Survivors: The First Moments | Yad Vashem",
-          "duration": "15 mins 27 secs",
-          "pathway": "Documentary",
-          "teacher_guidance": "Moving oral history documentary featuring firsthand testimonies from survivors recalling their childhood homes, schools, and Sabbath traditions before the cataclysm. Recommended Watch Window: 01:00–08:30 • Lesson Phase: In-Depth Documentary Investigation & Survivor Testimony. Tone Alert: Dignified, moving survivor memories honouring lost communities.",
-          "viewing_task": "<ol><li><strong>[02:15] Recall:</strong> What languages and cultural traditions were spoken and practised by Eastern European Jewish families in pre-war Poland and Lithuania?</li><li><strong>[05:40] Explain:</strong> How do survivor recollections illustrate the sudden transformation of daily life when anti-Semitic laws and social ostracism began separating Jewish children from their classmates?</li><li><strong>[07:50] Challenge:</strong> Evaluate how oral testimonies restore personal individuality and human dignity to individuals who were reduced to numbers tattooed on their arms.</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Yiddish, Polish, Russian, and Hebrew, characterised by traditional religious holidays, bustling market squares, and rich Yiddish literature and theatre.</li><li><strong>Explain:</strong> Survivors describe the shock of being told by non-Jewish childhood friends that they could no longer play together, being barred from public parks and swimming pools, and watching their fathers forced to step off sidewalks for German soldiers. This reveals how psychological isolation preceded physical deportation.</li><li><strong>Challenge:</strong> Bureaucratic Nazi records deliberately erased human individuality, reducing victims to cargo lists and numbers. Oral testimony allows survivors to reclaim their names, family memories, and personal agency, compelling modern students to confront the genocide as millions of individual human tragedies rather than an incomprehensible aggregate statistic.</li></ol>",
-          "channel": "Yad Vashem"
+          "channel": "Yad Vashem",
+          "block_index": 1,
+          "moment": "After Block 1"
         }
       ],
       "teacher_notes": {
@@ -2046,7 +2037,9 @@
           "teacher_guidance": "Concise explainer detailing the 9–10 November 1938 nationwide pogrom: the destruction of synagogues, looting of businesses, and mass arrest of 30,000 men. Recommended Watch Window: 00:00–03:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Clear, focused museum breakdown of state-sponsored terror.",
           "viewing_task": "<ol><li><strong>[01:00] Quick Check:</strong> What pretext did Propaganda Minister Joseph Goebbels use to launch the violent nationwide pogrom known as <em>Kristallnacht</em> in November 1938?</li><li><strong>[02:15] Hinge Question:</strong> Why did the arrest and incarceration of 30,000 Jewish men in concentration camps during Kristallnacht signal that legal emigration was no longer enough to escape persecution?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The assassination of German diplomat Ernst vom Rath in Paris by Herschel Grynszpan, a desperate 17-year-old Polish Jewish youth.</li><li><strong>Hinge Question:</strong> Prior to November 1938, persecution was primarily legal, civil, and economic. Kristallnacht demonstrated that the Nazi state would deploy direct physical violence, burning synagogues and arresting tens of thousands without trial to terrorise Jewish families into fleeing Germany and forfeiting their remaining wealth.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -2057,18 +2050,9 @@
           "teacher_guidance": "United States Holocaust Memorial Museum (USHMM) chapter tracing the legal and social exclusion of German Jews: the April 1933 boycott, the 1935 Nuremberg Laws (Reich Citizenship Law and Blood Protection Law), and the November 1938 Kristallnacht pogrom. Recommended Watch Window: 01:00–06:15 • Lesson Phase: Guided Instruction & Legal Deconstruction. Tone Alert: Authoritative museum documentary with primary Nazi legislation and photographs.",
           "viewing_task": "<ol><li><strong>[01:45] Recall:</strong> What two foundational statutes comprised the September 1935 Nuremberg Laws passed by the Nazi Reichstag at the Nuremberg Party Rally?</li><li><strong>[03:30] Explain:</strong> Explain how the Reich Citizenship Law stripped German Jews of their constitutional citizenship, reducing them to second-class \"subjects of the state\" (<em>Staatsangehörige</em>).</li><li><strong>[05:20] Challenge:</strong> Evaluate how the state-orchestrated violence of <em>Kristallnacht</em> (9–10 November 1938) marked a decisive transition from discriminatory civil legislation to violent physical terror and mass roundups.</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The <em>Reich Citizenship Law</em> and the <em>Law for the Protection of German Blood and German Honour</em>.</li><li><strong>Explain:</strong> The laws revoked the German citizenship of anyone defined as a Jew by ancestry (having three or four Jewish grandparents regardless of personal religious belief), stripping them of the right to vote, hold public office, or fly the German flag. The Blood Protection Law outlawed marriage and sexual relations between Jews and citizens of \"German or related blood\", legally isolating Jews as racial outcasts.</li><li><strong>Challenge:</strong> Prior to November 1938, anti-Semitic persecution was primarily economic, legal, and bureaucratic. Orchestrated by Joseph Goebbels and the SA following the assassination of Ernst vom Rath, <em>Kristallnacht</em> unleashed nationwide physical terror: 267 synagogues destroyed, 7,500 Jewish businesses looted, 91 Jews murdered, and crucially, 30,000 Jewish men arrested and sent directly to concentration camps (Dachau, Buchenwald, Sachsenhausen) to coerce their families into surrendering their property and fleeing Germany.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=APyioYJISXI",
-          "title": "What Were the Nuremberg Trials? | Holocaust Explainer | USHMM",
-          "duration": "4 mins 00 secs",
-          "pathway": "Documentary",
-          "teacher_guidance": "Detailed analysis of how Nazi legal architects like Wilhelm Frick and Hans Frank were held accountable under international law for \"Crimes Against Humanity\", establishing that state laws cannot excuse genocidal atrocities. Recommended Watch Window: 00:00–03:59 (Full Explainer). Lesson Phase: Guided Instruction & Legal Culpability. Tone Alert: Rigorous legal-historical documentary from the US Holocaust Memorial Museum.",
-          "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> What new legal concept was formulated at the 1945–1946 Nuremberg International Military Tribunal to prosecute state-sponsored persecution and genocide?</li><li><strong>[02:15] Explain:</strong> How did Nazi defendants attempt to defend their implementation of the Nuremberg Laws and anti-Semitic decrees, and why did the tribunal reject their \"superior orders\" defence?</li><li><strong>[03:30] Challenge:</strong> Evaluate the enduring legacy of the Nuremberg Principles: how did the trials establish that individual human conscience supersedes the obedience demanded by totalitarian state laws?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> \"Crimes Against Humanity\" and \"Waging Aggressive War\".</li><li><strong>Explain:</strong> Defendants like Wilhelm Keitel and Joachim von Ribbentrop claimed they were merely following the lawful commands of their Head of State (Hitler) and obeying official German legislation. The judges rejected this argument, establishing Principle IV: that an individual who commits a crime against humanity cannot evade moral and legal responsibility by claiming they acted under superior orders.</li><li><strong>Challenge:</strong> The Nuremberg Principles permanently revolutionised international jurisprudence. They dismantled the historic doctrine of Westphalian national sovereignty where a government could treat its own citizens however it wished within its borders, creating modern international criminal law and the 1948 UN Universal Declaration of Human Rights.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "era",
@@ -3623,17 +3607,6 @@
       "video": [
         {
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=fjVQgDhMuis",
-          "title": "The Warsaw Ghetto Uprising | Key Historical Concepts | Yad Vashem",
-          "duration": "3 mins 44 secs",
-          "pathway": "Starter Hook",
-          "teacher_guidance": "Concise Yad Vashem overview of the Jewish Combat Organisation (ŻOB), Mordechai Anielewicz, and the April 1943 armed uprising in the Warsaw Ghetto against German deportation forces. Recommended Watch Window: 00:00–03:20 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, stirring historical summary of armed defiance.",
-          "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> Who was the 24-year-old leader of the Jewish Combat Organisation (ŻOB) who commanded the Warsaw Ghetto Uprising in April 1943?</li><li><strong>[02:10] Hinge Question:</strong> Why did the young fighters of the Warsaw Ghetto choose to stage an armed uprising knowing that military defeat was inevitable?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Mordechai Anielewicz.</li><li><strong>Hinge Question:</strong> The fighters knew they could not defeat the German army with a handful of pistols and petrol bombs. They fought to die with dignity, to avenge their murdered families, and to send a message of defiance to the world that Jews would not surrender passively to extermination.</li></ol>",
-          "channel": "Yad Vashem"
-        },
-        {
-          "type": "youtube",
           "url": "https://www.youtube.com/watch?v=8tx2PyYlx9A",
           "title": "What Were Ghettos in the Holocaust? | USHMM Explainer",
           "duration": "4 mins 22 secs",
@@ -3641,7 +3614,9 @@
           "teacher_guidance": "USHMM explainer analysing the establishment of over 1,000 enclosed ghettos across occupied Poland and the Baltic states: overcrowding, Star of David armbands, the Jewish Councils (Judenräte), starvation rations, and typhus epidemics. Recommended Watch Window: 00:30–03:50 • Lesson Phase: Guided Instruction & Primary Analysis. Tone Alert: Objective, somber museum history detailing human suffering and social isolation.",
           "viewing_task": "<ol><li><strong>[01:05] Recall:</strong> What was the largest enclosed ghetto in Nazi-occupied Europe, where over 400,000 Jews were crammed into an area of barely 1.3 square miles surrounded by 10-foot brick walls?</li><li><strong>[02:15] Explain:</strong> How did Nazi occupation authorities use deliberate starvation rations (giving Jews barely 200 calories per day) and sanitary deprivation to weaponise disease and hunger inside the ghettos?</li><li><strong>[03:10] Challenge:</strong> Evaluate the agonising moral dilemmas forced upon the Jewish Councils (<em>Judenräte</em>) appointed by the SS: did cooperation help protect communities or make leaders unwitting instruments of Nazi deportation?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The Warsaw Ghetto in Poland.</li><li><strong>Explain:</strong> The German civil administration strictly restricted food shipments into the ghettos, allocating Jews official rations of less than 200–300 calories per day (a starvation diet). Combined with extreme overcrowding (an average of 7.2 people per room in Warsaw), lack of winter coal, contaminated water, and a ban on medicines, typhus and tuberculosis spread uncontrollably, causing over 80,000 Jews to die of hunger and disease in Warsaw alone before deportations even began.</li><li><strong>Challenge:</strong> Council leaders (like Adam Czerniaków in Warsaw) hoped that by managing municipal administration, orphanages, and organising productive factory labour for the German war effort, they could make the Jewish population economically indispensable and preserve lives until the war ended. However, when the SS ordered the Judenräte to compile daily quotas of thousands of children, elderly, and sick for \"resettlement to the East\" (the death camps), leaders faced an impossible moral trap, leading Czerniaków to commit suicide rather than sign deportation lists.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -5213,7 +5188,9 @@
           "teacher_guidance": "Analyses the invasion of the Soviet Union (Operation Barbarossa, June 1941) and the transition to systematic mass murder: Einsatzgruppen A, B, C, D, Order Police Battalions, local collaborators, and the massacre at Babi Yar. Recommended Watch Window: 00:00–04:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Highly sensitive, serious archival documentary detailing the \"Holocaust by Bullets\".",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> What were the four mobile paramilitary death squads created by the SS to execute Jews behind the Eastern Front in 1941 called?</li><li><strong>[03:10] Hinge Question:</strong> Why did SS commanders like Heinrich Himmler conclude that mass shootings by firing squad were inefficient and psychologically unviable for executioners, driving the development of industrial gas chambers?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The <em>Einsatzgruppen</em> (Task Forces A, B, C, and D).</li><li><strong>Hinge Question:</strong> Mass shootings were public, consumed millions of rounds of rifle ammunition needed by the army, and caused severe psychological trauma, alcoholism, and nervous breakdowns among German executioners forced to shoot women and children face-to-face. This led the SS to develop mechanised gas vans and permanent gas chambers to create distance between the killers and their victims.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -6927,7 +6904,9 @@
           "teacher_guidance": "USHMM explainer analysing the Auschwitz-Birkenau complex: the distinction between labour camps and extermination centres, the selection ramp (die Rampe), Zyklon B gas chambers, and the October 1944 Sonderkommando uprising. Recommended Watch Window: 00:20–03:25 • Lesson Phase: Guided Instruction & Structural Analysis. Tone Alert: Serious museum explainer analysing industrial extermination and armed resistance.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What were the three main constituent parts of the Auschwitz camp complex in occupied Poland (Auschwitz I, Auschwitz II-Birkenau, Auschwitz III-Monowitz)?</li><li><strong>[01:45] Hinge Question:</strong> How did SS doctors make the split-second life-or-death decisions on the selection ramp at Birkenau, and what proportion of arriving prisoners were murdered immediately?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Auschwitz I (administrative base); Auschwitz II-Birkenau (extermination camp with gas chambers); Auschwitz III-Monowitz (slave labour camp for IG Farben).</li><li><strong>Hinge Question:</strong> SS doctors like Josef Mengele inspected prisoners emerging from cattle cars, directing approximately 75–80% (including all children, pregnant mothers, elderly, and frail) directly to the gas chambers, while selecting the remaining 20% for slave labour to be worked to death.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -6942,14 +6921,16 @@
         },
         {
           "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=1CAQ2lNDBN0",
-          "title": "What Was the Liberation of Nazi Camps? | Holocaust Explainer | USHMM",
-          "duration": "3 mins 04 secs",
-          "pathway": "Documentary",
-          "teacher_guidance": "Documents the arrival of Soviet, British, and American forces at Majdanek, Auschwitz, Buchenwald, and Dachau, contrasting initial soldier shock with the ongoing struggle to save dying survivors. Recommended Watch Window: 00:00–03:03 (Full Explainer). Lesson Phase: Guided Instruction & The Shock of Discovery. Tone Alert: Solemn archival footage from liberating cameramen.",
-          "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> Which army liberated the Auschwitz-Birkenau extermination camp on 27 January 1945, discovering barely 7,000 emaciated living prisoners?</li><li><strong>[01:30] Explain:</strong> What physical evidence of industrial murder did SS guards fail to destroy before fleeing the camp, including warehouses filled with personal belongings?</li><li><strong>[02:15] Challenge:</strong> Why did the date of the liberation of Auschwitz-Birkenau (27 January) become universally designated by the United Nations as International Holocaust Remembrance Day?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> The Soviet Red Army (the 322nd Rifle Division of the 60th Army).</li><li><strong>Explain:</strong> Although the SS blew up Crematoria II, III, and V and burned down many storage barracks (the \"Canada\" section), Soviet troops discovered hundreds of thousands of men's and women's suits, 836,255 women's coats, 38,000 pairs of men's shoes, and over 7 tons of human hair shaved from victims before gassing.</li><li><strong>Challenge:</strong> Auschwitz-Birkenau was the largest and most lethal extermination centre in history, where over 1.1 million human beings (including 1 million Jews) were murdered. Its liberation symbolises both the moral nadir of human civilisation and the absolute necessity of global vigilance against prejudice, making 27 January a permanent international pledge of remembrance.</li></ol>",
-          "channel": "United States Holocaust Memorial Museum"
+          "url": "https://www.youtube.com/watch?v=fjVQgDhMuis",
+          "title": "The Warsaw Ghetto Uprising | Key Historical Concepts | Yad Vashem",
+          "duration": "3 mins 44 secs",
+          "pathway": "Starter Hook",
+          "teacher_guidance": "Concise Yad Vashem overview of the Jewish Combat Organisation (ŻOB), Mordechai Anielewicz, and the April 1943 armed uprising in the Warsaw Ghetto against German deportation forces. Recommended Watch Window: 00:00–03:20 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, stirring historical summary of armed defiance.",
+          "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> Who was the 24-year-old leader of the Jewish Combat Organisation (ŻOB) who commanded the Warsaw Ghetto Uprising in April 1943?</li><li><strong>[02:10] Hinge Question:</strong> Why did the young fighters of the Warsaw Ghetto choose to stage an armed uprising knowing that military defeat was inevitable?</li></ol>",
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Mordechai Anielewicz.</li><li><strong>Hinge Question:</strong> The fighters knew they could not defeat the German army with a handful of pistols and petrol bombs. They fought to die with dignity, to avenge their murdered families, and to send a message of defiance to the world that Jews would not surrender passively to extermination.</li></ol>",
+          "channel": "Yad Vashem",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "teacher_notes": {
@@ -8709,7 +8690,9 @@
           "teacher_guidance": "Animated explainer from Yad Vashem explaining the criteria for recognition as Righteous Among the Nations: non-Jewish individuals who risked their lives, freedom, or safety to save Jews during the Holocaust without monetary compensation. Recommended Watch Window: 00:00–02:45 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated concept summary.",
           "viewing_task": "<ol><li><strong>[00:50] Quick Check:</strong> What three strict criteria does Yad Vashem require to bestow the honour of \"Righteous Among the Nations\"?</li><li><strong>[02:00] Hinge Question:</strong> Why did rescuing a Jewish family in occupied Eastern Europe require extraordinary moral and physical courage compared to Western Europe?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> 1) Active involvement in saving Jewish individuals; 2) Direct mortal risk to the rescuer's life or freedom; 3) Complete absence of financial compensation or self-interest.</li><li><strong>Hinge Question:</strong> In Poland and Ukraine, the Nazi occupation enforced immediate public execution of the rescuer AND their entire family for merely offering a crust of bread or shelter to a Jew, whereas in Western Europe penalties were often imprisonment or fines, making Eastern European rescue extraordinarily perilous.</li></ol>",
-          "channel": "Yad Vashem"
+          "channel": "Yad Vashem",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -8747,7 +8730,7 @@
           "Source B": "The Holocaust was an all-European catastrophe that required the active assistance of local police forces, civil servants, and fascist collaborators in France, the Netherlands, Slovakia, Hungary, Romania, Croatia, and the Baltic States. **Hinge Question:** Why did the Nazi authorities depend so heavily on local non-German police forces to carry out round-ups and deportations?",
           "Source C": "Otto Rosenberg survived Auschwitz, Buchenwald, and Bergen-Belsen while losing most of his family in the Porajmos, later becoming a leading civil rights advocate for German Sinti and Roma. **Class Discussion:** Why did the SS use prefixed numbers like \"Z 6084\" upon arrival at Auschwitz-Birkenau?",
           "Source D": "Yad Vashem has recognised over 28,000 non-Jews as \"Righteous Among the Nations\" (including Chiune Sugihara, Irena Sendler, and Raoul Wallenberg) who risked their careers, freedom, or lives to rescue Jewish people without financial gain. **Hinge Question:** What personal qualities or moral convictions distinguished rescuers from the overwhelming majority of citizens who remained passive bystanders?",
-          "Source E": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
+          "Source E": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -9092,12 +9075,12 @@
             "caption": "Danish Jewish refugees aboard a small fishing vessel crossing from Falster to Ystad in neutral Sweden, October 1943 (Nationalmuseet, Copenhagen). Through a nationwide rescue effort by Danish fishermen, police, and citizens, over 7,200 Jews—more than 95% of Denmark’s Jewish community—were saved from Nazi deportation.",
             "citation": "Danish National Museum (Nationalmuseet) / Museum of Danish Resistance (Frihedsmuseet, Copenhagen, Accession NM-DK-RESCUE-1943) / USHMM.",
             "context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
-            "question_badge": "National Rescue",
-            "question": "How did the people of Denmark work together to save over 95% of their Jewish population in October 1943?",
-            "model_answer": "Ordinary fishermen, doctors, and neighbours hid Jewish citizens and ferried over 7,000 people across the sound in small fishing boats to neutral Sweden.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Look closely at the figures huddled low in dark coats beside the furled sail and Danish flag on open sea, alongside Bishop Fuglsang-Damgaard’s 3 October 1943 pledge to \"obey God rather than men\". What can you infer about the risks and moral resolve of this rescue, and what does this single crossing photograph and church protest leave out about how over 7,200 Danish Jews were saved?",
+            "model_answer": "The huddled passengers on a small open boat and the bishop’s public defiance show that saving Danish Jews required both dangerous, improvised sea crossings and widespread moral solidarity. However, one crossing photograph and church protest cannot on their own show the hidden network of hospital staff, police, and neighbours who warned, sheltered, and funded families beforehand, nor how proximity to neutral Sweden shaped the rescue’s success.",
             "source_context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
             "teacher_notes": {
-              "source_context": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?",
+              "source_context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
               "hinge_question": "What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?"
             },
             "text": "Pastoral Protest of Bishop Hans Fuglsang-Damgaard and the Bishops of Denmark (read aloud in Danish churches, 3 October 1943): \"Wherever Jews are persecuted as Jews on racial or religious grounds, it is the duty of the Christian Church to protest against such persecution, because it violates the sense of justice inherent in the Danish people and inseparable from our Danish Christian culture. Notwithstanding our differing religious beliefs, we shall fight to ensure that our Jewish brothers and sisters retain the same freedom that we ourselves prize more highly than life itself. We recognise a duty of conscience to uphold justice and must obey God rather than men.\"",
@@ -9270,9 +9253,9 @@
           "caption": "Danish Jewish refugees aboard a small fishing vessel crossing from Falster to Ystad in neutral Sweden, October 1943 (Nationalmuseet, Copenhagen). Through a nationwide rescue effort by Danish fishermen, police, and citizens, over 7,200 Jews—more than 95% of Denmark’s Jewish community—were saved from Nazi deportation.",
           "citation": "Danish National Museum (Nationalmuseet) / Museum of Danish Resistance (Frihedsmuseet, Copenhagen, Accession NM-DK-RESCUE-1943) / USHMM.",
           "context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
-          "question_badge": "National Rescue",
-          "question": "How did the people of Denmark work together to save over 95% of their Jewish population in October 1943?",
-          "model_answer": "Ordinary fishermen, doctors, and neighbours hid Jewish citizens and ferried over 7,000 people across the sound in small fishing boats to neutral Sweden.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the figures huddled low in dark coats beside the furled sail and Danish flag on open sea, alongside Bishop Fuglsang-Damgaard’s 3 October 1943 pledge to \"obey God rather than men\". What can you infer about the risks and moral resolve of this rescue, and what does this single crossing photograph and church protest leave out about how over 7,200 Danish Jews were saved?",
+          "model_answer": "The huddled passengers on a small open boat and the bishop’s public defiance show that saving Danish Jews required both dangerous, improvised sea crossings and widespread moral solidarity. However, one crossing photograph and church protest cannot on their own show the hidden network of hospital staff, police, and neighbours who warned, sheltered, and funded families beforehand, nor how proximity to neutral Sweden shaped the rescue’s success.",
           "source_context": "Photographed in October 1943 along the narrow Øresund strait separating Nazi-occupied Denmark from neutral Sweden, immediately after leaked German orders warned Copenhagen’s Jewish community of an imminent Gestapo deportation round-up.",
           "teacher_notes": {
             "source_context": "When German occupation authorities ordered the sudden round-up and deportation of Danish Jews in October 1943, Danish citizens, doctors, pastors, and fishermen mounted a spontaneous nationwide rescue effort. Over several weeks, hundreds of small fishing cutters covertly transported Danish Jews across the narrow Øresund strait to sanctuary in neutral Sweden. **Hinge Question:** What conditions in Denmark—such as local resistance networks, maritime proximity to Sweden, and broad societal solidarity—enabled the rescue of over 95% of Danish Jews, whereas in countries like the Netherlands over 70% were murdered?",
@@ -10287,7 +10270,9 @@
           "teacher_guidance": "Archival newsreel of the British 11th Armoured Division liberating Bergen-Belsen on 15 April 1945, featuring Richard Dimbleby's historic BBC radio broadcast, medical relief, and survivor testimony. Recommended Watch Window: 00:00–02:35 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Solemn, historical newsreel footage detailing the humanitarian catastrophe discovered by Allied forces.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> Which Allied army liberated the Bergen-Belsen concentration camp in northern Germany on 15 April 1945, discovering 60,000 starving survivors and thousands of unburied corpses?</li><li><strong>[01:30] Hinge Question:</strong> Why did the BBC initially refuse to broadcast Richard Dimbleby's emotional dispatch from Bergen-Belsen until he threatened to resign?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The British Army (the 11th Armoured Division).</li><li><strong>Hinge Question:</strong> BBC executives could not believe human beings could inflict such unspeakable barbarity, fearing the public would dismiss it as exaggerated wartime propaganda. Dimbleby's determination ensured that eyewitness proof of the Nazi genocide was broadcast to the world.</li></ol>",
-          "channel": "Holocaust Memorial Day Trust"
+          "channel": "Holocaust Memorial Day Trust",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -10310,6 +10295,19 @@
           "viewing_task": "<ol><li><strong>[03:15] Recall:</strong> What famous warning did US Chief Prosecutor Robert H. Jackson deliver in his opening statement regarding the historical significance of the Nuremberg Trials?</li><li><strong>[06:40] Explain:</strong> How did Allied prosecutors use Nazi Germany's own captured administrative records, films, and government memos rather than eyewitness testimony as the bedrock of their prosecution?</li><li><strong>[09:20] Challenge:</strong> Evaluate whether the Nuremberg Trials successfully delivered justice: did executing key leaders heal the moral devastation of the Holocaust, and how did it establish the universal principle of individual criminal responsibility?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> \"That four great nations, flushed with victory and stung with injury, stay the hand of vengeance and voluntarily submit their captive enemies to the judgment of the law is one of the most significant tributes that Power has ever paid to Reason.\"</li><li><strong>Explain:</strong> Jackson recognised that defendants might accuse eyewitnesses of emotional bias or exaggerating trauma. By relying on millions of pages of meticulous Nazi paperwork, typed transport manifests, minutes of the Wannsee Conference, and SS extermination reports, prosecutors proved that genocide was the deliberate policy of the Nazi state using the regime's own undeniable paperwork.</li><li><strong>Challenge:</strong> Executing a dozen Nazi leaders could never compensate for the slaughter of six million innocent people. However, Nuremberg succeeded in creating an incontrovertible evidentiary record that permanently discredited the Nazi regime and made Holocaust denial legally impossible. Crucially, it established that heads of state and military commanders cannot shield themselves behind sovereignty or \"following orders\", establishing the foundation for all modern international human rights law.</li></ol>",
           "channel": "History Scope"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=APyioYJISXI",
+          "title": "What Were the Nuremberg Trials? | Holocaust Explainer | USHMM",
+          "duration": "4 mins 00 secs",
+          "pathway": "Documentary",
+          "teacher_guidance": "Detailed analysis of how Nazi legal architects like Wilhelm Frick and Hans Frank were held accountable under international law for \"Crimes Against Humanity\", establishing that state laws cannot excuse genocidal atrocities. Recommended Watch Window: 00:00–03:59 (Full Explainer). Lesson Phase: Guided Instruction & Legal Culpability. Tone Alert: Rigorous legal-historical documentary from the US Holocaust Memorial Museum.",
+          "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> What new legal concept was formulated at the 1945–1946 Nuremberg International Military Tribunal to prosecute state-sponsored persecution and genocide?</li><li><strong>[02:15] Explain:</strong> How did Nazi defendants attempt to defend their implementation of the Nuremberg Laws and anti-Semitic decrees, and why did the tribunal reject their \"superior orders\" defence?</li><li><strong>[03:30] Challenge:</strong> Evaluate the enduring legacy of the Nuremberg Principles: how did the trials establish that individual human conscience supersedes the obedience demanded by totalitarian state laws?</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> \"Crimes Against Humanity\" and \"Waging Aggressive War\".</li><li><strong>Explain:</strong> Defendants like Wilhelm Keitel and Joachim von Ribbentrop claimed they were merely following the lawful commands of their Head of State (Hitler) and obeying official German legislation. The judges rejected this argument, establishing Principle IV: that an individual who commits a crime against humanity cannot evade moral and legal responsibility by claiming they acted under superior orders.</li><li><strong>Challenge:</strong> The Nuremberg Principles permanently revolutionised international jurisprudence. They dismantled the historic doctrine of Westphalian national sovereignty where a government could treat its own citizens however it wished within its borders, creating modern international criminal law and the 1948 UN Universal Declaration of Human Rights.</li></ol>",
+          "channel": "United States Holocaust Memorial Museum",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "teacher_notes": {

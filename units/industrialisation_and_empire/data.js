@@ -191,7 +191,7 @@ export default {
           "Source B": "Carl Frederik von Breda’s 1792 portrait depicts James Watt seated beside his drafting table, with mechanical engineering drawings of his separate condenser steam engine. **Hinge Question:** Why did Watt’s separate condenser liberate British factories from their dependence on remote river valleys?",
           "Source C": "1873 technical cross-section (Louis Figuier) illustrating Henry Cort’s February 1784 reverberatory puddling furnace (Patent No. 1420) at Funtley Ironworks, Hampshire. By reverberating flame from an arched brick ceiling down onto the hearth, Cort separated molten metal from sulphur-rich coal, solving Britain’s pig iron crisis. **Hinge Question:** How did separating coal fuel from refining metal in an arched air furnace solve the Royal Navy’s materials crisis?",
           "Source D": "On 7 January 1783 (enrolled 16 May 1783), Henry Cort secured English Patent No. 1351 at the Court of Chancery. Ahead of his February 1784 puddling furnace patent (No. 1420), this specification automated the shaping of white-hot iron bars, squares, and naval bolts using matched water-powered grooved rollers at Fontley (Funtley) Ironworks. **Hinge Question:** Why was the invention of grooved rollers just as important as the puddling furnace in enabling Britain to mass-produce wrought iron for the Royal Navy?",
-          "Source E": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
+          "Source E": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem valuable historical evidence alongside inventors’ technical patents?"
         },
         "curriculum_link": "KS3 Industrial Britain & Local History Study (1750–1800): Analysing technological causation — James Watt's rotary steam engine and Henry Cort's puddling and rolling revolution at Funtley.",
         "hinge_question": "Why couldn't Britain build its Industrial Revolution or Royal Navy anchors using ordinary coal-smelted pig iron before 1783—and how did Henry Cort solve BOTH quality and speed at Funtley?",
@@ -953,12 +953,12 @@ export default {
             "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
             "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
             "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
-            "question_badge": "Miner’s Perspective",
-            "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
-            "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+            "question_badge": "Reliability & Provenance",
+            "question": "How do Wilson’s dialect phrases—such as 'horny-handed sons of toil', 'lowly cot', and 'the creaking wheels of life to oil'—reflect his insider view of mining life, and what dangers might a cheerful pay-night verse leave untold?",
+            "model_answer": "As a former pit-boy writing in Geordie dialect, Wilson provides authentic insider evidence of miners’ physical exhaustion ('creaking wheels of life') and pay-night camaraderie. However, because the poem celebrates working-class pride and leisure ('drink and crack'), it glosses over fatal underground hazards such as firedamp explosions and tunnel collapses.",
             "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
             "teacher_notes": {
-              "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
+              "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
               "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
             },
             "id": "iae_l1_src_e",
@@ -967,7 +967,8 @@ export default {
             "image": "",
             "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-            "studio_voice_label": "Thomas Wilson"
+            "studio_voice_label": "Thomas Wilson",
+            "hinge_question": "Why is a working-class dialect poem valuable historical evidence alongside inventors’ technical patents?"
           },
           "sources": [
             {
@@ -976,12 +977,12 @@ export default {
               "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
               "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
               "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
-              "question_badge": "Miner’s Perspective",
-              "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
-              "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+              "question_badge": "Reliability & Provenance",
+              "question": "How do Wilson’s dialect phrases—such as 'horny-handed sons of toil', 'lowly cot', and 'the creaking wheels of life to oil'—reflect his insider view of mining life, and what dangers might a cheerful pay-night verse leave untold?",
+              "model_answer": "As a former pit-boy writing in Geordie dialect, Wilson provides authentic insider evidence of miners’ physical exhaustion ('creaking wheels of life') and pay-night camaraderie. However, because the poem celebrates working-class pride and leisure ('drink and crack'), it glosses over fatal underground hazards such as firedamp explosions and tunnel collapses.",
               "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
               "teacher_notes": {
-                "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
+                "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
                 "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
               },
               "id": "iae_l1_src_e",
@@ -990,7 +991,8 @@ export default {
               "image": "",
               "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-              "studio_voice_label": "Thomas Wilson"
+              "studio_voice_label": "Thomas Wilson",
+              "hinge_question": "Why is a working-class dialect poem valuable historical evidence alongside inventors’ technical patents?"
             }
           ],
           "heading": "The Portsmouth Dockyard Trials & Naval Supremacy (1787–1800)",
@@ -1012,7 +1014,9 @@ export default {
           "teacher_guidance": "BBC Teach extract from Andrew Marr's History of the World explaining why Britain's abundant coal seams, fast-flowing rivers, iron-smelting innovations, scientific societies, and maritime trade sparked the world's first Industrial Revolution. Recommended Watch Window: 00:00–05:15 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Which two natural resources beneath and across Britain's landscape powered early industrial mills and furnaces?</li><li><strong>[03:15] Explain:</strong> Explain how breakthroughs in coal-fired steam power and wrought-iron production allowed factories and railways to multiply rapidly.</li><li><strong>[05:30] Challenge:</strong> Was Britain's industrial take-off driven more by local inventors and ironmasters, or by global trade and empire?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Fast-flowing river water (for waterwheels) and shallow, abundant seams of coal alongside iron ore.</li><li><strong>Explain:</strong> Steam engines pumped water from deep mines and freed mills from river valleys, while wrought-iron puddling and rolling produced cheap, strong iron for machinery, bridges, warships, and rails.</li><li><strong>Challenge:</strong> Both worked together: British engineers like Newcomen, Watt, and Henry Cort built the machines and iron furnaces, while imperial ports, captive colonial markets, and Atlantic capital financed mass production.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "AVo7e5ZExX4",
@@ -1024,7 +1028,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Technological Breakthrough | Tone Alert: Explores Abraham Darby at Coalbrookdale and Henry Cort's puddling process.",
           "viewing_task": "[01:30] Recall: What breakthrough did Abraham Darby achieve by smelting iron with coke instead of charcoal?\n[03:45] Explain: How did Henry Cort's 1783–84 'puddling and rolling' process transform pig iron into mass-produced wrought iron?\n[05:30] Challenge: In what ways did cheap, mass-produced wrought iron provide the physical skeleton of the modern industrial world?",
           "model_answer": "Recall: Smelting with coke freed iron production from wood shortages and allowed blast furnaces to burn much hotter and produce vast quantities of iron.\nExplain: Cort stirred molten iron in a reverberatory furnace to burn off impurities ('puddling') and passed red-hot iron through grooved rollers, increasing production fifteen-fold.\nChallenge: Cort's wrought iron enabled the construction of iron bridges, steam locomotive rails, factory beams, and iron-hulled ships, driving global industrialisation.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -1560,13 +1566,13 @@ export default {
           "context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
           "text": "I sing the Pitman's plagues and cares—\nTheir labour hard and lowly cot—\nTheir homely joys and humble fares—\nTheir pay-night o'er a foaming pot.\nTheir week's work done, the coally craft,\nThese horny-handed sons of toil,\nRequire 'a right gude willie-waught',\nThe creaking wheels of life to oil...\nTo drink and crack, and get their pay.",
           "caption": "Opening lines of Tyneside former pit-boy Thomas Wilson’s dialect poem celebrating the hard labour and community life of North East coal miners.",
-          "question_badge": "Miner’s Perspective",
-          "question": "What does Thomas Wilson’s poem reveal about the working lives and community pride of coal miners that inventors’ patents leave out?",
-          "model_answer": "Wilson highlights the exhausting physical toil (\"horny-handed sons of toil\"), modest cottages, and hard-earned comradeship on pay-night—reminding historians that coal and iron breakthroughs relied on human endurance underground.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How do Wilson’s dialect phrases—such as 'horny-handed sons of toil', 'lowly cot', and 'the creaking wheels of life to oil'—reflect his insider view of mining life, and what dangers might a cheerful pay-night verse leave untold?",
+          "model_answer": "As a former pit-boy writing in Geordie dialect, Wilson provides authentic insider evidence of miners’ physical exhaustion ('creaking wheels of life') and pay-night camaraderie. However, because the poem celebrates working-class pride and leisure ('drink and crack'), it glosses over fatal underground hazards such as firedamp explosions and tunnel collapses.",
           "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance, solidarity, and everyday struggles of the miners who fuelled Britain’s steam and iron revolution.",
           "teacher_notes": {
             "source_context": "Born in Low Fell, County Durham, Thomas Wilson entered the coal mines at age eight before writing The Pitman’s Pay (1826) in local Geordie dialect to record the endurance and everyday struggles of the miners who fuelled Britain’s steam and iron revolution. **Class Discussion:** Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?",
-            "hinge_question": "Why is a working-class dialect poem useful evidence alongside Henry Cort’s technical patents (Source D)?"
+            "hinge_question": "Why is a working-class dialect poem valuable historical evidence alongside inventors’ technical patents?"
           },
           "id": "iae_l1_src_e",
           "type": "written",
@@ -1574,7 +1580,8 @@ export default {
           "image": "",
           "citation": "Thomas Wilson, The Pitman’s Pay, and Other Poems (Gateshead: William Douglas, 1843), Project Gutenberg #40048.",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_1_sE.mp3",
-          "studio_voice_label": "Thomas Wilson"
+          "studio_voice_label": "Thomas Wilson",
+          "hinge_question": "Why is a working-class dialect poem valuable historical evidence alongside inventors’ technical patents?"
         }
       ],
       "visual_story_sheet": {
@@ -1899,7 +1906,7 @@ export default {
           "Source A": "Thomas Allom’s 1835 engraving captures the deafening, machine-dominated landscape of a steam-driven cotton mill. Small children work as scavengers and piecers under fast-moving, unguarded drive belts and looms. **Hinge Question:** How does the physical danger of child labour in steam factories illustrate the human cost of industrial mechanization?",
           "Source B": "Official workplace regulations posted at the entrance of a Lancashire cotton mill in 1823. Mill masters enforced absolute obedience through monetary wage deductions and locked gates. **Hinge Question:** Why did factory owners choose monetary wage fines rather than dismissals to discipline industrial workers?",
           "Source C": "An 1840 illustration from Frances Trollope’s Michael Armstrong, the Factory Boy. Visual exposés published in Victorian popular fiction campaigned alongside parliamentary reports to mobilise public outrage against child labour. **Hinge Question:** Why were visual depictions of child labour often more politically powerful in shifting public opinion than dry statistical reports?",
-          "Source D": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+          "Source D": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley alongside official factory rulebooks before passing the 1833 Factory Act?",
           "Source E": "Passed by Parliament in August 1833 after intense public campaigning by Lord Ashley (later Lord Shaftesbury), the Factory Act 1833 marked the first time the British state intervened directly in private capitalist enterprise to protect child workers. Crucially, the Act created four salaried Crown Factory Inspectors empowered to enter any mill unannounced. **Hinge Question:** Why was the creation of independent factory inspectors more important than merely passing laws restricting child labour?"
         },
         "curriculum_link": "KS3 Social Impact of Industrialisation (1780–1833): Evaluating primary evidence on factory discipline, child labour, and the 1833 Factory Act.",
@@ -2421,11 +2428,11 @@ export default {
             "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
             "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
             "question_badge": "Reliability & Provenance",
-            "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
-            "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+            "question": "What can we infer from Bentley’s admission that she would 'run, and cry all the way as I went to the mill' about daily terror in textile mills, and how does the committee’s questioning affect how we weigh this evidence?",
+            "model_answer": "Bentley’s vivid memory of starting as a 'little doffer' at age six and crying in fear of beatings conveys the real psychological trauma endured by child workers. Yet historians also note that Michael Sadler’s leading question ('cruelly beaten') was designed by pro-reform MPs to build the strongest possible case for factory legislation.",
             "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
             "teacher_notes": {
-              "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+              "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
               "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
             },
             "id": "iae_l2_src_d",
@@ -2434,7 +2441,8 @@ export default {
             "image": "",
             "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-            "studio_voice_label": "Evidence of Elizabeth Bentley to…"
+            "studio_voice_label": "Evidence of Elizabeth Bentley to…",
+            "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley alongside official factory rulebooks before passing the 1833 Factory Act?"
           },
           "sources": [
             {
@@ -2444,11 +2452,11 @@ export default {
               "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
               "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
               "question_badge": "Reliability & Provenance",
-              "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
-              "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+              "question": "What can we infer from Bentley’s admission that she would 'run, and cry all the way as I went to the mill' about daily terror in textile mills, and how does the committee’s questioning affect how we weigh this evidence?",
+              "model_answer": "Bentley’s vivid memory of starting as a 'little doffer' at age six and crying in fear of beatings conveys the real psychological trauma endured by child workers. Yet historians also note that Michael Sadler’s leading question ('cruelly beaten') was designed by pro-reform MPs to build the strongest possible case for factory legislation.",
               "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
               "teacher_notes": {
-                "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
+                "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
                 "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
               },
               "id": "iae_l2_src_d",
@@ -2457,7 +2465,8 @@ export default {
               "image": "",
               "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-              "studio_voice_label": "Evidence of Elizabeth Bentley to…"
+              "studio_voice_label": "Evidence of Elizabeth Bentley to…",
+              "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley alongside official factory rulebooks before passing the 1833 Factory Act?"
             }
           ],
           "heading": "The Sadler Committee & Matthew Crabtree’s Testimony (1832)",
@@ -2988,7 +2997,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–03:50 | Lesson Phase: Forensic Primary Evidence | Tone Alert: Dramatic readings from 1830s parliamentary factory inquiry records.",
           "viewing_task": "[01:00] Quick Check: What specific physical tasks were child 'scavengers' and 'piecers' forced to perform under moving cotton machinery?\n[03:20] Hinge Question: Why did Victorian mill owners prefer hiring children and women rather than adult men?",
           "model_answer": "Quick Check: Scavengers crawled underneath running machinery to sweep dust and lint; piecers tied broken threads while dodging moving carriage frames.\nHinge Question: Mill owners could pay children and women a fraction of adult male wages, and children were small enough to fit beneath looms and more easily disciplined through physical beatings.",
-          "channel": "Channel 4 Documentaries"
+          "channel": "Channel 4 Documentaries",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "id": "BUnCmpD78Dg",
@@ -3000,7 +3011,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–06:00 | Lesson Phase: Factory Discipline | Tone Alert: Examines Richard Arkwright's Cromford Mill and the transition from cottage industry to clock-time discipline.",
           "viewing_task": "[01:20] Recall: How did Richard Arkwright's water frame mechanize yarn spinning in 1769?\n[03:10] Explain: How did factory discipline transform human concepts of time from natural seasonal rhythms into rigid factory clock time?\n[05:00] Challenge: How did parliamentary Factory Acts (1833, 1847) gradually establish state regulation over unregulated laissez-faire capitalism?",
           "model_answer": "Recall: It used spinning rollers powered by a waterwheel to produce strong, consistent cotton warp yarn on an unprecedented industrial scale.\nExplain: Workers who previously controlled their own work pace in cottage workshops were subjected to strict factory bells, 14-hour shifts, fines for lateness, and dismissal for speaking.\nChallenge: The 1833 Act banned children under nine and limited hours, introducing the first government factory inspectors and establishing the principle that the state had a moral duty to restrict unrestricted corporate exploitation.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -3081,12 +3094,12 @@ export default {
           "text": "What time did you begin to work at a factory? — When I was six years old.\nWhat was your business in that mill? — I was a little doffer...\nAnd if you had been too late you were under the apprehension of being cruelly beaten? — I generally was beaten when I happened to be too late; and when I got up in the morning the apprehension of that was so great, that I used to run, and cry all the way as I went to the mill.",
           "caption": "Sworn testimony of 23-year-old Leeds flax mill worker Elizabeth Bentley before Michael Sadler’s Parliamentary Select Committee on child labour (1832).",
           "question_badge": "Reliability & Provenance",
-          "question": "Why did firsthand testimonies like Elizabeth Bentley’s before the 1832 Sadler Committee shock the British public into demanding factory reform?",
-          "model_answer": "Bentley gave sworn, personal evidence of starting work at age six and crying in terror of beatings on her way to the mill—providing undeniable human proof of cruelty that led directly to the 1833 Factory Act.",
+          "question": "What can we infer from Bentley’s admission that she would 'run, and cry all the way as I went to the mill' about daily terror in textile mills, and how does the committee’s questioning affect how we weigh this evidence?",
+          "model_answer": "Bentley’s vivid memory of starting as a 'little doffer' at age six and crying in fear of beatings conveys the real psychological trauma endured by child workers. Yet historians also note that Michael Sadler’s leading question ('cruelly beaten') was designed by pro-reform MPs to build the strongest possible case for factory legislation.",
           "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours.",
           "teacher_notes": {
             "source_context": "Testifying before Michael Sadler’s 1832 Parliamentary Committee, 23-year-old former child worker Elizabeth Bentley described starting work in a Leeds flax mill at age six and enduring severe beatings and physical injury from brutal hours. **Class Discussion:** Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?",
-            "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley as well as factory rulebooks (Source B) before passing the 1833 Factory Act?"
+            "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley alongside official factory rulebooks before passing the 1833 Factory Act?"
           },
           "id": "iae_l2_src_d",
           "type": "written",
@@ -3094,7 +3107,8 @@ export default {
           "image": "",
           "citation": "British Parliamentary Papers, 1831–32, Vol. XV, p. 195 (Sadler Committee Minutes of Evidence, 4 June 1832).",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_2_sD.mp3",
-          "studio_voice_label": "Evidence of Elizabeth Bentley to…"
+          "studio_voice_label": "Evidence of Elizabeth Bentley to…",
+          "hinge_question": "Why did Parliament need sworn testimonies from young women like Elizabeth Bentley alongside official factory rulebooks before passing the 1833 Factory Act?"
         },
         {
           "letter": "E",
@@ -3423,7 +3437,7 @@ export default {
         ],
         "source_context": {
           "Source A": "Gustave Doré's celebrated 1872 engraving captures the claustrophobic reality of Victorian urbanisation. Packed into narrow yards without gardens or drainage, back-to-back houses were overshadowed by industrial transport infrastructure. **Hinge Question:** Does Doré portray the railway as a triumph of modern engineering or as an intrusive monster dominating the lives of the working poor?",
-          "Source B": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+          "Source B": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?",
           "Source C": "Edwin Chadwick's landmark 1842 investigation used statistical medical returns to prove that epidemic disease was directly generated by unhygienic living conditions rather than moral failing. **Hinge Question:** Why did Chadwick use a direct comparison to wartime casualties to shock Victorian MPs out of their laissez-faire complacency?",
           "Source D": "During the searing summer heat wave of June–July 1858, the Thames became so choked with decomposing human sewage and industrial effluent that the resulting stench—known as the \"Great Stink\"—paralysed the Houses of Parliament, forcing MPs to soak window curtains in chloride of lime to avoid fainting. Punch published this biting cartoon showing Father Thames presenting his deadly children—Diphtheria, Scrofula, and Cholera—to London. **Hinge Question:** How did satirical magazines like Punch use dark humor to compel a reluctant Parliament to fund massive civil engineering projects like Bazalgette’s sewers?",
           "Source E": "Contemporary photograph of the cavernous Abbey Mills pumping station and underground brick interceptor sewers engineered by Sir Joseph Bazalgette following the 1858 Great Stink. **Hinge Question:** How did the construction of underground interceptor sewers demonstrate a decisive shift from individual laissez-faire to collective state public health engineering?"
@@ -3881,12 +3895,12 @@ export default {
             "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
             "image": "",
             "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
-            "question_badge": "Working-Class Voice",
-            "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
-            "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Look closely at the contrast between phrases like 'livin in a Wilderniss' and the residents’ precise naming of 'The Suer Company, in Greek St., Soho Square'—what can we infer about their political awareness, and why might The Times have preserved their phonetic spelling?",
+            "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
             "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
             "teacher_notes": {
-              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+              "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
               "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
             },
             "id": "iae_l3_src_b",
@@ -3895,7 +3909,8 @@ export default {
             "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
             "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
             "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
-            "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
+            "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…",
+            "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
           },
           "sources": [
             {
@@ -3904,12 +3919,12 @@ export default {
               "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
               "image": "",
               "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
-              "question_badge": "Working-Class Voice",
-              "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
-              "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look closely at the contrast between phrases like 'livin in a Wilderniss' and the residents’ precise naming of 'The Suer Company, in Greek St., Soho Square'—what can we infer about their political awareness, and why might The Times have preserved their phonetic spelling?",
+              "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
               "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
               "teacher_notes": {
-                "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
+                "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
                 "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
               },
               "id": "iae_l3_src_b",
@@ -3918,7 +3933,8 @@ export default {
               "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
               "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
               "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
-              "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
+              "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…",
+              "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
             }
           ],
           "heading": "Cesspools, Privies & Contaminated Pumps (1830–1840)",
@@ -4510,7 +4526,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–03:45 | Lesson Phase: Urbanisation Hook | Tone Alert: Explores rapid urban migration, back-to-back housing, and pollution.",
           "viewing_task": "[01:10] Quick Check: What happened to the population of industrial cities like Manchester and Birmingham between 1800 and 1850?\n[03:20] Hinge Question: Why did life expectancy in industrial cities drop to under 20 years for working-class labourers?",
           "model_answer": "Quick Check: Populations exploded three-to-fourfold as rural families flooded into cities seeking factory work.\nHinge Question: Overcrowded back-to-back housing lacked sewers, running water, or ventilation; human cesspools seeped into drinking pumps, spreading lethal cholera and typhus epidemics.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "SrrXUN7S_Ys",
@@ -4522,7 +4540,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–06:20 | Lesson Phase: Social Investigation | Tone Alert: Quotes Friedrich Engels and examines Victorian sanitation reports.",
           "viewing_task": "[01:30] Recall: What conditions did Friedrich Engels document when inspecting Manchester's 'Little Ireland' in 1844?\n[03:45] Explain: How did the lack of urban planning and absent building regulations lead to cellar dwellings and open sewer ditches?\n[05:40] Challenge: How did the fear of cholera in wealthy neighborhoods eventually compel the British government to intervene in public health?",
           "model_answer": "Recall: He found hundreds of people sharing single overflowing privy pits, unpaved muddy alleys filled with animal waste, and damp cellar dwellings housing whole families.\nExplain: Speculative landlords threw up shoddy back-to-back houses without foundations, drains, or ventilation to maximise rental yield from desperate migrant workers.\nChallenge: Cholera was waterborne and did not respect social class: when lethal epidemics spread from slums to affluent districts, wealthy ratepayers and MPs were finally forced to pass public health legislation.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -4586,13 +4606,13 @@ export default {
           "context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
           "image": "",
           "caption": "Collective letter signed by 54 poor working-class residents of Carrier Street, St Giles, published in The Times during the 1849 London cholera epidemic.",
-          "question_badge": "Working-Class Voice",
-          "question": "What does the language and tone of \"A Sanitary Remonstrance\" reveal about how working-class Londoners viewed the authorities during the 1849 cholera outbreak?",
-          "model_answer": "Writing directly to The Times despite limited formal schooling, the residents angrily accuse rich officials and the Sewer Company of ignoring their pleas and leaving them in \"muck and filth\" without toilets, water, or drains.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the contrast between phrases like 'livin in a Wilderniss' and the residents’ precise naming of 'The Suer Company, in Greek St., Soho Square'—what can we infer about their political awareness, and why might The Times have preserved their phonetic spelling?",
+          "model_answer": "Although phonetic spellings such as 'proteckshion' and 'water-splies' reflect limited formal schooling, naming the exact Soho Square company shows the residents understood precisely which authorities were neglecting their street. The Times likely kept their spelling intact both to show the plea was genuine and to shock wealthy readers into seeing the human desperation behind the cholera crisis.",
           "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak, this urgent letter to The Times proved that poor Londoners clearly understood how absent drains and neglected sewers spread disease.",
           "teacher_notes": {
             "source_context": "Signed by 54 working-class residents of Carrier Street in London’s St Giles rookery during the deadly 1849 cholera outbreak (The Times, 5 July 1849), this letter proves poor residents actively demanded public health action. **Class Discussion:** How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?",
-            "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class cartoons and official reports like Chadwick’s (Source C)?"
+            "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
           },
           "id": "iae_l3_src_b",
           "type": "written",
@@ -4600,7 +4620,8 @@ export default {
           "text": "Sur, — May we beg and beseech your proteckshion and power. We are Sur, as it may be, livin in a Wilderniss, so far as the rest of London knows anything of us, or as the rich and great people care about. We live in muck and filth. We aint got no priviz, no dust bins, no drains, no water-splies, and no drain or suer in the hole place. The Suer Company, in Greek St., Soho Square, all great, rich and powerfool men, take no notice watsomdever of our complaints. The Stenche of a Gully-hole is disgustin.",
           "citation": "The Times (London), 5 July 1849 (\"A Sanitary Remonstrance\").",
           "studio_audio": "/audio/sources/industrialisation_and_empire/lesson_3_sB.mp3",
-          "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…"
+          "studio_voice_label": "\"A Sanitary Remonstrance\" by 54…",
+          "hinge_question": "How does reading the St Giles residents’ own petition add to middle-class satirical cartoons and official sanitary reports?"
         },
         {
           "letter": "C",
@@ -6167,19 +6188,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–06:00 | Lesson Phase: Forensic Causal Breakdown | Tone Alert: Detailed historical breakdown of the cavalry charge and government repression.",
           "viewing_task": "[01:20] Recall: Who was Henry 'Orator' Hunt, and what was he arguing for at St Peter's Field?\n[03:10] Explain: Why did magistrates deploy the drunken Manchester and Salford Yeomanry cavalry with sabres drawn into the dense crowd?\n[05:15] Challenge: How did the government's response—passing the Six Acts to suppress free speech—demonstrate authoritarian fear of democracy?",
           "model_answer": "Recall: A radical orator campaigning for universal male suffrage, annual parliaments, and repeal of the Corn Laws.\nExplain: Magistrates panicked when the enormous crowd cheered Hunt, ordering cavalry to arrest him; the horses charged into the tightly packed crowd, hacking down civilians with sabres (killing 18 and injuring over 600).\nChallenge: Instead of expressing remorse, the government congratulated the magistrates and passed the Six Acts, outlawing meetings of more than 50 people, taxing newspapers, and speeding up treason trials to crush dissent.",
-          "channel": "timelinesTV"
-        },
-        {
-          "id": "mWucd5tXlqY",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=mWucd5tXlqY",
-          "title": "The Chartists (1838–1848) | Timelines.tv",
-          "duration": "9 mins 35 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 00:45–09:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Traces the People's Charter, mass petitions, and the clash between Moral Force and Physical Force.",
-          "viewing_task": "[02:00] Recall: What were the six key points of the 1838 People's Charter?\n[04:45] Explain: What was the tactical split between William Lovett's 'Moral Force' Chartists and Feargus O'Connor's 'Physical Force' Chartists?\n[07:30] Challenge: Although Parliament rejected all three massive Chartist petitions (1839, 1842, 1848), why can Chartism be called the ultimate foundation of modern British democracy?",
-          "model_answer": "Recall: 1. Universal male suffrage; 2. Secret ballot; 3. No property qualification for MPs; 4. Salaries for MPs; 5. Equal constituencies; 6. Annual parliaments.\nExplain: Moral Force advocates believed peaceful persuasion, petitions, and moral education would win reform; Physical Force advocates argued that if Parliament ignored millions of citizens, armed uprising and general strikes ('sacred month') were justified.\nChallenge: Five of the six points (all except annual parliaments) were eventually enacted into British law over the following century, proving the Chartists designed the blueprint of modern British democratic government.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 2,
+          "moment": "After Block 2"
         }
       ],
       "sources": [
@@ -7835,7 +7846,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–02:20 | Lesson Phase: Constitutional Reform | Tone Alert: Expert archival breakdown of Earl Grey's legislation.",
           "viewing_task": "[00:50] Recall: What was a 'rotten borough', and how many lost their MPs under the 1832 Reform Act?\n[01:30] Explain: How did the 1832 Act enfranchise the new industrial middle class (factory owners, merchants, professionals)?\n[02:10] Challenge: Why did working-class reformers view the 1832 Reform Act as a bitter betrayal?",
           "model_answer": "Recall: Depopulated boroughs with tiny electorates controlled by wealthy landlords; 56 rotten boroughs were abolished.\nExplain: It granted parliamentary seats to booming industrial towns like Manchester, Leeds, and Birmingham, and gave the vote to men owning property worth £10 a year.\nChallenge: The strict £10 property qualification still excluded working-class men whose mass protests had pressured the House of Lords to pass the bill, prompting them to launch the Chartist movement.",
-          "channel": "History Hub"
+          "channel": "History Hub",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "id": "js_Kab5C2xI",
@@ -7859,6 +7872,20 @@ export default {
           "viewing_task": "[03:00] Quick Check: How did railway excursions, the Saturday half-day holiday, and professional football clubs change working-class leisure in late Victorian Britain?\n[11:00] Hinge Question: By 1900, how far had Britain genuinely progressed toward democracy—and who was still excluded from the parliamentary vote?",
           "model_answer": "Quick Check: Cheap third-class rail tickets let factory families visit seaside resorts like Blackpool, while Saturday afternoons off fuelled mass spectator crowds at local football matches and music halls.\nHinge Question: Reform Acts in 1832, 1867, and 1884 expanded the male electorate dramatically, yet 100% of women and roughly 40% of poorer adult men still had no parliamentary vote in 1900.",
           "channel": "BBC / ERA"
+        },
+        {
+          "id": "mWucd5tXlqY",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=mWucd5tXlqY",
+          "title": "The Chartists (1838–1848) | Timelines.tv",
+          "duration": "9 mins 35 secs",
+          "pathway": "Documentary Depth",
+          "teacher_guidance": "Recommended Watch Window: 00:45–09:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Traces the People's Charter, mass petitions, and the clash between Moral Force and Physical Force.",
+          "viewing_task": "[02:00] Recall: What were the six key points of the 1838 People's Charter?\n[04:45] Explain: What was the tactical split between William Lovett's 'Moral Force' Chartists and Feargus O'Connor's 'Physical Force' Chartists?\n[07:30] Challenge: Although Parliament rejected all three massive Chartist petitions (1839, 1842, 1848), why can Chartism be called the ultimate foundation of modern British democracy?",
+          "model_answer": "Recall: 1. Universal male suffrage; 2. Secret ballot; 3. No property qualification for MPs; 4. Salaries for MPs; 5. Equal constituencies; 6. Annual parliaments.\nExplain: Moral Force advocates believed peaceful persuasion, petitions, and moral education would win reform; Physical Force advocates argued that if Parliament ignored millions of citizens, armed uprising and general strikes ('sacred month') were justified.\nChallenge: Five of the six points (all except annual parliaments) were eventually enacted into British law over the following century, proving the Chartists designed the blueprint of modern British democratic government.",
+          "channel": "timelinesTV",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "sources": [

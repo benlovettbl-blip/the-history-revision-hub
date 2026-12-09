@@ -225,13 +225,14 @@
               "date": "c. AD 450–600 site / AD 731 text",
               "context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from.",
               "source_context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
-              "question_badge": "WEST STOW & BEDE (AD 731)",
-              "question": "Compare the West Stow house with Bede's words in Source A. Which three peoples crossed the sea, and how were their homes built?",
-              "model_answer": "Bede records that the Angles, Saxons, and Jutes sailed across to settle Kent, Wessex, Mercia, East Anglia, and Northumbria, and the West Stow house shows they built rectangular timber and wattle-and-daub homes with steep thatched roofs.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the modern visitors beside this rebuilt plank house. Why must we be careful using a modern copy and Bede’s AD 731 book?",
+              "model_answer": "This house is a modern copy built from old post-holes, not a real 5th-century home. Bede also wrote his book in AD 731, long after the first settlers arrived.",
               "text": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"<br><br><strong>In plain words:</strong> The monk Bede explains that three seafaring peoples — the Angles, Saxons, and Jutes — sailed across the North Sea to settle new kingdoms across Britain.",
               "provenance": "Reconstructed Anglo-Saxon sunken-featured weaving house at West Stow, Suffolk, paired with Venerable Bede, History of the English Church and People of the English Nation, Book I, Chapter 15 (AD 731), translated by J. A. Giles (London: Henry G. Bohn, 1847 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sA.mp3",
-              "studio_voice_label": "Reconstructed Anglo-Saxon Villag…"
+              "studio_voice_label": "Reconstructed Anglo-Saxon Villag…",
+              "image_alt": "Reconstructed Anglo-Saxon timber plank house at West Stow with a steep thatched roof, woven wattle fence by a low side extension, and modern visitors at the right."
             }
           ]
         },
@@ -254,17 +255,18 @@
               "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
               "title": "Source B: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
-              "caption": "Round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
+              "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
               "author": "Early Anglo-Saxon Master Metalworker",
               "date": "6th Century AD",
               "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
               "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source B prove that early Anglo-Saxon villagers were more than just rough warriors?",
-              "question_badge": "GILT-BRONZE DRESS BROOCH",
-              "question": "Look closely at the patterns and shiny gold coating on Source B. What two jobs did this brooch do for an Anglo-Saxon woman?",
-              "model_answer": "Source B did a practical job pinning heavy woollen dresses neatly at the shoulder, and a proud display job gleaming in firelight to show skilled metalwork and wealth.",
+              "question_badge": "Source Inference",
+              "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
+              "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
               "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sB.mp3",
-              "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…"
+              "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
+              "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
             }
           ]
         },
@@ -292,12 +294,13 @@
               "date": "6th Century AD",
               "context": "Shaped from hot melted glass with hollow \"claws\", these cups had tiny unsteady bases so warriors inside a cyning’s timber hall had to drink their honey mead in one big toast!",
               "source_context": "Shaped from hot melted glass with hollow \"claws\", these cups had tiny unsteady bases so warriors inside a cyning’s timber hall had to drink their honey mead in one big toast! **Hinge Question:** Why was sharing honey mead from fragile glass claw beakers so important to an Anglo-Saxon cyning (king)?",
-              "question_badge": "GLASS MEAD-HALL TREASURE",
-              "question": "Inspect the glass claws and tiny base on Source C. Who used this cup, and what does it show about mead-hall feasts?",
-              "model_answer": "Only a rich cyning (king) or noble warrior could afford fragile blown glass like Source C, and passing it around a warm timber mead hall built loyalty between a ruler and his fighters.",
+              "question_badge": "Historical Significance",
+              "question": "Look at the hollow glass claws and tiny base on Source C. Who used this cup, and what does it show about feasts?",
+              "model_answer": "Only a rich cyning (king) or noble could afford such fragile blown glass. Sharing mead in a warm hall built strong loyalty with warriors.",
               "text": "Artefact note: Blown from thin olive-green and amber glass, this tall drinking vessel has fine horizontal glass threads wrapped around its flared rim. Two rows of dark hollow glass claws curve down the sides toward a tiny, narrow foot at the base.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sC.mp3",
-              "studio_voice_label": "Anglo-Saxon Glass Claw Beaker fo…"
+              "studio_voice_label": "Anglo-Saxon Glass Claw Beaker fo…",
+              "image_alt": "Tall olive-green and amber Anglo-Saxon blown-glass claw beaker on a museum mount, decorated with horizontal glass threads, two rows of hollow glass claws, and a tiny rounded foot."
             }
           ]
         }
@@ -316,13 +319,14 @@
           "date": "c. AD 450–600 site / AD 731 text",
           "context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from.",
           "source_context": "Archaeologists at West Stow in Suffolk dug up dark post-holes and sunken workshop pits holding loom weights, while the monk Bede recorded in AD 731 where the settlers came from. **Hinge Question:** Why did early Anglo-Saxon families prefer building timber and thatch villages beside rivers instead of living inside crumbling Roman stone towns?",
-          "question_badge": "WEST STOW & BEDE (AD 731)",
-          "question": "Compare the West Stow house with Bede's words in Source A. Which three peoples crossed the sea, and how were their homes built?",
-          "model_answer": "Bede records that the Angles, Saxons, and Jutes sailed across to settle Kent, Wessex, Mercia, East Anglia, and Northumbria, and the West Stow house shows they built rectangular timber and wattle-and-daub homes with steep thatched roofs.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the modern visitors beside this rebuilt plank house. Why must we be careful using a modern copy and Bede’s AD 731 book?",
+          "model_answer": "This house is a modern copy built from old post-holes, not a real 5th-century home. Bede also wrote his book in AD 731, long after the first settlers arrived.",
           "text": "Venerable Bede (AD 731): \"Those who came over were of the three most powerful nations of Germany — Saxons, Angles, and Jutes. From the Jutes are descended the people of Kent [...] From the Angles [...] Mercians, all the race of the Northumbrians.\"<br><br><strong>In plain words:</strong> The monk Bede explains that three seafaring peoples — the Angles, Saxons, and Jutes — sailed across the North Sea to settle new kingdoms across Britain.",
           "provenance": "Reconstructed Anglo-Saxon sunken-featured weaving house at West Stow, Suffolk, paired with Venerable Bede, History of the English Church and People of the English Nation, Book I, Chapter 15 (AD 731), translated by J. A. Giles (London: Henry G. Bohn, 1847 — Public Domain).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sA.mp3",
-          "studio_voice_label": "Reconstructed Anglo-Saxon Villag…"
+          "studio_voice_label": "Reconstructed Anglo-Saxon Villag…",
+          "image_alt": "Reconstructed Anglo-Saxon timber plank house at West Stow with a steep thatched roof, woven wattle fence by a low side extension, and modern visitors at the right."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l1_src_b",
@@ -332,17 +336,18 @@
           "src": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/anglo_saxon_saucer_brooch.jpg",
           "title": "Source B: Gilt-Bronze Anglo-Saxon Saucer Brooch (6th Century AD)",
-          "caption": "Round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
+          "caption": "Broken crescent-shaped fragment of a round gold-coated bronze Anglo-Saxon saucer brooch carved with spiral patterns, worn in pairs at the shoulders to fasten a woollen dress.",
           "author": "Early Anglo-Saxon Master Metalworker",
           "date": "6th Century AD",
           "context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold.",
           "source_context": "Anglo-Saxon clothes had no zips or buttons, so women pinned thick woven woollen dresses at each shoulder using pairs of shiny bronze saucer brooches coated in thin gold. **Hinge Question:** How does a gilded saucer brooch like Source B prove that early Anglo-Saxon villagers were more than just rough warriors?",
-          "question_badge": "GILT-BRONZE DRESS BROOCH",
-          "question": "Look closely at the patterns and shiny gold coating on Source B. What two jobs did this brooch do for an Anglo-Saxon woman?",
-          "model_answer": "Source B did a practical job pinning heavy woollen dresses neatly at the shoulder, and a proud display job gleaming in firelight to show skilled metalwork and wealth.",
+          "question_badge": "Source Inference",
+          "question": "Look at the shiny gold spiral patterns on this brooch piece. What two jobs did it do for an Anglo-Saxon woman?",
+          "model_answer": "First, it pinned heavy woollen dresses tightly at the shoulder. Second, its shiny gold patterns showed off the wearer’s wealth and skilled craft.",
           "text": "Artefact note: Photographed from both sides above a millimetre scale, this crescent-shaped bronze brooch fragment shows a smooth curved back on the left. On the right, bright gold coating gleams across a beaded rim, a raised four-sided frame, and deep spiral grooves.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sB.mp3",
-          "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…"
+          "studio_voice_label": "Gilt-Bronze Anglo-Saxon Saucer B…",
+          "image_alt": "Split photograph of a broken crescent-shaped gilt-bronze Anglo-Saxon saucer brooch fragment above a millimetre scale bar, showing the plain reverse on the left and gold spiral carvings on the right."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l1_src_c",
@@ -357,12 +362,13 @@
           "date": "6th Century AD",
           "context": "Shaped from hot melted glass with hollow \"claws\", these cups had tiny unsteady bases so warriors inside a cyning’s timber hall had to drink their honey mead in one big toast!",
           "source_context": "Shaped from hot melted glass with hollow \"claws\", these cups had tiny unsteady bases so warriors inside a cyning’s timber hall had to drink their honey mead in one big toast! **Hinge Question:** Why was sharing honey mead from fragile glass claw beakers so important to an Anglo-Saxon cyning (king)?",
-          "question_badge": "GLASS MEAD-HALL TREASURE",
-          "question": "Inspect the glass claws and tiny base on Source C. Who used this cup, and what does it show about mead-hall feasts?",
-          "model_answer": "Only a rich cyning (king) or noble warrior could afford fragile blown glass like Source C, and passing it around a warm timber mead hall built loyalty between a ruler and his fighters.",
+          "question_badge": "Historical Significance",
+          "question": "Look at the hollow glass claws and tiny base on Source C. Who used this cup, and what does it show about feasts?",
+          "model_answer": "Only a rich cyning (king) or noble could afford such fragile blown glass. Sharing mead in a warm hall built strong loyalty with warriors.",
           "text": "Artefact note: Blown from thin olive-green and amber glass, this tall drinking vessel has fine horizontal glass threads wrapped around its flared rim. Two rows of dark hollow glass claws curve down the sides toward a tiny, narrow foot at the base.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_1_sC.mp3",
-          "studio_voice_label": "Anglo-Saxon Glass Claw Beaker fo…"
+          "studio_voice_label": "Anglo-Saxon Glass Claw Beaker fo…",
+          "image_alt": "Tall olive-green and amber Anglo-Saxon blown-glass claw beaker on a museum mount, decorated with horizontal glass threads, two rows of hollow glass claws, and a tiny rounded foot."
         }
       ],
       "causal_domino_spine": {
@@ -1211,17 +1217,18 @@
               "src": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg",
               "title": "Source A: The Iconic Iron-and-Bronze Sutton Hoo Helmet (Buried c. AD 625)",
-              "caption": "Iron-and-bronze Anglo-Saxon war helmet from Mound 1 at Sutton Hoo, decorated with dancing warriors, boar-tipped eyebrows, and a flying dragon nose-guard.",
+              "caption": "Modern replica of the iron-and-bronze Anglo-Saxon war helmet from Mound 1 at Sutton Hoo, decorated with stamped warriors, boar-tipped eyebrows, and a dragon nose-guard.",
               "author": "Master Royal East Anglian Armourer",
               "date": "c. AD 625 (Excavated 1939)",
               "context": "Shattered into over 500 rusted pieces when the burial chamber roof collapsed at Sutton Hoo (c. AD 625), this royal helmet was pieced back together like a 3D jigsaw.",
               "source_context": "Shattered into over 500 rusted pieces when the burial chamber roof collapsed at Sutton Hoo (c. AD 625), this royal helmet was pieced back together like a 3D jigsaw. **Hinge Question:** How does the Sutton Hoo helmet overturn the old myth that the centuries after Rome left were a \"Dark Age\" of clumsy craftsmanship?",
-              "question_badge": "SUTTON HOO ROYAL HELMET",
-              "question": "Look closely at the eyebrows and nose-guard on Source A. What hidden animals can you spot, and what did this helmet show?",
-              "model_answer": "Source A hides a gilded flying dragon forming the nose-bridge, moustache, and eyebrows, which end in tiny boar heads! Wearing such dazzling armour proved this ruler — likely King Raedwald — was a rich, powerful king.",
+              "question_badge": "Source Inference",
+              "question": "Spot those silver stamped panels across both cheek-guards. Why show tiny warriors carrying spears upon a king’s war helmet?",
+              "model_answer": "The stamped figures carry spears and shields in battle or ritual dances. Showing fearless warriors on shining armour proved the king was mighty.",
               "text": "Artefact note: Shining silvered panels stamped with warrior scenes and braided knotwork cover the dome and hinged cheek-guards of this full-face helmet. Tiny square red garnets line two arched golden eyebrows beside a gilded nose-guard and engraved moustache plate.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sA.mp3",
-              "studio_voice_label": "The Iconic Iron-and-Bronze Sutto…"
+              "studio_voice_label": "The Iconic Iron-and-Bronze Sutto…",
+              "image_alt": "Modern replica of the Sutton Hoo helmet resting on fur, showing silvered warrior panels, red garnet-lined golden eyebrows, and a gilded dragon nose-guard and moustache plate."
             }
           ]
         },
@@ -1249,13 +1256,14 @@
               "date": "c. AD 715–731",
               "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
               "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
-              "question_badge": "LINDISFARNE GOSPELS & BEDE",
-              "question": "Look at Source B and read Bede's words. How did Christian monks and nuns transform reading, art, and history-writing in Britain?",
-              "model_answer": "Christian monasteries brought Latin reading, schools, and book-making on calfskin vellum to Britain, creating painted masterpieces like the Lindisfarne Gospels and Bede’s first English history book.",
+              "question_badge": "Historical Significance",
+              "question": "Look at the tiny birds and bright cross patterns in Source B. How did monasteries change books, art, and learning in Britain?",
+              "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
               "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
               "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sB.mp3",
-              "studio_voice_label": "Illuminated Carpet Page from the…"
+              "studio_voice_label": "Illuminated Carpet Page from the…",
+              "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
             }
           ]
         },
@@ -1283,12 +1291,13 @@
               "date": "c. AD 680–720",
               "context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes!",
               "source_context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
-              "question_badge": "RUNES & CHRISTIAN CROSS",
-              "question": "Examine the tall stone cross in Source C. Why did sculptors carve both Christian scenes and Old English runes on one monument?",
-              "model_answer": "Most villagers could not read Latin books inside monasteries, so tall outdoor crosses told Christian stories in stone while using familiar Old English runes local people already knew.",
+              "question_badge": "Change & Continuity",
+              "question": "Look at the carved stone figures and straight runes in Source C. Why put Christian scenes and Old English runes together?",
+              "model_answer": "Most villagers could not read Latin books inside monasteries. Carving Christian stories beside familiar Old English runes helped local people understand the new faith.",
               "text": "Artefact note: Rising over four metres tall beside a Cumbria stone church and smaller gravestones, this weathered sandstone shaft stands outdoors in all weathers. Three deep arched niches hold carved robed figures separated by rectangular panels of straight-lined Old English runes.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sC.mp3",
-              "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…"
+              "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…",
+              "image_alt": "Black-and-white photograph of the tall weathered sandstone Bewcastle Cross shaft in a Cumbria churchyard, showing three arched niches with carved figures and rectangular panels of Old English runes."
             }
           ]
         }
@@ -1302,17 +1311,18 @@
           "src": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_helmet_closeup.jpg",
           "title": "Source A: The Iconic Iron-and-Bronze Sutton Hoo Helmet (Buried c. AD 625)",
-          "caption": "Iron-and-bronze Anglo-Saxon war helmet from Mound 1 at Sutton Hoo, decorated with dancing warriors, boar-tipped eyebrows, and a flying dragon nose-guard.",
+          "caption": "Modern replica of the iron-and-bronze Anglo-Saxon war helmet from Mound 1 at Sutton Hoo, decorated with stamped warriors, boar-tipped eyebrows, and a dragon nose-guard.",
           "author": "Master Royal East Anglian Armourer",
           "date": "c. AD 625 (Excavated 1939)",
           "context": "Shattered into over 500 rusted pieces when the burial chamber roof collapsed at Sutton Hoo (c. AD 625), this royal helmet was pieced back together like a 3D jigsaw.",
           "source_context": "Shattered into over 500 rusted pieces when the burial chamber roof collapsed at Sutton Hoo (c. AD 625), this royal helmet was pieced back together like a 3D jigsaw. **Hinge Question:** How does the Sutton Hoo helmet overturn the old myth that the centuries after Rome left were a \"Dark Age\" of clumsy craftsmanship?",
-          "question_badge": "SUTTON HOO ROYAL HELMET",
-          "question": "Look closely at the eyebrows and nose-guard on Source A. What hidden animals can you spot, and what did this helmet show?",
-          "model_answer": "Source A hides a gilded flying dragon forming the nose-bridge, moustache, and eyebrows, which end in tiny boar heads! Wearing such dazzling armour proved this ruler — likely King Raedwald — was a rich, powerful king.",
+          "question_badge": "Source Inference",
+          "question": "Spot those silver stamped panels across both cheek-guards. Why show tiny warriors carrying spears upon a king’s war helmet?",
+          "model_answer": "The stamped figures carry spears and shields in battle or ritual dances. Showing fearless warriors on shining armour proved the king was mighty.",
           "text": "Artefact note: Shining silvered panels stamped with warrior scenes and braided knotwork cover the dome and hinged cheek-guards of this full-face helmet. Tiny square red garnets line two arched golden eyebrows beside a gilded nose-guard and engraved moustache plate.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sA.mp3",
-          "studio_voice_label": "The Iconic Iron-and-Bronze Sutto…"
+          "studio_voice_label": "The Iconic Iron-and-Bronze Sutto…",
+          "image_alt": "Modern replica of the Sutton Hoo helmet resting on fur, showing silvered warrior panels, red garnet-lined golden eyebrows, and a gilded dragon nose-guard and moustache plate."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l2_src_b",
@@ -1327,13 +1337,14 @@
           "date": "c. AD 715–731",
           "context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God.",
           "source_context": "Working by daylight on windswept Lindisfarne, artist-monk Eadfrith prepared over 250 calfskins and painted tiny twisting birds and hounds to honour God. **Hinge Question:** How did Christian monasteries change who could read, write, and record history in Anglo-Saxon Britain?",
-          "question_badge": "LINDISFARNE GOSPELS & BEDE",
-          "question": "Look at Source B and read Bede's words. How did Christian monks and nuns transform reading, art, and history-writing in Britain?",
-          "model_answer": "Christian monasteries brought Latin reading, schools, and book-making on calfskin vellum to Britain, creating painted masterpieces like the Lindisfarne Gospels and Bede’s first English history book.",
+          "question_badge": "Historical Significance",
+          "question": "Look at the tiny birds and bright cross patterns in Source B. How did monasteries change books, art, and learning in Britain?",
+          "model_answer": "Monks painted rich books like the Lindisfarne Gospels on calfskin vellum. Monasteries also built schools where people learned Latin reading and wrote history.",
           "text": "Venerable Bede (AD 731): \"I have spent all the remainder of my life in this monastery [...] and amidst the daily care of singing in the church, I always took delight in learning, teaching, and writing.\"<br><br><strong>In plain words:</strong> Bede says he lived happily inside Jarrow Monastery from boyhood, spending every day singing in church, studying, teaching pupils, and writing history books.",
           "provenance": "Cross-carpet folio from the Lindisfarne Gospels (British Library Cotton MS Nero D.IV, c. AD 715), paired with Venerable Bede, History of the English Church and People of the English Nation, Book V, Chapter 24 (AD 731), translated by J. A. Giles (1847 — Public Domain).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sB.mp3",
-          "studio_voice_label": "Illuminated Carpet Page from the…"
+          "studio_voice_label": "Illuminated Carpet Page from the…",
+          "image_alt": "Illuminated cross-carpet page from the Lindisfarne Gospels painted on vellum with bright geometric knotwork, a central cross, and borders of intertwined birds and corner beasts."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l2_src_c",
@@ -1348,12 +1359,13 @@
           "date": "c. AD 680–720",
           "context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes!",
           "source_context": "Before every village had a stone church, northern sculptors raised tall stone crosses outdoors as preaching landmarks — carving Christian scenes beside Old English runes! **Hinge Question:** Why did Anglo-Saxon stone carvers put Old English runes AND Christian figures together on the very same monument?",
-          "question_badge": "RUNES & CHRISTIAN CROSS",
-          "question": "Examine the tall stone cross in Source C. Why did sculptors carve both Christian scenes and Old English runes on one monument?",
-          "model_answer": "Most villagers could not read Latin books inside monasteries, so tall outdoor crosses told Christian stories in stone while using familiar Old English runes local people already knew.",
+          "question_badge": "Change & Continuity",
+          "question": "Look at the carved stone figures and straight runes in Source C. Why put Christian scenes and Old English runes together?",
+          "model_answer": "Most villagers could not read Latin books inside monasteries. Carving Christian stories beside familiar Old English runes helped local people understand the new faith.",
           "text": "Artefact note: Rising over four metres tall beside a Cumbria stone church and smaller gravestones, this weathered sandstone shaft stands outdoors in all weathers. Three deep arched niches hold carved robed figures separated by rectangular panels of straight-lined Old English runes.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_2_sC.mp3",
-          "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…"
+          "studio_voice_label": "Carved Anglo-Saxon Stone High Cr…",
+          "image_alt": "Black-and-white photograph of the tall weathered sandstone Bewcastle Cross shaft in a Cumbria churchyard, showing three arched niches with carved figures and rectangular panels of Old English runes."
         }
       ],
       "causal_domino_spine": {
@@ -2186,13 +2198,14 @@
               "date": "AD 793 text / c. AD 890 ship",
               "context": "Carrying over thirty warriors in less than a metre of water, longships like the Gokstad ship let Norse raiders cross the North Sea and beach straight onto Holy Island.",
               "source_context": "Carrying over thirty warriors in less than a metre of water, longships like the Gokstad ship let Norse raiders cross the North Sea and beach straight onto Holy Island. **Hinge Question:** Why must historians remember WHO wrote the Anglo-Saxon Chronicle when judging what the Vikings were really like?",
-              "question_badge": "GOKSTAD SHIP & AD 793 CHRONICLE",
-              "question": "Compare the oak longship and AD 793 chronicle in Source A. How did longships aid raids, and why call Vikings \"heathen men\"?",
-              "model_answer": "Source A’s low oak longship could sail fast across open sea and land straight on Lindisfarne’s sandy beach. Because Christian monks wrote the Chronicle after being attacked, they called non-Christian Vikings \"heathen men\".",
+              "question_badge": "Author’s Purpose",
+              "question": "Read about flashing lightning and fiery dragons above Northumbria. Why might frightened monks include scary sky signs here?",
+              "model_answer": "Monks believed frightening storms and dragons were signs from God warning of danger. Writing this drama showed how shocking the sudden AD 793 attack felt.",
               "text": "Anglo-Saxon Chronicle (AD 793): \"Here terrible portents came over the land of Northumbria [...] immense flashes of lightning, and fiery dragons were seen flying in the air [...] and the ravaging of heathen men miserably destroyed God's church at Lindisfarne.\"<br><br><strong>In plain words:</strong> Shocked monks wrote that scary storms filled the sky right before non-Christian Viking raiders suddenly landed and looted Lindisfarne church in AD 793.",
               "provenance": "The 9th-century Gokstad oak longship (Oslo, Norway), paired with The Anglo-Saxon Chronicle entry for AD 793 (Public Domain translation after Rev. James Ingram, 1823, and J. A. Giles, 1847).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sA.mp3",
-              "studio_voice_label": "9th-Century Gokstad Oak Longship…"
+              "studio_voice_label": "9th-Century Gokstad Oak Longship…",
+              "image_alt": "The dark oak Gokstad Viking longship displayed in a museum hall, showing its high curved prow, overlapping clinker planks, internal ribs, and oar ports."
             }
           ]
         },
@@ -2220,12 +2233,13 @@
               "date": "9th Century AD",
               "context": "Carved on Holy Island within decades of the first raids, one side shows Christian prayers while this side freezes a line of warriors marching with axes and swords!",
               "source_context": "Carved on Holy Island within decades of the first raids, one side shows Christian prayers while this side freezes a line of warriors marching with axes and swords! **Hinge Question:** Notice closely: are the warriors carved on the Lindisfarne Stone wearing horned helmets, or is that a modern myth?",
-              "question_badge": "9TH-CENTURY RAIDER CARVING",
-              "question": "Look at the seven carved warriors on Source B. What weapons do they carry, and what modern helmet myth is missing?",
-              "model_answer": "Source B shows warriors raising heavy battle-axes and broadswords overhead, and proves real Vikings did NOT wear horned helmets — horns were invented for 19th-century stage costumes!",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the seven marching figures in Source B. What weapons do they raise, and why does this stone bust the horned-helmet myth?",
+              "model_answer": "They raise heavy battle-axes and broadswords, and every head is smooth and hornless. This real 9th-century carving disproves horned helmets invented for modern costumes.",
               "text": "Artefact note: Carved in deep relief across a round-topped pale sandstone slab, seven marching figures stride forward in a tight single line. Each figure wears a ridged knee-length tunic and raises heavy weapons high above a smooth, rounded head.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sB.mp3",
-              "studio_voice_label": "Carved 9th-Century Lindisfarne \"…"
+              "studio_voice_label": "Carved 9th-Century Lindisfarne \"…",
+              "image_alt": "Round-topped pale sandstone carving from Lindisfarne showing seven warriors in ridged tunics marching left and raising battle-axes and swords above smooth hornless heads."
             }
           ]
         },
@@ -2247,18 +2261,19 @@
               "type": "artefact",
               "src": "/units/ks2_anglo_saxons_vikings/assets/viking_sword_and_axe.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/viking_sword_and_axe.jpg",
-              "title": "Source C: Forged Viking Iron Broadsword & Bearded Battle-Axe (9th–10th Century AD)",
-              "caption": "Double-edged Viking iron broadsword beside a broad-bladed iron battle-axe — weapons carried by Norse warriors from coastal raids to the Great Heathen Army.",
+              "title": "Source C: Decorated Viking Sword Hilt with Silver Wire & Copper-Inlaid Beasts (9th–10th Century AD)",
+              "caption": "Close-up of a Viking sword hilt with a five-lobed pommel, braided silver wire, and coiled copper-red animal patterns inlaid into the guard.",
               "author": "Scandinavian Master Weaponsmiths",
               "date": "9th–10th Century AD",
               "context": "Forging a strong iron sword took weeks of skilled smithing so swords belonged to rich leaders, while sturdy iron battle-axes and spears armed ordinary Viking crewmen.",
               "source_context": "Forging a strong iron sword took weeks of skilled smithing so swords belonged to rich leaders, while sturdy iron battle-axes and spears armed ordinary Viking crewmen. **Hinge Question:** Why were isolated monasteries with unarmed monks helpless when warriors carrying weapons like Source C leaped ashore?",
-              "question_badge": "FORGED SWORD & BATTLE-AXE",
-              "question": "Examine the iron sword and axe in Source C. Why were weapons both deadly battle tools and prized Viking family treasures?",
-              "model_answer": "Forging a strong double-edged sword took huge skill and expense, so fine swords were given proud nicknames and passed down in families while iron axes split wooden shields in battle.",
+              "question_badge": "Historical Significance",
+              "question": "Look closely at the silver wire and animal patterns on this sword hilt. Why was a sword both a weapon and a treasure?",
+              "model_answer": "Forging a sword took weeks of skilled work, so only rich leaders owned one. Families gave fine swords proud names and passed them down.",
               "text": "Artefact note: Seen in close-up, this polished Viking sword hilt features a five-lobed metal pommel split into neat sections by braided silver wire. Below it, coiled copper-red animal patterns gleam along the curved guard above a wire-wrapped grip.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sC.mp3",
-              "studio_voice_label": "Forged Viking Iron Broadsword &…"
+              "studio_voice_label": "Forged Viking Iron Broadsword &…",
+              "image_alt": "Close-up photograph of a Viking sword hilt against a black background, showing a five-lobed pommel with braided silver wire and copper-red animal patterns on the curved guard."
             }
           ]
         }
@@ -2277,13 +2292,14 @@
           "date": "AD 793 text / c. AD 890 ship",
           "context": "Carrying over thirty warriors in less than a metre of water, longships like the Gokstad ship let Norse raiders cross the North Sea and beach straight onto Holy Island.",
           "source_context": "Carrying over thirty warriors in less than a metre of water, longships like the Gokstad ship let Norse raiders cross the North Sea and beach straight onto Holy Island. **Hinge Question:** Why must historians remember WHO wrote the Anglo-Saxon Chronicle when judging what the Vikings were really like?",
-          "question_badge": "GOKSTAD SHIP & AD 793 CHRONICLE",
-          "question": "Compare the oak longship and AD 793 chronicle in Source A. How did longships aid raids, and why call Vikings \"heathen men\"?",
-          "model_answer": "Source A’s low oak longship could sail fast across open sea and land straight on Lindisfarne’s sandy beach. Because Christian monks wrote the Chronicle after being attacked, they called non-Christian Vikings \"heathen men\".",
+          "question_badge": "Author’s Purpose",
+          "question": "Read about flashing lightning and fiery dragons above Northumbria. Why might frightened monks include scary sky signs here?",
+          "model_answer": "Monks believed frightening storms and dragons were signs from God warning of danger. Writing this drama showed how shocking the sudden AD 793 attack felt.",
           "text": "Anglo-Saxon Chronicle (AD 793): \"Here terrible portents came over the land of Northumbria [...] immense flashes of lightning, and fiery dragons were seen flying in the air [...] and the ravaging of heathen men miserably destroyed God's church at Lindisfarne.\"<br><br><strong>In plain words:</strong> Shocked monks wrote that scary storms filled the sky right before non-Christian Viking raiders suddenly landed and looted Lindisfarne church in AD 793.",
           "provenance": "The 9th-century Gokstad oak longship (Oslo, Norway), paired with The Anglo-Saxon Chronicle entry for AD 793 (Public Domain translation after Rev. James Ingram, 1823, and J. A. Giles, 1847).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sA.mp3",
-          "studio_voice_label": "9th-Century Gokstad Oak Longship…"
+          "studio_voice_label": "9th-Century Gokstad Oak Longship…",
+          "image_alt": "The dark oak Gokstad Viking longship displayed in a museum hall, showing its high curved prow, overlapping clinker planks, internal ribs, and oar ports."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l3_src_b",
@@ -2298,12 +2314,13 @@
           "date": "9th Century AD",
           "context": "Carved on Holy Island within decades of the first raids, one side shows Christian prayers while this side freezes a line of warriors marching with axes and swords!",
           "source_context": "Carved on Holy Island within decades of the first raids, one side shows Christian prayers while this side freezes a line of warriors marching with axes and swords! **Hinge Question:** Notice closely: are the warriors carved on the Lindisfarne Stone wearing horned helmets, or is that a modern myth?",
-          "question_badge": "9TH-CENTURY RAIDER CARVING",
-          "question": "Look at the seven carved warriors on Source B. What weapons do they carry, and what modern helmet myth is missing?",
-          "model_answer": "Source B shows warriors raising heavy battle-axes and broadswords overhead, and proves real Vikings did NOT wear horned helmets — horns were invented for 19th-century stage costumes!",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the seven marching figures in Source B. What weapons do they raise, and why does this stone bust the horned-helmet myth?",
+          "model_answer": "They raise heavy battle-axes and broadswords, and every head is smooth and hornless. This real 9th-century carving disproves horned helmets invented for modern costumes.",
           "text": "Artefact note: Carved in deep relief across a round-topped pale sandstone slab, seven marching figures stride forward in a tight single line. Each figure wears a ridged knee-length tunic and raises heavy weapons high above a smooth, rounded head.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sB.mp3",
-          "studio_voice_label": "Carved 9th-Century Lindisfarne \"…"
+          "studio_voice_label": "Carved 9th-Century Lindisfarne \"…",
+          "image_alt": "Round-topped pale sandstone carving from Lindisfarne showing seven warriors in ridged tunics marching left and raising battle-axes and swords above smooth hornless heads."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l3_src_c",
@@ -2312,18 +2329,19 @@
           "type": "artefact",
           "src": "/units/ks2_anglo_saxons_vikings/assets/viking_sword_and_axe.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/viking_sword_and_axe.jpg",
-          "title": "Source C: Forged Viking Iron Broadsword & Bearded Battle-Axe (9th–10th Century AD)",
-          "caption": "Double-edged Viking iron broadsword beside a broad-bladed iron battle-axe — weapons carried by Norse warriors from coastal raids to the Great Heathen Army.",
+          "title": "Source C: Decorated Viking Sword Hilt with Silver Wire & Copper-Inlaid Beasts (9th–10th Century AD)",
+          "caption": "Close-up of a Viking sword hilt with a five-lobed pommel, braided silver wire, and coiled copper-red animal patterns inlaid into the guard.",
           "author": "Scandinavian Master Weaponsmiths",
           "date": "9th–10th Century AD",
           "context": "Forging a strong iron sword took weeks of skilled smithing so swords belonged to rich leaders, while sturdy iron battle-axes and spears armed ordinary Viking crewmen.",
           "source_context": "Forging a strong iron sword took weeks of skilled smithing so swords belonged to rich leaders, while sturdy iron battle-axes and spears armed ordinary Viking crewmen. **Hinge Question:** Why were isolated monasteries with unarmed monks helpless when warriors carrying weapons like Source C leaped ashore?",
-          "question_badge": "FORGED SWORD & BATTLE-AXE",
-          "question": "Examine the iron sword and axe in Source C. Why were weapons both deadly battle tools and prized Viking family treasures?",
-          "model_answer": "Forging a strong double-edged sword took huge skill and expense, so fine swords were given proud nicknames and passed down in families while iron axes split wooden shields in battle.",
+          "question_badge": "Historical Significance",
+          "question": "Look closely at the silver wire and animal patterns on this sword hilt. Why was a sword both a weapon and a treasure?",
+          "model_answer": "Forging a sword took weeks of skilled work, so only rich leaders owned one. Families gave fine swords proud names and passed them down.",
           "text": "Artefact note: Seen in close-up, this polished Viking sword hilt features a five-lobed metal pommel split into neat sections by braided silver wire. Below it, coiled copper-red animal patterns gleam along the curved guard above a wire-wrapped grip.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_3_sC.mp3",
-          "studio_voice_label": "Forged Viking Iron Broadsword &…"
+          "studio_voice_label": "Forged Viking Iron Broadsword &…",
+          "image_alt": "Close-up photograph of a Viking sword hilt against a black background, showing a five-lobed pommel with braided silver wire and copper-red animal patterns on the curved guard."
         }
       ],
       "causal_domino_spine": {
@@ -2972,7 +2990,7 @@
         ],
         "source_context": {
           "Source A": "Found in Somerset just four miles from Alfred’s marsh refuge at Athelney, this gold and crystal handle held a wooden reading pointer sent with Old English books to bishops. **Hinge Question:** Why would a warrior king fighting off Viking invasions spend gold making reading pointers and translating books into Old English?",
-          "Source B": "Earlier Wessex rulers called themselves only \"King of the West Saxons\", until Alfred recaptured London in AD 886 and minted pennies as \"King of the English\". **Hinge Question:** Why was stamping \"REX ANGLO[RUM]\" (\"King of the English\") onto everyday silver pennies such a clever way for Alfred to unite Anglo-Saxons?",
+          "Source B": "Stamped in four bold lines inside a beaded ring, this silver penny literally reads \"+ AELFRED REX SAXONUM\" (\"Alfred, King of the Saxons\") — before Alfred later united Mercians and West Saxons after recapturing London in AD 886. **Hinge Question:** Why was stamping a king’s name and title onto everyday silver pennies such a clever way for Alfred to show authority across his kingdom?",
           "Source C": "In the AD 890s, Wessex scribes wrote a year-by-year history in Old English — the Anglo-Saxon Chronicle — so Alfred’s survival at Athelney and victory at Edington would be remembered. **Hinge Question:** Why do historians value the Anglo-Saxon Chronicle so highly, while still remembering that it was written inside King Alfred’s own kingdom of Wessex?"
         },
         "delivery_plan": {
@@ -3155,18 +3173,19 @@
               "src": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",
               "title": "Source A: The Gold, Enamel & Rock-Crystal Alfred Jewel (c. AD 880s, Ashmolean Museum)",
-              "caption": "The teardrop-shaped gold, enamel, and rock-crystal Alfred Jewel found near Athelney in Somerset, inscribed \"+ AELFRED MEC HEHT GEWYRCAN\".",
+              "caption": "Black-and-white drawing of the teardrop-shaped gold, enamel, and rock-crystal Alfred Jewel found near Athelney in Somerset, inscribed \"+ AELFRED MEC HEHT GEWYRCAN\".",
               "author": "Royal West Saxon Goldsmith & King Alfred (c. AD 890)",
               "date": "c. AD 880s–890s",
               "context": "Found in Somerset just four miles from Alfred’s marsh refuge at Athelney, this gold and crystal handle held a wooden reading pointer sent with Old English books to bishops.",
               "source_context": "Found in Somerset just four miles from Alfred’s marsh refuge at Athelney, this gold and crystal handle held a wooden reading pointer sent with Old English books to bishops. **Hinge Question:** Why would a warrior king fighting off Viking invasions spend gold making reading pointers and translating books into Old English?",
-              "question_badge": "ALFRED ORDERED ME TO BE MADE",
-              "question": "Look closely at Source A and its Old English words. What does the Alfred Jewel prove mattered to Alfred besides winning battles?",
-              "model_answer": "Source A is inscribed \"Alfred ordered me to be made\" and held a wooden pointer for following lines in books, proving Alfred cared deeply about schools, reading, and translating wisdom into Old English.",
+              "question_badge": "Author’s Purpose",
+              "question": "Spot the hollow tube at the top of the jewel and read Alfred’s Preface. How was this object used with books?",
+              "model_answer": "A thin wooden rod fitted into the top tube to make a reading pointer. King Alfred sent these pointers with books translated into Old English.",
               "text": "Alfred Jewel & King Alfred's Preface (c. AD 890): \"+ AELFRED MEC HEHT GEWYRCAN [Alfred ordered me to be made].\" — \"We should turn certain books which are most needful for all men to know into the language that we can all understand.\"<br><br><strong>In plain words:</strong> The gold frame says King Alfred ordered this crystal reading pointer made, and his letter explains why he translated important Latin books into everyday Old English.",
               "provenance": "The Alfred Jewel (Ashmolean Museum, Oxford, AN1836 p.135.371; Public Domain illustration, fresh direct translation from the original Old English inscription and Preface).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sA.mp3",
-              "studio_voice_label": "The Gold"
+              "studio_voice_label": "The Gold",
+              "image_alt": "Black-and-white line drawing of the teardrop-shaped Alfred Jewel showing its hollow top socket, Old English inscription along the rim, and central figure holding two flowered rods."
             }
           ]
         },
@@ -3188,19 +3207,20 @@
               "type": "artefact",
               "src": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_silver_penny.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_silver_penny.jpg",
-              "title": "Source B: Silver Penny Coin of King Alfred the Great, Styled REX ANGLO[RUM] (c. AD 886–899)",
-              "caption": "Silver penny coin of King Alfred the Great stamped with his bold royal title \"AELFRED REX ANGLO[RUM]\" (\"Alfred, King of the English\").",
+              "title": "Source B: Silver Penny Coin of King Alfred, Styled REX SAXONUM (Late 9th Century AD)",
+              "caption": "Hammered silver penny coin of King Alfred stamped in four lines inside a beaded circle: \"+ AELFRED REX SAXONUM\" (\"Alfred, King of the Saxons\").",
               "author": "Royal Anglo-Saxon Moneyers under King Alfred",
               "date": "c. AD 886–899",
               "context": "Earlier Wessex rulers called themselves only \"King of the West Saxons\", until Alfred recaptured London in AD 886 and minted pennies as \"King of the English\".",
-              "source_context": "Earlier Wessex rulers called themselves only \"King of the West Saxons\", until Alfred recaptured London in AD 886 and minted pennies as \"King of the English\". **Hinge Question:** Why was stamping \"REX ANGLO[RUM]\" (\"King of the English\") onto everyday silver pennies such a clever way for Alfred to unite Anglo-Saxons?",
-              "question_badge": "KING OF THE ENGLISH",
-              "question": "Inspect Source B. Why did Alfred change his coin title from \"King of the West Saxons\" to \"King of the English\" after AD 886?",
-              "model_answer": "Every trader and farmer using Alfred’s silver pennies saw \"Alfred, King of the English\", helping unite West Saxons and Mercians together after London was restored in AD 886.",
+              "source_context": "Stamped in four bold lines inside a beaded ring, this silver penny literally reads \"+ AELFRED REX SAXONUM\" (\"Alfred, King of the Saxons\") — before Alfred later united Mercians and West Saxons after recapturing London in AD 886. **Hinge Question:** Why was stamping a king’s name and title onto everyday silver pennies such a clever way for Alfred to show authority across his kingdom?",
+              "question_badge": "Historical Significance",
+              "question": "Read the four lines of letters stamped on this silver coin. Why was putting the king’s name on everyday pennies so clever?",
+              "model_answer": "The coin reads \"Alfred, King of the Saxons\" in Latin. Every trader and farmer holding a penny was reminded who ruled and kept peace.",
               "text": "Coin inscription (c. AD 886–899): \"AELFRED REX ANGLO[RUM]\" — \"Alfred, King of the English.\"<br><br><strong>In plain words:</strong> Instead of calling himself only King of Wessex, Alfred stamped his everyday silver pennies \"King of the English\" to unite Anglo-Saxons together.",
               "provenance": "Silver coin of King Alfred the Great, reigned AD 871–899 (Public Domain photograph by PHGCOM; fresh direct translation from the Latin legend).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sB.mp3",
-              "studio_voice_label": "Silver Penny Coin of King Alfred…"
+              "studio_voice_label": "Silver Penny Coin of King Alfred…",
+              "image_alt": "Close-up photograph of a silver penny of King Alfred stamped inside a beaded ring with four lines of Latin letters reading + AELFRED REX SAXONUM."
             }
           ],
           "concept_widget": {
@@ -3258,13 +3278,14 @@
               "date": "Compiled c. AD 892 (Recording Events of AD 878)",
               "context": "In the AD 890s, Wessex scribes wrote a year-by-year history in Old English — the Anglo-Saxon Chronicle — so Alfred’s survival at Athelney and victory at Edington would be remembered.",
               "source_context": "In the AD 890s, Wessex scribes wrote a year-by-year history in Old English — the Anglo-Saxon Chronicle — so Alfred’s survival at Athelney and victory at Edington would be remembered. **Hinge Question:** Why do historians value the Anglo-Saxon Chronicle so highly, while still remembering that it was written inside King Alfred’s own kingdom of Wessex?",
-              "question_badge": "ALL SAVE ALFRED THE KING",
-              "question": "Read the AD 878 Anglo-Saxon Chronicle in Source C. How does the writer make King Alfred sound heroic during Wessex’s darkest winter?",
-              "model_answer": "Source C stresses that when Guthrum overran Wessex, everyone yielded \"all save Alfred the King\", celebrating how Alfred held out with a small band before winning at Edington.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Read the bold words \"ALL SAVE ALFRED THE KING\" in Source C. Why might Wessex writers praise Alfred so strongly here?",
+              "model_answer": "The writer shows everyone else giving up while Alfred stood brave and alone. Because Wessex scribes wrote for Alfred’s kingdom, they wanted him to sound heroic.",
               "text": "Anglo-Saxon Chronicle (AD 878): \"After twelfth-night, the Danish army stole out to Chippenham, and rode over the land of the West-Saxons [...] — ALL SAVE ALFRED THE KING [...] Afterwards they fought at Edington against all the army, and put them to flight.\"<br><br><strong>In plain words:</strong> After Guthrum’s surprise winter attack conquered most of Wessex, only King Alfred refused to give up — hiding in the marshes before rallying his warriors to win at Edington.",
               "provenance": "The Anglo-Saxon Chronicle, Entry for AD 878, translated from Old English by Rev. James Ingram (London, 1823 — Public Domain), paired with Peterborough Chronicle fol. 1r (Bodleian MS Laud Misc. 636 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sC.mp3",
-              "studio_voice_label": "Old English Manuscript Page of t…"
+              "studio_voice_label": "Old English Manuscript Page of t…",
+              "image_alt": "Illuminated Old English vellum page from the Peterborough Chronicle showing a large green-and-red capital B and twenty-six lines of neat brown medieval handwriting."
             }
           ]
         }
@@ -3278,18 +3299,19 @@
           "src": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_jewel_ashmolean.jpg",
           "title": "Source A: The Gold, Enamel & Rock-Crystal Alfred Jewel (c. AD 880s, Ashmolean Museum)",
-          "caption": "The teardrop-shaped gold, enamel, and rock-crystal Alfred Jewel found near Athelney in Somerset, inscribed \"+ AELFRED MEC HEHT GEWYRCAN\".",
+          "caption": "Black-and-white drawing of the teardrop-shaped gold, enamel, and rock-crystal Alfred Jewel found near Athelney in Somerset, inscribed \"+ AELFRED MEC HEHT GEWYRCAN\".",
           "author": "Royal West Saxon Goldsmith & King Alfred (c. AD 890)",
           "date": "c. AD 880s–890s",
           "context": "Found in Somerset just four miles from Alfred’s marsh refuge at Athelney, this gold and crystal handle held a wooden reading pointer sent with Old English books to bishops.",
           "source_context": "Found in Somerset just four miles from Alfred’s marsh refuge at Athelney, this gold and crystal handle held a wooden reading pointer sent with Old English books to bishops. **Hinge Question:** Why would a warrior king fighting off Viking invasions spend gold making reading pointers and translating books into Old English?",
-          "question_badge": "ALFRED ORDERED ME TO BE MADE",
-          "question": "Look closely at Source A and its Old English words. What does the Alfred Jewel prove mattered to Alfred besides winning battles?",
-          "model_answer": "Source A is inscribed \"Alfred ordered me to be made\" and held a wooden pointer for following lines in books, proving Alfred cared deeply about schools, reading, and translating wisdom into Old English.",
+          "question_badge": "Author’s Purpose",
+          "question": "Spot the hollow tube at the top of the jewel and read Alfred’s Preface. How was this object used with books?",
+          "model_answer": "A thin wooden rod fitted into the top tube to make a reading pointer. King Alfred sent these pointers with books translated into Old English.",
           "text": "Alfred Jewel & King Alfred's Preface (c. AD 890): \"+ AELFRED MEC HEHT GEWYRCAN [Alfred ordered me to be made].\" — \"We should turn certain books which are most needful for all men to know into the language that we can all understand.\"<br><br><strong>In plain words:</strong> The gold frame says King Alfred ordered this crystal reading pointer made, and his letter explains why he translated important Latin books into everyday Old English.",
           "provenance": "The Alfred Jewel (Ashmolean Museum, Oxford, AN1836 p.135.371; Public Domain illustration, fresh direct translation from the original Old English inscription and Preface).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sA.mp3",
-          "studio_voice_label": "The Gold"
+          "studio_voice_label": "The Gold",
+          "image_alt": "Black-and-white line drawing of the teardrop-shaped Alfred Jewel showing its hollow top socket, Old English inscription along the rim, and central figure holding two flowered rods."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l4_src_b",
@@ -3298,19 +3320,20 @@
           "type": "artefact",
           "src": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_silver_penny.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/alfred_the_great_silver_penny.jpg",
-          "title": "Source B: Silver Penny Coin of King Alfred the Great, Styled REX ANGLO[RUM] (c. AD 886–899)",
-          "caption": "Silver penny coin of King Alfred the Great stamped with his bold royal title \"AELFRED REX ANGLO[RUM]\" (\"Alfred, King of the English\").",
+          "title": "Source B: Silver Penny Coin of King Alfred, Styled REX SAXONUM (Late 9th Century AD)",
+          "caption": "Hammered silver penny coin of King Alfred stamped in four lines inside a beaded circle: \"+ AELFRED REX SAXONUM\" (\"Alfred, King of the Saxons\").",
           "author": "Royal Anglo-Saxon Moneyers under King Alfred",
           "date": "c. AD 886–899",
           "context": "Earlier Wessex rulers called themselves only \"King of the West Saxons\", until Alfred recaptured London in AD 886 and minted pennies as \"King of the English\".",
-          "source_context": "Earlier Wessex rulers called themselves only \"King of the West Saxons\", until Alfred recaptured London in AD 886 and minted pennies as \"King of the English\". **Hinge Question:** Why was stamping \"REX ANGLO[RUM]\" (\"King of the English\") onto everyday silver pennies such a clever way for Alfred to unite Anglo-Saxons?",
-          "question_badge": "KING OF THE ENGLISH",
-          "question": "Inspect Source B. Why did Alfred change his coin title from \"King of the West Saxons\" to \"King of the English\" after AD 886?",
-          "model_answer": "Every trader and farmer using Alfred’s silver pennies saw \"Alfred, King of the English\", helping unite West Saxons and Mercians together after London was restored in AD 886.",
+          "source_context": "Stamped in four bold lines inside a beaded ring, this silver penny literally reads \"+ AELFRED REX SAXONUM\" (\"Alfred, King of the Saxons\") — before Alfred later united Mercians and West Saxons after recapturing London in AD 886. **Hinge Question:** Why was stamping a king’s name and title onto everyday silver pennies such a clever way for Alfred to show authority across his kingdom?",
+          "question_badge": "Historical Significance",
+          "question": "Read the four lines of letters stamped on this silver coin. Why was putting the king’s name on everyday pennies so clever?",
+          "model_answer": "The coin reads \"Alfred, King of the Saxons\" in Latin. Every trader and farmer holding a penny was reminded who ruled and kept peace.",
           "text": "Coin inscription (c. AD 886–899): \"AELFRED REX ANGLO[RUM]\" — \"Alfred, King of the English.\"<br><br><strong>In plain words:</strong> Instead of calling himself only King of Wessex, Alfred stamped his everyday silver pennies \"King of the English\" to unite Anglo-Saxons together.",
           "provenance": "Silver coin of King Alfred the Great, reigned AD 871–899 (Public Domain photograph by PHGCOM; fresh direct translation from the Latin legend).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sB.mp3",
-          "studio_voice_label": "Silver Penny Coin of King Alfred…"
+          "studio_voice_label": "Silver Penny Coin of King Alfred…",
+          "image_alt": "Close-up photograph of a silver penny of King Alfred stamped inside a beaded ring with four lines of Latin letters reading + AELFRED REX SAXONUM."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l4_src_c",
@@ -3325,13 +3348,14 @@
           "date": "Compiled c. AD 892 (Recording Events of AD 878)",
           "context": "In the AD 890s, Wessex scribes wrote a year-by-year history in Old English — the Anglo-Saxon Chronicle — so Alfred’s survival at Athelney and victory at Edington would be remembered.",
           "source_context": "In the AD 890s, Wessex scribes wrote a year-by-year history in Old English — the Anglo-Saxon Chronicle — so Alfred’s survival at Athelney and victory at Edington would be remembered. **Hinge Question:** Why do historians value the Anglo-Saxon Chronicle so highly, while still remembering that it was written inside King Alfred’s own kingdom of Wessex?",
-          "question_badge": "ALL SAVE ALFRED THE KING",
-          "question": "Read the AD 878 Anglo-Saxon Chronicle in Source C. How does the writer make King Alfred sound heroic during Wessex’s darkest winter?",
-          "model_answer": "Source C stresses that when Guthrum overran Wessex, everyone yielded \"all save Alfred the King\", celebrating how Alfred held out with a small band before winning at Edington.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Read the bold words \"ALL SAVE ALFRED THE KING\" in Source C. Why might Wessex writers praise Alfred so strongly here?",
+          "model_answer": "The writer shows everyone else giving up while Alfred stood brave and alone. Because Wessex scribes wrote for Alfred’s kingdom, they wanted him to sound heroic.",
           "text": "Anglo-Saxon Chronicle (AD 878): \"After twelfth-night, the Danish army stole out to Chippenham, and rode over the land of the West-Saxons [...] — ALL SAVE ALFRED THE KING [...] Afterwards they fought at Edington against all the army, and put them to flight.\"<br><br><strong>In plain words:</strong> After Guthrum’s surprise winter attack conquered most of Wessex, only King Alfred refused to give up — hiding in the marshes before rallying his warriors to win at Edington.",
           "provenance": "The Anglo-Saxon Chronicle, Entry for AD 878, translated from Old English by Rev. James Ingram (London, 1823 — Public Domain), paired with Peterborough Chronicle fol. 1r (Bodleian MS Laud Misc. 636 — Public Domain).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_4_sC.mp3",
-          "studio_voice_label": "Old English Manuscript Page of t…"
+          "studio_voice_label": "Old English Manuscript Page of t…",
+          "image_alt": "Illuminated Old English vellum page from the Peterborough Chronicle showing a large green-and-red capital B and twenty-six lines of neat brown medieval handwriting."
         }
       ],
       "causal_domino_spine": {
@@ -4172,13 +4196,14 @@
               "date": "Late 8th Century AD (Unearthed 1982)",
               "context": "Found beside Coppergate in York inside a wet, oxygen-free pit, this iron-and-brass helmet belonged to nobleman Oshere shortly before Vikings captured York and named it Jorvik.",
               "source_context": "Found beside Coppergate in York inside a wet, oxygen-free pit, this iron-and-brass helmet belonged to nobleman Oshere shortly before Vikings captured York and named it Jorvik. **Hinge Question:** Why did wet, spongy, oxygen-free soil beneath Coppergate in York preserve metal, wood, and leather objects that rotted away in dry ground elsewhere?",
-              "question_badge": "PRESERVED BENEATH COPPERGATE",
-              "question": "Look at the hornless Coppergate Helmet in Source A. What two important lessons does this surviving iron helmet teach archaeologists?",
-              "model_answer": "Source A proves real warriors in Britain wore practical hornless iron helmets with cheek-guards, and shows how York’s wet, oxygen-free soil preserved buried metal, wood, and leather like a time capsule.",
+              "question_badge": "Source Inference",
+              "question": "Spot the brass letters along the crest and the chainmail hanging behind. Who owned this helmet, and what did the words ask for?",
+              "model_answer": "A Christian Anglo-Saxon nobleman named Oshere owned this helmet before Vikings captured York. The Latin words asked God to keep him safe in battle.",
               "text": "Latin brass inscription on the Coppergate Helmet: \"In the name of our Lord Jesus Christ, the Holy Spirit, and God; to all we say Amen. Oshere.\"<br><br><strong>In plain words:</strong> The brass strip across this hornless iron helmet asks God to protect its Anglo-Saxon owner, a nobleman named Oshere.",
               "provenance": "The Coppergate (York) Helmet, Yorkshire Museum (YORYM : 1992.8; CC BY-SA 3.0, Jonathan Cardy; fresh direct translation from the original Latin brass inscription).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sA.mp3",
-              "studio_voice_label": "8th-Century Coppergate Helmet Di…"
+              "studio_voice_label": "8th-Century Coppergate Helmet Di…",
+              "image_alt": "The 8th-century iron-and-brass Coppergate Helmet on a clear stand, showing its engraved brass nose-guard, Latin-inscribed crest, hinged cheek-guards, and chainmail neck protection."
             }
           ]
         },
@@ -4206,12 +4231,13 @@
               "date": "c. AD 850–1050",
               "context": "Long before chess reached Britain, Viking families loved playing hnefatafl (\"King’s Table\") by the fire — one player guarded a central King piece while the other tried to surround him!",
               "source_context": "Long before chess reached Britain, Viking families loved playing hnefatafl (\"King’s Table\") by the fire — one player guarded a central King piece while the other tried to surround him! **Hinge Question:** What do strategy board games like hnefatafl and carved bone ice-skates reveal about family leisure time inside Viking Jorvik?",
-              "question_badge": "STRATEGY BY THE HEARTH FIRE",
-              "question": "Inspect Source B. What does playing tactical board games like hnefatafl tell us about what Vikings valued in daily life?",
-              "model_answer": "Source B shows Viking families were not fighting all the time — they enjoyed evening board games, riddles, sagas, and ice-skating while teaching children smart tactical thinking.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look closely at the four small bone counters in Source B. What do they show about Viking free time, and what parts are missing?",
+              "model_answer": "Vikings enjoyed relaxing with clever board games like hnefatafl, not just fighting. Only hard bone counters survived, because wooden boards rotted underground.",
               "text": "Artefact note: Lined up in a row beside black-and-white centimetre scale bars, these four rounded gaming counters each measure barely two centimetres across. Their smooth, dome-shaped tops still carry mottled brown soil marks from centuries buried underground.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sB.mp3",
-              "studio_voice_label": "Viking-Age Strategy Gaming Piece…"
+              "studio_voice_label": "Viking-Age Strategy Gaming Piece…",
+              "image_alt": "Four small domed Viking-Age bone gaming counters lined up beside centimetre scale bars, showing mottled brown soil stains from centuries underground."
             }
           ],
           "concept_widget": {
@@ -4264,12 +4290,13 @@
               "date": "First Half of the 10th Century AD (c. AD 920–950)",
               "context": "Carved where Norse families farmed beside Anglo-Saxons in Cumbria, the tall Gosforth Cross is shaped as a Christian cross yet also shows Norse gods like Thor and Vidar!",
               "source_context": "Carved where Norse families farmed beside Anglo-Saxons in Cumbria, the tall Gosforth Cross is shaped as a Christian cross yet also shows Norse gods like Thor and Vidar! **Hinge Question:** Why would a Christian churchyard cross in Viking-settled Cumbria include carvings of Norse gods and monsters alongside Jesus?",
-              "question_badge": "TWO CULTURES BLENDING TOGETHER",
-              "question": "Inspect the tall stone cross in Source C. What does mixing Norse myths and Christian carvings prove about Vikings and Saxons?",
-              "model_answer": "Source C proves Viking settlers gradually married Anglo-Saxon neighbours and adopted Christianity, using familiar Norse hero myths on church crosses to explain Christian beliefs.",
+              "question_badge": "Change & Continuity",
+              "question": "Look at this tall red sandstone cross in a churchyard. What does mixing Norse myths and Christian carvings show about settlers?",
+              "model_answer": "Vikings and Anglo-Saxons began living as neighbours and sharing beliefs. Carvers used familiar Norse hero stories to help explain Christian ideas.",
               "text": "Artefact note: In a grassy Cumbria churchyard, this slender red sandstone shaft towers over twice as tall as the visitor beside it. Above a smooth round base, braided stone carvings and figure panels rise to a wheel-ringed cross head.",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sC.mp3",
-              "studio_voice_label": "10th-Century Gosforth Stone Cros…"
+              "studio_voice_label": "10th-Century Gosforth Stone Cros…",
+              "image_alt": "Tall slender red sandstone Gosforth Cross in a grassy Cumbria churchyard beside old gravestones and a stone church, topped with a wheel-ringed cross head."
             }
           ]
         }
@@ -4288,13 +4315,14 @@
           "date": "Late 8th Century AD (Unearthed 1982)",
           "context": "Found beside Coppergate in York inside a wet, oxygen-free pit, this iron-and-brass helmet belonged to nobleman Oshere shortly before Vikings captured York and named it Jorvik.",
           "source_context": "Found beside Coppergate in York inside a wet, oxygen-free pit, this iron-and-brass helmet belonged to nobleman Oshere shortly before Vikings captured York and named it Jorvik. **Hinge Question:** Why did wet, spongy, oxygen-free soil beneath Coppergate in York preserve metal, wood, and leather objects that rotted away in dry ground elsewhere?",
-          "question_badge": "PRESERVED BENEATH COPPERGATE",
-          "question": "Look at the hornless Coppergate Helmet in Source A. What two important lessons does this surviving iron helmet teach archaeologists?",
-          "model_answer": "Source A proves real warriors in Britain wore practical hornless iron helmets with cheek-guards, and shows how York’s wet, oxygen-free soil preserved buried metal, wood, and leather like a time capsule.",
+          "question_badge": "Source Inference",
+          "question": "Spot the brass letters along the crest and the chainmail hanging behind. Who owned this helmet, and what did the words ask for?",
+          "model_answer": "A Christian Anglo-Saxon nobleman named Oshere owned this helmet before Vikings captured York. The Latin words asked God to keep him safe in battle.",
           "text": "Latin brass inscription on the Coppergate Helmet: \"In the name of our Lord Jesus Christ, the Holy Spirit, and God; to all we say Amen. Oshere.\"<br><br><strong>In plain words:</strong> The brass strip across this hornless iron helmet asks God to protect its Anglo-Saxon owner, a nobleman named Oshere.",
           "provenance": "The Coppergate (York) Helmet, Yorkshire Museum (YORYM : 1992.8; CC BY-SA 3.0, Jonathan Cardy; fresh direct translation from the original Latin brass inscription).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sA.mp3",
-          "studio_voice_label": "8th-Century Coppergate Helmet Di…"
+          "studio_voice_label": "8th-Century Coppergate Helmet Di…",
+          "image_alt": "The 8th-century iron-and-brass Coppergate Helmet on a clear stand, showing its engraved brass nose-guard, Latin-inscribed crest, hinged cheek-guards, and chainmail neck protection."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l5_src_b",
@@ -4309,12 +4337,13 @@
           "date": "c. AD 850–1050",
           "context": "Long before chess reached Britain, Viking families loved playing hnefatafl (\"King’s Table\") by the fire — one player guarded a central King piece while the other tried to surround him!",
           "source_context": "Long before chess reached Britain, Viking families loved playing hnefatafl (\"King’s Table\") by the fire — one player guarded a central King piece while the other tried to surround him! **Hinge Question:** What do strategy board games like hnefatafl and carved bone ice-skates reveal about family leisure time inside Viking Jorvik?",
-          "question_badge": "STRATEGY BY THE HEARTH FIRE",
-          "question": "Inspect Source B. What does playing tactical board games like hnefatafl tell us about what Vikings valued in daily life?",
-          "model_answer": "Source B shows Viking families were not fighting all the time — they enjoyed evening board games, riddles, sagas, and ice-skating while teaching children smart tactical thinking.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the four small bone counters in Source B. What do they show about Viking free time, and what parts are missing?",
+          "model_answer": "Vikings enjoyed relaxing with clever board games like hnefatafl, not just fighting. Only hard bone counters survived, because wooden boards rotted underground.",
           "text": "Artefact note: Lined up in a row beside black-and-white centimetre scale bars, these four rounded gaming counters each measure barely two centimetres across. Their smooth, dome-shaped tops still carry mottled brown soil marks from centuries buried underground.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sB.mp3",
-          "studio_voice_label": "Viking-Age Strategy Gaming Piece…"
+          "studio_voice_label": "Viking-Age Strategy Gaming Piece…",
+          "image_alt": "Four small domed Viking-Age bone gaming counters lined up beside centimetre scale bars, showing mottled brown soil stains from centuries underground."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l5_src_c",
@@ -4329,12 +4358,13 @@
           "date": "First Half of the 10th Century AD (c. AD 920–950)",
           "context": "Carved where Norse families farmed beside Anglo-Saxons in Cumbria, the tall Gosforth Cross is shaped as a Christian cross yet also shows Norse gods like Thor and Vidar!",
           "source_context": "Carved where Norse families farmed beside Anglo-Saxons in Cumbria, the tall Gosforth Cross is shaped as a Christian cross yet also shows Norse gods like Thor and Vidar! **Hinge Question:** Why would a Christian churchyard cross in Viking-settled Cumbria include carvings of Norse gods and monsters alongside Jesus?",
-          "question_badge": "TWO CULTURES BLENDING TOGETHER",
-          "question": "Inspect the tall stone cross in Source C. What does mixing Norse myths and Christian carvings prove about Vikings and Saxons?",
-          "model_answer": "Source C proves Viking settlers gradually married Anglo-Saxon neighbours and adopted Christianity, using familiar Norse hero myths on church crosses to explain Christian beliefs.",
+          "question_badge": "Change & Continuity",
+          "question": "Look at this tall red sandstone cross in a churchyard. What does mixing Norse myths and Christian carvings show about settlers?",
+          "model_answer": "Vikings and Anglo-Saxons began living as neighbours and sharing beliefs. Carvers used familiar Norse hero stories to help explain Christian ideas.",
           "text": "Artefact note: In a grassy Cumbria churchyard, this slender red sandstone shaft towers over twice as tall as the visitor beside it. Above a smooth round base, braided stone carvings and figure panels rise to a wheel-ringed cross head.",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_5_sC.mp3",
-          "studio_voice_label": "10th-Century Gosforth Stone Cros…"
+          "studio_voice_label": "10th-Century Gosforth Stone Cros…",
+          "image_alt": "Tall slender red sandstone Gosforth Cross in a grassy Cumbria churchyard beside old gravestones and a stone church, topped with a wheel-ringed cross head."
         }
       ],
       "causal_domino_spine": {
@@ -4986,7 +5016,7 @@
         "source_context": {
           "Source A": "Painted during Athelstan’s lifetime around AD 934, this portrait shows him gifting a book to northern St Cuthbert’s shrine before winning at Brunanburh in AD 937. **Hinge Question:** Why did southern King Athelstan personally travel north to give rich gifts to St Cuthbert’s shrine after capturing Viking York in AD 927?",
           "Source B": "King Aethelred paid huge sums of silver pennies in Danegeld bribes that failed, whereas Danish conqueror Cnut married Queen Emma and kept fair laws from AD 1016 to 1035! **Hinge Question:** Why did paying Danegeld silver fail to save King Aethelred, whereas Danish conqueror Cnut succeeded in ruling England peacefully for nineteen years?",
-          "Source C": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, the Bayeux Tapestry shows Harold crowned just before Halley’s Comet blazes overhead! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, why did the designers include Halley’s Comet flaming above King Harold’s throne?"
+          "Source C": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, this scene shows Harold enthroned beside Archbishop Stigand — right before the next tapestry panel shows Halley’s Comet! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, how might the stitchers have used details like Archbishop Stigand and the anxious crowd to question Harold’s crowning?"
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -5173,13 +5203,14 @@
               "date": "c. AD 934 Portrait & AD 937 Battle Poem",
               "context": "Painted during Athelstan’s lifetime around AD 934, this portrait shows him gifting a book to northern St Cuthbert’s shrine before winning at Brunanburh in AD 937.",
               "source_context": "Painted during Athelstan’s lifetime around AD 934, this portrait shows him gifting a book to northern St Cuthbert’s shrine before winning at Brunanburh in AD 937. **Hinge Question:** Why did southern King Athelstan personally travel north to give rich gifts to St Cuthbert’s shrine after capturing Viking York in AD 927?",
-              "question_badge": "FIRST KING OF ALL ENGLAND",
-              "question": "Inspect King Athelstan's portrait and the AD 937 poem in Source A. How did Athelstan use faith and battle strength to unite England?",
-              "model_answer": "Source A’s painting shows Athelstan honouring northern Saint Cuthbert to win northern Christians’ loyalty, while the AD 937 poem celebrates his army smashing enemies at Brunanburh to defend one united England.",
+              "question_badge": "Author’s Purpose",
+              "question": "Notice Athelstan bowing before haloed Saint Cuthbert. Why would an artist show a crowned ruler bending low before a saint?",
+              "model_answer": "Bowing showed Athelstan honoured God and northern Saint Cuthbert above himself. That helped win trust from church leaders and northern people.",
               "text": "Anglo-Saxon Chronicle Poem (AD 937): \"Here Athelstan King, of earls the lord, bracelet-giver of heroes, and his brother Edmund, a lasting glory won [...] with the edges of swords, at Brunanburh! They clove the board-wall.\"<br><br><strong>In plain words:</strong> This victory poem praises how King Athelstan and Prince Edmund smashed through the northern invaders’ wooden shield wall (\"board-wall\") at Brunanburh in AD 937.",
               "provenance": "Corpus Christi College, Cambridge MS 183, fol. 1v (c. AD 934 — Public Domain), paired with The Anglo-Saxon Chronicle, Entry for AD 937, translated by Rev. James Ingram (London, 1823 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sA.mp3",
-              "studio_voice_label": "Illuminated Portrait of King Ath…"
+              "studio_voice_label": "Illuminated Portrait of King Ath…",
+              "image_alt": "Illuminated manuscript painting from c. AD 934 showing crowned King Athelstan bowing forward to offer a book to haloed Saint Cuthbert in front of a painted church."
             }
           ]
         },
@@ -5207,13 +5238,14 @@
               "date": "Reign of King Cnut, AD 1016–1035",
               "context": "King Aethelred paid huge sums of silver pennies in Danegeld bribes that failed, whereas Danish conqueror Cnut married Queen Emma and kept fair laws from AD 1016 to 1035!",
               "source_context": "King Aethelred paid huge sums of silver pennies in Danegeld bribes that failed, whereas Danish conqueror Cnut married Queen Emma and kept fair laws from AD 1016 to 1035! **Hinge Question:** Why did paying Danegeld silver fail to save King Aethelred, whereas Danish conqueror Cnut succeeded in ruling England peacefully for nineteen years?",
-              "question_badge": "DANEGELD TO NORTH SEA EMPIRE",
-              "question": "Inspect the coin and AD 1027 letter in Source B. How did King Cnut reassure Anglo-Saxon families after winning the crown?",
-              "model_answer": "Instead of treating England as a conquered prize, Cnut kept sound silver coins, protected churches, and vowed in his AD 1027 letter to rule English and Danish people fairly.",
+              "question_badge": "Cross-Referencing",
+              "question": "Look at the Christian cross on this silver penny and read Cnut’s letter. How did he win English trust after conquering England?",
+              "model_answer": "Cnut stamped Christian crosses on fair silver coins just like English kings did. His AD 1027 letter also promised fair laws for everyone.",
               "text": "King Cnut's Letter (AD 1027): \"Cnut, king of all England, and of Denmark, Norway, and part of Sweden [...] to the whole nation of the English, both nobles and commons, greeting. I have vowed to God [...] to rule justly and piously.\"<br><br><strong>In plain words:</strong> Writing to every noble and ordinary family in England, Danish King Cnut promises before God to rule all his kingdoms fairly and keep peaceful laws.",
               "provenance": "Silver penny of Cnut (York Museums Trust, YORYM 2000.594 — CC BY-SA 4.0), paired with The Chronicle of Florence of Worcester, Entry for AD 1027, translated by Thomas Forester (Henry G. Bohn, 1854 — Public Domain).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sB.mp3",
-              "studio_voice_label": "Silver Penny Coin & King Cnut's…"
+              "studio_voice_label": "Silver Penny Coin & King Cnut's…",
+              "image_alt": "Close-up photograph of a hammered silver penny from King Cnut’s reign showing a small central cross inside a beaded circle and bold lettering around the rim."
             }
           ]
         },
@@ -5235,19 +5267,20 @@
               "type": "hybrid",
               "src": "/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg",
               "image": "/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg",
-              "title": "Source C: 11th-Century Bayeux Tapestry — King Harold Godwinson Crowned & Halley's Comet (1066)",
-              "caption": "Embroidered wool-on-linen scene from the 70-metre Bayeux Tapestry showing newly crowned King Harold Godwinson while crowds point up at Halley’s Comet in 1066.",
+              "title": "Source C: 11th-Century Bayeux Tapestry — Coronation of King Harold Godwinson (1066)",
+              "caption": "Embroidered wool-on-linen scene from the 70-metre Bayeux Tapestry showing newly crowned King Harold Godwinson enthroned beside Archbishop Stigand while crowds react on the right.",
               "author": "Anglo-Saxon Embroiderers Working Under Norman Patronage (Bishop Odo of Bayeux)",
               "date": "Embroidered c. AD 1070s (Depicting January–April 1066)",
               "context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, the Bayeux Tapestry shows Harold crowned just before Halley’s Comet blazes overhead!",
-              "source_context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, the Bayeux Tapestry shows Harold crowned just before Halley’s Comet blazes overhead! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, why did the designers include Halley’s Comet flaming above King Harold’s throne?",
-              "question_badge": "CROWNED UNDER A BLAZING COMET",
-              "question": "Look closely at Source C. How does the Bayeux Tapestry suggest that King Harold’s January 1066 coronation would soon bring disaster?",
-              "model_answer": "Source C shows Harold enthroned on the left while frightened crowds point at fiery Halley’s Comet on the right — a Norman hint that God was warning Harold for taking the crown William claimed.",
+              "source_context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, this scene shows Harold enthroned beside Archbishop Stigand — right before the next tapestry panel shows Halley’s Comet! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, how might the stitchers have used details like Archbishop Stigand and the anxious crowd to question Harold’s crowning?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Spot King Harold on his throne beside Archbishop Stigand in Source C. Why must we check who paid for this tapestry?",
+              "model_answer": "Duke William’s half-brother Bishop Odo paid for the tapestry after defeating Harold. He wanted to show Norman victory and make Harold’s crowning look doubtful.",
               "text": "Bayeux Tapestry Latin captions: \"HIC RESIDET HAROLD REX ANGLORUM\" (\"Here sits Harold, King of the English\") | \"ISTI MIRANT STELLA\" (\"These people marvel at the star\").<br><br><strong>In plain words:</strong> Right after Harold is crowned King of England in January 1066, worried crowds point up at blazing Halley’s Comet as a warning of danger ahead.",
               "provenance": "Bayeux Tapestry, Scenes 29–32, Musée de la Tapisserie de Bayeux (c. AD 1070s — Public Domain, photo by Myrabella; fresh direct translation from the embroidered Latin).",
               "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sC.mp3",
-              "studio_voice_label": "11th-Century Bayeux Tapestry (1066)"
+              "studio_voice_label": "11th-Century Bayeux Tapestry (1066)",
+              "image_alt": "Cropped section of the Bayeux Tapestry showing nobles offering the crown on the left, King Harold enthroned beside Archbishop Stigand in the centre, and five gesturing men on the right."
             }
           ]
         }
@@ -5266,13 +5299,14 @@
           "date": "c. AD 934 Portrait & AD 937 Battle Poem",
           "context": "Painted during Athelstan’s lifetime around AD 934, this portrait shows him gifting a book to northern St Cuthbert’s shrine before winning at Brunanburh in AD 937.",
           "source_context": "Painted during Athelstan’s lifetime around AD 934, this portrait shows him gifting a book to northern St Cuthbert’s shrine before winning at Brunanburh in AD 937. **Hinge Question:** Why did southern King Athelstan personally travel north to give rich gifts to St Cuthbert’s shrine after capturing Viking York in AD 927?",
-          "question_badge": "FIRST KING OF ALL ENGLAND",
-          "question": "Inspect King Athelstan's portrait and the AD 937 poem in Source A. How did Athelstan use faith and battle strength to unite England?",
-          "model_answer": "Source A’s painting shows Athelstan honouring northern Saint Cuthbert to win northern Christians’ loyalty, while the AD 937 poem celebrates his army smashing enemies at Brunanburh to defend one united England.",
+          "question_badge": "Author’s Purpose",
+          "question": "Notice Athelstan bowing before haloed Saint Cuthbert. Why would an artist show a crowned ruler bending low before a saint?",
+          "model_answer": "Bowing showed Athelstan honoured God and northern Saint Cuthbert above himself. That helped win trust from church leaders and northern people.",
           "text": "Anglo-Saxon Chronicle Poem (AD 937): \"Here Athelstan King, of earls the lord, bracelet-giver of heroes, and his brother Edmund, a lasting glory won [...] with the edges of swords, at Brunanburh! They clove the board-wall.\"<br><br><strong>In plain words:</strong> This victory poem praises how King Athelstan and Prince Edmund smashed through the northern invaders’ wooden shield wall (\"board-wall\") at Brunanburh in AD 937.",
           "provenance": "Corpus Christi College, Cambridge MS 183, fol. 1v (c. AD 934 — Public Domain), paired with The Anglo-Saxon Chronicle, Entry for AD 937, translated by Rev. James Ingram (London, 1823 — Public Domain).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sA.mp3",
-          "studio_voice_label": "Illuminated Portrait of King Ath…"
+          "studio_voice_label": "Illuminated Portrait of King Ath…",
+          "image_alt": "Illuminated manuscript painting from c. AD 934 showing crowned King Athelstan bowing forward to offer a book to haloed Saint Cuthbert in front of a painted church."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l6_src_b",
@@ -5287,13 +5321,14 @@
           "date": "Reign of King Cnut, AD 1016–1035",
           "context": "King Aethelred paid huge sums of silver pennies in Danegeld bribes that failed, whereas Danish conqueror Cnut married Queen Emma and kept fair laws from AD 1016 to 1035!",
           "source_context": "King Aethelred paid huge sums of silver pennies in Danegeld bribes that failed, whereas Danish conqueror Cnut married Queen Emma and kept fair laws from AD 1016 to 1035! **Hinge Question:** Why did paying Danegeld silver fail to save King Aethelred, whereas Danish conqueror Cnut succeeded in ruling England peacefully for nineteen years?",
-          "question_badge": "DANEGELD TO NORTH SEA EMPIRE",
-          "question": "Inspect the coin and AD 1027 letter in Source B. How did King Cnut reassure Anglo-Saxon families after winning the crown?",
-          "model_answer": "Instead of treating England as a conquered prize, Cnut kept sound silver coins, protected churches, and vowed in his AD 1027 letter to rule English and Danish people fairly.",
+          "question_badge": "Cross-Referencing",
+          "question": "Look at the Christian cross on this silver penny and read Cnut’s letter. How did he win English trust after conquering England?",
+          "model_answer": "Cnut stamped Christian crosses on fair silver coins just like English kings did. His AD 1027 letter also promised fair laws for everyone.",
           "text": "King Cnut's Letter (AD 1027): \"Cnut, king of all England, and of Denmark, Norway, and part of Sweden [...] to the whole nation of the English, both nobles and commons, greeting. I have vowed to God [...] to rule justly and piously.\"<br><br><strong>In plain words:</strong> Writing to every noble and ordinary family in England, Danish King Cnut promises before God to rule all his kingdoms fairly and keep peaceful laws.",
           "provenance": "Silver penny of Cnut (York Museums Trust, YORYM 2000.594 — CC BY-SA 4.0), paired with The Chronicle of Florence of Worcester, Entry for AD 1027, translated by Thomas Forester (Henry G. Bohn, 1854 — Public Domain).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sB.mp3",
-          "studio_voice_label": "Silver Penny Coin & King Cnut's…"
+          "studio_voice_label": "Silver Penny Coin & King Cnut's…",
+          "image_alt": "Close-up photograph of a hammered silver penny from King Cnut’s reign showing a small central cross inside a beaded circle and bold lettering around the rim."
         },
         {
           "id": "ks2_anglo_saxons_vikings_l6_src_c",
@@ -5302,19 +5337,20 @@
           "type": "hybrid",
           "src": "/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg",
           "image": "/units/ks2_anglo_saxons_vikings/assets/bayeux_harold_coronation_1066.jpg",
-          "title": "Source C: 11th-Century Bayeux Tapestry — King Harold Godwinson Crowned & Halley's Comet (1066)",
-          "caption": "Embroidered wool-on-linen scene from the 70-metre Bayeux Tapestry showing newly crowned King Harold Godwinson while crowds point up at Halley’s Comet in 1066.",
+          "title": "Source C: 11th-Century Bayeux Tapestry — Coronation of King Harold Godwinson (1066)",
+          "caption": "Embroidered wool-on-linen scene from the 70-metre Bayeux Tapestry showing newly crowned King Harold Godwinson enthroned beside Archbishop Stigand while crowds react on the right.",
           "author": "Anglo-Saxon Embroiderers Working Under Norman Patronage (Bishop Odo of Bayeux)",
           "date": "Embroidered c. AD 1070s (Depicting January–April 1066)",
           "context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, the Bayeux Tapestry shows Harold crowned just before Halley’s Comet blazes overhead!",
-          "source_context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, the Bayeux Tapestry shows Harold crowned just before Halley’s Comet blazes overhead! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, why did the designers include Halley’s Comet flaming above King Harold’s throne?",
-          "question_badge": "CROWNED UNDER A BLAZING COMET",
-          "question": "Look closely at Source C. How does the Bayeux Tapestry suggest that King Harold’s January 1066 coronation would soon bring disaster?",
-          "model_answer": "Source C shows Harold enthroned on the left while frightened crowds point at fiery Halley’s Comet on the right — a Norman hint that God was warning Harold for taking the crown William claimed.",
+          "source_context": "Stitched on 70 metres of linen shortly after 1066 for Duke William’s half-brother Bishop Odo, this scene shows Harold enthroned beside Archbishop Stigand — right before the next tapestry panel shows Halley’s Comet! **Hinge Question:** Since Duke William’s half-brother Bishop Odo paid for the Bayeux Tapestry after 1066, how might the stitchers have used details like Archbishop Stigand and the anxious crowd to question Harold’s crowning?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Spot King Harold on his throne beside Archbishop Stigand in Source C. Why must we check who paid for this tapestry?",
+          "model_answer": "Duke William’s half-brother Bishop Odo paid for the tapestry after defeating Harold. He wanted to show Norman victory and make Harold’s crowning look doubtful.",
           "text": "Bayeux Tapestry Latin captions: \"HIC RESIDET HAROLD REX ANGLORUM\" (\"Here sits Harold, King of the English\") | \"ISTI MIRANT STELLA\" (\"These people marvel at the star\").<br><br><strong>In plain words:</strong> Right after Harold is crowned King of England in January 1066, worried crowds point up at blazing Halley’s Comet as a warning of danger ahead.",
           "provenance": "Bayeux Tapestry, Scenes 29–32, Musée de la Tapisserie de Bayeux (c. AD 1070s — Public Domain, photo by Myrabella; fresh direct translation from the embroidered Latin).",
           "studio_audio": "/audio/sources/ks2_anglo_saxons_vikings/lesson_6_sC.mp3",
-          "studio_voice_label": "11th-Century Bayeux Tapestry (1066)"
+          "studio_voice_label": "11th-Century Bayeux Tapestry (1066)",
+          "image_alt": "Cropped section of the Bayeux Tapestry showing nobles offering the crown on the left, King Harold enthroned beside Archbishop Stigand in the centre, and five gesturing men on the right."
         }
       ],
       "causal_domino_spine": {

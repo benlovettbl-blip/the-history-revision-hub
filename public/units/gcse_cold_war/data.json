@@ -857,14 +857,14 @@
           "citation": "FDR Presidential Library & Museum, Hyde Park.",
           "question_badge": "Diplomatic Context",
           "question_type": "Diplomatic Context",
-          "model_answer": "Before the atomic bomb had been tested, Roosevelt urgently wanted the Red Army to enter the war against Japan within three months of Germany’s defeat to save American lives, making him willing to grant Stalin territorial gains in Asia and Poland.",
+          "model_answer": "The 'TOP SECRET' stamp and the promise to obtain Chiang Kai-shek's 'concurrence' only afterwards show that Roosevelt and Churchill prioritised securing Soviet entry against Japan within two to three months of Germany's surrender above Chinese sovereignty or open diplomacy. Because the United States had not yet tested the atomic bomb in February 1945, Allied leaders treated Red Army help in the Pacific as urgent enough to guarantee Soviet gains—including Port Arthur, southern Sakhalin, and the Kuril Islands—in advance.",
           "context": "Secret Yalta protocol signed on 11 February 1945 before the USA knew whether the Manhattan Project atomic bomb would work.",
           "source_context": "In February 1945 US military planners feared invading mainland Japan could cost hundreds of thousands of Allied casualties, giving Stalin huge bargaining leverage at Yalta—leverage that vanished once the US tested the atomic bomb on 16 July 1945.",
           "teacher_notes": {
             "source_context": "In February 1945 US military planners feared invading mainland Japan could cost hundreds of thousands of Allied casualties, giving Stalin huge bargaining leverage at Yalta—leverage that vanished once the US tested the atomic bomb on 16 July 1945. **Hinge Question:** Why did this February 1945 bargain matter far less to President Truman five months later at Potsdam?",
             "hinge_question": "Why did this February 1945 bargain matter far less to President Truman five months later at Potsdam?"
           },
-          "question": "What does Source B reveal about why President Roosevelt made territorial concessions to Stalin at Yalta?"
+          "question": "Using the 'TOP SECRET' classification and the specific conditions listed in Source B, what can you infer about why Roosevelt and Churchill agreed to 'unquestionably' grant Stalin's Far East demands without Chiang Kai-shek present?"
         },
         {
           "id": "gcse_cw_l1_source_c",
@@ -5312,14 +5312,14 @@
           "citation": "Fortepan Historical Archive, Budapest.",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "model_answer": "The knocked-out Soviet tank and blasted civilian apartment walls show that ordinary Hungarians fought Soviet armour street-by-street despite overwhelming odds, while images of Red Army shells shattering working-class homes exposed Soviet rule in Eastern Europe as resting on brute military force rather than popular consent.",
+          "model_answer": "The knocked-out T-34-85 with thrown-open hatches shows that Hungarian street fighters fiercely resisted Soviet armour despite being outgunned, while the caved-in civilian flats and shattered windows prove the Red Army used heavy firepower against urban homes. Circulated in the West, such scenes directly contradicted Khrushchev's 'peaceful coexistence' rhetoric by exposing Soviet control in Eastern Europe as reliant on brute military force.",
           "context": "Photographed in Budapest in November 1956 during two weeks of urban fighting in which ~2,500 Hungarians died.",
           "source_context": "Smuggled photographs of blasted Budapest streets and Soviet tanks horrified Western public opinion, shattering Khrushchev’s post-Stalin image of \"peaceful coexistence\" even though NATO dared not intervene militarily.",
           "teacher_notes": {
             "source_context": "Smuggled photographs of blasted Budapest streets and Soviet tanks horrified Western public opinion, shattering Khrushchev’s post-Stalin image of \"peaceful coexistence\" even though NATO dared not intervene militarily. **Hinge Question:** Why did thousands of Western European Communist Party members tear up their membership cards in November 1956?",
             "hinge_question": "Why did thousands of Western European Communist Party members tear up their membership cards in November 1956?"
           },
-          "question": "What does Source D reveal about both the ferocity of Hungarian resistance and the damage done to Khrushchev’s \"peaceful coexistence\" image?"
+          "question": "Looking closely at the abandoned Soviet tank with open turret hatches and the blown-out apartment storeys behind it, what can you infer about the fighting in Budapest—and why did photos like this undermine Khrushchev's claims of 'peaceful coexistence'?"
         },
         {
           "id": "gcse_cw_l4_source_e",

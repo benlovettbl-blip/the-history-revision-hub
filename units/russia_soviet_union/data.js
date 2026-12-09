@@ -979,10 +979,10 @@ window.UNIT_DATA = {
           "citation": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
           "context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
           "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Give two things you can infer from this letter about conditions facing ordinary Russian soldiers and peasants in January 1917.",
-          "model_answer": "First, front-line troops suffered extreme equipment shortages and exhaustion, sharing two rifles among five soldiers under heavy German bombardment. Second, rural conscription and worthless currency had devastated soldiers’ home villages, leaving wives without plough horses and destroying faith in continuing the war.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why would this soldier’s double complaint about the front line and his village help turn the Tsar’s peasant army into a revolutionary threat by early 1917?",
+          "model_answer": "Sharing two rifles among five men under relentless German shelling destroyed morale at the front, while worthless currency and the loss of plough horses convinced soldiers that fighting was ruining their families at home. Once troops asked ‘who are we dying for now?’, loyalty to Nicholas II evaporated and mass desertions soon fuelled unrest in the cities.",
           "teacher_notes": {
             "source_context": "By early 1917 over two million Russian soldiers had deserted or surrendered, turning peasant armies into a revolutionary powder keg. Hinge Question: Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?",
             "hinge_question": "Why was losing the loyalty of peasant-soldiers so much more dangerous than worker strikes alone?"
@@ -2359,8 +2359,8 @@ window.UNIT_DATA = {
           "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Sukhanov’s account for understanding why the February Revolution began?",
-          "model_answer": "Sukhanov is highly useful because as an experienced socialist journalist living inside Petrograd, he honestly admits that no revolutionary party organised the 23 February uprising. However, published five years later in 1922, his memory may simplify how local Bolshevik and Socialist Revolutionary factory activists also agitated within those strikes.",
+          "question": "Why can historians trust Sukhanov’s claim that the 23 February uprising caught party leaders by surprise, yet still treat his 1922 memoir with caution?",
+          "model_answer": "As an experienced socialist journalist living in Petrograd who watched the Women’s Day march unfold, Sukhanov had no reason to invent the fact that party leaders failed to organise the initial bread strikes. However, writing his memoirs five years later in 1922, hindsight may have led him to smooth over the chaos or understate local factory activists who urged workers onto the streets.",
           "teacher_notes": {
             "source_context": "Lenin was still exiled in Switzerland and Trotsky in New York when Petrograd women sparked the February strike wave. Hinge Question: If no major party leader planned 23 February, who truly made the February Revolution happen?",
             "hinge_question": "If no major party leader planned 23 February, who truly made the February Revolution happen?"
@@ -3732,10 +3732,10 @@ window.UNIT_DATA = {
           "citation": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
           "context": "Issued a day before Nicholas II even abdicated, Order Number 1 institutionalised Dual Control inside every regiment.",
           "source_context": "Issued a day before Nicholas II even abdicated, Order Number 1 institutionalised Dual Control inside every regiment.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Give two things you can infer from Source A about who controlled Russia’s armed forces after 1 March 1917.",
-          "model_answer": "First, you can infer that officers and Duma ministers lost independent command, since soldiers had to obey Duma orders only if they did not conflict with the Soviet. Second, you can infer that ordinary troops gained control over weapons through elected battalion committees guarding all rifles and armoured cars.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Which clauses of Order Number 1 transformed power inside Russian regiments overnight, and what authority was left to the Duma’s Military Commission?",
+          "model_answer": "Clauses 3 and 5 stripped traditional officers of sole command by subordinating units to the Petrograd Soviet and placing rifles, machine guns, and armoured cars under elected battalion committees. The Duma’s Military Commission kept only conditional authority, as soldiers were ordered to obey it solely when its instructions did not clash with Soviet decrees.",
           "teacher_notes": {
             "source_context": "Issued a day before Nicholas II even abdicated, Order Number 1 institutionalised Dual Control inside every regiment. Hinge Question: Why did soldiers welcome Order Number 1 so eagerly while generals felt discipline was doomed?",
             "hinge_question": "Why did soldiers welcome Order Number 1 so eagerly while generals felt discipline was doomed?"
@@ -5131,10 +5131,10 @@ window.UNIT_DATA = {
           "citation": "Summary of Lenin’s “The Tasks of the Proletariat in the Present Revolution” (April Theses), delivered 4 April and printed in Pravda, 7 April 1917.",
           "context": "German intelligence permitted Lenin’s return hoping his anti-war programme would weaken Russia’s Eastern Front.",
           "source_context": "German intelligence permitted Lenin’s return hoping his anti-war programme would weaken Russia’s Eastern Front.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Give two things you can infer from Lenin’s April Theses about why the Bolsheviks gained support after April 1917.",
-          "model_answer": "First, you can infer that Lenin won over tired soldiers by uniquely refusing any support for continuing the First World War, calling it an “imperialist, predatory war.” Second, you can infer that promising immediate seizure of landed estates directly met peasant hunger where the Provisional Government kept telling them to wait.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Why did Lenin’s slogan ‘Peace, Bread and Land’ give the Bolsheviks a decisive edge over the Provisional Government after April 1917?",
+          "model_answer": "Whereas the Provisional Government kept Russia in the war and told peasants to wait for a future Constituent Assembly, Lenin offered immediate answers to the two deepest grievances of 1917: ending an ‘imperialist, predatory war’ and confiscating landed estates at once. By demanding all power pass to the Soviets, he separated the Bolsheviks from every rival socialist party cooperating with the government.",
           "teacher_notes": {
             "source_context": "German intelligence permitted Lenin’s return hoping his anti-war programme would weaken Russia’s Eastern Front. Hinge Question: Why did Lenin’s refusal to compromise make the Bolsheviks stronger in autumn 1917 even though it shocked moderates in April?",
             "hinge_question": "Why did Lenin’s refusal to compromise make the Bolsheviks stronger in autumn 1917 even though it shocked moderates in April?"
@@ -5181,8 +5181,8 @@ window.UNIT_DATA = {
           "source_context": "Later Soviet propaganda films staged dramatic heroic storming scenes at the Winter Palace, whereas actual casualties numbered around five dead.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is John Reed’s account for judging whether October 1917 was a mass violent battle or a swift coup?",
-          "model_answer": "Reed’s eyewitness report is highly useful because it shows ordinary city life (trams and cinemas) continuing normally right beside Red Guard checkpoints, confirming that minimal street fighting occurred and Palace defenders drifted away. However, because Reed admired Lenin and later promoted the revolution enthusiastically, he downplays opposition within the wider population.",
+          "question": "How does Reed’s eyewitness detail about Nevsky Prospekt test later Soviet claims of a heroic mass battle, and where do his own sympathies limit his account?",
+          "model_answer": "Reed’s observation of streetcars, lit cinemas, and unguarded palace gates confirms that the October takeover was a low-casualty coup rather than the mass street battle later depicted in Soviet propaganda. Yet because Reed admired Lenin and wrote to champion the Bolshevik cause abroad, he overlooks the apathy or hostility felt by many Petrograd residents.",
           "teacher_notes": {
             "source_context": "Later Soviet propaganda films staged dramatic heroic storming scenes at the Winter Palace, whereas actual casualties numbered around five dead. Hinge Question: Why did Soviet films later show thousands storming the Winter Palace gates instead of cadets quietly drifting home?",
             "hinge_question": "Why did Soviet films later show thousands storming the Winter Palace gates instead of cadets quietly drifting home?"
@@ -6976,10 +6976,10 @@ window.UNIT_DATA = {
           "citation": "Contemporary street photograph taken during the pro-Assembly march in Petrograd, 5 January 1918.",
           "context": "Socialist Revolutionaries under Viktor Chernov had expected democratic legitimacy to halt Bolshevik rule. Class Discussion: Why did peaceful demonstrations fail to stop Lenin closing the Assembly?",
           "source_context": "Socialist Revolutionaries under Viktor Chernov had expected democratic legitimacy to halt Bolshevik rule. Class Discussion: Why did peaceful demonstrations fail to stop Lenin closing the Assembly?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source B for understanding public reactions to Bolshevik rule in early January 1918?",
-          "model_answer": "Source B is very useful because it captures organised, large-scale urban opposition supporting the democratically elected Constituent Assembly on the very day Bolshevik guards dispersed marchers with gunfire.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Examine the three banners and the crowd outside this Petrograd building: how strongly does the photograph prove widespread popular resistance to Lenin’s closure of the Assembly, and what cannot a single street frame tell us?",
+          "model_answer": "The large winter crowd marching openly beneath Cyrillic banners reading ‘Long live the Constituent Assembly!’ and ‘Greetings to the People’s Elected Representatives’ provides direct contemporary proof of organised urban support for democratic elections in January 1918. However, a single posed street view shows only one Petrograd district gathering and cannot measure support across the vast countryside or reveal the gunfire that dispersed marchers that day.",
           "teacher_notes": {
             "source_context": "Socialist Revolutionaries under Viktor Chernov had expected democratic legitimacy to halt Bolshevik rule. Hinge Question: Why did peaceful demonstrations fail to stop Lenin closing the Assembly?",
             "hinge_question": "Why did peaceful demonstrations fail to stop Lenin closing the Assembly?"
@@ -7024,10 +7024,10 @@ window.UNIT_DATA = {
           "citation": "Spoken by Vladimir Lenin during heated Bolshevik Party debates before accepting German terms, February 1918.",
           "context": "Nikolai Bukharin wanted a revolutionary guerrilla war against Germany, while Trotsky initially stalled with \"neither peace nor war\". Class Discussion: Was Lenin realistic or cowardly in February 1918?",
           "source_context": "Nikolai Bukharin wanted a revolutionary guerrilla war against Germany, while Trotsky initially stalled with \"neither peace nor war\". Class Discussion: Was Lenin realistic or cowardly in February 1918?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source D reveal about Lenin’s priorities and divisions inside the Bolshevik Party in February 1918?",
-          "model_answer": "Source D reveals sharp disagreement inside the leadership, showing Lenin valued preserving Bolshevik regime survival above revolutionary pride or Russian territory because Russia’s army had collapsed.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why did Lenin warn the Bolshevik Central Committee that refusing German peace terms meant a ‘death warrant’ within three weeks, and what did he sacrifice to win that ‘breathing space’?",
+          "model_answer": "Lenin argued that peasant soldiers refused to fight and the Russian army had disintegrated, leaving the infant Bolshevik regime defenceless against a renewed German advance. To buy survival time, he accepted the humiliating Treaty of Brest-Litovsk, surrendering vast western territories, population, and industrial resources.",
           "teacher_notes": {
             "source_context": "Nikolai Bukharin wanted a revolutionary guerrilla war against Germany, while Trotsky initially stalled with \"neither peace nor war\". Hinge Question: Was Lenin realistic or cowardly in February 1918?",
             "hinge_question": "Was Lenin realistic or cowardly in February 1918?"
@@ -8458,10 +8458,10 @@ window.UNIT_DATA = {
           "citation": "Issued by Leon Trotsky aboard his armoured train during the critical Volga campaign, August 1918.",
           "context": "Shortly after issuing this order near Kazan, Trotsky ordered every tenth soldier in a retreating regiment shot. Class Discussion: Was Trotsky’s brutality essential for victory, or did geographical advantages matter more?",
           "source_context": "Shortly after issuing this order near Kazan, Trotsky ordered every tenth soldier in a retreating regiment shot. Class Discussion: Was Trotsky’s brutality essential for victory, or did geographical advantages matter more?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source C reveal about Trotsky’s methods for restoring Red Army discipline in 1918?",
-          "model_answer": "Source C reveals that Trotsky enforced absolute obedience through fear of instant execution, holding both military commanders and Bolshevik political commissars personally accountable for any retreat.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "In this August 1918 order, why does Trotsky threaten to shoot the political commissar even before the military commander if a Red Army unit retreats?",
+          "model_answer": "Trotsky knew that Bolshevik political commissars were meant to watch former Tsarist officers and keep revolutionary morale intact, so holding them first in line for execution forced both Party loyalists and commanders to stop panic at all costs. Threatening instant death to ‘cowards, self-seekers and traitors’ turned terror into a deliberate tool to hold the crumbling Volga front.",
           "teacher_notes": {
             "source_context": "Shortly after issuing this order near Kazan, Trotsky ordered every tenth soldier in a retreating regiment shot. Hinge Question: Was Trotsky’s brutality essential for victory, or did geographical advantages matter more?",
             "hinge_question": "Was Trotsky’s brutality essential for victory, or did geographical advantages matter more?"
@@ -8482,10 +8482,10 @@ window.UNIT_DATA = {
           "citation": "Written by senior White general Baron Pyotr Wrangel observing fellow White commanders in southern Russia, 1919.",
           "context": "Unlike boastful public speeches, Wrangel’s private observation reveals severe indiscipline inside White rear areas. Class Discussion: Why was a White commander’s confession more damaging than Bolshevik criticism?",
           "source_context": "Unlike boastful public speeches, Wrangel’s private observation reveals severe indiscipline inside White rear areas. Class Discussion: Why was a White commander’s confession more damaging than Bolshevik criticism?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source D for explaining reasons for White defeat in the Civil War?",
-          "model_answer": "Source D is highly useful because it comes from a senior White general admitting privately that White corruption, looting and alienation of peasants destroyed their own support.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Writing from inside the White command, how does General Wrangel connect his fellow officers’ behaviour in occupied towns directly to peasant support for the Bolsheviks?",
+          "model_answer": "Wrangel admits that White officers treated captured towns as personal fiefdoms—looting, drinking, and taking bribes—which made local people view them as predatory occupiers rather than liberators. That corruption alienated the peasantry across southern Russia, driving them back toward the Red Army despite widespread hatred of Bolshevik grain seizures.",
           "teacher_notes": {
             "source_context": "Unlike boastful public speeches, Wrangel’s private observation reveals severe indiscipline inside White rear areas. Hinge Question: Why was a White commander’s confession more damaging than Bolshevik criticism?",
             "hinge_question": "Why was a White commander’s confession more damaging than Bolshevik criticism?"
@@ -9909,10 +9909,10 @@ window.UNIT_DATA = {
           "citation": "Family photograph taken during the Romanovs’ Siberian confinement in Tobolsk, winter 1917–18.",
           "context": "When White and Czech forces neared Yekaterinburg in July 1918, local Bolsheviks executed the entire family and burned their bodies in mine shafts. Class Discussion: Why did Lenin’s government consider even the Romanov children a political threat?",
           "source_context": "When White and Czech forces neared Yekaterinburg in July 1918, local Bolsheviks executed the entire family and burned their bodies in mine shafts. Class Discussion: Why did Lenin’s government consider even the Romanov children a political threat?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source A suggest about the changed position of the Romanov family before July 1918?",
-          "model_answer": "Source A captures the stark contrast between former imperial majesty and captivity: dressed in plain winter clothes in provincial Siberia, the deposed Tsar appears powerless yet remained a dangerous living symbol for monarchists.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Contrast Nicholas II’s uniform, posture, and makeshift perch on this Tobolsk roof with pre-1917 imperial portraits: what had changed for the Romanovs, and what lingering power did the former Tsar still hold?",
+          "model_answer": "Stripped of palace grandeur, Nicholas II stands casually in a plain tunic on a wintry provincial roof with three shawl-wrapped daughters, visibly reduced to an ordinary prisoner behind a wooden fence. Yet his survival still posed a potent rallying symbol for White monarchists, which was why Bolshevik authorities tightened guard and later executed the family at Yekaterinburg.",
           "teacher_notes": {
             "source_context": "When White and Czech forces neared Yekaterinburg in July 1918, local Bolsheviks executed the entire family and burned their bodies in mine shafts. Hinge Question: Why did Lenin’s government consider even the Romanov children a political threat?",
             "hinge_question": "Why did Lenin’s government consider even the Romanov children a political threat?"
@@ -9933,10 +9933,10 @@ window.UNIT_DATA = {
           "citation": "Issued by European humanitarian relief charities during the 1921–22 Volga famine appeal.",
           "context": "Even ideological enemies like the US American Relief Administration shipped emergency food to feed ten million Soviets in 1921–22. Class Discussion: Why did Lenin allow foreign charities into Soviet villages in 1921 despite attacking capitalism?",
           "source_context": "Even ideological enemies like the US American Relief Administration shipped emergency food to feed ten million Soviets in 1921–22. Class Discussion: Why did Lenin allow foreign charities into Soviet villages in 1921 despite attacking capitalism?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source B for understanding the human impact and consequences of War Communism?",
-          "model_answer": "Source B is very useful because it reveals the international scale of childhood starvation caused by years of armed grain requisitioning combined with the 1921 Volga drought.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "What makes this humanitarian relief photograph compelling evidence of the 1921 Volga famine’s human toll, and why must historians still look beyond a single image to explain what caused the starvation?",
+          "model_answer": "The stark image of a skeletal child lying on a bare wooden cot provides undeniable visual proof of acute starvation across the Volga region, published by foreign charities to raise emergency funds. However, a photograph of the crisis alone cannot separate the effects of severe 1921 drought from years of Civil War disruption and forced Bolshevik grain requisitioning.",
           "teacher_notes": {
             "source_context": "Even ideological enemies like the US American Relief Administration shipped emergency food to feed ten million Soviets in 1921–22. Hinge Question: Why did Lenin allow foreign charities into Soviet villages in 1921 despite attacking capitalism?",
             "hinge_question": "Why did Lenin allow foreign charities into Soviet villages in 1921 despite attacking capitalism?"
@@ -11449,10 +11449,10 @@ window.UNIT_DATA = {
           "citation": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
           "context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
           "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Class Discussion: Why did peasants usually view the NEP much more warmly than angry factory workers?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source D for understanding Communist and worker hostility toward the NEP?",
-          "model_answer": "Source D is highly useful for capturing authentic class bitterness among urban militants who saw rich Nepmen trading openly while industrial workers still suffered low wages and unemployment.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why does this 1923 Moscow worker contrast Civil War graves and bread queues with ‘silk-hatted Nepmen’ in Arbat cafés, and what threat did that resentment pose to the NEP?",
+          "model_answer": "By juxtaposing workers’ sacrifices against Kolchak with private traders dining on pastries, the writer frames the NEP as a betrayal of Communist equality while urban unemployment remained high. That deep ideological bitterness among loyal Party members and factory workers later helped Stalin build support for abandoning the NEP in 1928.",
           "teacher_notes": {
             "source_context": "Even Trotsky later joked the NEP stood for \"New Exploitation of the Proletariat\" when critics complained about urban joblessness. Hinge Question: Why did peasants usually view the NEP much more warmly than angry factory workers?",
             "hinge_question": "Why did peasants usually view the NEP much more warmly than angry factory workers?"
@@ -13250,17 +13250,17 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_1_source_b",
           "letter": "B",
-          "title": "Source B: Leon Trotsky Working at His Desk in Exile (Coyoacán, Mexico)",
+          "title": "Source B: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
           "type": "visual",
           "source_category": "Archival Photograph",
-          "provenance": "Archival portrait of exiled former War Commissar Leon Trotsky during his years abroad after being deported from the USSR in 1929.",
+          "provenance": "Contemporary photograph of exiled former War Commissar Leon Trotsky’s preserved study at the Leon Trotsky House Museum in Coyoacán, Mexico City, where he lived from 1937 until his murder in 1940.",
           "citation": "Archival portrait of exiled former War Commissar Leon Trotsky during his years abroad after being deported from the USSR in 1929.",
           "context": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Class Discussion: Why did Stalin still fear an unarmed writer thousands of miles away?",
           "source_context": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Class Discussion: Why did Stalin still fear an unarmed writer thousands of miles away?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source B suggest about Trotsky’s position and methods after losing the power struggle to Stalin?",
-          "model_answer": "Source B shows Trotsky reduced from commanding the five-million Red Army to a lone writer in distant exile, fighting Stalin solely with pamphlets and books while completely cut off from Soviet Party machinery.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Looking closely at the books, papers, and map of Mexico inside Trotsky’s preserved Coyoacán study, how completely had his political power changed since the Civil War?",
+          "model_answer": "Once commander of the five-million-strong Red Army, Trotsky was reduced by exile to a secluded study thousands of miles from Moscow, relying solely on books, pamphlets, and correspondence to attack Stalin. Completely cut off from Soviet Party machinery, his preserved desk shows a defeated rival whose remaining weapon was the written word.",
           "teacher_notes": {
             "source_context": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Hinge Question: Why did Stalin still fear an unarmed writer thousands of miles away?",
             "hinge_question": "Why did Stalin still fear an unarmed writer thousands of miles away?"
@@ -13268,8 +13268,9 @@ window.UNIT_DATA = {
           "src": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
           "image": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
           "source": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
-          "caption": "Leon Trotsky in exile writing against Stalin’s regime in his Mexico study, where Stalin’s agent murdered him in 1940 (Public Domain).",
-          "desc": "Exiled Leon Trotsky sitting in his study in Mexico surrounded by books and manuscripts before his 1940 assassination"
+          "caption": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Domain).",
+          "desc": "Exiled Leon Trotsky sitting in his study in Mexico surrounded by books and manuscripts before his 1940 assassination",
+          "image_alt": "Colour photograph of Leon Trotsky’s preserved study in Coyoacán, Mexico, showing a wooden desk stacked with books, rush-seated chairs, a bookcase with a bust, and a map of Mexico on the wall."
         },
         {
           "id": "russia_lesson_3_1_source_c",
@@ -14673,10 +14674,10 @@ window.UNIT_DATA = {
           "citation": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet censors after Yezhov’s execution.",
           "context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
           "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Class Discussion: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source A reveal both about Yezhov’s power in 1937 and how Stalin controlled fear by removing him?",
-          "model_answer": "Source A shows Yezhov walking as a trusted insider beside Stalin at the height of the 1937 Terror, yet his later airbrushing from the very same photo proves even the chief executioner could be blamed, shot and erased from history once Stalin slowed the purges.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why is comparing this 1937 canal photograph with the later version—where Soviet censors airbrushed Yezhov out beside Stalin—so valuable for historians studying the Great Terror?",
+          "model_answer": "The unaltered 1937 print proves NKVD chief Nikolai Yezhov stood in Stalin’s inner circle at the height of the Terror, directly contradicting later Soviet claims that Yezhov acted alone. Its subsequent retouching exposes how Stalin’s regime manipulated official photographs to erase purged officials and shift blame away from Stalin himself.",
           "teacher_notes": {
             "source_context": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens. Hinge Question: Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?",
             "hinge_question": "Why did millions of Soviets believe Stalin himself did not know about NKVD abuses?"
@@ -14690,17 +14691,17 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_3_2_source_b",
           "letter": "B",
-          "title": "Source B: NKVD Troika Execution Order Stamped “Execute” (1937)",
+          "title": "Source B: NKVD Troika Execution Order Typed “To Be Shot” (8 November 1937)",
           "type": "visual",
           "source_category": "State Archive Document",
           "provenance": "Authenticated 1937 archival NKVD administrative record issuing mass shooting verdicts during Order 00447.",
           "citation": "Authenticated 1937 archival NKVD administrative record issuing mass shooting verdicts during Order 00447.",
           "context": "Stalin and Molotov personally signed hundreds of elite execution lists containing tens of thousands of names. Class Discussion: Why were ordinary victims shot quietly in basements while Kamenev and Bukharin faced filmed public trials?",
           "source_context": "Stalin and Molotov personally signed hundreds of elite execution lists containing tens of thousands of names. Class Discussion: Why were ordinary victims shot quietly in basements while Kamenev and Bukharin faced filmed public trials?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source B for understanding how the NKVD police state functioned beneath the famous Moscow Show Trials?",
-          "model_answer": "Source B is extremely useful because it demonstrates the bureaucratic, assembly-line reality of the Terror: ordinary victims received no public show trial, instead being sentenced to death in batches by three-man NKVD lists.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Look at the two-column layout (‘Heard’ and ‘Resolved’) of this November 1937 NKVD Special Troika sheet: how did this paperwork enable mass terror beneath the famous Moscow Show Trials?",
+          "model_answer": "Condensing a man’s arrest, political charges, and the sentence ‘To Be Shot’ onto a few typed lines signed only by a troika secretary stripped away defence lawyers, juries, and real trials. This bureaucratic assembly line let NKVD units execute hundreds of thousands of ordinary citizens—including Ukrainian folk bard Ivan Kuchuhura-Kucherenko—quietly and at industrial speed.",
           "teacher_notes": {
             "source_context": "Stalin and Molotov personally signed hundreds of elite execution lists containing tens of thousands of names. Hinge Question: Why were ordinary victims shot quietly in basements while Kamenev and Bukharin faced filmed public trials?",
             "hinge_question": "Why were ordinary victims shot quietly in basements while Kamenev and Bukharin faced filmed public trials?"
@@ -14708,7 +14709,7 @@ window.UNIT_DATA = {
           "src": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
           "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
           "source": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
-          "caption": "A 1937 NKVD Troika execution list stamped “Execute” (\"Rasstrelyat\")—hundreds of thousands were condemned on brief typed lists without lawyers or jury (Public Domain).",
+          "caption": "An 8 November 1937 Kharkiv Oblast NKVD Special Troika extract typed “To Be Shot” (“Rasstrelyat”) condemning 63-year-old Ukrainian folk bard Ivan Kuchuhura-Kucherenko—hundreds of thousands were sentenced on brief typed sheets without lawyers or jury (Public Domain).",
           "desc": "Official typed 1937 NKVD Troika document ordering immediate execution by shooting of listed prisoners during the Great Terror"
         },
         {
@@ -14723,8 +14724,8 @@ window.UNIT_DATA = {
           "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Class Discussion: Why were wives and children often targeted alongside arrested husbands?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source C reveal about the emotional impact of the NKVD terror on ordinary families?",
-          "model_answer": "Source C conveys the silent, freezing agony of mothers and wives queueing month after month for any scrap of news about arrested relatives, desperate for someone merely to remember their suffering honestly.",
+          "question": "In Anna Akhmatova’s account of the Leningrad prison queues, why did the blue-lipped woman’s whispered question—‘Can you describe this?’—produce something like a smile?",
+          "model_answer": "Amid seventeen months of freezing silence where official newspapers denied the arrests and people feared speaking aloud, the woman wanted assurance that someone would bear witness so their relatives’ suffering would not vanish unrecorded. Akhmatova’s promise—‘I can’—offered rare human solidarity and defiance against a regime trying to erase its victims from memory.",
           "teacher_notes": {
             "source_context": "Akhmatova memorised her poem Requiem silently with trusted friends, burning written drafts so NKVD searchers would never find them. Hinge Question: Why were wives and children often targeted alongside arrested husbands?",
             "hinge_question": "Why were wives and children often targeted alongside arrested husbands?"
@@ -16166,10 +16167,10 @@ window.UNIT_DATA = {
           "citation": "Official 1930s architectural model overseen by Boris Iofan and Stalin’s Moscow planning committee; left unbuilt due to marshy foundations and the 1941 German invasion.",
           "context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
           "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source B reveal about the ambitions and ideology of Stalinist official culture?",
-          "model_answer": "Source B reveals Stalin’s obsession with monumental socialist grandeur—planning to dwarf the world’s tallest buildings atop a demolished cathedral site so Soviet power and Leninism visibly replaced traditional religion.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Looking at the vast footprint and towering shadow cast across the Moskva riverbank in this architectural model, why did Stalin’s planners want the Palace of Soviets to dominate Moscow’s skyline?",
+          "model_answer": "By designing a 415-metre Lenin tower meant to dwarf surrounding blocks on the site of the demolished Cathedral of Christ the Saviour, Stalin intended Soviet architecture to proclaim that socialism had visibly replaced the Russian Orthodox Church. Even unbuilt, the colossal scale expressed the regime’s determination to awe citizens and rival Western skyscrapers.",
           "teacher_notes": {
             "source_context": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Hinge Question: Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?",
             "hinge_question": "Compare Source B with Mukhina’s statue in Stage 2—what shared message did Stalin want citizens and foreigners to feel?"
@@ -16190,10 +16191,10 @@ window.UNIT_DATA = {
           "citation": "Issued in the Statute of the Union of Soviet Writers championed by Andrei Zhdanov and Maxim Gorky, August 1934.",
           "context": "Andrei Zhdanov personally reprimanded composer Dmitri Shostakovich in 1936 when Stalin walked out of his opera Lady Macbeth of Mtsensk, calling it \"muddle instead of music\". Class Discussion: Did socialist realism leave any room for tragedy or sadness?",
           "source_context": "Andrei Zhdanov personally reprimanded composer Dmitri Shostakovich in 1936 when Stalin walked out of his opera Lady Macbeth of Mtsensk, calling it \"muddle instead of music\". Class Discussion: Did socialist realism leave any room for tragedy or sadness?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source C for explaining why books, paintings and films became tightly predictable in the 1930s?",
-          "model_answer": "Source C is very useful because its official definition forced writers and painters to blend realism with uplifting socialist optimism, turning refusal to praise Party victories into career ruin or arrest.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "How did the 1934 Writers’ Congress demand to show ‘tomorrow’s radiant victory’ narrow what Soviet novelists, painters, and filmmakers could safely create?",
+          "model_answer": "Combining ‘truthful’ realism with mandatory revolutionary optimism forced artists to depict heroic workers and triumphant Five-Year Plans while censoring everyday hardship, doubt, or experimental styles. Anyone whose work failed to ‘educate working people in the spirit of socialism’ risked public denunciation, loss of livelihood, or NKVD arrest.",
           "teacher_notes": {
             "source_context": "Andrei Zhdanov personally reprimanded composer Dmitri Shostakovich in 1936 when Stalin walked out of his opera Lady Macbeth of Mtsensk, calling it \"muddle instead of music\". Hinge Question: Did socialist realism leave any room for tragedy or sadness?",
             "hinge_question": "Did socialist realism leave any room for tragedy or sadness?"
@@ -16214,10 +16215,10 @@ window.UNIT_DATA = {
           "citation": "Adapted from Alexander Solzhenitsyn’s The Gulag Archipelago recounting terror-driven applause rituals of the late 1930s.",
           "context": "Solzhenitsyn wrote decades later based on camp testimonies, though real-time diaries also confirm genuine admiration among some enthusiastic youths. Class Discussion: How can historians tell when 1930s Stalin praise was sincere versus forced by fear?",
           "source_context": "Solzhenitsyn wrote decades later based on camp testimonies, though real-time diaries also confirm genuine admiration among some enthusiastic youths. Class Discussion: How can historians tell when 1930s Stalin praise was sincere versus forced by fear?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source D reveal about the real feelings hidden beneath public celebrations of the Cult of Stalin?",
-          "model_answer": "Source D reveals that much of the ecstatic applause celebrating Stalin was driven by sheer survival terror—citizens performed endless loyalty out of fear of NKVD eyes rather than spontaneous joy.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why is Solzhenitsyn’s anecdote about an endless standing ovation vivid evidence of terror-driven conformity, yet why should historians verify it alongside contemporary 1930s sources?",
+          "model_answer": "Drawing on Gulag camp testimonies, Solzhenitsyn captures the paralysing fear of NKVD watchers that turned public tributes to Stalin into survival rituals where nobody dared sit down first. However, because he compiled The Gulag Archipelago decades later as an anti-Soviet dissident, historians must check contemporary diaries and NKVD files to weigh terror against genuine youthful enthusiasm.",
           "teacher_notes": {
             "source_context": "Solzhenitsyn wrote decades later based on camp testimonies, though real-time diaries also confirm genuine admiration among some enthusiastic youths. Hinge Question: How can historians tell when 1930s Stalin praise was sincere versus forced by fear?",
             "hinge_question": "How can historians tell when 1930s Stalin praise was sincere versus forced by fear?"
@@ -17631,10 +17632,10 @@ window.UNIT_DATA = {
           "citation": "Interwar Soviet Agitprop educational poster promoting universal literacy across schools and workplaces.",
           "context": "Rising from under 45% pre-war literacy toward nearly 90% in cities transformed life chances, yet every school textbook passed Glavlit censorship first. Class Discussion: Did mass schooling make Soviet citizens easier or harder for Stalin to control?",
           "source_context": "Rising from under 45% pre-war literacy toward nearly 90% in cities transformed life chances, yet every school textbook passed Glavlit censorship first. Class Discussion: Did mass schooling make Soviet citizens easier or harder for Stalin to control?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source B for understanding why Soviet education could produce both genuine progress and political control?",
-          "model_answer": "Source B is very useful because it captures the empowering pride of learning to read while illustrating how literacy taught citizens strictly through Party-vetted newspapers, posters and official texts.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Examine the pointing woman, the inset sketch of Lenin reading, and the slogan ‘Down with Illiteracy’: how did the Soviet state link basic education directly to political loyalty?",
+          "model_answer": "Pairing a direct call to volunteer as a teacher with Lenin’s portrait and the October Revolution’s tenth anniversary presented learning to read as a patriotic revolutionary duty rather than private self-improvement. While mass literacy opened skilled industrial careers for millions, it also bound newly literate citizens into Party-censored newspapers, posters, and textbooks.",
           "teacher_notes": {
             "source_context": "Rising from under 45% pre-war literacy toward nearly 90% in cities transformed life chances, yet every school textbook passed Glavlit censorship first. Hinge Question: Did mass schooling make Soviet citizens easier or harder for Stalin to control?",
             "hinge_question": "Did mass schooling make Soviet citizens easier or harder for Stalin to control?"
@@ -17681,8 +17682,8 @@ window.UNIT_DATA = {
           "source_context": "Lugovskaya survived Kolyma camps and her diary was published decades later from NKVD case archives. Class Discussion: Why was keeping a critical diary so risky inside a 1930s Soviet communal flat?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source D reveal about the limitations of school propaganda among some 1930s Soviet teenagers?",
-          "model_answer": "Source D proves that school slogans failed to convince every pupil—observing food queues and midnight disappearances led thoughtful youths to hate the regime privately even though fear forced silence.",
+          "question": "Why do the contrasts inside Nina Lugovskaya’s secret diary—between loud school slogans, bread queues, and whispered disappearances—expose the limits of Stalinist youth propaganda?",
+          "model_answer": "Lugovskaya’s own eyes proved stronger than classroom propaganda: watching lengthening bread queues and hearing teachers whisper about midnight arrests convinced her that Stalin’s praise was hollow. That she had to hide the notebook under her mattress shows that outward school conformity masked private disillusionment driven underground by fear.",
           "teacher_notes": {
             "source_context": "Lugovskaya survived Kolyma camps and her diary was published decades later from NKVD case archives. Hinge Question: Why was keeping a critical diary so risky inside a 1930s Soviet communal flat?",
             "hinge_question": "Why was keeping a critical diary so risky inside a 1930s Soviet communal flat?"
@@ -19525,10 +19526,10 @@ window.UNIT_DATA = {
           "citation": "From The Education of a True Believer by Lev Kopelev, a young Komsomol activist in 1932 Ukraine who later grew horrified by what he did.",
           "context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
           "source_context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source D for understanding both why activists obeyed Moscow and what happened inside Ukrainian villages in 1932–33?",
-          "model_answer": "Source D is deeply useful because an eyewitness brigade member confesses how ideological belief blinded young activists into stripping starving families, while vividly corroborating the horrific death toll across Ukrainian villages.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Why does Lev Kopelev’s later confession carry particular weight as evidence of the 1932–33 Ukrainian famine, and what personal hindsight shapes his account?",
+          "model_answer": "Because Kopelev served inside a Komsomol requisition squad himself, his admission that activists stripped grain from ‘weeping mothers and swollen children’ strongly corroborates official silence and survivor accounts of man-made famine. Written decades later after his own disillusionment and imprisonment, however, his memoir reflects sharp moral regret as he looks back on his youthful fanaticism.",
           "teacher_notes": {
             "source_context": "Soviet newspapers published zero news of starvation around Kharkiv while young Komsomol activists witnessed abandoned huts and corpses beside rural roads. Class Discussion: How did young idealists convince themselves starving mothers were \"hoarders\"?",
             "hinge_question": "How did young idealists convince themselves starving mothers were \"hoarders\"?"
@@ -20888,10 +20889,10 @@ window.UNIT_DATA = {
           "citation": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
           "context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
           "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source A for assessing the successes of Stalin’s Five-Year Plans?",
-          "model_answer": "Source A is very useful for showing the authentic, massive scale of Soviet heavy electrical engineering in the 1930s, though as official triumphalism it leaves out poor worker safety and consumer shortages.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Looking at the scale of this riveted steel turbine casing and the tiny figures clambering over its timber scaffolding, why were mega-projects like hydroelectric plants central to Stalin’s Five-Year Plans?",
+          "model_answer": "Enormous hydroelectric turbines delivered the raw electrical power needed for heavy industry, steelmaking, and rearmament while serving as dramatic propaganda trophies of Soviet modernisation. At the same time, the precarious wooden scaffolding around so huge a structure hints at the chaotic rush and safety risks hidden behind official output figures.",
           "teacher_notes": {
             "source_context": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Hinge Question: Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?",
             "hinge_question": "Why did Five-Year Plans succeed far better at huge turbines than everyday shoes?"
@@ -20962,8 +20963,8 @@ window.UNIT_DATA = {
           "source_context": "Notice how foreign volunteers who later left the USSR could describe lethal safety failures forbidden in Pravda. Class Discussion: Why was a young American welder’s diary far franker than Source B?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source D reveal about both the achievements and human failures of the First Five-Year Plan?",
-          "model_answer": "Source D captures the astonishing paradox of Stalinist industrialisation: untrained peasants built working modern blast furnaces in freezing chaos, but at a horrific cost in safety neglect and lost lives.",
+          "question": "How does John Scott’s contrast between workers in bark shoes at minus forty degrees and loudspeakers playing triumphant music capture the paradox of Magnitogorsk?",
+          "model_answer": "Scott pairs brutal human neglect—untrained peasants freezing without harnesses or proper boots—with genuine industrial achievement, as four giant blast furnaces still began producing iron by 1933. The blaring loudspeakers highlight how state propaganda drowned out lethal working conditions in the relentless race to fulfil heavy-industry targets.",
           "teacher_notes": {
             "source_context": "Notice how foreign volunteers who later left the USSR could describe lethal safety failures forbidden in Pravda. Hinge Question: Why was a young American welder’s diary far franker than Source B?",
             "hinge_question": "Why was a young American welder’s diary far franker than Source B?"
@@ -22356,17 +22357,17 @@ window.UNIT_DATA = {
         {
           "id": "russia_lesson_4_3_source_a",
           "letter": "A",
-          "title": "Source A: Official Soviet Internal Identity Passport Format (Continuing the 1932 System)",
+          "title": "Source A: Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime)",
           "type": "visual",
           "source_category": "State Identification Document",
-          "provenance": "Standard Soviet internal passport booklet issued under the 1932 residency registration system.",
+          "provenance": "Official bilingual (Russian and French) Soviet residence and identity booklet stamped by the USSR Ministry of Foreign Affairs for a holder born in the Moldavian SSR on 17 May 1928.",
           "citation": "Standard Soviet internal passport booklet issued under the 1932 residency registration system.",
           "context": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Class Discussion: Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?",
           "source_context": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Class Discussion: Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source A reveal about personal freedom of movement inside Stalin’s USSR?",
-          "model_answer": "Source A shows Soviet citizens needed official state identity booklets recording exact residence registration (\"propiska\") and job status just to live or work inside towns—effectively trapping kolkhoz peasants without passports in the countryside.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Inspect the printed categories and Ministry stamps inside this post-war Soviet identity booklet: how do its fields reflect state control over movement, and why is this specific document an imperfect example of a 1930s factory worker’s internal passport?",
+          "model_answer": "Printed fields for birthplace, marital status, occupation, physical traits, and ‘last residence in the USSR’ illustrate how tightly the Soviet bureaucracy tracked citizens’ identities and permission to reside or travel. However, the post-1946 USSR Ministry of Foreign Affairs consular stamps, French text, and 1928 birth date show this is a later external/consular document rather than an actual 1932 domestic internal passport issued to urban workers.",
           "teacher_notes": {
             "source_context": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Hinge Question: Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?",
             "hinge_question": "Why did an industrialising state both need rural workers in cities yet restrict peasants with Source A?"
@@ -22374,23 +22375,24 @@ window.UNIT_DATA = {
           "src": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "source": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
-          "caption": "Soviet internal passport format (example from the continuing passport system introduced in December 1932 to tie urban residence and block unauthorised rural migration) (Public Domain).",
-          "desc": "Official Soviet internal passport booklet recording citizen photograph, nationality, residence registration and workplace control stamps"
+          "caption": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain).",
+          "desc": "Official Soviet internal passport booklet recording citizen photograph, nationality, residence registration and workplace control stamps",
+          "image_alt": "Open pink bilingual Russian and French Soviet identity booklet with a woman’s passport photograph, handwritten birth details from 1928 in Moldavia, and purple USSR Ministry of Foreign Affairs stamps."
         },
         {
           "id": "russia_lesson_4_3_source_b",
           "letter": "B",
-          "title": "Source B: Moscow Workers’ Club Sports and Leisure Facilities (1930s)",
+          "title": "Source B: Soviet Constructivist Workers’ Club Exterior (1930s)",
           "type": "visual",
           "source_category": "Archival Photograph",
           "provenance": "Archival photograph of an urban factory workers’ palace of culture in 1930s Moscow.",
           "citation": "Archival photograph of an urban factory workers’ palace of culture in 1930s Moscow.",
           "context": "Notice how Soviet policy kept private bedrooms small while building huge shared canteens, Metro halls and factory clubs. Class Discussion: Did impressive public clubs make up for sharing one kitchen with five families?",
           "source_context": "Notice how Soviet policy kept private bedrooms small while building huge shared canteens, Metro halls and factory clubs. Class Discussion: Did impressive public clubs make up for sharing one kitchen with five families?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source B for showing why many urban workers remained loyal despite cramped living conditions?",
-          "model_answer": "Source B is very useful because it highlights genuine collective benefits—subsidised sports clubs, libraries, adult evening schools and cinema—that gave migrant workers social belonging and opportunities unimaginable under the Tsars.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Look at the bold modernist lines, grand staircase, and sweeping windows of this 1930s workers’ club: why did Stalin’s regime pour resources into monumental shared clubs alongside exhausting factory shifts?",
+          "model_answer": "Grand workers’ palaces offered subsidised sports, cinema, libraries, and evening classes that rewarded loyal urban labourers with status and social belonging unimaginable before 1917. Investing in gleaming collective spaces also helped bind new rural migrants to Soviet factory life even while private apartments stayed cramped.",
           "teacher_notes": {
             "source_context": "Notice how Soviet policy kept private bedrooms small while building huge shared canteens, Metro halls and factory clubs. Hinge Question: Did impressive public clubs make up for sharing one kitchen with five families?",
             "hinge_question": "Did impressive public clubs make up for sharing one kitchen with five families?"
@@ -22413,8 +22415,8 @@ window.UNIT_DATA = {
           "source_context": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed simultaneously inside Stalin’s 1930s USSR. Class Discussion: Why did Soviet newspapers showcase Source B while hiding Source C?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source C reveal about living conditions for the lowest social groups in Stalin’s USSR?",
-          "model_answer": "Source C exposes the stark misery endured by deported peasant families—children trapped in icy, makeshift timber barracks in remote settlements with minimal food or clothing, contrasting sharply with Moscow elites and Metro halls.",
+          "question": "Examine the winter clothing, snow-covered slope, and log barrack labelled ‘Children’s Barrack’ in this photograph: how do these details capture life at the bottom of Stalin’s new social hierarchy?",
+          "model_answer": "Deported ‘kulak’ families were banished to remote northern settlements where dozens of children crowded into rough log-and-turf barracks amidst bitter winter conditions. Their harsh exile stood in sharp contrast to the privileged Party elites, Stakhanovites, and shining urban clubs celebrated in Moscow.",
           "teacher_notes": {
             "source_context": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed simultaneously inside Stalin’s 1930s USSR. Hinge Question: Why did Soviet newspapers showcase Source B while hiding Source C?",
             "hinge_question": "Why did Soviet newspapers showcase Source B while hiding Source C?"
@@ -22435,10 +22437,10 @@ window.UNIT_DATA = {
           "citation": "Typical resident recollection collected from 1930s Moscow communal flat (\"kommunalka\") survivors.",
           "context": "On average, urban living space shrank to barely four square metres per person across major Soviet industrial hubs during the 1930s. Class Discussion: How did cramped kommunalka flats also make NKVD neighbour spying easier?",
           "source_context": "On average, urban living space shrank to barely four square metres per person across major Soviet industrial hubs during the 1930s. Class Discussion: How did cramped kommunalka flats also make NKVD neighbour spying easier?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source D for understanding daily living conditions in 1930s Soviet cities?",
-          "model_answer": "Source D is highly useful because it captures vivid everyday stress invisible in steel charts: extreme overcrowding, lack of privacy, shared single toilets and suspicious tensions between stressed working families.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "question": "Why did padlocked tea canisters, hanging enamel pans, and timed five-minute lavatory slots become daily necessities inside 1930s Moscow kommunalka flats?",
+          "model_answer": "Rapid industrialisation flooded cities with millions of workers far faster than housing could be built, forcing thirty-two people to share six rooms, a single gas ring, and one toilet. Acute shortages of space and consumer goods bred constant suspicion over stolen tea or kitchen turns, turning everyday survival into a source of friction.",
           "teacher_notes": {
             "source_context": "On average, urban living space shrank to barely four square metres per person across major Soviet industrial hubs during the 1930s. Hinge Question: How did cramped kommunalka flats also make NKVD neighbour spying easier?",
             "hinge_question": "How did cramped kommunalka flats also make NKVD neighbour spying easier?"
@@ -23859,10 +23861,10 @@ window.UNIT_DATA = {
           "citation": "Photographed inside a Soviet textile or industrial hostel, 1935, showcasing women entering urban manufacturing jobs.",
           "context": "Stalin’s 1935 slogan \"Cadres Decide Everything\" praised trained specialists, spurring many young women into technical colleges. Class Discussion: Why was shared dormitory life far easier for unmarried girls than mothers juggling 1936 abortion bans and shopping queues?",
           "source_context": "Stalin’s 1935 slogan \"Cadres Decide Everything\" praised trained specialists, spurring many young women into technical colleges. Class Discussion: Why was shared dormitory life far easier for unmarried girls than mothers juggling 1936 abortion bans and shopping queues?",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source A for assessing changes in women’s employment during the 1930s?",
-          "model_answer": "Source A is useful for showing how state factories recruited millions of young single women out of villages into wage employment under official support; however, as staged hostel photography it hides crowded married communal rooms and the exhausting \"double burden\".",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "Look at the tidy beds, reading women, and Stalin’s ‘Cadres Decide Everything’ banner on the dormitory wall: how reliable is this staged 1935 photograph as a picture of women’s working lives under Stalin?",
+          "model_answer": "The photograph accurately reflects the state’s genuine recruitment of young single women out of villages into factory hostels and technical training during the 1930s. Yet as an arranged promotional scene, it conceals both cramped married communal flats and the exhausting ‘double burden’ of factory shifts alongside unpaid childcare and queuing.",
           "teacher_notes": {
             "source_context": "Stalin’s 1935 slogan \"Cadres Decide Everything\" praised trained specialists, spurring many young women into technical colleges. Hinge Question: Why was shared dormitory life far easier for unmarried girls than mothers juggling 1936 abortion bans and shopping queues?",
             "hinge_question": "Why was shared dormitory life far easier for unmarried girls than mothers juggling 1936 abortion bans and shopping queues?"
@@ -23883,10 +23885,10 @@ window.UNIT_DATA = {
           "citation": "Archival photograph taken during the Communist Party’s Hujum (\"Assault\") campaign in Soviet Central Asia.",
           "context": "Hundreds of unveiled women activists were murdered by conservative relatives in 1927–29 before Moscow shifted toward shutting mosques and restricting ethnic autonomy in the 1930s. Class Discussion: How did Stalin’s 1930s approach to ethnic republics differ from 1920s hopes?",
           "source_context": "Hundreds of unveiled women activists were murdered by conservative relatives in 1927–29 before Moscow shifted toward shutting mosques and restricting ethnic autonomy in the 1930s. Class Discussion: How did Stalin’s 1930s approach to ethnic republics differ from 1920s hopes?",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source B reveal about the clash between Soviet state reforms and regional ethnic traditions?",
-          "model_answer": "Source B shows Moscow pushing public rallies to overturn centuries-old Muslim female dress rules in Uzbekistan—demonstrating both genuine liberation for some women and heavy central interference that triggered bitter violence inside local families.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "question": "Examine the burning veils strung between two poles and the uniformed Soviet figures watching the crowd in this 1927 Uzbekistan square: what clash of authority was playing out during the Hujum campaign?",
+          "model_answer": "Public veil-burning rallies used Soviet state power and Red Army presence to force rapid social change, challenging centuries-old patriarchal and Islamic customs overnight. While some women welcomed legal equality and education, Moscow’s top-down assault provoked fierce local resistance and deadly reprisals against unveiled activists.",
           "teacher_notes": {
             "source_context": "Hundreds of unveiled women activists were murdered by conservative relatives in 1927–29 before Moscow shifted toward shutting mosques and restricting ethnic autonomy in the 1930s. Hinge Question: How did Stalin’s 1930s approach to ethnic republics differ from 1920s hopes?",
             "hinge_question": "How did Stalin’s 1930s approach to ethnic republics differ from 1920s hopes?"
@@ -23933,8 +23935,8 @@ window.UNIT_DATA = {
           "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How did Source D set the blueprint for later borderland deportations between 1939 and 1941?",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source D reveal about how Stalin’s persecution targeted entire ethnic minorities by 1937?",
-          "model_answer": "Source D proves Moscow moved from punishing individual \"suspects\" to deporting an entire ethnic nationality—regardless of loyalty, Party membership or childhood—purely over geographic fear of Japan along Soviet eastern frontiers.",
+          "question": "Why does Resolution No. 1428-326cc order the removal of the ‘entire Korean population’ rather than individual suspects, and why did that shift mark a turning point in Soviet nationalities policy by August 1937?",
+          "model_answer": "Fearing Japanese espionage along the Far Eastern border, Stalin and Molotov treated an entire ethnic minority as inherently untrustworthy regardless of individual loyalty, age, or Party service. Deporting every Korean family to Central Asia marked a decisive turn toward collective ethnic punishment that expanded across borderlands on the eve of the Second World War.",
           "teacher_notes": {
             "source_context": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Hinge Question: How did Source D set the blueprint for later borderland deportations between 1939 and 1941?",
             "hinge_question": "How did Source D set the blueprint for later borderland deportations between 1939 and 1941?"

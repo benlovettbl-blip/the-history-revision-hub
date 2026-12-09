@@ -861,7 +861,9 @@
           "teacher_guidance": "Deep historical evaluation comparing Millicent Fawcett's constitutional NUWSS (lobbying, peaceful marches) with Emmeline Pankhurst's militant WSPU ('Deeds, not words', arson, window smashing, hunger strikes). Explores which faction was truly decisive in achieving the 1918 Representation of the People Act. Recommended Watch Window: 00:00–03:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, balanced historians' debate.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> What were the contrasting slogans and methods used by Millicent Fawcett's Suffragists (NUWSS) versus Emmeline Pankhurst's Suffragettes (WSPU)?</li><li><strong>[03:20] Hinge Question:</strong> Did militant direct action accelerate parliamentary support for female suffrage or provide an excuse for Herbert Asquith's government to delay reform?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The Suffragists used law-abiding methods (petitions, peaceful rallies, reasoned debate), while the Suffragettes used militant direct action under the slogan 'Deeds, not words' (chaining themselves to railings, arson, heckling politicians, tax evasion).</li><li><strong>Hinge Question:</strong> Historians debate this deeply: militancy kept female suffrage on front-page headlines and forced politicians to confront the issue, but it also alienated moderate MPs who argued that granting votes in response to violence would establish a dangerous constitutional precedent.</li></ol>",
-          "channel": "Channel 4 News"
+          "channel": "Channel 4 News",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -873,7 +875,9 @@
           "teacher_guidance": "Concise secondary curriculum overview examining constitutional lobbying versus militant civil disobedience. Recommended Watch Window: 00:00–03:00 • Lesson Phase: Core Enquiry & Ideological Comparison. Tone Alert: Accessible, curriculum-focused comparison of NUWSS and WSPU tactics.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> In what year did Millicent Fawcett unite local suffrage groups into the National Union of Women's Suffrage Societies (NUWSS)?</li><li><strong>[01:50] Explain:</strong> Why did Emmeline Pankhurst and her daughters break away from the Suffragists to found the WSPU in Manchester in 1903?</li><li><strong>[02:40] Challenge:</strong> How did the outbreak of World War One in August 1914 dramatically reshape public attitudes toward women's capacity for national citizenship?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> 1897.</li><li><strong>Explain:</strong> After decades of peaceful lobbying had produced zero legislative breakthroughs, Pankhurst concluded that polite constitutional methods were ignored by male politicians; direct, disruptive action was essential to force Parliament to capitulate.</li><li><strong>Challenge:</strong> Both suffrage factions suspended campaigning to support the war effort; over a million women took on vital industrial, agricultural, and transport work (munitions factories, railway porters, land army), proving their indispensable civic value to the nation.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -2725,7 +2729,9 @@
           "teacher_guidance": "Explores the shock 1945 Labour landslide: why the British electorate celebrated Churchill as a war hero but overwhelmingly rejected his Conservative party for peacetime reconstruction. Recommended Watch Window: 00:00–03:17 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated explanation of post-war political priorities.",
           "viewing_task": "<ol><li><strong>[01:05] Quick Check:</strong> Why did millions of British soldiers and working-class voters fear a return to 1930s Conservative governance after the Second World War?</li><li><strong>[02:30] Hinge Question:</strong> Why was Clement Attlee's promise of a cradle-to-grave Welfare State more compelling than Winston Churchill's imperial prestige in the summer of 1945?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Voters vividly remembered 1930s mass unemployment, slum housing, means tests, and lack of healthcare; having sacrificed everything to defeat fascism, they refused to return to pre-war hardship and inequality.</li><li><strong>Hinge Question:</strong> Churchill focused on foreign diplomacy and imperial prestige while warning that social reform required a 'Gestapo'-like bureaucracy. In contrast, Labour offered a concrete blueprint to reconstruct British society: free healthcare, decent council housing, social security, and full employment.</li></ol>",
-          "channel": "History Matters"
+          "channel": "History Matters",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -2749,7 +2755,9 @@
           "teacher_guidance": "Historic newsreel of Sir William Beveridge personally explaining his landmark plan to the British cinema public during the dark days of 1942. Recommended Watch Window: 00:00–02:30 • Lesson Phase: Primary Source & Archival Resonance. Tone Alert: Rare primary spoken testimony from the architect of the welfare state.",
           "viewing_task": "<ol><li><strong>[00:40] Primary Evidence:</strong> How does Sir William Beveridge describe the purpose of his plan in his own words to the cinema audience?</li><li><strong>[01:50] Analysis:</strong> Why was it vital for British civilian morale in 1942 that the government plan a fairer, healthier society before the war was even won?</li></ol>",
           "model_answer": "<ol><li><strong>Primary Evidence:</strong> He explains the plan is designed to abolish want by ensuring that every family has adequate income during times of adversity, retirement, or illness.</li><li><strong>Analysis:</strong> Civilians enduring rationing, blitz bombing, and total war mobilisation needed reassurance that their wartime sacrifices would result in a fundamentally better, more just peace.</li></ol>",
-          "channel": "British Pathé"
+          "channel": "British Pathé",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -4789,7 +4797,9 @@
           "teacher_guidance": "Clear, youth-accessible explainer illustrating why Britain urgently recruited Caribbean labour for the newly formed NHS, London Transport, and British Rail. Recommended Watch Window: 00:00–02:00 • Lesson Phase: Core Enquiry & Economic Context. Tone Alert: Accessible educational summary of the push and pull factors.",
           "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> Why was there a severe labour shortage in Britain following the Second World War?</li><li><strong>[01:25] Explain:</strong> What vital public services in post-war Britain depended directly on Caribbean nurses, drivers, and conductors?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Britain had lost hundreds of thousands of working-age men during the war and had to rebuild bombed cities, transport networks, and public services simultaneously.</li><li><strong>Explain:</strong> The National Health Service (NHS), London Underground, British Rail, and municipal bus companies recruited heavily across Jamaica, Barbados, and Trinidad to fill critical frontline vacancies.</li></ol>",
-          "channel": "BBC Newsround"
+          "channel": "BBC Newsround",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -4801,7 +4811,9 @@
           "teacher_guidance": "Deeply moving first-hand oral testimonies from three Windrush pioneers describing cold weather, housing discrimination, street hostility, and community solidarity. Recommended Watch Window: 01:00–05:30 • Lesson Phase: Primary Oral History & Lived Experience. Tone Alert: Moving personal accounts of dignity and perseverance.",
           "viewing_task": "<ol><li><strong>[01:30] Primary Testimony:</strong> What discriminatory signs and practices did Caribbean migrants encounter when searching for rental rooms in London boarding houses?</li><li><strong>[03:45] Historical Significance:</strong> How did Caribbean arrivals respond to isolation by forming supportive grassroots networks, such as 'pardner' community savings schemes and Pentecostal churches?</li></ol>",
           "model_answer": "<ol><li><strong>Primary Testimony:</strong> Landlords openly displayed window signs reading 'No Blacks, No Irish, No Dogs', turned people away at the door upon seeing their skin, or charged double rent for freezing unheated attics.</li><li><strong>Historical Significance:</strong> Excluded from British banks and mainstream churches, the community established rotating credit unions ('pardner' schemes) to buy homes and established independent black churches, creating resilient civic pillars.</li></ol>",
-          "channel": "BBC News"
+          "channel": "BBC News",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "era",
@@ -6320,17 +6332,17 @@
               "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
               "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
               "question_badge": "Source Inference",
-              "model_answer": "Source C demonstrates that the boycott was not isolated to Caribbean residents; white university students and young citizens actively mobilised, turning a workplace dispute into a broad civic equality movement.",
+              "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
               "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
               "teacher_notes": {
-                "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
+                "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
                 "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
               },
               "id": "pwb_l4_src_c",
               "type": "visual",
               "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
               "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-              "question": "What does Source C suggest about the breadth of community support for the Bristol Bus Boycott across different social groups?"
+              "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
             }
           ],
           "source": {
@@ -6341,17 +6353,17 @@
             "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
             "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
             "question_badge": "Source Inference",
-            "model_answer": "Source C demonstrates that the boycott was not isolated to Caribbean residents; white university students and young citizens actively mobilised, turning a workplace dispute into a broad civic equality movement.",
+            "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
             "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
             "teacher_notes": {
-              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
+              "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
               "hinge_question": "Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?"
             },
             "id": "pwb_l4_src_c",
             "type": "visual",
             "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
             "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-            "question": "What does Source C suggest about the breadth of community support for the Bristol Bus Boycott across different social groups?"
+            "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> On 30 April 1963, Paul Stephenson joined local Caribbean leaders Roy Hackett, Owen Henry, and Audley Evans of the West Indian Development Council. Together they announced a citywide protest against the Bristol Omnibus Company. Campaigners drew direct inspiration from Dr Martin Luther King Jr and the 1955 Montgomery Boycott in Alabama.</p><p class=\"prose-p\">Next morning, Bristol’s 3,000 West Indians and many white supporters refused to board a single company bus. Day after day, thousands walked to work, cutting bus ticket revenue and drawing national media attention to racial discrimination in Britain. Empty red double-deckers rattled past crowded pavements throughout the spring.</p>"
         },
@@ -6515,7 +6527,7 @@
           "caption": "Students from the University of Bristol marching through the city centre in May 1963 carrying placards reading 'No Colour Bar — Boycott the Buses' and 'Every Man Right to Work'.",
           "citation": "BBC Archive / Bristol Post Historical Photographic Collection, May 1963.",
           "question_badge": "Source Inference",
-          "model_answer": "Source C demonstrates that the boycott was not isolated to Caribbean residents; white university students and young citizens actively mobilised, turning a workplace dispute into a broad civic equality movement.",
+          "model_answer": "Wearing smart coats, jackets, and ties as they march past a double-decker bus, these young white protesters present themselves as respectable civic allies rather than disruptive outsiders. By pairing 'No Colour Bar — Boycott the Buses' with 'Every Man Has a Right to Work' and 'Liberty, Equality, Fraternity', their placards cast the dispute as a fundamental question of universal human rights.",
           "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
           "teacher_notes": {
             "source_context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Hinge Question:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
@@ -6525,7 +6537,7 @@
           "type": "visual",
           "context": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963.",
           "image_alt": "May 1963 press photograph of University of Bristol students marching past city stone buildings carrying tall placards reading NO COLOUR BAR — BOYCOTT THE BUSES and EVERY MAN HAS A RIGHT TO WORK",
-          "question": "What does Source C suggest about the breadth of community support for the Bristol Bus Boycott across different social groups?"
+          "question": "Looking closely at the protesters’ appearance and the slogans on their three placards in Source C, what can you infer about how University of Bristol students framed the boycott as a moral and civic cause?"
         },
         {
           "letter": "D",
@@ -6708,7 +6720,9 @@
           "teacher_guidance": "Succinct animated overview of how young social worker Paul Stephenson, Roy Hackett, and the West Indian Development Council organised a 4-month total boycott of the Bristol Omnibus Company in 1963. Recommended Watch Window: 00:00–01:54 • Lesson Phase: Quick Starter Check (0–2m). Tone Alert: Fast, high-energy introduction to Britain's civil rights struggle.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What was the 'colour bar' operated by the Bristol Omnibus Company and the local Transport and General Workers' Union?</li><li><strong>[01:30] Hinge Question:</strong> How did the Bristol Bus Boycott mirror the tactics of Martin Luther King's 1955 Montgomery Bus Boycott in the United States?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The bus company and union had an explicit secret agreement barring black and Asian individuals from being employed as bus drivers or conductors, restricting them strictly to dirty maintenance garage work.</li><li><strong>Hinge Question:</strong> Like Montgomery, civil rights campaigners organised a disciplined, peaceful consumer boycott where the black community and university students refused to ride Bristol buses, hitting the company's profits and shaming them in national headlines until the colour bar was dismantled.</li></ol>",
-          "channel": "The Black Curriculum"
+          "channel": "The Black Curriculum",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -6720,7 +6734,9 @@
           "teacher_guidance": "BBC oral history exploring Guy Bailey's rejected job interview, Paul Stephenson's press campaign, and national solidarity. Recommended Watch Window: 00:30–03:30 • Lesson Phase: Core Enquiry & Investigative Tactics. Tone Alert: Compelling journalistic breakdown of grassroots civil rights activism.",
           "viewing_task": "<ol><li><strong>[01:00] Recall:</strong> What test case did Paul Stephenson arrange using 18-year-old Guy Bailey to prove the Bristol Omnibus Company operated a racist hiring policy?</li><li><strong>[02:15] Explain:</strong> How did Bristol University students and local Labour MP Tony Benn support the boycott and mobilise national political pressure?</li><li><strong>[03:10] Challenge:</strong> On what historic day in August 1963 did the Bristol Omnibus Company finally surrender and overturn its colour bar?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Stephenson booked a job interview for Bailey, but when the bus manager discovered Bailey was black, the interview was instantly cancelled, providing undeniable proof of racial discrimination.</li><li><strong>Explain:</strong> University students marched through city streets carrying placards, while Tony Benn intervened with the national Labour party leadership, bringing international media shame upon the company.</li><li><strong>Challenge:</strong> On 28 August 1963—the exact same day that Dr Martin Luther King Jr delivered his 'I Have a Dream' speech at the March on Washington—Bristol bus management voted to end the colour bar.</li></ol>",
-          "channel": "BBC World Service"
+          "channel": "BBC World Service",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "tasks": [
@@ -8765,7 +8781,9 @@
           "teacher_guidance": "Historic newsreel of the inaugural Campaign for Nuclear Disarmament (CND) march from Trafalgar Square to the Atomic Weapons Research Establishment at Aldermaston at Easter 1958. Recommended Watch Window: 00:00–01:31 • Lesson Phase: Anti-Nuclear Protest Movement. Tone Alert: Authentic black-and-white archival record of the birth of the CND peace symbol.",
           "viewing_task": "<ol><li><strong>[00:30] Primary Evidence:</strong> What famous circular peace symbol, designed by artist Gerald Holtom using semaphore letters N (Nuclear) and D (Disarmament), appears on banners in this 1958 footage?</li><li><strong>[01:10] Analysis:</strong> Why did over 10,000 ordinary British citizens march 52 miles in the freezing rain to the gates of Aldermaston weapons factory?</li></ol>",
           "model_answer": "<ol><li><strong>Primary Evidence:</strong> The iconic CND peace symbol: a circle enclosing the naval semaphore signals for 'N' and 'D'.</li><li><strong>Analysis:</strong> They demanded that Britain unilaterally abandon its nuclear arsenal, refusing to participate in superpower nuclear brinkmanship and radioactive atmospheric testing.</li></ol>",
-          "channel": "British Movietone"
+          "channel": "British Movietone",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -8777,7 +8795,9 @@
           "teacher_guidance": "Inspiring examination of the women-only peace camp established at RAF Greenham Common in Berkshire in September 1981 to protest the stationing of US Cruise missiles on British soil. Recommended Watch Window: 00:30–04:00 • Lesson Phase: Feminist Direct Action & Cold War Resistance. Tone Alert: Moving oral history of peaceful civil disobedience.",
           "viewing_task": "<ol><li><strong>[01:00] Recall:</strong> Why did 36 women march from Cardiff to Berkshire in 1981 and set up a permanent protest camp outside RAF Greenham Common?</li><li><strong>[02:20] Explain:</strong> How did 30,000 women peacefully protest on 12 December 1982 by 'Embracing the Base'?</li><li><strong>[03:40] Challenge:</strong> How did the women's peaceful blockade challenge traditional gender roles and redefine anti-war protest in Britain?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> To protest NATO's decision to deploy 96 American nuclear-armed BGM-109G Ground Launched Cruise Missiles at the base.</li><li><strong>Explain:</strong> They joined hands in an unbroken human chain surrounding the entire nine-mile perimeter fence of the military airfield, weaving photos of their children, toys, and peace ribbons into the wire.</li><li><strong>Challenge:</strong> Women left comfortable homes to live in muddy bivouacs through harsh winters, facing police harassment and media smear campaigns, asserting that motherhood gave them a direct moral duty to protect human life from annihilation.</li></ol>",
-          "channel": "BBC World Service"
+          "channel": "BBC World Service",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "tasks": [

@@ -717,10 +717,10 @@ export default {
             "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
             "question_badge": "BENGALI EYEWITNESS VOICE",
             "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-            "question": "Why did Bengali historian Ghulam Husain Khan argue that East India Company officials damaged Bengal far more severely than earlier Indian rulers?",
-            "model_answer": "He explained that Company officials were temporary foreign strangers who neither understood local farming customs nor stayed in India, relentlessly extracting land taxes regardless of harvests and draining Bengal’s wealth away to Britain.",
+            "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+            "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
             "teacher_notes": {
-              "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
               "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
@@ -741,10 +741,10 @@ export default {
               "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
               "question_badge": "BENGALI EYEWITNESS VOICE",
               "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-              "question": "Why did Bengali historian Ghulam Husain Khan argue that East India Company officials damaged Bengal far more severely than earlier Indian rulers?",
-              "model_answer": "He explained that Company officials were temporary foreign strangers who neither understood local farming customs nor stayed in India, relentlessly extracting land taxes regardless of harvests and draining Bengal’s wealth away to Britain.",
+              "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+              "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
               "teacher_notes": {
-                "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+                "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
                 "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
@@ -767,19 +767,20 @@ export default {
             "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
             "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
             "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-            "caption": "Contemporary tactical field survey map of the Battle of Plassey, showing the positions of Clive's British and sepoy regiments along the Bhagirathi River facing Nawab Siraj ud-Daulah's massive army and Mir Jafar's motionless cavalry.",
+            "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
             "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
-            "provenance": "Surveyed and engraved by British military cartographers following Clive's victory at Palashi, Bengal.",
+            "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
             "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-            "question": "How does this tactical map reveal that Clive's victory at Plassey was won through political conspiracy rather than battlefield superiority?",
+            "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
             "disciplinary_focus": "MILITARY CONSPIRACY",
             "question_badge": "MILITARY CONSPIRACY",
-            "model_answer": "The map shows Siraj ud-Daulah's massive army encircling Clive's small force, but Mir Jafar's large cavalry division on the flank refused to fight, having been secretly bribed by Clive to betray the Nawab.",
+            "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
             "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
             "teacher_notes": {
-              "source_context": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
+              "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
               "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
-            }
+            },
+            "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
           },
           "sources": [
             {
@@ -789,19 +790,20 @@ export default {
               "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
               "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
               "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-              "caption": "Contemporary tactical field survey map of the Battle of Plassey, showing the positions of Clive's British and sepoy regiments along the Bhagirathi River facing Nawab Siraj ud-Daulah's massive army and Mir Jafar's motionless cavalry.",
+              "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
               "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
-              "provenance": "Surveyed and engraved by British military cartographers following Clive's victory at Palashi, Bengal.",
+              "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
               "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-              "question": "How does this tactical map reveal that Clive's victory at Plassey was won through political conspiracy rather than battlefield superiority?",
+              "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
               "disciplinary_focus": "MILITARY CONSPIRACY",
               "question_badge": "MILITARY CONSPIRACY",
-              "model_answer": "The map shows Siraj ud-Daulah's massive army encircling Clive's small force, but Mir Jafar's large cavalry division on the flank refused to fight, having been secretly bribed by Clive to betray the Nawab.",
+              "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
               "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
               "teacher_notes": {
-                "source_context": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
+                "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
                 "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
-              }
+              },
+              "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
             }
           ],
           "theme_heading": "Treachery at Plassey & Mir Jafar's Betrayal (June 1757)",
@@ -999,23 +1001,24 @@ export default {
             "src": "/images/shah_alam_clive.jpg",
             "image": "/images/shah_alam_clive.jpg",
             "title": "Source E (Imperial Art & Edward Said’s Orientalism Lens): Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)",
-            "caption": "Mughal Emperor Shah 'Alam II hands the royal firman granting the Diwani (tax revenues) of Bengal, Bihar, and Orissa to Robert Clive inside his imperial tent.",
+            "caption": "Benjamin West's oil painting depicting Mughal Emperor Shah 'Alam II seated on a raised throne beneath a grand palace pavilion canopy, calmly handing the royal firman for the Diwani of Bengal, Bihar, and Orissa to Robert Clive.",
             "citation": "Painting: Benjamin West PRA, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive (c. 1818, British Library / Powis Collection). Paired critical extract: Edward W. Said, Orientalism (New York: Pantheon Books / London: Routledge & Kegan Paul, 1978), p. 3 (quoted for educational criticism and review under CDPA 1988 s.30(1ZA)).",
             "provenance": "Painted in London by American-born Royal Academician Benjamin West, based on Company records and sketches.",
             "context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
-            "question": "Using Stage 5 and Edward Said’s concept of \"Orientalism\", explain how Benjamin West’s London painting disguises the reality of the 1765 Treaty of Allahabad.",
+            "question": "Looking at the grand scalloped arches, golden throne canopy, and calm handover of the scroll in Benjamin West’s painting alongside Edward Said’s definition of Orientalism, why must historians treat this painting with caution as evidence of the 1765 Treaty of Allahabad?",
             "disciplinary_focus": "ORIENTALISM & IMPERIAL GAZE",
             "question_badge": "ORIENTALISM & IMPERIAL GAZE",
-            "model_answer": "In reality, Clive forced a militarily defeated Emperor to surrender Bengal’s taxes inside an army tent, whereas West—who never saw India—staged an exotic palace ceremony where Shah Alam II appears to hand power over willingly, illustrating Said’s argument that Western art reshaped images of the East to make British rule look legitimate.",
+            "model_answer": "Painted in London by an artist who never visited India, the canvas replaces the real military force inside Clive’s army tent after Buxar with an exotic palace ceremony where Shah 'Alam II appears to surrender power willingly. Paired with Said’s concept of Orientalism, this exposes how imperial art was staged to make British domination look peaceful and lawful to a European audience.",
             "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
             "teacher_notes": {
-              "source_context": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?",
+              "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
               "hinge_question": "Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
             },
             "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
             "text_type": "verbatim",
             "studio_audio": "/audio/sources/first_british_empire/lesson_1_sE.mp3",
-            "studio_voice_label": "Benjamin West’s Painting of the…"
+            "studio_voice_label": "Benjamin West’s Painting of the…",
+            "image_alt": "Oil painting by Benjamin West showing Mughal Emperor Shah 'Alam II seated on a golden throne under a palace canopy handing a white scroll to Robert Clive, surrounded by British officers with flags and Indian courtiers with elephants."
           },
           "sources": [
             {
@@ -1025,23 +1028,24 @@ export default {
               "src": "/images/shah_alam_clive.jpg",
               "image": "/images/shah_alam_clive.jpg",
               "title": "Source E (Imperial Art & Edward Said’s Orientalism Lens): Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)",
-              "caption": "Mughal Emperor Shah 'Alam II hands the royal firman granting the Diwani (tax revenues) of Bengal, Bihar, and Orissa to Robert Clive inside his imperial tent.",
+              "caption": "Benjamin West's oil painting depicting Mughal Emperor Shah 'Alam II seated on a raised throne beneath a grand palace pavilion canopy, calmly handing the royal firman for the Diwani of Bengal, Bihar, and Orissa to Robert Clive.",
               "citation": "Painting: Benjamin West PRA, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive (c. 1818, British Library / Powis Collection). Paired critical extract: Edward W. Said, Orientalism (New York: Pantheon Books / London: Routledge & Kegan Paul, 1978), p. 3 (quoted for educational criticism and review under CDPA 1988 s.30(1ZA)).",
               "provenance": "Painted in London by American-born Royal Academician Benjamin West, based on Company records and sketches.",
               "context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
-              "question": "Using Stage 5 and Edward Said’s concept of \"Orientalism\", explain how Benjamin West’s London painting disguises the reality of the 1765 Treaty of Allahabad.",
+              "question": "Looking at the grand scalloped arches, golden throne canopy, and calm handover of the scroll in Benjamin West’s painting alongside Edward Said’s definition of Orientalism, why must historians treat this painting with caution as evidence of the 1765 Treaty of Allahabad?",
               "disciplinary_focus": "ORIENTALISM & IMPERIAL GAZE",
               "question_badge": "ORIENTALISM & IMPERIAL GAZE",
-              "model_answer": "In reality, Clive forced a militarily defeated Emperor to surrender Bengal’s taxes inside an army tent, whereas West—who never saw India—staged an exotic palace ceremony where Shah Alam II appears to hand power over willingly, illustrating Said’s argument that Western art reshaped images of the East to make British rule look legitimate.",
+              "model_answer": "Painted in London by an artist who never visited India, the canvas replaces the real military force inside Clive’s army tent after Buxar with an exotic palace ceremony where Shah 'Alam II appears to surrender power willingly. Paired with Said’s concept of Orientalism, this exposes how imperial art was staged to make British domination look peaceful and lawful to a European audience.",
               "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
               "teacher_notes": {
-                "source_context": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?",
+                "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
                 "hinge_question": "Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
               },
               "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
               "text_type": "verbatim",
               "studio_audio": "/audio/sources/first_british_empire/lesson_1_sE.mp3",
-              "studio_voice_label": "Benjamin West’s Painting of the…"
+              "studio_voice_label": "Benjamin West’s Painting of the…",
+              "image_alt": "Oil painting by Benjamin West showing Mughal Emperor Shah 'Alam II seated on a golden throne under a palace canopy handing a white scroll to Robert Clive, surrounded by British officers with flags and Indian courtiers with elephants."
             }
           ],
           "theme_heading": "The Treaty of Allahabad & Corporate Plunder (1765–1770)",
@@ -1142,8 +1146,8 @@ export default {
           "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
           "question_badge": "BENGALI EYEWITNESS VOICE",
           "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-          "question": "Why did Bengali historian Ghulam Husain Khan argue that East India Company officials damaged Bengal far more severely than earlier Indian rulers?",
-          "model_answer": "He explained that Company officials were temporary foreign strangers who neither understood local farming customs nor stayed in India, relentlessly extracting land taxes regardless of harvests and draining Bengal’s wealth away to Britain.",
+          "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+          "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
           "teacher_notes": {
             "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
             "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
@@ -1158,19 +1162,20 @@ export default {
           "src": "/images/first_british_empire/battle_of_plassey_1757.jpg",
           "image": "/images/first_british_empire/battle_of_plassey_1757.jpg",
           "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-          "caption": "Contemporary tactical field survey map of the Battle of Plassey, showing the positions of Clive's British and sepoy regiments along the Bhagirathi River facing Nawab Siraj ud-Daulah's massive army and Mir Jafar's motionless cavalry.",
+          "caption": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'.",
           "citation": "British Library, Cartographic Collections / James Rennell Survey Archive (Maps K.Top.115.42).",
-          "provenance": "Surveyed and engraved by British military cartographers following Clive's victory at Palashi, Bengal.",
+          "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the Battle').",
           "context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
-          "question": "How does this tactical map reveal that Clive's victory at Plassey was won through political conspiracy rather than battlefield superiority?",
+          "question": "Looking closely at the positions marked A at Plassey Grove and the huge curved line C labelled 'Meer Jaffier' and 'Roy Duloob', what does the gap between Clive’s tiny force and those distant wings lead a historian to ask about how Plassey was actually won?",
           "disciplinary_focus": "MILITARY CONSPIRACY",
           "question_badge": "MILITARY CONSPIRACY",
-          "model_answer": "The map shows Siraj ud-Daulah's massive army encircling Clive's small force, but Mir Jafar's large cavalry division on the flank refused to fight, having been secretly bribed by Clive to betray the Nawab.",
+          "model_answer": "On paper, the sweeping arc of Siraj ud-Daulah’s forces appears to overwhelm Clive’s small cluster at Plassey Grove, yet the distant wings under Meer Jaffier and Roy Duloob never closed in on the flank. Combined with the triumphal title 'GAINED BY COLONEL CLIVE', the plan invites historians to look beyond battlefield tactics to Clive’s secret bribes that kept Mir Jafar’s troops out of the fight.",
           "source_context": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning only because Mir Jafar held his cavalry back for British bribes while tarpaulins kept British gunpowder dry. Back in London, Company official John Zephaniah Holwell sensationalised the 1756 Calcutta \"Black Hole\" deaths to paint Siraj as a savage \"Eastern despot\"—an early example of what historian Edward Said later called Orientalism: stereotyping Asian rulers as cruel or irrational to make European conquest look like a rescue mission.",
           "teacher_notes": {
             "source_context": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
             "hinge_question": "If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?"
-          }
+          },
+          "image_alt": "Engraved military plan titled BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757 showing British position A at Plassey Grove facing the curved line C of Meer Murden, Roy Duloob, and Meer Jaffier beside the Cossimbuzar River."
         },
         {
           "id": "fbe_l1_src_e",
@@ -1179,14 +1184,14 @@ export default {
           "src": "/images/shah_alam_clive.jpg",
           "image": "/images/shah_alam_clive.jpg",
           "title": "Source E (Imperial Art & Edward Said’s Orientalism Lens): Benjamin West’s Painting of the 1765 Diwani vs. Edward Said’s Orientalism (1978)",
-          "caption": "Mughal Emperor Shah 'Alam II hands the royal firman granting the Diwani (tax revenues) of Bengal, Bihar, and Orissa to Robert Clive inside his imperial tent.",
+          "caption": "Benjamin West's oil painting depicting Mughal Emperor Shah 'Alam II seated on a raised throne beneath a grand palace pavilion canopy, calmly handing the royal firman for the Diwani of Bengal, Bihar, and Orissa to Robert Clive.",
           "citation": "Painting: Benjamin West PRA, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive (c. 1818, British Library / Powis Collection). Paired critical extract: Edward W. Said, Orientalism (New York: Pantheon Books / London: Routledge & Kegan Paul, 1978), p. 3 (quoted for educational criticism and review under CDPA 1988 s.30(1ZA)).",
           "provenance": "Painted in London by American-born Royal Academician Benjamin West, based on Company records and sketches.",
           "context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
-          "question": "Using Stage 5 and Edward Said’s concept of \"Orientalism\", explain how Benjamin West’s London painting disguises the reality of the 1765 Treaty of Allahabad.",
+          "question": "Looking at the grand scalloped arches, golden throne canopy, and calm handover of the scroll in Benjamin West’s painting alongside Edward Said’s definition of Orientalism, why must historians treat this painting with caution as evidence of the 1765 Treaty of Allahabad?",
           "disciplinary_focus": "ORIENTALISM & IMPERIAL GAZE",
           "question_badge": "ORIENTALISM & IMPERIAL GAZE",
-          "model_answer": "In reality, Clive forced a militarily defeated Emperor to surrender Bengal’s taxes inside an army tent, whereas West—who never saw India—staged an exotic palace ceremony where Shah Alam II appears to hand power over willingly, illustrating Said’s argument that Western art reshaped images of the East to make British rule look legitimate.",
+          "model_answer": "Painted in London by an artist who never visited India, the canvas replaces the real military force inside Clive’s army tent after Buxar with an exotic palace ceremony where Shah 'Alam II appears to surrender power willingly. Paired with Said’s concept of Orientalism, this exposes how imperial art was staged to make British domination look peaceful and lawful to a European audience.",
           "source_context": "Compare Stage 5’s historical reality—Clive dictating terms inside an army tent after military victory at Buxar—with Benjamin West’s grand London oil painting. Pairing the painting with Palestinian-American scholar Edward Said’s landmark book Orientalism (1978) helps historians spot how imperial art disguised armed force as polite Eastern consent.",
           "teacher_notes": {
             "source_context": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?",
@@ -1195,7 +1200,8 @@ export default {
           "text": "Historian’s Lens — Edward W. Said, Orientalism (1978, p. 3):\n“Orientalism can be discussed and analyzed as the corporate institution for dealing with the Orient—dealing with it by making statements about it, authorizing views of it, describing it, by teaching it, settling it, ruling over it: in short, Orientalism as a Western style for dominating, restructuring, and having authority over the Orient.”\n\n[Plain-English Guide: In reality, defeated Emperor Shah Alam II was forced to sign the 1765 treaty inside Robert Clive’s canvas army tent. Yet London painter Benjamin West—who never visited India—painted a grand palace ceremony where the Emperor calmly hands Clive a scroll like a willing gift. Historian Edward Said called this habit Orientalism: Western art and writing inventing convenient images of Asian societies to make British domination look natural and rightful.]",
           "text_type": "verbatim",
           "studio_audio": "/audio/sources/first_british_empire/lesson_1_sE.mp3",
-          "studio_voice_label": "Benjamin West’s Painting of the…"
+          "studio_voice_label": "Benjamin West’s Painting of the…",
+          "image_alt": "Oil painting by Benjamin West showing Mughal Emperor Shah 'Alam II seated on a golden throne under a palace canopy handing a white scroll to Robert Clive, surrounded by British officers with flags and Indian courtiers with elephants."
         }
       ],
       "teacher_notes": {
@@ -1220,9 +1226,9 @@ export default {
         "source_context": {
           "Source A": "Following the 1765 Diwani tax grant, monsoon failure in 1769–1770 triggered a catastrophic Bengal famine. In November 1772, Governor Warren Hastings admitted to Company directors that tax collections were \"violently kept up\" on survivors. **Class Discussion:** Why is an internal admission from the Company’s own Governor such devastating evidence of how corporate rule worked in Bengal?",
           "Source B": "Even after seizing total political and economic control of Bengal, the Company continued minting silver coins displaying the name and regnal year of Mughal Emperor Shah 'Alam II. **Class Discussion:** Why is maintaining familiar symbols and currency often more effective in securing imperial conquest than imposing alien foreign institutions?",
-          "Source C": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
-          "Source D": "At Plassey, Clive fielded 3,000 troops against Siraj ud-Daulah's 50,000. Before the engagement, Clive negotiated a secret conspiracy with Mir Jafar, promising him the throne in return for withholding his 15,000 cavalry. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British rule in India have ever begun?",
-          "Source E": "Following the Battle of Buxar (1764), Shah Alam II was forced inside Clive’s army tent into signing the 1765 Treaty of Allahabad. Benjamin West painted this scene in London decades later without ever visiting India, staging a grand Oriental canopy where Indian courtiers watch passively. Pairing West’s canvas with Edward Said’s Orientalism (1978) equips Year 8 pupils to spot how imperial imagery manufactured consent. **Class Discussion:** Why did East India Company directors pay a famous London artist to paint an exotic palace gift ceremony rather than showing Clive’s real army tent?"
+          "Source C": "Most British sources praised Robert Clive’s conquest as a commercial triumph, whereas Ghulam Husain Khan’s 1781 Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who lacked any understanding of local farming life. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+          "Source D": "At Plassey on 23 June 1757, Clive fielded 3,000 troops against Siraj ud-Daulah’s 50,000, winning because Mir Jafar held his forces back after secret British bribes while tarpaulins kept British gunpowder dry, even as Company writers like Holwell portrayed Siraj as an 'Eastern despot'. **Class Discussion:** If Mir Jafar had remained loyal to Siraj ud-Daulah at Plassey, would British Company rule in Bengal have been possible?",
+          "Source E": "Comparing Stage 5’s historical reality—Clive dictating terms inside an army tent after victory at Buxar—with Benjamin West’s grand London oil painting alongside Edward Said’s Orientalism (1978) helps pupils spot how imperial art disguised armed force as polite Eastern consent. **Class Discussion:** Why did East India Company circles value a London painting of an exotic palace gift ceremony rather than an accurate image of Clive’s army tent?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -1335,7 +1341,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–02:38 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Dan Snow explores the archives, fortresses, and corporate papers of the world's first multinational megacorporation.",
           "viewing_task": "[00:39] Recall: What constitutional status did 'coastal factories' hold in 17th-century India?\n[01:19] Explain: How did Robert Clive amass his personal fortune of £300,000 following the capture of Murshidabad in 1757?\n[01:58] Challenge: To what extent was the catastrophic Bengal Famine of 1770 a direct byproduct of Company tax extraction policies?",
           "model_answer": "Recall: Factories were fortified coastal trading posts with warehouse vaults, private armed guards, and royal charters exempting them from local municipal taxes.\nExplain: Clive took massive cash kickbacks, gems, and annual land revenues ('jagirs') from the puppet Nawab Mir Jafar as personal reward for orchestrating the coup at Plassey.\nChallenge: While triggered by monsoon drought, the famine was catastrophic because Company collectors rigidly maintained and even increased land taxes, hoarded grain, and prohibited relief exports, prioritising corporate shareholder dividends over humanitarian survival.",
-          "channel": "BBC Select"
+          "channel": "BBC Select",
+          "block_index": 1,
+          "moment": "After Block 1"
         }
       ],
       "tasks": [
@@ -2975,10 +2983,10 @@ export default {
             "source_context": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly. Equiano’s firsthand testimony shattered those excuses by placing British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck.",
             "question_badge": "SURVIVOR TESTIMONY",
             "disciplinary_focus": "SURVIVOR TESTIMONY",
-            "question": "How does Olaudah Equiano’s firsthand testimony directly blame the slave traders’ business model for captive deaths at sea?",
-            "model_answer": "Equiano shows that captains deliberately packed captives so tightly for maximum profit (\"improvident avarice\") that suffocating heat and foul air bred fatal disease below decks.",
+            "question": "From Olaudah Equiano’s description of air “unfit for respiration”, “loathsome smells”, and captives dying from the “improvident avarice” of their purchasers, what can historians infer about why mortality was so high on Middle Passage ships?",
+            "model_answer": "Equiano’s sensory details make clear that cramped crowding and stifling heat turned the lower slave deck into a breeding ground for fatal disease, rather than death being an unavoidable accident of sea travel. By blaming 'improvident avarice', he directly links captives’ suffering to merchants’ deliberate pursuit of maximum profit.",
             "teacher_notes": {
-              "source_context": "Equiano’s 1789 autobiography went through nine editions in his lifetime, directly refuting Liverpool merchants who claimed slave ships were comfortable. **Class Discussion:** Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?",
+              "source_context": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly. Equiano’s firsthand testimony shattered those excuses by placing British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck.",
               "hinge_question": "Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_2_sC.mp3",
@@ -2999,10 +3007,10 @@ export default {
               "source_context": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly. Equiano’s firsthand testimony shattered those excuses by placing British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck.",
               "question_badge": "SURVIVOR TESTIMONY",
               "disciplinary_focus": "SURVIVOR TESTIMONY",
-              "question": "How does Olaudah Equiano’s firsthand testimony directly blame the slave traders’ business model for captive deaths at sea?",
-              "model_answer": "Equiano shows that captains deliberately packed captives so tightly for maximum profit (\"improvident avarice\") that suffocating heat and foul air bred fatal disease below decks.",
+              "question": "From Olaudah Equiano’s description of air “unfit for respiration”, “loathsome smells”, and captives dying from the “improvident avarice” of their purchasers, what can historians infer about why mortality was so high on Middle Passage ships?",
+              "model_answer": "Equiano’s sensory details make clear that cramped crowding and stifling heat turned the lower slave deck into a breeding ground for fatal disease, rather than death being an unavoidable accident of sea travel. By blaming 'improvident avarice', he directly links captives’ suffering to merchants’ deliberate pursuit of maximum profit.",
               "teacher_notes": {
-                "source_context": "Equiano’s 1789 autobiography went through nine editions in his lifetime, directly refuting Liverpool merchants who claimed slave ships were comfortable. **Class Discussion:** Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?",
+                "source_context": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly. Equiano’s firsthand testimony shattered those excuses by placing British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck.",
                 "hinge_question": "Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_2_sC.mp3",
@@ -3035,10 +3043,10 @@ export default {
             "source_context": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa—exposing how English property law turned kidnapped children into disposable cargo.",
             "question_badge": "SONS OF AFRICA VOICE",
             "disciplinary_focus": "SONS OF AFRICA VOICE",
-            "question": "How do Ottobah Cugoano’s words in 1787 connect his own childhood kidnapping in West Africa to the legal mindset exposed in the 1783 Zong trial?",
-            "model_answer": "Cugoano testifies that captives were stolen children with families, yet British law treated human beings as personal property that ship captains and owners could abuse—or even drown on the Zong—without facing murder charges.",
+            "question": "In Ottobah Cugoano’s testimony that he was “snatched away... as we were playing in a field” and that enslavers viewed Africans “as their own property, that they may do with as they please”, what deeper challenge does he mount against British law in 1787?",
+            "model_answer": "Cugoano contrasts his ordinary childhood in West Africa with a British legal mindset that turned kidnapped children into disposable possessions. Writing four years after the 1783 Zong trial, he argues that treating human beings as property made atrocities like drowning captives legally possible and demanded total abolition.",
             "teacher_notes": {
-              "source_context": "Born in Ajumako (modern Ghana), Ottobah Cugoano published Thoughts and Sentiments in 1787—two years before Equiano’s Narrative—explicitly citing the Zong massacre as proof of British moral corruption. **Class Discussion:** How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?",
+              "source_context": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa—exposing how English property law turned kidnapped children into disposable cargo.",
               "hinge_question": "How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_2_sD.mp3",
@@ -3059,10 +3067,10 @@ export default {
               "source_context": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa—exposing how English property law turned kidnapped children into disposable cargo.",
               "question_badge": "SONS OF AFRICA VOICE",
               "disciplinary_focus": "SONS OF AFRICA VOICE",
-              "question": "How do Ottobah Cugoano’s words in 1787 connect his own childhood kidnapping in West Africa to the legal mindset exposed in the 1783 Zong trial?",
-              "model_answer": "Cugoano testifies that captives were stolen children with families, yet British law treated human beings as personal property that ship captains and owners could abuse—or even drown on the Zong—without facing murder charges.",
+              "question": "In Ottobah Cugoano’s testimony that he was “snatched away... as we were playing in a field” and that enslavers viewed Africans “as their own property, that they may do with as they please”, what deeper challenge does he mount against British law in 1787?",
+              "model_answer": "Cugoano contrasts his ordinary childhood in West Africa with a British legal mindset that turned kidnapped children into disposable possessions. Writing four years after the 1783 Zong trial, he argues that treating human beings as property made atrocities like drowning captives legally possible and demanded total abolition.",
               "teacher_notes": {
-                "source_context": "Born in Ajumako (modern Ghana), Ottobah Cugoano published Thoughts and Sentiments in 1787—two years before Equiano’s Narrative—explicitly citing the Zong massacre as proof of British moral corruption. **Class Discussion:** How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?",
+                "source_context": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa—exposing how English property law turned kidnapped children into disposable cargo.",
                 "hinge_question": "How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_2_sD.mp3",
@@ -3123,13 +3131,13 @@ export default {
             "title": "Source E (Judicial Record): Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783)",
             "caption": "Line engraving by David Martin (1775) of William Murray, 1st Earl of Mansfield, Lord Chief Justice of the King’s Bench, who heard the Liverpool owners’ insurance appeal over the 133 murdered captives aboard the Zong.",
             "citation": "Yale Center for British Art, Paul Mellon Collection (B1979.34.5, engraved 1775). CC0 Public Domain.",
-            "provenance": "Official judicial portrait of Britain’s senior common-law judge at Westminster Hall.",
+            "provenance": "Line engraving by Scottish artist David Martin, published in Dean Street, Soho, London in March 1775—eight years before Lord Mansfield presided over the Zong appeal.",
             "context": "In May 1783, Lord Mansfield ruled that Liverpool’s Gregson slave-trading firm could not claim £30 per drowned captive because the captain’s own navigation blunders caused the crisis—yet Mansfield remarked that legally \"the case of slaves was the same as if horses had been thrown overboard.\"",
             "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
-            "question": "Why did the May 1783 Zong appeal outrage campaigners like Granville Sharp even though the shipowners lost their insurance payout?",
+            "question": "Examining the ermine robes, open law folio, and classical bust in David Martin’s engraving alongside Mansfield’s 1783 ruling in the Zong appeal, what tension does this image highlight between British ideas of justice and maritime law?",
             "disciplinary_focus": "LEGAL SIGNIFICANCE",
             "question_badge": "LEGAL SIGNIFICANCE",
-            "model_answer": "Although the Liverpool owners lost their insurance money because of crew negligence, the court treated the drowning of 133 human beings purely as a property dispute rather than prosecuting anyone for murder.",
+            "model_answer": "The engraving portrays Mansfield as a dignified guardian of classical wisdom and English common law, yet in 1783 he judged the drowning of 133 enslaved people solely as an insurance dispute over property. Even though the shipowners lost their payout due to crew error, the court’s refusal to bring murder charges exposed how British law protected human trafficking.",
             "teacher_notes": {
               "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
               "hinge_question": "Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?"
@@ -3146,13 +3154,13 @@ export default {
               "title": "Source E (Judicial Record): Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783)",
               "caption": "Line engraving by David Martin (1775) of William Murray, 1st Earl of Mansfield, Lord Chief Justice of the King’s Bench, who heard the Liverpool owners’ insurance appeal over the 133 murdered captives aboard the Zong.",
               "citation": "Yale Center for British Art, Paul Mellon Collection (B1979.34.5, engraved 1775). CC0 Public Domain.",
-              "provenance": "Official judicial portrait of Britain’s senior common-law judge at Westminster Hall.",
+              "provenance": "Line engraving by Scottish artist David Martin, published in Dean Street, Soho, London in March 1775—eight years before Lord Mansfield presided over the Zong appeal.",
               "context": "In May 1783, Lord Mansfield ruled that Liverpool’s Gregson slave-trading firm could not claim £30 per drowned captive because the captain’s own navigation blunders caused the crisis—yet Mansfield remarked that legally \"the case of slaves was the same as if horses had been thrown overboard.\"",
               "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
-              "question": "Why did the May 1783 Zong appeal outrage campaigners like Granville Sharp even though the shipowners lost their insurance payout?",
+              "question": "Examining the ermine robes, open law folio, and classical bust in David Martin’s engraving alongside Mansfield’s 1783 ruling in the Zong appeal, what tension does this image highlight between British ideas of justice and maritime law?",
               "disciplinary_focus": "LEGAL SIGNIFICANCE",
               "question_badge": "LEGAL SIGNIFICANCE",
-              "model_answer": "Although the Liverpool owners lost their insurance money because of crew negligence, the court treated the drowning of 133 human beings purely as a property dispute rather than prosecuting anyone for murder.",
+              "model_answer": "The engraving portrays Mansfield as a dignified guardian of classical wisdom and English common law, yet in 1783 he judged the drowning of 133 enslaved people solely as an insurance dispute over property. Even though the shipowners lost their payout due to crew error, the court’s refusal to bring murder charges exposed how British law protected human trafficking.",
               "teacher_notes": {
                 "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
                 "hinge_question": "Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?"
@@ -3223,8 +3231,8 @@ export default {
           "source_context": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly. Equiano’s firsthand testimony shattered those excuses by placing British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck.",
           "question_badge": "SURVIVOR TESTIMONY",
           "disciplinary_focus": "SURVIVOR TESTIMONY",
-          "question": "How does Olaudah Equiano’s firsthand testimony directly blame the slave traders’ business model for captive deaths at sea?",
-          "model_answer": "Equiano shows that captains deliberately packed captives so tightly for maximum profit (\"improvident avarice\") that suffocating heat and foul air bred fatal disease below decks.",
+          "question": "From Olaudah Equiano’s description of air “unfit for respiration”, “loathsome smells”, and captives dying from the “improvident avarice” of their purchasers, what can historians infer about why mortality was so high on Middle Passage ships?",
+          "model_answer": "Equiano’s sensory details make clear that cramped crowding and stifling heat turned the lower slave deck into a breeding ground for fatal disease, rather than death being an unavoidable accident of sea travel. By blaming 'improvident avarice', he directly links captives’ suffering to merchants’ deliberate pursuit of maximum profit.",
           "teacher_notes": {
             "source_context": "Equiano’s 1789 autobiography went through nine editions in his lifetime, directly refuting Liverpool merchants who claimed slave ships were comfortable. **Class Discussion:** Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?",
             "hinge_question": "Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?"
@@ -3246,8 +3254,8 @@ export default {
           "source_context": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa—exposing how English property law turned kidnapped children into disposable cargo.",
           "question_badge": "SONS OF AFRICA VOICE",
           "disciplinary_focus": "SONS OF AFRICA VOICE",
-          "question": "How do Ottobah Cugoano’s words in 1787 connect his own childhood kidnapping in West Africa to the legal mindset exposed in the 1783 Zong trial?",
-          "model_answer": "Cugoano testifies that captives were stolen children with families, yet British law treated human beings as personal property that ship captains and owners could abuse—or even drown on the Zong—without facing murder charges.",
+          "question": "In Ottobah Cugoano’s testimony that he was “snatched away... as we were playing in a field” and that enslavers viewed Africans “as their own property, that they may do with as they please”, what deeper challenge does he mount against British law in 1787?",
+          "model_answer": "Cugoano contrasts his ordinary childhood in West Africa with a British legal mindset that turned kidnapped children into disposable possessions. Writing four years after the 1783 Zong trial, he argues that treating human beings as property made atrocities like drowning captives legally possible and demanded total abolition.",
           "teacher_notes": {
             "source_context": "Born in Ajumako (modern Ghana), Ottobah Cugoano published Thoughts and Sentiments in 1787—two years before Equiano’s Narrative—explicitly citing the Zong massacre as proof of British moral corruption. **Class Discussion:** How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?",
             "hinge_question": "How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?"
@@ -3265,13 +3273,13 @@ export default {
           "title": "Source E (Judicial Record): Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783)",
           "caption": "Line engraving by David Martin (1775) of William Murray, 1st Earl of Mansfield, Lord Chief Justice of the King’s Bench, who heard the Liverpool owners’ insurance appeal over the 133 murdered captives aboard the Zong.",
           "citation": "Yale Center for British Art, Paul Mellon Collection (B1979.34.5, engraved 1775). CC0 Public Domain.",
-          "provenance": "Official judicial portrait of Britain’s senior common-law judge at Westminster Hall.",
+          "provenance": "Line engraving by Scottish artist David Martin, published in Dean Street, Soho, London in March 1775—eight years before Lord Mansfield presided over the Zong appeal.",
           "context": "In May 1783, Lord Mansfield ruled that Liverpool’s Gregson slave-trading firm could not claim £30 per drowned captive because the captain’s own navigation blunders caused the crisis—yet Mansfield remarked that legally \"the case of slaves was the same as if horses had been thrown overboard.\"",
           "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
-          "question": "Why did the May 1783 Zong appeal outrage campaigners like Granville Sharp even though the shipowners lost their insurance payout?",
+          "question": "Examining the ermine robes, open law folio, and classical bust in David Martin’s engraving alongside Mansfield’s 1783 ruling in the Zong appeal, what tension does this image highlight between British ideas of justice and maritime law?",
           "disciplinary_focus": "LEGAL SIGNIFICANCE",
           "question_badge": "LEGAL SIGNIFICANCE",
-          "model_answer": "Although the Liverpool owners lost their insurance money because of crew negligence, the court treated the drowning of 133 human beings purely as a property dispute rather than prosecuting anyone for murder.",
+          "model_answer": "The engraving portrays Mansfield as a dignified guardian of classical wisdom and English common law, yet in 1783 he judged the drowning of 133 enslaved people solely as an insurance dispute over property. Even though the shipowners lost their payout due to crew error, the court’s refusal to bring murder charges exposed how British law protected human trafficking.",
           "teacher_notes": {
             "source_context": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" Class Discussion: Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?",
             "hinge_question": "Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?"
@@ -3300,9 +3308,9 @@ export default {
         "source_context": {
           "Source A": "British industrial cities profited immensely from manufacturing the instruments of enslavement. Male captives aboard Guineamen were locked into iron leg irons for the entire 6 to 12-week Atlantic voyage. **Class Discussion:** How did British manufacturing industries in northern England profit directly from the infrastructure of human enslavement?",
           "Source B": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners. **Class Discussion:** What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?",
-          "Source C": "Equiano’s 1789 autobiography went through nine editions in his lifetime, directly refuting Liverpool merchants who claimed slave ships were comfortable. **Class Discussion:** Why was a survivor’s own written book far harder for pro-slavery MPs to dismiss than speeches made by white campaigners who had never crossed the Atlantic?",
-          "Source D": "Born in Ajumako (modern Ghana), Ottobah Cugoano published Thoughts and Sentiments in 1787—two years before Equiano’s Narrative—explicitly citing the Zong massacre as proof of British moral corruption. **Class Discussion:** How does reading Cugoano alongside Source B’s Charleston auction poster expose the clash between legal \"property\" and human reality?",
-          "Source E": "In 1787, master ceramic manufacturer Josiah Wedgwood joined the Committee for Abolition. He produced thousands of these cameos at personal expense, which became fashionable jewelry worn by thousands of British men and women. **Class Discussion:** Can consumer boycotts and fashion accessories ever be as powerful in achieving political change as parliamentary legislation?"
+          "Source C": "Slave-ship captains told parliamentary inquiries that the Middle Passage was healthy and orderly, whereas Equiano’s 1789 firsthand testimony placed British readers directly inside the suffocating heat, stench, and deadly dysentery of the lower slave deck. **Class Discussion:** Why was a survivor’s own published account far harder for pro-slavery MPs to dismiss than speeches by campaigners who had never crossed the Atlantic?",
+          "Source D": "Alongside Olaudah Equiano, Ottobah Cugoano wrote letters to newspapers, royalty, and MPs as part of London’s Black abolitionist group the Sons of Africa, exposing how English property law turned kidnapped children into disposable cargo four years after the Zong trial. **Class Discussion:** How does Cugoano’s firsthand memory of being stolen as a child expose the inhumanity of treating enslaved Africans as legal 'property'?",
+          "Source E": "In May 1783, Lord Mansfield ruled against the Zong shipowners’ insurance payout due to crew error, yet noted that under existing maritime law \"the case of slaves was the same as if horses had been thrown overboard.\" **Class Discussion:** Why did Granville Sharp fail to secure a murder trial even after winning the insurance appeal?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -4786,10 +4794,10 @@ export default {
             "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
             "question_badge": "CROSS-REFERENCING VOICES",
             "disciplinary_focus": "CROSS-REFERENCING VOICES",
-            "question": "How does Mary Prince’s firsthand testimony from Antigua (Source B) challenge the impression of plantation life painted by William Clark in Source A?",
-            "model_answer": "While William Clark’s tidy, sunlit painting makes gang labour in Antigua look calm and orderly for British buyers, Mary Prince speaks from lived experience inside Antigua to expose pro-slavery claims of \"happy slaves\" as an outright lie.",
+            "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
+            "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
             "teacher_notes": {
-              "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+              "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
               "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
@@ -4810,10 +4818,10 @@ export default {
               "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
               "question_badge": "CROSS-REFERENCING VOICES",
               "disciplinary_focus": "CROSS-REFERENCING VOICES",
-              "question": "How does Mary Prince’s firsthand testimony from Antigua (Source B) challenge the impression of plantation life painted by William Clark in Source A?",
-              "model_answer": "While William Clark’s tidy, sunlit painting makes gang labour in Antigua look calm and orderly for British buyers, Mary Prince speaks from lived experience inside Antigua to expose pro-slavery claims of \"happy slaves\" as an outright lie.",
+              "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
+              "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
               "teacher_notes": {
-                "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+                "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
                 "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
@@ -5130,8 +5138,8 @@ export default {
           "source_context": "Notice the contrast with Source A: pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers. Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public to tear that comforting lie apart.",
           "question_badge": "CROSS-REFERENCING VOICES",
           "disciplinary_focus": "CROSS-REFERENCING VOICES",
-          "question": "How does Mary Prince’s firsthand testimony from Antigua (Source B) challenge the impression of plantation life painted by William Clark in Source A?",
-          "model_answer": "While William Clark’s tidy, sunlit painting makes gang labour in Antigua look calm and orderly for British buyers, Mary Prince speaks from lived experience inside Antigua to expose pro-slavery claims of \"happy slaves\" as an outright lie.",
+          "question": "Looking closely at Mary Prince’s direct challenge to “the man that says slaves be quite happy in slavery” and her insistence that “to be free is very sweet”, how does her 1831 testimony help historians test the reliability of William Clark’s Antiguan plantation painting?",
+          "model_answer": "Mary Prince speaks from direct experience of enslavement in Antigua to brand pro-slavery claims of content workers as ignorant or dishonest, directly contradicting the calm, orderly scenes painted by William Clark for British buyers. Cross-referencing both sources exposes how pro-slavery art masked everyday violence and forced labour.",
           "teacher_notes": {
             "source_context": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
             "hinge_question": "Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?"
@@ -5297,7 +5305,7 @@ export default {
         ],
         "source_context": {
           "Source A": "Sugar cane cultivation was one of the most grueling agricultural industries in the world. Enslaved workers laboured up to 14 hours a day in intense tropical heat, cutting stalks with sharp billhooks while dodging venomous snakes. **Class Discussion:** Why did Caribbean sugar plantations operate more like dangerous modern factories than traditional agricultural farms?",
-          "Source B": "Pairing William Clark’s 1823 Antigua aquatint (Source A) with Mary Prince’s 1831 testimony from Antigua (Source B) gives pupils a razor-sharp cross-referencing comparison on the exact same island. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
+          "Source B": "Pro-slavery artist William Clark painted Antiguan sugar estates as calm, sunny, and orderly to reassure British tea-drinkers, whereas Mary Prince—who actually endured slavery in Antigua—spoke directly to the British public in 1831 to tear that comforting lie apart. **Class Discussion:** Why did absentee plantation owners in Britain pay artists like Clark to paint calm landscapes while suing to silence Mary Prince’s book?",
           "Source C": "Leonard Parkinson was an iconic Maroon guerrilla leader. His mobility and marksmanship allowed small bands of Maroon warriors to pin down hundreds of British regular soldiers and bloodhounds in the Cockpit Country. **Class Discussion:** Why did European armies repeatedly struggle when fighting against indigenous and maroon guerrilla forces in unfamiliar terrain?",
           "Source D": "Queen Nanny was an Asante military and spiritual leader who established Nanny Town in the precipitous Blue Mountains. Between 1720 and 1739, her warriors repeatedly defeated British regiments by using camouflaged ambush tactics. **Class Discussion:** How did African military traditions and spiritual leadership enable Maroons to withstand the full might of the British military?",
           "Source E": "Unable to conquer the Maroons through military force, British Governor Edward Trelawny was forced to sign formal peace treaties in 1739 recognising Maroon autonomy. However, the treaty required Maroons to return future runaway slaves to plantations. **Class Discussion:** Was the 1739 Treaty a triumphant victory for Maroon independence or a tragic compromise that divided enslaved Africans against each other?"
@@ -5389,7 +5397,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–02:11 | Lesson Phase: Lesson Hook | Tone Alert: Official Jamaican cultural heritage overview of Queen Nanny's leadership.",
           "viewing_task": "[00:50] Quick Check: In what rugged mountain range did Queen Nanny and the Windward Maroons establish their independent stronghold?\n[01:50] Hinge Question: Why did the British colonial military find it impossible to crush the Maroons despite vast superiority in soldiers and heavy artillery?",
           "model_answer": "Quick Check: The Blue Mountains of eastern Jamaica.\nHinge Question: The Maroons mastered guerrilla warfare, camouflage, mountain topography, and long-range acoustic signaling using the abeng cow horn, turning the mountainous terrain into a deadly trap for heavily burdened British infantry.",
-          "channel": "Jamaica Information Service"
+          "channel": "Jamaica Information Service",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "id": "UKfVuyFYQ6M",
@@ -6893,10 +6903,10 @@ export default {
             "source_context": "American colonists saw King George III’s 1763 Proclamation Line (Source A) as an unfair ban on western land. Minavavana’s speech reveals the Indigenous perspective usually left out of textbook accounts: Great Lakes nations had never surrendered their ancestral homelands and fought Pontiac’s War in 1763 to stop British settler theft.",
             "question_badge": "INDIGENOUS SOVEREIGNTY",
             "disciplinary_focus": "INDIGENOUS SOVEREIGNTY",
-            "question": "How does Chief Minavavana’s 1761 speech explain why Britain was forced to draw the 1763 Proclamation Line in Source A?",
-            "model_answer": "Minavavana made clear that Indigenous nations were free peoples who would defend their ancestral lakes and forests rather than surrender them to British settlers, forcing London to draw the 1763 border to prevent endless frontier wars.",
+            "question": "From Ojibwe Chief Minavavana’s declaration in 1761 that “you have not yet conquered us! We are not your slaves” and that the Great Lakes are “our inheritance”, what can historians infer about why Britain issued the Royal Proclamation of 1763?",
+            "model_answer": "Minavavana’s speech proves that Great Lakes nations rejected British claims of sovereignty after France’s defeat and were ready to fight to protect their ancestral lands. Following Pontiac’s War in 1763, Britain was forced to draw the Proclamation Line west of the Appalachians to avoid costly frontier wars with undefeated Indigenous confederacies.",
             "teacher_notes": {
-              "source_context": "Minavavana’s 1761 council speech foreshadowed Pontiac’s War (1763), in which an Indigenous confederacy captured eight British forts and forced London to issue the Royal Proclamation of 1763. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?",
+              "source_context": "American colonists saw King George III’s 1763 Proclamation Line (Source A) as an unfair ban on western land. Minavavana’s speech reveals the Indigenous perspective usually left out of textbook accounts: Great Lakes nations had never surrendered their ancestral homelands and fought Pontiac’s War in 1763 to stop British settler theft.",
               "hinge_question": "How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_4_sB.mp3",
@@ -6917,10 +6927,10 @@ export default {
               "source_context": "American colonists saw King George III’s 1763 Proclamation Line (Source A) as an unfair ban on western land. Minavavana’s speech reveals the Indigenous perspective usually left out of textbook accounts: Great Lakes nations had never surrendered their ancestral homelands and fought Pontiac’s War in 1763 to stop British settler theft.",
               "question_badge": "INDIGENOUS SOVEREIGNTY",
               "disciplinary_focus": "INDIGENOUS SOVEREIGNTY",
-              "question": "How does Chief Minavavana’s 1761 speech explain why Britain was forced to draw the 1763 Proclamation Line in Source A?",
-              "model_answer": "Minavavana made clear that Indigenous nations were free peoples who would defend their ancestral lakes and forests rather than surrender them to British settlers, forcing London to draw the 1763 border to prevent endless frontier wars.",
+              "question": "From Ojibwe Chief Minavavana’s declaration in 1761 that “you have not yet conquered us! We are not your slaves” and that the Great Lakes are “our inheritance”, what can historians infer about why Britain issued the Royal Proclamation of 1763?",
+              "model_answer": "Minavavana’s speech proves that Great Lakes nations rejected British claims of sovereignty after France’s defeat and were ready to fight to protect their ancestral lands. Following Pontiac’s War in 1763, Britain was forced to draw the Proclamation Line west of the Appalachians to avoid costly frontier wars with undefeated Indigenous confederacies.",
               "teacher_notes": {
-                "source_context": "Minavavana’s 1761 council speech foreshadowed Pontiac’s War (1763), in which an Indigenous confederacy captured eight British forts and forced London to issue the Royal Proclamation of 1763. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?",
+                "source_context": "American colonists saw King George III’s 1763 Proclamation Line (Source A) as an unfair ban on western land. Minavavana’s speech reveals the Indigenous perspective usually left out of textbook accounts: Great Lakes nations had never surrendered their ancestral homelands and fought Pontiac’s War in 1763 to stop British settler theft.",
                 "hinge_question": "How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_4_sB.mp3",
@@ -7006,10 +7016,10 @@ export default {
             "source_context": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists \"slaves\" to Parliament, Phillis Wheatley wrote to Indigenous minister Samson Occom from inside Boston itself, politely exposing the glaring contradiction of slaveholders demanding liberty.",
             "question_badge": "EXPOSING CONTRADICTION",
             "disciplinary_focus": "EXPOSING CONTRADICTION",
-            "question": "What contradiction did Phillis Wheatley point out in Boston just two months after Patriots staged the Boston Tea Party?",
-            "model_answer": "Using sharp irony, Wheatley pointed out that anyone could see the hypocrisy of white American colonists loudly crying for \"Liberty\" from Britain while holding enslaved Africans under oppressive power.",
+            "question": "In Phillis Wheatley’s 1774 letter contrasting “the Cry for Liberty” with “the exercise of oppressive Power over others”, what can we infer about how Black and Indigenous Christians in New England viewed Patriot slogans after the Boston Tea Party?",
+            "model_answer": "Writing as a formerly enslaved African poet to Mohegan minister Samson Occom, Wheatley uses polite yet biting irony to argue that slaveholders’ demands for liberty from Britain were blatantly hypocritical. Her letter shows that Black and Indigenous thinkers actively adapted the language of natural rights to expose white Patriot double standards in print.",
             "teacher_notes": {
-              "source_context": "Remarkably, this 1774 letter links two marginalised voices in revolutionary New England: West African-born poet Phillis Wheatley writing to Mohegan Indigenous minister Samson Occom, reprinted across colonial newspapers. **Class Discussion:** Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?",
+              "source_context": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists \"slaves\" to Parliament, Phillis Wheatley wrote to Indigenous minister Samson Occom from inside Boston itself, politely exposing the glaring contradiction of slaveholders demanding liberty.",
               "hinge_question": "Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_4_sD.mp3",
@@ -7030,10 +7040,10 @@ export default {
               "source_context": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists \"slaves\" to Parliament, Phillis Wheatley wrote to Indigenous minister Samson Occom from inside Boston itself, politely exposing the glaring contradiction of slaveholders demanding liberty.",
               "question_badge": "EXPOSING CONTRADICTION",
               "disciplinary_focus": "EXPOSING CONTRADICTION",
-              "question": "What contradiction did Phillis Wheatley point out in Boston just two months after Patriots staged the Boston Tea Party?",
-              "model_answer": "Using sharp irony, Wheatley pointed out that anyone could see the hypocrisy of white American colonists loudly crying for \"Liberty\" from Britain while holding enslaved Africans under oppressive power.",
+              "question": "In Phillis Wheatley’s 1774 letter contrasting “the Cry for Liberty” with “the exercise of oppressive Power over others”, what can we infer about how Black and Indigenous Christians in New England viewed Patriot slogans after the Boston Tea Party?",
+              "model_answer": "Writing as a formerly enslaved African poet to Mohegan minister Samson Occom, Wheatley uses polite yet biting irony to argue that slaveholders’ demands for liberty from Britain were blatantly hypocritical. Her letter shows that Black and Indigenous thinkers actively adapted the language of natural rights to expose white Patriot double standards in print.",
               "teacher_notes": {
-                "source_context": "Remarkably, this 1774 letter links two marginalised voices in revolutionary New England: West African-born poet Phillis Wheatley writing to Mohegan Indigenous minister Samson Occom, reprinted across colonial newspapers. **Class Discussion:** Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?",
+                "source_context": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists \"slaves\" to Parliament, Phillis Wheatley wrote to Indigenous minister Samson Occom from inside Boston itself, politely exposing the glaring contradiction of slaveholders demanding liberty.",
                 "hinge_question": "Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_4_sD.mp3",
@@ -7174,8 +7184,8 @@ export default {
           "source_context": "American colonists saw King George III’s 1763 Proclamation Line (Source A) as an unfair ban on western land. Minavavana’s speech reveals the Indigenous perspective usually left out of textbook accounts: Great Lakes nations had never surrendered their ancestral homelands and fought Pontiac’s War in 1763 to stop British settler theft.",
           "question_badge": "INDIGENOUS SOVEREIGNTY",
           "disciplinary_focus": "INDIGENOUS SOVEREIGNTY",
-          "question": "How does Chief Minavavana’s 1761 speech explain why Britain was forced to draw the 1763 Proclamation Line in Source A?",
-          "model_answer": "Minavavana made clear that Indigenous nations were free peoples who would defend their ancestral lakes and forests rather than surrender them to British settlers, forcing London to draw the 1763 border to prevent endless frontier wars.",
+          "question": "From Ojibwe Chief Minavavana’s declaration in 1761 that “you have not yet conquered us! We are not your slaves” and that the Great Lakes are “our inheritance”, what can historians infer about why Britain issued the Royal Proclamation of 1763?",
+          "model_answer": "Minavavana’s speech proves that Great Lakes nations rejected British claims of sovereignty after France’s defeat and were ready to fight to protect their ancestral lands. Following Pontiac’s War in 1763, Britain was forced to draw the Proclamation Line west of the Appalachians to avoid costly frontier wars with undefeated Indigenous confederacies.",
           "teacher_notes": {
             "source_context": "Minavavana’s 1761 council speech foreshadowed Pontiac’s War (1763), in which an Indigenous confederacy captured eight British forts and forced London to issue the Royal Proclamation of 1763. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?",
             "hinge_question": "How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?"
@@ -7218,8 +7228,8 @@ export default {
           "source_context": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists \"slaves\" to Parliament, Phillis Wheatley wrote to Indigenous minister Samson Occom from inside Boston itself, politely exposing the glaring contradiction of slaveholders demanding liberty.",
           "question_badge": "EXPOSING CONTRADICTION",
           "disciplinary_focus": "EXPOSING CONTRADICTION",
-          "question": "What contradiction did Phillis Wheatley point out in Boston just two months after Patriots staged the Boston Tea Party?",
-          "model_answer": "Using sharp irony, Wheatley pointed out that anyone could see the hypocrisy of white American colonists loudly crying for \"Liberty\" from Britain while holding enslaved Africans under oppressive power.",
+          "question": "In Phillis Wheatley’s 1774 letter contrasting “the Cry for Liberty” with “the exercise of oppressive Power over others”, what can we infer about how Black and Indigenous Christians in New England viewed Patriot slogans after the Boston Tea Party?",
+          "model_answer": "Writing as a formerly enslaved African poet to Mohegan minister Samson Occom, Wheatley uses polite yet biting irony to argue that slaveholders’ demands for liberty from Britain were blatantly hypocritical. Her letter shows that Black and Indigenous thinkers actively adapted the language of natural rights to expose white Patriot double standards in print.",
           "teacher_notes": {
             "source_context": "Remarkably, this 1774 letter links two marginalised voices in revolutionary New England: West African-born poet Phillis Wheatley writing to Mohegan Indigenous minister Samson Occom, reprinted across colonial newspapers. **Class Discussion:** Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?",
             "hinge_question": "Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?"
@@ -7270,9 +7280,9 @@ export default {
         ],
         "source_context": {
           "Source A": "After acquiring Canada and the Ohio Valley from France in 1763, Britain faced Pontiac's War. To prevent further frontier warfare with Native American tribes, King George III drew a line forbidding colonial settlement west of the Appalachians. **Class Discussion:** Did King George III draw the Proclamation Line to protect Native American sovereignty or simply to keep British colonists contained along the coast?",
-          "Source B": "Minavavana’s 1761 council speech foreshadowed Pontiac’s War (1763), in which an Indigenous confederacy captured eight British forts and forced London to issue the Royal Proclamation of 1763. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that King George III blocked them from taking western land?",
+          "Source B": "American colonists saw King George III’s 1763 Proclamation Line as an unfair ban on western land, whereas Minavavana’s 1761 speech reveals the Indigenous perspective often left out: Great Lakes nations had never surrendered their homelands and fought Pontiac’s War in 1763 to halt British settler encroachment. **Class Discussion:** How does hearing Minavavana’s voice change how we judge American colonists—including George Washington—who complained that Britain blocked them from taking western land?",
           "Source C": "On 5 March 1770, a hostile Boston mob threw ice, oyster shells, and clubs at British sentries. A soldier was knocked down, and troops fired into the crowd, killing five colonists including Crispus Attucks. **Class Discussion:** Where is the boundary between legitimate political reporting and inflammatory propaganda during times of civil unrest?",
-          "Source D": "Remarkably, this 1774 letter links two marginalised voices in revolutionary New England: West African-born poet Phillis Wheatley writing to Mohegan Indigenous minister Samson Occom, reprinted across colonial newspapers. **Class Discussion:** Why did Wheatley say it \"does not require a philosopher\" to spot the flaw in the Patriots’ slogan of liberty?",
+          "Source D": "While Boston’s Sons of Liberty shouted that British tea taxes made white colonists 'slaves' to Parliament, Phillis Wheatley wrote to Mohegan minister Samson Occom in February 1774, politely exposing the glaring contradiction of slaveholders demanding liberty. **Class Discussion:** Why did Wheatley say it 'does not require the Penetration of a Philosopher' to spot the flaw in the Patriots’ slogan of liberty?",
           "Source E": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty. **Class Discussion:** Why did many British politicians and cartoonists in London actively support the American colonists against their own government?"
         },
         "delivery_plan": {
@@ -7373,7 +7383,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–03:30 | Lesson Phase: Causal Escalation | Tone Alert: Engaging historical analysis of British imperial taxation and colonial resistance.",
           "viewing_task": "[00:50] Recall: What was the Proclamation Line of 1763, and why did it infuriate American colonists?\n[02:00] Explain: How did the Stamp Act (1765) and Townshend Acts unite disparate American colonies against London?\n[03:10] Challenge: In what ways was the Boston Tea Party a carefully orchestrated act of political civil disobedience rather than a drunken riot?",
           "model_answer": "Recall: King George III banned colonial settlement west of the Appalachian Mountains to prevent costly frontier wars with Native American nations.\nExplain: By levying direct duties on everyday paper items, glass, and tea without colonial parliamentary representation, London created a shared constitutional grievance that bridged rivalries between northern merchants and southern planters.\nChallenge: The Sons of Liberty operated with military precision: they damaged no property other than the tea, harmed no crew members, swept the decks clean afterward, and even replaced a broken padlock on one of the ships.",
-          "channel": "TED-Ed"
+          "channel": "TED-Ed",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "tasks": [
@@ -8979,10 +8991,10 @@ export default {
             "source_context": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom. Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of being dragged back to George Washington’s and Thomas Jefferson’s plantations until Sir Guy Carleton issued the evacuation passes shown in Source D.",
             "question_badge": "BLACK LOYALIST PERSPECTIVE",
             "disciplinary_focus": "BLACK LOYALIST PERSPECTIVE",
-            "question": "Why did the 1783 peace treaty—celebrated as a victory for liberty by white Patriots—fill Boston King and fellow Black Loyalists with \"inexpressible anguish and terror\"?",
-            "model_answer": "Because Patriot leaders demanded the return of escaped captives at the peace talks, meaning American independence threatened to strip 3,000 Black Loyalists of their wartime freedom unless British commanders evacuated them via the Book of Negroes.",
+            "question": "From Boston King’s contrast between “universal joy among all parties” in 1783 and the “inexpressible anguish and terror” felt by escaped captives in New York, why must historians rethink traditional stories of the Treaty of Paris as a simple triumph of freedom?",
+            "model_answer": "While white Patriots celebrated American independence, Boston King’s memoir testifies that peace talks threatened to hand 2,000 self-liberated Black Loyalists back to their former enslavers. His account proves that liberty in 1783 meant very different things to different people, depending on whether you were an enslaver or an escaped captive seeking evacuation via the Book of Negroes.",
             "teacher_notes": {
-              "source_context": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?",
+              "source_context": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom. Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of being dragged back to George Washington’s and Thomas Jefferson’s plantations until Sir Guy Carleton issued the evacuation passes shown in Source D.",
               "hinge_question": "Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
             },
             "studio_audio": "/audio/sources/first_british_empire/lesson_5_sE.mp3",
@@ -9003,10 +9015,10 @@ export default {
               "source_context": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom. Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of being dragged back to George Washington’s and Thomas Jefferson’s plantations until Sir Guy Carleton issued the evacuation passes shown in Source D.",
               "question_badge": "BLACK LOYALIST PERSPECTIVE",
               "disciplinary_focus": "BLACK LOYALIST PERSPECTIVE",
-              "question": "Why did the 1783 peace treaty—celebrated as a victory for liberty by white Patriots—fill Boston King and fellow Black Loyalists with \"inexpressible anguish and terror\"?",
-              "model_answer": "Because Patriot leaders demanded the return of escaped captives at the peace talks, meaning American independence threatened to strip 3,000 Black Loyalists of their wartime freedom unless British commanders evacuated them via the Book of Negroes.",
+              "question": "From Boston King’s contrast between “universal joy among all parties” in 1783 and the “inexpressible anguish and terror” felt by escaped captives in New York, why must historians rethink traditional stories of the Treaty of Paris as a simple triumph of freedom?",
+              "model_answer": "While white Patriots celebrated American independence, Boston King’s memoir testifies that peace talks threatened to hand 2,000 self-liberated Black Loyalists back to their former enslavers. His account proves that liberty in 1783 meant very different things to different people, depending on whether you were an enslaver or an escaped captive seeking evacuation via the Book of Negroes.",
               "teacher_notes": {
-                "source_context": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?",
+                "source_context": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom. Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of being dragged back to George Washington’s and Thomas Jefferson’s plantations until Sir Guy Carleton issued the evacuation passes shown in Source D.",
                 "hinge_question": "Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_5_sE.mp3",
@@ -9152,8 +9164,8 @@ export default {
           "source_context": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom. Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of being dragged back to George Washington’s and Thomas Jefferson’s plantations until Sir Guy Carleton issued the evacuation passes shown in Source D.",
           "question_badge": "BLACK LOYALIST PERSPECTIVE",
           "disciplinary_focus": "BLACK LOYALIST PERSPECTIVE",
-          "question": "Why did the 1783 peace treaty—celebrated as a victory for liberty by white Patriots—fill Boston King and fellow Black Loyalists with \"inexpressible anguish and terror\"?",
-          "model_answer": "Because Patriot leaders demanded the return of escaped captives at the peace talks, meaning American independence threatened to strip 3,000 Black Loyalists of their wartime freedom unless British commanders evacuated them via the Book of Negroes.",
+          "question": "From Boston King’s contrast between “universal joy among all parties” in 1783 and the “inexpressible anguish and terror” felt by escaped captives in New York, why must historians rethink traditional stories of the Treaty of Paris as a simple triumph of freedom?",
+          "model_answer": "While white Patriots celebrated American independence, Boston King’s memoir testifies that peace talks threatened to hand 2,000 self-liberated Black Loyalists back to their former enslavers. His account proves that liberty in 1783 meant very different things to different people, depending on whether you were an enslaver or an escaped captive seeking evacuation via the Book of Negroes.",
           "teacher_notes": {
             "source_context": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?",
             "hinge_question": "Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
@@ -9186,7 +9198,7 @@ export default {
           "Source B": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
           "Source C": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness. **Class Discussion:** How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?",
           "Source D": "At the end of the Revolutionary War, George Washington demanded that all runaway slaves within British lines be returned to their American masters. British Commander-in-Chief Sir Guy Carleton refused, declaring it an insult to British honour, and created The Book of Negroes to evacuate 3,000 Black Loyalists to Nova Scotia. **Class Discussion:** Why did thousands of African Americans choose to fight for the British King rather than the American Patriots who claimed to be fighting for 'liberty'?",
-          "Source E": "Boston King escaped slavery in South Carolina to join the British forces, survived smallpox, was registered in the 1783 Book of Negroes alongside his wife Violet, sailed to Nova Scotia, and migrated to Freetown in 1792. **Class Discussion:** Whose side actually represented \"liberty\" in 1783 if you were an enslaved person in Virginia or South Carolina?"
+          "Source E": "Traditional American histories celebrate the 1783 Treaty of Paris as a joyful triumph of freedom, whereas Boston King’s memoir turns that story upside down: for thousands of self-liberated Black Loyalists in New York, American victory meant the terrifying threat of re-enslavement until Sir Guy Carleton issued evacuation passes in the Book of Negroes. **Class Discussion:** Whose side actually represented 'liberty' in 1783 if you were an enslaved person in Virginia or South Carolina?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -12226,17 +12238,17 @@ export default {
             "type": "visual",
             "src": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
             "image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
-            "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing barefoot male and female apprentices strapped by the wrists to a revolving wooden penal treadmill while an overseer raises a whip",
+            "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing eight barefoot apprentices strapped by the wrists to a revolving treadmill, a driver raising a whip, another prisoner flogged on the left, two white visitors looking on, and collapsed prisoners tended on the floor above a printed protest against whipping women.",
             "title": "Source D (Eyewitness Testimony & Print): Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)",
             "caption": "Published in London in 1837 alongside the testimony of eighteen-year-old Jamaican \"apprentice\" James Williams, exposing how freed men and women were strapped by the wrists to revolving wooden treadmills and flogged.",
             "citation": "Anti-Slavery Society Print, London (1837, accompanying A Narrative of Events Since the First of August, 1834, by James Williams). Public Domain.",
             "provenance": "Verified by an official Colonial Office inquiry after Quaker investigator Joseph Sturge brought James Williams to Britain.",
             "context": "Under the 1833 Act’s \"Apprenticeship\" system, formerly enslaved field hands still owed forty-plus hours of unpaid weekly labour to their ex-owners; magistrates punished minor disputes by sentencing women and men to shin-smashing prison treadmills.",
             "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
-            "question": "How do James Williams’s 1837 words and this workhouse engraving prove that the 1834 \"Apprenticeship\" scheme was still slavery under a new name?",
+            "question": "Looking closely at the two calmly watching gentlemen in coats, the collapsed women tended on the floor, and the printed rebuke beneath the engraving alongside James Williams’s sworn testimony, why did British campaigners combine official words with graphic imagery in 1837?",
             "disciplinary_focus": "APPRENTICESHIP EXPOSED",
             "question_badge": "APPRENTICESHIP EXPOSED",
-            "model_answer": "Even after slavery officially ended on paper in 1834, planter-magistrates locked unpaid Jamaican \"apprentices\" onto shin-cutting prison treadmills and flogged exhausted women and men just like chattel captives, forcing Britain to scrap Apprenticeship early in 1838.",
+            "model_answer": "Pairing James Williams’s harrowing personal words with a scene of wrist-strapped prisoners, watching officials, and a printed warning that whipping women was 'CONTRARY TO LAW' proved that Jamaican magistrates were openly defying Parliament’s reforms. This combined evidence convinced British MPs and voters that local planters could not be trusted, forcing the early end of Apprenticeship in 1838.",
             "teacher_notes": {
               "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
               "hinge_question": "How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?"
@@ -12253,17 +12265,17 @@ export default {
               "type": "visual",
               "src": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
               "image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
-              "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing barefoot male and female apprentices strapped by the wrists to a revolving wooden penal treadmill while an overseer raises a whip",
+              "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing eight barefoot apprentices strapped by the wrists to a revolving treadmill, a driver raising a whip, another prisoner flogged on the left, two white visitors looking on, and collapsed prisoners tended on the floor above a printed protest against whipping women.",
               "title": "Source D (Eyewitness Testimony & Print): Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)",
               "caption": "Published in London in 1837 alongside the testimony of eighteen-year-old Jamaican \"apprentice\" James Williams, exposing how freed men and women were strapped by the wrists to revolving wooden treadmills and flogged.",
               "citation": "Anti-Slavery Society Print, London (1837, accompanying A Narrative of Events Since the First of August, 1834, by James Williams). Public Domain.",
               "provenance": "Verified by an official Colonial Office inquiry after Quaker investigator Joseph Sturge brought James Williams to Britain.",
               "context": "Under the 1833 Act’s \"Apprenticeship\" system, formerly enslaved field hands still owed forty-plus hours of unpaid weekly labour to their ex-owners; magistrates punished minor disputes by sentencing women and men to shin-smashing prison treadmills.",
               "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
-              "question": "How do James Williams’s 1837 words and this workhouse engraving prove that the 1834 \"Apprenticeship\" scheme was still slavery under a new name?",
+              "question": "Looking closely at the two calmly watching gentlemen in coats, the collapsed women tended on the floor, and the printed rebuke beneath the engraving alongside James Williams’s sworn testimony, why did British campaigners combine official words with graphic imagery in 1837?",
               "disciplinary_focus": "APPRENTICESHIP EXPOSED",
               "question_badge": "APPRENTICESHIP EXPOSED",
-              "model_answer": "Even after slavery officially ended on paper in 1834, planter-magistrates locked unpaid Jamaican \"apprentices\" onto shin-cutting prison treadmills and flogged exhausted women and men just like chattel captives, forcing Britain to scrap Apprenticeship early in 1838.",
+              "model_answer": "Pairing James Williams’s harrowing personal words with a scene of wrist-strapped prisoners, watching officials, and a printed warning that whipping women was 'CONTRARY TO LAW' proved that Jamaican magistrates were openly defying Parliament’s reforms. This combined evidence convinced British MPs and voters that local planters could not be trusted, forcing the early end of Apprenticeship in 1838.",
               "teacher_notes": {
                 "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
                 "hinge_question": "How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?"
@@ -12544,17 +12556,17 @@ export default {
           "type": "visual",
           "src": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
           "image": "/images/ks3_fbe/fbe_l7_s3_jamaica_penal_treadmill_1837.jpg",
-          "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing barefoot male and female apprentices strapped by the wrists to a revolving wooden penal treadmill while an overseer raises a whip",
+          "image_alt": "1837 abolitionist engraving titled AN INTERIOR VIEW OF A JAMAICA HOUSE OF CORRECTION showing eight barefoot apprentices strapped by the wrists to a revolving treadmill, a driver raising a whip, another prisoner flogged on the left, two white visitors looking on, and collapsed prisoners tended on the floor above a printed protest against whipping women.",
           "title": "Source D (Eyewitness Testimony & Print): Eighteen-Year-Old Apprentice James Williams Describes the Jamaica Penal Treadmill (1837)",
           "caption": "Published in London in 1837 alongside the testimony of eighteen-year-old Jamaican \"apprentice\" James Williams, exposing how freed men and women were strapped by the wrists to revolving wooden treadmills and flogged.",
           "citation": "Anti-Slavery Society Print, London (1837, accompanying A Narrative of Events Since the First of August, 1834, by James Williams). Public Domain.",
           "provenance": "Verified by an official Colonial Office inquiry after Quaker investigator Joseph Sturge brought James Williams to Britain.",
           "context": "Under the 1833 Act’s \"Apprenticeship\" system, formerly enslaved field hands still owed forty-plus hours of unpaid weekly labour to their ex-owners; magistrates punished minor disputes by sentencing women and men to shin-smashing prison treadmills.",
           "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
-          "question": "How do James Williams’s 1837 words and this workhouse engraving prove that the 1834 \"Apprenticeship\" scheme was still slavery under a new name?",
+          "question": "Looking closely at the two calmly watching gentlemen in coats, the collapsed women tended on the floor, and the printed rebuke beneath the engraving alongside James Williams’s sworn testimony, why did British campaigners combine official words with graphic imagery in 1837?",
           "disciplinary_focus": "APPRENTICESHIP EXPOSED",
           "question_badge": "APPRENTICESHIP EXPOSED",
-          "model_answer": "Even after slavery officially ended on paper in 1834, planter-magistrates locked unpaid Jamaican \"apprentices\" onto shin-cutting prison treadmills and flogged exhausted women and men just like chattel captives, forcing Britain to scrap Apprenticeship early in 1838.",
+          "model_answer": "Pairing James Williams’s harrowing personal words with a scene of wrist-strapped prisoners, watching officials, and a printed warning that whipping women was 'CONTRARY TO LAW' proved that Jamaican magistrates were openly defying Parliament’s reforms. This combined evidence convinced British MPs and voters that local planters could not be trusted, forcing the early end of Apprenticeship in 1838.",
           "teacher_notes": {
             "source_context": "Published in 1837 alongside eighteen-year-old Jamaican apprentice James Williams’s sworn testimony, Source D exposed how \"freed\" apprentices were strapped by their wrists to prison treadmills and flogged. Class Discussion: How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?",
             "hinge_question": "How does Source D prove that \"Apprenticeship\" between 1834 and 1838 was slavery under a new name?"

@@ -7898,9 +7898,9 @@
         ],
         "source_context": {
           "National Water Carrier Map": "Strategic engineering map illustrating Israel's National Water Carrier pipeline network from the Sea of Galilee to the Negev desert (1964). **Hinge Question:** Why did the physical route of the National Water Carrier make water a strategic national security issue rather than merely an agricultural dispute?",
-          "Source A": "Arab heads of state, including President Gamal Abdel Nasser of Egypt and King Hussein of Jordan, gathered at the Cairo Summit in January 1964 to coordinate Arab strategy against Israel and establish the PLO. **Hinge Question:** Does the assembly of Arab leaders in Source A indicate that war was unavoidable in 1964, or was military confrontation deferred until Arab armed forces were unified?",
-          "Source B": "Military contour map detailing the volcanic cliffs of the Golan Heights overlooking Israeli collective farms in the Hula Valley (1964–1967). **Hinge Question:** How does the physical elevation of the Golan Heights shown in Source B explain why border skirmishes between Israel and Syria were so difficult to resolve peacefully?",
-          "Source C": "Diplomatic dispatch from April 1967 recording the humiliation in Damascus after Israeli fighters shot down six Syrian MiGs over Damascus. **Hinge Question:** Why did the public humiliation of Syria in the 7 April 1967 air battle make it almost impossible for President Nasser of Egypt to remain inactive?"
+          "Source A": "Following the January 1964 Cairo Summit—where Arab League leaders opposed Israel’s National Water Carrier and backed a Palestinian organisation—a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO in May 1964 under Ahmad Shukeiri and adopted its National Charter. Israeli leaders viewed the PLO and Arab water-diversion plans as two parts of a single hostile strategy. **Hinge Question:** Why did the Arab League choose to sponsor a formal Palestinian organisation in 1964 rather than relying solely on existing state armies?",
+          "Source B": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Between 1965 and 1966 Israeli tanks, artillery, and aircraft struck the Syrian earth-moving machinery near the Banias spring, turning a water dispute into regular border fighting before Israel captured the area in June 1967. **Hinge Question:** Why did this June 1967 Government Press Office photograph of an Israeli tank beside civilians at the Banias spring carry symbolic weight for an Israeli audience?",
+          "Source C": "Fatah began cross-border raids into Israel in January 1965, and after a radical Ba'athist faction seized power in Damascus in February 1966, Syria supplied Fatah with weapons, training, and bases. From the steep Golan plateau overlooking the Hula Valley and demilitarised zones, Syrian artillery regularly shelled Israeli farmers working disputed land, while Israeli commanders warned Syria of heavy retaliation. **Hinge Question:** Why were the demilitarised zones marked along the 1949 Armistice Line on this map such frequent flashpoints between 1965 and 1967?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -8127,18 +8127,18 @@
               "src": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
               "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
               "source": "/images/cme_ahmad_shukeiri_1965.jpg",
-              "image_alt": "Black-and-white portrait of Ahmad Shukeiri, first chairman of the PLO, in a suit and tie, c. 1965.",
+              "image_alt": "Black-and-white photograph of Ahmad Shukeiri, first chairman of the PLO, wearing a peaked cap and khaki field jacket with a tie as he speaks into microphones outdoors in front of uniformed officers and religious dignitaries, c. 1965.",
               "caption": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964 (English translation). Side B: summary of Israeli government statements, 1964. Photo: PLO founding chairman Ahmad Shukeiri addressing a rally, 1965 (Wikimedia Commons, Public Domain).",
               "desc": "Paired written extracts: the 1964 Palestinian National Charter and a summary of Israeli Prime Minister Levi Eshkol's position on the Jordan waters.",
               "provenance": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964 (English translation). Side B: summary of Israeli government statements, 1964. Photo: Ahmad Shukeiri, c. 1965 (Wikimedia Commons, public domain).",
               "citation": "Palestinian National Charter (1964), Articles 1 and 17; Israeli government statements on the Jordan waters (1964).",
               "source_context": "Arab leaders meeting in Cairo in January 1964 agreed to oppose Israel's National Water Carrier and to back a Palestinian organisation under Arab League sponsorship. In May 1964 a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO and adopted its National Charter. Israel saw the PLO and the Arab water-diversion plan as two parts of one hostile strategy.",
               "context": "The January 1964 Arab summit in Cairo backed a Palestinian \"entity\"; the PLO was founded in East Jerusalem that May under Ahmad Shukeiri.",
-              "question_badge": "Competing Perspectives",
-              "question_type": "Competing Perspectives",
-              "model_answer": "The Charter showed that the new PLO rejected Israel's existence completely, so Israeli leaders saw it as proof that Arab states still aimed to destroy Israel. Eshkol saw pumping Jordan water as Israel's legal right, while Arab leaders saw it as theft of shared water; Each side therefore read the other's 1964 moves as aggression.",
+              "question_badge": "Author’s Purpose",
+              "question_type": "Author’s Purpose",
+              "model_answer": "The Charter’s rejection of Israel’s legitimacy, reinforced by Shukeiri speaking in military-style dress beside uniformed officers, led Israeli leaders to view the new PLO as an armed threat rather than a purely political body. Conversely, Eshkol’s defence of pumping Jordan water highlighted a clash over vital resources that Arab states viewed as an infringement on shared rights, hardening mutual suspicion on both sides.",
               "teacher_notes": {
-                "source_context": "Arab leaders meeting in Cairo in January 1964 agreed to oppose Israel's National Water Carrier and to back a Palestinian organisation under Arab League sponsorship. In May 1964 a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO and adopted its National Charter. Israel saw the PLO and the Arab water-diversion plan as two parts of one hostile strategy. **Hinge Question:** Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?",
+                "source_context": "Arab leaders meeting in Cairo in January 1964 agreed to oppose Israel's National Water Carrier and to back a Palestinian organisation under Arab League sponsorship. In May 1964 a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO and adopted its National Charter. Israel saw the PLO and the Arab water-diversion plan as two parts of one hostile strategy.",
                 "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
               },
               "perspective_pair": {
@@ -8162,7 +8162,7 @@
                   "image": "/units/cme_new/assets/card_eshkol.png"
                 }
               },
-              "question": "The Charter calls Israel's creation \"null and void\", while Eshkol defends Israel's water project. Why did both sides feel threatened in 1964?"
+              "question": "Look closely at the PLO Charter’s words \"null and void\", Shukeiri’s khaki field jacket and uniformed audience in the photograph, and Eshkol’s defence of Israel’s water project. What do these details imply about why both sides treated 1964 as a threat to their survival?"
             }
           ],
           "image": "/images/cme_new/kt2/cme_l4_b0_nasser_hafiz_cairo_1964.jpg",
@@ -8196,14 +8196,14 @@
               "citation": "Israel Government Press Office / Wikimedia Commons.",
               "source_context": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Israeli tanks, artillery and aircraft struck the Syrian earth-moving equipment between 1965 and 1966, turning a water dispute into regular border fighting.",
               "context": "Syria and Jordan tried to divert the Jordan's northern headwaters (the Banias and Hasbani) away from Israel in 1965–66.",
-              "question_badge": "Perspective & Motive",
-              "question_type": "Perspective & Motive",
-              "model_answer": "The Banias was one of the River Jordan's three main sources, so whoever controlled it could cut or protect the water flowing to Israel. Syria saw diverting it as a lawful way to stop Israel taking shared Arab water, while Israel saw diversion as an attack on its survival in a dry land; that is why Israel bombed the Syrian diversion works in 1965–66.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "As one of the River Jordan’s three main sources, the Banias spring sat inside Syrian-held land yet supplied water vital to Israel’s National Water Carrier. Syria viewed its Arab League-backed diversion plan as defending shared Arab water resources, whereas Israel treated diversion as a threat to its water security and bombed Syrian diversion works in 1965–66.",
               "teacher_notes": {
-                "source_context": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Israeli tanks, artillery and aircraft struck the Syrian earth-moving equipment between 1965 and 1966, turning a water dispute into regular border fighting. **Hinge Question:** Was the water dispute a genuine fight over survival, or a symbol both sides used to justify hostility?",
+                "source_context": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Israeli tanks, artillery and aircraft struck the Syrian earth-moving equipment between 1965 and 1966, turning a water dispute into regular border fighting.",
                 "hinge_question": "Was the water dispute a genuine fight over survival, or a symbol both sides used to justify hostility?"
               },
-              "question": "The Banias spring fed the River Jordan from Syrian-held land. Why did both sides think it was worth fighting over?"
+              "question": "Looking closely at the fast-flowing Banias spring in the foreground and the Israeli tank moving along the rocky slope below the arched ruin, why did control of this narrow headwater trigger armed clashes between Syria and Israel in 1965–66?"
             }
           ],
           "image": "/images/upgraded/gcse-cw-cme/cme_l4_national_water_carrier_pipeline_1964.jpg",
@@ -8237,14 +8237,14 @@
               "citation": "US Central Intelligence Agency, Golan Heights relief map (public domain).",
               "source_context": "Fatah began raids into Israel in January 1965. After a radical Ba'athist faction seized power in Damascus in February 1966, Syria gave Fatah weapons, training and bases. Syrian artillery on the Golan Heights regularly fired on Israeli farmers working disputed land below, and Israeli commanders warned that Syria would face heavy retaliation.",
               "context": "From 1966 a radical government in Damascus armed and sheltered Fatah, while Syrian guns on the Golan shelled the Hula Valley.",
-              "question_badge": "Human Impact",
-              "question_type": "Human Impact",
-              "model_answer": "Syrian gunners on the heights could see and shell Israeli tractors and kibbutzim in the valley, so farming the border fields became dangerous and frightening. Syria saw the slopes as a natural defence against a stronger Israel; the geography helped turn Fatah raids and farming disputes into artillery duels and Israeli threats of retaliation.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "model_answer": "The shaded relief accurately shows why Syrian gun positions overlooking the Hula Valley and DMZ pockets alarmed Israeli farmers below, while Syria viewed the steep plateau as vital defence against a stronger Israel. However, because the CIA published this map after 1974—marking post-1967 Israeli settlements and the UNDOF disengagement zone—historians must separate those later features from the 1965–67 border situation.",
               "teacher_notes": {
-                "source_context": "Fatah began raids into Israel in January 1965. After a radical Ba'athist faction seized power in Damascus in February 1966, Syria gave Fatah weapons, training and bases. Syrian artillery on the Golan Heights regularly fired on Israeli farmers working disputed land below, and Israeli commanders warned that Syria would face heavy retaliation. **Hinge Question:** Did Syria's position on the high ground make it feel safe enough to back Fatah raids, or did it make Israeli retaliation inevitable?",
+                "source_context": "Fatah began raids into Israel in January 1965. After a radical Ba'athist faction seized power in Damascus in February 1966, Syria gave Fatah weapons, training and bases. Syrian artillery on the Golan Heights regularly fired on Israeli farmers working disputed land below, and Israeli commanders warned that Syria would face heavy retaliation.",
                 "hinge_question": "Did Syria's position on the high ground make it feel safe enough to back Fatah raids, or did it make Israeli retaliation inevitable?"
               },
-              "question": "The map shows the Golan rising steeply above Hula Valley farms. How did this height shape daily life near the border?"
+              "question": "Looking closely at the steep escarpment separating the Golan Heights from the Hula Valley, the 1949 Armistice Line, and the later UNDOF Zone and Israeli settlements on this post-1974 CIA map, what strengths and limitations does it have for studying border tensions in 1965–67?"
             }
           ],
           "isReversed": false,
@@ -8464,16 +8464,16 @@
           "src": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
           "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
           "source": "/images/cme_ahmad_shukeiri_1965.jpg",
-          "image_alt": "Black-and-white portrait of Ahmad Shukeiri, first chairman of the PLO, in a suit and tie, c. 1965.",
+          "image_alt": "Black-and-white photograph of Ahmad Shukeiri, first chairman of the PLO, wearing a peaked cap and khaki field jacket with a tie as he speaks into microphones outdoors in front of uniformed officers and religious dignitaries, c. 1965.",
           "caption": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964 (English translation). Side B: summary of Israeli government statements, 1964. Photo: PLO founding chairman Ahmad Shukeiri addressing a rally, 1965 (Wikimedia Commons, Public Domain).",
           "desc": "Paired written extracts: the 1964 Palestinian National Charter and a summary of Israeli Prime Minister Levi Eshkol's position on the Jordan waters.",
           "provenance": "Side A: Palestinian National Charter, adopted by the first Palestine National Council, East Jerusalem, 28 May 1964 (English translation). Side B: summary of Israeli government statements, 1964. Photo: Ahmad Shukeiri, c. 1965 (Wikimedia Commons, public domain).",
           "citation": "Palestinian National Charter (1964), Articles 1 and 17; Israeli government statements on the Jordan waters (1964).",
           "source_context": "Arab leaders meeting in Cairo in January 1964 agreed to oppose Israel's National Water Carrier and to back a Palestinian organisation under Arab League sponsorship. In May 1964 a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO and adopted its National Charter. Israel saw the PLO and the Arab water-diversion plan as two parts of one hostile strategy.",
           "context": "The January 1964 Arab summit in Cairo backed a Palestinian \"entity\"; the PLO was founded in East Jerusalem that May under Ahmad Shukeiri.",
-          "question_badge": "Competing Perspectives",
-          "question_type": "Competing Perspectives",
-          "model_answer": "The Charter showed that the new PLO rejected Israel's existence completely, so Israeli leaders saw it as proof that Arab states still aimed to destroy Israel. Eshkol saw pumping Jordan water as Israel's legal right, while Arab leaders saw it as theft of shared water; Each side therefore read the other's 1964 moves as aggression.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "model_answer": "The Charter’s rejection of Israel’s legitimacy, reinforced by Shukeiri speaking in military-style dress beside uniformed officers, led Israeli leaders to view the new PLO as an armed threat rather than a purely political body. Conversely, Eshkol’s defence of pumping Jordan water highlighted a clash over vital resources that Arab states viewed as an infringement on shared rights, hardening mutual suspicion on both sides.",
           "teacher_notes": {
             "source_context": "Arab leaders meeting in Cairo in January 1964 agreed to oppose Israel's National Water Carrier and to back a Palestinian organisation under Arab League sponsorship. In May 1964 a Palestinian congress in Jordanian-ruled East Jerusalem founded the PLO and adopted its National Charter. Israel saw the PLO and the Arab water-diversion plan as two parts of one hostile strategy. **Hinge Question:** Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?",
             "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
@@ -8499,7 +8499,7 @@
               "image": "/units/cme_new/assets/card_eshkol.png"
             }
           },
-          "question": "The Charter calls Israel's creation \"null and void\", while Eshkol defends Israel's water project. Why did both sides feel threatened in 1964?"
+          "question": "Look closely at the PLO Charter’s words \"null and void\", Shukeiri’s khaki field jacket and uniformed audience in the photograph, and Eshkol’s defence of Israel’s water project. What do these details imply about why both sides treated 1964 as a threat to their survival?"
         },
         {
           "id": "cme_l5_source_b",
@@ -8515,14 +8515,14 @@
           "citation": "Israel Government Press Office / Wikimedia Commons.",
           "source_context": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Israeli tanks, artillery and aircraft struck the Syrian earth-moving equipment between 1965 and 1966, turning a water dispute into regular border fighting.",
           "context": "Syria and Jordan tried to divert the Jordan's northern headwaters (the Banias and Hasbani) away from Israel in 1965–66.",
-          "question_badge": "Perspective & Motive",
-          "question_type": "Perspective & Motive",
-          "model_answer": "The Banias was one of the River Jordan's three main sources, so whoever controlled it could cut or protect the water flowing to Israel. Syria saw diverting it as a lawful way to stop Israel taking shared Arab water, while Israel saw diversion as an attack on its survival in a dry land; that is why Israel bombed the Syrian diversion works in 1965–66.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "As one of the River Jordan’s three main sources, the Banias spring sat inside Syrian-held land yet supplied water vital to Israel’s National Water Carrier. Syria viewed its Arab League-backed diversion plan as defending shared Arab water resources, whereas Israel treated diversion as a threat to its water security and bombed Syrian diversion works in 1965–66.",
           "teacher_notes": {
             "source_context": "After Israel opened its National Water Carrier in 1964, the Arab League backed a Headwater Diversion Plan to redirect the Banias and Hasbani streams before they reached Israel. Israeli tanks, artillery and aircraft struck the Syrian earth-moving equipment between 1965 and 1966, turning a water dispute into regular border fighting. **Hinge Question:** Was the water dispute a genuine fight over survival, or a symbol both sides used to justify hostility?",
             "hinge_question": "Was the water dispute a genuine fight over survival, or a symbol both sides used to justify hostility?"
           },
-          "question": "The Banias spring fed the River Jordan from Syrian-held land. Why did both sides think it was worth fighting over?"
+          "question": "Looking closely at the fast-flowing Banias spring in the foreground and the Israeli tank moving along the rocky slope below the arched ruin, why did control of this narrow headwater trigger armed clashes between Syria and Israel in 1965–66?"
         },
         {
           "id": "cme_l5_source_c",
@@ -8538,14 +8538,14 @@
           "citation": "US Central Intelligence Agency, Golan Heights relief map (public domain).",
           "source_context": "Fatah began raids into Israel in January 1965. After a radical Ba'athist faction seized power in Damascus in February 1966, Syria gave Fatah weapons, training and bases. Syrian artillery on the Golan Heights regularly fired on Israeli farmers working disputed land below, and Israeli commanders warned that Syria would face heavy retaliation.",
           "context": "From 1966 a radical government in Damascus armed and sheltered Fatah, while Syrian guns on the Golan shelled the Hula Valley.",
-          "question_badge": "Human Impact",
-          "question_type": "Human Impact",
-          "model_answer": "Syrian gunners on the heights could see and shell Israeli tractors and kibbutzim in the valley, so farming the border fields became dangerous and frightening. Syria saw the slopes as a natural defence against a stronger Israel; the geography helped turn Fatah raids and farming disputes into artillery duels and Israeli threats of retaliation.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "The shaded relief accurately shows why Syrian gun positions overlooking the Hula Valley and DMZ pockets alarmed Israeli farmers below, while Syria viewed the steep plateau as vital defence against a stronger Israel. However, because the CIA published this map after 1974—marking post-1967 Israeli settlements and the UNDOF disengagement zone—historians must separate those later features from the 1965–67 border situation.",
           "teacher_notes": {
             "source_context": "Fatah began raids into Israel in January 1965. After a radical Ba'athist faction seized power in Damascus in February 1966, Syria gave Fatah weapons, training and bases. Syrian artillery on the Golan Heights regularly fired on Israeli farmers working disputed land below, and Israeli commanders warned that Syria would face heavy retaliation. **Hinge Question:** Did Syria's position on the high ground make it feel safe enough to back Fatah raids, or did it make Israeli retaliation inevitable?",
             "hinge_question": "Did Syria's position on the high ground make it feel safe enough to back Fatah raids, or did it make Israeli retaliation inevitable?"
           },
-          "question": "The map shows the Golan rising steeply above Hula Valley farms. How did this height shape daily life near the border?"
+          "question": "Looking closely at the steep escarpment separating the Golan Heights from the Hula Valley, the 1949 Armistice Line, and the later UNDOF Zone and Israeli settlements on this post-1974 CIA map, what strengths and limitations does it have for studying border tensions in 1965–67?"
         },
         {
           "id": "cme_l5_source_d",
@@ -9762,8 +9762,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Primary photographic record of destroyed Egyptian combat jets on the tarmac at Bir Gifgafa airbase in the Sinai on 5 June 1967. **Hinge Question:** How does Source A help explain why the ground war in the Sinai Peninsula was decided so rapidly in Israel's favour?",
-          "Source B": "David Rubinger's iconic photograph of Israeli paratroopers standing before the Western Wall in East Jerusalem on 7 June 1967. **Hinge Question:** Why did the capture of the Western Wall shown in Source B carry such profound religious and psychological significance for the Jewish people?"
+          "Source A": "Following a false Soviet warning on 13 May 1967 that Israel was massing troops against Syria, Nasser sent around 100,000 Egyptian troops into the Sinai Peninsula and demanded the withdrawal of UNEF peacekeepers. On 22 May 1967 Egypt closed the Straits of Tiran at Sharm el-Sheikh to Israeli shipping, crossing a red line Israel had declared since 1957. **Hinge Question:** Did Egypt’s deployment into Sinai and closure of the Straits of Tiran show Nasser intended to start a war, or was he trying to deter Israel while securing a political victory?",
+          "Source B": "Although Nasser’s radio had attacked King Hussein for years, after the Samu raid and the May 1967 crisis Hussein feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo and Iraqi troops soon entered Jordan, prompting Israeli Prime Minister Eshkol to form a national unity government on 1 June with Moshe Dayan as Defence Minister. **Hinge Question:** Why did Jordan’s entry into the Egyptian defence pact change Israeli strategic calculations more sharply than Egyptian troop movements in Sinai alone?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -10001,11 +10001,11 @@
               "citation": "US CIA Sinai Peninsula map; Nasser speech, 22 May 1967; Eshkol Knesset statement, 23 May 1967.",
               "source_context": "A false Soviet warning on 13 May 1967 claimed Israel was massing troops against Syria. Nasser sent about 100,000 troops into Sinai, demanded the withdrawal of UNEF, and on 22 May closed the Straits of Tiran to Israeli ships — crossing a red line Israel had declared since 1957.",
               "context": "After expelling UN peacekeepers from Sinai, Nasser announced on 22 May 1967 that the Straits of Tiran were closed to Israeli shipping.",
-              "question_badge": "Competing Perspectives",
-              "question_type": "Competing Perspectives",
-              "model_answer": "Nasser had promised to defend Syria and lead the Arab world, so reopening the Straits would have looked like surrender to Israel. Israel had warned since 1957 that closing Tiran would be an act of war, because Eilat was its only route to the Red Sea and its oil supply; Backing down would have cost each leader his credibility at home.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "Because the Strait of Tiran was Israel’s only sea route linking Eilat to the Red Sea and its vital oil supplies, Israel had warned since 1957 that a blockade would be treated as an act of war. Having sent 100,000 troops into Sinai and staked his Arab leadership on defending Syria, Nasser could not reopen the Strait without looking as though he had bowed to Israeli pressure.",
               "teacher_notes": {
-                "source_context": "A false Soviet warning on 13 May 1967 claimed Israel was massing troops against Syria. Nasser sent about 100,000 troops into Sinai, demanded the withdrawal of UNEF, and on 22 May closed the Straits of Tiran to Israeli ships — crossing a red line Israel had declared since 1957. **Hinge Question:** By closing the Straits, did Nasser choose war, or did he gamble that Israel and the great powers would let him win without fighting?",
+                "source_context": "A false Soviet warning on 13 May 1967 claimed Israel was massing troops against Syria. Nasser sent about 100,000 troops into Sinai, demanded the withdrawal of UNEF, and on 22 May closed the Straits of Tiran to Israeli ships — crossing a red line Israel had declared since 1957.",
                 "hinge_question": "By closing the Straits, did Nasser choose war, or did he gamble that Israel and the great powers would let him win without fighting?"
               },
               "perspective_pair": {
@@ -10027,7 +10027,7 @@
                   "provenance": "Summary of Eshkol's statement to the Knesset, 23 May 1967."
                 }
               },
-              "question": "Nasser calls the Gulf of Aqaba Egyptian water; Eshkol calls the blockade aggression. Why could neither leader back down?"
+              "question": "Trace the narrow Strait of Tiran past Sharm ash Shaykh to Eilat on the map alongside Nasser’s speech claiming Egyptian sovereignty and Eshkol’s statement to the Knesset. Why did closing that chokepoint lock both leaders into a crisis neither felt able to defuse?"
             }
           ],
           "stage_hook_map": {
@@ -10110,18 +10110,18 @@
               "src": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
               "image": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
               "source": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
-              "image_alt": "King Hussein of Jordan, President Nasser and Field Marshal Amer sit together in Cairo shortly before signing a defence pact.",
+              "image_alt": "Black-and-white photograph of King Hussein of Jordan in military uniform and beret (left), Egyptian President Gamal Abdel Nasser in a dark suit (centre), and Field Marshal Abdel Hakim Amer in uniform (right) walking forward together along a corridor in Cairo on 30 May 1967.",
               "caption": "King Hussein of Jordan (left), President Nasser and Egyptian army commander Abdel Hakim Amer in Cairo before signing the Egyptian–Jordanian defence pact, 30 May 1967.",
               "desc": "Photograph of the signing of the 30 May 1967 defence pact, with paired summaries of the Egyptian–Jordanian position and the Israeli view.",
               "provenance": "Photo: photographer not credited, Cairo, 30 May 1967 (Wikimedia Commons, public domain). Side A: summary of the terms and public statements of the Egyptian–Jordanian pact. Side B: summary of Israeli government and public reactions, late May 1967; side B photo LBJ Library, 26 May 1967.",
               "citation": "Egyptian–Jordanian Joint Defence Agreement, 30 May 1967; LBJ Presidential Library photo, 26 May 1967.",
               "source_context": "King Hussein had been attacked by Nasser's radio for years, but after the Samu raid and the May crisis he feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo; Iraqi troops soon entered Jordan. In Israel, Prime Minister Eshkol formed a national unity government on 1 June and appointed Moshe Dayan Minister of Defence.",
               "context": "On 30 May 1967 King Hussein flew to Cairo and signed a defence pact with Nasser, placing Jordan's army under Egyptian command.",
-              "question_badge": "Competing Perspectives",
-              "question_type": "Competing Perspectives",
-              "model_answer": "The pact put Jordan's army under Egyptian command, so Israel now faced hostile forces on its southern, eastern and northern borders at once. With President Johnson unable to organise a convoy to reopen the Straits, many Israeli leaders concluded that waiting made Israel weaker; the pact therefore strengthened the case for a pre-emptive strike.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "model_answer": "Publishing the photograph of Hussein in uniform beside Nasser and Amer projected sudden Arab military unity to deter Israel and reassure Arab publics after years of rivalry. However, the staged display hides Hussein’s fear that staying out of war would cost him his throne after the Samu raid, as well as the alarm in Israel—where leaders felt encircled on three borders and turned toward a pre-emptive strike.",
               "teacher_notes": {
-                "source_context": "King Hussein had been attacked by Nasser's radio for years, but after the Samu raid and the May crisis he feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo; Iraqi troops soon entered Jordan. In Israel, Prime Minister Eshkol formed a national unity government on 1 June and appointed Moshe Dayan Minister of Defence. **Hinge Question:** Why did King Hussein sign a pact with his old rival Nasser, even though it risked dragging Jordan into a war it might lose?",
+                "source_context": "King Hussein had been attacked by Nasser's radio for years, but after the Samu raid and the May crisis he feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo; Iraqi troops soon entered Jordan. In Israel, Prime Minister Eshkol formed a national unity government on 1 June and appointed Moshe Dayan Minister of Defence.",
                 "hinge_question": "Why did King Hussein sign a pact with his old rival Nasser, even though it risked dragging Jordan into a war it might lose?"
               },
               "perspective_pair": {
@@ -10144,7 +10144,7 @@
                   "image": "/images/cme_lbj_eban_white_house_may_1967.jpg"
                 }
               },
-              "question": "Egypt and Jordan called their 30 May pact self-defence; Israelis saw encirclement. How did this pact change Israel's choices?"
+              "question": "Look closely at King Hussein walking in combat uniform alongside Nasser and Field Marshal Amer in Cairo, alongside the summary of Israeli reactions in late May 1967. Why would Arab leaders want this united image published, and what private pressures on both sides does the photograph alone leave out?"
             }
           ],
           "isReversed": false,
@@ -10322,9 +10322,9 @@
           "citation": "US CIA Sinai Peninsula map; Nasser speech, 22 May 1967; Eshkol Knesset statement, 23 May 1967.",
           "source_context": "A false Soviet warning on 13 May 1967 claimed Israel was massing troops against Syria. Nasser sent about 100,000 troops into Sinai, demanded the withdrawal of UNEF, and on 22 May closed the Straits of Tiran to Israeli ships — crossing a red line Israel had declared since 1957.",
           "context": "After expelling UN peacekeepers from Sinai, Nasser announced on 22 May 1967 that the Straits of Tiran were closed to Israeli shipping.",
-          "question_badge": "Competing Perspectives",
-          "question_type": "Competing Perspectives",
-          "model_answer": "Nasser had promised to defend Syria and lead the Arab world, so reopening the Straits would have looked like surrender to Israel. Israel had warned since 1957 that closing Tiran would be an act of war, because Eilat was its only route to the Red Sea and its oil supply; Backing down would have cost each leader his credibility at home.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "Because the Strait of Tiran was Israel’s only sea route linking Eilat to the Red Sea and its vital oil supplies, Israel had warned since 1957 that a blockade would be treated as an act of war. Having sent 100,000 troops into Sinai and staked his Arab leadership on defending Syria, Nasser could not reopen the Strait without looking as though he had bowed to Israeli pressure.",
           "teacher_notes": {
             "source_context": "A false Soviet warning on 13 May 1967 claimed Israel was massing troops against Syria. Nasser sent about 100,000 troops into Sinai, demanded the withdrawal of UNEF, and on 22 May closed the Straits of Tiran to Israeli ships — crossing a red line Israel had declared since 1957. **Hinge Question:** By closing the Straits, did Nasser choose war, or did he gamble that Israel and the great powers would let him win without fighting?",
             "hinge_question": "By closing the Straits, did Nasser choose war, or did he gamble that Israel and the great powers would let him win without fighting?"
@@ -10348,7 +10348,7 @@
               "provenance": "Summary of Eshkol's statement to the Knesset, 23 May 1967."
             }
           },
-          "question": "Nasser calls the Gulf of Aqaba Egyptian water; Eshkol calls the blockade aggression. Why could neither leader back down?"
+          "question": "Trace the narrow Strait of Tiran past Sharm ash Shaykh to Eilat on the map alongside Nasser’s speech claiming Egyptian sovereignty and Eshkol’s statement to the Knesset. Why did closing that chokepoint lock both leaders into a crisis neither felt able to defuse?"
         },
         {
           "id": "cme_l6_source_b",
@@ -10357,16 +10357,16 @@
           "src": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
           "image": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
           "source": "/images/cme_nasser_hussein_defence_pact_1967.jpg",
-          "image_alt": "King Hussein of Jordan, President Nasser and Field Marshal Amer sit together in Cairo shortly before signing a defence pact.",
+          "image_alt": "Black-and-white photograph of King Hussein of Jordan in military uniform and beret (left), Egyptian President Gamal Abdel Nasser in a dark suit (centre), and Field Marshal Abdel Hakim Amer in uniform (right) walking forward together along a corridor in Cairo on 30 May 1967.",
           "caption": "King Hussein of Jordan (left), President Nasser and Egyptian army commander Abdel Hakim Amer in Cairo before signing the Egyptian–Jordanian defence pact, 30 May 1967.",
           "desc": "Photograph of the signing of the 30 May 1967 defence pact, with paired summaries of the Egyptian–Jordanian position and the Israeli view.",
           "provenance": "Photo: photographer not credited, Cairo, 30 May 1967 (Wikimedia Commons, public domain). Side A: summary of the terms and public statements of the Egyptian–Jordanian pact. Side B: summary of Israeli government and public reactions, late May 1967; side B photo LBJ Library, 26 May 1967.",
           "citation": "Egyptian–Jordanian Joint Defence Agreement, 30 May 1967; LBJ Presidential Library photo, 26 May 1967.",
           "source_context": "King Hussein had been attacked by Nasser's radio for years, but after the Samu raid and the May crisis he feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo; Iraqi troops soon entered Jordan. In Israel, Prime Minister Eshkol formed a national unity government on 1 June and appointed Moshe Dayan Minister of Defence.",
           "context": "On 30 May 1967 King Hussein flew to Cairo and signed a defence pact with Nasser, placing Jordan's army under Egyptian command.",
-          "question_badge": "Competing Perspectives",
-          "question_type": "Competing Perspectives",
-          "model_answer": "The pact put Jordan's army under Egyptian command, so Israel now faced hostile forces on its southern, eastern and northern borders at once. With President Johnson unable to organise a convoy to reopen the Straits, many Israeli leaders concluded that waiting made Israel weaker; the pact therefore strengthened the case for a pre-emptive strike.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "Publishing the photograph of Hussein in uniform beside Nasser and Amer projected sudden Arab military unity to deter Israel and reassure Arab publics after years of rivalry. However, the staged display hides Hussein’s fear that staying out of war would cost him his throne after the Samu raid, as well as the alarm in Israel—where leaders felt encircled on three borders and turned toward a pre-emptive strike.",
           "teacher_notes": {
             "source_context": "King Hussein had been attacked by Nasser's radio for years, but after the Samu raid and the May crisis he feared that staying out of an Arab–Israeli war would cost him his throne. On 30 May he signed a joint defence pact in Cairo; Iraqi troops soon entered Jordan. In Israel, Prime Minister Eshkol formed a national unity government on 1 June and appointed Moshe Dayan Minister of Defence. **Hinge Question:** Why did King Hussein sign a pact with his old rival Nasser, even though it risked dragging Jordan into a war it might lose?",
             "hinge_question": "Why did King Hussein sign a pact with his old rival Nasser, even though it risked dragging Jordan into a war it might lose?"
@@ -10391,7 +10391,7 @@
               "image": "/images/cme_lbj_eban_white_house_may_1967.jpg"
             }
           },
-          "question": "Egypt and Jordan called their 30 May pact self-defence; Israelis saw encirclement. How did this pact change Israel's choices?"
+          "question": "Look closely at King Hussein walking in combat uniform alongside Nasser and Field Marshal Amer in Cairo, alongside the summary of Israeli reactions in late May 1967. Why would Arab leaders want this united image published, and what private pressures on both sides does the photograph alone leave out?"
         },
         {
           "id": "cme_l6_source_c",
@@ -11604,9 +11604,9 @@
           }
         ],
         "source_context": {
-          "Source A": "Cartographic survey detailing the five territories captured by Israel in June 1967: Sinai, Gaza, West Bank, East Jerusalem, and the Golan Heights. **Hinge Question:** How does the geographical distribution of the territories shown in Source A explain why the Arab states demanded unconditional withdrawal before direct peace negotiations could begin?",
-          "Source B": "Archival text of Clause 3 of the Khartoum Arab League Summit Resolution (1 September 1967), setting out the \"Three Noes\". **Hinge Question:** Why did the \"Three Noes\" in Source B convince Israeli leaders that offering to return the Occupied Territories would not bring genuine peace?",
-          "Source C": "Parallel comparison of Article 1(i) of UN Security Council Resolution 242 in English and French. **Hinge Question:** Why did the differing interpretations of the single word \"the\" in Source C allow both Israel and Arab states to claim they were following the resolution?"
+          "Source A": "The June 1967 Six-Day War tripled the land under Israeli control—capturing Sinai, the Gaza Strip, the West Bank, East Jerusalem, and the Golan Heights—and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, allowing Jews to pray at the Western Wall for the first time since 1948, before Israel extended its law to an enlarged East Jerusalem in a step the UN declared invalid. **Hinge Question:** Why did East Jerusalem’s religious status for both Jews and Palestinians make it far harder to bargain over than the Sinai Peninsula?",
+          "Source B": "After their defeat in June 1967, eight Arab heads of state met in Khartoum: moderates such as King Hussein wanted diplomacy to win back the captured territories, while Syria and Algeria pressed for continued confrontation. The Khartoum Resolution of 1 September 1967 combined a demand for Israeli withdrawal with the famous refusals of peace, recognition, and negotiation. **Hinge Question:** How did divisions among Arab leaders at Khartoum shape the compromise wording of the \"Three Noes\"?",
+          "Source C": "UN Security Council Resolution 242 linked Israeli withdrawal to Arab recognition of every state’s right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\" rather than \"the territories\" or \"all territories\", while the French text read \"des territoires occupés\", and it referred to Palestinians solely through \"a just settlement of the refugee problem\". **Hinge Question:** Why did the Security Council’s diplomats leave the wording of Clause 1(i) deliberately ambiguous in November 1967?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -11833,25 +11833,25 @@
             {
               "id": "cme_l7_source_a",
               "letter": "A",
-              "title": "Source A: CIA Map of the Territories Held by Israel After June 1967",
+              "title": "Source A: CIA Reference Map of Israel and the Occupied Territories (Post-1978)",
               "src": "/images/cme_1967_occupied_territories_cia_map.png",
               "image": "/images/cme_1967_occupied_territories_cia_map.png",
               "source": "/images/cme_1967_occupied_territories_cia_map.png",
-              "image_alt": "Map showing Israel and the areas it captured in June 1967: the Sinai Peninsula, Gaza Strip, West Bank including East Jerusalem, and the Golan Heights.",
-              "caption": "A US intelligence map of the ceasefire lines after June 1967, showing the Sinai Peninsula, Gaza Strip, West Bank, East Jerusalem and Golan Heights under Israeli control.",
+              "image_alt": "CIA map titled 'Israel and the Occupied Territories' showing Israel, the green-shaded Gaza Strip, West Bank, and Golan Heights, plus UNDOF and UNIFIL lines and eastern Sinai without green occupation shading.",
+              "caption": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare the June 1967 ceasefire record for the June 1967 capture of all five territories including Sinai).",
               "desc": "US Central Intelligence Agency map of the territories captured by Israel in the Six-Day War.",
-              "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
+              "provenance": "US Central Intelligence Agency reference map (post-1978 edition showing UNDOF and UNIFIL zones; public domain US government work).",
               "citation": "US Central Intelligence Agency / US National Archives.",
               "source_context": "The Six-Day War tripled the land under Israeli control and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, and Jews could pray at the Western Wall for the first time since 1948. Israel then extended its law to an enlarged East Jerusalem, a step the UN declared invalid.",
               "context": "In June 1967 Israel captured East Jerusalem, the West Bank, Gaza, Sinai and the Golan; weeks later it annexed East Jerusalem.",
-              "question_badge": "Turning Point Insight",
-              "question_type": "Turning Point Insight",
-              "model_answer": "East Jerusalem contains the Western Wall, Judaism's holiest place of prayer, and the Haram al-Sharif, one of Islam's holiest sites, so neither side saw it as just land. Israel quickly annexed it and declared Jerusalem united, while Palestinians and the UN rejected the annexation; Sinai could be bargained over, but Jerusalem became the hardest issue of all.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "model_answer": "Because this later CIA edition marks the 1974 UNDOF and 1978 UNIFIL zones and omits occupation shading over the Sinai Peninsula after its planned return to Egypt, it does not show the full extent of Israel’s June 1967 conquests on its own. Cross-checking with 1967 records confirms that Israel captured Sinai alongside Gaza, the Golan Heights, and the West Bank—including East Jerusalem, whose holy sites made its annexation far harder to negotiate.",
               "teacher_notes": {
-                "source_context": "The Six-Day War tripled the land under Israeli control and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, and Jews could pray at the Western Wall for the first time since 1948. Israel then extended its law to an enlarged East Jerusalem, a step the UN declared invalid. **Hinge Question:** Why could Israel later return Sinai to Egypt but never agree to give up East Jerusalem?",
+                "source_context": "The Six-Day War tripled the land under Israeli control and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, and Jews could pray at the Western Wall for the first time since 1948. Israel then extended its law to an enlarged East Jerusalem, a step the UN declared invalid.",
                 "hinge_question": "Why could Israel later return Sinai to Egypt but never agree to give up East Jerusalem?"
               },
-              "question": "The map shows Israel's new lines after June 1967. Why did East Jerusalem matter more to both sides than Sinai?"
+              "question": "Look closely at the green shading and the UNDOF and UNIFIL labels on this CIA map. Why must a historian cross-check it against a June 1967 ceasefire map when studying what Israel captured in the Six-Day War, especially regarding Sinai and East Jerusalem?"
             }
           ],
           "image": "/images/cme_paratroopers_western_wall_1967.jpg",
@@ -11887,9 +11887,9 @@
               "context": "At the Khartoum summit (29 August–1 September 1967) Arab leaders adopted the \"Three Noes\".",
               "question_badge": "Competing Perspectives",
               "question_type": "Competing Perspectives",
-              "model_answer": "Israel's cabinet had secretly agreed in June 1967 to return Sinai and the Golan in exchange for peace, so the Three Noes looked like a flat rejection of any deal. Israeli leaders concluded they should hold the territories until Arab states were ready to negotiate; Arab leaders, however, saw negotiating under occupation as rewarding Israel's conquest.",
+              "model_answer": "Having secretly agreed on 19 June 1967 to return Sinai and the Golan for peace treaties, Israeli ministers read Khartoum’s Three Noes as proof that Arab states rejected diplomacy, strengthening arguments for holding the captured land. By contrast, Arab leaders believed negotiating directly while Israel occupied the shaded territories would mean surrendering under duress and legitimising conquest.",
               "teacher_notes": {
-                "source_context": "After their defeat, eight Arab heads of state met in Khartoum. Moderates such as King Hussein wanted diplomacy to win back land, while Syria and Algeria wanted continued confrontation. The final resolution of 1 September combined a demand for Israeli withdrawal with the famous refusals of peace, recognition and negotiation. **Hinge Question:** Was the Khartoum Resolution a refusal to make peace, or a refusal to negotiate from a position of defeat?",
+                "source_context": "After their defeat, eight Arab heads of state met in Khartoum. Moderates such as King Hussein wanted diplomacy to win back land, while Syria and Algeria wanted continued confrontation. The final resolution of 1 September combined a demand for Israeli withdrawal with the famous refusals of peace, recognition and negotiation.",
                 "hinge_question": "Was the Khartoum Resolution a refusal to make peace, or a refusal to negotiate from a position of defeat?"
               },
               "perspective_pair": {
@@ -11911,7 +11911,7 @@
                   "provenance": "Summary of the Israeli cabinet decision of 19 June 1967 and later statements by Israeli ministers."
                 }
               },
-              "question": "Khartoum promises \"no peace, no recognition, no negotiations\". Why did many Israelis read this as proof they should keep the land?"
+              "question": "Compare the Khartoum Resolution’s demand for \"no peace, no recognition, no negotiations\" with the territory shaded on the map and Israel’s secret 19 June cabinet offer. Why did Israeli and Arab leaders draw opposite conclusions from the same words?"
             }
           ],
           "isReversed": false,
@@ -11972,11 +11972,11 @@
               "citation": "United Nations Security Council, S/RES/242 (1967).",
               "source_context": "Resolution 242 linked Israeli withdrawal to Arab recognition of every state's right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\", not \"the territories\" or \"all territories\", while the French version used \"des territoires occupés\". It referred to Palestinians only through \"a just settlement of the refugee problem\".",
               "context": "Resolution 242, drafted by Britain's Lord Caradon, was passed unanimously on 22 November 1967.",
-              "question_badge": "Competing Perspectives",
-              "question_type": "Competing Perspectives",
-              "model_answer": "Leaving out \"all\" or \"the\" let Israel argue for some border changes and let Egypt and Jordan claim it meant full withdrawal, so both could vote for it. That ambiguity got the resolution passed, but it also meant each side could blame the other for not following it; Palestinians were mentioned only as a \"refugee problem\", so the PLO rejected it entirely.",
+              "question_badge": "Cross-Referencing",
+              "question_type": "Cross-Referencing",
+              "model_answer": "Omitting \"the\" or \"all\" in the English text allowed Israel to argue that only partial withdrawal to secure borders was required, while Egypt and Jordan cited the French \"des territoires\" and the preamble against acquiring land by war to demand full withdrawal. Meanwhile, reducing Palestinians to \"a refugee problem\" in Clause 2(b) ignored their national rights, prompting the PLO to reject Resolution 242 altogether.",
               "teacher_notes": {
-                "source_context": "Resolution 242 linked Israeli withdrawal to Arab recognition of every state's right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\", not \"the territories\" or \"all territories\", while the French version used \"des territoires occupés\". It referred to Palestinians only through \"a just settlement of the refugee problem\". **Hinge Question:** Did Resolution 242's deliberate ambiguity save diplomacy, or guarantee deadlock?",
+                "source_context": "Resolution 242 linked Israeli withdrawal to Arab recognition of every state's right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\", not \"the territories\" or \"all territories\", while the French version used \"des territoires occupés\". It referred to Palestinians only through \"a just settlement of the refugee problem\".",
                 "hinge_question": "Did Resolution 242's deliberate ambiguity save diplomacy, or guarantee deadlock?"
               },
               "text": "The Security Council … Affirms that the fulfilment of Charter principles requires the establishment of a just and lasting peace in the Middle East which should include the application of both the following principles: (i) Withdrawal of Israel armed forces from territories occupied in the recent conflict; (ii) Termination of all claims or states of belligerency and respect for and acknowledgment of the sovereignty, territorial integrity and political independence of every State in the area and their right to live in peace within secure and recognized boundaries free from threats or acts of force; … Affirms further the necessity … (b) For achieving a just settlement of the refugee problem.",
@@ -12000,7 +12000,7 @@
                   "provenance": "Summary of Egyptian, Jordanian and PLO statements, 1967–68."
                 }
               },
-              "question": "Israel and its neighbours read \"territories occupied\" differently. Why did this vague wording both help and hurt peace?"
+              "question": "Compare the English phrase \"from territories occupied\" in Clause 1(i) with the parallel French text \"des territoires occupés\" on the right, and check how Clause 2(b) refers to Palestinians. Why did this careful wording secure unanimous passage yet fail to produce an agreed peace?"
             }
           ],
           "image": "/images/cme_plate_abba_eban_diplomacy_1967.jpg",
@@ -12096,25 +12096,25 @@
         {
           "id": "cme_l7_source_a",
           "letter": "A",
-          "title": "Source A: CIA Map of the Territories Held by Israel After June 1967",
+          "title": "Source A: CIA Reference Map of Israel and the Occupied Territories (Post-1978)",
           "src": "/images/cme_1967_occupied_territories_cia_map.png",
           "image": "/images/cme_1967_occupied_territories_cia_map.png",
           "source": "/images/cme_1967_occupied_territories_cia_map.png",
-          "image_alt": "Map showing Israel and the areas it captured in June 1967: the Sinai Peninsula, Gaza Strip, West Bank including East Jerusalem, and the Golan Heights.",
+          "image_alt": "CIA map titled 'Israel and the Occupied Territories' showing Israel, the green-shaded Gaza Strip, West Bank, and Golan Heights, plus UNDOF and UNIFIL lines and eastern Sinai without green occupation shading.",
           "caption": "US Central Intelligence Agency reference map of the West Bank, Gaza Strip, and Golan Heights (reflecting later post-1974/1978 UNDOF/UNIFIL disengagement lines, after Sinai’s return to Egypt was arranged—compare the June 1967 ceasefire record for the June 1967 capture of all five territories including Sinai).",
           "desc": "US Central Intelligence Agency map of the territories captured by Israel in the Six-Day War.",
-          "provenance": "US Central Intelligence Agency map, 1967 (public domain US government work).",
+          "provenance": "US Central Intelligence Agency reference map (post-1978 edition showing UNDOF and UNIFIL zones; public domain US government work).",
           "citation": "US Central Intelligence Agency / US National Archives.",
           "source_context": "The Six-Day War tripled the land under Israeli control and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, and Jews could pray at the Western Wall for the first time since 1948. Israel then extended its law to an enlarged East Jerusalem, a step the UN declared invalid.",
           "context": "In June 1967 Israel captured East Jerusalem, the West Bank, Gaza, Sinai and the Golan; weeks later it annexed East Jerusalem.",
-          "question_badge": "Turning Point Insight",
-          "question_type": "Turning Point Insight",
-          "model_answer": "East Jerusalem contains the Western Wall, Judaism's holiest place of prayer, and the Haram al-Sharif, one of Islam's holiest sites, so neither side saw it as just land. Israel quickly annexed it and declared Jerusalem united, while Palestinians and the UN rejected the annexation; Sinai could be bargained over, but Jerusalem became the hardest issue of all.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "Because this later CIA edition marks the 1974 UNDOF and 1978 UNIFIL zones and omits occupation shading over the Sinai Peninsula after its planned return to Egypt, it does not show the full extent of Israel’s June 1967 conquests on its own. Cross-checking with 1967 records confirms that Israel captured Sinai alongside Gaza, the Golan Heights, and the West Bank—including East Jerusalem, whose holy sites made its annexation far harder to negotiate.",
           "teacher_notes": {
             "source_context": "The Six-Day War tripled the land under Israeli control and displaced around 300,000 Palestinians, many for the second time. On 7 June Israeli paratroopers captured the Old City, and Jews could pray at the Western Wall for the first time since 1948. Israel then extended its law to an enlarged East Jerusalem, a step the UN declared invalid. **Hinge Question:** Why could Israel later return Sinai to Egypt but never agree to give up East Jerusalem?",
             "hinge_question": "Why could Israel later return Sinai to Egypt but never agree to give up East Jerusalem?"
           },
-          "question": "The map shows Israel's new lines after June 1967. Why did East Jerusalem matter more to both sides than Sinai?"
+          "question": "Look closely at the green shading and the UNDOF and UNIFIL labels on this CIA map. Why must a historian cross-check it against a June 1967 ceasefire map when studying what Israel captured in the Six-Day War, especially regarding Sinai and East Jerusalem?"
         },
         {
           "id": "cme_l7_source_b",
@@ -12132,7 +12132,7 @@
           "context": "At the Khartoum summit (29 August–1 September 1967) Arab leaders adopted the \"Three Noes\".",
           "question_badge": "Competing Perspectives",
           "question_type": "Competing Perspectives",
-          "model_answer": "Israel's cabinet had secretly agreed in June 1967 to return Sinai and the Golan in exchange for peace, so the Three Noes looked like a flat rejection of any deal. Israeli leaders concluded they should hold the territories until Arab states were ready to negotiate; Arab leaders, however, saw negotiating under occupation as rewarding Israel's conquest.",
+          "model_answer": "Having secretly agreed on 19 June 1967 to return Sinai and the Golan for peace treaties, Israeli ministers read Khartoum’s Three Noes as proof that Arab states rejected diplomacy, strengthening arguments for holding the captured land. By contrast, Arab leaders believed negotiating directly while Israel occupied the shaded territories would mean surrendering under duress and legitimising conquest.",
           "teacher_notes": {
             "source_context": "After their defeat, eight Arab heads of state met in Khartoum. Moderates such as King Hussein wanted diplomacy to win back land, while Syria and Algeria wanted continued confrontation. The final resolution of 1 September combined a demand for Israeli withdrawal with the famous refusals of peace, recognition and negotiation. **Hinge Question:** Was the Khartoum Resolution a refusal to make peace, or a refusal to negotiate from a position of defeat?",
             "hinge_question": "Was the Khartoum Resolution a refusal to make peace, or a refusal to negotiate from a position of defeat?"
@@ -12156,7 +12156,7 @@
               "provenance": "Summary of the Israeli cabinet decision of 19 June 1967 and later statements by Israeli ministers."
             }
           },
-          "question": "Khartoum promises \"no peace, no recognition, no negotiations\". Why did many Israelis read this as proof they should keep the land?"
+          "question": "Compare the Khartoum Resolution’s demand for \"no peace, no recognition, no negotiations\" with the territory shaded on the map and Israel’s secret 19 June cabinet offer. Why did Israeli and Arab leaders draw opposite conclusions from the same words?"
         },
         {
           "id": "cme_l7_source_c",
@@ -12172,9 +12172,9 @@
           "citation": "United Nations Security Council, S/RES/242 (1967).",
           "source_context": "Resolution 242 linked Israeli withdrawal to Arab recognition of every state's right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\", not \"the territories\" or \"all territories\", while the French version used \"des territoires occupés\". It referred to Palestinians only through \"a just settlement of the refugee problem\".",
           "context": "Resolution 242, drafted by Britain's Lord Caradon, was passed unanimously on 22 November 1967.",
-          "question_badge": "Competing Perspectives",
-          "question_type": "Competing Perspectives",
-          "model_answer": "Leaving out \"all\" or \"the\" let Israel argue for some border changes and let Egypt and Jordan claim it meant full withdrawal, so both could vote for it. That ambiguity got the resolution passed, but it also meant each side could blame the other for not following it; Palestinians were mentioned only as a \"refugee problem\", so the PLO rejected it entirely.",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "model_answer": "Omitting \"the\" or \"all\" in the English text allowed Israel to argue that only partial withdrawal to secure borders was required, while Egypt and Jordan cited the French \"des territoires\" and the preamble against acquiring land by war to demand full withdrawal. Meanwhile, reducing Palestinians to \"a refugee problem\" in Clause 2(b) ignored their national rights, prompting the PLO to reject Resolution 242 altogether.",
           "teacher_notes": {
             "source_context": "Resolution 242 linked Israeli withdrawal to Arab recognition of every state's right to live in peace within secure and recognised boundaries. The English text spoke of withdrawal from \"territories occupied\", not \"the territories\" or \"all territories\", while the French version used \"des territoires occupés\". It referred to Palestinians only through \"a just settlement of the refugee problem\". **Hinge Question:** Did Resolution 242's deliberate ambiguity save diplomacy, or guarantee deadlock?",
             "hinge_question": "Did Resolution 242's deliberate ambiguity save diplomacy, or guarantee deadlock?"
@@ -12200,7 +12200,7 @@
               "provenance": "Summary of Egyptian, Jordanian and PLO statements, 1967–68."
             }
           },
-          "question": "Israel and its neighbours read \"territories occupied\" differently. Why did this vague wording both help and hurt peace?"
+          "question": "Compare the English phrase \"from territories occupied\" in Clause 1(i) with the parallel French text \"des territoires occupés\" on the right, and check how Clause 2(b) refers to Palestinians. Why did this careful wording secure unanimous passage yet fail to produce an agreed peace?"
         },
         {
           "id": "cme_l7_source_d",
@@ -13388,7 +13388,7 @@
           "Source B": "In September 1970 Dr George Habash's Marxist Popular Front for the Liberation of Palestine (PFLP) hijacked Western airliners, landed three at Dawson's Field in the Jordanian desert, and blew up the empty jets before world television cameras on 12 September after removing the hostages. The spectacle publicised Palestinian demands globally while humiliating Jordan's King Hussein on his own soil. Hinge Question: Did the Dawson's Field hijackings help the Palestinian cause by winning global headlines, or damage it by provoking King Hussein to crush the PLO in Jordan?",
           "Source C": "By summer 1970 armed Palestinian fedayeen operated a virtual state-within-a-state across Amman, Zarqa, and northern Jordan, running checkpoints and defying royal authority. On 16 September 1970 King Hussein ordered the Jordanian army to attack fedayeen bases, repulsing a Syrian tank incursion from Daraa and expelling the PLO leadership to Lebanon by mid-1971. Hinge Question: Why did armed PLO factions become an existential threat to King Hussein's Hashemite throne as well as to Israel?",
           "Source D": "On 5 September 1972 eight Black September gunmen stormed the Israeli team quarters at the Munich Olympics, killing two Israelis and taking nine hostages who all died during a failed West German rescue at Furstenfeldbruck airfield. Prime Minister Golda Meir vowed before the Knesset to strike terrorist groups wherever they operated, launching air raids and Mossad's covert Operation Wrath of God. Hinge Question: Why did the Munich massacre harden irreconcilable positions on both sides rather than forcing concessions?",
-          "Source E": "Despite Western revulsion over Munich and Israeli counter-terror operations across Europe and Lebanon, the 1973 October War and Arab oil leverage transformed the PLO's diplomatic standing. Recognised by the Arab League at Rabat in October 1974 as the sole legitimate representative of the Palestinian people, Yasser Arafat addressed the UN General Assembly on 13 November 1974, winning UN observer status. Hinge Question: Why were a majority of UN member states willing to hear Arafat in November 1974 despite Israel and the USA boycotting the PLO?"
+          "Source E": "Ten days of heavy shelling between King Hussein’s Jordanian army and Palestinian guerrilla factions in September 1970 devastated crowded refugee camps around Amman and killed thousands. By July 1971, Jordan expelled the remaining PLO fighters northward into Lebanon, shifting the PLO’s headquarters to Israel’s northern border. **Hinge Question:** Why did King Hussein decide that allowing the PLO to maintain an armed \"state-within-a-state\" in Jordan threatened his monarchy’s survival?"
         }
       },
       "do_now": {
@@ -13815,12 +13815,12 @@
               "context": "Ten days of heavy shelling between King Hussein’s Jordanian army and Palestinian guerrilla factions in September 1970 devastated crowded refugee districts around Amman and killed thousands. By July 1971, Jordan expelled the remaining PLO fighters northward into Lebanon.",
               "question_badge": "Consequence & Impact",
               "question_type": "Consequence & Impact",
-              "model_answer": "The shattered camp homes show that ordinary Palestinian refugee families bore the heaviest cost when King Hussein crushed the PLO’s \"state-within-a-state\" in Jordan. Expelled from Jordan by 1971, the PLO relocated its headquarters and armed brigades to Lebanon, shifting cross-border conflict to Israel’s northern frontier.",
+              "model_answer": "The ruined concrete homes and displaced children reveal that ordinary Palestinian refugee families paid a heavy civilian price when King Hussein’s army crushed the PLO’s armed presence in Jordan in September 1970. Expelled from Jordan by July 1971, the PLO rebuilt its headquarters and guerrilla brigades in Lebanon, shifting cross-border conflict to Israel’s northern frontier.",
               "teacher_notes": {
-                "source_context": "Ten days of urban combat during Black September (1970) wrecked large parts of Amman’s refugee camps before King Hussein forced the PLO out of Jordan by mid-1971, pushing PLO headquarters to Beirut and southern Lebanon. **Class Discussion:** Why did expelling the PLO from Jordan in 1970–71 merely shift the conflict northward rather than ending it?",
+                "source_context": "Ten days of heavy shelling between King Hussein’s Jordanian army and Palestinian guerrilla factions in September 1970 devastated crowded refugee districts around Amman and killed thousands. By July 1971, Jordan expelled the remaining PLO fighters northward into Lebanon.",
                 "hinge_question": "Why did expelling the PLO from Jordan in 1970–71 merely shift the conflict northward rather than ending it?"
               },
-              "question": "What does this photograph suggest about the consequences of Black September (1970) for Palestinian refugees and the PLO?"
+              "question": "Look closely at the barefoot girl carrying a toddler across twisted rebar and shattered concrete blocks in this UNRWA photograph. Beyond the immediate civilian suffering in Amman, how did Black September reshape where and how the PLO operated after 1970–71?"
             }
           ],
           "image": "/images/cme_plate_munich_memorial_service_1972.jpg",
@@ -13959,12 +13959,12 @@
           "context": "Ten days of heavy shelling between King Hussein’s Jordanian army and Palestinian guerrilla factions in September 1970 devastated crowded refugee districts around Amman and killed thousands. By July 1971, Jordan expelled the remaining PLO fighters northward into Lebanon.",
           "question_badge": "Consequence & Impact",
           "question_type": "Consequence & Impact",
-          "model_answer": "The shattered camp homes show that ordinary Palestinian refugee families bore the heaviest cost when King Hussein crushed the PLO’s \"state-within-a-state\" in Jordan. Expelled from Jordan by 1971, the PLO relocated its headquarters and armed brigades to Lebanon, shifting cross-border conflict to Israel’s northern frontier.",
+          "model_answer": "The ruined concrete homes and displaced children reveal that ordinary Palestinian refugee families paid a heavy civilian price when King Hussein’s army crushed the PLO’s armed presence in Jordan in September 1970. Expelled from Jordan by July 1971, the PLO rebuilt its headquarters and guerrilla brigades in Lebanon, shifting cross-border conflict to Israel’s northern frontier.",
           "teacher_notes": {
             "source_context": "Ten days of urban combat during Black September (1970) wrecked large parts of Amman’s refugee camps before King Hussein forced the PLO out of Jordan by mid-1971, pushing PLO headquarters to Beirut and southern Lebanon. **Class Discussion:** Why did expelling the PLO from Jordan in 1970–71 merely shift the conflict northward rather than ending it?",
             "hinge_question": "Why did expelling the PLO from Jordan in 1970–71 merely shift the conflict northward rather than ending it?"
           },
-          "question": "What does this photograph suggest about the consequences of Black September (1970) for Palestinian refugees and the PLO?"
+          "question": "Look closely at the barefoot girl carrying a toddler across twisted rebar and shattered concrete blocks in this UNRWA photograph. Beyond the immediate civilian suffering in Amman, how did Black September reshape where and how the PLO operated after 1970–71?"
         }
       ],
       "exam_practice": {
@@ -15132,9 +15132,9 @@
         "source_context": {
           "Source A": "From March 1969 to August 1970 President Nasser waged the War of Attrition along the Suez Canal to prevent the 1967 ceasefire line hardening into a permanent border, prompting Israeli deep-penetration air raids and the deployment of Soviet SAM missiles and pilots in Egypt. Although a US-brokered truce halted fighting in August 1970, Egypt moved its Soviet missile batteries right up to the canal bank. Hinge Question: How did the missile umbrella installed at the end of the War of Attrition pave the way for Egypt's canal crossing in October 1973?",
           "Source B": "In February 1971 new Egyptian President Anwar Sadat offered to reopen the Suez Canal following an interim Israeli pullback and told UN envoy Gunnar Jarring Egypt was ready to sign a peace agreement in return for full Sinai withdrawal. Prime Minister Golda Meir refused a pre-commitment to the pre-1967 lines, and with Washington reluctant to press Israel, Sadat expelled 15,000 Soviet advisers in July 1972 and began secret war planning with Syria. Hinge Question: Why did the failure of Sadat's February 1971 peace initiative convince him that only a limited war could unlock diplomacy?",
-          "Source C": "At 14:00 on 6 October 1973—Yom Kippur and during Ramadan—Egyptian and Syrian forces launched a coordinated surprise offensive after Israeli intelligence misread their build-up as routine exercises. Shielded by SAM surface-to-air missiles and armed with Sagger anti-tank missiles, Egyptian engineers used high-pressure water cannon to blast breaches through the Bar-Lev sand rampart within hours. Hinge Question: Why did the breach of the Bar-Lev Line inflict such a lasting psychological shock on Israeli society and military confidence?",
-          "Source D": "After heavy early losses of Israeli tanks and aircraft, President Nixon authorised Operation Nickel Grass on 14 October 1973 to resupply Israel by air, matching Soviet resupply flights to Cairo and Damascus. General Ariel Sharon then crossed to the Suez Canal's west bank at Deversoir on 15–16 October, encircling Egypt's Third Army and triggering a superpower crisis resolved by UN Resolution 338 after a brief US DEFCON 3 alert. Hinge Question: Did the superpowers enforce an October 1973 ceasefire primarily to save their regional allies or to preserve superpower Detente from nuclear escalation?",
-          "Source E": "On 17 October 1973 Arab oil ministers unleashed the oil weapon, cutting production and embargoing exports to the United States, quadrupling global oil prices and triggering Western fuel shortages. Meeting Golda Meir at the White House on 1 November 1973, Nixon and Secretary of State Henry Kissinger pressed urgently for disengagement talks to lift the embargo and draw Sadat into the American diplomatic orbit. Hinge Question: How did the October 1973 War end as a tactical military recovery for Israel yet a major strategic and diplomatic victory for Anwar Sadat?"
+          "Source C": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan after Israeli intelligence misread the Arab build-up as a routine exercise. Under a huge artillery barrage, Egyptian troops crossed the Suez Canal as engineers washed away sections of the Bar-Lev sand rampart with high-pressure water cannon and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan shielded by SAM and Sagger missiles. **Hinge Question:** Why did Anwar Sadat aim for a limited crossing of the Suez Canal rather than trying to conquer all of Sinai in October 1973?",
+          "Source D": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts—Soviet flights to Cairo and Damascus, and President Nixon’s Operation Nickel Grass to Israel from 14 October—Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah. Encircling Egypt’s Third Army triggered a superpower crisis and a brief US DEFCON 3 alert before UN Resolution 338 imposed a ceasefire. **Hinge Question:** Did the superpowers enforce the October 1973 ceasefire mainly to save their regional allies or to stop superpower détente collapsing into nuclear confrontation?",
+          "Source E": "From 17 October 1973 Arab oil ministers used the \"oil weapon\", cutting production and embargoing the United States and other supporters of Israel until oil prices quadrupled within months. Meeting Golda Meir at the White House on 1 November 1973 alongside Henry Kissinger, Nixon pressed for disengagement talks under UN Resolution 338 and Resolution 242—because although Israel won on the battlefield, heavy losses ended the myth of its invulnerability and restored Arab diplomatic leverage. **Hinge Question:** How did the October 1973 war leave Israel tactically victorious on the ground yet strategically more dependent on American diplomacy than before?"
         }
       },
       "do_now": {
@@ -15420,14 +15420,14 @@
               "citation": "Egyptian Ministry of Defence archive photograph.",
               "source_context": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan. Israeli intelligence had misread the Arab build-up as an exercise. Under a huge artillery barrage, Egyptian troops crossed the canal, engineers washed away sections of the sand rampart with high-pressure water, and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan.",
               "context": "At 14:00 on 6 October 1973 Egypt and Syria attacked; Egyptian troops crossed the canal and broke through the Bar-Lev Line.",
-              "question_badge": "Turning Point Insight",
-              "question_type": "Turning Point Insight",
-              "model_answer": "Israeli intelligence had believed Egypt would not attack, so most reservists were at home for Yom Kippur when the assault began on 6 October. Egyptian engineers used water cannon to wash gaps in the rampart within hours, and soldiers armed with Soviet anti-tank missiles stopped Israeli counter-attacks; the crossing destroyed the belief that the Bar-Lev Line and Israel's army made it untouchable.",
+              "question_badge": "Historical Significance",
+              "question_type": "Historical Significance",
+              "model_answer": "Israeli intelligence had dismissed Egyptian preparations as routine exercises, leaving front-line posts undermanned on Yom Kippur while Egyptian engineers used high-pressure water cannon to wash gaps through the Bar-Lev sand rampart in hours. Combined with Soviet anti-tank and surface-to-air missiles that blunted Israeli counter-attacks, the crossing destroyed Israel’s post-1967 belief that its fortifications and military superiority deterred any Arab attack.",
               "teacher_notes": {
-                "source_context": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan. Israeli intelligence had misread the Arab build-up as an exercise. Under a huge artillery barrage, Egyptian troops crossed the canal, engineers washed away sections of the sand rampart with high-pressure water, and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan. **Hinge Question:** Was the surprise of 6 October caused mainly by Egyptian skill or by Israeli overconfidence?",
+                "source_context": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan. Israeli intelligence had misread the Arab build-up as an exercise. Under a huge artillery barrage, Egyptian troops crossed the canal, engineers washed away sections of the sand rampart with high-pressure water, and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan.",
                 "hinge_question": "Was the surprise of 6 October caused mainly by Egyptian skill or by Israeli overconfidence?"
               },
-              "question": "Egyptian trucks drive through a gap in the sand wall Israel thought unbreakable. Why did this crossing shock Israel so badly?"
+              "question": "Look closely at the steep sand embankment cut open in the foreground and the steady column of Egyptian trucks crossing the pontoon bridge behind. Why did breaching this barrier on 6 October 1973 shatter Israeli strategic assumptions so severely?"
             }
           ],
           "image": "/units/cme_new/assets/sadat_operations_center_1973.jpg",
@@ -15517,14 +15517,14 @@
               "citation": "Israel Defense Forces Archives.",
               "source_context": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts, Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah.",
               "context": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts, Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah.",
-              "question_badge": "Turning Point Insight",
-              "question_type": "Turning Point Insight",
-              "model_answer": "The American airlift from 14 October replaced Israel's lost tanks and ammunition, allowing Israel to go back on the offensive. Sharon's crossing at Deversoir on 15–16 October put Israeli forces behind Egyptian lines and trapped the Third Army; with the Soviet Union threatening to intervene, the superpowers hurried to impose a ceasefire.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "model_answer": "An official IDF photograph highlights Israel’s tactical turnaround after 14 October, when Operation Nickel Grass replaced lost equipment and General Ariel Sharon’s brigades crossed to the west bank to trap Egypt’s Third Army. Yet the image alone omits the heavy Israeli casualties, Soviet threats of intervention, and Washington’s DEFCON 3 alert that forced the superpowers to impose a ceasefire via UN Resolution 338.",
               "teacher_notes": {
-                "source_context": "Israel lost many tanks and aircraft to Soviet-made missiles in the first days. President Nixon ordered an emergency airlift on 14 October to match Soviet supplies to Egypt and Syria. General Ariel Sharon then led forces across the canal near Deversoir, encircling Egypt's Third Army. Soviet threats to intervene and a US nuclear alert pushed both superpowers to impose a ceasefire. **Hinge Question:** Did the superpowers end the war to protect their allies or to avoid a direct clash with each other?",
+                "source_context": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts, Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah.",
                 "hinge_question": "Did the superpowers end the war to protect their allies or to avoid a direct clash with each other?"
               },
-              "question": "Israeli tanks cross to the canal's west bank. How did this counter-attack and the US airlift turn the war?"
+              "question": "Examine this official IDF photograph of Israeli tanks crossing at Deversoir beside partially submerged vehicles on the right. What can we infer from the image about Israel’s military recovery—and what wider diplomatic and superpower pressures must we add to explain why fighting stopped soon after?"
             }
           ],
           "image": "/images/cme_new/kt2/cme_l8_b3_usaf_mac_c5a_galaxy.jpg",
@@ -15560,12 +15560,12 @@
               "context": "From 17 October 1973 Arab oil producers cut output and embargoed the USA; UN Resolution 338 on 22 October called for a ceasefire and negotiations.",
               "question_badge": "Perspective & Motive",
               "question_type": "Perspective & Motive",
-              "model_answer": "The OAPEC oil embargo quadrupled world oil prices and delivered a severe economic shock to the United States and Western Europe, making Middle East stability an urgent economic priority. At the same time, October's superpower nuclear alert and UN Resolution 338 showed how easily renewed fighting could drag Washington and Moscow toward direct confrontation; together, the oil shock and Cold War danger drove Henry Kissinger to launch urgent negotiations that also aimed to draw Egypt away from Soviet influence.",
+              "model_answer": "Behind the cordial White House meeting, the OAPEC oil embargo had quadrupled global oil prices and inflicted fuel shortages across the United States and Western Europe, turning Middle East diplomacy into an urgent domestic priority. At the same time, Washington feared another superpower confrontation after October’s nuclear alert and saw an opportunity to draw Sadat’s Egypt away from Soviet influence through step-by-step talks.",
               "teacher_notes": {
-                "source_context": "Arab oil ministers used the \"oil weapon\" from 17 October 1973, cutting production and embargoing the United States and other supporters of Israel, and oil prices quadrupled within months. Resolution 338 demanded a ceasefire and negotiations based on Resolution 242. Israel had won on the battlefield, but heavy losses ended the myth of its invulnerability and restored Arab self-respect. **Hinge Question:** Was the October War a military victory for Israel but a political victory for Egypt?",
+                "source_context": "Arab oil ministers used the \"oil weapon\" from 17 October 1973, cutting production and embargoing the United States and other supporters of Israel, and oil prices quadrupled within months. Resolution 338 demanded a ceasefire and negotiations based on Resolution 242. Israel had won on the battlefield, but heavy losses ended the myth of its invulnerability and restored Arab self-respect.",
                 "hinge_question": "Was the October War a military victory for Israel but a political victory for Egypt?"
               },
-              "question": "Kissinger meets Golda Meir in November 1973 as oil prices soar. Why did the United States now push hard for a settlement?"
+              "question": "Notice the warm smiles between Golda Meir and Richard Nixon in this White House photograph from 1 November 1973, even as Arab oil ministers enforced an embargo. Why did that economic shock push Washington to press Israel for urgent disengagement talks?"
             }
           ],
           "image": "/images/cme_plate_kilometre_101_talks_1973.jpg",
@@ -15675,14 +15675,14 @@
           "citation": "Egyptian Ministry of Defence archive photograph.",
           "source_context": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan. Israeli intelligence had misread the Arab build-up as an exercise. Under a huge artillery barrage, Egyptian troops crossed the canal, engineers washed away sections of the sand rampart with high-pressure water, and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan.",
           "context": "At 14:00 on 6 October 1973 Egypt and Syria attacked; Egyptian troops crossed the canal and broke through the Bar-Lev Line.",
-          "question_badge": "Turning Point Insight",
-          "question_type": "Turning Point Insight",
-          "model_answer": "Israeli intelligence had believed Egypt would not attack, so most reservists were at home for Yom Kippur when the assault began on 6 October. Egyptian engineers used water cannon to wash gaps in the rampart within hours, and soldiers armed with Soviet anti-tank missiles stopped Israeli counter-attacks; the crossing destroyed the belief that the Bar-Lev Line and Israel's army made it untouchable.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "model_answer": "Israeli intelligence had dismissed Egyptian preparations as routine exercises, leaving front-line posts undermanned on Yom Kippur while Egyptian engineers used high-pressure water cannon to wash gaps through the Bar-Lev sand rampart in hours. Combined with Soviet anti-tank and surface-to-air missiles that blunted Israeli counter-attacks, the crossing destroyed Israel’s post-1967 belief that its fortifications and military superiority deterred any Arab attack.",
           "teacher_notes": {
             "source_context": "The attack came on Yom Kippur, the holiest day in Judaism, during the month of Ramadan. Israeli intelligence had misread the Arab build-up as an exercise. Under a huge artillery barrage, Egyptian troops crossed the canal, engineers washed away sections of the sand rampart with high-pressure water, and bridges carried tanks and trucks across, while Syrian armour broke through on the Golan. **Hinge Question:** Was the surprise of 6 October caused mainly by Egyptian skill or by Israeli overconfidence?",
             "hinge_question": "Was the surprise of 6 October caused mainly by Egyptian skill or by Israeli overconfidence?"
           },
-          "question": "Egyptian trucks drive through a gap in the sand wall Israel thought unbreakable. Why did this crossing shock Israel so badly?"
+          "question": "Look closely at the steep sand embankment cut open in the foreground and the steady column of Egyptian trucks crossing the pontoon bridge behind. Why did breaching this barrier on 6 October 1973 shatter Israeli strategic assumptions so severely?"
         },
         {
           "id": "cme_l9_source_d",
@@ -15698,14 +15698,14 @@
           "citation": "Israel Defense Forces Archives.",
           "source_context": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts, Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah.",
           "context": "In the second week of the October 1973 Yom Kippur War, following heavy armoured battles in Sinai and rival superpower resupply airlifts, Israeli armoured brigades under General Ariel Sharon bridged the Suez Canal at Deversoir between the Great Bitter Lake and Lake Timsah.",
-          "question_badge": "Turning Point Insight",
-          "question_type": "Turning Point Insight",
-          "model_answer": "The American airlift from 14 October replaced Israel's lost tanks and ammunition, allowing Israel to go back on the offensive. Sharon's crossing at Deversoir on 15–16 October put Israeli forces behind Egyptian lines and trapped the Third Army; with the Soviet Union threatening to intervene, the superpowers hurried to impose a ceasefire.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "An official IDF photograph highlights Israel’s tactical turnaround after 14 October, when Operation Nickel Grass replaced lost equipment and General Ariel Sharon’s brigades crossed to the west bank to trap Egypt’s Third Army. Yet the image alone omits the heavy Israeli casualties, Soviet threats of intervention, and Washington’s DEFCON 3 alert that forced the superpowers to impose a ceasefire via UN Resolution 338.",
           "teacher_notes": {
             "source_context": "Israel lost many tanks and aircraft to Soviet-made missiles in the first days. President Nixon ordered an emergency airlift on 14 October to match Soviet supplies to Egypt and Syria. General Ariel Sharon then led forces across the canal near Deversoir, encircling Egypt's Third Army. Soviet threats to intervene and a US nuclear alert pushed both superpowers to impose a ceasefire. **Hinge Question:** Did the superpowers end the war to protect their allies or to avoid a direct clash with each other?",
             "hinge_question": "Did the superpowers end the war to protect their allies or to avoid a direct clash with each other?"
           },
-          "question": "Israeli tanks cross to the canal's west bank. How did this counter-attack and the US airlift turn the war?"
+          "question": "Examine this official IDF photograph of Israeli tanks crossing at Deversoir beside partially submerged vehicles on the right. What can we infer from the image about Israel’s military recovery—and what wider diplomatic and superpower pressures must we add to explain why fighting stopped soon after?"
         },
         {
           "id": "cme_l9_source_e",
@@ -15723,12 +15723,12 @@
           "context": "From 17 October 1973 Arab oil producers cut output and embargoed the USA; UN Resolution 338 on 22 October called for a ceasefire and negotiations.",
           "question_badge": "Perspective & Motive",
           "question_type": "Perspective & Motive",
-          "model_answer": "The OAPEC oil embargo quadrupled world oil prices and delivered a severe economic shock to the United States and Western Europe, making Middle East stability an urgent economic priority. At the same time, October's superpower nuclear alert and UN Resolution 338 showed how easily renewed fighting could drag Washington and Moscow toward direct confrontation; together, the oil shock and Cold War danger drove Henry Kissinger to launch urgent negotiations that also aimed to draw Egypt away from Soviet influence.",
+          "model_answer": "Behind the cordial White House meeting, the OAPEC oil embargo had quadrupled global oil prices and inflicted fuel shortages across the United States and Western Europe, turning Middle East diplomacy into an urgent domestic priority. At the same time, Washington feared another superpower confrontation after October’s nuclear alert and saw an opportunity to draw Sadat’s Egypt away from Soviet influence through step-by-step talks.",
           "teacher_notes": {
             "source_context": "Arab oil ministers used the \"oil weapon\" from 17 October 1973, cutting production and embargoing the United States and other supporters of Israel, and oil prices quadrupled within months. Resolution 338 demanded a ceasefire and negotiations based on Resolution 242. Israel had won on the battlefield, but heavy losses ended the myth of its invulnerability and restored Arab self-respect. **Hinge Question:** Was the October War a military victory for Israel but a political victory for Egypt?",
             "hinge_question": "Was the October War a military victory for Israel but a political victory for Egypt?"
           },
-          "question": "Kissinger meets Golda Meir in November 1973 as oil prices soar. Why did the United States now push hard for a settlement?"
+          "question": "Notice the warm smiles between Golda Meir and Richard Nixon in this White House photograph from 1 November 1973, even as Arab oil ministers enforced an embargo. Why did that economic shock push Washington to press Israel for urgent disengagement talks?"
         }
       ],
       "exam_practice": {
@@ -19001,7 +19001,7 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Expelled from Jordan by 1971, PLO leaders and fighters relocated to **Lebanon**, home to 300,000 Palestinian refugees. Inside the camps, **PLO activities in Lebanon** built schools, clinics, roads, and clean water supplies. However, PLO training bases in southern Lebanon—nicknamed **\"Fatahland\"**—challenged Lebanon’s weak government. They also upset the fragile balance between Christians and Muslims, helping spark the **Lebanese Civil War** in 1975.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Armed with Soviet rockets, PLO raids across Israel’s northern border repeatedly triggered heavy **Israeli reprisals**. Meanwhile, Syria and Israel backed rival Lebanese militias inside the civil war. On 11 March 1978, PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis in the **Coastal Road Massacre**. Four days later, 26,000 Israeli troops invaded southern Lebanon in **Operation Litani** until UN peacekeepers (**UNIFIL**) deployed.</p>",
           "sources": [
             {
-              "id": "cme_l10_source_b",
+              "id": "cme_l11_source_b",
               "letter": "B",
               "title": "Source B: Israeli Troops Beside Lebanese Civilians During Operation Litani (March 1978)",
               "src": "/images/cme_operation_litani_1978_map.jpg",
@@ -19016,12 +19016,12 @@
               "context": "After PLO militants killed 38 Israeli civilians in the March 1978 Coastal Road bus attack, 26,000 Israeli soldiers invaded southern Lebanon in Operation Litani.",
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
-              "model_answer": "The photograph shows heavily armed Israeli soldiers and an armoured vehicle occupying a damaged village street while frightened women and children shelter against a wall, illustrating how cross-border PLO raids and Israeli reprisals turned ordinary southern Lebanese villages into a war zone. Most PLO fighters retreated north before the troops arrived, leaving civilians caught in the middle.",
+              "model_answer": "Launched four days after the PLO’s Coastal Road bus hijacking killed 38 Israeli civilians, Israel’s invasion brought 26,000 troops and armoured carriers into southern Lebanese villages, damaging homes and leaving local women and children sheltering on the street. Because most PLO fighters withdrew north before Israeli forces arrived, ordinary villagers bore the brunt of the fighting and displacement.",
               "teacher_notes": {
-                "source_context": "Taken during Israel’s March 1978 Operation Litani following the Coastal Road bus attack, this photograph shows local Lebanese families sheltering beside an IDF armoured carrier. **Class Discussion:** Why did sending 26,000 troops up to the Litani River in 1978 fail to stop PLO rocket and cross-border threats permanently?",
+                "source_context": "On 11 March 1978, PLO militants hijacked a bus on the Coastal Road north of Tel Aviv, resulting in the deaths of 38 Israeli civilians. Four days later, 26,000 Israeli troops invaded southern Lebanon up to the Litani River before UN peacekeepers deployed.",
                 "hinge_question": "Why did sending 26,000 troops up to the Litani River in 1978 fail to stop PLO rocket and cross-border threats permanently?"
               },
-              "question": "What does Source B reveal about the impact of PLO raids and Israeli reprisals on civilians in southern Lebanon by 1978?"
+              "question": "Look closely at the crouched Lebanese women and children beside the damaged building wall while armed Israeli soldiers stand around an armoured carrier in the street. What can we infer from this scene about why Operation Litani caught southern Lebanese civilians between two armed sides in March 1978?"
             }
           ],
           "image": "/images/cme_gcse_map_1978_operation_litani.svg",
@@ -19124,13 +19124,13 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in **Tunis**. Yet Israel’s attempt to sign a lasting peace treaty with Lebanon collapsed in 1984 as civil war worsened. Israeli soldiers pulled back in **January 1985**, keeping a narrow **security buffer zone** across southern Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ultimately, the **invasion of Lebanon** in **1982** carried severe long-term costs for Israel. Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies. It also divided Israeli society over a costly foreign war. Worse still, occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: **Hezbollah**.</p>",
           "sources": [
             {
-              "id": "cme_l10_source_e",
+              "id": "cme_l11_source_e",
               "letter": "E",
               "title": "Source E: US Marines Guarding a Razor-Wire Post in Beirut (1983)",
               "src": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
               "image": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
               "source": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
-              "image_alt": "United States Marines in flak jackets and helmets manning a sandbagged radio post behind coils of razor wire at Beirut International Airport in 1983, with a military transport helicopter on the runway behind them.",
+              "image_alt": "United States Marines in flak jackets and helmets manning a field radio table behind coils of razor wire at Beirut International Airport in 1983, with a military transport helicopter on the runway behind them.",
               "caption": "US Marines behind razor wire at Beirut Airport during the Multinational Force peacekeeping deployment, 1983 (US National Archives / DoD, Public Domain).",
               "desc": "US Department of Defense photograph of US Marines deployed in Beirut, 1983.",
               "provenance": "US National Archives and Records Administration (NARA), Department of Defense Still Media Collection, 1983 (Public Domain, 17 U.S.C. § 105).",
@@ -19139,12 +19139,12 @@
               "context": "Western peacekeepers oversaw the PLO withdrawal in 1982, yet Lebanon’s civil war worsened and Hezbollah emerged in southern Lebanon as Israel occupied a border buffer zone.",
               "question_badge": "Cross-Referencing",
               "question_type": "Cross-Referencing",
-              "model_answer": "The heavy razor wire and armed perimeter show that expelling the PLO to Tunis did not bring peace to Lebanon. Instead, Lebanon’s civil war continued, Israel’s planned peace agreement collapsed, and Israeli troops pulled back only in 1985 to a southern buffer zone where they faced a dangerous new enemy: Hezbollah.",
+              "model_answer": "The fortified perimeter around peacekeepers at Beirut Airport reflects a city still torn by civil war even after the PLO evacuated to Tunis in 1982. With Israeli-backed peace talks collapsing after Sabra and Shatila, foreign troops pulled out following deadly bombings in 1983, and Israel retreated in 1985 to a southern buffer zone facing a fierce new adversary: Hezbollah.",
               "teacher_notes": {
-                "source_context": "US, French, and Italian troops supervised the PLO’s 1982 evacuation to Tunis, but Lebanon’s civil war raged until 1990 while Israel stayed in a southern buffer zone from 1985, facing guerrilla attacks from Hezbollah. **Class Discussion:** Overall, was the 1982 invasion of Lebanon a strategic success or a costly mistake for Israel?",
+                "source_context": "International troops from the USA, France, and Italy oversaw the PLO’s withdrawal from Beirut in August–September 1982 and returned after Sabra and Shatila, yet Lebanon’s civil war dragged on and a new Islamist militia, Hezbollah, attacked foreign and Israeli forces.",
                 "hinge_question": "Overall, was the 1982 invasion of Lebanon a strategic success or a costly mistake for Israel?"
               },
-              "question": "What does Source E suggest about why the 1982 invasion failed to bring lasting stability to Lebanon?"
+              "question": "Examine the dense coils of razor wire surrounding the US Marines’ radio table and the helicopter waiting on the Beirut runway in 1983. Setting this image beside the aftermath of the 1982 invasion, why did expelling the PLO from Beirut fail to secure lasting peace in Lebanon?"
             }
           ],
           "concept_widget": {
@@ -19218,12 +19218,12 @@
           "context": "After PLO militants killed 38 Israeli civilians in the March 1978 Coastal Road bus attack, 26,000 Israeli soldiers invaded southern Lebanon in Operation Litani.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "model_answer": "The photograph shows heavily armed Israeli soldiers and an armoured vehicle occupying a damaged village street while frightened women and children shelter against a wall, illustrating how cross-border PLO raids and Israeli reprisals turned ordinary southern Lebanese villages into a war zone. Most PLO fighters retreated north before the troops arrived, leaving civilians caught in the middle.",
+          "model_answer": "Launched four days after the PLO’s Coastal Road bus hijacking killed 38 Israeli civilians, Israel’s invasion brought 26,000 troops and armoured carriers into southern Lebanese villages, damaging homes and leaving local women and children sheltering on the street. Because most PLO fighters withdrew north before Israeli forces arrived, ordinary villagers bore the brunt of the fighting and displacement.",
           "teacher_notes": {
             "source_context": "Taken during Israel’s March 1978 Operation Litani following the Coastal Road bus attack, this photograph shows local Lebanese families sheltering beside an IDF armoured carrier. **Class Discussion:** Why did sending 26,000 troops up to the Litani River in 1978 fail to stop PLO rocket and cross-border threats permanently?",
             "hinge_question": "Why did sending 26,000 troops up to the Litani River in 1978 fail to stop PLO rocket and cross-border threats permanently?"
           },
-          "question": "What does Source B reveal about the impact of PLO raids and Israeli reprisals on civilians in southern Lebanon by 1978?"
+          "question": "Look closely at the crouched Lebanese women and children beside the damaged building wall while armed Israeli soldiers stand around an armoured carrier in the street. What can we infer from this scene about why Operation Litani caught southern Lebanese civilians between two armed sides in March 1978?"
         },
         {
           "id": "cme_l11_source_c",
@@ -19281,7 +19281,7 @@
           "src": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
           "image": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
           "source": "/images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg",
-          "image_alt": "United States Marines in flak jackets and helmets manning a sandbagged radio post behind coils of razor wire at Beirut International Airport in 1983, with a military transport helicopter on the runway behind them.",
+          "image_alt": "United States Marines in flak jackets and helmets manning a field radio table behind coils of razor wire at Beirut International Airport in 1983, with a military transport helicopter on the runway behind them.",
           "caption": "US Marines behind razor wire at Beirut Airport during the Multinational Force peacekeeping deployment, 1983 (US National Archives / DoD, Public Domain).",
           "desc": "US Department of Defense photograph of US Marines deployed in Beirut, 1983.",
           "provenance": "US National Archives and Records Administration (NARA), Department of Defense Still Media Collection, 1983 (Public Domain, 17 U.S.C. § 105).",
@@ -19290,12 +19290,12 @@
           "context": "Western peacekeepers oversaw the PLO withdrawal in 1982, yet Lebanon’s civil war worsened and Hezbollah emerged in southern Lebanon as Israel occupied a border buffer zone.",
           "question_badge": "Cross-Referencing",
           "question_type": "Cross-Referencing",
-          "model_answer": "The heavy razor wire and armed perimeter show that expelling the PLO to Tunis did not bring peace to Lebanon. Instead, Lebanon’s civil war continued, Israel’s planned peace agreement collapsed, and Israeli troops pulled back only in 1985 to a southern buffer zone where they faced a dangerous new enemy: Hezbollah.",
+          "model_answer": "The fortified perimeter around peacekeepers at Beirut Airport reflects a city still torn by civil war even after the PLO evacuated to Tunis in 1982. With Israeli-backed peace talks collapsing after Sabra and Shatila, foreign troops pulled out following deadly bombings in 1983, and Israel retreated in 1985 to a southern buffer zone facing a fierce new adversary: Hezbollah.",
           "teacher_notes": {
             "source_context": "US, French, and Italian troops supervised the PLO’s 1982 evacuation to Tunis, but Lebanon’s civil war raged until 1990 while Israel stayed in a southern buffer zone from 1985, facing guerrilla attacks from Hezbollah. **Class Discussion:** Overall, was the 1982 invasion of Lebanon a strategic success or a costly mistake for Israel?",
             "hinge_question": "Overall, was the 1982 invasion of Lebanon a strategic success or a costly mistake for Israel?"
           },
-          "question": "What does Source E suggest about why the 1982 invasion failed to bring lasting stability to Lebanon?"
+          "question": "Examine the dense coils of razor wire surrounding the US Marines’ radio table and the helicopter waiting on the Beirut runway in 1983. Setting this image beside the aftermath of the 1982 invasion, why did expelling the PLO from Beirut fail to secure lasting peace in Lebanon?"
         }
       ],
       "workbook_stages": [
@@ -20476,7 +20476,7 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>",
           "sources": [
             {
-              "id": "cme_l11_source_b",
+              "id": "cme_l12_source_b",
               "letter": "B",
               "title": "Source B: Underground UNLU Leaflet Calling for Strikes and Boycotts (January 1988)",
               "caption": "Adapted English extract from an underground leaflet distributed across the West Bank and Gaza in January 1988 calling on Palestinian workers, shopkeepers, and transport drivers to join a general strike.",
@@ -20488,12 +20488,12 @@
               "context": "Local community organisers inside the UNLU steered the Intifada through printed leaflets calling for boycotts of Israeli goods, strikes, and refusal to pay taxes.",
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
-              "model_answer": "Source B shows that the Intifada quickly became far more organised than spontaneous street rioting: local UNLU committees coordinated shop closures, worker strikes, and boycotts of Israeli goods across every town and camp. Because civilians refused taxes and Israeli products rather than fighting as a regular army, Israel found the uprising very difficult to stop.",
+              "model_answer": "By calling on shopkeepers, transport workers, and neighbourhood committees across cities, villages, and refugee camps to strike and boycott Israeli goods, the UNLU turned civil disobedience into a coordinated community-wide campaign. Because ordinary civilians used economic pressure and non-cooperation rather than a conventional army, Israeli military force struggled to break the uprising without drawing heavy international criticism.",
               "teacher_notes": {
-                "source_context": "Printed secretly inside the occupied territories rather than by PLO exiles in Tunis, UNLU leaflets organised coordinated strikes, boycotts of Israeli goods, and refusal to pay taxes or carry ID cards. **Class Discussion:** Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?",
+                "source_context": "After the December 1987 Gaza army lorry crash sparked mass protests, local community leaders formed the Unified National Leadership of the Uprising (UNLU) to coordinate non-violent boycotts, strikes, and tax refusals alongside street protests.",
                 "hinge_question": "Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?"
               },
-              "question": "What does Source B reveal about how local Palestinians organised the First Intifada beyond throwing stones?",
+              "question": "Notice how this January 1988 UNLU leaflet addresses \"every city, camp, and village\" and orders \"neighbourhood committees\" to enforce a three-day strike and boycott of Israeli goods. What can we infer from this language about why the First Intifada proved so difficult for Israeli forces to suppress?",
               "studio_audio": "/audio/sources/cme_new/lesson_11_sB.mp3",
               "studio_voice_label": "Underground UNLU Leaflet Calling…",
               "type": "text"
@@ -20715,12 +20715,12 @@
           "context": "Local community organisers inside the UNLU steered the Intifada through printed leaflets calling for boycotts of Israeli goods, strikes, and refusal to pay taxes.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "model_answer": "Source B shows that the Intifada quickly became far more organised than spontaneous street rioting: local UNLU committees coordinated shop closures, worker strikes, and boycotts of Israeli goods across every town and camp. Because civilians refused taxes and Israeli products rather than fighting as a regular army, Israel found the uprising very difficult to stop.",
+          "model_answer": "By calling on shopkeepers, transport workers, and neighbourhood committees across cities, villages, and refugee camps to strike and boycott Israeli goods, the UNLU turned civil disobedience into a coordinated community-wide campaign. Because ordinary civilians used economic pressure and non-cooperation rather than a conventional army, Israeli military force struggled to break the uprising without drawing heavy international criticism.",
           "teacher_notes": {
             "source_context": "Printed secretly inside the occupied territories rather than by PLO exiles in Tunis, UNLU leaflets organised coordinated strikes, boycotts of Israeli goods, and refusal to pay taxes or carry ID cards. **Class Discussion:** Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?",
             "hinge_question": "Why were mass boycotts and tax strikes harder for the Israeli army to defeat than cross-border guerrilla raids?"
           },
-          "question": "What does Source B reveal about how local Palestinians organised the First Intifada beyond throwing stones?",
+          "question": "Notice how this January 1988 UNLU leaflet addresses \"every city, camp, and village\" and orders \"neighbourhood committees\" to enforce a three-day strike and boycott of Israeli goods. What can we infer from this language about why the First Intifada proved so difficult for Israeli forces to suppress?",
           "studio_audio": "/audio/sources/cme_new/lesson_11_sB.mp3",
           "studio_voice_label": "Underground UNLU Leaflet Calling…",
           "type": "text"

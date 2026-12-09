@@ -291,7 +291,7 @@
           "Source B": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armor belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
           "Source C": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade. **Hinge Question:** How did forcing colonies to use only British ships help fund the growth of the Royal Navy?",
           "Source D": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet. **Hinge Question:** Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?",
-          "Source E": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline endured by lower-deck sailors during the Napoleonic Wars. **Class Discussion:** Why is an ordinary sailor’s memoir valuable to historians alongside official Admiralty dispatches like Source D?"
+          "Source E": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline endured by lower-deck sailors during the Napoleonic Wars. **Class Discussion:** Why do historians need memoirs from ordinary seamen alongside official naval logbooks when judging the human cost of British sea power?"
         },
         "curriculum_link": "KS3 Industry & Empire (1783–1914): Naval supremacy and local history — linking mercantilist trade, Trafalgar (1805), Portsmouth Dockyard mass production, HMS Warrior, and the 1889 Two-Power Standard.",
         "hinge_question": "Why couldn't Britain maintain a global trading empire after 1805 with wooden sailing ships alone—and how did Portsmouth Royal Dockyard keep the Royal Navy ahead of every rival?",
@@ -917,7 +917,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:20–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Rapid-fire overview of naval power, chartered companies, and industrial dominance.",
           "viewing_task": "[01:30] Quick Check: What role did the Royal Navy play in protecting British global commerce?\n[03:45] Hinge Question: Was the British Empire built primarily by private commercial traders or by the British state and military?",
           "model_answer": "Quick Check: The Royal Navy secured global sea routes, eliminated rival fleets, protected merchant convoys, and enforced gunboat diplomacy.\nHinge Question: While the British state provided naval backing, the vanguard of empire was private enterprise: chartered corporations, venture capitalists, and merchant companies conquered territories for commercial profit before the Crown assumed administrative control.",
-          "channel": "Captain History"
+          "channel": "Captain History",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "fQktE-YKlJg",
@@ -1030,10 +1032,10 @@
           "text": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the hold of his mind, and never suffer them to escape the hatchway of utterance. On being sent on board the receiving ship, it was for the first time I began to repent of the rash step I had taken, but it was of no avail, submission to the events of fate was my only alternative, murmuring or remonstrating, I soon found, would be folly.",
           "caption": "Ordinary Royal Navy lower-deck sailor William Robinson recalling the loss of personal freedom aboard a Napoleonic-era warship.",
           "id": "sbe_l1_src_e",
-          "question": "How does this ordinary sailor’s account of life in the Royal Navy challenge the claim that the British Empire was a \"boasted land of liberty\"?",
-          "question_badge": "Lower-Deck Perspective",
-          "question_type": "Lower-Deck Perspective",
-          "model_answer": "Robinson shows that ordinary sailors lost their freedom to speak or complain the moment they stepped aboard a naval warship, proving that British naval supremacy depended on strict obedience and discipline at the bottom as well as admirals at the top.",
+          "question": "How does William Robinson use shipboard metaphors like 'the hold of his mind' and 'the hatchway of utterance' to contrast Britain’s 'boasted land of liberty' with naval life, and how does writing in 1836 as 'Jack Nastyface' shape the reliability of his account?",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "Robinson’s metaphors of locking thoughts in the ship’s 'hold' show that ordinary sailors faced strict silencing and punishment the moment they boarded, directly undercutting claims of British liberty. Writing decades later in 1836 under a pen name freed him from naval retribution to expose lower-deck hardship, though hindsight and personal regret may sharpen his tone.",
           "citation": "William Robinson (\"Jack Nastyface\"), Nautical Economy; or, Forecastle Recollections of Events during the Last War (London, 1836).",
           "source_context": "Written by ordinary Royal Navy seaman William Robinson under the pen name \"Jack Nastyface\" (1836), exposing the harsh discipline experienced by lower-deck sailors during the Napoleonic Wars.",
           "teacher_notes": {
@@ -2252,7 +2254,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:00–05:13 | Lesson Phase: Lesson Hook | Tone Alert: Concise overview of how a London merchant company seized Bengal and transformed Indian trade into tax extraction.",
           "viewing_task": "[01:15] Quick Check: Why did European merchants originally sail to Mughal India carrying silver treasure?\n[03:40] Hinge Question: How did seizing the Diwani of Bengal in 1765 reverse the flow of wealth between India and Britain?",
           "model_answer": "Quick Check: Mughal India produced exquisite cotton calicoes, silks, and spices far superior to European cloth, so British traders had to pay in silver and gold coins.\nHinge Question: After 1765, the East India Company collected Bengal’s land taxes directly and used Indian peasants’ own taxes—rather than British silver—to buy Indian textiles for export to London.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "id": "BUnCmpD78Dg",
@@ -2276,7 +2280,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:00–05:15 | Lesson Phase: Colonial Economic Impact | Tone Alert: BBC Bitesize classroom enquiry examining how British trade policies reshaped colonial economies and livelihoods.",
           "viewing_task": "[01:30] Recall: How did British commercial rules turn India from an exporter of finished cloth into an exporter of raw materials?\n[04:00] Challenge: Explain what Governor-General Lord William Bentinck meant in 1834 when he wrote that the misery of Indian cotton weavers had \"hardly a parallel in the history of commerce.\"",
           "model_answer": "Recall: Colonial tariffs destroyed Indian finished-cloth exports and forced Indian farmers to grow raw cotton, indigo, and jute to feed British factories instead.\nChallenge: Bentinck acknowledged that industrial imports backed by one-sided colonial tariffs had wiped out entire weaving cities like Dhaka, driving skilled artisans into rural destitution.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "id": "cX9lMDkSM8w",
@@ -2314,7 +2320,8 @@
             "hinge_question": "Why did East India Company patrons commission a grand ceremonial painting of the 1765 Diwani rather than showing the battlefield violence at Plassey and Buxar that forced the Emperor to sign it?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sA.mp3",
-          "studio_voice_label": "Benjamin West (1795)"
+          "studio_voice_label": "Benjamin West (1795)",
+          "question_badge": "Author’s Purpose"
         },
         {
           "id": "sbe_l2_src_b",
@@ -2359,7 +2366,8 @@
             "hinge_question": "Why is the 1721 Calico Act crucial evidence against the claim that Lancashire cotton triumphed over Indian textiles purely through fair free-market competition?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sC.mp3",
-          "studio_voice_label": "The British Calico Act (1721)"
+          "studio_voice_label": "The British Calico Act (1721)",
+          "question_badge": "Cause & Consequence"
         },
         {
           "id": "sbe_l2_src_d",
@@ -2405,7 +2413,8 @@
             "hinge_question": "Why does this bleak verdict carry particular weight coming from Britain's own Governor-General of India rather than from an opponent of British rule?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_2_sE.mp3",
-          "studio_voice_label": "Governor-General Lord William Be…"
+          "studio_voice_label": "Governor-General Lord William Be…",
+          "question_badge": "Change & Continuity"
         }
       ],
       "tasks": [
@@ -2954,7 +2963,7 @@
           }
         },
         "source_context": {
-          "Source A": "Recorded during the March 1857 unrest at Barrackpore before the May outbreak at Meerut, this testimony shows how the new Pattern 1853 Enfield rifle acted as the final spark atop deeper anger over poor pay, the 1856 General Service Enlistment Act, and the annexation of Awadh. **Hinge Question:** Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?",
+          "Source A": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen. **Class Discussion:** Why did the greased Enfield cartridges become the immediate spark of the 1857 uprising rather than its only underlying cause?",
           "Source B": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858. **Hinge Question:** How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?",
           "Source C": "Issued in August 1857 in the name of Mughal Emperor Bahadur Shah Zafar’s court, the Azamgarh Manifesto deliberately reached beyond army barracks—calling on Hindu and Muslim landowners, merchants, civil servants, and weavers to overthrow East India Company rule together. **Hinge Question:** How does the Azamgarh Proclamation challenge the Victorian British label that 1857 was merely a narrow military 'Sepoy Mutiny'?",
           "Source D": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives. **Hinge Question:** Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?",
@@ -3746,7 +3755,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:15–04:45 | Lesson Phase: Lesson Hook | Tone Alert: Archival paintings and location filming at Meerut and Delhi.",
           "viewing_task": "[01:10] Quick Check: What rumour regarding Enfield rifle cartridges triggered mutiny among Hindu and Muslim sepoys at Meerut in May 1857?\n[03:40] Hinge Question: Was the 1857 uprising merely a religious mutiny over greased cartridges, or a broad national rebellion against decades of economic and cultural control?",
           "model_answer": "Quick Check: Cartridges were rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), requiring soldiers to bite them open.\nHinge Question: The cartridge crisis was merely the spark: the underlying fuel was deep public fury over corporate land confiscations (Doctrine of Lapse), exorbitant land taxes, cultural arrogance, and Christian missionary interference.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "id": "rGoPN3WOBxU",
@@ -3784,16 +3795,17 @@
           "caption": "March 1857 Barrackpore court-of-inquiry deposition recording Indian sepoys’ refusal to bite greased Pattern 1853 Enfield rifle cartridges amidst wider religious and political grievances.",
           "text": "\"A report has spread throughout all regiments that the paper cartridges issued with the new Enfield rifles are greased with the fat of cows and pigs. To bite the cartridge is to lose our caste and destroy our religion. We believe this is a deliberate design of the British government to make Christians of us all by forcibly violating our holy faiths.\"",
           "provenance": "Recorded during the court of inquiry at Barrackpore cantonment, Bengal, March 1857, following the refusal of sepoys to handle the new ammunition.",
-          "question": "Why did the grease used on Enfield rifle cartridges provoke such intense alarm among Hindu and Muslim sepoys?",
+          "question": "Looking closely at the sepoys’ warning that biting the greased cartridge would 'lose our caste and destroy our religion', why did they interpret the new Enfield rifle as 'a deliberate design' rather than a simple military mistake?",
           "letter": "A",
-          "model_answer": "Greased Enfield rifle cartridges alarmed both Hindu and Muslim sepoys because soldiers had to bite open paper cartridges rumoured to be tallowed with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), convincing troops the Company was plotting to break their caste and faith.",
+          "model_answer": "Because soldiers had to bite open cartridges rumoured to be greased with cow fat (sacred to Hindus) and pig fat (forbidden to Muslims), sepoys viewed the issue as a calculated British plot to destroy both faiths and force conversion to Christianity.",
           "context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
           "source_context": "Recorded during the spring of 1857 among Bengal Army regiments stationed at Barrackpore and Meerut, shortly after East India Company arsenals introduced the new rifled Pattern 1853 Enfield musket to Indian sepoy infantrymen.",
           "teacher_notes": {
             "hinge_question": "Why do historians view the greased Enfield cartridges as the short-term trigger of 1857 rather than its sole underlying cause?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sA.mp3",
-          "studio_voice_label": "Sepoy Grievance over the Greased…"
+          "studio_voice_label": "Sepoy Grievance over the Greased…",
+          "question_badge": "Cause & Consequence"
         },
         {
           "id": "sbe_l3_src_b",
@@ -3803,7 +3815,7 @@
           "date": "c. 1857",
           "type": "painting",
           "image": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
-          "caption": "Nineteenth-century Indian portrait of Rani Lakshmibai of Jhansi armed with an upright talwar sword and four-bossed dhal shield; British commander Sir Hugh Rose called her 'the bravest and best military leader of the rebels'.",
+          "caption": "Nineteenth-century Indian portrait of Rani Lakshmibai of Jhansi armed with a Maratha gauntlet-sword (pata), a waistband pistol, and a scalloped four-bossed dhal shield; British commander Sir Hugh Rose called her 'the bravest and best military leader of the rebels'.",
           "text": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised curved talwar sword in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India Company annexed Jhansi under the Doctrine of Lapse.",
           "provenance": "Preserved in the Central Museum, Gwalior; contemporary portrait celebrating the legendary leader of the Central Indian rebellion.",
           "question": "How does this portrait portray Rani Lakshmibai's leadership and defiance during the siege of Jhansi?",
@@ -3812,12 +3824,13 @@
           "context": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858.",
           "source_context": "After Maharaja Gangadhar Rao died in 1853, Governor-General Lord Dalhousie used the Doctrine of Lapse to reject Jhansi's adopted heir Damodar Rao and annex the state. In 1857–58, Rani Lakshmibai led Jhansi's defence and died fighting British forces at Gwalior in June 1858.",
           "src": "/images/upgraded/ks3-empire-gw/sbe_l3_srcb_rani_lakshmibai_sword_shield.jpg",
-          "image_alt": "Nineteenth-century Indian half-length portrait of Rani Lakshmibai of Jhansi holding an upright talwar sword in her right hand and a round four-bossed dhal shield in her left",
+          "image_alt": "Monochrome nineteenth-century Indian half-length portrait of Rani Lakshmibai of Jhansi wearing a tied headscarf and sari, wielding a decorated gauntlet-sword (pata) in her right hand, a pistol tucked in her sash, and a scalloped four-bossed dhal shield in her left",
           "teacher_notes": {
             "hinge_question": "How did Lord Dalhousie's Doctrine of Lapse turn previously allied Indian princely rulers like Rani Lakshmibai into determined military leaders of the 1857 uprising?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sB.mp3",
-          "studio_voice_label": "Contemporary Portrait of Rani La…"
+          "studio_voice_label": "Contemporary Portrait of Rani La…",
+          "question_badge": "Author’s Purpose"
         },
         {
           "id": "sbe_l3_src_c",
@@ -3837,7 +3850,8 @@
             "hinge_question": "How does the Azamgarh Proclamation challenge the Victorian British label that 1857 was merely a narrow military 'Sepoy Mutiny'?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sC.mp3",
-          "studio_voice_label": "The Azamgarh Proclamation"
+          "studio_voice_label": "The Azamgarh Proclamation",
+          "question_badge": "Source Inference"
         },
         {
           "id": "sbe_l3_src_d",
@@ -3849,10 +3863,10 @@
           "image": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
           "caption": "Reference Map: 'Northern India: The Mutiny 1857–9' (Cambridge Modern History Atlas, Map 123, Cambridge University Press), underlining principal centres of rebellion across the Gangetic plain alongside the Grand Trunk Road and 1857–58 railway lines.",
           "text": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and early British railway sections.",
-          "provenance": "Illustrated London News, contemporary war correspondent dispatch, autumn 1857.",
-          "question": "What does this campaign map reveal about the geographic concentration of the 1857 uprising and how transport routes shaped British military reconquest?",
+          "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by Stanford's Geographical Establishment.",
+          "question": "Examining the red-underlined towns and the 1857–58 railway notes in the legend, how did northern India’s road and rail network assist British forces, and why must historians note that this map was published by Cambridge University Press in 1912 under the title 'The Mutiny'?",
           "letter": "D",
-          "model_answer": "The map shows that the 1857 uprising was heavily concentrated across the northern Gangetic plain and Awadh—from Meerut and Delhi through Lucknow, Kanpur, and Jhansi—while southern and coastal presidencies stayed largely outside the revolt, allowing Britain to rush reinforcements up the Grand Trunk Road and early railways.",
+          "model_answer": "The map shows that rebel centres clustered tightly along the Ganges–Jumna corridor and central India, enabling British forces to move troops rapidly up the Grand Trunk Road and newly opened Bengal railway lines from Calcutta. Published in Britain in 1912 under the title 'The Mutiny', the atlas charts military logistics from an imperial viewpoint, framing a broad anti-colonial uprising as an internal army mutiny.",
           "context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
           "source_context": "Published by Cambridge University Press ('Northern India: The Mutiny 1857–9'), this cartographic record highlights both the fierce regional scale of the revolt across Hindustani northern India and the strategic role of telegraph lines, the Grand Trunk Road, and newly opened rail links in British counter-offensives.",
           "src": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
@@ -3861,7 +3875,8 @@
             "hinge_question": "Why was the geographic concentration of the uprising in northern India—while Bengal ports, Madras, Bombay, and the Punjab did not join—so decisive for Britain's ability to recapture Delhi and Lucknow?"
           },
           "studio_audio": "/audio/sources/second_british_empire/lesson_3_sD.mp3",
-          "studio_voice_label": "Reference Map"
+          "studio_voice_label": "Reference Map",
+          "question_badge": "Reliability & Provenance"
         },
         {
           "id": "sbe_l3_src_e",
@@ -5228,7 +5243,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:00–03:00 | Lesson Phase: Lesson Hook | Tone Alert: Concise introduction to the 1884–85 Berlin Conference and colonial partition.",
           "viewing_task": "[00:55] Quick Check: What percentage of Africa was under European control in 1870 compared to 1914?\n[02:15] Hinge Question: Why were zero African leaders invited to the 1884 Berlin Conference where their continent was carved up?",
           "model_answer": "Quick Check: Roughly 10% in 1870 surged to approximately 90% by 1914.\nHinge Question: European imperial powers viewed Africa purely as commercial territory to be divided among themselves; racist imperial ideology dismissed African nations as uncivilised and lacking legitimate sovereign rights.",
-          "channel": "BBC What’s New / Actu Jeunes"
+          "channel": "BBC What’s New / Actu Jeunes",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "drd_O2kdTtY",
@@ -5240,7 +5257,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:20–04:40 | Lesson Phase: Causal Breakdown | Tone Alert: Rigorous analysis of technological catalysts (Maxim gun, quinine, steamships) and raw material extraction.",
           "viewing_task": "[01:10] Recall: What three technological breakthroughs enabled Europeans to penetrate the African interior in the late 19th century?\n[02:30] Explain: How did industrial capitalism drive the search for raw materials (rubber, copper, palm oil, cotton) and captive consumer markets?\n[04:00] Challenge: How did imperial ideologies like 'The Civilising Mission' and Social Darwinism serve to justify ruthless plunder?",
           "model_answer": "Recall: Quinine (preventing malaria), the steamship (navigating inland rivers), and the Maxim machine gun (delivering overwhelming firepower).\nExplain: European factories required massive supplies of industrial raw materials (copper for electrical wiring, rubber for tyres) while domestic markets were saturated, compelling governments to seize protected imperial trade zones.\nChallenge: Imperialists framed conquest as a noble humanitarian obligation ('The White Man's Burden') to bring Christianity, commerce, and civilization, disguising ruthless resource theft behind moral benevolence.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 4,
+          "moment": "After Block 4"
         }
       ],
       "sources": [
@@ -6567,7 +6586,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:20–05:30 | Lesson Phase: Historical Debate | Tone Alert: Balanced debate exploring infrastructure, railways, and legal codes vs exploitation and famine.",
           "viewing_task": "[01:30] Quick Check: What infrastructure did the British construct in India, and who primarily paid for it?\n[04:45] Hinge Question: Were imperial railways built primarily to benefit the Indian public or to transport British troops and extract raw materials to ports?",
           "model_answer": "Quick Check: Over 25,000 miles of railways and irrigation canals, funded entirely through taxes extracted from Indian taxpayers.\nHinge Question: While Indians eventually used railways for travel, their primary strategic purpose was colonial control: rapidly deploying troops to quell uprisings and funnelling raw cotton, coal, and grain straight to coastal ports for export to Britain.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "id": "qpHlkfPSo8o",
@@ -6579,7 +6600,9 @@
           "teacher_guidance": "Recommended Watch Window: 00:30–06:30 | Lesson Phase: Deep Historical Synthesis | Tone Alert: Evaluates the human cost, deindustrialisation of native economies, and unequal power dynamics.",
           "viewing_task": "[01:45] Recall: How did British tariffs destroy the traditional Indian handloom textile industry?\n[03:50] Explain: What role did free-market dogma play in British government inaction during imperial famines in India and Ireland?\n[05:40] Challenge: In evaluating whether the empire was a 'force for good', why must historians examine whose voices and perspectives are being prioritized?",
           "model_answer": "Recall: Britain slapped heavy import duties on Indian textiles while flooding Indian markets tariff-free with cheap factory cloth from Manchester, wiping out millions of Indian weavers.\nExplain: Colonial administrators adhered to strict laissez-faire economic dogma, refusing to intervene in grain markets or provide price controls even as millions starved.\nChallenge: Pro-empire arguments typically reflect the perspectives of British elites who profited, whereas colonised populations bore the devastating costs of land loss, racial discrimination, deindustrialisation, and loss of sovereignty.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "era",

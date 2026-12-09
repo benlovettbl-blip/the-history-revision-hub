@@ -622,21 +622,21 @@ export default {
             "src": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
             "image": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
             "source": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
-            "caption": "Queen Elizabeth I in her cloth-of-gold coronation robes holding the orb and sceptre as symbols of divinely ordained monarchical authority (c. 1559, National Portrait Gallery, London).",
+            "caption": "Close-up detail of Queen Elizabeth I in her arched royal crown, ermine-lined mantle, jewelled collar, and cloth-of-gold coronation gown (NPG 5175, c. 1600 copy after lost c. 1559 original).",
             "desc": "Coronation portrait of Queen Elizabeth I in imperial robes.",
             "provenance": "National Portrait Gallery, London (NPG 5175), c. 1559.",
             "citation": "National Portrait Gallery, London, 1559.",
             "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural.",
             "context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey.",
-            "question_badge": "Historical Utility",
-            "question_type": "Historical Utility",
-            "model_answer": "Source A is highly useful because it demonstrates how Elizabeth countered contemporary patriarchal prejudices against female rule by clothing herself in imperial cloth-of-gold and holding the orb and sceptre, visually asserting that her power derived directly from God rather than mortal gender.",
+            "question_badge": "Historical Significance",
+            "question_type": "Historical Significance",
+            "model_answer": "Facing deep contemporary prejudice against female rulers, Elizabeth used sacred royal regalia—an arched imperial crown, ermine-lined robes, and cloth-of-gold—to project divinely ordained sovereign majesty from the outset of her reign.",
             "teacher_notes": {
-              "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural. **Hinge Question:** How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?",
+              "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural.",
               "hinge_question": "How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?"
             },
-            "image_alt": "High-resolution oil portrait of Queen Elizabeth I crowned and clad in cloth-of-gold coronation robes lined with ermine, holding the sovereign’s orb and sceptre (c. 1559, National Portrait Gallery, NPG 5175)",
-            "question": "How useful is Source A for an inquiry into how Elizabeth I sought to legitimise her royal authority on her accession in 1558?"
+            "image_alt": "Bust-length oil portrait detail of Queen Elizabeth I wearing an arched jewelled crown, standing lace collar, ermine-lined robes, jewelled chain, and cloth-of-gold bodice against a dark blue background (National Portrait Gallery, NPG 5175).",
+            "question": "Why were the imperial crown, ermine mantle, and cloth-of-gold gown depicted in Source A so politically urgent for Elizabeth I at her accession in 1559?"
           },
           "isReversed": false,
           "sources": [
@@ -647,21 +647,21 @@ export default {
               "src": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
               "image": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
               "source": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
-              "caption": "Queen Elizabeth I in her cloth-of-gold coronation robes holding the orb and sceptre as symbols of divinely ordained monarchical authority (c. 1559, National Portrait Gallery, London).",
+              "caption": "Close-up detail of Queen Elizabeth I in her arched royal crown, ermine-lined mantle, jewelled collar, and cloth-of-gold coronation gown (NPG 5175, c. 1600 copy after lost c. 1559 original).",
               "desc": "Coronation portrait of Queen Elizabeth I in imperial robes.",
               "provenance": "National Portrait Gallery, London (NPG 5175), c. 1559.",
               "citation": "National Portrait Gallery, London, 1559.",
               "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural.",
               "context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source A is highly useful because it demonstrates how Elizabeth countered contemporary patriarchal prejudices against female rule by clothing herself in imperial cloth-of-gold and holding the orb and sceptre, visually asserting that her power derived directly from God rather than mortal gender.",
+              "question_badge": "Historical Significance",
+              "question_type": "Historical Significance",
+              "model_answer": "Facing deep contemporary prejudice against female rulers, Elizabeth used sacred royal regalia—an arched imperial crown, ermine-lined robes, and cloth-of-gold—to project divinely ordained sovereign majesty from the outset of her reign.",
               "teacher_notes": {
-                "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural. **Hinge Question:** How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?",
+                "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural.",
                 "hinge_question": "How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?"
               },
-              "image_alt": "High-resolution oil portrait of Queen Elizabeth I crowned and clad in cloth-of-gold coronation robes lined with ermine, holding the sovereign’s orb and sceptre (c. 1559, National Portrait Gallery, NPG 5175)",
-              "question": "How useful is Source A for an inquiry into how Elizabeth I sought to legitimise her royal authority on her accession in 1558?"
+              "image_alt": "Bust-length oil portrait detail of Queen Elizabeth I wearing an arched jewelled crown, standing lace collar, ermine-lined robes, jewelled chain, and cloth-of-gold bodice against a dark blue background (National Portrait Gallery, NPG 5175).",
+              "question": "Why were the imperial crown, ermine mantle, and cloth-of-gold gown depicted in Source A so politically urgent for Elizabeth I at her accession in 1559?"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In November 1558, twenty-five-year-old **Elizabeth Tudor** ascended the throne of Elizabethan England after her Catholic half-sister, Queen Mary I, died. Educated by Renaissance scholars and fluent in six languages, the new Queen showed sharp political character and strengths. Yet she inherited a divided society and government weakened by religious divisions, financial weaknesses, and a **£300,000 Crown debt** from war and coin debasement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ordinary royal income stood at barely £286,000 a year, forcing Crown officials to borrow on the Antwerp Exchange in Flanders at steep 14% interest. Determined to restore financial stability and firm rule at once, Elizabeth appointed trusted Protestant statesman **Sir William Cecil** as Principal Secretary on accession day, forging a forty-year political partnership.</p>",
@@ -1270,21 +1270,21 @@ export default {
           "src": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
           "image": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
           "source": "/images/eee/iconic/elizabeth_i_coronation_portrait_npg_hires.jpg",
-          "caption": "Queen Elizabeth I in her cloth-of-gold coronation robes holding the orb and sceptre as symbols of divinely ordained monarchical authority (c. 1559, National Portrait Gallery, London).",
+          "caption": "Close-up detail of Queen Elizabeth I in her arched royal crown, ermine-lined mantle, jewelled collar, and cloth-of-gold coronation gown (NPG 5175, c. 1600 copy after lost c. 1559 original).",
           "desc": "Coronation portrait of Queen Elizabeth I in imperial robes.",
           "provenance": "National Portrait Gallery, London (NPG 5175), c. 1559.",
           "citation": "National Portrait Gallery, London, 1559.",
           "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural.",
           "context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source A is highly useful because it demonstrates how Elizabeth countered contemporary patriarchal prejudices against female rule by clothing herself in imperial cloth-of-gold and holding the orb and sceptre, visually asserting that her power derived directly from God rather than mortal gender.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "model_answer": "Facing deep contemporary prejudice against female rulers, Elizabeth used sacred royal regalia—an arched imperial crown, ermine-lined robes, and cloth-of-gold—to project divinely ordained sovereign majesty from the outset of her reign.",
           "teacher_notes": {
             "source_context": "Official oil portrait of Elizabeth I commissioned following her January 1559 coronation at Westminster Abbey. In 16th-century patriarchal England, female rule was widely considered weak and unnatural. **Hinge Question:** How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?",
             "hinge_question": "How did Elizabeth use royal portraits like the Coronation Portrait to project divine authority and overcome early doubts about female rule?"
           },
-          "image_alt": "High-resolution oil portrait of Queen Elizabeth I crowned and clad in cloth-of-gold coronation robes lined with ermine, holding the sovereign’s orb and sceptre (c. 1559, National Portrait Gallery, NPG 5175)",
-          "question": "How useful is Source A for an inquiry into how Elizabeth I sought to legitimise her royal authority on her accession in 1558?"
+          "image_alt": "Bust-length oil portrait detail of Queen Elizabeth I wearing an arched jewelled crown, standing lace collar, ermine-lined robes, jewelled chain, and cloth-of-gold bodice against a dark blue background (National Portrait Gallery, NPG 5175).",
+          "question": "Why were the imperial crown, ermine mantle, and cloth-of-gold gown depicted in Source A so politically urgent for Elizabeth I at her accession in 1559?"
         },
         {
           "id": "eee_l1_source_b",
@@ -2515,25 +2515,25 @@ export default {
             {
               "id": "eee_l2_source_a",
               "letter": "A",
-              "title": "Source A: The 1559 Act of Supremacy (Parliamentary Roll)",
+              "title": "Source A: Elizabethan Royal Instrument and Great Seal (Symbolising the 1559 Supremacy)",
               "src": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
               "image": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
               "source": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
-              "caption": "Elizabethan vellum royal instrument bearing the Great Seal of Queen Elizabeth I (inscribed \"Elizabetha Dei Gracia Anglie Francie et Hibernie Regina Fidei Defensor\"), symbolising the royal ecclesiastical and legal supremacy enacted in 1559.",
+              "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's ecclesiastical and legal supremacy established in 1559.",
               "desc": "Parchment roll of the Elizabethan Act of Supremacy 1559.",
-              "provenance": "Parliamentary Archives, London (HL/PO/PU/1/1558/1Eliz1n1), 1559.",
+              "provenance": "Vellum royal deed bearing the brown wax Second Great Seal of Queen Elizabeth I (designed by Nicholas Hilliard, c. 1586–1603), illustrating royal legal supremacy.",
               "citation": "Parliamentary Archives, London.",
               "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'.",
               "context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again.",
-              "question_badge": "Author’s Purpose",
-              "question_type": "Author’s Purpose",
-              "model_answer": "Elizabeth adopted the title 'Supreme Governor' as a deliberate linguistic compromise, assuaging Catholics who regarded the Pope as sole head of the Church and reassuring Calvinists who objected on biblical grounds to a woman holding supreme spiritual headship.",
+              "question_badge": "Historical Significance",
+              "question_type": "Historical Significance",
+              "model_answer": "Stamped in royal wax with Elizabeth riding beneath the Tudor rose, fleur-de-lis, and Irish harp as Queen ‘by the Grace of God’ and ‘Defender of the Faith’, the Great Seal asserted unquestioned divine and legal sovereignty across England’s Church and courts even after Parliament softened her title to ‘Supreme Governor’.",
               "teacher_notes": {
-                "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'. **Hinge Question:** Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?",
+                "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'.",
                 "hinge_question": "Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?"
               },
               "image_alt": "Original Elizabethan vellum royal instrument written in Tudor secretary hand bearing the attached brown wax Great Seal of Queen Elizabeth I designed by Nicholas Hilliard",
-              "question": "What was Elizabeth's primary political motive in choosing the title 'Supreme Governor' in the 1559 Act of Supremacy?"
+              "question": "What can you infer from the equestrian Great Seal and Latin royal title ‘Dei Gracia... Fidei Defensor’ in Source A about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In autumn 1558, Elizabeth inherited a kingdom divided by twenty-five years of religious swings between Rome and Protestantism. Across northern and western shires, conservative earls and northern gentry clung to the Latin Mass, saintly images, and papal authority. By contrast, merchants and artisans in **London**, **East Anglia**, and south-eastern ports welcomed Protestant reform carried along European trade routes.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> After Mary I burned nearly three hundred Protestants, zealous Geneva exiles—Marian exiles returning from Calvinist Switzerland—demanded vernacular scripture and plain parish worship. Yet twenty-six conservative **Marian bishops** still sat in the House of Lords ready to block Protestant bills, convincing Elizabeth to seek a cautious middle-way **religious settlement**.</p>",
@@ -2554,25 +2554,25 @@ export default {
           "source": {
             "id": "eee_l2_source_a",
             "letter": "A",
-            "title": "Source A: The 1559 Act of Supremacy (Parliamentary Roll)",
+            "title": "Source A: Elizabethan Royal Instrument and Great Seal (Symbolising the 1559 Supremacy)",
             "src": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
             "image": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
             "source": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
-            "caption": "Elizabethan vellum royal instrument bearing the Great Seal of Queen Elizabeth I (inscribed \"Elizabetha Dei Gracia Anglie Francie et Hibernie Regina Fidei Defensor\"), symbolising the royal ecclesiastical and legal supremacy enacted in 1559.",
+            "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's ecclesiastical and legal supremacy established in 1559.",
             "desc": "Parchment roll of the Elizabethan Act of Supremacy 1559.",
-            "provenance": "Parliamentary Archives, London (HL/PO/PU/1/1558/1Eliz1n1), 1559.",
+            "provenance": "Vellum royal deed bearing the brown wax Second Great Seal of Queen Elizabeth I (designed by Nicholas Hilliard, c. 1586–1603), illustrating royal legal supremacy.",
             "citation": "Parliamentary Archives, London.",
             "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'.",
             "context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again.",
-            "question_badge": "Author’s Purpose",
-            "question_type": "Author’s Purpose",
-            "model_answer": "Elizabeth adopted the title 'Supreme Governor' as a deliberate linguistic compromise, assuaging Catholics who regarded the Pope as sole head of the Church and reassuring Calvinists who objected on biblical grounds to a woman holding supreme spiritual headship.",
+            "question_badge": "Historical Significance",
+            "question_type": "Historical Significance",
+            "model_answer": "Stamped in royal wax with Elizabeth riding beneath the Tudor rose, fleur-de-lis, and Irish harp as Queen ‘by the Grace of God’ and ‘Defender of the Faith’, the Great Seal asserted unquestioned divine and legal sovereignty across England’s Church and courts even after Parliament softened her title to ‘Supreme Governor’.",
             "teacher_notes": {
-              "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'. **Hinge Question:** Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?",
+              "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'.",
               "hinge_question": "Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?"
             },
             "image_alt": "Original Elizabethan vellum royal instrument written in Tudor secretary hand bearing the attached brown wax Great Seal of Queen Elizabeth I designed by Nicholas Hilliard",
-            "question": "What was Elizabeth's primary political motive in choosing the title 'Supreme Governor' in the 1559 Act of Supremacy?"
+            "question": "What can you infer from the equestrian Great Seal and Latin royal title ‘Dei Gracia... Fidei Defensor’ in Source A about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?"
           },
           "sources": [
             {
@@ -2730,20 +2730,21 @@ export default {
               "src": "/images/elizabeth_i_in_parliament_engraving.jpg",
               "image": "/images/elizabeth_i_in_parliament_engraving.jpg",
               "source": "/images/elizabeth_i_in_parliament_engraving.jpg",
-              "caption": "Contemporary woodcut engraving of the Elizabethan Parliament assembled in Westminster, debating the Supremacy and Uniformity Bills in the spring of 1559.",
+              "caption": "Copperplate line engraving ('Summi et Supremi Senaculi Parliamentaris in Anglia Typus', published 1608) showing Queen Elizabeth I enthroned in the House of Lords before spiritual and temporal peers, officers of state, and the Commons at the bar.",
               "desc": "Engraving of Parliament assembled before the Queen, 1559.",
               "provenance": "British Museum, Department of Prints and Drawings (1868,0808.3276), 1559.",
               "citation": "British Museum, London.",
               "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
               "context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source D is useful for depicting the solemn constitutional authority of Parliament where the Settlement was enacted, though it masks the bitter political confrontation where all of Mary I's bishops resisted royal supremacy until deposed.",
+              "question_badge": "Reliability & Provenance",
+              "question_type": "Reliability & Provenance",
+              "model_answer": "The formal engraving portrays an orderly, united chamber beneath the crowned Queen, concealing the fierce parliamentary confrontation in 1559 when all but one of Mary I's Catholic bishops refused the Oath of Supremacy and the Uniformity Bill passed by only three votes.",
               "teacher_notes": {
-                "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Hinge Question:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
+                "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
                 "hinge_question": "How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?"
               },
-              "question": "How useful is Source D for understanding the institutional setting in which Elizabeth negotiated her religious compromise?"
+              "question": "Why might this ceremonial engraving of Elizabeth I enthroned in the House of Lords give historians an overly harmonious impression of how the 1559 Religious Settlement was passed?",
+              "image_alt": "Monochrome line engraving of Elizabeth I seated on a canopied throne beneath the royal arms in the House of Lords, surrounded by robed bishops and lords on woolpacks, clerks at a table, and members of the Commons standing at the bar."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to enforce Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy at least four times a year and condemn papal authority. Parishes also had to place an **English Bible** in every church alongside plain scripture commentaries.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions outlawed **pilgrimages** to shrines, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept traditional hymns, kneeling for prayer, and the white linen **surplice** worn by parish priests. Nationwide **Royal Visitations** soon inspected dioceses to enforce clerical conduct.</p>",
@@ -3098,25 +3099,25 @@ export default {
         {
           "id": "eee_l2_source_a",
           "letter": "A",
-          "title": "Source A: The 1559 Act of Supremacy (Parliamentary Roll)",
+          "title": "Source A: Elizabethan Royal Instrument and Great Seal (Symbolising the 1559 Supremacy)",
           "src": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
           "image": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
           "source": "/images/eee/kt1/src_a_l2_elizabeth_great_seal_parchment.jpg",
-          "caption": "Elizabethan vellum royal instrument bearing the Great Seal of Queen Elizabeth I (inscribed \"Elizabetha Dei Gracia Anglie Francie et Hibernie Regina Fidei Defensor\"), symbolising the royal ecclesiastical and legal supremacy enacted in 1559.",
+          "caption": "Elizabethan vellum royal instrument bearing the brown wax Great Seal of Queen Elizabeth I (inscribed 'Elizabetha Dei Gracia Anglie Francie et Hibernie... Defensor'), symbolising the Crown's ecclesiastical and legal supremacy established in 1559.",
           "desc": "Parchment roll of the Elizabethan Act of Supremacy 1559.",
-          "provenance": "Parliamentary Archives, London (HL/PO/PU/1/1558/1Eliz1n1), 1559.",
+          "provenance": "Vellum royal deed bearing the brown wax Second Great Seal of Queen Elizabeth I (designed by Nicholas Hilliard, c. 1586–1603), illustrating royal legal supremacy.",
           "citation": "Parliamentary Archives, London.",
           "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'.",
           "context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "model_answer": "Elizabeth adopted the title 'Supreme Governor' as a deliberate linguistic compromise, assuaging Catholics who regarded the Pope as sole head of the Church and reassuring Calvinists who objected on biblical grounds to a woman holding supreme spiritual headship.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "model_answer": "Stamped in royal wax with Elizabeth riding beneath the Tudor rose, fleur-de-lis, and Irish harp as Queen ‘by the Grace of God’ and ‘Defender of the Faith’, the Great Seal asserted unquestioned divine and legal sovereignty across England’s Church and courts even after Parliament softened her title to ‘Supreme Governor’.",
           "teacher_notes": {
             "source_context": "The 1559 Act of Supremacy severed England's ecclesiastical ties with Rome once again. Elizabeth deliberately chose the compromise title 'Supreme Governor' to placate Catholics who believed only the Pope or Christ could head the Church, and Protestants who doubted a woman could be 'Head'. **Hinge Question:** Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?",
             "hinge_question": "Why did Elizabeth adopt the title 'Supreme Governor' rather than 'Supreme Head' of the Church of England in the 1559 Act of Supremacy?"
           },
           "image_alt": "Original Elizabethan vellum royal instrument written in Tudor secretary hand bearing the attached brown wax Great Seal of Queen Elizabeth I designed by Nicholas Hilliard",
-          "question": "What was Elizabeth's primary political motive in choosing the title 'Supreme Governor' in the 1559 Act of Supremacy?"
+          "question": "What can you infer from the equestrian Great Seal and Latin royal title ‘Dei Gracia... Fidei Defensor’ in Source A about how Elizabeth’s Crown projected authority alongside the compromise title ‘Supreme Governor’?"
         },
         {
           "id": "eee_l2_source_b",
@@ -3170,20 +3171,21 @@ export default {
           "src": "/images/elizabeth_i_in_parliament_engraving.jpg",
           "image": "/images/elizabeth_i_in_parliament_engraving.jpg",
           "source": "/images/elizabeth_i_in_parliament_engraving.jpg",
-          "caption": "Contemporary woodcut engraving of the Elizabethan Parliament assembled in Westminster, debating the Supremacy and Uniformity Bills in the spring of 1559.",
+          "caption": "Copperplate line engraving ('Summi et Supremi Senaculi Parliamentaris in Anglia Typus', published 1608) showing Queen Elizabeth I enthroned in the House of Lords before spiritual and temporal peers, officers of state, and the Commons at the bar.",
           "desc": "Engraving of Parliament assembled before the Queen, 1559.",
           "provenance": "British Museum, Department of Prints and Drawings (1868,0808.3276), 1559.",
           "citation": "British Museum, London.",
           "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy.",
           "context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source D is useful for depicting the solemn constitutional authority of Parliament where the Settlement was enacted, though it masks the bitter political confrontation where all of Mary I's bishops resisted royal supremacy until deposed.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "model_answer": "The formal engraving portrays an orderly, united chamber beneath the crowned Queen, concealing the fierce parliamentary confrontation in 1559 when all but one of Mary I's Catholic bishops refused the Oath of Supremacy and the Uniformity Bill passed by only three votes.",
           "teacher_notes": {
             "source_context": "Engraving showing Queen Elizabeth I seated on her throne in the House of Lords, surrounded by peers spiritual and temporal. The Catholic bishops appointed by Mary I mounted fierce resistance, and all but one bishop refused to swear the Oath of Supremacy. **Hinge Question:** How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?",
             "hinge_question": "How useful is this depiction in illustrating the fragile parliamentary majority that enacted the Act of Uniformity by just three votes?"
           },
-          "question": "How useful is Source D for understanding the institutional setting in which Elizabeth negotiated her religious compromise?"
+          "question": "Why might this ceremonial engraving of Elizabeth I enthroned in the House of Lords give historians an overly harmonious impression of how the 1559 Religious Settlement was passed?",
+          "image_alt": "Monochrome line engraving of Elizabeth I seated on a canopied throne beneath the royal arms in the House of Lords, surrounded by robed bishops and lords on woolpacks, clerks at a table, and members of the Commons standing at the bar."
         },
         {
           "id": "eee_l2_source_e",
@@ -4448,24 +4450,25 @@ export default {
             {
               "id": "eee_l3_source_c",
               "letter": "C",
-              "title": "Source C: Historical Map of Catholic Resistance, Priest Holes, and Seminary Networks",
-              "src": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-              "image": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-              "source": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-              "caption": "Cartographic analysis of Elizabethan England highlighting strongholds of Catholic recusancy in the North and West, and landing points for Douai seminary priests.",
-              "desc": "Historical map illustrating Catholic resistance, rebel movements, and seminary priest havens.",
-              "provenance": "The History Revision Hub Archival Cartography Series (Cartographic Record ARC-MAP-1570), 2026.",
-              "citation": "The History Revision Hub Archival Cartography Series.",
-              "source_context": "Map illustrating the geographical division of Elizabethan England. While London and the south-east were staunchly Protestant, counties like Lancashire, Yorkshire, Durham, and Northumberland remained stubbornly Catholic, protected by local gentry who hid seminary priests in secret priest holes built by Nicholas Owen.",
-              "context": "Map illustrating the geographical division of Elizabethan England.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source C is very useful because it visually demonstrates that Catholicism remained entrenched across extensive rural provinces remote from London, providing safe havens and networks for incoming foreign seminary priests to sustain opposition to the Crown.",
+              "title": "Source C: Map of Northern Catholic Strongholds and Mary, Queen of Scots’s Captivity Sites (1568–1587)",
+              "src": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+              "image": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+              "source": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+              "caption": "Historical GIS map contrasting the shaded Protestant-dominated south-east (London, Dover, Portsmouth) with Northern Catholic strongholds of the 1569 Rising (Durham, Topcliffe, York) and Mary, Queen of Scots’s southward captivity transfers from Carlisle (1568) through Bolton, Sheffield, Tutbury, and Chartley to Fotheringhay Castle (1587).",
+              "desc": "Historical GIS map contrasting Northern Catholic strongholds of 1569 with Mary, Queen of Scots’s southward captivity trail and the Protestant south-east.",
+              "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), The History Revision Hub Cartographic Studio.",
+              "citation": "The History Revision Hub Archival Cartography Series (HUB-GIS-EEE-L3C).",
+              "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
+              "context": "Geographical divide between Northern Catholic strongholds and the Protestant south-east (1568–1587).",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "Holding Mary in northern castles such as Carlisle placed her close to Scotland and Catholic-sympathising northern earls who rose in 1569, whereas transferring her deeper into the Midlands and finally to Fotheringhay isolated her from northern rescue networks.",
               "teacher_notes": {
-                "source_context": "Map illustrating the geographical division of Elizabethan England. While London and the south-east were staunchly Protestant, counties like Lancashire, Yorkshire, Durham, and Northumberland remained stubbornly Catholic, protected by local gentry who hid seminary priests in secret priest holes built by Nicholas Owen. **Hinge Question:** What does the geographical distribution of Catholic recusancy indicate about the Crown's struggle to enforce Protestantism in northern England?",
+                "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
                 "hinge_question": "What does the geographical distribution of Catholic recusancy indicate about the Crown's struggle to enforce Protestantism in northern England?"
               },
-              "question": "How useful is Source C for understanding why the Elizabethan government felt constantly threatened by Catholic resistance in the 1570s and 1580s?"
+              "question": "Based on the northern strongholds and captivity sites mapped in Source C alongside the shaded south-east, why did relocating Mary, Queen of Scots southwards to Fotheringhay matter so much to Elizabethan security?",
+              "image_alt": "Natural Earth GIS map titled 'Elizabethan England: Northern Catholic Strongholds & Mary, Queen of Scots's Captivity (1568–1587)' showing the shaded pink northern heartlands with Durham, Topcliffe, and York, a numbered purple captivity trail from 1. Carlisle Castle via Bolton, Sheffield, Tutbury, and Chartley to 5. Fotheringhay Castle, and a hatched blue Protestant south-east around London, Dover, and Portsmouth."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, the **Catholic challenge** stayed largely passive during the early 1560s. Most traditionalists became **Church papists**, attending parish church on Sundays to escape the shilling fine while hearing Latin Mass privately in gentry manors. Resolute Catholic families later built hidden **priest holes** inside country houses, while Catholic nobility across the North of England ignored recusancy fines.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeking domestic calm after the Council of Trent’s 1562 ruling against attending Protestant worship, Elizabeth declared she would not make ‘windows into men’s souls’ if subjects obeyed the law. At first, the **Papacy** in Rome stayed cautious too, until **Pope Pius V** launched a harder **Counter-Reformation** line in 1566 forbidding English Catholics from attending Elizabethan churches.</p>",
@@ -4912,24 +4915,25 @@ export default {
         {
           "id": "eee_l3_source_c",
           "letter": "C",
-          "title": "Source C: Historical Map of Catholic Resistance, Priest Holes, and Seminary Networks",
-          "src": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-          "image": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-          "source": "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg",
-          "caption": "Cartographic analysis of Elizabethan England highlighting strongholds of Catholic recusancy in the North and West, and landing points for Douai seminary priests.",
-          "desc": "Historical map illustrating Catholic resistance, rebel movements, and seminary priest havens.",
-          "provenance": "The History Revision Hub Archival Cartography Series (Cartographic Record ARC-MAP-1570), 2026.",
-          "citation": "The History Revision Hub Archival Cartography Series.",
-          "source_context": "Map illustrating the geographical division of Elizabethan England. While London and the south-east were staunchly Protestant, counties like Lancashire, Yorkshire, Durham, and Northumberland remained stubbornly Catholic, protected by local gentry who hid seminary priests in secret priest holes built by Nicholas Owen.",
-          "context": "Map illustrating the geographical division of Elizabethan England.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source C is very useful because it visually demonstrates that Catholicism remained entrenched across extensive rural provinces remote from London, providing safe havens and networks for incoming foreign seminary priests to sustain opposition to the Crown.",
+          "title": "Source C: Map of Northern Catholic Strongholds and Mary, Queen of Scots’s Captivity Sites (1568–1587)",
+          "src": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+          "image": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+          "source": "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg",
+          "caption": "Historical GIS map contrasting the shaded Protestant-dominated south-east (London, Dover, Portsmouth) with Northern Catholic strongholds of the 1569 Rising (Durham, Topcliffe, York) and Mary, Queen of Scots’s southward captivity transfers from Carlisle (1568) through Bolton, Sheffield, Tutbury, and Chartley to Fotheringhay Castle (1587).",
+          "desc": "Historical GIS map contrasting Northern Catholic strongholds of 1569 with Mary, Queen of Scots’s southward captivity trail and the Protestant south-east.",
+          "provenance": "Deterministic Natural Earth 1:10m GIS reconstruction map of Elizabethan England (1568–1587), The History Revision Hub Cartographic Studio.",
+          "citation": "The History Revision Hub Archival Cartography Series (HUB-GIS-EEE-L3C).",
+          "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
+          "context": "Geographical divide between Northern Catholic strongholds and the Protestant south-east (1568–1587).",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "Holding Mary in northern castles such as Carlisle placed her close to Scotland and Catholic-sympathising northern earls who rose in 1569, whereas transferring her deeper into the Midlands and finally to Fotheringhay isolated her from northern rescue networks.",
           "teacher_notes": {
-            "source_context": "Map illustrating the geographical division of Elizabethan England. While London and the south-east were staunchly Protestant, counties like Lancashire, Yorkshire, Durham, and Northumberland remained stubbornly Catholic, protected by local gentry who hid seminary priests in secret priest holes built by Nicholas Owen. **Hinge Question:** What does the geographical distribution of Catholic recusancy indicate about the Crown's struggle to enforce Protestantism in northern England?",
+            "source_context": "Historical GIS map contrasting the predominantly Protestant south-east around London and the Channel ports with northern centres of the 1569 Northern Rebellion (Durham, Topcliffe, York) and Mary, Queen of Scots's staged southward transfers from Carlisle (1568) to her execution at Fotheringhay Castle (1587).",
             "hinge_question": "What does the geographical distribution of Catholic recusancy indicate about the Crown's struggle to enforce Protestantism in northern England?"
           },
-          "question": "How useful is Source C for understanding why the Elizabethan government felt constantly threatened by Catholic resistance in the 1570s and 1580s?"
+          "question": "Based on the northern strongholds and captivity sites mapped in Source C alongside the shaded south-east, why did relocating Mary, Queen of Scots southwards to Fotheringhay matter so much to Elizabethan security?",
+          "image_alt": "Natural Earth GIS map titled 'Elizabethan England: Northern Catholic Strongholds & Mary, Queen of Scots's Captivity (1568–1587)' showing the shaded pink northern heartlands with Durham, Topcliffe, and York, a numbered purple captivity trail from 1. Carlisle Castle via Bolton, Sheffield, Tutbury, and Chartley to 5. Fotheringhay Castle, and a hatched blue Protestant south-east around London, Dover, and Portsmouth."
         },
         {
           "id": "eee_l3_source_d",
@@ -8549,24 +8553,25 @@ export default {
             {
               "id": "eee_l5_source_d",
               "letter": "D",
-              "title": "Source D: Anthony Babington and the 1586 Conspiracy",
+              "title": "Source D: Portrait Traditionally Linked to Anthony Babington (Inscribed 1616)",
               "src": "/images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg",
               "image": "/images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg",
               "source": "/images/portrait_anthony_babington.jpg",
-              "caption": "Anthony Babington (1561–1586), a young Derbyshire Catholic gentleman who led the conspiracy to assassinate Elizabeth and rescue Mary Queen of Scots from Chartley Manor.",
+              "caption": "Oil portrait dated 1616 traditionally—though anachronistically—identified with Anthony Babington (1561–1586), the Derbyshire Catholic gentleman executed for leading the 1586 plot to assassinate Elizabeth I and free Mary, Queen of Scots.",
               "desc": "Portrait of Anthony Babington, executed for high treason in 1586.",
-              "provenance": "British Museum, Department of Prints and Drawings, 1586.",
+              "provenance": "Oil portrait of an unknown gentleman dated 1616 ('Portrait of a young gentleman said to be Anthony Babington', English School), traditionally associated with the 1586 conspirator.",
               "citation": "British Museum, London.",
               "source_context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth. Unknown to the conspirators, their secret correspondence with Mary Queen of Scots—smuggled in watertight beer barrels—was being intercepted, deciphered, and copied by Walsingham's cryptographer Thomas Phelippes.",
               "context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source D is useful because Babington's plot provided the definitive documentary evidence of Mary's direct approval of regicide, leaving Elizabeth with no political alternative but to ratify Mary's death warrant under the Act for the Queen's Safety.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "Babington's circle of well-connected Catholic gentlemen planned Elizabeth's assassination in direct encrypted correspondence with Mary at Chartley Manor. Once Walsingham's codebreakers deciphered Mary's written approval, Elizabeth's councillors had irrefutable legal grounds under the Act for the Queen's Safety to bring Mary to trial.",
               "teacher_notes": {
-                "source_context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth. Unknown to the conspirators, their secret correspondence with Mary Queen of Scots—smuggled in watertight beer barrels—was being intercepted, deciphered, and copied by Walsingham's cryptographer Thomas Phelippes. **Hinge Question:** How did Babington's plan to assassinate Elizabeth and install Mary Stuart trigger the Bond of Association and lead to Mary's trial?",
+                "source_context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth. Unknown to the conspirators, their secret correspondence with Mary Queen of Scots—smuggled in watertight beer barrels—was being intercepted, deciphered, and copied by Walsingham's cryptographer Thomas Phelippes.",
                 "hinge_question": "How did Babington's plan to assassinate Elizabeth and install Mary Stuart trigger the Bond of Association and lead to Mary's trial?"
               },
-              "question": "How useful is Source D for explaining why Mary Queen of Scots was finally put on trial and executed in 1586–87?"
+              "question": "Although this 1616 portrait was only later attached to Anthony Babington’s name, why did the 1586 conspiracy of wealthy Catholic gentlemen turn Mary, Queen of Scots into an intolerable danger for Elizabeth’s ministers?",
+              "image_alt": "Three-quarter-length oil portrait of a young gentleman in a wide white standing collar and white satin doublet holding a black hat under his right arm, inscribed '1616' in the upper left corner."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watched closely at Chartley Hall in 1586, Mary lost outside contact until young Catholic gentleman Anthony Babington organised the **Babington Plot**. Babington planned for six assassins to murder Elizabeth while 60,000 Franco-Spanish soldiers invaded to crown Mary. Unknown to Mary, courier **Gilbert Gifford** was Walsingham’s double agent, passing every coded letter hidden inside **beer barrels** straight to Whitehall.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Walsingham’s gifted codebreaker **Thomas Phelippes** copied and deciphered each message before resealing the barrels. On 17 July 1586, Mary dictated a fatal reply backing the plan to free her and kill Elizabeth. Phelippes forged a postscript asking for the six killers’ names, giving Walsingham clear written proof to arrest Babington and try Mary.</p>",
@@ -9019,24 +9024,25 @@ export default {
         {
           "id": "eee_l5_source_d",
           "letter": "D",
-          "title": "Source D: Anthony Babington and the 1586 Conspiracy",
+          "title": "Source D: Portrait Traditionally Linked to Anthony Babington (Inscribed 1616)",
           "src": "/images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg",
           "image": "/images/upgraded/gcse-med-eee/eee_anthony_babington_portrait.jpg",
           "source": "/images/portrait_anthony_babington.jpg",
-          "caption": "Anthony Babington (1561–1586), a young Derbyshire Catholic gentleman who led the conspiracy to assassinate Elizabeth and rescue Mary Queen of Scots from Chartley Manor.",
+          "caption": "Oil portrait dated 1616 traditionally—though anachronistically—identified with Anthony Babington (1561–1586), the Derbyshire Catholic gentleman executed for leading the 1586 plot to assassinate Elizabeth I and free Mary, Queen of Scots.",
           "desc": "Portrait of Anthony Babington, executed for high treason in 1586.",
-          "provenance": "British Museum, Department of Prints and Drawings, 1586.",
+          "provenance": "Oil portrait of an unknown gentleman dated 1616 ('Portrait of a young gentleman said to be Anthony Babington', English School), traditionally associated with the 1586 conspirator.",
           "citation": "British Museum, London.",
           "source_context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth. Unknown to the conspirators, their secret correspondence with Mary Queen of Scots—smuggled in watertight beer barrels—was being intercepted, deciphered, and copied by Walsingham's cryptographer Thomas Phelippes.",
           "context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source D is useful because Babington's plot provided the definitive documentary evidence of Mary's direct approval of regicide, leaving Elizabeth with no political alternative but to ratify Mary's death warrant under the Act for the Queen's Safety.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "Babington's circle of well-connected Catholic gentlemen planned Elizabeth's assassination in direct encrypted correspondence with Mary at Chartley Manor. Once Walsingham's codebreakers deciphered Mary's written approval, Elizabeth's councillors had irrefutable legal grounds under the Act for the Queen's Safety to bring Mary to trial.",
           "teacher_notes": {
             "source_context": "In 1586, Babington organised a ring of Catholic courtiers and gentlemen to murder Queen Elizabeth. Unknown to the conspirators, their secret correspondence with Mary Queen of Scots—smuggled in watertight beer barrels—was being intercepted, deciphered, and copied by Walsingham's cryptographer Thomas Phelippes. **Hinge Question:** How did Babington's plan to assassinate Elizabeth and install Mary Stuart trigger the Bond of Association and lead to Mary's trial?",
             "hinge_question": "How did Babington's plan to assassinate Elizabeth and install Mary Stuart trigger the Bond of Association and lead to Mary's trial?"
           },
-          "question": "How useful is Source D for explaining why Mary Queen of Scots was finally put on trial and executed in 1586–87?"
+          "question": "Although this 1616 portrait was only later attached to Anthony Babington’s name, why did the 1586 conspiracy of wealthy Catholic gentlemen turn Mary, Queen of Scots into an intolerable danger for Elizabeth’s ministers?",
+          "image_alt": "Three-quarter-length oil portrait of a young gentleman in a wide white standing collar and white satin doublet holding a black hat under his right arm, inscribed '1616' in the upper left corner."
         },
         {
           "id": "eee_l5_source_e",
@@ -10415,14 +10421,16 @@ export default {
               "citation": "British Library, London.",
               "source_context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation. Drake sailed through the treacherous Straits of Magellan into the Pacific Ocean, where no European rival had ever penetrated, capturing the Spanish treasure galleon Nuestra Señora de la Concepción (Cacafuego).",
               "context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source D is exceptionally useful because it illustrates how English sailors breached the supposedly closed Spanish Pacific, demonstrating that England's conflict with Philip II extended far beyond European waters into a struggle for global oceanic supremacy.",
+              "question_badge": "Historical Significance",
+              "question_type": "Historical Significance",
+              "model_answer": "Printed in Latin for a European audience, Hondius's map broadcast English defiance of Spain's claimed monopoly over the Americas and Pacific by celebrating Drake's and Cavendish's circumnavigations under the Tudor royal arms. Publicising English landings in New Albion (California) and raids along Spanish Pacific coasts turned privateering into an international claim to oceanic power.",
               "teacher_notes": {
                 "source_context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation. Drake sailed through the treacherous Straits of Magellan into the Pacific Ocean, where no European rival had ever penetrated, capturing the Spanish treasure galleon Nuestra Señora de la Concepción (Cacafuego). **Hinge Question:** How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?",
                 "hinge_question": "How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?"
               },
-              "question": "How useful is Source D for demonstrating the global scale of Anglo-Spanish commercial and maritime conflict?"
+              "question": "Why did publishing Jodocus Hondius’s world map of Francis Drake’s and Thomas Cavendish’s voyages beneath the English royal arms carry such diplomatic weight across Europe in 1595?",
+              "badge": "Historical Context",
+              "image_alt": "Double-hemisphere engraved world map by Jodocus Hondius (1595) titled 'Vera Totius Expeditionis Nauticae', tracing the circumnavigation tracks of Francis Drake (1577–80) and Thomas Cavendish (1586–88) beneath the English royal coat of arms, with inset harbour charts and a drawing of Drake's ship."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, **King Philip II** had seized **Portugal**, gaining Lisbon’s deep Atlantic port and powerful ocean warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a common pirate. Instead, in 1581, Elizabeth boarded the ***Golden Hind*** in London to deliver a dramatic public answer.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** publicly on his flagship’s deck turned a wanted raider into a national hero. Elizabeth also continued sending money to keep **Dutch Protestant rebels** fighting Spain. To Philip II, honouring Drake proved Elizabeth openly backed **privateering** and the activities of **Drake**, turning commercial rivalry into a direct royal insult.</p>",
@@ -10855,15 +10863,16 @@ export default {
           "citation": "British Library, London.",
           "source_context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation. Drake sailed through the treacherous Straits of Magellan into the Pacific Ocean, where no European rival had ever penetrated, capturing the Spanish treasure galleon Nuestra Señora de la Concepción (Cacafuego).",
           "context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source D is exceptionally useful because it illustrates how English sailors breached the supposedly closed Spanish Pacific, demonstrating that England's conflict with Philip II extended far beyond European waters into a struggle for global oceanic supremacy.",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "model_answer": "Printed in Latin for a European audience, Hondius's map broadcast English defiance of Spain's claimed monopoly over the Americas and Pacific by celebrating Drake's and Cavendish's circumnavigations under the Tudor royal arms. Publicising English landings in New Albion (California) and raids along Spanish Pacific coasts turned privateering into an international claim to oceanic power.",
           "teacher_notes": {
             "source_context": "Hondius's world map was printed across Europe to celebrate Drake's circumnavigation. Drake sailed through the treacherous Straits of Magellan into the Pacific Ocean, where no European rival had ever penetrated, capturing the Spanish treasure galleon Nuestra Señora de la Concepción (Cacafuego). **Hinge Question:** How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?",
             "hinge_question": "How does this commemorative chart demonstrate the psychological impact of English privateers penetrating the 'Spanish Lake' of the Pacific?"
           },
-          "question": "What does Source D reveal about the global scale of Anglo-Spanish commercial and maritime rivalry?",
-          "badge": "Historical Context"
+          "question": "Why did publishing Jodocus Hondius’s world map of Francis Drake’s and Thomas Cavendish’s voyages beneath the English royal arms carry such diplomatic weight across Europe in 1595?",
+          "badge": "Historical Context",
+          "image_alt": "Double-hemisphere engraved world map by Jodocus Hondius (1595) titled 'Vera Totius Expeditionis Nauticae', tracing the circumnavigation tracks of Francis Drake (1577–80) and Thomas Cavendish (1586–88) beneath the English royal coat of arms, with inset harbour charts and a drawing of Drake's ship."
         },
         {
           "id": "eee_l6_source_e",
@@ -14028,20 +14037,21 @@ export default {
               "src": "/images/battle_of_gravelines_1588.jpg",
               "image": "/images/battle_of_gravelines_1588.jpg",
               "source": "/images/battle_of_gravelines_1588.jpg",
-              "caption": "The decisive Battle of Gravelines: English race-built warships engaging the scattered Spanish galleons at close range after fireships disrupted their defensive formation.",
+              "caption": "Philip James de Loutherbourg's 1796 oil painting 'Defeat of the Spanish Armada, 8 August 1588', dramatising English warships flying the Royal Standard engaging a burning Spanish vessel carrying the papal banner at Gravelines.",
               "desc": "Contemporary oil painting of the Battle of Gravelines, 8 August 1588.",
-              "provenance": "National Maritime Museum, Greenwich (BHC0262), c. 1590.",
+              "provenance": "National Maritime Museum, Greenwich (BHC0262), oil painting by Philip James de Loutherbourg, 1796.",
               "citation": "National Maritime Museum, Greenwich.",
               "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning.",
               "context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source A is very useful because it depicts English race-built galleons exploiting superior gunnery and manoeuvrability to fire rapid broadsides into disorganised Spanish ships that had lost their anchors and crescent formation.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "When eight blazing English fireships drifted towards the anchored Armada off Calais on 7 August, panicked Spanish captains cut their anchor cables and scattered into the North Sea. Deprived of both their protective crescent formation and heavy anchors, isolated Spanish galleons were battered at close range by faster English broadsides the next morning.",
               "teacher_notes": {
-                "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning. **Hinge Question:** How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?",
+                "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning.",
                 "hinge_question": "How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?"
               },
-              "question": "How useful is Source A for an inquiry into why the English fleet defeated the Spanish Armada at Gravelines in 1588?"
+              "question": "How did the English fireship attack off Calais create the tactical chaos dramatised in de Loutherbourg’s painting of the Battle of Gravelines?",
+              "image_alt": "Dramatic 1796 oil painting of the Battle of Gravelines showing a blazing Spanish ship flying a papal banner on the left, sailors struggling in rowing boats on rough waves, and an English warship flying the Royal Standard and St George's Cross firing on the right."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In May 1588, Philip II launched his **Spanish invasion plans** with an Armada of 130 ships carrying 30,000 men under the **Duke of Medina Sidonia**. Medina Sidonia was ordered to sail up the English Channel, join the **Duke of Parma’s** 27,000 troops in Flanders, and escort invasion barges to **Kent** to march on London.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet Philip’s plan carried a fatal flaw because Parma controlled **no deep-water port** to meet large galleons safely. Entering the Channel in late July in a crescent formation, the **Spanish Armada** faced fast English attacks. Admiral **Lord Howard** and Francis Drake harried Spain past **the Isle of Wight** toward Calais.</p>",
@@ -14113,20 +14123,21 @@ export default {
             "src": "/images/battle_of_gravelines_1588.jpg",
             "image": "/images/battle_of_gravelines_1588.jpg",
             "source": "/images/battle_of_gravelines_1588.jpg",
-            "caption": "The decisive Battle of Gravelines: English race-built warships engaging the scattered Spanish galleons at close range after fireships disrupted their defensive formation.",
+            "caption": "Philip James de Loutherbourg's 1796 oil painting 'Defeat of the Spanish Armada, 8 August 1588', dramatising English warships flying the Royal Standard engaging a burning Spanish vessel carrying the papal banner at Gravelines.",
             "desc": "Contemporary oil painting of the Battle of Gravelines, 8 August 1588.",
-            "provenance": "National Maritime Museum, Greenwich (BHC0262), c. 1590.",
+            "provenance": "National Maritime Museum, Greenwich (BHC0262), oil painting by Philip James de Loutherbourg, 1796.",
             "citation": "National Maritime Museum, Greenwich.",
             "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning.",
             "context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais.",
-            "question_badge": "Historical Utility",
-            "question_type": "Historical Utility",
-            "model_answer": "Source A is very useful because it depicts English race-built galleons exploiting superior gunnery and manoeuvrability to fire rapid broadsides into disorganised Spanish ships that had lost their anchors and crescent formation.",
+            "question_badge": "Cause & Consequence",
+            "question_type": "Cause & Consequence",
+            "model_answer": "When eight blazing English fireships drifted towards the anchored Armada off Calais on 7 August, panicked Spanish captains cut their anchor cables and scattered into the North Sea. Deprived of both their protective crescent formation and heavy anchors, isolated Spanish galleons were battered at close range by faster English broadsides the next morning.",
             "teacher_notes": {
-              "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning. **Hinge Question:** How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?",
+              "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning.",
               "hinge_question": "How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?"
             },
-            "question": "How useful is Source A for an inquiry into why the English fleet defeated the Spanish Armada at Gravelines in 1588?"
+            "question": "How did the English fireship attack off Calais create the tactical chaos dramatised in de Loutherbourg’s painting of the Battle of Gravelines?",
+            "image_alt": "Dramatic 1796 oil painting of the Battle of Gravelines showing a blazing Spanish ship flying a papal banner on the left, sailors struggling in rowing boats on rough waves, and an English warship flying the Royal Standard and St George's Cross firing on the right."
           },
           "sources": [
             {
@@ -14145,12 +14156,13 @@ export default {
               "context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland.",
               "question_badge": "Source Inference",
               "question_type": "Source Inference",
-              "model_answer": "Source C shows that the long, hazardous voyage around Scotland and Ireland exposed damaged ships to severe Atlantic storms, causing dense clusters of catastrophic shipwrecks along the Irish coast far exceeding the losses sustained in Channel fighting.",
+              "model_answer": "Only four crossed-sword battle icons appear in the English Channel, whereas eleven wreck silhouettes cluster around Fair Isle, the Hebrides, and Ireland's exposed Atlantic shore. Unable to return down the Channel, storm-battered Spanish galleons lacking anchors and supplies were driven onto rocky western coastlines by severe gales.",
               "teacher_notes": {
-                "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast. **Hinge Question:** Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?",
+                "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast.",
                 "hinge_question": "Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?"
               },
-              "question": "What does Source C suggest about why Spanish losses were so much higher during the retreat around Ireland than during channel combat?"
+              "question": "From the contrast between the four Channel battle icons and the dense chain of shipwreck symbols off Ireland in Source C, why did the Armada’s northern retreat prove far deadlier than combat?",
+              "image_alt": "Modern route map titled 'Routes of the Armada' showing dashed navy arrows entering the English Channel past four crossed-sword battle icons (Plymouth, Portland, Isle of Wight, Margate/Gravelines), looping north past Fair Isle, and passing a dense cluster of sinking-ship wreck icons down the western coast of Ireland."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At daybreak on 8 August, English squadrons attacked the scattered Spaniards in the **Battle of Gravelines** off Flanders. Sailing sleek, low **race-built warships** designed by John Hawkins, English captains turned fast and poured close broadsides into tall Spanish hulls. Packed on high decks for boarding, Spanish soldiers could neither grapple English ships nor reply quickly.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> English gun decks mounted long-range bronze culverins on compact four-wheeled gun carriages that recoiled smoothly for rapid reloading. By contrast, awkward two-wheeled carts and mismatched shot slowed Spanish gun crews badly. Eight hours of gunfire sank or wrecked five Spanish warships, killed over a thousand men, and drove Medina Sidonia north away from Parma.</p>",
@@ -14695,20 +14707,21 @@ export default {
           "src": "/images/battle_of_gravelines_1588.jpg",
           "image": "/images/battle_of_gravelines_1588.jpg",
           "source": "/images/battle_of_gravelines_1588.jpg",
-          "caption": "The decisive Battle of Gravelines: English race-built warships engaging the scattered Spanish galleons at close range after fireships disrupted their defensive formation.",
+          "caption": "Philip James de Loutherbourg's 1796 oil painting 'Defeat of the Spanish Armada, 8 August 1588', dramatising English warships flying the Royal Standard engaging a burning Spanish vessel carrying the papal banner at Gravelines.",
           "desc": "Contemporary oil painting of the Battle of Gravelines, 8 August 1588.",
-          "provenance": "National Maritime Museum, Greenwich (BHC0262), c. 1590.",
+          "provenance": "National Maritime Museum, Greenwich (BHC0262), oil painting by Philip James de Loutherbourg, 1796.",
           "citation": "National Maritime Museum, Greenwich.",
           "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning.",
           "context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source A is very useful because it depicts English race-built galleons exploiting superior gunnery and manoeuvrability to fire rapid broadsides into disorganised Spanish ships that had lost their anchors and crescent formation.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "When eight blazing English fireships drifted towards the anchored Armada off Calais on 7 August, panicked Spanish captains cut their anchor cables and scattered into the North Sea. Deprived of both their protective crescent formation and heavy anchors, isolated Spanish galleons were battered at close range by faster English broadsides the next morning.",
           "teacher_notes": {
             "source_context": "On the night of 7–8 August 1588, Lord Howard of Effingham and Drake launched eight pitch-soaked fireships into the tightly anchored Armada off Calais. Panicked Spanish captains cut their anchor cables and drifted into the North Sea, leaving their ships exposed to devastating English broadsides at Gravelines the next morning. **Hinge Question:** How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?",
             "hinge_question": "How did the English fireship attack off Calais effectively shatter the Armada's defensive crescent formation?"
           },
-          "question": "How useful is Source A for an inquiry into why the English fleet defeated the Spanish Armada at Gravelines in 1588?"
+          "question": "How did the English fireship attack off Calais create the tactical chaos dramatised in de Loutherbourg’s painting of the Battle of Gravelines?",
+          "image_alt": "Dramatic 1796 oil painting of the Battle of Gravelines showing a blazing Spanish ship flying a papal banner on the left, sailors struggling in rowing boats on rough waves, and an English warship flying the Royal Standard and St George's Cross firing on the right."
         },
         {
           "id": "eee_l8_source_b",
@@ -14749,12 +14762,13 @@ export default {
           "context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "model_answer": "Source C shows that the long, hazardous voyage around Scotland and Ireland exposed damaged ships to severe Atlantic storms, causing dense clusters of catastrophic shipwrecks along the Irish coast far exceeding the losses sustained in Channel fighting.",
+          "model_answer": "Only four crossed-sword battle icons appear in the English Channel, whereas eleven wreck silhouettes cluster around Fair Isle, the Hebrides, and Ireland's exposed Atlantic shore. Unable to return down the Channel, storm-battered Spanish galleons lacking anchors and supplies were driven onto rocky western coastlines by severe gales.",
           "teacher_notes": {
             "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast. **Hinge Question:** Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?",
             "hinge_question": "Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?"
           },
-          "question": "What does Source C suggest about why Spanish losses were so much higher during the retreat around Ireland than during channel combat?"
+          "question": "From the contrast between the four Channel battle icons and the dense chain of shipwreck symbols off Ireland in Source C, why did the Armada’s northern retreat prove far deadlier than combat?",
+          "image_alt": "Modern route map titled 'Routes of the Armada' showing dashed navy arrows entering the English Channel past four crossed-sword battle icons (Plymouth, Portland, Isle of Wight, Margate/Gravelines), looping north past Fair Isle, and passing a dense cluster of sinking-ship wreck icons down the western coast of Ireland."
         },
         {
           "id": "eee_l8_source_d",
@@ -16058,18 +16072,18 @@ export default {
               "desc": "Engraving of an Elizabethan theatre building.",
               "provenance": "Holinshed's Chronicles (1577 edition), British Library, London.",
               "citation": "Holinshed's Chronicles (1577 edition), British Library, London.",
-              "source_context": "Elizabethan playhouses like the Globe, Rose, and Swan were constructed south of the Thames in Southwark outside the jurisdiction of the Puritan-dominated City of London Corporation. City aldermen opposed theatres, claiming they spread the plague, encouraged apprentices to skip work, and harboured pickpockets and prostitutes.",
+              "source_context": "The expansion of grammar schools and Oxford and Cambridge colleges during Elizabeth's reign trained a growing class of gentlemen scholars. Alongside classical rhetoric and philosophy, mathematical practitioners such as Thomas Harriot applied geometry and astronomy to solve practical problems of oceanic navigation.",
               "context": "Elizabethan playhouses like the Globe, Rose, and Swan were constructed south of the Thames in Southwark.",
-              "question_badge": "Source Inference",
-              "question_type": "Source Inference",
-              "model_answer": "Source C shows that while traditional humanities like logic and Latin rhetoric remained dominant, universities were increasingly teaching practical sciences like astronomy and mathematics to support global oceanic navigation.",
+              "question_badge": "Change & Continuity",
+              "question_type": "Change & Continuity",
+              "model_answer": "While traditional humanist subjects such as logic, Latin rhetoric, and moral philosophy remained central to university life, scholars increasingly applied geography, Euclidean geometry, and astronomy to solve practical problems of Atlantic navigation.",
               "teacher_notes": {
-                "source_context": "During Elizabeth's reign, Oxford and Cambridge transitioned from preparing men solely for the priesthood into training institutions for gentry, diplomats, and explorers. Thomas Harriot studied at St Mary Hall, Oxford, later teaching navigational mathematics to Raleigh's captains. **Hinge Question:** Why did the Elizabethan gentry view time spent at the Inns of Court in London as equally valuable to an Oxford degree?",
+                "source_context": "The expansion of grammar schools and Oxford and Cambridge colleges during Elizabeth's reign trained a growing class of gentlemen scholars. Alongside classical rhetoric and philosophy, mathematical practitioners such as Thomas Harriot applied geometry and astronomy to solve practical problems of oceanic navigation.",
                 "hinge_question": "Why were Elizabethan commercial theatres deliberately built outside the City of London's jurisdiction in Southwark?"
               },
               "type": "written",
               "text": "At Oxford and Cambridge, gentlemen scholars are instructed in logic, rhetoric, and moral philosophy, but of late years many do apply their minds to geography, geometry, and astronomy. Master Thomas Harriot and other scholars have brought forth new calculations for oceanic navigation, translating Euclidean principles to assist our mariners in sailing the Atlantic.",
-              "question": "What does Source C reveal about how higher education in Elizabethan universities was adapting to the Age of Exploration?",
+              "question": "How did the subjects studied at Oxford and Cambridge shift during Elizabeth’s reign compared with traditional medieval scholarship?",
               "studio_audio": "/audio/sources/eee/lesson_3_1_sC.mp3",
               "studio_voice_label": "Register of Oxford University St…"
             }
@@ -16097,24 +16111,25 @@ export default {
             {
               "id": "eee_l9_source_d",
               "letter": "D",
-              "title": "Source D: Contemporary Woodcut of Bear-Baiting in the Southwark Arena (c. 1570s)",
+              "title": "Source D: Illustration of Elizabethan Bear-Baiting in London (19th-Century Engraving)",
               "src": "/images/upgraded/gcse-med-eee/eee_bear_baiting_elizabethan.jpg",
               "image": "/images/upgraded/gcse-med-eee/eee_bear_baiting_elizabethan.jpg",
               "source": "/images/elizabethan_bear_baiting_southwark.jpg",
-              "caption": "Contemporary woodcut of bear-baiting in London: a bear chained to a stake in the pit being attacked by mastiffs before spectator galleries.",
+              "caption": "Nineteenth-century engraving imagining an Elizabethan bear-baiting arena: a bear chained to a ground ring fights off attacking mastiffs before a crowd of spectators in Tudor dress behind a wooden fence.",
               "desc": "An Elizabethan woodcut showing bear-baiting, a popular blood sport patronised by all classes including the Queen.",
-              "provenance": "British Library (Department of Prints and Drawings), contemporary Elizabethan woodcut plate, c. 1575.",
+              "provenance": "Mid-19th-century historical wood-engraving (Charles Knight, Old England, c. 1845), illustrating Elizabethan bear-baiting.",
               "citation": "British Library, London.",
-              "source_context": "Portrait of Thomas Harriot. The Elizabethan era saw a massive expansion of grammar schools and university colleges, training a new class of humanist scholars and scientists who advanced navigation, cartography, algebra, and astronomy without relying exclusively on ancient classical texts.",
+              "source_context": "Bear-baiting and bull-baiting were hugely popular commercial spectator sports in Elizabethan London, especially in Southwark's Beargarden beside the Thames. Crowds from labourers to courtiers—and even Queen Elizabeth herself when entertaining foreign ambassadors—watched mastiffs attack chained bears while spectators placed wagers.",
               "context": "Portrait of Thomas Harriot. The Elizabethan era saw a massive expansion of grammar schools and university colleges.",
-              "question_badge": "Source Inference",
-              "question_type": "Source Inference",
-              "model_answer": "Source D depicts a chained bear fighting ferocious mastiffs in an arena packed with spectators, illustrating that violent animal sports were socially accepted, highly commercialised entertainment patronised by both commoners and royalty.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "Blood sports such as bear-baiting were deeply popular across Elizabethan society, drawing paying labourers, gambling gentlemen, and even Queen Elizabeth, who hosted foreign ambassadors at the Southwark Beargarden. Conversely, Puritans condemned the arenas for cruelty, Sabbath-breaking, and encouraging idleness and disorder.",
               "teacher_notes": {
-                "source_context": "Bear-baiting arenas on the Bankside in Southwark attracted thousands of spectators, including Queen Elizabeth herself, who famously entertained foreign ambassadors with bear-baiting exhibitions. Puritans campaigned vigorously against Sunday performances, not out of cruelty to animals, but because it drew people away from sermons. **Hinge Question:** Why did Puritan objections to bear-baiting focus on the Sabbath and crowd immorality rather than animal cruelty?",
+                "source_context": "Bear-baiting and bull-baiting were hugely popular commercial spectator sports in Elizabethan London, especially in Southwark's Beargarden beside the Thames. Crowds from labourers to courtiers—and even Queen Elizabeth herself when entertaining foreign ambassadors—watched mastiffs attack chained bears while spectators placed wagers.",
                 "hinge_question": "How did the expansion of grammar schools and Oxford colleges contribute to the rise of English scientific inquiry in the Elizabethan era?"
               },
-              "question": "What does Source D show about the popularity and brutal nature of Elizabethan spectator sports?"
+              "question": "Why did violent spectacles like the chained bear fighting mastiffs in Source D attract both royal patronage and fierce Puritan hostility in Elizabethan London?",
+              "image_alt": "Nineteenth-century black-and-white wood-engraving showing a chained bear rearing against mastiffs inside a wooden-fenced pit, handled by keepers on the right and watched by spectators in Elizabethan ruffs behind the barrier."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Elizabethan sport and pastimes reflected sharp divides of wealth, land, and gender. Only titled nobles and landed gentry owned walled deer parks for horseback **hunting** or kept trained falcons for **hawking**. Wealthy gentlemen also fenced, played indoor real tennis, danced courtly steps, and played the lute while noblewomen rode to the hounds.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Working farmers and town apprentices played rough folk **football**, chasing an inflated pig’s bladder between rival villages with frequent broken bones. Yet cruel blood sports drew rich and poor together inside noisy Southwark rings. Courtiers and labourers alike paid pennies to bet on **bear-baiting**—setting mastiffs upon a chained bear—and cock-fighting.</p>",
@@ -16573,42 +16588,43 @@ export default {
           "desc": "Engraving of an Elizabethan theatre building.",
           "provenance": "Holinshed's Chronicles (1577 edition), British Library, London.",
           "citation": "Holinshed's Chronicles (1577 edition), British Library, London.",
-          "source_context": "Elizabethan playhouses like the Globe, Rose, and Swan were constructed south of the Thames in Southwark outside the jurisdiction of the Puritan-dominated City of London Corporation. City aldermen opposed theatres, claiming they spread the plague, encouraged apprentices to skip work, and harboured pickpockets and prostitutes.",
+          "source_context": "The expansion of grammar schools and Oxford and Cambridge colleges during Elizabeth's reign trained a growing class of gentlemen scholars. Alongside classical rhetoric and philosophy, mathematical practitioners such as Thomas Harriot applied geometry and astronomy to solve practical problems of oceanic navigation.",
           "context": "Elizabethan playhouses like the Globe, Rose, and Swan were constructed south of the Thames in Southwark.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "model_answer": "Source C shows that while traditional humanities like logic and Latin rhetoric remained dominant, universities were increasingly teaching practical sciences like astronomy and mathematics to support global oceanic navigation.",
+          "question_badge": "Change & Continuity",
+          "question_type": "Change & Continuity",
+          "model_answer": "While traditional humanist subjects such as logic, Latin rhetoric, and moral philosophy remained central to university life, scholars increasingly applied geography, Euclidean geometry, and astronomy to solve practical problems of Atlantic navigation.",
           "teacher_notes": {
-            "source_context": "During Elizabeth's reign, Oxford and Cambridge transitioned from preparing men solely for the priesthood into training institutions for gentry, diplomats, and explorers. Thomas Harriot studied at St Mary Hall, Oxford, later teaching navigational mathematics to Raleigh's captains. **Hinge Question:** Why did the Elizabethan gentry view time spent at the Inns of Court in London as equally valuable to an Oxford degree?",
+            "source_context": "The expansion of grammar schools and Oxford and Cambridge colleges during Elizabeth's reign trained a growing class of gentlemen scholars. Alongside classical rhetoric and philosophy, mathematical practitioners such as Thomas Harriot applied geometry and astronomy to solve practical problems of oceanic navigation.",
             "hinge_question": "Why were Elizabethan commercial theatres deliberately built outside the City of London's jurisdiction in Southwark?"
           },
           "type": "written",
           "text": "At Oxford and Cambridge, gentlemen scholars are instructed in logic, rhetoric, and moral philosophy, but of late years many do apply their minds to geography, geometry, and astronomy. Master Thomas Harriot and other scholars have brought forth new calculations for oceanic navigation, translating Euclidean principles to assist our mariners in sailing the Atlantic.",
-          "question": "What does Source C reveal about how higher education in Elizabethan universities was adapting to the Age of Exploration?",
+          "question": "How did the subjects studied at Oxford and Cambridge shift during Elizabeth’s reign compared with traditional medieval scholarship?",
           "studio_audio": "/audio/sources/eee/lesson_3_1_sC.mp3",
           "studio_voice_label": "Register of Oxford University St…"
         },
         {
           "id": "eee_l9_source_d",
           "letter": "D",
-          "title": "Source D: Contemporary Woodcut of Bear-Baiting in the Southwark Arena (c. 1570s)",
+          "title": "Source D: Illustration of Elizabethan Bear-Baiting in London (19th-Century Engraving)",
           "src": "/images/upgraded/gcse-med-eee/eee_bear_baiting_elizabethan.jpg",
           "image": "/images/upgraded/gcse-med-eee/eee_bear_baiting_elizabethan.jpg",
           "source": "/images/elizabethan_bear_baiting_southwark.jpg",
-          "caption": "Contemporary woodcut of bear-baiting in London: a bear chained to a stake in the pit being attacked by mastiffs before spectator galleries.",
+          "caption": "Nineteenth-century engraving imagining an Elizabethan bear-baiting arena: a bear chained to a ground ring fights off attacking mastiffs before a crowd of spectators in Tudor dress behind a wooden fence.",
           "desc": "An Elizabethan woodcut showing bear-baiting, a popular blood sport patronised by all classes including the Queen.",
-          "provenance": "British Library (Department of Prints and Drawings), contemporary Elizabethan woodcut plate, c. 1575.",
+          "provenance": "Mid-19th-century historical wood-engraving (Charles Knight, Old England, c. 1845), illustrating Elizabethan bear-baiting.",
           "citation": "British Library, London.",
-          "source_context": "Portrait of Thomas Harriot. The Elizabethan era saw a massive expansion of grammar schools and university colleges, training a new class of humanist scholars and scientists who advanced navigation, cartography, algebra, and astronomy without relying exclusively on ancient classical texts.",
+          "source_context": "Bear-baiting and bull-baiting were hugely popular commercial spectator sports in Elizabethan London, especially in Southwark's Beargarden beside the Thames. Crowds from labourers to courtiers—and even Queen Elizabeth herself when entertaining foreign ambassadors—watched mastiffs attack chained bears while spectators placed wagers.",
           "context": "Portrait of Thomas Harriot. The Elizabethan era saw a massive expansion of grammar schools and university colleges.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "model_answer": "Source D depicts a chained bear fighting ferocious mastiffs in an arena packed with spectators, illustrating that violent animal sports were socially accepted, highly commercialised entertainment patronised by both commoners and royalty.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "Blood sports such as bear-baiting were deeply popular across Elizabethan society, drawing paying labourers, gambling gentlemen, and even Queen Elizabeth, who hosted foreign ambassadors at the Southwark Beargarden. Conversely, Puritans condemned the arenas for cruelty, Sabbath-breaking, and encouraging idleness and disorder.",
           "teacher_notes": {
-            "source_context": "Bear-baiting arenas on the Bankside in Southwark attracted thousands of spectators, including Queen Elizabeth herself, who famously entertained foreign ambassadors with bear-baiting exhibitions. Puritans campaigned vigorously against Sunday performances, not out of cruelty to animals, but because it drew people away from sermons. **Hinge Question:** Why did Puritan objections to bear-baiting focus on the Sabbath and crowd immorality rather than animal cruelty?",
+            "source_context": "Bear-baiting and bull-baiting were hugely popular commercial spectator sports in Elizabethan London, especially in Southwark's Beargarden beside the Thames. Crowds from labourers to courtiers—and even Queen Elizabeth herself when entertaining foreign ambassadors—watched mastiffs attack chained bears while spectators placed wagers.",
             "hinge_question": "How did the expansion of grammar schools and Oxford colleges contribute to the rise of English scientific inquiry in the Elizabethan era?"
           },
-          "question": "What does Source D show about the popularity and brutal nature of Elizabethan spectator sports?"
+          "question": "Why did violent spectacles like the chained bear fighting mastiffs in Source D attract both royal patronage and fierce Puritan hostility in Elizabethan London?",
+          "image_alt": "Nineteenth-century black-and-white wood-engraving showing a chained bear rearing against mastiffs inside a wooden-fenced pit, handled by keepers on the right and watched by spectators in Elizabethan ruffs behind the barrier."
         },
         {
           "id": "eee_l9_source_e",
@@ -19612,47 +19628,49 @@ export default {
           "source": {
             "id": "eee_l11_source_a",
             "letter": "A",
-            "title": "Source A: Authentic Elizabethan Mariner's Astrolabe for Latitude Navigation (c. 1580s)",
+            "title": "Source A: Cast-Brass Mariner's Astrolabe for Latitude Navigation (1603)",
             "src": "/images/mariners_astrolabe_1603.jpg",
             "image": "/images/mariners_astrolabe_1603.jpg",
             "source": "/images/mariners_astrolabe_1603.jpg",
-            "caption": "An authentic heavy cast-brass mariner's astrolabe: cut-out spokes reduce wind resistance on pitching decks, allowing navigators to sight the Sun or Pole Star to determine latitude.",
+            "caption": "Heavy cast-brass mariner's astrolabe (dated 1603): its open four-spoke frame reduces wind resistance on pitching decks, while the rotating sighting bar aligns with the Sun or Pole Star against the degree scale to calculate latitude.",
             "desc": "A brass navigational instrument essential for Elizabethan oceanic voyages across the Atlantic and Pacific.",
-            "provenance": "National Maritime Museum, Greenwich (NAV0024), brass mariner's astrolabe, late 16th century.",
+            "provenance": "Musée national de la Marine, Paris, cast-brass mariner's astrolabe stamped '1603'.",
             "citation": "National Maritime Museum, Greenwich.",
-            "source_context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design. He stripped off the towering 'castles' that made Spanish galleons top-heavy floating fortresses, creating sleek, race-built galleons that could sail closer to the wind, out-manoeuvre rivals, and fire long-range culverin guns repeatedly.",
+            "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
             "context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design.",
-            "question_badge": "Source Inference",
-            "question_type": "Source Inference",
-            "model_answer": "Source A shows that oceanic navigation evolved from guesswork to scientific celestial observation, using heavy brass astrolabes designed to calculate latitude accurately on pitching ships.",
+            "question_badge": "Cause & Consequence",
+            "question_type": "Cause & Consequence",
+            "model_answer": "Its heavy cast-brass rim acted as ballast so the instrument hung vertically on a rolling deck, while four large cut-out spokes prevented sea winds from blowing it off plumb. Rotating the central sighting bar to align with the noon Sun or Pole Star let navigators read their latitude directly off the engraved degree scale.",
             "teacher_notes": {
-              "source_context": "Unlike delicate land astrolabes, mariner's astrolabes were heavy brass discs with large cut-out holes to prevent the instrument swaying in ocean winds. Navigators aligned the alidade with the noonday Sun or the North Star to measure altitude and calculate latitude. **Hinge Question:** Why did the inability to calculate longitude remain the greatest navigational obstacle for Elizabethan explorers despite instruments like the astrolabe?",
+              "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
               "hinge_question": "How did John Hawkins' race-built galleons give English navigators decisive technical advantages in speed and weatherly sailing?"
             },
-            "question": "What does Source A reveal about the scientific and technological advancements that enabled Elizabethan voyages of discovery?"
+            "question": "How did specific engineering features of the heavy, open-framed brass astrolabe in Source A allow Elizabethan mariners to determine latitude out of sight of land?",
+            "image_alt": "Museum photograph of a circular cast-brass mariner's astrolabe with four open quadrants, top suspension ring, degree markings around the rim, diagonal sighting bar with two vanes, and the date '1603' stamped on the lower spoke."
           },
           "sources": [
             {
               "id": "eee_l11_source_a",
               "letter": "A",
-              "title": "Source A: Authentic Elizabethan Mariner's Astrolabe for Latitude Navigation (c. 1580s)",
+              "title": "Source A: Cast-Brass Mariner's Astrolabe for Latitude Navigation (1603)",
               "src": "/images/mariners_astrolabe_1603.jpg",
               "image": "/images/mariners_astrolabe_1603.jpg",
               "source": "/images/mariners_astrolabe_1603.jpg",
-              "caption": "An authentic heavy cast-brass mariner's astrolabe: cut-out spokes reduce wind resistance on pitching decks, allowing navigators to sight the Sun or Pole Star to determine latitude.",
+              "caption": "Heavy cast-brass mariner's astrolabe (dated 1603): its open four-spoke frame reduces wind resistance on pitching decks, while the rotating sighting bar aligns with the Sun or Pole Star against the degree scale to calculate latitude.",
               "desc": "A brass navigational instrument essential for Elizabethan oceanic voyages across the Atlantic and Pacific.",
-              "provenance": "National Maritime Museum, Greenwich (NAV0024), brass mariner's astrolabe, late 16th century.",
+              "provenance": "Musée national de la Marine, Paris, cast-brass mariner's astrolabe stamped '1603'.",
               "citation": "National Maritime Museum, Greenwich.",
-              "source_context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design. He stripped off the towering 'castles' that made Spanish galleons top-heavy floating fortresses, creating sleek, race-built galleons that could sail closer to the wind, out-manoeuvre rivals, and fire long-range culverin guns repeatedly.",
+              "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
               "context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design.",
-              "question_badge": "Source Inference",
-              "question_type": "Source Inference",
-              "model_answer": "Source A shows that oceanic navigation evolved from guesswork to scientific celestial observation, using heavy brass astrolabes designed to calculate latitude accurately on pitching ships.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "Its heavy cast-brass rim acted as ballast so the instrument hung vertically on a rolling deck, while four large cut-out spokes prevented sea winds from blowing it off plumb. Rotating the central sighting bar to align with the noon Sun or Pole Star let navigators read their latitude directly off the engraved degree scale.",
               "teacher_notes": {
-                "source_context": "Unlike delicate land astrolabes, mariner's astrolabes were heavy brass discs with large cut-out holes to prevent the instrument swaying in ocean winds. Navigators aligned the alidade with the noonday Sun or the North Star to measure altitude and calculate latitude. **Hinge Question:** Why did the inability to calculate longitude remain the greatest navigational obstacle for Elizabethan explorers despite instruments like the astrolabe?",
+                "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
                 "hinge_question": "How did John Hawkins' race-built galleons give English navigators decisive technical advantages in speed and weatherly sailing?"
               },
-              "question": "What does Source A reveal about the scientific and technological advancements that enabled Elizabethan voyages of discovery?"
+              "question": "How did specific engineering features of the heavy, open-framed brass astrolabe in Source A allow Elizabethan mariners to determine latitude out of sight of land?",
+              "image_alt": "Museum photograph of a circular cast-brass mariner's astrolabe with four open quadrants, top suspension ring, degree markings around the rim, diagonal sighting bar with two vanes, and the date '1603' stamped on the lower spoke."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> English exploration expanded rapidly under Elizabeth thanks to new technology on ships and ocean sailing. Mariners fixed their north-south latitude far from land using brass **astrolabe** discs and steadier **marine quadrants**. From 1561, English captains also studied a translated Spanish manual, **<em>The Art of Navigation</em>**.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Chart-making leaped ahead in 1569 when Flemish cartographer **Gerardus Mercator** published a flat world map with parallel grid lines. Navigators could now plot straight compass courses across vast seas. Checking ship speed in knots with a knotted **log and line** rope, Elizabethan captains crossed oceans with growing confidence.</p>",
@@ -20270,24 +20288,25 @@ export default {
         {
           "id": "eee_l11_source_a",
           "letter": "A",
-          "title": "Source A: Authentic Elizabethan Mariner's Astrolabe for Latitude Navigation (c. 1580s)",
+          "title": "Source A: Cast-Brass Mariner's Astrolabe for Latitude Navigation (1603)",
           "src": "/images/mariners_astrolabe_1603.jpg",
           "image": "/images/mariners_astrolabe_1603.jpg",
           "source": "/images/mariners_astrolabe_1603.jpg",
-          "caption": "An authentic heavy cast-brass mariner's astrolabe: cut-out spokes reduce wind resistance on pitching decks, allowing navigators to sight the Sun or Pole Star to determine latitude.",
+          "caption": "Heavy cast-brass mariner's astrolabe (dated 1603): its open four-spoke frame reduces wind resistance on pitching decks, while the rotating sighting bar aligns with the Sun or Pole Star against the degree scale to calculate latitude.",
           "desc": "A brass navigational instrument essential for Elizabethan oceanic voyages across the Atlantic and Pacific.",
-          "provenance": "National Maritime Museum, Greenwich (NAV0024), brass mariner's astrolabe, late 16th century.",
+          "provenance": "Musée national de la Marine, Paris, cast-brass mariner's astrolabe stamped '1603'.",
           "citation": "National Maritime Museum, Greenwich.",
-          "source_context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design. He stripped off the towering 'castles' that made Spanish galleons top-heavy floating fortresses, creating sleek, race-built galleons that could sail closer to the wind, out-manoeuvre rivals, and fire long-range culverin guns repeatedly.",
+          "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
           "context": "As Treasurer of the Navy from 1577, Sir John Hawkins revolutionised English ship design.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "model_answer": "Source A shows that oceanic navigation evolved from guesswork to scientific celestial observation, using heavy brass astrolabes designed to calculate latitude accurately on pitching ships.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "Its heavy cast-brass rim acted as ballast so the instrument hung vertically on a rolling deck, while four large cut-out spokes prevented sea winds from blowing it off plumb. Rotating the central sighting bar to align with the noon Sun or Pole Star let navigators read their latitude directly off the engraved degree scale.",
           "teacher_notes": {
-            "source_context": "Unlike delicate land astrolabes, mariner's astrolabes were heavy brass discs with large cut-out holes to prevent the instrument swaying in ocean winds. Navigators aligned the alidade with the noonday Sun or the North Star to measure altitude and calculate latitude. **Hinge Question:** Why did the inability to calculate longitude remain the greatest navigational obstacle for Elizabethan explorers despite instruments like the astrolabe?",
+            "source_context": "To cross open oceans safely out of sight of land, Elizabethan navigators relied on instruments such as the mariner's astrolabe (this surviving example is stamped 1603) and the cross-staff. By measuring the angle of the Sun at noon or the Pole Star above the horizon, captains could calculate their north-south latitude even on a rolling deck.",
             "hinge_question": "How did John Hawkins' race-built galleons give English navigators decisive technical advantages in speed and weatherly sailing?"
           },
-          "question": "What does Source A reveal about the scientific and technological advancements that enabled Elizabethan voyages of discovery?"
+          "question": "How did specific engineering features of the heavy, open-framed brass astrolabe in Source A allow Elizabethan mariners to determine latitude out of sight of land?",
+          "image_alt": "Museum photograph of a circular cast-brass mariner's astrolabe with four open quadrants, top suspension ring, degree markings around the rim, diagonal sighting bar with two vanes, and the date '1603' stamped on the lower spoke."
         },
         {
           "id": "eee_l11_source_b",
@@ -21897,20 +21916,21 @@ export default {
               "src": "/images/john_white_roanoke_map_1585_authentic.jpg",
               "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
               "source": "/images/john_white_roanoke_map_1585_authentic.jpg",
-              "caption": "John White's detailed watercolour map of the coast of Virginia and North Carolina from Cape Lookout to the Chesapeake Bay, surveyed in 1585.",
+              "caption": "John White's 1585 watercolour chart of the North American coast from Florida and the Bahamas to the Chesapeake Bay (latitude 24°–40°), highlighting the Carolina Outer Banks and Indigenous settlements around 'LA VIRGINIA PARS'.",
               "desc": "Hand-drawn watercolour map of Virginia and Roanoke Island by John White.",
               "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.3), 1585.",
               "citation": "British Museum, London.",
               "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies.",
               "context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks.",
-              "question_badge": "Historical Utility",
-              "question_type": "Historical Utility",
-              "model_answer": "Source B is highly useful because it reveals the hostile geographical barrier of treacherous shallow shoals, which caused English supply ships to run aground, destroying vital food reserves and leaving the colony dependent on native food supplies.",
+              "question_badge": "Cause & Consequence",
+              "question_type": "Cause & Consequence",
+              "model_answer": "The chain of narrow barrier islands and shallow shoals—marked with red warning dots off Port Ferdinando and Hatorask—made supply landings treacherous, as shown when the flagship Tiger ran aground and ruined the colony's grain. Cut off from reliable English resupply, the settlers grew dangerously dependent on neighbouring Indigenous communities such as Secoton and Weapemeoc for food.",
               "teacher_notes": {
-                "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies. **Hinge Question:** How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?",
+                "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies.",
                 "hinge_question": "How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?"
               },
-              "question": "How useful is Source B for understanding why the first Roanoke colony struggled to survive?"
+              "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source B, why did local geography make the 1585 Roanoke settlement so precarious?",
+              "image_alt": "Watercolour manuscript map by John White showing the eastern coast from Florida and the Bahamas to Chesapeake Bay, with Sir Walter Raleigh's coat of arms at top centre, red-dotted shoals along the Carolina Outer Banks, sailing ships, sea creatures, and two compass roses."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Two Algonquian men who visited London in 1584—**Manteo and Wanchese**—taught their language to scientist **Thomas Harriot** and artist John White. In April 1585, Raleigh sent seven ships carrying 108 male colonists to Roanoke Island. His cousin **Sir Richard Grenville** commanded at sea, while soldier Ralph Lane governed ashore.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Flawed recruitment doomed that first settlement in Virginia from the start. Bitter quarrels divided Grenville and Lane, and half the settlers were soldiers and gentlemen chasing quick gold. Too few farmers, masons, and winter fishermen sailed, leaving the fort unable to feed itself.</p>",
@@ -21935,20 +21955,21 @@ export default {
             "src": "/images/john_white_roanoke_map_1585_authentic.jpg",
             "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
             "source": "/images/john_white_roanoke_map_1585_authentic.jpg",
-            "caption": "John White's detailed watercolour map of the coast of Virginia and North Carolina from Cape Lookout to the Chesapeake Bay, surveyed in 1585.",
+            "caption": "John White's 1585 watercolour chart of the North American coast from Florida and the Bahamas to the Chesapeake Bay (latitude 24°–40°), highlighting the Carolina Outer Banks and Indigenous settlements around 'LA VIRGINIA PARS'.",
             "desc": "Hand-drawn watercolour map of Virginia and Roanoke Island by John White.",
             "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.3), 1585.",
             "citation": "British Museum, London.",
             "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies.",
             "context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks.",
-            "question_badge": "Historical Utility",
-            "question_type": "Historical Utility",
-            "model_answer": "Source B is highly useful because it reveals the hostile geographical barrier of treacherous shallow shoals, which caused English supply ships to run aground, destroying vital food reserves and leaving the colony dependent on native food supplies.",
+            "question_badge": "Cause & Consequence",
+            "question_type": "Cause & Consequence",
+            "model_answer": "The chain of narrow barrier islands and shallow shoals—marked with red warning dots off Port Ferdinando and Hatorask—made supply landings treacherous, as shown when the flagship Tiger ran aground and ruined the colony's grain. Cut off from reliable English resupply, the settlers grew dangerously dependent on neighbouring Indigenous communities such as Secoton and Weapemeoc for food.",
             "teacher_notes": {
-              "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies. **Hinge Question:** How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?",
+              "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies.",
               "hinge_question": "How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?"
             },
-            "question": "How useful is Source B for understanding why the first Roanoke colony struggled to survive?"
+            "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source B, why did local geography make the 1585 Roanoke settlement so precarious?",
+            "image_alt": "Watercolour manuscript map by John White showing the eastern coast from Florida and the Bahamas to Chesapeake Bay, with Sir Walter Raleigh's coat of arms at top centre, red-dotted shoals along the Carolina Outer Banks, sailing ships, sea creatures, and two compass roses."
           },
           "sources": [
             {
@@ -22488,20 +22509,21 @@ export default {
           "src": "/images/john_white_roanoke_map_1585_authentic.jpg",
           "image": "/images/john_white_roanoke_map_1585_authentic.jpg",
           "source": "/images/john_white_roanoke_map_1585_authentic.jpg",
-          "caption": "John White's detailed watercolour map of the coast of Virginia and North Carolina from Cape Lookout to the Chesapeake Bay, surveyed in 1585.",
+          "caption": "John White's 1585 watercolour chart of the North American coast from Florida and the Bahamas to the Chesapeake Bay (latitude 24°–40°), highlighting the Carolina Outer Banks and Indigenous settlements around 'LA VIRGINIA PARS'.",
           "desc": "Hand-drawn watercolour map of Virginia and Roanoke Island by John White.",
           "provenance": "British Museum, Department of Prints and Drawings (1906,0509.1.3), 1585.",
           "citation": "British Museum, London.",
           "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies.",
           "context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks.",
-          "question_badge": "Historical Utility",
-          "question_type": "Historical Utility",
-          "model_answer": "Source B is highly useful because it reveals the hostile geographical barrier of treacherous shallow shoals, which caused English supply ships to run aground, destroying vital food reserves and leaving the colony dependent on native food supplies.",
+          "question_badge": "Cause & Consequence",
+          "question_type": "Cause & Consequence",
+          "model_answer": "The chain of narrow barrier islands and shallow shoals—marked with red warning dots off Port Ferdinando and Hatorask—made supply landings treacherous, as shown when the flagship Tiger ran aground and ruined the colony's grain. Cut off from reliable English resupply, the settlers grew dangerously dependent on neighbouring Indigenous communities such as Secoton and Weapemeoc for food.",
           "teacher_notes": {
             "source_context": "John White, an artist and surveyor on the 1585 voyage, created this accurate hydrographic chart of the Carolina Outer Banks. The map shows the narrow barrier islands and shallow sounds that proved disastrous for English deep-draft ships; the flagship Tiger ran aground on the shoals, soaking and ruining nearly all the colonists' grain supplies. **Hinge Question:** How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?",
             "hinge_question": "How does John White's detailed chart of the Outer Banks explain why treacherous shoals caused the flagship Tiger to run aground and ruin food supplies?"
           },
-          "question": "How useful is Source B for understanding why the first Roanoke colony struggled to survive?"
+          "question": "Looking at the narrow barrier islands, red-dotted coastal shoals, and Indigenous towns mapped across ‘La Virginia Pars’ in Source B, why did local geography make the 1585 Roanoke settlement so precarious?",
+          "image_alt": "Watercolour manuscript map by John White showing the eastern coast from Florida and the Bahamas to Chesapeake Bay, with Sir Walter Raleigh's coat of arms at top centre, red-dotted shoals along the Carolina Outer Banks, sailing ships, sea creatures, and two compass roses."
         },
         {
           "id": "eee_l12_source_c",

@@ -2994,10 +2994,10 @@ window.UNIT_DATA = {
               "image_url": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
               "attribution": "U.S. Army Official Photograph (Operation Arkansas, September 1957, PD-USGov / CC BY 2.0).",
               "question_badge": "Source Inference",
-              "question": "What does Source D reveal about why federal troops were needed to enforce school integration at Little Rock Central High School?",
-              "model_answer": "Source D shows armed 101st Airborne paratroopers and military vehicles escorting teenagers to school. Because Governor Orval Faubus and hostile segregationist mobs had defied Brown v. Board, President Eisenhower had to deploy federal troops to uphold the Supreme Court ruling and protect the Little Rock Nine.",
+              "question": "Examine the military jeep ('101AB-327-1'), official Army station wagon, and helmeted soldiers flanking the students in Source D. What does this armed escort imply about the scale of resistance to school integration in Little Rock in September 1957?",
+              "model_answer": "Deploying helmeted 101st Airborne paratroopers, a military jeep, and an official Army station wagon simply to escort teenagers to class implies that local opposition was too violent for civilian police to contain. After Governor Orval Faubus and segregationist crowds defied Brown v. Board, President Eisenhower had to use federal troops to enforce the Supreme Court's ruling and protect the Little Rock Nine.",
               "teacher_notes": {
-                "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees. **Hinge Question:** Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
+                "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees.",
                 "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
               },
               "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees.",
@@ -3856,8 +3856,8 @@ window.UNIT_DATA = {
           "image_url": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
           "attribution": "U.S. Army Official Photograph (Operation Arkansas, September 1957, PD-USGov / CC BY 2.0).",
           "question_badge": "Source Inference",
-          "question": "What does Source D reveal about why federal troops were needed to enforce school integration at Little Rock Central High School?",
-          "model_answer": "Source D shows armed 101st Airborne paratroopers and military vehicles escorting teenagers to school. Because Governor Orval Faubus and hostile segregationist mobs had defied Brown v. Board, President Eisenhower had to deploy federal troops to uphold the Supreme Court ruling and protect the Little Rock Nine.",
+          "question": "Examine the military jeep ('101AB-327-1'), official Army station wagon, and helmeted soldiers flanking the students in Source D. What does this armed escort imply about the scale of resistance to school integration in Little Rock in September 1957?",
+          "model_answer": "Deploying helmeted 101st Airborne paratroopers, a military jeep, and an official Army station wagon simply to escort teenagers to class implies that local opposition was too violent for civilian police to contain. After Governor Orval Faubus and segregationist crowds defied Brown v. Board, President Eisenhower had to use federal troops to enforce the Supreme Court's ruling and protect the Little Rock Nine.",
           "teacher_notes": {
             "source_context": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated. Will Counts, photojournalist for the Arkansas Democrat for Local newspaper readers and subsequently millions of international observers with the objective: To record the volatile standoff occurring outside Central High School as state authorities resisted federal integration decrees. **Hinge Question:** Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?",
             "hinge_question": "Why did televised and photographic footage of Little Rock decisively sway northern moderate public opinion against southern segregation?"
@@ -4673,10 +4673,10 @@ window.UNIT_DATA = {
               "date": "5 December 1955",
               "attribution": "Dan Weiner / John F. Kennedy Presidential Library and Museum",
               "question_badge": "Source Inference",
-              "question": "What does Source C suggest about the role of the Black church and oratory in mobilising the Montgomery Bus Boycott?",
-              "model_answer": "Source C suggests that the Black church served as the indispensable spiritual, logistical, and communicative engine of the civil rights movement. King's moral rhetoric transformed an economic protest against municipal bus lines into a sacred crusade for Christian justice and constitutional dignity.",
+              "question": "In Source C, why does Martin Luther King Jr. appeal to 'citizenship' and 'democracy' alongside vivid phrases like 'the iron feet of oppression' and 'the abyss of humiliation' when addressing boycott supporters?",
+              "model_answer": "By grounding the boycott in 'citizenship' and 'democracy', King presented the protest as a patriotic constitutional right rather than unlawful disruption. Combining those ideals with emotional imagery of 'oppression' and 'humiliation' rallied the Holt Street Baptist Church crowd to sustain a disciplined, united refusal to ride segregated buses.",
               "teacher_notes": {
-                "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement.. **Hinge Question:** Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?",
+                "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement..",
                 "hinge_question": "Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?"
               },
               "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement..",
@@ -6124,8 +6124,8 @@ window.UNIT_DATA = {
           "date": "5 December 1955",
           "attribution": "Dan Weiner / John F. Kennedy Presidential Library and Museum",
           "question_badge": "Source Inference",
-          "question": "What does Source C suggest about the role of the Black church and oratory in mobilising the Montgomery Bus Boycott?",
-          "model_answer": "Source C suggests that the Black church served as the indispensable spiritual, logistical, and communicative engine of the civil rights movement. King's moral rhetoric transformed an economic protest against municipal bus lines into a sacred crusade for Christian justice and constitutional dignity.",
+          "question": "In Source C, why does Martin Luther King Jr. appeal to 'citizenship' and 'democracy' alongside vivid phrases like 'the iron feet of oppression' and 'the abyss of humiliation' when addressing boycott supporters?",
+          "model_answer": "By grounding the boycott in 'citizenship' and 'democracy', King presented the protest as a patriotic constitutional right rather than unlawful disruption. Combining those ideals with emotional imagery of 'oppression' and 'humiliation' rallied the Holt Street Baptist Church crowd to sustain a disciplined, united refusal to ride segregated buses.",
           "teacher_notes": {
             "source_context": "Dan Weiner / John F. Kennedy Presidential Library and Museum. Dan Weiner, photojournalist documenting civil rights leadership for National magazine subscribers and historical record with the objective: To document the emergence of twenty-six-year-old Dr Martin Luther King Jr. as the primary orator of the nascent movement.. **Hinge Question:** Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?",
             "hinge_question": "Why were southern Black churches uniquely insulated from white economic retaliation compared to other community institutions?"
@@ -17036,14 +17036,14 @@ window.UNIT_DATA = {
               "image": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
               "image_url": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
               "attribution": "U.S. Army Official Photograph, South Vietnam, 1963 (Public Domain — 17 U.S.C. § 105, PD-USGov).",
-              "question_badge": "Source Inference",
-              "question": "What does Source C reveal about how far U.S. involvement in South Vietnam had already deepened under President Kennedy by 1963?",
-              "model_answer": "Source C shows U.S. Army helicopters flying directly over South Vietnamese countryside in 1963, revealing that Kennedy’s \"advisers\" were already deeply embedded in active air-mobility operations alongside the ARVN. Combined with Diem’s violent crackdown on Buddhist protesters that summer, Washington realised it was bankrolling an unpopular regime it could no longer easily exit.",
+              "question_badge": "Change & Continuity",
+              "question": "Look closely at the olive-green U.S. Army H-21 Shawnee helicopter flying with its side door open above flooded rice paddies in Source C, photographed from an accompanying aircraft. Looking beyond the surface scene, how far had President Kennedy's policy of sending 'advisers' shifted towards direct military operations by 1963?",
+              "model_answer": "Seeing U.S. Army helicopters marked 'ARMY' conducting active air-mobility flights over rural South Vietnam demonstrates that Kennedy's 'advisers' were already flying combat support for South Vietnamese troops rather than merely offering distant guidance. By backing Diem's unpopular regime with expanding military hardware during the 1963 Buddhist crisis, Washington deepened a commitment it could no longer easily reverse.",
               "teacher_notes": {
-                "source_context": "By late 1963 Kennedy had expanded US military advisers in South Vietnam from roughly 900 to over 16,000, supplying helicopters and air support while Diem’s regime alienated the Buddhist majority through violent crackdowns and the June 1963 self-immolation protests. **Hinge Question:** Why did deeper American military hardware fail to stabilise Diem’s government in 1963?",
+                "source_context": "Official U.S. Army photograph (PD-USGov), 1963, taken from an accompanying aircraft for military records and public press distribution to document U.S. Army H-21C Shawnee air-mobility support over South Vietnamese rice paddies.",
                 "hinge_question": "Why did deeper American military hardware fail to stabilise Diem’s government in 1963?"
               },
-              "source_context": "Malcolm Browne photograph for Associated Press, World Press Photo of the Year. Malcolm Browne, Associated Press bureau chief in Saigon for Global news readers, television viewers, and President John F. Kennedy with the objective: To document the ultimate act of religious protest against Diem's Catholic-dominated nepotistic dictatorship..",
+              "source_context": "Official U.S. Army photograph (PD-USGov), 1963, taken from an accompanying aircraft for military records and public press distribution to document U.S. Army H-21C Shawnee air-mobility support over South Vietnamese rice paddies.",
               "src": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
               "source": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
               "image_alt": "A green U.S. Army H-21 Shawnee helicopter flying low over flooded South Vietnamese rice paddies in 1963"
@@ -17910,14 +17910,14 @@ window.UNIT_DATA = {
           "image": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
           "image_url": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
           "attribution": "U.S. Army Official Photograph, South Vietnam, 1963 (Public Domain — 17 U.S.C. § 105, PD-USGov).",
-          "question_badge": "Source Inference",
-          "question": "What does Source C reveal about how far U.S. involvement in South Vietnam had already deepened under President Kennedy by 1963?",
-          "model_answer": "Source C shows U.S. Army helicopters flying directly over South Vietnamese countryside in 1963, revealing that Kennedy’s \"advisers\" were already deeply embedded in active air-mobility operations alongside the ARVN. Combined with Diem’s violent crackdown on Buddhist protesters that summer, Washington realised it was bankrolling an unpopular regime it could no longer easily exit.",
+          "question_badge": "Change & Continuity",
+          "question": "Look closely at the olive-green U.S. Army H-21 Shawnee helicopter flying with its side door open above flooded rice paddies in Source C, photographed from an accompanying aircraft. Looking beyond the surface scene, how far had President Kennedy's policy of sending 'advisers' shifted towards direct military operations by 1963?",
+          "model_answer": "Seeing U.S. Army helicopters marked 'ARMY' conducting active air-mobility flights over rural South Vietnam demonstrates that Kennedy's 'advisers' were already flying combat support for South Vietnamese troops rather than merely offering distant guidance. By backing Diem's unpopular regime with expanding military hardware during the 1963 Buddhist crisis, Washington deepened a commitment it could no longer easily reverse.",
           "teacher_notes": {
-            "source_context": "By late 1963 Kennedy had expanded US military advisers in South Vietnam from roughly 900 to over 16,000, supplying helicopters and air support while Diem’s regime alienated the Buddhist majority through violent crackdowns and the June 1963 self-immolation protests. **Hinge Question:** Why did deeper American military hardware fail to stabilise Diem’s government in 1963?",
+            "source_context": "Official U.S. Army photograph (PD-USGov), 1963, taken from an accompanying aircraft for military records and public press distribution to document U.S. Army H-21C Shawnee air-mobility support over South Vietnamese rice paddies.",
             "hinge_question": "Why did deeper American military hardware fail to stabilise Diem’s government in 1963?"
           },
-          "source_context": "Malcolm Browne photograph for Associated Press, World Press Photo of the Year. Malcolm Browne, Associated Press bureau chief in Saigon for Global news readers, television viewers, and President John F. Kennedy with the objective: To document the ultimate act of religious protest against Diem's Catholic-dominated nepotistic dictatorship..",
+          "source_context": "Official U.S. Army photograph (PD-USGov), 1963, taken from an accompanying aircraft for military records and public press distribution to document U.S. Army H-21C Shawnee air-mobility support over South Vietnamese rice paddies.",
           "src": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
           "source": "/units/usa/assets/sources/vietnam_1963_us_army_helicopter_pd.jpg",
           "image_alt": "A green U.S. Army H-21 Shawnee helicopter flying low over flooded South Vietnamese rice paddies in 1963"
@@ -22925,15 +22925,16 @@ window.UNIT_DATA = {
               "image_url": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
               "attribution": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California",
               "question_badge": "Source Inference",
-              "question": "What does Source B reveal about how President Nixon attempted to maintain troop morale while simultaneously implementing phased military withdrawal?",
-              "model_answer": "Source B reveals Nixon's attempt to project personal leadership, patriotism, and care for frontline soldiers while executing a policy of steady withdrawal. By visiting combat troops in uniform, he sought to reassure them that their sacrifices had not been in vain, even as his 'Vietnamisation' policy prepared for the transfer of the fighting burden to South Vietnamese forces.",
+              "question": "Compare President Nixon in his dark business suit with the tightly packed, helmeted combat soldiers surrounding him in Source B. Why did the White House stage and release this close-quarters photograph at the exact moment Nixon announced 'Vietnamisation'?",
+              "model_answer": "Framing Nixon smiling at ease among frontline troops in combat gear projected personal solidarity and calm authority as the United States began phased troop withdrawals. By publicising warm support from soldiers in the field, the White House aimed to reassure domestic voters and armed forces that 'Vietnamisation' represented an orderly transfer of responsibility rather than defeat.",
               "teacher_notes": {
-                "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour.. **Hinge Question:** Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'",
+                "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour..",
                 "hinge_question": "Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'"
               },
               "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour..",
               "src": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
-              "source": "/units/usa/assets/sources/nixon-visiting-troops.jpg"
+              "source": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
+              "image_alt": "President Richard Nixon in a dark suit smiling among uniformed U.S. soldiers wearing camouflage-covered steel helmets at Di An base camp, South Vietnam, July 1969"
             }
           ],
           "isReversed": true,
@@ -24541,15 +24542,16 @@ window.UNIT_DATA = {
           "image_url": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
           "attribution": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California",
           "question_badge": "Source Inference",
-          "question": "What does Source B reveal about how President Nixon attempted to maintain troop morale while simultaneously implementing phased military withdrawal?",
-          "model_answer": "Source B reveals Nixon's attempt to project personal leadership, patriotism, and care for frontline soldiers while executing a policy of steady withdrawal. By visiting combat troops in uniform, he sought to reassure them that their sacrifices had not been in vain, even as his 'Vietnamisation' policy prepared for the transfer of the fighting burden to South Vietnamese forces.",
+          "question": "Compare President Nixon in his dark business suit with the tightly packed, helmeted combat soldiers surrounding him in Source B. Why did the White House stage and release this close-quarters photograph at the exact moment Nixon announced 'Vietnamisation'?",
+          "model_answer": "Framing Nixon smiling at ease among frontline troops in combat gear projected personal solidarity and calm authority as the United States began phased troop withdrawals. By publicising warm support from soldiers in the field, the White House aimed to reassure domestic voters and armed forces that 'Vietnamisation' represented an orderly transfer of responsibility rather than defeat.",
           "teacher_notes": {
             "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour.. **Hinge Question:** Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'",
             "hinge_question": "Why did the policy of gradual withdrawal cause American combat discipline to collapse as soldiers asked: 'Who wants to be the last man to die in Vietnam?'"
           },
           "source_context": "White House Photo Office, Richard Nixon Presidential Library, Yorba Linda, California. Oliver F. Atkins, chief White House photographer for The American voting public, international media, and armed forces with the objective: To project presidential strength and demonstrate that withdrawal was proceeding from a position of control and honour..",
           "src": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
-          "source": "/units/usa/assets/sources/nixon-visiting-troops.jpg"
+          "source": "/units/usa/assets/sources/nixon-visiting-troops.jpg",
+          "image_alt": "President Richard Nixon in a dark suit smiling among uniformed U.S. soldiers wearing camouflage-covered steel helmets at Di An base camp, South Vietnam, July 1969"
         },
         {
           "id": "usa_lesson_3_4_c",
@@ -31118,15 +31120,16 @@ window.UNIT_DATA = {
               "image_url": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
               "attribution": "National Archives Still Pictures, Record Group 111, Washington D.C.",
               "question_badge": "Source Inference",
-              "question": "What does Source A reveal about the physical and psychological toll of fighting an unconventional war in the Vietnamese environment?",
-              "model_answer": "Source A reveals the extreme exhaustion, alienation, and disorientation experienced by young American conscripts. Operating in suffocating heat, relentless monsoons, and toxic swamp waters against an enemy who refused to engage in conventional battle, American soldiers were ground down by an agonising war of attrition with no clear measure of progress.",
+              "question": "Look closely at the infantryman's open-collared uniform, heavy M60 machine gun, chest-draped ammunition belt, and knee-deep muddy canal in Source A. What do these physical burdens and surroundings imply about why superior U.S. firepower struggled against guerrilla warfare in the Mekong Delta?",
+              "model_answer": "Hauling a heavy M60 machine gun and linked ammunition belt while wading knee-deep through flooded tall grass shows how waterlogged terrain slowed and exhausted heavily armed American patrols. Operating in dense vegetation and oppressive heat against elusive guerrilla fighters denied U.S. infantry clear battle lines and eroded troop morale.",
               "teacher_notes": {
-                "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen.. **Hinge Question:** Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?",
+                "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen..",
                 "hinge_question": "Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?"
               },
               "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen..",
               "src": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
-              "source": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg"
+              "source": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
+              "image_alt": "An American infantryman wading knee-deep through a muddy, grass-lined Mekong Delta canal carrying an M60 machine gun and chest-draped ammunition belt, with two soldiers following behind"
             }
           ],
           "image": "/images/usa/maps/usa_map_l16_peace_accords_fall_of_saigon_1972_75.svg",
@@ -32731,15 +32734,16 @@ window.UNIT_DATA = {
           "image_url": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
           "attribution": "National Archives Still Pictures, Record Group 111, Washington D.C.",
           "question_badge": "Source Inference",
-          "question": "What does Source A reveal about the physical and psychological toll of fighting an unconventional war in the Vietnamese environment?",
-          "model_answer": "Source A reveals the extreme exhaustion, alienation, and disorientation experienced by young American conscripts. Operating in suffocating heat, relentless monsoons, and toxic swamp waters against an enemy who refused to engage in conventional battle, American soldiers were ground down by an agonising war of attrition with no clear measure of progress.",
+          "question": "Look closely at the infantryman's open-collared uniform, heavy M60 machine gun, chest-draped ammunition belt, and knee-deep muddy canal in Source A. What do these physical burdens and surroundings imply about why superior U.S. firepower struggled against guerrilla warfare in the Mekong Delta?",
+          "model_answer": "Hauling a heavy M60 machine gun and linked ammunition belt while wading knee-deep through flooded tall grass shows how waterlogged terrain slowed and exhausted heavily armed American patrols. Operating in dense vegetation and oppressive heat against elusive guerrilla fighters denied U.S. infantry clear battle lines and eroded troop morale.",
           "teacher_notes": {
             "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen.. **Hinge Question:** Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?",
             "hinge_question": "Why did the one-year individual tour of duty (DEROS) destroy unit cohesion and long-term military effectiveness in Vietnam?"
           },
           "source_context": "National Archives Still Pictures, Record Group 111, Washington D.C.. US Army combat photojournalist for The American military establishment and domestic public with the objective: To record the human cost and physical degradation endured by frontline infantrymen..",
           "src": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
-          "source": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg"
+          "source": "/units/usa/assets/sources/us-soldier-patrolling-swamp.jpg",
+          "image_alt": "An American infantryman wading knee-deep through a muddy, grass-lined Mekong Delta canal carrying an M60 machine gun and chest-draped ammunition belt, with two soldiers following behind"
         },
         {
           "id": "usa_lesson_4_4_b",

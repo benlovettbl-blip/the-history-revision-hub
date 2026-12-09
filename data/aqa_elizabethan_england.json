@@ -724,10 +724,11 @@
           "quote": "The Queen ruled much by faction and parties, which herself both made, upheld, and weakened as her own great judgement advised. She kept her servants in awe by giving and withholding favours.",
           "provenance": "Sir Robert Naunton, Fragmenta Regalia (written c. 1630 by a former Elizabethan courtier looking back on Elizabeth’s court).",
           "question_badge": "Court Dynamics",
-          "question": "What does Source A reveal about how Elizabeth controlled ambitious courtiers?",
-          "model_answer": "Source A reveals that Elizabeth actively created and balanced court factions, keeping ministers respectful by distributing or withholding royal patronage whenever she judged fit.",
+          "question": "Why did Elizabeth deliberately encourage and manage rival factions at court instead of letting one minister dominate her government?",
+          "model_answer": "Encouraging rival factions prevented any single nobleman or minister from monopolising royal influence, leaving Elizabeth as the sole arbiter of power. By distributing or withholding favours and offices, she kept ambitious courtiers competing for her personal approval rather than uniting against her.",
           "context": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I.",
-          "discussion_prompt": "What were the advantages—and hidden dangers—of ruling \"by faction and parties\" once older ministers died?"
+          "discussion_prompt": "What were the advantages—and hidden dangers—of ruling \"by faction and parties\" once older ministers died?",
+          "question_type": "Court Dynamics"
         },
         {
           "id": "aqa_elizabethan_england_l1_src_b",
@@ -754,10 +755,11 @@
           "quote": "This day came letters from London telling how my cousin’s suit for a small customs office waits on Lord Burghley’s clerk, while our local tenants bring petitions for me to mend their sore hands and hear disputes.",
           "provenance": "Adapted from the daily diary of Lady Margaret Hoby of Hackness, Yorkshire (the earliest surviving English woman’s diary, 1599–1605).",
           "question_badge": "Gentry & Women’s Voices",
-          "question": "What does Source C show about how royal patronage reached ordinary county families?",
-          "model_answer": "Source C shows that even distant Yorkshire gentry relied on London patronage networks tied to Burghley’s clerks for offices, while gentry women exercised real local authority caring for tenants.",
+          "question": "How did Lady Margaret Hoby’s daily duties in Yorkshire connect distant local authority to the royal patronage network in London?",
+          "model_answer": "Hoby’s household relied on letters to London seeking minor customs posts through Burghley’s clerks, linking rural gentry ambitions directly to Westminster patronage. At the same time, she exercised real local authority on her estate by treating injured tenants and settling neighbourhood disputes.",
           "context": "Margaret Hoby managed a large northern estate, oversaw medical care for villagers, and tracked court news from London.",
-          "discussion_prompt": "Why is a gentry woman’s private diary valuable evidence alongside official court portraits?"
+          "discussion_prompt": "Why is a gentry woman’s private diary valuable evidence alongside official court portraits?",
+          "question_type": "Gentry & Women’s Voices"
         },
         {
           "id": "aqa_elizabethan_england_l1_src_d",
@@ -781,11 +783,12 @@
           "type": "text",
           "quote": "All our village stood beside the dusty road from dawn until noon to see the Queen’s gilded litter pass; she stayed her horses, smiled at the children, and thanked our parish bailiff for his loyal welcome.",
           "provenance": "Adapted from parish accounts and eyewitness recollections of Queen Elizabeth I’s 1578 East Anglian Royal Progress.",
-          "question_badge": "Provincial Reception",
-          "question": "What does Source E suggest about the impact of royal progresses on ordinary subjects?",
-          "model_answer": "Source E shows that royal progresses turned distant monarchy into an unforgettable face-to-face spectacle, building personal loyalty among ordinary villagers as well as gentry hosts.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How did Elizabeth use royal progresses to win ordinary villagers’ loyalty—and what aspects of a progress would a brief roadside eyewitness account naturally leave out?",
+          "model_answer": "Stopping her gilded litter to smile at children and thank the parish bailiff turned a distant monarch into a personal protector for ordinary villagers. However, a spectator watching briefly from the roadside saw only the staged public warmth, leaving out behind-the-scenes Privy Council governance and the ruinous expense borne by noble hosts.",
           "context": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires.",
-          "discussion_prompt": "Why might a glowing eyewitness account omit the financial burden progresses placed on towns and hosts?"
+          "discussion_prompt": "Why might a glowing eyewitness account omit the financial burden progresses placed on towns and hosts?",
+          "question_type": "Reliability & Provenance"
         }
       ],
       "vocab": [
@@ -1999,10 +2002,11 @@
           "quote": "For twenty years I cured bacon and salted herrings cheaply for poor cottagers, until one courtier’s salt patent raised the bushel fourfold and drove honest tradesmen to ruin.",
           "provenance": "Adapted from contemporary artisan petitions presented to MPs ahead of the 1601 Monopolies Parliament.",
           "question_badge": "Working-People’s Voice",
-          "question": "What does Source E reveal about how court patronage could hurt ordinary English families?",
-          "model_answer": "Source E illustrates that when Elizabeth rewarded courtiers with monopolies on essentials like salt, prices multiplied sharply and harmed small tradesmen and working households.",
+          "question": "Why did royal salt patents provoke such anger among ordinary Surrey tradesmen and poor cottagers by 1601?",
+          "model_answer": "Granting a courtier exclusive control over salt pushed prices up fourfold, squeezing small artisans who needed cheap salt to cure meat and fish. Ordinary working households experienced royal patronage not as distant court politics, but as rising everyday food costs threatening their livelihoods.",
           "context": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter.",
-          "discussion_prompt": "How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?"
+          "discussion_prompt": "How does reading a tradesman’s grievance alongside Elizabeth’s Golden Speech deepen our view of late Tudor rule?",
+          "question_type": "Working-People’s Voice"
         }
       ],
       "vocab": [
@@ -3158,11 +3162,12 @@
           "type": "text",
           "quote": "The Queen plays with all these marriage ambassadors like chess pieces. She smiles at Vienna one month and Paris the next, yet I tell Your Majesty Philip II that she intends never to share her crown with any living man.",
           "provenance": "Adapted from diplomatic dispatches by Diego Guzmán de Silva, Spanish Ambassador in London, 1565.",
-          "question_badge": "Diplomatic Assessment",
-          "question": "What does Source D reveal about how foreign diplomats judged Elizabeth’s marriage talks?",
-          "model_answer": "Source D reveals that sharp ambassadors realised Elizabeth used competing suitors from Austria, France, and Spain like diplomatic chess pieces to keep rival powers divided while protecting her personal crown.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did De Silva tell Philip II that Elizabeth played with marriage suitors \"like chess pieces\", and why should historians weigh his private diplomatic report carefully?",
+          "model_answer": "De Silva concluded that Elizabeth encouraged Austrian and French suitors in turn simply to keep rival Catholic powers guessing without surrendering her independence. Writing privately to King Philip II, he had every incentive to offer candid intelligence, though his judgement still reflected guesswork about Elizabeth’s private intentions rather than certainty.",
           "context": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals.",
-          "discussion_prompt": "If ambassadors suspected Elizabeth would never marry, why did European kings still keep sending marriage proposals?"
+          "discussion_prompt": "If ambassadors suspected Elizabeth would never marry, why did European kings still keep sending marriage proposals?",
+          "question_type": "Reliability & Provenance"
         },
         {
           "id": "aqa_elizabethan_england_l3_src_e",
@@ -4331,11 +4336,12 @@
           "image_alt": "Oil painting showing Queen Elizabeth I carried under an embroidered canopy by male courtiers including Lord Worcester and Knights of the Garter",
           "caption": "The Procession Picture (c. 1601), showing Elizabeth carried under a canopy surrounded by leading noblemen near the end of her reign (Public Domain).",
           "provenance": "Oil painting attributed to Robert Peake the Elder, c. 1601 (Sherborne Castle).",
-          "question_badge": "Court Presentation",
-          "question": "What does Source B suggest about the strength of Elizabeth’s authority around 1601?",
-          "model_answer": "Source B depicts leading nobles proudly carrying Elizabeth’s royal canopy in glittering harmony, projecting unshaken deference and majesty right after Essex’s rebellion.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did Robert Peake’s painting stage Elizabeth beneath a glittering canopy surrounded by united nobles in 1601, and what tensions at court does this visual image conceal?",
+          "model_answer": "Commissioned shortly after Essex’s failed rising, the painting portrays wealthy courtiers proudly bearing an ageless, pearl-laden Queen to project unshaken unity and royal majesty. Yet this carefully staged splendour conceals Elizabeth’s advancing age, bitter factional rivalry, and widespread anxiety over an unnamed successor.",
           "context": "The painting was commissioned by Edward Somerset, Earl of Worcester—who had personally been locked inside Essex House during the 1601 rising.",
-          "discussion_prompt": "Why would a nobleman who witnessed Essex’s rebellion want himself painted shoulder-to-shoulder beside loyal courtiers?"
+          "discussion_prompt": "Why would a nobleman who witnessed Essex’s rebellion want himself painted shoulder-to-shoulder beside loyal courtiers?",
+          "question_type": "Reliability & Provenance"
         },
         {
           "id": "aqa_elizabethan_england_l4_src_c",
@@ -4360,10 +4366,11 @@
           "quote": "My master slammed the shop shutters tight when Essex’s men ran shouting down Fenchurch Street. Though folks grumbled often at salt prices and Irish taxes, no tradesman risked his neck to fight against our old Queen.",
           "provenance": "Adapted from contemporary London citizen chronicles and trial testimonies following the February 1601 rising.",
           "question_badge": "History from Below",
-          "question": "What does Source D reveal about ordinary Londoners’ attitudes during Essex’s Rebellion?",
-          "model_answer": "Source D reveals that although ordinary Londoners disliked 1590s taxes and monopolies, they still valued peace and loyalty to Elizabeth far too strongly to join an aristocratic revolt.",
+          "question": "Why did London shopkeepers shut their doors instead of joining Essex’s march down Fenchurch Street in February 1601?",
+          "model_answer": "Even though Londoners resented high salt prices and war taxes, tradesmen feared street disorder and valued stability under their veteran Queen too much to risk treason. Essex’s gamble collapsed within hours because ordinary citizens refused to turn economic complaints into armed rebellion.",
           "context": "London merchants feared street looting and civil war far more than royal monopolies.",
-          "discussion_prompt": "What does London’s refusal to support Essex tell us about the real difference between grumbling at policy and rebelling against the monarch?"
+          "discussion_prompt": "What does London’s refusal to support Essex tell us about the real difference between grumbling at policy and rebelling against the monarch?",
+          "question_type": "History from Below"
         },
         {
           "id": "aqa_elizabethan_england_l4_src_e",
@@ -5577,14 +5584,15 @@
           "title": "Woodcut of an Elizabethan Tudor Schoolroom",
           "type": "image",
           "image": "/images/aqa_elizabethan_england/l05_tudor_schoolroom_woodcut.jpg",
-          "image_alt": "16th-century woodcut showing a robed Tudor schoolmaster seated at a high desk holding a birch switch while boys sit reading open books",
+          "image_alt": "16th-century woodcut showing a robed Tudor schoolmaster seated in a chair at the left end of a shared rectangular table with an open book while eight boys read and write around him and a long birch rod lies across the centre of the table",
           "caption": "Tudor woodcut showing a grammar schoolmaster instructing male pupils with Latin texts and a birch rod (Public Domain).",
           "provenance": "Contemporary 16th-century printed woodcut of an English schoolroom.",
           "question_badge": "Material Culture",
-          "question": "What does Source B reveal about discipline and who attended Elizabethan grammar schools?",
-          "model_answer": "Source B shows boys learning from printed books under strict discipline symbolised by the master’s birch rod, confirming that formal Latin schooling was restricted to male pupils.",
+          "question": "What clues in this woodcut show how Tudor grammar schools balanced book learning with strict classroom discipline, and who appears to be excluded from the room?",
+          "model_answer": "Wall bookshelves, inkwells, quills, and open texts around the shared table highlight daily Latin reading and writing, while the prominent birch rod lying across the centre signals that physical punishment backed up every lesson. Every pupil seated around the bench and table is a boy, reflecting how formal grammar schooling excluded girls.",
           "context": "School days lasted from six in the morning until five in the evening, six days a week, using corporal punishment regularly.",
-          "discussion_prompt": "Why did Elizabethan towns exclude girls from grammar schools even though England was ruled by a highly educated queen?"
+          "discussion_prompt": "Why did Elizabethan towns exclude girls from grammar schools even though England was ruled by a highly educated queen?",
+          "question_type": "Material Culture"
         },
         {
           "id": "aqa_elizabethan_england_l5_src_c",
@@ -5595,10 +5603,11 @@
           "quote": "See that the great chamber stonework and tall casements go forward without delay before frost catches the mortar, for I mean no house in Derbyshire to match its light and height.",
           "provenance": "Adapted from building instructions and estate papers of Elizabeth, Countess of Shrewsbury (Bess of Hardwick), c1591–1597.",
           "question_badge": "Gentry Ambition",
-          "question": "What does Source C tell historians about why the gentry invested in the Great Rebuilding?",
-          "model_answer": "Source C shows Bess of Hardwick demanding towering height and abundant light so Hardwick Hall would outshine rival gentry and noble houses in Derbyshire as a monument to her status.",
+          "question": "Why was Bess of Hardwick so urgent that Hardwick Hall’s towering stonework and tall glass windows outshine every rival house in Derbyshire?",
+          "model_answer": "Bess used dramatic height and costly expanses of glass to broadcast her vast wealth and hard-won social climb from minor gentry to Countess of Shrewsbury. Ordering builders to beat the winter frost shows how fiercely Elizabethan nobles competed through architecture to display status and permanence.",
           "context": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages.",
-          "discussion_prompt": "Why did ambitious Elizabethan gentry spend fortunes on huge glass windows instead of defensive castle battlements?"
+          "discussion_prompt": "Why did ambitious Elizabethan gentry spend fortunes on huge glass windows instead of defensive castle battlements?",
+          "question_type": "Gentry Ambition"
         },
         {
           "id": "aqa_elizabethan_england_l5_src_d",
@@ -6795,11 +6804,12 @@
           "type": "text",
           "quote": "On September 21st after dinner I crossed the Thames by ferry and saw the tragedy of Julius Caesar very pleasingly performed. At the end they danced marvellously together, and for a penny anyone may stand, or sit in galleries for higher payment.",
           "provenance": "Adapted from the London travel diary of Swiss physician Thomas Platter, September 1599.",
-          "question_badge": "Eyewitness Evidence",
-          "question": "What does Source A show about the appeal and organisation of the newly built Globe theatre?",
-          "model_answer": "Source A confirms that the Globe was drawing overseas visitors by 1599 with impressive Shakespeare plays like Julius Caesar, energetic closing dances, and tiered ticket prices starting at one penny.",
+          "question_badge": "Reliability & Provenance",
+          "question": "How does Thomas Platter’s 1599 diary entry capture the social mix inside the Globe Theatre, and why might a tourist’s single afternoon visit miss tensions swirling around Bankside?",
+          "model_answer": "Platter’s details on penny standing room and costlier gallery seats show rich and poor watching Shakespeare’s Julius Caesar side by side with lively closing dances. Because he wrote simply as a curious foreign visitor after one pleasant performance, his diary overlooks the fierce Puritan opposition and civic crime debates surrounding Bankside playhouses.",
           "context": "Platter also noted the proximity of taverns, bear-baiting pits, and ferry boats carrying thousands daily across the Thames to Bankside.",
-          "discussion_prompt": "Why is a foreign visitor’s private diary often less biased about English theatres than either a court poet or a Puritan sermon?"
+          "discussion_prompt": "Why is a foreign visitor’s private diary often less biased about English theatres than either a court poet or a Puritan sermon?",
+          "question_type": "Reliability & Provenance"
         },
         {
           "id": "aqa_elizabethan_england_l6_src_b",
@@ -6852,10 +6862,11 @@
           "quote": "Six of us apprentices saved a penny apiece from our dinner ale and ran after noon bells to the Rose pit; though master swore he would beat us for idling, seeing Tamburlaine strut in velvet was worth a bruised back.",
           "provenance": "Adapted from guild disciplinary records and contemporary London apprentice testimonies, 1590s.",
           "question_badge": "History from Below",
-          "question": "What does Source E suggest about why ordinary London workers defied civic disapproval to attend plays?",
-          "model_answer": "Source E shows that exciting costumes, heroic drama, and affordable penny entry gave hard-worked apprentices a thrilling escape worth risking their masters’ anger.",
+          "question": "Why were London apprentices willing to give up dinner ale and risk their masters’ beatings just to stand in the Rose pit?",
+          "model_answer": "For the price of a penny, crowded Bankside playhouses offered roaring spectacle—such as Marlowe’s Tamburlaine strutting in velvet—that broke the monotony of long workshop hours. Risking physical punishment shows how powerfully popular drama gripped ordinary young workers despite guild disapproval.",
           "context": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting.",
-          "discussion_prompt": "Why do working-class perspectives like Source E prove that Tudor theatres were genuine mass culture rather than elite entertainment?"
+          "discussion_prompt": "Why do working-class perspectives like Source E prove that Tudor theatres were genuine mass culture rather than elite entertainment?",
+          "question_type": "History from Below"
         }
       ],
       "vocab": [
@@ -8040,11 +8051,12 @@
           "type": "text",
           "quote": "These sturdy ruffians wander from shire to shire pretending blindness or tying soap-froth sores upon their legs, living idly upon honest farmers’ alms while plotting theft by night.",
           "provenance": "Adapted from A Caveat or Warning for Common Cursitors by Kent magistrate Thomas Harman (1567).",
-          "question_badge": "Elite Fear & Bias",
-          "question": "How useful is Source A for explaining Tudor attitudes to poverty—and why should historians treat it cautiously?",
-          "model_answer": "Source A usefully reveals deep gentry suspicion that mobile able-bodied beggars were dishonest idlers and criminals, though historians treat its stereotypes cautiously because Harman sensationalised rare tricksters while ignoring real unemployment.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did magistrate Thomas Harman portray wandering poor people as scheming frauds in 1567, and why must historians look beyond his claims when explaining Tudor poverty?",
+          "model_answer": "Harman wrote to alarm fellow gentlemen and justify harsh policing of mobile vagrants by painting them as deceitful tricksters faking sores for alms. Historians treat his sensational pamphlet cautiously because it exaggerated rare confidence tricks while ignoring economic pressures like rising food prices and scarce work.",
           "context": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act.",
-          "discussion_prompt": "Why did wealthy magistrates prefer blaming tricksters and laziness rather than enclosure or low wages?"
+          "discussion_prompt": "Why did wealthy magistrates prefer blaming tricksters and laziness rather than enclosure or low wages?",
+          "question_type": "Reliability & Provenance"
         },
         {
           "id": "aqa_elizabethan_england_l7_src_b",
@@ -9304,10 +9316,11 @@
           "quote": "At first we shared corn and showed them how to set fish weirs; yet their hungry soldiers demanded more grain each moon, killed our elders at a false peace parley, and brought wasting sickness into every town.",
           "provenance": "Adapted from eyewitness colonial and Secotan encounter accounts collected around Ralph Lane’s 1585–86 Roanoke garrison.",
           "question_badge": "Multi-Perspective Encounter",
-          "question": "What does Source C reveal about the real reasons Walter Raleigh’s Roanoke colonies failed?",
-          "model_answer": "Source C reveals that English colonists relied on Secotan corn and fishing knowledge to survive, yet ruined trust through violent grain raids, false parleys, and imported European diseases.",
+          "question": "How did relations between the Secotan and Ralph Lane’s Roanoke garrison shift from cooperation to violent breakdown in 1585–86?",
+          "model_answer": "Although Secotan communities initially fed the English colonists and taught them local fishing techniques, the settlers’ escalating grain demands, spread of disease, and murder of elders at a staged peace parley destroyed all trust. Without Indigenous goodwill and food supplies, Raleigh’s settlement became unsustainable.",
           "context": "Ralph Lane murdered Secotan leader Wingina in 1586, destroying local alliances before Drake rescued the starving 1585 garrison.",
-          "discussion_prompt": "How does Source C change the traditional mystery story of the \"Lost Colony\" into a clearer explanation of English mistakes?"
+          "discussion_prompt": "How does Source C change the traditional mystery story of the \"Lost Colony\" into a clearer explanation of English mistakes?",
+          "question_type": "Multi-Perspective Encounter"
         },
         {
           "id": "aqa_elizabethan_england_l8_src_d",
@@ -10555,10 +10568,11 @@
           "quote": "I know no offence whereof I should confess myself guilty; I have broken no law of God in sheltering lawful priests of Christ, nor will I enter a plea that puts my own children and servants in witness to shed my blood.",
           "provenance": "Adapted from contemporary trial recollections of Margaret Clitherow, pressed to death at York Ouse Bridge, 25 March 1586.",
           "question_badge": "Women & Resistance",
-          "question": "What does Source E reveal about the courage and impact of Elizabeth’s 1585 Priests Act on ordinary families?",
-          "model_answer": "Source E shows that the 1585 Priests Act reached ordinary merchant wives like Margaret Clitherow, who risked horrific execution rather than force her own children to testify against hidden Catholic priests.",
+          "question": "Why did Margaret Clitherow refuse to enter a plea at her York trial in March 1586 even though she knew the terrible penalty?",
+          "model_answer": "Clitherow refused to plead because standing trial under the 1585 Priests Act would have forced her own children and servants to testify against her in open court. By staying silent, she shielded her household while asserting that sheltering Catholic priests obeyed God’s law above Elizabeth’s.",
           "context": "Clitherow ran a secret upstairs Mass room in York’s Shambles while her husband remained outwardly conforming Anglican.",
-          "discussion_prompt": "Why do ordinary non-elite voices like Clitherow’s matter alongside noble rebellions when studying Elizabethan religion?"
+          "discussion_prompt": "Why do ordinary non-elite voices like Clitherow’s matter alongside noble rebellions when studying Elizabethan religion?",
+          "question_type": "Women & Resistance"
         }
       ],
       "vocab": [
@@ -12933,11 +12947,12 @@
           "type": "text",
           "quote": "Affairs being thus prepared, let the six gentlemen be set to work so I may be delivered cleanly from this prison at the instant their design takes effect.",
           "provenance": "Adapted from Thomas Phelippes’s official decipher of Mary Stuart’s July 1586 letter intercepted by Walsingham.",
-          "question_badge": "Forensic Evidence",
-          "question": "How useful is Source C as evidence of Mary’s guilt in 1586—and what caution should historians apply?",
-          "model_answer": "Source C is crucial trial evidence because it appears to show Mary directly coordinating with \"the six gentlemen\" assigned to kill Elizabeth, though some historians note Walsingham’s decoder Phelippes added an entrapment postscript asking for their names.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did Elizabeth’s ministers treat this decoded letter as decisive proof of Mary’s treason—and why do historians still debate how reliable the deciphered text is?",
+          "model_answer": "In this intercepted letter, Mary appears to approve setting \"the six gentlemen\" to work to free her as soon as their plot succeeded, giving Walsingham the written link to assassination he needed. Yet historians still treat the decipher cautiously because Walsingham’s codebreaker Thomas Phelippes controlled the translation and added an entrapment postscript asking for the plotters’ names.",
           "context": "Mary’s captured secretaries Nau and Curle confirmed under oath in London that she dictated the main letter itself.",
-          "discussion_prompt": "Did Walsingham’s secret beer-barrel sting cross the line from catching treason to encouraging it?"
+          "discussion_prompt": "Did Walsingham’s secret beer-barrel sting cross the line from catching treason to encouraging it?",
+          "question_type": "Reliability & Provenance"
         },
         {
           "id": "aqa_elizabethan_england_l11_src_d",
@@ -15345,10 +15360,11 @@
           "caption": "Modern aerial view of Kenilworth Castle (2018), revealing how medieval outer curtain walls, keep, and grassed mere valley surrounded Robert Dudley’s Elizabethan entertainment palace (CC BY-SA 2.0).",
           "provenance": "Aerial photograph of Kenilworth Castle and surrounding earthworks, Warwickshire (2018).",
           "question_badge": "Architectural Continuity",
-          "question": "What does Source B reveal about how medieval castle structures changed function under Elizabeth I?",
-          "model_answer": "Source B shows how Dudley kept the towering Norman keep and outer curtain perimeter as an impressive monumental backdrop while inserting large Elizabethan residential blocks and landscaped pleasure grounds beside the once-flooded mere valley.",
+          "question": "How does this aerial view of Kenilworth’s ruins show Robert Dudley transforming a medieval military fortress into an Elizabethan display palace?",
+          "model_answer": "Dudley preserved the massive red-sandstone Norman keep and outer curtain walls to project ancient noble prestige while inserting tall, window-lit Elizabethan chambers such as Leicester’s Building inside the bailey. Looking across the flat valley of the drained Mere also reveals how water once framed the castle as a theatrical palace rather than a working fortress.",
           "context": "In Elizabethan times the long artificial lake (the Mere) filled the green low-lying basin around the southern walls, turning the fortress into a dramatic water-palace approach.",
-          "discussion_prompt": "Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?"
+          "discussion_prompt": "Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?",
+          "question_type": "Architectural Continuity"
         },
         {
           "id": "aqa_elizabethan_england_l13_src_c",
@@ -15375,10 +15391,11 @@
           "quote": "Twelve poor honest men past sixty years of age, born or long settled in Stamford and not given to drunkenness or begging, shall have separate chambers, blue wool coats every two years, and attend common parish prayers weekly.",
           "provenance": "Adapted from William Cecil, Lord Burghley’s founding ordinances for Lord Burghley’s Almshouses, Stamford, August 1597.",
           "question_badge": "2029 Welfare Values",
-          "question": "What does Source D reveal about Elizabethan attitudes toward poverty at the 2029 Historic Environment site?",
-          "model_answer": "Source D reveals the sharp Elizabethan line separating virtuous, settled elderly \"deserving poor\" deserving dignified shelter and weekly pay from wandering beggars barred completely from Cecil’s charity.",
+          "question": "How did Lord Burghley’s 1597 Stamford almshouse rules separate the \"deserving\" poor from those excluded from relief?",
+          "model_answer": "Burghley restricted separate chambers and regular clothing strictly to honest, settled townsmen over sixty who avoided begging and drunkenness. By rewarding local, elderly, respectable men while barring mobile vagrants, his statutes mirrored the rigid moral divisions written into the 1597–1601 Poor Laws.",
           "context": "Just months later, Burghley’s Parliament incorporated this exact deserving-versus-idle principle into the national 1597–1601 Poor Law.",
-          "discussion_prompt": "Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?"
+          "discussion_prompt": "Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?",
+          "question_type": "2029 Welfare Values"
         },
         {
           "id": "aqa_elizabethan_england_l13_src_e",
@@ -16022,7 +16039,7 @@
         "stretch_challenge": "Evaluate how individuals, Crown institutions, and wider economic/religious shocks interacted in: How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
         "source_context": {
           "Source A": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall. Class Discussion: Why did noblemen like Robert Dudley spend crippling fortunes building palaces like Leicester’s Building for a single royal visit?",
-          "Source B": "The long causeway doubled cleanly as an open tiltyard for chivalric jousting watched by Elizabeth from garden balconies. Class Discussion: Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?",
+          "Source B": "In Elizabethan times the long artificial lake (the Mere) filled the green low-lying basin around the southern walls, turning the fortress into a dramatic water-palace approach. Class Discussion: Compare Kenilworth’s adapted Norman castle with Bess of Hardwick’s brand-new Hardwick Hall: how did both express the Great Rebuilding?",
           "Source C": "Medina Sidonia obeyed Philip II’s rigid Dunkirk instructions loyally while vomiting from severe seasickness throughout. Class Discussion: In a 2027 Q4 essay on the Armada, how can comparing Medina Sidonia with Lord Charles Howard sharpen your judgement?",
           "Source D": "Just months later, Burghley’s Parliament incorporated this exact deserving-versus-idle principle into the national 1597–1601 Poor Law. Class Discussion: Why did Lord Burghley insist every bedesman attend weekly Anglican parish prayers and wear blue Cecil livery coats?",
           "Source E": "Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect. Class Discussion: How far could tiny twelve-man almshouses like Stamford’s solve national 1590s poverty without the 1601 Poor Law?"

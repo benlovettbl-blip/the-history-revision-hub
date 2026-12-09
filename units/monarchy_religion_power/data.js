@@ -1476,7 +1476,9 @@ export default {
           "teacher_guidance": "Superb narrative summary by Timelines.tv examining Henry VIII's desire for a male heir, the Act of Supremacy (1534), and the plunder and destruction of England's monasteries. Recommended Watch Window: 00:00–03:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible British narrative documentary.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> Why did Henry VIII break with Pope Clement VII in Rome, and what new royal title did he assume in 1534?</li><li><strong>[03:15] Hinge Question:</strong> How did the Dissolution of the Monasteries permanently bind the wealthy Tudor nobility to Henry's religious Reformation?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The Pope refused to annul Henry's marriage to Catherine of Aragon so he could marry Anne Boleyn; Henry assumed the title \"Supreme Head of the Church of England\".</li><li><strong>Hinge Question:</strong> Henry confiscated vast monastic lands and sold them at bargain prices to gentry and noble families. By enriching themselves with former Catholic Church property, English landowners had a massive financial interest in ensuring England remained Protestant, preventing any future return to papal authority.</li></ol>",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",
@@ -3360,7 +3362,9 @@ export default {
           "teacher_guidance": "Detailed breakdown of the 1559 Via Media: the Act of Supremacy ('Supreme Governor') and the Act of Uniformity (Common Prayer Book and clerical vestments). Recommended Watch Window: 00:45–05:00 • Lesson Phase: Guided Instruction & Legislative Analysis. Tone Alert: Structured Key Stage 3 syllabus breakdown with primary text extracts.",
           "viewing_task": "<ol><li><strong>[01:20] Recall:</strong> What specific title did Elizabeth choose in the 1559 Act of Supremacy, and why did she reject her father's title of \"Supreme Head\"?</li><li><strong>[03:15] Explain:</strong> Explain how the 1559 Act of Uniformity combined Protestant theology with traditional Catholic ceremony to appease both sides.</li><li><strong>[04:45] Challenge:</strong> Evaluate why both Catholic recusants and radical Puritans fiercely criticized Elizabeth's compromise: why did the Middle Way satisfy neither extreme?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> \"Supreme Governor of the Church of England\". She chose \"Governor\" to calm Catholics who believed only Christ or the Pope could be \"Head\", and Protestants who believed a woman could not hold spiritual headship over priests.</li><li><strong>Explain:</strong> Services were conducted in English using Cranmer's 1552 Book of Common Prayer, but communion phrasing was deliberately ambiguous (blending Catholic transubstantiation with Protestant commemoration), and churches retained crucifixes, candles, and clerical vestments (surplices).</li><li><strong>Challenge:</strong> Strict Catholics viewed any break with Rome as heresy and refused to attend church (becoming recusants who paid fines), while zealous Puritans viewed candles, music, and vestments as \"popish rags\" and idols that must be purged. Elizabeth's settlement was a political triumph for stability, but left lingering religious divisions that erupted into plots.</li></ol>",
-          "channel": "The History Teacher"
+          "channel": "The History Teacher",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -3371,7 +3375,9 @@ export default {
           "teacher_guidance": "Official BBC Select extract from 'Elizabeth I's Secret Agents', showing how spymaster Sir Francis Walsingham used cipher-breakers, double agents, and surveillance to defend the 1559 Religious Settlement against Catholic plots. Recommended Watch Window: 00:00–02:41 • Lesson Phase: Plenary / Threat & Survival.",
           "viewing_task": "<ol><li><strong>[00:30] Recall:</strong> Who ran Elizabeth I's intelligence network to uncover Catholic assassination plots against the Protestant throne?</li><li><strong>[01:20] Explain:</strong> Explain why Elizabeth's 'Middle Way' (1559) increasingly relied on surveillance and secret agents after 1570.</li><li><strong>[02:10] Challenge:</strong> Does the growth of Walsingham's spy state suggest Elizabeth's Religious Settlement was secure, or constantly under threat?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Sir Francis Walsingham, Elizabeth's Principal Secretary and spymaster.</li><li><strong>Explain:</strong> Once the Pope excommunicated Elizabeth in 1570 and seminary priests and plotters rallied around Mary, Queen of Scots, intercepting coded letters became vital to prevent regicide and Spanish invasion.</li><li><strong>Challenge:</strong> Most ordinary English parishioners conformed outwardly to the Settlement, yet foreign-backed Catholic conspiracies (Ridolfi, Throckmorton, Babington) forced the Tudor state to build Europe's most sophisticated intelligence network to survive.</li></ol>",
-          "channel": "BBC Select"
+          "channel": "BBC Select",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "era",
@@ -5291,7 +5297,9 @@ export default {
           "teacher_guidance": "Fast-paced animated summary of Philip II's grand \"Enterprise of England\": 130 warships, 30,000 men, the crescent formation, fireships at Calais, and the Protestant Wind. Recommended Watch Window: 00:00–02:01 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated battle summary.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> What was Philip II of Spain's tactical plan for the Armada, and which Spanish general's veteran army in the Netherlands was the fleet supposed to transport across the English Channel?</li><li><strong>[01:30] Hinge Question:</strong> Why did the English deployment of eight burning fireships off Calais on the night of 7 August 1588 break the Spanish defensive crescent formation without sinking a single ship?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The Duke of Parma's 30,000 veteran Spanish soldiers (the Army of Flanders).</li><li><strong>Hinge Question:</strong> The Armada relied on an impregnable crescent formation. Seeing burning fireships packed with pitch and gunpowder drifting toward them on the tide, Spanish captains panicked, cut their anchor cables, and scattered into the dark sea. Without anchors, they could not regroup or dock to pick up Parma's waiting army.</li></ol>",
-          "channel": "History Vids"
+          "channel": "History Vids",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -5933,7 +5941,9 @@ export default {
           "viewing_task": "Explain how the artist uses the two background windows and the globe to turn the defeat of the Spanish Armada into royal propaganda.",
           "model_answer": "The sunlit left window shows calm English victory while the stormy right window shows Spanish ships wrecked by gales, portraying God’s favour as Elizabeth’s hand rests on the Americas to claim global imperial power.",
           "publish_at": "2026-12-06T18:00:00Z",
-          "channel": "The History Revision Hub"
+          "channel": "The History Revision Hub",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ]
     },
@@ -6233,15 +6243,15 @@ export default {
             "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
             "author": "Leveller Women Petitioners of London",
             "date": "May 1649",
-            "question_badge": "Perspective & Voice",
-            "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
-            "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+            "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
             "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
             "teacher_notes": {
-              "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
               "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
             },
-            "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
             "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
             "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
             "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
@@ -6255,15 +6265,15 @@ export default {
               "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
               "author": "Leveller Women Petitioners of London",
               "date": "May 1649",
-              "question_badge": "Perspective & Voice",
-              "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
-              "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+              "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
               "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
               "teacher_notes": {
-                "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+                "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
                 "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
               },
-              "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+              "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
               "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
               "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
               "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
@@ -6430,15 +6440,15 @@ export default {
           "caption": "Printed petition presented to the House of Commons in May 1649 by hundreds of Leveller women demanding the release of imprisoned leaders and asserting women’s equal share in English liberties.",
           "author": "Leveller Women Petitioners of London",
           "date": "May 1649",
-          "question_badge": "Perspective & Voice",
-          "question": "How did Leveller women use the upheaval of 1649 to claim equal political rights with men?",
-          "model_answer": "They argued that because women were created equal in the eyes of God and lived under the same English laws, Parliament had no right to dismiss their petitions or deny them the liberties won in the Petition of Right. It is one of the earliest printed demands for women’s civic equality in British history.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why do the petitioners pair 'creation in the image of God' with 'the Petition of Right' when protesting that MPs treat them as 'so despicable in your eyes', and what limits how far this May 1649 petition speaks for all Englishwomen?",
+          "model_answer": "The petitioners appealed to both 'the image of God' and 'the Petition of Right' so MPs could not dismiss their demand for 'a proportionable share in the freedoms of this commonwealth' as unwomanly rebellion without contradicting Parliament's own religious and legal principles. While this printed address reliably records the bold civic claims of organised London Leveller women in May 1649, it was written to win over a sceptical House of Commons and cannot show how widely women outside the capital shared their views.",
           "context": "When Parliament arrested male Leveller leaders in spring 1649, hundreds of working and middling women marched to Westminster with petitions. Told by MPs to go home and \"wash their dishes\", the women replied with this bold printed declaration of political rights.",
           "teacher_notes": {
-            "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+            "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
             "hinge_question": "Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?"
           },
-          "source_context": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers.",
+          "source_context": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
           "content": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
           "text": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as to be thought unworthy to petition or represent our grievances to this honorable House. Have we not an equal interest with the men of this nation in those liberties and securities contained in the Petition of Right?”",
           "citation": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library Thomason Tracts 669. f. 14 (27); EEBO (Public Domain)."
@@ -6489,7 +6499,7 @@ export default {
         "source_context": {
           "Source A": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
           "Source B": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
-          "Source C": "Directly contrasts with Rainsborough’s \"poorest he\" in Source A, showing pupils how women pushed Civil War radicalism even further than male Levellers. **Class Discussion:** Why did male MPs who had just executed a king for tyranny still tell women petitioners in 1649 to go home and stay out of politics?",
+          "Source C": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
           "Source D": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
           "Source E": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
         },
@@ -7047,7 +7057,9 @@ export default {
           "teacher_guidance": "Fast-paced animated summary exploring the clash between Charles I's belief in the Divine Right of Kings, 11 Years' Tyranny, Ship Money, William Laud's prayer book, and the attempt to arrest the Five Members. Recommended Watch Window: 00:00–04:00 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated constitutional summary.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> What medieval tax on coastal ports did Charles I unlawfully impose on inland English towns during his \"Eleven Years' Tyranny\" without parliamentary consent?</li><li><strong>[03:15] Hinge Question:</strong> Why did Charles I's attempt to arrest Five Members of Parliament inside the House of Commons in January 1642 make armed civil war unavoidable?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Ship Money.</li><li><strong>Hinge Question:</strong> Entering the Commons chamber with 400 armed soldiers violated parliamentary privilege and centuries of constitutional tradition. When Speaker William Lenthall famously replied that he had \"neither eyes to see nor tongue to speak in this place, but as the House is pleased to direct me\", Charles recognised he had lost London, fled the capital, and raised his royal standard at Nottingham.</li></ol>",
-          "channel": "English Heritage"
+          "channel": "English Heritage",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -8919,7 +8931,9 @@ export default {
           "teacher_guidance": "Concise constitutional explainer highlighting the enduring legacy of the 1689 Bill of Rights: parliamentary free speech, regular elections, taxation by consent, and the prohibition of cruel and unusual punishment. Recommended Watch Window: 00:00–02:06 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible legal-historical summary.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What Dutch Prince and his English wife were offered the English crown in 1689 on condition that they accept the Declaration of Rights?</li><li><strong>[01:30] Hinge Question:</strong> How did the 1689 Bill of Rights permanently end the threat of absolute royal monarchy in England, establishing a constitutional monarchy?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> William of Orange and Mary II (daughter of the deposed James II).</li><li><strong>Hinge Question:</strong> The Bill of Rights established that monarchs could no longer suspend laws, raise taxes, or maintain a standing peacetime army without parliamentary consent, ensuring that elected MPs held supreme legislative authority over the Crown.</li></ol>",
-          "channel": "Untold History"
+          "channel": "Untold History",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "youtube",

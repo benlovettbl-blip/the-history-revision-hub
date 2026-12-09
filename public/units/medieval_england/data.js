@@ -862,12 +862,12 @@ export default {
               "date": "1066",
               "content": "Then came Harold king of the English upon them unawares beyond the bridge, and they joined battle together, and fought very stubbornly long into the day. There was Harald king of Norway slain, and Earl Tostig, and numberless men with them... The English had possession of the field of slaughter, and the king gave peace to Olaf the king of Norway’s son, and their bishop, and all those who were left in the ships.",
               "question_badge": "MILITARY SACRIFICE & TACTICAL ATTRITION",
-              "question": "What does Source C reveal about both the scale of Harold Godwinson's victory at Stamford Bridge and the heavy toll it inflicted on his army?",
-              "model_answer": "Source C describes a stubborn, day-long battle that utterly destroyed Harald Hardrada's 300-ship invasion force. However, winning this total victory exhausted Harold's veteran housecarls and required a punishing 190-mile forced march just days before William landed in Sussex.",
+              "question": "Using the chronicler's phrases 'fought very stubbornly long into the day' and 'the field of slaughter', how can we infer that Harold's total victory at Stamford Bridge also weakened his army before Hastings?",
+              "model_answer": "Although the English surprised the Norse army, killed Harald Hardrada and Earl Tostig, and spared only those left in the ships, the phrase 'fought very stubbornly long into the day' shows the battle was bitterly contested. Winning possession of 'the field of slaughter' cost Harold many veteran housecarls right before he had to force-march south to face William in Sussex.",
               "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
               "teacher_notes": {
                 "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
-                "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
+                "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south."
               },
               "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
               "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
@@ -886,12 +886,12 @@ export default {
             "date": "1066",
             "content": "Then came Harold king of the English upon them unawares beyond the bridge, and they joined battle together, and fought very stubbornly long into the day. There was Harald king of Norway slain, and Earl Tostig, and numberless men with them... The English had possession of the field of slaughter, and the king gave peace to Olaf the king of Norway’s son, and their bishop, and all those who were left in the ships.",
             "question_badge": "MILITARY SACRIFICE & TACTICAL ATTRITION",
-            "question": "What does Source C reveal about both the scale of Harold Godwinson's victory at Stamford Bridge and the heavy toll it inflicted on his army?",
-            "model_answer": "Source C describes a stubborn, day-long battle that utterly destroyed Harald Hardrada's 300-ship invasion force. However, winning this total victory exhausted Harold's veteran housecarls and required a punishing 190-mile forced march just days before William landed in Sussex.",
+            "question": "Using the chronicler's phrases 'fought very stubbornly long into the day' and 'the field of slaughter', how can we infer that Harold's total victory at Stamford Bridge also weakened his army before Hastings?",
+            "model_answer": "Although the English surprised the Norse army, killed Harald Hardrada and Earl Tostig, and spared only those left in the ships, the phrase 'fought very stubbornly long into the day' shows the battle was bitterly contested. Winning possession of 'the field of slaughter' cost Harold many veteran housecarls right before he had to force-march south to face William in Sussex.",
             "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
             "teacher_notes": {
               "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
-              "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
+              "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south."
             },
             "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
             "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
@@ -1114,12 +1114,12 @@ export default {
               "author": "Anglo-Saxon embroiderers commissioned by Bishop Odo of Bayeux",
               "date": "c. 1070s",
               "question_badge": "DECISIVE TURNING POINT",
-              "question": "What does Source E reveal about the turning point that transformed a brutal deadlock into decisive Norman victory?",
-              "model_answer": "Source E depicts Harold being struck and hacked down, labelled 'HAROLD REX INTERFECTUS EST'. Once the king was killed, Anglo-Saxon command and control collapsed completely; the fyrd levies fled into the dusk, leaving only the devoted royal housecarls to die defending Harold's standard.",
+              "question": "How do the Latin inscription ('HAROLD REX INTERFECTVS EST') and the two figures beneath it — one pulling an arrow from his eye and another struck down by a mounted knight — help explain why English resistance collapsed at Hastings?",
+              "model_answer": "The inscription 'HAROLD REX INTERFECTVS EST' ('King Harold is slain') highlights the king's death beside two dramatic scenes of fatal wounds: an arrow to the eye and a Norman cavalry sword blow. Because Anglo-Saxon command depended on the king's presence, his fall shattered the shield wall's morale, causing the fyrd levies to flee while only his royal housecarls fought on to the end.",
               "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
               "teacher_notes": {
                 "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
-                "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
+                "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory."
               },
               "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
               "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe"
@@ -1136,12 +1136,12 @@ export default {
             "author": "Anglo-Saxon embroiderers commissioned by Bishop Odo of Bayeux",
             "date": "c. 1070s",
             "question_badge": "DECISIVE TURNING POINT",
-            "question": "What does Source E reveal about the turning point that transformed a brutal deadlock into decisive Norman victory?",
-            "model_answer": "Source E depicts Harold being struck and hacked down, labelled 'HAROLD REX INTERFECTUS EST'. Once the king was killed, Anglo-Saxon command and control collapsed completely; the fyrd levies fled into the dusk, leaving only the devoted royal housecarls to die defending Harold's standard.",
+            "question": "How do the Latin inscription ('HAROLD REX INTERFECTVS EST') and the two figures beneath it — one pulling an arrow from his eye and another struck down by a mounted knight — help explain why English resistance collapsed at Hastings?",
+            "model_answer": "The inscription 'HAROLD REX INTERFECTVS EST' ('King Harold is slain') highlights the king's death beside two dramatic scenes of fatal wounds: an arrow to the eye and a Norman cavalry sword blow. Because Anglo-Saxon command depended on the king's presence, his fall shattered the shield wall's morale, causing the fyrd levies to flee while only his royal housecarls fought on to the end.",
             "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
             "teacher_notes": {
               "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
-              "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
+              "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory."
             },
             "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
             "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe"
@@ -1607,7 +1607,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–01:16 | Lesson Phase: Lesson Hook | Tone Alert: Fast animated breakdown of the pivotal turning points on Senlac Hill.",
           "viewing_task": "[00:30] Quick Check: What tactical feint did Norman cavalry execute to lure Anglo-Saxon shield walls down Senlac Hill?\n[01:00] Hinge Question: Was William's victory primarily due to Norman tactical genius or Anglo-Saxon physical exhaustion after Stamford Bridge?",
           "model_answer": "Quick Check: A feigned retreat, pretending to panic and flee so Saxons broke their defensive wall in pursuit.\nHinge Question: While the feigned retreat was decisive, Harold's army was critically depleted and exhausted after marching 250 miles south immediately following the brutal Battle of Stamford Bridge.",
-          "channel": "English Heritage"
+          "channel": "English Heritage",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "id": "zigjVCFzZ38",
@@ -1631,7 +1633,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–05:00 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Dramatic representations of Harold Godwinson, William of Normandy, Harald Hardrada, and Edgar the Aetheling.",
           "viewing_task": "[01:40] Cinematic Discussion Focus: How does the dramatisation contrast the claims and personal motivations of Harold Godwinson, William of Normandy, and the Viking king Harald Hardrada?",
           "model_answer": "Cinematic Discussion Focus: The dramatisation visually contrasts Godwinson's popular Saxon coronation with William's legalistic invocation of a holy relic oath and Hardrada's warrior ambition, showing how conflicting medieval succession customs produced unavoidable total war.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "id": "m9NdbxQWdJ8",
@@ -1710,8 +1714,8 @@ export default {
           "date": "1066",
           "content": "Then came Harold king of the English upon them unawares beyond the bridge, and they joined battle together, and fought very stubbornly long into the day. There was Harald king of Norway slain, and Earl Tostig, and numberless men with them... The English had possession of the field of slaughter, and the king gave peace to Olaf the king of Norway’s son, and their bishop, and all those who were left in the ships.",
           "question_badge": "MILITARY SACRIFICE & TACTICAL ATTRITION",
-          "question": "What does Source C reveal about both the scale of Harold Godwinson's victory at Stamford Bridge and the heavy toll it inflicted on his army?",
-          "model_answer": "Source C describes a stubborn, day-long battle that utterly destroyed Harald Hardrada's 300-ship invasion force. However, winning this total victory exhausted Harold's veteran housecarls and required a punishing 190-mile forced march just days before William landed in Sussex.",
+          "question": "Using the chronicler's phrases 'fought very stubbornly long into the day' and 'the field of slaughter', how can we infer that Harold's total victory at Stamford Bridge also weakened his army before Hastings?",
+          "model_answer": "Although the English surprised the Norse army, killed Harald Hardrada and Earl Tostig, and spared only those left in the ships, the phrase 'fought very stubbornly long into the day' shows the battle was bitterly contested. Winning possession of 'the field of slaughter' cost Harold many veteran housecarls right before he had to force-march south to face William in Sussex.",
           "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
           "teacher_notes": {
             "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
@@ -1753,8 +1757,8 @@ export default {
           "author": "Anglo-Saxon embroiderers commissioned by Bishop Odo of Bayeux",
           "date": "c. 1070s",
           "question_badge": "DECISIVE TURNING POINT",
-          "question": "What does Source E reveal about the turning point that transformed a brutal deadlock into decisive Norman victory?",
-          "model_answer": "Source E depicts Harold being struck and hacked down, labelled 'HAROLD REX INTERFECTUS EST'. Once the king was killed, Anglo-Saxon command and control collapsed completely; the fyrd levies fled into the dusk, leaving only the devoted royal housecarls to die defending Harold's standard.",
+          "question": "How do the Latin inscription ('HAROLD REX INTERFECTVS EST') and the two figures beneath it — one pulling an arrow from his eye and another struck down by a mounted knight — help explain why English resistance collapsed at Hastings?",
+          "model_answer": "The inscription 'HAROLD REX INTERFECTVS EST' ('King Harold is slain') highlights the king's death beside two dramatic scenes of fatal wounds: an arrow to the eye and a Norman cavalry sword blow. Because Anglo-Saxon command depended on the king's presence, his fall shattered the shield wall's morale, causing the fyrd levies to flee while only his royal housecarls fought on to the end.",
           "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
           "teacher_notes": {
             "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
@@ -2740,20 +2744,21 @@ export default {
               "title": "Source B: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
               "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
               "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-              "caption": "Folio from the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636, f. 60r), chronicling the starvation and total devastation of Yorkshire in the winter of 1069–1070.",
+              "caption": "Opening folio (f. 1r) of the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), beginning with an illuminated 'B' ('Brittene igland...') and bearing Archbishop William Laud's 1638 ownership inscription at the foot.",
               "author": "Anglo-Saxon monastic scribe at Peterborough Abbey",
               "date": "c. 1121",
               "question_badge": "SYSTEMATIC ATROCITY & FEUDAL TERROR",
-              "question": "What does the Peterborough Chronicle reveal about the devastating human impact of William's Harrying of the North?",
-              "model_answer": "The chronicler records that William ordered crops burned, livestock slaughtered, and farming tools smashed, intentionally creating an artificial famine. Over 100,000 people died of cold and starvation, leaving vast swaths of Yorkshire designated as 'waste' (waste) in Domesday seventeen years later.",
+              "question": "From the chronicler's complaint that William let his lands 'on the hardest terms' and 'took no notice' when rich and poor protested, how can we tell that Norman rule relied on financial pressure and fear as well as castles?",
+              "model_answer": "The chronicler shows that William combined physical intimidation — building castles and 'sorely oppressing' ordinary people — with ruthless taxation, letting reeves extort money from the poor. Because he ignored complaints from both 'rich' and 'poor', subjects learned they had to obey the king's will completely just to keep their lands, goods, or lives.",
               "context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
               "teacher_notes": {
                 "hinge_question": "Did William view the Harrying of the North as military necessity or personal vengeance?",
-                "source_context": "In the winter of 1069–1070, William ravaged Yorkshire, causing over 100,000 starvation deaths. **Hinge Question:** Did William view the Harrying of the North as military necessity or personal vengeance?"
+                "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths."
               },
-              "source_context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
+              "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
               "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
-              "studio_voice_label": "The Peterborough Chronicle on th…"
+              "studio_voice_label": "The Peterborough Chronicle on th…",
+              "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
@@ -2949,18 +2954,19 @@ export default {
               "src": "/images/medieval_england/source_b_great_domesday_book.jpg",
               "image": "/images/medieval_england/source_b_great_domesday_book.jpg",
               "title": "Source D: Great Domesday Book Folio: Survey of the King's Manors (1086)",
-              "caption": "Folio from Great Domesday (The National Archives E 31/2/2), recording landholders, woodland, plough teams, mills, and tax liabilities across the conquered shires.",
+              "caption": "18th-century printed record-type transcript of Great Domesday Book (Surrey entries for Croydon and Cheam, originally The National Archives E 31/2/2), listing Archbishop Lanfranc's hides, ploughs, villeins, church, mill, woodland, and 'T.R.E.' vs 'Modo' tax values.",
               "author": "Royal Commissioners and Scribes of William the Conqueror",
               "date": "1086",
               "question_badge": "ADMINISTRATIVE SURVEILLANCE & REVENUE",
-              "question": "How did the Great Domesday Book complete the conquest and control of England through bureaucracy rather than military violence?",
-              "model_answer": "Domesday established absolute legal inventory of all taxable wealth, landownership, and feudal obligations. By officially recording that all English soil was held directly or indirectly from the King, it legally dispossessed the Saxon aristocracy and cemented Norman feudal mastery.",
+              "question": "Looking at the repeated comparisons between 'T.R.E.' (King Edward's time) and 'Modo' (1086), along with the exact counts of ploughs, villagers, mills, and woodland on Archbishop Lanfranc's estates, how did Domesday cement Norman control?",
+              "model_answer": "By recording every asset — from 48 villeins, a mill worth 5 shillings, and woodland for 200 pigs at Croydon to rising valuations like 12 pounds 'T.R.E.' jumping to 27 pounds 'Modo' — royal clerks left no taxable resource uncounted. Listing Archbishop Lanfranc as tenant-in-chief also proved on paper that English land now belonged to Norman lords held directly from the king.",
               "context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record.",
               "teacher_notes": {
                 "hinge_question": "Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
-                "source_context": "Compiled in 1086, Domesday gave William complete administrative control over English wealth. **Hinge Question:** Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?"
+                "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire."
               },
-              "source_context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record."
+              "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
+              "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
@@ -3160,9 +3166,9 @@ export default {
         ],
         "source_context": {
           "Source A": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?",
-          "Source B": "In the winter of 1069–1070, William ravaged Yorkshire, causing over 100,000 starvation deaths. **Hinge Question:** Did William view the Harrying of the North as military necessity or personal vengeance?",
+          "Source B": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
           "Source C": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
-          "Source D": "Compiled in 1086, Domesday gave William complete administrative control over English wealth. **Hinge Question:** Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
+          "Source D": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
           "Source E": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
         },
         "delivery_plan": {
@@ -3527,7 +3533,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–01:55 | Lesson Phase: Lesson Hook | Tone Alert: Visual breakdown of motte-and-bailey fortifications and stone keeps.",
           "viewing_task": "[00:45] Quick Check: Why could a wooden motte-and-bailey castle be constructed by Norman troops in just a few days?\n[01:30] Hinge Question: Were Norman castles built primarily to defend England from foreign invaders or to terrorise and control the hostile English population?",
           "model_answer": "Quick Check: They utilized local earthworks (ditches and mounds) and prefabricated timber palisades that required no stone quarrying.\nHinge Question: Their primary purpose was internal colonial control: small Norman garrisons controlled hostile towns and countryside, crushing local English rebellions.",
-          "channel": "English Heritage"
+          "channel": "English Heritage",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "KGDu-_vi8sg",
@@ -3563,7 +3571,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–06:15 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Examines the original parchment manuscript at The National Archives.",
           "viewing_task": "[01:45] Recall: Why did the English people compare the 1086 survey to the Day of Judgement ('Domesday')?\n[03:30] Explain: How did Norman royal commissioners cross-examine sworn local juries in every shire to uncover hidden wealth?\n[05:45] Challenge: What does the Domesday Book reveal about the almost total destruction of the Anglo-Saxon ruling aristocracy by 1086?",
           "model_answer": "Recall: Because its royal tax decisions were absolute and unappealable, just like God's final judgement at the end of the world.\nExplain: Commissioners summoned the Norman lord, the Saxon bailiff, the priest, and six villagers under oath to testify on the land's value in 1066 versus 1086.\nChallenge: It revealed that fewer than 5% of English land remained in the hands of native Anglo-Saxon landowners; an entire ruling class of 4,000 thegns had been dispossessed and replaced by roughly 200 Norman barons.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "era",
@@ -3607,20 +3617,21 @@ export default {
           "title": "Source B: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
           "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
           "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
-          "caption": "Folio from the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636, f. 60r), chronicling the starvation and total devastation of Yorkshire in the winter of 1069–1070.",
+          "caption": "Opening folio (f. 1r) of the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), beginning with an illuminated 'B' ('Brittene igland...') and bearing Archbishop William Laud's 1638 ownership inscription at the foot.",
           "author": "Anglo-Saxon monastic scribe at Peterborough Abbey",
           "date": "c. 1121",
           "question_badge": "SYSTEMATIC ATROCITY & FEUDAL TERROR",
-          "question": "What does the Peterborough Chronicle reveal about the devastating human impact of William's Harrying of the North?",
-          "model_answer": "The chronicler records that William ordered crops burned, livestock slaughtered, and farming tools smashed, intentionally creating an artificial famine. Over 100,000 people died of cold and starvation, leaving vast swaths of Yorkshire designated as 'waste' (waste) in Domesday seventeen years later.",
+          "question": "From the chronicler's complaint that William let his lands 'on the hardest terms' and 'took no notice' when rich and poor protested, how can we tell that Norman rule relied on financial pressure and fear as well as castles?",
+          "model_answer": "The chronicler shows that William combined physical intimidation — building castles and 'sorely oppressing' ordinary people — with ruthless taxation, letting reeves extort money from the poor. Because he ignored complaints from both 'rich' and 'poor', subjects learned they had to obey the king's will completely just to keep their lands, goods, or lives.",
           "context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
           "teacher_notes": {
             "hinge_question": "Did William view the Harrying of the North as military necessity or personal vengeance?",
-            "source_context": "In the winter of 1069–1070, William ravaged Yorkshire, causing over 100,000 starvation deaths. **Hinge Question:** Did William view the Harrying of the North as military necessity or personal vengeance?"
+            "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths."
           },
-          "source_context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
+          "source_context": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
           "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
-          "studio_voice_label": "The Peterborough Chronicle on th…"
+          "studio_voice_label": "The Peterborough Chronicle on th…",
+          "image_alt": "Illuminated manuscript folio 1r of the Peterborough Chronicle with a green-and-red initial B, Old English script, and a 1638 Latin ownership note by Archbishop William Laud"
         },
         {
           "id": "medieval_england_l2_src_c",
@@ -3650,18 +3661,19 @@ export default {
           "src": "/images/medieval_england/source_b_great_domesday_book.jpg",
           "image": "/images/medieval_england/source_b_great_domesday_book.jpg",
           "title": "Source D: Great Domesday Book Folio: Survey of the King's Manors (1086)",
-          "caption": "Folio from Great Domesday (The National Archives E 31/2/2), recording landholders, woodland, plough teams, mills, and tax liabilities across the conquered shires.",
+          "caption": "18th-century printed record-type transcript of Great Domesday Book (Surrey entries for Croydon and Cheam, originally The National Archives E 31/2/2), listing Archbishop Lanfranc's hides, ploughs, villeins, church, mill, woodland, and 'T.R.E.' vs 'Modo' tax values.",
           "author": "Royal Commissioners and Scribes of William the Conqueror",
           "date": "1086",
           "question_badge": "ADMINISTRATIVE SURVEILLANCE & REVENUE",
-          "question": "How did the Great Domesday Book complete the conquest and control of England through bureaucracy rather than military violence?",
-          "model_answer": "Domesday established absolute legal inventory of all taxable wealth, landownership, and feudal obligations. By officially recording that all English soil was held directly or indirectly from the King, it legally dispossessed the Saxon aristocracy and cemented Norman feudal mastery.",
+          "question": "Looking at the repeated comparisons between 'T.R.E.' (King Edward's time) and 'Modo' (1086), along with the exact counts of ploughs, villagers, mills, and woodland on Archbishop Lanfranc's estates, how did Domesday cement Norman control?",
+          "model_answer": "By recording every asset — from 48 villeins, a mill worth 5 shillings, and woodland for 200 pigs at Croydon to rising valuations like 12 pounds 'T.R.E.' jumping to 27 pounds 'Modo' — royal clerks left no taxable resource uncounted. Listing Archbishop Lanfranc as tenant-in-chief also proved on paper that English land now belonged to Norman lords held directly from the king.",
           "context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record.",
           "teacher_notes": {
             "hinge_question": "Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
-            "source_context": "Compiled in 1086, Domesday gave William complete administrative control over English wealth. **Hinge Question:** Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?"
+            "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire."
           },
-          "source_context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record."
+          "source_context": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
+          "image_alt": "Printed record-type transcript of Great Domesday Book Surrey entries for Croydon ('CROINDENE') and Cheam ('CEIHAM') held by Archbishop Lanfranc, showing Latin abbreviations and Roman numerals"
         },
         {
           "id": "medieval_england_l2_src_e",
@@ -5319,7 +5331,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:15–04:00 | Lesson Phase: Lesson Hook | Tone Alert: Gripping chronicle of the fateful confrontation in Canterbury Cathedral on 29 December 1170.",
           "viewing_task": "[01:00] Quick Check: What fateful outburst by King Henry II prompted four Norman knights to ride to Canterbury?\n[03:15] Hinge Question: Was Becket's murder the result of a deliberate royal assassination order or hot-headed knights misinterpreting an angry king?",
           "model_answer": "Quick Check: 'Will no one rid me of this turbulent priest?' (or 'What miserable drones have I nourished in my court...').\nHinge Question: While Henry was notoriously prone to volcanic rages, his words were likely an expression of extreme frustration rather than an explicit order for murder, which brought international outrage and papal condemnation upon him.",
-          "channel": "History Hub"
+          "channel": "History Hub",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "id": "GtYb038Q7DY",
@@ -5331,7 +5345,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:20–03:50 | Lesson Phase: Constitutional Clash | Tone Alert: Explores the Constitutions of Clarendon and the 'Benefit of Clergy'.",
           "viewing_task": "[01:10] Recall: What was the 'Benefit of Clergy', and why did Henry II believe it created a two-tier justice system?\n[02:30] Explain: Why did Henry II appoint his loyal chancellor Thomas Becket as Archbishop of Canterbury in 1162?\n[03:40] Challenge: Why did Becket undergo a dramatic transformation from worldly royal chancellor to ascetic defender of papal supremacy?",
           "model_answer": "Recall: Anyone in holy orders accused of serious crimes (including murder and rape) was tried in lenient Church courts that could not impose the death penalty.\nExplain: Henry believed his closest drinking companion and royal administrator would easily subordinate the English Church to the Crown's royal law.\nChallenge: Upon consecrated ordination, Becket took his religious oath with absolute seriousness, believing his higher loyalty was to Jesus Christ and the Pope in Rome rather than an earthly monarch.",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "era",
@@ -7098,7 +7114,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–03:33 | Lesson Phase: Lesson Hook | Tone Alert: Narrated by Terry Jones; engaging animated overview of the 1215 charter.",
           "viewing_task": "[01:00] Quick Check: Where did King John meet the rebellious barons in June 1215 to seal Magna Carta?\n[02:30] Hinge Question: Was Magna Carta a noble declaration of universal human freedom or a selfish protection pact for wealthy feudal barons?",
           "model_answer": "Quick Check: Runnymede on the River Thames near Windsor.\nHinge Question: Originally, it was primarily a baronial peace treaty protecting aristocratic land, inheritances, and feudal privileges; however, Clauses 39 and 40 established the universal principle that no free man could be imprisoned without lawful trial.",
-          "channel": "British Library"
+          "channel": "British Library",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "id": "wWKTy1NlxZE",
@@ -7111,18 +7129,6 @@ export default {
           "viewing_task": "[01:30] Recall: Why did King John lose Normandy ('John Lackland' / 'Softsword') to King Philip Augustus of France in 1204?\n[03:45] Explain: How did John's extortionate 'scutage' taxes and mistreatment of baronial hostages provoke armed rebellion?\n[06:00] Challenge: What is the enduring constitutional significance of Clause 39 ('No free man shall be seized or imprisoned... except by the lawful judgement of his equals')?",
           "model_answer": "Recall: Military miscalculations, financial weakness, and the capture of Château Gaillard led to the loss of ancestral Norman lands.\nExplain: John demanded exorbitant scutage (shield money) to fund failed French campaigns, seized estates, and imprisoned relatives of barons who failed to pay.\nChallenge: Clause 39 established the bedrock of constitutional democracy: the monarch is subject to the rule of law, and the state cannot arbitrarily detain citizens without due process.",
           "channel": "BBC Bitesize for Teachers"
-        },
-        {
-          "id": "js_Kab5C2xI",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=js_Kab5C2xI",
-          "title": "The Legacy of Magna Carta & The Rule of Law | UK Parliamentary Archives",
-          "duration": "3 mins 53 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 00:00–03:53 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Traces the influence of Magna Carta on the English Civil War, the US Constitution, and the Universal Declaration of Human Rights.",
-          "viewing_task": "[00:58] Recall: What happened within months of Runnymede when Pope Innocent III annulled Magna Carta at King John's request?\n[01:56] Explain: How did the regency of the child king Henry III re-issue Magna Carta to save the Plantagenet dynasty?\n[02:54] Challenge: How did 17th-century parliamentarians like Sir Edward Coke transform a medieval feudal charter into the foundation of parliamentary sovereignty?",
-          "model_answer": "Recall: The First Barons' War erupted; barons invited Prince Louis of France to invade England and claim the throne.\nExplain: William Marshal reissued a modified charter in Henry III's name, reconciling the rebel barons and preserving the Crown.\nChallenge: Coke used Magna Carta to challenge King Charles I's divine right in the 1628 Petition of Right, establishing that Parliament and the law were superior to the King's personal will.",
-          "channel": "History Hub"
         },
         {
           "type": "era",
@@ -8957,7 +8963,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–03:02 | Lesson Phase: Lesson Hook | Tone Alert: Fast-paced explainer covering symptoms (buboes), arrival via fleas on rats, and mortality.",
           "viewing_task": "[01:00] Quick Check: What percentage of the English population died during the 1348–1349 Black Death?\n[02:15] Hinge Question: Why did the Black Death inadvertently give surviving medieval peasants unprecedented economic bargaining power?",
           "model_answer": "Quick Check: Between 30% and 50% of the entire population (an estimated 1.5 to 2 million people).\nHinge Question: The massive shortage of labour meant crops were rotting in fields; surviving serfs could demand higher cash wages and threaten to move to rival lords' estates if refused.",
-          "channel": "The Home Ed Portal"
+          "channel": "The Home Ed Portal",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "id": "WsML7hiTnsY",
@@ -8969,7 +8977,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:20–05:00 | Lesson Phase: Causal Breakdown | Tone Alert: Rigorous analysis of the Poll Tax, John Ball's sermons, and Wat Tyler.",
           "viewing_task": "[01:15] Recall: What was the 1351 Statute of Labourers, and why did it infuriate English peasants?\n[02:40] Explain: What was John Ball's radical message: 'When Adam delved and Eve span, who was then the gentleman?'\n[04:20] Challenge: How did the 14-year-old King Richard II trick and betray the rebels at Smithfield after Wat Tyler was murdered?",
           "model_answer": "Recall: A royal law capping wages at pre-plague levels and ordering serfs who demanded higher pay to be branded with the letter 'F' for falseness.\nExplain: Ball preached that God created all humans equal; hereditary aristocracy and serfdom were artificial human oppressions that should be abolished.\nChallenge: Richard promised to be their leader and grant their charters of freedom; once the rebels dispersed, he rescinded all promises, hung over 1,500 leaders, and declared: 'Serfs you were, and serfs you shall remain.'",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "id": "YhsPPBGtquo",

@@ -1038,4 +1038,47 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'riley_phillips_layers_of_inference',
+    author: 'Claire Riley & Rob Phillips',
+    affiliation: 'The Historical Association (Teaching History)',
+    category: 'Primary Source Enquiry',
+    categoryBadge: 'badge-teal',
+    title: 'Layers of Inference & Initial Stimulus Material in Primary Source Enquiry',
+    subtitle:
+      'Moving Pupils from Artefact Observation to Historical Deduction Before Formal Exam Stems',
+    overview:
+      'Throwing raw GCSE utility stems ("How useful is Source A...") or textbook recall questions inside an initial lesson narrative pushes pupils into mechanical formula-filling before they have truly observed the primary artefact. Grounded in Claire Riley’s Layers of Inference (1999) and Rob Phillips’ Initial Stimulus Material (2001), Layer 3 source drawers anchor pupils first inside literal visual or textual clues, then step outward into historical deduction, provenance awareness, and whole-class debate—leaving timed exam-board drilling strictly to the dedicated Exam Practice tab.',
+    analysisHeading: 'Why Exam Stems & Disguised Recall Fail During Narrative Enquiry',
+    analysisText:
+      'Repeating "How useful is Source A..." across every lesson drawer trains pupils to recite generic limitations ("it might be biased") without interrogating what the artefact or extract actually reveals. Equally, KS2 and KS3 prompts that mention a visual feature as decoration before immediately testing narrative recall ("Look at the three bands on the Rosetta Stone — how did Champollion crack hieroglyphs in 1822?") waste the evidential puzzle of the source itself.',
+    evidenceHeading: 'Disciplinary Pedagogy & Evidential Thinking',
+    evidenceText:
+      'Riley (1999) demonstrated that framing a source inside concentric rings—(1) what I can see or read directly, (2) what I can infer from those clues, and (3) what questions the source leaves unanswered or requires provenance checks to resolve—builds durable evidential reasoning across Key Stages. Phillips (2001) established that intriguing, puzzle-led Initial Stimulus Material sparks curiosity and spoken historical reasoning before pupils tackle formal written judgement.',
+    applicationHeading: 'Departmental & Platform Implementation',
+    implementation: [
+      '3-Ring Inference Ladder Inside Layer 3 Drawers: Each rotated primary source (Sources A–E secondary; Sources A–C KS2) pairs an observable detail (printed bond terms, dress, script band, or verbatim phrase) with a non-obvious historical deduction and a concise 1–2 sentence model answer.',
+      'Strict Separation of Narrative Enquiry from Timed Exam Stems: Formal exam wording ("How useful...", "Give two things you can infer...", "How could you follow up...") lives exclusively in the Exam Practice tab, while 1 of 5 GCSE Layer 3 sources preserves plain-English AO3 provenance scrutiny (plus Edexcel Paper 1 provenance_clue support).',
+      'Eyes-First Visual Verification & KS2 Detective Translation: Every visual plate is physically inspected before question authoring, and KS2 units use standard disciplinary badges translated automatically into child-friendly Detective English ("What Can We Work Out?", "Can We Trust This Clue?").',
+      'Complementary Class Discussion Prompts: Every source pairs its pupil enquiry question with a distinct teacher-led Class Discussion prompt pushing one rung outward into consequence, contradiction, or historical judgement with zero repetition.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      'Project the primary artefact or read the verbatim extract aloud before opening the answer drawer, asking pairs to point to one specific visual or verbal clue first.',
+      'Use the teal Historical Analysis drawer for curiosity-led deduction during teaching; transition to the Exam Practice tab only once substantive context is secure.',
+      'Follow the 1–2 sentence model answer with the Lesson Guidance Class Discussion prompt to shift the room from single-source decoding to wider causal judgement.',
+    ],
+    citations: [
+      'Riley, C. (1999). "Evidential understanding, period knowledge and the development of literacy: a practical approach to \'layers of inference\' for Key Stage 3", Teaching History, 97, pp. 6–12.',
+      'Phillips, R. (2001). "Making history curious: using Initial Stimulus Material (ISM) to promote enquiry, thinking and literacy", Teaching History, 105, pp. 19–24.',
+      'Counsell, C. (2000). "Historical knowledge and historical skill: A distracting dichotomy". In J. Arthur & R. Phillips (Eds.), Issues in History Teaching (pp. 54–71). Routledge.',
+    ],
+    links: [
+      {
+        title: 'Historical Association: Teaching History Journal',
+        url: 'https://www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+        displayText: 'www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+      },
+    ],
+  },
 ];

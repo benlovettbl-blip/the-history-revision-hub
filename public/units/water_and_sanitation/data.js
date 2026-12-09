@@ -1274,7 +1274,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:20–04:00 | Lesson Phase: Lesson Hook | Tone Alert: Explores gravity flow, inverted siphons, and Roman hydraulic engineering.",
           "viewing_task": "[01:00] Quick Check: How did Roman engineers use a slight, continuous downward gradient (1:200 to 1:1000) to transport millions of gallons of mountain water across miles into cities?\n[03:15] Hinge Question: Were Roman aqueducts built primarily to safeguard public health, or as political prestige projects to showcase imperial wealth and pacify citizens with luxuries?",
           "model_answer": "Quick Check: They used gravity: water flowed continuously downhill along sealed stone channels and arched bridges from mountain springs.\nHinge Question: While fresh water promoted cleanliness, the primary driver was imperial prestige and civic contentment: most water supplied lavish public fountains, emperor's palaces, and heated bathhouses to keep populations compliant ('bread and circuses').",
-          "channel": "Grand Structures"
+          "channel": "Grand Structures",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "id": "5XgyIg5QKgE",
@@ -1286,7 +1288,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:30–04:50 | Lesson Phase: Infrastructure Analysis | Tone Alert: Explores the Great Sewer of ancient Rome and communal multiseat latrines.",
           "viewing_task": "[01:15] Recall: What was the original purpose of the Cloaca Maxima in ancient Rome (draining local marshland between hills)?\n[02:45] Explain: How did Roman communal latrines operate, and what hygiene hazards were caused by the shared sponge on a stick ('tersorium')?\n[04:10] Challenge: Despite aqueducts and sewers, why does modern palaeopathology reveal high rates of whipworm and gut parasites among Roman urban populations?",
           "model_answer": "Recall: Constructed around 600 BC, it was originally an open drainage canal to drain marshy ground between the Palatine and Capitoline Hills before being vaulted over with stone.\nExplain: Citizens sat side-by-side on stone benches with running water beneath; however, cleaning themselves with a communal sponge rinsed in shared salt water rapidly spread intestinal parasites.\nChallenge: Warm, stagnant water in public baths was infrequently changed and lacked chemical disinfection, serving as breeding grounds for bacterial infections and parasitic worms.",
-          "channel": "See U in History / Mythology"
+          "channel": "See U in History / Mythology",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "id": "klnMloYjHmg",
@@ -2822,24 +2826,25 @@ export default {
               "type": "visual",
               "src": "/images/plague_toggenburg_bible_bed.jpg",
               "image": "/images/plague_toggenburg_bible_bed.jpg",
-              "title": "Source D: Toggenburg Bible Illumination: Lancing a Plague Bubo (1411)",
-              "caption": "Medieval miniature painting showing a physician using a metal lancet to cut open an inflamed bubo on a patient's neck, surrounded by attending attendants (Toggenburg Bible, Kupferstichkabinett Berlin).",
+              "title": "Source D: Toggenburg Bible Illumination: Plague Sufferers Covered in Boils (1411)",
+              "caption": "Medieval manuscript miniature from the Toggenburg Bible (1411, Kupferstichkabinett Berlin) showing two bedridden sufferers covered in circular plague boils while a standing figure in the background shields his face from a dark swarm falling from above.",
               "author": "German Illuminated Manuscript Master",
               "date": "1411",
-              "question_badge": "MEDIEVAL SURGERY & HUMORAL BELIEF",
-              "question": "What does Source D show about how medieval physicians tried to treat plague victims?",
-              "model_answer": "Source D shows a doctor using a scalpel to slice open a swollen bubo on a sick woman's neck while she lies in bed. This tells us medieval healers believed releasing poisoned blood and pus would rebalance the body's humours, having no understanding of flea-borne bacteria.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look closely at the two bedridden figures covered in round boils and the standing man shielding his face from the falling dark cloud in Source D. Why should a historian be cautious when using this 1411 biblical illustration as evidence of how medieval physicians treated plague victims?",
+              "model_answer": "While the circular sores painted across the two sufferers reflect real physical symptoms of plague, the miniature actually illustrates a biblical pestilence rather than a medieval hospital or clinic. Because it depicts no doctor, medicine, or surgery, it reveals medieval fear of divine punishment rather than practical medical treatment.",
               "context": "Medieval medical theory believed the body contained four humours. When the Black Death struck, doctors attempted bloodletting and lancing buboes to let out the corrupted humour, often speeding up blood poisoning.",
               "teacher_notes": {
                 "hinge_question": "Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
-                "source_context": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
+                "source_context": "Medieval medical theory believed the body contained four humours.",
                 "provenance_breakdown": {
                   "author": "Manuscript illuminator creating religious and medical scenes.",
                   "audience": "Wealthy noble patrons and church scholars.",
                   "motive": "Illustrating medical responses to biblical plagues and contemporary pestilence."
                 }
               },
-              "source_context": "Medieval medical theory believed the body contained four humours."
+              "source_context": "Medieval medical theory believed the body contained four humours.",
+              "image_alt": "1411 medieval illuminated manuscript miniature showing a woman and a bearded man lying on blue-checked pillows covered in round skin boils, while a bearded man in a striped cloak stands behind them shielding his face from a falling dark cloud."
             }
           ],
           "source": {
@@ -2848,24 +2853,25 @@ export default {
             "type": "visual",
             "src": "/images/plague_toggenburg_bible_bed.jpg",
             "image": "/images/plague_toggenburg_bible_bed.jpg",
-            "title": "Source D: Toggenburg Bible Illumination: Lancing a Plague Bubo (1411)",
-            "caption": "Medieval miniature painting showing a physician using a metal lancet to cut open an inflamed bubo on a patient's neck, surrounded by attending attendants (Toggenburg Bible, Kupferstichkabinett Berlin).",
+            "title": "Source D: Toggenburg Bible Illumination: Plague Sufferers Covered in Boils (1411)",
+            "caption": "Medieval manuscript miniature from the Toggenburg Bible (1411, Kupferstichkabinett Berlin) showing two bedridden sufferers covered in circular plague boils while a standing figure in the background shields his face from a dark swarm falling from above.",
             "author": "German Illuminated Manuscript Master",
             "date": "1411",
-            "question_badge": "MEDIEVAL SURGERY & HUMORAL BELIEF",
-            "question": "What does Source D show about how medieval physicians tried to treat plague victims?",
-            "model_answer": "Source D shows a doctor using a scalpel to slice open a swollen bubo on a sick woman's neck while she lies in bed. This tells us medieval healers believed releasing poisoned blood and pus would rebalance the body's humours, having no understanding of flea-borne bacteria.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Look closely at the two bedridden figures covered in round boils and the standing man shielding his face from the falling dark cloud in Source D. Why should a historian be cautious when using this 1411 biblical illustration as evidence of how medieval physicians treated plague victims?",
+            "model_answer": "While the circular sores painted across the two sufferers reflect real physical symptoms of plague, the miniature actually illustrates a biblical pestilence rather than a medieval hospital or clinic. Because it depicts no doctor, medicine, or surgery, it reveals medieval fear of divine punishment rather than practical medical treatment.",
             "context": "Medieval medical theory believed the body contained four humours. When the Black Death struck, doctors attempted bloodletting and lancing buboes to let out the corrupted humour, often speeding up blood poisoning.",
             "teacher_notes": {
               "hinge_question": "Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
-              "source_context": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
+              "source_context": "Medieval medical theory believed the body contained four humours.",
               "provenance_breakdown": {
                 "author": "Manuscript illuminator creating religious and medical scenes.",
                 "audience": "Wealthy noble patrons and church scholars.",
                 "motive": "Illustrating medical responses to biblical plagues and contemporary pestilence."
               }
             },
-            "source_context": "Medieval medical theory believed the body contained four humours."
+            "source_context": "Medieval medical theory believed the body contained four humours.",
+            "image_alt": "1411 medieval illuminated manuscript miniature showing a woman and a bearded man lying on blue-checked pillows covered in round skin boils, while a bearded man in a striped cloak stands behind them shielding his face from a falling dark cloud."
           },
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In summer 1348, merchant ships carried the terrifying Black Death epidemic into English ports. Caused by the bacterium <em>Yersinia pestis</em> carried on flea-infested black rats, the plague killed up to half of Britain’s people in eighteen months.</p><p class=\"prose-p\">Knowing nothing of microscopic germs, medieval doctors blamed angry stars, God’s anger, and miasma theory. They believed poisonous, foul-smelling air spread plague through town streets. Desperate councils lit bonfires, enforced forty-day ship quarantines, and dug deep plague pits at Smithfield.</p>"
         },
@@ -3141,7 +3147,9 @@ export default {
           "teacher_guidance": "Engaging animated Simple History study of medieval gong farmers—night-soil workers legally restricted to working after curfew to dig out overflowing urban cesspits—and how borough councils tried (and struggled) to police street waste. Recommended Watch Window: 00:00–04:59 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> What was a medieval 'gong farmer' paid to dig out, and why were they only allowed to work at night?</li><li><strong>[02:15] Explain:</strong> Explain two dangers gong farmers faced from asphyxiating gases and collapsing cesspits—and why they were paid relatively high wages despite low status.</li><li><strong>[03:50] Challenge:</strong> Does the existence of paid gong farmers and town fines prove medieval people cared about cleanliness, or show why medieval infrastructure failed?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> They emptied human waste from household privies and stone-lined cesspits, working strictly at night (often 9 p.m. to 5 a.m.) to spare townspeople the foul smell and miasma.</li><li><strong>Explain:</strong> Workers risked suffocating on toxic methane/ammonia fumes or drowning if rotten floorboards collapsed (like Richard the Raker in 1326), so boroughs had to pay high wages to attract workers.</li><li><strong>Challenge:</strong> It proves medieval townspeople disliked filth and passed laws to manage waste, but without Roman-style pressurized sewers, porous cesspits still leaked sewage straight into nearby drinking wells.</li></ol>",
-          "channel": "Simple History"
+          "channel": "Simple History",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "id": "nVJV8iEAm88",
@@ -3165,7 +3173,9 @@ export default {
           "teacher_guidance": "Recommended Watch Window: 00:00–06:33 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Rigorous documentary examining contemporary primary chronicles and archaeology.",
           "viewing_task": "[01:38] Recall: What symptoms characterised bubonic plague (painful buboes in armpits and groin) and pneumonic plague?\n[03:16] Explain: How did the medieval Church interpret the Black Death as divine punishment for sinful mankind, leading to flagellant processions?\n[04:54] Challenge: How did the complete failure of both Galenic herbal medicine and Church prayer to stop the plague begin to undermine blind medieval faith in traditional authorities?",
           "model_answer": "Recall: High fever, vomiting, agonizing black swellings (buboes), followed by internal bleeding and dark blotches beneath the skin.\nExplain: Priests preached that human sin had brought God's righteous wrath; brotherhoods of flagellants whipped themselves with iron-tipped cords to appease God's anger.\nChallenge: Because holy priests died at the same horrifying rate as ordinary sinners, and doctors reciting Galen were useless, educated people began to question whether ancient authorities held all the answers, sowing early seeds of scientific inquiry.",
-          "channel": "timelinesTV"
+          "channel": "timelinesTV",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "era",
@@ -3797,13 +3807,13 @@ export default {
           "type": "visual",
           "src": "/images/plague_toggenburg_bible_bed.jpg",
           "image": "/images/plague_toggenburg_bible_bed.jpg",
-          "title": "Source D: Toggenburg Bible Illumination: Lancing a Plague Bubo (1411)",
-          "caption": "Medieval miniature painting showing a physician using a metal lancet to cut open an inflamed bubo on a patient's neck, surrounded by attending attendants (Toggenburg Bible, Kupferstichkabinett Berlin).",
+          "title": "Source D: Toggenburg Bible Illumination: Plague Sufferers Covered in Boils (1411)",
+          "caption": "Medieval manuscript miniature from the Toggenburg Bible (1411, Kupferstichkabinett Berlin) showing two bedridden sufferers covered in circular plague boils while a standing figure in the background shields his face from a dark swarm falling from above.",
           "author": "German Illuminated Manuscript Master",
           "date": "1411",
-          "question_badge": "MEDIEVAL SURGERY & HUMORAL BELIEF",
-          "question": "What does Source D show about how medieval physicians tried to treat plague victims?",
-          "model_answer": "Source D shows a doctor using a scalpel to slice open a swollen bubo on a sick woman's neck while she lies in bed. This tells us medieval healers believed releasing poisoned blood and pus would rebalance the body's humours, having no understanding of flea-borne bacteria.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the two bedridden figures covered in round boils and the standing man shielding his face from the falling dark cloud in Source D. Why should a historian be cautious when using this 1411 biblical illustration as evidence of how medieval physicians treated plague victims?",
+          "model_answer": "While the circular sores painted across the two sufferers reflect real physical symptoms of plague, the miniature actually illustrates a biblical pestilence rather than a medieval hospital or clinic. Because it depicts no doctor, medicine, or surgery, it reveals medieval fear of divine punishment rather than practical medical treatment.",
           "context": "Medieval medical theory believed the body contained four humours. When the Black Death struck, doctors attempted bloodletting and lancing buboes to let out the corrupted humour, often speeding up blood poisoning.",
           "teacher_notes": {
             "hinge_question": "Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
@@ -3814,7 +3824,8 @@ export default {
               "motive": "Illustrating medical responses to biblical plagues and contemporary pestilence."
             }
           },
-          "source_context": "Medieval medical theory believed the body contained four humours."
+          "source_context": "Medieval medical theory believed the body contained four humours.",
+          "image_alt": "1411 medieval illuminated manuscript miniature showing a woman and a bearded man lying on blue-checked pillows covered in round skin boils, while a bearded man in a striped cloak stands behind them shielding his face from a falling dark cloud."
         },
         {
           "id": "water_l2_src_e",
@@ -4554,19 +4565,20 @@ export default {
             "author": "Sir John Harington, Courtier & Author",
             "date": "1596",
             "question_badge": "TUDOR MECHANICAL ENGINEERING",
-            "question": "What does Source B show about how Sir John Harington's water closet operated?",
-            "model_answer": "Source B shows an overhead cistern supplying water to a pan with a handle that lifted a brass valve, allowing waste to flush into a vault below. This shows that flush toilets were invented in Elizabethan England, though only royalty could afford the plumbing.",
+            "question": "Examine the itemised parts list and usage notes beside the diagrams in Source B, including the '30 shillings eight pence' cost and the instruction to empty it 'at noone and at night'. What can you infer about both the ingenuity of Harington's design and why it failed to transform everyday sanitation in Elizabethan England?",
+            "model_answer": "The overhead cistern, brass sluice, and instruction to leave half a foot of fresh water in the bowl show sophisticated mechanical ingenuity for sealing away foul odours. However, a 30-shilling price tag—roughly a labourer's monthly wage—and reliance on a private waste vault below meant only wealthy households like Queen Elizabeth I's could afford or maintain it.",
             "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
             "teacher_notes": {
               "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-              "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
+              "source_context": "Harington described his water closet in a satirical pamphlet.",
               "provenance_breakdown": {
                 "author": "Sir John Harington, Elizabethan courtier and inventor.",
                 "audience": "Educated Elizabethan nobility and court society.",
                 "motive": "Promoting his mechanical water closet invention while satirizing court politics."
               }
             },
-            "source_context": "Harington described his water closet in a satirical pamphlet."
+            "source_context": "Harington described his water closet in a satirical pamphlet.",
+            "image_alt": "Double-page 1596 woodcut schematic from Sir John Harington's The Metamorphosis of Ajax showing exploded component parts with itemised prices on the left and the assembled flushing water closet with overhead cistern, brass sluice valve, and waste vault on the right."
           },
           "sources": [
             {
@@ -4580,19 +4592,20 @@ export default {
               "author": "Sir John Harington, Courtier & Author",
               "date": "1596",
               "question_badge": "TUDOR MECHANICAL ENGINEERING",
-              "question": "What does Source B show about how Sir John Harington's water closet operated?",
-              "model_answer": "Source B shows an overhead cistern supplying water to a pan with a handle that lifted a brass valve, allowing waste to flush into a vault below. This shows that flush toilets were invented in Elizabethan England, though only royalty could afford the plumbing.",
+              "question": "Examine the itemised parts list and usage notes beside the diagrams in Source B, including the '30 shillings eight pence' cost and the instruction to empty it 'at noone and at night'. What can you infer about both the ingenuity of Harington's design and why it failed to transform everyday sanitation in Elizabethan England?",
+              "model_answer": "The overhead cistern, brass sluice, and instruction to leave half a foot of fresh water in the bowl show sophisticated mechanical ingenuity for sealing away foul odours. However, a 30-shilling price tag—roughly a labourer's monthly wage—and reliance on a private waste vault below meant only wealthy households like Queen Elizabeth I's could afford or maintain it.",
               "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
               "teacher_notes": {
                 "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-                "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
+                "source_context": "Harington described his water closet in a satirical pamphlet.",
                 "provenance_breakdown": {
                   "author": "Sir John Harington, Elizabethan courtier and inventor.",
                   "audience": "Educated Elizabethan nobility and court society.",
                   "motive": "Promoting his mechanical water closet invention while satirizing court politics."
                 }
               },
-              "source_context": "Harington described his water closet in a satirical pamphlet."
+              "source_context": "Harington described his water closet in a satirical pamphlet.",
+              "image_alt": "Double-page 1596 woodcut schematic from Sir John Harington's The Metamorphosis of Ajax showing exploded component parts with itemised prices on the left and the assembled flushing water closet with overhead cistern, brass sluice valve, and waste vault on the right."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside Richmond Palace in 1596, Queen Elizabeth I inspected a clever machine built by her witty godson, courtier Sir John Harington. Harington described the gadget in his satirical book <em>The Metamorphosis of Ajax</em>. Opening a brass valve released water from an overhead tank, making it the world’s first mechanical flush toilet.</p><p class=\"prose-p\">Although Elizabeth kept a working model at Richmond Palace, Harington’s \"Ajax\" toilet failed to change Tudor life. Without pressurised water mains or street sewers, ordinary families still emptied chamber pots for two more centuries.</p>"
@@ -4975,7 +4988,9 @@ export default {
           "teacher_guidance": "Explains how Queen Elizabeth I's godson Sir John Harington invented the 'Ajax' valve-flush water closet at Kelston in 1596—and why a brilliant mechanical invention failed to transform Early Modern towns without mains water pipes or underground sewers. Recommended Watch Window: 00:00–02:26 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[00:35] Recall:</strong> Who invented the 'Ajax' flushable water closet in 1596, and which monarch had one installed at Richmond Palace?</li><li><strong>[01:20] Explain:</strong> Explain how Harington's cistern-and-valve mechanism flushed waste out of the pan.</li><li><strong>[01:55] Challenge:</strong> Why couldn't Harington's 1596 flush toilet improve public health for ordinary families in Stuart London?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Sir John Harington invented the 'Ajax' in 1596, installing one for his godmother, Queen Elizabeth I, at Richmond Palace.</li><li><strong>Explain:</strong> Pulling a handle opened a brass valve at the bottom of the pan while releasing stored water from an overhead cistern to wash waste away.</li><li><strong>Challenge:</strong> An isolated invention cannot work without public infrastructure: Early Modern towns lacked piped mains water pressure and underground sewers, so most households continued using chamber pots and cesspits.</li></ol>",
-          "channel": "Human Progress"
+          "channel": "Human Progress",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -4987,7 +5002,9 @@ export default {
           "teacher_guidance": "Animated study of overcrowded, timber-framed 17th-century London streets during the 1665 Great Plague, showing overflowing kennels, rat-infested rubbish heaps, and Mayor Lawrence's civic Plague Orders (watchmen, red crosses, dead-carts, and street fires). Recommended Watch Window: 00:00–03:01 • Lesson Phase: Core Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[00:40] Recall:</strong> Why had Early Modern London become far more overcrowded and filthy by 1665 than medieval towns?</li><li><strong>[01:35] Explain:</strong> Explain two civic emergency rules enforced by London authorities during the 1665 Great Plague to try to stop the epidemic spreading.</li><li><strong>[02:25] Challenge:</strong> Why did burning coal fires in the streets and killing stray dogs and cats fail to stop the 1665 Plague?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Rapid population growth crammed hundreds of thousands of people into narrow, unsewered timber tenements where chamber pots and butcher waste piled up in open street gutters ('kennels').</li><li><strong>Explain:</strong> Infected houses were locked in 40-day quarantine guarded by watchmen with a painted red cross, nightly dead-carts buried victims in mass plague pits, and public gatherings were banned.</li><li><strong>Challenge:</strong> Driven by belief in miasma (bad air), Londoners burned tar barrels and slaughtered 40,000 dogs and 200,000 cats—unwittingly killing the very predators that hunted the flea-carrying black rats spreading Yersinia pestis.</li></ol>",
-          "channel": "Simple History"
+          "channel": "Simple History",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "quick_quiz": [
@@ -5562,8 +5579,8 @@ export default {
           "author": "Sir John Harington, Courtier & Author",
           "date": "1596",
           "question_badge": "TUDOR MECHANICAL ENGINEERING",
-          "question": "What does Source B show about how Sir John Harington's water closet operated?",
-          "model_answer": "Source B shows an overhead cistern supplying water to a pan with a handle that lifted a brass valve, allowing waste to flush into a vault below. This shows that flush toilets were invented in Elizabethan England, though only royalty could afford the plumbing.",
+          "question": "Examine the itemised parts list and usage notes beside the diagrams in Source B, including the '30 shillings eight pence' cost and the instruction to empty it 'at noone and at night'. What can you infer about both the ingenuity of Harington's design and why it failed to transform everyday sanitation in Elizabethan England?",
+          "model_answer": "The overhead cistern, brass sluice, and instruction to leave half a foot of fresh water in the bowl show sophisticated mechanical ingenuity for sealing away foul odours. However, a 30-shilling price tag—roughly a labourer's monthly wage—and reliance on a private waste vault below meant only wealthy households like Queen Elizabeth I's could afford or maintain it.",
           "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
           "teacher_notes": {
             "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
@@ -5574,7 +5591,8 @@ export default {
               "motive": "Promoting his mechanical water closet invention while satirizing court politics."
             }
           },
-          "source_context": "Harington described his water closet in a satirical pamphlet."
+          "source_context": "Harington described his water closet in a satirical pamphlet.",
+          "image_alt": "Double-page 1596 woodcut schematic from Sir John Harington's The Metamorphosis of Ajax showing exploded component parts with itemised prices on the left and the assembled flushing water closet with overhead cistern, brass sluice valve, and waste vault on the right."
         },
         {
           "id": "water_l3_src_c",
@@ -6202,7 +6220,9 @@ export default {
           "teacher_guidance": "Examines how the boiling summer of 1858 overwhelmed London with raw sewage stench, threatening Parliament and compelling politicians to fund civil engineering. Recommended Watch Window: 00:00–04:45 | Lesson Phase: Starter Hook & Problem Definition. Tone Alert: Engaging historical narrative examining how municipal stench forced political action.",
           "viewing_task": "[01:10] Recall: What environmental and weather conditions in the summer of 1858 caused the 'Great Stink' of London?\n[02:40] Explain: Why did the stench of the River Thames directly motivate Parliament to pass legislation and grant funding to Joseph Bazalgette?\n[04:15] Challenge: How did prevailing belief in the miasma theory of disease actually accelerate sanitary reform, even though the scientific theory itself was wrong?",
           "model_answer": "Recall: An unprecedented heatwave dried up the Thames, causing millions of gallons of raw human excrement and industrial waste to rot in the mudflats under baking sun.\nExplain: Parliament sat directly beside the Thames at Westminster; the stench was so overwhelming that curtains were soaked in chloride of lime and MPs were forced to flee committee rooms, directly compelling politicians to fund Bazalgette's underground sewer scheme.\nChallenge: Victorians believed bad smells (miasma) directly transmitted fatal diseases like cholera; therefore, eliminating foul odours by building underground sewers inadvertently eliminated the real water-borne pathogen (Vibrio cholerae).",
-          "channel": "Institution of Civil Engineers"
+          "channel": "Institution of Civil Engineers",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "id": "mQFSUfVBPw8",
@@ -6262,29 +6282,33 @@ export default {
           "date": "1832",
           "text": "\"The houses of the working classes are built in narrow, unpaved courts, surrounded by heaps of refuse and stagnant filth. Cellar dwellings, dark, damp, and unventilated, are crowded with entire families sleeping on damp straw laid upon the bare earth. Single privies are shared by scores of households, overflowing continuously into the gutters. In such a poisoned atmosphere, contagious fevers find perpetual nourishment, and the human constitution is rapidly undermined before middle age.\"",
           "source_context": "Published in Kay-Shuttleworth’s groundbreaking investigation, The Moral and Physical Condition of the Working Classes in Manchester (1832). Investigating Manchester cotton districts during the 1832 cholera outbreak, Kay-Shuttleworth was among the first physicians to demonstrate that unregulated boomtown construction and overflowing privies condemned industrial workers to chronic disease.",
-          "model_answer": "Source A reveals that rapid urban growth created lethal overcrowding and squalor, where entire families lived in unventilated cellars on bare earth. With scores of people sharing a single overflowing privy, raw sewage contaminated living spaces and directly fostered epidemic disease.",
+          "model_answer": "The overflowing shared privies and damp earth-floor cellars show that rapid industrial urbanisation overwhelmed basic drainage, leaving working-class families surrounded by raw sewage. At the same time, blaming a 'poisoned atmosphere' reveals that even reforming physicians in 1832 still blamed miasma—foul-smelling air—rather than waterborne bacteria.",
           "context": "Published in Kay-Shuttleworth’s groundbreaking investigation, The Moral and Physical Condition of the Working Classes in Manchester (1832). Investigating Manchester cotton districts during the 1832 cholera outbreak, Kay-Shuttleworth was among the first physicians to demonstrate that unregulated boomtown construction and overflowing privies condemned industrial workers to chronic disease.",
           "teacher_notes": {
             "hinge_question": "Why were speculative landlords permitted to construct unventilated back-to-backs and cellars without any legal sanitary regulations before 1848?"
           },
-          "question": "What does Source A reveal about the living conditions and lack of sanitary infrastructure in rapidly growing industrial boomtowns?",
+          "question": "Look closely at Kay-Shuttleworth's description of 'Single privies... overflowing continuously' alongside his phrase 'poisoned atmosphere' in Source A. What can you infer from this 1832 report about both the reality of industrial slum life and what early Victorian doctors still misunderstood about disease?",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_4_sSOURCEA.mp3",
-          "studio_voice_label": "Dr James Phillips Kay-Shuttlewor…"
+          "studio_voice_label": "Dr James Phillips Kay-Shuttlewor…",
+          "question_badge": "Source Inference"
         },
         {
           "id": "water_l4_src_b",
           "letter": "Source B",
           "type": "visual",
           "title": "Source B: 'A Court for King Cholera' by John Leech (Punch Magazine, September 1852)",
-          "caption": "A Court for King Cholera (Punch, 1852). Satirical political cartoon showing personified pestilence, open cesspools, and poverty in an urban court.",
+          "caption": "A Court for King Cholera (John Leech, Punch, 1852). Satirical engraving showing an overcrowded slum court with a refuse heap, scavenging residents, children playing in street filth, lodging signs, and a man carrying a small coffin.",
           "image": "/images/court_for_king_cholera.png",
-          "source_context": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an unpaved slum court dominated by a coffin merchant, a child playing on a dungheap, and raw sewage seeping from broken privies.",
-          "model_answer": "The cartoonist is arguing that neglected slum courts filled with overflowing cesspools and raw sewage are direct breeding grounds for cholera. By personifying cholera as a king ruling over squalor, Punch criticized landlords and local councils for tolerating filthy conditions that invited preventable death.",
+          "source_context": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an overcrowded slum court with lodging-house signs, a woman scavenging beside a child doing a handstand on a refuse heap, children sitting in street filth, and a man carrying a small coffin past the crowd.",
+          "model_answer": "Leech argues that overcrowded lodging houses and uncollected heaps of filth turned urban courts into lethal breeding grounds for cholera, symbolised by the small coffin carried past playing children. By titling the scene 'A Court for King Cholera', Punch criticised landlords and authorities who tolerated squalor that invited preventable death.",
           "context": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an unpaved slum court dominated by a coffin merchant, a child playing on a dungheap, and raw sewage seeping from broken privies.",
           "teacher_notes": {
-            "hinge_question": "Did mid-Victorian cartoonists like Leech believe cholera was spread by bad smells (miasma) or by contaminated water?"
+            "hinge_question": "Did mid-Victorian cartoonists like Leech believe cholera was spread by bad smells (miasma) or by contaminated water?",
+            "source_context": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an overcrowded slum court with lodging-house signs, a woman scavenging beside a child doing a handstand on a refuse heap, children sitting in street filth, and a man carrying a small coffin past the crowd."
           },
-          "question": "What is the cartoonist's main message in Source B regarding the relationship between urban squalor and the spread of epidemic disease?"
+          "question": "What is the cartoonist's main message in Source B regarding the relationship between urban squalor and the spread of epidemic disease?",
+          "image_alt": "1852 Punch satirical engraving titled A COURT FOR KING CHOLERA showing an overcrowded slum court with hanging laundry, lodging house signs, a child doing a handstand on a rubbish heap beside a scavenging woman, children playing in street filth, and a man carrying a small coffin on his shoulder.",
+          "question_badge": "Author’s Purpose"
         },
         {
           "id": "water_l4_src_c",
@@ -6303,7 +6327,9 @@ export default {
           },
           "question": "How did Edwin Chadwick use evidence in Source C to challenge traditional Victorian beliefs about poverty and public health?",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_4_sSOURCEC.mp3",
-          "studio_voice_label": "Edwin Chadwick's 'Report on the…"
+          "studio_voice_label": "Edwin Chadwick's 'Report on the…",
+          "image_alt": "Printed 1842 title page of Edwin Chadwick's Report on the Sanitary Condition of the Labouring Population of Great Britain, presented to both Houses of Parliament by Command of Her Majesty in July 1842.",
+          "question_badge": "Historical Significance"
         },
         {
           "id": "water_l4_src_d",
@@ -6330,18 +6356,20 @@ export default {
           "id": "water_l4_src_e",
           "letter": "Source E",
           "type": "visual",
-          "title": "Source E: Construction of the Low-Level Intercepting Sewer (The Illustrated London News, 1862)",
+          "title": "Source E: Twin Outfall Sewer Tunnels at Wick Lane, Old Ford (The Illustrated London News, 1859)",
           "caption": "Source E: \"Main Drainage of the Metropolis — Sectional View of the Tunnels from Wick Lane, Near Old Ford, Bow\" (The Illustrated London News, 1859, Wellcome Collection V0020257), showing navvies and bricklayers constructing Sir Joseph Bazalgette’s brick intercepting sewers.",
           "image": "/images/ks3_was/was_l4_s4_bazalgette_wick_lane_sewers_1859.jpg",
-          "source_context": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames.",
-          "model_answer": "Source E shows the immense industrial scale and precision of Victorian civil engineering, with teams of skilled bricklayers constructing massive egg-shaped tunnels using waterproof Portland cement. The curved profile allowed water to flow rapidly even at low volumes, preventing sludge buildup and ensuring self-cleansing drainage.",
+          "source_context": "Published in The Illustrated London News in 1859 during the construction of Sir Joseph Bazalgette's 82-mile intercepting sewer network. Navvies excavated deep trenches across London to build vast brick outfall tunnels—shown here on timber arch frames at Wick Lane, Bow—that used natural gravity gradients to carry sewage away from the Thames.",
+          "model_answer": "The engraving accurately records the immense scale of Bazalgette's brick engineering, showing how twin semicircular arches were constructed over heavy timber centring frames and scaffolding. However, because it was drawn for a respectable Victorian weekly, it presents an orderly, sunlit scene led by top-hatted gentlemen while hiding the mud, foul stench, and deadly trench collapses faced by labourers.",
           "context": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames.",
           "src": "/images/ks3_was/was_l4_s4_bazalgette_wick_lane_sewers_1859.jpg",
           "image_alt": "1859 Illustrated London News wood engraving titled MAIN DRAINAGE OF THE METROPOLIS — SECTIONAL VIEW OF THE TUNNELS FROM WICK LANE, NEAR OLD FORD, BOW showing bricklayers and navvies on timber scaffolding building twin arched brick intercepting sewer tunnels",
           "teacher_notes": {
-            "hinge_question": "Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?"
+            "hinge_question": "Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?",
+            "source_context": "Published in The Illustrated London News in 1859 during the construction of Sir Joseph Bazalgette's 82-mile intercepting sewer network. Navvies excavated deep trenches across London to build vast brick outfall tunnels—shown here on timber arch frames at Wick Lane, Bow—that used natural gravity gradients to carry sewage away from the Thames."
           },
-          "question": "What does Source E demonstrate about the scale, engineering techniques, and materials used in Bazalgette’s sewer revolution?"
+          "question": "Study the twin brick arches, wooden centring frames, tidy bricklayers, and top-hatted supervisors in Source E. What makes this 1859 newspaper engraving valuable evidence of Bazalgette's construction methods, and why might it offer a limited impression of the real working conditions endured by sewer navvies?",
+          "question_badge": "Reliability & Provenance"
         }
       ],
       "tasks": [
@@ -7916,7 +7944,9 @@ export default {
           "teacher_guidance": "Visual journalism exploring how John Snow created his landmark spot map connecting household cholera deaths to the Broad Street water pump. Recommended Watch Window: 00:30–05:45 • Lesson Phase: Disciplinary Spatial Analysis & Data Visualisation. Tone Alert: Dynamic visual analysis connecting 19th-century cartography to modern contact tracing.",
           "viewing_task": "[01:20] Recall: What visual symbol did John Snow draw on his street map to represent each cholera death in a household?\n[02:50] Explain: How did Snow explain the two critical statistical anomalies: the nearby workhouse with few deaths and the Broad Street brewery with zero deaths?\n[04:30] Challenge: How did John Snow's spot map invent the modern medical discipline of spatial epidemiology?",
           "model_answer": "Recall: Thick black bar lines stacked outside each street address.\nExplain: The Poland Street Workhouse had its own private well so inmates drank untainted water; the brewery workers drank free malt liquor (beer) brewed from boiled water, protecting them completely from pump contamination.\nChallenge: Snow proved that tracking the geographical distribution of disease cases relative to environmental factors could pinpoint the exact causal mechanism of an epidemic before a pathogen was visible under a microscope.",
-          "channel": "Vox"
+          "channel": "Vox",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "id": "TLpzHHbFrHY",
@@ -7940,7 +7970,9 @@ export default {
           "teacher_guidance": "Clear synthesis examining the transition from permissive legislation (1848) to mandatory statutory intervention (1875). Recommended Watch Window: 00:00–03:20 • Lesson Phase: Statutory Synthesis & Laissez-Faire Shift. Tone Alert: Focused historical review of state intervention.",
           "viewing_task": "[00:45] Recall: What was the defining difference between the 1848 Public Health Act (permissive) and the 1875 Public Health Act (compulsory)?\n[01:40] Explain: What mandatory duties were local town councils legally required to fulfill under the terms of the 1875 Act?\n[02:45] Challenge: Why did the British government abandon its long-standing ideology of 'laissez-faire' (leave alone) by the 1870s?",
           "model_answer": "Recall: The 1848 Act gave councils permission to set up health boards if they chose; the 1875 Act made public health measures legally compulsory nationwide.\nExplain: Councils had to appoint medical officers of health, provide clean water, collect refuse, inspect abattoirs, pave and light streets, and regulate sewage disposal.\nChallenge: The extension of the vote to urban working-class men in the 1867 Reform Act forced political parties to appeal to working voters by promising social reform, combined with Pasteur's scientific proof of Germ Theory in 1861.",
-          "channel": "GCSEHistoryChannel"
+          "channel": "GCSEHistoryChannel",
+          "block_index": 5,
+          "moment": "After Block 5"
         }
       ],
       "sources": [
@@ -7969,8 +8001,8 @@ export default {
           "id": "water_l5_src_a",
           "letter": "Source A",
           "type": "visual",
-          "title": "Source B: Dr John Snow's 1854 Cholera Spot Map of Soho (Broad Street Area)",
-          "caption": "Source B: Dr John Snow’s landmark 1854 Soho cholera spot map (lithographed by C. F. Cheffins for On the Mode of Communication of Cholera, 1855, Wellcome Collection), showing fatal cholera cases (black bars) clustering tightly around the Broad Street water pump.",
+          "title": "Source A: Dr John Snow's 1854 Cholera Spot Map of Soho (Broad Street Area)",
+          "caption": "Source A: Dr John Snow’s landmark 1854 Soho cholera spot map (lithographed by C. F. Cheffins for On the Mode of Communication of Cholera, 1855, Wellcome Collection), showing fatal cholera cases (black bars) clustering tightly around the Broad Street water pump.",
           "image": "/images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg",
           "source_context": "Drawn by Dr John Snow and lithographed by C.F. Cheffins for the second edition of Snow’s treatise On the Mode of Communication of Cholera (1855). Snow plotted 616 deaths across Soho, marking each address with stacked black lines indicating individual fatalities.",
           "model_answer": "Source A clearly indicates that the Broad Street pump was the epicentre of the outbreak, as the thick clusters of black bars are densely concentrated directly on Broad Street and thin out rapidly as distance from that specific pump increases. This cartographic evidence demonstrates that residents using the Broad Street pump were exposed to a common, localised source of infection.",
@@ -7980,7 +8012,8 @@ export default {
           "teacher_notes": {
             "hinge_question": "Why did Snow use a geographical spot map rather than a conventional statistical table to present his findings to the Board of Health?"
           },
-          "question": "What can you infer from the distribution of black bars on Source A regarding the cause and source of the 1854 Soho cholera outbreak?"
+          "question": "What can you infer from the distribution of black bars on Source A regarding the cause and source of the 1854 Soho cholera outbreak?",
+          "question_badge": "Cause & Consequence"
         },
         {
           "id": "water_l5_src_c",
@@ -7998,22 +8031,25 @@ export default {
           },
           "question": "What does Source C prove about the physical mechanism that caused the Broad Street cholera outbreak in September 1854?",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_5_sSOURCEC.mp3",
-          "studio_voice_label": "Reverend Henry Whitehead's Vestr…"
+          "studio_voice_label": "Reverend Henry Whitehead's Vestr…",
+          "question_badge": "Cross-Referencing"
         },
         {
           "id": "water_l5_src_d",
           "letter": "Source D",
           "type": "visual",
-          "title": "Source D: Louis Pasteur's Swan-Neck Flask Microbiology Experiment (1861)",
-          "caption": "Diagram illustrating Louis Pasteur's famous swan-neck flask experiments disproving spontaneous generation and demonstrating airborne microbial contamination.",
+          "title": "Source D: Diagram of Louis Pasteur's Swan-Neck Flask Experiment (1861)",
+          "caption": "Modern explanatory diagram illustrating Louis Pasteur's 1861 swan-neck flask experiment disproving spontaneous generation by comparing boiled broth in an intact curved-neck control flask with a broken-neck flask exposed to airborne dust.",
           "image": "/images/pasteur_swan_neck.jpg",
           "source_context": "Published by French chemist Louis Pasteur in his 1861 treatise Mémoire sur les corpuscules organisés qui existent dans l'atmosphère. Pasteur demonstrated that nutrient broth remained sterile when curved flask necks trapped falling airborne dust particles, but fermented rapidly when the necks were broken.",
-          "model_answer": "Source D demonstrates that living microbes enter liquids from external atmospheric dust rather than generating spontaneously from rotting matter. By showing that boiled broth remained sterile indefinitely inside unbroken curved flasks, Pasteur proved that specific biological micro-organisms—not bad smells—caused decomposition and disease.",
+          "model_answer": "By isolating the single variable of the broken glass neck, the diagram clearly shows that microbes enter boiled broth from external airborne dust rather than appearing spontaneously from decay. However, because it is a modern textbook illustration of laboratory broth, historians must pair it with primary clinical and water-map evidence—like Snow's—to prove how specific germs infected human water supplies.",
           "context": "Published by French chemist Louis Pasteur in his 1861 treatise Mémoire sur les corpuscules organisés qui existent dans l'atmosphère. Pasteur demonstrated that nutrient broth remained sterile when curved flask necks trapped falling airborne dust particles, but fermented rapidly when the necks were broken.",
           "teacher_notes": {
             "hinge_question": "Why did Robert Koch's 1884 identification of Vibrio cholerae depend fundamentally on Pasteur's earlier swan-neck flask discoveries?"
           },
-          "question": "What does Source D demonstrate about how microscopic organisms cause fermentation and disease?"
+          "question": "Compare the intact 'CONTROL' flask with the broken 'EXPERIMENTAL' flask in Source D. Why is this modern diagram effective for explaining how Pasteur disproved spontaneous generation, yet insufficient on its own to prove how cholera spread through Victorian cities?",
+          "image_alt": "Modern two-row scientific diagram of Louis Pasteur's 1861 swan-neck flask experiment showing that boiled nutrient broth remains clear when airborne dust and microbes are trapped in the intact curved neck, but turns cloudy with microorganisms once the neck is broken.",
+          "question_badge": "Reliability & Provenance"
         },
         {
           "id": "water_l5_src_e",
@@ -8024,14 +8060,15 @@ export default {
           "date": "11 August 1875",
           "text": "\"Every local authority shall within their district appertaining make provision for the proper cleansing of streets, the removal of house refuse, the regular paving and drainage of alleys, and the inspection of all slaughterhouses and common lodging-houses... Every local authority shall provide a supply of pure and wholesome water sufficient for the proper use of the inhabitants... and shall appoint a fit and proper person to be Medical Officer of Health, whose duty it shall be to inspect and report upon the sanitary condition of the district.\"",
           "source_context": "Passed by Benjamin Disraeli's Conservative administration in 1875 to consolidate and replace over one hundred fragmented sanitary statutes. Unlike the 1848 Act, this statute was completely compulsory and legally binding on every town and rural district in England and Wales.",
-          "model_answer": "Source E reveals that the British state had completely abandoned its traditional laissez-faire policy of non-interference in favour of compulsory state intervention. By legally commanding every local authority to supply pure water, build drainage, and appoint a Medical Officer of Health, the 1875 Act established public health and sanitation as enforceable legal rights for all citizens.",
+          "model_answer": "Using the mandatory command 'shall' replaced the optional suggestions of earlier laws like the 1848 Act with binding legal duties on every local authority. By 1875, Parliament had abandoned laissez-faire non-interference and made clean water, street drainage, and qualified medical inspection permanent municipal responsibilities.",
           "context": "Passed by Benjamin Disraeli's Conservative administration in 1875 to consolidate and replace over one hundred fragmented sanitary statutes. Unlike the 1848 Act, this statute was completely compulsory and legally binding on every town and rural district in England and Wales.",
           "teacher_notes": {
             "hinge_question": "Why did it take until 1875 for the British Parliament to make sanitary provision legally compulsory rather than merely optional?"
           },
-          "question": "What does Source E reveal about the fundamental shift in the British government’s approach to public health by 1875?",
+          "question": "Examine the repeated legal command 'shall'—such as 'shall provide a supply of pure and wholesome water' and 'shall appoint a... Medical Officer of Health'—in Source E. What does this wording tell you about how the British government's role in public health had changed by 1875?",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_5_sSOURCEE.mp3",
-          "studio_voice_label": "The Public Health Act 1875"
+          "studio_voice_label": "The Public Health Act 1875",
+          "question_badge": "Change & Continuity"
         }
       ],
       "tasks": [
@@ -9504,7 +9541,9 @@ export default {
           "teacher_guidance": "Explores Edwin Chadwick's pioneering 1842 Report on the Sanitary Condition of the Labouring Population and his economic argument for public health. Recommended Watch Window: 00:30–05:15 • Lesson Phase: Masterclass Starter & Economic Justification. Tone Alert: Clear analytical study connecting public health to national economic productivity.",
           "viewing_task": "[01:10] Recall: What landmark government investigation did Edwin Chadwick publish in 1842, and what shocking life expectancy statistics did it reveal?\n[02:45] Explain: How did Chadwick convince conservative politicians that investing tax revenue in clean water was cheaper than paying poor relief to sick widows and orphans?\n[04:20] Challenge: Why was Edwin Chadwick personally resented by ratepayers and local councils, leading to his dismissal from the Board of Health in 1854?",
           "model_answer": "Recall: Report on the Sanitary Condition of the Labouring Population; in industrial cities like Liverpool and Manchester, working-class life expectancy was under 19 years.\nExplain: Chadwick argued sickness was the primary cause of poverty and economic dependency; providing clean water and sewers would prevent illness, reduce pauperism, and slash poor-rate taxes.\nChallenge: Chadwick was arrogant and authoritarian, forcing local councils to adopt centralised government regulations; middle-class ratepayers resented increased taxation, branding health boards as tyrannical interference with private property.",
-          "channel": "worcesterjonny"
+          "channel": "worcesterjonny",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "id": "ZzhVLS-pXFM",

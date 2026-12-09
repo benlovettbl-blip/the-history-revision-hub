@@ -224,13 +224,14 @@
               "date": "AD 691",
               "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
               "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
-              "question_badge": "DOME OF THE ROCK",
-              "question": "Look closely at Source A. What does this building show about early Islamic wealth and skill?",
-              "model_answer": "Source A shows that by AD 691 the early Islamic Empire already had rich trade wealth, clever engineers who raised a giant golden dome, and artists skilled in mathematical patterns.",
+              "question_badge": "Source Inference",
+              "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
+              "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
               "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
               "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sA.mp3",
-              "studio_voice_label": "Golden Dome and Geometric Tilewo…"
+              "studio_voice_label": "Golden Dome and Geometric Tilewo…",
+              "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome."
             }
           ]
         },
@@ -258,13 +259,14 @@
               "date": "Medieval Abbasid Period (Baghdad)",
               "context": "Little stone lay near the River Tigris, so Baghdad’s 100,000 builders baked millions of river-clay bricks in hot kilns to raise thick city walls and guarded gates.",
               "source_context": "Little stone lay near the River Tigris, so Baghdad’s 100,000 builders baked millions of river-clay bricks in hot kilns to raise thick city walls and guarded gates. **Hinge Question:** Why did builders in Baghdad use baked river-clay bricks instead of quarried stone blocks for their city walls and gates?",
-              "question_badge": "ABBASID BRICK CITY GATE",
-              "question": "Inspect the brickwork and shape of Source B. How did gates like this protect Baghdad?",
-              "model_answer": "Source B’s thick baked-brick round tower, narrow guarded archway, and outer moat bridge checked everyone entering Baghdad and protected the city from attack.",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the notched rooftop wall and single dark doorway in Source B. How did this gate design protect Baghdad?",
+              "model_answer": "Soldiers could watch from behind the notched battlements high on the thick round tower. Visitors had to cross the arched bridge into one guarded doorway.",
               "provenance": "Bab al-Wastani, surviving medieval Abbasid baked-brick city gate in Baghdad, Iraq.",
               "text": "Artefact note: Millions of pale tan river-clay bricks form this surviving medieval gatehouse in Baghdad. Trace the long arched causeway on the left, the notched rooftop battlements, and the single shadowed doorway ahead.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sB.mp3",
-              "studio_voice_label": "Bab al-Wastani"
+              "studio_voice_label": "Bab al-Wastani",
+              "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway."
             }
           ]
         },
@@ -292,13 +294,14 @@
               "date": "AD 787",
               "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
               "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
-              "question_badge": "ABBASID GOLD DINAR",
-              "question": "Look at the Arabic writing on Source C. Why did traders trust Abbasid gold dinars?",
-              "model_answer": "Merchants across Asia, Africa, and Europe trusted Abbasid gold dinars because the Caliph’s mint guaranteed pure, reliable gold stamped with clear Arabic religious verses.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
+              "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
               "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
               "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sC.mp3",
-              "studio_voice_label": "Abbasid Gold Dinar Minted Under…"
+              "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
+              "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription."
             }
           ],
           "concept_widget": {
@@ -346,13 +349,14 @@
           "date": "AD 691",
           "context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire.",
           "source_context": "Built less than sixty years after Prophet Muhammad died, the Dome of the Rock showed the wealth and mathematical artistry of the growing early Islamic Empire. **Hinge Question:** Why did early Islamic architects decorate sacred buildings with dazzling geometric stars and calligraphy instead of statues of people?",
-          "question_badge": "DOME OF THE ROCK",
-          "question": "Look closely at Source A. What does this building show about early Islamic wealth and skill?",
-          "model_answer": "Source A shows that by AD 691 the early Islamic Empire already had rich trade wealth, clever engineers who raised a giant golden dome, and artists skilled in mathematical patterns.",
+          "question_badge": "Source Inference",
+          "question": "Look at the four arches and blue-and-gold tile band. What can we infer about the builders who made this shrine?",
+          "model_answer": "The wide stone arches and detailed blue-and-gold tiles show the builders had expert engineering and craft skills. Only a rich empire could afford such fine gold and colourful tilework.",
           "provenance": "Exterior gilded dome and geometric tilework of the Dome of the Rock in Jerusalem (completed AD 691).",
           "text": "Artefact note: Wide stone steps lead beneath four pointed arches towards an eight-sided shrine in Jerusalem. Notice the blue, turquoise, and gold tiles framing arched windows below the tall curved dome and crescent finial.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sA.mp3",
-          "studio_voice_label": "Golden Dome and Geometric Tilewo…"
+          "studio_voice_label": "Golden Dome and Geometric Tilewo…",
+          "image_alt": "Photograph of the Dome of the Rock in Jerusalem showing wide stone steps, a four-arch arcade, blue-and-gold tiled walls, and a tall golden dome."
         },
         {
           "id": "ks2_early_islamic_baghdad_l1_src_b",
@@ -367,13 +371,14 @@
           "date": "Medieval Abbasid Period (Baghdad)",
           "context": "Little stone lay near the River Tigris, so Baghdad’s 100,000 builders baked millions of river-clay bricks in hot kilns to raise thick city walls and guarded gates.",
           "source_context": "Little stone lay near the River Tigris, so Baghdad’s 100,000 builders baked millions of river-clay bricks in hot kilns to raise thick city walls and guarded gates. **Hinge Question:** Why did builders in Baghdad use baked river-clay bricks instead of quarried stone blocks for their city walls and gates?",
-          "question_badge": "ABBASID BRICK CITY GATE",
-          "question": "Inspect the brickwork and shape of Source B. How did gates like this protect Baghdad?",
-          "model_answer": "Source B’s thick baked-brick round tower, narrow guarded archway, and outer moat bridge checked everyone entering Baghdad and protected the city from attack.",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the notched rooftop wall and single dark doorway in Source B. How did this gate design protect Baghdad?",
+          "model_answer": "Soldiers could watch from behind the notched battlements high on the thick round tower. Visitors had to cross the arched bridge into one guarded doorway.",
           "provenance": "Bab al-Wastani, surviving medieval Abbasid baked-brick city gate in Baghdad, Iraq.",
           "text": "Artefact note: Millions of pale tan river-clay bricks form this surviving medieval gatehouse in Baghdad. Trace the long arched causeway on the left, the notched rooftop battlements, and the single shadowed doorway ahead.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sB.mp3",
-          "studio_voice_label": "Bab al-Wastani"
+          "studio_voice_label": "Bab al-Wastani",
+          "image_alt": "Photograph of the tan baked-brick Bab al-Wastani gatehouse in Baghdad with notched rooftop battlements, an arched approach wall, and one tall doorway."
         },
         {
           "id": "ks2_early_islamic_baghdad_l1_src_c",
@@ -388,13 +393,14 @@
           "date": "AD 787",
           "context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies.",
           "source_context": "Trusted for their pure gold weight, Abbasid dinars paid Silk Road traders from China to the Mediterranean while Anglo-Saxon villages mostly swapped goods or used silver pennies. **Hinge Question:** What does finding Abbasid coins thousands of kilometres from Iraq prove about Baghdad’s reach as a trading crossroads?",
-          "question_badge": "ABBASID GOLD DINAR",
-          "question": "Look at the Arabic writing on Source C. Why did traders trust Abbasid gold dinars?",
-          "model_answer": "Merchants across Asia, Africa, and Europe trusted Abbasid gold dinars because the Caliph’s mint guaranteed pure, reliable gold stamped with clear Arabic religious verses.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the neat Arabic writing on both sides of this gold coin. Why could traders trust this official coin, and what can it not show us?",
+          "model_answer": "The Caliph’s mint stamped clear Arabic words on pure gold to guarantee its honest weight. However, an official coin only shows ruler messages, not ordinary people’s lives.",
           "provenance": "Pure gold Abbasid dinar coin minted under Caliph Harun al-Rashid (AD 787).",
           "text": "Artefact note: Both sides of this thin AD 787 coin shine with yellow gold and carry no ruler's portrait. Count the three neat horizontal rows of raised Arabic lettering framed inside a circular border inscription.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_1_sC.mp3",
-          "studio_voice_label": "Abbasid Gold Dinar Minted Under…"
+          "studio_voice_label": "Abbasid Gold Dinar Minted Under…",
+          "image_alt": "Both sides of a gold Abbasid dinar coin stamped with three horizontal lines of Arabic script inside a circular border inscription."
         }
       ],
       "causal_domino_spine": {
@@ -1249,13 +1255,14 @@
               "date": "11th Century (c. AD 1000–1099)",
               "context": "Once Islamic craftworkers learned paper-making via Samarkand, smooth rag paper replaced costly animal-skin parchment for sacred texts, poetry, and science books.",
               "source_context": "Once Islamic craftworkers learned paper-making via Samarkand, smooth rag paper replaced costly animal-skin parchment for sacred texts, poetry, and science books. **Hinge Question:** Why did switching from calfskin parchment to cotton-and-rag paper let Baghdad open over 100 bookshops?",
-              "question_badge": "PAPER QUR’AN MANUSCRIPT",
-              "question": "Look closely at Source A. Why was rag paper a breakthrough compared with European parchment?",
-              "model_answer": "Cotton-and-rag paper in Source A was light, smooth for ink and gold leaf, and far cheaper to make than scraping animal skins for parchment, making books widely affordable.",
+              "question_badge": "Change & Continuity",
+              "question": "Spot the gold medallions and red strokes on this smooth tan page. How did rag paper change the way people made books?",
+              "model_answer": "Smooth rag paper held black ink, red vowel marks, and gold ornaments cleanly. Because cloth paper cost far less than animal skin, workshops could decorate and share more books.",
               "provenance": "11th-century Kufic Arabic Qur’an page written on rag paper with gold medallions.",
               "text": "Artefact note: Five lines of bold black Kufic script stretch across this warm tan sheet made from beaten cloth fibres. Spot the red vowel strokes, round golden verse markers, and two blue-trimmed gold margin ornaments.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sA.mp3",
-              "studio_voice_label": "11th-Century Arabic Qur’an Page…"
+              "studio_voice_label": "11th-Century Arabic Qur’an Page…",
+              "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments."
             }
           ]
         },
@@ -1277,19 +1284,20 @@
               "type": "manuscript",
               "src": "/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg",
-              "title": "Source B: Arabic Medical Page From Translator Hunayn ibn Ishaq",
-              "caption": "An Arabic medical manuscript page preserving the work of Baghdad’s famous Christian doctor and translator Hunayn ibn Ishaq (AD 809–873).",
+              "title": "Source B: Medieval Latin Copy of Hunayn ibn Ishaq’s Medical Guide",
+              "caption": "A medieval Latin manuscript page preserving Hunayn ibn Ishaq’s Arabic medical guide, topped by a painted letter M showing two doctors.",
               "author": "Hunayn ibn Ishaq (Baghdad Translator & Physician, AD 809–873)",
               "date": "Original c. AD 850 (Medieval Arabic Manuscript Copy)",
               "context": "Inside Baghdad’s House of Wisdom, Christian physician Hunayn ibn Ishaq worked beside Muslim and Jewish scholars to translate Greek medical books into clear Arabic.",
               "source_context": "Inside Baghdad’s House of Wisdom, Christian physician Hunayn ibn Ishaq worked beside Muslim and Jewish scholars to translate Greek medical books into clear Arabic. **Hinge Question:** What does Caliph al-Ma’mun hiring Christian, Jewish, and Muslim translators side by side reveal about Baghdad’s House of Wisdom?",
-              "question_badge": "HUNAYN IBN ISHAQ MEDICAL TEXT",
-              "question": "Who wrote Source B, and how did his translations rescue ancient medical knowledge?",
-              "model_answer": "Source B comes from Hunayn ibn Ishaq, a Christian doctor in Baghdad who translated fragile Greek medical scrolls into clear Arabic and added helpful diagrams.",
-              "provenance": "Medieval Arabic medical manuscript page from Hunayn ibn Ishaq’s translation of Greek medicine.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the Latin writing and painted letter M in Source B. Why did a Baghdad doctor’s Arabic book end up written in Latin?",
+              "model_answer": "Hunayn ibn Ishaq first translated Greek medicine into Arabic in Baghdad. Later, European scholars copied his guide into Latin so doctors across Europe could study it.",
+              "provenance": "Medieval Latin manuscript page translating Hunayn ibn Ishaq’s Arabic introduction to Greek medicine (known in Europe as Johannitius).",
               "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
-              "studio_voice_label": "Arabic Medical Page From Transla…"
+              "studio_voice_label": "Arabic Medical Page From Transla…",
+              "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
             }
           ]
         },
@@ -1317,13 +1325,14 @@
               "date": "AD 964 (Medieval Manuscript Copy)",
               "context": "Building on Greek star lists translated into Arabic, astronomer al-Sufi checked the night sky himself to fix star positions and note the Andromeda Galaxy!",
               "source_context": "Building on Greek star lists translated into Arabic, astronomer al-Sufi checked the night sky himself to fix star positions and note the Andromeda Galaxy! **Hinge Question:** How does Source C prove Golden Age scholars tested and improved ancient Greek books rather than just copying them?",
-              "question_badge": "AL-SUFI STAR CHART",
-              "question": "Inspect the red dots and Arabic labels on Source C. How did al-Sufi improve star maps?",
-              "model_answer": "Instead of copying old Greek charts blindly, al-Sufi observed the night sky himself, marking exact star positions and brightnesses and giving stars Arabic names used today!",
+              "question_badge": "Source Inference",
+              "question": "Inspect the large and small red dots and Arabic labels on Source C. How did al-Sufi improve old Greek star maps?",
+              "model_answer": "Al-Sufi checked the real night sky instead of just copying old books. His red dots show different star sizes, and his Arabic labels named stars we still use.",
               "provenance": "Constellation of Orion from Abd al-Rahman al-Sufi’s Arabic Book of Fixed Stars (AD 964).",
               "text": "Artefact note: Drawn in fine black ink beneath three lines of Arabic writing, a turbaned figure kneels with a sword and raised staff. Notice how bright red dots of different sizes mark his shoulders, belt, and foot.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sC.mp3",
-              "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…"
+              "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…",
+              "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes."
             }
           ]
         }
@@ -1342,13 +1351,14 @@
           "date": "11th Century (c. AD 1000–1099)",
           "context": "Once Islamic craftworkers learned paper-making via Samarkand, smooth rag paper replaced costly animal-skin parchment for sacred texts, poetry, and science books.",
           "source_context": "Once Islamic craftworkers learned paper-making via Samarkand, smooth rag paper replaced costly animal-skin parchment for sacred texts, poetry, and science books. **Hinge Question:** Why did switching from calfskin parchment to cotton-and-rag paper let Baghdad open over 100 bookshops?",
-          "question_badge": "PAPER QUR’AN MANUSCRIPT",
-          "question": "Look closely at Source A. Why was rag paper a breakthrough compared with European parchment?",
-          "model_answer": "Cotton-and-rag paper in Source A was light, smooth for ink and gold leaf, and far cheaper to make than scraping animal skins for parchment, making books widely affordable.",
+          "question_badge": "Change & Continuity",
+          "question": "Spot the gold medallions and red strokes on this smooth tan page. How did rag paper change the way people made books?",
+          "model_answer": "Smooth rag paper held black ink, red vowel marks, and gold ornaments cleanly. Because cloth paper cost far less than animal skin, workshops could decorate and share more books.",
           "provenance": "11th-century Kufic Arabic Qur’an page written on rag paper with gold medallions.",
           "text": "Artefact note: Five lines of bold black Kufic script stretch across this warm tan sheet made from beaten cloth fibres. Spot the red vowel strokes, round golden verse markers, and two blue-trimmed gold margin ornaments.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sA.mp3",
-          "studio_voice_label": "11th-Century Arabic Qur’an Page…"
+          "studio_voice_label": "11th-Century Arabic Qur’an Page…",
+          "image_alt": "11th-century tan rag-paper Qur’an page with five lines of bold black Kufic Arabic script, red vowel strokes, gold verse discs, and blue-and-gold margin ornaments."
         },
         {
           "id": "ks2_early_islamic_baghdad_l2_src_b",
@@ -1357,19 +1367,20 @@
           "type": "manuscript",
           "src": "/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/hunayn_ibn_ishaq_galen_manuscript.jpg",
-          "title": "Source B: Arabic Medical Page From Translator Hunayn ibn Ishaq",
-          "caption": "An Arabic medical manuscript page preserving the work of Baghdad’s famous Christian doctor and translator Hunayn ibn Ishaq (AD 809–873).",
+          "title": "Source B: Medieval Latin Copy of Hunayn ibn Ishaq’s Medical Guide",
+          "caption": "A medieval Latin manuscript page preserving Hunayn ibn Ishaq’s Arabic medical guide, topped by a painted letter M showing two doctors.",
           "author": "Hunayn ibn Ishaq (Baghdad Translator & Physician, AD 809–873)",
           "date": "Original c. AD 850 (Medieval Arabic Manuscript Copy)",
           "context": "Inside Baghdad’s House of Wisdom, Christian physician Hunayn ibn Ishaq worked beside Muslim and Jewish scholars to translate Greek medical books into clear Arabic.",
           "source_context": "Inside Baghdad’s House of Wisdom, Christian physician Hunayn ibn Ishaq worked beside Muslim and Jewish scholars to translate Greek medical books into clear Arabic. **Hinge Question:** What does Caliph al-Ma’mun hiring Christian, Jewish, and Muslim translators side by side reveal about Baghdad’s House of Wisdom?",
-          "question_badge": "HUNAYN IBN ISHAQ MEDICAL TEXT",
-          "question": "Who wrote Source B, and how did his translations rescue ancient medical knowledge?",
-          "model_answer": "Source B comes from Hunayn ibn Ishaq, a Christian doctor in Baghdad who translated fragile Greek medical scrolls into clear Arabic and added helpful diagrams.",
-          "provenance": "Medieval Arabic medical manuscript page from Hunayn ibn Ishaq’s translation of Greek medicine.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the Latin writing and painted letter M in Source B. Why did a Baghdad doctor’s Arabic book end up written in Latin?",
+          "model_answer": "Hunayn ibn Ishaq first translated Greek medicine into Arabic in Baghdad. Later, European scholars copied his guide into Latin so doctors across Europe could study it.",
+          "provenance": "Medieval Latin manuscript page translating Hunayn ibn Ishaq’s Arabic introduction to Greek medicine (known in Europe as Johannitius).",
           "text": "Artefact note: Inside the painted letter M at top left, two robed doctors compare open medical books beneath red chapter headings. Dense study notes fill the wide right margin of this medieval copy preserving Hunayn's guide.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sB.mp3",
-          "studio_voice_label": "Arabic Medical Page From Transla…"
+          "studio_voice_label": "Arabic Medical Page From Transla…",
+          "image_alt": "Medieval Latin manuscript page with an illuminated gold-and-blue letter M showing two robed doctors and dense margin notes."
         },
         {
           "id": "ks2_early_islamic_baghdad_l2_src_c",
@@ -1384,13 +1395,14 @@
           "date": "AD 964 (Medieval Manuscript Copy)",
           "context": "Building on Greek star lists translated into Arabic, astronomer al-Sufi checked the night sky himself to fix star positions and note the Andromeda Galaxy!",
           "source_context": "Building on Greek star lists translated into Arabic, astronomer al-Sufi checked the night sky himself to fix star positions and note the Andromeda Galaxy! **Hinge Question:** How does Source C prove Golden Age scholars tested and improved ancient Greek books rather than just copying them?",
-          "question_badge": "AL-SUFI STAR CHART",
-          "question": "Inspect the red dots and Arabic labels on Source C. How did al-Sufi improve star maps?",
-          "model_answer": "Instead of copying old Greek charts blindly, al-Sufi observed the night sky himself, marking exact star positions and brightnesses and giving stars Arabic names used today!",
+          "question_badge": "Source Inference",
+          "question": "Inspect the large and small red dots and Arabic labels on Source C. How did al-Sufi improve old Greek star maps?",
+          "model_answer": "Al-Sufi checked the real night sky instead of just copying old books. His red dots show different star sizes, and his Arabic labels named stars we still use.",
           "provenance": "Constellation of Orion from Abd al-Rahman al-Sufi’s Arabic Book of Fixed Stars (AD 964).",
           "text": "Artefact note: Drawn in fine black ink beneath three lines of Arabic writing, a turbaned figure kneels with a sword and raised staff. Notice how bright red dots of different sizes mark his shoulders, belt, and foot.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_2_sC.mp3",
-          "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…"
+          "studio_voice_label": "Astronomer Al-Sufi’s Arabic Book…",
+          "image_alt": "Arabic astronomy manuscript page by al-Sufi showing the constellation Orion as a kneeling turbaned figure marked with red star dots of different sizes."
         }
       ],
       "causal_domino_spine": {
@@ -2249,13 +2261,14 @@
               "date": "c. AD 820 (Medieval Manuscript Copy)",
               "context": "Working in Baghdad’s House of Wisdom, Muhammad al-Khwarizmi championed digits 0–9 (including zero, sifr) and wrote al-Jabr, giving us \"algebra\" and \"algorithm\".",
               "source_context": "Working in Baghdad’s House of Wisdom, Muhammad al-Khwarizmi championed digits 0–9 (including zero, sifr) and wrote al-Jabr, giving us \"algebra\" and \"algorithm\". **Hinge Question:** Why is multiplying or dividing numbers like 408 by 12 so much easier with 0–9 and zero than with Roman numerals like CCCCVIII?",
-              "question_badge": "AL-KHWARIZMI ALGEBRA PAGE",
-              "question": "Which two everyday maths and computing words come directly from Source A’s author?",
-              "model_answer": "The title of al-Khwarizmi’s book al-Jabr gave us \"algebra\", and the Latin spelling of his own name gave us \"algorithm\" — the step-by-step rules inside computers!",
+              "question_badge": "Historical Significance",
+              "question": "Look at the red-ink squares split into smaller boxes at the bottom of Source A. How did al-Khwarizmi’s visual proofs shape maths today?",
+              "model_answer": "Al-Khwarizmi used neat geometric squares to prove step-by-step maths rules anyone could follow. His book title gave us algebra, and his name gave us algorithm.",
               "provenance": "Arabic maths page from Muhammad al-Khwarizmi’s book al-Jabr (copied from his c. AD 820 Baghdad guide).",
               "text": "Artefact note: Across this open two-page Arabic manuscript, dark ink lines and red headings explain step-by-step number puzzles. Look at the bottom corners, where neat red-ink squares are split into smaller labelled rectangles.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sA.mp3",
-              "studio_voice_label": "Arabic Maths Page From Al-Khwari…"
+              "studio_voice_label": "Arabic Maths Page From Al-Khwari…",
+              "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles."
             }
           ],
           "concept_widget": {
@@ -2308,13 +2321,14 @@
               "date": "c. AD 1000 (Medieval Manuscript Copy)",
               "context": "Surgeon al-Zahrawi drew over 200 metal surgical tools so trainee doctors knew the exact shape and safe use of every instrument, alongside dissolving catgut stitches.",
               "source_context": "Surgeon al-Zahrawi drew over 200 metal surgical tools so trainee doctors knew the exact shape and safe use of every instrument, alongside dissolving catgut stitches. **Hinge Question:** Why did al-Zahrawi draw clear pictures of all 200 surgical tools instead of only describing them in words?",
-              "question_badge": "AL-ZAHRAWI SURGICAL TOOLS",
-              "question": "Inspect the tool drawings in Source B. How did al-Zahrawi make surgery safer?",
-              "model_answer": "Al-Zahrawi designed over 200 specialised metal tools — drawn clearly in Source B so trainee surgeons made no mistakes — and pioneered catgut stitches that dissolved safely.",
+              "question_badge": "Cause & Consequence",
+              "question": "Spot the toothed pincers, sharp blade, and curved hooks in Source B. How did tools like these make surgery safer?",
+              "model_answer": "Specialised tools like curved hooks and fine blades let doctors treat injuries carefully. Drawings like Source B helped trainee surgeons pick the right tool every time.",
               "provenance": "Illustrated surgical instruments page from Book 30 of al-Zahrawi’s medical guide (c. AD 1000).",
               "text": "Artefact note: Six bold black-ink drawings sit directly between lines of Arabic instructions on this medical page. Spot the toothed pincers at the top, the sharp spear-tipped blade, and the curved metal hooks below.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sB.mp3",
-              "studio_voice_label": "Illustrated Page of Surgical Too…"
+              "studio_voice_label": "Illustrated Page of Surgical Too…",
+              "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text."
             }
           ]
         },
@@ -2336,19 +2350,20 @@
               "type": "manuscript",
               "src": "/units/ks2_early_islamic_baghdad/assets/dioscorides_herbal_pharmacy_baghdad.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/dioscorides_herbal_pharmacy_baghdad.jpg",
-              "title": "Source C: 1224 Baghdad Painting of Doctors & Pharmacists Mixing Remedies",
-              "caption": "A colourful AD 1224 Baghdad manuscript painting showing doctors and pharmacists measuring and heating herbal remedies in clean jars.",
+              "title": "Source C: 1224 Baghdad Painting of a Pharmacist Mixing Remedies",
+              "caption": "A colourful AD 1224 Baghdad manuscript painting showing a bearded pharmacist crushing herbs beside a hanging bowl and blue storage jar.",
               "author": "Baghdad Medical Illustrator (Arabic Materia Medica, AD 1224)",
               "date": "AD 1224 (Baghdad)",
               "context": "Every major Islamic bimaristan (free hospital) ran its own inspected pharmacy where trained pharmacists measured syrups, balms, and herbal medicines.",
               "source_context": "Every major Islamic bimaristan (free hospital) ran its own inspected pharmacy where trained pharmacists measured syrups, balms, and herbal medicines. **Hinge Question:** Why was having a clean, inspected pharmacy right inside a free bimaristan hospital so helpful for sick patients?",
-              "question_badge": "BAGHDAD HOSPITAL PHARMACY",
-              "question": "What clues in Source C show that Baghdad’s pharmacies were carefully organised?",
-              "model_answer": "Source C shows trained pharmacists using neat rows of glazed storage jars, measuring bowls, and heating pots to prepare exact doses of medicine for hospital patients.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the single healer, mortar, and blue jar in Source C. What can we prove from this recipe painting, and what does it leave out?",
+              "model_answer": "The painting proves Baghdad’s healers carefully crushed herbs and heated syrups using special bowls and jars. However, one small recipe picture leaves out busy hospital wards and patient care.",
               "provenance": "Pharmacy scene from an Arabic herbal medicine book copied and painted in Baghdad, Iraq (AD 1224).",
               "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
-              "studio_voice_label": "1224 Baghdad Painting of Doctors…"
+              "studio_voice_label": "1224 Baghdad Painting of Doctors…",
+              "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
             }
           ]
         }
@@ -2367,13 +2382,14 @@
           "date": "c. AD 820 (Medieval Manuscript Copy)",
           "context": "Working in Baghdad’s House of Wisdom, Muhammad al-Khwarizmi championed digits 0–9 (including zero, sifr) and wrote al-Jabr, giving us \"algebra\" and \"algorithm\".",
           "source_context": "Working in Baghdad’s House of Wisdom, Muhammad al-Khwarizmi championed digits 0–9 (including zero, sifr) and wrote al-Jabr, giving us \"algebra\" and \"algorithm\". **Hinge Question:** Why is multiplying or dividing numbers like 408 by 12 so much easier with 0–9 and zero than with Roman numerals like CCCCVIII?",
-          "question_badge": "AL-KHWARIZMI ALGEBRA PAGE",
-          "question": "Which two everyday maths and computing words come directly from Source A’s author?",
-          "model_answer": "The title of al-Khwarizmi’s book al-Jabr gave us \"algebra\", and the Latin spelling of his own name gave us \"algorithm\" — the step-by-step rules inside computers!",
+          "question_badge": "Historical Significance",
+          "question": "Look at the red-ink squares split into smaller boxes at the bottom of Source A. How did al-Khwarizmi’s visual proofs shape maths today?",
+          "model_answer": "Al-Khwarizmi used neat geometric squares to prove step-by-step maths rules anyone could follow. His book title gave us algebra, and his name gave us algorithm.",
           "provenance": "Arabic maths page from Muhammad al-Khwarizmi’s book al-Jabr (copied from his c. AD 820 Baghdad guide).",
           "text": "Artefact note: Across this open two-page Arabic manuscript, dark ink lines and red headings explain step-by-step number puzzles. Look at the bottom corners, where neat red-ink squares are split into smaller labelled rectangles.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sA.mp3",
-          "studio_voice_label": "Arabic Maths Page From Al-Khwari…"
+          "studio_voice_label": "Arabic Maths Page From Al-Khwari…",
+          "image_alt": "Open two-page Arabic manuscript from al-Khwarizmi’s Kitab al-Jabr showing dense script, red headings, and red-ink square diagrams divided into smaller rectangles."
         },
         {
           "id": "ks2_early_islamic_baghdad_l3_src_b",
@@ -2388,13 +2404,14 @@
           "date": "c. AD 1000 (Medieval Manuscript Copy)",
           "context": "Surgeon al-Zahrawi drew over 200 metal surgical tools so trainee doctors knew the exact shape and safe use of every instrument, alongside dissolving catgut stitches.",
           "source_context": "Surgeon al-Zahrawi drew over 200 metal surgical tools so trainee doctors knew the exact shape and safe use of every instrument, alongside dissolving catgut stitches. **Hinge Question:** Why did al-Zahrawi draw clear pictures of all 200 surgical tools instead of only describing them in words?",
-          "question_badge": "AL-ZAHRAWI SURGICAL TOOLS",
-          "question": "Inspect the tool drawings in Source B. How did al-Zahrawi make surgery safer?",
-          "model_answer": "Al-Zahrawi designed over 200 specialised metal tools — drawn clearly in Source B so trainee surgeons made no mistakes — and pioneered catgut stitches that dissolved safely.",
+          "question_badge": "Cause & Consequence",
+          "question": "Spot the toothed pincers, sharp blade, and curved hooks in Source B. How did tools like these make surgery safer?",
+          "model_answer": "Specialised tools like curved hooks and fine blades let doctors treat injuries carefully. Drawings like Source B helped trainee surgeons pick the right tool every time.",
           "provenance": "Illustrated surgical instruments page from Book 30 of al-Zahrawi’s medical guide (c. AD 1000).",
           "text": "Artefact note: Six bold black-ink drawings sit directly between lines of Arabic instructions on this medical page. Spot the toothed pincers at the top, the sharp spear-tipped blade, and the curved metal hooks below.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sB.mp3",
-          "studio_voice_label": "Illustrated Page of Surgical Too…"
+          "studio_voice_label": "Illustrated Page of Surgical Too…",
+          "image_alt": "Medieval Arabic manuscript page by al-Zahrawi displayed in a glass case, showing six black-ink surgical instrument drawings between lines of text."
         },
         {
           "id": "ks2_early_islamic_baghdad_l3_src_c",
@@ -2403,19 +2420,20 @@
           "type": "manuscript",
           "src": "/units/ks2_early_islamic_baghdad/assets/dioscorides_herbal_pharmacy_baghdad.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/dioscorides_herbal_pharmacy_baghdad.jpg",
-          "title": "Source C: 1224 Baghdad Painting of Doctors & Pharmacists Mixing Remedies",
-          "caption": "A colourful AD 1224 Baghdad manuscript painting showing doctors and pharmacists measuring and heating herbal remedies in clean jars.",
+          "title": "Source C: 1224 Baghdad Painting of a Pharmacist Mixing Remedies",
+          "caption": "A colourful AD 1224 Baghdad manuscript painting showing a bearded pharmacist crushing herbs beside a hanging bowl and blue storage jar.",
           "author": "Baghdad Medical Illustrator (Arabic Materia Medica, AD 1224)",
           "date": "AD 1224 (Baghdad)",
           "context": "Every major Islamic bimaristan (free hospital) ran its own inspected pharmacy where trained pharmacists measured syrups, balms, and herbal medicines.",
           "source_context": "Every major Islamic bimaristan (free hospital) ran its own inspected pharmacy where trained pharmacists measured syrups, balms, and herbal medicines. **Hinge Question:** Why was having a clean, inspected pharmacy right inside a free bimaristan hospital so helpful for sick patients?",
-          "question_badge": "BAGHDAD HOSPITAL PHARMACY",
-          "question": "What clues in Source C show that Baghdad’s pharmacies were carefully organised?",
-          "model_answer": "Source C shows trained pharmacists using neat rows of glazed storage jars, measuring bowls, and heating pots to prepare exact doses of medicine for hospital patients.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the single healer, mortar, and blue jar in Source C. What can we prove from this recipe painting, and what does it leave out?",
+          "model_answer": "The painting proves Baghdad’s healers carefully crushed herbs and heated syrups using special bowls and jars. However, one small recipe picture leaves out busy hospital wards and patient care.",
           "provenance": "Pharmacy scene from an Arabic herbal medicine book copied and painted in Baghdad, Iraq (AD 1224).",
           "text": "Artefact note: Framed between two leafy trees and neat Arabic recipe lines, a bearded healer in a red tunic sits on a folding stool. Watch him crush herbs in a mortar beside a tripod pot and tall blue jar.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_3_sC.mp3",
-          "studio_voice_label": "1224 Baghdad Painting of Doctors…"
+          "studio_voice_label": "1224 Baghdad Painting of Doctors…",
+          "image_alt": "Illuminated 1224 Baghdad manuscript page showing one bearded pharmacist on a stool crushing herbs between two fruit trees beside a tripod bowl and blue jar."
         }
       ],
       "causal_domino_spine": {
@@ -3275,13 +3293,14 @@
               "date": "AD 1237 (illustrating Abbasid sea trade)",
               "context": "Arab shipbuilders stitched flexible wooden hull planks with coconut-husk rope and raised triangular sails to ride Indian Ocean winds from Basra to India and China.",
               "source_context": "Arab shipbuilders stitched flexible wooden hull planks with coconut-husk rope and raised triangular sails to ride Indian Ocean winds from Basra to India and China. **Hinge Question:** Why were stitched wooden planks and triangular sails so useful for captains crossing stormy Indian Ocean waters?",
-              "question_badge": "INDIAN OCEAN DHOW",
-              "question": "Look closely at Source A. How did wooden dhow ships connect Baghdad to distant lands?",
-              "model_answer": "Source A shows a stitched wooden dhow carrying merchants from Basra across the Indian Ocean, using triangular sails and brass astrolabes to trade for spices and porcelain.",
+              "question_badge": "Source Inference",
+              "question": "Count the six turbaned men in the arched cabin windows and the sailors on deck. Who travelled aboard ships like Source A?",
+              "model_answer": "The six passengers in the cabin windows look like rich merchants travelling with goods. Meanwhile, the seated captain and barefoot sailors steered the stitched ship across the sea.",
               "provenance": "Painting of an Indian Ocean dhow ship by Yahya al-Wasiti in Baghdad (AD 1237).",
               "text": "Artefact note: Tiny black stitch marks join the brown wooden hull planks of this tall sailing vessel above three swimming fish. Six turbaned travellers peer from arched cabin windows while barefoot sailors haul ropes and check the mast lookout.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sA.mp3",
-              "studio_voice_label": "Painted Arab Dhow Ship on the In…"
+              "studio_voice_label": "Painted Arab Dhow Ship on the In…",
+              "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain."
             }
           ]
         },
@@ -3309,13 +3328,14 @@
               "date": "c. AD 800–950",
               "context": "Trusted from Central Asia to Northern Europe for their pure silver weight, thousands of Abbasid dirhams travelled up Russian rivers into Viking Scandinavia and Jorvik.",
               "source_context": "Trusted from Central Asia to Northern Europe for their pure silver weight, thousands of Abbasid dirhams travelled up Russian rivers into Viking Scandinavia and Jorvik. **Hinge Question:** Why have archaeologists dug up thousands of Arabic silver dirhams in Viking Jorvik and Scandinavia when Vikings could not read Arabic?",
-              "question_badge": "ABBASID SILVER DIRHAM",
-              "question": "Why did Viking traders in Jorvik and Scandinavia prize Islamic silver coins like Source B?",
-              "model_answer": "Vikings prized Abbasid silver dirhams like Source B because their silver was pure and reliable; even without reading Arabic, Vikings weighed the silver to buy furs and swords.",
+              "question_badge": "Cross-Referencing",
+              "question": "Look at the bright silver metal and neat Arabic rings on Source B. How does finding coins like this in York match stories of Silk Road trade?",
+              "model_answer": "Finding pure Baghdad silver coins in Viking York proves trade links reached Britain. Merchants trusted the coin’s high silver quality even far from Iraq.",
               "provenance": "Pure silver Abbasid dirham coin stamped in Kufic Arabic script (9th–10th century AD).",
               "text": "Artefact note: Stamped onto a thin round disc of bright silver, three crisp lines of angular Arabic script fill the centre. Double raised rings and tiny border letters frame the coin right to its rim.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sB.mp3",
-              "studio_voice_label": "Pure Silver Abbasid Dirham Coin…"
+              "studio_voice_label": "Pure Silver Abbasid Dirham Coin…",
+              "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth."
             }
           ]
         },
@@ -3337,19 +3357,20 @@
               "type": "artefact",
               "src": "/units/ks2_early_islamic_baghdad/assets/early_islamic_cut_glass_flask.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/early_islamic_cut_glass_flask.jpg",
-              "title": "Source C: Carved Early Islamic Clear Glass Perfume Flask (9th–10th Century)",
-              "caption": "A finely cut clear glass flask crafted in Iraq or Persia to hold sweet rosewater or scented oil for Silk Road export.",
+              "title": "Source C: Early Islamic Cut-Glass Perfume Flask (9th–10th Century)",
+              "caption": "A small square-sided glass flask crafted in Iraq or Persia, now partly covered in a flaky burial crust above clear cut corners.",
               "author": "Abbasid Master Glassmaker (Iraq or Iran)",
               "date": "9th–10th Century AD",
               "context": "Baghdad did not only buy foreign goods; skilled Iraqi and Persian workshops blew and carved clear glass flasks, glazed lustre bowls, and silk cloth sold as far as China!",
               "source_context": "Baghdad did not only buy foreign goods; skilled Iraqi and Persian workshops blew and carved clear glass flasks, glazed lustre bowls, and silk cloth sold as far as China! **Hinge Question:** What does Source C prove about whether Baghdad only bought goods from abroad or also made luxury crafts to sell?",
-              "question_badge": "ISLAMIC CUT GLASS",
-              "question": "What does Source C reveal about the skill of craftworkers inside the early Islamic world?",
-              "model_answer": "Source C shows early Islamic glassmakers blew and carved neat geometric patterns into clear glass flasks that merchants exported east to China and west to Europe.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Notice the rough crust hiding the top of Source C and the clear cut edges at the base. Why is it tricky to judge this bottle’s full design?",
+              "model_answer": "Centuries buried in damp soil left a flaky crust over most of the bottle. Even so, the clear glass at the bottom still proves skilled shaping and cut corners.",
               "provenance": "Carved clear glass perfume flask made in Iraq or Persia (9th–10th century AD).",
               "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
-              "studio_voice_label": "Carved Early Islamic Clear Glass…"
+              "studio_voice_label": "Carved Early Islamic Clear Glass…",
+              "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
             }
           ]
         }
@@ -3368,13 +3389,14 @@
           "date": "AD 1237 (illustrating Abbasid sea trade)",
           "context": "Arab shipbuilders stitched flexible wooden hull planks with coconut-husk rope and raised triangular sails to ride Indian Ocean winds from Basra to India and China.",
           "source_context": "Arab shipbuilders stitched flexible wooden hull planks with coconut-husk rope and raised triangular sails to ride Indian Ocean winds from Basra to India and China. **Hinge Question:** Why were stitched wooden planks and triangular sails so useful for captains crossing stormy Indian Ocean waters?",
-          "question_badge": "INDIAN OCEAN DHOW",
-          "question": "Look closely at Source A. How did wooden dhow ships connect Baghdad to distant lands?",
-          "model_answer": "Source A shows a stitched wooden dhow carrying merchants from Basra across the Indian Ocean, using triangular sails and brass astrolabes to trade for spices and porcelain.",
+          "question_badge": "Source Inference",
+          "question": "Count the six turbaned men in the arched cabin windows and the sailors on deck. Who travelled aboard ships like Source A?",
+          "model_answer": "The six passengers in the cabin windows look like rich merchants travelling with goods. Meanwhile, the seated captain and barefoot sailors steered the stitched ship across the sea.",
           "provenance": "Painting of an Indian Ocean dhow ship by Yahya al-Wasiti in Baghdad (AD 1237).",
           "text": "Artefact note: Tiny black stitch marks join the brown wooden hull planks of this tall sailing vessel above three swimming fish. Six turbaned travellers peer from arched cabin windows while barefoot sailors haul ropes and check the mast lookout.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sA.mp3",
-          "studio_voice_label": "Painted Arab Dhow Ship on the In…"
+          "studio_voice_label": "Painted Arab Dhow Ship on the In…",
+          "image_alt": "1237 Baghdad painting by Yahya al-Wasiti of a stitched wooden Arab ship carrying six turbaned passengers in arched windows, barefoot sailors, and a seated captain."
         },
         {
           "id": "ks2_early_islamic_baghdad_l4_src_b",
@@ -3389,13 +3411,14 @@
           "date": "c. AD 800–950",
           "context": "Trusted from Central Asia to Northern Europe for their pure silver weight, thousands of Abbasid dirhams travelled up Russian rivers into Viking Scandinavia and Jorvik.",
           "source_context": "Trusted from Central Asia to Northern Europe for their pure silver weight, thousands of Abbasid dirhams travelled up Russian rivers into Viking Scandinavia and Jorvik. **Hinge Question:** Why have archaeologists dug up thousands of Arabic silver dirhams in Viking Jorvik and Scandinavia when Vikings could not read Arabic?",
-          "question_badge": "ABBASID SILVER DIRHAM",
-          "question": "Why did Viking traders in Jorvik and Scandinavia prize Islamic silver coins like Source B?",
-          "model_answer": "Vikings prized Abbasid silver dirhams like Source B because their silver was pure and reliable; even without reading Arabic, Vikings weighed the silver to buy furs and swords.",
+          "question_badge": "Cross-Referencing",
+          "question": "Look at the bright silver metal and neat Arabic rings on Source B. How does finding coins like this in York match stories of Silk Road trade?",
+          "model_answer": "Finding pure Baghdad silver coins in Viking York proves trade links reached Britain. Merchants trusted the coin’s high silver quality even far from Iraq.",
           "provenance": "Pure silver Abbasid dirham coin stamped in Kufic Arabic script (9th–10th century AD).",
           "text": "Artefact note: Stamped onto a thin round disc of bright silver, three crisp lines of angular Arabic script fill the centre. Double raised rings and tiny border letters frame the coin right to its rim.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sB.mp3",
-          "studio_voice_label": "Pure Silver Abbasid Dirham Coin…"
+          "studio_voice_label": "Pure Silver Abbasid Dirham Coin…",
+          "image_alt": "Silver Abbasid dirham coin stamped with three central lines of Kufic Arabic script inside concentric circular rings on a dark museum cloth."
         },
         {
           "id": "ks2_early_islamic_baghdad_l4_src_c",
@@ -3404,19 +3427,20 @@
           "type": "artefact",
           "src": "/units/ks2_early_islamic_baghdad/assets/early_islamic_cut_glass_flask.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/early_islamic_cut_glass_flask.jpg",
-          "title": "Source C: Carved Early Islamic Clear Glass Perfume Flask (9th–10th Century)",
-          "caption": "A finely cut clear glass flask crafted in Iraq or Persia to hold sweet rosewater or scented oil for Silk Road export.",
+          "title": "Source C: Early Islamic Cut-Glass Perfume Flask (9th–10th Century)",
+          "caption": "A small square-sided glass flask crafted in Iraq or Persia, now partly covered in a flaky burial crust above clear cut corners.",
           "author": "Abbasid Master Glassmaker (Iraq or Iran)",
           "date": "9th–10th Century AD",
           "context": "Baghdad did not only buy foreign goods; skilled Iraqi and Persian workshops blew and carved clear glass flasks, glazed lustre bowls, and silk cloth sold as far as China!",
           "source_context": "Baghdad did not only buy foreign goods; skilled Iraqi and Persian workshops blew and carved clear glass flasks, glazed lustre bowls, and silk cloth sold as far as China! **Hinge Question:** What does Source C prove about whether Baghdad only bought goods from abroad or also made luxury crafts to sell?",
-          "question_badge": "ISLAMIC CUT GLASS",
-          "question": "What does Source C reveal about the skill of craftworkers inside the early Islamic world?",
-          "model_answer": "Source C shows early Islamic glassmakers blew and carved neat geometric patterns into clear glass flasks that merchants exported east to China and west to Europe.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Notice the rough crust hiding the top of Source C and the clear cut edges at the base. Why is it tricky to judge this bottle’s full design?",
+          "model_answer": "Centuries buried in damp soil left a flaky crust over most of the bottle. Even so, the clear glass at the bottom still proves skilled shaping and cut corners.",
           "provenance": "Carved clear glass perfume flask made in Iraq or Persia (9th–10th century AD).",
           "text": "Artefact note: Centuries buried in damp earth left a pearly crust across parts of this small square-sided bottle. Near the base, translucent pale glass and neat cut corners still show below the narrow round neck opening.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_4_sC.mp3",
-          "studio_voice_label": "Carved Early Islamic Clear Glass…"
+          "studio_voice_label": "Carved Early Islamic Clear Glass…",
+          "image_alt": "Small square-sided early Islamic glass perfume flask with a round neck opening, heavy flaky burial crust on top, and clear cut glass at the base."
         }
       ],
       "causal_domino_spine": {
@@ -4275,18 +4299,19 @@
               "src": "/units/ks2_early_islamic_baghdad/assets/abbasid_cobalt_blue_glazed_bowl.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/abbasid_cobalt_blue_glazed_bowl.jpg",
               "title": "Source A: 9th-Century Cobalt-Blue-on-White Glazed Bowl From Iraq",
-              "caption": "An Iraqi clay bowl from the 9th century AD, painted in rich cobalt-blue floral and geometric designs over a snowy-white glaze.",
+              "caption": "An Iraqi clay bowl from the 9th century AD, painted with dark cobalt-blue rim strokes and two lines of Arabic script over a creamy-white glaze.",
               "author": "Abbasid Master Potter in Iraq (Basra or Baghdad)",
               "date": "9th Century AD",
               "context": "Inspired by snowy-white Chinese porcelain arriving on dhow ships, Iraqi potters invented creamy tin-glazed bowls painted in cobalt blue or shimmering metallic lustreware!",
               "source_context": "Inspired by snowy-white Chinese porcelain arriving on dhow ships, Iraqi potters invented creamy tin-glazed bowls painted in cobalt blue or shimmering metallic lustreware! **Hinge Question:** How did Chinese trade inspire Iraqi potters to invent brand-new styles of glazed tableware like Source A?",
-              "question_badge": "COBALT GLAZED BOWL",
-              "question": "Look closely at Source A. How did Iraqi potters make everyday clay bowls look so luxurious?",
-              "model_answer": "Iraqi potters coated local clay in a snowy-white tin glaze inspired by Chinese porcelain, then painted rich cobalt-blue patterns or metallic glazes before firing.",
+              "question_badge": "Change & Continuity",
+              "question": "Trace the dark blue rim strokes, two lines of script, and repair cracks in Source A. What new glazing skills did Iraqi potters copy and adapt?",
+              "model_answer": "Iraqi potters copied snowy-white Chinese porcelain by adding white tin glaze over local clay. They then brushed bright cobalt-blue rims and Arabic writing onto the surface.",
               "provenance": "Abbasid white-glazed clay bowl painted in cobalt blue, made in Iraq (9th century AD).",
               "text": "Artefact note: Pieced carefully back together by museum conservators, this round Iraqi clay bowl shines with a smooth creamy-white surface. Bold dark cobalt-blue scallops circle the rim around two lines of blue Arabic script inside.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sA.mp3",
-              "studio_voice_label": "9th-Century Cobalt-Blue-on-White…"
+              "studio_voice_label": "9th-Century Cobalt-Blue-on-White…",
+              "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside."
             }
           ]
         },
@@ -4314,13 +4339,14 @@
               "date": "10th Century AD",
               "context": "Because the Qur’an was revealed in Arabic, calligraphers turned handwriting into a treasured art — painting wise proverbs and blessings around dinner bowls!",
               "source_context": "Because the Qur’an was revealed in Arabic, calligraphers turned handwriting into a treasured art — painting wise proverbs and blessings around dinner bowls! **Hinge Question:** Why did early Islamic artists treat beautiful Arabic handwriting (calligraphy) as one of the highest forms of art?",
-              "question_badge": "KUFIC CALLIGRAPHY BOWL",
-              "question": "Inspect the black lettering around Source B. Why was calligraphy prized across the Islamic world?",
-              "model_answer": "Calligraphy was prized because Arabic was the sacred language of the Qur’an, inspiring artists to balance bold letters across mosques, coins, and bowls.",
+              "question_badge": "Author’s Purpose",
+              "question": "Notice how tall black letters ring the empty white centre of Source B. Why did the potter paint a wise proverb onto an everyday dish?",
+              "model_answer": "The potter turned a simple dinner bowl into a piece of fine art for guests to admire. Adding a proverb about learning reminded diners to value wisdom.",
               "provenance": "White-coated clay bowl painted in black Kufic Arabic script, Nishapur, Iran (10th century AD).",
               "text": "Artefact note: Viewed straight from above, the wide centre of this snowy-white clay bowl holds only one tiny dark dot. Around the sloping sides, tall black Kufic letters stretch inward like spokes on a wheel.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sB.mp3",
-              "studio_voice_label": "10th-Century White Bowl Ringed W…"
+              "studio_voice_label": "10th-Century White Bowl Ringed W…",
+              "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot."
             }
           ]
         },
@@ -4348,13 +4374,14 @@
               "date": "12th Century AD (continuing Abbasid shatranj tradition)",
               "context": "Adopted from India via Persia, the strategy game shatranj (chess) swept Baghdad’s homes — giving us \"checkmate\" from Shah mat (\"the King is helpless\")!",
               "source_context": "Adopted from India via Persia, the strategy game shatranj (chess) swept Baghdad’s homes — giving us \"checkmate\" from Shah mat (\"the King is helpless\")! **Hinge Question:** Why are the kings, elephants, and riders in Source C shaped as smooth geometric pieces instead of carved human faces?",
-              "question_badge": "SHATRANJ CHESS SET",
-              "question": "Examine Source C. What does this shatranj set reveal about leisure and art in Islamic homes?",
-              "model_answer": "Source C shows families loved playing clever strategy games like shatranj (chess) together while shaping pieces in smooth geometric forms rather than human statues.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the sixteen turquoise and sixteen brown clay chess pieces in Source C. What can this set prove about Islamic homes, and what part of the game is missing?",
+              "model_answer": "All thirty-two glazed clay pieces survive to prove families enjoyed clever strategy games like shatranj. However, any cloth or wooden chessboard has rotted away over the centuries.",
               "provenance": "Complete 32-piece turquoise-glazed clay shatranj chess set from Nishapur (12th century AD).",
               "text": "Artefact note: Sixteen glossy turquoise pieces face sixteen dark brown pieces in two battle ranks. Notice the V-notched corner pieces, curved central domes, and small ribbed front markers, all moulded from clay with no faces.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sC.mp3",
-              "studio_voice_label": "Complete 32-Piece Glazed Ceramic…"
+              "studio_voice_label": "Complete 32-Piece Glazed Ceramic…",
+              "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces."
             }
           ]
         }
@@ -4368,18 +4395,19 @@
           "src": "/units/ks2_early_islamic_baghdad/assets/abbasid_cobalt_blue_glazed_bowl.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/abbasid_cobalt_blue_glazed_bowl.jpg",
           "title": "Source A: 9th-Century Cobalt-Blue-on-White Glazed Bowl From Iraq",
-          "caption": "An Iraqi clay bowl from the 9th century AD, painted in rich cobalt-blue floral and geometric designs over a snowy-white glaze.",
+          "caption": "An Iraqi clay bowl from the 9th century AD, painted with dark cobalt-blue rim strokes and two lines of Arabic script over a creamy-white glaze.",
           "author": "Abbasid Master Potter in Iraq (Basra or Baghdad)",
           "date": "9th Century AD",
           "context": "Inspired by snowy-white Chinese porcelain arriving on dhow ships, Iraqi potters invented creamy tin-glazed bowls painted in cobalt blue or shimmering metallic lustreware!",
           "source_context": "Inspired by snowy-white Chinese porcelain arriving on dhow ships, Iraqi potters invented creamy tin-glazed bowls painted in cobalt blue or shimmering metallic lustreware! **Hinge Question:** How did Chinese trade inspire Iraqi potters to invent brand-new styles of glazed tableware like Source A?",
-          "question_badge": "COBALT GLAZED BOWL",
-          "question": "Look closely at Source A. How did Iraqi potters make everyday clay bowls look so luxurious?",
-          "model_answer": "Iraqi potters coated local clay in a snowy-white tin glaze inspired by Chinese porcelain, then painted rich cobalt-blue patterns or metallic glazes before firing.",
+          "question_badge": "Change & Continuity",
+          "question": "Trace the dark blue rim strokes, two lines of script, and repair cracks in Source A. What new glazing skills did Iraqi potters copy and adapt?",
+          "model_answer": "Iraqi potters copied snowy-white Chinese porcelain by adding white tin glaze over local clay. They then brushed bright cobalt-blue rims and Arabic writing onto the surface.",
           "provenance": "Abbasid white-glazed clay bowl painted in cobalt blue, made in Iraq (9th century AD).",
           "text": "Artefact note: Pieced carefully back together by museum conservators, this round Iraqi clay bowl shines with a smooth creamy-white surface. Bold dark cobalt-blue scallops circle the rim around two lines of blue Arabic script inside.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sA.mp3",
-          "studio_voice_label": "9th-Century Cobalt-Blue-on-White…"
+          "studio_voice_label": "9th-Century Cobalt-Blue-on-White…",
+          "image_alt": "Reconstructed 9th-century Iraqi clay bowl with a creamy-white glaze, dark cobalt-blue rim dashes, and two lines of blue Arabic script inside."
         },
         {
           "id": "ks2_early_islamic_baghdad_l5_src_b",
@@ -4394,13 +4422,14 @@
           "date": "10th Century AD",
           "context": "Because the Qur’an was revealed in Arabic, calligraphers turned handwriting into a treasured art — painting wise proverbs and blessings around dinner bowls!",
           "source_context": "Because the Qur’an was revealed in Arabic, calligraphers turned handwriting into a treasured art — painting wise proverbs and blessings around dinner bowls! **Hinge Question:** Why did early Islamic artists treat beautiful Arabic handwriting (calligraphy) as one of the highest forms of art?",
-          "question_badge": "KUFIC CALLIGRAPHY BOWL",
-          "question": "Inspect the black lettering around Source B. Why was calligraphy prized across the Islamic world?",
-          "model_answer": "Calligraphy was prized because Arabic was the sacred language of the Qur’an, inspiring artists to balance bold letters across mosques, coins, and bowls.",
+          "question_badge": "Author’s Purpose",
+          "question": "Notice how tall black letters ring the empty white centre of Source B. Why did the potter paint a wise proverb onto an everyday dish?",
+          "model_answer": "The potter turned a simple dinner bowl into a piece of fine art for guests to admire. Adding a proverb about learning reminded diners to value wisdom.",
           "provenance": "White-coated clay bowl painted in black Kufic Arabic script, Nishapur, Iran (10th century AD).",
           "text": "Artefact note: Viewed straight from above, the wide centre of this snowy-white clay bowl holds only one tiny dark dot. Around the sloping sides, tall black Kufic letters stretch inward like spokes on a wheel.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sB.mp3",
-          "studio_voice_label": "10th-Century White Bowl Ringed W…"
+          "studio_voice_label": "10th-Century White Bowl Ringed W…",
+          "image_alt": "Top-down view of a white-glazed 10th-century clay bowl encircled by tall black Kufic Arabic calligraphy around a plain centre with one small dot."
         },
         {
           "id": "ks2_early_islamic_baghdad_l5_src_c",
@@ -4415,13 +4444,14 @@
           "date": "12th Century AD (continuing Abbasid shatranj tradition)",
           "context": "Adopted from India via Persia, the strategy game shatranj (chess) swept Baghdad’s homes — giving us \"checkmate\" from Shah mat (\"the King is helpless\")!",
           "source_context": "Adopted from India via Persia, the strategy game shatranj (chess) swept Baghdad’s homes — giving us \"checkmate\" from Shah mat (\"the King is helpless\")! **Hinge Question:** Why are the kings, elephants, and riders in Source C shaped as smooth geometric pieces instead of carved human faces?",
-          "question_badge": "SHATRANJ CHESS SET",
-          "question": "Examine Source C. What does this shatranj set reveal about leisure and art in Islamic homes?",
-          "model_answer": "Source C shows families loved playing clever strategy games like shatranj (chess) together while shaping pieces in smooth geometric forms rather than human statues.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the sixteen turquoise and sixteen brown clay chess pieces in Source C. What can this set prove about Islamic homes, and what part of the game is missing?",
+          "model_answer": "All thirty-two glazed clay pieces survive to prove families enjoyed clever strategy games like shatranj. However, any cloth or wooden chessboard has rotted away over the centuries.",
           "provenance": "Complete 32-piece turquoise-glazed clay shatranj chess set from Nishapur (12th century AD).",
           "text": "Artefact note: Sixteen glossy turquoise pieces face sixteen dark brown pieces in two battle ranks. Notice the V-notched corner pieces, curved central domes, and small ribbed front markers, all moulded from clay with no faces.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_5_sC.mp3",
-          "studio_voice_label": "Complete 32-Piece Glazed Ceramic…"
+          "studio_voice_label": "Complete 32-Piece Glazed Ceramic…",
+          "image_alt": "Complete 32-piece glazed ceramic shatranj chess set in turquoise and dark brown rows, shaped as smooth geometric pieces without faces."
         }
       ],
       "causal_domino_spine": {
@@ -5276,19 +5306,20 @@
               "type": "artefact",
               "src": "/units/ks2_early_islamic_baghdad/assets/rashid_al_din_siege_trebuchet.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/rashid_al_din_siege_trebuchet.jpg",
-              "title": "Source A: Mongol Siege Trebuchet Hurling Stones at Walls (AD 1307 Painting)",
-              "caption": "A 1307 Persian manuscript painting showing Mongol siege engineers firing a giant wooden counterweight trebuchet at brick walls.",
+              "title": "Source A: Mongol-Era Siege Trebuchet Hurling Stones at Walls (AD 1307 Painting)",
+              "caption": "A 1307 Persian manuscript painting showing siege soldiers pulling ropes on a tall wooden counterweight trebuchet beside brick walls.",
               "author": "Workshop of Historian Rashid al-Din (Tabriz)",
               "date": "AD 1307 (depicting 13th-century Mongol siege warfare)",
               "context": "When Hulagu Khan’s Mongol army surrounded Baghdad in January 1258, engineers built tall wooden counterweight trebuchets that flung heavy boulders until the walls cracked.",
               "source_context": "When Hulagu Khan’s Mongol army surrounded Baghdad in January 1258, engineers built tall wooden counterweight trebuchets that flung heavy boulders until the walls cracked. **Hinge Question:** Why couldn’t Baghdad’s famous brick walls hold back Hulagu Khan’s Mongol siege engineers in February 1258?",
-              "question_badge": "MONGOL SIEGE TREBUCHET",
-              "question": "Look closely at Source A. How did siege engines help Hulagu Khan capture Baghdad in 1258?",
-              "model_answer": "Source A shows a tall wooden counterweight trebuchet flinging heavy boulders with huge force, smashing gaps through Baghdad’s brick walls in February 1258.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the soldiers pulling ropes beside stacked round stones in this 1307 painting. Why is it helpful evidence of siege machines, yet limited for 1258?",
+              "model_answer": "The 1307 painting clearly shows how teams pulled ropes on wooden counterweight frames to fling boulders. However, it was painted fifty years later, not during Baghdad’s actual siege.",
               "provenance": "Siege trebuchet painting from Persian historian Rashid al-Din’s World History (AD 1307).",
               "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
-              "studio_voice_label": "Mongol Siege Trebuchet Hurling S…"
+              "studio_voice_label": "Mongol Siege Trebuchet Hurling S…",
+              "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
             }
           ]
         },
@@ -5316,13 +5347,14 @@
               "date": "Medieval Period (12th–13th Century Translation Hub)",
               "context": "Centuries before 1258, copies of Baghdad’s greatest books reached Al-Andalus (Islamic Spain). In Toledo, Christian, Jewish, and Muslim translators turned them into Latin!",
               "source_context": "Centuries before 1258, copies of Baghdad’s greatest books reached Al-Andalus (Islamic Spain). In Toledo, Christian, Jewish, and Muslim translators turned them into Latin! **Hinge Question:** Why did translating Arabic books into Latin at Toledo stop Baghdad’s Golden Age discoveries from being lost in 1258?",
-              "question_badge": "TOLEDO TRANSLATION HUB",
-              "question": "Why was the Spanish city of Toledo in Source B so important for European science?",
-              "model_answer": "Toledo held rich libraries of Arabic books copied from Baghdad and Córdoba, where Muslim, Jewish, and Christian translators turned them into Latin for Europe’s universities!",
+              "question_badge": "Cause & Consequence",
+              "question": "Look at the high stone bridge leading into Toledo’s walled hilltop city in Source B. How did scholars meeting here spark learning across Europe?",
+              "model_answer": "Scholars from Baghdad, Córdoba, and Europe crossed bridges like this into Toledo’s rich libraries. Translating Arabic books into Latin helped new European universities study science and maths.",
               "provenance": "Historic stone bridge and walled hilltop city of Toledo in central Spain.",
               "text": "Artefact note: A high stone-arched bridge crosses the green River Tagus straight into a square crenellated gate tower. Above the river gorge, packed stone buildings and a four-towered fortress crown Toledo's steep rocky hill.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sB.mp3",
-              "studio_voice_label": "Medieval Stone Bridge & Walled H…"
+              "studio_voice_label": "Medieval Stone Bridge & Walled H…",
+              "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city."
             }
           ]
         },
@@ -5345,18 +5377,19 @@
               "src": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
               "image": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
               "title": "Source C: Medieval Arabic Diagram of the Human Eye & Optic Nerves",
-              "caption": "Detailed Arabic medical and optical manuscript diagram mapping the lenses, chambers, and crossed optic nerves of the human eye.",
+              "caption": "Detailed Arabic medical diagram mapping one human eye’s circular layers, six pink muscles, and thick black optic nerve.",
               "author": "Medieval Arabic Optical & Medical Scholar",
               "date": "c. AD 1200 Manuscript Copy (building on Hunayn & Ibn al-Haytham)",
               "context": "Building on Hunayn ibn Ishaq’s eye studies and Ibn al-Haytham’s Book of Optics, Arabic scientists mapped the eye’s lens and nerves — inspiring glasses and cameras!",
               "source_context": "Building on Hunayn ibn Ishaq’s eye studies and Ibn al-Haytham’s Book of Optics, Arabic scientists mapped the eye’s lens and nerves — inspiring glasses and cameras! **Hinge Question:** Which modern inventions in your classroom or pocket rely on Golden Age discoveries about lenses and light in Source C?",
-              "question_badge": "ARABIC EYE DIAGRAM",
-              "question": "Inspect Source C. How did Arabic eye and light studies shape inventions we use today?",
-              "model_answer": "Source C mapped how light enters the eye’s lens and reaches the brain; translated into Latin, these Arabic studies inspired eyeglasses, microscopes, and phone cameras!",
+              "question_badge": "Historical Significance",
+              "question": "Trace the black circles, six pink muscles, and thick nerve line in Source C. Why was drawing the eye’s real parts so important for future science?",
+              "model_answer": "Mapping the eye’s lens, muscles, and optic nerve proved how light enters the eye to reach the brain. Later scientists built on these accurate drawings to understand sight.",
               "provenance": "Medieval Arabic scientific diagram of the human eye and optic nerves (c. AD 1200).",
               "text": "Artefact note: On the left page of this open leather-bound Arabic book, bold black circles map the round eyeball and central pupil. Six pink petal-shaped eye muscles carry neat Arabic labels beside curved black nerve lines.",
               "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sC.mp3",
-              "studio_voice_label": "Medieval Arabic Diagram of the H…"
+              "studio_voice_label": "Medieval Arabic Diagram of the H…",
+              "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines."
             }
           ]
         }
@@ -5369,19 +5402,20 @@
           "type": "artefact",
           "src": "/units/ks2_early_islamic_baghdad/assets/rashid_al_din_siege_trebuchet.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/rashid_al_din_siege_trebuchet.jpg",
-          "title": "Source A: Mongol Siege Trebuchet Hurling Stones at Walls (AD 1307 Painting)",
-          "caption": "A 1307 Persian manuscript painting showing Mongol siege engineers firing a giant wooden counterweight trebuchet at brick walls.",
+          "title": "Source A: Mongol-Era Siege Trebuchet Hurling Stones at Walls (AD 1307 Painting)",
+          "caption": "A 1307 Persian manuscript painting showing siege soldiers pulling ropes on a tall wooden counterweight trebuchet beside brick walls.",
           "author": "Workshop of Historian Rashid al-Din (Tabriz)",
           "date": "AD 1307 (depicting 13th-century Mongol siege warfare)",
           "context": "When Hulagu Khan’s Mongol army surrounded Baghdad in January 1258, engineers built tall wooden counterweight trebuchets that flung heavy boulders until the walls cracked.",
           "source_context": "When Hulagu Khan’s Mongol army surrounded Baghdad in January 1258, engineers built tall wooden counterweight trebuchets that flung heavy boulders until the walls cracked. **Hinge Question:** Why couldn’t Baghdad’s famous brick walls hold back Hulagu Khan’s Mongol siege engineers in February 1258?",
-          "question_badge": "MONGOL SIEGE TREBUCHET",
-          "question": "Look closely at Source A. How did siege engines help Hulagu Khan capture Baghdad in 1258?",
-          "model_answer": "Source A shows a tall wooden counterweight trebuchet flinging heavy boulders with huge force, smashing gaps through Baghdad’s brick walls in February 1258.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the soldiers pulling ropes beside stacked round stones in this 1307 painting. Why is it helpful evidence of siege machines, yet limited for 1258?",
+          "model_answer": "The 1307 painting clearly shows how teams pulled ropes on wooden counterweight frames to fling boulders. However, it was painted fifty years later, not during Baghdad’s actual siege.",
           "provenance": "Siege trebuchet painting from Persian historian Rashid al-Din’s World History (AD 1307).",
           "text": "Artefact note: Between lines of Persian chronicle writing, armoured soldiers on the left pull ropes beneath a tall wooden A-frame beam beside stacked round stones. Opposite them, helmeted archers defend high brick walls above tall barred gates.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sA.mp3",
-          "studio_voice_label": "Mongol Siege Trebuchet Hurling S…"
+          "studio_voice_label": "Mongol Siege Trebuchet Hurling S…",
+          "image_alt": "1307 Persian manuscript painting of soldiers firing a tall wooden counterweight trebuchet beside stacked round stones at defenders on high brick walls."
         },
         {
           "id": "ks2_early_islamic_baghdad_l6_src_b",
@@ -5396,13 +5430,14 @@
           "date": "Medieval Period (12th–13th Century Translation Hub)",
           "context": "Centuries before 1258, copies of Baghdad’s greatest books reached Al-Andalus (Islamic Spain). In Toledo, Christian, Jewish, and Muslim translators turned them into Latin!",
           "source_context": "Centuries before 1258, copies of Baghdad’s greatest books reached Al-Andalus (Islamic Spain). In Toledo, Christian, Jewish, and Muslim translators turned them into Latin! **Hinge Question:** Why did translating Arabic books into Latin at Toledo stop Baghdad’s Golden Age discoveries from being lost in 1258?",
-          "question_badge": "TOLEDO TRANSLATION HUB",
-          "question": "Why was the Spanish city of Toledo in Source B so important for European science?",
-          "model_answer": "Toledo held rich libraries of Arabic books copied from Baghdad and Córdoba, where Muslim, Jewish, and Christian translators turned them into Latin for Europe’s universities!",
+          "question_badge": "Cause & Consequence",
+          "question": "Look at the high stone bridge leading into Toledo’s walled hilltop city in Source B. How did scholars meeting here spark learning across Europe?",
+          "model_answer": "Scholars from Baghdad, Córdoba, and Europe crossed bridges like this into Toledo’s rich libraries. Translating Arabic books into Latin helped new European universities study science and maths.",
           "provenance": "Historic stone bridge and walled hilltop city of Toledo in central Spain.",
           "text": "Artefact note: A high stone-arched bridge crosses the green River Tagus straight into a square crenellated gate tower. Above the river gorge, packed stone buildings and a four-towered fortress crown Toledo's steep rocky hill.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sB.mp3",
-          "studio_voice_label": "Medieval Stone Bridge & Walled H…"
+          "studio_voice_label": "Medieval Stone Bridge & Walled H…",
+          "image_alt": "Daylight photograph of Toledo’s medieval stone-arched bridge crossing the green River Tagus into a square gate tower below the walled hilltop city."
         },
         {
           "id": "ks2_early_islamic_baghdad_l6_src_c",
@@ -5412,18 +5447,19 @@
           "src": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
           "image": "/units/ks2_early_islamic_baghdad/assets/arabic_anatomy_of_the_eye_diagram.jpg",
           "title": "Source C: Medieval Arabic Diagram of the Human Eye & Optic Nerves",
-          "caption": "Detailed Arabic medical and optical manuscript diagram mapping the lenses, chambers, and crossed optic nerves of the human eye.",
+          "caption": "Detailed Arabic medical diagram mapping one human eye’s circular layers, six pink muscles, and thick black optic nerve.",
           "author": "Medieval Arabic Optical & Medical Scholar",
           "date": "c. AD 1200 Manuscript Copy (building on Hunayn & Ibn al-Haytham)",
           "context": "Building on Hunayn ibn Ishaq’s eye studies and Ibn al-Haytham’s Book of Optics, Arabic scientists mapped the eye’s lens and nerves — inspiring glasses and cameras!",
           "source_context": "Building on Hunayn ibn Ishaq’s eye studies and Ibn al-Haytham’s Book of Optics, Arabic scientists mapped the eye’s lens and nerves — inspiring glasses and cameras! **Hinge Question:** Which modern inventions in your classroom or pocket rely on Golden Age discoveries about lenses and light in Source C?",
-          "question_badge": "ARABIC EYE DIAGRAM",
-          "question": "Inspect Source C. How did Arabic eye and light studies shape inventions we use today?",
-          "model_answer": "Source C mapped how light enters the eye’s lens and reaches the brain; translated into Latin, these Arabic studies inspired eyeglasses, microscopes, and phone cameras!",
+          "question_badge": "Historical Significance",
+          "question": "Trace the black circles, six pink muscles, and thick nerve line in Source C. Why was drawing the eye’s real parts so important for future science?",
+          "model_answer": "Mapping the eye’s lens, muscles, and optic nerve proved how light enters the eye to reach the brain. Later scientists built on these accurate drawings to understand sight.",
           "provenance": "Medieval Arabic scientific diagram of the human eye and optic nerves (c. AD 1200).",
           "text": "Artefact note: On the left page of this open leather-bound Arabic book, bold black circles map the round eyeball and central pupil. Six pink petal-shaped eye muscles carry neat Arabic labels beside curved black nerve lines.",
           "studio_audio": "/audio/sources/ks2_early_islamic_baghdad/lesson_6_sC.mp3",
-          "studio_voice_label": "Medieval Arabic Diagram of the H…"
+          "studio_voice_label": "Medieval Arabic Diagram of the H…",
+          "image_alt": "Open Arabic medical manuscript showing a diagram of one human eye with black rings, six pink petal-like muscles, and curved black optic nerve lines."
         }
       ],
       "causal_domino_spine": {

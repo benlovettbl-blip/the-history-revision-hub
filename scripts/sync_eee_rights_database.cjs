@@ -115,13 +115,13 @@ const repoLookup = {
     catalog_url: "https://www.bl.uk",
     rights_tier: "Public Domain (Martyrology Woodcut)"
   },
-  "/images/elizabethan_england_catholic_revolt_mary_scots_map.jpg": {
-    creator: "The History Revision Hub Cartographic Studio",
+  "/images/eee/kt1/eee_map_l3_catholic_strongholds_mary_scots_1569_87.svg": {
+    creator: "The History Revision Hub Cartographic Studio (d3-geo / Natural Earth 1:10m)",
     date: "2026",
     archive: "The History Revision Hub Archival Cartography Series",
-    catalog_id: "ARC-MAP-1570",
+    catalog_id: "HUB-GIS-EEE-L3C",
     catalog_url: "https://historyrevisionhub.co.uk",
-    rights_tier: "Platform Exclusive Archival Asset"
+    rights_tier: "Platform Exclusive Archival Asset (Original d3-geo / Natural Earth Public Domain Vector Cartography)"
   },
   "/units/eee/assets/portraits/campion.jpg": {
     creator: "Engraver of the Society of Jesus",

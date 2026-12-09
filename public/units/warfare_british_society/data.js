@@ -819,8 +819,8 @@ export default {
           "citation": "Fourteenth-century Anglo-Norman illuminated manuscript chronicle recording medieval royal siege diplomacy and fortification assaults.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source A suggest about the importance of walled towns and sieges in medieval strategy?",
-          "model_answer": "Source A suggests controlling strong walled towns was a central goal of medieval strategy, as rulers are shown presiding formally outside stone towers to accept the keys of surrender.",
+          "question": "Look closely at the large gate key, the kneeling townsmen, and the stone tower in Source A: what can you infer about why medieval kings prized capturing walled towns through formal surrender?",
+          "model_answer": "Receiving the large gate key inside a royal tent symbolised uncontested control over a walled town’s wealth, shelter, and trade routes without destroying its stone defences. Sparing a town that surrendered formally also encouraged neighbouring garrisons to yield rather than fight costly, prolonged assaults.",
           "context": "Pitched battles like Crécy or Falkirk were actually far rarer than months spent besieging fortified towns and castles.",
           "source_context": "Pitched battles like Crécy or Falkirk were actually far rarer than months spent besieging fortified towns and castles.",
           "teacher_notes": {
@@ -829,7 +829,7 @@ export default {
           },
           "image": "/images/warfare_british_society/l01_src_a_froissart_siege_cannon.jpg",
           "src": "/images/warfare_british_society/l01_src_a_froissart_siege_cannon.jpg",
-          "image_alt": "Illuminated medieval manuscript depicting fortified city towers, kings in royal tent, and siege warfare",
+          "image_alt": "Illuminated medieval manuscript depicting two crowned kings inside a fleur-de-lis tent receiving a large key from two kneeling townsmen beside a stone tower",
           "caption": "Illuminated medieval chronicle showing kings accepting town surrender during formal siege operations (British Library, Public Domain)."
         },
         {
@@ -2104,8 +2104,8 @@ export default {
           "citation": "Royal Proclamation of Edward III to County Sheriffs, 1 June 1363 (Rymer’s Foedera), Public Domain.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source B reveal about how the Crown solved the problem of training combatants without a permanent army?",
-          "model_answer": "Source B reveals that without peacetime barracks, the king used royal law to ban popular sports like football so ordinary villagers trained with bows voluntarily every Sunday.",
+          "question": "Why did Edward III single out football, handball, and cockfighting in Source B, and what can you infer from the threat of imprisonment about how England raised trained archers without a standing army?",
+          "model_answer": "Without peacetime barracks or full-time troops, the Crown relied on ordinary villagers practising archery every Sunday and feast day as a ready reserve. Threatening imprisonment to ban popular village games shows many men preferred leisure sports to weapon drill unless forced by royal law.",
           "context": "Repeat proclamations by Richard II and Henry V show villagers often preferred football and needed legal pressure to keep practising.",
           "source_context": "Repeat proclamations by Richard II and Henry V show villagers often preferred football and needed legal pressure to keep practising.",
           "teacher_notes": {
@@ -4701,8 +4701,8 @@ export default {
           "citation": "Deeds of Henry the Fifth (Gesta Henrici Quinti), written c1417 by an anonymous royal chaplain present with Henry’s baggage train.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source D reveal about Henry V’s priorities and ruthlessness when under pressure at Agincourt?",
-          "model_answer": "Source D reveals that although executing noble prisoners broke normal chivalry rules and lost vast ransoms, Henry V prioritised military survival instantly when he feared another French attack.",
+          "question": "In Source D, why does the royal chaplain stress the sudden cry of a renewed French attack before recording Henry V’s order, and what can you infer about the clash between battlefield survival and chivalric custom at Agincourt?",
+          "model_answer": "Executing captured knights broke medieval chivalry and sacrificed huge ransom fortunes, so the chaplain highlights the panic over an unguarded crowd of prisoners inside English lines to defend his king’s honour. The order confirms Henry V prioritised immediate tactical survival the moment he feared a fresh French assault.",
           "context": "The chaplain wrote partly to defend Henry’s reputation across Europe, stressing that French threats forced the order.",
           "source_context": "The chaplain wrote partly to defend Henry’s reputation across Europe, stressing that French threats forced the order.",
           "teacher_notes": {
@@ -7352,8 +7352,8 @@ export default {
           "citation": "Contemporary printed political manifesto drafted by Army Agitators and Levellers, October–November 1647.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source A reveal about how service in the New Model Army changed ordinary soldiers’ confidence and expectations?",
-          "model_answer": "Source A shows ordinary troopers and foot soldiers stopped accepting silent obedience to rich lords, drafting printed demands for fair elections and equal legal rights after fighting for Parliament.",
+          "question": "Look closely at the wording on the title page of Source A—especially ‘common-right and freedome’ and the numbered lists of Horse and Foot regiments: what can you infer about how New Model Army service transformed ordinary soldiers’ political confidence?",
+          "model_answer": "Naming specific cavalry and infantry regiments alongside demands for ‘common-right and freedome’ shows ordinary troopers no longer viewed themselves as passive subjects obeying noble officers. Fighting for Parliament encouraged literate soldiers to organise collectively and claim an equal voice in England’s future.",
           "context": "Colonel Thomas Rainsborough told the Putney meeting that \"the poorest he that is in England hath a life to live as the greatest he.\"",
           "source_context": "Colonel Thomas Rainsborough told the Putney meeting that \"the poorest he that is in England hath a life to live as the greatest he.\"",
           "teacher_notes": {
@@ -8640,8 +8640,8 @@ export default {
           "citation": "Resolutions of the Dorset and Wiltshire Clubmen Leaders at Shaftesbury, May 1645.",
           "question_badge": "Community Voice",
           "question_type": "Community Voice",
-          "question": "What does Source B reveal about ordinary civilians’ true priorities during the English Civil Wars?",
-          "model_answer": "Source B reveals that many rural civilians hated both King and Parliament’s looting armies equally, caring primarily about defending their harvests, cattle, and village peace from free quarter.",
+          "question": "Why do the Dorset and Wiltshire Clubmen in Source B reject ‘all plundering forces, whether for King or Parliament’, and what can you infer from their complaints about free quarter and unpaid warrants about how the Civil War affected rural communities?",
+          "model_answer": "Most country people cared far more about protecting their barns, livestock, and harvests than taking sides between Royalists and Parliamentarians. Being forced to house and feed passing troops on worthless ‘unpaid warrants’ pushed exhausted villagers into armed neutrality by 1645.",
           "context": "Initially tolerating Clubmen, Fairfax eventually dispersed armed Dorset Clubmen at Hambledon Hill so they could not block his supply lines.",
           "source_context": "Initially tolerating Clubmen, Fairfax eventually dispersed armed Dorset Clubmen at Hambledon Hill so they could not block his supply lines.",
           "teacher_notes": {
@@ -9916,10 +9916,10 @@ export default {
           "type": "text",
           "provenance": "Historical Discourses by Royalist Secretary at War Sir Edward Walker, eyewitness alongside King Charles I on 14 June 1645.",
           "citation": "Historical Discourses by Royalist Secretary at War Sir Edward Walker, eyewitness alongside King Charles I on 14 June 1645.",
-          "question_badge": "Eyewitness Utility",
-          "question_type": "Eyewitness Utility",
-          "question": "What does Source B reveal about both the brutality of infantry fighting and the turning point of the battle?",
-          "model_answer": "Walker shows foot combat rapidly collapsed into bloody clubbing with musket butts after a single close-range volley, and confirms Royalist infantry were succeeding until Cromwell’s cavalry struck their unprotected flanks.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "From Sir Edward Walker’s description of close-range volleys and musket-butt fighting in Source B, how reliable is his account of the Battle of Naseby, given his position as the King’s Secretary at War?",
+          "model_answer": "As an eyewitness beside Charles I, Walker provides credible detail on the chaos of close-range infantry combat and the deadly impact of Parliament’s cavalry hitting exposed flanks. However, his loyalty to the King encourages him to praise Royalist foot soldiers’ ‘notable execution’ while blaming cavalry support for the defeat.",
           "context": "Notice Walker naturally emphasises Royalist infantry bravery before blaming lack of cavalry cover for their collapse.",
           "source_context": "Notice Walker naturally emphasises Royalist infantry bravery before blaming lack of cavalry cover for their collapse.",
           "teacher_notes": {
@@ -12664,8 +12664,8 @@ export default {
           "citation": "Report of a Visit to the Camps of Women and Children in the Cape and Orange River Colonies by English campaigner Emily Hobhouse, June 1901.",
           "question_badge": "Multi-Perspective Voice",
           "question_type": "Multi-Perspective Voice",
-          "question": "What does Source D reveal about civilian victims and British moral attitudes during the Second Boer War?",
-          "model_answer": "Hobhouse exposes the terrible human cost of Britain’s scorched-earth anti-guerrilla camps on Boer women and children—showing independent women investigators challenged triumphant newspaper jingoism at home.",
+          "question": "Why does Emily Hobhouse contrast the ‘torn bell tents’ and disease of Bloemfontein camp with London papers celebrating ‘distant glory’ in Source D, and what perspectives does her report recover from the Second Boer War?",
+          "model_answer": "Hobhouse spotlights the suffering of Boer women and children inside British internment camps—voices ignored by triumphalist jingoism in London newspapers. Her eyewitness report exposes the brutal civilian toll of Britain’s scorched-earth campaign and sparked fierce domestic criticism.",
           "context": "Horrified Opposition leader Sir Henry Campbell-Bannerman asked \"when is a war not a war?\"—and condemned \"methods of barbarism.\"",
           "source_context": "Horrified Opposition leader Sir Henry Campbell-Bannerman asked \"when is a war not a war?\"—and condemned \"methods of barbarism.\"",
           "teacher_notes": {
@@ -13898,8 +13898,8 @@ export default {
           "citation": "Reminiscences of Captain Rees Howell Gronow of the First Foot Guards, fighting inside Wellington’s Waterloo squares on 18 June 1815.",
           "question_badge": "Eyewitness Perspective",
           "question_type": "Eyewitness Perspective",
-          "question": "What does Source B reveal about the training and nerve of British regulars under Ney’s cavalry attacks?",
-          "model_answer": "Gronow proves steady battalion drill kept terrified young foot soldiers calmly holding fire until officers commanded, turning tight steel squares and close musket volleys into an unbreakable barrier.",
+          "question": "Look closely at how Ensign Gronow contrasts the ‘gigantic steel French cuirassiers’ with soldiers who never ‘flinched or fired wildly’ in Source B: what can you infer about what enabled British infantry squares to survive Ney’s charges at Waterloo?",
+          "model_answer": "Gronow’s account implies that strict battalion drill and mutual trust in officers kept terrified young foot soldiers from firing too early under the shock of heavy cavalry. Holding formation until a single disciplined volley fired together turned close-range musket fire into an unbreakable barrier.",
           "context": "Notice soldiers standing inside squares smelled choking black-powder smoke and heard bullets pinging on steel helmets without seeing outside the smoke wall.",
           "source_context": "Notice soldiers standing inside squares smelled choking black-powder smoke and heard bullets pinging on steel helmets without seeing outside the smoke wall.",
           "teacher_notes": {
@@ -15138,14 +15138,14 @@ export default {
         {
           "id": "wb_l12_source_a",
           "letter": "A",
-          "title": "Source A: William Simpson’s Panorama Showing British Dead & Sick at Balaclava (1855)",
+          "title": "Source A: William Simpson’s Lithograph ‘Embarkation of the Sick at Balaclava’ (1855)",
           "type": "visual",
           "provenance": "Contemporary lithograph drawn on location in Crimea by Scottish war artist William Simpson, published in London in 1855.",
           "citation": "Contemporary lithograph drawn on location in Crimea by Scottish war artist William Simpson, published in London in 1855.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source A reveal about the wider consequences of losing Causeway Heights’ paved road after Balaclava?",
-          "model_answer": "Simpson shows that losing the main paved Woronzoff road during Balaclava forced wet, sick, and freezing British troops to drag carts and stretchers painfully across open muddy tracks to reach harbour ships.",
+          "question": "Look closely at the blanket-wrapped soldiers, horse-borne litters, and crowded wooden jetty in Source A: what can you infer about the wider logistical consequences of Britain losing the paved Causeway Heights road after the Battle of Balaclava?",
+          "model_answer": "Without control of the paved Woronzoff road on the heights, wet and sick British troops had to be hauled painfully over rough muddy tracks by pack horses and stretchers to reach evacuation boats at Balaclava harbour. The breakdown in transport turned routine winter sickness into a prolonged humanitarian crisis.",
           "context": "Notice how keeping Balaclava harbour open mattered vitally, yet Russia holding the heights crippled Britain’s winter transport until Peto laid railway tracks.",
           "source_context": "Notice how keeping Balaclava harbour open mattered vitally, yet Russia holding the heights crippled Britain’s winter transport until Peto laid railway tracks.",
           "teacher_notes": {
@@ -15154,7 +15154,7 @@ export default {
           },
           "image": "/images/warfare_british_society/l12_src_a_balaclava_valley_simpson.jpg",
           "src": "/images/warfare_british_society/l12_src_a_balaclava_valley_simpson.jpg",
-          "image_alt": "1855 lithograph by William Simpson showing wounded and freezing British soldiers waiting on stretchers along muddy Balaclava harbour docks",
+          "image_alt": "1855 hand-tinted lithograph by William Simpson titled Embarkation of the Sick at Balaclava showing sick British soldiers wrapped in blankets being carried by horse litters and helped into rowing boat 78 from a wooden jetty",
           "caption": "William Simpson’s eyewitness lithograph of sick and shivering soldiers awaiting ships at Balaclava docks after the autumn battles of 1854 (Public Domain)."
         },
         {
@@ -16620,8 +16620,8 @@ export default {
           "citation": "Adapted eyewitness interview with a Royal Logistic Corps Ammunition Technical Officer serving on 21st-century EOD patrol.",
           "question_badge": "Asymmetric Contrast",
           "question_type": "Asymmetric Contrast",
-          "question": "What does Source C reveal about why 21st-century guerrilla warfare defied computerised air superiority?",
-          "model_answer": "Source C explains how cheap hidden IEDs built from everyday phones and salvaged shells bypassed multi-million-pound radar and jets, placing immense strain directly back onto human bomb disposal specialists on foot.",
+          "question": "Why does the bomb disposal officer in Source C contrast ‘high-tech stealth jets overhead’ with a salvaged shell ‘wired to two Nokia phones’ beneath village dust, and what limits of 21st-century military technology can you infer from this?",
+          "model_answer": "Insurgent fighters used cheap, improvised explosives made from old ordnance and everyday mobile phones that bypassed multi-million-pound radar and air superiority. Consequently, hi-tech armies still depended heavily on lone specialist technicians crawling on foot in forty-kilo Kevlar suits.",
           "context": "British Royal Logistic Corps and Royal Engineer teams defused thousands of deadly devices using remote tracked Wheelbarrow robots.",
           "source_context": "British Royal Logistic Corps and Royal Engineer teams defused thousands of deadly devices using remote tracked Wheelbarrow robots.",
           "teacher_notes": {
@@ -17846,8 +17846,8 @@ export default {
           "citation": "1916 archival group photograph taken at Dyce Home Office Work Centre near Aberdeen where ~250 COs broke stone in harsh winter tents.",
           "question_badge": "Source Inference",
           "question_type": "Source Inference",
-          "question": "What does Source A show about how WWI Britain treated men who refused combat service in 1916?",
-          "model_answer": "Source A proves that even COs placed on \"Home Office alternative schemes\" were separated into bleak remote quarry camps like Dyce under strict guards, doing grim manual stone labour to answer public anger over \"shirkers.\"",
+          "question": "Notice the men’s civilian suits, the jagged quarry rock beneath them, and the painted banner reading ‘CONSCIENTIOUS OBJECTORS TO MILITARY SERVICE — DYCE CAMP OCT 1916’ in Source A: what can you infer about how wartime Britain treated men who refused to fight?",
+          "model_answer": "Even men granted alternative non-combatant schemes by the Home Office were concentrated in bleak, remote quarry camps like Dyce near Aberdeen to break granite rather than remain at home. Posing behind an explicit banner also suggests these objectors wanted their collective moral stance recorded rather than hidden as cowardice.",
           "context": "Notice conditions in Dyce’s freezing canvas tents caused pneumonia deaths in September 1916, sparking an immediate House of Commons outcry.",
           "source_context": "Notice conditions in Dyce’s freezing canvas tents caused pneumonia deaths in September 1916, sparking an immediate House of Commons outcry.",
           "teacher_notes": {
@@ -17868,8 +17868,8 @@ export default {
           "citation": "Oral testimony collected from former Woolwich Arsenal and Chilwell munitions workers (Imperial War Museums Sound Archive, adapted).",
           "question_badge": "Multi-Perspective Voice",
           "question_type": "Multi-Perspective Voice",
-          "question": "What does Source B reveal about both opportunities and dangers for British women drawn into WWI war work?",
-          "model_answer": "Source B reveals that munitions factories brought women rare financial independence and far higher pay than domestic service, yet at terrifying personal cost from toxic TNT poisoning (\"canary girls\") and fatal explosions.",
+          "question": "Why does Lilian Miles mention both losing two colleagues’ sight to toxic TNT dust and needing ‘the three pounds weekly wages badly’ in Source B, and what can you infer about women’s experiences of First World War munitions work?",
+          "model_answer": "Shell filling exposed female workers to severe health hazards—turning skin and hair yellow (‘canary girls’) and risking blindness or fatal explosions during twelve-hour shifts. Yet the high three-pound weekly wage offered working-class families vital income far above pre-war domestic service.",
           "context": "When peace returned in 1918, Restoration of Pre-War Practices laws forced most women quickly out of engineering jobs so returning men reclaimed desks.",
           "source_context": "When peace returned in 1918, Restoration of Pre-War Practices laws forced most women quickly out of engineering jobs so returning men reclaimed desks.",
           "teacher_notes": {
@@ -20383,8 +20383,8 @@ export default {
           "citation": "Contemporary protest photograph taken in central London on 15 February 2003 during the global anti-war demonstration.",
           "question_badge": "Public Attitudes",
           "question_type": "Public Attitudes",
-          "question": "What does Source A reveal about how popular British attitudes toward war had changed by 2003 compared with 1914?",
-          "model_answer": "Unlike the cheering voluntary crowds filling Whitehall in August 1914, over a million Britons protested peacefully before fighting even began in 2003—driven by modern war reporting, concern for civilian casualties, and deep distrust of WMD claims.",
+          "question": "Compare the vast sea of ‘Stop the War’ placards marching toward Westminster in Source A with the cheering crowds of August 1914: how can you tell that British public attitudes toward military intervention had shifted dramatically by 2003?",
+          "model_answer": "Instead of patriotic crowds welcoming war, over a million Britons mobilised peacefully in London before a single shot was fired to oppose the Iraq invasion. Rolling television coverage, concern for civilian casualties, and scepticism over Weapons of Mass Destruction had eroded automatic public deference to government war plans.",
           "context": "Despite Britain’s largest demonstration in history, Tony Blair won House of Commons backing for Operation Telic one month later.",
           "source_context": "Despite Britain’s largest demonstration in history, Tony Blair won House of Commons backing for Operation Telic one month later.",
           "teacher_notes": {
@@ -20393,7 +20393,7 @@ export default {
           },
           "image": "/images/warfare_british_society/l16_src_a_london_antiwar_2003.jpg",
           "src": "/images/warfare_british_society/l16_src_a_london_antiwar_2003.jpg",
-          "image_alt": "2003 photograph showing massive crowd of over one million anti-war demonstrators marching through London past Trafalgar Square",
+          "image_alt": "2003 photograph showing a massive crowd of anti-war demonstrators filling a tree-lined London avenue with placards reading Stop the War and No, looking toward the Palace of Westminster and Big Ben in the mist",
           "caption": "Over one million citizens protesting in central London on 15 February 2003 ahead of the Iraq invasion—the largest public demonstration in British history (CC BY 2.0)."
         },
         {
@@ -21803,14 +21803,14 @@ export default {
         {
           "id": "wb_l17_source_a",
           "letter": "A",
-          "title": "Source A: ARP Fitting Gas Masks on London Schoolchildren (1939)",
+          "title": "Source A: London Schoolchildren Wearing Gas Masks Outside a Blast-Damaged School (c1940)",
           "type": "visual",
-          "provenance": "Contemporary 1939 Civil Defence photograph documenting childhood Air Raid Precautions drills at a London school.",
+          "provenance": "Wartime Civil Defence photograph documenting gas-mask drills at a London school after air-raid blast damage (Imperial War Museums, Public Domain).",
           "citation": "Contemporary 1939 Civil Defence photograph documenting childhood Air Raid Precautions drills at a London school.",
-          "question_badge": "Source Utility",
-          "question_type": "Source Utility",
-          "question": "How useful is Source A for an enquiry into how thoroughly London prepared its population for air war in 1939?",
-          "model_answer": "Source A usefully proves officials enforced systematic gas-mask drills even for young schoolchildren before bombing began, though it reflects preparations for chemical attacks that never happened rather than missing deep high-explosive shelters.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Look closely at both the pupils in Source A—all wearing full gas masks—and the shattered upper windows and brick blast wall behind them: what can you infer about how air-raid precautions shaped daily school life during the London Blitz?",
+          "model_answer": "Even after high-explosive blasts shattered classroom windows and forced schools to erect brick ground-floor blast walls, pupils and staff still rehearsed disciplined gas-mask drills in the playground. The scene highlights both the relentless wartime routine imposed on children and planners’ continuing fear of chemical attack.",
           "context": "Notice schools practised daily gas drills and carried small cardboard shoulder boxes everywhere alongside identity cards.",
           "source_context": "Notice schools practised daily gas drills and carried small cardboard shoulder boxes everywhere alongside identity cards.",
           "teacher_notes": {
@@ -21819,8 +21819,8 @@ export default {
           },
           "image": "/images/warfare_british_society/l17_src_a_gas_masks_1939.jpg",
           "src": "/images/warfare_british_society/l17_src_a_gas_masks_1939.jpg",
-          "image_alt": "1939 photograph showing British schoolchildren standing in school courtyard wearing cardboard gas mask carriers",
-          "caption": "London pupils rehearsing gas-mask drills at school in 1939 with mandatory string-tied cardboard mask boxes (IWM, Public Domain)."
+          "image_alt": "Wartime photograph of London schoolchildren and a teacher wearing full rubber gas masks marching in line past a brick school building with shattered upper windows and a ground-floor blast wall",
+          "caption": "London pupils and a teacher wearing full gas masks as they file out past shattered windows and a brick ground-floor blast wall during wartime drills (IWM, Public Domain)."
         },
         {
           "id": "wb_l17_source_b",
@@ -21877,8 +21877,8 @@ export default {
           "citation": "Official UK Ministry of Health / Ministry of Information lithograph poster distributed across London, early 1940.",
           "question_badge": "Author’s Purpose",
           "question_type": "Author’s Purpose",
-          "question": "What does Source D reveal about government anxiety over evacuation by early 1940?",
-          "model_answer": "Depicting a sinister Hitler figure whispering over a mother’s shoulder, Source D proves ministers panicked when half of evacuated children drifted home during the quiet Phoney War—showing persuasion failed without legal compulsion.",
+          "question": "Why did the Ministry of Health place a ghostly figure of Adolf Hitler shouting ‘TAKE THEM BACK!’ directly behind the mother and boys in Source D, and what emergency challenge in early 1940 was this poster designed to overcome?",
+          "model_answer": "By equating bringing children home with helping Hitler, ministers tried to guilt and frighten parents who were recalling evacuees during the quiet ‘Phoney War’. Because evacuation remained voluntary rather than compulsory, the government had to rely on emotional propaganda to keep children out of London.",
           "context": "Government later organised secondary \"trickle evacuations\" once real autumn 1940 Blitz bombings started.",
           "source_context": "Government later organised secondary \"trickle evacuations\" once real autumn 1940 Blitz bombings started.",
           "teacher_notes": {
@@ -21887,7 +21887,7 @@ export default {
           },
           "image": "/images/warfare_british_society/l17_src_d_evacuation_poster_1939.jpg",
           "src": "/images/warfare_british_society/l17_src_d_evacuation_poster_1939.jpg",
-          "image_alt": "Colour 1940 British Ministry of Health poster reading Dont Do It Mother Leave the Children Where They Are over a shadowy German soldier looming behind London",
+          "image_alt": "Colour 1940 British Ministry of Health poster reading Dont Do It Mother Leave the Children Where They Are, showing a worried mother and two boys beneath a ghostly figure of Adolf Hitler pointing toward London and shouting Take Them Back",
           "caption": "Ministry of Health propaganda poster begging parents not to bring evacuated children back into London once Phoney War boredom set in (Public Domain)."
         },
         {
@@ -24662,8 +24662,8 @@ export default {
           "citation": "Contemporary architectural photograph of the original street-level stairwell at Bethnal Green Central Line station, East London.",
           "question_badge": "Site Provenance",
           "question_type": "Site Provenance",
-          "question": "How does Source A help explain both how the 1943 Bethnal Green tragedy occurred and how authorities later responded?",
-          "model_answer": "Source A reveals the narrow, steep enclosed stairwell bottleneck leading straight off pavement streets into Bethnal Green Underground—showing why installing sturdy central steel dividing rails afterwards prevented repeat mass crowd crushes.",
+          "question": "Look closely at the steep, narrow enclosed stairwell and the central dividing handrails in Source A: what can you infer about both why the March 1943 crowd crush happened and how station safety changed afterward?",
+          "model_answer": "The narrow, enclosed street-level staircase funnelled rushing shelterers straight down into darkness with nothing to break a forward fall—explaining how 173 people died in seconds when a woman tripped near the bottom. Installing the central metal dividing rails afterward broke up crowd pressure and prevented repeat crushes.",
           "context": "Modern archival reference photograph showing the exact Bethnal Green station entrance stairwell structure (fitted with a central handrail after the March 1943 tragedy). Exam note: treat this as physical architectural context rather than a wartime 1940–43 document.",
           "source_context": "Modern archival reference photograph showing the exact Bethnal Green station entrance stairwell structure (fitted with a central handrail after the March 1943 tragedy). Exam note: treat this as physical architectural context rather than a wartime 1940–43 document.",
           "teacher_notes": {
@@ -24752,8 +24752,8 @@ export default {
           "citation": "Mass Observation Report on Civilian Morale and Shelter Rumours, East London, 23 March 1943 (Mass Observation Archive).",
           "question_badge": "KT 5.2 Mass Observation",
           "question_type": "KT 5.2 Mass Observation",
-          "question": "What does Source E reveal about the unintended consequence of government censorship after the Bethnal Green tragedy?",
-          "model_answer": "Recorded discreetly by an independent Mass Observation volunteer three weeks after the crash, Source E proves hiding true casualty details from newspapers actually backfired—spurring wilder, angrier street rumours accusing authorities of callous blunders.",
+          "question": "Why did Mrs B in Source E accuse authorities of ‘hiding worse blunders’, and what can you infer from this Mass Observation entry about the unintended effect of wartime press censorship after the Bethnal Green disaster?",
+          "model_answer": "Suppressing true casualty figures in newspapers backfired by convincing ordinary East Enders that officials were covering up gross incompetence. Recorded privately by a volunteer observer, the entry captures raw public distrust that censored wartime press reports deliberately left out.",
           "context": "Remember Mass Observation sent ordinary undercover volunteer observers around queues, pubs, and shelters to give ministers unfiltered feedback on real morale.",
           "source_context": "Remember Mass Observation sent ordinary undercover volunteer observers around queues, pubs, and shelters to give ministers unfiltered feedback on real morale.",
           "teacher_notes": {
@@ -25602,7 +25602,7 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate how technology, government/command decisions, and civilian attitudes interacted in: How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
         "source_context": {
-          "Source A": "Notice the bronze \"Stairway to Heaven\" memorial now stands directly above Bethnal Green Gardens remembering all 173 victims. Class Discussion: Why did Bethnal Green survivors blame poorly lit blackout steps and rocket batteries when the government inquiry initially stayed secret till 1945?",
+          "Source A": "Modern archival reference photograph showing the exact Bethnal Green station entrance stairwell structure (fitted with a central handrail after the March 1943 tragedy), near the bronze ‘Stairway to Heaven’ memorial remembering all 173 victims; treat this as physical architectural context rather than a wartime 1940–43 document. Class Discussion: Why did Bethnal Green survivors blame poorly lit blackout steps and rocket batteries when the government inquiry initially stayed secret till 1945?",
           "Source B": "Notice Lord Horder’s official medical report echoed Source B’s alarms, pushing Whitehall toward immediate shelter funding. Class Discussion: How do internal Ministry inspection files like Source B compare with happy wartime BBC newsreels?",
           "Source C": "By hiding dead figures while highlighting heroic doctors saving two tiny babies, papers steered public attention toward hope. Class Discussion: Look at Paper 1 Q2(b): what specific detail in Source C would you follow up, and which non-newspaper record could prove the true death count?",
           "Source D": "Women’s Voluntary Service volunteers ran crucial hot food vans round Stepney, Tube stops, and Rest Centres for bombed-out Londoners. Class Discussion: Why did middle-class WVS canteens help calm anger among poor East End families after South Hallsville?",
@@ -27584,12 +27584,12 @@ export default {
           "letter": "D",
           "title": "Source D: Wartime Urban & National Food Cultivation Context (1942)",
           "type": "visual",
-          "provenance": "Official wartime Women’s Land Army photograph documenting home-front food production, c1942.",
+          "provenance": "Wartime watercolour painting by official war artist Mona Moore depicting Women’s Land Army harvest workers resting, 1941 (Imperial War Museums, Public Domain).",
           "citation": "Official wartime Women’s Land Army photograph documenting home-front food production, c1942.",
           "question_badge": "Wider Home Food",
           "question_type": "Wider Home Food",
-          "question": "Why were London public-space allotments in Hyde Park and Victoria Park so vital alongside rural British farming?",
-          "model_answer": "While 80,000+ Women’s Land Army recruits replaced conscripted farmhands growing bulk grain and milk nationwide, London park and bomb-site plots supplied heavy perishable greens directly next to city plates without crowding trains.",
+          "question": "Source D depicts Women’s Land Army harvesters feeding Britain from the countryside; why were urban allotments in Hyde Park and Victoria Park equally vital alongside rural farming during the Blitz?",
+          "model_answer": "While over 80,000 Women’s Land Army recruits replaced conscripted farmworkers growing bulk grain and dairy nationwide, London park and bomb-site plots produced heavy perishable vegetables right beside city kitchens. Growing food locally freed damaged railways and coastal shipping for munitions and coal.",
           "context": "Exam Boundary Note: Section A tests the London Blitz (1939–45) ONLY—use rural Women’s Land Army comparisons strictly as brief background to show why growing vegetables inside London parks saved bombed rail freight.",
           "source_context": "Exam Boundary Note: Section A tests the London Blitz (1939–45) ONLY—use rural Women’s Land Army comparisons strictly as brief background to show why growing vegetables inside London parks saved bombed rail freight.",
           "teacher_notes": {
@@ -27598,8 +27598,8 @@ export default {
           },
           "image": "/images/warfare_british_society/l21_src_d_victoria_park_london.jpg",
           "src": "/images/warfare_british_society/l21_src_d_victoria_park_london.jpg",
-          "image_alt": "1942 Imperial War Museum photograph showing smiling Women’s Land Army workers eating lunch outdoors beside wartime farmland fields",
-          "caption": "Women’s Land Army harvest team pausing during Britain’s urgent home-grown wartime food drive complementing London’s urban park allotments (IWM, Public Domain)."
+          "image_alt": "1941 Imperial War Museum watercolour painting by Mona Moore showing Women’s Land Army workers resting and eating lunch beneath a large tree beside a haystack and pitchforks",
+          "caption": "Mona Moore’s 1941 watercolour painting of a Women’s Land Army team resting during Britain’s urgent home-grown wartime food drive complementing London’s urban park allotments (IWM, Public Domain)."
         },
         {
           "id": "wb_l21_source_e",
@@ -28465,7 +28465,7 @@ export default {
           "Source A": "Notice posters worked alongside demonstration allotments in Hyde Park and Sunday radio shows teaching city dwellers how to sow rows cleanly. Class Discussion: Why did growing heavy potatoes and cabbages inside London matter far more when shipping cargo space ran scarce?",
           "Source B": "Recall also how Queen Elizabeth famously replied to suggestions she send her two daughters abroad: \"The children won’t go without me. I won’t leave the King. And the King will never leave.\" Class Discussion: What limitations must historians remember when reading retired senior civil servants’ wartime memoirs like Source B published later?",
           "Source C": "Despite grumbles over aching backs, real national allotment plots still more than doubled from 700,000 toward 2 million by 1945. Class Discussion: Why is an independent amateur diary like Source C priceless when checking official Ministry of Agriculture success claims?",
-          "Source D": "Local rail wagons stayed free to haul tanks, coal, and artillery shells rather than soggy cabbages into East London. Class Discussion: How did saving rail and ship freight space make Victoria Park cabbages a direct weapon of war?",
+          "Source D": "Exam Boundary Note: Section A tests the London Blitz (1939–45) ONLY—use rural Women’s Land Army comparisons strictly as brief background to show why growing vegetables inside London parks saved bombed rail freight, leaving local wagons free for tanks, coal, and artillery shells. Class Discussion: How did saving rail and ship freight space make Victoria Park cabbages a direct weapon of war?",
           "Source E": "Notice that Bethnal Green gardeners didn’t wait for palaces—they cleared brick ruins themselves and earned royal recognition directly. Class Discussion: Look at Paper 1 Q2(b): if following up Bethnal Green’s bombed-site gardeners in Source E, what archive would tell you how much food they actually raised?"
         }
       },

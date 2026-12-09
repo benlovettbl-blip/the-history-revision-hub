@@ -808,8 +808,8 @@
           "citation": "Political cartoon published in the American satirical weekly Puck, 1909.",
           "question_badge": "Satirical Interpretation",
           "question_type": "Satirical Interpretation",
-          "question": "What message does the cartoonist convey in Source D about the Navy Laws and international tensions?",
-          "model_answer": "Source D portrays the naval race sparked by Germany’s Navy Laws as a dangerous, unlimited poker gamble where rival great powers keep raising their dreadnought stakes at ruinous cost.",
+          "question": "Looking closely at the objects piled under the poker table and the caption 'NO LIMIT', what deeper danger of Germany's Navy Laws is Glackens warning readers about in 1909?",
+          "model_answer": "By depicting Kaiser Wilhelm II, Uncle Sam, Japan, and European rivals staking whole fleets of dreadnoughts—and even airships and biplanes at their feet—Glackens implies the naval race has spiralled beyond defensive caution into reckless, open-ended brinkmanship. The 'NO LIMIT' caption suggests that Germany's naval build-up forced rival powers into an escalating arms race whose financial and military stakes nobody could control.",
           "context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
           "source_context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
           "teacher_notes": {
@@ -1611,7 +1611,7 @@
           "Source A": "Wilhelm II delivered frequent public speeches celebrating Germany’s High Seas Fleet to rally nationalist support in port cities like Hamburg and Kiel. Class Discussion: Why did British ministers read Wilhelm’s claim that \"our future lies upon the water\" as a threat rather than a \"pledge of peace\"?",
           "Source B": "By 1914, the Krupp works in Essen employed over 80,000 workers producing armour plate, artillery, and naval guns for the Imperial German armed forces. Class Discussion: How did industrialists’ interests in the Ruhr differ from those of the factory workers who voted SPD?",
           "Source C": "Before 1913, the imperial government relied heavily on indirect tariffs and sales taxes that hit working-class household budgets far harder than wealthy landowners. Class Discussion: Why was the 1912 election result a turning point for Imperial German politics even though the Kaiser still chose the Chancellor?",
-          "Source D": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. Class Discussion: What clues in Source E show that international observers blamed more than one country for the naval arms race?",
+          "Source D": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. Class Discussion: What clues in Source D show that international observers blamed more than one country for the naval arms race?",
           "Source E": "In December 1913, the Reichstag voted 293 to 54 against Chancellor Bethmann-Hollweg over military misconduct in Zabern, yet the Chancellor stayed in office because he answered only to the Kaiser. Class Discussion: How does the Zabern Affair demonstrate both the growing confidence AND the constitutional limits of the Reichstag before 1914?"
         }
       },
@@ -2177,10 +2177,10 @@
           "type": "image",
           "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
           "citation": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
-          "question_badge": "Propaganda Critique",
-          "question_type": "Propaganda Critique",
-          "question": "How does Source E distort historical reality to attack the new Weimar Republic?",
-          "model_answer": "Source E falsely portrays a heroic frontline German soldier being stabbed from behind by home-front traitors, concealing the real military defeat of the German army on the Western Front in autumn 1918.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "How does the artist's visual contrast between the trench soldier and the figure holding the dagger make Source E unreliable as evidence of Germany's defeat—yet valuable evidence of post-war politics?",
+          "model_answer": "Showing an undefeated soldier aiming ahead behind barbed wire while a grinning, Star-of-David-capped caricature strikes from behind deliberately conceals the German army's actual military collapse on the Western Front in autumn 1918. While useless as a factual account of why the war ended, the postcard provides stark evidence of how right-wing nationalists used antisemitic and anti-socialist scapegoating to undermine the Weimar Republic from its birth.",
           "context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
           "source_context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
           "teacher_notes": {
@@ -2197,12 +2197,12 @@
           "letter": "A",
           "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
           "type": "image",
-          "provenance": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
+          "provenance": "Official announcement published in the evening edition of the government gazette Deutscher Reichsanzeiger und Königlich Preußischer Staatsanzeiger (No. 267), Berlin, 9 November 1918.",
           "citation": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
           "question_badge": "Constitutional Turning Point",
           "question_type": "Constitutional Turning Point",
-          "question": "Why did Prince Max von Baden publish Source A before Wilhelm II had formally signed his abdication?",
-          "model_answer": "With hundreds of thousands of striking workers and mutinous soldiers filling Berlin, Prince Max issued Source A urgently to calm the revolution and hand power to moderate SPD leader Ebert rather than radical communists.",
+          "question": "Looking at both the 'Amtliches' notice naming Ebert and the surrounding royal decorations in this 9 November evening gazette, what can we infer about how Prince Max von Baden tried to manage the revolution?",
+          "model_answer": "By announcing the Kaiser's abdication, proposing Ebert as Chancellor, and promising National Assembly elections inside the formal pages of the Deutscher Reichsanzeiger, Prince Max tried to steer the uprising onto an orderly, legal track before radical revolutionaries seized control. Printing this constitutional rupture right beside routine royal honours and demobilisation orders underscores how desperately the old authorities clung to official procedure even as the monarchy collapsed.",
           "context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
           "source_context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
           "teacher_notes": {
@@ -2212,7 +2212,7 @@
           "image": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
           "src": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
           "image_alt": "Original printed 9 November 1918 Berlin proclamation announcing the abdication of Kaiser Wilhelm II and Crown Prince Wilhelm signed by Chancellor Prince Max von Baden",
-          "caption": "Official Berlin proclamation of 9 November 1918 issued by Chancellor Prince Max von Baden announcing Kaiser Wilhelm II’s abdication (Public Domain)."
+          "caption": "Front page of the evening edition of the Deutscher Reichsanzeiger (9 November 1918) carrying Chancellor Prince Max von Baden's official announcement of Kaiser Wilhelm II's abdication (Public Domain)."
         },
         {
           "id": "aqa_germany_l2_source_c",
@@ -2245,8 +2245,8 @@
           "citation": "Adapted from SPD deputy Marie Juchacz’s opening address to the Weimar National Assembly, 19 February 1919.",
           "question_badge": "Female Perspective",
           "question_type": "Female Perspective",
-          "question": "What does Source D show about how the creation of the Weimar Republic expanded democracy in 1919?",
-          "model_answer": "Source D marks the milestone moment when German women entered parliament as equal voters and deputies for the first time, reflecting the Republic’s commitment to universal suffrage after women’s wartime labour.",
+          "question": "Why does Marie Juchacz insist that women 'did not receive the vote as a gift' in February 1919, and what does her opening greeting imply about Germany's political transformation?",
+          "model_answer": "Opening with 'Gentlemen and Ladies!' marks the historic moment when female deputies addressed an elected German parliament on equal terms for the first time. By stressing that women 'earned it through our work and sacrifice', Juchacz links female suffrage directly to women's vital wartime labour on the home front, asserting democratic rights as a hard-won claim rather than a temporary concession.",
           "context": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time.",
           "source_context": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time.",
           "teacher_notes": {
@@ -3228,11 +3228,11 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
         "source_context": {
-          "Source A": "Minutes after Source C was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. Class Discussion: Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
+          "Source A": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. Class Discussion: Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
           "Source B": "By 1918, daily German civilian rations had fallen below 1,000 calories per day, less than half an adult’s basic nutritional need. Class Discussion: How did the British naval blockade affect both civilian morale at home and soldiers’ willingness to keep fighting?",
           "Source C": "Far-right assassins later murdered Matthias Erzberger in August 1921 specifically for signing the 1918 armistice. Class Discussion: Should German generals Hindenburg and Ludendorff have been forced to sign the armistice themselves?",
-          "Source D": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time. Class Discussion: How does Source E challenge the stereotype that the Weimar Republic began solely in failure and chaos?",
-          "Source E": "Antisemitic and right-wing groups distributed postcards like Source B across veteran clubs throughout the 1920s, feeding Nazi propaganda. Class Discussion: Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
+          "Source D": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time. Class Discussion: How does Source D challenge the stereotype that the Weimar Republic began solely in failure and chaos?",
+          "Source E": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda. Class Discussion: Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
         }
       },
       "visual_story_sheet": {
@@ -3733,8 +3733,8 @@
           "citation": "Archival press photograph taken outside the Reichstag, Berlin, May 1919.",
           "question_badge": "Public Reaction",
           "question_type": "Public Reaction",
-          "question": "What does Source A show about the breadth of German anger toward the Treaty of Versailles in 1919?",
-          "model_answer": "Source A shows tens of thousands of ordinary Berliners uniting outside parliament in protest, proving that anger over Versailles spanned democratic citizens as well as nationalists.",
+          "question": "Taking account of the vast civilian crowd packed before the Reichstag and the photographer's word 'Gewaltfrieden' ('forced peace'), what can historians infer about public feeling in May 1919—and what can a single rally photo not prove?",
+          "model_answer": "The dense crowd of ordinary men and women filling the square in front of parliament—and the caption branding the draft terms a 'Gewaltfrieden'—suggests that outrage over Versailles united mainstream Berliners across social lines, not merely extreme nationalists. However, one photographed demonstration in the capital cannot tell us how citizens in every German region felt or whether protesters supported refusing to sign.",
           "context": "Chancellor Philipp Scheidemann resigned in June 1919 rather than sign the Treaty of Versailles, asking \"What hand would not wither that binds itself and us in these chains?\"",
           "source_context": "Chancellor Philipp Scheidemann resigned in June 1919 rather than sign the Treaty of Versailles, asking \"What hand would not wither that binds itself and us in these chains?\"",
           "teacher_notes": {
@@ -5209,10 +5209,10 @@
           "type": "text",
           "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
           "citation": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
-          "question_badge": "Cultural Divide",
-          "question_type": "Cultural Divide",
-          "question": "What does Source C reveal about traditionalist opposition to Weimar culture in the late 1920s?",
-          "model_answer": "Source C highlights deep resentment among rural conservatives who viewed Berlin’s jazz cabarets, modernist Bauhaus buildings, and emancipated fashions as an alien threat to traditional German values.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "What anxieties do the writer's attacks on 'cold glass boxes' and 'foreign jazz' let us infer about rural conservatives in 1927, and why is this commentary limited as evidence of wider German attitudes?",
+          "model_answer": "Describing Bauhaus architecture as 'cold glass boxes' and Berlin cabarets as 'foreign jazz' mocking 'the values of our countryside' reveals deep cultural fear among traditionalists that modern city life was eroding German identity. Because it voices a provincial conservative newspaper's polemic, however, it cannot represent the millions of urban Germans who welcomed Weimar cinema, music, and new freedoms.",
           "context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
           "source_context": "Later Nazi propaganda directly harnessed this conservative cultural backlash, shutting the Bauhaus in 1933 and branding modernist art \"degenerate\".",
           "teacher_notes": {
@@ -6806,10 +6806,10 @@
           "type": "text",
           "provenance": "Adapted from eyewitness dispatches by foreign correspondents in Berlin during the winter of 1931–32.",
           "citation": "Adapted from eyewitness dispatches by foreign correspondents in Berlin during the winter of 1931–32.",
-          "question_badge": "Social Impact",
-          "question_type": "Social Impact",
-          "question": "What does Source A show about how the Great Depression affected different social classes in Germany?",
-          "model_answer": "Source A demonstrates that unemployment and homelessness struck both working-class factory hands and formerly respectable white-collar clerks, spreading fear and desperation across class boundaries.",
+          "question_badge": "Reliability & Provenance",
+          "question_type": "Reliability & Provenance",
+          "question": "From the correspondent's image of clerks in 'frayed collars' queueing 'silently' beside factory hands for 'watery pea soup', what can we infer about urban morale in winter 1931—and what gaps remain in this dispatch?",
+          "model_answer": "The picture of families inside cardboard shacks and 'frayed' white-collar clerks standing quietly alongside industrial workers conveys both extreme physical poverty and a numb, exhausted resignation across social classes in Berlin. While an eyewitness British dispatch offers vivid, independent observation of street-level hardship, it tells us little about rural Germany or how desperate citizens intended to vote.",
           "context": "By 1932, roughly forty per cent of factory workers and half of all young men aged 16–30 were unemployed.",
           "source_context": "By 1932, roughly forty per cent of factory workers and half of all young men aged 16–30 were unemployed.",
           "teacher_notes": {
@@ -11268,8 +11268,8 @@
           "citation": "Adapted from SPD Chairman Otto Wels’s speech inside the Kroll Opera House, 23 March 1933.",
           "question_badge": "Democratic Courage",
           "question_type": "Democratic Courage",
-          "question": "What does Source B reveal about both the courage of SPD deputies and the atmosphere inside the Kroll Opera House?",
-          "model_answer": "Otto Wels’s warning that the Nazis \"can take our freedom and our lives\" reveals the intense physical threat from armed SA/SS guards inside the chamber, highlighting the extraordinary bravery of the 94 SPD deputies who still voted no.",
+          "question": "Why does Otto Wels tell the chamber 'You can take our freedom and our lives, but you cannot take our honour', and what does this phrasing let us infer about the atmosphere inside the Kroll Opera House?",
+          "model_answer": "Speaking openly of losing 'our freedom and our lives' shows that Wels and the 94 SPD deputies were voting under acute physical intimidation from armed SA and SS men surrounding the hall. Rather than pretending he could block the Enabling Act, Wels spoke to place a moral indictment on the historical record, asserting that Nazi terror could crush a party without destroying democratic ideals.",
           "context": "Weeks after this speech, the SPD was banned and Wels fled into exile in Prague while thousands of socialists were sent to Dachau.",
           "source_context": "Weeks after this speech, the SPD was banned and Wels fled into exile in Prague while thousands of socialists were sent to Dachau.",
           "teacher_notes": {
@@ -15887,8 +15887,8 @@
           "citation": "Official Reich Interior Ministry educational wallchart explaining the September 1935 Nuremberg Laws.",
           "question_badge": "Legal Discrimination",
           "question_type": "Legal Discrimination",
-          "question": "What does Source B reveal about how the Nazis defined Jewish identity in 1935?",
-          "model_answer": "Source B proves the Nazis rejected religious choice and instead imposed a pseudo-scientific racial test tracing grandparents’ bloodlines, stripping citizenship even from Christians who had Jewish grandparents.",
+          "question": "Looking beyond the colour-coded grandparent circles to the 'Sonderfälle' (Special Cases) panel and the two 1935 law titles at the bottom right, how did this wallchart try to turn antisemitism into routine state administration?",
+          "model_answer": "By translating ancestry into clinical black-and-white grandparent diagrams alongside marriage bans ('Ehe verboten') and special rules for religious membership, the wallchart presented racial exclusion as a neat, pseudo-scientific legal rulebook. Designed for display in schools and registry offices, it encouraged ordinary officials and citizens to treat stripping Jewish Germans of citizenship and marriage rights as normal bureaucratic procedure.",
           "context": "Charts like Source B were hung in schools, town halls, and marriage registry offices across Germany from autumn 1935.",
           "source_context": "Charts like Source B were hung in schools, town halls, and marriage registry offices across Germany from autumn 1935.",
           "teacher_notes": {
@@ -15909,8 +15909,8 @@
           "citation": "Archival Berlin street photograph taken on 10 November 1938.",
           "question_badge": "Bystander Reactions",
           "question_type": "Bystander Reactions",
-          "question": "What does Source C show about both the scale of Kristallnacht destruction and the public visibility of persecution?",
-          "model_answer": "Source C shows open, brazen destruction along main Berlin shopping streets in broad daylight; ordinary Germans could see smashed Jewish livelihoods firsthand, exposing how state terror operated publicly while most bystanders remained silent.",
+          "question": "Comparing the jagged smashed window above 'Lichtenst...' with the intact shops next door and the three passers-by in coats, what does this daylight photograph suggest about Kristallnacht—and what emotions can it not reveal?",
+          "model_answer": "Targeting a single named storefront while neighbouring shops stood untouched proves the attacks were selective and highly visible in the middle of a busy shopping street. Yet while the photograph captures three passers-by walking past in broad daylight without intervening, a silent still image cannot tell us whether they felt quiet horror, indifference, or fear of the Gestapo.",
           "context": "Foreign diplomats reported that while many ordinary Germans privately felt disgusted by the vandalism of Kristallnacht, fear of the Gestapo silenced public protest.",
           "source_context": "Foreign diplomats reported that while many ordinary Germans privately felt disgusted by the vandalism of Kristallnacht, fear of the Gestapo silenced public protest.",
           "teacher_notes": {
@@ -15919,7 +15919,7 @@
           },
           "image": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
           "src": "/images/aqa_germany/l11_src_c_kristallnacht_berlin_1938.jpg",
-          "image_alt": "Archival 10 November 1938 photograph showing Berlin passers-by walking past a ransacked Jewish-owned shopfront with smashed glass windows and splintered shutters",
+          "image_alt": "Archival 10 November 1938 photograph showing three male passers-by in coats and hats walking past a smashed Jewish-owned Berlin shopfront with jagged glass shards and the partial name 'Lichtenst...' visible below",
           "caption": "Passers-by inspecting a wrecked Jewish-owned shopfront in Berlin on 10 November 1938 after Kristallnacht (NARA / Public Domain)."
         },
         {

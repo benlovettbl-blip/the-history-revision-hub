@@ -113,7 +113,9 @@
           "teacher_guidance": "Fast animated breakdown of Otto von Bismarck's diplomacy, the Ems Dispatch, the defeat of Napoleon III at Sedan in 1870, and the proclamation of the German Empire in Versailles. Recommended Watch Window: 00:00–03:30 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated educational summary.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> In which palace's Hall of Mirrors did the German princes proclaim King Wilhelm I of Prussia as German Emperor (Kaiser) on 18 January 1871?</li><li><strong>[02:40] Hinge Question:</strong> Why did the German annexation of the French border provinces of Alsace and Lorraine guarantee permanent French hostility and revanchism leading up to 1914?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The Palace of Versailles, near Paris.</li><li><strong>Hinge Question:</strong> Annexing Alsace-Lorraine was seen in France as a humiliating violation of French national sovereignty. Generations of French schoolchildren were taught to gaze eastward at the \"lost provinces\" draped in black mourning, creating an unshakeable French determination for revenge (<em>revanche</em>) and guaranteeing that France would ally with any power hostile to Germany.</li></ol>",
-          "channel": "History Matters"
+          "channel": "History Matters",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -124,7 +126,9 @@
           "teacher_guidance": "Examines Otto von Bismarck's strategy of \"Blood and Iron\", the three wars of unification (Denmark 1864, Austria 1866, France 1870), and how unified Germany disrupted the European balance of power. Recommended Watch Window: 00:45–04:45 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Structured historical overview exploring the European balance of power.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> What famous phrase did Chancellor Otto von Bismarck use in 1862 to declare that the great questions of the day would be resolved not by speeches and majority resolutions, but by military force?</li><li><strong>[03:15] Explain:</strong> Explain how Chancellor Bismarck's complex network of alliances (such as the 1879 Dual Alliance and 1887 Reinsurance Treaty) sought to keep France diplomatically isolated and prevent a two-front war.</li><li><strong>[04:20] Challenge:</strong> Evaluate how Kaiser Wilhelm II's dismissal of Bismarck in 1890 and abandonment of the Reinsurance Treaty allowed France to break out of isolation by signing the 1894 Franco-Russian Alliance.</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> \"Blood and Iron\" (<em>Eisen und Blut</em>).</li><li><strong>Explain:</strong> Bismarck understood that Germany's central European geography made it vulnerable to encirclement. He prioritised maintaining friendly relations with Russia and Austria-Hungary while keeping France isolated without great power allies, ensuring France could never mount a war of revenge to recover Alsace-Lorraine.</li><li><strong>Challenge:</strong> Kaiser Wilhelm II foolishly allowed the secret Reinsurance Treaty with Tsarist Russia to lapse, believing dynamic British ties would compensate. Deprived of German diplomatic support and needing capital loans, autocratic Russia allied with republican France in 1894, creating Bismarck's ultimate nightmare: a hostile military coalition encircling Germany on both its western and eastern frontiers.</li></ol>",
-          "channel": "Short History"
+          "channel": "Short History",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -1738,7 +1742,9 @@
           "teacher_guidance": "Concise BBC animated explainer of the 1884–85 Berlin Conference, European colonial partition of the African continent, and economic exploitation. Recommended Watch Window: 00:00–02:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated educational summary.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What percentage of the African continent was colonised by European imperial powers between 1881 and 1914 during the \"Scramble for Africa\"?</li><li><strong>[02:00] Hinge Question:</strong> Why did Kaiser Wilhelm II's demand for Germany to have a \"place in the sun\" (<em>Platz an der Sonne</em>) alarm the established British and French global empires?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Approximately 90% of the continent (up from only 10% in 1870).</li><li><strong>Hinge Question:</strong> By the time Germany unified in 1871, Britain and France had already seized the most lucrative colonial territories, shipping routes, and mineral reserves. When Wilhelm II announced his aggressive policy of <em>Weltpolitik</em> (world policy) to build a global colonial empire, Germany could expand only by challenging British and French spheres of influence, directly creating colonial flashpoints like the Moroccan Crises.</li></ol>",
-          "channel": "BBC What’s New / Actu Jeunes"
+          "channel": "BBC What’s New / Actu Jeunes",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -1760,7 +1766,9 @@
           "teacher_guidance": "Focused breakdown of Kaiser Wilhelm II's 1905 Tangier speech, the Algeciras Conference, and the 1911 Agadir gunboat crisis (SMS Panther), demonstrating how German Weltpolitik backfired by driving Britain and France closer together. Recommended Watch Window: 00:00–05:02 • Lesson Phase: Core Case Study.",
           "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> Why did Kaiser Wilhelm II visit Tangier in 1905 and send the gunboat SMS Panther to Agadir in 1911?</li><li><strong>[02:30] Explain:</strong> Explain how Germany's attempt to split the 1904 Entente Cordiale between Britain and France completely backfired.</li><li><strong>[04:10] Challenge:</strong> Why did colonial clashes in North Africa make a European war more likely by 1914 even though neither Moroccan Crisis caused immediate war?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> To challenge French expansion in Morocco, demand 'a place in the sun' for German Weltpolitik, and test whether Britain would stand by France.</li><li><strong>Explain:</strong> Instead of breaking the Entente Cordiale, German bullying alarmed London (especially Lloyd George's Mansion House speech in 1911) and led Britain and France into secret joint naval and military staff talks.</li><li><strong>Challenge:</strong> Each humiliation left Berlin feeling encircled and determined not to back down in the next diplomatic crisis, turning rival alliances into hair-trigger military blocs before July 1914.</li></ol>",
-          "channel": "I'm Stuck - GCSE and A-Level Revision"
+          "channel": "I'm Stuck - GCSE and A-Level Revision",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -1820,7 +1828,7 @@
           }
         ],
         "source_context": {
-          "Source A": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
+          "Source A": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific. **Class Discussion:** Why did Tenniel choose to dress Bismarck and Britain as rival schoolboys fighting over a Christmas pudding rather than as adult diplomats or soldiers?",
           "Source B": "In 1897, the German government abandoned Bismarck's cautious continental diplomacy in favour of Weltpolitik (world policy), demanding global colonies and prestige equivalent to Britain's. **Hinge Question:** How did the rhetoric of demanding a 'place in the sun' convince other European powers that Germany was no longer a satisfied power, but an aggressive challenger?",
           "Source C": "Written during the opening months of the Herero-German War, Maharero’s dispatch reveals how European imperial expansion provoked fierce, coordinated African resistance—which Imperial Germany crushed in the 1904–1908 Herero and Nama genocide. **Class Discussion:** Why does Maharero address a former rival leader as \"my Brother\" in this urgent 1904 dispatch?",
           "Source D": "In 1905, Germany provoked the First Moroccan Crisis by landing Kaiser Wilhelm II at Tangier to champion Moroccan independence against French colonial claims. Germany hoped to expose the 1904 Entente Cordiale as weak; instead, the crisis backfired and drew Britain and France closer together. **Hinge Question:** Why did the Kaiser's dramatic intervention at Tangier ultimately strengthen Anglo-French military cooperation instead of fracturing it?",
@@ -2020,18 +2028,19 @@
             "image": "/units/great_war/assets/was_greedy_boy.png",
             "src": "/units/great_war/assets/was_greedy_boy.png",
             "is_artwork": true,
-            "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving John Bull with an empty plate following the Berlin Conference.",
+            "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving a boy in a British sailor suit with an empty plate during the Berlin Conference.",
             "citation": "Punch, or the London Charivari, London (Vol. 88, 10 January 1885, p. 19) / British Cartoon Archive.",
             "context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
-            "question_badge": "Source Inference",
-            "question": "What does this cartoon reveal about British reactions to Germany's sudden entry into colonial competition in 1884–1885?",
-            "model_answer": "The cartoon reveals British resentment and shock at German colonial claims, portraying Bismarck as an aggressive 'greedy boy' taking territories like Angra Pequena and New Guinea that Britain assumed it could dominate without competition.",
+            "question_badge": "Cause & Consequence",
+            "question": "In Tenniel’s cartoon, Bismarck already holds a slice labelled 'Angra Pequena' while reaching to carve 'New Guinea' as the boy in the sailor suit stares with an empty plate; what can you infer from this contrast about Britain’s expectations of empire and why German expansion sparked resentment in 1885?",
+            "model_answer": "Tenniel’s portrayal of Bismarck greedily carving both 'Angra Pequena' and 'New Guinea' while leaving the British boy’s plate empty implies that Britain assumed the colonial pudding belonged naturally to itself. German competition therefore provoked shock and resentment in Britain, turning overseas expansion into a source of Anglo-German rivalry.",
             "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
             "teacher_notes": {
-              "source_context": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
+              "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
               "hinge_question": "How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?"
             },
-            "id": "gw_l2_src_a"
+            "id": "gw_l2_src_a",
+            "image_alt": "Black-and-white Punch cartoon titled THE GREEDY BOY by John Tenniel (10 January 1885) showing Otto von Bismarck holding a plate with a slice labelled ANGRA PEQUENA while carving a wedge labelled NEW GUINEA from a holly-topped pudding bearing British and German flags, as a boy in a sailor suit stares in shock with an empty plate"
           },
           "sources": [
             {
@@ -2041,18 +2050,19 @@
               "image": "/units/great_war/assets/was_greedy_boy.png",
               "src": "/units/great_war/assets/was_greedy_boy.png",
               "is_artwork": true,
-              "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving John Bull with an empty plate following the Berlin Conference.",
+              "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving a boy in a British sailor suit with an empty plate during the Berlin Conference.",
               "citation": "Punch, or the London Charivari, London (Vol. 88, 10 January 1885, p. 19) / British Cartoon Archive.",
               "context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
-              "question_badge": "Source Inference",
-              "question": "What does this cartoon reveal about British reactions to Germany's sudden entry into colonial competition in 1884–1885?",
-              "model_answer": "The cartoon reveals British resentment and shock at German colonial claims, portraying Bismarck as an aggressive 'greedy boy' taking territories like Angra Pequena and New Guinea that Britain assumed it could dominate without competition.",
+              "question_badge": "Cause & Consequence",
+              "question": "In Tenniel’s cartoon, Bismarck already holds a slice labelled 'Angra Pequena' while reaching to carve 'New Guinea' as the boy in the sailor suit stares with an empty plate; what can you infer from this contrast about Britain’s expectations of empire and why German expansion sparked resentment in 1885?",
+              "model_answer": "Tenniel’s portrayal of Bismarck greedily carving both 'Angra Pequena' and 'New Guinea' while leaving the British boy’s plate empty implies that Britain assumed the colonial pudding belonged naturally to itself. German competition therefore provoked shock and resentment in Britain, turning overseas expansion into a source of Anglo-German rivalry.",
               "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
               "teacher_notes": {
-                "source_context": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
+                "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
                 "hinge_question": "How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?"
               },
-              "id": "gw_l2_src_a"
+              "id": "gw_l2_src_a",
+              "image_alt": "Black-and-white Punch cartoon titled THE GREEDY BOY by John Tenniel (10 January 1885) showing Otto von Bismarck holding a plate with a slice labelled ANGRA PEQUENA while carving a wedge labelled NEW GUINEA from a holly-topped pudding bearing British and German flags, as a boy in a sailor suit stares in shock with an empty plate"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Beneath a vast wall map of Africa in Berlin in November 1884, European diplomats met without inviting a single African ruler. Industrial powers were racing into the Scramble for Africa to seize rubber, copper, palm oil, and cotton for their factories. Rival land claims threatened to spark war between European empires.</p><p class=\"prose-p\">Bismarck hosted the 1884 Berlin Conference to regulate European colonisation and trade in Africa peacefully. Delegates agreed on the legal rule of \"effective occupation\", requiring empires to place soldiers and officials on the ground to claim land. European armies soon marched deep into Africa while Britain and France took the richest prizes.</p>",
@@ -2886,18 +2896,19 @@
           "image": "/units/great_war/assets/was_greedy_boy.png",
           "src": "/units/great_war/assets/was_greedy_boy.png",
           "is_artwork": true,
-          "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving John Bull with an empty plate following the Berlin Conference.",
+          "caption": "John Tenniel's 1885 cartoon for Punch showing German Chancellor Otto von Bismarck carving large slices of colonial pudding ('Angra Pequena' and 'New Guinea'), leaving a boy in a British sailor suit with an empty plate during the Berlin Conference.",
           "citation": "Punch, or the London Charivari, London (Vol. 88, 10 January 1885, p. 19) / British Cartoon Archive.",
           "context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
-          "question_badge": "Source Inference",
-          "question": "What does this cartoon reveal about British reactions to Germany's sudden entry into colonial competition in 1884–1885?",
-          "model_answer": "The cartoon reveals British resentment and shock at German colonial claims, portraying Bismarck as an aggressive 'greedy boy' taking territories like Angra Pequena and New Guinea that Britain assumed it could dominate without competition.",
+          "question_badge": "Cause & Consequence",
+          "question": "In Tenniel’s cartoon, Bismarck already holds a slice labelled 'Angra Pequena' while reaching to carve 'New Guinea' as the boy in the sailor suit stares with an empty plate; what can you infer from this contrast about Britain’s expectations of empire and why German expansion sparked resentment in 1885?",
+          "model_answer": "Tenniel’s portrayal of Bismarck greedily carving both 'Angra Pequena' and 'New Guinea' while leaving the British boy’s plate empty implies that Britain assumed the colonial pudding belonged naturally to itself. German competition therefore provoked shock and resentment in Britain, turning overseas expansion into a source of Anglo-German rivalry.",
           "source_context": "Published in the British satirical weekly Punch on 10 January 1885 while European diplomats met at Chancellor Otto von Bismarck’s Berlin Conference (1884–1885) during a wave of rival European claims across Africa and the Pacific.",
           "teacher_notes": {
             "source_context": "At the 1884–1885 Berlin Conference, Chancellor Bismarck orchestrated the formal partition of Africa, acquiring Germany's first official protectorates in South-West Africa (Angra Pequena/Namibia), Togoland, Cameroon, and German New Guinea. British public opinion was startled by Germany's sudden entry into colonial expansion, portraying Bismarck as a greedy table-companion taking colonial territories Britain considered its natural sphere of influence. **Hinge Question:** How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?",
             "hinge_question": "How does Tenniel's depiction of Bismarck taking 'Angra Pequena' reveal Britain's resentment when other European powers claimed colonial territory?"
           },
-          "id": "gw_l2_src_a"
+          "id": "gw_l2_src_a",
+          "image_alt": "Black-and-white Punch cartoon titled THE GREEDY BOY by John Tenniel (10 January 1885) showing Otto von Bismarck holding a plate with a slice labelled ANGRA PEQUENA while carving a wedge labelled NEW GUINEA from a holly-topped pudding bearing British and German flags, as a boy in a sailor suit stares in shock with an empty plate"
         },
         {
           "letter": "B",
@@ -3412,7 +3423,9 @@
           "teacher_guidance": "Concise overview of Admiral Alfred von Tirpitz's 1900 Navy Law, the \"Risk Theory\" (<em>Risikogedanke</em>), and how challenging the Royal Navy's \"Two-Power Standard\" turned Britain against Germany. Recommended Watch Window: 00:00–02:25 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible primary calendar documentary.",
           "viewing_task": "<ol><li><strong>[00:45] Quick Check:</strong> What was Admiral Alfred von Tirpitz's \"Risk Theory\", and why did Kaiser Wilhelm II believe building a powerful High Seas Fleet would force Britain into diplomatic concessions?</li><li><strong>[01:45] Hinge Question:</strong> Why did Great Britain view Germany's construction of an offensive battle fleet in the North Sea as a direct existential threat to the survival of the British Empire?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The theory that Germany did not need a navy larger than Britain's, but merely one large enough that attacking it would inflict so much damage on the Royal Navy that Britain would be left vulnerable to other rivals, thereby forcing Britain to grant Germany colonial concessions.</li><li><strong>Hinge Question:</strong> As an island nation, Britain produced only a fraction of its own food and relied completely on maritime trade to prevent starvation and link its global empire. A large German army on land was a continental concern; a large German battle fleet stationed hours across the North Sea was an immediate dagger pointed at Britain's throat.</li></ol>",
-          "channel": "HistoryPod"
+          "channel": "HistoryPod",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
@@ -3434,7 +3447,9 @@
           "teacher_guidance": "Naval historian Drachinifel explains Admiral Jackie Fisher's revolutionary 1906 HMS Dreadnought design—all-big-gun 12-inch armament and steam-turbine propulsion—and why rendering every pre-dreadnought obsolete reset the Anglo-German naval race. Recommended Watch Window: 00:00–05:30 • Lesson Phase: Technical Hook.",
           "viewing_task": "<ol><li><strong>[01:05] Recall:</strong> Which two technological innovations made HMS Dreadnought (1906) faster and far more powerful than every existing battleship?</li><li><strong>[03:15] Explain:</strong> Explain the paradox of why launching HMS Dreadnought secured Britain a technological leap yet simultaneously gave Admiral Tirpitz a chance to catch up.</li><li><strong>[05:10] Challenge:</strong> How did public obsession with building Dreadnoughts ('We want eight and we won't wait!') poison Anglo-German relations before 1914?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Uniform 'all-big-gun' 12-inch main batteries (ten 12-inch guns) and high-speed Parsons steam-turbine engines (21 knots).</li><li><strong>Explain:</strong> Because HMS Dreadnought instantly made Britain's huge fleet of older pre-dreadnought battleships obsolete too, both Britain and Germany effectively restarted battleship construction from a near-standing count.</li><li><strong>Challenge:</strong> As an island empire dependent on sea lanes, Britain viewed Germany's North Sea fleet purely as an offensive threat, turning naval budgets and newspaper navy leagues into engines of popular anti-German hostility.</li></ol>",
-          "channel": "Drachinifel"
+          "channel": "Drachinifel",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -4975,7 +4990,9 @@
           "teacher_guidance": "The Great War channel explores the decaying Ottoman Empire (\"Sick Man of Europe\"), Austro-Hungarian expansionism, the Bosnian Crisis of 1908, and the Balkan Wars of 1912–13. Recommended Watch Window: 00:30–04:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible military history breakdown of Balkan ethnic and geopolitical tensions.",
           "viewing_task": "<ol><li><strong>[01:15] Quick Check:</strong> Which Slavic kingdom emerged doubled in size and military confidence following the First and Second Balkan Wars (1912–1913), becoming Austria-Hungary's deadliest regional adversary?</li><li><strong>[03:10] Hinge Question:</strong> How did Austria-Hungary's illegal annexation of Bosnia-Herzegovina in 1908 push Serbia into the arms of Tsarist Russia and plant the seeds for the assassination of Franz Ferdinand?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The Kingdom of Serbia.</li><li><strong>Hinge Question:</strong> Bosnia had a large Slavic population that Serb nationalists believed belonged inside a unified \"Greater Serbia\". When Austria annexed Bosnia and Germany backed the move with an ultimatum (\"the blank cheque of 1908\"), Russia was forced to back down in humiliation because its military was unready after the Russo-Japanese War. Russia vowed never to back down again, while Serbian secret societies like the Black Hand swore to liberate Bosnia through revolutionary violence.</li></ol>",
-          "channel": "The Great War"
+          "channel": "The Great War",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -4997,7 +5014,9 @@
           "teacher_guidance": "In-depth strategic breakdown of European diplomatic treaties: the 1879 Dual Alliance, the 1882 Triple Alliance, the 1894 Franco-Russian Alliance, and the 1907 Anglo-Russian Convention. Recommended Watch Window: 00:45–06:00 • Lesson Phase: Guided Instruction & Disciplinary Analysis. Tone Alert: Comprehensive geopolitical analysis.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> In what year did Great Britain and Tsarist Russia settle their long-standing imperial rivalry across Central Asia (the \"Great Game\"), finalising the Triple Entente?</li><li><strong>[03:40] Explain:</strong> Why was Italy the \"weak link\" of the Triple Alliance, and why did it declare neutrality in August 1914 before joining the Entente in 1915?</li><li><strong>[05:20] Challenge:</strong> Analyse the dilemma facing the Austro-Hungarian Dual Monarchy: why did Vienna fear that growing South Slav nationalism inside its empire would lead to total imperial dismemberment?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> 1907 (the Anglo-Russian Convention).</li><li><strong>Explain:</strong> Italy had deep historical and territorial rivalries with Austria-Hungary over ethnic Italian lands (such as Trentino and Trieste) controlled by the Habsburgs. Because the Triple Alliance treaty was strictly defensive and Austria-Hungary had acted as the aggressor by invading Serbia, Italy argued it was not legally obligated to fight, eventually entering the war on the Allied side in 1915 after being promised Austro-Hungarian territories in the secret Treaty of London.</li><li><strong>Challenge:</strong> The Habsburg Empire was a fragile mosaic of eleven distinct nationalities (Germans, Hungarians, Czechs, Slovaks, Poles, Ukrainians, Croats, Serbs, Slovenes, Romanians, and Italians). If Serbia succeeded in uniting all South Slavs under Belgrade, the Austro-Hungarian Empire would unravel from within. Vienna viewed Serbia not just as a pesky regional neighbour, but as a mortal threat that had to be crushed militarily to preserve imperial survival.</li></ol>",
-          "channel": "The Great War"
+          "channel": "The Great War",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -5081,7 +5100,7 @@
           "Source A": "The 1879 Dual Alliance bound Germany and Austria-Hungary in a mutual defence pact against Russia. While Bismarck intended the pact to restrain Austrian adventurism in the Balkans, by 1914 it functioned as a blank cheque that dragged Germany into Austria's local disputes. **Hinge Question:** Why did the Dual Alliance become dangerous to European peace once German chancellors stopped restraining Austrian foreign policy?",
           "Source B": "After Kaiser Wilhelm II severed ties with Russia in 1890, democratic France and autocratic Tsarist Russia signed a mutual defence pact. Article 2 was particularly lethal: it specified that mere mobilisation by the Triple Alliance would trigger immediate, automatic total mobilisation by France and Russia without further discussion. **Hinge Question:** Why did Article 2's clause making mobilisation automatic ensure that a diplomatic crisis could not be halted once troops began moving?",
           "Source C": "Published in early 1914—just months before the Sarajevo assassination—Durham’s frontline account corroborates the 1914 Carnegie Endowment inquiry, showing how regional ethnic cleansing primed the Balkan \"Powder Keg\". **Class Discussion:** How does reading a relief worker’s account change our view of the Balkans compared to reading Great Power alliance treaties?",
-          "Source D": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+          "Source D": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces. **Class Discussion:** Looking at the steam already escaping from beneath the lid and the flames below, did Raven-Hill expect the Great Powers to succeed in containing the Balkans?",
           "Source E": "Terrified of fighting a simultaneous two-front war against France and Russia, the German General Staff formulated the Schlieffen Plan. It gambled that slow Russian mobilisation would allow Germany 42 days to invade neutral Belgium, bypass French border forts, encircle Paris, and knock France out before turning east to face Russia. **Hinge Question:** Why did the Schlieffen Plan guarantee that any dispute with Russia in the Balkans would automatically result in a German invasion of France and Belgium?"
         },
         "delivery_plan": {
@@ -5592,12 +5611,12 @@
             "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
             "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
             "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-            "question_badge": "Author’s Purpose",
-            "question": "What was the cartoonist Leonard Raven-Hill trying to communicate about the Great Powers' relationship to Balkan instability in 1912?",
-            "model_answer": "The cartoonist was showing that ethnic and nationalist conflict in the Balkans was an uncontrollable explosive force that the Great Powers could barely suppress, and which threatened to destroy European peace despite their collective efforts.",
+            "question_badge": "Reliability & Provenance",
+            "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+            "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
             "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
             "teacher_notes": {
-              "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
               "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
             },
             "id": "gw_l4_src_d",
@@ -5614,12 +5633,12 @@
               "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
               "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
               "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "question_badge": "Author’s Purpose",
-              "question": "What was the cartoonist Leonard Raven-Hill trying to communicate about the Great Powers' relationship to Balkan instability in 1912?",
-              "model_answer": "The cartoonist was showing that ethnic and nationalist conflict in the Balkans was an uncontrollable explosive force that the Great Powers could barely suppress, and which threatened to destroy European peace despite their collective efforts.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+              "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
               "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
               "teacher_notes": {
-                "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+                "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
                 "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
               },
               "id": "gw_l4_src_d",
@@ -6209,9 +6228,9 @@
           "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
           "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
           "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-          "question_badge": "Author’s Purpose",
-          "question": "What was the cartoonist Leonard Raven-Hill trying to communicate about the Great Powers' relationship to Balkan instability in 1912?",
-          "model_answer": "The cartoonist was showing that ethnic and nationalist conflict in the Balkans was an uncontrollable explosive force that the Great Powers could barely suppress, and which threatened to destroy European peace despite their collective efforts.",
+          "question_badge": "Reliability & Provenance",
+          "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+          "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
           "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
           "teacher_notes": {
             "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Hinge Question:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
@@ -6669,7 +6688,9 @@
           "teacher_guidance": "Dan Snow retraces the steps of Gavrilo Princip and the Black Hand in Sarajevo on 28 June 1914, following the failed morning bomb and the wrong turn at Schiller's Delicatessen. Recommended Watch Window: 00:00–03:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast-paced on-the-ground historical investigation.",
           "viewing_task": "<ol><li><strong>[01:00] Quick Check:</strong> What was the date of Archduke Franz Ferdinand and Duchess Sophie's assassination in Sarajevo, Bosnia?</li><li><strong>[02:30] Hinge Question:</strong> How did an accidental wrong turn by the Archduke's chauffeur onto Franz Josef Street bring the car to a halt directly in front of 19-year-old Gavrilo Princip?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> 28 June 1914 (Vidovdan / St. Vitus' Day).</li><li><strong>Hinge Question:</strong> After Nedeljko Čabrinović's morning bomb bounced off the Archduke's convertible and injured bystanders, the Archduke altered his schedule to visit the wounded in hospital. However, his chauffeur was never informed of the route change and mistakenly turned down the original route. When ordered to reverse, the engine stalled right beside the Schiller delicatessen, where a dispirited Gavrilo Princip was standing with a Browning pistol, providing an unexpected point-blank opportunity.</li></ol>",
-          "channel": "History Hit"
+          "channel": "History Hit",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -9263,7 +9284,9 @@
           "teacher_guidance": "Ultra-concise, fast-paced animated summary synthesising the four MAIN long-term causes and the Sarajevo spark. Recommended Watch Window: 00:00–01:52 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated synthesis.",
           "viewing_task": "<ol><li><strong>[00:30] Quick Check:</strong> What four long-term systemic causes (acronym MAIN) primed Europe for conflict prior to the summer of 1914?</li><li><strong>[01:15] Hinge Question:</strong> Why did the assassination of Archduke Franz Ferdinand in Sarajevo trigger a continent-wide war rather than remaining a local third Balkan conflict?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Militarism, Alliances, Imperialism, and Nationalism.</li><li><strong>Hinge Question:</strong> The interlocking alliance system bound the great powers together: Germany's \"Blank Cheque\" to Austria-Hungary compelled Russia to mobilise to protect Serbia, which triggered Germany's Schlieffen Plan invasion of neutral Belgium, automatically bringing the British Empire into the war.</li></ol>",
-          "channel": "Simple History"
+          "channel": "Simple History",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -9274,7 +9297,9 @@
           "teacher_guidance": "John Green weighs the July 1914 Sarajevo trigger against long-term structural causes (alliances, militarism, imperialism, nationalism, and rigid railway mobilisation timetables) to support pupils planning their summative causation essay. Recommended Watch Window: 00:00–07:30 • Lesson Phase: Essay Synthesis.",
           "viewing_task": "<ol><li><strong>[01:30] Recall:</strong> Why had earlier Balkan crises in 1908 and 1912–13 stopped short of a general European war whereas June–July 1914 did not?</li><li><strong>[04:15] Explain:</strong> Explain how Germany's 'Blank Cheque' to Austria-Hungary and Russia's general mobilisation turned a regional Balkan dispute into a continental war.</li><li><strong>[07:10] Challenge:</strong> For your summative essay, was war in 1914 caused mainly by long-term structural pressures (M.A.I.N.) or by reckless decisions made by leaders in July 1914?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> In 1914 Austria-Hungary was determined to crush Serbia permanently with full German backing, while Russia refused to suffer another diplomatic humiliation after the Bosnian Crisis.</li><li><strong>Explain:</strong> Berlin's unconditional guarantee emboldened Vienna to issue an unacceptable ultimatum to Serbia, triggering Russian mobilisation—which in turn activated Germany's two-front Schlieffen Plan through neutral Belgium.</li><li><strong>Challenge:</strong> Structural rivalries (alliances, naval race, Balkan nationalism) piled up the gunpowder, but war was not automatic—statesmen in Vienna, Berlin, and St Petersburg made calculated, high-risk choices in July 1914.</li></ol>",
-          "channel": "CrashCourse"
+          "channel": "CrashCourse",
+          "block_index": 5,
+          "moment": "After Block 5"
         },
         {
           "type": "era",

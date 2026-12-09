@@ -649,7 +649,9 @@ export default {
           "teacher_guidance": "Archival analysis of Alfred Leete’s iconic Lord Kitchener recruitment poster, jingoistic public hysteria, and the enlistment of 2.5 million volunteers in 1914–15. Recommended Watch Window: 00:00–02:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible primary propaganda analysis.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> Which prominent British Secretary of State for War was depicted pointing his gloved finger on the iconic September 1914 recruitment poster \"Your Country Needs You\"?</li><li><strong>[01:50] Class Discussion:</strong> Why were hundreds of thousands of young British men so eager to volunteer for military service in August and September 1914 before conscription was introduced?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Field Marshal Lord Horatio Kitchener.</li><li><strong>Class Discussion:</strong> A powerful mixture of romantic patriotism, social pressure (such as women presenting white feathers to young men in civilian clothes), fear of missing out on the \"great adventure\" of their generation, and the widespread belief that the war would be \"over by Christmas.\" For impoverished working-class youths, the army also promised regular hot meals, boots, and better pay than factory labour.</li></ol>",
-          "channel": "BBC / ERA"
+          "channel": "BBC / ERA",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -660,7 +662,9 @@ export default {
           "teacher_guidance": "Investigates the concept of \"Pals Battalions\" conceived by General Henry Rawlinson: recruiting friends, sports teammates, and workmates together, and the catastrophe that befell northern industrial towns on 1 July 1916. Recommended Watch Window: 00:20–02:50 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Poignant historical documentary exploring community trauma.",
           "viewing_task": "<ol><li><strong>[00:45] Recall:</strong> Name two specific examples of civic or professional Pals Battalions formed in 1914 (e.g. Accrington Pals, Leeds Pals, Stockbrokers Battalion).</li><li><strong>[01:45] Explain:</strong> How did recruiting soldiers based on friendships, sports clubs, and workplaces increase volunteering in 1914, but lead to concentrated devastation for individual towns in 1916?</li><li><strong>[02:30] Challenge:</strong> Evaluate the impact of the first day of the Battle of the Somme (1 July 1916) on towns like Accrington: why did the British Army never form Pals Battalions again?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The Accrington Pals (11th East Lancashire Regiment) and the Leeds Pals (15th West Yorkshire Regiment).</li><li><strong>Explain:</strong> The guarantee that men could serve, train, and fight alongside their brothers, neighbours, and coworkers made signing up socially irresistible. However, when these units advanced together against German machine-gun lines on the Western Front, hundreds of men from the exact same street or factory were wiped out in minutes, concentrating unimaginable grief and trauma on tight-knit industrial communities back home.</li><li><strong>Challenge:</strong> On 1 July 1916, the British Army suffered 57,470 casualties (19,240 killed) in a single morning. Units like the Accrington Pals lost over 700 of their 1,000 men in twenty minutes. The catastrophic civilian shockwave—where entire towns were plunged into mourning overnight—shattered the concept of localised recruiting, forcing the War Office to abandon Pals Battalions in favour of anonymous national conscription.</li></ol>",
-          "channel": "BBC / ERA"
+          "channel": "BBC / ERA",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -2091,7 +2095,9 @@ export default {
           "teacher_guidance": "Curatorial analysis from the Imperial War Museums busting myths of continuous front-line combat by explaining trench rotation, reserve billets, artillery attrition, and how British commanders adapted tactics between 1915 and 1918. Recommended Watch Window: 00:00–06:00 • Lesson Phase: Core Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> Did British soldiers spend every day of the war in the front-line fire trench, or how was battalion service rotated?</li><li><strong>[03:30] Explain:</strong> Explain why high-explosive artillery—rather than rifle fire—was the biggest killer in trench warfare.</li><li><strong>[06:30] Challenge:</strong> How does IWM museum evidence challenge simplistic 'lions led by donkeys' stereotypes while still showing the terrible human cost of attrition?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Soldiers rotated between frontline trenches, support trenches, reserve lines, and rest billets behind the lines rather than staying permanently at the front.</li><li><strong>Explain:</strong> Heavy artillery barrages shattered dugouts, hurled lethal shrapnel overhead, and trapped troops in exposed shell craters across No Man's Land.</li><li><strong>Challenge:</strong> The British Army supplied millions of men with hot rations, medical care, and evolving combined-arms tactics (creeping barrages, tanks, aircraft), yet generals like Haig accepted staggering casualties while learning industrial warfare on the job.</li></ol>",
-          "channel": "Imperial War Museums"
+          "channel": "Imperial War Museums",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -3569,7 +3575,9 @@ export default {
           "teacher_guidance": "Historian David Olusoga examines censored letters written home by Indian sepoys fighting on the Western Front in 1914–1915, revealing both pride in martial honour and shock at industrial slaughter in Flanders. Recommended Watch Window: 00:00–04:58 • Lesson Phase: Starter Hook / Primary Voices.",
           "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> Roughly how many Indian soldiers volunteered to serve the British Empire during the First World War?</li><li><strong>[02:15] Explain:</strong> Explain what censored soldiers' letters reveal about how Indian troops experienced their first freezing winter on the Western Front in 1914.</li><li><strong>[03:55] Challenge:</strong> Why are these translated censorship records such valuable primary sources for recovering voices often left out of European war memorials?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Around 1.3 to 1.5 million Indian volunteers served across Europe, Mesopotamia, East Africa, and Gallipoli.</li><li><strong>Explain:</strong> Arriving in thin tropical khaki uniforms without adequate winter coats, sepoys wrote vividly of freezing mud, deafening shellfire comparing Europe to 'a furnace', and deep homesickness.</li><li><strong>Challenge:</strong> Because many sepoys dictated letters to scribes and British military censors copied thousands of extracts verbatim, historians possess rare first-hand testimony of colonial soldiers' emotions in their own words.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "era",
@@ -3591,7 +3599,9 @@ export default {
           "teacher_guidance": "Historian David Olusoga uncovers the overlooked contribution of 4 million non-white colonial troops: Indian Army sepoys at Neuve Chapelle and Ypres, African carriers in East Africa, and the Chinese Labour Corps. Recommended Watch Window: 00:30–05:15 • Lesson Phase: Guided Instruction & Imperial World War. Tone Alert: Scholarly, corrective historical investigation.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> How many soldiers from undivided colonial India served across the Western Front, Mesopotamia, and Gallipoli during the First World War?</li><li><strong>[03:00] Explain:</strong> Explain how the arrival of two Indian Army divisions (Lahore and Meerut) in October 1914 prevented the collapse of the British line during the First Battle of Ypres.</li><li><strong>[04:45] Challenge:</strong> Evaluate why the immense sacrifices of over four million African, Indian, Caribbean, and Asian soldiers and laborers were largely erased from European commemorations after 1918.</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Over 1.3 million Indian soldiers and laborers (including 130,000 on the Western Front).</li><li><strong>Explain:</strong> The British Expeditionary Force (BEF) had lost over 80% of its regular soldiers by autumn 1914. Rushed directly into icy, waterlogged Flanders trenches in thin cotton uniforms, Indian troops held crucial sectors against veteran German units, saving the Channel ports from German capture.</li><li><strong>Challenge:</strong> Imperial powers maintained racial hierarchies that justified colonial rule on the premise of European civilizational superiority. Commemorating non-white colonial soldiers as equals who had rescued European powers risked empowering independence movements (like the Indian National Congress), prompting colonial administrations to sideline non-white veterans and deny them the political self-determination promised during the war.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "era",
@@ -5146,7 +5156,9 @@ export default {
           "teacher_guidance": "Explores women's mobilisation in wartime industry: the 1 million women who entered munitions factories (\"Canary Girls\"), transport, nursing, and the Women's Land Army. Recommended Watch Window: 00:00–02:45 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible social history of the British Home Front.",
           "viewing_task": "<ol><li><strong>[00:40] Quick Check:</strong> Why were female munitions workers who handled toxic TNT and cordite explosives nicknamed \"Canary Girls\" in British factories?</li><li><strong>[01:45] Class Discussion:</strong> How did women's indispensable contribution to the war effort between 1914 and 1918 help persuade Parliament to pass the Representation of the People Act 1918, granting women the right to vote?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> Prolonged chemical exposure to toxic trinitrotoluene (TNT) powder turned their skin, hair, and fingernails a distinctive bright canary yellow and caused liver damage.</li><li><strong>Class Discussion:</strong> Before 1914, opponents argued women were emotional and incapable of exercising civic responsibility. Women's heroic labour manufacturing millions of shells, driving buses, nursing on the frontlines, and maintaining agricultural production disproved these prejudices, making it politically impossible for politicians to deny women the franchise when reforming voting laws in 1918.</li></ol>",
-          "channel": "BBC / ERA"
+          "channel": "BBC / ERA",
+          "block_index": 4,
+          "moment": "After Block 4"
         },
         {
           "type": "youtube",
@@ -5157,7 +5169,9 @@ export default {
           "teacher_guidance": "Official BBC Teach A–Z of WW1 episode explaining why voluntary enlistment ran dry by January 1916, how the Military Service Act introduced conscription, and how tribunals treated Conscientious Objectors ('Conchies'). Recommended Watch Window: 00:00–02:55 • Lesson Phase: Core Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[00:35] Recall:</strong> In what year did Parliament pass the Military Service Act introducing compulsory conscription in Britain?</li><li><strong>[01:30] Explain:</strong> Explain why men who refused conscription on moral, religious, or political grounds faced harsh questioning at local tribunals.</li><li><strong>[02:20] Challenge:</strong> What does the introduction of conscription alongside DORA show about how far the British state expanded its power over ordinary citizens?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> January 1916 (first for single men aged 18–41, extended to married men in May 1916).</li><li><strong>Explain:</strong> Around 16,000 Conscientious Objectors appeared before tribunals packed with patriotic officials; while some accepted non-combatant stretcher work, 'absolutists' were imprisoned at hard labour and branded cowards with white feathers.</li><li><strong>Challenge:</strong> Total war ended Britain's Victorian tradition of small government—for the first time, the state legally compelled citizens to fight and regulated speech, work, food, and industry under DORA.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 3,
+          "moment": "After Block 3"
         },
         {
           "type": "youtube",
@@ -6606,7 +6620,9 @@ export default {
           "teacher_guidance": "Official BBC Teach A–Z of WW1 episode examining the sudden collapse of the Central Powers in autumn 1918, the 11 November Armistice, and the bittersweet mood as victorious Allies turned toward peacemaking. Recommended Watch Window: 00:00–02:12 • Lesson Phase: Starter Hook (0–5m).",
           "viewing_task": "<ol><li><strong>[00:30] Recall:</strong> At what exact hour and date did the Armistice end fighting on the Western Front?</li><li><strong>[01:10] Explain:</strong> Explain why celebrations on Armistice Day in November 1918 were mixed with grief and anger across Britain and France.</li><li><strong>[01:50] Challenge:</strong> Why was signing an armistice ceasefire far easier than agreeing a permanent peace treaty in Paris in 1919?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> 11:00 a.m. on 11 November 1918.</li><li><strong>Explain:</strong> Nearly every family mourned dead or permanently maimed relatives while Spanish Flu was sweeping Europe, fuelling public demands that Germany pay for the devastation.</li><li><strong>Challenge:</strong> An armistice merely stopped the shooting; at Paris, Britain, France, and the USA held clashing visions over vengeance, border security, empire, and self-determination.</li></ol>",
-          "channel": "BBC Bitesize for Teachers"
+          "channel": "BBC Bitesize for Teachers",
+          "block_index": 1,
+          "moment": "After Block 1"
         },
         {
           "type": "youtube",
@@ -6617,7 +6633,9 @@ export default {
           "teacher_guidance": "Clear animated comparison of Georges Clemenceau, Woodrow Wilson, and David Lloyd George at the 1919 Paris Peace Conference, highlighting why each leader arrived with incompatible domestic pressures. Recommended Watch Window: 00:00–02:49 • Lesson Phase: Core Enquiry Evidence.",
           "viewing_task": "<ol><li><strong>[00:35] Recall:</strong> Name the 'Big Three' Allied leaders who dominated negotiations at the Palace of Versailles in 1919.</li><li><strong>[01:25] Explain:</strong> Explain why French Prime Minister Georges Clemenceau demanded far harsher terms against Germany than US President Woodrow Wilson.</li><li><strong>[02:15] Challenge:</strong> Why was British Prime Minister David Lloyd George caught in the middle between French public fury and long-term European trade recovery?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Georges Clemenceau (France), Woodrow Wilson (USA), and David Lloyd George (Britain).</li><li><strong>Explain:</strong> France had been invaded twice by Germany (1870 and 1914) and suffered catastrophic destruction on its own soil, whereas America entered late in 1917 and its homeland was untouched.</li><li><strong>Challenge:</strong> British voters demanded 'Make Germany Pay', yet Lloyd George privately feared that crippling Germany economically would ruin Britain's biggest pre-war trading partner and push Germans toward communism or future revenge.</li></ol>",
-          "channel": "Simple History"
+          "channel": "Simple History",
+          "block_index": 2,
+          "moment": "After Block 2"
         },
         {
           "type": "youtube",
