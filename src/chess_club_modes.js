@@ -4,6 +4,7 @@
  */
 
 import { HOUSES, SCORING_RULES, BETH_HARMON_PUZZLES, BEGINNER_ROOKIE_PUZZLES } from './chess_data.js';
+import { renderChessPiece, renderPieceStyleDropdown } from './chess_piece_styles.js';
 import {
   ALL_STORM_PUZZLES,
   STORM_TIER1_MATES,
@@ -933,6 +934,7 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
         `
             : ''
         }
+        ${renderPieceStyleDropdown({ variant: 'dark' })}
         <button type="button" onclick="window.undoTournamentAction()" ${undoCount === 0 ? 'disabled' : ''} style="background: ${undoCount > 0 ? '#f59e0b' : '#1e293b'}; color: ${undoCount > 0 ? '#0f172a' : '#64748b'}; border: 1.5px solid ${undoCount > 0 ? '#fbbf24' : '#334155'}; padding: 7px 13px; border-radius: 8px; font-weight: 900; font-size: 0.82rem; cursor: ${undoCount > 0 ? 'pointer' : 'not-allowed'};">
           ↩️ Undo${undoCount > 0 ? ` (${undoCount})` : ''}
         </button>
@@ -1791,15 +1793,10 @@ function renderRelayChessMode(cms) {
         ? `--rl-dx: ${(g.lastMove.from[1] - c) * 100}%; --rl-dy: ${(g.lastMove.from[0] - r) * 100}%; animation: relayPieceSlide 0.42s cubic-bezier(0.25, 0.82, 0.25, 1) both; will-change: transform;`
         : '';
 
-      const pColor = isWhiteCode(ch) ? '#ffffff' : '#0f172a';
-      const pStroke = isWhiteCode(ch)
-        ? '-webkit-text-stroke: 1.8px #0f172a; paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45));'
-        : '-webkit-text-stroke: 1.2px rgba(255,255,255,0.88); paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));';
-
       squaresHtml += `
         <div onclick="window.handleRelaySquareTap(${r}, ${c})"
-             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.7rem, 4.1vh, 2.85rem); font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; color: ${pColor}; cursor: pointer; user-select: none; position: relative; ${isRelaySlideSq ? 'z-index: 12;' : ''}">
-          <span style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; ${pStroke} line-height: 1; ${relaySlideCss}">${glyph}</span>
+             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; cursor: pointer; user-select: none; position: relative; ${isRelaySlideSq ? 'z-index: 12;' : ''}">
+          ${renderChessPiece(ch, { extraStyle: relaySlideCss })}
           ${
             isTarget
               ? ch === '.'
@@ -1966,15 +1963,10 @@ function renderPuzzleStormMode(cms, chessState) {
           : isLight
             ? '#eadbc2'
             : '#8b5e3c';
-      const pColor = isWhiteCode(ch) ? '#ffffff' : '#0f172a';
-      const pStroke = isWhiteCode(ch)
-        ? '-webkit-text-stroke: 1.8px #0f172a; paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45));'
-        : '-webkit-text-stroke: 1.2px rgba(255,255,255,0.88); paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));';
-
       squaresHtml += `
         <div onclick="window.handleStormSquareTap(${r}, ${c})"
-             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.7rem, 4.1vh, 2.85rem); font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; color: ${pColor}; cursor: pointer; user-select: none;">
-          <span style="${pStroke} line-height: 1;">${glyph}</span>
+             style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; cursor: pointer; user-select: none;">
+          ${renderChessPiece(ch)}
         </div>
       `;
     }

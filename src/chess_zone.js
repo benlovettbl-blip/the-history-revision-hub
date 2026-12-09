@@ -52,6 +52,11 @@ import {
   playClubSound,
 } from './chess_club_modes.js';
 import {
+  renderChessPiece,
+  renderPieceStyleDropdown,
+  registerPieceStyleGlobalHandler,
+} from './chess_piece_styles.js';
+import {
   createDefaultVirtualChessState,
   renderVirtualChessView,
   registerVirtualChessHandlers,
@@ -2814,8 +2819,8 @@ function renderBethHarmonCeilingBoard() {
              ondrop="window.handleBethDrop(event, ${r}, ${c})"
              draggable="${glyph ? 'true' : 'false'}"
              title="${titleAttr}"
-             style="background: ${bg}; display: flex; align-items: center; justify-content: center; font-size: clamp(1.2rem, 2.7vw, 2.05rem); font-family: 'Apple Symbols', 'Segoe UI Symbol', 'DejaVu Sans', serif; color: ${color}; text-shadow: ${textShadow}; user-select: none; position: relative; cursor: ${glyph || chessState.selectedSquare ? 'pointer' : 'default'}; box-shadow: ${isSelected ? 'inset 0 0 0 3px #fbbf24, 0 0 12px rgba(251, 191, 36, 0.7)' : 'none'}; z-index: ${isPuzSlideDest ? 12 : isSelected ? 3 : 1}; transition: background 0.15s ease;">
-          ${glyph ? `<span style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; pointer-events: none; ${puzSlideCss}">${glyph}</span>` : ''}
+             style="background: ${bg}; display: flex; align-items: center; justify-content: center; user-select: none; position: relative; cursor: ${glyph || chessState.selectedSquare ? 'pointer' : 'default'}; box-shadow: ${isSelected ? 'inset 0 0 0 3px #fbbf24, 0 0 12px rgba(251, 191, 36, 0.7)' : 'none'}; z-index: ${isPuzSlideDest ? 12 : isSelected ? 3 : 1}; transition: background 0.15s ease;">
+          ${pieceCode !== '.' ? renderChessPiece(pieceCode, { fontSize: 'clamp(1.2rem, 2.7vw, 2.05rem)', extraStyle: puzSlideCss }) : ''}
           ${c === 0 ? `<span style="position: absolute; top: 1px; left: 2px; font-size: 8px; font-family: monospace; font-weight: bold; color: ${isLight ? '#785338' : '#f2ebe0'}; opacity: 0.75; pointer-events: none;">${8 - r}</span>` : ''}
           ${r === 7 ? `<span style="position: absolute; bottom: 1px; right: 2px; font-size: 8px; font-family: monospace; font-weight: bold; color: ${isLight ? '#785338' : '#f2ebe0'}; opacity: 0.75; pointer-events: none;">${String.fromCharCode(97 + c)}</span>` : ''}
         </div>
@@ -2908,6 +2913,7 @@ function renderBethHarmonCeilingBoard() {
             <button type="button" onclick="window.toggleBethHarmonSandbox()" style="background: ${chessState.sandboxMode ? '#0284c7' : '#292524'}; color: #fafaf9; border: 1px solid ${chessState.sandboxMode ? '#38bdf8' : '#57534e'}; padding: 6px 12px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;" title="Toggle Free Move Sandbox to experiment freely with any piece">
               <span>${chessState.sandboxMode ? '🔓 Free Move: ON' : '🔒 Challenge Mode'}</span>
             </button>
+            ${renderPieceStyleDropdown({ variant: 'dark', compact: true })}
           </div>
 
           <!-- Selection helper text -->
@@ -12453,6 +12459,13 @@ window.toggleAirgapMode = function () {
 };
 
 // Register all 7 Interactive Classroom & Touch-TV Game Mode Controllers
+registerPieceStyleGlobalHandler(() => {
+  renderChessHubView();
+  if (typeof document !== 'undefined' && document.getElementById('laptop-storm-clock')) {
+    renderLaptopPuzzleStormModal();
+  }
+});
+
 registerClubGameModeHandlers({
   getState: () => chessState,
   saveChessState: () => saveChessState(),
@@ -12846,8 +12859,8 @@ function renderLaptopPuzzleStormModal() {
       const bg = isSel ? '#38bdf8' : isLight ? '#eadbc2' : '#8b5e3c';
       const isW = ch !== '.' && ch === ch.toUpperCase();
       squaresHtml += `
-        <div onclick="window.handleLaptopStormSquareTap(${r}, ${c})" style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: clamp(1.5rem, 5vw, 2.3rem); cursor: pointer; user-select: none; color: ${isW ? '#ffffff' : '#0f172a'}; -webkit-text-stroke: ${isW ? '1.5px #0f172a' : '1px rgba(255,255,255,0.85)'};">
-          ${glyphMap[ch] || ''}
+        <div onclick="window.handleLaptopStormSquareTap(${r}, ${c})" style="background: ${bg}; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; cursor: pointer; user-select: none;">
+          ${renderChessPiece(ch, { fontSize: 'clamp(1.5rem, 5vw, 2.3rem)' })}
         </div>
       `;
     }
@@ -12856,10 +12869,13 @@ function renderLaptopPuzzleStormModal() {
   modalCont.innerHTML = `
     <div style="position: fixed; inset: 0; background: rgba(15, 23, 42, 0.84); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; z-index: 99999; padding: 14px;" onclick="if(event.target === this) window.closeChessModal();">
       <div style="background: #0f172a; color: #ffffff; border: 2px solid #06b6d4; border-radius: 14px; max-width: 440px; width: 100%; padding: 16px; font-family: 'Outfit', sans-serif;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px;">
           <div id="laptop-storm-clock" style="font-size: 0.84rem; font-weight: 900; color: ${secsLeft <= 15 ? '#f87171' : '#38bdf8'};">⚡ LIVE PUZZLE STORM · ${Math.floor(secsLeft / 60)}:${String(secsLeft % 60).padStart(2, '0')}</div>
           <div style="font-size: 0.84rem; font-weight: 900; color: #fbbf24;">Solved: ${ls.solved} (${ls.solved * 10} XP)</div>
-          <button type="button" onclick="window.closeChessModal()" style="background: #1e293b; color: #ffffff; border: none; width: 28px; height: 28px; border-radius: 6px; cursor: pointer;">&times;</button>
+          <div style="display: inline-flex; align-items: center; gap: 6px;">
+            ${renderPieceStyleDropdown({ variant: 'dark', compact: true })}
+            <button type="button" onclick="window.closeChessModal()" style="background: #1e293b; color: #ffffff; border: none; width: 28px; height: 28px; border-radius: 6px; cursor: pointer;">&times;</button>
+          </div>
         </div>
         <div style="background: #0891b2; border-radius: 8px; padding: 8px 10px; font-size: 0.85rem; font-weight: 900; text-align: center; margin-bottom: 10px;">
           ${secsLeft <= 0 ? '⏰ TIME UP! Great work—check the big screen!' : puz.prompt}

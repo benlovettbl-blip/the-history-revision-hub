@@ -4,6 +4,7 @@
  */
 
 import { HOUSES } from './chess_data.js';
+import { renderChessPiece } from './chess_piece_styles.js';
 import {
   STORM_TIER1_MATES,
   STORM_TIER2_TACTICS,
@@ -343,14 +344,12 @@ function renderHouseRecordBoard(highScoreMap, unitLabel = 'pts') {
   `;
 }
 
-function renderPieceHtml(ch, sizeClamp = 'clamp(1.65rem, 4vh, 2.75rem)') {
-  const glyph = PIECE_UNICODE[ch] || '';
-  if (!glyph) return '';
-  const pColor = isWhiteCode(ch) ? '#ffffff' : '#0f172a';
-  const pStroke = isWhiteCode(ch)
-    ? '-webkit-text-stroke: 1.8px #0f172a; paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.45));'
-    : '-webkit-text-stroke: 1.2px rgba(255,255,255,0.88); paint-order: stroke fill; filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));';
-  return `<span style="font-size: ${sizeClamp}; font-family: 'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif; color: ${pColor}; ${pStroke} line-height: 1;">${glyph}</span>`;
+function renderPieceHtml(ch, sizeClamp = null) {
+  if (!ch || ch === '.') return '';
+  if (sizeClamp) {
+    return renderChessPiece(ch, { size: '1.55rem', fontSize: sizeClamp });
+  }
+  return renderChessPiece(ch);
 }
 
 // ============================================================================
