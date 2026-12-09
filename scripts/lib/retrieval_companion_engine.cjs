@@ -565,7 +565,7 @@ function renderCover(meta, ctx) {
         <div class="cv-mat"><div class="cv-frame">${coverUri ? `<img src="${coverUri}" alt="${esc(meta.coverCaption || meta.title)}">` : ''}</div></div>
         ${meta.coverCaption ? `<figcaption>${esc(meta.coverCaption)}</figcaption>` : ''}
       </figure>
-      ${meta.enquiry && !ks2Tracker ? `<blockquote class="cv-enq"><span class="cv-enq-k">The big question</span>${esc(meta.enquiry)}</blockquote>` : ''}
+      ${meta.enquiry && !ks2Tracker ? `<blockquote class="cv-enq"><span class="cv-enq-k">◆ The Big Question</span><p class="cv-enq-q">${esc(meta.enquiry)}</p></blockquote>` : ''}
       ${ctx.ktList && ctx.ktList.length > 1 ? `<div class="cv-kts"><span class="cv-kts-k">Inside</span>${ctx.ktList.map((k) => `<span class="cv-kt"><b>${esc(k.label)}</b>${esc(k.desc)}<i>${k.count} ${k.count === 1 ? 'lesson' : 'lessons'}</i></span>`).join('')}</div>` : ''}
       <div class="cv-stats">
         <div class="cv-stat"><b>${lessonCount}</b><span>${statLessons}</span></div>
@@ -979,9 +979,13 @@ function styles(meta) {
   .cv-mat { background: #14110d; padding: 5mm 10mm; border-top: 0.7mm solid var(--gold); border-bottom: 0.7mm solid var(--gold); display: flex; justify-content: center; }
   .cv-frame { border: 0.4mm solid rgba(176,141,60,0.85); padding: 1.3mm; line-height: 0; max-width: 100%; }
   .cv-frame img { display: block; height: 100mm; width: auto; max-width: 100%; object-fit: contain; }
-  .cv-plate figcaption { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 7.8pt; line-height: 1.35; color: #4b5563; margin-top: 1.8mm; padding: 0 14mm 0 16mm; }
-  .cv-enq { flex-shrink: 0; margin-top: 5mm; border-left: 1.2mm solid var(--gold); padding: 1mm 0 1mm 4mm; font-family: 'Lora', Georgia, serif; font-size: 12pt; line-height: 1.38; color: #1f2937; }
-  .cv-enq-k { display: block; font-family: 'Inter', sans-serif; font-style: normal; font-size: 7.2pt; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6mm; }
+  .cv-plate figcaption { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 9.6pt; line-height: 1.42; color: #374151; margin-top: 2.2mm; padding: 0 14mm 0 16mm; }
+  .cv-enq { flex-shrink: 0; margin-top: 4.5mm; background: linear-gradient(90deg, var(--accent-soft) 0%, #fcfbf8 100%); border-left: 1.8mm solid var(--accent); border-top: 0.5pt solid var(--gold); border-bottom: 0.5pt solid var(--gold); border-radius: 0 1.4mm 1.4mm 0; padding: 3.2mm 4.8mm 3.6mm 5mm; }
+  .cv-enq-k { display: block; font-family: 'Inter', sans-serif; font-style: normal; font-size: 8.2pt; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 1.4mm; }
+  .cv-enq-q { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: 700; font-size: 18pt; line-height: 1.24; color: #0b0f19; text-wrap: balance; }
+  .page.cover.cover-solo-enq .cv-plate { margin-bottom: 3mm; }
+  .page.cover.cover-solo-enq .cv-enq { margin-top: auto; margin-bottom: auto; }
+  .page.cover.cover-solo-enq .cv-stats { margin-top: 3mm; }
   .cv-kts { flex-shrink: 0; margin-top: 5mm; display: flex; flex-direction: column; gap: 1.2mm; }
   .cv-kts-k { font-size: 7.2pt; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent); }
   .cv-kt { display: flex; align-items: baseline; gap: 2.4mm; font-size: 9pt; line-height: 1.3; color: #1f2937; border-bottom: 0.5pt dotted #cbd5e1; padding-bottom: 1mm; }
@@ -1246,7 +1250,7 @@ async function buildCompanion(unitId, variant = { kind: 'main' }, options = {}) 
 <title>${esc(docTitle)}</title>
 <meta name="generator" content="${BRAND} · Gen-2 Retrieval Companion Engine">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600;1,700&display=swap" rel="stylesheet">
 <style>${styles(meta)}</style>
 </head>
 <body>
@@ -1283,7 +1287,7 @@ async function fitInBrowser(page) {
       if (!body) return 0;
       return Math.max(body.scrollHeight - body.clientHeight, body.scrollWidth - body.clientWidth);
     };
-    // 1b) cover plate: size the framed image to its true aspect ratio, then shrink until the cover fits
+    // 1b) cover plate + big question auto-fit
     document.querySelectorAll('.page.cover').forEach((pg) => {
       const img = pg.querySelector('.cv-frame img');
       const mat = pg.querySelector('.cv-mat');
@@ -1291,6 +1295,19 @@ async function fitInBrowser(page) {
       const ar = Number(pg.dataset.ar) || 1.5;
       const matCs = getComputedStyle(mat);
       const frameInner = mat.clientWidth - parseFloat(matCs.paddingLeft) - parseFloat(matCs.paddingRight) - 2 * 1.7 * pxPerMm;
+      const enqQ = pg.querySelector('.cv-enq-q');
+      const kts = pg.querySelector('.cv-kts');
+      const baseEnqFs = (hadKts) => {
+        if (!enqQ) return 18;
+        if (hadKts) return 16;
+        return enqQ.textContent.trim().length > 125 ? 16.5 : 18;
+      };
+      let enqFs = baseEnqFs(Boolean(kts));
+      const applyEnq = () => {
+        if (enqQ) enqQ.style.fontSize = enqFs + 'pt';
+      };
+      applyEnq();
+
       let h = Math.min(Number(pg.dataset.plateMax || 120) * pxPerMm, frameInner / ar);
       const apply = () => {
         img.style.height = h + 'px';
@@ -1298,8 +1315,12 @@ async function fitInBrowser(page) {
       };
       apply();
       const h0 = h;
-      const kts = pg.querySelector('.cv-kts');
-      if (kts) {
+
+      while (enqQ && overflow(pg) > 0.5 && enqFs > 14.5) {
+        enqFs -= 0.5;
+        applyEnq();
+      }
+      if (kts && overflow(pg) > 0.5) {
         while (overflow(pg) > 0.5 && h > Math.max(0.78 * h0, 72 * pxPerMm)) {
           h -= 2 * pxPerMm;
           apply();
@@ -1308,11 +1329,31 @@ async function fitInBrowser(page) {
           kts.remove();
           h = h0;
           apply();
+          enqFs = baseEnqFs(false);
+          applyEnq();
+          while (enqQ && overflow(pg) > 0.5 && enqFs > 14.5) {
+            enqFs -= 0.5;
+            applyEnq();
+          }
         }
+      }
+      if (!kts && pg.querySelector('.cv-enq')) {
+        pg.classList.add('cover-solo-enq');
       }
       while (overflow(pg) > 0.5 && h > 50 * pxPerMm) {
         h -= 2 * pxPerMm;
         apply();
+      }
+      while (enqQ && overflow(pg) > 0.5 && enqFs > 13) {
+        enqFs -= 0.5;
+        applyEnq();
+      }
+      if (!pg.querySelector('.cv-kts') && pg.querySelector('.cv-enq')) {
+        pg.classList.add('cover-solo-enq');
+        while (overflow(pg) > 0.5 && h > 50 * pxPerMm) {
+          h -= 2 * pxPerMm;
+          apply();
+        }
       }
     });
     const report = [];
