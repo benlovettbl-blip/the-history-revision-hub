@@ -191,6 +191,7 @@
     "mrp_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the round stone forts smoking below Great Harry's golden sails — and how did tearing down monasteries fund Henry's royal power?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "monarchy_religion_power_lesson_1_banner"
@@ -322,6 +323,7 @@
     "mrp_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture bare-headed footmen marching in winter snow beside Elizabeth's open litter — and how did she win loyalty in a divided kingdom?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "monarchy_religion_power_lesson_2_banner"
@@ -453,6 +455,7 @@
     "mrp_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look down at the warhorses swimming through dark Channel waves — and what caused Europe's mightiest invasion fleet to unravel so quickly?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "monarchy_religion_power_lesson_3_banner"
@@ -584,6 +587,7 @@
     "mrp_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the vast fleet looming behind William's open rowboat — and why did English leaders secretly invite a foreign prince to invade?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "monarchy_religion_power_lesson_4_banner"
@@ -715,6 +719,7 @@
     "mrp_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look at the coaches and bookstalls crowding outside Westminster Hall's arched doorway — and how did power shift from kings to Parliament?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "monarchy_religion_power_lesson_5_banner"

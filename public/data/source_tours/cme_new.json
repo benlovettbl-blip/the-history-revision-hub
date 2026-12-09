@@ -5,6 +5,7 @@
     "cme_l0_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture the townspeople beside Damascus Gate’s stone arch — and why did Britain’s wartime promises spark competing hopes for Palestine?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cme_new_lesson_0_banner"
@@ -136,6 +137,7 @@
     "cme_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look down at the King David Hotel headquarters — and why could a hundred thousand British troops no longer keep peace in 1945?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_1_banner"
@@ -267,6 +269,7 @@
     "cme_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the hilltop church towers overlooking Jerusalem — and why did five neighbouring armies cross Palestine’s borders in May 1948?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "cme_new_lesson_2_banner"
@@ -400,6 +403,7 @@
     "cme_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch the small white pilot boat guiding that freighter — and why did foreign control of the canal spark crisis in 1956?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "cme_new_lesson_3_banner"
@@ -531,6 +535,7 @@
     "cme_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: stand above the rocky ridge overlooking the Sea of Galilee — and how did water and border raids ignite conflict here?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "cme_new_lesson_4_banner"
@@ -662,6 +667,7 @@
     "cme_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the blue Gulf of Aqaba beyond Sinai’s granite peaks — and how did false warnings trigger May 1967’s blockade?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "cme_new_lesson_5_banner"
@@ -793,6 +799,7 @@
     "cme_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the golden Dome of the Rock above Jerusalem’s walls — and what dilemma did holding captured territory create after 1967?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cme_new_lesson_6_banner"
@@ -924,6 +931,7 @@
     "cme_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: see the translucent canopies and light security at Munich’s Olympic Park — and why did Black September target the 1972 Games?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cme_new_lesson_7_banner"
@@ -1055,6 +1063,7 @@
     "cme_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: hear the battle tank rumble onto that floating steel bridge — and how did the 1973 canal crossings risk a superpower clash?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_8_banner"
@@ -1186,6 +1195,7 @@
     "cme_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch Begin turning halfway while Sadat beams beside Carter — and what led sworn enemies to shake hands at Camp David?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "cme_new_lesson_9_banner"
@@ -1317,6 +1327,7 @@
     "cme_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: pause beside the four children framed by that shattered concrete wall — and how did the 1982 invasion deepen suffering and division?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (1:01)",
       "matchSourceIds": [
@@ -1558,6 +1569,7 @@
     "cme_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the shuttered shops and rising smoke in Gaza — and why did this 1987 grassroots uprising force diplomacy to shift?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:47)",
       "matchSourceIds": [
@@ -1744,6 +1756,7 @@
     "cme_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look over the leaders’ shoulders towards three thousand South Lawn guests — and why did Oslo bring both hope and deep fear?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_12_banner"

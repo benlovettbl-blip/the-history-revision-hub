@@ -5,6 +5,7 @@
     "ocr_cleo_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look down the curved marble seating of Kom el-Dikka — and how could Alexandria’s monarchs survive amidst riots and Roman debt?",
       "ctaLabel": "Enter the Scene (0:46)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_1_banner"
@@ -91,6 +92,7 @@
     "ocr_cleo_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch the Nile’s black silt nourishing palm-lined banks — and how did Rome’s crushing debts trigger rebellion against Ptolemy XII?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_2_banner"
@@ -177,6 +179,7 @@
     "ocr_cleo_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: note the horn of plenty on that dark basalt queen — and why did famine and court regents drive Cleopatra into exile?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_3_banner"
@@ -263,6 +266,7 @@
     "ocr_cleo_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: imagine warships passing the Pharos limestone headland — and how did young Cleopatra slip past her brother’s sentries to reach Caesar?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_1_banner"
@@ -349,6 +353,7 @@
     "ocr_cleo_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture Cleopatra’s gilded statue standing beside Venus Genetrix — and what formal recognition was she seeking in Rome?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_2_banner"
@@ -435,6 +440,7 @@
     "ocr_cleo_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the grey volcanic tufa blocks of Pompey’s Curia — and once Caesar fell there, how could Cleopatra secure Caesarion’s throne?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_3_banner"
@@ -521,6 +527,7 @@
     "ocr_cleo_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: hear silver oars keeping time with flutes on the River Cydnus — and was Tarsus seduction, or calculated diplomatic theatre?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_1_banner"
@@ -607,6 +614,7 @@
     "ocr_cleo_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: view the Corinthian marble honouring Antony’s Roman wife Octavia — and why did Antony later summon Cleopatra to Antioch?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_2_banner"
@@ -693,6 +701,7 @@
     "ocr_cleo_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: consider the vast brick drum of Augustus’s Mausoleum — and how did seizing Antony’s will let Octavian avoid civil-war blame?",
       "ctaLabel": "Enter the Scene (0:49)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_3_banner"
@@ -779,6 +788,7 @@
     "ocr_cleo_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: scan the narrow mouth and marshes of the Ambracian Gulf — and why were Cleopatra’s warships carrying heavy sails at Actium?",
       "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_1_banner"
@@ -865,6 +875,7 @@
     "ocr_cleo_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: count the sockets for thirty-six bronze warship rams — and locked inside her mausoleum, how could Cleopatra escape Roman chains?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_2_banner"
@@ -951,6 +962,7 @@
     "ocr_cleo_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: read Augustus’s proud boast carved onto that red granite obelisk — and why did Augustan poets grant Cleopatra grandeur in death?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_3_banner"

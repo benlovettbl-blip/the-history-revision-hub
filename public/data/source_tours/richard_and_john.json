@@ -182,6 +182,7 @@
     "rj_l01_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look into Canterbury’s vaulted stone ribs — and how did earthly feudal oaths and fear of Purgatory bind medieval England together?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_1_banner"
@@ -234,6 +235,7 @@
     "rj_l02_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: walk down Winchester’s limestone nave — and why did Richard command fierce loyalty abroad while John’s 1199 accession poisoned baronial trust?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_2_banner"
@@ -286,6 +288,7 @@
     "rj_l03_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture Dover’s stone keep guarding royal writs and silver — and why did John’s hands-on rule spark far more anger than Richard’s absence?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_3_banner"
@@ -338,6 +341,7 @@
     "rj_l04_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: pause beside York’s castle mound from March 1190 — and why did royal protection fail England’s Jewish communities while other towns gained freedom?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_4_banner"
@@ -390,6 +394,7 @@
     "rj_l05_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the circular stone nave echoing Jerusalem — and what drew faith, chivalry, and the Saladin Tithe into Richard’s crusade?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_5_banner"
@@ -442,6 +447,7 @@
     "rj_l06_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: hear Mediterranean waves hit Acre’s stone walls — and why could Richard win every open battle yet still turn back from Jerusalem?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_6_banner"
@@ -494,6 +500,7 @@
     "rj_l07_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture a kidnapped king high on Trifels’s red sandstone peak — and how did England survive paying his staggering silver ransom?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_7_banner"
@@ -546,6 +553,7 @@
     "rj_l08_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: inspect Château Gaillard’s scalloped chalk walls with zero flat corners — and why could Europe’s finest fortress not save Normandy for John?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_8_banner"
@@ -598,6 +606,7 @@
     "rj_l09_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look up at Canterbury’s soaring Corona turrets — and why did bowing to Rome in 1213 unexpectedly strengthen John’s hand?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_9_banner"
@@ -650,6 +659,7 @@
     "rj_l10_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch French royal banners shatter John’s costly coalition at Bouvines — and why did defeat abroad ignite rebellion back in England?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_10_banner"
@@ -702,6 +712,7 @@
     "rj_l11_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: step beneath Lincoln’s vaulted Chapter House — and why did Magna Carta collapse into siege and civil war within ten weeks of Runnymede?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_11_banner"
@@ -754,6 +765,7 @@
     "rj_l12_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture a nine-year-old crowned with a gold circlet before Gloucester’s pillars — and how did John’s death reverse a losing royalist war?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "richard_and_john_lesson_12_banner"

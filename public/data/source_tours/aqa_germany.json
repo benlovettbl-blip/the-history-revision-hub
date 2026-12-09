@@ -5,6 +5,7 @@
     "aqag_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the new Reichstag’s glass dome with the Imperial eagle crest above it — and what clash threatened Kaiser Wilhelm II’s rule?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "aqa_germany_lesson_1_banner"
@@ -93,6 +94,7 @@
     "aqag_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: pick out the white oval placard above the wagon on Unter den Linden — and how total war toppled the Kaiser into revolution?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_germany_lesson_2_banner"
@@ -181,6 +183,7 @@
     "aqag_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch local German workers walking coldly past France’s armoured car — and how the Ruhr crisis nearly ruined Weimar’s currency and democracy?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_germany_lesson_3_banner"
@@ -269,6 +272,7 @@
     "aqag_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look at Stresemann and Allied leaders strolling in lounge suits along Lake Maggiore — and how deep Weimar’s recovery really ran?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_germany_lesson_4_banner"
@@ -357,6 +361,7 @@
     "aqag_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice shako-helmeted police guarding the Sparkasse’s shut iron grilles — and how the Wall Street Crash shattered faith in Weimar democracy?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_germany_lesson_5_banner"
@@ -445,6 +450,7 @@
     "aqag_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the narrow lane cut through cheering teenagers for Hitler’s march — and why millions turned to Nazi promises by late 1932?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_germany_lesson_6_banner"
@@ -533,6 +539,7 @@
     "aqag_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch searchlights ignite the torchlit Brandenburg Gate on 30 January 1933 — and why conservatives made Hitler Chancellor despite falling Nazi votes?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_germany_lesson_7_banner"
@@ -621,6 +628,7 @@
     "aqag_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture blackened water swirling past scorched Reichstag desks — and how Hitler turned emergency decrees into total dictatorship within eighteen months?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_germany_lesson_8_banner"
@@ -709,6 +717,7 @@
     "aqag_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: hear the brass band playing on deck beneath the white ventilator shaft — and whether Nazi rule truly improved German workers’ lives?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "aqa_germany_lesson_9_banner"
@@ -797,6 +806,7 @@
     "aqag_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the belt daggers and white knee-socks along Nuremberg’s rigid Youth line — and how fully Nazi rule reshaped young Germans’ lives?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_germany_lesson_10_banner"
@@ -885,6 +895,7 @@
     "aqag_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look quietly at the splintered roof beams inside Aachen’s ruined synagogue — and what firefighters’ orders revealed about Kristallnacht’s true purpose?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:39)",
       "matchSourceIds": [
@@ -976,6 +987,7 @@
     "aqag_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: find the lone Hamburg shipwright keeping both arms folded amid raised salutes — and what made open opposition inside Nazi Germany so dangerous?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_germany_lesson_12_banner"

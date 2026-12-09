@@ -191,6 +191,7 @@
     "mb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the carved ribbon beasts and shallow oak hull — and how did that design turn coastal raids into settlement?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "migrants_britain_lesson_1_banner"
@@ -279,6 +280,7 @@
     "mb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture the secure first-floor hall behind twin arched windows — and why did medieval kings actively invite these newcomers?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_2_banner"
@@ -369,6 +371,7 @@
     "mb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look at the fortress-thick arches built by continental masons — and why did welcome turn to hostility by 1290?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "migrants_britain_lesson_3_banner"
@@ -457,6 +460,7 @@
     "mb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the steep grassy bank between two rivers — and what connected this northern city to traders from Samarkand?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_4_banner"
@@ -545,6 +549,7 @@
     "mb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: count the timber houses and tall merchantmen crowding London Bridge — and who stepped ashore into this Protestant port?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "migrants_britain_lesson_5_banner"
@@ -633,6 +638,7 @@
     "mb_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: find the gilded grasshopper crowning the bell tower — and why did London guilds resist the merchants trading below it?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_6_banner"
@@ -721,6 +727,7 @@
     "mb_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look up at the date bricks spelling 1571 above Fisher Gate — and how did newcomers revive a silted port?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "migrants_britain_lesson_7_banner"
@@ -809,6 +816,7 @@
     "mb_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the wide top-floor windows lighting Fournier Street — and how did penniless refugees rise into prosperous silk-merchants?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_8_banner"
@@ -899,6 +907,7 @@
     "mb_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch ships steaming past the red-brick hydraulic chimney — and what pushed millions toward Britain’s booming Victorian ports?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "migrants_britain_lesson_9_banner"
@@ -987,6 +996,7 @@
     "mb_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: step beneath the gold-starred blue vault in Clerkenwell — and how did this church help Italian migrants endure hostility?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_10_banner"
@@ -1075,6 +1085,7 @@
     "mb_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: follow the ferries steaming past Liverpool’s grand shipping offices — and what transformed these dock basins into an imperial crossroads?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "migrants_britain_lesson_11_banner"
@@ -1163,6 +1174,7 @@
     "mb_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: hear the trader calling prices in Yiddish and English — and what challenges faced Jewish families rebuilding lives here?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "migrants_britain_lesson_12_banner"
@@ -1251,6 +1263,7 @@
     "mb_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look closely at the airmen beside their Hawker Hurricane in 1940 — and how did wartime allies reshape Britain’s post-war laws?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "migrants_britain_lesson_13_banner"
@@ -1341,6 +1354,7 @@
     "mb_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: stand beside Aneurin Bevan at this hospital bed in 1948 — and what urgent shortage drew overseas workers to Britain?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_14_banner"
@@ -1429,6 +1443,7 @@
     "mb_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: zoom in on the chrome script across this 1961 bus — and how did one cancelled interview spark a city boycott?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "migrants_britain_lesson_15_banner"
@@ -1517,6 +1532,7 @@
     "mb_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the glowing Diwali lights above Victorian shopfronts — and why did Leicester’s council reverse its stance toward Ugandan Asians?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "migrants_britain_lesson_16_banner"
@@ -1605,6 +1621,7 @@
     "mb_l17_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the grand stucco terraces with crowded market stalls — and what housing crisis confronted Windrush newcomers in Notting Hill?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "migrants_britain_lesson_17_banner"
@@ -1693,6 +1710,7 @@
     "mb_l18_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look down the basement steps on All Saints Road — and why did residents create pardner pools and calypso cafes?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "migrants_britain_lesson_18_banner"
@@ -1781,6 +1799,7 @@
     "mb_l19_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the twelve hundred Black and white mourners walking together — and what did their solidarity achieve after Cochrane’s killing?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:41)",
       "matchSourceIds": [
@@ -1870,6 +1889,7 @@
     "mb_l20_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: peer at the young masquerader inside the tiger costume — and how did street carnival grow out of the 1958 riots?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "migrants_britain_lesson_20_banner"

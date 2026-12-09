@@ -196,6 +196,7 @@
     "gw1_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the smashed glass bell-jars beside the elderly gardener's blue apron — and how did this 1870 defeat unsettle Europe for decades?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "great_war_lesson_1_banner"
@@ -327,6 +328,7 @@
     "gw1_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the Moroccan delegates in white robes seated in the foreground — and why did arguments over Morocco leave Germany humiliated?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "great_war_lesson_2_banner"
@@ -458,6 +460,7 @@
     "gw1_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the tiny brown-sailed fishing boat with that line of tripod-masted dreadnoughts — and why did new battleships ignite British public fear?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "great_war_lesson_3_banner"
@@ -589,6 +592,7 @@
     "gw1_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: see the Ottoman envoys in red fezzes pushed to the edge — and what lasting grievances did the Congress of Berlin leave behind?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "great_war_lesson_4_banner"
@@ -720,6 +724,7 @@
     "gw1_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the officer's swinging steel sabre as gendarmes wrestle a suspect — and how did two pistol shots here trigger a European war?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "great_war_lesson_5_banner"
@@ -851,6 +856,7 @@
     "gw1_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture thousands waving white straw boaters beneath the palace's lit central window — and why did Europe's peace finally collapse that night?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "great_war_lesson_6_banner"

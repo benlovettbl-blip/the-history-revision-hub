@@ -250,6 +250,7 @@
     "aqanorm_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look beyond West Stow’s thatched timber halls to England’s silver-rich shires — and which of 1066’s four claimants held the strongest right?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_1_banner"
@@ -372,6 +373,7 @@
     "aqanorm_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture armoured warhorses packed inside William’s dragon-prowed ships — and how sudden Channel winds caught Harold’s tired army far to the north?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_2_banner"
@@ -494,6 +496,7 @@
     "aqanorm_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the steep artificial motte rising between York’s two rivers — and why timber keeps alone could not halt rebellion without the Harrying?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_3_banner"
@@ -616,6 +619,7 @@
     "aqanorm_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look up at Norwich’s pale Caen limestone keep — and whether William II Rufus could hold his father’s crown safely to 1100?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_4_banner"
@@ -738,6 +742,7 @@
     "aqanorm_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice Portchester’s Norman keep rising inside a Roman fort — and how feudal landholding replaced four thousand English thegns with French barons?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_5_banner"
@@ -860,6 +865,7 @@
     "aqanorm_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the red-ink Latin rubric crossing out pre-1066 English names — and why William ordered every ox and pig recorded within eight months?",
       "ctaLabel": "Inspect the Folio (0:38)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_6_banner"
@@ -982,6 +988,7 @@
     "aqanorm_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: follow the reed thatch and open hearth of everyday peasant homes — and how Norman bailiffs still tightened rents and villeinage upon villagers?",
       "ctaLabel": "Enter the Village (0:35)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_7_banner"
@@ -1104,6 +1111,7 @@
     "aqanorm_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace Norwich’s wide marketplace below the castle mound — and how wool trade and Anglo-Jewish finance transformed English towns after 1067’s demolitions?",
       "ctaLabel": "Enter the Borough (0:35)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_8_banner"
@@ -1226,6 +1234,7 @@
     "aqanorm_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look at Canterbury’s pale Normandy stone above Kent — and how Archbishop Lanfranc reshaped English bishops, Church courts, and clerical discipline?",
       "ctaLabel": "Enter Canterbury (0:39)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_9_banner"
@@ -1348,6 +1357,7 @@
     "aqanorm_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: examine Durham’s carved stone drum piers and soaring rib-vault ceiling — and what made Norman bishops both spiritual leaders and royal administrators?",
       "ctaLabel": "Enter Durham Nave (0:36)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_10_banner"
@@ -1436,6 +1446,7 @@
     "aqanorm_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture Rockingham’s ramparts above the Welland valley — and why William I’s quiet partnership with Rome collapsed under Rufus and Anselm?",
       "ctaLabel": "Enter Rockingham (0:39)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_11_banner"
@@ -1558,6 +1569,7 @@
     "aqanorm_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: gaze up at Cluny’s octagonal bell tower in Burgundy — and how French Cluniac monks transformed prayer and stone priories across England?",
       "ctaLabel": "Enter Cluny (0:42)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_12_banner"
@@ -1680,6 +1692,7 @@
     "aqanorm_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the twin-arched windows and Caen limestone quoins rising twenty-seven metres — and how the White Tower blended royal palace with London’s intimidation?",
       "ctaLabel": "Inspect the Keep (0:39)",
       "matchSourceIds": [
         "aqa_norman_england_lesson_13_banner"

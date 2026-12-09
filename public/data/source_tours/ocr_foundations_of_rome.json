@@ -5,6 +5,7 @@
     "ocr_rome_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: find the Iron Age post-holes atop the Palatine ridge — and why did Romans fuse Trojan legend with shepherd myths?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_1_banner"
@@ -91,6 +92,7 @@
     "ocr_rome_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look up at the Capitoline Asylum slope above the Forum — and how did a violent kidnap forge a shared state?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_2_banner"
@@ -177,6 +179,7 @@
     "ocr_rome_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice Ostia’s coastal salt-pans beside the Tiber mouth — and are Rome’s early kings real history, or neat folklore?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_3_banner"
@@ -263,6 +266,7 @@
     "ocr_rome_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the six-hundred-metre bowl of the Circus Maximus — and did Etruscans conquer Rome, or migrate into a booming town?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_1_banner"
@@ -349,6 +353,7 @@
     "ocr_rome_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: examine the twin volcanic tufa temple podiums at Sant’Omobono — and who was the real outsider behind Servius Tullius?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_2_banner"
@@ -435,6 +440,7 @@
     "ocr_rome_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: inspect the terracotta robe and braided hair of Veii’s Apollo — and was 509 BC tyranny overthrown, or an aristocratic coup?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_3_banner"
@@ -521,6 +527,7 @@
     "ocr_rome_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the archaic letters spelling RECEI on that volcanic tufa stone — and how messy was Rome’s leap from kings to consuls?",
       "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_1_banner"
@@ -607,6 +614,7 @@
     "ocr_rome_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture defenders chopping the wooden Pons Sublicius over the Tiber — and did heroic legends hide a real Etruscan capture?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_2_banner"
@@ -693,6 +701,7 @@
     "ocr_rome_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch indebted soldiers marching quietly out to Mons Sacer — and what new plebeian office forced patricians to compromise?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_3_banner"
@@ -779,6 +788,7 @@
     "ocr_rome_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the pine-crowned Aventine plebeian stronghold — and how did summer border raids sharpen fights over written law?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_1_banner"
@@ -865,6 +875,7 @@
     "ocr_rome_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: imagine twelve law tablets posted outside the Senate House — and why did the Decemvirs’ power abuse trigger another walkout?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_2_banner"
@@ -951,6 +962,7 @@
     "ocr_rome_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: gaze over the Forum from the Capitol’s tufa archive slope — and did new plebeian laws end strife, or build a new elite?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_3_banner"

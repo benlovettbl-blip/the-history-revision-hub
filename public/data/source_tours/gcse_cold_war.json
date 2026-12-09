@@ -5,6 +5,7 @@
     "gcw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the giant scarlet flower star in Potsdam’s courtyard — and why was Allied unity already fracturing by July 1945?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_1_banner"
@@ -136,6 +137,7 @@
     "gcw_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look past the Kremlin’s red-brick ramparts to those golden domes — and how did rival 1946 telegrams harden Europe into opposing blocs?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_2_banner"
@@ -267,6 +269,7 @@
     "gcw_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture the goggled worker levelling bombed rubble every ninety seconds — and why did Stalin’s blockade fail to force Allies out of Berlin?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_3_banner"
@@ -398,6 +401,7 @@
     "gcw_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the red-white-and-green flags filling Budapest’s main square — and why did Hungary’s 1956 demands push Moscow to its limit?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_4_banner"
@@ -529,6 +533,7 @@
     "gcw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch the stunned cyclists halted before the Brandenburg Gate — and how did barbed wire solve Khrushchev’s refugee crisis overnight?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_5_banner"
@@ -660,6 +665,7 @@
     "gcw_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the grey destroyers holding a spaced picket line — and why did Kennedy avoid calling this barrier a blockade in 1962?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_6_banner"
@@ -791,6 +797,7 @@
     "gcw_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace Prague Castle’s Gothic spires rising above Charles Bridge — and why did Dubček’s 1968 reforms transform public life so rapidly?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_7_banner"
@@ -922,6 +929,7 @@
     "gcw_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: imagine unarmed Czech youths arguing beside machine-gun-scarred stone — and what harsh rule did Prague’s 1968 invasion prove across the Eastern Bloc?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_8_banner"
@@ -1053,6 +1061,7 @@
     "gcw_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture leaders from thirty-five nations beneath Finlandia Hall’s white balconies — and how did Helsinki’s third treaty basket unexpectedly aid dissidents?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_9_banner"
@@ -1184,6 +1193,7 @@
     "gcw_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the dark concrete snow-gallery high in the Hindu Kush — and why did this mountain invasion shatter superpower Détente?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_10_banner"
@@ -1315,6 +1325,7 @@
     "gcw_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: see Reagan and Gorbachev climbing the steps of white-timbered Höfði House — and why did near-total nuclear disarmament collapse over Star Wars?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_11_banner"
@@ -1446,6 +1457,7 @@
     "gcw_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch the border guards stand by with holstered weapons beneath that crane — and why did Communist regimes fall so peacefully in 1989?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "gcse_cold_war_lesson_12_banner"

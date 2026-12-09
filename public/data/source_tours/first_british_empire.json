@@ -201,6 +201,7 @@
     "fbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the thick stone bastions of Fort William behind those merchant ships — and how did a trading company conquer an entire Mughal province?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "first_british_empire_lesson_1_banner"
@@ -331,6 +332,7 @@
     "fbe_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the buyer reclining beside an open account book on the beach — and what does this reveal about the trade's cold logic?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:33)",
       "matchSourceIds": [
@@ -464,6 +466,7 @@
     "fbe_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the quiet cattle at the ford with the dense mountain forests beyond — and what realities did this planter's engraving hide?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "first_british_empire_lesson_3_banner"
@@ -594,6 +597,7 @@
     "fbe_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot Paul Revere's outraged exclamation mark above eight anchored warships — and why did landing redcoats in Boston push colonists toward rebellion?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "first_british_empire_lesson_4_banner"
@@ -724,6 +728,7 @@
     "fbe_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: catch the anachronistic flag flying above Washington's ice-bound boat — and what starker choice did enslaved Africans face during this winter crisis?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "first_british_empire_lesson_5_banner"
@@ -854,6 +859,7 @@
     "fbe_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: find the shadowed fighter watching from the dark reeds on the far left — and how did enslaved revolutionaries defeat Napoleon's expedition?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "first_british_empire_lesson_6_banner"
@@ -986,6 +992,7 @@
     "fbe_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the women in bonnets seated on the left beside freed deacon Henry Beckford — and whose forgotten struggles drove emancipation forward?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "first_british_empire_lesson_7_banner"

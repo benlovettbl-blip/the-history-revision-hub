@@ -181,6 +181,7 @@
     "eee_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look up at Hampton Court’s spiralling brick chimneys and gatehouse window — and which three crises greeted Elizabeth here in 1558?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "eee_lesson_1_1_banner"
@@ -312,6 +313,7 @@
     "eee_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: contrast the glowing stained glass with the carved oak screen — and how could one church settlement satisfy both faiths?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "eee_lesson_1_2_banner"
@@ -443,6 +445,7 @@
     "eee_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch men on ladders smashing stained glass in Antwerp — and why did that Dutch riot alarm Elizabeth’s Privy Council?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "eee_lesson_1_3_banner"
@@ -574,6 +577,7 @@
     "eee_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the small boat slipping away from Lochleven’s island tower — and why did Mary’s arrival in England create a nineteen-year dilemma?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "eee_lesson_1_4_banner"
@@ -705,6 +709,7 @@
     "eee_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture rebels tearing up the English Bible beneath Durham’s west window — and what did their Latin Mass aim to achieve?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "eee_lesson_2_1_banner"
@@ -836,6 +841,7 @@
     "eee_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: step inside the austere grey wings of El Escorial — and what pushed Philip II’s global empire steadily toward war with England?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "eee_lesson_2_2_banner"
@@ -967,6 +973,7 @@
     "eee_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: hear wooden oars snap beneath flashing bow cannon off Flanders — and why did Elizabeth finally commit troops in 1585?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "eee_lesson_2_3_banner"
@@ -1098,6 +1105,7 @@
     "eee_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the white warhorses swimming in the dark waves — and what did England’s low-slung galleons do to Spain’s towering fleet?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "eee_lesson_2_4_banner"
@@ -1229,6 +1237,7 @@
     "eee_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace how Hardwick’s glass windows grow taller on each floor — and what did unfortified houses like this announce about Tudor society?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "eee_lesson_3_1_banner"
@@ -1360,6 +1369,7 @@
     "eee_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the exhausted reaper resting beneath the pear tree — and why did fencing cornfields for sheep drive families onto parish roads?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "eee_lesson_3_2_banner"
@@ -1491,6 +1501,7 @@
     "eee_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the streamlined hull with the triangular aft sail — and how did those changes transform England’s reach across the oceans?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "eee_lesson_3_3_banner"
@@ -1622,6 +1633,7 @@
     "eee_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch Atlantic breakers conceal shallow sandbars off Roanoke — and how did one grounded ship poison English settlers’ survival from the start?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "eee_lesson_3_4_banner"

@@ -187,6 +187,7 @@
     "rsu_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture makeshift barricades blocking snowy Petrograd streets — and what deep pressures brought Tsarist rule near collapse by early 1917?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_1_1_banner"
@@ -363,6 +364,7 @@
     "rsu_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice women textile workers leading crowds through Petrograd — and how did eight days of street protests topple centuries of Romanov rule?",
       "ctaLabel": "Enter the Scene (0:46)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_1_2_banner"
@@ -494,6 +496,7 @@
     "rsu_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look closely at Kerensky and his Provisional Government ministers — and why did sharing power with the Petrograd Soviet fatally weaken their rule?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_1_3_banner"
@@ -625,6 +628,7 @@
     "rsu_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: imagine crowds diving for cover along Nevsky Prospekt in July — and how did the Bolsheviks recover to seize power by October?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_1_4_banner"
@@ -801,6 +805,7 @@
     "rsu_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the armed Red Guards outside the Tauride Palace — and why did closing the assembly help Lenin secure power and peace?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_2_1_banner"
@@ -977,6 +982,7 @@
     "rsu_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch Red Army columns marching through Kharkov in 1920 — and what gave the Reds victory over White armies and foreign powers?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_2_2_banner"
@@ -1154,6 +1160,7 @@
     "rsu_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture Red soldiers crossing the frozen Gulf of Finland — and why did crushing former allies at Kronstadt reshape Lenin’s whole government?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_2_3_banner"
@@ -1330,6 +1337,7 @@
     "rsu_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: study that 1920 Soviet electrification map — and did Lenin’s New Economic Policy rescue the revolution or compromise its socialist ideals?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_2_4_banner"
@@ -1461,6 +1469,7 @@
     "rsu_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice Stalin helping carry Lenin’s coffin in January 1924 — and how did he outmanoeuvre stronger rivals to claim power by 1929?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_3_1_banner"
@@ -1637,6 +1646,7 @@
     "rsu_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: find Sergei Kirov walking beside Stalin in 1934 — and how did Kirov’s murder open the door to Stalin’s Great Terror?",
       "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_3_2_banner"
@@ -1814,6 +1824,7 @@
     "rsu_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch the orchestrated May Day parade wind through Moscow — and how did propaganda and the 1936 Constitution disguise a strict dictatorship?",
       "ctaLabel": "Enter the Scene (0:51)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_3_3_banner"
@@ -1990,6 +2001,7 @@
     "rsu_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture a child in Kazakhstan writing Stalin’s name on a chalkboard — and how did schools blend literacy with political loyalty?",
       "ctaLabel": "Enter the Scene (0:53)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_3_4_banner"
@@ -2166,6 +2178,7 @@
     "rsu_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look closely at that gleaming painted tractor — and what brutal reality did state propaganda hide in the countryside between 1928 and 1934?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_4_1_banner"
@@ -2342,6 +2355,7 @@
     "rsu_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: see workers pour concrete into the giant Dnieproges dam — and how far did Five-Year Plans truly transform Soviet industry by 1941?",
       "ctaLabel": "Enter the Scene (0:52)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_4_2_banner"
@@ -2518,6 +2532,7 @@
     "rsu_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: compare Moscow’s riverside streets with the elite House on the Embankment — and why did workers and officials experience the 1930s so differently?",
       "ctaLabel": "Enter the Scene (0:52)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_4_3_banner"
@@ -2739,6 +2754,7 @@
     "rsu_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice Stalin posing with female farm heroes in 1935 — and why did Soviet policy demand both factory work and traditional family life?",
       "ctaLabel": "Enter the Scene (0:52)",
       "matchSourceIds": [
         "russia_soviet_union_lesson_4_4_banner"

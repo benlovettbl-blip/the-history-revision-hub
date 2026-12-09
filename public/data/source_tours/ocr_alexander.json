@@ -5,6 +5,7 @@
     "ocr_alex_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the pale limestone columns of Pella’s dining halls — and which parent’s fierce influence truly shaped young Alexander’s destiny?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_1_banner"
@@ -91,6 +92,7 @@
     "ocr_alex_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the painted lions and boars above Aegae’s sealed stone doors — and who truly stood to gain from Philip’s murder?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_2_banner"
@@ -177,6 +179,7 @@
     "ocr_alex_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the veteran commanders gathered on Dion’s spring-fed lawns — and how ruthlessly would young Alexander crush Theban rebellion?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_3_banner"
@@ -263,6 +266,7 @@
     "ocr_alex_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look up at Priene’s five honey-coloured Ionic columns — and what hidden strings came attached to Alexander’s liberation?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_1_banner"
@@ -349,6 +353,7 @@
     "ocr_alex_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch Alexander’s engineers dumping timber and stone into the sea off Tyre — and why couldn’t he leave this island unconquered?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_2_banner"
@@ -435,6 +440,7 @@
     "ocr_alex_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: scan Susa’s limestone column bases where treasure lay piled — and why did Alexander spare Susa yet burn Persepolis?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_3_banner"
@@ -521,6 +527,7 @@
     "ocr_alex_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: gauge Herat’s mud-and-brick towers above the eastern plain — and how did Persian royal robes spark conspiracy inside Alexander’s tent?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_1_banner"
@@ -607,6 +614,7 @@
     "ocr_alex_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the fast-flowing River Oxus past Bactrian ramparts — and why did Callisthenes defy Alexander over Persian court bowing?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_2_banner"
@@ -693,6 +701,7 @@
     "ocr_alex_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: track the dry gullies cutting past Maracanda’s ochre ramparts — and how did steppe archers force Alexander to transform his army?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_3_banner"
@@ -779,6 +788,7 @@
     "ocr_alex_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: hear the monsoon rain rotting Macedonian leather near Taxila — and why did veterans finally balk beyond the Hydaspes?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_1_banner"
@@ -865,6 +875,7 @@
     "ocr_alex_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: study Ecbatana’s frost-eroded stone lion of mourning — and by 324 BC, was Alexander’s vast empire stabilising or unravelling?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_2_banner"
@@ -951,6 +962,7 @@
     "ocr_alex_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture envoys crowding Babylon’s palm-fringed brick halls — and when fever silenced Alexander, who could possibly inherit his empire?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_3_banner"

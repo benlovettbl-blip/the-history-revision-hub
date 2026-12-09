@@ -5,6 +5,7 @@
     "aw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the horses wading into an ice-rimmed creek beside folded tipis — and what does the photographer’s hostile label reveal?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "american_west_lesson_1_banner"
@@ -93,6 +94,7 @@
     "aw_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the sunlit trains behind Columbia with the dark storm clouds ahead — and what myth did Manifest Destiny hide?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "american_west_lesson_2_banner"
@@ -181,6 +183,7 @@
     "aw_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch one miner rock a wooden cradle beside a creek sieve — and why did gold camps far from federal courts breed anti-Chinese violence?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "american_west_lesson_3_banner"
@@ -312,6 +315,7 @@
     "aw_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the watchtower rising above Fort Laramie’s busy courtyard — and why did this fur-trade crossroads become urgent ground for an 1851 treaty?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "american_west_lesson_4_banner"
@@ -400,6 +404,7 @@
     "aw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the white cow standing right on the Rawdings’ turf roof — and which inventions helped families survive on treeless prairie sod?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "american_west_lesson_5_banner"
@@ -488,6 +493,7 @@
     "aw_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: find the tiny mounted rider along the far right horizon — and how did real cattle roundups differ from dime-novel legends?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "american_west_lesson_6_banner"
@@ -576,6 +582,7 @@
     "aw_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice Wyatt Earp and Bat Masterson’s pressed suits and silver watch chains — and how did cow-town policing tangle with saloon politics?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "american_west_lesson_7_banner"
@@ -707,6 +714,7 @@
     "aw_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare officials seated on crates with delegates on the ground — and what threatened that 1868 peace once prospectors found gold?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "american_west_lesson_8_banner"
@@ -839,6 +847,7 @@
     "aw_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture fifty thousand settlers surging through Oklahoma’s prairie dust at noon — and whose lands vanished as the frontier closed?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "american_west_lesson_9_banner"
@@ -927,6 +936,7 @@
     "aw_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the timber mine headframe beside Tombstone’s neat street grid — and why did booming silver towns clash with nearby rural Cowboys?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "american_west_lesson_10_banner"
@@ -1015,6 +1025,7 @@
     "aw_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: inspect the crescent hoofprints painted on the spotted warhorse — and what do those regalia details reveal before the 1876 Little Bighorn campaign?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "american_west_lesson_11_banner"
@@ -1148,6 +1159,7 @@
     "aw_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: see the figure dwarfed beside a thirty-foot wall of buffalo skulls — and what devastation did this slaughter inflict on Indigenous Plains life?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:34)",
       "matchSourceIds": [

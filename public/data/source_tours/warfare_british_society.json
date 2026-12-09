@@ -189,6 +189,7 @@
     "wb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: compare the unarmoured foot archers with mounted French knights — and why did kings start trusting village bowmen over nobles?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_1_banner"
@@ -277,6 +278,7 @@
     "wb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look up at Rochester’s stone keep beside the Medway — and how did long royal sieges burden nearby Kentish villagers?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_2_banner"
@@ -365,6 +367,7 @@
     "wb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch the English horsemen charging beside royal banners — and what trap waited on the slopes below Falkirk ridge?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "warfare_british_society_lesson_3_banner"
@@ -453,6 +456,7 @@
     "wb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the dismounted men-at-arms wedged in wet autumn mud — and how did outnumbered archers overcome the French cavalry?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "warfare_british_society_lesson_4_banner"
@@ -541,6 +545,7 @@
     "wb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: focus on the glowing hempen cord and wooden powder cylinders — and what dangerous weakness kept musketeers bound to pikemen?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "warfare_british_society_lesson_5_banner"
@@ -629,6 +634,7 @@
     "wb_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the sixteen-foot pikes rising behind dirty black-powder smoke — and how did Parliament build an army that outlasted war?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_6_banner"
@@ -717,6 +723,7 @@
     "wb_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the inked trench ring tightening around Colchester — and why did ordinary townspeople and Clubmen turn against both armies?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_7_banner"
@@ -805,6 +812,7 @@
     "wb_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: scan the slight fold across this open Northamptonshire ridge — and how did discipline decide the clash at Naseby?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_8_banner"
@@ -893,6 +901,7 @@
     "wb_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look along the steam lathes and rifled steel barrels — and how did factory-built weapons end traditional battlefield tactics?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_9_banner"
@@ -981,6 +990,7 @@
     "wb_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: inspect Fenton’s chemical wagon on the dusty Crimean track — and what did his carefully framed photographs leave unseen?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_10_banner"
@@ -1069,6 +1079,7 @@
     "wb_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: find the burning walls of Hougoumont and hollow bayonet squares — and how did Wellington’s line hold until Prussian guns arrived?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_11_banner"
@@ -1157,6 +1168,7 @@
     "wb_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: follow the horsemen riding down that three-sided valley of cannon — and what fatal mistake sent the Light Brigade there?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_12_banner"
@@ -1245,6 +1257,7 @@
     "wb_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the heavy steel tail fixed behind this 1917 tank — and how did industrial science keep rewriting the rules of war?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "warfare_british_society_lesson_13_banner"
@@ -1333,6 +1346,7 @@
     "wb_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: scan the sea of flat caps and summer boaters in 1914 — and what drove Britain from eager crowds to conscription?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "warfare_british_society_lesson_14_banner"
@@ -1421,6 +1435,7 @@
     "wb_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch the soldiers trudging single-file along greasy plank duckboards — and why did fifty-seven thousand men fall on one July day?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:34)",
       "matchSourceIds": [
@@ -1511,6 +1526,7 @@
     "wb_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: examine the shattered tank beside empty desert asphalt — and why couldn’t high-tech firepower prevent years of bitter street insurgency?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_16_banner"
@@ -1599,6 +1615,7 @@
     "wb_l17_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the string-tied cardboard boxes and lapel tags from 1939 — and why did half these evacuated children return home early?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "warfare_british_society_lesson_17_banner"
@@ -1687,6 +1704,7 @@
     "wb_l18_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: take in the ripped brick walls and soaked fire hoses — and how did London endure from 1940 fires to V2 rockets?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
       "matchSourceIds": [
@@ -1777,6 +1795,7 @@
     "wb_l19_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look down the crowded corridor of blankets on tiled platforms — and how did ordinary Londoners force changes in shelter safety?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:35)",
       "matchSourceIds": [
@@ -1867,6 +1886,7 @@
     "wb_l20_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: stare at the Number 88 bus tilted inside Balham’s crater — and what did that tragedy reveal about wartime London’s morale?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_20_banner"
@@ -1955,6 +1975,7 @@
     "wb_l21_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the king and queen walking across shattered palace glass — and how did wartime solidarity reshape daily life across London?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_21_banner"
@@ -2043,6 +2064,7 @@
     "wb_l22_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: focus on the metal BBC microphones carrying Churchill’s voice — and how can historians separate official Blitz spin from harsher reality?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "warfare_british_society_lesson_22_banner"

@@ -5,6 +5,7 @@
     "stone_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture curved tusks sweeping snow off grass — and how did small bands survive beside giant Ice Age beasts?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_1_banner"
@@ -136,6 +137,7 @@
     "stone_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice flat beach stones stacked into neat shelves — and how did farming change where Stone Age families lived?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_2_banner"
@@ -224,6 +226,7 @@
     "stone_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the top stones locked together without mortar — and why did builders haul giant boulders here without wheels?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_3_banner"
@@ -312,6 +315,7 @@
     "stone_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: imagine white chalk gleaming on this grassy mound — and how did metalworking change life in Bronze Age Britain?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_4_banner"
@@ -443,6 +447,7 @@
     "stone_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: peek past that woven hazel door into smoky warmth — and what did river mud at Must Farm preserve?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_5_banner"
@@ -531,6 +536,7 @@
     "stone_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: walk beneath the horned timber gate past hazel fences — and why did Iron Age tribes build hilltop forts?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_6_banner"

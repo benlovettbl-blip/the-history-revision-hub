@@ -191,6 +191,7 @@
     "gw2_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the everyday suits and flat caps instead of khaki uniforms — and what persuaded so many ordinary men to volunteer so fast?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "great_war_part2_lesson_1_enlistment_banner"
@@ -319,6 +320,7 @@
     "gw2_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch the crouching support troops below that white shell burst — and what turned the Somme into a grinding battle of survival?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "great_war_part2_lesson_2_trenches_haig_banner"
@@ -447,6 +449,7 @@
     "gw2_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: look up at the steep scrub rising straight above those wooden rowboats — and why did Britain's empire fight far beyond France's trenches?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "great_war_part2_lesson_3_empire_troops_banner"
@@ -575,6 +578,7 @@
     "gw2_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the warning sign on the pillar beside thousands of live artillery shells — and how did munitions work transform women's wartime lives?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "great_war_part2_lesson_4_home_front_dora_banner"
@@ -703,6 +707,7 @@
     "gw2_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: see the crowd craning over chairs inside the Hall of Mirrors — and did the Treaty of Versailles build peace or another war?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "great_war_part2_lesson_5_versailles_banner"

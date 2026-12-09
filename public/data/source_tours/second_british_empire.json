@@ -191,6 +191,7 @@
     "sbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: count the triple rows of gunports beside Portsmouth's stone storehouses — and how did naval dockyards sustain Britain's global trade empire?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "second_british_empire_lesson_1_banner"
@@ -322,6 +323,7 @@
     "sbe_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: contrast the white columned mansions with the barefoot palanquin bearers below — and how did Company rule reshape India's textile economy?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "second_british_empire_lesson_2_banner"
@@ -453,6 +455,7 @@
     "sbe_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the Indian orderlies standing beside the three handshaking British commanders — and what changed in India's government after 1857?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "second_british_empire_lesson_3_banner"
@@ -584,6 +587,7 @@
     "sbe_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the crates stamped Navy Biscuit beneath the burning hospital roof — and how did African resistance collide with industrial firepower?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "second_british_empire_lesson_4_banner"
@@ -715,6 +719,7 @@
     "sbe_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the two colourful pavilions overlooking Egyptian labourers on the sand — and how did Britain soon gain control of this canal?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "second_british_empire_lesson_5_banner"

@@ -558,6 +558,7 @@
     "ocr_persia_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: measure the sheer crumbling crag guarding Croesus’s Sardis — and how did Cyrus’s winter march topple Anatolia’s richest king?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_1_1_banner"
@@ -644,6 +645,7 @@
     "ocr_persia_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the striding glazed-brick lion along Babylon’s Processional Way — and why did local priests welcome Cyrus against Nabonidus?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_1_2_banner"
@@ -730,6 +732,7 @@
     "ocr_persia_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: picture Cyrus’s white tomb atop six limestone tiers at Pasargadae — and why did the ageing conqueror ride north to the Jaxartes?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_1_3_banner"
@@ -816,6 +819,7 @@
     "ocr_persia_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: survey the bleached gravel wadis of the Sinai crossing — and how did camel caravans and defectors unlock pharaonic Egypt?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_1_banner"
@@ -902,6 +906,7 @@
     "ocr_persia_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: study the braided gold mane of Susa’s glazed-brick lion — and does Egyptian evidence expose Greek tales of Cambyses as slander?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_2_banner"
@@ -988,6 +993,7 @@
     "ocr_persia_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look high up Mount Behistun’s pale limestone cliff — and did Darius truly kill a Magian impostor, or Cyrus’s real son?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_2_3_banner"
@@ -1074,6 +1080,7 @@
     "ocr_persia_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: climb past the slender fluted columns of Persepolis’s Apadana — and what royal machinery kept twenty-three subject lands obedient?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_3_1_banner"
@@ -1160,6 +1167,7 @@
     "ocr_persia_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: examine the stone doorframes where subject soldiers hoist Darius’s throne — and what happened when he bridged the Bosphorus?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_3_2_banner"
@@ -1246,6 +1254,7 @@
     "ocr_persia_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: gaze up at Didyma’s towering Ionic shafts near Miletus — and why did Athens send twenty ships to back Aristagoras’s revolt?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_3_3_banner"
@@ -1332,6 +1341,7 @@
     "ocr_persia_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the flat strip between sea and marsh at Marathon — and why did outnumbered Athenian hoplites suddenly charge at a run?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_4_1_banner"
@@ -1418,6 +1428,7 @@
     "ocr_persia_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: peer above Thermopylae’s narrow pass to the pine-clad ravines — and could this bottleneck stop Xerxes, or only buy Greece time?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_4_2_banner"
@@ -1504,6 +1515,7 @@
     "ocr_persia_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch smoke rising from Athens’s limestone Acropolis across the water — and how did Themistocles trap Persia’s fleet at Salamis?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_persian_empire_lesson_4_3_banner"

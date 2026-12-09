@@ -5,6 +5,7 @@
     "aqaci_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch Clemenceau’s hard stare beside Wilson and Orlando in Paris — and why allies with clashing aims struggled to write one lasting peace?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_1_banner"
@@ -93,6 +94,7 @@
     "aqaci_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: picture reporters climbing chairs along Versailles’s mirrored wall — and what resentment followed forcing German delegates to sign 440 clauses?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_2_banner"
@@ -181,6 +183,7 @@
     "aqaci_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the red wax seal over Austria’s ribbons — and how Saint-Germain reshaped Central Europe’s map beyond Versailles?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_3_banner"
@@ -269,6 +272,7 @@
     "aqaci_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look high at the gilded ceiling plaque above those crooked mirror panes — and what Orpen’s vast empty hall reveals about Versailles?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_4_banner"
@@ -357,6 +361,7 @@
     "aqaci_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice the builders’ scaffolding still framing Geneva’s lakeside annex — and which vital powers were missing when the League opened?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_5_banner"
@@ -445,6 +450,7 @@
     "aqaci_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: trace the bold black League line through the green plebiscite zone — and why Upper Silesia became Geneva’s finest early border settlement?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_6_banner"
@@ -533,6 +539,7 @@
     "aqaci_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: contrast Locarno’s sunlit palm trees and cigars with Versailles’s mirrors — and how fragile this diplomatic honeymoon proved after 1929?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_7_banner"
@@ -621,6 +628,7 @@
     "aqaci_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: watch mounted Japanese troopers riding past Mukden’s shuttered shopfronts — and why the League struggled when its own Council member invaded?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_8_banner"
@@ -709,6 +717,7 @@
     "aqaci_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot the winged pilot badge below Göring’s Iron Cross — and why Britain and France left Hitler’s open treaty-breaking unchallenged?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_9_banner"
@@ -797,6 +806,7 @@
     "aqaci_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: check the armed Nazi guards beside the Vienna polling-station door — and what that quiet queue tells us about the Anschluss vote?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_10_banner"
@@ -885,6 +895,7 @@
     "aqaci_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: notice Chamberlain clutching folded notes beside Hitler and Mussolini — and which two nations were shut out of Munich’s settlement?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_11_banner"
@@ -973,6 +984,7 @@
     "aqaci_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look closely at Stalin’s relaxed smile beside Ribbentrop’s Nazi lapel badge — and what secret bargain cleared Hitler’s path into Poland?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_conflict_interwar_lesson_12_banner"

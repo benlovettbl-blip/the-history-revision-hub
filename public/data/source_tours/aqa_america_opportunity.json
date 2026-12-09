@@ -245,6 +245,7 @@
     "aqa_ao_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: trace the iron bins feeding Ford’s ninety-three-minute assembly track — and ask who this booming factory economy left behind?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l01_banner",
@@ -334,6 +335,7 @@
     "aqa_ao_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot Boyd’s Studio pricing ladies at forty cents beside gents at one dollar ten — and whether all women shared this freedom?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l02_banner",
@@ -423,6 +425,7 @@
     "aqa_ao_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: spot Deputy Commissioner Leach posing beside the open street drain — and why staged raids failed to stop illegal drinking?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l03_banner",
@@ -512,6 +515,7 @@
     "aqa_ao_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: observe the card stamped OK beside anxious steerage passengers — and what growing fears closed America’s doors by nineteen twenty-one?",
       "tone": "solemn",
       "ctaLabel": "Enter the Scene (0:50)",
       "matchSourceIds": [
@@ -602,6 +606,7 @@
     "aqa_ao_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: watch worried crowds pressing against Federal Hall as tickers collapsed — and how a Wall Street panic ruined families nationwide?",
       "tone": "solemn",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
@@ -693,6 +698,7 @@
     "aqa_ao_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: notice the heavy wool blanket tucked inside Roosevelt’s open car — and how his first hundred days reshaped federal power?",
       "ctaLabel": "Enter the Scene (0:46)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l06_banner",
@@ -782,6 +788,7 @@
     "aqa_ao_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: pause on the two children burying their faces in their mother’s cardigan — and what this portrait revealed about New Deal limits?",
       "tone": "solemn",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
@@ -873,6 +880,7 @@
     "aqa_ao_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: check the tiny Westinghouse stamp beneath the flexed forearm — and why wartime gains faded for many women after nineteen forty-five?",
       "ctaLabel": "Enter the Scene (0:46)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l08_banner",
@@ -962,6 +970,7 @@
     "aqa_ao_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: follow the identical roofs and new school campus — and what racial rules hid beneath this post-war suburban dream?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l09_banner",
@@ -1051,6 +1060,7 @@
     "aqa_ao_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: look for the white badge pinned to King’s dark jacket — and how peaceful discipline forced politicians to dismantle Jim Crow?",
       "ctaLabel": "Enter the Scene (0:51)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l10_banner",
@@ -1140,6 +1150,7 @@
     "aqa_ao_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
+      "watchQuestion": "As you listen: pick out the black socks beneath Smith and Carlos on the podium — and why protest deepened even after nineteen sixty-five?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l11_banner",
@@ -1230,6 +1241,7 @@
     "aqa_ao_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "watchQuestion": "As you listen: spot the hand-lettered Women Demand Equality placards in nineteen-seventy — and why nineteen seventy-three brought both triumph and backlash?",
       "ctaLabel": "Enter the Scene (0:52)",
       "matchSourceIds": [
         "aqa_america_opportunity_aqa_america_opportunity_l12_banner",
