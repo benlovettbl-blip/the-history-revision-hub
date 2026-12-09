@@ -1294,6 +1294,25 @@ function escTourHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+const INTERNAL_EYEBROW_PREFIX_RE =
+  /^(?:lesson\s+scene\s+setter|history\s+detective\s+scene(?:\s+setter)?|guided\s+(?:documentary\s+|detective\s+|object\s+|photograph\s+)?(?:source\s+)?(?:tour|audio\s+clue)|portrait\s+detective\s+clue|object\s+detective\s+clue|hidden\s+clue\s+in\s+the\s+portrait|clue\s+tour|key\s+individual(?:\s+clue)?|case\s+study\s+clue|biographical\s+record|documentary\s+source\s+record|unit\s+overture|historic\s+environment\s+source\s+tour|triangle\s+source\s+tour|.+?\s+clue)$/i;
+
+function formatPupilEyebrow(rawEyebrow) {
+  const raw = String(rawEyebrow || '').trim();
+  if (!raw) return '';
+  const parts = raw
+    .split(/\s*[•·]\s*/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length > 1 && INTERNAL_EYEBROW_PREFIX_RE.test(parts[0])) {
+    return parts.slice(1).join(' • ');
+  }
+  if (parts.length === 1 && INTERNAL_EYEBROW_PREFIX_RE.test(parts[0])) {
+    return '';
+  }
+  return raw;
+}
+
 export function openSourceTour(tourId) {
   const tour = SOURCE_TOUR_REGISTRY[tourId];
   if (!tour) return;
@@ -1483,11 +1502,13 @@ export function openSourceTour(tourId) {
       </div>`
     : '';
 
+  const pupilEyebrow = formatPupilEyebrow(tour.eyebrow);
+
   modal.innerHTML = `
     <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
         <div class="hrh-tour-header-title-wrap">
-          <div class="hrh-tour-eyebrow">${isOverture ? tour.eyebrow : `${tour.eyebrow}${tour.voice ? ` • ${tour.voice}` : ''}`}</div>
+          ${pupilEyebrow ? `<div class="hrh-tour-eyebrow">${escTourHtml(pupilEyebrow)}</div>` : ''}
           <h1 id="hrh-tour-modal-title" class="hrh-tour-title">${tour.title}</h1>
         </div>
         <div class="hrh-tour-header-actions">
