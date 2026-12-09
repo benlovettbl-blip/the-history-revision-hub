@@ -3555,6 +3555,11 @@ window.openEmergencyCoverModal = async function (initialUnitId, initialUnitData)
       group: 'GCSE History',
     },
     {
+      id: 'maos_china',
+      title: 'Paper 3: Mao’s China (1945–1976)',
+      group: 'GCSE History',
+    },
+    {
       id: 'weimar_nazi_germany',
       title: 'Paper 3: Weimar & Nazi Germany (1918–1939)',
       group: 'GCSE History',

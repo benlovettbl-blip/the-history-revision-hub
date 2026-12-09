@@ -71,6 +71,7 @@ const CANONICAL_UNITS = [
   'water_and_sanitation',
   'weimar_nazi_germany',
   'russia_soviet_union',
+  'maos_china',
   'ocr_persian_empire',
   'ocr_alexander',
   'ocr_cleopatra',

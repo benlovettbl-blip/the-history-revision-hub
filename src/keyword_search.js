@@ -213,6 +213,7 @@ function getYearStageBadge(unitId) {
       'american_west',
       'gcse_cold_war',
       'russia_soviet_union',
+      'maos_china',
       'weimar_nazi_germany',
       'cme_new',
       'usa',

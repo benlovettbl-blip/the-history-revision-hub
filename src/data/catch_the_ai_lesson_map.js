@@ -23,6 +23,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "great_war_part2",
   "henry_viii_ministers",
   "industrialisation_and_empire",
+  "maos_china",
   "medieval_england",
   "migrants_britain",
   "monarchy_religion_power",
@@ -1161,5 +1162,17 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "aqa_power_people::15": {
     "id": "aqa_pp_postwar_equality_1948_81",
     "label": "Evidence Audit: Did Post-1948 Laws Instantly End Racism and Tension in Multi-Racial Britain?"
+  },
+  "maos_china::0": {
+    "id": "mc_civil_war_1945_49",
+    "label": "Evidence Audit: Did the Guomindang Lose the Civil War Only Because It Lacked Weapons?"
+  },
+  "maos_china::4": {
+    "id": "mc_land_reform_collectivisation_1950_57",
+    "label": "Evidence Audit: Did Mao’s 1950–57 Farming Reforms Keep Peasant Support Unchanged Throughout?"
+  },
+  "maos_china::9": {
+    "id": "mc_cultural_revolution_red_guards_1966_69",
+    "label": "Evidence Audit: Were Red Guard Attacks Strictly Controlled, Peaceful Student Debates?"
   }
 };

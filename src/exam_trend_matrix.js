@@ -156,7 +156,7 @@ function constructRadarPracticeQuestion(params = {}) {
       type = 'consequence';
       questionStem = `Explain one consequence of ${cleanPoint.replace(/\.$/, '')}.`;
     }
-  } else if (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union') {
+  } else if (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union' || unitId === 'maos_china') {
     if (
       cleanPoint.toLowerCase().includes('situation') ||
       cleanPoint.toLowerCase().includes('reasons') ||

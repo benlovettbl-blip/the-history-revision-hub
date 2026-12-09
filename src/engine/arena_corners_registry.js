@@ -24,6 +24,7 @@ import { WARFARE_BRITISH_SOCIETY_CORNERS } from './arena_corners/warfare_british
 import { THE_SHOAH_CORNERS } from './arena_corners/the_shoah.js';
 import { COLD_WAR_CORNERS } from './arena_corners/cold_war.js';
 import { RUSSIA_SOVIET_UNION_CORNERS } from './arena_corners/russia_soviet_union.js';
+import { MAOS_CHINA_CORNERS } from './arena_corners/maos_china.js';
 import { WEIMAR_NAZI_GERMANY_CORNERS } from './arena_corners/weimar_nazi_germany.js';
 import { EEE_CORNERS } from './arena_corners/eee.js';
 import { USA_CORNERS } from './arena_corners/usa.js';
@@ -77,6 +78,7 @@ export const ARENA_CORNERS_REGISTRY = {
   the_shoah: THE_SHOAH_CORNERS,
   cold_war: COLD_WAR_CORNERS,
   russia_soviet_union: RUSSIA_SOVIET_UNION_CORNERS,
+  maos_china: MAOS_CHINA_CORNERS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_CORNERS,
   eee: EEE_CORNERS,
   usa: USA_CORNERS,

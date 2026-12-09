@@ -1,0 +1,809 @@
+{
+  "unitId": "maos_china",
+  "optionCode": "1HI0/32",
+  "paperLabel": "Paper 3 · Modern Depth Study",
+  "courseTitle": "Mao's China, 1945–76",
+  "examDateBoundary": "1945–1976",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Chronology closes with the October 1976 arrest of the Gang of Four (post-1976 Deng Xiaoping Reform and Opening Up excluded).",
+  "rescueTop10": [
+    {
+      "year": "1945–49",
+      "event": "Chinese Civil War & Proclamation of the PRC",
+      "significance": "Mao’s PLA guerrilla-to-conventional shift, Manchuria/Huaihai victories, and GMD hyperinflation created the PRC on 1 Oct 1949."
+    },
+    {
+      "year": "1949–54",
+      "event": "CPPCC, Danwei & Democratic Centralism",
+      "significance": "Beneath the CPPCC coalition façade, Mao’s Politburo built a 6m+ Party pyramid policing jobs, housing, and rations."
+    },
+    {
+      "year": "1950–52",
+      "event": "Suppress Counter-Revolutionaries, Three Antis & Five Antis",
+      "significance": "700,000+ executed in public terror campaigns while urban purges crushed independent merchants and corrupt officials."
+    },
+    {
+      "year": "1956–57",
+      "event": "Hundred Flowers Campaign & Anti-Rightist Purge",
+      "significance": "Brief open criticism turned into Deng Xiaoping’s purge exiling 500,000 experts ahead of 1958."
+    },
+    {
+      "year": "1950–57",
+      "event": "Agrarian Reform Law & Enforced Collectivisation",
+      "significance": "1–2m landlords killed dividing fields before 1955 forced 95%+ of peasant households into Higher-Stage APC collectives."
+    },
+    {
+      "year": "1953–57",
+      "event": "First Five-Year Plan",
+      "significance": "Soviet loans and 10,000+ advisers helped boost steel to 5.35m tonnes while starving consumer goods."
+    },
+    {
+      "year": "1958–62",
+      "event": "Great Leap Forward, Lushan Purge & Great Famine",
+      "significance": "Backyard steel, People’s Communes, Lysenkoism, and Peng Dehuai’s purge caused 30–45m deaths before Liu and Deng’s 1962 recovery."
+    },
+    {
+      "year": "1966–68",
+      "event": "Cultural Revolution, Red Guards & Four Olds",
+      "significance": "11m teens at Tiananmen rallies smashed Qufu and targets before armed factional battles forced PLA restoration of order."
+    },
+    {
+      "year": "1968–76",
+      "event": "Zhiqing Exile, Lin Biao Crash & Gang of Four Fall",
+      "significance": "17m youths sent to villages; Lin Biao died in 1971; Zhou and Deng revived trade until Hua Guofeng arrested the Gang of Four in Oct 1976."
+    },
+    {
+      "year": "1949–76",
+      "event": "Laogai, 1950 Marriage Law, Pinyin & Barefoot Doctors",
+      "significance": "Laogai camps and cultural/religious bans contrasted with abolished foot binding, Pinyin literacy (~70%), and life expectancy doubling toward 65."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Key topic 1: Establishing communist rule, 1945–59",
+      "dateFence": "1945–1957",
+      "outsideFenceWarning": "Keep strictly inside 1945–57: omit 1920s Northern Expedition details; place Great Leap communes (1958–62) in Key Topic 2.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "The Civil War, 1945–49",
+          "dateFence": "1945–1949",
+          "outsideFenceTrap": "Keep strictly inside 1945–57: omit 1920s Northern Expedition details; place Great Leap communes (1958–62) in Key Topic 2.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "KT 1.1: The Civil War, 1945–49",
+              "dateTag": "1945–1949",
+              "lessonIndex": 0,
+              "recallPrompt": "Why did Mao and the CCP defeat the Guomindang by October 1949?",
+              "facts": [
+                "Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War",
+                "Causes of success of Mao & the CCP (incl. leadership, military factors & unrest in the towns & cities)",
+                "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
+                "Mao’s leadership avoided destructive city sieges in 1946–47 and tied rural land grants to mass peasant recruitment against overstretched Nationalist troops.",
+                "Shifting from guerrillas into conventional PLA armies using captured artillery, Lin Biao cut rail links in Manchuria and won the 1948–49 Huaihai Campaign."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Mao and the CCP succeeded in the Civil War between 1945 and 1949."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Communist rule",
+          "dateFence": "1949–1954",
+          "outsideFenceTrap": "Keep strictly inside 1945–57: omit 1920s Northern Expedition details; place Great Leap communes (1958–62) in Key Topic 2.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "KT 1.2: Communist Rule, 1949–54",
+              "dateTag": "1949–1954",
+              "lessonIndex": 1,
+              "recallPrompt": "How did Mao Zedong and the CCP organise government and secure control by 1954?",
+              "facts": [
+                "Ideology & role of Mao; Causes of Mao’s dominant position",
+                "CCP in the government of China (incl. new mass party membership & democratic centralism)",
+                "Mao’s ideology placed rural peasants and continuous struggle at the core of Chinese Marxism, positioning him above Zhou Enlai’s daily cabinet work.",
+                "Long March prestige, simultaneous control of Party, government, and army, and his decisive 1950 Korean War intervention secured Mao’s dominant position.",
+                "While the CPPCC and 1954 Constitution displayed national unity, the CCP controlled regional military committees, police, and Politburo decision-making."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Consolidating the CCP’s hold on power, 1951–52",
+          "dateFence": "1951–1952",
+          "outsideFenceTrap": "Keep strictly inside 1945–57: omit 1920s Northern Expedition details; place Great Leap communes (1958–62) in Key Topic 2.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+              "dateTag": "1951–1952",
+              "lessonIndex": 2,
+              "recallPrompt": "How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?",
+              "facts": [
+                "Use of terror against opponents of communist rule",
+                "The ‘three antis’ & ‘five antis’ movements",
+                "Fearing Nationalist stragglers, southern bandits, and espionage during the Korean War, Beijing introduced sweeping 1951 counter-revolutionary death-penalty rules.",
+                "The use of terror relied on televised stadium accusation rallies and rapid execution quotas that killed at least 700,000 people and broke open resistance.",
+                "The three antis targeted corruption, waste, and bureaucracy inside the Party and ministries, highlighted by executing Hebei veterans Liu Qingshan and Zhang Zishan."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the CCP was able to consolidate its hold on power in the years 1951–52."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt1_4",
+          "code": "1.4",
+          "title": "The Hundred Flowers campaign, 1956–57",
+          "dateFence": "1956–1957",
+          "outsideFenceTrap": "Keep strictly inside 1945–57: omit 1920s Northern Expedition details; place Great Leap communes (1958–62) in Key Topic 2.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_4_a1",
+              "title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+              "dateTag": "1956–1957",
+              "lessonIndex": 3,
+              "recallPrompt": "Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?",
+              "facts": [
+                "Mao’s reasons for the Hundred Flowers campaign",
+                "Key features of the Hundred Flowers campaign; criticism of communist rule & the reaction of Mao",
+                "Results of the campaign (incl. the ‘Anti-Rightist’ purge)",
+                "Mao’s reasons included preventing a Hungary-style revolt and checking rigid CCP bureaucrats, expecting mild criticism of office waste rather than Party rule.",
+                "Once Mao promised gentle debate in Feb 1957, key features included Peking University dazibao wall posters, student rallies, and outspoken newspapers.",
+                "Criticism of communist rule attacked censorship and Party monopoly, provoking the reaction of Mao who labelled critics \"poisonous weeds\" in June 1957."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Mao launched the Hundred Flowers campaign in 1956 and then reversed it with the Anti-Rightist purge in 1957."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Key topic 2: Economic policy, 1949–65",
+      "dateFence": "1949–1965",
+      "outsideFenceWarning": "Keep strictly inside 1949–65: Cultural Revolution Red Guards (1966–76) belong in Key Topic 3; Deng’s 1978–92 opening lies outside 1976.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "Early changes in agriculture, 1949–57",
+          "dateFence": "1949–1957",
+          "outsideFenceTrap": "Keep strictly inside 1949–65: Cultural Revolution Red Guards (1966–76) belong in Key Topic 3; Deng’s 1978–92 opening lies outside 1976.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+              "dateTag": "1949–1957",
+              "lessonIndex": 4,
+              "recallPrompt": "Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?",
+              "facts": [
+                "Reasons for & features of, the attacks on landlordism & the redistribution of land",
+                "Moves towards agricultural cooperation",
+                "Causes of change from voluntary to enforced collectivisation",
+                "Mao attacked landlordism because under 10% held 70% of farmland, and uniting peasants against elites permanently secured rural backing for Beijing.",
+                "Features included Speak Bitterness denunciation meetings led by work teams, sharing 40% of land among 300 million peasants, and executing 1–2 million landlords.",
+                "Because tiny plots limited yields, Mutual Aid Teams shared tools and labour while 1953 Lower APCs pooled 30–50 farms and paid land dividends."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "Industry and the Five-Year Plan, 1953–57",
+          "dateFence": "1953–1957",
+          "outsideFenceTrap": "Keep strictly inside 1949–65: Cultural Revolution Red Guards (1966–76) belong in Key Topic 3; Deng’s 1978–92 opening lies outside 1976.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+              "dateTag": "1953–1957",
+              "lessonIndex": 5,
+              "recallPrompt": "How successful was China’s First Five-Year Plan between 1953 and 1957?",
+              "facts": [
+                "Reasons for & targets of, the first Five-Year Plan; USSR financial & technical support",
+                "Success & failures of the first Five-Year Plan",
+                "Reasons for the first Five-Year Plan included Korean War defence needs, building an industrial working class, and copying Stalin’s state-controlled model.",
+                "USSR financial and technical support brought $300m loans, 156 industrial projects, and 10,000+ Soviet engineers, though repaying loans strained Chinese exports.",
+                "Targets of the first Five-Year Plan gave 88% of industrial spending to heavy goods—seeking to triple steel, double coal, and build rail hubs like Wuhan Bridge."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "The Great Leap Forward",
+          "dateFence": "1958–1962",
+          "outsideFenceTrap": "Keep strictly inside 1949–65: Cultural Revolution Red Guards (1966–76) belong in Key Topic 3; Deng’s 1978–92 opening lies outside 1976.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+              "dateTag": "1958–1962",
+              "lessonIndex": 6,
+              "recallPrompt": "Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?",
+              "facts": [
+                "Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62",
+                "Successes & failures of the Great Leap Forward; Causes of failures; Lushan Conference (1959)",
+                "Organisation of the commune: communal living & the abolition of private farming; Lysenkoism",
+                "Causes & impact of the Great Famine, 1958–62",
+                "Mao’s reasons for the second Five-Year Plan (Great Leap Forward) were overtaking Britain within 15 years, mobilising mass labour, and outpacing Khrushchev’s USSR.",
+                "Organisation of the commune imposed communal living and the abolition of private farming, while Lysenkoism’s close planting and sparrow killing ruined crop yields.",
+                "Successes like canals masked failures: backyard furnaces made brittle pig iron, workers neglected harvests, and terrified cadres fabricated grain figures."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Great Leap Forward resulted in the Great Famine of 1958–62."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt2_4",
+          "code": "2.4",
+          "title": "Economic reform",
+          "dateFence": "1961–1965",
+          "outsideFenceTrap": "Keep strictly inside 1949–65: Cultural Revolution Red Guards (1966–76) belong in Key Topic 3; Deng’s 1978–92 opening lies outside 1976.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_4_a1",
+              "title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+              "dateTag": "1961–1965",
+              "lessonIndex": 7,
+              "recallPrompt": "How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?",
+              "facts": [
+                "Causes of restoration of private farming under Liu Shaoqi & Deng Xiaoping",
+                "Reasons for & features of, economic reform (1962–65) under Liu & Deng",
+                "Famine ruin and Liu Shaoqi’s 1962 criticism of 70% man-made errors pushed Mao to step back, handing economic recovery to Liu, Deng Xiaoping, and Chen Yun.",
+                "Causes of restoring private farming included peasant resistance inside giant communes, food riots, and Deng Xiaoping’s pragmatic belief in practical incentives.",
+                "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Liu Shaoqi and Deng Xiaoping introduced economic reforms between 1962 and 1965."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76",
+      "dateFence": "1962–1976",
+      "outsideFenceWarning": "Keep strictly inside 1962–76: stop at the October 1976 arrest of the Gang of Four; 1978 Reform and Opening Up lies beyond 1976.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Reasons for the Cultural Revolution",
+          "dateFence": "1962–1966",
+          "outsideFenceTrap": "Keep strictly inside 1962–76: stop at the October 1976 arrest of the Gang of Four; 1978 Reform and Opening Up lies beyond 1976.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+              "dateTag": "1962–1966",
+              "lessonIndex": 8,
+              "recallPrompt": "Why did Mao Zedong launch the Cultural Revolution in 1966?",
+              "facts": [
+                "Power struggle: Mao, Liu Shaoqi & Deng Xiaoping",
+                "Purification of communism (incl. the Socialist Education Movement & the reform of education)",
+                "A bitter power struggle grew between Mao, Liu Shaoqi, and Deng Xiaoping as Mao felt sidelined like a \"dead ancestor\" and hated their market-style economic reforms.",
+                "To pursue purification of communism against Soviet-style decay, Mao pushed the Socialist Education Movement and reform of education—both watered down by moderates.",
+                "Lin Biao built unquestioning PLA loyalty through the Little Red Book while Jiang Qing built radical media allies in Shanghai outside Beijing’s control."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Mao launched the Cultural Revolution in 1966."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "The Red Guards and the Red Terror",
+          "dateFence": "1966–1967",
+          "outsideFenceTrap": "Keep strictly inside 1962–76: stop at the October 1976 arrest of the Gang of Four; 1978 Reform and Opening Up lies beyond 1976.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+              "dateTag": "1966–1967",
+              "lessonIndex": 9,
+              "recallPrompt": "How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?",
+              "facts": [
+                "Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing & the attack on the CCP",
+                "Red Guard attacks on the ‘four olds’ & the CCP; growth of anarchy & the use of terror; Cultural destruction",
+                "Mao’s hold on young people grew through closing schools, free trains, and eight mass rallies of 1966 in Tiananmen Square where 11 million youths cheered Mao.",
+                "Red Guard attacks on the ‘four olds’ caused severe cultural destruction as students burnt libraries, tore down shop signs, and vandalised Qufu’s Confucius Temple.",
+                "Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Red Guard actions led to widespread cultural destruction and the growth of anarchy between 1966 and 1968."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "The effects of the Cultural Revolution",
+          "dateFence": "1966–1971",
+          "outsideFenceTrap": "Keep strictly inside 1962–76: stop at the October 1976 arrest of the Gang of Four; 1978 Reform and Opening Up lies beyond 1976.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+              "dateTag": "1966–1971",
+              "lessonIndex": 10,
+              "recallPrompt": "What were the political, social, and economic effects of the Cultural Revolution?",
+              "facts": [
+                "Political effects: the purging of the CCP, Liu Shaoqi & Deng Xiaoping, the rise & fall of Lin Biao",
+                "Social effects (incl. the impact on education)",
+                "Economic effects: changes in industry, the removal of technicians, the move to the countryside & the impact on farming",
+                "Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation (1969), and Deng exiled to Jiangxi.",
+                "Lin Biao rose as Mao’s named 1969 successor via PLA backing before falling under suspicion of plotting Project 571 and crashing fatally in Mongolia in 1971.",
+                "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Cultural Revolution had damaging effects on China between 1966 and 1971."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt3_4",
+          "code": "3.4",
+          "title": "The end of the Cultural Revolution, 1968–76",
+          "dateFence": "1968–1976",
+          "outsideFenceTrap": "Keep strictly inside 1962–76: stop at the October 1976 arrest of the Gang of Four; 1978 Reform and Opening Up lies beyond 1976.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_4_a1",
+              "title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+              "dateTag": "1968–1976",
+              "lessonIndex": 11,
+              "recallPrompt": "How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?",
+              "facts": [
+                "Causes of end of the Red Guards & restoration of order by the PLA (incl. the ‘Up to the mountains & down to the villages’ campaign)",
+                "Return to power of Deng Xiaoping & the increased influence of Zhou Enlai; rise & fall of the ‘Gang of Four’ & the death of Mao",
+                "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
+                "The ‘Up to the mountains & down to the villages’ campaign removed 17 million unemployed youths from cities to frontier farms, quietly breeding disillusionment.",
+                "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the Cultural Revolution came to an end between 1968 and 1976."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt4",
+      "number": 4,
+      "title": "Key topic 4: Life in Mao’s China, 1949–76",
+      "dateFence": "1949–1976",
+      "outsideFenceWarning": "Trace thematic social, educational, health, and cultural shifts across 1949–76 without importing post-1976 One-Child Policy or Tiananmen 1989.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "Communist control",
+          "dateFence": "1949–1976",
+          "outsideFenceTrap": "Trace thematic social, educational, health, and cultural shifts across 1949–76 without importing post-1976 One-Child Policy or Tiananmen 1989.",
+          "linkedLessonIndices": [
+            12
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+              "dateTag": "1949–1976",
+              "lessonIndex": 12,
+              "recallPrompt": "How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?",
+              "facts": [
+                "Propaganda & censorship & ‘cult of Mao’",
+                "Thought control & the development of the ‘Reform Through Labour’ system",
+                "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
+                "Strict censorship shut private publishers, jammed foreign broadcasts, purged libraries, and silenced independent critics such as Lin Zhao and Zhang Zhixin.",
+                "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why Communist control and thought control succeeded across Mao’s China between 1949 and 1976."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "Family life and the role of women",
+          "dateFence": "1949–1976",
+          "outsideFenceTrap": "Trace thematic social, educational, health, and cultural shifts across 1949–76 without importing post-1976 One-Child Policy or Tiananmen 1989.",
+          "linkedLessonIndices": [
+            13
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+              "dateTag": "1949–1976",
+              "lessonIndex": 13,
+              "recallPrompt": "How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?",
+              "facts": [
+                "Changes in family life in towns & countryside; impact of collectivisation & communes",
+                "Causes of changes in the status of women under Mao; foot binding & the Marriage Law (1950)",
+                "Ending foot binding and passing the 1950 Marriage Law abolished arranged marriages and concubinage while granting Chinese women equal divorce and property rights.",
+                "While 400,000+ divorce petitions showed rapid urban liberation in 1951, fierce rural resistance from husbands and elders forced Beijing to slow campaigns by 1953.",
+                "Collectivisation undermined patriarchal land control while 1958 communes briefly moved cooking into mess halls and nurseries, straining families before famine."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the status of women and family life changed in China between 1949 and 1976."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt4_3",
+          "code": "4.3",
+          "title": "Education and health",
+          "dateFence": "1949–1976",
+          "outsideFenceTrap": "Trace thematic social, educational, health, and cultural shifts across 1949–76 without importing post-1976 One-Child Policy or Tiananmen 1989.",
+          "linkedLessonIndices": [
+            14
+          ],
+          "anchors": [
+            {
+              "id": "kt4_3_a1",
+              "title": "KT 4.3: Education and Health Under Mao, 1949–76",
+              "dateTag": "1949–1976",
+              "lessonIndex": 14,
+              "recallPrompt": "Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?",
+              "facts": [
+                "Causes of changes in education; Growth in literacy & Pinyin; collapse of education after 1966",
+                "Causes of changes in health provision; barefoot doctors; Successes & failures of healthcare reform",
+                "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
+                "Simplified characters and Zhou Youguang’s 1958 Hanyu Pinyin phonetic system removed memorisation barriers, driving literacy growth from roughly 20% to 70%.",
+                "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why health provision changed across China between 1949 and 1976."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        },
+        {
+          "id": "kt4_4",
+          "code": "4.4",
+          "title": "Cultural change",
+          "dateFence": "1949–1976",
+          "outsideFenceTrap": "Trace thematic social, educational, health, and cultural shifts across 1949–76 without importing post-1976 One-Child Policy or Tiananmen 1989.",
+          "linkedLessonIndices": [
+            15
+          ],
+          "anchors": [
+            {
+              "id": "kt4_4_a1",
+              "title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+              "dateTag": "1949–1976",
+              "lessonIndex": 15,
+              "recallPrompt": "Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?",
+              "facts": [
+                "Causes of attacks on traditional culture in towns & countryside",
+                "Imposition of revolutionary art & culture; Jiang Qing",
+                "Causes of attacks on Buddhism, Confucianism, Christianity, Islam & ancestor worship",
+                "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
+                "Jiang Qing imposed revolutionary art and culture by banning classical Chinese and Western works, leaving only Eight Model Operas like The Red Detachment of Women.",
+                "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966."
+              ],
+              "examLens": {
+                "lensType": "Paper 3 Modern Depth",
+                "points": [
+                  {
+                    "label": "Q2 Explain Why (12m)",
+                    "text": "Explain why the CCP attacked traditional culture and religion in China between 1949 and 1976."
+                  },
+                  {
+                    "label": "Q3a Source Utility (8m)",
+                    "text": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]"
+                  },
+                  {
+                    "label": "Q3b–d Interpretations (24m)",
+                    "text": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]"
+                  }
+                ]
+              },
+              "questionSearchTerm": "KT"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

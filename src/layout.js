@@ -116,6 +116,7 @@ export function refreshSidebarUnits() {
       'gcse_cold_war',
       'cme_new',
       'russia_soviet_union',
+      'maos_china',
       'weimar_nazi_germany',
       'usa',
     ]);

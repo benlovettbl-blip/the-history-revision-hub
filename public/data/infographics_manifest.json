@@ -10910,5 +10910,327 @@
         "Stage 6 (AQA 8145/2A/B • KT 4.4): AQA Paper 2A Exam & Factor Link — AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)"
       ]
     }
+  ],
+  "maos_china": [
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_1",
+      "slug": "maos_china_l01_visual_story_sheet",
+      "title": "The Chinese Civil War (1945–1949)",
+      "topic": "Civil War 1945–49",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l01_banner_civil_war_nanjing.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_01_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1945–46): Relative Strengths — 3m GMD vs 1m CCP",
+        "Stage 2 (1946–47): Mao’s Leadership — Land Pledges & Mobility",
+        "Stage 3 (1948–49): Military Factors — Manchuria & Huaihai",
+        "Stage 4 (1947–49): Unrest in Towns & Cities — Hyperinflation & Strikes",
+        "Stage 5 (Oct 1949): PRC Proclaimed — 1 Oct 1949 Beijing",
+        "Stage 6 (Edexcel 1HI0/32 • KT 1.1): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_2",
+      "slug": "maos_china_l02_visual_story_sheet",
+      "title": "How the CCP Governed China (1949–1954)",
+      "topic": "Communist Rule",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l02_banner_cppcc_1949.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_02_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–50): Ideology & Role of Mao — Peasants + Struggle",
+        "Stage 2 (1949–54): Dominant Position — Party, State & Army",
+        "Stage 3 (1949–54): CCP in Government — CPPCC & Politburo",
+        "Stage 4 (1949–54): Mass Party Membership — 4.5m -> 6m+ Members",
+        "Stage 5 (1949–54): Democratic Centralism — Strict Obedience Downward",
+        "Stage 6 (Edexcel 1HI0/32 • KT 1.2): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_3",
+      "slug": "maos_china_l03_visual_story_sheet",
+      "title": "Terror, Three Antis & Five Antis (1951–1952)",
+      "topic": "Consolidating Power",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_03_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1950–51): Opponents Targeted — Feb 1951 Death Laws",
+        "Stage 2 (1951): Use of Terror — 700,000+ Executed",
+        "Stage 3 (1951–52): Three Antis Purge — Corruption, Waste, Bureaucracy",
+        "Stage 4 (1952): Five Antis Purge — Workers Audit Bosses",
+        "Stage 5 (1952): Cities Under Control — 450k Fines + Hukou",
+        "Stage 6 (Edexcel 1HI0/32 • KT 1.3): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_4",
+      "slug": "maos_china_l04_visual_story_sheet",
+      "title": "The Hundred Flowers Campaign (1956–1957)",
+      "topic": "Hundred Flowers",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_04_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1956): Mao’s Reasons — Hungary & Bureaucrats",
+        "Stage 2 (1956–57): Key Features — Dazibao & Rallies",
+        "Stage 3 (May–Jun 57): Criticism & Reaction — Poisonous Weeds Turn",
+        "Stage 4 (Jun–Dec 57): Anti-Rightist Purge — 5% Quota • 500k Purged",
+        "Stage 5 (1957–58): Results of Campaign — Experts Silenced Before 1958",
+        "Stage 6 (Edexcel 1HI0/32 • KT 1.4): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_5",
+      "slug": "maos_china_l05_visual_story_sheet",
+      "title": "Land Reform to Collectivisation (1949–1957)",
+      "topic": "Early Agriculture",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_05_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–50): Attacking Landlordism — 1950 Agrarian Law",
+        "Stage 2 (1950–52): Redistribution of Land — 40% Land • 1–2m Dead",
+        "Stage 3 (1951–54): Agricultural Cooperation — Mutual Aid & Lower APCs",
+        "Stage 4 (1954–55): Enforced Collectivisation — July 1955 Push",
+        "Stage 5 (1955–57): Higher-Stage Collectives — 95%+ Pooled by 1956",
+        "Stage 6 (Edexcel 1HI0/32 • KT 2.1): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_6",
+      "slug": "maos_china_l06_visual_story_sheet",
+      "title": "Industry & The Five-Year Plan (1953–1957)",
+      "topic": "First Five-Year Plan",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l06_banner_anshan_steel_1953.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_06_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1950–53): Reasons for the Plan — Korea & Stalin Model",
+        "Stage 2 (1950–57): USSR Support — $300m • 156 Projects",
+        "Stage 3 (1953–57): Plan Targets — 88% Heavy Industry",
+        "Stage 4 (1953–57): Successes by 1957 — 5.35m Tonnes Steel",
+        "Stage 5 (1956–57): Failures & Imbalance — Consumer & Farm Lag",
+        "Stage 6 (Edexcel 1HI0/32 • KT 2.2): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_7",
+      "slug": "maos_china_l07_visual_story_sheet",
+      "title": "Great Leap Forward & Great Famine (1958–1962)",
+      "topic": "Great Leap & Famine",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_07_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1958): Great Leap Reasons — 2nd Five-Year Plan",
+        "Stage 2 (1958–59): Communes & Lysenkoism — 26,000 Communes",
+        "Stage 3 (1958–59): Successes & Failures — Pig Iron & Fake Quotas",
+        "Stage 4 (Jul 1959): Lushan Conference — Peng Dehuai Purged",
+        "Stage 5 (1958–62): The Great Famine — 30–45m Dead",
+        "Stage 6 (Edexcel 1HI0/32 • KT 2.3): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_8",
+      "slug": "maos_china_l08_visual_story_sheet",
+      "title": "Liu & Deng’s Economic Reform (1962–1965)",
+      "topic": "Economic Reform",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l08_banner_liu_deng_factory.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_08_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1961–62): Mao Steps Back — 70% Man-Made Verdict",
+        "Stage 2 (1961–62): Causes of Private Plots — Incentives & Survival",
+        "Stage 3 (1962–65): Rural Reform Features — 30-Family Teams + Markets",
+        "Stage 4 (1962–65): Industrial Reform — Engineers & Daqing Oil",
+        "Stage 5 (1965): Success Alarms Mao — Harvests Up • Rift Deepens",
+        "Stage 6 (Edexcel 1HI0/32 • KT 2.4): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_9",
+      "slug": "maos_china_l09_visual_story_sheet",
+      "title": "Reasons for the Cultural Revolution (1962–1966)",
+      "topic": "Cultural Rev Reasons",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_09_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1962–65): Power Struggle — Mao vs Liu & Deng",
+        "Stage 2 (1962–65): Purification of Communism — Socialist Ed & Schools",
+        "Stage 3 (1964–65): PLA & Shanghai Allies — Lin Biao & Jiang Qing",
+        "Stage 4 (Nov 65–Jul 66): Wu Han & May Circular — May 16 Circular",
+        "Stage 5 (Aug 1966): Bombard the Headquarters — Liu Demoted • 16 Points",
+        "Stage 6 (Edexcel 1HI0/32 • KT 3.1): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_10",
+      "slug": "maos_china_l10_visual_story_sheet",
+      "title": "Red Guards & Red Terror (1966–1967)",
+      "topic": "Red Guards & Terror",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_10_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (Aug–Nov 66): 1966 Mass Rallies — 11m Youths • Song Binbin",
+        "Stage 2 (1966): Four Olds & Destruction — Qufu & Signs Smashed",
+        "Stage 3 (1966–67): Attack on the CCP — Jan 1967 Shanghai Storm",
+        "Stage 4 (1966–67): Use of Terror — Struggle Sessions • Lao She",
+        "Stage 5 (1967–68): Growth of Anarchy — Wuhan & Stolen PLA Guns",
+        "Stage 6 (Edexcel 1HI0/32 • KT 3.2): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_11",
+      "slug": "maos_china_l11_visual_story_sheet",
+      "title": "Effects of the Cultural Revolution (1966–1971)",
+      "topic": "Effects of Cultural Rev",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_11_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1966–69): Purging CCP, Liu & Deng — 60%+ Purged • Liu Died",
+        "Stage 2 (1969–71): Rise & Fall of Lin Biao — 1969 Heir -> 1971 Crash",
+        "Stage 3 (1966–71): Social & Education Effects — 4-Yr Shutdown • 130m",
+        "Stage 4 (1966–70): Industry & Technicians — -14% Output in 1967",
+        "Stage 5 (1968–71): Move to Countryside — 17m Youths • Farming Strain",
+        "Stage 6 (Edexcel 1HI0/32 • KT 3.3): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_12",
+      "slug": "maos_china_l12_visual_story_sheet",
+      "title": "End of the Cultural Revolution (1968–1976)",
+      "topic": "End of Cultural Rev",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_12_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1967–68): End of Red Guards — PLA Restored Order",
+        "Stage 2 (1968–76): Down to the Villages — 17m Sent-Down Youths",
+        "Stage 3 (1971–75): Zhou & Deng Return — Nixon 1972 • Modernisation",
+        "Stage 4 (1973–76): Gang of Four & Mao Death — Sept 1976 Mao Died",
+        "Stage 5 (Oct 1976): Fall of Gang of Four — 6 Oct 1976 Arrests",
+        "Stage 6 (Edexcel 1HI0/32 • KT 3.4): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_13",
+      "slug": "maos_china_l13_visual_story_sheet",
+      "title": "Communist Control: Propaganda & Laogai (1949–1976)",
+      "topic": "Communist Control",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l13_banner_little_red_book.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_13_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–76): Propaganda Media — Posters & Loudspeakers",
+        "Stage 2 (1949–76): Censorship & Brave Critics — Jammed BBC • Book Bans",
+        "Stage 3 (1964–76): The Cult of Mao — 1bn+ Little Red Books",
+        "Stage 4 (1950–76): Thought Control & Danwei — Dossiers & Criticism",
+        "Stage 5 (1951–76): Reform Through Labour — 1,000+ Laogai Camps",
+        "Stage 6 (Edexcel 1HI0/32 • KT 4.1): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_14",
+      "slug": "maos_china_l14_visual_story_sheet",
+      "title": "Family Life and the Role of Women (1949–1976)",
+      "topic": "Family & Women",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l14_banner_women_voters_1953.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_14_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–53): Marriage Law & Foot Binding — May 1950 Law",
+        "Stage 2 (1950–56): Rural Backlash & 1953 Pause — 400k+ 1951 Divorces",
+        "Stage 3 (1953–62): Collectivisation & Communes — Canteens & Land Loss",
+        "Stage 4 (1953–76): Urban Danwei & Iron Girls — 30%+ Urban Female Jobs",
+        "Stage 5 (1949–76): Progress vs Double Burden — 8 vs 10 Work-Points",
+        "Stage 6 (Edexcel 1HI0/32 • KT 4.2): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_15",
+      "slug": "maos_china_l15_visual_story_sheet",
+      "title": "Education and Health Under Mao (1949–1976)",
+      "topic": "Education & Health",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_15_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–65): Expanding Schooling — Primary Tripled",
+        "Stage 2 (1955–65): Literacy & Pinyin — Literacy 20% → 70%",
+        "Stage 3 (1966–76): Post-1966 Collapse — Lost Generation",
+        "Stage 4 (1949–76): Barefoot Doctors — 1m+ Peasant Medics",
+        "Stage 5 (1949–76): Health Gains & Limits — Life Exp 35 → 65",
+        "Stage 6 (Edexcel 1HI0/32 • KT 4.3): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    },
+    {
+      "unit": "maos_china",
+      "lessonId": "lesson_16",
+      "slug": "maos_china_l16_visual_story_sheet",
+      "title": "Cultural Change, Art & Religion (1949–1976)",
+      "topic": "Cultural Change",
+      "type": "visual_story_sheet",
+      "aspect": "landscape",
+      "image": "",
+      "thumbUrl": "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
+      "interactiveUrl": "/units/maos_china/visual_sheets/lesson_16_visual_story.html",
+      "keyPoints": [
+        "Stage 1 (1949–76): Attacking Traditional Culture — Old Customs Smashed",
+        "Stage 2 (1964–76): Jiang Qing & Model Art — 8 Model Operas Only",
+        "Stage 3 (1949–76): Targeting Christianity — Missions Out • Bibles Burnt",
+        "Stage 4 (1949–76): Confucius, Buddha & Ancestors — Qufu & Tibet Raided",
+        "Stage 5 (1949–76): Islam & Quiet Survival — Private Faith Survived",
+        "Stage 6 (Edexcel 1HI0/32 • KT 4.4): Paper 3 Option 32 Exam Link — Paper 3 • Q1 (4m) + Q2 (12m) + Sec B (32+4m)"
+      ]
+    }
   ]
 }

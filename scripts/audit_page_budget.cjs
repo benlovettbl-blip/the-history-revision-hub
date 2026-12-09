@@ -601,6 +601,48 @@ async function auditPageBudget(page, options = {}) {
           const isCoverBlurbVoid = coverBlurbVoidPx > 52;
           const isChecklistTruncated = truncatedChecklistItems.length > 0;
 
+          // 9. Internal Bordered Card Voids (e.g. stretched space-between source cards)
+          const cardInternalVoids = [];
+          Array.from(p.querySelectorAll('div')).forEach((el) => {
+            const cs = window.getComputedStyle(el);
+            if (
+              cs.display === 'flex' &&
+              cs.flexDirection === 'column' &&
+              cs.justifyContent === 'space-between' &&
+              parseFloat(cs.borderTopWidth) > 0
+            ) {
+              if (el.hasAttribute('data-auto-lines') || el.querySelector('[data-auto-lines]')) return;
+              const kids = Array.from(el.children).filter(
+                (c) => c.getBoundingClientRect().height > 0,
+              );
+              for (let i = 0; i < kids.length - 1; i++) {
+                const gap =
+                  kids[i + 1].getBoundingClientRect().top -
+                  kids[i].getBoundingClientRect().bottom;
+                if (gap > 45) {
+                  const head = (el.innerText || '').trim().split('\n')[0].slice(0, 40);
+                  cardInternalVoids.push({ gapPx: Math.round(gap), label: head });
+                }
+              }
+            }
+          });
+          const isVoidCardInternal = cardInternalVoids.length > 0;
+
+          // 10. Printed Copy Hygiene (banned app/scaffold jargon in print booklets)
+          const pageVisibleText = p.innerText || '';
+          const jargonPatterns = [
+            /Digital Hub Reference/i,
+            /Digital Audio Tour Available/i,
+            /COPE Triangle/i,
+            /\bHinge Question\b/i,
+          ];
+          const printedJargonHits = [];
+          for (const rx of jargonPatterns) {
+            const m = pageVisibleText.match(rx);
+            if (m) printedJargonHits.push(m[0]);
+          }
+          const hasPrintedJargon = printedJargonHits.length > 0;
+
           const utilizationPct =
             clientH > 0
               ? Math.min(100, Math.max(0, Math.round(((clientH - unusedBottom) / clientH) * 100)))
@@ -627,6 +669,8 @@ async function auditPageBudget(page, options = {}) {
             isVoidInterTask ||
             isVoidInternalProse ||
             isVoidSection ||
+            isVoidCardInternal ||
+            hasPrintedJargon ||
             isVoidBackCover ||
             isTextClipped ||
             isCroppedSource ||
@@ -668,6 +712,10 @@ async function auditPageBudget(page, options = {}) {
             isVoidInterTask,
             isVoidInternalProse,
             isVoidSection,
+            isVoidCardInternal,
+            cardInternalVoids,
+            hasPrintedJargon,
+            printedJargonHits,
             isVoidBackCover,
             isClutterError,
             clutterViolations,
@@ -794,6 +842,15 @@ function printSpaceAuditReport(audit, title = 'DOCUMENT') {
     }
     if (res.isVoidSection) {
       issues.push(`❌ SECTION GAP (${res.maxSectionGap}px > 25px max)`);
+    }
+    if (res.isVoidCardInternal) {
+      const cardList = (res.cardInternalVoids || [])
+        .map((c) => `${c.gapPx}px in "${c.label}"`)
+        .join(', ');
+      issues.push(`❌ INTERNAL CARD VOID [${cardList}]`);
+    }
+    if (res.hasPrintedJargon) {
+      issues.push(`❌ PRINTED JARGON [${(res.printedJargonHits || []).join(', ')}]`);
     }
     if (res.isVoidBackCover) {
       issues.push(`❌ BACK COVER BOTTOM VOID (${res.backCoverBottomVoid}px > 35px max)`);

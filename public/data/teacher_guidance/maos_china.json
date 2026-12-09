@@ -1,0 +1,202 @@
+{
+  "unit_id": "maos_china",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 3 Option 32: Mao's China, 1945–76.",
+    "disciplinary_threads": "Source Inference (4m), Causation Explain Why (12m), Source Utility (8m), Interpretations Difference & Why (4m + 4m), and Evaluate Interpretation (16m + 4 SPaG).",
+    "non_specialist_summary": "A 16-enquiry Modern Depth Study examining the Chinese Civil War (1945–49), CCP state consolidation and Hundred Flowers purge, agricultural collectivisation, the First Five-Year Plan, the Great Famine, Liu & Deng’s recovery, the Cultural Revolution, and daily life under Mao."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT 1.1: Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War; Causes of success of Mao & the CCP (incl. leadership, military factors & unrest in the towns & cities). — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Did Mao’s PLA win the Civil War on the battlefield in 1948, or did hyperinflation defeat Chiang Kai-shek inside the cities first?",
+      "class_discussion_guidance": "Shifting from guerrillas into conventional PLA armies using captured artillery, Lin Biao cut rail links in Manchuria and won the 1948–49 Huaihai Campaign.",
+      "misconceptions": [
+        "Pupils often assume the USSR fought alongside the PLA or that Guomindang lost solely because they lacked equipment. Stress US aid to Chiang, captured US artillery, and internal Nationalist hyperinflation and conscription collapse.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the Stage 1 worked Cornell shorthand on Page 4 of the KT1 Workbook and the 3-row Clash Organiser table.",
+      "stretch_challenge": "Evaluate Westad vs Spence: did urban economic collapse or battlefield encirclements do more to decide 1949?",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_2": {
+      "curriculum_link": "KT 1.2: Ideology & role of Mao; Causes of Mao’s dominant position; CCP in the government of China (incl. new mass party membership & democratic centralism). — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did democratic centralism sound participatory on paper while functioning as a strict top-down hierarchy in reality?",
+      "class_discussion_guidance": "While the CPPCC and 1954 Constitution displayed national unity, the CCP controlled regional military committees, police, and Politburo decision-making.",
+      "misconceptions": [
+        "Pupils often think \"democratic centralism\" meant Western-style voting. Emphasise that \"centralism\" crushed opposition once Beijing decided policy.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-tier Pyramid Organiser and colour-coded Party vs State roles table.",
+      "stretch_challenge": "Compare Source B (formal party statute) with Source D (granny on the street committee): which mattered more in daily life?",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_3": {
+      "curriculum_link": "KT 1.3: Use of terror against opponents of communist rule; The ‘three antis’ & ‘five antis’ movements. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did Mao need both public stadium executions against enemies and financial purges against city shopkeepers by 1952?",
+      "class_discussion_guidance": "The three antis targeted corruption, waste, and bureaucracy inside the Party and ministries, highlighted by executing Hebei veterans Liu Qingshan and Zhang Zishan.",
+      "misconceptions": [
+        "Pupils frequently confuse the Three Antis (internal Party/state purge) with the Five Antis (external purge of urban private capitalists). Use the Ripple Organiser to keep targets crystal clear.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Provide a clear 2-column table separating Three Antis (Party) vs Five Antis (Business).",
+      "stretch_challenge": "Compare Source C (clerk empowerment) and Source E (Chen Yi’s speech): why could workers feel both empowered and afraid during 1952?",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_4": {
+      "curriculum_link": "KT 1.4: Mao’s reasons for the Hundred Flowers campaign; Key features of the Hundred Flowers campaign; criticism of communist rule & the reaction of Mao; Results of the campaign (incl. the ‘Anti-Rightist’ purge). — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Did Mao set a deliberate trap in 1956 from the very start, or did he genuinely panic when criticism went too far in May 1957?",
+      "class_discussion_guidance": "Criticism of communist rule attacked censorship and Party monopoly, provoking the reaction of Mao who labelled critics \"poisonous weeds\" in June 1957.",
+      "misconceptions": [
+        "Historians still debate whether Mao set a deliberate trap in 1956 or panicked in May 1957—help pupils see both sides rather than stating one simplistic guess as proven fact.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-step Domino Organiser tracing Hungary 1956 → Dazibao → Poisonous Weeds → 500,000 Rightists.",
+      "stretch_challenge": "Link KT1’s silencing of scientists directly forward to why nobody stopped Lysenkoism in KT2.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_5": {
+      "curriculum_link": "KT 2.1: Reasons for & features of, the attacks on landlordism & the redistribution of land; Moves towards agricultural cooperation; Causes of change from voluntary to enforced collectivisation. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why were Chinese peasants much happier in 1952 than in 1956, even though Mao stayed their Chairman throughout?",
+      "class_discussion_guidance": "Because tiny plots limited yields, Mutual Aid Teams shared tools and labour while 1953 Lower APCs pooled 30–50 farms and paid land dividends.",
+      "misconceptions": [
+        "Pupils often merge 1950 land reform (giving private deeds) with 1956 collectivisation (taking private deeds away). Keep the 4-step Scale Organiser central.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-step proportional Scale Organiser showing private ownership dropping from 100% down to 0%.",
+      "stretch_challenge": "Compare Source A (US anti-communist pamphlet) and Source B (poor Shanxi woman): how can both hold partial truth?",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_6": {
+      "curriculum_link": "KT 2.2: Reasons for & targets of, the first Five-Year Plan; USSR financial & technical support; Success & failures of the first Five-Year Plan. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did Mao still feel dissatisfied with the First Five-Year Plan in 1957 even after steel and coal beat every target?",
+      "class_discussion_guidance": "Targets of the first Five-Year Plan gave 88% of industrial spending to heavy goods—seeking to triple steel, double coal, and build rail hubs like Wuhan Bridge.",
+      "misconceptions": [
+        "Students often assume the USSR gave China free aid; stress that $300m came as interest-bearing loans repaid with scarce food exports, feeding later Sino-Soviet tension.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 2-column Successes vs Failures Matrix Organiser.",
+      "stretch_challenge": "Link the 4% agricultural lag directly to why Mao abandoned Soviet gradualism for the 1958 Great Leap Forward.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_7": {
+      "curriculum_link": "KT 2.3: Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62; Successes & failures of the Great Leap Forward; Causes of failures; Lushan Conference (1959); Organisation of the commune: communal living & the abolition of private farming; Lysenkoism; Causes & impact of the Great Famine, 1958–62. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did Mao’s political purge of Peng Dehuai at the 1959 Lushan Conference make the Great Famine vastly worse than bad weather alone?",
+      "class_discussion_guidance": "Successes like canals masked failures: backyard furnaces made brittle pig iron, workers neglected harvests, and terrified cadres fabricated grain figures.",
+      "misconceptions": [
+        "Students often blame the Great Famine primarily on drought; ensure they understand Liu Shaoqi’s \"70% man-made\" verdict—seed-grain seizures, militia cordons, and exports after Lushan.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-step Domino Organiser connecting Communes → Lushan → Soviet Split → Great Famine.",
+      "stretch_challenge": "Weigh Frank Dikötter vs Maurice Meisner ahead of the KT2 Section B interpretations essay.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_8": {
+      "curriculum_link": "KT 2.4: Causes of restoration of private farming under Liu Shaoqi & Deng Xiaoping; Reasons for & features of, economic reform (1962–65) under Liu & Deng. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did the very success of Liu and Deng’s 1962–65 reforms alarm Chairman Mao instead of reassuring him?",
+      "class_discussion_guidance": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
+      "misconceptions": [
+        "Pupils often think Liu and Deng wanted full Western capitalism; clarify they kept state ownership of large industry and land while restoring practical family plots and skilled wage bonuses inside socialism.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-row Clash Organiser comparing Mao’s Great Leap vs Liu & Deng’s 1962–65 reforms.",
+      "stretch_challenge": "Trace how Liu’s 1962 \"70% man-made\" speech and Deng’s \"cat\" quote directly became Red Guard ammunition in KT3.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_9": {
+      "curriculum_link": "KT 3.1: Power struggle: Mao, Liu Shaoqi & Deng Xiaoping; Purification of communism (incl. the Socialist Education Movement & the reform of education). — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Was Mao acting mainly to defeat Liu Shaoqi and Deng Xiaoping personally, or out of genuine fear that Chinese communism was decaying?",
+      "class_discussion_guidance": "Lin Biao built unquestioning PLA loyalty through the Little Red Book while Jiang Qing built radical media allies in Shanghai outside Beijing’s control.",
+      "misconceptions": [
+        "Students often think Mao attacked Wu Han solely because he disliked a theatre play; explain how plays served as coded political criticism in Beijing and gave Mao his lever to purge Peng Zhen.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the proportional 4-bar Scale Organiser weighing Power Struggle (40%), Purification (25%), Education (20%), and Radical Allies (15%).",
+      "stretch_challenge": "Link directly to KT3 Section B (MacFarquhar vs Schram on power struggle vs ideology).",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_10": {
+      "curriculum_link": "KT 3.2: Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing & the attack on the CCP; Red Guard attacks on the ‘four olds’ & the CCP; growth of anarchy & the use of terror; Cultural destruction. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Once Mao told teenagers \"To rebel is justified\" and banned police interference, could anyone in Beijing control where the Red Terror went?",
+      "class_discussion_guidance": "Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials.",
+      "misconceptions": [
+        "Students sometimes think all Red Guards belonged to one single disciplined army; emphasise they split violently into competing factions fighting each other with stolen PLA guns by 1967.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-ring Ripple Organiser separating Rallies (Aug 66) → Four Olds & Terror → Factional Anarchy (1967–68).",
+      "stretch_challenge": "Discuss why Premier Zhou Enlai appears beside Jiang Qing in Source A—balancing survival while quietly trying to shelter key sites like the Forbidden City.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_11": {
+      "curriculum_link": "KT 3.3: Political effects: the purging of the CCP, Liu Shaoqi & Deng Xiaoping, the rise & fall of Lin Biao; Social effects (incl. the impact on education); Economic effects: changes in industry, the removal of technicians, the move to the countryside & the impact on farming. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Which effect of the Cultural Revolution harmed China longest—the 1971 political shock of Lin Biao’s crash, or closing universities and removing technicians?",
+      "class_discussion_guidance": "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.",
+      "misconceptions": [
+        "Students often confuse the Great Leap Famine (1958–62) with the Cultural Revolution (1966–76) on farming; explain clearly why Zhou Enlai’s protection of production teams prevented a second mass famine despite stagnant rural incomes.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-column Political / Social / Economic Matrix Organiser.",
+      "stretch_challenge": "Connect Lin Biao’s 1971 crash directly to Mao’s surprising 1972 opening to US President Nixon and Zhou Enlai’s revival in L12.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_12": {
+      "curriculum_link": "KT 3.4: Causes of end of the Red Guards & restoration of order by the PLA (incl. the ‘Up to the mountains & down to the villages’ campaign); Return to power of Deng Xiaoping & the increased influence of Zhou Enlai; rise & fall of the ‘Gang of Four’ & the death of Mao. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did the Gang of Four collapse so rapidly within one month of Mao’s death despite controlling China’s propaganda and newspapers?",
+      "class_discussion_guidance": "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.",
+      "misconceptions": [
+        "Pupils often think Deng Xiaoping arrested the Gang of Four personally; remind them Deng was purged in April 1976 and Hua Guofeng + veteran marshals executed the October 1976 arrest before Deng returned permanently in 1977–78.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-step Domino Organiser from 1968 PLA Order → 1971–75 Zhou/Deng → Sept 1976 Mao Death → Oct 1976 Arrest.",
+      "stretch_challenge": "Discuss why Circular No. 16 (Source E) attacked only the Gang of Four while preserving Mao’s reputation.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_13": {
+      "curriculum_link": "KT 4.1: Propaganda & censorship & ‘cult of Mao’; Thought control & the development of the ‘Reform Through Labour’ system. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did Mao’s state invest so heavily in endless thought-control study meetings and confessions rather than simply jailing opponents quietly?",
+      "class_discussion_guidance": "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship.",
+      "misconceptions": [
+        "Pupils sometimes assume Communist control relied purely on secret police shootings; clarify that everyday workplace dependency (danwei housing and ration cards) plus peer criticism meetings prevented most opposition before police intervention.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 4-tier Pyramid Organiser descending from soft propaganda and Mao cult rituals down to secret dossiers and Laogai prison camps.",
+      "stretch_challenge": "Discuss Lin Zhao and Zhang Zhixin’s extraordinary moral courage alongside official 1954 Laogai legal phrasing (Source E).",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_14": {
+      "curriculum_link": "KT 4.2: Changes in family life in towns & countryside; impact of collectivisation & communes; Causes of changes in the status of women under Mao; foot binding & the Marriage Law (1950). — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Did Mao’s government genuinely liberate Chinese women out of equality principles, or mainly to pull female labour into factories and communes?",
+      "class_discussion_guidance": "Collectivisation undermined patriarchal land control while 1958 communes briefly moved cooking into mess halls and nurseries, straining families before famine.",
+      "misconceptions": [
+        "Students sometimes assume Mao achieved complete gender equality overnight in 1950; stress both real leaps (ending foot binding, rising jobs/literacy) and real limits (lower rural work-points, <13% female CCP members, unpaid home chores).",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-phase Continuity Organiser (Pre-1949 → 1949–57 → 1958–76) to separate change from continuity clearly.",
+      "stretch_challenge": "Link directly to KT4 Section B Debate (did CCP reforms transform women’s liberation or leave patriarchy intact?).",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_15": {
+      "curriculum_link": "KT 4.3: Causes of changes in education; Growth in literacy & Pinyin; collapse of education after 1966; Causes of changes in health provision; barefoot doctors; Successes & failures of healthcare reform. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why could Mao’s China double life expectancy and triple literacy while simultaneously destroying universities and purging top hospital specialists?",
+      "class_discussion_guidance": "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists.",
+      "misconceptions": [
+        "Pupils sometimes blend the entire 1949–76 period into either \"Mao improved schools\" or \"Mao closed schools\"; separate the 1949–65 literacy/primary expansion cleanly from the post-1966 secondary/university collapse.",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-card Comparison Matrix separating Education 1949–65, Education 1966–76, and Healthcare 1949–76.",
+      "stretch_challenge": "Debate why Western health observers in 1976 initially praised China’s barefoot doctors while missing famine-era deaths and purged medical research.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    },
+    "lesson_16": {
+      "curriculum_link": "KT 4.4: Causes of attacks on traditional culture in towns & countryside; Imposition of revolutionary art & culture; Jiang Qing; Causes of attacks on Buddhism, Confucianism, Christianity, Islam & ancestor worship. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and Section B (36m+4 SPaG).",
+      "class_discussion_question": "Why did Mao’s followers attack private ancestor tablets and classical Peking opera alongside foreign Christian churches and Confucianism?",
+      "class_discussion_guidance": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
+      "misconceptions": [
+        "Students often assume all religions were attacked for the exact same reason; distinguish foreign-imperialism fears (Christianity), feudal obedience (Confucianism/ancestors), land/uprising (Buddhism/Tibet), and border separatism (Islam/Xinjiang).",
+        "Keep strict 1945–76 Edexcel chronological boundaries: omit post-1978 Deng Xiaoping economic opening, One-Child Policy, and 1989 events."
+      ],
+      "send_adaptation": "Use the 3-phase Continuity Organiser tracking Early Caution (1949–57) → Peak Assault (1964–76) → Hidden Survival.",
+      "stretch_challenge": "Connect directly to the KT4 Section B enquiry comparing societal transformation vs deep cultural continuity.",
+      "safeguarding_impartiality": "Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity."
+    }
+  }
+}

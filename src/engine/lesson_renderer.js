@@ -861,7 +861,7 @@ export function renderLesson(lesson) {
       (unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) &&
       (currentIndex === 0 || currentIndex === 1)
     ) {
-      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-warroom-launcher no-print" onclick="${staffNow ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" title="Launch or Join 1066 Live War Room across Classroom Laptops"><i class="fa-solid fa-shield-halved"></i> <span class="hh-bar-lbl-desktop">${staffNow ? '1066 War Room' : 'War Room'}</span></button>`;
+      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-warroom-launcher no-print" onclick="${staffNow ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" title="Launch or Join 1066 Live Decision Room across Classroom Laptops"><i class="fa-solid fa-shield-halved"></i> <span class="hh-bar-lbl-desktop">${staffNow ? '1066 Decision Room' : 'Decision Room'}</span></button>`;
     }
     return out;
   })();
@@ -5848,6 +5848,7 @@ export function renderLesson(lesson) {
         'usa',
         'weimar_nazi_germany',
         'russia_soviet_union',
+        'maos_china',
         'eee',
         'cold_war',
         'crime_punishment',
@@ -8761,18 +8762,20 @@ export function renderLesson(lesson) {
         `;
       const isPaper3Weimar =
         (typeof unitId !== 'undefined' &&
-          (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'germany' || unitId === 'usa')) ||
+          (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'maos_china' || unitId === 'germany' || unitId === 'usa')) ||
         (typeof activeUnit !== 'undefined' &&
           activeUnit &&
-          (activeUnit.id === 'weimar_nazi_germany' || activeUnit.id === 'russia_soviet_union' || activeUnit.id === 'usa')) ||
+          (activeUnit.id === 'weimar_nazi_germany' || activeUnit.id === 'russia_soviet_union' || activeUnit.id === 'maos_china' || activeUnit.id === 'usa')) ||
         (typeof window !== 'undefined' &&
           (window.currentUnitId === 'weimar_nazi_germany' ||
             window.currentUnitId === 'russia_soviet_union' ||
+            window.currentUnitId === 'maos_china' ||
             window.currentUnitId === 'usa' ||
             (window.location &&
               window.location.search &&
               (window.location.search.includes('weimar_nazi_germany') ||
                 window.location.search.includes('russia_soviet_union') ||
+                window.location.search.includes('maos_china') ||
                 window.location.search.includes('usa')))));
 
       const getWorkbookTaskMeta = (unitId, lessonId, qObj, qText, qIdx, lesson) => {
@@ -8885,8 +8888,8 @@ export function renderLesson(lesson) {
           };
         }
 
-        // 3. WEIMAR & NAZI GERMANY / RUSSIA & SOVIET UNION (Paper 3 4-enquiry units)
-        if (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union') {
+        // 3. WEIMAR & NAZI GERMANY / RUSSIA & SOVIET UNION / MAO'S CHINA (Paper 3 4-enquiry units)
+        if (unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'maos_china') {
           const mapEntry =
             WORKBOOK_PAGE_MAP?.[unitId]?.[lessonId] ||
             WORKBOOK_PAGE_MAP?.[unitId]?.[`lesson_${ktNum}_${lNum}`];
@@ -9512,7 +9515,7 @@ export function renderLesson(lesson) {
         const qLower = qRaw.toLowerCase();
         const qTypeLower = String(q.type || '').toLowerCase();
         const codeAndText = `${q.qCode || ''} ${qRaw}`;
-        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId);
+        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(unitId);
 
         const isPaper3Q3b =
           /main\s+difference\s+between\s+(?:these\s+|the\s+)?views/i.test(qRaw) ||
@@ -9769,7 +9772,7 @@ export function renderLesson(lesson) {
         const qTariff = String(q.tariff || '');
         const qType = String(q.type || '');
         const combined = `${qTariff} ${qType} ${qRaw}`;
-        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId);
+        const isPaper3Unit = ['weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(unitId);
 
         let marks = parseInt(q.marks, 10) || 0;
         if (!marks) {
@@ -9786,7 +9789,7 @@ export function renderLesson(lesson) {
         }
         const cleanMarks = marks === 20 ? 16 : marks;
         const hasSpag =
-          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId) &&
+          ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId) &&
           (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(combined) || marks === 16 || marks === 20);
         const isSplitThreePartFeatures =
           /\(a\)\s*describe\s+one\s+feature/i.test(qRaw) &&
@@ -9930,6 +9933,7 @@ export function renderLesson(lesson) {
           'cme_new',
           'gcse_cold_war',
           'russia_soviet_union',
+          'maos_china',
           'weimar_nazi_germany',
           'usa',
         ].includes(unitId) || String(unitId || '').startsWith('aqa_');
@@ -10866,7 +10870,7 @@ export function renderLesson(lesson) {
 
         const isPaper3InterpVerdict =
           /how far do you agree with interpretation/i.test(q.question || '') ||
-          (['weimar_nazi_germany', 'russia_soviet_union', 'usa'].includes(unitId) && isVerdict16);
+          (['weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(unitId) && isVerdict16);
 
         const bulletItems =
           Array.isArray(q.bullet_points) && q.bullet_points.length > 0

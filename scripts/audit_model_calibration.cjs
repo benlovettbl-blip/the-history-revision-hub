@@ -31,6 +31,7 @@ const PAPER3_UNITS = [
   'weimar_nazi_germany',
   'usa',
   'russia_soviet_union',
+  'maos_china',
 ];
 
 const EDEXCEL_UNITS = [

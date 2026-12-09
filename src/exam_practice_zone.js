@@ -249,7 +249,7 @@ export function getStructureStrip(questionObj, marks, unitId = '') {
   if (
     qType.includes('inference') ||
     /give two things you can infer|infer from source/i.test(qText) ||
-    ((qNum === 'Q1' || qNum === 'Q01') && (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union'))
+    ((qNum === 'Q1' || qNum === 'Q01') && (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union' || unitId === 'maos_china'))
   ) {
     return `<strong>4-Mark Source Inference Structure Strip (Edexcel Paper 3 Q1):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 3 (Russia &amp; Soviet Union / Weimar Germany / USA) Question 1 specification format: 4 marks for two inferences from contemporary Source A.</div>

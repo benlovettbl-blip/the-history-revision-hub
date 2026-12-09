@@ -912,7 +912,38 @@ export function initKeyIndividualsTask(
   const grouped = Boolean(keyIndividualsData.length > 0 && keyIndividualsData[0].group);
 
   const bannerMap =
-    activeUnitId === 'russia_soviet_union'
+    activeUnitId === 'maos_china'
+      ? {
+          'Key Topic 1': {
+            title: 'Key Topic 1: Establishing Communist Rule, 1945–57',
+            image: 'images/maos_china/cover_kt1_civil_war.jpg',
+            gradient: 'linear-gradient(135deg, #991b1b, #dc2626)',
+            border: '#dc2626',
+            enquiry: 'How did Mao win the Civil War and consolidate CCP power by 1957?',
+          },
+          'Key Topic 2': {
+            title: 'Key Topic 2: Agriculture & Industry, 1949–65',
+            image: 'images/maos_china/cover_kt2_economy_glf.jpg',
+            gradient: 'linear-gradient(135deg, #1e3a8a, #3b82f6)',
+            border: '#3b82f6',
+            enquiry: 'Why did socialist transformation lead from land reform to Great Leap famine and recovery?',
+          },
+          'Key Topic 3': {
+            title: 'Key Topic 3: The Cultural Revolution & Its Aftermath, 1966–76',
+            image: 'images/maos_china/cover_kt3_cultural_rev.jpg',
+            gradient: 'linear-gradient(135deg, #7c2d12, #ea580c)',
+            border: '#ea580c',
+            enquiry: 'Why did Mao unleash the Cultural Revolution and how did China transition by 1976?',
+          },
+          'Key Topic 4': {
+            title: 'Key Topic 4: Social and Cultural Changes, 1949–76',
+            image: 'images/maos_china/cover_kt4_life_society.jpg',
+            gradient: 'linear-gradient(135deg, #065f46, #059669)',
+            border: '#059669',
+            enquiry: 'How far did CCP rule transform women’s status, schooling, healthcare, and belief?',
+          },
+        }
+      : activeUnitId === 'russia_soviet_union'
       ? {
           'Key Topic 1': {
             title: 'Key Topic 1: The Revolutions of 1917',

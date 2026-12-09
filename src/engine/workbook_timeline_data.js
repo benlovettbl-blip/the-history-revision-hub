@@ -9094,5 +9094,503 @@ export const WORKBOOK_TIMELINE_DATA = {
       ],
       "fullMissionText": "Turn to Pages 2–3 of your London & WWII Pupil Workbook. Complete the chronological and causal revision notes for Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries."
     }
+  ],
+  "maos_china": [
+    {
+      "lessonIndex": 0,
+      "lessonId": "lesson_1_1",
+      "milestoneBadge": "KEY TOPIC 1.1",
+      "date": "1945–57",
+      "title": "The Civil War, 1945–49",
+      "pageRef": "KT1 Workbook Pages 4–6 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "1). In the drawing box, sketch a clear dual-coding scene showing Relative Strengths & Weaknesses. Annotate how it drove events toward Communist Triumph & Taiwan Retreat.",
+      "sketchIdeas": [
+        "Relative Strengths & Weaknesses",
+        "Military Factors & PLA Victories",
+        "Communist Triumph & Taiwan Retreat"
+      ],
+      "conceptTitle": "The Civil War, 1945–49",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1945–57"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Military Factors & PLA Victories"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Communist Triumph & Taiwan Retreat"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 4–6 (The Civil War, 1945–49). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 1,
+      "lessonId": "lesson_1_2",
+      "milestoneBadge": "KEY TOPIC 1.2",
+      "date": "1945–57",
+      "title": "Communist Rule, 1949–54",
+      "pageRef": "KT1 Workbook Pages 7–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "2). In the drawing box, sketch a clear dual-coding scene showing Ideology & Role of Mao. Annotate how it drove events toward Democratic Centralism.",
+      "sketchIdeas": [
+        "Ideology & Role of Mao",
+        "CCP in Government",
+        "Democratic Centralism"
+      ],
+      "conceptTitle": "Communist Rule, 1949–54",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1945–57"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "CCP in Government"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Democratic Centralism"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 7–9 (Communist Rule, 1949–54). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 2,
+      "lessonId": "lesson_1_3",
+      "milestoneBadge": "KEY TOPIC 1.3",
+      "date": "1945–57",
+      "title": "Consolidating the CCP’s Hold on Power, 1951–52",
+      "pageRef": "KT1 Workbook Pages 10–12 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "3). In the drawing box, sketch a clear dual-coding scene showing Opponents of Communist Rule. Annotate how it drove events toward Consolidated Power.",
+      "sketchIdeas": [
+        "Opponents of Communist Rule",
+        "The Three Antis Movement",
+        "Consolidated Power"
+      ],
+      "conceptTitle": "Consolidating the CCP’s Hold on Power, 1951–52",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1945–57"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "The Three Antis Movement"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Consolidated Power"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 10–12 (Consolidating the CCP’s Hold on Power, 1951–52). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 3,
+      "lessonId": "lesson_1_4",
+      "milestoneBadge": "KEY TOPIC 1.4",
+      "date": "1945–57",
+      "title": "The Hundred Flowers Campaign, 1956–57",
+      "pageRef": "KT1 Workbook Pages 13–15 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "4). In the drawing box, sketch a clear dual-coding scene showing Reasons for Hundred Flowers. Annotate how it drove events toward Results of the Campaign.",
+      "sketchIdeas": [
+        "Reasons for Hundred Flowers",
+        "Criticism & Mao’s Reaction",
+        "Results of the Campaign"
+      ],
+      "conceptTitle": "The Hundred Flowers Campaign, 1956–57",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1945–57"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Criticism & Mao’s Reaction"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Results of the Campaign"
+        }
+      ],
+      "fullMissionText": "Turn to KT1 Pages 13–15 (The Hundred Flowers Campaign, 1956–57). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 4,
+      "lessonId": "lesson_2_1",
+      "milestoneBadge": "KEY TOPIC 2.1",
+      "date": "1949–65",
+      "title": "Early Changes in Agriculture, 1949–57",
+      "pageRef": "KT2 Workbook Pages 4–6 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "5). In the drawing box, sketch a clear dual-coding scene showing Reasons for Land Redistribution. Annotate how it drove events toward End of Private Land Ownership.",
+      "sketchIdeas": [
+        "Reasons for Land Redistribution",
+        "Moves Toward Cooperation",
+        "End of Private Land Ownership"
+      ],
+      "conceptTitle": "Early Changes in Agriculture, 1949–57",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–65"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Moves Toward Cooperation"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "End of Private Land Ownership"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 4–6 (Early Changes in Agriculture, 1949–57). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_2_2",
+      "milestoneBadge": "KEY TOPIC 2.2",
+      "date": "1949–65",
+      "title": "Industry and the Five-Year Plan, 1953–57",
+      "pageRef": "KT2 Workbook Pages 7–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "6). In the drawing box, sketch a clear dual-coding scene showing Reasons for First Five-Year Plan. Annotate how it drove events toward Failures of the Plan.",
+      "sketchIdeas": [
+        "Reasons for First Five-Year Plan",
+        "Targets of the Plan",
+        "Failures of the Plan"
+      ],
+      "conceptTitle": "Industry and the Five-Year Plan, 1953–57",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–65"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Targets of the Plan"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Failures of the Plan"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 7–9 (Industry and the Five-Year Plan, 1953–57). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 6,
+      "lessonId": "lesson_2_3",
+      "milestoneBadge": "KEY TOPIC 2.3",
+      "date": "1949–65",
+      "title": "The Great Leap Forward & Great Famine, 1958–62",
+      "pageRef": "KT2 Workbook Pages 10–12 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "7). In the drawing box, sketch a clear dual-coding scene showing Reasons for the Great Leap. Annotate how it drove events toward The Great Famine.",
+      "sketchIdeas": [
+        "Reasons for the Great Leap",
+        "Successes, Failures & Causes",
+        "The Great Famine"
+      ],
+      "conceptTitle": "The Great Leap Forward & Great Famine, 1958–62",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–65"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Successes, Failures & Causes"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "The Great Famine"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 10–12 (The Great Leap Forward & Great Famine, 1958–62). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 7,
+      "lessonId": "lesson_2_4",
+      "milestoneBadge": "KEY TOPIC 2.4",
+      "date": "1949–65",
+      "title": "Economic Reform Under Liu & Deng, 1962–65",
+      "pageRef": "KT2 Workbook Pages 13–15 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "8). In the drawing box, sketch a clear dual-coding scene showing Mao Steps Back. Annotate how it drove events toward Recovery & Mao’s Alarm.",
+      "sketchIdeas": [
+        "Mao Steps Back",
+        "Features of Rural Reform",
+        "Recovery & Mao’s Alarm"
+      ],
+      "conceptTitle": "Economic Reform Under Liu & Deng, 1962–65",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–65"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Features of Rural Reform"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Recovery & Mao’s Alarm"
+        }
+      ],
+      "fullMissionText": "Turn to KT2 Pages 13–15 (Economic Reform Under Liu & Deng, 1962–65). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 8,
+      "lessonId": "lesson_3_1",
+      "milestoneBadge": "KEY TOPIC 3.1",
+      "date": "1966–76",
+      "title": "Reasons for the Cultural Revolution, 1962–66",
+      "pageRef": "KT3 Workbook Pages 4–6 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "9). In the drawing box, sketch a clear dual-coding scene showing Power Struggle: Mao, Liu & Deng. Annotate how it drove events toward Launching the Attack on Liu & Deng.",
+      "sketchIdeas": [
+        "Power Struggle: Mao, Liu & Deng",
+        "PLA & Cultural Radicals",
+        "Launching the Attack on Liu & Deng"
+      ],
+      "conceptTitle": "Reasons for the Cultural Revolution, 1962–66",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1966–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "PLA & Cultural Radicals"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Launching the Attack on Liu & Deng"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 4–6 (Reasons for the Cultural Revolution, 1962–66). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 9,
+      "lessonId": "lesson_3_2",
+      "milestoneBadge": "KEY TOPIC 3.2",
+      "date": "1966–76",
+      "title": "The Red Guards and the Red Terror, 1966–67",
+      "pageRef": "KT3 Workbook Pages 7–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "10). In the drawing box, sketch a clear dual-coding scene showing Mao’s Hold on Young People. Annotate how it drove events toward Growth of Anarchy.",
+      "sketchIdeas": [
+        "Mao’s Hold on Young People",
+        "Jiang Qing & Attack on CCP",
+        "Growth of Anarchy"
+      ],
+      "conceptTitle": "The Red Guards and the Red Terror, 1966–67",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1966–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Jiang Qing & Attack on CCP"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Growth of Anarchy"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 7–9 (The Red Guards and the Red Terror, 1966–67). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 10,
+      "lessonId": "lesson_3_3",
+      "milestoneBadge": "KEY TOPIC 3.3",
+      "date": "1966–76",
+      "title": "Effects of the Cultural Revolution, 1966–71",
+      "pageRef": "KT3 Workbook Pages 10–12 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "11). In the drawing box, sketch a clear dual-coding scene showing Purging CCP, Liu & Deng. Annotate how it drove events toward Move to Countryside & Farming.",
+      "sketchIdeas": [
+        "Purging CCP, Liu & Deng",
+        "Social Effects & Education",
+        "Move to Countryside & Farming"
+      ],
+      "conceptTitle": "Effects of the Cultural Revolution, 1966–71",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1966–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Social Effects & Education"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Move to Countryside & Farming"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 10–12 (Effects of the Cultural Revolution, 1966–71). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 11,
+      "lessonId": "lesson_3_4",
+      "milestoneBadge": "KEY TOPIC 3.4",
+      "date": "1966–76",
+      "title": "The End of the Cultural Revolution, 1968–76",
+      "pageRef": "KT3 Workbook Pages 13–15 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "12). In the drawing box, sketch a clear dual-coding scene showing End of Red Guards & PLA Order. Annotate how it drove events toward Fall of the Gang of Four.",
+      "sketchIdeas": [
+        "End of Red Guards & PLA Order",
+        "Zhou Enlai & Deng’s Return",
+        "Fall of the Gang of Four"
+      ],
+      "conceptTitle": "The End of the Cultural Revolution, 1968–76",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1966–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Zhou Enlai & Deng’s Return"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Fall of the Gang of Four"
+        }
+      ],
+      "fullMissionText": "Turn to KT3 Pages 13–15 (The End of the Cultural Revolution, 1968–76). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 12,
+      "lessonId": "lesson_4_1",
+      "milestoneBadge": "KEY TOPIC 4.1",
+      "date": "1949–76",
+      "title": "Communist Control, Propaganda & the Laogai, 1949–76",
+      "pageRef": "KT4 Workbook Pages 4–6 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "13). In the drawing box, sketch a clear dual-coding scene showing Propaganda Across Daily Life. Annotate how it drove events toward Reform Through Labour (Laogai).",
+      "sketchIdeas": [
+        "Propaganda Across Daily Life",
+        "The Cult of Mao",
+        "Reform Through Labour (Laogai)"
+      ],
+      "conceptTitle": "Communist Control, Propaganda & the Laogai, 1949–76",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "The Cult of Mao"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Reform Through Labour (Laogai)"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 4–6 (Communist Control, Propaganda & the Laogai, 1949–76). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 13,
+      "lessonId": "lesson_4_2",
+      "milestoneBadge": "KEY TOPIC 4.2",
+      "date": "1949–76",
+      "title": "Family Life and the Role of Women, 1949–76",
+      "pageRef": "KT4 Workbook Pages 7–9 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "14). In the drawing box, sketch a clear dual-coding scene showing Foot Binding & Marriage Law. Annotate how it drove events toward Double Burden & Limits.",
+      "sketchIdeas": [
+        "Foot Binding & Marriage Law",
+        "Collectivisation & Rural Communes",
+        "Double Burden & Limits"
+      ],
+      "conceptTitle": "Family Life and the Role of Women, 1949–76",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Collectivisation & Rural Communes"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Double Burden & Limits"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 7–9 (Family Life and the Role of Women, 1949–76). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 14,
+      "lessonId": "lesson_4_3",
+      "milestoneBadge": "KEY TOPIC 4.3",
+      "date": "1949–76",
+      "title": "Education and Health Under Mao, 1949–76",
+      "pageRef": "KT4 Workbook Pages 10–12 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "15). In the drawing box, sketch a clear dual-coding scene showing Causes of Changes in Education. Annotate how it drove events toward Healthcare Successes & Failures.",
+      "sketchIdeas": [
+        "Causes of Changes in Education",
+        "Collapse of Education After 1966",
+        "Healthcare Successes & Failures"
+      ],
+      "conceptTitle": "Education and Health Under Mao, 1949–76",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Collapse of Education After 1966"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Healthcare Successes & Failures"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 10–12 (Education and Health Under Mao, 1949–76). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    },
+    {
+      "lessonIndex": 15,
+      "lessonId": "lesson_4_4",
+      "milestoneBadge": "KEY TOPIC 4.4",
+      "date": "1949–76",
+      "title": "Cultural Change, Art & Attacks on Religion, 1949–76",
+      "pageRef": "KT4 Workbook Pages 13–15 • Living Timeline",
+      "desc": "",
+      "sketchPrompt": "16). In the drawing box, sketch a clear dual-coding scene showing Attacking Traditional Culture. Annotate how it drove events toward Islam & Persistent Beliefs.",
+      "sketchIdeas": [
+        "Attacking Traditional Culture",
+        "Suppression of Christianity",
+        "Islam & Persistent Beliefs"
+      ],
+      "conceptTitle": "Cultural Change, Art & Attacks on Religion, 1949–76",
+      "branches": [
+        {
+          "label": "Date & Context",
+          "value": "1949–76"
+        },
+        {
+          "label": "Core Mechanism",
+          "value": "Suppression of Christianity"
+        },
+        {
+          "label": "Key Consequence",
+          "value": "Islam & Persistent Beliefs"
+        }
+      ],
+      "fullMissionText": "Turn to KT4 Pages 13–15 (Cultural Change, Art & Attacks on Religion, 1949–76). Complete your 5-stage chronological spine and sketch the decisive turning point alongside key dates and causal links."
+    }
   ]
 };

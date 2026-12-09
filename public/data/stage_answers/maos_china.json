@@ -1,0 +1,3941 @@
+{
+  "unit_id": "maos_china",
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Guomindang held 3m troops",
+            "bullet": "[1.1] When Japan surrendered in August 1945, bitter rivalry immediately resumed between Chiang Kai-shek and his Guomindang government and Mao Zedong ’s Chinese Communist Party."
+          },
+          {
+            "hint": "US arms",
+            "bullet": "Although American envoy Patrick Hurley brokered talks at Chongqing, neither side trusted the other."
+          },
+          {
+            "hint": "cities",
+            "bullet": "Full-scale Civil War erupted across northern China in summer 1946."
+          },
+          {
+            "hint": "CCP held 1m disciplined rural forces",
+            "bullet": "[1.2] Weighing the relative strengths and weaknesses at the start of the Civil War favoured Chiang."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Guomindang held 3m troops, US arms & cities; CCP held 1m disciplined rural forces"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Faced with those odds"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1945–1946, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
+        "prose_hash": "94de638532",
+        "prose_fp": "bbf8fb24",
+        "question_hash": "af5172b811"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Trading Yan’an to stretch Nationalist lines",
+            "bullet": "[2.1] Early Nationalist offensives initially looked overwhelming."
+          },
+          {
+            "hint": "land redistribution for peasant recruits",
+            "bullet": "Guomindang divisions seized northern cities and even captured Mao’s wartime capital at Yan’an in March 1947."
+          },
+          {
+            "hint": "Trading Yan’an to stretch Nationalist lines",
+            "bullet": "Instead of risking annihilation in pitched battles, Mao ordered mobile retreats, trading empty towns to exhaust overstretched Nationalist supply lines along vulnerable railways."
+          },
+          {
+            "hint": "land redistribution for peasant recruits",
+            "bullet": "[2.2] Strong leadership lay central among the causes of success for Mao and the CCP."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Trading Yan’an to stretch Nationalist lines & land redistribution for peasant recruits"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "On the battlefield next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao Zedong & Rural Cadres drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Mao’s leadership avoided destructive city sieges in 1946–47 and tied rural land grants to mass peasant recruitment against overstretched Nationalist troops.",
+        "prose_hash": "53a5d7bb9b",
+        "prose_fp": "aef6ad29",
+        "question_hash": "f27349f141"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Cut railway supplies in Manchuria",
+            "bullet": "[3.1] By 1948, crucial military factors swung the Civil War decisively toward the Communists."
+          },
+          {
+            "hint": "captured US artillery",
+            "bullet": "Renamed the People’s Liberation Army, guerrilla units merged into conventional field armies using captured Japanese and American artillery."
+          },
+          {
+            "hint": "Huaihai encirclement",
+            "bullet": "In Manchuria, commander Lin Biao cut railway supply routes and destroyed 470,000 Nationalist troops by November 1948."
+          },
+          {
+            "hint": "Cut railway supplies in Manchuria",
+            "bullet": "[3.2] Weeks later, the massive Huaihai Campaign settled China’s fate."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Cut railway supplies in Manchuria, captured US artillery & Huaihai encirclement"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Meanwhile behind front lines"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Shifting from guerrillas into conventional PLA armies using captured artillery, Lin Biao cut rail links in Manchuria and won the 1948–49 Huaihai Campaign.",
+        "prose_hash": "f4b60d3797",
+        "prose_fp": "38f6c45b",
+        "question_hash": "8efe5120a7"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Runaway hyperinflation",
+            "bullet": "[4.1] Behind front lines, severe unrest in the towns and cities hollowed out Chiang Kai-shek’s Nationalist rule."
+          },
+          {
+            "hint": "worker strikes",
+            "bullet": "To finance endless military spending, Chiang’s treasury printed vast floods of paper money, triggering runaway hyperinflation."
+          },
+          {
+            "hint": "student protests",
+            "bullet": "By late 1948, rice prices doubled within days, wiping out middle-class savings and reducing workers to barter."
+          },
+          {
+            "hint": "police executions",
+            "bullet": "[4.2] Factory strikes and student peace demonstrations shook Shanghai, Nanjing, and Beiping."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Runaway hyperinflation, worker strikes, student protests & police executions"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "With cities lost"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1947–1949, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Hyperinflation ruined urban savers while Guomindang secret-police repression against strikes and student marches alienated shopkeepers and workers across cities.",
+        "prose_hash": "269e520a43",
+        "prose_fp": "7e98dd54",
+        "question_hash": "575920b3f3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Yangtze crossing",
+            "bullet": "[5.1] In April 1949, a million PLA troops crossed the Yangtze River and captured Nanjing, Shanghai, and Guangzhou with minimal resistance."
+          },
+          {
+            "hint": "Chiang’s flight to Taiwan",
+            "bullet": "Disciplined troops slept peacefully on Shanghai pavements, winning stunned relief from city residents."
+          },
+          {
+            "hint": "1 Oct 1949 PRC proclamation",
+            "bullet": "Chiang Kai-shek retreated across the sea to Taiwan with gold reserves and two million followers."
+          },
+          {
+            "hint": "Yangtze crossing",
+            "bullet": "[5.2] On 1 October 1949, Mao stood atop Beijing’s Gate of Heavenly Peace to proclaim the People’s Republic of China before jubilant crowds."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Yangtze crossing, Chiang’s flight to Taiwan & 1 Oct 1949 PRC proclamation"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Now governing 500 million"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "PLA & Mao Zedong drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Disciplined PLA columns crossed the Yangtze in April 1949, forcing Chiang Kai-shek to flee to Taiwan before Mao proclaimed the People’s Republic of China.",
+        "prose_hash": "feca5fbf3d",
+        "prose_fp": "a71521b8",
+        "question_hash": "260d074536"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Peasant-centred Marxism",
+            "bullet": "[1.1] At the head of China in 1949, Chairman Mao Zedong held unmatched prestige across Party and state."
+          },
+          {
+            "hint": "continuous struggle",
+            "bullet": "His ideology adapted Marxism-Leninism to China by treating poor rural peasants, not only city factory workers, as the driving force of revolution."
+          },
+          {
+            "hint": "grand direction above Zhou’s cabinet",
+            "bullet": "He also insisted on continuous struggle to prevent officials from growing lazy or corrupt."
+          },
+          {
+            "hint": "Peasant-centred Marxism",
+            "bullet": "[1.2] Consequently, the role of Mao stood far above routine cabinet administration."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Peasant-centred Marxism, continuous struggle & grand direction above Zhou’s cabinet"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Backed by this prestige"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao Zedong & Zhou Enlai drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Mao’s ideology placed rural peasants and continuous struggle at the core of Chinese Marxism, positioning him above Zhou Enlai’s daily cabinet work.",
+        "prose_hash": "26cdc46ac2",
+        "prose_fp": "c40be7c9",
+        "question_hash": "e81ab0192b"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Long March prestige",
+            "bullet": "[2.1] Several factors explained the causes of Mao’s dominant position inside Beijing’s leadership by 1954."
+          },
+          {
+            "hint": "holding Party/State/PLA posts",
+            "bullet": "Having guided survivors through the 1934–35 Long March and the 1942 Yan’an Rectification campaign, Mao commanded deep personal loyalty among army generals."
+          },
+          {
+            "hint": "1950 Korean War gamble",
+            "bullet": "Victory in 1949 seemed to prove his strategic instincts infallible whenever Politburo colleagues hesitated."
+          },
+          {
+            "hint": "Long March prestige",
+            "bullet": "[2.2] Moreover, Mao controlled all three pillars of power simultaneously: the Party Chairmanship, the presidency of the Central People’s Government, and command of the armed forces."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Long March prestige, holding Party/State/PLA posts & 1950 Korean War gamble"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Beneath Mao’s leadership"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Long March prestige, simultaneous control of Party, government, and army, and his decisive 1950 Korean War intervention secured Mao’s dominant position.",
+        "prose_hash": "334fa1ba5d",
+        "prose_fp": "14c09764",
+        "question_hash": "ae679ff748"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Common Programme coalition façade while CCP",
+            "bullet": "[3.1] At first, Beijing projected broad national unity."
+          },
+          {
+            "hint": "courts",
+            "bullet": "In September 1949, the CPPCC gathered respected non-Communist figures like Soong Ching-ling alongside minority delegates to adopt the Common Programme."
+          },
+          {
+            "hint": "Politburo power",
+            "bullet": "On paper, six regional governments and several small parties shared state offices."
+          },
+          {
+            "hint": "Common Programme coalition façade while CCP",
+            "bullet": "[3.2] Beneath that façade, the CCP in the government of China held every real lever."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Common Programme coalition façade while CCP held army, courts & Politburo power"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "To staff this vast state"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1949–1954, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "While the CPPCC and 1954 Constitution displayed national unity, the CCP controlled regional military committees, police, and Politburo decision-making.",
+        "prose_hash": "29429a15c5",
+        "prose_fp": "c4f62ae7",
+        "question_hash": "0c6cf5aca6"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Expanded from 4.5m to 6m+ members",
+            "bullet": "[4.1] Governing half a billion citizens required thousands of loyal administrators overnight."
+          },
+          {
+            "hint": "danwei",
+            "bullet": "Between 1949 and 1954, leaders built a new mass party membership, expanding the CCP from roughly 4.5 million members to over six million, and reaching ten million shortly after."
+          },
+          {
+            "hint": "street committees controlled rations",
+            "bullet": "Ambitious youth joined the Communist Youth League to climb career ladders."
+          },
+          {
+            "hint": "permits",
+            "bullet": "[4.2] Party branches soon reached every workplace and alley through the danwei and street committees."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Expanded from 4.5m to 6m+ members; danwei & street committees controlled rations & permits"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Inside every branch"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "CCP Cadres & Work Units drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "New mass party membership swelled past six million to staff danwei work units and street committees managing housing, rations, and surveillance.",
+        "prose_hash": "1e330eb8ee",
+        "prose_fp": "502fa6b9",
+        "question_hash": "b72175de11"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Theoretical upward discussion overridden by strict",
+            "bullet": "[5.1] Inside this huge state machine across China, the CCP enforced Lenin’s rule of democratic centralism."
+          },
+          {
+            "hint": "Gao Gang purge",
+            "bullet": "In theory, members could discuss ideas inside branch meetings before delegates voted upward to Beijing."
+          },
+          {
+            "hint": "Theoretical upward discussion overridden by strict",
+            "bullet": "In practice, once Mao and the Politburo reached a decision, every lower committee owed total obedience downward without question."
+          },
+          {
+            "hint": "Gao Gang purge",
+            "bullet": "[5.2] Dissidents who resisted party orders risked expulsion, disgrace, or purge, shown when regional leader Gao Gang was accused of factionalism in 1954 and died in disgrace."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Theoretical upward discussion overridden by strict obedience to Politburo orders & Gao Gang purge"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "With machinery locked in"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Democratic centralism allowed brief discussion below but demanded absolute obedience to Politburo orders, reinforced by purging rivals like Gao Gang in 1954.",
+        "prose_hash": "099ad45452",
+        "prose_fp": "9ae28f65",
+        "question_hash": "570536cd3d"
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Nationalist stragglers",
+            "bullet": "[1.1] Although the PLA controlled major cities by 1950, active opponents of communist rule still threatened the CCP."
+          },
+          {
+            "hint": "bandits",
+            "bullet": "Over a million Nationalist stragglers, armed rural bandits, and secret societies operated in southern provinces, while Taiwan agents plotted sabotage."
+          },
+          {
+            "hint": "Korean War fears",
+            "bullet": "Entering the Korean War in October 1950 heightened Mao’s fear of internal betrayal."
+          },
+          {
+            "hint": "Feb 1951 death-penalty rules",
+            "bullet": "[1.2] Convinced gentle persuasion had failed, the CCP unleashed systematic use of terror across the nation."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Nationalist stragglers, bandits, Korean War fears & Feb 1951 death-penalty rules"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning decrees into shock"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Fearing Nationalist stragglers, southern bandits, and espionage during the Korean War, Beijing introduced sweeping 1951 counter-revolutionary death-penalty rules.",
+        "prose_hash": "1da7b54772",
+        "prose_fp": "0294bf7d",
+        "question_hash": "610e14fbfe"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Mass accusation rallies",
+            "bullet": "[2.1] Between 1951 and 1952, the Campaign to Suppress Counter-Revolutionaries turned fear into public theatre."
+          },
+          {
+            "hint": "broadcast executions",
+            "bullet": "Stadiums, parks, and town squares staged giant mass accusation rallies broadcast over loudspeakers and newspapers."
+          },
+          {
+            "hint": "700",
+            "bullet": "Crowds chanted condemnation before condemned prisoners were paraded and shot immediately before horrified neighbours."
+          },
+          {
+            "hint": "000+ shot",
+            "bullet": "[2.2] Mao himself urged officials to avoid being \"soft-hearted,\" approving execution quotas reaching one in every thousand residents in parts of China."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Mass accusation rallies, broadcast executions, 700,000+ shot & 1m+ jailed"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Having crushed open foes"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1951, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "The use of terror relied on televised stadium accusation rallies and rapid execution quotas that killed at least 700,000 people and broke open resistance.",
+        "prose_hash": "a026d1a1a1",
+        "prose_fp": "1a0ca662",
+        "question_hash": "2760a385e2"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Targeted corruption",
+            "bullet": "[3.1] Terror soon turned inward upon officials inside the new state machine."
+          },
+          {
+            "hint": "waste",
+            "bullet": "As CCP cadres took over wealthy cities like Tianjin and Shanghai, bribery and embezzlement spread rapidly."
+          },
+          {
+            "hint": "bureaucracy",
+            "bullet": "In late 1951, Mao launched the three antis movement—targeting corruption, waste, and bureaucracy inside the Party, army, and ministries."
+          },
+          {
+            "hint": "executed Liu Qingshan",
+            "bullet": "[3.2] To prove no veteran official stood above the law, Beijing staged the sensational February 1952 stadium trial of senior Hebei cadres Liu Qingshan and Zhang Zishan."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Targeted corruption, waste & bureaucracy; executed Liu Qingshan & Zhang Zishan"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Widening from officials to bosses"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Party Officials & Bureaucrats drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "The three antis targeted corruption, waste, and bureaucracy inside the Party and ministries, highlighted by executing Hebei veterans Liu Qingshan and Zhang Zishan.",
+        "prose_hash": "d5ff2ea86d",
+        "prose_fp": "007ec39e",
+        "question_hash": "30470c5983"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Targeted bribery",
+            "bullet": "[4.1] Weeks later, Mao widened the purge outward against China’s remaining private business owners."
+          },
+          {
+            "hint": "tax evasion",
+            "bullet": "Launched in January 1952, the five antis movement attacked bribery, tax evasion, theft of state property, cheating on government contracts, and stealing state economic secrets across Shanghai, Beijing, and Tianjin."
+          },
+          {
+            "hint": "state theft",
+            "bullet": "[4.2] Shop clerks, factory workers, and Youth League squads formed inspection teams to audit bosses’ ledgers and hold relentless street denunciation meetings."
+          },
+          {
+            "hint": "cheating",
+            "bullet": "Humiliated and broken, hundreds of Shanghai business owners took their own lives as heavy fines forced private firms into state control."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Targeted bribery, tax evasion, state theft & cheating; clerks audited employers"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "By summer 1952"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "The five antis targeted bribery, tax evasion, contract cheating, and property/secret theft, deploying workers to audit private bosses in humiliating rallies.",
+        "prose_hash": "8994ce8914",
+        "prose_fp": "51804232",
+        "question_hash": "58476e9194"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "450",
+            "bullet": "[5.1] By summer 1952, the Three Antis and Five Antis campaigns had transformed urban society."
+          },
+          {
+            "hint": "000 firms fined",
+            "bullet": "Over 450,000 private businesses faced investigation, paying staggering fines that filled state coffers for the Korean War."
+          },
+          {
+            "hint": "hukou permits",
+            "bullet": "Many factory owners survived only as salaried managers working under Communist Party committees."
+          },
+          {
+            "hint": "broken independent urban classes",
+            "bullet": "[5.2] At the same time, Beijing tightened registration rules, requiring citizens to carry hukou household permits and neighbourhood dossiers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "450,000 firms fined, hukou permits & broken independent urban classes"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Yet by 1956"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Summer 1952, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Heavy fines on 450,000 firms funded the state and turned owners into salaried managers under hukou controls, leaving urban classes too frightened to resist.",
+        "prose_hash": "08167c9ca8",
+        "prose_fp": "1b25aeea",
+        "question_hash": "1d61cee3b7"
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "1956 Hungary revolt",
+            "bullet": "[1.1] By 1956, Mao’s reasons for the Hundred Flowers campaign mixed genuine worry with political calculation."
+          },
+          {
+            "hint": "Khrushchev’s de-Stalinisation",
+            "bullet": "Alarmed by Soviet leader Nikita Khrushchev’s speech denouncing Joseph Stalin alongside the 1956 Hungarian Uprising, Mao feared rigid Party bureaucrats were losing touch with China’s citizens and intellectuals."
+          },
+          {
+            "hint": "fear of stale bureaucrats",
+            "bullet": "[1.2] Using the slogan \"Let a hundred flowers bloom, let a hundred schools of thought contend,\" Mao invited teachers, writers, and scientists to spot minor administrative flaws."
+          },
+          {
+            "hint": "1956 Hungary revolt",
+            "bullet": "He expected grateful praise that would shame lazy Party officials without ever questioning Communist Party leadership itself."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "1956 Hungary revolt, Khrushchev’s de-Stalinisation & fear of stale bureaucrats"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "After cautious hesitation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1956, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Mao’s reasons included preventing a Hungary-style revolt and checking rigid CCP bureaucrats, expecting mild criticism of office waste rather than Party rule.",
+        "prose_hash": "9c7f389cec",
+        "prose_fp": "3a2357a0",
+        "question_hash": "f5752b3abd"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Feb 1957 speech",
+            "bullet": "[2.1] At first, writers and lecturers feared punishment after earlier CCP purges and stayed cautiously silent."
+          },
+          {
+            "hint": "Peking University dazibao Democracy Wall",
+            "bullet": "Only after Mao’s February 1957 speech promised gentle discussion, treating complaints as harmless \"contradictions among the people,\" did intellectuals trust the invitation."
+          },
+          {
+            "hint": "open rallies",
+            "bullet": "Zhou Enlai and Liu Shaoqi quietly doubted the gamble."
+          },
+          {
+            "hint": "Feb 1957 speech",
+            "bullet": "[2.2] By May 1957, key features of the Hundred Flowers campaign erupted dramatically across campuses and offices."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Feb 1957 speech, Peking University dazibao Democracy Wall & open rallies"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Soon the tone sharpened"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Students & Intellectuals drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Once Mao promised gentle debate in Feb 1957, key features included Peking University dazibao wall posters, student rallies, and outspoken newspapers.",
+        "prose_hash": "0331ff83d1",
+        "prose_fp": "c92f3fde",
+        "question_hash": "04590ed6b3"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Attacks on censorship",
+            "bullet": "[3.1] During May 1957, sharp criticism of communist rule surged far past polite complaints about office waste."
+          },
+          {
+            "hint": "rigged elections",
+            "bullet": "Writers and students denounced CCP censorship, Soviet copying, rigged elections, and incompetent Party secretaries running universities."
+          },
+          {
+            "hint": "Party monopoly -> Mao branded \"poisonous weeds\"",
+            "bullet": "One lecturer even compared Communist control to the brutal ancient Qin emperors."
+          },
+          {
+            "hint": "Attacks on censorship",
+            "bullet": "[3.2] Stung by fury targeting the Party monopoly itself, the reaction of Mao shifted abruptly in June 1957."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Attacks on censorship, rigged elections & Party monopoly -> Mao branded \"poisonous weeds\""
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Within days"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Criticism of communist rule attacked censorship and Party monopoly, provoking the reaction of Mao who labelled critics \"poisonous weeds\" in June 1957.",
+        "prose_hash": "0e2c093aa3",
+        "prose_fp": "a35cf671",
+        "question_hash": "2a4cbb5f08"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Deng led 5% quota unmasking",
+            "bullet": "[4.1] In June 1957, Mao ordered Deng Xiaoping to lead a ruthless counter-offensive known as the Anti-Rightist purge."
+          },
+          {
+            "hint": "500",
+            "bullet": "Workplaces, ministries, and universities received quotas forcing committees to unmask roughly five per cent of staff as dangerous \"Rightists.\" [4.2] Victims such as acclaimed woman writer Ding Ling and outspoken student Lin Zhao faced relentless struggle meetings, public confessions, and dismissal."
+          },
+          {
+            "hint": "000 purged including Ding Ling",
+            "bullet": "Half a million intellectuals, teachers, and engineers were stripped of careers and banished to harsh countryside labour camps for years."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Deng led 5% quota unmasking; 500,000 purged including Ding Ling & Lin Zhao"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "As a lasting consequence"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Jun–Dec 1957, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Directed by Deng Xiaoping, the Anti-Rightist purge imposed workplace quotas that ruined 500,000 intellectuals—including Ding Ling and Lin Zhao—in labour camps.",
+        "prose_hash": "f8fb8bf7f5",
+        "prose_fp": "66fd6b05",
+        "question_hash": "a2d86e3d58"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Independent press shut",
+            "bullet": "[5.1] Measuring the results of the campaign revealed devastating consequences for China’s intellectual life."
+          },
+          {
+            "hint": "political admissions",
+            "bullet": "Independent journals shut down, university admissions favoured political loyalty over exam grades, and non-Communist members inside the CPPCC grew completely obedient."
+          },
+          {
+            "hint": "silenced experts before 1958 Great Leap",
+            "bullet": "Critics learned never to trust Party promises of free speech."
+          },
+          {
+            "hint": "Independent press shut",
+            "bullet": "[5.2] Worse still, silencing China’s best engineers, economists, and scientists carried a tragic cost just one year later."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Independent press shut, political admissions & silenced experts before 1958 Great Leap"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Meanwhile in villages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Engineers, Teachers & State drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Results of the campaign crushed open debate, tied university entry to politics, and silenced scientific experts right before the 1958 Great Leap Forward.",
+        "prose_hash": "2ed81d53df",
+        "prose_fp": "d55975d3",
+        "question_hash": "b0173071a1"
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Under 10% owned 70% of land",
+            "bullet": "[1.1] Before 1949, fewer than ten per cent of rural families owned nearly seventy per cent of China’s farmland."
+          },
+          {
+            "hint": "breaking rural elites bound peasants to revolution",
+            "bullet": "Most villagers scratched survival from tiny rented strips, paying steep rents and debt interest to wealthy landlords."
+          },
+          {
+            "hint": "Under 10% owned 70% of land",
+            "bullet": "Mao’s reasons for attacking landlordism mixed fairness, survival, and fierce political calculation."
+          },
+          {
+            "hint": "breaking rural elites bound peasants to revolution",
+            "bullet": "[1.2] Passing the June 1950 Agrarian Reform Law aimed to boost harvests while shattering traditional rural elites forever."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Under 10% owned 70% of land; breaking rural elites bound peasants to revolution"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across thousands of villages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao & Poor Villagers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Mao attacked landlordism because under 10% held 70% of farmland, and uniting peasants against elites permanently secured rural backing for Beijing.",
+        "prose_hash": "7a3feeb43c",
+        "prose_fp": "19fb5321",
+        "question_hash": "6f85ef33ec"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Speak Bitterness trials",
+            "bullet": "[2.1] Between 1950 and 1952, key features of the attacks on landlordism and the redistribution of land unfolded through tense village Speak Bitterness meetings."
+          },
+          {
+            "hint": "40% land shared to 300m peasants",
+            "bullet": "Guided by young CCP work teams, villagers classified neighbours as landlords, rich, middle, or poor peasants before denouncing cruel rents, beating landlords, and burning old title deeds publicly."
+          },
+          {
+            "hint": "1–2m landlords killed",
+            "bullet": "[2.2] Across China, roughly forty per cent of farmland plus tools, draught animals, and grain stores passed to three hundred million peasants."
+          },
+          {
+            "hint": "Speak Bitterness trials",
+            "bullet": "Yet justice proved bloody: between one and two million landlords were executed or beaten to death, while richer peasants stayed intact temporarily to keep vital harvests flowing while recovery continued."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Speak Bitterness trials, 40% land shared to 300m peasants & 1–2m landlords killed"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Yet small plots soon struggled"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Features included Speak Bitterness denunciation meetings led by work teams, sharing 40% of land among 300 million peasants, and executing 1–2 million landlords.",
+        "prose_hash": "03d01bde75",
+        "prose_fp": "13baf642",
+        "question_hash": "911195e901"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Tiny strips lacked tools",
+            "bullet": "[3.1] Owning small private strips thrilled villagers initially, yet tiny plots could barely support families or afford steel ploughs and irrigation pumps."
+          },
+          {
+            "hint": "Mutual Aid Teams shared oxen",
+            "bullet": "Grain yields rose only modestly—threatening Beijing’s urgent need to feed growing industrial cities."
+          },
+          {
+            "hint": "Lower APCs paid dividends",
+            "bullet": "Mao therefore encouraged gradual moves towards agricultural cooperation."
+          },
+          {
+            "hint": "Tiny strips lacked tools",
+            "bullet": "[3.2] First, six to ten neighbouring households formed voluntary Mutual Aid Teams, sharing oxen, harvest labour, and tools while keeping private deeds."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Tiny strips lacked tools; Mutual Aid Teams shared oxen & Lower APCs paid dividends"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "By 1955 however"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1951–1954, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Because tiny plots limited yields, Mutual Aid Teams shared tools and labour while 1953 Lower APCs pooled 30–50 farms and paid land dividends.",
+        "prose_hash": "2cfa23b8ff",
+        "prose_fp": "93999ebd",
+        "question_hash": "a2f4d865cb"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Under 15% joined voluntarily",
+            "bullet": "[4.1] By 1955, however, less than fifteen per cent of peasants had joined cooperatives voluntarily."
+          },
+          {
+            "hint": "First Five-Year Plan grain need",
+            "bullet": "Prosperous farmers clung to private plots and resisted state grain quotas, while Party moderates warned against rushing rural change."
+          },
+          {
+            "hint": "Mao’s July 1955 push",
+            "bullet": "Several causes of change from voluntary to enforced collectivisation then collided."
+          },
+          {
+            "hint": "Under 15% joined voluntarily",
+            "bullet": "[4.2] Rapid urban factory building under China’s First Five-Year Plan meant growing factory cities needed larger grain taxes and exports to buy Soviet machinery."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Under 15% joined voluntarily; First Five-Year Plan grain need & Mao’s July 1955 push"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Within eighteen months"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao Zedong & Planners drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Low voluntary take-up below 15%, rising urban grain demand for the Five-Year Plan, and Mao’s July 1955 speech drove enforced collectivisation.",
+        "prose_hash": "7be1313f4e",
+        "prose_fp": "e688ea71",
+        "question_hash": "cb62fbbda3"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "200–300 households pooled",
+            "bullet": "[5.1] Within eighteen breathtaking months, local officials pressured virtually every village into giant Higher-Stage APCs grouping two hundred to three hundred households."
+          },
+          {
+            "hint": "95%+ joined by late 1956 paid",
+            "bullet": "Unlike earlier cooperatives, Higher-Stage collectives ended private land rent completely by 1957, paying peasants solely according to daily state work-points."
+          },
+          {
+            "hint": "200–300 households pooled",
+            "bullet": "[5.2] By late 1956, over ninety-five per cent of China’s farming households worked inside collective farms, achieved with far less bloodshed than Joseph Stalin’s 1930s Soviet purge."
+          },
+          {
+            "hint": "95%+ joined by late 1956 paid",
+            "bullet": "Yet peasants silently resented surrendering deeds they had won only six years earlier, setting the stage for trouble ahead."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "200–300 households pooled; 95%+ joined by late 1956 paid purely by work-points"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Alongside farm pooling"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Higher-Stage APCs absorbed over 95% of rural households by late 1956, ending private land dividends and paying peasants strictly by daily work-points.",
+        "prose_hash": "184592ac92",
+        "prose_fp": "563b323e",
+        "question_hash": "b355324935"
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Korean War security",
+            "bullet": "[1.1] By 1952, China’s economy had stabilised after hyperinflation, yet industry remained tiny and backward."
+          },
+          {
+            "hint": "Marxist proletariat goals",
+            "bullet": "Mao’s reasons for launching the first Five-Year Plan in 1953 combined national security with socialist ambition."
+          },
+          {
+            "hint": "copying Stalin’s command model",
+            "bullet": "Fighting American troops in Korea proved China urgently needed its own modern steel mills, coal mines, and weapons factories."
+          },
+          {
+            "hint": "Korean War security",
+            "bullet": "[1.2] Equally, Marxist theory taught that true socialism depended on building a strong industrial working class."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Korean War security, Marxist proletariat goals & copying Stalin’s command model"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Facing Western trade bans"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Reasons for the first Five-Year Plan included Korean War defence needs, building an industrial working class, and copying Stalin’s state-controlled model.",
+        "prose_hash": "f97c30194c",
+        "prose_fp": "7449d5f1",
+        "question_hash": "d807d7a7ac"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "$300m repayable loans",
+            "bullet": "[2.1] Launching heavy industrialisation without foreign help seemed impossible while Western powers blockaded China."
+          },
+          {
+            "hint": "156 projects",
+            "bullet": "Through the 1950 Sino-Soviet Treaty, Beijing gained vital USSR financial and technical support as planning began in 1953."
+          },
+          {
+            "hint": "10",
+            "bullet": "Moscow extended roughly three hundred million dollars in repayable loans, not free grants, alongside equipment for 156 major industrial projects."
+          },
+          {
+            "hint": "000+ advisers",
+            "bullet": "[2.2] Over ten thousand Soviet engineers, planners, and blueprints arrived to construct massive plants like the Anshan Steel complex in Manchuria and northern oil refineries."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "$300m repayable loans, 156 projects, 10,000+ advisers & high-interest strain"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Guided by Soviet plans"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1950–1957, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "USSR financial and technical support brought $300m loans, 156 industrial projects, and 10,000+ Soviet engineers, though repaying loans strained Chinese exports.",
+        "prose_hash": "181fed67f9",
+        "prose_fp": "169135f3",
+        "question_hash": "16732a876e"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "88% heavy industry share",
+            "bullet": "[3.1] Announced by Premier Zhou Enlai and planner Chen Yun, the targets of the first Five-Year Plan for China’s economy overwhelmingly favoured heavy industry over consumer goods."
+          },
+          {
+            "hint": "triple steel to 4m+ tonnes",
+            "bullet": "Almost eighty-eight per cent of industrial investment poured into coal, iron, steel, electricity, chemicals, and machine tools, while clothing received minimal funding."
+          },
+          {
+            "hint": "double coal",
+            "bullet": "[3.2] Planners set daring five-year output goals."
+          },
+          {
+            "hint": "Wuhan Bridge",
+            "bullet": "They aimed to triple steel output from 1.35 million to over 4 million tonnes, double coal to 113 million tonnes, and lay new railways."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "88% heavy industry share; triple steel to 4m+ tonnes, double coal & Wuhan Bridge"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "By 1957 results arrived"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Central Planners drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Targets of the first Five-Year Plan gave 88% of industrial spending to heavy goods—seeking to triple steel, double coal, and build rail hubs like Wuhan Bridge.",
+        "prose_hash": "c3895b14b3",
+        "prose_fp": "59c6c737",
+        "question_hash": "f2539f2e4b"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Steel hit 5.35m tonnes",
+            "bullet": "[4.1] Assessing the success of the first Five-Year Plan reveals striking industrial transformation."
+          },
+          {
+            "hint": "coal 130m tonnes",
+            "bullet": "China met or beat almost every heavy-industry target by 1957: steel reached 5.35 million tonnes and coal topped 130 million tonnes."
+          },
+          {
+            "hint": "19% growth",
+            "bullet": "Overall industrial output surged nearly nineteen per cent per year."
+          },
+          {
+            "hint": "wages rose ~33%",
+            "bullet": "[4.2] Finished in 1957, the Wuhan Yangtze Bridge carried trains across China’s greatest river for the first time, alongside new motor works in Changchun."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Steel hit 5.35m tonnes, coal 130m tonnes, 19% growth & wages rose ~33%"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Beneath headline numbers"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Successes saw steel hit 5.35m tonnes and coal 130m tonnes at 19% annual growth, alongside opening the Wuhan Yangtze Bridge and lifting urban wages.",
+        "prose_hash": "70e5993fc0",
+        "prose_fp": "e5d7778d",
+        "question_hash": "8125fea7ba"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Consumer shortages",
+            "bullet": "[5.1] Yet examining the failures of the first Five-Year Plan exposes serious flaws behind official statistics."
+          },
+          {
+            "hint": "quality cuts",
+            "bullet": "Heavy-industry spending starved consumer goods production, leaving ordinary families queuing for cotton cloth, soap, and cooking oil."
+          },
+          {
+            "hint": "farming lagged at 4%",
+            "bullet": "Meanwhile, factory bosses sometimes hid poor quality just to hit raw tonnage targets."
+          },
+          {
+            "hint": "Mao disliked bureaucracy",
+            "bullet": "[5.2] Even worse, farming output lagged badly behind swelling cities, growing barely four per cent yearly while urban populations exploded by forty million."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Consumer shortages, quality cuts, farming lagged at 4% & Mao disliked bureaucracy"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Determined to break free"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1956–1957, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Failures included scarce consumer goods, shoddy quality to meet tonnage targets, lagging 4% farm growth, and Mao’s impatience with bloated Soviet-style bureaucracy.",
+        "prose_hash": "9d2b828b2c",
+        "prose_fp": "09f0ebd9",
+        "question_hash": "c5217541e3"
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Overtake Britain in 15 years",
+            "bullet": "[1.1] Dissatisfied with cautious Soviet-style planners, Mao launched his second Five-Year Plan, the Great Leap Forward, in 1958."
+          },
+          {
+            "hint": "use mass hand labour",
+            "bullet": "Mao’s reasons combined ideological pride with urgent economic impatience."
+          },
+          {
+            "hint": "beat Moscow to pure communism",
+            "bullet": "He wanted China to overtake Britain’s steel output within fifteen years by harnessing hundreds of millions of enthusiastic working hands."
+          },
+          {
+            "hint": "Overtake Britain in 15 years",
+            "bullet": "[1.2] Equally, worsening friction with Soviet leader Nikita Khrushchev spurred Mao to prove China could leap straight into pure communism without copying Moscow."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Overtake Britain in 15 years, use mass hand labour & beat Moscow to pure communism"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "To mobilise millions fast"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1958, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Mao’s reasons for the second Five-Year Plan were overtaking Britain within 15 years, mobilising mass labour, and outpacing Khrushchev’s USSR.",
+        "prose_hash": "37bd1e95a8",
+        "prose_fp": "87448235",
+        "question_hash": "b6cd1c6246"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Communal living",
+            "bullet": "[2.1] Across villages, organisation of the commune transformed daily existence overnight."
+          },
+          {
+            "hint": "abolition of private farming",
+            "bullet": "Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 people imposed military-style communal living and the abolition of private farming."
+          },
+          {
+            "hint": "canteens",
+            "bullet": "Families surrendered cooking pots and private garden plots, eating free meals in communal canteens while nurseries freed parents for mass labour."
+          },
+          {
+            "hint": "close planting",
+            "bullet": "[2.2] Meanwhile, cadres enforced crank Soviet pseudoscience known as Lysenkoism —ordering deep ploughing and extreme close planting that suffocated young seeds."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Communal living, abolition of private farming, canteens, close planting & Four Pests"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Within one year"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "26,000 People’s Communes drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Organisation of the commune imposed communal living and the abolition of private farming, while Lysenkoism’s close planting and sparrow killing ruined crop yields.",
+        "prose_hash": "baa0e04bfd",
+        "prose_fp": "4c522a69",
+        "question_hash": "ce783cb3aa"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Canals",
+            "bullet": "[3.1] Weighing successes and failures of the Great Leap Forward shows sharp illusion behind headline figures."
+          },
+          {
+            "hint": "reservoirs built vs useless pig iron",
+            "bullet": "Enthusiastic crowds built huge irrigation reservoirs, canals, and factories, while official steel tonnage doubled briefly in 1958."
+          },
+          {
+            "hint": "unharvested grain",
+            "bullet": "Yet beneath propaganda banners, major causes of failures broke production apart."
+          },
+          {
+            "hint": "fake reports",
+            "bullet": "[3.2] Backyard furnaces consumed scarce coal, timber, and cooking tools to churn out brittle lumps of useless pig iron."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Canals & reservoirs built vs useless pig iron, unharvested grain & fake reports"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "When honest alarm sounded"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Successes like canals masked failures: backyard furnaces made brittle pig iron, workers neglected harvests, and terrified cadres fabricated grain figures.",
+        "prose_hash": "1d7a6ec171",
+        "prose_fp": "1018f4c2",
+        "question_hash": "de2530f17e"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Mao purged Peng Dehuai",
+            "bullet": "[4.1] By summer 1959, honest warnings reached Beijing’s inner leadership."
+          },
+          {
+            "hint": "promoted Lin Biao",
+            "bullet": "At the Lushan Conference, Defence Minister Marshal Peng Dehuai handed Mao a respectful private letter detailing backyard waste, fake statistics, and rural hunger."
+          },
+          {
+            "hint": "cadres inflated lies",
+            "bullet": "Instead of listening, Mao raged before stunned Politburo colleagues, branding Peng a cowardly right-opportunist."
+          },
+          {
+            "hint": "1960 USSR split",
+            "bullet": "[4.2] Purging Peng Dehuai—replaced as Defence Minister by loyalist Lin Biao —sealed disaster."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Mao purged Peng Dehuai, promoted Lin Biao, cadres inflated lies & 1960 USSR split"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "With truth silenced"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Jul–Aug 1959, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "At the 1959 Lushan Conference, Mao purged critic Peng Dehuai and promoted Lin Biao, silencing honest reporting just before 1,400 Soviet advisers left in 1960.",
+        "prose_hash": "0db5fef937",
+        "prose_fp": "4018ba20",
+        "question_hash": "f67dd0ebc8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "False quotas",
+            "bullet": "[5.1] Multiple causes turned bad harvests into the catastrophic Great Famine, 1958–62."
+          },
+          {
+            "hint": "grain exports",
+            "bullet": "Abolishing private plots and free canteen waste emptied village granaries just as severe droughts and floods struck China."
+          },
+          {
+            "hint": "droughts/floods",
+            "bullet": "Yet man-made politics proved deadliest: scared cadres met false quotas by seizing peasant seed grain and continuing exports to Russia."
+          },
+          {
+            "hint": "militia cordons",
+            "bullet": "[5.2] The human impact of the Great Famine was horrifying."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "False quotas, grain exports, droughts/floods, militia cordons & 30–45 million deaths"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Faced with ruin"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Starving Villagers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Caused by fake quotas, grain seizures, exports, and droughts, the Great Famine trapped villagers behind militia cordons and killed 30 to 45 million people.",
+        "prose_hash": "a5f2ae1931",
+        "prose_fp": "713b87ea",
+        "question_hash": "f11e34a9e6"
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Famine collapse",
+            "bullet": "[1.1] By 1961, famine devastation forced Beijing to confront economic collapse."
+          },
+          {
+            "hint": "Liu’s 70% man-made criticism",
+            "bullet": "Grain harvests had plummeted while millions of city workers sat idle without fuel or raw cotton."
+          },
+          {
+            "hint": "Mao retreating to Second Line",
+            "bullet": "At the January 1962 Seven Thousand Cadres Conference, Head of State Liu Shaoqi openly blamed \"seventy per cent man-made errors\" for the disaster."
+          },
+          {
+            "hint": "Famine collapse",
+            "bullet": "[1.2] Humiliated yet unwilling to resign, Mao withdrew to the \"Second Line,\" leaving day-to-day economic reconstruction to pragmatists Liu Shaoqi, Party Secretary Deng Xiaoping, and economist Chen Yun."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Famine collapse, Liu’s 70% man-made criticism & Mao retreating to Second Line"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Taking daily charge"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao, Liu Shaoqi & Deng Xiaoping drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Famine ruin and Liu Shaoqi’s 1962 criticism of 70% man-made errors pushed Mao to step back, handing economic recovery to Liu, Deng Xiaoping, and Chen Yun.",
+        "prose_hash": "6dcf665402",
+        "prose_fp": "0f3be523",
+        "question_hash": "1da9cb8203"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Starving peasants rejected giant communes",
+            "bullet": "[2.1] Several urgent causes drove the restoration of private farming under Liu Shaoqi and Deng Xiaoping."
+          },
+          {
+            "hint": "riots",
+            "bullet": "Starving peasants refused to work hard inside oversized communes where work-points bought barely enough gruel, while communal canteens had squandered grain reserves."
+          },
+          {
+            "hint": "Deng’s cat-catching-mice pragmatism",
+            "bullet": "[2.2] Moreover, rural famine threatened survival of Communist rule itself as riots broke out in scattered provinces."
+          },
+          {
+            "hint": "Starving peasants rejected giant communes",
+            "bullet": "Concluding that only personal profit incentives could revive harvests quickly, Deng Xiaoping stepped in firmly."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Starving peasants rejected giant communes; riots & Deng’s cat-catching-mice pragmatism"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across the countryside"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Causes of restoring private farming included peasant resistance inside giant communes, food riots, and Deng Xiaoping’s pragmatic belief in practical incentives.",
+        "prose_hash": "c515717f4c",
+        "prose_fp": "49c23f4d",
+        "question_hash": "26240bb3c5"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Canteens closed",
+            "bullet": "[3.1] Under Liu and Deng, between 1962 and 1965 key features of rural economic reform rapidly dismantled Great Leap extremes."
+          },
+          {
+            "hint": "communes shrunk by two-thirds",
+            "bullet": "Communal canteens were shut down permanently, giant communes shrank to roughly one-third their 1958 size, and everyday production returned to small thirty-household village production teams."
+          },
+          {
+            "hint": "private plots",
+            "bullet": "[3.2] Critically, households regained small private farming plots alongside pigs and chickens, winning permission to sell surplus vegetables at reopened rural markets."
+          },
+          {
+            "hint": "village markets reopened",
+            "bullet": "Some Anhui provinces even tested contracting whole fields to single families—sparking an astonishing surge in food supplies within two harvests."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Canteens closed, communes shrunk by two-thirds, private plots & village markets reopened"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "At the same time in cities"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1962–1965, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
+        "prose_hash": "f27368d950",
+        "prose_fp": "5e16a28b",
+        "question_hash": "85178c91f1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "25",
+            "bullet": "[4.1] Parallel reasons for and features of economic reform between 1962 and 1965 transformed factories and finance."
+          },
+          {
+            "hint": "000 weak plants shut",
+            "bullet": "Soviet technicians had departed in 1960 and backyard steel had failed."
+          },
+          {
+            "hint": "20m sent to farms",
+            "bullet": "Facing idle plants, Liu, Deng, and Chen Yun closed twenty-five thousand loss-making workshops and sent twenty million surplus migrants back to countryside farms."
+          },
+          {
+            "hint": "engineers",
+            "bullet": "[4.2] Inside surviving factories, Party slogans gave way to trained engineers, strict bookkeeping, and piece-rate wage bonuses rewarding skilled productivity."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "25,000 weak plants shut, 20m sent to farms, engineers & piece-rates + Daqing Oil"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "By 1965 results showed"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Engineers & Daqing Workers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Industrial reform shut 25,000 weak workshops, sent 20m workers back to farms, restored engineers and wage bonuses, and built Daqing oil self-sufficiency.",
+        "prose_hash": "96bea8038c",
+        "prose_fp": "5eb4c6d9",
+        "question_hash": "b4056c2666"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Harvests beat 1957",
+            "bullet": "[5.1] By 1965, China’s economy had recovered remarkably from near-collapse."
+          },
+          {
+            "hint": "1964 A-bomb",
+            "bullet": "Grain harvests climbed back above 1957 levels, rural markets brimmed with pork, eggs, and vegetables, and nuclear scientists even tested China’s first atomic bomb in October 1964 without Soviet blueprints."
+          },
+          {
+            "hint": "yet Mao feared private markets bred capitalism",
+            "bullet": "[5.2] Yet recovery carried deep political danger for Liu Shaoqi and Deng Xiaoping."
+          },
+          {
+            "hint": "Harvests beat 1957",
+            "bullet": "Watching private plots enrich farmers and wage bonuses reward managers convinced an uneasy Mao that China was sliding back toward capitalism."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Harvests beat 1957 & 1964 A-bomb, yet Mao feared private markets bred capitalism"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Within one year"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Although harvests beat 1957 levels by 1965 and China tested its 1964 atomic bomb, thriving markets and bonuses convinced Mao that Liu and Deng were restoring capitalism.",
+        "prose_hash": "305cbf8014",
+        "prose_fp": "94c8e95c",
+        "question_hash": "e7328dbeb8"
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Mao sidelined on Second Line",
+            "bullet": "[1.1] By 1965, a tense power struggle divided Beijing between Mao, Liu Shaoqi, and Deng Xiaoping."
+          },
+          {
+            "hint": "called \"dead ancestor\"",
+            "bullet": "Forced into semi-retirement after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping run daily economic policy."
+          },
+          {
+            "hint": "saw markets as capitalism",
+            "bullet": "Furious at being excluded, Mao complained Deng treated him like a \"dead ancestor\" at meetings."
+          },
+          {
+            "hint": "Mao sidelined on Second Line",
+            "bullet": "[1.2] To Mao, Liu and Deng’s private plots, village markets, and factory bonuses looked like treasonable capitalism."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Mao sidelined on Second Line, called \"dead ancestor\" & saw markets as capitalism"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Beyond personal rivalry"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "A bitter power struggle grew between Mao, Liu Shaoqi, and Deng Xiaoping as Mao felt sidelined like a \"dead ancestor\" and hated their market-style economic reforms.",
+        "prose_hash": "14c7172e97",
+        "prose_fp": "fd803076",
+        "question_hash": "4dae05d9c8"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Fear of Soviet softness",
+            "bullet": "[2.1] Alongside personal survival, Mao pursued ideological purification of communism."
+          },
+          {
+            "hint": "1962–65 Socialist Education Movement",
+            "bullet": "Horrified by Nikita Khrushchev’s Soviet reforms, Mao believed young people needed firsthand class struggle to stay pure."
+          },
+          {
+            "hint": "anti-elitist schools",
+            "bullet": "In 1962–63, he launched the Socialist Education Movement sending students and cadres into villages to attack corruption and revive socialist faith."
+          },
+          {
+            "hint": "Fear of Soviet softness",
+            "bullet": "[2.2] Mao also demanded sweeping reform of education."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Fear of Soviet softness, 1962–65 Socialist Education Movement & anti-elitist schools"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Blocked inside Beijing"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1962–1965, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "To pursue purification of communism against Soviet-style decay, Mao pushed the Socialist Education Movement and reform of education—both watered down by moderates.",
+        "prose_hash": "6ff9f9e6d8",
+        "prose_fp": "d44af05f",
+        "question_hash": "fdc79f4309"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Lin Biao’s PLA Little Red Book",
+            "bullet": "[3.1] Blocked inside Beijing ministries, Mao built an alternative power base with Defence Minister Lin Biao and Mao’s radical wife Jiang Qing."
+          },
+          {
+            "hint": "Jiang Qing’s Shanghai radical writers",
+            "bullet": "Across the People’s Liberation Army, Lin distributed millions of pocket copies of the Little Red Book, turning soldiers into fiercely loyal Mao devotees."
+          },
+          {
+            "hint": "Lin Biao’s PLA Little Red Book",
+            "bullet": "[3.2] Meanwhile in Shanghai, Jiang Qing teamed up with young writer Yao Wenyuan to attack Beijing plays and newspapers as \"bourgeois poison.\" Rather than rely on Liu Shaoqi’s cautious Party bureaucracy, Mao prepared to strike from Shanghai and the army straight back at the capital."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Lin Biao’s PLA Little Red Book & Jiang Qing’s Shanghai radical writers"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Then came the opening spark"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Lin Biao & Jiang Qing drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Lin Biao built unquestioning PLA loyalty through the Little Red Book while Jiang Qing built radical media allies in Shanghai outside Beijing’s control.",
+        "prose_hash": "093457145f",
+        "prose_fp": "2ca797f6",
+        "question_hash": "337edac544"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Attack on Hai Rui play",
+            "bullet": "[4.1] The crisis erupted in November 1965 over Beijing historian Wu Han ’s play Hai Rui Dismissed from Office."
+          },
+          {
+            "hint": "May 16 Circular purging Peng Zhen",
+            "bullet": "Mao claimed the sixteenth-century story secretly praised purged Defence Minister Peng Dehuai and mocked Mao’s Great Leap policies."
+          },
+          {
+            "hint": "July 1966 Yangtze swim",
+            "bullet": "When Beijing’s mayor Peng Zhen tried protecting Wu Han, Mao outflanked him."
+          },
+          {
+            "hint": "Attack on Hai Rui play",
+            "bullet": "[4.2] In May 1966, backed by armed Lin Biao units around Beijing, Mao passed the May Sixteenth Circular purging Peng Zhen and launching the Cultural Revolution Group."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Attack on Hai Rui play, May 16 Circular purging Peng Zhen & July 1966 Yangtze swim"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Returning to Beijing"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Condemning Wu Han’s play Hai Rui let Mao pass the May Sixteenth Circular purging Peng Zhen, followed by his dramatic July 1966 Yangtze swim.",
+        "prose_hash": "769d44293c",
+        "prose_fp": "6e73abf3",
+        "question_hash": "0936b20bf8"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "\"Bombard the Headquarters\" poster",
+            "bullet": "[5.1] Returning triumphantly to Beijing in August 1966, Mao penned his shocking wall poster, \"Bombard the Headquarters\"."
+          },
+          {
+            "hint": "Liu demoted",
+            "bullet": "Without naming Liu Shaoqi and Deng Xiaoping outright at first, he accused top leaders of imposing a \"bourgeois dictatorship\" over student protesters during the summer."
+          },
+          {
+            "hint": "Sixteen Points directive",
+            "bullet": "[5.2] Within days, the Central Committee demoted Liu Shaoqi behind Lin Biao and adopted the Sixteen Points calling on youth to overthrow \"capitalist roaders.\" Thus, Mao’s struggle with Liu and Deng fused with ideological purification of communism to spark open national upheaval."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "\"Bombard the Headquarters\" poster, Liu demoted & Sixteen Points directive"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across China’s schools next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Aug 1966, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "In August 1966, Mao’s \"Bombard the Headquarters\" poster and the Sixteen Points demoted Liu Shaoqi and summoned youth against \"capitalist roaders.\"",
+        "prose_hash": "f67e5530c6",
+        "prose_fp": "40e5f6fc",
+        "question_hash": "7aae0dbcee"
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Schools closed",
+            "bullet": "[1.1] Between August and November 1966, Mao’s hold on young people electrified China."
+          },
+          {
+            "hint": "free trains",
+            "bullet": "Schools and universities shut completely as eleven million teenagers travelled free on trains to eight colossal mass rallies of 1966 in Tiananmen Square."
+          },
+          {
+            "hint": "8 Tiananmen rallies",
+            "bullet": "Waving crimson Little Red Books, weeping youths cheered Mao like a living god."
+          },
+          {
+            "hint": "Song Binbin",
+            "bullet": "[1.2] During the first rally, teenager Song Binbin pinned a Red Guard armband onto Mao’s sleeve, turning students into Chairman Mao’s personal shock troops."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Schools closed, free trains, 8 Tiananmen rallies, Song Binbin & Little Red Books"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Backed by Chairman Mao"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Aug–Nov 1966, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Mao’s hold on young people grew through closing schools, free trains, and eight mass rallies of 1966 in Tiananmen Square where 11 million youths cheered Mao.",
+        "prose_hash": "8f4697ec54",
+        "prose_fp": "1fdad9e4",
+        "question_hash": "f430278257"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Smashed shop signs",
+            "bullet": "[2.1] Unleashed across towns, Red Guard attacks on the ‘ four olds ’—old ideas, old culture, old customs, and old habits—brought devastating cultural destruction."
+          },
+          {
+            "hint": "burnt books/porcelain",
+            "bullet": "Teenagers renamed streets \"Anti-Imperialist Road,\" smashed traditional Wing On and Hengdeli shop signs, and stripped Shanghai pedestrians wearing Western suits, braids, or pointed shoes."
+          },
+          {
+            "hint": "Qufu Confucius Temple as police stood back",
+            "bullet": "[2.2] Worse followed inside homes, museums, and temples."
+          },
+          {
+            "hint": "Smashed shop signs",
+            "bullet": "Red Guards burnt antique calligraphy, smashed porcelain heirlooms, looted libraries, and battered Ming tombs and the Temple of Confucius in Qufu."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Smashed shop signs, burnt books/porcelain & Qufu Confucius Temple as police stood back"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning from relics to officials"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Urban Red Guards drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Red Guard attacks on the ‘four olds’ caused severe cultural destruction as students burnt libraries, tore down shop signs, and vandalised Qufu’s Confucius Temple.",
+        "prose_hash": "08984c73e0",
+        "prose_fp": "e9deecba",
+        "question_hash": "ed5c0b3734"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Central Cultural Revolution Group",
+            "bullet": "[3.1] Soon Mao’s radical wife Jiang Qing and her Central Cultural Revolution Group steered the attack on the CCP itself."
+          },
+          {
+            "hint": "Jan 1967 Shanghai Storm",
+            "bullet": "Using fierce speeches and dazibao posters, Jiang urged Red Guards and rebel factory workers to seize provincial government offices and expose \"capitalist roaders\" inside every ministry."
+          },
+          {
+            "hint": "toppled Party bosses",
+            "bullet": "[3.2] In January 1967, Shanghai radicals toppled the city’s municipal Party committee during the January Storm, inspiring seizures across China."
+          },
+          {
+            "hint": "Central Cultural Revolution Group",
+            "bullet": "Provincial governors, mayors, and veteran Long March commanders were dragged out in dunce caps to be spat upon and beaten by teenagers."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Central Cultural Revolution Group, Jan 1967 Shanghai Storm & toppled Party bosses"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Inside schools and alleys"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials.",
+        "prose_hash": "5e0b56e225",
+        "prose_fp": "f9ce94c6",
+        "question_hash": "3bc1e3051f"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "House raids",
+            "bullet": "[4.1] Across campuses and alleys, the use of terror spiralled brutally out of control during \"Red August\" 1966 and beyond."
+          },
+          {
+            "hint": "struggle sessions",
+            "bullet": "Anyone tagged a \"black element\"—landlords’ descendants, teachers, doctors, or writers—faced midnight house raids and violent struggle sessions inside schoolyards."
+          },
+          {
+            "hint": "wooden placards",
+            "bullet": "[4.2] Victims were paraded in heavy wooden placards, forced into painful \"jet-plane\" crouching positions, and beaten with brass-buckled belts."
+          },
+          {
+            "hint": "belt beatings",
+            "bullet": "Beijing’s beloved novelist Lao She drowned himself after brutal Red Guard beatings, while thousands of teachers and elderly citizens were killed or driven to suicide."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "House raids, struggle sessions, wooden placards, belt beatings & Lao She’s death"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Once rivals were crushed"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Aug 1966–1967, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "The use of terror featured house raids, struggle sessions, heavy placards, and belt beatings—driving Beijing novelist Lao She and thousands to their deaths.",
+        "prose_hash": "a9908a7f4d",
+        "prose_fp": "77adc0bc",
+        "question_hash": "dbb3805101"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Factional split",
+            "bullet": "[5.1] By 1967, growth of anarchy threatened to tear China apart."
+          },
+          {
+            "hint": "stolen PLA guns",
+            "bullet": "Having crushed teachers and Party officials, rival Red Guard factions turned fiercely on one another, each claiming to be Mao’s truest defenders."
+          },
+          {
+            "hint": "street battles in Wuhan",
+            "bullet": "Splits emerged between children of senior officials and rebellious working-class youths."
+          },
+          {
+            "hint": "embassy attacks",
+            "bullet": "[5.2] Armed factions raided People’s Liberation Army depots for rifles, machine guns, and even artillery, fighting bloody street battles across Chongqing, Guangzhou, and Wuhan in July 1967."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Factional split, stolen PLA guns, street battles in Wuhan & embassy attacks"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Faced with civil war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Rival Red Guard Factions drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Growth of anarchy erupted when rival Red Guard factions seized PLA weapons and fought street battles in Wuhan and Chongqing, crippling government order.",
+        "prose_hash": "f6ba02b9bf",
+        "prose_fp": "14b5e130",
+        "question_hash": "6cb5baac78"
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "60%+ cadres purged",
+            "bullet": "[1.1] Far-reaching political effects began with the purging of the CCP, Liu Shaoqi, and Deng Xiaoping."
+          },
+          {
+            "hint": "Revolutionary Committees",
+            "bullet": "Over sixty per cent of senior Party officials lost posts, while provincial governments were replaced by army-backed Revolutionary Committees."
+          },
+          {
+            "hint": "Liu died in cell",
+            "bullet": "Tagged \"China’s Khrushchev,\" Liu Shaoqi endured brutal beatings, expulsion from the Party in 1968, and agonising death inside an isolation cell in 1969."
+          },
+          {
+            "hint": "Deng exiled",
+            "bullet": "[1.2] Deng Xiaoping, attacked as the \"Number Two Capitalist Roader,\" barely escaped execution."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "60%+ cadres purged, Revolutionary Committees, Liu died in cell & Deng exiled"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Filling the power vacuum"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Liu Shaoqi, Deng & CCP Cadres drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation, and Deng exiled to Jiangxi.",
+        "prose_hash": "a373468245",
+        "prose_fp": "b11d7209",
+        "question_hash": "94aa9538ab"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "1969 Ninth Congress named heir",
+            "bullet": "[2.1] Shocking political effects also included the rise and fall of Marshal Lin Biao."
+          },
+          {
+            "hint": "Mao suspected PLA power",
+            "bullet": "Having backed Mao with PLA troops and the Little Red Book, Defence Minister Lin became Mao’s constitutional successor at the Ninth Party Congress in April 1969."
+          },
+          {
+            "hint": "Project 571",
+            "bullet": "Army generals filled half the Politburo."
+          },
+          {
+            "hint": "1971 crash",
+            "bullet": "[2.2] Yet Mao soon grew suspicious of Lin’s enormous military power and quietly undercut his allies."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "1969 Ninth Congress named heir; Mao suspected PLA power; Project 571 & 1971 crash"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across everyday society"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Lin Biao rose as Mao’s named 1969 successor via PLA backing before falling under suspicion of plotting Project 571 and crashing fatally in Mongolia in 1971.",
+        "prose_hash": "c0fe367b8b",
+        "prose_fp": "b09376c1",
+        "question_hash": "7c44681cdb"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Family denunciations",
+            "bullet": "[3.1] Deep social effects scarred families and communities across China."
+          },
+          {
+            "hint": "universities shut 4 years",
+            "bullet": "Children denounced parents at street rallies, millions of urban homes were split by political exile, and fear of betrayal poisoned neighbourly trust."
+          },
+          {
+            "hint": "130m missed schooling",
+            "bullet": "Nowhere was damage sharper than the severe impact on education."
+          },
+          {
+            "hint": "Lost Generation",
+            "bullet": "[3.2] Universities shut completely for four years, entrance exams stayed cancelled until 1977, and 130 million pupils missed regular schooling."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Family denunciations, universities shut 4 years, 130m missed schooling & Lost Generation"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Inside factories next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1966–1971, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.",
+        "prose_hash": "ff5b6df85c",
+        "prose_fp": "5d45b525",
+        "question_hash": "0d79deab70"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Railways clogged",
+            "bullet": "[4.1] Severe economic effects hit urban production through chaotic changes in industry and the removal of technicians."
+          },
+          {
+            "hint": "wage bonuses scrapped",
+            "bullet": "Railway networks clogged up hauling eleven million Red Guards across China free, coal shipments stalled, and radical committees attacked wage incentives as \"bourgeois economism.\" [4.2] Skilled factory managers, scientists, and engineers were denounced as \"stinking ninth-category\" intellectuals, dragged from laboratories to sweep floors or clean toilets."
+          },
+          {
+            "hint": "experts swept floors",
+            "bullet": "Without technical experts and amidst bitter factory clashes, industrial output plunged nearly fourteen per cent in 1967 alone before recovering unevenly."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Railways clogged, wage bonuses scrapped, experts swept floors & 14% drop in 1967"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Meanwhile in villages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Factory Workers & Engineers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Economic effects cut 1967 industrial output by 14% as railways stalled, wage bonuses ended, and skilled technicians were removed to do menial labour.",
+        "prose_hash": "a1bfd350b7",
+        "prose_fp": "f54afadb",
+        "question_hash": "0bfb70856a"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "17m urban youths strained village grain",
+            "bullet": "[5.1] Rural areas felt mixed economic disruption from the move to the countryside and the impact on farming after 1968."
+          },
+          {
+            "hint": "17m urban youths strained village grain",
+            "bullet": "Sending roughly seventeen million urban youths, plus exiled managers and teachers, down to poor villages placed extra mouths on fragile commune rations while inexperienced teenagers struggled with ploughs."
+          },
+          {
+            "hint": "17m urban youths strained village grain",
+            "bullet": "[5.2] Even so, unlike 1958’s famine catastrophe, grain harvests stayed broadly steady because Premier Zhou Enlai kept basic 1962 production teams intact and prevented backyard-furnace chaos."
+          },
+          {
+            "hint": "17m urban youths strained village grain",
+            "bullet": "Still, strict bans on private plots and rural markets left peasant incomes stagnant throughout the decade."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "17m urban youths strained village grain while Zhou kept 1962 production teams steady"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "To halt street chaos permanently"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Moving 17 million urban youths to villages strained commune rations, though Zhou Enlai preserved basic production teams to prevent famine while peasant incomes stagnated.",
+        "prose_hash": "46ba73a589",
+        "prose_fp": "20e93609",
+        "question_hash": "c8f9c4cdef"
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Halted railways",
+            "bullet": "[1.1] By mid-1968, key causes of the end of the Red Guards forced Mao’s hand."
+          },
+          {
+            "hint": "Soviet border fears",
+            "bullet": "Factional street battles had halted railways and coal mines, while Soviet border skirmishes loomed dangerously in the north."
+          },
+          {
+            "hint": "rivals smashed",
+            "bullet": "Realising teenagers had smashed Party rivals, Mao ordered restoration of order by the People’s Liberation Army."
+          },
+          {
+            "hint": "PLA disarmed universities",
+            "bullet": "[1.2] Soldiers occupied universities and disarmed rival gangs; at Tsinghua University, PLA-backed teams crushed student resistance directly."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Having disarmed cities"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
+        "prose_hash": "9504a6c03a",
+        "prose_fp": "d0e60364",
+        "question_hash": "3f845a20f5"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Dec 1968 campaign sent 17m teens",
+            "bullet": "[2.1] Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai."
+          },
+          {
+            "hint": "Dec 1968 campaign sent 17m teens",
+            "bullet": "In December 1968, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as revolutionary education to remove volatile teenagers quietly from urban streets."
+          },
+          {
+            "hint": "Dec 1968 campaign sent 17m teens",
+            "bullet": "[2.2] Over seventeen million urban youths, known as zhiqing, boarded trains for distant frontier farms in Heilongjiang, Inner Mongolia, and Yunnan."
+          },
+          {
+            "hint": "Dec 1968 campaign sent 17m teens",
+            "bullet": "Stranded in mud huts for years without university access or city hukou permits, disillusioned young people silently doubted Mao’s promises."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Dec 1968 campaign sent 17m teens to frontier farms without university or city hukou"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "After Lin Biao’s crash"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1968–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "The ‘Up to the mountains & down to the villages’ campaign removed 17 million unemployed youths from cities to frontier farms, quietly breeding disillusionment.",
+        "prose_hash": "bce0f3596e",
+        "prose_fp": "f7d23f19",
+        "question_hash": "aded9430dd"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1972 Nixon summit",
+            "bullet": "[3.1] Following Lin Biao’s 1971 crash, Mao needed steady hands to rebuild government and break China’s diplomatic isolation."
+          },
+          {
+            "hint": "rehabilitated experts",
+            "bullet": "This spurred the increased influence of Zhou Enlai, who welcomed US President Richard Nixon to Beijing in February 1972 and gradually rehabilitated veteran officials and engineers."
+          },
+          {
+            "hint": "Deng’s 1973 return",
+            "bullet": "[3.2] Dying of cancer, Zhou persuaded Mao to approve the return to power of Deng Xiaoping in 1973–74."
+          },
+          {
+            "hint": "Four Modernisations",
+            "bullet": "Appointed First Vice-Premier, Deng backed Zhou’s Four Modernisations —reviving agriculture, industry, defence, and science—earning furious hatred from Mao’s radical circle."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "1972 Nixon summit, rehabilitated experts, Deng’s 1973 return & Four Modernisations"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Meanwhile in propaganda"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Zhou Enlai & Deng Xiaoping drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.",
+        "prose_hash": "71e9136535",
+        "prose_fp": "457907a4",
+        "question_hash": "e50e80f1e2"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Jiang Qing’s Shanghai quartet",
+            "bullet": "[4.1] Meanwhile, radical propaganda remained locked under the ‘Gang of Four’ —Mao’s wife Jiang Qing alongside Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen."
+          },
+          {
+            "hint": "anti-Confucius press",
+            "bullet": "Controlling newspapers and model operas, the Gang accused Zhou Enlai and Deng of betraying revolution via veiled anti-Confucius campaigns."
+          },
+          {
+            "hint": "1976 Zhou mourning",
+            "bullet": "[4.2] When Zhou Enlai died in January 1976, two million Beijing mourners defied the Gang at Tiananmen in April, prompting Jiang Qing to purge Deng Xiaoping once more."
+          },
+          {
+            "hint": "Sept Mao death",
+            "bullet": "Five months later, on 9 September 1976, the death of Mao left moderate successor Hua Guofeng facing the Gang of Four."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Jiang Qing’s Shanghai quartet, anti-Confucius press, 1976 Zhou mourning & Sept Mao death"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Within four weeks"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "The Gang of Four used media power to purge Deng again after April 1976 Tiananmen protests for Zhou, leaving Hua Guofeng facing them at Mao’s September 1976 death.",
+        "prose_hash": "9846a859ab",
+        "prose_fp": "c1223344",
+        "question_hash": "a5950e67a1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "6 Oct 1976 bloodless arrest by Hua",
+            "bullet": "[5.1] Barely four weeks after Mao’s funeral, the dramatic fall of the ‘ Gang of Four ’ ended ten years of Cultural Revolution turmoil."
+          },
+          {
+            "hint": "marshals",
+            "bullet": "Acting swiftly with veteran marshals and elite palace guards on 6 October 1976, Chairman Hua Guofeng arrested Jiang Qing and her three Shanghai allies without firing a shot."
+          },
+          {
+            "hint": "public celebration",
+            "bullet": "[5.2] Crowds celebrated openly across Beijing and Shanghai, holding up four crabs to mock the fallen radicals."
+          },
+          {
+            "hint": "Deng’s 1978 comeback",
+            "bullet": "Within two years, rehabilitated Deng Xiaoping outmanoeuvred Hua Guofeng—preparing to dismantle communes and launch China’s modern economic opening."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "6 Oct 1976 bloodless arrest by Hua & marshals, public celebration & Deng’s 1978 comeback"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Reflecting across 1949–76"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During Oct 1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four without bloodshed, sparking public celebration and paving Deng Xiaoping’s eventual rise.",
+        "prose_hash": "16f64cd009",
+        "prose_fp": "9bc11d64",
+        "question_hash": "981e27b475"
+      }
+    ],
+    "lesson_13": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "People’s Daily",
+            "bullet": "[1.1] From 1949 onward, seamless state propaganda surrounded every Chinese citizen from waking until sleep."
+          },
+          {
+            "hint": "loudspeakers",
+            "bullet": "Through Chen Boda’s Central Propaganda Department, the People’s Daily newspaper and village blackboard bulletins broadcast uniform CCP slogans across China."
+          },
+          {
+            "hint": "posters",
+            "bullet": "Street-corner loudspeakers praised collective labour and self-sacrifice daily."
+          },
+          {
+            "hint": "newsreels",
+            "bullet": "[1.2] Vivid woodcut posters plastered railway platforms and factory canteens."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "People’s Daily, loudspeakers, posters, newsreels & village murals turning drives into slogans"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Paired with silence"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1949–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
+        "prose_hash": "10c2c293af",
+        "prose_fp": "44ceaec6",
+        "question_hash": "14266437c1"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Closed private presses",
+            "bullet": "[2.1] Alongside relentless messaging ran tight censorship cutting citizens off from outside news."
+          },
+          {
+            "hint": "jammed foreign radio",
+            "bullet": "After 1949, the CCP closed private publishing houses and jammed foreign shortwave broadcasts like the BBC and Voice of America."
+          },
+          {
+            "hint": "purged libraries",
+            "bullet": "State Xinhua News Agency dispatches replaced all independent journalism."
+          },
+          {
+            "hint": "executed critics Lin Zhao/Zhang Zhixin",
+            "bullet": "[2.2] Libraries purged foreign novels, religious texts, and pre-1949 history books deemed feudal or bourgeois."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Closed private presses, jammed foreign radio, purged libraries & executed critics Lin Zhao/Zhang Zhixin"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Centred on one supreme figure"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "State Press & Dissidents drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Strict censorship shut private publishers, jammed foreign broadcasts, purged libraries, and silenced independent critics such as Lin Zhao and Zhang Zhixin.",
+        "prose_hash": "8fed8c8411",
+        "prose_fp": "1dd31de8",
+        "question_hash": "faaf2f3733"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "1bn Little Red Books",
+            "bullet": "[3.1] Towering above Party committees stood the extraordinary ‘cult of Mao’, turning the Chairman into an infallible secular god."
+          },
+          {
+            "hint": "morning bows to portraits",
+            "bullet": "Defence Minister Lin Biao first spread the pocket Little Red Book across the army in 1964."
+          },
+          {
+            "hint": "badges",
+            "bullet": "Soon over one billion copies circulated across factories, classrooms, and weddings."
+          },
+          {
+            "hint": "East Is Red songs",
+            "bullet": "[3.2] During the Cultural Revolution, daily loyalty rituals gripped households nationwide."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "1bn Little Red Books, morning bows to portraits, badges & East Is Red songs"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Beneath public praise"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship.",
+        "prose_hash": "c230929ea6",
+        "prose_fp": "704f4ec4",
+        "question_hash": "99ebcbd008"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Criticism sessions",
+            "bullet": "[4.1] Beyond outward obedience, the CCP pursued systematic thought control inside every urban danwei work unit and rural brigade."
+          },
+          {
+            "hint": "secret dang’an dossiers",
+            "bullet": "Regular study sessions forced colleagues into endless criticism and self-criticism meetings."
+          },
+          {
+            "hint": "class labels",
+            "bullet": "Everyone had to confess hidden political doubts aloud before peers."
+          },
+          {
+            "hint": "neighbourhood watch",
+            "bullet": "[4.2] Beneath the surface, secret personal dossiers tracked family class labels and loyalty from youth onward."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Criticism sessions, secret dang’an dossiers, class labels & neighbourhood watch"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "For stubborn dissenters"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1950–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Systemic thought control used regular criticism meetings inside danwei units, secret dang’an dossiers, and snooping street committees to crush private doubt.",
+        "prose_hash": "0ec22140ec",
+        "prose_fp": "e6f10f1f",
+        "question_hash": "34d4617710"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "1954 Regulations",
+            "bullet": "[5.1] When persuasion and shaming failed, Beijing imposed the harsh ‘Reform Through Labour’ system across Mao’s China."
+          },
+          {
+            "hint": "1",
+            "bullet": "Formalised under 1954 regulations, this Laogai network built over a thousand forced-labour camps, mines, and barren farms from Manchuria across Qinghai and Xinjiang."
+          },
+          {
+            "hint": "000+ camps across Qinghai/Xinjiang",
+            "bullet": "[5.2] Millions of targeted \"rightists,\" landlords, clergy, and dissidents—estimated at ten million inmates at peak—laboured fourteen-hour days on starvation rations."
+          },
+          {
+            "hint": "14-hour toil",
+            "bullet": "Guards forced prisoners to write weekly confessions proving inner thought reform."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "1954 Regulations, 1,000+ camps across Qinghai/Xinjiang, 14-hour toil & confessions"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Inside Chinese households next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Public Security & Laogai Camps drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Under the 1954 regulations, over a thousand Reform Through Labour camps forced millions of political and class prisoners into harsh toil and weekly confessions.",
+        "prose_hash": "67c6d47028",
+        "prose_fp": "b2785db3",
+        "question_hash": "34e5001590"
+      }
+    ],
+    "lesson_14": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "\"Hold up half the sky\"",
+            "bullet": "[1.1] Before 1949, Confucian tradition subordinated women to fathers, husbands, and sons."
+          },
+          {
+            "hint": "banned foot binding/concubines",
+            "bullet": "Millions of girls endured painful foot binding and child betrothals."
+          },
+          {
+            "hint": "1950 free choice/divorce law",
+            "bullet": "Determined to smash patriarchy and mobilise half China’s workforce, Mao famously declared \"women hold up half the sky,\" launching legal changes in the status of women."
+          },
+          {
+            "hint": "\"Hold up half the sky\"",
+            "bullet": "[1.2] CCP squads banned foot binding, concubinage, and bride-buying."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "\"Hold up half the sky\", banned foot binding/concubines & 1950 free choice/divorce law"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "On the ground however"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "CCP Lawmakers & Women drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Ending foot binding and passing the 1950 Marriage Law abolished arranged marriages and concubinage while granting Chinese women equal divorce and property rights.",
+        "prose_hash": "cd09e74b96",
+        "prose_fp": "f091af03",
+        "question_hash": "f7b28f80ff"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "400k+ 1951 divorces in cities vs",
+            "bullet": "[2.1] Across cities, thousands of trapped wives seized the 1950 Marriage Law immediately."
+          },
+          {
+            "hint": "1953 slowdown",
+            "bullet": "Over four hundred thousand divorce petitions poured in during 1951 alone as women escaped violent husbands."
+          },
+          {
+            "hint": "400k+ 1951 divorces in cities vs",
+            "bullet": "Local All-China Women’s Federation activists held street hearings helping couples register free-choice marriages at state offices."
+          },
+          {
+            "hint": "1953 slowdown",
+            "bullet": "[2.2] Inside traditional villages, however, male peasant backlash and violence threatened rural farm stability."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "400k+ 1951 divorces in cities vs village elder backlash & 1953 slowdown"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Beyond marriage law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "While 400,000+ divorce petitions showed rapid urban liberation in 1951, fierce rural resistance from husbands and elders forced Beijing to slow campaigns by 1953.",
+        "prose_hash": "e647bb3335",
+        "prose_fp": "457464e7",
+        "question_hash": "6f368ab801"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Lost elders’ land grip",
+            "bullet": "[3.1] Far deeper upheaval reshaped changes in family life in towns and countryside once farming shifted through collectivisation and communes."
+          },
+          {
+            "hint": "1958 mess halls/nurseries",
+            "bullet": "Losing ancestral family plots stripped elders of financial hold over sons."
+          },
+          {
+            "hint": "Great Famine family strain",
+            "bullet": "Giant 1958 People’s Communes briefly dissolved private home kitchens into communal mess halls and nurseries."
+          },
+          {
+            "hint": "Lost elders’ land grip",
+            "bullet": "[3.2] Mao hoped communal dining would free peasant mothers for field labour."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Lost elders’ land grip, 1958 mess halls/nurseries & Great Famine family strain"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Inside industrial cities"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1953–1962, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Collectivisation undermined patriarchal land control while 1958 communes briefly moved cooking into mess halls and nurseries, straining families before famine.",
+        "prose_hash": "8554dd8a24",
+        "prose_fp": "ed3e527b",
+        "question_hash": "e3675573d1"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Danwei creches/flats",
+            "bullet": "[4.1] Inside towns, the urban danwei work unit replaced grandparents as family provider."
+          },
+          {
+            "hint": "female urban work 8% to 30%",
+            "bullet": "Factories supplied flats, childcare crèches, pensions, and ration coupons directly to wage earners."
+          },
+          {
+            "hint": "Iron Girls",
+            "bullet": "Women’s share of China’s urban workforce rose from under eight percent in 1949 to roughly thirty percent by 1976."
+          },
+          {
+            "hint": "parent denunciations",
+            "bullet": "[4.2] During the Cultural Revolution, propaganda glorified tough \"Iron Girls\" repairing high-voltage wires or farming steep Dazhai terraces alongside men."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Danwei creches/flats, female urban work 8% to 30%, Iron Girls & parent denunciations"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Weighing equality overall"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Danwei & Iron Girls drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Urban danwei units supplied creches and raised female employment past 30%, yet Cultural Revolution denunciations and sent-down youth strained town families.",
+        "prose_hash": "957b6af4d6",
+        "prose_fp": "17eda90e",
+        "question_hash": "9c88871dc0"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Legal/wage progress vs 8 vs 10",
+            "bullet": "[5.1] Measuring overall causes of changes in the status of women under Mao shows huge gains in law, literacy, and jobs alongside persistent male pay and power gaps."
+          },
+          {
+            "hint": "<13% CCP women",
+            "bullet": "Ending foot binding and child marriage let millions enter classrooms and state factories independently."
+          },
+          {
+            "hint": "domestic double burden",
+            "bullet": "[5.2] Nevertheless, true equality stayed unfinished beneath Mao’s slogans."
+          },
+          {
+            "hint": "Legal/wage progress vs 8 vs 10",
+            "bullet": "Rural communes still awarded women fewer daily work-points than men, paying eight versus ten."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Legal/wage progress vs 8 vs 10 rural work-points, <13% CCP women & domestic double burden"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across schools and clinics next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Although legal equality and female employment grew greatly, lower rural work-points, scarce Party power, and unpaid housework preserved gender gaps.",
+        "prose_hash": "128dc48185",
+        "prose_fp": "d1ecdf6a",
+        "question_hash": "a3e06bbb4f"
+      }
+    ],
+    "lesson_15": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "80% peasant illiteracy in 1949",
+            "bullet": "[1.1] In 1949, over eighty percent of Chinese peasants could not read their own names."
+          },
+          {
+            "hint": "factory needs",
+            "bullet": "Illiteracy crippled factory plans and prevented villagers from reading Party posters."
+          },
+          {
+            "hint": "political teaching",
+            "bullet": "Driven by economic modernisation and spreading ideological loyalty, key causes of changes in education required literate citizens across towns and villages."
+          },
+          {
+            "hint": "80% peasant illiteracy in 1949",
+            "bullet": "[1.2] Therefore, the CCP expanded free primary schooling, winter peasant night classes, and factory study rooms rapidly."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "80% peasant illiteracy in 1949, factory needs & political teaching"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Breaking the script barrier"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
+        "prose_hash": "b358e4fb03",
+        "prose_fp": "ba52df1d",
+        "question_hash": "d11c8b2398"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "500+ simplified characters",
+            "bullet": "[2.1] Memorising thousands of complex classical Chinese characters remained a huge barrier for busy farmers and factory shifts."
+          },
+          {
+            "hint": "standard Putonghua",
+            "bullet": "Therefore, linguist Zhou Youguang’s state committee drove rapid growth in literacy and Pinyin during 1956–58."
+          },
+          {
+            "hint": "1958 Pinyin Roman alphabet raising literacy",
+            "bullet": "Reformers simplified over five hundred common characters and standardised Putonghua Mandarin."
+          },
+          {
+            "hint": "500+ simplified characters",
+            "bullet": "[2.2] Formally adopted in 1958, Hanyu Pinyin translated Chinese speech into familiar Roman phonetic letters so beginners could sound out words immediately."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "500+ simplified characters, standard Putonghua & 1958 Pinyin Roman alphabet raising literacy 20% to 70%"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Then after 1966"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1955–1965, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Simplified characters and Zhou Youguang’s 1958 Hanyu Pinyin phonetic system removed memorisation barriers, driving literacy growth from roughly 20% to 70%.",
+        "prose_hash": "ada7553c55",
+        "prose_fp": "2cbc8180",
+        "question_hash": "946a00faae"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "June 1966 exam ban",
+            "bullet": "[3.1] Tragically, during the Cultural Revolution ideological zeal triggered the catastrophic collapse of education after 1966."
+          },
+          {
+            "hint": "closed schools",
+            "bullet": "Mao feared schools created proud \"bourgeois experts\" divorced from workers."
+          },
+          {
+            "hint": "teacher beatings",
+            "bullet": "In June 1966, Beijing cancelled university entrance exams, shut colleges nationwide, and let Red Guards attack teachers brutally."
+          },
+          {
+            "hint": "class-based entry",
+            "bullet": "[3.2] When campuses reopened partly after 1970, entry depended on peasant family labels and political recommendations rather than grades."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "June 1966 exam ban, closed schools, teacher beatings, class-based entry & Lost Generation"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Alongside schools in health"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Mao, Red Guards & Universities drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists.",
+        "prose_hash": "11f41963b8",
+        "prose_fp": "9971654e",
+        "question_hash": "9a65ed7e4a"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "35-year 1949 life expectancy",
+            "bullet": "[4.1] In 1949, deadly cholera, tuberculosis, and water parasites kept average Chinese life expectancy near thirty-five years."
+          },
+          {
+            "hint": "hygiene drives",
+            "bullet": "Urgent causes of changes in health provision pushed Beijing to launch Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches alongside mass smallpox vaccinations."
+          },
+          {
+            "hint": "urban bias anger",
+            "bullet": "[4.2] Angry that city hospitals neglected villages, Mao mocked the \"Ministry of Urban Gentlemen\" in 1965."
+          },
+          {
+            "hint": "3–6mth peasant medics",
+            "bullet": "Rural brigades soon trained young farmers as barefoot doctors for three to six months."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "35-year 1949 life expectancy, hygiene drives, urban bias anger & 3–6mth peasant medics"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Judging health results"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Facing rampant infectious disease and urban hospital bias, Mao launched hygiene campaigns and trained over a million barefoot doctors to reach neglected rural communes.",
+        "prose_hash": "77740fd595",
+        "prose_fp": "3f4c9fd9",
+        "question_hash": "74ad1f6af1"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Life expectancy 35 to 65",
+            "bullet": "[5.1] Weighing successes and failures of healthcare reform under Mao reveals huge low-cost public health gains."
+          },
+          {
+            "hint": "halved infant deaths vs famine silence",
+            "bullet": "Mass vaccination, clean wells, snail-fever eradication, and rural clinics transformed life expectancy."
+          },
+          {
+            "hint": "purged surgeons",
+            "bullet": "Average lifespans rose from 35 years in 1949 to nearly 65 by 1976 while infant deaths halved."
+          },
+          {
+            "hint": "basic cap",
+            "bullet": "[5.2] Yet glaring failures scarred Mao’s system too."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Life expectancy 35 to 65 & halved infant deaths vs famine silence, purged surgeons & basic cap"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning to arts and faith next"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1949–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Healthcare reforms doubled life expectancy towards 65 and cut infant deaths, yet failed during the censored Great Famine and damaged specialist surgery after 1966.",
+        "prose_hash": "6772dcd7ec",
+        "prose_fp": "d2bea46b",
+        "question_hash": "5e1bcd495f"
+      }
+    ],
+    "lesson_16": [
+      {
+        "stage": 1,
+        "passage": [
+          {
+            "hint": "Saw operas/clan halls as landlord tools",
+            "bullet": "[1.1] From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient."
+          },
+          {
+            "hint": "banned old drama",
+            "bullet": "Mao’s regime therefore drove intense causes of attacks on traditional culture in Chinese towns and countryside."
+          },
+          {
+            "hint": "smashed scrolls/shrines",
+            "bullet": "Traditional Peking operas of emperors alongside rural clan genealogies faced sweeping bans."
+          },
+          {
+            "hint": "Saw operas/clan halls as landlord tools",
+            "bullet": "[1.2] During the 1966 Four Olds frenzy, Red Guards smashed stone shrines, burnt classical scrolls, and raided homes for porcelain."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Saw operas/clan halls as landlord tools, banned old drama & smashed scrolls/shrines"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Replacing old art with"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1949–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
+        "prose_hash": "b04f542bbe",
+        "prose_fp": "d23c93b2",
+        "question_hash": "f54266090f"
+      },
+      {
+        "stage": 2,
+        "passage": [
+          {
+            "hint": "Banned Mozart/Shakespeare/old plays",
+            "bullet": "[2.1] Vacuuming away old drama created space for the imposition of revolutionary art and culture spearheaded by Jiang Qing."
+          },
+          {
+            "hint": "broadcast only Eight Model Operas/Ballets",
+            "bullet": "Convinced art must serve solely workers, peasants, and soldiers, Mao’s wife acted swiftly."
+          },
+          {
+            "hint": "Banned Mozart/Shakespeare/old plays",
+            "bullet": "After 1966, Jiang banned Shakespeare, Mozart, traditional love stories, and delicate landscape painting nationwide."
+          },
+          {
+            "hint": "broadcast only Eight Model Operas/Ballets",
+            "bullet": "[2.2] In their place, Jiang Qing tightly directed just Eight Model Operas and Ballets."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Banned Mozart/Shakespeare/old plays & broadcast only Eight Model Operas/Ballets"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Turning onto organised religion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Jiang Qing drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Jiang Qing imposed revolutionary art and culture by banning classical Chinese and Western works, leaving only Eight Model Operas like The Red Detachment of Women.",
+        "prose_hash": "c274f27252",
+        "prose_fp": "8aa79afd",
+        "question_hash": "8253de6244"
+      },
+      {
+        "stage": 3,
+        "passage": [
+          {
+            "hint": "Viewed as Western imperialism in Korean War",
+            "bullet": "[3.1] Deep political suspicion drove sweeping causes of attacks on Christianity alongside all organised religion after 1949."
+          },
+          {
+            "hint": "expelled missionaries",
+            "bullet": "Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950 Korean War began, Beijing acted fast."
+          },
+          {
+            "hint": "Patriotic Church",
+            "bullet": "The CCP expelled foreign missionaries, closed church schools, and seized mission property."
+          },
+          {
+            "hint": "burnt Bibles",
+            "bullet": "[3.2] Chinese Christians faced pressure to join state-run \"Three-Self Patriotic\" committees severing Vatican links, while defiant priests faced Laogai prisons."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Viewed as Western imperialism in Korean War, expelled missionaries, Patriotic Church & burnt Bibles"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Targeting Chinese traditions too"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EVIDENCE CHECK",
+            "stem": "Specific proof from this stage shows __________ reaching __________."
+          },
+          {
+            "badge": "CONTRASTING VIEW",
+            "stem": "Unlike stated promises of __________, state actions enforced __________."
+          },
+          {
+            "badge": "NEXT LINK",
+            "stem": "As a result, pressure pushed China directly toward __________."
+          }
+        ],
+        "watch_out": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
+        "prose_hash": "3883e6ea1d",
+        "prose_fp": "a0aaa439",
+        "question_hash": "b39ac80fb6"
+      },
+      {
+        "stage": 4,
+        "passage": [
+          {
+            "hint": "Confucian hierarchy hated",
+            "bullet": "[4.1] Native beliefs fared no better under relentless CCP attacks on Confucianism, Buddhism, and ancestor worship."
+          },
+          {
+            "hint": "monastery land/Tibet 1959 crushed",
+            "bullet": "Marxists condemned Confucianism for preaching obedience to elders and social hierarchy against class struggle."
+          },
+          {
+            "hint": "wooden ancestor tablets banned",
+            "bullet": "This culminated in 1966 Red Guard vandalism of Qufu’s Temple of Confucius and Mao’s 1973–74 anti-Confucius drive."
+          },
+          {
+            "hint": "Confucian hierarchy hated",
+            "bullet": "[4.2] Meanwhile, Beijing accused Buddhism and Daoism of feudal superstition, seizing monastery lands in Land Reform and crushing Tibetan monasteries after the 1959 uprising."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Confucian hierarchy hated, monastery land/Tibet 1959 crushed & wooden ancestor tablets banned"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Across western borderlands too"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CAUSAL TRIGGER",
+            "stem": "During 1949–1976, __________ triggered __________."
+          },
+          {
+            "badge": "CORE MECHANISM",
+            "stem": "Party leaders enforced __________ rather than __________."
+          },
+          {
+            "badge": "HISTORICAL SIGNIFICANCE",
+            "stem": "Ultimately, __________ reshaped China because __________."
+          }
+        ],
+        "watch_out": "Beijing attacked Confucianism for preaching hierarchy, Buddhism for superstition and Tibetan defiance, and ancestor worship for tying families to feudal clans.",
+        "prose_hash": "9a2020b07f",
+        "prose_fp": "8e5c5415",
+        "question_hash": "cd0294ebbb"
+      },
+      {
+        "stage": 5,
+        "passage": [
+          {
+            "hint": "Fear of Xinjiang border separatism",
+            "bullet": "[5.1] Strategic border politics shaped causes of attacks on Islam across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims."
+          },
+          {
+            "hint": "closed mosques/1966 pork humiliation",
+            "bullet": "Initially cautious to stabilise western frontier control before later crackdowns, Beijing later feared Islamic devotion hindered Party integration."
+          },
+          {
+            "hint": "hidden survival",
+            "bullet": "Red Guards escalated repression fiercely after 1966."
+          },
+          {
+            "hint": "Fear of Xinjiang border separatism",
+            "bullet": "[5.2] Militants attacked mosques by shutting doors, burning Qurans, and forcing pork farming in some districts."
+          }
+        ],
+        "context": [
+          {
+            "hint": "Period Context",
+            "bullet": "Fear of Xinjiang border separatism, closed mosques/1966 pork humiliation & hidden survival"
+          },
+          {
+            "hint": "Causal Bridge",
+            "bullet": "Completing 1945–76 Paper 3"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY ACTOR MOVE",
+            "stem": "Uyghur/Hui Muslims & Believers drove events forward by __________."
+          },
+          {
+            "badge": "PRESSURE POINT",
+            "stem": "Ordinary citizens experienced hardship when __________ threatened __________."
+          },
+          {
+            "badge": "CONSEQUENCE",
+            "stem": "As this stage closed, __________ left society __________."
+          }
+        ],
+        "watch_out": "Fear of frontier separatism drove attacks closing Islamic mosques and desecrating Qurans after 1966, though hidden worship and family memory survived until 1976.",
+        "prose_hash": "875e56c473",
+        "prose_fp": "ce0053c3",
+        "question_hash": "e10767af0a"
+      }
+    ]
+  }
+}

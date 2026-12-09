@@ -639,6 +639,14 @@ export const ERA_PRIORITY_CALLSIGNS = {
     "The Gdansk Shipyard Delegate",
     "The Velvet Revolution Chronicler"
   ],
+  "maos_china": [
+    "The Long March Chronicler",
+    "The Tiananmen Envoy",
+    "The Five-Year Engineer",
+    "The Barefoot Medic",
+    "The Shanghai Envoy",
+    "The Yan'an Archivist"
+  ],
   "russia_soviet_union": [
     "The Berlin Airlift",
     "The Iron Curtain",

@@ -229,6 +229,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'gcse',
     board: 'Edexcel',
   },
+  maos_china: {
+    paperPrefix: 'Paper 3',
+    title: 'Mao’s China (1945–1976)',
+    shortTitle: 'Mao’s China',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
   weimar_nazi_germany: {
     paperPrefix: 'Paper 3',
     title: 'Weimar & Nazi Germany (1918–1939)',

@@ -71,6 +71,7 @@ const ALL_SECONDARY_UNITS = [
   'usa',
   'weimar_nazi_germany',
   'russia_soviet_union',
+  'maos_china',
 ];
 
 const UNIT_META = {
@@ -445,6 +446,22 @@ const UNIT_META = {
       'Structures all sixteen canonical enquiries across 1917–41 from the February and October Revolutions, Constituent Assembly dissolution, Civil War, War Communism, and NEP through Stalin’s power struggle, Kirov’s murder, Great Purges and Show Trials, Five-Year Plans, collectivisation, the 1932–33 Ukrainian famine, women’s roles, and ethnic borderland persecutions.',
     safeguardingDefault:
       'Specification Boundary & Pastoral Dignity Note: Anchor all Paper 3 content strictly within 1917–41 (zero post-1941 Eastern Front WWII battles or Cold War). Treat the Civil War, Red Terror, Ukrainian Famine (Holodomor), Great Terror, Gulags, and 1937 Korean/ethnic deportations with solemn historical dignity and zero roleplay.',
+  },
+  maos_china: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 3 Modern Depth Option 32 (1HI0/32)',
+    accent: '#dc2626',
+    accentDark: '#991b1b',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fca5a5',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 3 Option 32: Mao’s China, 1945–76 (KT1 Establishing Communist Rule 1945–57; KT2 Agriculture & Industry 1949–65; KT3 Cultural Revolution & Aftermath 1966–76; KT4 Social & Cultural Changes 1949–76).',
+    disciplinaryThreads:
+      'Paper 3 Modern Depth Tariffs: Q1 Source Inference (4m), Q2 Explain Why (12m), Q3(a) Source Utility (8m), Q3(b)/(c) Interpretations Difference & Why (4m + 4m), and Q3(d) Interpretations Evaluation (16m + 4m SPaG).',
+    summaryFallback:
+      'Structures all sixteen canonical enquiries across 1945–76 from the Civil War and 1949 PRC proclamation, Korean War, Hundred Flowers, and Anti-Rightist repression through Land Reform, First Five-Year Plan, Great Leap Forward communes and famine, Cultural Revolution Red Terror, youth rustication, and changes to women, education, healthcare, and faith.',
+    safeguardingDefault:
+      'Specification Boundary & Pastoral Dignity Note: Anchor all Paper 3 content strictly within 1945–76 (zero post-1978 Deng market reforms or 1989 Tiananmen protests). Approach struggle sessions, the Great Famine, Tibet persecution, and political executions with solemn historical dignity and zero roleplay.',
   },
 };
 

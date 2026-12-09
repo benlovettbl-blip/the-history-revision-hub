@@ -1,0 +1,3090 @@
+{
+  "unit_id": "maos_china",
+  "unit_title": "Mao's China, 1945–76",
+  "key_stage": "GCSE (Key Stage 4)",
+  "exam_board": "Pearson Edexcel GCSE (9–1) History Paper 3 Option 32 (1HI0/32)",
+  "legal_notice": "Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent educational resource authored by The History Revision Hub — not endorsed by Pearson. 100% cleared for commercial multi-school licensing.",
+  "total_lessons": 16,
+  "total_sources": 103,
+  "sources": [
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Unit Cover",
+      "artifact_title": "Mao Zedong Proclaiming the People's Republic of China (1 October 1949)",
+      "date": "1949-10-01",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Mao proclaiming establishment of PRC.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_proclaiming_establishment_of_PRC.jpg",
+      "asset_path": "/images/maos_china/cover_unit_maos_china.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Mao Zedong, Chairman of the Chinese Communist Party",
+      "date": "2014-04-08 10:33:45",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Mao Zedong 1950.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950.jpg",
+      "asset_path": "/images/maos_china/ki_mao_zedong.jpg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "source_id": "Plate 6.1",
+      "artifact_title": "Mao Zedong and Joseph Stalin in Moscow (December 1949)",
+      "date": "1949-12-21",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Mao, Bulganin, Stalin, Ulbricht Tsedenbal.jpeg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao,_Bulganin,_Stalin,_Ulbricht_Tsedenbal.jpeg",
+      "asset_path": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Plate 12.3",
+      "artifact_title": "US President Richard Nixon Meeting Chairman Mao Zedong in Beijing (February 1972)",
+      "date": "Taken on 21 February 1972",
+      "creator": "Series: Nixon White House Photographs, 1/20/1969 - 8/9/1974\n\nCollection: White House Photo Office Collection (Nixon Administration), 1/20/19",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:President Richard Nixon and Mao Zedong.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg",
+      "asset_path": "/images/maos_china/l12_b3_nixon_mao_1972.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Key Topic Workbook Covers",
+      "source_id": "Workbook KT1",
+      "artifact_title": "People’s Liberation Army entering Beijing through the West Gate (1949)",
+      "date": "1949",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1965-02 1949年 解放军进入北京西门.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1965-02_1949%E5%B9%B4_%E8%A7%A3%E6%94%BE%E5%86%9B%E8%BF%9B%E5%85%A5%E5%8C%97%E4%BA%AC%E8%A5%BF%E9%97%A8.jpg",
+      "asset_path": "/images/maos_china/cover_kt1_civil_war.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Key Topic Workbook Covers",
+      "source_id": "Workbook KT2",
+      "artifact_title": "Great Leap Forward backyard furnaces (1958)",
+      "date": "1958",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Backyard furnace2.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Backyard_furnace2.jpg",
+      "asset_path": "/images/maos_china/cover_kt2_economy_glf.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Key Topic Workbook Covers",
+      "source_id": "Workbook KT3",
+      "artifact_title": "Mao and Lin Biao inspecting Red Guards (1966)",
+      "date": "1967-02-28",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-02 1966年11月10日 毛泽东 林彪视察红卫兵.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-02_1966%E5%B9%B411%E6%9C%8810%E6%97%A5_%E6%AF%9B%E6%B3%BD%E4%B8%9C_%E6%9E%97%E5%BD%AA%E8%A7%86%E5%AF%9F%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "asset_path": "/images/maos_china/cover_kt3_cultural_rev.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Key Topic Workbook Covers",
+      "source_id": "Workbook KT4",
+      "artifact_title": "Rural mobile medical team in western Hunan (1966)",
+      "date": "1966-01-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-01 1966年湖南省巡逻医疗队在湘西农村.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-01_1966%E5%B9%B4%E6%B9%96%E5%8D%97%E7%9C%81%E5%B7%A1%E9%80%BB%E5%8C%BB%E7%96%97%E9%98%9F%E5%9C%A8%E6%B9%98%E8%A5%BF%E5%86%9C%E6%9D%91.jpg",
+      "asset_path": "/images/maos_china/cover_kt4_life_society.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Chiang Kai-shek portrait",
+      "date": "circa October 1943date QS:P,+1943-10-00T00:00:00Z/10,P1480,Q5727902",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chiang Kai-shek（蔣中正）.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg",
+      "asset_path": "/images/maos_china/ki_chiang_kai_shek.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Zhou Enlai portrait (1972)",
+      "date": "21 February 1972date QS:P571,+1972-02-21T00:00:00Z/11",
+      "creator": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974; General Services Administration. National Archives and Records Service. ",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Zhou Enlai 1972.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhou_Enlai_1972.jpg",
+      "asset_path": "/images/maos_china/ki_zhou_enlai.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Liu Shaoqi portrait (1950)",
+      "date": "1950",
+      "creator": "新华社",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Liu Shaoqi in 1950.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Shaoqi_in_1950.jpg",
+      "asset_path": "/images/maos_china/ki_liu_shaoqi.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Deng Xiaoping (1952)",
+      "date": "1952",
+      "creator": "侯波",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1952Chenyundengxiaoping.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1952Chenyundengxiaoping.jpg",
+      "asset_path": "/images/maos_china/ki_deng_xiaoping.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Marshal Peng Dehuai",
+      "date": "1955",
+      "creator": "​《新华社》记者 郑景康",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:General Peng Dehuai (cropped).jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:General_Peng_Dehuai_(cropped).jpg",
+      "asset_path": "/images/maos_china/ki_peng_dehuai.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Marshal Lin Biao",
+      "date": "1960sdate QS:P,+1960-00-00T00:00:00Z/8",
+      "creator": "unknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Linbiao4.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Linbiao4.jpg",
+      "asset_path": "/images/maos_china/ki_lin_biao.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Jiang Qing and Lin Biao on Tiananmen",
+      "date": "1966",
+      "creator": "unknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:年北京天安门，林彪与江青.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B4%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8%EF%BC%8C%E6%9E%97%E5%BD%AA%E4%B8%8E%E6%B1%9F%E9%9D%92.jpg",
+      "asset_path": "/images/maos_china/ki_jiang_qing.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Portrait of Soong Ching-ling (Vice-Chair of the PRC)",
+      "date": "1937",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Soong Ching-ling 1937.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling_1937.jpg",
+      "asset_path": "/images/maos_china/ki_soong_ching_ling.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Writer Ding Ling",
+      "date": "Unknown date",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Ding Ling.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ding_Ling.jpg",
+      "asset_path": "/images/maos_china/ki_ding_ling.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Textile worker Hao Jianxiu at 1954 NPC",
+      "date": "1963-06-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1963-05 1954年 郝建秀在一届人大第一次会议.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1963-05_1954%E5%B9%B4_%E9%83%9D%E5%BB%BA%E7%A7%80%E5%9C%A8%E4%B8%80%E5%B1%8A%E4%BA%BA%E5%A4%A7%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BC%9A%E8%AE%AE.jpg",
+      "asset_path": "/images/maos_china/ki_hao_jianxiu.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Peking University student writer Lin Zhao",
+      "date": "2009-03-12 08:02:58",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:LIN Zhao.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:LIN_Zhao.jpg",
+      "asset_path": "/images/maos_china/ki_lin_zhao.jpg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Unit Cover & Dossiers",
+      "source_id": "Key Individual",
+      "artifact_title": "Historian and Beijing vice-mayor Wu Han",
+      "date": "1949",
+      "creator": "政協秘書處",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:吳晗.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E6%99%97.jpg",
+      "asset_path": "/images/maos_china/ki_wu_han.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "KT 1.1: The Civil War, 1945–49",
+      "source_id": "Banner 1",
+      "artifact_title": "PLA enters Nanjing Presidential Palace (1949)",
+      "date": "Taken in April 1949",
+      "creator": "邹健东 (Zou Jiandong)",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:People's Liberation Army occupied the presidential palace 1949.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:People%27s_Liberation_Army_occupied_the_presidential_palace_1949.jpg",
+      "asset_path": "/images/maos_china/l01_banner_civil_war_nanjing.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "KT 1.1: The Civil War, 1945–49",
+      "source_id": "Plate 1.1",
+      "artifact_title": "Mao Zedong at Yan’an during 1945 talks",
+      "date": "2008-12-18",
+      "creator": "Historical record of political consultation conference",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Hurley and Mao.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hurley_and_Mao.jpg",
+      "asset_path": "/images/maos_china/l01_b1_yanan_mao_1945.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "KT 1.1: The Civil War, 1945–49",
+      "source_id": "Plate 1.3",
+      "artifact_title": "Huaihai Campaign battle scene (1948)",
+      "date": "2023-04-03 06:07:08",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:PLAHuaihai.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:PLAHuaihai.jpg",
+      "asset_path": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "KT 1.1: The Civil War, 1945–49",
+      "source_id": "Source A",
+      "artifact_title": "PLA troops entering Nanjing Road, Shanghai (1949)",
+      "date": "Taken on 25 May 1949",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:PLA Troops entered to Nanjing Road, Shanghai.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:PLA_Troops_entered_to_Nanjing_Road,_Shanghai.jpg",
+      "asset_path": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "KT 1.1: The Civil War, 1945–49",
+      "source_id": "Source C",
+      "artifact_title": "CCP/PLA 1948 Civil War archival document",
+      "date": "2017-08-16 13:18:54",
+      "creator": "Huanokinhejo",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:惩处战争罪犯命令.jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%83%A9%E5%A4%84%E6%88%98%E4%BA%89%E7%BD%AA%E7%8A%AF%E5%91%BD%E4%BB%A4.jpg",
+      "asset_path": "/images/maos_china/l01_s3_kmt_war_crime_order_1948.jpg"
+    },
+    {
+      "lesson_num": 2,
+      "lesson_title": "KT 1.2: Communist Rule, 1949–54",
+      "source_id": "Banner 2",
+      "artifact_title": "1st CPPCC founding meeting, Beijing (Sept 1949)",
+      "date": "1949-09-21",
+      "creator": "Photo provided by Cheng Weidong",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chinese People's Political Consultative Conference (CPPCC) September 21,1949.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_People%27s_Political_Consultative_Conference_(CPPCC)_September_21,1949.jpg",
+      "asset_path": "/images/maos_china/l02_banner_cppcc_1949.jpg"
+    },
+    {
+      "lesson_num": 2,
+      "lesson_title": "KT 1.2: Communist Rule, 1949–54",
+      "source_id": "Plate 2.1",
+      "artifact_title": "Mao and Zhu De arriving in Beiping (1949)",
+      "date": "1949-03-25",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:毛泽东朱德到达北平.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%9C%B1%E5%BE%B7%E5%88%B0%E8%BE%BE%E5%8C%97%E5%B9%B3.jpg",
+      "asset_path": "/images/maos_china/l02_b1_mao_zhu_de_beiping_1949.jpg"
+    },
+    {
+      "lesson_num": 2,
+      "lesson_title": "KT 1.2: Communist Rule, 1949–54",
+      "source_id": "Plate 2.3",
+      "artifact_title": "Ethnic minority & non-CCP delegates at 1949 CPPCC",
+      "date": "1949",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Saifuddin Azizi and other two delegates of the First Plenary Session of the Chinese People's Political Consultative Conference.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saifuddin_Azizi_and_other_two_delegates_of_the_First_Plenary_Session_of_the_Chinese_People%27s_Political_Consultative_Conference.jpg",
+      "asset_path": "/images/maos_china/l02_b3_cppcc_delegates_1949.jpg"
+    },
+    {
+      "lesson_num": 2,
+      "lesson_title": "KT 1.2: Communist Rule, 1949–54",
+      "source_id": "Source A",
+      "artifact_title": "1954 PRC Constitution drafting committee meeting",
+      "date": "1954-05",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:宪法草案座谈会第八组合影.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%AA%E6%B3%95%E8%8D%89%E6%A1%88%E5%BA%A7%E8%B0%88%E4%BC%9A%E7%AC%AC%E5%85%AB%E7%BB%84%E5%90%88%E5%BD%B1.jpg",
+      "asset_path": "/images/maos_china/l02_s1_constitution_1954_draft.jpg"
+    },
+    {
+      "lesson_num": 2,
+      "lesson_title": "KT 1.2: Communist Rule, 1949–54",
+      "source_id": "Source C",
+      "artifact_title": "1 October 1949 Tiananmen military review",
+      "date": "2017-08-09 10:14:27",
+      "creator": "寺人孟子",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:一九四九年十月一日人民政府成立朱總司令在北京天安門前閱兵.jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E4%B9%9D%E5%9B%9B%E4%B9%9D%E5%B9%B4%E5%8D%81%E6%9C%88%E4%B8%80%E6%97%A5%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%88%90%E7%AB%8B%E6%9C%B1%E7%B8%BD%E5%8F%B8%E4%BB%A4%E5%9C%A8%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%96%80%E5%89%8D%E9%96%B1%E5%85%B5.jpg",
+      "asset_path": "/images/maos_china/l02_s3_tiananmen_parade_1949.jpg"
+    },
+    {
+      "lesson_num": 3,
+      "lesson_title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "source_id": "Banner 3",
+      "artifact_title": "Baoding mass trial of Liu Qingshan & Zhang Zishan (1952)",
+      "date": "Taken on 10 February 1952",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1952-03 1952年2月10日刘青山张子善在保定人民体育场公审.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1952-03_1952%E5%B9%B42%E6%9C%8810%E6%97%A5%E5%88%98%E9%9D%92%E5%B1%B1%E5%BC%A0%E5%AD%90%E5%96%84%E5%9C%A8%E4%BF%9D%E5%AE%9A%E4%BA%BA%E6%B0%91%E4%BD%93%E8%82%B2%E5%9C%BA%E5%85%AC%E5%AE%A1.png",
+      "asset_path": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg"
+    },
+    {
+      "lesson_num": 3,
+      "lesson_title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "source_id": "Plate 3.1",
+      "artifact_title": "Shanghai Military Control Commission decree (1949)",
+      "date": "2017-08-16 14:18:37",
+      "creator": "Cangminzho",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:中国人民解放军上海市军事管制委员会命令3601.jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%86%9B%E4%BA%8B%E7%AE%A1%E5%88%B6%E5%A7%94%E5%91%98%E4%BC%9A%E5%91%BD%E4%BB%A43601.jpg",
+      "asset_path": "/images/maos_china/l03_b1_shanghai_pla_decree_1949.jpg"
+    },
+    {
+      "lesson_num": 3,
+      "lesson_title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "source_id": "Plate 3.4",
+      "artifact_title": "Shanghai shop clerks’ Five-Antis mobilisation meeting (1952)",
+      "date": "1952-03",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1952-03 1952年 上海市店员五反运动代表会议.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1952-03_1952%E5%B9%B4_%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BA%97%E5%91%98%E4%BA%94%E5%8F%8D%E8%BF%90%E5%8A%A8%E4%BB%A3%E8%A1%A8%E4%BC%9A%E8%AE%AE.png",
+      "asset_path": "/images/maos_china/l03_b4_five_antis_shanghai_1952.jpg"
+    },
+    {
+      "lesson_num": 3,
+      "lesson_title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "source_id": "Source A",
+      "artifact_title": "1951 Campaign to Suppress Counterrevolutionaries execution report",
+      "date": "1951-09",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:195109 1951年炮击天安门案主犯于8月17日执行枪决.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:195109_1951%E5%B9%B4%E7%82%AE%E5%87%BB%E5%A4%A9%E5%AE%89%E9%97%A8%E6%A1%88%E4%B8%BB%E7%8A%AF%E4%BA%8E8%E6%9C%8817%E6%97%A5%E6%89%A7%E8%A1%8C%E6%9E%AA%E5%86%B3.png",
+      "asset_path": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg"
+    },
+    {
+      "lesson_num": 3,
+      "lesson_title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "source_id": "Source D",
+      "artifact_title": "Shanghai Daxin Machine Works under state supervision (1952)",
+      "date": "1952-04",
+      "creator": "人民画报",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1952-04 1952年上海大鑫机器厂.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1952-04_1952%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%A4%A7%E9%91%AB%E6%9C%BA%E5%99%A8%E5%8E%82.png",
+      "asset_path": "/images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg"
+    },
+    {
+      "lesson_num": 4,
+      "lesson_title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "source_id": "Banner 4",
+      "artifact_title": "Mao Zedong addressing intellectuals and cadres (1950s)",
+      "date": "circa 1950date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902",
+      "creator": "The People's Republic of China Printing Office",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Mao Zedong in front of crowd.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_in_front_of_crowd.jpg",
+      "asset_path": "/images/maos_china/l04_banner_mao_speaking_1957.jpg"
+    },
+    {
+      "lesson_num": 4,
+      "lesson_title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "source_id": "Plate 4.2",
+      "artifact_title": "Chinese university lecture and student assembly (1950s)",
+      "date": "1950",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1950-10 中国人民大学开学.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1950-10_%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6%E5%BC%80%E5%AD%A6.png",
+      "asset_path": "/images/maos_china/l04_b2_peking_university_debate.jpg"
+    },
+    {
+      "lesson_num": 4,
+      "lesson_title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "source_id": "Plate 4.4",
+      "artifact_title": "Anti-Rightist Campaign personal dossier file (1957)",
+      "date": "2018-06-25",
+      "creator": "陈少举",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:China Cultural Revolution Anti-Rightist Campaign Rehabilitate file.png",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Cultural_Revolution_Anti-Rightist_Campaign_Rehabilitate_file.png",
+      "asset_path": "/images/maos_china/l04_b4_anti_rightist_rehab_file.jpg"
+    },
+    {
+      "lesson_num": 4,
+      "lesson_title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "source_id": "Source A",
+      "artifact_title": "Official Anti-Rightist case archive sheet",
+      "date": "2018-06-25",
+      "creator": "陈少举",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:China Cultural Revolution Anti-Rightist Campaign Rehabilitate file 2.png",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Cultural_Revolution_Anti-Rightist_Campaign_Rehabilitate_file_2.png",
+      "asset_path": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg"
+    },
+    {
+      "lesson_num": 4,
+      "lesson_title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "source_id": "Source D",
+      "artifact_title": "Shanghai Library reading room and intellectuals (1953)",
+      "date": "1953-01-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1953-01 1953年上海图书馆.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1953-01_1953%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%9B%BE%E4%B9%A6%E9%A6%86.png",
+      "asset_path": "/images/maos_china/l04_s4_dazibao_wall_criticism.jpg"
+    },
+    {
+      "lesson_num": 5,
+      "lesson_title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "source_id": "Banner 5",
+      "artifact_title": "Peasant reading the 1950 Agrarian Reform Law",
+      "date": "1950",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:A man reads the Land Reform Law of PRC.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_man_reads_the_Land_Reform_Law_of_PRC.jpg",
+      "asset_path": "/images/maos_china/l05_banner_land_reform_law_1950.jpg"
+    },
+    {
+      "lesson_num": 5,
+      "lesson_title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "source_id": "Source A",
+      "artifact_title": "NARA archival image of 1950s land reform",
+      "date": "Taken on 23 July 1952",
+      "creator": "Unknown authorUnknown author or not provided",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Real Story of Red China Land Reform - NARA - 5730064.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Real_Story_of_Red_China_Land_Reform_-_NARA_-_5730064.jpg",
+      "asset_path": "/images/maos_china/l05_b1_land_reform_trial_nara.jpg"
+    },
+    {
+      "lesson_num": 5,
+      "lesson_title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "source_id": "Plate 5.2",
+      "artifact_title": "Li Shunda agricultural mutual-aid model team (1951)",
+      "date": "1951-05",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:195105 1951年李顺达.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:195105_1951%E5%B9%B4%E6%9D%8E%E9%A1%BA%E8%BE%BE.png",
+      "asset_path": "/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg"
+    },
+    {
+      "lesson_num": 5,
+      "lesson_title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "source_id": "Source C",
+      "artifact_title": "Rural struggle meeting during early 1950s land reform (NARA)",
+      "date": "Taken on 23 July 1952",
+      "creator": "Unknown authorUnknown author or not provided",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Prior to execution in China in the early 1950s, from- Real Story of Red China Land Reform - NARA - 5730064 (cropped).jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prior_to_execution_in_China_in_the_early_1950s,_from-_Real_Story_of_Red_China_Land_Reform_-_NARA_-_5730064_(cropped).jpg",
+      "asset_path": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg"
+    },
+    {
+      "lesson_num": 5,
+      "lesson_title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "source_id": "Plate 5.4",
+      "artifact_title": "Wang Guofan rural agricultural cooperative leader",
+      "date": "1962",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1963-01 1963年 建明人民公社王国藩.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1963-01_1963%E5%B9%B4_%E5%BB%BA%E6%98%8E%E4%BA%BA%E6%B0%91%E5%85%AC%E7%A4%BE%E7%8E%8B%E5%9B%BD%E8%97%A9.jpg",
+      "asset_path": "/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "source_id": "Banner 6",
+      "artifact_title": "Anshan Iron and Steel Works blast furnaces (1952–53)",
+      "date": "1953-01-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1953-01 1952年鞍山钢铁.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1953-01_1952%E5%B9%B4%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81.png",
+      "asset_path": "/images/maos_china/l06_banner_anshan_steel_1953.jpg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "source_id": "Plate 6.3",
+      "artifact_title": "Wuhan Yangtze River Bridge opening (1957)",
+      "date": "1957-10-14",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Teng Daiyuan on the Wuhan Yangtze River Bridge.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teng_Daiyuan_on_the_Wuhan_Yangtze_River_Bridge.jpg",
+      "asset_path": "/images/maos_china/l06_b3_wuhan_yangtze_bridge_1957.jpg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "source_id": "Source A",
+      "artifact_title": "Anshan engineers inspecting iron ore (1953)",
+      "date": "1953-01-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1953-01 1952年鞍山钢铁工程师关子祥与罗耀星检查铁矿石.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1953-01_1952%E5%B9%B4%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%85%B3%E5%AD%90%E7%A5%A5%E4%B8%8E%E7%BD%97%E8%80%80%E6%98%9F%E6%A3%80%E6%9F%A5%E9%93%81%E7%9F%BF%E7%9F%B3.png",
+      "asset_path": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "source_id": "Source C",
+      "artifact_title": "Lanzhou Oil Refinery construction site (1957)",
+      "date": "1957-10-01",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:兰州炼油厂工地（1957年）.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E5%B7%A5%E5%9C%B0%EF%BC%881957%E5%B9%B4%EF%BC%89.jpg",
+      "asset_path": "/images/maos_china/l06_s3_lanzhou_refinery_1957.jpg"
+    },
+    {
+      "lesson_num": 7,
+      "lesson_title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "source_id": "Banner 7",
+      "artifact_title": "People’s Commune collective dining hall (1958)",
+      "date": "1958",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:People's commune canteen.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen.jpg",
+      "asset_path": "/images/maos_china/l07_banner_commune_canteen_1958.jpg"
+    },
+    {
+      "lesson_num": 7,
+      "lesson_title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "source_id": "Plate 7.2",
+      "artifact_title": "Rural clay backyard blast furnaces (1958)",
+      "date": "1958-mid 10",
+      "creator": "张青云",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Soil blast furnaces.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_blast_furnaces.jpg",
+      "asset_path": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg"
+    },
+    {
+      "lesson_num": 7,
+      "lesson_title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "source_id": "Plate 7.4",
+      "artifact_title": "Lushan Conference assembly hall, Jiangxi (1959)",
+      "date": "2010-10",
+      "creator": "Gisling",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:庐山会议旧址.JPG",
+      "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E4%BC%9A%E8%AE%AE%E6%97%A7%E5%9D%80.JPG",
+      "asset_path": "/images/maos_china/l07_b4_lushan_conference_hall.jpg"
+    },
+    {
+      "lesson_num": 7,
+      "lesson_title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "source_id": "Source A",
+      "artifact_title": "Great Leap Forward rural propaganda wall painting",
+      "date": "Taken on 1 September 2019, 11:55:00",
+      "creator": "Fayhoo",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:A Great Leap Forward Propaganda Painting on the Wall of a Rural House in Shanghai.jpg",
+      "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Great_Leap_Forward_Propaganda_Painting_on_the_Wall_of_a_Rural_House_in_Shanghai.jpg",
+      "asset_path": "/images/maos_china/l07_s1_glf_wall_mural_shanghai.jpg"
+    },
+    {
+      "lesson_num": 7,
+      "lesson_title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "source_id": "Source C",
+      "artifact_title": "Four Pests sparrow eradication poster (1958)",
+      "date": "1956-09",
+      "creator": "Bi Cheng",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Everybody Comes to Beat Sparrows.jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Everybody_Comes_to_Beat_Sparrows.jpg",
+      "asset_path": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg"
+    },
+    {
+      "lesson_num": 8,
+      "lesson_title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "source_id": "Banner 8",
+      "artifact_title": "Liu Shaoqi and Deng Xiaoping touring industrial plant",
+      "date": "1955",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Yang Shangkun, Liu Shaoqi, Deng Xiaoping in an aircraft factory in Northeast China.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yang_Shangkun,_Liu_Shaoqi,_Deng_Xiaoping_in_an_aircraft_factory_in_Northeast_China.jpg",
+      "asset_path": "/images/maos_china/l08_banner_liu_deng_factory.jpg"
+    },
+    {
+      "lesson_num": 8,
+      "lesson_title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "source_id": "Plate 8.1",
+      "artifact_title": "Zhou Enlai consulting technical specialists at Lanzhou (1959)",
+      "date": "1959-10-14",
+      "creator": "《兰州炼油化工总厂志》编纂委员会",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1959年10月14日，周恩来（中）与甘肃省主席张仲良（左二）在兰州炼油厂听取技术人员汇报.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1959%E5%B9%B410%E6%9C%8814%E6%97%A5%EF%BC%8C%E5%91%A8%E6%81%A9%E6%9D%A5%EF%BC%88%E4%B8%AD%EF%BC%89%E4%B8%8E%E7%94%98%E8%82%83%E7%9C%81%E4%B8%BB%E5%B8%AD%E5%BC%A0%E4%BB%B2%E8%89%AF%EF%BC%88%E5%B7%A6%E4%BA%8C%EF%BC%89%E5%9C%A8%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E5%90%AC%E5%8F%96%E6%8A%80%E6%9C%AF%E4%BA%BA%E5%91%98%E6%B1%87%E6%8A%A5.png",
+      "asset_path": "/images/maos_china/l08_b1_zhou_enlai_lanzhou_1959.jpg"
+    },
+    {
+      "lesson_num": 8,
+      "lesson_title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "source_id": "Plate 8.3",
+      "artifact_title": "Anhui rural farming cooperative recovery (1960s)",
+      "date": "1965-04-30",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1965-4 1965年安徽宿县顺河人民公社.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1965-4_1965%E5%B9%B4%E5%AE%89%E5%BE%BD%E5%AE%BF%E5%8E%BF%E9%A1%BA%E6%B2%B3%E4%BA%BA%E6%B0%91%E5%85%AC%E7%A4%BE.jpg",
+      "asset_path": "/images/maos_china/l08_b3_anhui_commune_1965.jpg"
+    },
+    {
+      "lesson_num": 8,
+      "lesson_title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "source_id": "Source A",
+      "artifact_title": "Daqing oilfield industrial workers (1960s)",
+      "date": "1966-12-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-11 1966年大庆油田.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E5%A4%A7%E5%BA%86%E6%B2%B9%E7%94%B0.jpg",
+      "asset_path": "/images/maos_china/l08_s2_daqing_oil_field.jpg"
+    },
+    {
+      "lesson_num": 8,
+      "lesson_title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "source_id": "Source C",
+      "artifact_title": "Rural irrigation and tractor recovery (1962)",
+      "date": "1962-01-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1962-01 1962年 河北林县人民英雄渠.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1962-01_1962%E5%B9%B4_%E6%B2%B3%E5%8C%97%E6%9E%97%E5%8E%BF%E4%BA%BA%E6%B0%91%E8%8B%B1%E9%9B%84%E6%B8%A0.jpg",
+      "asset_path": "/images/maos_china/l08_s4_hebei_canal_1962.jpg"
+    },
+    {
+      "lesson_num": 9,
+      "lesson_title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "source_id": "Banner 9",
+      "artifact_title": "Mao Zedong swimming in the Yangtze (July 1966)",
+      "date": "1966-07-29",
+      "creator": "Hou Bo",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chairman Mao Swims in the Yangtze.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chairman_Mao_Swims_in_the_Yangtze.jpg",
+      "asset_path": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg"
+    },
+    {
+      "lesson_num": 9,
+      "lesson_title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "source_id": "Plate 9.2",
+      "artifact_title": "1966 denunciation rally against Wu Han and Three Family Village",
+      "date": "1966-10-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-10 1966年对三家村的批判.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-10_1966%E5%B9%B4%E5%AF%B9%E4%B8%89%E5%AE%B6%E6%9D%91%E7%9A%84%E6%89%B9%E5%88%A4.jpg",
+      "asset_path": "/images/maos_china/l09_b2_sanjia_cun_criticism_1966.jpg"
+    },
+    {
+      "lesson_num": 9,
+      "lesson_title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "source_id": "Plate 9.4",
+      "artifact_title": "Mao Zedong and Zhou Enlai during 1966 mobilisation",
+      "date": "1966-12-01",
+      "creator": "钱嗣杰",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-11 1966年国庆典礼后毛泽东周恩来.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E5%9B%BD%E5%BA%86%E5%85%B8%E7%A4%BC%E5%90%8E%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%91%A8%E6%81%A9%E6%9D%A5.jpg",
+      "asset_path": "/images/maos_china/l09_b4_mao_national_day_1966.jpg"
+    },
+    {
+      "lesson_num": 9,
+      "lesson_title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "source_id": "Source A",
+      "artifact_title": "Cultural Revolution poster demanding removal of Liu Shaoqi & Deng Xiaoping",
+      "date": "1966",
+      "creator": "Unknown authorUnknown author, Publisher: Shanghai Red Guards (战上海红卫兵)",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Liu Shaoqi, Deng Xiaoping and Tao Zhu must get out.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Shaoqi,_Deng_Xiaoping_and_Tao_Zhu_must_get_out.jpg",
+      "asset_path": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg"
+    },
+    {
+      "lesson_num": 9,
+      "lesson_title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "source_id": "Source C",
+      "artifact_title": "Peking University mass struggle session (1966)",
+      "date": "1966-10-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-10 1966年对北京大学陆平彭佩云的批判.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-10_1966%E5%B9%B4%E5%AF%B9%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%99%86%E5%B9%B3%E5%BD%AD%E4%BD%A9%E4%BA%91%E7%9A%84%E6%89%B9%E5%88%A4.jpg",
+      "asset_path": "/images/maos_china/l09_s3_pk_university_criticism_1966.jpg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "source_id": "Banner 10",
+      "artifact_title": "Red Guards smashing traditional shop signs in Beijing (1966)",
+      "date": "1966-12-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-11 1966年红卫兵砸掉亨得利牌子.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E7%BA%A2%E5%8D%AB%E5%85%B5%E7%A0%B8%E6%8E%89%E4%BA%A8%E5%BE%97%E5%88%A9%E7%89%8C%E5%AD%90.jpg",
+      "asset_path": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "source_id": "Plate 10.1",
+      "artifact_title": "Red Guard leader placing armband on Mao Zedong (Aug 1966)",
+      "date": "1966-08-18",
+      "creator": "unknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Songbinbin2.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Songbinbin2.jpg",
+      "asset_path": "/images/maos_china/l10_b2_song_binbin_1966.jpg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "source_id": "Plate 10.2",
+      "artifact_title": "Red Guards tearing down Shanghai Wing On sign (1966)",
+      "date": "1966-12-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-11 1966年上海永安公司旧牌被砸掉.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E4%B8%8A%E6%B5%B7%E6%B0%B8%E5%AE%89%E5%85%AC%E5%8F%B8%E6%97%A7%E7%89%8C%E8%A2%AB%E7%A0%B8%E6%8E%89.jpg",
+      "asset_path": "/images/maos_china/l10_b4_yongan_sign_smashed_1966.jpg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "source_id": "Source A",
+      "artifact_title": "Jiang Qing and Zhou Enlai addressing Red Guards (Dec 1966)",
+      "date": "1967-03-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-03 1966年12月26日江青周恩来康生接见红卫兵.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-03_1966%E5%B9%B412%E6%9C%8826%E6%97%A5%E6%B1%9F%E9%9D%92%E5%91%A8%E6%81%A9%E6%9D%A5%E5%BA%B7%E7%94%9F%E6%8E%A5%E8%A7%81%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "asset_path": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "source_id": "Source C",
+      "artifact_title": "Big-character posters (dazibao) covering street walls (1966–67)",
+      "date": "1967-02-28",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-02 1967年大鸣大放大字报.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-02_1967%E5%B9%B4%E5%A4%A7%E9%B8%A3%E5%A4%A7%E6%94%BE%E5%A4%A7%E5%AD%97%E6%8A%A5.jpg",
+      "asset_path": "/images/maos_china/l10_s3_dazibao_wall_posters_1967.jpg"
+    },
+    {
+      "lesson_num": 11,
+      "lesson_title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "source_id": "Banner 11",
+      "artifact_title": "Mass struggle session at Shanghai harbour (1967)",
+      "date": "1967-11-30",
+      "creator": "人民画报",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-11 1967年 上海海港批斗大会.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-11_1967%E5%B9%B4_%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E6%89%B9%E6%96%97%E5%A4%A7%E4%BC%9A.jpg",
+      "asset_path": "/images/maos_china/l11_banner_struggle_session_1967.jpg"
+    },
+    {
+      "lesson_num": 11,
+      "lesson_title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "source_id": "Plate 11.1",
+      "artifact_title": "Mass rally denouncing Liu Shaoqi (July 1967)",
+      "date": "1967-07-30",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-07 1967年 批评刘少奇的群众会议.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-07_1967%E5%B9%B4_%E6%89%B9%E8%AF%84%E5%88%98%E5%B0%91%E5%A5%87%E7%9A%84%E7%BE%A4%E4%BC%97%E4%BC%9A%E8%AE%AE.jpg",
+      "asset_path": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg"
+    },
+    {
+      "lesson_num": 11,
+      "lesson_title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "source_id": "Plate 11.2",
+      "artifact_title": "Mao Zedong and Lin Biao standing with Red Guards (1966)",
+      "date": "1966-12-01",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-11 1966年毛泽东林彪与红卫兵.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%9E%97%E5%BD%AA%E4%B8%8E%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "asset_path": "/images/maos_china/l11_b3_lin_biao_mao_red_guards.jpg"
+    },
+    {
+      "lesson_num": 11,
+      "lesson_title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "source_id": "Source A",
+      "artifact_title": "1967 Shanghai poster: Smash Economism",
+      "date": "1967-03-31",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-03 1967年海报砸烂经济主义.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-03_1967%E5%B9%B4%E6%B5%B7%E6%8A%A5%E7%A0%B8%E7%83%82%E7%BB%8F%E6%B5%8E%E4%B8%BB%E4%B9%89.jpg",
+      "asset_path": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg"
+    },
+    {
+      "lesson_num": 11,
+      "lesson_title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "source_id": "Source C",
+      "artifact_title": "Public struggle session against the Panchen Lama",
+      "date": "1964",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Panchen Lama during the struggle (thamzing) session 1964.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panchen_Lama_during_the_struggle_(thamzing)_session_1964.jpg",
+      "asset_path": "/images/maos_china/l11_s4_panchen_lama_struggle.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Banner 12",
+      "artifact_title": "1976 CCP Central Committee directive arresting the Gang of Four",
+      "date": "1976-10-18",
+      "creator": "Central Committee of the Chinese Communist Party",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:中共中央通知（中发〔1976〕16号）.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E9%80%9A%E7%9F%A5%EF%BC%88%E4%B8%AD%E5%8F%91%E3%80%941976%E3%80%9516%E5%8F%B7%EF%BC%89.png",
+      "asset_path": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Plate 12.1",
+      "artifact_title": "Founding of Beijing Revolutionary Committee backed by PLA (1967)",
+      "date": "1967-07-30",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-07 1967年4月20日北京市革命委员会成立工人体育场.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-07_1967%E5%B9%B44%E6%9C%8820%E6%97%A5%E5%8C%97%E4%BA%AC%E5%B8%82%E9%9D%A9%E5%91%BD%E5%A7%94%E5%91%98%E4%BC%9A%E6%88%90%E7%AB%8B%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA.jpg",
+      "asset_path": "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Plate 12.2",
+      "artifact_title": "Urban educated youth sent down to countryside farms",
+      "date": "1964-04-30",
+      "creator": "人民画报",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1964-04 1964年 下乡知青.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1964-04_1964%E5%B9%B4_%E4%B8%8B%E4%B9%A1%E7%9F%A5%E9%9D%92.jpg",
+      "asset_path": "/images/maos_china/l12_b2_sent_down_youth_1964.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Source A",
+      "artifact_title": "Down to the Countryside Movement honour certificate",
+      "date": "2023-02-09 14:21:59",
+      "creator": "User:CatOnMars",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Certificate in honor of down to the countryside movement.jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Certificate_in_honor_of_down_to_the_countryside_movement.jpg",
+      "asset_path": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg"
+    },
+    {
+      "lesson_num": 12,
+      "lesson_title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "source_id": "Source C",
+      "artifact_title": "Chairman Mao Memorial Hall (Mausoleum) in Tiananmen Square, Beijing",
+      "date": "1977",
+      "creator": "BrokenSphere",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Mausoleum of Mao Zedong NW.JPG",
+      "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Mao_Zedong_NW.JPG",
+      "asset_path": "/images/maos_china/l12_s3_mourning_mao_1976.jpg"
+    },
+    {
+      "lesson_num": 13,
+      "lesson_title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "source_id": "Banner 13",
+      "artifact_title": "Quotations from Chairman Mao Zedong (Little Red Book)",
+      "date": "2013-09-10 14:14",
+      "creator": "Chris Brown from Melbourne, Australia",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Little Red Book (9946145485).jpg",
+      "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Little_Red_Book_(9946145485).jpg",
+      "asset_path": "/images/maos_china/l13_banner_little_red_book.jpg"
+    },
+    {
+      "lesson_num": 13,
+      "lesson_title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "source_id": "Plate 13.1",
+      "artifact_title": "Propaganda poster celebrating Mao Zedong Thought",
+      "date": "2016-03-14 12:30",
+      "creator": "Thomas Fisher Rare Book Library, UofT",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:The Sunshine of Mao Zedong Thought Illuminates the Path of the Great Proletarian Cultural Revolution (毛泽东思想的阳光照亮无产阶级文化大革命的道路) (48648213837).jpg",
+      "rights_status": "CC BY 2.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Sunshine_of_Mao_Zedong_Thought_Illuminates_the_Path_of_the_Great_Proletarian_Cultural_Revolution_(%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E7%9A%84%E9%98%B3%E5%85%89%E7%85%A7%E4%BA%AE%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD%E7%9A%84%E9%81%93%E8%B7%AF)_(48648213837).jpg",
+      "asset_path": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg"
+    },
+    {
+      "lesson_num": 13,
+      "lesson_title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "source_id": "Plate 13.4",
+      "artifact_title": "Map of the Reform Through Labour (Laogai) camp network",
+      "date": "2006-07-27",
+      "creator": "Marco L",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Laogai Map.jpg",
+      "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laogai_Map.jpg",
+      "asset_path": "/images/maos_china/l13_b4_laogai_museum_sign.jpg"
+    },
+    {
+      "lesson_num": 13,
+      "lesson_title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "source_id": "Source A",
+      "artifact_title": "Chairman Mao Cultural Revolution loyalty badges",
+      "date": "2007-07-09 03:22",
+      "creator": "Gary Todd from Xinzheng, China",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chairman Mao Cultural Revolution Badges (32703894502).jpg",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chairman_Mao_Cultural_Revolution_Badges_(32703894502).jpg",
+      "asset_path": "/images/maos_china/l13_s1_mao_badges_collection.jpg"
+    },
+    {
+      "lesson_num": 13,
+      "lesson_title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "source_id": "Source C",
+      "artifact_title": "Cultural Revolution red-flag propaganda lithograph",
+      "date": "2016-03-14 15:01",
+      "creator": "Thomas Fisher Rare Book Library, UofT",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Raise up the Great Red Flag of Mao Zedong's Thought and Carry on the Great Proletarian Cultural Revolution (高举毛泽东思想伟大红旗把无产阶级文化大革命进行到底) (50014005922).jpg",
+      "rights_status": "CC BY 2.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raise_up_the_Great_Red_Flag_of_Mao_Zedong%27s_Thought_and_Carry_on_the_Great_Proletarian_Cultural_Revolution_(%E9%AB%98%E4%B8%BE%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E4%BC%9F%E5%A4%A7%E7%BA%A2%E6%97%97%E6%8A%8A%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD%E8%BF%9B%E8%A1%8C%E5%88%B0%E5%BA%95)_(50014005922).jpg",
+      "asset_path": "/images/maos_china/l13_s3_red_flag_poster.jpg"
+    },
+    {
+      "lesson_num": 14,
+      "lesson_title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "source_id": "Banner 14",
+      "artifact_title": "1953 PRC voter certificates empowering women electors",
+      "date": "2021-09-09 14:58:37",
+      "creator": "N509FZ",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Voters' certificates from 1953 at China National Museum of Women and Children (20210909145837).jpg",
+      "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Voters%27_certificates_from_1953_at_China_National_Museum_of_Women_and_Children_(20210909145837).jpg",
+      "asset_path": "/images/maos_china/l14_banner_women_voters_1953.jpg"
+    },
+    {
+      "lesson_num": 14,
+      "lesson_title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "source_id": "Plate 14.1",
+      "artifact_title": "Traditional bound-foot shoes outlawed under Mao’s reforms",
+      "date": "2013-07-04 10:15:07",
+      "creator": "Daderot",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chinese shoes for bound feet, Zhejiang province, Ningbo-Shaoxing, 1850-1890 AD - Bata Shoe Museum - DSC00064.jpg",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_shoes_for_bound_feet,_Zhejiang_province,_Ningbo-Shaoxing,_1850-1890_AD_-_Bata_Shoe_Museum_-_DSC00064.jpg",
+      "asset_path": "/images/maos_china/l14_b1_bound_feet_shoes.jpg"
+    },
+    {
+      "lesson_num": 14,
+      "lesson_title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "source_id": "Plate 14.3",
+      "artifact_title": "Women textile workers at Wuhan No. 2 Cotton Mill (1966)",
+      "date": "1966-02-28",
+      "creator": "人民画报",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-02 1966年武汉第二棉纺织厂.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-02_1966%E5%B9%B4%E6%AD%A6%E6%B1%89%E7%AC%AC%E4%BA%8C%E6%A3%89%E7%BA%BA%E7%BB%87%E5%8E%82.jpg",
+      "asset_path": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg"
+    },
+    {
+      "lesson_num": 14,
+      "lesson_title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "source_id": "Source A",
+      "artifact_title": "Communal canteen kitchen replacing private household cooking (1958)",
+      "date": "1958",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:People's commune kitchen.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:People%27s_commune_kitchen.jpg",
+      "asset_path": "/images/maos_china/l14_s1_commune_kitchen_women.jpg"
+    },
+    {
+      "lesson_num": 14,
+      "lesson_title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "source_id": "Source C",
+      "artifact_title": "Rural women and villagers building Dazhai terraced fields",
+      "date": "1996-02-29",
+      "creator": "人民画报",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1966-02 农业学大寨.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1966-02_%E5%86%9C%E4%B8%9A%E5%AD%A6%E5%A4%A7%E5%AF%A8.jpg",
+      "asset_path": "/images/maos_china/l14_s3_dazhai_women_labour.jpg"
+    },
+    {
+      "lesson_num": 15,
+      "lesson_title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "source_id": "Banner 15",
+      "artifact_title": "Barefoot doctor treating rural patient with acupuncture",
+      "date": "2009-05-07 18:06:28",
+      "creator": "World Health Organization photo by D. Henrioud",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Chinese barefoot doctor performing acupuncture.jpg",
+      "rights_status": "Attribution (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_barefoot_doctor_performing_acupuncture.jpg",
+      "asset_path": "/images/maos_china/l15_banner_barefoot_doctor.jpg"
+    },
+    {
+      "lesson_num": 15,
+      "lesson_title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "source_id": "Plate 15.2",
+      "artifact_title": "Hanyu Pinyin romanisation phonetic system (1958)",
+      "date": "2021-08-30",
+      "creator": "下载之家",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Hanyu Pinyin Chart.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanyu_Pinyin_Chart.png",
+      "asset_path": "/images/maos_china/l15_b2_pinyin_chart_1958.jpg"
+    },
+    {
+      "lesson_num": 15,
+      "lesson_title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "source_id": "Plate 15.4",
+      "artifact_title": "Shanghai edition of the Barefoot Doctor’s Manual",
+      "date": "1969年",
+      "creator": "上海中医学院等",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:赤脚医生手册（上海版）.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E8%84%9A%E5%8C%BB%E7%94%9F%E6%89%8B%E5%86%8C%EF%BC%88%E4%B8%8A%E6%B5%B7%E7%89%88%EF%BC%89.jpg",
+      "asset_path": "/images/maos_china/l15_b4_barefoot_doctor_manual.jpg"
+    },
+    {
+      "lesson_num": 15,
+      "lesson_title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "source_id": "Source A",
+      "artifact_title": "Shanghai residents reading illustrated booklets during literacy drive (1951)",
+      "date": "1951-09",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:195109 1951年上海市民阅读连环画.png",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:195109_1951%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B0%91%E9%98%85%E8%AF%BB%E8%BF%9E%E7%8E%AF%E7%94%BB.png",
+      "asset_path": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg"
+    },
+    {
+      "lesson_num": 15,
+      "lesson_title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "source_id": "Source C",
+      "artifact_title": "Urban public sanitation and water supply infrastructure (1967)",
+      "date": "1967-04-30",
+      "creator": "《人民画报》",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:1967-04 1967年上海自来水厂.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1967-04_1967%E5%B9%B4%E4%B8%8A%E6%B5%B7%E8%87%AA%E6%9D%A5%E6%B0%B4%E5%8E%82.jpg",
+      "asset_path": "/images/maos_china/l15_s3_shanghai_waterworks_1967.jpg"
+    },
+    {
+      "lesson_num": 16,
+      "lesson_title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "source_id": "Banner 16",
+      "artifact_title": "Model revolutionary ballet The Red Detachment of Women (1972)",
+      "date": "2020-01-08 06:40:01",
+      "creator": "White House photo by Byron Schumaker",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:A scene from the Red Detachment of Women- (1972 production), from- Revolutionary opera (cropped).jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_scene_from_the_Red_Detachment_of_Women-_(1972_production),_from-_Revolutionary_opera_(cropped).jpg",
+      "asset_path": "/images/maos_china/l16_banner_red_detachment_ballet.jpg"
+    },
+    {
+      "lesson_num": 16,
+      "lesson_title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "source_id": "Plate 16.2",
+      "artifact_title": "1971 lithograph of Jiang Qing’s revolutionary opera",
+      "date": "2017-11-03 17:38:48",
+      "creator": "Daderot",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Song of the Red Detachment of Women, People's Republic of china, 1971, lithograph - Jordan Schnitzer Museum of Art, University of Oregon - Eugene, Oregon - DSC09556 (cropped).jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Song_of_the_Red_Detachment_of_Women,_People%27s_Republic_of_china,_1971,_lithograph_-_Jordan_Schnitzer_Museum_of_Art,_University_of_Oregon_-_Eugene,_Oregon_-_DSC09556_(cropped).jpg",
+      "asset_path": "/images/maos_china/l16_b2_red_detachment_poster.jpg"
+    },
+    {
+      "lesson_num": 16,
+      "lesson_title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "source_id": "Plate 16.4",
+      "artifact_title": "Temple of Confucius at Qufu, devastated by Red Guards in 1966",
+      "date": "2014-03-08 15:11",
+      "creator": "Gary Todd from Xinzheng, China",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Kongzi (Confucius) Temple, Qufu (13036362293).jpg",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kongzi_(Confucius)_Temple,_Qufu_(13036362293).jpg",
+      "asset_path": "/images/maos_china/l16_b4_qufu_confucius_temple.jpg"
+    },
+    {
+      "lesson_num": 16,
+      "lesson_title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "source_id": "Source A",
+      "artifact_title": "White Horse Temple, Luoyang — historic Buddhist site targeted in 1966",
+      "date": "2011-06-11 17:01:42",
+      "creator": "Gary Todd",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:2011-06 White Horse Temple 07.jpg",
+      "rights_status": "CC0 (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_07.jpg",
+      "asset_path": "/images/maos_china/l16_s1_white_horse_temple.jpg"
+    },
+    {
+      "lesson_num": 16,
+      "lesson_title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "source_id": "Source C",
+      "artifact_title": "Muslim worshippers in 1950s China",
+      "date": "circa 1950date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902",
+      "creator": "Unknown authorUnknown author",
+      "repository": "Wikimedia Commons Archival Repository",
+      "accession_id": "File:Namaz in lhasa 1950.jpg",
+      "rights_status": "Public domain (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Namaz_in_lhasa_1950.jpg",
+      "asset_path": "/images/maos_china/l16_s3_niujie_mosque_beijing.jpg"
+    },
+    {
+      "lesson_num": 1,
+      "lesson_title": "Cartographic Era Atlases",
+      "source_id": "Era Atlas",
+      "artifact_title": "Era 1 GIS Reference Atlas: Chinese Civil War & Early PRC Consolidation (1945–59)",
+      "date": "2026-12",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "repository": "The History Revision Hub Original IP / Natural Earth Vectors",
+      "accession_id": "Era 1 GIS Reference Atlas: Chinese Civil War & Early PRC Consolidation (1945–59)",
+      "rights_status": "Public Domain / Natural Earth & The History Revision Hub Cartography (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://www.naturalearthdata.com/",
+      "asset_path": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg"
+    },
+    {
+      "lesson_num": 6,
+      "lesson_title": "Cartographic Era Atlases",
+      "source_id": "Era Atlas",
+      "artifact_title": "Era 2 GIS Reference Atlas: Five-Year Plans, Great Leap & Famine Heartland (1949–65)",
+      "date": "2026-12",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "repository": "The History Revision Hub Original IP / Natural Earth Vectors",
+      "accession_id": "Era 2 GIS Reference Atlas: Five-Year Plans, Great Leap & Famine Heartland (1949–65)",
+      "rights_status": "Public Domain / Natural Earth & The History Revision Hub Cartography (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://www.naturalearthdata.com/",
+      "asset_path": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg"
+    },
+    {
+      "lesson_num": 10,
+      "lesson_title": "Cartographic Era Atlases",
+      "source_id": "Era Atlas",
+      "artifact_title": "Era 3 GIS Reference Atlas: Cultural Revolution Flashpoints & Youth Exile (1966–76)",
+      "date": "2026-12",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "repository": "The History Revision Hub Original IP / Natural Earth Vectors",
+      "accession_id": "Era 3 GIS Reference Atlas: Cultural Revolution Flashpoints & Youth Exile (1966–76)",
+      "rights_status": "Public Domain / Natural Earth & The History Revision Hub Cartography (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://www.naturalearthdata.com/",
+      "asset_path": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg"
+    },
+    {
+      "lesson_num": 0,
+      "lesson_title": "Cartographic Era Atlases",
+      "source_id": "Era Atlas",
+      "artifact_title": "Era 4 GIS Reference Atlas: Laogai Camps, Model Brigades & Faith Centres (1949–76)",
+      "date": "2026-12",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "repository": "The History Revision Hub Original IP / Natural Earth Vectors",
+      "accession_id": "Era 4 GIS Reference Atlas: Laogai Camps, Model Brigades & Faith Centres (1949–76)",
+      "rights_status": "Public Domain / Natural Earth & The History Revision Hub Cartography (Commercial Use Permitted)",
+      "commercial_use_permitted": true,
+      "source_url": "https://www.naturalearthdata.com/",
+      "asset_path": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg"
+    }
+  ],
+  "assets": [
+    {
+      "asset_path": "/images/maos_china/cover_unit_maos_china.jpg",
+      "used_in": [
+        "unit.cover_image"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "cover_unit_maos_china.jpg",
+      "localPath": "/images/maos_china/cover_unit_maos_china.jpg",
+      "commonsTitle": "File:Mao proclaiming establishment of PRC.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_proclaiming_establishment_of_PRC.jpg",
+      "license": "Public domain (Commercial Use Permitted)",
+      "creator": "Unknown authorUnknown author",
+      "date": "1949-10-01",
+      "title": "Mao Zedong Proclaiming the People's Republic of China (1 October 1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_mao_zedong.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_mao"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_mao_zedong.jpg",
+      "localPath": "/images/maos_china/ki_mao_zedong.jpg",
+      "commonsTitle": "File:Mao Zedong 1950.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950.jpg",
+      "license": "Public domain (Commercial Use Permitted)",
+      "creator": "《人民画报》",
+      "date": "2014-04-08 10:33:45",
+      "title": "Mao Zedong, Chairman of the Chinese Communist Party"
+    },
+    {
+      "asset_path": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      "used_in": [
+        "lesson_6.block_1",
+        "lesson_6.vss_c1",
+        "lesson_6.vss_c2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l06_b1_sino_soviet_mao_stalin.jpg",
+      "localPath": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      "commonsTitle": "File:Mao, Bulganin, Stalin, Ulbricht Tsedenbal.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao,_Bulganin,_Stalin,_Ulbricht_Tsedenbal.jpeg",
+      "license": "Public domain (Commercial Use Permitted)",
+      "creator": "Unknown authorUnknown author",
+      "date": "1949-12-21",
+      "title": "Mao Zedong and Joseph Stalin in Moscow (December 1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+      "used_in": [
+        "lesson_12.block_3",
+        "lesson_12.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_b3_nixon_mao_1972.jpg",
+      "localPath": "/images/maos_china/l12_b3_nixon_mao_1972.jpg",
+      "commonsTitle": "File:President Richard Nixon and Mao Zedong.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg",
+      "license": "Public domain (Commercial Use Permitted)",
+      "creator": "Series: Nixon White House Photographs, 1/20/1969 - 8/9/1974\n\nCollection: White House Photo Office Collection (Nixon Administration), 1/20/19",
+      "date": "Taken on 21 February 1972",
+      "title": "US President Richard Nixon Meeting Chairman Mao Zedong in Beijing (February 1972)"
+    },
+    {
+      "asset_path": "/images/maos_china/cover_kt1_civil_war.jpg",
+      "used_in": [
+        "workbooks.KT1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "cover_kt1_civil_war.jpg",
+      "localPath": "/images/maos_china/cover_kt1_civil_war.jpg",
+      "commonsTitle": "File:1965-02 1949年 解放军进入北京西门.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1965-02_1949%E5%B9%B4_%E8%A7%A3%E6%94%BE%E5%86%9B%E8%BF%9B%E5%85%A5%E5%8C%97%E4%BA%AC%E8%A5%BF%E9%97%A8.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1949",
+      "title": "People’s Liberation Army entering Beijing through the West Gate (1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/cover_kt2_economy_glf.jpg",
+      "used_in": [
+        "workbooks.KT2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "cover_kt2_economy_glf.jpg",
+      "localPath": "/images/maos_china/cover_kt2_economy_glf.jpg",
+      "commonsTitle": "File:Backyard furnace2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backyard_furnace2.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1958",
+      "title": "Great Leap Forward backyard furnaces (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/cover_kt3_cultural_rev.jpg",
+      "used_in": [
+        "workbooks.KT3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "cover_kt3_cultural_rev.jpg",
+      "localPath": "/images/maos_china/cover_kt3_cultural_rev.jpg",
+      "commonsTitle": "File:1967-02 1966年11月10日 毛泽东 林彪视察红卫兵.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-02_1966%E5%B9%B411%E6%9C%8810%E6%97%A5_%E6%AF%9B%E6%B3%BD%E4%B8%9C_%E6%9E%97%E5%BD%AA%E8%A7%86%E5%AF%9F%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-02-28",
+      "title": "Mao and Lin Biao inspecting Red Guards (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/cover_kt4_life_society.jpg",
+      "used_in": [
+        "workbooks.KT4"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "cover_kt4_life_society.jpg",
+      "localPath": "/images/maos_china/cover_kt4_life_society.jpg",
+      "commonsTitle": "File:1966-01 1966年湖南省巡逻医疗队在湘西农村.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-01_1966%E5%B9%B4%E6%B9%96%E5%8D%97%E7%9C%81%E5%B7%A1%E9%80%BB%E5%8C%BB%E7%96%97%E9%98%9F%E5%9C%A8%E6%B9%98%E8%A5%BF%E5%86%9C%E6%9D%91.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-01-31",
+      "title": "Rural mobile medical team in western Hunan (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_chiang_kai_shek.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_chiang"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_chiang_kai_shek.jpg",
+      "localPath": "/images/maos_china/ki_chiang_kai_shek.jpg",
+      "commonsTitle": "File:Chiang Kai-shek（蔣中正）.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "circa October 1943date QS:P,+1943-10-00T00:00:00Z/10,P1480,Q5727902",
+      "title": "Chiang Kai-shek portrait"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_zhou_enlai.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_zhou"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_zhou_enlai.jpg",
+      "localPath": "/images/maos_china/ki_zhou_enlai.jpg",
+      "commonsTitle": "File:Zhou Enlai 1972.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhou_Enlai_1972.jpg",
+      "license": "Public domain",
+      "creator": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974; General Services Administration. National Archives and Records Service. ",
+      "date": "21 February 1972date QS:P571,+1972-02-21T00:00:00Z/11",
+      "title": "Zhou Enlai portrait (1972)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_liu_shaoqi.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_liu"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_liu_shaoqi.jpg",
+      "localPath": "/images/maos_china/ki_liu_shaoqi.jpg",
+      "commonsTitle": "File:Liu Shaoqi in 1950.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liu_Shaoqi_in_1950.jpg",
+      "license": "Public domain",
+      "creator": "新华社",
+      "date": "1950",
+      "title": "Liu Shaoqi portrait (1950)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_deng_xiaoping.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_deng"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_deng_xiaoping.jpg",
+      "localPath": "/images/maos_china/ki_deng_xiaoping.jpg",
+      "commonsTitle": "File:1952Chenyundengxiaoping.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1952Chenyundengxiaoping.jpg",
+      "license": "Public domain",
+      "creator": "侯波",
+      "date": "1952",
+      "title": "Deng Xiaoping (1952)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_peng_dehuai.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_peng"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_peng_dehuai.jpg",
+      "localPath": "/images/maos_china/ki_peng_dehuai.jpg",
+      "commonsTitle": "File:General Peng Dehuai (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Peng_Dehuai_(cropped).jpg",
+      "license": "Public domain",
+      "creator": "​《新华社》记者 郑景康",
+      "date": "1955",
+      "title": "Marshal Peng Dehuai"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_lin_biao.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_lin_biao"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_lin_biao.jpg",
+      "localPath": "/images/maos_china/ki_lin_biao.jpg",
+      "commonsTitle": "File:Linbiao4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linbiao4.jpg",
+      "license": "Public domain",
+      "creator": "unknown author",
+      "date": "1960sdate QS:P,+1960-00-00T00:00:00Z/8",
+      "title": "Marshal Lin Biao"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_jiang_qing.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_jiang_qing"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_jiang_qing.jpg",
+      "localPath": "/images/maos_china/ki_jiang_qing.jpg",
+      "commonsTitle": "File:年北京天安门，林彪与江青.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B9%B4%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8%EF%BC%8C%E6%9E%97%E5%BD%AA%E4%B8%8E%E6%B1%9F%E9%9D%92.jpg",
+      "license": "Public domain",
+      "creator": "unknown author",
+      "date": "1966",
+      "title": "Jiang Qing and Lin Biao on Tiananmen"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_soong_ching_ling.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_soong"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_soong_ching_ling.jpg",
+      "localPath": "/images/maos_china/ki_soong_ching_ling.jpg",
+      "commonsTitle": "File:Soong Ching-ling 1937.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling_1937.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1937",
+      "title": "Portrait of Soong Ching-ling (Vice-Chair of the PRC)"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_ding_ling.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_ding"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_ding_ling.jpg",
+      "localPath": "/images/maos_china/ki_ding_ling.jpg",
+      "commonsTitle": "File:Ding Ling.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ding_Ling.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "Unknown date",
+      "title": "Writer Ding Ling"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_hao_jianxiu.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_hao"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_hao_jianxiu.jpg",
+      "localPath": "/images/maos_china/ki_hao_jianxiu.jpg",
+      "commonsTitle": "File:1963-05 1954年 郝建秀在一届人大第一次会议.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1963-05_1954%E5%B9%B4_%E9%83%9D%E5%BB%BA%E7%A7%80%E5%9C%A8%E4%B8%80%E5%B1%8A%E4%BA%BA%E5%A4%A7%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BC%9A%E8%AE%AE.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1963-06-01",
+      "title": "Textile worker Hao Jianxiu at 1954 NPC"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_lin_zhao.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_lin_zhao"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_lin_zhao.jpg",
+      "localPath": "/images/maos_china/ki_lin_zhao.jpg",
+      "commonsTitle": "File:LIN Zhao.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LIN_Zhao.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "2009-03-12 08:02:58",
+      "title": "Peking University student writer Lin Zhao"
+    },
+    {
+      "asset_path": "/images/maos_china/ki_wu_han.jpg",
+      "used_in": [
+        "key_individuals.mc_ki_wu_han"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "ki_wu_han.jpg",
+      "localPath": "/images/maos_china/ki_wu_han.jpg",
+      "commonsTitle": "File:吳晗.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%90%B3%E6%99%97.jpg",
+      "license": "Public domain",
+      "creator": "政協秘書處",
+      "date": "1949",
+      "title": "Historian and Beijing vice-mayor Wu Han"
+    },
+    {
+      "asset_path": "/images/maos_china/l01_banner_civil_war_nanjing.jpg",
+      "used_in": [
+        "lesson_1.banner",
+        "lesson_1.vss_c5",
+        "lesson_1.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l01_banner_civil_war_nanjing.jpg",
+      "localPath": "/images/maos_china/l01_banner_civil_war_nanjing.jpg",
+      "commonsTitle": "File:People's Liberation Army occupied the presidential palace 1949.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_Liberation_Army_occupied_the_presidential_palace_1949.jpg",
+      "license": "Public domain",
+      "creator": "邹健东 (Zou Jiandong)",
+      "date": "Taken in April 1949",
+      "title": "PLA enters Nanjing Presidential Palace (1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l01_b1_yanan_mao_1945.jpg",
+      "used_in": [
+        "lesson_1.block_1",
+        "lesson_1.vss_c1",
+        "lesson_1.vss_c2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l01_b1_yanan_mao_1945.jpg",
+      "localPath": "/images/maos_china/l01_b1_yanan_mao_1945.jpg",
+      "commonsTitle": "File:Hurley and Mao.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurley_and_Mao.jpg",
+      "license": "Public domain",
+      "creator": "Historical record of political consultation conference",
+      "date": "2008-12-18",
+      "title": "Mao Zedong at Yan’an during 1945 talks"
+    },
+    {
+      "asset_path": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg",
+      "used_in": [
+        "lesson_1.block_3",
+        "lesson_1.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l01_b3_pla_huaihai_1948.jpg",
+      "localPath": "/images/maos_china/l01_b3_pla_huaihai_1948.jpg",
+      "commonsTitle": "File:PLAHuaihai.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLAHuaihai.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "2023-04-03 06:07:08",
+      "title": "Huaihai Campaign battle scene (1948)"
+    },
+    {
+      "asset_path": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+      "used_in": [
+        "lesson_1.source_A",
+        "lesson_1.vss_c4"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l01_s1_nanjing_road_pla_1949.jpg",
+      "localPath": "/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg",
+      "commonsTitle": "File:PLA Troops entered to Nanjing Road, Shanghai.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLA_Troops_entered_to_Nanjing_Road,_Shanghai.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "Taken on 25 May 1949",
+      "title": "PLA troops entering Nanjing Road, Shanghai (1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l01_s3_kmt_war_crime_order_1948.jpg",
+      "used_in": [
+        "lesson_1.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l01_s3_kmt_war_crime_order_1948.jpg",
+      "localPath": "/images/maos_china/l01_s3_kmt_war_crime_order_1948.jpg",
+      "commonsTitle": "File:惩处战争罪犯命令.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%83%A9%E5%A4%84%E6%88%98%E4%BA%89%E7%BD%AA%E7%8A%AF%E5%91%BD%E4%BB%A4.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Huanokinhejo",
+      "date": "2017-08-16 13:18:54",
+      "title": "CCP/PLA 1948 Civil War archival document"
+    },
+    {
+      "asset_path": "/images/maos_china/l02_banner_cppcc_1949.jpg",
+      "used_in": [
+        "lesson_2.banner",
+        "lesson_2.vss_c4",
+        "lesson_2.vss_c5",
+        "lesson_2.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l02_banner_cppcc_1949.jpg",
+      "localPath": "/images/maos_china/l02_banner_cppcc_1949.jpg",
+      "commonsTitle": "File:Chinese People's Political Consultative Conference (CPPCC) September 21,1949.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_People%27s_Political_Consultative_Conference_(CPPCC)_September_21,1949.jpg",
+      "license": "Public domain",
+      "creator": "Photo provided by Cheng Weidong",
+      "date": "1949-09-21",
+      "title": "1st CPPCC founding meeting, Beijing (Sept 1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l02_b1_mao_zhu_de_beiping_1949.jpg",
+      "used_in": [
+        "lesson_2.block_1",
+        "lesson_2.vss_c1",
+        "lesson_2.vss_c2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l02_b1_mao_zhu_de_beiping_1949.jpg",
+      "localPath": "/images/maos_china/l02_b1_mao_zhu_de_beiping_1949.jpg",
+      "commonsTitle": "File:毛泽东朱德到达北平.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%9C%B1%E5%BE%B7%E5%88%B0%E8%BE%BE%E5%8C%97%E5%B9%B3.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1949-03-25",
+      "title": "Mao and Zhu De arriving in Beiping (1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l02_b3_cppcc_delegates_1949.jpg",
+      "used_in": [
+        "lesson_2.block_3",
+        "lesson_2.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l02_b3_cppcc_delegates_1949.jpg",
+      "localPath": "/images/maos_china/l02_b3_cppcc_delegates_1949.jpg",
+      "commonsTitle": "File:Saifuddin Azizi and other two delegates of the First Plenary Session of the Chinese People's Political Consultative Conference.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saifuddin_Azizi_and_other_two_delegates_of_the_First_Plenary_Session_of_the_Chinese_People%27s_Political_Consultative_Conference.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1949",
+      "title": "Ethnic minority & non-CCP delegates at 1949 CPPCC"
+    },
+    {
+      "asset_path": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
+      "used_in": [
+        "lesson_2.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l02_s1_constitution_1954_draft.jpg",
+      "localPath": "/images/maos_china/l02_s1_constitution_1954_draft.jpg",
+      "commonsTitle": "File:宪法草案座谈会第八组合影.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AE%AA%E6%B3%95%E8%8D%89%E6%A1%88%E5%BA%A7%E8%B0%88%E4%BC%9A%E7%AC%AC%E5%85%AB%E7%BB%84%E5%90%88%E5%BD%B1.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1954-05",
+      "title": "1954 PRC Constitution drafting committee meeting"
+    },
+    {
+      "asset_path": "/images/maos_china/l02_s3_tiananmen_parade_1949.jpg",
+      "used_in": [
+        "lesson_2.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l02_s3_tiananmen_parade_1949.jpg",
+      "localPath": "/images/maos_china/l02_s3_tiananmen_parade_1949.jpg",
+      "commonsTitle": "File:一九四九年十月一日人民政府成立朱總司令在北京天安門前閱兵.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E4%B9%9D%E5%9B%9B%E4%B9%9D%E5%B9%B4%E5%8D%81%E6%9C%88%E4%B8%80%E6%97%A5%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%88%90%E7%AB%8B%E6%9C%B1%E7%B8%BD%E5%8F%B8%E4%BB%A4%E5%9C%A8%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%96%80%E5%89%8D%E9%96%B1%E5%85%B5.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "寺人孟子",
+      "date": "2017-08-09 10:14:27",
+      "title": "1 October 1949 Tiananmen military review"
+    },
+    {
+      "asset_path": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
+      "used_in": [
+        "lesson_3.banner",
+        "lesson_3.vss_c3",
+        "lesson_3.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l03_banner_three_antis_trial_1952.jpg",
+      "localPath": "/images/maos_china/l03_banner_three_antis_trial_1952.jpg",
+      "commonsTitle": "File:1952-03 1952年2月10日刘青山张子善在保定人民体育场公审.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1952-03_1952%E5%B9%B42%E6%9C%8810%E6%97%A5%E5%88%98%E9%9D%92%E5%B1%B1%E5%BC%A0%E5%AD%90%E5%96%84%E5%9C%A8%E4%BF%9D%E5%AE%9A%E4%BA%BA%E6%B0%91%E4%BD%93%E8%82%B2%E5%9C%BA%E5%85%AC%E5%AE%A1.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "Taken on 10 February 1952",
+      "title": "Baoding mass trial of Liu Qingshan & Zhang Zishan (1952)"
+    },
+    {
+      "asset_path": "/images/maos_china/l03_b1_shanghai_pla_decree_1949.jpg",
+      "used_in": [
+        "lesson_3.block_1",
+        "lesson_3.vss_c1",
+        "lesson_3.vss_c2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l03_b1_shanghai_pla_decree_1949.jpg",
+      "localPath": "/images/maos_china/l03_b1_shanghai_pla_decree_1949.jpg",
+      "commonsTitle": "File:中国人民解放军上海市军事管制委员会命令3601.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%86%9B%E4%BA%8B%E7%AE%A1%E5%88%B6%E5%A7%94%E5%91%98%E4%BC%9A%E5%91%BD%E4%BB%A43601.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Cangminzho",
+      "date": "2017-08-16 14:18:37",
+      "title": "Shanghai Military Control Commission decree (1949)"
+    },
+    {
+      "asset_path": "/images/maos_china/l03_b4_five_antis_shanghai_1952.jpg",
+      "used_in": [
+        "lesson_3.block_4",
+        "lesson_3.vss_c4",
+        "lesson_3.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l03_b4_five_antis_shanghai_1952.jpg",
+      "localPath": "/images/maos_china/l03_b4_five_antis_shanghai_1952.jpg",
+      "commonsTitle": "File:1952-03 1952年 上海市店员五反运动代表会议.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1952-03_1952%E5%B9%B4_%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BA%97%E5%91%98%E4%BA%94%E5%8F%8D%E8%BF%90%E5%8A%A8%E4%BB%A3%E8%A1%A8%E4%BC%9A%E8%AE%AE.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1952-03",
+      "title": "Shanghai shop clerks’ Five-Antis mobilisation meeting (1952)"
+    },
+    {
+      "asset_path": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
+      "used_in": [
+        "lesson_3.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l03_s1_tiananmen_plot_execution_1951.jpg",
+      "localPath": "/images/maos_china/l03_s1_tiananmen_plot_execution_1951.jpg",
+      "commonsTitle": "File:195109 1951年炮击天安门案主犯于8月17日执行枪决.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:195109_1951%E5%B9%B4%E7%82%AE%E5%87%BB%E5%A4%A9%E5%AE%89%E9%97%A8%E6%A1%88%E4%B8%BB%E7%8A%AF%E4%BA%8E8%E6%9C%8817%E6%97%A5%E6%89%A7%E8%A1%8C%E6%9E%AA%E5%86%B3.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1951-09",
+      "title": "1951 Campaign to Suppress Counterrevolutionaries execution report"
+    },
+    {
+      "asset_path": "/images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg",
+      "used_in": [
+        "lesson_3.source_D"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l03_s4_shanghai_daxin_factory_1952.jpg",
+      "localPath": "/images/maos_china/l03_s4_shanghai_daxin_factory_1952.jpg",
+      "commonsTitle": "File:1952-04 1952年上海大鑫机器厂.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1952-04_1952%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%A4%A7%E9%91%AB%E6%9C%BA%E5%99%A8%E5%8E%82.png",
+      "license": "Public domain",
+      "creator": "人民画报",
+      "date": "1952-04",
+      "title": "Shanghai Daxin Machine Works under state supervision (1952)"
+    },
+    {
+      "asset_path": "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
+      "used_in": [
+        "lesson_4.banner",
+        "lesson_4.vss_c1",
+        "lesson_4.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l04_banner_mao_speaking_1957.jpg",
+      "localPath": "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
+      "commonsTitle": "File:Mao Zedong in front of crowd.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_in_front_of_crowd.jpg",
+      "license": "Public domain",
+      "creator": "The People's Republic of China Printing Office",
+      "date": "circa 1950date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902",
+      "title": "Mao Zedong addressing intellectuals and cadres (1950s)"
+    },
+    {
+      "asset_path": "/images/maos_china/l04_b2_peking_university_debate.jpg",
+      "used_in": [
+        "lesson_4.block_2",
+        "lesson_4.vss_c2",
+        "lesson_4.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l04_b2_peking_university_debate.jpg",
+      "localPath": "/images/maos_china/l04_b2_peking_university_debate.jpg",
+      "commonsTitle": "File:1950-10 中国人民大学开学.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1950-10_%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%A6%E5%BC%80%E5%AD%A6.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1950",
+      "title": "Chinese university lecture and student assembly (1950s)"
+    },
+    {
+      "asset_path": "/images/maos_china/l04_b4_anti_rightist_rehab_file.jpg",
+      "used_in": [
+        "lesson_4.block_4",
+        "lesson_4.vss_c4",
+        "lesson_4.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l04_b4_anti_rightist_rehab_file.jpg",
+      "localPath": "/images/maos_china/l04_b4_anti_rightist_rehab_file.jpg",
+      "commonsTitle": "File:China Cultural Revolution Anti-Rightist Campaign Rehabilitate file.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Cultural_Revolution_Anti-Rightist_Campaign_Rehabilitate_file.png",
+      "license": "CC0",
+      "creator": "陈少举",
+      "date": "2018-06-25",
+      "title": "Anti-Rightist Campaign personal dossier file (1957)"
+    },
+    {
+      "asset_path": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
+      "used_in": [
+        "lesson_4.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l04_s2_anti_rightist_file_2.jpg",
+      "localPath": "/images/maos_china/l04_s2_anti_rightist_file_2.jpg",
+      "commonsTitle": "File:China Cultural Revolution Anti-Rightist Campaign Rehabilitate file 2.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Cultural_Revolution_Anti-Rightist_Campaign_Rehabilitate_file_2.png",
+      "license": "CC0",
+      "creator": "陈少举",
+      "date": "2018-06-25",
+      "title": "Official Anti-Rightist case archive sheet"
+    },
+    {
+      "asset_path": "/images/maos_china/l04_s4_dazibao_wall_criticism.jpg",
+      "used_in": [
+        "lesson_4.source_D"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l04_s4_dazibao_wall_criticism.jpg",
+      "localPath": "/images/maos_china/l04_s4_dazibao_wall_criticism.jpg",
+      "commonsTitle": "File:1953-01 1953年上海图书馆.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1953-01_1953%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%9B%BE%E4%B9%A6%E9%A6%86.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1953-01-31",
+      "title": "Shanghai Library reading room and intellectuals (1953)"
+    },
+    {
+      "asset_path": "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
+      "used_in": [
+        "lesson_5.banner",
+        "lesson_5.vss_c1",
+        "lesson_5.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l05_banner_land_reform_law_1950.jpg",
+      "localPath": "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
+      "commonsTitle": "File:A man reads the Land Reform Law of PRC.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_reads_the_Land_Reform_Law_of_PRC.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1950",
+      "title": "Peasant reading the 1950 Agrarian Reform Law"
+    },
+    {
+      "asset_path": "/images/maos_china/l05_b1_land_reform_trial_nara.jpg",
+      "used_in": [
+        "lesson_5.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l05_b1_land_reform_trial_nara.jpg",
+      "localPath": "/images/maos_china/l05_b1_land_reform_trial_nara.jpg",
+      "commonsTitle": "File:Real Story of Red China Land Reform - NARA - 5730064.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Real_Story_of_Red_China_Land_Reform_-_NARA_-_5730064.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author or not provided",
+      "date": "Taken on 23 July 1952",
+      "title": "NARA archival image of 1950s land reform"
+    },
+    {
+      "asset_path": "/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg",
+      "used_in": [
+        "lesson_5.block_2",
+        "lesson_5.vss_c2",
+        "lesson_5.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l05_b3_li_shunda_mutual_aid_1951.jpg",
+      "localPath": "/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg",
+      "commonsTitle": "File:195105 1951年李顺达.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:195105_1951%E5%B9%B4%E6%9D%8E%E9%A1%BA%E8%BE%BE.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1951-05",
+      "title": "Li Shunda agricultural mutual-aid model team (1951)"
+    },
+    {
+      "asset_path": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
+      "used_in": [
+        "lesson_5.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l05_s2_land_reform_execution_nara.jpg",
+      "localPath": "/images/maos_china/l05_s2_land_reform_execution_nara.jpg",
+      "commonsTitle": "File:Prior to execution in China in the early 1950s, from- Real Story of Red China Land Reform - NARA - 5730064 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prior_to_execution_in_China_in_the_early_1950s,_from-_Real_Story_of_Red_China_Land_Reform_-_NARA_-_5730064_(cropped).jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author or not provided",
+      "date": "Taken on 23 July 1952",
+      "title": "Rural struggle meeting during early 1950s land reform (NARA)"
+    },
+    {
+      "asset_path": "/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg",
+      "used_in": [
+        "lesson_5.block_4",
+        "lesson_5.vss_c4",
+        "lesson_5.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l05_s4_jianming_cooperative_tractor.jpg",
+      "localPath": "/images/maos_china/l05_s4_jianming_cooperative_tractor.jpg",
+      "commonsTitle": "File:1963-01 1963年 建明人民公社王国藩.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1963-01_1963%E5%B9%B4_%E5%BB%BA%E6%98%8E%E4%BA%BA%E6%B0%91%E5%85%AC%E7%A4%BE%E7%8E%8B%E5%9B%BD%E8%97%A9.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1962",
+      "title": "Wang Guofan rural agricultural cooperative leader"
+    },
+    {
+      "asset_path": "/images/maos_china/l06_banner_anshan_steel_1953.jpg",
+      "used_in": [
+        "lesson_6.banner",
+        "lesson_6.vss_c4",
+        "lesson_6.vss_c5",
+        "lesson_6.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l06_banner_anshan_steel_1953.jpg",
+      "localPath": "/images/maos_china/l06_banner_anshan_steel_1953.jpg",
+      "commonsTitle": "File:1953-01 1952年鞍山钢铁.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1953-01_1952%E5%B9%B4%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1953-01-31",
+      "title": "Anshan Iron and Steel Works blast furnaces (1952–53)"
+    },
+    {
+      "asset_path": "/images/maos_china/l06_b3_wuhan_yangtze_bridge_1957.jpg",
+      "used_in": [
+        "lesson_6.block_3",
+        "lesson_6.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l06_b3_wuhan_yangtze_bridge_1957.jpg",
+      "localPath": "/images/maos_china/l06_b3_wuhan_yangtze_bridge_1957.jpg",
+      "commonsTitle": "File:Teng Daiyuan on the Wuhan Yangtze River Bridge.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teng_Daiyuan_on_the_Wuhan_Yangtze_River_Bridge.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1957-10-14",
+      "title": "Wuhan Yangtze River Bridge opening (1957)"
+    },
+    {
+      "asset_path": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
+      "used_in": [
+        "lesson_6.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l06_s1_anshan_engineers_ore.jpg",
+      "localPath": "/images/maos_china/l06_s1_anshan_engineers_ore.jpg",
+      "commonsTitle": "File:1953-01 1952年鞍山钢铁工程师关子祥与罗耀星检查铁矿石.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1953-01_1952%E5%B9%B4%E9%9E%8D%E5%B1%B1%E9%92%A2%E9%93%81%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%85%B3%E5%AD%90%E7%A5%A5%E4%B8%8E%E7%BD%97%E8%80%80%E6%98%9F%E6%A3%80%E6%9F%A5%E9%93%81%E7%9F%BF%E7%9F%B3.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1953-01-31",
+      "title": "Anshan engineers inspecting iron ore (1953)"
+    },
+    {
+      "asset_path": "/images/maos_china/l06_s3_lanzhou_refinery_1957.jpg",
+      "used_in": [
+        "lesson_6.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l06_s3_lanzhou_refinery_1957.jpg",
+      "localPath": "/images/maos_china/l06_s3_lanzhou_refinery_1957.jpg",
+      "commonsTitle": "File:兰州炼油厂工地（1957年）.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E5%B7%A5%E5%9C%B0%EF%BC%881957%E5%B9%B4%EF%BC%89.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1957-10-01",
+      "title": "Lanzhou Oil Refinery construction site (1957)"
+    },
+    {
+      "asset_path": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+      "used_in": [
+        "lesson_7.banner",
+        "lesson_7.vss_c1",
+        "lesson_7.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l07_banner_commune_canteen_1958.jpg",
+      "localPath": "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+      "commonsTitle": "File:People's commune canteen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_canteen.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1958",
+      "title": "People’s Commune collective dining hall (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+      "used_in": [
+        "lesson_7.block_2",
+        "lesson_7.vss_c2",
+        "lesson_7.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l07_b2_soil_blast_furnaces_1958.jpg",
+      "localPath": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+      "commonsTitle": "File:Soil blast furnaces.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soil_blast_furnaces.jpg",
+      "license": "Public domain",
+      "creator": "张青云",
+      "date": "1958-mid 10",
+      "title": "Rural clay backyard blast furnaces (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/l07_b4_lushan_conference_hall.jpg",
+      "used_in": [
+        "lesson_7.block_4",
+        "lesson_7.vss_c4",
+        "lesson_7.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l07_b4_lushan_conference_hall.jpg",
+      "localPath": "/images/maos_china/l07_b4_lushan_conference_hall.jpg",
+      "commonsTitle": "File:庐山会议旧址.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E4%BC%9A%E8%AE%AE%E6%97%A7%E5%9D%80.JPG",
+      "license": "CC BY-SA 3.0",
+      "creator": "Gisling",
+      "date": "2010-10",
+      "title": "Lushan Conference assembly hall, Jiangxi (1959)"
+    },
+    {
+      "asset_path": "/images/maos_china/l07_s1_glf_wall_mural_shanghai.jpg",
+      "used_in": [
+        "lesson_7.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l07_s1_glf_wall_mural_shanghai.jpg",
+      "localPath": "/images/maos_china/l07_s1_glf_wall_mural_shanghai.jpg",
+      "commonsTitle": "File:A Great Leap Forward Propaganda Painting on the Wall of a Rural House in Shanghai.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Great_Leap_Forward_Propaganda_Painting_on_the_Wall_of_a_Rural_House_in_Shanghai.jpg",
+      "license": "CC BY-SA 3.0",
+      "creator": "Fayhoo",
+      "date": "Taken on 1 September 2019, 11:55:00",
+      "title": "Great Leap Forward rural propaganda wall painting"
+    },
+    {
+      "asset_path": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
+      "used_in": [
+        "lesson_7.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l07_s3_four_pests_sparrow_poster.jpg",
+      "localPath": "/images/maos_china/l07_s3_four_pests_sparrow_poster.jpg",
+      "commonsTitle": "File:Everybody Comes to Beat Sparrows.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everybody_Comes_to_Beat_Sparrows.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "Bi Cheng",
+      "date": "1956-09",
+      "title": "Four Pests sparrow eradication poster (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/l08_banner_liu_deng_factory.jpg",
+      "used_in": [
+        "lesson_8.banner",
+        "lesson_8.vss_c4",
+        "lesson_8.vss_c5",
+        "lesson_8.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l08_banner_liu_deng_factory.jpg",
+      "localPath": "/images/maos_china/l08_banner_liu_deng_factory.jpg",
+      "commonsTitle": "File:Yang Shangkun, Liu Shaoqi, Deng Xiaoping in an aircraft factory in Northeast China.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yang_Shangkun,_Liu_Shaoqi,_Deng_Xiaoping_in_an_aircraft_factory_in_Northeast_China.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1955",
+      "title": "Liu Shaoqi and Deng Xiaoping touring industrial plant"
+    },
+    {
+      "asset_path": "/images/maos_china/l08_b1_zhou_enlai_lanzhou_1959.jpg",
+      "used_in": [
+        "lesson_8.block_1",
+        "lesson_8.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l08_b1_zhou_enlai_lanzhou_1959.jpg",
+      "localPath": "/images/maos_china/l08_b1_zhou_enlai_lanzhou_1959.jpg",
+      "commonsTitle": "File:1959年10月14日，周恩来（中）与甘肃省主席张仲良（左二）在兰州炼油厂听取技术人员汇报.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1959%E5%B9%B410%E6%9C%8814%E6%97%A5%EF%BC%8C%E5%91%A8%E6%81%A9%E6%9D%A5%EF%BC%88%E4%B8%AD%EF%BC%89%E4%B8%8E%E7%94%98%E8%82%83%E7%9C%81%E4%B8%BB%E5%B8%AD%E5%BC%A0%E4%BB%B2%E8%89%AF%EF%BC%88%E5%B7%A6%E4%BA%8C%EF%BC%89%E5%9C%A8%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E5%90%AC%E5%8F%96%E6%8A%80%E6%9C%AF%E4%BA%BA%E5%91%98%E6%B1%87%E6%8A%A5.png",
+      "license": "Public domain",
+      "creator": "《兰州炼油化工总厂志》编纂委员会",
+      "date": "1959-10-14",
+      "title": "Zhou Enlai consulting technical specialists at Lanzhou (1959)"
+    },
+    {
+      "asset_path": "/images/maos_china/l08_b3_anhui_commune_1965.jpg",
+      "used_in": [
+        "lesson_8.block_3",
+        "lesson_8.vss_c2",
+        "lesson_8.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l08_b3_anhui_commune_1965.jpg",
+      "localPath": "/images/maos_china/l08_b3_anhui_commune_1965.jpg",
+      "commonsTitle": "File:1965-4 1965年安徽宿县顺河人民公社.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1965-4_1965%E5%B9%B4%E5%AE%89%E5%BE%BD%E5%AE%BF%E5%8E%BF%E9%A1%BA%E6%B2%B3%E4%BA%BA%E6%B0%91%E5%85%AC%E7%A4%BE.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1965-04-30",
+      "title": "Anhui rural farming cooperative recovery (1960s)"
+    },
+    {
+      "asset_path": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
+      "used_in": [
+        "lesson_8.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l08_s2_daqing_oil_field.jpg",
+      "localPath": "/images/maos_china/l08_s2_daqing_oil_field.jpg",
+      "commonsTitle": "File:1966-11 1966年大庆油田.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E5%A4%A7%E5%BA%86%E6%B2%B9%E7%94%B0.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-12-01",
+      "title": "Daqing oilfield industrial workers (1960s)"
+    },
+    {
+      "asset_path": "/images/maos_china/l08_s4_hebei_canal_1962.jpg",
+      "used_in": [
+        "lesson_8.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l08_s4_hebei_canal_1962.jpg",
+      "localPath": "/images/maos_china/l08_s4_hebei_canal_1962.jpg",
+      "commonsTitle": "File:1962-01 1962年 河北林县人民英雄渠.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1962-01_1962%E5%B9%B4_%E6%B2%B3%E5%8C%97%E6%9E%97%E5%8E%BF%E4%BA%BA%E6%B0%91%E8%8B%B1%E9%9B%84%E6%B8%A0.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1962-01-31",
+      "title": "Rural irrigation and tractor recovery (1962)"
+    },
+    {
+      "asset_path": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+      "used_in": [
+        "lesson_9.banner",
+        "lesson_9.vss_c1",
+        "lesson_9.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l09_banner_mao_yangtze_swim_1966.jpg",
+      "localPath": "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+      "commonsTitle": "File:Chairman Mao Swims in the Yangtze.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chairman_Mao_Swims_in_the_Yangtze.jpg",
+      "license": "Public domain",
+      "creator": "Hou Bo",
+      "date": "1966-07-29",
+      "title": "Mao Zedong swimming in the Yangtze (July 1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l09_b2_sanjia_cun_criticism_1966.jpg",
+      "used_in": [
+        "lesson_9.block_2",
+        "lesson_9.vss_c2",
+        "lesson_9.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l09_b2_sanjia_cun_criticism_1966.jpg",
+      "localPath": "/images/maos_china/l09_b2_sanjia_cun_criticism_1966.jpg",
+      "commonsTitle": "File:1966-10 1966年对三家村的批判.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-10_1966%E5%B9%B4%E5%AF%B9%E4%B8%89%E5%AE%B6%E6%9D%91%E7%9A%84%E6%89%B9%E5%88%A4.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-10-01",
+      "title": "1966 denunciation rally against Wu Han and Three Family Village"
+    },
+    {
+      "asset_path": "/images/maos_china/l09_b4_mao_national_day_1966.jpg",
+      "used_in": [
+        "lesson_9.block_4",
+        "lesson_9.vss_c4",
+        "lesson_9.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l09_b4_mao_national_day_1966.jpg",
+      "localPath": "/images/maos_china/l09_b4_mao_national_day_1966.jpg",
+      "commonsTitle": "File:1966-11 1966年国庆典礼后毛泽东周恩来.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E5%9B%BD%E5%BA%86%E5%85%B8%E7%A4%BC%E5%90%8E%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%91%A8%E6%81%A9%E6%9D%A5.jpg",
+      "license": "Public domain",
+      "creator": "钱嗣杰",
+      "date": "1966-12-01",
+      "title": "Mao Zedong and Zhou Enlai during 1966 mobilisation"
+    },
+    {
+      "asset_path": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
+      "used_in": [
+        "lesson_9.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l09_s1_anti_liu_deng_poster.jpg",
+      "localPath": "/images/maos_china/l09_s1_anti_liu_deng_poster.jpg",
+      "commonsTitle": "File:Liu Shaoqi, Deng Xiaoping and Tao Zhu must get out.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liu_Shaoqi,_Deng_Xiaoping_and_Tao_Zhu_must_get_out.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author, Publisher: Shanghai Red Guards (战上海红卫兵)",
+      "date": "1966",
+      "title": "Cultural Revolution poster demanding removal of Liu Shaoqi & Deng Xiaoping"
+    },
+    {
+      "asset_path": "/images/maos_china/l09_s3_pk_university_criticism_1966.jpg",
+      "used_in": [
+        "lesson_9.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l09_s3_pk_university_criticism_1966.jpg",
+      "localPath": "/images/maos_china/l09_s3_pk_university_criticism_1966.jpg",
+      "commonsTitle": "File:1966-10 1966年对北京大学陆平彭佩云的批判.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-10_1966%E5%B9%B4%E5%AF%B9%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%99%86%E5%B9%B3%E5%BD%AD%E4%BD%A9%E4%BA%91%E7%9A%84%E6%89%B9%E5%88%A4.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-10-01",
+      "title": "Peking University mass struggle session (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg",
+      "used_in": [
+        "lesson_10.banner",
+        "lesson_10.vss_c4",
+        "lesson_10.vss_c5",
+        "lesson_10.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l10_banner_red_guards_smashing_1966.jpg",
+      "localPath": "/images/maos_china/l10_banner_red_guards_smashing_1966.jpg",
+      "commonsTitle": "File:1966-11 1966年红卫兵砸掉亨得利牌子.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E7%BA%A2%E5%8D%AB%E5%85%B5%E7%A0%B8%E6%8E%89%E4%BA%A8%E5%BE%97%E5%88%A9%E7%89%8C%E5%AD%90.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-12-01",
+      "title": "Red Guards smashing traditional shop signs in Beijing (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l10_b2_song_binbin_1966.jpg",
+      "used_in": [
+        "lesson_10.block_1",
+        "lesson_10.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l10_b2_song_binbin_1966.jpg",
+      "localPath": "/images/maos_china/l10_b2_song_binbin_1966.jpg",
+      "commonsTitle": "File:Songbinbin2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songbinbin2.jpg",
+      "license": "Public domain",
+      "creator": "unknown author",
+      "date": "1966-08-18",
+      "title": "Red Guard leader placing armband on Mao Zedong (Aug 1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l10_b4_yongan_sign_smashed_1966.jpg",
+      "used_in": [
+        "lesson_10.block_2",
+        "lesson_10.vss_c2",
+        "lesson_10.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l10_b4_yongan_sign_smashed_1966.jpg",
+      "localPath": "/images/maos_china/l10_b4_yongan_sign_smashed_1966.jpg",
+      "commonsTitle": "File:1966-11 1966年上海永安公司旧牌被砸掉.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E4%B8%8A%E6%B5%B7%E6%B0%B8%E5%AE%89%E5%85%AC%E5%8F%B8%E6%97%A7%E7%89%8C%E8%A2%AB%E7%A0%B8%E6%8E%89.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-12-01",
+      "title": "Red Guards tearing down Shanghai Wing On sign (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
+      "used_in": [
+        "lesson_10.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l10_s1_jiang_qing_zhou_red_guards.jpg",
+      "localPath": "/images/maos_china/l10_s1_jiang_qing_zhou_red_guards.jpg",
+      "commonsTitle": "File:1967-03 1966年12月26日江青周恩来康生接见红卫兵.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-03_1966%E5%B9%B412%E6%9C%8826%E6%97%A5%E6%B1%9F%E9%9D%92%E5%91%A8%E6%81%A9%E6%9D%A5%E5%BA%B7%E7%94%9F%E6%8E%A5%E8%A7%81%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-03-31",
+      "title": "Jiang Qing and Zhou Enlai addressing Red Guards (Dec 1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l10_s3_dazibao_wall_posters_1967.jpg",
+      "used_in": [
+        "lesson_10.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l10_s3_dazibao_wall_posters_1967.jpg",
+      "localPath": "/images/maos_china/l10_s3_dazibao_wall_posters_1967.jpg",
+      "commonsTitle": "File:1967-02 1967年大鸣大放大字报.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-02_1967%E5%B9%B4%E5%A4%A7%E9%B8%A3%E5%A4%A7%E6%94%BE%E5%A4%A7%E5%AD%97%E6%8A%A5.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-02-28",
+      "title": "Big-character posters (dazibao) covering street walls (1966–67)"
+    },
+    {
+      "asset_path": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
+      "used_in": [
+        "lesson_11.banner",
+        "lesson_11.vss_c4",
+        "lesson_11.vss_c5",
+        "lesson_11.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l11_banner_struggle_session_1967.jpg",
+      "localPath": "/images/maos_china/l11_banner_struggle_session_1967.jpg",
+      "commonsTitle": "File:1967-11 1967年 上海海港批斗大会.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-11_1967%E5%B9%B4_%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF%E6%89%B9%E6%96%97%E5%A4%A7%E4%BC%9A.jpg",
+      "license": "Public domain",
+      "creator": "人民画报",
+      "date": "1967-11-30",
+      "title": "Mass struggle session at Shanghai harbour (1967)"
+    },
+    {
+      "asset_path": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+      "used_in": [
+        "lesson_11.block_1",
+        "lesson_11.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l11_b1_liu_shaoqi_denunciation.jpg",
+      "localPath": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+      "commonsTitle": "File:1967-07 1967年 批评刘少奇的群众会议.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-07_1967%E5%B9%B4_%E6%89%B9%E8%AF%84%E5%88%98%E5%B0%91%E5%A5%87%E7%9A%84%E7%BE%A4%E4%BC%97%E4%BC%9A%E8%AE%AE.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-07-30",
+      "title": "Mass rally denouncing Liu Shaoqi (July 1967)"
+    },
+    {
+      "asset_path": "/images/maos_china/l11_b3_lin_biao_mao_red_guards.jpg",
+      "used_in": [
+        "lesson_11.block_2",
+        "lesson_11.vss_c2",
+        "lesson_11.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l11_b3_lin_biao_mao_red_guards.jpg",
+      "localPath": "/images/maos_china/l11_b3_lin_biao_mao_red_guards.jpg",
+      "commonsTitle": "File:1966-11 1966年毛泽东林彪与红卫兵.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-11_1966%E5%B9%B4%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%9E%97%E5%BD%AA%E4%B8%8E%E7%BA%A2%E5%8D%AB%E5%85%B5.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1966-12-01",
+      "title": "Mao Zedong and Lin Biao standing with Red Guards (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
+      "used_in": [
+        "lesson_11.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l11_s2_smash_economism_poster_1967.jpg",
+      "localPath": "/images/maos_china/l11_s2_smash_economism_poster_1967.jpg",
+      "commonsTitle": "File:1967-03 1967年海报砸烂经济主义.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-03_1967%E5%B9%B4%E6%B5%B7%E6%8A%A5%E7%A0%B8%E7%83%82%E7%BB%8F%E6%B5%8E%E4%B8%BB%E4%B9%89.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-03-31",
+      "title": "1967 Shanghai poster: Smash Economism"
+    },
+    {
+      "asset_path": "/images/maos_china/l11_s4_panchen_lama_struggle.jpg",
+      "used_in": [
+        "lesson_11.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l11_s4_panchen_lama_struggle.jpg",
+      "localPath": "/images/maos_china/l11_s4_panchen_lama_struggle.jpg",
+      "commonsTitle": "File:Panchen Lama during the struggle (thamzing) session 1964.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panchen_Lama_during_the_struggle_(thamzing)_session_1964.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1964",
+      "title": "Public struggle session against the Panchen Lama"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg",
+      "used_in": [
+        "lesson_12.banner",
+        "lesson_12.vss_c4",
+        "lesson_12.vss_c5",
+        "lesson_12.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_banner_gang_of_four_notice_1976.jpg",
+      "localPath": "/images/maos_china/l12_banner_gang_of_four_notice_1976.jpg",
+      "commonsTitle": "File:中共中央通知（中发〔1976〕16号）.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E9%80%9A%E7%9F%A5%EF%BC%88%E4%B8%AD%E5%8F%91%E3%80%941976%E3%80%9516%E5%8F%B7%EF%BC%89.png",
+      "license": "Public domain",
+      "creator": "Central Committee of the Chinese Communist Party",
+      "date": "1976-10-18",
+      "title": "1976 CCP Central Committee directive arresting the Gang of Four"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg",
+      "used_in": [
+        "lesson_12.block_1",
+        "lesson_12.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_b1_beijing_rev_committee_1967.jpg",
+      "localPath": "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg",
+      "commonsTitle": "File:1967-07 1967年4月20日北京市革命委员会成立工人体育场.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-07_1967%E5%B9%B44%E6%9C%8820%E6%97%A5%E5%8C%97%E4%BA%AC%E5%B8%82%E9%9D%A9%E5%91%BD%E5%A7%94%E5%91%98%E4%BC%9A%E6%88%90%E7%AB%8B%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-07-30",
+      "title": "Founding of Beijing Revolutionary Committee backed by PLA (1967)"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_b2_sent_down_youth_1964.jpg",
+      "used_in": [
+        "lesson_12.block_2",
+        "lesson_12.vss_c2"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_b2_sent_down_youth_1964.jpg",
+      "localPath": "/images/maos_china/l12_b2_sent_down_youth_1964.jpg",
+      "commonsTitle": "File:1964-04 1964年 下乡知青.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1964-04_1964%E5%B9%B4_%E4%B8%8B%E4%B9%A1%E7%9F%A5%E9%9D%92.jpg",
+      "license": "Public domain",
+      "creator": "人民画报",
+      "date": "1964-04-30",
+      "title": "Urban educated youth sent down to countryside farms"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
+      "used_in": [
+        "lesson_12.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_s1_down_to_countryside_cert.jpg",
+      "localPath": "/images/maos_china/l12_s1_down_to_countryside_cert.jpg",
+      "commonsTitle": "File:Certificate in honor of down to the countryside movement.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Certificate_in_honor_of_down_to_the_countryside_movement.jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "User:CatOnMars",
+      "date": "2023-02-09 14:21:59",
+      "title": "Down to the Countryside Movement honour certificate"
+    },
+    {
+      "asset_path": "/images/maos_china/l12_s3_mourning_mao_1976.jpg",
+      "used_in": [
+        "lesson_12.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l12_s3_mourning_mao_1976.jpg",
+      "localPath": "/images/maos_china/l12_s3_mourning_mao_1976.jpg",
+      "commonsTitle": "File:Mausoleum of Mao Zedong NW.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Mao_Zedong_NW.JPG",
+      "license": "CC BY-SA 3.0",
+      "creator": "BrokenSphere",
+      "date": "1977",
+      "title": "Chairman Mao Memorial Hall (Mausoleum) in Tiananmen Square, Beijing"
+    },
+    {
+      "asset_path": "/images/maos_china/l13_banner_little_red_book.jpg",
+      "used_in": [
+        "lesson_13.banner",
+        "lesson_13.vss_c2",
+        "lesson_13.vss_c3",
+        "lesson_13.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l13_banner_little_red_book.jpg",
+      "localPath": "/images/maos_china/l13_banner_little_red_book.jpg",
+      "commonsTitle": "File:Little Red Book (9946145485).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Red_Book_(9946145485).jpg",
+      "license": "CC BY-SA 2.0",
+      "creator": "Chris Brown from Melbourne, Australia",
+      "date": "2013-09-10 14:14",
+      "title": "Quotations from Chairman Mao Zedong (Little Red Book)"
+    },
+    {
+      "asset_path": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "used_in": [
+        "lesson_13.block_1",
+        "lesson_13.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l13_b1_sunshine_mao_poster.jpg",
+      "localPath": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "commonsTitle": "File:The Sunshine of Mao Zedong Thought Illuminates the Path of the Great Proletarian Cultural Revolution (毛泽东思想的阳光照亮无产阶级文化大革命的道路) (48648213837).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Sunshine_of_Mao_Zedong_Thought_Illuminates_the_Path_of_the_Great_Proletarian_Cultural_Revolution_(%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E7%9A%84%E9%98%B3%E5%85%89%E7%85%A7%E4%BA%AE%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD%E7%9A%84%E9%81%93%E8%B7%AF)_(48648213837).jpg",
+      "license": "CC BY 2.0",
+      "creator": "Thomas Fisher Rare Book Library, UofT",
+      "date": "2016-03-14 12:30",
+      "title": "Propaganda poster celebrating Mao Zedong Thought"
+    },
+    {
+      "asset_path": "/images/maos_china/l13_b4_laogai_museum_sign.jpg",
+      "used_in": [
+        "lesson_13.block_4",
+        "lesson_13.vss_c4",
+        "lesson_13.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l13_b4_laogai_museum_sign.jpg",
+      "localPath": "/images/maos_china/l13_b4_laogai_museum_sign.jpg",
+      "commonsTitle": "File:Laogai Map.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laogai_Map.jpg",
+      "license": "CC BY-SA 3.0",
+      "creator": "Marco L",
+      "date": "2006-07-27",
+      "title": "Map of the Reform Through Labour (Laogai) camp network"
+    },
+    {
+      "asset_path": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
+      "used_in": [
+        "lesson_13.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l13_s1_mao_badges_collection.jpg",
+      "localPath": "/images/maos_china/l13_s1_mao_badges_collection.jpg",
+      "commonsTitle": "File:Chairman Mao Cultural Revolution Badges (32703894502).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chairman_Mao_Cultural_Revolution_Badges_(32703894502).jpg",
+      "license": "CC0",
+      "creator": "Gary Todd from Xinzheng, China",
+      "date": "2007-07-09 03:22",
+      "title": "Chairman Mao Cultural Revolution loyalty badges"
+    },
+    {
+      "asset_path": "/images/maos_china/l13_s3_red_flag_poster.jpg",
+      "used_in": [
+        "lesson_13.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l13_s3_red_flag_poster.jpg",
+      "localPath": "/images/maos_china/l13_s3_red_flag_poster.jpg",
+      "commonsTitle": "File:Raise up the Great Red Flag of Mao Zedong's Thought and Carry on the Great Proletarian Cultural Revolution (高举毛泽东思想伟大红旗把无产阶级文化大革命进行到底) (50014005922).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raise_up_the_Great_Red_Flag_of_Mao_Zedong%27s_Thought_and_Carry_on_the_Great_Proletarian_Cultural_Revolution_(%E9%AB%98%E4%B8%BE%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E4%BC%9F%E5%A4%A7%E7%BA%A2%E6%97%97%E6%8A%8A%E6%97%A0%E4%BA%A7%E9%98%B6%E7%BA%A7%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD%E8%BF%9B%E8%A1%8C%E5%88%B0%E5%BA%95)_(50014005922).jpg",
+      "license": "CC BY 2.0",
+      "creator": "Thomas Fisher Rare Book Library, UofT",
+      "date": "2016-03-14 15:01",
+      "title": "Cultural Revolution red-flag propaganda lithograph"
+    },
+    {
+      "asset_path": "/images/maos_china/l14_banner_women_voters_1953.jpg",
+      "used_in": [
+        "lesson_14.banner",
+        "lesson_14.vss_c2",
+        "lesson_14.vss_c3",
+        "lesson_14.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l14_banner_women_voters_1953.jpg",
+      "localPath": "/images/maos_china/l14_banner_women_voters_1953.jpg",
+      "commonsTitle": "File:Voters' certificates from 1953 at China National Museum of Women and Children (20210909145837).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voters%27_certificates_from_1953_at_China_National_Museum_of_Women_and_Children_(20210909145837).jpg",
+      "license": "CC BY-SA 4.0",
+      "creator": "N509FZ",
+      "date": "2021-09-09 14:58:37",
+      "title": "1953 PRC voter certificates empowering women electors"
+    },
+    {
+      "asset_path": "/images/maos_china/l14_b1_bound_feet_shoes.jpg",
+      "used_in": [
+        "lesson_14.block_1",
+        "lesson_14.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l14_b1_bound_feet_shoes.jpg",
+      "localPath": "/images/maos_china/l14_b1_bound_feet_shoes.jpg",
+      "commonsTitle": "File:Chinese shoes for bound feet, Zhejiang province, Ningbo-Shaoxing, 1850-1890 AD - Bata Shoe Museum - DSC00064.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_shoes_for_bound_feet,_Zhejiang_province,_Ningbo-Shaoxing,_1850-1890_AD_-_Bata_Shoe_Museum_-_DSC00064.jpg",
+      "license": "CC0",
+      "creator": "Daderot",
+      "date": "2013-07-04 10:15:07",
+      "title": "Traditional bound-foot shoes outlawed under Mao’s reforms"
+    },
+    {
+      "asset_path": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+      "used_in": [
+        "lesson_14.block_3",
+        "lesson_14.vss_c4",
+        "lesson_14.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l14_b3_wuhan_women_textile_1966.jpg",
+      "localPath": "/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg",
+      "commonsTitle": "File:1966-02 1966年武汉第二棉纺织厂.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-02_1966%E5%B9%B4%E6%AD%A6%E6%B1%89%E7%AC%AC%E4%BA%8C%E6%A3%89%E7%BA%BA%E7%BB%87%E5%8E%82.jpg",
+      "license": "Public domain",
+      "creator": "人民画报",
+      "date": "1966-02-28",
+      "title": "Women textile workers at Wuhan No. 2 Cotton Mill (1966)"
+    },
+    {
+      "asset_path": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
+      "used_in": [
+        "lesson_14.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l14_s1_commune_kitchen_women.jpg",
+      "localPath": "/images/maos_china/l14_s1_commune_kitchen_women.jpg",
+      "commonsTitle": "File:People's commune kitchen.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:People%27s_commune_kitchen.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "1958",
+      "title": "Communal canteen kitchen replacing private household cooking (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
+      "used_in": [
+        "lesson_14.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l14_s3_dazhai_women_labour.jpg",
+      "localPath": "/images/maos_china/l14_s3_dazhai_women_labour.jpg",
+      "commonsTitle": "File:1966-02 农业学大寨.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1966-02_%E5%86%9C%E4%B8%9A%E5%AD%A6%E5%A4%A7%E5%AF%A8.jpg",
+      "license": "Public domain",
+      "creator": "人民画报",
+      "date": "1996-02-29",
+      "title": "Rural women and villagers building Dazhai terraced fields"
+    },
+    {
+      "asset_path": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
+      "used_in": [
+        "lesson_15.banner",
+        "lesson_15.vss_c2",
+        "lesson_15.vss_c3",
+        "lesson_15.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l15_banner_barefoot_doctor.jpg",
+      "localPath": "/images/maos_china/l15_banner_barefoot_doctor.jpg",
+      "commonsTitle": "File:Chinese barefoot doctor performing acupuncture.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinese_barefoot_doctor_performing_acupuncture.jpg",
+      "license": "Attribution",
+      "creator": "World Health Organization photo by D. Henrioud",
+      "date": "2009-05-07 18:06:28",
+      "title": "Barefoot doctor treating rural patient with acupuncture"
+    },
+    {
+      "asset_path": "/images/maos_china/l15_b2_pinyin_chart_1958.jpg",
+      "used_in": [
+        "lesson_15.block_2",
+        "lesson_15.vss_c1"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l15_b2_pinyin_chart_1958.jpg",
+      "localPath": "/images/maos_china/l15_b2_pinyin_chart_1958.jpg",
+      "commonsTitle": "File:Hanyu Pinyin Chart.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanyu_Pinyin_Chart.png",
+      "license": "Public domain",
+      "creator": "下载之家",
+      "date": "2021-08-30",
+      "title": "Hanyu Pinyin romanisation phonetic system (1958)"
+    },
+    {
+      "asset_path": "/images/maos_china/l15_b4_barefoot_doctor_manual.jpg",
+      "used_in": [
+        "lesson_15.block_4",
+        "lesson_15.vss_c4",
+        "lesson_15.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l15_b4_barefoot_doctor_manual.jpg",
+      "localPath": "/images/maos_china/l15_b4_barefoot_doctor_manual.jpg",
+      "commonsTitle": "File:赤脚医生手册（上海版）.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E8%84%9A%E5%8C%BB%E7%94%9F%E6%89%8B%E5%86%8C%EF%BC%88%E4%B8%8A%E6%B5%B7%E7%89%88%EF%BC%89.jpg",
+      "license": "Public domain",
+      "creator": "上海中医学院等",
+      "date": "1969年",
+      "title": "Shanghai edition of the Barefoot Doctor’s Manual"
+    },
+    {
+      "asset_path": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
+      "used_in": [
+        "lesson_15.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l15_s1_reading_picture_books_1951.jpg",
+      "localPath": "/images/maos_china/l15_s1_reading_picture_books_1951.jpg",
+      "commonsTitle": "File:195109 1951年上海市民阅读连环画.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:195109_1951%E5%B9%B4%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B0%91%E9%98%85%E8%AF%BB%E8%BF%9E%E7%8E%AF%E7%94%BB.png",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1951-09",
+      "title": "Shanghai residents reading illustrated booklets during literacy drive (1951)"
+    },
+    {
+      "asset_path": "/images/maos_china/l15_s3_shanghai_waterworks_1967.jpg",
+      "used_in": [
+        "lesson_15.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l15_s3_shanghai_waterworks_1967.jpg",
+      "localPath": "/images/maos_china/l15_s3_shanghai_waterworks_1967.jpg",
+      "commonsTitle": "File:1967-04 1967年上海自来水厂.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967-04_1967%E5%B9%B4%E4%B8%8A%E6%B5%B7%E8%87%AA%E6%9D%A5%E6%B0%B4%E5%8E%82.jpg",
+      "license": "Public domain",
+      "creator": "《人民画报》",
+      "date": "1967-04-30",
+      "title": "Urban public sanitation and water supply infrastructure (1967)"
+    },
+    {
+      "asset_path": "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
+      "used_in": [
+        "lesson_16.banner",
+        "lesson_16.vss_c1",
+        "lesson_16.vss_c6"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l16_banner_red_detachment_ballet.jpg",
+      "localPath": "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
+      "commonsTitle": "File:A scene from the Red Detachment of Women- (1972 production), from- Revolutionary opera (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_scene_from_the_Red_Detachment_of_Women-_(1972_production),_from-_Revolutionary_opera_(cropped).jpg",
+      "license": "Public domain",
+      "creator": "White House photo by Byron Schumaker",
+      "date": "2020-01-08 06:40:01",
+      "title": "Model revolutionary ballet The Red Detachment of Women (1972)"
+    },
+    {
+      "asset_path": "/images/maos_china/l16_b2_red_detachment_poster.jpg",
+      "used_in": [
+        "lesson_16.block_2",
+        "lesson_16.vss_c2",
+        "lesson_16.vss_c3"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l16_b2_red_detachment_poster.jpg",
+      "localPath": "/images/maos_china/l16_b2_red_detachment_poster.jpg",
+      "commonsTitle": "File:Song of the Red Detachment of Women, People's Republic of china, 1971, lithograph - Jordan Schnitzer Museum of Art, University of Oregon - Eugene, Oregon - DSC09556 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_of_the_Red_Detachment_of_Women,_People%27s_Republic_of_china,_1971,_lithograph_-_Jordan_Schnitzer_Museum_of_Art,_University_of_Oregon_-_Eugene,_Oregon_-_DSC09556_(cropped).jpg",
+      "license": "Public domain",
+      "creator": "Daderot",
+      "date": "2017-11-03 17:38:48",
+      "title": "1971 lithograph of Jiang Qing’s revolutionary opera"
+    },
+    {
+      "asset_path": "/images/maos_china/l16_b4_qufu_confucius_temple.jpg",
+      "used_in": [
+        "lesson_16.block_4",
+        "lesson_16.vss_c4",
+        "lesson_16.vss_c5"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l16_b4_qufu_confucius_temple.jpg",
+      "localPath": "/images/maos_china/l16_b4_qufu_confucius_temple.jpg",
+      "commonsTitle": "File:Kongzi (Confucius) Temple, Qufu (13036362293).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongzi_(Confucius)_Temple,_Qufu_(13036362293).jpg",
+      "license": "CC0",
+      "creator": "Gary Todd from Xinzheng, China",
+      "date": "2014-03-08 15:11",
+      "title": "Temple of Confucius at Qufu, devastated by Red Guards in 1966"
+    },
+    {
+      "asset_path": "/images/maos_china/l16_s1_white_horse_temple.jpg",
+      "used_in": [
+        "lesson_16.source_A"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l16_s1_white_horse_temple.jpg",
+      "localPath": "/images/maos_china/l16_s1_white_horse_temple.jpg",
+      "commonsTitle": "File:2011-06 White Horse Temple 07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_07.jpg",
+      "license": "CC0",
+      "creator": "Gary Todd",
+      "date": "2011-06-11 17:01:42",
+      "title": "White Horse Temple, Luoyang — historic Buddhist site targeted in 1966"
+    },
+    {
+      "asset_path": "/images/maos_china/l16_s3_niujie_mosque_beijing.jpg",
+      "used_in": [
+        "lesson_16.source_C"
+      ],
+      "commercial_use_permitted": true,
+      "filename": "l16_s3_niujie_mosque_beijing.jpg",
+      "localPath": "/images/maos_china/l16_s3_niujie_mosque_beijing.jpg",
+      "commonsTitle": "File:Namaz in lhasa 1950.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namaz_in_lhasa_1950.jpg",
+      "license": "Public domain",
+      "creator": "Unknown authorUnknown author",
+      "date": "circa 1950date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902",
+      "title": "Muslim worshippers in 1950s China"
+    },
+    {
+      "asset_path": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg",
+      "filename": "maos_china_era_1_civil_war_1945_59.svg",
+      "title": "Era 1 GIS Reference Atlas: Chinese Civil War & Early PRC Consolidation (1945–59)",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "date": "2026-12",
+      "license": "Public Domain / Natural Earth & The History Revision Hub Cartography",
+      "sourceUrl": "https://www.naturalearthdata.com/",
+      "used_in": [
+        "lesson_1.block_4"
+      ],
+      "commercial_use_permitted": true,
+      "commonsTitle": "Era 1 GIS Reference Atlas: Chinese Civil War & Early PRC Consolidation (1945–59)"
+    },
+    {
+      "asset_path": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg",
+      "filename": "maos_china_era_2_economy_famine_1949_65.svg",
+      "title": "Era 2 GIS Reference Atlas: Five-Year Plans, Great Leap & Famine Heartland (1949–65)",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "date": "2026-12",
+      "license": "Public Domain / Natural Earth & The History Revision Hub Cartography",
+      "sourceUrl": "https://www.naturalearthdata.com/",
+      "used_in": [
+        "lesson_6.block_4"
+      ],
+      "commercial_use_permitted": true,
+      "commonsTitle": "Era 2 GIS Reference Atlas: Five-Year Plans, Great Leap & Famine Heartland (1949–65)"
+    },
+    {
+      "asset_path": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
+      "filename": "maos_china_era_3_cultural_rev_1966_76.svg",
+      "title": "Era 3 GIS Reference Atlas: Cultural Revolution Flashpoints & Youth Exile (1966–76)",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "date": "2026-12",
+      "license": "Public Domain / Natural Earth & The History Revision Hub Cartography",
+      "sourceUrl": "https://www.naturalearthdata.com/",
+      "used_in": [
+        "lesson_10.block_4"
+      ],
+      "commercial_use_permitted": true,
+      "commonsTitle": "Era 3 GIS Reference Atlas: Cultural Revolution Flashpoints & Youth Exile (1966–76)"
+    },
+    {
+      "asset_path": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
+      "filename": "maos_china_era_4_life_society_1949_76.svg",
+      "title": "Era 4 GIS Reference Atlas: Laogai Camps, Model Brigades & Faith Centres (1949–76)",
+      "creator": "The History Revision Hub (Natural Earth 110m vector projection)",
+      "date": "2026-12",
+      "license": "Public Domain / Natural Earth & The History Revision Hub Cartography",
+      "sourceUrl": "https://www.naturalearthdata.com/",
+      "used_in": [],
+      "commercial_use_permitted": true,
+      "commonsTitle": "Era 4 GIS Reference Atlas: Laogai Camps, Model Brigades & Faith Centres (1949–76)"
+    }
+  ]
+}

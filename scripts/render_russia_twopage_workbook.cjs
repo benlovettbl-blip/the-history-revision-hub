@@ -953,8 +953,12 @@ function renderSectionBSourceCard(src, imgMap) {
            <img src="${imgMap[src.image]}" alt="${esc(src.heading)}" style="max-height: 42mm; max-width: 100%; width: auto; height: auto; object-fit: contain; filter: grayscale(100%) contrast(1.12); border: 1px solid #000000; border-radius: 2px; display: block; margin: 0 auto;" />
          </div>`
       : '';
+  const isTextOnly = !imgHtml;
+  const quoteStyle = isTextOnly
+    ? "font-family: 'Georgia', serif; font-size: 7.7pt; line-height: 1.38; color: #000000; border-top: 0.8px solid #cbd5e1; padding-top: 4px;"
+    : "font-family: 'Georgia', serif; font-size: 7.0pt; line-height: 1.22; color: #000000; border-top: 0.8px solid #cbd5e1; padding-top: 2px;";
   return `
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 6.5px; background: #ffffff; display: flex; flex-direction: column; justify-content: space-between;">
+        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 6.5px; background: #ffffff; display: flex; flex-direction: column; justify-content: flex-start; gap: 4px;">
           <div>
             <div style="border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px; display: flex; justify-content: space-between; align-items: baseline;">
               <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.45px; color: #000000;">
@@ -970,7 +974,7 @@ function renderSectionBSourceCard(src, imgMap) {
               ${esc(sanitizeArchiveText(src.provenance))}
             </div>
           </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.0pt; line-height: 1.22; color: #000000; border-top: 0.8px solid #cbd5e1; padding-top: 2px;">
+          <div style="${quoteStyle}">
             ${esc(src.text)}
           </div>
         </div>`;
@@ -990,7 +994,7 @@ function renderSectionBPages(ktId, footerTexts, imgMap) {
             SECTION B: SOURCES &amp; INTERPRETATIONS CAPSTONE
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-            Key Topic ${sb.keyTopicNum} &bull; Edexcel Paper 3 (36m + 4 SPaG)
+            Key Topic ${sb.keyTopicNum} &bull; Edexcel Paper 3 (32m + 4 SPaG)
           </span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline;">
@@ -1013,7 +1017,7 @@ function renderSectionBPages(ktId, footerTexts, imgMap) {
           ${formatMarksNowrap(esc(cleanStem(sb.q3a.stem)) + ' [8 marks]')}
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 6.45pt; color: #000000; line-height: 1.18;">
-          <strong>COPE Triangle (Digital Audio Tour Available):</strong> Evaluate Content + Provenance (Nature, Origin, Purpose) + Own Knowledge for Source B, then Source C.
+          <strong>Source Utility Focus:</strong> Evaluate Content, Provenance (Nature, Origin, Purpose), and Own Knowledge for Source B, then Source C.
         </div>
       </div>
 

@@ -1,0 +1,3479 @@
+{
+  "unitId": "maos_china",
+  "schemaVersion": 2,
+  "optionCode": "1HI0/32",
+  "paperType": "Paper 3 · Modern Depth Study",
+  "paperLabel": "Pearson Edexcel GCSE History (1HI0/32)",
+  "courseTitle": "Mao's China, 1945–76",
+  "examDateBoundary": "1945–1976",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Covers China from August 1945 Civil War outbreak through October 1976 Gang of Four arrest.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Mao's China, 1945–76",
+    "subLabel": "Edexcel 1HI0/32",
+    "dateChip": "1945–76",
+    "gloss": "From the Chinese Civil War and one-party state consolidation through the Great Leap Forward, Cultural Revolution, and social transformation.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#b91c1c",
+        "label": "KT1: Establishing Rule (1945–57)",
+        "dateChip": "1945–57",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Guomindang",
+        "gloss": "Key topic 1: Establishing communist rule, 1945–59: 1. The Civil War, 1945–49 (Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War; Causes of success of Mao & the CCP (incl. leadership, military factors & unrest in the towns & cities)) | 2. Communist rule (Ideology & role of Mao; Causes of Mao’s dominant position; CCP in the government of China (incl. new mass party membership & democratic centralism)) | 3. Consolidating the CCP’s hold on power, 1951–52 (Use of terror against opponents of communist rule; The ‘three antis’ & ‘five antis’ movements) | 4. The Hundred Flowers campaign, 1956–57 (Mao’s reasons for the Hundred Flowers campaign; Key features of the Hundred Flowers campaign; criticism of communist rule & the reaction of Mao; Results of the campaign (incl. the ‘Anti-Rightist’ purge))",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "1.1 The Civil War (1945–49)",
+            "dateChip": "1945–1949",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Guomindang",
+            "gloss": "KT 1.1: The Civil War, 1945–49 (1945–1949) — Spec Core: Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War; Causes of success of Mao & the CCP (incl. leadership, military factors & unrest in the towns & cities). Debate: Did Mao’s PLA win the Civil War on the battlefield in 1948, or did hyperinflation defeat Chiang Kai-shek inside the cities first?",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Relative Strengths & Weaknesses",
+                "dateChip": "1945–1946",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Guomindang",
+                "gloss": "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Guomindang held 3m troops",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Guomindang held 3m troops",
+                    "gloss": "Relative Strengths & Weaknesses: Guomindang held 3m troops, US arms & cities; CCP held 1m disciplined rural forces — Faced with those odds"
+                  },
+                  {
+                    "id": "kt1_1_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "US arms",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "US arms",
+                    "gloss": "Relative Strengths & Weaknesses: Guomindang held 3m troops, US arms & cities; CCP held 1m disciplined rural forces — Faced with those odds"
+                  },
+                  {
+                    "id": "kt1_1_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "cities; CCP held 1m disciplined rural forces",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "cities; CCP held 1m disciplined rural forces",
+                    "gloss": "Relative Strengths & Weaknesses: Guomindang held 3m troops, US arms & cities; CCP held 1m disciplined rural forces — Faced with those odds"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Mao’s Strategic Leadership",
+                "dateChip": "1946–1947",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "People’s Liberation Army",
+                "gloss": "Mao’s leadership avoided destructive city sieges in 1946–47 and tied rural land grants to mass peasant recruitment against overstretched Nationalist troops.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Trading Yan’an to stretch Nationalist lines",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Trading Yan’an to stretch Nationalist lines",
+                    "gloss": "Mao’s Strategic Leadership: Trading Yan’an to stretch Nationalist lines & land redistribution for peasant recruits — On the battlefield next"
+                  },
+                  {
+                    "id": "kt1_1_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "land redistribution for peasant recruits",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "land redistribution for peasant recruits",
+                    "gloss": "Mao’s Strategic Leadership: Trading Yan’an to stretch Nationalist lines & land redistribution for peasant recruits — On the battlefield next"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s3",
+                "tier": 3,
+                "label": "Military Factors & PLA Victories",
+                "dateChip": "1948–1949",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Yan’an",
+                "gloss": "Shifting from guerrillas into conventional PLA armies using captured artillery, Lin Biao cut rail links in Manchuria and won the 1948–49 Huaihai Campaign.",
+                "children": [
+                  {
+                    "id": "kt1_1_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Cut railway supplies in Manchuria",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Cut railway supplies in Manchuria",
+                    "gloss": "Military Factors & PLA Victories: Cut railway supplies in Manchuria, captured US artillery & Huaihai encirclement — Meanwhile behind front lines"
+                  },
+                  {
+                    "id": "kt1_1_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "captured US artillery",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "captured US artillery",
+                    "gloss": "Military Factors & PLA Victories: Cut railway supplies in Manchuria, captured US artillery & Huaihai encirclement — Meanwhile behind front lines"
+                  },
+                  {
+                    "id": "kt1_1_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Huaihai encirclement",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Huaihai encirclement",
+                    "gloss": "Military Factors & PLA Victories: Cut railway supplies in Manchuria, captured US artillery & Huaihai encirclement — Meanwhile behind front lines"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s4",
+                "tier": 3,
+                "label": "Unrest in the Towns & Cities",
+                "dateChip": "1947–1949",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Huaihai Campaign",
+                "gloss": "Hyperinflation ruined urban savers while Guomindang secret-police repression against strikes and student marches alienated shopkeepers and workers across cities.",
+                "children": [
+                  {
+                    "id": "kt1_1_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Runaway hyperinflation",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Runaway hyperinflation",
+                    "gloss": "Unrest in the Towns & Cities: Runaway hyperinflation, worker strikes, student protests & police executions — With cities lost"
+                  },
+                  {
+                    "id": "kt1_1_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "worker strikes",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "worker strikes",
+                    "gloss": "Unrest in the Towns & Cities: Runaway hyperinflation, worker strikes, student protests & police executions — With cities lost"
+                  },
+                  {
+                    "id": "kt1_1_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "student protests",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "student protests",
+                    "gloss": "Unrest in the Towns & Cities: Runaway hyperinflation, worker strikes, student protests & police executions — With cities lost"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s5",
+                "tier": 3,
+                "label": "Communist Triumph & Taiwan Retreat",
+                "dateChip": "Apr–Oct 1949",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Hyperinflation",
+                "gloss": "Disciplined PLA columns crossed the Yangtze in April 1949, forcing Chiang Kai-shek to flee to Taiwan before Mao proclaimed the People’s Republic of China.",
+                "children": [
+                  {
+                    "id": "kt1_1_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Yangtze crossing",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Yangtze crossing",
+                    "gloss": "Communist Triumph & Taiwan Retreat: Yangtze crossing, Chiang’s flight to Taiwan & 1 Oct 1949 PRC proclamation — Now governing 500 million"
+                  },
+                  {
+                    "id": "kt1_1_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Chiang’s flight to Taiwan",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Chiang’s flight to Taiwan",
+                    "gloss": "Communist Triumph & Taiwan Retreat: Yangtze crossing, Chiang’s flight to Taiwan & 1 Oct 1949 PRC proclamation — Now governing 500 million"
+                  },
+                  {
+                    "id": "kt1_1_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1 Oct 1949 PRC proclamation",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "1 Oct 1949 PRC proclamation",
+                    "gloss": "Communist Triumph & Taiwan Retreat: Yangtze crossing, Chiang’s flight to Taiwan & 1 Oct 1949 PRC proclamation — Now governing 500 million"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "1.2 Communist Rule (1949–54)",
+            "dateChip": "1949–1954",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "CPPCC",
+            "gloss": "KT 1.2: Communist Rule, 1949–54 (1949–1954) — Spec Core: Ideology & role of Mao; Causes of Mao’s dominant position; CCP in the government of China (incl. new mass party membership & democratic centralism). Debate: Why did democratic centralism sound participatory on paper while functioning as a strict top-down hierarchy in reality?",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Ideology & Role of Mao",
+                "dateChip": "1949–1950",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "CPPCC",
+                "gloss": "Mao’s ideology placed rural peasants and continuous struggle at the core of Chinese Marxism, positioning him above Zhou Enlai’s daily cabinet work.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Peasant-centred Marxism",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Peasant-centred Marxism",
+                    "gloss": "Ideology & Role of Mao: Peasant-centred Marxism, continuous struggle & grand direction above Zhou’s cabinet — Backed by this prestige"
+                  },
+                  {
+                    "id": "kt1_2_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "continuous struggle",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "continuous struggle",
+                    "gloss": "Ideology & Role of Mao: Peasant-centred Marxism, continuous struggle & grand direction above Zhou’s cabinet — Backed by this prestige"
+                  },
+                  {
+                    "id": "kt1_2_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "grand direction above Zhou’s cabinet",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "grand direction above Zhou’s cabinet",
+                    "gloss": "Ideology & Role of Mao: Peasant-centred Marxism, continuous struggle & grand direction above Zhou’s cabinet — Backed by this prestige"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Mao’s Dominant Position",
+                "dateChip": "1949–1954",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Zhou Enlai",
+                "gloss": "Long March prestige, simultaneous control of Party, government, and army, and his decisive 1950 Korean War intervention secured Mao’s dominant position.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Long March prestige",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Long March prestige",
+                    "gloss": "Mao’s Dominant Position: Long March prestige, holding Party/State/PLA posts & 1950 Korean War gamble — Beneath Mao’s leadership"
+                  },
+                  {
+                    "id": "kt1_2_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "holding Party/State/PLA posts",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "holding Party/State/PLA posts",
+                    "gloss": "Mao’s Dominant Position: Long March prestige, holding Party/State/PLA posts & 1950 Korean War gamble — Beneath Mao’s leadership"
+                  },
+                  {
+                    "id": "kt1_2_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1950 Korean War gamble",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "1950 Korean War gamble",
+                    "gloss": "Mao’s Dominant Position: Long March prestige, holding Party/State/PLA posts & 1950 Korean War gamble — Beneath Mao’s leadership"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s3",
+                "tier": 3,
+                "label": "CCP in Government",
+                "dateChip": "1949–1954",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Politburo",
+                "gloss": "While the CPPCC and 1954 Constitution displayed national unity, the CCP controlled regional military committees, police, and Politburo decision-making.",
+                "children": [
+                  {
+                    "id": "kt1_2_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Common Programme coalition façade while CCP held army",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Common Programme coalition façade while CCP held army",
+                    "gloss": "CCP in Government: Common Programme coalition façade while CCP held army, courts & Politburo power — To staff this vast state"
+                  },
+                  {
+                    "id": "kt1_2_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "courts",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "courts",
+                    "gloss": "CCP in Government: Common Programme coalition façade while CCP held army, courts & Politburo power — To staff this vast state"
+                  },
+                  {
+                    "id": "kt1_2_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Politburo power",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Politburo power",
+                    "gloss": "CCP in Government: Common Programme coalition façade while CCP held army, courts & Politburo power — To staff this vast state"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s4",
+                "tier": 3,
+                "label": "New Mass Party Membership",
+                "dateChip": "1949–1954",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Danwei",
+                "gloss": "New mass party membership swelled past six million to staff danwei work units and street committees managing housing, rations, and surveillance.",
+                "children": [
+                  {
+                    "id": "kt1_2_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Expanded from 4.5m to 6m+ members; danwei",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Expanded from 4.5m to 6m+ members; danwei",
+                    "gloss": "New Mass Party Membership: Expanded from 4.5m to 6m+ members; danwei & street committees controlled rations & permits — Inside every branch"
+                  },
+                  {
+                    "id": "kt1_2_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "street committees controlled rations",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "street committees controlled rations",
+                    "gloss": "New Mass Party Membership: Expanded from 4.5m to 6m+ members; danwei & street committees controlled rations & permits — Inside every branch"
+                  },
+                  {
+                    "id": "kt1_2_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "permits",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "permits",
+                    "gloss": "New Mass Party Membership: Expanded from 4.5m to 6m+ members; danwei & street committees controlled rations & permits — Inside every branch"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s5",
+                "tier": 3,
+                "label": "Democratic Centralism",
+                "dateChip": "1949–1954",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "Democratic Centralism",
+                "gloss": "Democratic centralism allowed brief discussion below but demanded absolute obedience to Politburo orders, reinforced by purging rivals like Gao Gang in 1954.",
+                "children": [
+                  {
+                    "id": "kt1_2_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Theoretical upward discussion overridden by strict obedience to Politburo orders",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Theoretical upward discussion overridden by strict obedience to Politburo orders",
+                    "gloss": "Democratic Centralism: Theoretical upward discussion overridden by strict obedience to Politburo orders & Gao Gang purge — With machinery locked in"
+                  },
+                  {
+                    "id": "kt1_2_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Gao Gang purge",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Gao Gang purge",
+                    "gloss": "Democratic Centralism: Theoretical upward discussion overridden by strict obedience to Politburo orders & Gao Gang purge — With machinery locked in"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "1.3 Consolidating Power (1951–52)",
+            "dateChip": "1951–1952",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Counter-Revolutionaries",
+            "gloss": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52 (1951–1952) — Spec Core: Use of terror against opponents of communist rule; The ‘three antis’ & ‘five antis’ movements. Debate: Why did Mao need both public stadium executions against enemies and financial purges against city shopkeepers by 1952?",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Opponents of Communist Rule",
+                "dateChip": "1950–1951",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Counter-Revolutionaries",
+                "gloss": "Fearing Nationalist stragglers, southern bandits, and espionage during the Korean War, Beijing introduced sweeping 1951 counter-revolutionary death-penalty rules.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Nationalist stragglers",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Nationalist stragglers",
+                    "gloss": "Opponents of Communist Rule: Nationalist stragglers, bandits, Korean War fears & Feb 1951 death-penalty rules — Turning decrees into shock"
+                  },
+                  {
+                    "id": "kt1_3_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "bandits",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "bandits",
+                    "gloss": "Opponents of Communist Rule: Nationalist stragglers, bandits, Korean War fears & Feb 1951 death-penalty rules — Turning decrees into shock"
+                  },
+                  {
+                    "id": "kt1_3_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Korean War fears",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Korean War fears",
+                    "gloss": "Opponents of Communist Rule: Nationalist stragglers, bandits, Korean War fears & Feb 1951 death-penalty rules — Turning decrees into shock"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "Use of Terror & Mass Trials",
+                "dateChip": "1951",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Mass Accusation Rallies",
+                "gloss": "The use of terror relied on televised stadium accusation rallies and rapid execution quotas that killed at least 700,000 people and broke open resistance.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mass accusation rallies",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Mass accusation rallies",
+                    "gloss": "Use of Terror & Mass Trials: Mass accusation rallies, broadcast executions, 700,000+ shot & 1m+ jailed — Having crushed open foes"
+                  },
+                  {
+                    "id": "kt1_3_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "broadcast executions",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "broadcast executions",
+                    "gloss": "Use of Terror & Mass Trials: Mass accusation rallies, broadcast executions, 700,000+ shot & 1m+ jailed — Having crushed open foes"
+                  },
+                  {
+                    "id": "kt1_3_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "700",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "700",
+                    "gloss": "Use of Terror & Mass Trials: Mass accusation rallies, broadcast executions, 700,000+ shot & 1m+ jailed — Having crushed open foes"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s3",
+                "tier": 3,
+                "label": "The Three Antis Movement",
+                "dateChip": "Late 1951–1952",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Three Antis",
+                "gloss": "The three antis targeted corruption, waste, and bureaucracy inside the Party and ministries, highlighted by executing Hebei veterans Liu Qingshan and Zhang Zishan.",
+                "children": [
+                  {
+                    "id": "kt1_3_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Targeted corruption",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Targeted corruption",
+                    "gloss": "The Three Antis Movement: Targeted corruption, waste & bureaucracy; executed Liu Qingshan & Zhang Zishan — Widening from officials to bosses"
+                  },
+                  {
+                    "id": "kt1_3_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "waste",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "waste",
+                    "gloss": "The Three Antis Movement: Targeted corruption, waste & bureaucracy; executed Liu Qingshan & Zhang Zishan — Widening from officials to bosses"
+                  },
+                  {
+                    "id": "kt1_3_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "bureaucracy; executed Liu Qingshan",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "bureaucracy; executed Liu Qingshan",
+                    "gloss": "The Three Antis Movement: Targeted corruption, waste & bureaucracy; executed Liu Qingshan & Zhang Zishan — Widening from officials to bosses"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s4",
+                "tier": 3,
+                "label": "The Five Antis Movement",
+                "dateChip": "Jan–Jun 1952",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Five Antis",
+                "gloss": "The five antis targeted bribery, tax evasion, contract cheating, and property/secret theft, deploying workers to audit private bosses in humiliating rallies.",
+                "children": [
+                  {
+                    "id": "kt1_3_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Targeted bribery",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Targeted bribery",
+                    "gloss": "The Five Antis Movement: Targeted bribery, tax evasion, state theft & cheating; clerks audited employers — By summer 1952"
+                  },
+                  {
+                    "id": "kt1_3_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "tax evasion",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "tax evasion",
+                    "gloss": "The Five Antis Movement: Targeted bribery, tax evasion, state theft & cheating; clerks audited employers — By summer 1952"
+                  },
+                  {
+                    "id": "kt1_3_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "state theft",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "state theft",
+                    "gloss": "The Five Antis Movement: Targeted bribery, tax evasion, state theft & cheating; clerks audited employers — By summer 1952"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s5",
+                "tier": 3,
+                "label": "Consolidated Power",
+                "dateChip": "Summer 1952",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Liu Qingshan",
+                "gloss": "Heavy fines on 450,000 firms funded the state and turned owners into salaried managers under hukou controls, leaving urban classes too frightened to resist.",
+                "children": [
+                  {
+                    "id": "kt1_3_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "450",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "450",
+                    "gloss": "Consolidated Power: 450,000 firms fined, hukou permits & broken independent urban classes — Yet by 1956"
+                  },
+                  {
+                    "id": "kt1_3_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "000 firms fined",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "000 firms fined",
+                    "gloss": "Consolidated Power: 450,000 firms fined, hukou permits & broken independent urban classes — Yet by 1956"
+                  },
+                  {
+                    "id": "kt1_3_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "hukou permits",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "hukou permits",
+                    "gloss": "Consolidated Power: 450,000 firms fined, hukou permits & broken independent urban classes — Yet by 1956"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "1.4 Hundred Flowers (1956–57)",
+            "dateChip": "1956–1957",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Hundred Flowers Campaign",
+            "gloss": "KT 1.4: The Hundred Flowers Campaign, 1956–57 (1956–1957) — Spec Core: Mao’s reasons for the Hundred Flowers campaign; Key features of the Hundred Flowers campaign; criticism of communist rule & the reaction of Mao; Results of the campaign (incl. the ‘Anti-Rightist’ purge). Debate: Did Mao set a deliberate trap in 1956 from the very start, or did he genuinely panic when criticism went too far in May 1957?",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Reasons for Hundred Flowers",
+                "dateChip": "1956",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Hundred Flowers Campaign",
+                "gloss": "Mao’s reasons included preventing a Hungary-style revolt and checking rigid CCP bureaucrats, expecting mild criticism of office waste rather than Party rule.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1956 Hungary revolt",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "1956 Hungary revolt",
+                    "gloss": "Reasons for Hundred Flowers: 1956 Hungary revolt, Khrushchev’s de-Stalinisation & fear of stale bureaucrats — After cautious hesitation"
+                  },
+                  {
+                    "id": "kt1_4_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Khrushchev’s de-Stalinisation",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Khrushchev’s de-Stalinisation",
+                    "gloss": "Reasons for Hundred Flowers: 1956 Hungary revolt, Khrushchev’s de-Stalinisation & fear of stale bureaucrats — After cautious hesitation"
+                  },
+                  {
+                    "id": "kt1_4_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "fear of stale bureaucrats",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "fear of stale bureaucrats",
+                    "gloss": "Reasons for Hundred Flowers: 1956 Hungary revolt, Khrushchev’s de-Stalinisation & fear of stale bureaucrats — After cautious hesitation"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "Key Features of Campaign",
+                "dateChip": "1956–May 1957",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Hungarian Uprising",
+                "gloss": "Once Mao promised gentle debate in Feb 1957, key features included Peking University dazibao wall posters, student rallies, and outspoken newspapers.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Feb 1957 speech",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Feb 1957 speech",
+                    "gloss": "Key Features of Campaign: Feb 1957 speech, Peking University dazibao Democracy Wall & open rallies — Soon the tone sharpened"
+                  },
+                  {
+                    "id": "kt1_4_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Peking University dazibao Democracy Wall",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Peking University dazibao Democracy Wall",
+                    "gloss": "Key Features of Campaign: Feb 1957 speech, Peking University dazibao Democracy Wall & open rallies — Soon the tone sharpened"
+                  },
+                  {
+                    "id": "kt1_4_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "open rallies",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "open rallies",
+                    "gloss": "Key Features of Campaign: Feb 1957 speech, Peking University dazibao Democracy Wall & open rallies — Soon the tone sharpened"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s3",
+                "tier": 3,
+                "label": "Criticism & Mao’s Reaction",
+                "dateChip": "May–Jun 1957",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Dazibao",
+                "gloss": "Criticism of communist rule attacked censorship and Party monopoly, provoking the reaction of Mao who labelled critics \"poisonous weeds\" in June 1957.",
+                "children": [
+                  {
+                    "id": "kt1_4_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Attacks on censorship",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Attacks on censorship",
+                    "gloss": "Criticism & Mao’s Reaction: Attacks on censorship, rigged elections & Party monopoly -> Mao branded \"poisonous weeds\" — Within days"
+                  },
+                  {
+                    "id": "kt1_4_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "rigged elections",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "rigged elections",
+                    "gloss": "Criticism & Mao’s Reaction: Attacks on censorship, rigged elections & Party monopoly -> Mao branded \"poisonous weeds\" — Within days"
+                  },
+                  {
+                    "id": "kt1_4_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Party monopoly -> Mao branded \"poisonous weeds\"",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Party monopoly -> Mao branded \"poisonous weeds\"",
+                    "gloss": "Criticism & Mao’s Reaction: Attacks on censorship, rigged elections & Party monopoly -> Mao branded \"poisonous weeds\" — Within days"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s4",
+                "tier": 3,
+                "label": "The Anti-Rightist Purge",
+                "dateChip": "Jun–Dec 1957",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Anti-Rightist Purge",
+                "gloss": "Directed by Deng Xiaoping, the Anti-Rightist purge imposed workplace quotas that ruined 500,000 intellectuals—including Ding Ling and Lin Zhao—in labour camps.",
+                "children": [
+                  {
+                    "id": "kt1_4_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Deng led 5% quota unmasking; 500",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Deng led 5% quota unmasking; 500",
+                    "gloss": "The Anti-Rightist Purge: Deng led 5% quota unmasking; 500,000 purged including Ding Ling & Lin Zhao — As a lasting consequence"
+                  },
+                  {
+                    "id": "kt1_4_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "000 purged including Ding Ling",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "000 purged including Ding Ling",
+                    "gloss": "The Anti-Rightist Purge: Deng led 5% quota unmasking; 500,000 purged including Ding Ling & Lin Zhao — As a lasting consequence"
+                  },
+                  {
+                    "id": "kt1_4_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Lin Zhao",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Lin Zhao",
+                    "gloss": "The Anti-Rightist Purge: Deng led 5% quota unmasking; 500,000 purged including Ding Ling & Lin Zhao — As a lasting consequence"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s5",
+                "tier": 3,
+                "label": "Results of the Campaign",
+                "dateChip": "1957–1958",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Ding Ling",
+                "gloss": "Results of the campaign crushed open debate, tied university entry to politics, and silenced scientific experts right before the 1958 Great Leap Forward.",
+                "children": [
+                  {
+                    "id": "kt1_4_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Independent press shut",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Independent press shut",
+                    "gloss": "Results of the Campaign: Independent press shut, political admissions & silenced experts before 1958 Great Leap — Meanwhile in villages"
+                  },
+                  {
+                    "id": "kt1_4_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "political admissions",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "political admissions",
+                    "gloss": "Results of the Campaign: Independent press shut, political admissions & silenced experts before 1958 Great Leap — Meanwhile in villages"
+                  },
+                  {
+                    "id": "kt1_4_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "silenced experts before 1958 Great Leap",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "silenced experts before 1958 Great Leap",
+                    "gloss": "Results of the Campaign: Independent press shut, political admissions & silenced experts before 1958 Great Leap — Meanwhile in villages"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT2: Economic Policy (1949–65)",
+        "dateChip": "1949–65",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Agrarian Reform Law",
+        "gloss": "Key topic 2: Economic policy, 1949–65: 1. Early changes in agriculture, 1949–57 (Reasons for & features of, the attacks on landlordism & the redistribution of land; Moves towards agricultural cooperation; Causes of change from voluntary to enforced collectivisation) | 2. Industry and the Five-Year Plan, 1953–57 (Reasons for & targets of, the first Five-Year Plan; USSR financial & technical support; Success & failures of the first Five-Year Plan) | 3. The Great Leap Forward (Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62; Successes & failures of the Great Leap Forward; Causes of failures; Lushan Conference (1959); Organisation of the commune: communal living & the abolition of private farming; Lysenkoism; Causes & impact of the Great Famine, 1958–62) | 4. Economic reform (Causes of restoration of private farming under Liu Shaoqi & Deng Xiaoping; Reasons for & features of, economic reform (1962–65) under Liu & Deng)",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "2.1 Early Agriculture (1949–57)",
+            "dateChip": "1949–1957",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Agrarian Reform Law",
+            "gloss": "KT 2.1: Early Changes in Agriculture, 1949–57 (1949–1957) — Spec Core: Reasons for & features of, the attacks on landlordism & the redistribution of land; Moves towards agricultural cooperation; Causes of change from voluntary to enforced collectivisation. Debate: Why were Chinese peasants much happier in 1952 than in 1956, even though Mao stayed their Chairman throughout?",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "Reasons for Land Redistribution",
+                "dateChip": "1949–1950",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Agrarian Reform Law",
+                "gloss": "Mao attacked landlordism because under 10% held 70% of farmland, and uniting peasants against elites permanently secured rural backing for Beijing.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Under 10% owned 70% of land; breaking rural elites bound peasants to revolution",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Under 10% owned 70% of land; breaking rural elites bound peasants to revolution",
+                    "gloss": "Reasons for Land Redistribution: Under 10% owned 70% of land; breaking rural elites bound peasants to revolution — Across thousands of villages"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Features of Land Redistribution",
+                "dateChip": "1950–1952",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Landlordism",
+                "gloss": "Features included Speak Bitterness denunciation meetings led by work teams, sharing 40% of land among 300 million peasants, and executing 1–2 million landlords.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Speak Bitterness trials",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Speak Bitterness trials",
+                    "gloss": "Features of Land Redistribution: Speak Bitterness trials, 40% land shared to 300m peasants & 1–2m landlords killed — Yet small plots soon struggled"
+                  },
+                  {
+                    "id": "kt2_1_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "40% land shared to 300m peasants",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "40% land shared to 300m peasants",
+                    "gloss": "Features of Land Redistribution: Speak Bitterness trials, 40% land shared to 300m peasants & 1–2m landlords killed — Yet small plots soon struggled"
+                  },
+                  {
+                    "id": "kt2_1_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1–2m landlords killed",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "1–2m landlords killed",
+                    "gloss": "Features of Land Redistribution: Speak Bitterness trials, 40% land shared to 300m peasants & 1–2m landlords killed — Yet small plots soon struggled"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s3",
+                "tier": 3,
+                "label": "Moves Toward Cooperation",
+                "dateChip": "1951–1954",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Speak Bitterness",
+                "gloss": "Because tiny plots limited yields, Mutual Aid Teams shared tools and labour while 1953 Lower APCs pooled 30–50 farms and paid land dividends.",
+                "children": [
+                  {
+                    "id": "kt2_1_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Tiny strips lacked tools; Mutual Aid Teams shared oxen",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Tiny strips lacked tools; Mutual Aid Teams shared oxen",
+                    "gloss": "Moves Toward Cooperation: Tiny strips lacked tools; Mutual Aid Teams shared oxen & Lower APCs paid dividends — By 1955 however"
+                  },
+                  {
+                    "id": "kt2_1_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Lower APCs paid dividends",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Lower APCs paid dividends",
+                    "gloss": "Moves Toward Cooperation: Tiny strips lacked tools; Mutual Aid Teams shared oxen & Lower APCs paid dividends — By 1955 however"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s4",
+                "tier": 3,
+                "label": "Shift to Enforced Collectivisation",
+                "dateChip": "1954–1955",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Mutual Aid Teams",
+                "gloss": "Low voluntary take-up below 15%, rising urban grain demand for the Five-Year Plan, and Mao’s July 1955 speech drove enforced collectivisation.",
+                "children": [
+                  {
+                    "id": "kt2_1_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Under 15% joined voluntarily; First Five-Year Plan grain need",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Under 15% joined voluntarily; First Five-Year Plan grain need",
+                    "gloss": "Shift to Enforced Collectivisation: Under 15% joined voluntarily; First Five-Year Plan grain need & Mao’s July 1955 push — Within eighteen months"
+                  },
+                  {
+                    "id": "kt2_1_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Mao’s July 1955 push",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Mao’s July 1955 push",
+                    "gloss": "Shift to Enforced Collectivisation: Under 15% joined voluntarily; First Five-Year Plan grain need & Mao’s July 1955 push — Within eighteen months"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s5",
+                "tier": 3,
+                "label": "End of Private Land Ownership",
+                "dateChip": "1955–1957",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Agricultural Producers’ Cooperatives",
+                "gloss": "Higher-Stage APCs absorbed over 95% of rural households by late 1956, ending private land dividends and paying peasants strictly by daily work-points.",
+                "children": [
+                  {
+                    "id": "kt2_1_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "200–300 households pooled; 95%+ joined by late 1956 paid purely by work-points",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "200–300 households pooled; 95%+ joined by late 1956 paid purely by work-points",
+                    "gloss": "End of Private Land Ownership: 200–300 households pooled; 95%+ joined by late 1956 paid purely by work-points — Alongside farm pooling"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "2.2 First Five-Year Plan (1953–57)",
+            "dateChip": "1953–1957",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "First Five-Year Plan",
+            "gloss": "KT 2.2: Industry and the Five-Year Plan, 1953–57 (1953–1957) — Spec Core: Reasons for & targets of, the first Five-Year Plan; USSR financial & technical support; Success & failures of the first Five-Year Plan. Debate: Why did Mao still feel dissatisfied with the First Five-Year Plan in 1957 even after steel and coal beat every target?",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Reasons for First Five-Year Plan",
+                "dateChip": "1950–1953",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "First Five-Year Plan",
+                "gloss": "Reasons for the first Five-Year Plan included Korean War defence needs, building an industrial working class, and copying Stalin’s state-controlled model.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Korean War security",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Korean War security",
+                    "gloss": "Reasons for First Five-Year Plan: Korean War security, Marxist proletariat goals & copying Stalin’s command model — Facing Western trade bans"
+                  },
+                  {
+                    "id": "kt2_2_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Marxist proletariat goals",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Marxist proletariat goals",
+                    "gloss": "Reasons for First Five-Year Plan: Korean War security, Marxist proletariat goals & copying Stalin’s command model — Facing Western trade bans"
+                  },
+                  {
+                    "id": "kt2_2_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "copying Stalin’s command model",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "copying Stalin’s command model",
+                    "gloss": "Reasons for First Five-Year Plan: Korean War security, Marxist proletariat goals & copying Stalin’s command model — Facing Western trade bans"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "USSR Financial & Technical Support",
+                "dateChip": "1950–1957",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Sino-Soviet Treaty",
+                "gloss": "USSR financial and technical support brought $300m loans, 156 industrial projects, and 10,000+ Soviet engineers, though repaying loans strained Chinese exports.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "$300m repayable loans",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "$300m repayable loans",
+                    "gloss": "USSR Financial & Technical Support: $300m repayable loans, 156 projects, 10,000+ advisers & high-interest strain — Guided by Soviet plans"
+                  },
+                  {
+                    "id": "kt2_2_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "156 projects",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "156 projects",
+                    "gloss": "USSR Financial & Technical Support: $300m repayable loans, 156 projects, 10,000+ advisers & high-interest strain — Guided by Soviet plans"
+                  },
+                  {
+                    "id": "kt2_2_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "10",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "10",
+                    "gloss": "USSR Financial & Technical Support: $300m repayable loans, 156 projects, 10,000+ advisers & high-interest strain — Guided by Soviet plans"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s3",
+                "tier": 3,
+                "label": "Targets of the Plan",
+                "dateChip": "1953–1957",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Anshan Steel",
+                "gloss": "Targets of the first Five-Year Plan gave 88% of industrial spending to heavy goods—seeking to triple steel, double coal, and build rail hubs like Wuhan Bridge.",
+                "children": [
+                  {
+                    "id": "kt2_2_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "88% heavy industry share; triple steel to 4m+ tonnes",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "88% heavy industry share; triple steel to 4m+ tonnes",
+                    "gloss": "Targets of the Plan: 88% heavy industry share; triple steel to 4m+ tonnes, double coal & Wuhan Bridge — By 1957 results arrived"
+                  },
+                  {
+                    "id": "kt2_2_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "double coal",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "double coal",
+                    "gloss": "Targets of the Plan: 88% heavy industry share; triple steel to 4m+ tonnes, double coal & Wuhan Bridge — By 1957 results arrived"
+                  },
+                  {
+                    "id": "kt2_2_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Wuhan Bridge",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Wuhan Bridge",
+                    "gloss": "Targets of the Plan: 88% heavy industry share; triple steel to 4m+ tonnes, double coal & Wuhan Bridge — By 1957 results arrived"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s4",
+                "tier": 3,
+                "label": "Successes of the Plan",
+                "dateChip": "1953–1957",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Wuhan Yangtze River Bridge",
+                "gloss": "Successes saw steel hit 5.35m tonnes and coal 130m tonnes at 19% annual growth, alongside opening the Wuhan Yangtze Bridge and lifting urban wages.",
+                "children": [
+                  {
+                    "id": "kt2_2_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Steel hit 5.35m tonnes",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Steel hit 5.35m tonnes",
+                    "gloss": "Successes of the Plan: Steel hit 5.35m tonnes, coal 130m tonnes, 19% growth & wages rose ~33% — Beneath headline numbers"
+                  },
+                  {
+                    "id": "kt2_2_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "coal 130m tonnes",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "coal 130m tonnes",
+                    "gloss": "Successes of the Plan: Steel hit 5.35m tonnes, coal 130m tonnes, 19% growth & wages rose ~33% — Beneath headline numbers"
+                  },
+                  {
+                    "id": "kt2_2_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "19% growth",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "19% growth",
+                    "gloss": "Successes of the Plan: Steel hit 5.35m tonnes, coal 130m tonnes, 19% growth & wages rose ~33% — Beneath headline numbers"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s5",
+                "tier": 3,
+                "label": "Failures of the Plan",
+                "dateChip": "1956–1957",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Heavy Industry",
+                "gloss": "Failures included scarce consumer goods, shoddy quality to meet tonnage targets, lagging 4% farm growth, and Mao’s impatience with bloated Soviet-style bureaucracy.",
+                "children": [
+                  {
+                    "id": "kt2_2_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Consumer shortages",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Consumer shortages",
+                    "gloss": "Failures of the Plan: Consumer shortages, quality cuts, farming lagged at 4% & Mao disliked bureaucracy — Determined to break free"
+                  },
+                  {
+                    "id": "kt2_2_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "quality cuts",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "quality cuts",
+                    "gloss": "Failures of the Plan: Consumer shortages, quality cuts, farming lagged at 4% & Mao disliked bureaucracy — Determined to break free"
+                  },
+                  {
+                    "id": "kt2_2_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "farming lagged at 4%",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "farming lagged at 4%",
+                    "gloss": "Failures of the Plan: Consumer shortages, quality cuts, farming lagged at 4% & Mao disliked bureaucracy — Determined to break free"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "2.3 Great Leap & Famine (1958–62)",
+            "dateChip": "1958–1962",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Great Leap Forward",
+            "gloss": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62 (1958–1962) — Spec Core: Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62; Successes & failures of the Great Leap Forward; Causes of failures; Lushan Conference (1959); Organisation of the commune: communal living & the abolition of private farming; Lysenkoism; Causes & impact of the Great Famine, 1958–62. Debate: Why did Mao’s political purge of Peng Dehuai at the 1959 Lushan Conference make the Great Famine vastly worse than bad weather alone?",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Reasons for the Great Leap",
+                "dateChip": "1958",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Great Leap Forward",
+                "gloss": "Mao’s reasons for the second Five-Year Plan (Great Leap Forward) were overtaking Britain within 15 years, mobilising mass labour, and outpacing Khrushchev’s USSR.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Overtake Britain in 15 years",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Overtake Britain in 15 years",
+                    "gloss": "Reasons for the Great Leap: Overtake Britain in 15 years, use mass hand labour & beat Moscow to pure communism — To mobilise millions fast"
+                  },
+                  {
+                    "id": "kt2_3_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "use mass hand labour",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "use mass hand labour",
+                    "gloss": "Reasons for the Great Leap: Overtake Britain in 15 years, use mass hand labour & beat Moscow to pure communism — To mobilise millions fast"
+                  },
+                  {
+                    "id": "kt2_3_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "beat Moscow to pure communism",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "beat Moscow to pure communism",
+                    "gloss": "Reasons for the Great Leap: Overtake Britain in 15 years, use mass hand labour & beat Moscow to pure communism — To mobilise millions fast"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Communes & Lysenkoism",
+                "dateChip": "1958–1959",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "People’s Communes",
+                "gloss": "Organisation of the commune imposed communal living and the abolition of private farming, while Lysenkoism’s close planting and sparrow killing ruined crop yields.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Communal living",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Communal living",
+                    "gloss": "Communes & Lysenkoism: Communal living, abolition of private farming, canteens, close planting & Four Pests — Within one year"
+                  },
+                  {
+                    "id": "kt2_3_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "abolition of private farming",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "abolition of private farming",
+                    "gloss": "Communes & Lysenkoism: Communal living, abolition of private farming, canteens, close planting & Four Pests — Within one year"
+                  },
+                  {
+                    "id": "kt2_3_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "canteens",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "canteens",
+                    "gloss": "Communes & Lysenkoism: Communal living, abolition of private farming, canteens, close planting & Four Pests — Within one year"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s3",
+                "tier": 3,
+                "label": "Successes, Failures & Causes",
+                "dateChip": "1958–1959",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Lysenkoism",
+                "gloss": "Successes like canals masked failures: backyard furnaces made brittle pig iron, workers neglected harvests, and terrified cadres fabricated grain figures.",
+                "children": [
+                  {
+                    "id": "kt2_3_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Canals",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Canals",
+                    "gloss": "Successes, Failures & Causes: Canals & reservoirs built vs useless pig iron, unharvested grain & fake reports — When honest alarm sounded"
+                  },
+                  {
+                    "id": "kt2_3_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "reservoirs built vs useless pig iron",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "reservoirs built vs useless pig iron",
+                    "gloss": "Successes, Failures & Causes: Canals & reservoirs built vs useless pig iron, unharvested grain & fake reports — When honest alarm sounded"
+                  },
+                  {
+                    "id": "kt2_3_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "unharvested grain",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "unharvested grain",
+                    "gloss": "Successes, Failures & Causes: Canals & reservoirs built vs useless pig iron, unharvested grain & fake reports — When honest alarm sounded"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s4",
+                "tier": 3,
+                "label": "Lushan Conference (1959)",
+                "dateChip": "Jul–Aug 1959",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Backyard Furnaces",
+                "gloss": "At the 1959 Lushan Conference, Mao purged critic Peng Dehuai and promoted Lin Biao, silencing honest reporting just before 1,400 Soviet advisers left in 1960.",
+                "children": [
+                  {
+                    "id": "kt2_3_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mao purged Peng Dehuai",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Mao purged Peng Dehuai",
+                    "gloss": "Lushan Conference (1959): Mao purged Peng Dehuai, promoted Lin Biao, cadres inflated lies & 1960 USSR split — With truth silenced"
+                  },
+                  {
+                    "id": "kt2_3_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "promoted Lin Biao",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "promoted Lin Biao",
+                    "gloss": "Lushan Conference (1959): Mao purged Peng Dehuai, promoted Lin Biao, cadres inflated lies & 1960 USSR split — With truth silenced"
+                  },
+                  {
+                    "id": "kt2_3_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "cadres inflated lies",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "cadres inflated lies",
+                    "gloss": "Lushan Conference (1959): Mao purged Peng Dehuai, promoted Lin Biao, cadres inflated lies & 1960 USSR split — With truth silenced"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s5",
+                "tier": 3,
+                "label": "The Great Famine",
+                "dateChip": "1958–1962",
+                "lessonIndex": 6,
+                "stageIndex": 4,
+                "searchTerm": "Lushan Conference",
+                "gloss": "Caused by fake quotas, grain seizures, exports, and droughts, the Great Famine trapped villagers behind militia cordons and killed 30 to 45 million people.",
+                "children": [
+                  {
+                    "id": "kt2_3_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "False quotas",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "False quotas",
+                    "gloss": "The Great Famine: False quotas, grain exports, droughts/floods, militia cordons & 30–45 million deaths — Faced with ruin"
+                  },
+                  {
+                    "id": "kt2_3_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "grain exports",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "grain exports",
+                    "gloss": "The Great Famine: False quotas, grain exports, droughts/floods, militia cordons & 30–45 million deaths — Faced with ruin"
+                  },
+                  {
+                    "id": "kt2_3_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "droughts/floods",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "droughts/floods",
+                    "gloss": "The Great Famine: False quotas, grain exports, droughts/floods, militia cordons & 30–45 million deaths — Faced with ruin"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "2.4 Economic Reform (1962–65)",
+            "dateChip": "1961–1965",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Liu Shaoqi",
+            "gloss": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65 (1961–1965) — Spec Core: Causes of restoration of private farming under Liu Shaoqi & Deng Xiaoping; Reasons for & features of, economic reform (1962–65) under Liu & Deng. Debate: Why did the very success of Liu and Deng’s 1962–65 reforms alarm Chairman Mao instead of reassuring him?",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "Mao Steps Back",
+                "dateChip": "1961–1962",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Liu Shaoqi",
+                "gloss": "Famine ruin and Liu Shaoqi’s 1962 criticism of 70% man-made errors pushed Mao to step back, handing economic recovery to Liu, Deng Xiaoping, and Chen Yun.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Famine collapse",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Famine collapse",
+                    "gloss": "Mao Steps Back: Famine collapse, Liu’s 70% man-made criticism & Mao retreating to Second Line — Taking daily charge"
+                  },
+                  {
+                    "id": "kt2_4_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Liu’s 70% man-made criticism",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Liu’s 70% man-made criticism",
+                    "gloss": "Mao Steps Back: Famine collapse, Liu’s 70% man-made criticism & Mao retreating to Second Line — Taking daily charge"
+                  },
+                  {
+                    "id": "kt2_4_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Mao retreating to Second Line",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Mao retreating to Second Line",
+                    "gloss": "Mao Steps Back: Famine collapse, Liu’s 70% man-made criticism & Mao retreating to Second Line — Taking daily charge"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Restoration of Private Farming",
+                "dateChip": "1961–1962",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Deng Xiaoping",
+                "gloss": "Causes of restoring private farming included peasant resistance inside giant communes, food riots, and Deng Xiaoping’s pragmatic belief in practical incentives.",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Starving peasants rejected giant communes; riots",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Starving peasants rejected giant communes; riots",
+                    "gloss": "Restoration of Private Farming: Starving peasants rejected giant communes; riots & Deng’s cat-catching-mice pragmatism — Across the countryside"
+                  },
+                  {
+                    "id": "kt2_4_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Deng’s cat-catching-mice pragmatism",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Deng’s cat-catching-mice pragmatism",
+                    "gloss": "Restoration of Private Farming: Starving peasants rejected giant communes; riots & Deng’s cat-catching-mice pragmatism — Across the countryside"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s3",
+                "tier": 3,
+                "label": "Features of Rural Reform",
+                "dateChip": "1962–1965",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Seven Thousand Cadres Conference",
+                "gloss": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
+                "children": [
+                  {
+                    "id": "kt2_4_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Canteens closed",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Canteens closed",
+                    "gloss": "Features of Rural Reform: Canteens closed, communes shrunk by two-thirds, private plots & village markets reopened — At the same time in cities"
+                  },
+                  {
+                    "id": "kt2_4_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "communes shrunk by two-thirds",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "communes shrunk by two-thirds",
+                    "gloss": "Features of Rural Reform: Canteens closed, communes shrunk by two-thirds, private plots & village markets reopened — At the same time in cities"
+                  },
+                  {
+                    "id": "kt2_4_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "private plots",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "private plots",
+                    "gloss": "Features of Rural Reform: Canteens closed, communes shrunk by two-thirds, private plots & village markets reopened — At the same time in cities"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s4",
+                "tier": 3,
+                "label": "Industrial & Financial Reform",
+                "dateChip": "1962–1965",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "searchTerm": "Production Teams",
+                "gloss": "Industrial reform shut 25,000 weak workshops, sent 20m workers back to farms, restored engineers and wage bonuses, and built Daqing oil self-sufficiency.",
+                "children": [
+                  {
+                    "id": "kt2_4_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "25",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "25",
+                    "gloss": "Industrial & Financial Reform: 25,000 weak plants shut, 20m sent to farms, engineers & piece-rates + Daqing Oil — By 1965 results showed"
+                  },
+                  {
+                    "id": "kt2_4_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "000 weak plants shut",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "000 weak plants shut",
+                    "gloss": "Industrial & Financial Reform: 25,000 weak plants shut, 20m sent to farms, engineers & piece-rates + Daqing Oil — By 1965 results showed"
+                  },
+                  {
+                    "id": "kt2_4_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "20m sent to farms",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "20m sent to farms",
+                    "gloss": "Industrial & Financial Reform: 25,000 weak plants shut, 20m sent to farms, engineers & piece-rates + Daqing Oil — By 1965 results showed"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s5",
+                "tier": 3,
+                "label": "Recovery & Mao’s Alarm",
+                "dateChip": "1965",
+                "lessonIndex": 7,
+                "stageIndex": 4,
+                "searchTerm": "Private Farming",
+                "gloss": "Although harvests beat 1957 levels by 1965 and China tested its 1964 atomic bomb, thriving markets and bonuses convinced Mao that Liu and Deng were restoring capitalism.",
+                "children": [
+                  {
+                    "id": "kt2_4_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Harvests beat 1957",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "Harvests beat 1957",
+                    "gloss": "Recovery & Mao’s Alarm: Harvests beat 1957 & 1964 A-bomb, yet Mao feared private markets bred capitalism — Within one year"
+                  },
+                  {
+                    "id": "kt2_4_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1964 A-bomb",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "1964 A-bomb",
+                    "gloss": "Recovery & Mao’s Alarm: Harvests beat 1957 & 1964 A-bomb, yet Mao feared private markets bred capitalism — Within one year"
+                  },
+                  {
+                    "id": "kt2_4_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "yet Mao feared private markets bred capitalism",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "yet Mao feared private markets bred capitalism",
+                    "gloss": "Recovery & Mao’s Alarm: Harvests beat 1957 & 1964 A-bomb, yet Mao feared private markets bred capitalism — Within one year"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#7c2d12",
+        "label": "KT3: Cultural Revolution (1966–76)",
+        "dateChip": "1966–76",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Socialist Education Movement",
+        "gloss": "Key topic 3: The Cultural Revolution and its aftermath, 1966–76: 1. Reasons for the Cultural Revolution (Power struggle: Mao, Liu Shaoqi & Deng Xiaoping; Purification of communism (incl. the Socialist Education Movement & the reform of education)) | 2. The Red Guards and the Red Terror (Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing & the attack on the CCP; Red Guard attacks on the ‘four olds’ & the CCP; growth of anarchy & the use of terror; Cultural destruction) | 3. The effects of the Cultural Revolution (Political effects: the purging of the CCP, Liu Shaoqi & Deng Xiaoping, the rise & fall of Lin Biao; Social effects (incl. the impact on education); Economic effects: changes in industry, the removal of technicians, the move to the countryside & the impact on farming) | 4. The end of the Cultural Revolution, 1968–76 (Causes of end of the Red Guards & restoration of order by the PLA (incl. the ‘Up to the mountains & down to the villages’ campaign); Return to power of Deng Xiaoping & the increased influence of Zhou Enlai; rise & fall of the ‘Gang of Four’ & the death of Mao)",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "3.1 Cultural Rev Causes (1962–66)",
+            "dateChip": "1962–1966",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Socialist Education Movement",
+            "gloss": "KT 3.1: Reasons for the Cultural Revolution, 1962–66 (1962–1966) — Spec Core: Power struggle: Mao, Liu Shaoqi & Deng Xiaoping; Purification of communism (incl. the Socialist Education Movement & the reform of education). Debate: Was Mao acting mainly to defeat Liu Shaoqi and Deng Xiaoping personally, or out of genuine fear that Chinese communism was decaying?",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "Power Struggle: Mao, Liu & Deng",
+                "dateChip": "1962–1965",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Socialist Education Movement",
+                "gloss": "A bitter power struggle grew between Mao, Liu Shaoqi, and Deng Xiaoping as Mao felt sidelined like a \"dead ancestor\" and hated their market-style economic reforms.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mao sidelined on Second Line",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Mao sidelined on Second Line",
+                    "gloss": "Power Struggle: Mao, Liu & Deng: Mao sidelined on Second Line, called \"dead ancestor\" & saw markets as capitalism — Beyond personal rivalry"
+                  },
+                  {
+                    "id": "kt3_1_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "called \"dead ancestor\"",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "called \"dead ancestor\"",
+                    "gloss": "Power Struggle: Mao, Liu & Deng: Mao sidelined on Second Line, called \"dead ancestor\" & saw markets as capitalism — Beyond personal rivalry"
+                  },
+                  {
+                    "id": "kt3_1_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "saw markets as capitalism",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "saw markets as capitalism",
+                    "gloss": "Power Struggle: Mao, Liu & Deng: Mao sidelined on Second Line, called \"dead ancestor\" & saw markets as capitalism — Beyond personal rivalry"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "Purification of Communism",
+                "dateChip": "1962–1965",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Lin Biao",
+                "gloss": "To pursue purification of communism against Soviet-style decay, Mao pushed the Socialist Education Movement and reform of education—both watered down by moderates.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Fear of Soviet softness",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Fear of Soviet softness",
+                    "gloss": "Purification of Communism: Fear of Soviet softness, 1962–65 Socialist Education Movement & anti-elitist schools — Blocked inside Beijing"
+                  },
+                  {
+                    "id": "kt3_1_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1962–65 Socialist Education Movement",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "1962–65 Socialist Education Movement",
+                    "gloss": "Purification of Communism: Fear of Soviet softness, 1962–65 Socialist Education Movement & anti-elitist schools — Blocked inside Beijing"
+                  },
+                  {
+                    "id": "kt3_1_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "anti-elitist schools",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "anti-elitist schools",
+                    "gloss": "Purification of Communism: Fear of Soviet softness, 1962–65 Socialist Education Movement & anti-elitist schools — Blocked inside Beijing"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s3",
+                "tier": 3,
+                "label": "PLA & Cultural Radicals",
+                "dateChip": "1964–1965",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Jiang Qing",
+                "gloss": "Lin Biao built unquestioning PLA loyalty through the Little Red Book while Jiang Qing built radical media allies in Shanghai outside Beijing’s control.",
+                "children": [
+                  {
+                    "id": "kt3_1_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Lin Biao’s PLA Little Red Book",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Lin Biao’s PLA Little Red Book",
+                    "gloss": "PLA & Cultural Radicals: Lin Biao’s PLA Little Red Book & Jiang Qing’s Shanghai radical writers — Then came the opening spark"
+                  },
+                  {
+                    "id": "kt3_1_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Jiang Qing’s Shanghai radical writers",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Jiang Qing’s Shanghai radical writers",
+                    "gloss": "PLA & Cultural Radicals: Lin Biao’s PLA Little Red Book & Jiang Qing’s Shanghai radical writers — Then came the opening spark"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s4",
+                "tier": 3,
+                "label": "Wu Han Play & May Circular",
+                "dateChip": "Nov 1965–Jul 1966",
+                "lessonIndex": 8,
+                "stageIndex": 3,
+                "searchTerm": "Wu Han",
+                "gloss": "Condemning Wu Han’s play Hai Rui let Mao pass the May Sixteenth Circular purging Peng Zhen, followed by his dramatic July 1966 Yangtze swim.",
+                "children": [
+                  {
+                    "id": "kt3_1_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Attack on Hai Rui play",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Attack on Hai Rui play",
+                    "gloss": "Wu Han Play & May Circular: Attack on Hai Rui play, May 16 Circular purging Peng Zhen & July 1966 Yangtze swim — Returning to Beijing"
+                  },
+                  {
+                    "id": "kt3_1_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "May 16 Circular purging Peng Zhen",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "May 16 Circular purging Peng Zhen",
+                    "gloss": "Wu Han Play & May Circular: Attack on Hai Rui play, May 16 Circular purging Peng Zhen & July 1966 Yangtze swim — Returning to Beijing"
+                  },
+                  {
+                    "id": "kt3_1_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "July 1966 Yangtze swim",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "July 1966 Yangtze swim",
+                    "gloss": "Wu Han Play & May Circular: Attack on Hai Rui play, May 16 Circular purging Peng Zhen & July 1966 Yangtze swim — Returning to Beijing"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s5",
+                "tier": 3,
+                "label": "Launching the Attack on Liu & Deng",
+                "dateChip": "Aug 1966",
+                "lessonIndex": 8,
+                "stageIndex": 4,
+                "searchTerm": "May Sixteenth Circular",
+                "gloss": "In August 1966, Mao’s \"Bombard the Headquarters\" poster and the Sixteen Points demoted Liu Shaoqi and summoned youth against \"capitalist roaders.\"",
+                "children": [
+                  {
+                    "id": "kt3_1_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "\"Bombard the Headquarters\" poster",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "\"Bombard the Headquarters\" poster",
+                    "gloss": "Launching the Attack on Liu & Deng: \"Bombard the Headquarters\" poster, Liu demoted & Sixteen Points directive — Across China’s schools next"
+                  },
+                  {
+                    "id": "kt3_1_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Liu demoted",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Liu demoted",
+                    "gloss": "Launching the Attack on Liu & Deng: \"Bombard the Headquarters\" poster, Liu demoted & Sixteen Points directive — Across China’s schools next"
+                  },
+                  {
+                    "id": "kt3_1_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Sixteen Points directive",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "Sixteen Points directive",
+                    "gloss": "Launching the Attack on Liu & Deng: \"Bombard the Headquarters\" poster, Liu demoted & Sixteen Points directive — Across China’s schools next"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "3.2 Red Guards & Terror (1966–67)",
+            "dateChip": "1966–1967",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Red Guards",
+            "gloss": "KT 3.2: The Red Guards and the Red Terror, 1966–67 (1966–1967) — Spec Core: Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing & the attack on the CCP; Red Guard attacks on the ‘four olds’ & the CCP; growth of anarchy & the use of terror; Cultural destruction. Debate: Once Mao told teenagers \"To rebel is justified\" and banned police interference, could anyone in Beijing control where the Red Terror went?",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "Mao’s Hold on Young People",
+                "dateChip": "Aug–Nov 1966",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Red Guards",
+                "gloss": "Mao’s hold on young people grew through closing schools, free trains, and eight mass rallies of 1966 in Tiananmen Square where 11 million youths cheered Mao.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Schools closed",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Schools closed",
+                    "gloss": "Mao’s Hold on Young People: Schools closed, free trains, 8 Tiananmen rallies, Song Binbin & Little Red Books — Backed by Chairman Mao"
+                  },
+                  {
+                    "id": "kt3_2_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "free trains",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "free trains",
+                    "gloss": "Mao’s Hold on Young People: Schools closed, free trains, 8 Tiananmen rallies, Song Binbin & Little Red Books — Backed by Chairman Mao"
+                  },
+                  {
+                    "id": "kt3_2_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "8 Tiananmen rallies",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "8 Tiananmen rallies",
+                    "gloss": "Mao’s Hold on Young People: Schools closed, free trains, 8 Tiananmen rallies, Song Binbin & Little Red Books — Backed by Chairman Mao"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "Four Olds & Cultural Destruction",
+                "dateChip": "Aug–Dec 1966",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Four Olds",
+                "gloss": "Red Guard attacks on the ‘four olds’ caused severe cultural destruction as students burnt libraries, tore down shop signs, and vandalised Qufu’s Confucius Temple.",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Smashed shop signs",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Smashed shop signs",
+                    "gloss": "Four Olds & Cultural Destruction: Smashed shop signs, burnt books/porcelain & Qufu Confucius Temple as police stood back — Turning from relics to officials"
+                  },
+                  {
+                    "id": "kt3_2_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "burnt books/porcelain",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "burnt books/porcelain",
+                    "gloss": "Four Olds & Cultural Destruction: Smashed shop signs, burnt books/porcelain & Qufu Confucius Temple as police stood back — Turning from relics to officials"
+                  },
+                  {
+                    "id": "kt3_2_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Qufu Confucius Temple as police stood back",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "Qufu Confucius Temple as police stood back",
+                    "gloss": "Four Olds & Cultural Destruction: Smashed shop signs, burnt books/porcelain & Qufu Confucius Temple as police stood back — Turning from relics to officials"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s3",
+                "tier": 3,
+                "label": "Jiang Qing & Attack on CCP",
+                "dateChip": "Late 1966–1967",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Song Binbin",
+                "gloss": "Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials.",
+                "children": [
+                  {
+                    "id": "kt3_2_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Central Cultural Revolution Group",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Central Cultural Revolution Group",
+                    "gloss": "Jiang Qing & Attack on CCP: Central Cultural Revolution Group, Jan 1967 Shanghai Storm & toppled Party bosses — Inside schools and alleys"
+                  },
+                  {
+                    "id": "kt3_2_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Jan 1967 Shanghai Storm",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Jan 1967 Shanghai Storm",
+                    "gloss": "Jiang Qing & Attack on CCP: Central Cultural Revolution Group, Jan 1967 Shanghai Storm & toppled Party bosses — Inside schools and alleys"
+                  },
+                  {
+                    "id": "kt3_2_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "toppled Party bosses",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "toppled Party bosses",
+                    "gloss": "Jiang Qing & Attack on CCP: Central Cultural Revolution Group, Jan 1967 Shanghai Storm & toppled Party bosses — Inside schools and alleys"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s4",
+                "tier": 3,
+                "label": "The Use of Terror",
+                "dateChip": "Aug 1966–1967",
+                "lessonIndex": 9,
+                "stageIndex": 3,
+                "searchTerm": "January Storm",
+                "gloss": "The use of terror featured house raids, struggle sessions, heavy placards, and belt beatings—driving Beijing novelist Lao She and thousands to their deaths.",
+                "children": [
+                  {
+                    "id": "kt3_2_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "House raids",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "House raids",
+                    "gloss": "The Use of Terror: House raids, struggle sessions, wooden placards, belt beatings & Lao She’s death — Once rivals were crushed"
+                  },
+                  {
+                    "id": "kt3_2_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "struggle sessions",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "struggle sessions",
+                    "gloss": "The Use of Terror: House raids, struggle sessions, wooden placards, belt beatings & Lao She’s death — Once rivals were crushed"
+                  },
+                  {
+                    "id": "kt3_2_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "wooden placards",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "wooden placards",
+                    "gloss": "The Use of Terror: House raids, struggle sessions, wooden placards, belt beatings & Lao She’s death — Once rivals were crushed"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s5",
+                "tier": 3,
+                "label": "Growth of Anarchy",
+                "dateChip": "1967–1968",
+                "lessonIndex": 9,
+                "stageIndex": 4,
+                "searchTerm": "Struggle Sessions",
+                "gloss": "Growth of anarchy erupted when rival Red Guard factions seized PLA weapons and fought street battles in Wuhan and Chongqing, crippling government order.",
+                "children": [
+                  {
+                    "id": "kt3_2_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Factional split",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Factional split",
+                    "gloss": "Growth of Anarchy: Factional split, stolen PLA guns, street battles in Wuhan & embassy attacks — Faced with civil war"
+                  },
+                  {
+                    "id": "kt3_2_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "stolen PLA guns",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "stolen PLA guns",
+                    "gloss": "Growth of Anarchy: Factional split, stolen PLA guns, street battles in Wuhan & embassy attacks — Faced with civil war"
+                  },
+                  {
+                    "id": "kt3_2_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "street battles in Wuhan",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "street battles in Wuhan",
+                    "gloss": "Growth of Anarchy: Factional split, stolen PLA guns, street battles in Wuhan & embassy attacks — Faced with civil war"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "3.3 Cultural Rev Effects (1966–71)",
+            "dateChip": "1966–1971",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Revolutionary Committees",
+            "gloss": "KT 3.3: Effects of the Cultural Revolution, 1966–71 (1966–1971) — Spec Core: Political effects: the purging of the CCP, Liu Shaoqi & Deng Xiaoping, the rise & fall of Lin Biao; Social effects (incl. the impact on education); Economic effects: changes in industry, the removal of technicians, the move to the countryside & the impact on farming. Debate: Which effect of the Cultural Revolution harmed China longest—the 1971 political shock of Lin Biao’s crash, or closing universities and removing technicians?",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Purging CCP, Liu & Deng",
+                "dateChip": "1966–1969",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Revolutionary Committees",
+                "gloss": "Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation (1969), and Deng exiled to Jiangxi.",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "60%+ cadres purged",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "60%+ cadres purged",
+                    "gloss": "Purging CCP, Liu & Deng: 60%+ cadres purged, Revolutionary Committees, Liu died in cell (1969) & Deng exiled — Filling the power vacuum"
+                  },
+                  {
+                    "id": "kt3_3_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Revolutionary Committees",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Revolutionary Committees",
+                    "gloss": "Purging CCP, Liu & Deng: 60%+ cadres purged, Revolutionary Committees, Liu died in cell (1969) & Deng exiled — Filling the power vacuum"
+                  },
+                  {
+                    "id": "kt3_3_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Liu died in cell (1969)",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Liu died in cell (1969)",
+                    "gloss": "Purging CCP, Liu & Deng: 60%+ cadres purged, Revolutionary Committees, Liu died in cell (1969) & Deng exiled — Filling the power vacuum"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Rise & Fall of Lin Biao",
+                "dateChip": "1969–1971",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Ninth Party Congress",
+                "gloss": "Lin Biao rose as Mao’s named 1969 successor via PLA backing before falling under suspicion of plotting Project 571 and crashing fatally in Mongolia in 1971.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1969 Ninth Congress named heir; Mao suspected PLA power; Project 571",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "1969 Ninth Congress named heir; Mao suspected PLA power; Project 571",
+                    "gloss": "Rise & Fall of Lin Biao: 1969 Ninth Congress named heir; Mao suspected PLA power; Project 571 & 1971 crash — Across everyday society"
+                  },
+                  {
+                    "id": "kt3_3_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1971 crash",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "1971 crash",
+                    "gloss": "Rise & Fall of Lin Biao: 1969 Ninth Congress named heir; Mao suspected PLA power; Project 571 & 1971 crash — Across everyday society"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s3",
+                "tier": 3,
+                "label": "Social Effects & Education",
+                "dateChip": "1966–1971",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Project 571",
+                "gloss": "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.",
+                "children": [
+                  {
+                    "id": "kt3_3_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Family denunciations",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Family denunciations",
+                    "gloss": "Social Effects & Education: Family denunciations, universities shut 4 years, 130m missed schooling & Lost Generation — Inside factories next"
+                  },
+                  {
+                    "id": "kt3_3_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "universities shut 4 years",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "universities shut 4 years",
+                    "gloss": "Social Effects & Education: Family denunciations, universities shut 4 years, 130m missed schooling & Lost Generation — Inside factories next"
+                  },
+                  {
+                    "id": "kt3_3_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "130m missed schooling",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "130m missed schooling",
+                    "gloss": "Social Effects & Education: Family denunciations, universities shut 4 years, 130m missed schooling & Lost Generation — Inside factories next"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s4",
+                "tier": 3,
+                "label": "Industry & Removal of Technicians",
+                "dateChip": "1966–1970",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "searchTerm": "Lost Generation",
+                "gloss": "Economic effects cut 1967 industrial output by 14% as railways stalled, wage bonuses ended, and skilled technicians were removed to do menial labour.",
+                "children": [
+                  {
+                    "id": "kt3_3_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Railways clogged",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "Railways clogged",
+                    "gloss": "Industry & Removal of Technicians: Railways clogged, wage bonuses scrapped, experts swept floors & 14% drop in 1967 — Meanwhile in villages"
+                  },
+                  {
+                    "id": "kt3_3_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "wage bonuses scrapped",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "wage bonuses scrapped",
+                    "gloss": "Industry & Removal of Technicians: Railways clogged, wage bonuses scrapped, experts swept floors & 14% drop in 1967 — Meanwhile in villages"
+                  },
+                  {
+                    "id": "kt3_3_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "experts swept floors",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "experts swept floors",
+                    "gloss": "Industry & Removal of Technicians: Railways clogged, wage bonuses scrapped, experts swept floors & 14% drop in 1967 — Meanwhile in villages"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s5",
+                "tier": 3,
+                "label": "Move to Countryside & Farming",
+                "dateChip": "1968–1971",
+                "lessonIndex": 10,
+                "stageIndex": 4,
+                "searchTerm": "Stinking Ninth Category",
+                "gloss": "Moving 17 million urban youths to villages strained commune rations, though Zhou Enlai preserved basic production teams to prevent famine while peasant incomes stagnated.",
+                "children": [
+                  {
+                    "id": "kt3_3_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "17m urban youths strained village grain while Zhou kept 1962 production teams steady",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "17m urban youths strained village grain while Zhou kept 1962 production teams steady",
+                    "gloss": "Move to Countryside & Farming: 17m urban youths strained village grain while Zhou kept 1962 production teams steady — To halt street chaos permanently"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "3.4 End of Cultural Rev (1968–76)",
+            "dateChip": "1968–1976",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Down to the Countryside",
+            "gloss": "KT 3.4: The End of the Cultural Revolution, 1968–76 (1968–1976) — Spec Core: Causes of end of the Red Guards & restoration of order by the PLA (incl. the ‘Up to the mountains & down to the villages’ campaign); Return to power of Deng Xiaoping & the increased influence of Zhou Enlai; rise & fall of the ‘Gang of Four’ & the death of Mao. Debate: Why did the Gang of Four collapse so rapidly within one month of Mao’s death despite controlling China’s propaganda and newspapers?",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "End of Red Guards & PLA Order",
+                "dateChip": "1967–1968",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Down to the Countryside",
+                "gloss": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Halted railways",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Halted railways",
+                    "gloss": "End of Red Guards & PLA Order: Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities — Having disarmed cities"
+                  },
+                  {
+                    "id": "kt3_4_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "Soviet border fears",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Soviet border fears",
+                    "gloss": "End of Red Guards & PLA Order: Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities — Having disarmed cities"
+                  },
+                  {
+                    "id": "kt3_4_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "rivals smashed",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "rivals smashed",
+                    "gloss": "End of Red Guards & PLA Order: Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities — Having disarmed cities"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Down to the Villages Campaign",
+                "dateChip": "1968–1976",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Zhiqing",
+                "gloss": "The ‘Up to the mountains & down to the villages’ campaign removed 17 million unemployed youths from cities to frontier farms, quietly breeding disillusionment.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Dec 1968 campaign sent 17m teens to frontier farms without university or city hukou",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Dec 1968 campaign sent 17m teens to frontier farms without university or city hukou",
+                    "gloss": "Down to the Villages Campaign: Dec 1968 campaign sent 17m teens to frontier farms without university or city hukou — After Lin Biao’s crash"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s3",
+                "tier": 3,
+                "label": "Zhou Enlai & Deng’s Return",
+                "dateChip": "1971–1975",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Richard Nixon",
+                "gloss": "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.",
+                "children": [
+                  {
+                    "id": "kt3_4_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1972 Nixon summit",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "1972 Nixon summit",
+                    "gloss": "Zhou Enlai & Deng’s Return: 1972 Nixon summit, rehabilitated experts, Deng’s 1973 return & Four Modernisations — Meanwhile in propaganda"
+                  },
+                  {
+                    "id": "kt3_4_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "rehabilitated experts",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "rehabilitated experts",
+                    "gloss": "Zhou Enlai & Deng’s Return: 1972 Nixon summit, rehabilitated experts, Deng’s 1973 return & Four Modernisations — Meanwhile in propaganda"
+                  },
+                  {
+                    "id": "kt3_4_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Deng’s 1973 return",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Deng’s 1973 return",
+                    "gloss": "Zhou Enlai & Deng’s Return: 1972 Nixon summit, rehabilitated experts, Deng’s 1973 return & Four Modernisations — Meanwhile in propaganda"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s4",
+                "tier": 3,
+                "label": "Gang of Four & Mao’s Death",
+                "dateChip": "1973–Sep 1976",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "searchTerm": "Four Modernisations",
+                "gloss": "The Gang of Four used media power to purge Deng again after April 1976 Tiananmen protests for Zhou, leaving Hua Guofeng facing them at Mao’s September 1976 death.",
+                "children": [
+                  {
+                    "id": "kt3_4_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Jiang Qing’s Shanghai quartet",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Jiang Qing’s Shanghai quartet",
+                    "gloss": "Gang of Four & Mao’s Death: Jiang Qing’s Shanghai quartet, anti-Confucius press, 1976 Zhou mourning & Sept Mao death — Within four weeks"
+                  },
+                  {
+                    "id": "kt3_4_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "anti-Confucius press",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "anti-Confucius press",
+                    "gloss": "Gang of Four & Mao’s Death: Jiang Qing’s Shanghai quartet, anti-Confucius press, 1976 Zhou mourning & Sept Mao death — Within four weeks"
+                  },
+                  {
+                    "id": "kt3_4_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1976 Zhou mourning",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "1976 Zhou mourning",
+                    "gloss": "Gang of Four & Mao’s Death: Jiang Qing’s Shanghai quartet, anti-Confucius press, 1976 Zhou mourning & Sept Mao death — Within four weeks"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s5",
+                "tier": 3,
+                "label": "Fall of the Gang of Four",
+                "dateChip": "Oct 1976",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "searchTerm": "Gang of Four",
+                "gloss": "In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four without bloodshed, sparking public celebration and paving Deng Xiaoping’s eventual rise.",
+                "children": [
+                  {
+                    "id": "kt3_4_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "6 Oct 1976 bloodless arrest by Hua",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "6 Oct 1976 bloodless arrest by Hua",
+                    "gloss": "Fall of the Gang of Four: 6 Oct 1976 bloodless arrest by Hua & marshals, public celebration & Deng’s 1978 comeback — Reflecting across 1949–76"
+                  },
+                  {
+                    "id": "kt3_4_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "marshals",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "marshals",
+                    "gloss": "Fall of the Gang of Four: 6 Oct 1976 bloodless arrest by Hua & marshals, public celebration & Deng’s 1978 comeback — Reflecting across 1949–76"
+                  },
+                  {
+                    "id": "kt3_4_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "public celebration",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "public celebration",
+                    "gloss": "Fall of the Gang of Four: 6 Oct 1976 bloodless arrest by Hua & marshals, public celebration & Deng’s 1978 comeback — Reflecting across 1949–76"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "KT4: Life in Mao’s China (1949–76)",
+        "dateChip": "1949–76",
+        "lessonIndex": 12,
+        "stageIndex": 0,
+        "searchTerm": "Cult of Mao",
+        "gloss": "Key topic 4: Life in Mao’s China, 1949–76: 1. Communist control (Propaganda & censorship & ‘cult of Mao’; Thought control & the development of the ‘Reform Through Labour’ system) | 2. Family life and the role of women (Changes in family life in towns & countryside; impact of collectivisation & communes; Causes of changes in the status of women under Mao; foot binding & the Marriage Law (1950)) | 3. Education and health (Causes of changes in education; Growth in literacy & Pinyin; collapse of education after 1966; Causes of changes in health provision; barefoot doctors; Successes & failures of healthcare reform) | 4. Cultural change (Causes of attacks on traditional culture in towns & countryside; Imposition of revolutionary art & culture; Jiang Qing; Causes of attacks on Buddhism, Confucianism, Christianity, Islam & ancestor worship)",
+        "children": [
+          {
+            "id": "kt4_1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "4.1 Control & Laogai (1949–76)",
+            "dateChip": "1949–1976",
+            "lessonIndex": 12,
+            "stageIndex": 0,
+            "searchTerm": "Cult of Mao",
+            "gloss": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76 (1949–1976) — Spec Core: Propaganda & censorship & ‘cult of Mao’; Thought control & the development of the ‘Reform Through Labour’ system. Debate: Why did Mao’s state invest so heavily in endless thought-control study meetings and confessions rather than simply jailing opponents quietly?",
+            "children": [
+              {
+                "id": "kt4_1_s1",
+                "tier": 3,
+                "label": "Propaganda Across Daily Life",
+                "dateChip": "1949–1976",
+                "lessonIndex": 12,
+                "stageIndex": 0,
+                "searchTerm": "Cult of Mao",
+                "gloss": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
+                "children": [
+                  {
+                    "id": "kt4_1_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "People’s Daily",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "People’s Daily",
+                    "gloss": "Propaganda Across Daily Life: People’s Daily, loudspeakers, posters, newsreels & village murals turning drives into slogans — Paired with silence"
+                  },
+                  {
+                    "id": "kt4_1_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "loudspeakers",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "loudspeakers",
+                    "gloss": "Propaganda Across Daily Life: People’s Daily, loudspeakers, posters, newsreels & village murals turning drives into slogans — Paired with silence"
+                  },
+                  {
+                    "id": "kt4_1_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "posters",
+                    "lessonIndex": 12,
+                    "stageIndex": 0,
+                    "searchTerm": "posters",
+                    "gloss": "Propaganda Across Daily Life: People’s Daily, loudspeakers, posters, newsreels & village murals turning drives into slogans — Paired with silence"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s2",
+                "tier": 3,
+                "label": "Censorship & Silenced Voices",
+                "dateChip": "1949–1976",
+                "lessonIndex": 12,
+                "stageIndex": 1,
+                "searchTerm": "Censorship",
+                "gloss": "Strict censorship shut private publishers, jammed foreign broadcasts, purged libraries, and silenced independent critics such as Lin Zhao and Zhang Zhixin.",
+                "children": [
+                  {
+                    "id": "kt4_1_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Closed private presses",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "Closed private presses",
+                    "gloss": "Censorship & Silenced Voices: Closed private presses, jammed foreign radio, purged libraries & executed critics Lin Zhao/Zhang Zhixin — Centred on one supreme figure"
+                  },
+                  {
+                    "id": "kt4_1_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "jammed foreign radio",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "jammed foreign radio",
+                    "gloss": "Censorship & Silenced Voices: Closed private presses, jammed foreign radio, purged libraries & executed critics Lin Zhao/Zhang Zhixin — Centred on one supreme figure"
+                  },
+                  {
+                    "id": "kt4_1_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "purged libraries",
+                    "lessonIndex": 12,
+                    "stageIndex": 1,
+                    "searchTerm": "purged libraries",
+                    "gloss": "Censorship & Silenced Voices: Closed private presses, jammed foreign radio, purged libraries & executed critics Lin Zhao/Zhang Zhixin — Centred on one supreme figure"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s3",
+                "tier": 3,
+                "label": "The Cult of Mao",
+                "dateChip": "1964–1976",
+                "lessonIndex": 12,
+                "stageIndex": 2,
+                "searchTerm": "Thought Control",
+                "gloss": "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship.",
+                "children": [
+                  {
+                    "id": "kt4_1_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1bn Little Red Books",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "1bn Little Red Books",
+                    "gloss": "The Cult of Mao: 1bn Little Red Books, morning bows to portraits, badges & East Is Red songs — Beneath public praise"
+                  },
+                  {
+                    "id": "kt4_1_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "morning bows to portraits",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "morning bows to portraits",
+                    "gloss": "The Cult of Mao: 1bn Little Red Books, morning bows to portraits, badges & East Is Red songs — Beneath public praise"
+                  },
+                  {
+                    "id": "kt4_1_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "badges",
+                    "lessonIndex": 12,
+                    "stageIndex": 2,
+                    "searchTerm": "badges",
+                    "gloss": "The Cult of Mao: 1bn Little Red Books, morning bows to portraits, badges & East Is Red songs — Beneath public praise"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s4",
+                "tier": 3,
+                "label": "Thought Control & Danwei",
+                "dateChip": "1950–1976",
+                "lessonIndex": 12,
+                "stageIndex": 3,
+                "searchTerm": "Dang’an",
+                "gloss": "Systemic thought control used regular criticism meetings inside danwei units, secret dang’an dossiers, and snooping street committees to crush private doubt.",
+                "children": [
+                  {
+                    "id": "kt4_1_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Criticism sessions",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "Criticism sessions",
+                    "gloss": "Thought Control & Danwei: Criticism sessions, secret dang’an dossiers, class labels & neighbourhood watch — For stubborn dissenters"
+                  },
+                  {
+                    "id": "kt4_1_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "secret dang’an dossiers",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "secret dang’an dossiers",
+                    "gloss": "Thought Control & Danwei: Criticism sessions, secret dang’an dossiers, class labels & neighbourhood watch — For stubborn dissenters"
+                  },
+                  {
+                    "id": "kt4_1_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "class labels",
+                    "lessonIndex": 12,
+                    "stageIndex": 3,
+                    "searchTerm": "class labels",
+                    "gloss": "Thought Control & Danwei: Criticism sessions, secret dang’an dossiers, class labels & neighbourhood watch — For stubborn dissenters"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_1_s5",
+                "tier": 3,
+                "label": "Reform Through Labour (Laogai)",
+                "dateChip": "1951–1976",
+                "lessonIndex": 12,
+                "stageIndex": 4,
+                "searchTerm": "Laogai",
+                "gloss": "Under the 1954 regulations, over a thousand Reform Through Labour (Laogai) camps forced millions of political and class prisoners into harsh toil and weekly confessions.",
+                "children": [
+                  {
+                    "id": "kt4_1_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1954 Regulations",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "1954 Regulations",
+                    "gloss": "Reform Through Labour (Laogai): 1954 Regulations, 1,000+ camps across Qinghai/Xinjiang, 14-hour toil & confessions — Inside Chinese households next"
+                  },
+                  {
+                    "id": "kt4_1_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "1",
+                    "gloss": "Reform Through Labour (Laogai): 1954 Regulations, 1,000+ camps across Qinghai/Xinjiang, 14-hour toil & confessions — Inside Chinese households next"
+                  },
+                  {
+                    "id": "kt4_1_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "000+ camps across Qinghai/Xinjiang",
+                    "lessonIndex": 12,
+                    "stageIndex": 4,
+                    "searchTerm": "000+ camps across Qinghai/Xinjiang",
+                    "gloss": "Reform Through Labour (Laogai): 1954 Regulations, 1,000+ camps across Qinghai/Xinjiang, 14-hour toil & confessions — Inside Chinese households next"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "4.2 Family & Women (1949–76)",
+            "dateChip": "1949–1976",
+            "lessonIndex": 13,
+            "stageIndex": 0,
+            "searchTerm": "Marriage Law (1950)",
+            "gloss": "KT 4.2: Family Life and the Role of Women, 1949–76 (1949–1976) — Spec Core: Changes in family life in towns & countryside; impact of collectivisation & communes; Causes of changes in the status of women under Mao; foot binding & the Marriage Law (1950). Debate: Did Mao’s government genuinely liberate Chinese women out of equality principles, or mainly to pull female labour into factories and communes?",
+            "children": [
+              {
+                "id": "kt4_2_s1",
+                "tier": 3,
+                "label": "Foot Binding & Marriage Law",
+                "dateChip": "1949–1953",
+                "lessonIndex": 13,
+                "stageIndex": 0,
+                "searchTerm": "Marriage Law (1950)",
+                "gloss": "Ending foot binding and passing the 1950 Marriage Law abolished arranged marriages and concubinage while granting Chinese women equal divorce and property rights.",
+                "children": [
+                  {
+                    "id": "kt4_2_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "\"Hold up half the sky\"",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "\"Hold up half the sky\"",
+                    "gloss": "Foot Binding & Marriage Law: \"Hold up half the sky\", banned foot binding/concubines & 1950 free choice/divorce law — On the ground however"
+                  },
+                  {
+                    "id": "kt4_2_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "banned foot binding/concubines",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "banned foot binding/concubines",
+                    "gloss": "Foot Binding & Marriage Law: \"Hold up half the sky\", banned foot binding/concubines & 1950 free choice/divorce law — On the ground however"
+                  },
+                  {
+                    "id": "kt4_2_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1950 free choice/divorce law",
+                    "lessonIndex": 13,
+                    "stageIndex": 0,
+                    "searchTerm": "1950 free choice/divorce law",
+                    "gloss": "Foot Binding & Marriage Law: \"Hold up half the sky\", banned foot binding/concubines & 1950 free choice/divorce law — On the ground however"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s2",
+                "tier": 3,
+                "label": "Mixed Impact of Marriage Law",
+                "dateChip": "1950–1956",
+                "lessonIndex": 13,
+                "stageIndex": 1,
+                "searchTerm": "Foot Binding",
+                "gloss": "While 400,000+ divorce petitions showed rapid urban liberation in 1951, fierce rural resistance from husbands and elders forced Beijing to slow campaigns by 1953.",
+                "children": [
+                  {
+                    "id": "kt4_2_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "400k+ 1951 divorces in cities vs village elder backlash",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "400k+ 1951 divorces in cities vs village elder backlash",
+                    "gloss": "Mixed Impact of Marriage Law: 400k+ 1951 divorces in cities vs village elder backlash & 1953 slowdown — Beyond marriage law"
+                  },
+                  {
+                    "id": "kt4_2_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1953 slowdown",
+                    "lessonIndex": 13,
+                    "stageIndex": 1,
+                    "searchTerm": "1953 slowdown",
+                    "gloss": "Mixed Impact of Marriage Law: 400k+ 1951 divorces in cities vs village elder backlash & 1953 slowdown — Beyond marriage law"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s3",
+                "tier": 3,
+                "label": "Collectivisation & Rural Communes",
+                "dateChip": "1953–1962",
+                "lessonIndex": 13,
+                "stageIndex": 2,
+                "searchTerm": "Women’s Federation",
+                "gloss": "Collectivisation undermined patriarchal land control while 1958 communes briefly moved cooking into mess halls and nurseries, straining families before famine.",
+                "children": [
+                  {
+                    "id": "kt4_2_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Lost elders’ land grip",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "Lost elders’ land grip",
+                    "gloss": "Collectivisation & Rural Communes: Lost elders’ land grip, 1958 mess halls/nurseries & Great Famine family strain — Inside industrial cities"
+                  },
+                  {
+                    "id": "kt4_2_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "1958 mess halls/nurseries",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "1958 mess halls/nurseries",
+                    "gloss": "Collectivisation & Rural Communes: Lost elders’ land grip, 1958 mess halls/nurseries & Great Famine family strain — Inside industrial cities"
+                  },
+                  {
+                    "id": "kt4_2_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Great Famine family strain",
+                    "lessonIndex": 13,
+                    "stageIndex": 2,
+                    "searchTerm": "Great Famine family strain",
+                    "gloss": "Collectivisation & Rural Communes: Lost elders’ land grip, 1958 mess halls/nurseries & Great Famine family strain — Inside industrial cities"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s4",
+                "tier": 3,
+                "label": "Town Families & Women Workers",
+                "dateChip": "1953–1976",
+                "lessonIndex": 13,
+                "stageIndex": 3,
+                "searchTerm": "Iron Girls",
+                "gloss": "Urban danwei units supplied creches and raised female employment past 30%, yet Cultural Revolution denunciations and sent-down youth strained town families.",
+                "children": [
+                  {
+                    "id": "kt4_2_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Danwei creches/flats",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "Danwei creches/flats",
+                    "gloss": "Town Families & Women Workers: Danwei creches/flats, female urban work 8% to 30%, Iron Girls & parent denunciations — Weighing equality overall"
+                  },
+                  {
+                    "id": "kt4_2_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "female urban work 8% to 30%",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "female urban work 8% to 30%",
+                    "gloss": "Town Families & Women Workers: Danwei creches/flats, female urban work 8% to 30%, Iron Girls & parent denunciations — Weighing equality overall"
+                  },
+                  {
+                    "id": "kt4_2_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Iron Girls",
+                    "lessonIndex": 13,
+                    "stageIndex": 3,
+                    "searchTerm": "Iron Girls",
+                    "gloss": "Town Families & Women Workers: Danwei creches/flats, female urban work 8% to 30%, Iron Girls & parent denunciations — Weighing equality overall"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_2_s5",
+                "tier": 3,
+                "label": "Double Burden & Limits",
+                "dateChip": "1949–1976",
+                "lessonIndex": 13,
+                "stageIndex": 4,
+                "searchTerm": "Work-Points",
+                "gloss": "Although legal equality and female employment grew greatly, lower rural work-points (8 vs 10), scarce Party power (<13%), and unpaid housework preserved gender gaps.",
+                "children": [
+                  {
+                    "id": "kt4_2_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Legal/wage progress vs 8 vs 10 rural work-points",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "Legal/wage progress vs 8 vs 10 rural work-points",
+                    "gloss": "Double Burden & Limits: Legal/wage progress vs 8 vs 10 rural work-points, <13% CCP women & domestic double burden — Across schools and clinics next"
+                  },
+                  {
+                    "id": "kt4_2_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "<13% CCP women",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "<13% CCP women",
+                    "gloss": "Double Burden & Limits: Legal/wage progress vs 8 vs 10 rural work-points, <13% CCP women & domestic double burden — Across schools and clinics next"
+                  },
+                  {
+                    "id": "kt4_2_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "domestic double burden",
+                    "lessonIndex": 13,
+                    "stageIndex": 4,
+                    "searchTerm": "domestic double burden",
+                    "gloss": "Double Burden & Limits: Legal/wage progress vs 8 vs 10 rural work-points, <13% CCP women & domestic double burden — Across schools and clinics next"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "4.3 Education & Health (1949–76)",
+            "dateChip": "1949–1976",
+            "lessonIndex": 14,
+            "stageIndex": 0,
+            "searchTerm": "Hanyu Pinyin",
+            "gloss": "KT 4.3: Education and Health Under Mao, 1949–76 (1949–1976) — Spec Core: Causes of changes in education; Growth in literacy & Pinyin; collapse of education after 1966; Causes of changes in health provision; barefoot doctors; Successes & failures of healthcare reform. Debate: Why could Mao’s China double life expectancy and triple literacy while simultaneously destroying universities and purging top hospital specialists?",
+            "children": [
+              {
+                "id": "kt4_3_s1",
+                "tier": 3,
+                "label": "Causes of Changes in Education",
+                "dateChip": "1949–1965",
+                "lessonIndex": 14,
+                "stageIndex": 0,
+                "searchTerm": "Hanyu Pinyin",
+                "gloss": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
+                "children": [
+                  {
+                    "id": "kt4_3_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "80% peasant illiteracy in 1949",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "80% peasant illiteracy in 1949",
+                    "gloss": "Causes of Changes in Education: 80% peasant illiteracy in 1949, factory needs & political teaching — Breaking the script barrier"
+                  },
+                  {
+                    "id": "kt4_3_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "factory needs",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "factory needs",
+                    "gloss": "Causes of Changes in Education: 80% peasant illiteracy in 1949, factory needs & political teaching — Breaking the script barrier"
+                  },
+                  {
+                    "id": "kt4_3_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "political teaching",
+                    "lessonIndex": 14,
+                    "stageIndex": 0,
+                    "searchTerm": "political teaching",
+                    "gloss": "Causes of Changes in Education: 80% peasant illiteracy in 1949, factory needs & political teaching — Breaking the script barrier"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s2",
+                "tier": 3,
+                "label": "Growth in Literacy & Pinyin",
+                "dateChip": "1955–1965",
+                "lessonIndex": 14,
+                "stageIndex": 1,
+                "searchTerm": "Simplified Characters",
+                "gloss": "Simplified characters and Zhou Youguang’s 1958 Hanyu Pinyin phonetic system removed memorisation barriers, driving literacy growth from roughly 20% to 70%.",
+                "children": [
+                  {
+                    "id": "kt4_3_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "500+ simplified characters",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "500+ simplified characters",
+                    "gloss": "Growth in Literacy & Pinyin: 500+ simplified characters, standard Putonghua & 1958 Pinyin Roman alphabet raising literacy 20% to 70% — Then after 1966"
+                  },
+                  {
+                    "id": "kt4_3_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "standard Putonghua",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "standard Putonghua",
+                    "gloss": "Growth in Literacy & Pinyin: 500+ simplified characters, standard Putonghua & 1958 Pinyin Roman alphabet raising literacy 20% to 70% — Then after 1966"
+                  },
+                  {
+                    "id": "kt4_3_s2_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1958 Pinyin Roman alphabet raising literacy 20% to 70%",
+                    "lessonIndex": 14,
+                    "stageIndex": 1,
+                    "searchTerm": "1958 Pinyin Roman alphabet raising literacy 20% to 70%",
+                    "gloss": "Growth in Literacy & Pinyin: 500+ simplified characters, standard Putonghua & 1958 Pinyin Roman alphabet raising literacy 20% to 70% — Then after 1966"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s3",
+                "tier": 3,
+                "label": "Collapse of Education After 1966",
+                "dateChip": "1966–1976",
+                "lessonIndex": 14,
+                "stageIndex": 2,
+                "searchTerm": "Patriotic Hygiene",
+                "gloss": "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists.",
+                "children": [
+                  {
+                    "id": "kt4_3_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "June 1966 exam ban",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "June 1966 exam ban",
+                    "gloss": "Collapse of Education After 1966: June 1966 exam ban, closed schools, teacher beatings, class-based entry & Lost Generation — Alongside schools in health"
+                  },
+                  {
+                    "id": "kt4_3_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "closed schools",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "closed schools",
+                    "gloss": "Collapse of Education After 1966: June 1966 exam ban, closed schools, teacher beatings, class-based entry & Lost Generation — Alongside schools in health"
+                  },
+                  {
+                    "id": "kt4_3_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "teacher beatings",
+                    "lessonIndex": 14,
+                    "stageIndex": 2,
+                    "searchTerm": "teacher beatings",
+                    "gloss": "Collapse of Education After 1966: June 1966 exam ban, closed schools, teacher beatings, class-based entry & Lost Generation — Alongside schools in health"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s4",
+                "tier": 3,
+                "label": "Health Provision & Barefoot Doctors",
+                "dateChip": "1949–1976",
+                "lessonIndex": 14,
+                "stageIndex": 3,
+                "searchTerm": "Barefoot Doctors",
+                "gloss": "Facing rampant infectious disease and urban hospital bias, Mao launched hygiene campaigns and trained over a million barefoot doctors to reach neglected rural communes.",
+                "children": [
+                  {
+                    "id": "kt4_3_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "35-year 1949 life expectancy",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "35-year 1949 life expectancy",
+                    "gloss": "Health Provision & Barefoot Doctors: 35-year 1949 life expectancy, hygiene drives, urban bias anger & 3–6mth peasant medics — Judging health results"
+                  },
+                  {
+                    "id": "kt4_3_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "hygiene drives",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "hygiene drives",
+                    "gloss": "Health Provision & Barefoot Doctors: 35-year 1949 life expectancy, hygiene drives, urban bias anger & 3–6mth peasant medics — Judging health results"
+                  },
+                  {
+                    "id": "kt4_3_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "urban bias anger",
+                    "lessonIndex": 14,
+                    "stageIndex": 3,
+                    "searchTerm": "urban bias anger",
+                    "gloss": "Health Provision & Barefoot Doctors: 35-year 1949 life expectancy, hygiene drives, urban bias anger & 3–6mth peasant medics — Judging health results"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_3_s5",
+                "tier": 3,
+                "label": "Healthcare Successes & Failures",
+                "dateChip": "1949–1976",
+                "lessonIndex": 14,
+                "stageIndex": 4,
+                "searchTerm": "Schistosomiasis",
+                "gloss": "Healthcare reforms doubled life expectancy towards 65 and cut infant deaths, yet failed during the censored Great Famine and damaged specialist surgery after 1966.",
+                "children": [
+                  {
+                    "id": "kt4_3_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Life expectancy 35 to 65",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "Life expectancy 35 to 65",
+                    "gloss": "Healthcare Successes & Failures: Life expectancy 35 to 65 & halved infant deaths vs famine silence, purged surgeons & basic cap — Turning to arts and faith next"
+                  },
+                  {
+                    "id": "kt4_3_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "halved infant deaths vs famine silence",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "halved infant deaths vs famine silence",
+                    "gloss": "Healthcare Successes & Failures: Life expectancy 35 to 65 & halved infant deaths vs famine silence, purged surgeons & basic cap — Turning to arts and faith next"
+                  },
+                  {
+                    "id": "kt4_3_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "purged surgeons",
+                    "lessonIndex": 14,
+                    "stageIndex": 4,
+                    "searchTerm": "purged surgeons",
+                    "gloss": "Healthcare Successes & Failures: Life expectancy 35 to 65 & halved infant deaths vs famine silence, purged surgeons & basic cap — Turning to arts and faith next"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt4_4",
+            "code": "4.4",
+            "tier": 2,
+            "label": "4.4 Culture & Religion (1949–76)",
+            "dateChip": "1949–1976",
+            "lessonIndex": 15,
+            "stageIndex": 0,
+            "searchTerm": "Eight Model Operas",
+            "gloss": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76 (1949–1976) — Spec Core: Causes of attacks on traditional culture in towns & countryside; Imposition of revolutionary art & culture; Jiang Qing; Causes of attacks on Buddhism, Confucianism, Christianity, Islam & ancestor worship. Debate: Why did Mao’s followers attack private ancestor tablets and classical Peking opera alongside foreign Christian churches and Confucianism?",
+            "children": [
+              {
+                "id": "kt4_4_s1",
+                "tier": 3,
+                "label": "Attacking Traditional Culture",
+                "dateChip": "1949–1976",
+                "lessonIndex": 15,
+                "stageIndex": 0,
+                "searchTerm": "Eight Model Operas",
+                "gloss": "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
+                "children": [
+                  {
+                    "id": "kt4_4_s1_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Saw operas/clan halls as landlord tools",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "Saw operas/clan halls as landlord tools",
+                    "gloss": "Attacking Traditional Culture: Saw operas/clan halls as landlord tools, banned old drama & smashed scrolls/shrines — Replacing old art with"
+                  },
+                  {
+                    "id": "kt4_4_s1_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "banned old drama",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "banned old drama",
+                    "gloss": "Attacking Traditional Culture: Saw operas/clan halls as landlord tools, banned old drama & smashed scrolls/shrines — Replacing old art with"
+                  },
+                  {
+                    "id": "kt4_4_s1_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "smashed scrolls/shrines",
+                    "lessonIndex": 15,
+                    "stageIndex": 0,
+                    "searchTerm": "smashed scrolls/shrines",
+                    "gloss": "Attacking Traditional Culture: Saw operas/clan halls as landlord tools, banned old drama & smashed scrolls/shrines — Replacing old art with"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_4_s2",
+                "tier": 3,
+                "label": "Jiang Qing & Model Operas",
+                "dateChip": "1964–1976",
+                "lessonIndex": 15,
+                "stageIndex": 1,
+                "searchTerm": "Three-Self Patriotic",
+                "gloss": "Jiang Qing imposed revolutionary art and culture by banning classical Chinese and Western works, leaving only Eight Model Operas like The Red Detachment of Women.",
+                "children": [
+                  {
+                    "id": "kt4_4_s2_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Banned Mozart/Shakespeare/old plays",
+                    "lessonIndex": 15,
+                    "stageIndex": 1,
+                    "searchTerm": "Banned Mozart/Shakespeare/old plays",
+                    "gloss": "Jiang Qing & Model Operas: Banned Mozart/Shakespeare/old plays & broadcast only Eight Model Operas/Ballets — Turning onto organised religion"
+                  },
+                  {
+                    "id": "kt4_4_s2_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "broadcast only Eight Model Operas/Ballets",
+                    "lessonIndex": 15,
+                    "stageIndex": 1,
+                    "searchTerm": "broadcast only Eight Model Operas/Ballets",
+                    "gloss": "Jiang Qing & Model Operas: Banned Mozart/Shakespeare/old plays & broadcast only Eight Model Operas/Ballets — Turning onto organised religion"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_4_s3",
+                "tier": 3,
+                "label": "Suppression of Christianity",
+                "dateChip": "1949–1976",
+                "lessonIndex": 15,
+                "stageIndex": 2,
+                "searchTerm": "Ancestor Worship",
+                "gloss": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
+                "children": [
+                  {
+                    "id": "kt4_4_s3_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Viewed as Western imperialism in Korean War",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "Viewed as Western imperialism in Korean War",
+                    "gloss": "Suppression of Christianity: Viewed as Western imperialism in Korean War, expelled missionaries, Patriotic Church & burnt Bibles — Targeting Chinese traditions too"
+                  },
+                  {
+                    "id": "kt4_4_s3_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "expelled missionaries",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "expelled missionaries",
+                    "gloss": "Suppression of Christianity: Viewed as Western imperialism in Korean War, expelled missionaries, Patriotic Church & burnt Bibles — Targeting Chinese traditions too"
+                  },
+                  {
+                    "id": "kt4_4_s3_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Patriotic Church",
+                    "lessonIndex": 15,
+                    "stageIndex": 2,
+                    "searchTerm": "Patriotic Church",
+                    "gloss": "Suppression of Christianity: Viewed as Western imperialism in Korean War, expelled missionaries, Patriotic Church & burnt Bibles — Targeting Chinese traditions too"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_4_s4",
+                "tier": 3,
+                "label": "Confucianism, Buddhism & Ancestors",
+                "dateChip": "1949–1976",
+                "lessonIndex": 15,
+                "stageIndex": 3,
+                "searchTerm": "Confucianism",
+                "gloss": "Beijing attacked Confucianism for preaching hierarchy, Buddhism for superstition and Tibetan defiance, and ancestor worship for tying families to feudal clans.",
+                "children": [
+                  {
+                    "id": "kt4_4_s4_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Confucian hierarchy hated",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "Confucian hierarchy hated",
+                    "gloss": "Confucianism, Buddhism & Ancestors: Confucian hierarchy hated, monastery land/Tibet 1959 crushed & wooden ancestor tablets banned — Across western borderlands too"
+                  },
+                  {
+                    "id": "kt4_4_s4_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "monastery land/Tibet 1959 crushed",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "monastery land/Tibet 1959 crushed",
+                    "gloss": "Confucianism, Buddhism & Ancestors: Confucian hierarchy hated, monastery land/Tibet 1959 crushed & wooden ancestor tablets banned — Across western borderlands too"
+                  },
+                  {
+                    "id": "kt4_4_s4_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "wooden ancestor tablets banned",
+                    "lessonIndex": 15,
+                    "stageIndex": 3,
+                    "searchTerm": "wooden ancestor tablets banned",
+                    "gloss": "Confucianism, Buddhism & Ancestors: Confucian hierarchy hated, monastery land/Tibet 1959 crushed & wooden ancestor tablets banned — Across western borderlands too"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_4_s5",
+                "tier": 3,
+                "label": "Islam & Persistent Beliefs",
+                "dateChip": "1949–1976",
+                "lessonIndex": 15,
+                "stageIndex": 4,
+                "searchTerm": "Red Detachment of Women",
+                "gloss": "Fear of frontier separatism drove attacks closing Islamic mosques and desecrating Qurans after 1966, though hidden worship and family memory survived until 1976.",
+                "children": [
+                  {
+                    "id": "kt4_4_s5_w1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Fear of Xinjiang border separatism",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "Fear of Xinjiang border separatism",
+                    "gloss": "Islam & Persistent Beliefs: Fear of Xinjiang border separatism, closed mosques/1966 pork humiliation & hidden survival — Completing 1945–76 Paper 3"
+                  },
+                  {
+                    "id": "kt4_4_s5_w2",
+                    "tier": 4,
+                    "tag": "Mechanism",
+                    "label": "closed mosques/1966 pork humiliation",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "closed mosques/1966 pork humiliation",
+                    "gloss": "Islam & Persistent Beliefs: Fear of Xinjiang border separatism, closed mosques/1966 pork humiliation & hidden survival — Completing 1945–76 Paper 3"
+                  },
+                  {
+                    "id": "kt4_4_s5_w3",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "hidden survival",
+                    "lessonIndex": 15,
+                    "stageIndex": 4,
+                    "searchTerm": "hidden survival",
+                    "gloss": "Islam & Persistent Beliefs: Fear of Xinjiang border separatism, closed mosques/1966 pork humiliation & hidden survival — Completing 1945–76 Paper 3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

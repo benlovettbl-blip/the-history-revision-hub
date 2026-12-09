@@ -48,6 +48,8 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'Option 11 (1HI0/11)';
     case 'russia_soviet_union':
       return 'Option 30 (1HI0/30)';
+    case 'maos_china':
+      return 'Option 32 (1HI0/32)';
     case 'weimar_nazi_germany':
       return 'Option 31 (1HI0/31)';
     case 'usa':
@@ -613,7 +615,7 @@ export function initLessonExamPractice(unitId, lesson) {
     const paperCode = q.paperCode || getCanonicalGcsePaperCode(unitId);
 
     const isOcrUnit = String(unitId || '').startsWith('ocr_');
-    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId);
+    const isSpagPaper = ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa', 'aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war', 'aqa_health_people', 'aqa_power_people'].includes(unitId);
     const hasSpag =
       isSpagPaper &&
       (/16\s*(?:\+|\(\+)\s*4|verdict_16m/i.test(`${q.type || ''} ${q.marksDisplay || ''}`) ||

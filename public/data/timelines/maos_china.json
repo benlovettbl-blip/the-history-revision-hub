@@ -1,0 +1,557 @@
+{
+  "unitId": "maos_china",
+  "schemaVersion": 2,
+  "courseTitle": "Mao's China, 1945–76",
+  "eyebrow": "Edexcel GCSE Paper 3 Option 32 • Living Chronology (1945–76)",
+  "beatLabels": {
+    "catalyst": "1. Causes & Context (12m Why)",
+    "turningPoint": "2. Key Turning Point",
+    "impact": "3. Impact & Interpretation Lens (20m Q3d)",
+    "bridgeBadge": "🔗 Chronological Bridge"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Rule Established (1945–57)",
+      "title": "Key Topic 1: Establishing Communist Rule, 1945–59",
+      "color": "#b91c1c",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Economy & Famine (1949–65)",
+      "title": "Key Topic 2: Economic Policy, 1949–65",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Cultural Revolution (1966–76)",
+      "title": "Key Topic 3: The Cultural Revolution and Aftermath, 1966–76",
+      "color": "#7c2d12",
+      "accent": "#c2410c",
+      "softBg": "#fff7ed",
+      "softBorder": "#fed7aa"
+    },
+    {
+      "id": "kt4",
+      "code": "KT 4",
+      "badge": "KEY TOPIC 4",
+      "pillLabel": "KT 4: Life in Mao’s China (1949–76)",
+      "title": "Key Topic 4: Life in Mao’s China, 1949–76",
+      "color": "#065f46",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "maos_china_ms_1",
+      "era": "kt1",
+      "date": "1945–1949",
+      "shortDate": "1945",
+      "shortTitle": "1.1 The Civil War",
+      "title": "KT 1.1: The Civil War, 1945–49",
+      "specTag": "KT 1.1 • Relative strengths & weaknesses of the CCP & the Guomindang at start of the Civil War; Causes of success of Mao & the CCP (incl. leadership, military factors & unrest in the towns & cities).",
+      "enquiryQuestion": "Why did Mao and the CCP defeat the Guomindang by October 1949?",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l01_b1_yanan_mao_1945.jpg",
+      "imageCaption": "US ambassador Patrick Hurley with Mao Zedong during the brief 1945 truce talks before full-scale Civil War resumed (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
+      "turningPoint": "Shifting from guerrillas into conventional PLA armies using captured artillery, Lin Biao cut rail links in Manchuria and won the 1948–49 Huaihai Campaign.",
+      "impact": "Disciplined PLA columns crossed the Yangtze in April 1949, forcing Chiang Kai-shek to flee to Taiwan before Mao proclaimed the People’s Republic of China.",
+      "bridgeToNext": "Leads into Enquiry 2: KT 1.2: Communist Rule, 1949–54.",
+      "keyAgents": [
+        "Mao Zedong & Chiang Kai-shek",
+        "Lin Biao & the PLA"
+      ],
+      "keyTerms": [
+        "Guomindang",
+        "People’s Liberation Army",
+        "Yan’an",
+        "Huaihai Campaign"
+      ]
+    },
+    {
+      "num": 2,
+      "id": "maos_china_ms_2",
+      "era": "kt1",
+      "date": "1949–1954",
+      "shortDate": "1949",
+      "shortTitle": "1.2 Communist Rule",
+      "title": "KT 1.2: Communist Rule, 1949–54",
+      "specTag": "KT 1.2 • Ideology & role of Mao; Causes of Mao’s dominant position; CCP in the government of China (incl. new mass party membership & democratic centralism).",
+      "enquiryQuestion": "How did Mao Zedong and the CCP organise government and secure control by 1954?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l02_b1_mao_zhu_de_beiping_1949.jpg",
+      "imageCaption": "Mao Zedong and commander Zhu De arriving in Beijing in 1949 ahead of proclaiming the People’s Republic (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Mao’s ideology placed rural peasants and continuous struggle at the core of Chinese Marxism, positioning him above Zhou Enlai’s daily cabinet work.",
+      "turningPoint": "While the CPPCC and 1954 Constitution displayed national unity, the CCP controlled regional military committees, police, and Politburo decision-making.",
+      "impact": "Democratic centralism allowed brief discussion below but demanded absolute obedience to Politburo orders, reinforced by purging rivals like Gao Gang in 1954.",
+      "bridgeToNext": "Leads into Enquiry 3: KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52.",
+      "keyAgents": [
+        "Mao Zedong & Zhou Enlai",
+        "CPPCC & Politburo"
+      ],
+      "keyTerms": [
+        "CPPCC",
+        "Zhou Enlai",
+        "Politburo",
+        "Danwei"
+      ]
+    },
+    {
+      "num": 3,
+      "id": "maos_china_ms_3",
+      "era": "kt1",
+      "date": "1951–1952",
+      "shortDate": "1951",
+      "shortTitle": "1.3 Consolidating Power",
+      "title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "specTag": "KT 1.3 • Use of terror against opponents of communist rule; The ‘three antis’ & ‘five antis’ movements.",
+      "enquiryQuestion": "How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l03_b1_shanghai_pla_decree_1949.jpg",
+      "imageCaption": "Early Shanghai Military Control Commission proclamation establishing state security authority (CC BY-SA 4.0).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Fearing Nationalist stragglers, southern bandits, and espionage during the Korean War, Beijing introduced sweeping 1951 counter-revolutionary death-penalty rules.",
+      "turningPoint": "The three antis targeted corruption, waste, and bureaucracy inside the Party and ministries, highlighted by executing Hebei veterans Liu Qingshan and Zhang Zishan.",
+      "impact": "Heavy fines on 450,000 firms funded the state and turned owners into salaried managers under hukou controls, leaving urban classes too frightened to resist.",
+      "bridgeToNext": "Leads into Enquiry 4: KT 1.4: The Hundred Flowers Campaign, 1956–57.",
+      "keyAgents": [
+        "CCP Security & Mao",
+        "Party Officials & Bureaucrats"
+      ],
+      "keyTerms": [
+        "Counter-Revolutionaries",
+        "Mass Accusation Rallies",
+        "Three Antis",
+        "Five Antis"
+      ]
+    },
+    {
+      "num": 4,
+      "id": "maos_china_ms_4",
+      "era": "kt1",
+      "date": "1956–1957",
+      "shortDate": "1956",
+      "shortTitle": "1.4 Hundred Flowers",
+      "title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "specTag": "KT 1.4 • Mao’s reasons for the Hundred Flowers campaign; Key features of the Hundred Flowers campaign; criticism of communist rule & the reaction of Mao; Results of the campaign (incl. the ‘Anti-Rightist’ purge).",
+      "enquiryQuestion": "Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l04_b2_peking_university_debate.jpg",
+      "imageCaption": "Chinese university campus assembly—settings where students later erected 1957 Democracy Wall posters (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_1_civil_war_1945_59.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 1.",
+      "catalyst": "Mao’s reasons included preventing a Hungary-style revolt and checking rigid CCP bureaucrats, expecting mild criticism of office waste rather than Party rule.",
+      "turningPoint": "Criticism of communist rule attacked censorship and Party monopoly, provoking the reaction of Mao who labelled critics \"poisonous weeds\" in June 1957.",
+      "impact": "Results of the campaign crushed open debate, tied university entry to politics, and silenced scientific experts right before the 1958 Great Leap Forward.",
+      "bridgeToNext": "Leads into Enquiry 5: KT 2.1: Early Changes in Agriculture, 1949–57.",
+      "keyAgents": [
+        "Mao Zedong",
+        "Critics & Chairman Mao"
+      ],
+      "keyTerms": [
+        "Hundred Flowers Campaign",
+        "Hungarian Uprising",
+        "Dazibao",
+        "Anti-Rightist Purge"
+      ]
+    },
+    {
+      "num": 5,
+      "id": "maos_china_ms_5",
+      "era": "kt2",
+      "date": "1949–1957",
+      "shortDate": "1949",
+      "shortTitle": "2.1 Early Agriculture",
+      "title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "specTag": "KT 2.1 • Reasons for & features of, the attacks on landlordism & the redistribution of land; Moves towards agricultural cooperation; Causes of change from voluntary to enforced collectivisation.",
+      "enquiryQuestion": "Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l05_b3_li_shunda_mutual_aid_1951.jpg",
+      "imageCaption": "Model peasant Li Shunda leading one of China’s early rural mutual-aid farming teams in 1951 (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Mao attacked landlordism because under 10% held 70% of farmland, and uniting peasants against elites permanently secured rural backing for Beijing.",
+      "turningPoint": "Because tiny plots limited yields, Mutual Aid Teams shared tools and labour while 1953 Lower APCs pooled 30–50 farms and paid land dividends.",
+      "impact": "Higher-Stage APCs absorbed over 95% of rural households by late 1956, ending private land dividends and paying peasants strictly by daily work-points.",
+      "bridgeToNext": "Leads into Enquiry 6: KT 2.2: Industry and the Five-Year Plan, 1953–57.",
+      "keyAgents": [
+        "Mao & Poor Villagers",
+        "Peasant Households"
+      ],
+      "keyTerms": [
+        "Agrarian Reform Law",
+        "Landlordism",
+        "Speak Bitterness",
+        "Mutual Aid Teams"
+      ]
+    },
+    {
+      "num": 6,
+      "id": "maos_china_ms_6",
+      "era": "kt2",
+      "date": "1953–1957",
+      "shortDate": "1953",
+      "shortTitle": "2.2 First Five-Year Plan",
+      "title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "specTag": "KT 2.2 • Reasons for & targets of, the first Five-Year Plan; USSR financial & technical support; Success & failures of the first Five-Year Plan.",
+      "enquiryQuestion": "How successful was China’s First Five-Year Plan between 1953 and 1957?",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      "imageCaption": "Mao Zedong and Joseph Stalin in Moscow (Dec 1949), laying foundations for Soviet industrial aid (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Reasons for the first Five-Year Plan included Korean War defence needs, building an industrial working class, and copying Stalin’s state-controlled model.",
+      "turningPoint": "Targets of the first Five-Year Plan gave 88% of industrial spending to heavy goods—seeking to triple steel, double coal, and build rail hubs like Wuhan Bridge.",
+      "impact": "Failures included scarce consumer goods, shoddy quality to meet tonnage targets, lagging 4% farm growth, and Mao’s impatience with bloated Soviet-style bureaucracy.",
+      "bridgeToNext": "Leads into Enquiry 7: KT 2.3: The Great Leap Forward & Great Famine, 1958–62.",
+      "keyAgents": [
+        "Mao, Zhou Enlai & Chen Yun",
+        "Central Planners"
+      ],
+      "keyTerms": [
+        "First Five-Year Plan",
+        "Sino-Soviet Treaty",
+        "Anshan Steel",
+        "Wuhan Yangtze River Bridge"
+      ]
+    },
+    {
+      "num": 7,
+      "id": "maos_china_ms_7",
+      "era": "kt2",
+      "date": "1958–1962",
+      "shortDate": "1958",
+      "shortTitle": "2.3 Great Leap Forward",
+      "title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "specTag": "KT 2.3 • Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62; Successes & failures of the Great Leap Forward; Causes of failures; Lushan Conference (1959); Organisation of the commune: communal living & the abolition of private farming; Lysenkoism; Causes & impact of the Great Famine, 1958–62.",
+      "enquiryQuestion": "Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg",
+      "imageCaption": "Rural clay backyard blast furnaces built in 1958 to meet Mao’s inflated steel targets (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Mao’s reasons for the second Five-Year Plan (Great Leap Forward) were overtaking Britain within 15 years, mobilising mass labour, and outpacing Khrushchev’s USSR.",
+      "turningPoint": "Successes like canals masked failures: backyard furnaces made brittle pig iron, workers neglected harvests, and terrified cadres fabricated grain figures.",
+      "impact": "Caused by fake quotas, grain seizures, exports, and droughts, the Great Famine trapped villagers behind militia cordons and killed 30 to 45 million people.",
+      "bridgeToNext": "Leads into Enquiry 8: KT 2.4: Economic Reform Under Liu & Deng, 1962–65.",
+      "keyAgents": [
+        "Mao Zedong",
+        "Backyard Furnaces & Cadres"
+      ],
+      "keyTerms": [
+        "Great Leap Forward",
+        "People’s Communes",
+        "Lysenkoism",
+        "Backyard Furnaces"
+      ]
+    },
+    {
+      "num": 8,
+      "id": "maos_china_ms_8",
+      "era": "kt2",
+      "date": "1961–1965",
+      "shortDate": "1961",
+      "shortTitle": "2.4 Economic Reform",
+      "title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "specTag": "KT 2.4 • Causes of restoration of private farming under Liu Shaoqi & Deng Xiaoping; Reasons for & features of, economic reform (1962–65) under Liu & Deng.",
+      "enquiryQuestion": "How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l08_b1_zhou_enlai_lanzhou_1959.jpg",
+      "imageCaption": "Premier Zhou Enlai consulting technical experts in Lanzhou—typical of the pragmatic shift toward specialist advice (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_2_economy_famine_1949_65.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 2.",
+      "catalyst": "Famine ruin and Liu Shaoqi’s 1962 criticism of 70% man-made errors pushed Mao to step back, handing economic recovery to Liu, Deng Xiaoping, and Chen Yun.",
+      "turningPoint": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
+      "impact": "Although harvests beat 1957 levels by 1965 and China tested its 1964 atomic bomb, thriving markets and bonuses convinced Mao that Liu and Deng were restoring capitalism.",
+      "bridgeToNext": "Leads into Enquiry 9: KT 3.1: Reasons for the Cultural Revolution, 1962–66.",
+      "keyAgents": [
+        "Mao, Liu Shaoqi & Deng Xiaoping",
+        "Production Teams & Households"
+      ],
+      "keyTerms": [
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Seven Thousand Cadres Conference",
+        "Production Teams"
+      ]
+    },
+    {
+      "num": 9,
+      "id": "maos_china_ms_9",
+      "era": "kt3",
+      "date": "1962–1966",
+      "shortDate": "1962",
+      "shortTitle": "3.1 Reasons for Cultural Rev",
+      "title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "specTag": "KT 3.1 • Power struggle: Mao, Liu Shaoqi & Deng Xiaoping; Purification of communism (incl. the Socialist Education Movement & the reform of education).",
+      "enquiryQuestion": "Why did Mao Zedong launch the Cultural Revolution in 1966?",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l09_b2_sanjia_cun_criticism_1966.jpg",
+      "imageCaption": "1966 mass rally attacking historian Wu Han and Beijing writers—the cultural spark that opened Mao’s political offensive (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "A bitter power struggle grew between Mao, Liu Shaoqi, and Deng Xiaoping as Mao felt sidelined like a \"dead ancestor\" and hated their market-style economic reforms.",
+      "turningPoint": "Lin Biao built unquestioning PLA loyalty through the Little Red Book while Jiang Qing built radical media allies in Shanghai outside Beijing’s control.",
+      "impact": "In August 1966, Mao’s \"Bombard the Headquarters\" poster and the Sixteen Points demoted Liu Shaoqi and summoned youth against \"capitalist roaders.\"",
+      "bridgeToNext": "Leads into Enquiry 10: KT 3.2: The Red Guards and the Red Terror, 1966–67.",
+      "keyAgents": [
+        "Mao, Liu Shaoqi & Deng",
+        "Lin Biao & Jiang Qing"
+      ],
+      "keyTerms": [
+        "Socialist Education Movement",
+        "Lin Biao",
+        "Jiang Qing",
+        "Wu Han"
+      ]
+    },
+    {
+      "num": 10,
+      "id": "maos_china_ms_10",
+      "era": "kt3",
+      "date": "1966–1967",
+      "shortDate": "1966",
+      "shortTitle": "3.2 Red Guards & Terror",
+      "title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "specTag": "KT 3.2 • Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing & the attack on the CCP; Red Guard attacks on the ‘four olds’ & the CCP; growth of anarchy & the use of terror; Cultural destruction.",
+      "enquiryQuestion": "How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l10_b2_song_binbin_1966.jpg",
+      "imageCaption": "Red Guard Song Binbin pinning an armband onto Mao Zedong at Tiananmen in August 1966 (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Mao’s hold on young people grew through closing schools, free trains, and eight mass rallies of 1966 in Tiananmen Square where 11 million youths cheered Mao.",
+      "turningPoint": "Jiang Qing and her radical group guided Red Guard attacks on the CCP, inspiring Shanghai’s January Storm to overthrow mayors and senior officials.",
+      "impact": "Growth of anarchy erupted when rival Red Guard factions seized PLA weapons and fought street battles in Wuhan and Chongqing, crippling government order.",
+      "bridgeToNext": "Leads into Enquiry 11: KT 3.3: Effects of the Cultural Revolution, 1966–71.",
+      "keyAgents": [
+        "Mao & 11m Red Guards",
+        "Jiang Qing & Rebel Workers"
+      ],
+      "keyTerms": [
+        "Red Guards",
+        "Four Olds",
+        "Song Binbin",
+        "January Storm"
+      ]
+    },
+    {
+      "num": 11,
+      "id": "maos_china_ms_11",
+      "era": "kt3",
+      "date": "1966–1971",
+      "shortDate": "1966",
+      "shortTitle": "3.3 Effects of Cultural Rev",
+      "title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "specTag": "KT 3.3 • Political effects: the purging of the CCP, Liu Shaoqi & Deng Xiaoping, the rise & fall of Lin Biao; Social effects (incl. the impact on education); Economic effects: changes in industry, the removal of technicians, the move to the countryside & the impact on farming.",
+      "enquiryQuestion": "What were the political, social, and economic effects of the Cultural Revolution?",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+      "imageCaption": "Mass public rally in July 1967 condemning Head of State Liu Shaoqi prior to his 1968 expulsion (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation (1969), and Deng exiled to Jiangxi.",
+      "turningPoint": "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.",
+      "impact": "Moving 17 million urban youths to villages strained commune rations, though Zhou Enlai preserved basic production teams to prevent famine while peasant incomes stagnated.",
+      "bridgeToNext": "Leads into Enquiry 12: KT 3.4: The End of the Cultural Revolution, 1968–76.",
+      "keyAgents": [
+        "Liu Shaoqi, Deng & CCP Cadres",
+        "Students, Families & Teachers"
+      ],
+      "keyTerms": [
+        "Revolutionary Committees",
+        "Ninth Party Congress",
+        "Project 571",
+        "Lost Generation"
+      ]
+    },
+    {
+      "num": 12,
+      "id": "maos_china_ms_12",
+      "era": "kt3",
+      "date": "1968–1976",
+      "shortDate": "1968",
+      "shortTitle": "3.4 End of Cultural Rev",
+      "title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "specTag": "KT 3.4 • Causes of end of the Red Guards & restoration of order by the PLA (incl. the ‘Up to the mountains & down to the villages’ campaign); Return to power of Deng Xiaoping & the increased influence of Zhou Enlai; rise & fall of the ‘Gang of Four’ & the death of Mao.",
+      "enquiryQuestion": "How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg",
+      "imageCaption": "Founding of the Beijing Revolutionary Committee at Workers’ Stadium as military-backed committees replaced purged offices (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
+      "catalyst": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
+      "turningPoint": "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.",
+      "impact": "In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four without bloodshed, sparking public celebration and paving Deng Xiaoping’s eventual rise.",
+      "bridgeToNext": "Leads into Enquiry 13: KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76.",
+      "keyAgents": [
+        "Mao & the PLA",
+        "Zhou Enlai & Deng Xiaoping"
+      ],
+      "keyTerms": [
+        "Down to the Countryside",
+        "Zhiqing",
+        "Richard Nixon",
+        "Four Modernisations"
+      ]
+    },
+    {
+      "num": 13,
+      "id": "maos_china_ms_13",
+      "era": "kt4",
+      "date": "1949–1976",
+      "shortDate": "1949",
+      "shortTitle": "4.1 Communist Control",
+      "title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "specTag": "KT 4.1 • Propaganda & censorship & ‘cult of Mao’; Thought control & the development of the ‘Reform Through Labour’ system.",
+      "enquiryQuestion": "How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?",
+      "lessonIndex": 12,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      "imageCaption": "Cultural Revolution poster declaring that \"The Sunshine of Mao Zedong Thought Illuminates the Path\"—combining bright mass artwork with political devotion (CC BY 2.0).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
+      "turningPoint": "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship.",
+      "impact": "Under the 1954 regulations, over a thousand Reform Through Labour (Laogai) camps forced millions of political and class prisoners into harsh toil and weekly confessions.",
+      "bridgeToNext": "Leads into Enquiry 14: KT 4.2: Family Life and the Role of Women, 1949–76.",
+      "keyAgents": [
+        "Central Propaganda Dept",
+        "Lin Biao & Citizens"
+      ],
+      "keyTerms": [
+        "Cult of Mao",
+        "Censorship",
+        "Thought Control",
+        "Dang’an"
+      ]
+    },
+    {
+      "num": 14,
+      "id": "maos_china_ms_14",
+      "era": "kt4",
+      "date": "1949–1976",
+      "shortDate": "1949",
+      "shortTitle": "4.2 Family & Women",
+      "title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "specTag": "KT 4.2 • Changes in family life in towns & countryside; impact of collectivisation & communes; Causes of changes in the status of women under Mao; foot binding & the Marriage Law (1950).",
+      "enquiryQuestion": "How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?",
+      "lessonIndex": 13,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l14_b1_bound_feet_shoes.jpg",
+      "imageCaption": "Traditional embroidered shoes for bound feet—representing centuries of painful physical restriction outlawed under Mao’s early reforms (CC0).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Ending foot binding and passing the 1950 Marriage Law abolished arranged marriages and concubinage while granting Chinese women equal divorce and property rights.",
+      "turningPoint": "Collectivisation undermined patriarchal land control while 1958 communes briefly moved cooking into mess halls and nurseries, straining families before famine.",
+      "impact": "Although legal equality and female employment grew greatly, lower rural work-points (8 vs 10), scarce Party power (<13%), and unpaid housework preserved gender gaps.",
+      "bridgeToNext": "Leads into Enquiry 15: KT 4.3: Education and Health Under Mao, 1949–76.",
+      "keyAgents": [
+        "CCP Lawmakers & Women",
+        "Peasant Households"
+      ],
+      "keyTerms": [
+        "Marriage Law (1950)",
+        "Foot Binding",
+        "Women’s Federation",
+        "Iron Girls"
+      ]
+    },
+    {
+      "num": 15,
+      "id": "maos_china_ms_15",
+      "era": "kt4",
+      "date": "1949–1976",
+      "shortDate": "1949",
+      "shortTitle": "4.3 Education & Health",
+      "title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "specTag": "KT 4.3 • Causes of changes in education; Growth in literacy & Pinyin; collapse of education after 1966; Causes of changes in health provision; barefoot doctors; Successes & failures of healthcare reform.",
+      "enquiryQuestion": "Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?",
+      "lessonIndex": 14,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l15_b2_pinyin_chart_1958.jpg",
+      "imageCaption": "Hanyu Pinyin phonetic chart adopted in 1958—giving peasant and worker learners a simple alphabet guide to pronouncing Chinese characters (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
+      "turningPoint": "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists.",
+      "impact": "Healthcare reforms doubled life expectancy towards 65 and cut infant deaths, yet failed during the censored Great Famine and damaged specialist surgery after 1966.",
+      "bridgeToNext": "Leads into Enquiry 16: KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76.",
+      "keyAgents": [
+        "Ministry of Education & Villages",
+        "Mao, Red Guards & Universities"
+      ],
+      "keyTerms": [
+        "Hanyu Pinyin",
+        "Simplified Characters",
+        "Patriotic Hygiene",
+        "Barefoot Doctors"
+      ]
+    },
+    {
+      "num": 16,
+      "id": "maos_china_ms_16",
+      "era": "kt4",
+      "date": "1949–1976",
+      "shortDate": "1949",
+      "shortTitle": "4.4 Cultural Change",
+      "title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "specTag": "KT 4.4 • Causes of attacks on traditional culture in towns & countryside; Imposition of revolutionary art & culture; Jiang Qing; Causes of attacks on Buddhism, Confucianism, Christianity, Islam & ancestor worship.",
+      "enquiryQuestion": "Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?",
+      "lessonIndex": 15,
+      "stageNum": 1,
+      "imageUrl": "/images/maos_china/l16_b2_red_detachment_poster.jpg",
+      "imageCaption": "1971 lithograph from The Red Detachment of Women—exemplifying Jiang Qing’s replacement of classical drama with militant revolutionary art (Public Domain).",
+      "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
+      "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
+      "catalyst": "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
+      "turningPoint": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
+      "impact": "Fear of frontier separatism drove attacks closing Islamic mosques and desecrating Qurans after 1966, though hidden worship and family memory survived until 1976.",
+      "bridgeToNext": "Concludes the 1945–76 Edexcel Paper 3 Option 32 depth study.",
+      "keyAgents": [
+        "CCP & Red Guards",
+        "State Police & Red Guards"
+      ],
+      "keyTerms": [
+        "Eight Model Operas",
+        "Three-Self Patriotic",
+        "Ancestor Worship",
+        "Confucianism"
+      ]
+    }
+  ]
+}

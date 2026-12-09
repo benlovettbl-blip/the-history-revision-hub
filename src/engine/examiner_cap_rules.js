@@ -28,6 +28,7 @@ export const EXAMINER_CAP_ENABLED_UNITS = new Set([
 
   // Edexcel 1HI0 Paper 3: Modern Depth Study (52m incl. +4 SPaG)
   'russia_soviet_union',
+  'maos_china',
   'weimar_nazi_germany',
   'usa',
 
@@ -81,7 +82,7 @@ const EDEXCEL_P2_DEPTH_UNITS = new Set([
   'henry_viii_ministers',
   'eee',
 ]);
-const EDEXCEL_P3_UNITS = new Set(['russia_soviet_union', 'weimar_nazi_germany', 'usa']);
+const EDEXCEL_P3_UNITS = new Set(['russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa']);
 const AQA_1A_UNITS = new Set(['aqa_germany', 'aqa_america_opportunity']);
 const AQA_1B_UNITS = new Set(['aqa_conflict_ww1', 'aqa_conflict_interwar', 'aqa_cold_war']);
 const AQA_2A_UNITS = new Set(['aqa_health_people', 'aqa_power_people']);

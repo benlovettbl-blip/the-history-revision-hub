@@ -25,6 +25,7 @@ import { WARFARE_BRITISH_SOCIETY_STANDOFFS } from './arena_standoffs/warfare_bri
 import { THE_SHOAH_STANDOFFS } from './arena_standoffs/the_shoah.js';
 import { COLD_WAR_STANDOFFS } from './arena_standoffs/cold_war.js';
 import { RUSSIA_SOVIET_UNION_STANDOFFS } from './arena_standoffs/russia_soviet_union.js';
+import { MAOS_CHINA_STANDOFFS } from './arena_standoffs/maos_china.js';
 import { WEIMAR_NAZI_GERMANY_STANDOFFS } from './arena_standoffs/weimar_nazi_germany.js';
 import { EEE_STANDOFFS } from './arena_standoffs/eee.js';
 import { USA_STANDOFFS } from './arena_standoffs/usa.js';
@@ -78,6 +79,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   the_shoah: THE_SHOAH_STANDOFFS,
   cold_war: COLD_WAR_STANDOFFS,
   russia_soviet_union: RUSSIA_SOVIET_UNION_STANDOFFS,
+  maos_china: MAOS_CHINA_STANDOFFS,
   weimar_nazi_germany: WEIMAR_NAZI_GERMANY_STANDOFFS,
   eee: EEE_STANDOFFS,
   usa: USA_STANDOFFS,

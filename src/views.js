@@ -244,6 +244,7 @@ export function renderDashboard() {
     cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
     weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
     russia_soviet_union: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
+    maos_china: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
     usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
   };
   const gcseOrder = Object.keys(gcseMeta);
@@ -438,6 +439,7 @@ export function renderDashboard() {
       australia: 'center 70%',
       weimar_nazi_germany: 'center 20%',
       russia_soviet_union: 'center 25%',
+      maos_china: 'center 20%',
       usa: 'center 22%',
       cold_war: 'center 25%',
       post_war_britain: 'center 20%',
@@ -3429,6 +3431,11 @@ const PEARSON_PORTAL_UNITS = {
     paperName: 'Paper 3: Russia and the Soviet Union, 1917–41',
     searchHint: 'Select Paper 3 Option 30 (1HI0/30) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
   },
+  maos_china: {
+    paperCode: '1HI0/32',
+    paperName: 'Paper 3: Mao’s China, 1945–76',
+    searchHint: 'Select Paper 3 Option 32 (1HI0/32) for Question Papers, Sources Booklets, Mark Schemes, and Examiner Reports.',
+  },
   usa: {
     paperCode: '1HI0/33',
     paperName: 'Paper 3: The USA, 1954–75: Conflict at Home and Abroad',
@@ -3665,6 +3672,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
       'Section A: 30 mins (Q1 6m, Q2 24m) &bull; Section B: 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
+  } else if (unitId === 'maos_china') {
+    specTitle = 'Paper 3: Mao’s China, 1945–76';
+    specPaperRef = '1HI0/32';
+    defaultTime = '1 Hour 30 Mins';
+    defaultMarks = '52 Marks + 4 SPaG';
+    pacingSummary =
+      'Section A: 25 mins (Q1 6m, Q2 19m) &bull; Section B: 65 mins (Q3a 14m, Q3b 7m, Q3c 7m, Q3d 37m)';
   } else if (unitId === 'anglo_saxon_norman') {
     specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
     specPaperRef = '1HI0/B1';
@@ -4018,6 +4032,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       mock.mark_scheme_url ||
       unitId === 'weimar_nazi_germany' ||
       unitId === 'russia_soviet_union' ||
+      unitId === 'maos_china' ||
       unitId === 'eee' ||
       unitId === 'anglo_saxon_norman' ||
       unitId === 'richard_and_john' ||
@@ -4039,7 +4054,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     const modelAnswersPdfUrl = mock.model_answers_pdf_url || '';
 
     const hasSeparateBooklets =
-      unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society';
+      unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'maos_china' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society';
     const isRadarMock =
       mock.title.includes('Radar') ||
       mock.title.includes('Heat Map') ||
@@ -4279,7 +4294,7 @@ export async function renderReadingView(options = {}) {
   const unitId = state.selectedUnitId || window.currentUnitId || 'great_war_part2';
   const unitData = state.activeUnitData || {};
 
-  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
+  if (['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany', 'usa'].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('ocr_')) {
     if (container) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">

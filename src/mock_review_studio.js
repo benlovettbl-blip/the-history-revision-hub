@@ -178,8 +178,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper3_32_maos_china.json',
     shortTitle: 'Mao’s China',
     fullTitle: 'Mao’s China, 1945–76',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'maos_china',
+    hasFullUnit: true,
   },
   {
     code: '33',
@@ -401,6 +401,14 @@ const UNIT_SLOT_MAP = {
     p3_q3b: 'rsu_q3b',
     p3_q3c: 'rsu_q3c',
     p3_q3d: 'rsu_q3d',
+  },
+  maos_china: {
+    p3_q1: 'mc_q1',
+    p3_q2: 'mc_q2',
+    p3_q3a: 'mc_q3a',
+    p3_q3b: 'mc_q3b',
+    p3_q3c: 'mc_q3c',
+    p3_q3d: 'mc_q3d',
   },
   usa: {
     p3_q1: 'usa_q1',

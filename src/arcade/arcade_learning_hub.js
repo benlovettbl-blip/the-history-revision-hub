@@ -25,6 +25,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'russia_soviet_union', title: 'Russia & the Soviet Union (1917–1941)', group: 'GCSE', track: 'edexcel_gcse' },
+  { id: 'maos_china', title: 'Mao’s China (1945–1976)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'weimar_nazi_germany', title: 'Weimar & Nazi Germany (1918–1939)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'usa', title: 'USA: Conflict at Home & Abroad (1954–1975)', group: 'GCSE', track: 'edexcel_gcse' },
   // OCR GCSE Track

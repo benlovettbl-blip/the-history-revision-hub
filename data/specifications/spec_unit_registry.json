@@ -110,8 +110,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "32",
       "specFile": "paper3_32_maos_china.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "ocr_persian_empire": {
       "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",

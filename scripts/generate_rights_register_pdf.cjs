@@ -1928,6 +1928,7 @@ async function renderRegister() {
     'aqa_norman_england',
     'warfare_british_society',
     'russia_soviet_union',
+    'maos_china',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

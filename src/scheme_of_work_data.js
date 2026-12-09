@@ -7120,5 +7120,449 @@ export const SCHEMES_OF_WORK_DATA = {
         "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
       }
     ]
+  },
+  "maos_china": {
+    "unitId": "maos_china",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "unitTitle": "Mao’s China, 1945–76",
+    "specCode": "Pearson Edexcel GCSE Paper 3 • Option 32 (1HI0/32)",
+    "overarchingEnquiry": "How did the Chinese Communist Party win power in 1949, transform China’s economy and society, and unleash the Cultural Revolution by 1976?",
+    "textbookPdf": "/pdfs/maos_china_28p_master_textbook.pdf",
+    "workbookPdf": "/pdfs/maos_china_pupil_workbook_MASTER.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "The Civil War, 1945–49",
+        "keyTopic": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: PLA Troops Marching Down Nanjing Road, Shanghai (May 1949); Source: Source B: Diary of Shanghai Resident & Shopkeeper Wu Meiling During Hyperinflation (November 1948); Source: Source C: CCP Order Listing Nationalist Leaders as Civil War Criminals (December 1948); Source: Source D: Account of a Conscripted Peasant Rifleman in the Nationalist Army (Winter 1948); Source: Source E: US State Department White Paper Assessment of Chiang Kai-shek’s Collapse (August 1949)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "stages": [
+          "Relative Strengths & Weaknesses",
+          "Mao’s Strategic Leadership",
+          "Military Factors & PLA Victories",
+          "Unrest in the Towns & Cities",
+          "Communist Triumph & Taiwan Retreat"
+        ],
+        "vocabulary": [
+          "Guomindang",
+          "People’s Liberation Army",
+          "Yan’an",
+          "Huaihai Campaign",
+          "Hyperinflation",
+          "Taiwan"
+        ],
+        "workbookPages": "KT1 pp. 4–6",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 2,
+        "title": "Communist Rule, 1949–54",
+        "keyTopic": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: The 1954 PRC Constitution Drafting Committee Group Photograph (Beijing, 1954); Source: Source B: From Article 2 of the CCP Constitution on Democratic Centralism (1945–1956); Source: Source C: Carved Relief Commemorating the 1 October 1949 Tiananmen Military Parade; Source: Source D: Recollection of an Alleyway Resident on the Street Committee & Danwei System (1953); Source: Source E: Mao Zedong’s Speech \"On the People’s Democratic Dictatorship\" (June 1949)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "stages": [
+          "Ideology & Role of Mao",
+          "Mao’s Dominant Position",
+          "CCP in Government",
+          "New Mass Party Membership",
+          "Democratic Centralism"
+        ],
+        "vocabulary": [
+          "CPPCC",
+          "Zhou Enlai",
+          "Politburo",
+          "Danwei",
+          "Democratic Centralism",
+          "Korean War"
+        ],
+        "workbookPages": "KT1 pp. 7–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 3,
+        "title": "Consolidating the CCP’s Hold on Power, 1951–52",
+        "keyTopic": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: China Pictorial Report on the Execution of Plotters Accused of Shelling Tiananmen (1951); Source: Source B: Mao Zedong’s Telegram on Execution Quotas in Early 1951; Source: Source C: Testimony of a Shanghai Textile Clerk During the Five Antis Audits (Spring 1952); Source: Source D: Shanghai Daxin Machine Works Operating Under State Supervision (1952); Source: Source E: Speech by Mayor Chen Yi Reporting on Shanghai’s Five Antis Results (June 1952)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "stages": [
+          "Opponents of Communist Rule",
+          "Use of Terror & Mass Trials",
+          "The Three Antis Movement",
+          "The Five Antis Movement",
+          "Consolidated Power"
+        ],
+        "vocabulary": [
+          "Counter-Revolutionaries",
+          "Mass Accusation Rallies",
+          "Three Antis",
+          "Five Antis",
+          "Liu Qingshan",
+          "Hukou"
+        ],
+        "workbookPages": "KT1 pp. 10–12",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 4,
+        "title": "The Hundred Flowers Campaign, 1956–57",
+        "keyTopic": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Official Anti-Rightist Case Rehabilitation Archive Document (1957 Case File); Source: Source B: Peking University Student Lin Zhao Defending Open Criticism (May 1957); Source: Source C: Peking University Professor Ge Peiqi Criticising Party Arrogance (May 1957); Source: Source D: Shanghai Library Reading Room During the 1950s Intellectual Mobilisation; Source: Source E: People’s Daily Editorial Announcing the Anti-Rightist Counter-Attack (8 June 1957)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1 (KT1): Establishing Communist Rule, 1945–57",
+        "stages": [
+          "Reasons for Hundred Flowers",
+          "Key Features of Campaign",
+          "Criticism & Mao’s Reaction",
+          "The Anti-Rightist Purge",
+          "Results of the Campaign"
+        ],
+        "vocabulary": [
+          "Hundred Flowers Campaign",
+          "Hungarian Uprising",
+          "Dazibao",
+          "Anti-Rightist Purge",
+          "Ding Ling",
+          "Lin Zhao"
+        ],
+        "workbookPages": "KT1 pp. 13–15",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 5,
+        "title": "Early Changes in Agriculture, 1949–57",
+        "keyTopic": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: US Information Service Pamphlet Page Depicting CCP Land Reform (Early 1950s); Source: Source B: Recollection of a Poor Shanxi Peasant Woman at a Speak Bitterness Meeting (1950); Source: Source C: US Pamphlet Illustration of a Rural Struggle Session and Execution (Early 1950s); Source: Source D: From Mao Zedong’s Speech \"On the Question of Agricultural Cooperation\" (July 1955); Source: Source E: Rural Middle Peasant’s Complaint Over Higher-Stage Collectives (1956)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "stages": [
+          "Reasons for Land Redistribution",
+          "Features of Land Redistribution",
+          "Moves Toward Cooperation",
+          "Shift to Enforced Collectivisation",
+          "End of Private Land Ownership"
+        ],
+        "vocabulary": [
+          "Agrarian Reform Law",
+          "Landlordism",
+          "Speak Bitterness",
+          "Mutual Aid Teams",
+          "Agricultural Producers’ Cooperatives",
+          "Enforced Collectivisation"
+        ],
+        "workbookPages": "KT2 pp. 4–6",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 6,
+        "title": "Industry and the Five-Year Plan, 1953–57",
+        "keyTopic": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Chinese Engineers Guan Zixiang and Luo Yaoxing Inspecting Iron Ore at Anshan (1952–53); Source: Source B: From Premier Zhou Enlai’s Report on the First Five-Year Plan (1955–57); Source: Source C: Construction of the Lanzhou Oil Refinery Under the First Five-Year Plan (1957); Source: Source D: Testimony of a Female Shanghai Cotton Weaver on Consumer Shortages (1956); Source: Source E: Recollection of a Chinese Engineer on Working Alongside Soviet Advisers (Mid-1950s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "stages": [
+          "Reasons for First Five-Year Plan",
+          "USSR Financial & Technical Support",
+          "Targets of the Plan",
+          "Successes of the Plan",
+          "Failures of the Plan"
+        ],
+        "vocabulary": [
+          "First Five-Year Plan",
+          "Sino-Soviet Treaty",
+          "Anshan Steel",
+          "Wuhan Yangtze River Bridge",
+          "Heavy Industry",
+          "Command Economy"
+        ],
+        "workbookPages": "KT2 pp. 7–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 7,
+        "title": "The Great Leap Forward & Great Famine, 1958–62",
+        "keyTopic": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Great Leap Forward Rural Propaganda Wall Mural in Shanghai Countryside (1958); Source: Source B: Peng Dehuai’s Private Letter to Mao at the Lushan Conference (14 July 1959); Source: Source C: 1958 Four Pests Campaign Poster: \"Everybody Comes to Beat Sparrows\"; Source: Source D: Testimony of a Henan Commune Villager During the Xinyang Famine (Winter 1959); Source: Source E: Statement by Liu Shaoqi to the Seven Thousand Cadres Conference (January 1962)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "stages": [
+          "Reasons for the Great Leap",
+          "Communes & Lysenkoism",
+          "Successes, Failures & Causes",
+          "Lushan Conference (1959)",
+          "The Great Famine"
+        ],
+        "vocabulary": [
+          "Great Leap Forward",
+          "People’s Communes",
+          "Lysenkoism",
+          "Backyard Furnaces",
+          "Lushan Conference",
+          "Great Famine"
+        ],
+        "workbookPages": "KT2 pp. 10–12",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 8,
+        "title": "Economic Reform Under Liu & Deng, 1962–65",
+        "keyTopic": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Workers Operating Drilling Equipment at the Daqing Oilfield (1960s); Source: Source B: Deng Xiaoping’s Pragmatic Remarks at a Communist Youth League Meeting (July 1962); Source: Source C: Red Flag Canal Irrigation Works Built in Linxian, Hebei/Henan Border (1962); Source: Source D: Recollection of an Anhui Villager Returning to Household Plots (1962–63); Source: Source E: Mao Zedong’s Warning to the CCP Central Committee (September 1962)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2 (KT2): Agriculture and Industry, 1949–65",
+        "stages": [
+          "Mao Steps Back",
+          "Restoration of Private Farming",
+          "Features of Rural Reform",
+          "Industrial & Financial Reform",
+          "Recovery & Mao’s Alarm"
+        ],
+        "vocabulary": [
+          "Liu Shaoqi",
+          "Deng Xiaoping",
+          "Seven Thousand Cadres Conference",
+          "Production Teams",
+          "Private Farming",
+          "Daqing Oilfield"
+        ],
+        "workbookPages": "KT2 pp. 13–15",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 9,
+        "title": "Reasons for the Cultural Revolution, 1962–66",
+        "keyTopic": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Cultural Revolution Propaganda Poster: \"Liu Shaoqi, Deng Xiaoping and Tao Zhu Must Get Out!\" (1966–67); Source: Source B: Mao Zedong’s Criticism of Elitist Education Before Politburo Colleagues (1964–65); Source: Source C: Mass Struggle Poster & Rally Against Peking University Leaders Lu Ping and Peng Peiyun (Summer 1966); Source: Source D: Mao Zedong’s \"Bombard the Headquarters\" Poster (5 August 1966); Source: Source E: Recollection of a Beijing Secondary Schoolgirl Reading Mao’s Call (Summer 1966)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "stages": [
+          "Power Struggle: Mao, Liu & Deng",
+          "Purification of Communism",
+          "PLA & Cultural Radicals",
+          "Wu Han Play & May Circular",
+          "Launching the Attack on Liu & Deng"
+        ],
+        "vocabulary": [
+          "Socialist Education Movement",
+          "Lin Biao",
+          "Jiang Qing",
+          "Wu Han",
+          "May Sixteenth Circular",
+          "Bombard the Headquarters"
+        ],
+        "workbookPages": "KT3 pp. 4–6",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 10,
+        "title": "The Red Guards and the Red Terror, 1966–67",
+        "keyTopic": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Jiang Qing, Zhou Enlai, and Kang Sheng Addressing Red Guards in Beijing (December 1966); Source: Source B: Red Guard Proclamation on Smashing the \"Four Olds\" in Beijing (August 1966); Source: Source C: Street Walls Covered in Big-Character Posters (Dazibao) During the Cultural Revolution (1967); Source: Source D: Account by a Surviving Beijing Teacher of a 1966 Struggle Session; Source: Source E: Confidential Warning From a Former Red Guard on Factional Warfare (1967)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "stages": [
+          "Mao’s Hold on Young People",
+          "Four Olds & Cultural Destruction",
+          "Jiang Qing & Attack on CCP",
+          "The Use of Terror",
+          "Growth of Anarchy"
+        ],
+        "vocabulary": [
+          "Red Guards",
+          "Four Olds",
+          "Song Binbin",
+          "January Storm",
+          "Struggle Sessions",
+          "Lao She"
+        ],
+        "workbookPages": "KT3 pp. 7–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 11,
+        "title": "Effects of the Cultural Revolution, 1966–71",
+        "keyTopic": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Shanghai Cultural Revolution Poster: \"Smash Economism!\" (March 1967); Source: Source B: Recollection of a Former Senior Engineer Forced Out of a Wuhan Steel Plant (1968); Source: Source C: Public Struggle Session Against Tibetan Leader the Panchen Lama (1964–1966); Source: Source D: Official CCP Central Committee Communiqué Announcing Lin Biao’s Death (1971–72); Source: Source E: Diary Extract of a Shanghai Schoolgirl Barred From University Entrance (1969)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "stages": [
+          "Purging CCP, Liu & Deng",
+          "Rise & Fall of Lin Biao",
+          "Social Effects & Education",
+          "Industry & Removal of Technicians",
+          "Move to Countryside & Farming"
+        ],
+        "vocabulary": [
+          "Revolutionary Committees",
+          "Ninth Party Congress",
+          "Project 571",
+          "Lost Generation",
+          "Stinking Ninth Category",
+          "Economism"
+        ],
+        "workbookPages": "KT3 pp. 10–12",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 12,
+        "title": "The End of the Cultural Revolution, 1968–76",
+        "keyTopic": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Official Certificate of Honour for the Down to the Countryside Movement (1970s); Source: Source B: Recollection of a Sent-Down Shanghai Youth in Heilongjiang (1969–74); Source: Source C: Chairman Mao Memorial Hall (Mausoleum) Built in Tiananmen Square (1976–77); Source: Source D: Anonymous Protest Poem Pasted at Tiananmen Square During Zhou Enlai Mourning (April 1976); Source: Source E: CCP Central Committee Notice Confirming Arrest of the Gang of Four (October 1976)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3 (KT3): The Cultural Revolution and Its Aftermath, 1966–76",
+        "stages": [
+          "End of Red Guards & PLA Order",
+          "Down to the Villages Campaign",
+          "Zhou Enlai & Deng’s Return",
+          "Gang of Four & Mao’s Death",
+          "Fall of the Gang of Four"
+        ],
+        "vocabulary": [
+          "Down to the Countryside",
+          "Zhiqing",
+          "Richard Nixon",
+          "Four Modernisations",
+          "Gang of Four",
+          "Hua Guofeng"
+        ],
+        "workbookPages": "KT3 pp. 13–15",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 13,
+        "title": "Communist Control, Propaganda & the Laogai, 1949–76",
+        "keyTopic": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Collection of Enamel Chairman Mao Loyalty Badges (1966–1971); Source: Source B: Secret Letter Written in Blood by Imprisoned Student Dissident Lin Zhao (c.1965); Source: Source C: Propaganda Lithograph: \"Raise Up the Great Red Flag of Mao Zedong’s Thought\" (c.1967); Source: Source D: Recollection of a Former \"Rightist\" Inmate in a Qinghai Laogai Camp (1958–62); Source: Source E: State Regulations on Reform Through Labour (Article 2, August 1954)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "stages": [
+          "Propaganda Across Daily Life",
+          "Censorship & Silenced Voices",
+          "The Cult of Mao",
+          "Thought Control & Danwei",
+          "Reform Through Labour (Laogai)"
+        ],
+        "vocabulary": [
+          "Cult of Mao",
+          "Censorship",
+          "Thought Control",
+          "Dang’an",
+          "Laogai",
+          "Zhang Zhixin"
+        ],
+        "workbookPages": "KT4 pp. 4–6",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 14,
+        "title": "Family Life and the Role of Women, 1949–76",
+        "keyTopic": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Women Preparing Food Inside a People’s Commune Canteen Kitchen (1958); Source: Source B: Articles 1 and 2 of the Marriage Law of the People’s Republic of China (1 May 1950); Source: Source C: Chairman Mao Zedong with Dazhai Model Brigade Leader Chen Yonggui (1966); Source: Source D: Recollection of a Shanxi Commune Peasant Woman on Daily Work and Home Chores (1960s); Source: Source E: Recollection of a Shanghai Cotton Mill Mother Using Work-Unit Childcare (1956)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "stages": [
+          "Foot Binding & Marriage Law",
+          "Mixed Impact of Marriage Law",
+          "Collectivisation & Rural Communes",
+          "Town Families & Women Workers",
+          "Double Burden & Limits"
+        ],
+        "vocabulary": [
+          "Marriage Law (1950)",
+          "Foot Binding",
+          "Women’s Federation",
+          "Iron Girls",
+          "Work-Points",
+          "Double Burden"
+        ],
+        "workbookPages": "KT4 pp. 7–9",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 15,
+        "title": "Education and Health Under Mao, 1949–76",
+        "keyTopic": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: Shanghai Residents Reading Picture-Story Booklets During Early Literacy Drive (Sept 1951); Source: Source B: Mao Zedong’s \"June 26 Directive\" Criticising China’s Ministry of Health (26 June 1965); Source: Source C: Clean Municipal Water Works Facility in Shanghai (April 1967); Source: Source D: Recollection of a Teenage Barefoot Doctor Serving in Rural Anhui (1970); Source: Source E: Recollection of a Former Beijing Secondary Student on Post-1966 Classrooms (1971)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "stages": [
+          "Causes of Changes in Education",
+          "Growth in Literacy & Pinyin",
+          "Collapse of Education After 1966",
+          "Health Provision & Barefoot Doctors",
+          "Healthcare Successes & Failures"
+        ],
+        "vocabulary": [
+          "Hanyu Pinyin",
+          "Simplified Characters",
+          "Patriotic Hygiene",
+          "Barefoot Doctors",
+          "Schistosomiasis",
+          "Lost Generation"
+        ],
+        "workbookPages": "KT4 pp. 10–12",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      },
+      {
+        "num": 16,
+        "title": "Cultural Change, Art & Attacks on Religion, 1949–76",
+        "keyTopic": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "disciplinaryFocus": "Paper 3 Modern Depth Study (Q1 4m Inference, Q2 12m Explain Why, Q3a 8m Utility, Q3b–d 4m/4m/16m+4 SPaG Interpretations)",
+        "sources": "Source: Source A: White Horse Temple in Luoyang — One of China’s Oldest Buddhist Sites Ransacked in 1966; Source: Source B: Jiang Qing’s Speech to Military Cultural Workers on Revolutionary Literature and Art (Feb 1966); Source: Source C: Muslim Men Praying Inside a Mosque in Western China (c.1950); Source: Source D: Recollection of a Chinese Protestant Pastor’s Daughter on Secret House Worship (1967); Source: Source E: Statement From Tan Houlan’s Red Guard Raid Team at the Temple of Confucius, Qufu (Nov 1966)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4 (KT4): Social and Cultural Changes, 1949–76",
+        "stages": [
+          "Attacking Traditional Culture",
+          "Jiang Qing & Model Operas",
+          "Suppression of Christianity",
+          "Confucianism, Buddhism & Ancestors",
+          "Islam & Persistent Beliefs"
+        ],
+        "vocabulary": [
+          "Eight Model Operas",
+          "Three-Self Patriotic",
+          "Ancestor Worship",
+          "Confucianism",
+          "Red Detachment of Women",
+          "Qufu"
+        ],
+        "workbookPages": "KT4 pp. 13–15",
+        "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
+      }
+    ]
   }
 };

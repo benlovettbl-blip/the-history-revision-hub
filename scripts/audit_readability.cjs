@@ -67,6 +67,7 @@ const GCSE_IDS = new Set([
   'usa',
   'weimar_nazi_germany',
   'russia_soviet_union',
+  'maos_china',
 ]);
 
 const BANNED_TIER2_RE =

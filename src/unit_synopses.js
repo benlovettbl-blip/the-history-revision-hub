@@ -195,6 +195,18 @@ export const unitSynopses = {
       'Five-Year Plans & Stakhanovites',
     ],
   },
+  maos_china: {
+    period: '1945 – 1976',
+    synopsis:
+      'Follow China’s dramatic upheaval from the 1945–49 Civil War and Mao Zedong’s proclamation of the People’s Republic to sweeping land reform, the Korean War, and early Communist rule. Investigate how Soviet-style Five-Year Plans gave way to the catastrophic Great Leap Forward famine, how Red Guards and Jiang Qing unleashed the Cultural Revolution’s Red Terror, and how party campaigns reshaped family life, schools, healthcare, and religious faith through 1976.',
+    tags: [
+      'Civil War & 1949 PRC',
+      'Hundred Flowers & Anti-Rightist',
+      'Great Leap Forward & Famine',
+      'Red Guards & Cultural Revolution',
+      'Communes, Family & Faith',
+    ],
+  },
   weimar_nazi_germany: {
     period: '1918 – 1939',
     synopsis:
@@ -675,6 +687,8 @@ export const UNIT_HOME_HOOKS = {
     'Follow nearly eight centuries (c1250–present) from medieval humoral theory and Renaissance anatomy to germ theory, penicillin, and DNA. Includes a frontline Historic Environment investigation into surgery and evacuation on the Western Front.',
   russia_soviet_union:
     'Follow Russia from the 1917 overthrow of Tsar Nicholas II and the Bolshevik Revolution through Civil War, War Communism, and Lenin’s NEP to Stalin’s Five-Year Plans, forced collectivisation, Great Terror, and everyday Soviet life through 1941.',
+  maos_china:
+    'Trace China from the 1945–49 Civil War and the 1949 founding of the People’s Republic through land reform, Hundred Flowers, the Great Leap Forward famine, the Red Guard Cultural Revolution, and transformations in women’s status, schools, healthcare, and faith through 1976.',
   weimar_nazi_germany:
     'Trace Germany’s fragile Weimar democracy from Versailles and hyperinflation through its Golden Age to the 1929 Depression. Examine how Hitler dismantled democracy and reshaped German life through terror, propaganda, and conformity.',
   eee:

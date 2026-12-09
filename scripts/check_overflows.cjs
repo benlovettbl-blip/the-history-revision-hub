@@ -140,6 +140,8 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
       const coverLegibilityPages = audit.results.filter(
         (r) => r.isCoverFontTooSmall || r.isCoverBlurbVoid || r.isChecklistTruncated,
       );
+      const cardVoidPages = audit.results.filter((r) => r.isVoidCardInternal);
+      const jargonPages = audit.results.filter((r) => r.hasPrintedJargon);
       const linePitchPages = audit.results.filter(
         (r) => r.isLinePitchDistorted || r.isLinePitchMismatched,
       );
@@ -154,6 +156,8 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
           (isStrict &&
             (r.isVoidSection ||
               r.isVoidInternalProse ||
+              r.isVoidCardInternal ||
+              r.hasPrintedJargon ||
               r.isVoidFooter ||
               r.isVoidInterTask ||
               r.isClutterError ||
@@ -197,6 +201,23 @@ const { auditPageBudget, printSpaceAuditReport } = require('./audit_page_budget.
         textClippedPages.forEach((p) => {
           console.error(
             `  ❌ Text Clipping / Container Truncation Gate: ${p.pageId} has ${p.clippedElements.length} internal clipped element(s)!`,
+          );
+        });
+      }
+
+      if (isStrict && cardVoidPages.length > 0) {
+        cardVoidPages.forEach((p) => {
+          const desc = (p.cardInternalVoids || [])
+            .map((c) => `${c.gapPx}px in "${c.label}"`)
+            .join(', ');
+          console.error(`  ❌ Internal Card Void Gate: ${p.pageId} [${desc}]`);
+        });
+      }
+
+      if (isStrict && jargonPages.length > 0) {
+        jargonPages.forEach((p) => {
+          console.error(
+            `  ❌ Printed Copy Hygiene Gate: ${p.pageId} contains [${(p.printedJargonHits || []).join(', ')}]`,
           );
         });
       }

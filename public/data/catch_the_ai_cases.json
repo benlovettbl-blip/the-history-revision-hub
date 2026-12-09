@@ -39,7 +39,8 @@
       "ocr_persian_empire",
       "richard_and_john",
       "warfare_british_society",
-      "aqa_america_opportunity"
+      "aqa_america_opportunity",
+      "maos_china"
     ],
     "error_tags": {
       "fact_slip": {
@@ -8433,6 +8434,238 @@
           ],
           "historianNote": "Beyond the Archive! Ship lists (1948, Source A) and police court photos (1970, Source C) record state surveillance—only community voices like Claudia Jones’s 1958 editorial (Source B) share lived resilience.",
           "correctedSentence": "Board of Trade passenger lists and police trial photos capture state administration, making activist newspapers like Claudia Jones’s 1958 West Indian Gazette essential to hear migrant voices."
+        }
+      ]
+    },
+    {
+      "id": "mc_civil_war_1945_49",
+      "unitId": "maos_china",
+      "keyStage": "GCSE",
+      "unitLabel": "Edexcel Mao’s China, 1945–76",
+      "lessonIndex": 0,
+      "lessonId": "lesson_1",
+      "lessonLabel": "KT 1.1: The Civil War, 1945–49",
+      "title": "Did the Guomindang Lose the Civil War Only Because It Lacked Weapons?",
+      "examLink": "Edexcel Paper 3 Q3a/Q3d: Reasons for CCP Victory in 1949",
+      "missingVoicesPrompt": "Official US reports and CCP orders explain diplomacy and high command, whereas Shanghai resident Wu Meiling and peasant riflemen preserve urban inflation chaos and frontline morale.",
+      "sourceUids": [
+        "maos_china::0::A",
+        "maos_china::0::B",
+        "maos_china::0::C",
+        "maos_china::0::D",
+        "maos_china::0::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "As People’s Liberation Army columns entered Shanghai in May 1949, disciplined marches along Nanjing Road reassured citizens weary of disorder.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "maos_china::0::A"
+          ],
+          "historianNote": "Supported! Source A shows uniformed PLA troops marching in disciplined ranks past Nanjing Road shopfronts in May 1949."
+        },
+        {
+          "id": "s2",
+          "text": "Chiang Kai-shek’s armies collapsed in 1948–49 solely because the United States refused to send Chiang’s regime weapons or financial aid after 1945.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "maos_china::0::E",
+            "maos_china::0::D"
+          ],
+          "historianNote": "Contradicted! US Secretary of State Dean Acheson (August 1949, Source E) notes America sent over two billion dollars since V-J Day, while Source D records corrupt officers selling winter rations.",
+          "correctedSentence": "Despite receiving over two billion dollars in US aid after 1945 (Source E), Nationalist forces disintegrated through corrupt leadership, hyperinflation, and forced conscripts surrendering near Xuzhou (Source D)."
+        },
+        {
+          "id": "s3",
+          "text": "Nationalist soldiers fighting at Xuzhou in winter 1948 remained deeply loyal to Chiang Kai-shek and always refused Communist offers to surrender.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "maos_china::0::D",
+            "maos_china::0::C"
+          ],
+          "historianNote": "Contradicted! A Shandong peasant rifleman captured near Xuzhou (Source D) explains half his platoon threw down rifles after officers tied recruits’ wrists and sold winter rations.",
+          "correctedSentence": "Conscripted Nationalist peasant soldiers suffered tied wrists and stolen rations at Xuzhou, leading whole platoons to throw down rifles when promised warm soup and land tickets (Source D)."
+        },
+        {
+          "id": "s4",
+          "text": "State Department analyses and 1948 CCP proclamations alone tell historians everything about why ordinary city workers and townspeople turned against Chiang.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "maos_china::0::E",
+            "maos_china::0::C",
+            "maos_china::0::B"
+          ],
+          "historianNote": "Beyond the Archive! State reports (Source E) and CCP decrees (Source C) give top-down views, whereas Wu Meiling’s Shanghai diary (November 1948, Source B) reveals everyday hyperinflation panic and beatings.",
+          "correctedSentence": "Official American papers and CCP proclamations highlight strategic failure, making civilian diaries like Wu Meiling’s Shanghai account essential for seeing how hyperinflation and repression broke urban loyalty."
+        }
+      ]
+    },
+    {
+      "id": "mc_land_reform_collectivisation_1950_57",
+      "unitId": "maos_china",
+      "keyStage": "GCSE",
+      "unitLabel": "Edexcel Mao’s China, 1945–76",
+      "lessonIndex": 4,
+      "lessonId": "lesson_5",
+      "lessonLabel": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "title": "Did Mao’s 1950–57 Farming Reforms Keep Peasant Support Unchanged Throughout?",
+      "examLink": "Edexcel Paper 3 KT2: Land Redistribution & Enforced Collectivisation",
+      "missingVoicesPrompt": "Mao’s July 1955 speech and US Cold War booklets frame elite politics and propaganda, whereas peasant testimonies preserve both 1950 relief at winning land and 1956 resentment at losing deeds.",
+      "sourceUids": [
+        "maos_china::4::A",
+        "maos_china::4::B",
+        "maos_china::4::C",
+        "maos_china::4::D",
+        "maos_china::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "During the 1950–52 land reform, poor peasants who denounced exploitative landlords received written land deeds and shared draught animals.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "maos_china::4::B"
+          ],
+          "historianNote": "Supported! The Shanxi peasant woman’s 1950 recollection (Source B) records receiving red paper deeds to three strips and a share in a mule after denouncing Landlord Liu."
+        },
+        {
+          "id": "s2",
+          "text": "When Higher-Stage collectives removed private land deeds in 1955–56, middle peasants celebrated eagerly and increased their herds of farm pigs.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "maos_china::4::E"
+          ],
+          "historianNote": "Contradicted! The Jiangsu peasant account (1956, Source E) complains brigade leaders seized land deeds and ploughs without rent, driving neighbours to kill pigs rather than hand them over.",
+          "correctedSentence": "Removing private deeds and extra plough compensation in 1956 angered middle peasants, causing some villagers to slaughter livestock rather than surrender them to Higher-Stage collectives (Source E)."
+        },
+        {
+          "id": "s3",
+          "text": "Mao launched enforced collectivisation in July 1955 purely to satisfy rural peasants who begged Beijing to close every private village market.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "maos_china::4::D",
+            "maos_china::4::E"
+          ],
+          "historianNote": "Contradicted! In July 1955 (Source D), Mao mocked cautious Party comrades as “tottering along like a woman with bound feet” and warned socialist industry needed rapid cooperativisation.",
+          "correctedSentence": "Mao forced the pace in July 1955 to sustain socialist industry despite resistance inside the Party (Source D) and peasant attachment to 1952 private plots (Source E)."
+        },
+        {
+          "id": "s4",
+          "text": "US Cold War pamphlets and Mao’s 1955 Beijing speech capture every shift in how ordinary villagers experienced land reform between 1950 and 1956.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "maos_china::4::A",
+            "maos_china::4::D",
+            "maos_china::4::B",
+            "maos_china::4::E"
+          ],
+          "historianNote": "Beyond the Archive! US pamphlets (Source A) and Mao’s speech (Source D) show external propaganda and Party policy, whereas Shanxi (Source B) and Jiangsu (Source E) villagers reveal shifting rural feelings.",
+          "correctedSentence": "Foreign booklets and central speeches omit rural nuance, making village testimonies from 1950 Shanxi and 1956 Jiangsu essential for weighing peasant enthusiasm against collective resentment."
+        }
+      ]
+    },
+    {
+      "id": "mc_cultural_revolution_red_guards_1966_69",
+      "unitId": "maos_china",
+      "keyStage": "GCSE",
+      "unitLabel": "Edexcel Mao’s China, 1945–76",
+      "lessonIndex": 9,
+      "lessonId": "lesson_10",
+      "lessonLabel": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "title": "Were Red Guard Attacks Strictly Controlled, Peaceful Student Debates?",
+      "examLink": "Edexcel Paper 3 KT3: Red Guards, Struggle Sessions & Anarchy (1966–67)",
+      "missingVoicesPrompt": "Official China Pictorial photographs project smiling unity, whereas survivor schoolteacher accounts and Red Guard memoirs reveal terror, beatings, and armed factional warfare.",
+      "sourceUids": [
+        "maos_china::9::A",
+        "maos_china::9::B",
+        "maos_china::9::C",
+        "maos_china::9::D",
+        "maos_china::9::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Senior radical leaders like Jiang Qing publicly appeared with Zhou Enlai in December 1966 praising student Red Guards in Beijing.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "maos_china::9::A"
+          ],
+          "historianNote": "Supported! Source A shows Jiang Qing, Zhou Enlai, and Kang Sheng greeting Beijing Red Guards in December 1966."
+        },
+        {
+          "id": "s2",
+          "text": "During August 1966 Red Guard campaigns against the Four Olds, city police promptly arrested students who beat teachers or raided homes.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip"
+          ],
+          "validSourceUids": [
+            "maos_china::9::D",
+            "maos_china::9::B"
+          ],
+          "historianNote": "Contradicted! A Beijing teacher’s survivor account (August 1966, Source D) testifies policemen at the gate turned away because Beijing forbade stopping Red Guards during beatings.",
+          "correctedSentence": "Victims suffered beatings and heavy wired placards inside school courtyards while police obeyed Beijing orders not to intervene against Red Guards (Source D)."
+        },
+        {
+          "id": "s3",
+          "text": "By July 1967, all Red Guard groups united harmoniously under a single peaceful student committee without touching military weapons.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "acceptedTags": [
+            "fact_slip",
+            "too_sweeping"
+          ],
+          "validSourceUids": [
+            "maos_china::9::E"
+          ],
+          "historianNote": "Contradicted! A former Red Guard’s 1967 memoir (Source E) describes rival factions raiding army trucks for machine guns and hand grenades while snipers fired from hospital roofs.",
+          "correctedSentence": "Rather than unifying peacefully, rival Red Guard factions seized machine guns and grenades from army trucks in summer 1967 and fought deadly street battles across cities (Source E)."
+        },
+        {
+          "id": "s4",
+          "text": "Official 1966–67 China Pictorial photographs of leaders waving and calm crowds reading dazibao walls show the complete truth of urban life.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "acceptedTags": [
+            "missing_voice"
+          ],
+          "validSourceUids": [
+            "maos_china::9::A",
+            "maos_china::9::C",
+            "maos_china::9::D",
+            "maos_china::9::E"
+          ],
+          "historianNote": "Beyond the Archive! State photos (Sources A and C) mask intimidation, making persecuted teachers (Source D) and disillusioned Red Guards (Source E) vital to expose terror and anarchy.",
+          "correctedSentence": "Official magazine images project orderly enthusiasm, whereas survivor schoolteacher accounts and former Red Guard memoirs uncover violent struggle sessions and armed urban anarchy."
         }
       ]
     }

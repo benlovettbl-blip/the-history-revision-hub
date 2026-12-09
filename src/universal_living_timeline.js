@@ -58,6 +58,8 @@ const UNIT_ID_ALIASES = {
   gcse_eee: 'eee',
   weimar: 'weimar_nazi_germany',
   russia: 'russia_soviet_union',
+  china: 'maos_china',
+  mao: 'maos_china',
 };
 
 let activeInstance = null;
@@ -278,6 +280,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
     [
       'weimar_nazi_germany',
       'russia_soviet_union',
+      'maos_china',
       'american_west',
       'anglo_saxon_norman',
       'richard_and_john',

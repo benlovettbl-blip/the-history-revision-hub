@@ -32,6 +32,7 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'weimar_nazi_germany',
   'usa',
   'russia_soviet_union',
+  'maos_china',
   'cme_new',
   'gcse_cold_war',
   'anglo_saxon_norman',

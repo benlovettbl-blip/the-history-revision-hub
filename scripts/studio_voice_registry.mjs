@@ -249,6 +249,7 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   eee: 'female_historian',
   weimar_nazi_germany: 'male_historian',
   russia_soviet_union: 'female_historian',
+  maos_china: 'male_historian',
   edexcel_medicine: 'female_historian',
   cold_war: 'male_historian',
   gcse_cold_war: 'male_historian',

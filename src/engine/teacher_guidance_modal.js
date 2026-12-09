@@ -40,6 +40,7 @@ const GCSE_UNIT_IDS = new Set([
   'edexcel_medicine',
   'usa',
   'russia_soviet_union',
+  'maos_china',
   'weimar_nazi_germany',
 ]);
 

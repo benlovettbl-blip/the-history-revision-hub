@@ -64,6 +64,7 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'cold_war',
   'weimar_nazi_germany',
   'russia_soviet_union',
+  'maos_china',
   'usa',
   'edexcel_medicine',
   'american_west',
@@ -122,6 +123,7 @@ const UNIT_COHORT_CONFIG = {
   aqa_power_people: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   aqa_elizabethan_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   aqa_norman_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  maos_china: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
 };
 
 const DEMONYM_AND_BROAD_EQUIVALENTS = {

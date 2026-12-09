@@ -49,6 +49,7 @@ const CANONICAL_UNITS = [
   'ocr_foundations_of_rome',
   'ocr_persian_empire',
   'post_war_britain',
+  'maos_china',
   'russia_soviet_union',
   'second_british_empire',
   'the_shoah',

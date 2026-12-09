@@ -303,6 +303,19 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'maos_china',
+    slug: 'maos-china-1945-1976',
+    aliases: ['maos-china', 'china-1945-1976'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
+    heading: 'Mao’s China, 1945–76',
+    seoTitle:
+      'Mao’s China (1945–76) | Edexcel GCSE History Revision & Lessons | The History Revision Hub',
+    metaDescription:
+      'Interactive Pearson Edexcel GCSE (9–1) History Paper 3 Option 32 revision and lessons for Mao’s China, 1945–76: Civil War, 1949 PRC consolidation, land reform, Five-Year Plans, Great Leap Forward famine, Cultural Revolution, and social change.',
+    priority: '0.9',
+  },
+  {
     unitId: 'weimar_nazi_germany',
     slug: 'weimar-nazi-germany',
     aliases: ['weimar-and-nazi-germany'],

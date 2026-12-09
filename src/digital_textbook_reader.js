@@ -1481,6 +1481,68 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  maos_china: {
+    unitTitle: 'Mao’s China, 1945–76',
+    shortTitle: 'Mao’s China',
+    unitCode: 'Option 32 (Paper 3)',
+    badgeColor: '#dc2626',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition(
+        'maos_china',
+        'KT1',
+        'KT1: Establishing Rule',
+        'Key Topic 1: Establishing Communist Rule, 1945–57',
+        '1945–1957',
+        [
+          'The Civil War, 1945–49',
+          'Building Communist Rule & Korean War',
+          'Hundred Flowers & Anti-Rightist Campaign',
+          'Mao’s Thought Reform & Party Control',
+        ],
+      ),
+      KT2: makeGcseFourEnquiryKtEdition(
+        'maos_china',
+        'KT2',
+        'KT2: Economy & Famine',
+        'Key Topic 2: Agriculture & Industry, 1949–65',
+        '1949–1965',
+        [
+          'Early Changes in Agriculture, 1949–57',
+          'First Five-Year Plan & Soviet Aid, 1953–57',
+          'The Great Leap Forward & Communes, 1958–62',
+          'Famine Crisis & Economic Recovery, 1959–65',
+        ],
+      ),
+      KT3: makeGcseFourEnquiryKtEdition(
+        'maos_china',
+        'KT3',
+        'KT3: Cultural Revolution',
+        'Key Topic 3: Cultural Revolution & Aftermath, 1966–76',
+        '1966–1976',
+        [
+          'Reasons for the Cultural Revolution',
+          'The Red Guards and the Red Terror, 1966–67',
+          'Youth Exile, Lin Biao & Downfall, 1968–72',
+          'Gang of Four & Mao’s Final Legacy, 1972–76',
+        ],
+      ),
+      KT4: makeGcseFourEnquiryKtEdition(
+        'maos_china',
+        'KT4',
+        'KT4: Life & Society',
+        'Key Topic 4: Social and Cultural Changes, 1949–76',
+        '1949–1976',
+        [
+          'Women, Marriage & Family Transformation',
+          'Literacy Campaigns & Mass Education',
+          'Health Care & The Barefoot Doctors',
+          'Propaganda, Culture & Religious Belief',
+        ],
+      ),
+    },
+  },
+
   russia_soviet_union: {
     unitTitle: 'Russia and the Soviet Union, 1917–1941',
     shortTitle: 'Russia & Soviet Union',

@@ -1200,6 +1200,89 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  maos_china: {
+    lesson_1_1: {
+      cardImage: "/images/maos_china/l01_b1_yanan_mao_1945.jpg",
+      heroCameo: "/images/maos_china/ki_chiang_kai_shek.jpg",
+      cameoAlt: "Chiang Kai-shek (1887–1975), leader of the Nationalist Guomindang defeated in 1949",
+    },
+    lesson_1_2: {
+      cardImage: "/images/maos_china/l02_b1_mao_zhu_de_beiping_1949.jpg",
+      heroCameo: "/images/maos_china/ki_mao_zedong.jpg",
+      cameoAlt: "Mao Zedong (1893–1976), Chairman of the Chinese Communist Party proclaiming the People’s Republic in 1949",
+    },
+    lesson_1_3: {
+      cardImage: "/images/maos_china/l03_b1_shanghai_pla_decree_1949.jpg",
+      heroCameo: "/images/maos_china/ki_ding_ling.jpg",
+      cameoAlt: "Ding Ling (1904–1986), acclaimed author purged during the 1957 Anti-Rightist Campaign",
+    },
+    lesson_1_4: {
+      cardImage: "/images/maos_china/l04_banner_mao_speaking_1957.jpg",
+      heroCameo: "/images/maos_china/ki_lin_zhao.jpg",
+      cameoAlt: "Lin Zhao (1932–1968), Peking University student poet executed for opposing Anti-Rightist repression",
+    },
+    lesson_2_1: {
+      cardImage: "/images/maos_china/l05_banner_land_reform_law_1950.jpg",
+      heroCameo: "/images/maos_china/ki_liu_shaoqi.jpg",
+      cameoAlt: "Liu Shaoqi (1898–1969), senior CCP organiser who later became President of China",
+    },
+    lesson_2_2: {
+      cardImage: "/images/maos_china/l06_b1_sino_soviet_mao_stalin.jpg",
+      heroCameo: "/images/maos_china/ki_zhou_enlai.jpg",
+      cameoAlt: "Zhou Enlai (1898–1976), Premier of the People’s Republic of China guiding state diplomacy",
+    },
+    lesson_2_3: {
+      cardImage: "/images/maos_china/l07_banner_commune_canteen_1958.jpg",
+      heroCameo: "/images/maos_china/ki_peng_dehuai.jpg",
+      cameoAlt: "Marshal Peng Dehuai (1898–1974), Defence Minister purged at Lushan in 1959 after criticising the Great Leap Forward",
+    },
+    lesson_2_4: {
+      cardImage: "/images/maos_china/l08_b1_zhou_enlai_lanzhou_1959.jpg",
+      heroCameo: "/images/maos_china/ki_deng_xiaoping.jpg",
+      cameoAlt: "Deng Xiaoping (1904–1997), General Secretary who helped stabilise food supplies after the famine",
+    },
+    lesson_3_1: {
+      cardImage: "/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg",
+      heroCameo: "/images/maos_china/ki_wu_han.jpg",
+      cameoAlt: "Wu Han (1909–1969), Beijing vice-mayor and playwright whose drama Hai Rui Dismissed from Office triggered the Cultural Revolution",
+    },
+    lesson_3_2: {
+      cardImage: "/images/maos_china/l10_b2_song_binbin_1966.jpg",
+      heroCameo: "/images/maos_china/ki_jiang_qing.jpg",
+      cameoAlt: "Jiang Qing (1914–1991), Mao’s wife and leader of the Cultural Revolution radical faction",
+    },
+    lesson_3_3: {
+      cardImage: "/images/maos_china/l11_b1_liu_shaoqi_denunciation.jpg",
+      heroCameo: "/images/maos_china/ki_lin_biao.jpg",
+      cameoAlt: "Marshal Lin Biao (1907–1971), PLA commander named Mao’s successor before dying in a 1971 plane crash",
+    },
+    lesson_3_4: {
+      cardImage: "/images/maos_china/l12_b1_beijing_rev_committee_1967.jpg",
+      heroCameo: "/images/maos_china/ki_deng_xiaoping.jpg",
+      cameoAlt: "Deng Xiaoping (1904–1997), recalled to office in 1973–75 before the post-Mao transition",
+    },
+    lesson_4_1: {
+      cardImage: "/images/maos_china/l14_b1_bound_feet_shoes.jpg",
+      heroCameo: "/images/maos_china/ki_soong_ching_ling.jpg",
+      cameoAlt: "Soong Ching-ling (1893–1981), Vice-Chair and champion of women’s welfare and international diplomacy",
+    },
+    lesson_4_2: {
+      cardImage: "/images/maos_china/l13_b1_sunshine_mao_poster.jpg",
+      heroCameo: "/images/maos_china/ki_hao_jianxiu.jpg",
+      cameoAlt: "Hao Jianxiu (1935–present), Qingdao textile model worker celebrated for technical innovation and literacy",
+    },
+    lesson_4_3: {
+      cardImage: "/images/maos_china/l15_banner_barefoot_doctor.jpg",
+      heroCameo: "/images/maos_china/ki_zhou_enlai.jpg",
+      cameoAlt: "Zhou Enlai (1898–1976), overseeing state public-health mobilisation and Barefoot Doctors expansion",
+    },
+    lesson_4_4: {
+      cardImage: "/images/maos_china/l16_banner_red_detachment_ballet.jpg",
+      heroCameo: "/images/maos_china/ki_jiang_qing.jpg",
+      cameoAlt: "Jiang Qing (1914–1991), controller of China’s eight Cultural Revolution Model Operas and artistic orthodoxy",
+    },
+  },
+
   russia_soviet_union: {
     lesson_1_1: {
       cardImage: "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",

@@ -1,0 +1,2235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mao’s China, 1945–76 • Walk-In Teacher Guide &amp; Scheme of Work (17 Pages) | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #dc2626;
+      --accent-dark: #991b1b;
+      --accent-soft: #fef2f2;
+      --accent-border: #fca5a5;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid var(--accent);
+      padding-bottom: 1.1mm;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 1.2mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 5px;
+      padding: 3.0mm 4.0mm;
+      border-bottom: 2.5px solid #f59e0b;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">Mao’s China, 1945–76 &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 17 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=maos_china">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/maos_china_scheme_of_work.pdf" download>&darr; Download PDF (17p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>THE HISTORY REVISION HUB &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">Pearson Edexcel GCSE (9–1) • Paper 3 Modern Depth Option 32 (1HI0/32)</span>
+          <span class="hero-pill">Staff Guide &bull; 16 Enquiries &bull; 17 Pages A4</span>
+        </div>
+        <h1 class="hero-title">Mao’s China, 1945–76</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> Pearson Edexcel GCSE (9–1) History Paper 3 Option 32: Mao's China, 1945–76.
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">A 16-enquiry Modern Depth Study examining the Chinese Civil War (1945–49), CCP state consolidation and Hundred Flowers purge, agricultural collectivisation, the First Five-Year Plan, the Great Famine, Liu &amp; Deng’s recovery, the…</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Source Inference (4m), Causation Explain Why (12m), Source Utility (8m), Interpretations Difference &amp; Why (4m + 4m), and Evaluate…
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Classroom Textbook:</strong> 28p Master / 12p KT • Pure reading narrative</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Pupil Workbook:</strong> 4 × 20p (80p Master) • 5-Stage Spine + Tasks + Staff Mark Scheme</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Retrieval Companion:</strong> 128 Qs • 24 Pages + Rear Marking Bank</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Mastery Exam Pack:</strong> 12–48 Pages • Exam Papers &amp; WAGOLLs</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Specification Boundary &amp; Pastoral Dignity Note: Anchor all Paper 3 content strictly within 1945–76 (zero post-1978 Deng market reforms or 1989 Tiananmen protests).
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 16 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f172a; color:#ffffff;">
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:13mm; font-weight:800;">Enq #</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:86mm; font-weight:800;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:52mm; font-weight:800;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:38mm; font-weight:800;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Civil War, 1945–49</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao and the CCP defeat the Guomindang by October 1949?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.1: Relative strengths &amp; weaknesses of the CCP &amp; the Guomindang at…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Communist Rule, 1949–54</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Mao Zedong and the CCP organise government and secure control by…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.2: Ideology &amp; role of Mao; Causes of Mao’s dominant position; CCP in…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Consolidating the CCP’s Hold on Power, 1951–52</strong>
+          <span style="color:#475569; font-style:italic;"> — How did terror and the Three Antis and Five Antis movements tighten CCP…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.3: Use of terror against opponents of communist rule; The ‘three…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 1.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Hundred Flowers Campaign, 1956–57</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao launch the Hundred Flowers campaign—and crush its critics…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 1.4: Mao’s reasons for the Hundred Flowers campaign; Key features of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Early Changes in Agriculture, 1949–57</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao move Chinese farming from private land redistribution to…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.1: Reasons for &amp; features of, the attacks on landlordism &amp; the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Industry and the Five-Year Plan, 1953–57</strong>
+          <span style="color:#475569; font-style:italic;"> — How successful was China’s First Five-Year Plan between 1953 and 1957?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.2: Reasons for &amp; targets of, the first Five-Year Plan; USSR…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Great Leap Forward &amp; Great Famine, 1958–62</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao’s Great Leap Forward turn from utopian ambition into the…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.3: Mao’s reasons for the second Five-Year Plan (the Great Leap…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 2.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Economic Reform Under Liu &amp; Deng, 1962–65</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 2.4: Causes of restoration of private farming under Liu Shaoqi &amp; Deng…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Reasons for the Cultural Revolution, 1962–66</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao Zedong launch the Cultural Revolution in 1966?</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.1: Power struggle: Mao, Liu Shaoqi &amp; Deng Xiaoping; Purification of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The Red Guards and the Red Terror, 1966–67</strong>
+          <span style="color:#475569; font-style:italic;"> — How did Mao unleash the Red Guards—and why did the movement spiral into…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.2: Mao’s hold on young people (incl. the mass rallies of 1966)…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Effects of the Cultural Revolution, 1966–71</strong>
+          <span style="color:#475569; font-style:italic;"> — What were the political, social, and economic effects of the Cultural…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.3: Political effects: the purging of the CCP, Liu Shaoqi &amp; Deng…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 3.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">The End of the Cultural Revolution, 1968–76</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the PLA restore order—and who won the succession battle after Mao’s…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 3.4: Causes of end of the Red Guards &amp; restoration of order by the PLA…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.1</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Communist Control, Propaganda &amp; the Laogai, 1949–76</strong>
+          <span style="color:#475569; font-style:italic;"> — How did the Chinese Communist Party control citizens’ minds, speech, and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.1: Propaganda &amp; censorship &amp; ‘cult of Mao’; Thought control &amp; the…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.2</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Family Life and the Role of Women, 1949–76</strong>
+          <span style="color:#475569; font-style:italic;"> — How far did Mao’s rule transform Chinese family life and liberate women…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.2: Changes in family life in towns &amp; countryside; impact of…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.3</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Education and Health Under Mao, 1949–76</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did literacy and life expectancy rise sharply under Mao—yet why did…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.3: Causes of changes in education; Growth in literacy &amp; Pinyin…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">KT 4.4</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; vertical-align:top;">
+          <strong style="color:#0f172a;">Cultural Change, Art &amp; Attacks on Religion, 1949–76</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did Mao’s regime attack traditional culture and religion—and impose…</span>
+        </td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; color:#1e293b; vertical-align:top;">KT 4.4: Causes of attacks on traditional culture in towns &amp; countryside…</td>
+        <td class="body-copy" style="padding:1.05mm 1.6mm; font-weight:700; color:#0f172a; vertical-align:top;">Recto Topic-Led Deep Thinking Task</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; Walk-In Teacher Guide &amp; SOW (GCSE)</span>
+      <span class="sow-pill">Page 1 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.1</span>
+            <h2 class="enquiry-h2">The Civil War, 1945–49</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao and the CCP defeat the Guomindang by October 1949?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.1: Relative strengths &amp; weaknesses of the CCP &amp; the Guomindang at start of the Civil War; Causes of success of Mao &amp; the CCP (incl.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">In KT 1.1, pupils weigh the 1945–46 starting balance (Nationalist 3:1 numerical and US equipment advantage vs CCP rural cohesion) and trace how Mao’s leadership, PLA military victories in Manchuria and Huaihai, and urban hyperinflation unrest produced PRC victory in October 1949.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Compare CCP and Guomindang strengths and weaknesses in 1945–46.</li><li class="body-copy">Explain Mao’s leadership and decisive 1948–49 military factors.</li><li class="body-copy">Analyse why hyperinflation and unrest in the towns and cities broke Nationalist support.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Balance of Forces, Strategy &amp; Military Turning Points (Stages 1–3)…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Urban Unrest, October 1949 &amp; Paper 3 Q1/Q2 Practice (Stages 4–5)…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Chiang’s initial 3:1 troop lead prove weaker than it looked?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use [1.1]–[1.2] and the Clash Visual Organiser.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the Stage 1 worked Cornell shorthand on Page 4 of the KT1 Workbook and the 3-row Clash Organiser table.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Evaluate Westad vs Spence: did urban economic collapse or battlefield encirclements do more to decide 1949?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Qing Dynasty • Q2: Sun Yat-sen • Q3: The May Fourth Movement • Q4: 1921 • Q5: The Shanghai Massacre (White Terror)
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows uniformed soldiers marching in disciplined ranks along busy Nanjing Road…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows that runaway hyperinflation made daily wages practically worthless between…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Issued just as PLA armies trapped Guomindang forces around Xuzhou and Beijing, Source C…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that forced conscription and corrupt officers stealing food destroyed…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Written by US officials who had financed Chiang Kai-shek, Source E confirms that abundant…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.2</span>
+            <h2 class="enquiry-h2">Communist Rule, 1949–54</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Mao Zedong and the CCP organise government and secure control by 1954?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.2: Ideology &amp; role of Mao; Causes of Mao’s dominant position; CCP in the government of China (incl. new mass party membership &amp; democratic centralism).
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 1.2 unpacks Mao’s peasant-focused Marxist ideology and unrivalled prestige, contrasted with the real machinery of the CCP state: the CPPCC united-front mask, mass recruitment (4.5m to 6m+), danwei/street committees, and Leninist democratic centralism.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Analyse Mao’s ideology, role, and causes of his dominant position.</li><li class="body-copy">Distinguish the CPPCC/1954 Constitution façade from true Politburo power.</li><li class="body-copy">Explain new mass party membership and democratic centralism.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Mao’s Ideology, Dominance &amp; State Structure (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Mass Membership, Danwei &amp; Democratic Centralism (Stages 4–5 + Exam)…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Mao’s role differ from Premier Zhou Enlai’s daily cabinet work?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Guide pupils through [1.1]–[2.2] covering Long March legitimacy and Korea.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-tier Pyramid Organiser and colour-coded Party vs State roles table.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Compare Source B (formal party statute) with Source D (granny on the street committee): which mattered more in daily life?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Summer 1946 • Q2: Yan’an • Q3: Lin Biao • Q4: Chiang’s treasury printed vast floods of paper… • Q5: The Yangtze River
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows a large, diverse panel including women, elders, and civic scholars sitting…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B binds every single party member and lower committee to strict subordination upward…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C depicts disciplined infantry columns marching under flags past Tiananmen Gate…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that party control reached inside private family life without needing…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E openly states that democratic rights belonged strictly to groups labelled &quot;the…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.3</span>
+            <h2 class="enquiry-h2">Consolidating the CCP’s Hold on Power, 1951–52</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.3: Use of terror against opponents of communist rule; The ‘three antis’ &amp; ‘five antis’ movements. — Paper 3 Focus: Q1 Inference (4m), Q2 Explain Why (12m), and…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 1.3 investigates how Beijing shifted from united-front reassurance in 1949 to deliberate shock terror in 1951–52, distinguishing the Campaign to Suppress Counter-Revolutionaries (open foes), Three Antis (Party officials), and Five Antis (urban private capitalists).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Beijing escalated the use of terror against opponents in 1951.</li><li class="body-copy">Distinguish the Three Antis from the Five Antis movement.</li><li class="body-copy">Assess how terror and administrative registration left urban China compliant.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Counter-Revolutionary Terror &amp; Three Antis (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Five Antis, Hukou Control &amp; Q1/Q2 Practice (Stages 4–5) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Mao insist execution quotas be publicised openly rather than carried out quietly?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] and Source B (Mao’s quota telegram).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Provide a clear 2-column table separating Three Antis (Party) vs Five Antis (Business).</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Compare Source C (clerk empowerment) and Source E (Chen Yi’s speech): why could workers feel both empowered and afraid during 1952?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Poor rural peasants • Q2: The Long March and Yan’an Rectification • Q3: The CPPCC • Q4: From 4.5 million to over six million members • Q5: Total obedience downward once the Politburo…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows uniformed guards leading bound prisoners past crowds directly into a public…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Because Source B is a confidential internal telegram to regional officials rather than…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows ordinary clerks gained sudden power to audit employers’ secret books and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D depicts workers operating vital heavy machinery in Shanghai in April 1952…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E claims private business owners willingly accepted &quot;education&quot; and reform to serve…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 1.4</span>
+            <h2 class="enquiry-h2">The Hundred Flowers Campaign, 1956–57</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 1.4: Mao’s reasons for the Hundred Flowers campaign; Key features of the Hundred Flowers campaign; criticism of communist rule &amp; the reaction of Mao; Results of…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 1.4 explores the dramatic swing from Mao’s 1956–57 Hundred Flowers invitation (sparked by Hungary 1956 and bureaucracy worries) to the June 1957 Anti-Rightist purge directed by Deng Xiaoping that silenced 500,000 experts.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Mao’s motives for launching the Hundred Flowers campaign in 1956.</li><li class="body-copy">Analyse the explosion of campus criticism and Mao’s June 1957 reaction.</li><li class="body-copy">Evaluate the human and economic results of the Anti-Rightist purge.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Motives, Democracy Wall &amp; Mao’s U-Turn (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Anti-Rightist Purge, Results &amp; KT1 Capstone (Stages 4–5 + Exam) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did intellectuals hesitate for months before hanging posters in May 1957?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] on Hungary, Khrushchev, and Feb 1957 reassurances.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-step Domino Organiser tracing Hungary 1956 → Dazibao → Poisonous Weeds → 500,000 Rightists.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Link KT1’s silencing of scientists directly forward to why nobody stopped Lysenkoism in KT2.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Nationalist stragglers, rural bandits, and… • Q2: By staging mass accusation rallies in stadiums… • Q3: Corruption, waste, and bureaucracy • Q4: China’s remaining private business owners • Q5: Over 450,000 private businesses
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows a formal stamped state notice recording an individual’s Rightist political…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows students like Lin Zhao trusted Mao’s explicit slogan asking a hundred…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C crossed Mao’s unspoken red line by denying the CCP’s permanent monopoly and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows crowded rows of urban scholars and technical readers studying attentively…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shifts blame completely onto critics by calling them a &quot;handful of bourgeois…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.1</span>
+            <h2 class="enquiry-h2">Early Changes in Agriculture, 1949–57</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.1: Reasons for &amp; features of, the attacks on landlordism &amp; the redistribution of land; Moves towards agricultural cooperation; Causes of change from voluntary…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 2.1 traces the sweeping transformation of rural China across just seven years: from destroying landlordism in the 1950–52 Agrarian Reform Law, through voluntary Mutual Aid Teams and Lower APCs, to Mao’s sudden July 1955 push enforcing Higher-Stage collectives.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Mao attacked landlordism and how land redistribution worked in 1950–52.</li><li class="body-copy">Trace moves towards agricultural cooperation via Mutual Aid Teams and APCs.</li><li class="body-copy">Analyse the causes of change from voluntary to enforced collectivisation by 1957.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Attacks on Landlordism &amp; Mutual Aid (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Enforced Collectivisation &amp; Paper 3 Q2 (Stages 4–5 + Exam) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Speak Bitterness rallies deliberately require villagers themselves to accuse landlords?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Source B (Shanxi villager) and Source C.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-step proportional Scale Organiser showing private ownership dropping from 100% down to 0%.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Compare Source A (US anti-communist pamphlet) and Source B (poor Shanxi woman): how can both hold partial truth?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Hungarian Uprising • Q2: Because they feared punishment after earlier… • Q3: CCP censorship, rigged elections, and the Party… • Q4: Deng Xiaoping • Q5: Admissions favoured political loyalty over exam…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A vividly illustrates how American pamphlets portrayed Chinese land reform as…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows that cruel pre-1949 rents left poor families starving while landlords…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows dense crowds of ordinary villagers packed around an open hillside watching…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals Mao mocking cautious colleagues as slow and timid while linking farming…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows why peasants who had treasured winning private land in 1952 felt betrayed…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.2</span>
+            <h2 class="enquiry-h2">Industry and the Five-Year Plan, 1953–57</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How successful was China’s First Five-Year Plan between 1953 and 1957?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.2: Reasons for &amp; targets of, the first Five-Year Plan; USSR financial &amp; technical support; Success &amp; failures of the first Five-Year Plan.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 2.2 examines China’s 1953–57 Stalinist First Five-Year Plan: why Korean War security and Marxist goals drove heavy-industry targets, how $300m Soviet loans and 10,000 advisers built 156 flagship projects, and why impressive steel growth left consumer shortages and Maoist impatience.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the reasons for and heavy-industry targets of the first Five-Year Plan.</li><li class="body-copy">Evaluate the benefits and hidden strains of USSR financial and technical support.</li><li class="body-copy">Weigh the Plan’s industrial successes against its agricultural and consumer failures.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Reasons, Soviet Aid &amp; Heavy-Industry Targets (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Weighing Successes vs Failures &amp; Paper 3 Q2 (Stages 4–5) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did planners channel 88% of industrial funds away from soap and clothing?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use [1.1]–[3.2] alongside Source B (Zhou Enlai’s defence rationale).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 2-column Successes vs Failures Matrix Organiser.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Link the 4% agricultural lag directly to why Mao abandoned Soviet gradualism for the 1958 Great Leap Forward.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Nearly seventy per cent • Q2: Speak Bitterness meetings • Q3: They could barely afford steel ploughs or… • Q4: Less than fifteen per cent • Q5: Two hundred to three hundred households
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows two dressed engineers carefully examining mineral samples with desk…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Zhou Enlai argues that without building steel, fuel, and machine plants first, China could…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows vast petrochemical tanks and cranes rising inside distant western Gansu…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows real gains in steady wages and basic healthcare compared with pre-1949…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E confirms that Soviet blueprints and engineers gave China advanced heavy-industry…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.3</span>
+            <h2 class="enquiry-h2">The Great Leap Forward &amp; Great Famine, 1958–62</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.3: Mao’s reasons for the second Five-Year Plan (the Great Leap Forward), 1958–62; Successes &amp; failures of the Great Leap Forward; Causes of failures; Lushan…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 2.3 is the core KT2 Section B essay topic: Mao’s 1958 motives, the radical restructuring of life into 26,000 People’s Communes, Lysenkoism and backyard furnaces, the decisive 1959 Lushan Conference purge of Peng Dehuai, and the human catastrophe of the Great Famine (30–45m deaths).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Mao’s reasons for launching the second Five-Year Plan (Great Leap Forward).</li><li class="body-copy">Analyse commune organisation, abolition of private farming, Lysenkoism, and backyard steel.</li><li class="body-copy">Evaluate the Lushan Conference (1959) and the causes and impact of the Great Famine.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Motives, Communes, Lysenkoism &amp; Backyard Steel (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Lushan 1959, Great Famine &amp; Paper 3 Exam Practice (Stages 4–5) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Mao believe &quot;walking on two legs&quot; suited China better than Soviet central plans?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[1.2] on overtaking Britain, mass labour, and Khrushchev rivalry.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-step Domino Organiser connecting Communes → Lushan → Soviet Split → Great Famine.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Weigh Frank Dikötter vs Maurice Meisner ahead of the KT2 Section B interpretations essay.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Korean War • Q2: The Sino-Soviet Treaty • Q3: Almost eighty-eight per cent • Q4: 5.35 million tonnes — beating the target • Q5: Heavy-industry spending starved consumer goods…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A paints impossibly giant farm produce and smiling peasants right on village house…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Written confidentially to Mao rather than leaked abroad, Peng lists specific economic…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows children and adults mobilised joyfully with slingshots and sticks to wipe…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals that famine was directly driven by local officials inflating harvest…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Spoken by China’s Head of State Liu Shaoqi directly inside an internal Party conference in…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="9" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 8 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 2.4</span>
+            <h2 class="enquiry-h2">Economic Reform Under Liu &amp; Deng, 1962–65</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 2.4: Causes of restoration of private farming under Liu Shaoqi &amp; Deng Xiaoping; Reasons for &amp; features of, economic reform (1962–65) under Liu &amp; Deng.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 2.4 examines how Liu Shaoqi, Deng Xiaoping, and Chen Yun pulled China back from the Great Famine abyss in 1962–65 through smaller production teams, private plots, rural markets, factory bonuses, and Daqing oil—and why that very success alarmed Mao into preparing his 1966 comeback.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the causes of the restoration of private farming under Liu Shaoqi and Deng Xiaoping.</li><li class="body-copy">Identify the main rural and industrial features of economic reform (1962–65).</li><li class="body-copy">Analyse why 1965 economic recovery widened the ideological rift leading to 1966.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Famine Aftermath, Private Plots &amp; Rural Markets (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Industrial Discipline, Daqing &amp; Ideological Rift (Stages 4–5) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Deng’s &quot;black cat, white cat&quot; rule clash with Mao’s ideological vision?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Deng’s 1962 cat proverb (Source B) and Anhui recovery (Source D).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-row Clash Organiser comparing Mao’s Great Leap vs Liu &amp; Deng’s 1962–65 reforms.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Trace how Liu’s 1962 &quot;70% man-made&quot; speech and Deng’s &quot;cat&quot; quote directly became Red Guard ammunition in KT3.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Britain • Q2: 26,000 People’s Communes • Q3: Large irrigation reservoirs, canals, and local… • Q4: Marshal Peng Dehuai • Q5: Severe droughts and floods across farming…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows uniformed teams operating heavy steel drilling machinery together in…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Deng uses a plain Sichuan proverb to argue that practical food results mattered far more…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows a massive stone-lined mountain irrigation channel built by organised…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D shows how quickly returning small household plots and reopening village markets…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E proves that even as private plots rescued China from famine in 1962, Mao viewed…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 9 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="10" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 9 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.1</span>
+            <h2 class="enquiry-h2">Reasons for the Cultural Revolution, 1962–66</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao Zedong launch the Cultural Revolution in 1966?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.1: Power struggle: Mao, Liu Shaoqi &amp; Deng Xiaoping; Purification of communism (incl. the Socialist Education Movement &amp; the reform of education).
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 3.1 examines why Mao launched the Cultural Revolution in 1966, weighing his personal power struggle against Liu Shaoqi and Deng Xiaoping alongside his genuine ideological drive to purify communism through the Socialist Education Movement and education reform.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the growing power struggle between Mao, Liu Shaoqi, and Deng Xiaoping (1962–66).</li><li class="body-copy">Analyse Mao’s pursuit of purification of communism via Socialist Education and education reform.</li><li class="body-copy">Trace how Lin Biao, Jiang Qing, and Wu Han’s play triggered the May–August 1966 explosion.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Power Struggle vs Purification of Communism (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Wu Han Spark, Yangtze Swim &amp; KT3 Section B Prep (Stages 4–5 + Exam)…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Mao complain Deng treated him like a &quot;dead ancestor&quot;?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use [1.1]–[1.2], Source A (anti-Liu/Deng poster), and Source D (Bombard the Headquarters).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the proportional 4-bar Scale Organiser weighing Power Struggle (40%), Purification (25%), Education (20%), and Radical Allies (15%).</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Link directly to KT3 Section B (MacFarquhar vs Schram on power struggle vs ideology).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Seventy per cent man-made errors • Q2: Work-points bought barely any food and canteens… • Q3: They were shut down permanently • Q4: Twenty-five thousand workshops • Q5: Harvests climbed back above 1957 levels
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows a huge red-painted worker punching tiny fleeing figures labelled Liu Shaoqi…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows Mao attacking long exam-heavy schooling for exhausting youth and favouring…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows hundreds of students crammed beneath towering pasted wall posters denouncing…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> By specifically pointing back to &quot;1962,&quot; Source D reveals Mao was settling scores with Liu…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E reveals that cancelling hated university entrance exams and hearing Mao praise…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 10 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="11" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 10 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.2</span>
+            <h2 class="enquiry-h2">The Red Guards and the Red Terror, 1966–67</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.2: Mao’s hold on young people (incl. the mass rallies of 1966); Jiang Qing &amp; the attack on the CCP; Red Guard attacks on the ‘four olds’ &amp; the CCP; growth of…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 3.2 traces how Mao’s eight mass rallies of 1966 unleashed eleven million teenage Red Guards against the &quot;four olds,&quot; how Jiang Qing directed attacks against CCP offices, and how violent Red Terror and factional weapon raids spiralled into anarchy by 1967–68.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain Mao’s hold on young people through closed schools, free travel, and the 1966 mass rallies.</li><li class="body-copy">Analyse Red Guard attacks on the four olds, cultural destruction, and Jiang Qing’s attack on the CCP.</li><li class="body-copy">Evaluate the use of terror and growth of armed anarchy across 1966–68.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Mass Rallies, Four Olds &amp; Cultural Destruction (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Red Terror, Armed Anarchy &amp; Paper 3 Q1/Q2 (Stages 4–5) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did &quot;To rebel is justified&quot; carry such power when spoken by Mao himself?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[1.2] alongside Song Binbin’s photo and Source B.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-ring Ripple Organiser separating Rallies (Aug 66) → Four Olds &amp; Terror → Factional Anarchy (1967–68).</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Discuss why Premier Zhou Enlai appears beside Jiang Qing in Source A—balancing survival while quietly trying to shelter key sites like the Forbidden City.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Liu Shaoqi and Deng Xiaoping • Q2: The Socialist Education Movement • Q3: Defence Minister Lin Biao and Mao’s wife Jiang… • Q4: Hai Rui Dismissed from Office • Q5: &quot;Bombard the Headquarters&quot;
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows Jiang Qing and Zhou Enlai smiling and applauding alongside young Red Guards…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows teenage Red Guards claiming absolute authority from Mao to police everything…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows entire city walls plastered ceiling-to-pavement in handwritten dazibao…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals two chilling drivers of Red Terror: teenage pupils felt empowered to…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E explains that once old targets fell, rival Red Guard factions turned stolen…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 11 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="12" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 11 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.3</span>
+            <h2 class="enquiry-h2">Effects of the Cultural Revolution, 1966–71</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: What were the political, social, and economic effects of the Cultural Revolution?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.3: Political effects: the purging of the CCP, Liu Shaoqi &amp; Deng Xiaoping, the rise &amp; fall of Lin Biao; Social effects (incl.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 3.3 systematically surveys all three dimensions of Cultural Revolution fallout between 1966 and 1971: political purges (CCP, Liu Shaoqi, Deng Xiaoping, Lin Biao’s 1971 crash), social/educational devastation (Lost Generation), and economic disruption (industry, technicians, countryside move).</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the political effects: purging of the CCP, Liu Shaoqi, Deng Xiaoping, and Lin Biao’s rise and fall.</li><li class="body-copy">Analyse the social effects, especially the four-year university shutdown and Lost Generation.</li><li class="body-copy">Evaluate economic effects across industry, removed technicians, and rural farming.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Political Purges, Lin Biao &amp; Lost Generation (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Technicians Removed, Rural Exile &amp; Paper 3 Q2 (Stages 4–5) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Lin Biao’s 1971 death disillusion so many loyal Maoists overnight?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Source C (Panchen Lama) and Source D (Lin Biao circular).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-column Political / Social / Economic Matrix Organiser.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Connect Lin Biao’s 1971 crash directly to Mao’s surprising 1972 opening to US President Nixon and Zhou Enlai’s revival in L12.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Eleven million teenagers • Q2: Old ideas, old culture, old customs, and old… • Q3: Jiang Qing and her Central Cultural Revolution… • Q4: Landlords’ descendants, teachers, doctors, and… • Q5: Rival factions each claimed to be Mao’s truest…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows a worker sweeping away tiny figures clutching banknotes beneath the slogan…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows experienced engineers who understood complex furnace gauges were humiliated…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows even senior religious and regional leaders like the Panchen Lama bowed…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> For years, propaganda had taught citizens that Lin Biao was Mao’s closest comrade-in-arms…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E reveals how cancelling exams and judging pupils purely by family class origin…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 12 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="13" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 12 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 3.4</span>
+            <h2 class="enquiry-h2">The End of the Cultural Revolution, 1968–76</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 3.4: Causes of end of the Red Guards &amp; restoration of order by the PLA (incl. the ‘Up to the mountains &amp; down to the villages’ campaign); Return to power of Deng…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 3.4 explains how Mao dismantled the Red Guards via the PLA in 1968, traces the disillusionment of 17m sent-down youths, follows Zhou Enlai and Deng Xiaoping’s post-Lin Biao revival (Nixon 1972 &amp; Four Modernisations), and concludes with Mao’s death and the October 1976 arrest of the Gang of Four.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Mao ended the Red Guards through the PLA and ‘Up to the mountains &amp; down to the villages’ campaign.</li><li class="body-copy">Analyse Zhou Enlai’s increased influence and Deng Xiaoping’s return to power (1971–75).</li><li class="body-copy">Evaluate the rise and fall of the Gang of Four around the death of Mao in 1976.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: PLA Order, Sent-Down Youth &amp; Zhou/Deng Revival (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Gang of Four, Mao’s Death &amp; Paper 3 Q2 (Stages 4–5 + Exam) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did sending 17 million urban teenagers to farms both calm streets and disillusion former Red Guards?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Source A (honour certificate) and Source B (Heilongjiang zhiqing).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-step Domino Organiser from 1968 PLA Order → 1971–75 Zhou/Deng → Sept 1976 Mao Death → Oct 1976 Arrest.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Discuss why Circular No. 16 (Source E) attacked only the Gang of Four while preserving Mao’s reputation.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Over sixty per cent • Q2: The Ninth Party Congress • Q3: Four years • Q4: Nearly fourteen per cent • Q5: About seventeen million urban youths
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A frames moving to distant Heilongjiang farms as a proud &quot;Certificate of Honour&quot;…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows the jarring crash between 1966 Tiananmen glory and freezing mud-hut poverty…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows an imposing classical-style mausoleum built directly at the centre of…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals deep, fearless public hatred toward Jiang Qing’s Gang of Four—calling them…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E carefully blames the Gang of Four for plotting against Mao’s own &quot;dying…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 13 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="14" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 13 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.1</span>
+            <h2 class="enquiry-h2">Communist Control, Propaganda &amp; the Laogai, 1949–76</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.1: Propaganda &amp; censorship &amp; ‘cult of Mao’; Thought control &amp; the development of the ‘Reform Through Labour’ system.
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 4.1 investigates how the CCP fused soft ideological persuasion (propaganda, censorship, cult of Mao) with peer-level thought control (danwei, dang’an) and hard prison coercion (Reform Through Labour / Laogai) across 1949–76.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain how propaganda, censorship, and the cult of Mao shaped public speech and daily ritual.</li><li class="body-copy">Analyse workplace thought control through criticism sessions, secret dang’an files, and street committees.</li><li class="body-copy">Evaluate the purpose and brutality of the Reform Through Labour (Laogai) camp network.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Propaganda, Censorship &amp; the Cult of Mao (Stages 1–3) (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Thought Control, Laogai &amp; Exam Practice (Stages 4–5 + Exam) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was pinning a Mao badge and carrying a Little Red Book both enthusiastic devotion and self-protection?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use [1.1]–[3.2] alongside Sources A (badges), B (Lin Zhao), and C (Red Flag poster).</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 4-tier Pyramid Organiser descending from soft propaganda and Mao cult rituals down to secret dossiers and Laogai prison camps.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Discuss Lin Zhao and Zhang Zhixin’s extraordinary moral courage alongside official 1954 Laogai legal phrasing (Source E).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Factional fighting halted trains and coal while… • Q2: &quot;Up to the mountains and down to the villages&quot; • Q3: The fall and plane crash of Lin Biao • Q4: Mao’s wife Jiang Qing and three Shanghai allies • Q5: Barely four weeks later, on 6 October 1976
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows colourful mass-produced enamel badges displaying Chairman Mao’s smiling…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B reveals that even brutal imprisonment and confiscating paper could not break…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C places giant waving red banners, steel bridges, and raised Little Red Books behind…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D is highly useful because it shows how hunger and exhausting physical labour on…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E openly states that camps existed both for forced production and for political…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 14 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="15" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 14 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.2</span>
+            <h2 class="enquiry-h2">Family Life and the Role of Women, 1949–76</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.2: Changes in family life in towns &amp; countryside; impact of collectivisation &amp; communes; Causes of changes in the status of women under Mao; foot binding &amp; the…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 4.2 examines how Maoist law, collectivisation, and urban employment transformed Chinese family structure and women’s legal rights from 1949 to 1976—while honestly weighing limits like the 1953 rural retreat, 8-vs-10 work-point gaps, and the domestic double burden.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the Marriage Law (1950) and ending foot binding, plus reasons for urban success versus rural pushback.</li><li class="body-copy">Analyse how collectivisation, People’s Communes, and urban danwei welfare reshaped family life.</li><li class="body-copy">Evaluate genuine improvements in women’s status against the persistence of male privilege and the double burden.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Foot Binding, 1950 Marriage Law &amp; Rural Communes (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Urban Danwei, Double Burden &amp; Exam Practice (Stages 4–5 + Exam) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did the 1950 Marriage Law spark over 400,000 divorce petitions yet face fierce hostility in villages?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Connect [1.1]–[2.2] with Source B (1950 Marriage Law) and bound-foot shoes plate.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-phase Continuity Organiser (Pre-1949 → 1949–57 → 1958–76) to separate change from continuity clearly.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Link directly to KT4 Section B Debate (did CCP reforms transform women’s liberation or leave patriarchy intact?).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: People’s Daily • Q2: Xinhua News Agency • Q3: Over one billion copies • Q4: Colleagues confessed hidden political doubts… • Q5: Reform Through Labour forced-labour camps
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows several women ladling food together from huge brick cauldrons rather than…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B explicitly outlaws compulsory arranged marriages, male supremacy, concubinage, and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C shows Mao greeting peasant brigade leader Chen Yonggui in front of praising…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D celebrates the genuine freedom from foot binding and forced matchmaking alongside…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E is very useful because it highlights tangible urban danwei benefits—paid maternity…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 15 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="16" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 15 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.3</span>
+            <h2 class="enquiry-h2">Education and Health Under Mao, 1949–76</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.3: Causes of changes in education; Growth in literacy &amp; Pinyin; collapse of education after 1966; Causes of changes in health provision; barefoot doctors…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 4.3 compares two striking Maoist paradoxes: massive gains in basic literacy (20% → 70% via Pinyin) and rural preventive health (35 → 65 life expectancy via barefoot doctors) colliding with catastrophic post-1966 disruption to universities and hospital specialists.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain the expansion of primary schooling, simplified characters, and 1958 Hanyu Pinyin.</li><li class="body-copy">Analyse the collapse of education after 1966 and creation of China’s Lost Generation.</li><li class="body-copy">Evaluate the creation of barefoot doctors and the successes and failures of healthcare reform.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Literacy, Pinyin &amp; Post-1966 Educational Collapse (Stages 1–3) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Barefoot Doctors, Health Balance Sheet &amp; Paper 3 Q2 (Stages 4–5 +…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was Zhou Youguang’s 1958 Hanyu Pinyin chart such a breakthrough for busy workers and peasants?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Source A (1951 street stall) and the Pinyin plate.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-card Comparison Matrix separating Education 1949–65, Education 1966–76, and Healthcare 1949–76.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Debate why Western health observers in 1976 initially praised China’s barefoot doctors while missing famine-era deaths and purged medical research.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: &quot;Women hold up half the sky&quot; • Q2: Over four hundred thousand petitions • Q3: Losing ancestral land plots stripped elders of… • Q4: By supplying flats, childcare crèches, pensions… • Q5: Women typically earned at most 8 work-points…
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows mixed groups of everyday men and youths crowding comfortably at an open…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows Mao attacking Beijing’s health ministry for spending scarce doctors and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C is useful for confirming real state investment in clean piped city water…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D reveals how modest medicines, clean-water teaching, and rapid local bicycle visits…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E shows how humiliating trained teachers, turning lessons into political drills, and…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 16 of 17</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="17" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 16 OF 16</span>
+        <span>Mao’s China, 1945–76</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">KT 4.4</span>
+            <h2 class="enquiry-h2">Cultural Change, Art &amp; Attacks on Religion, 1949–76</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> KT 4.4: Causes of attacks on traditional culture in towns &amp; countryside; Imposition of revolutionary art &amp; culture; Jiang Qing; Causes of attacks on Buddhism…
+        </div>
+      </div>
+
+      <div class="crib-card" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.2mm 2.4mm;">
+         <div class="body-copy" style="color:#78350f;"><strong style="color:#92400e;">Pastoral / Impartiality Note:</strong> Approach Land Reform killings, 1951–52 campaigns, the Great Famine (30–45m deaths), Cultural Revolution struggle sessions, and Laogai persecution with calm academic dignity.</div>
+       </div>
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">KT 4.4 completes Key Topic 4 by examining the CCP’s cultural and religious assault—from smashing Four Olds heritage and replacing art with Jiang Qing’s Eight Model Operas to suppressing Confucianism, Buddhism, Christianity, Islam, and private ancestor worship.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Maoists attacked traditional Chinese culture and banned older art.</li><li class="body-copy">Analyse the varied causes of attacks on Christianity, Confucianism, Buddhism, and ancestor worship.</li><li class="body-copy">Evaluate attacks on Islam and why quiet religious belief survived despite Cultural Revolution closures.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Traditional Culture &amp; Jiang Qing’s Model Operas (Stages 1–2) (50…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Assault on Five Faiths, Survival &amp; Exam Practice (Stages 3–5 +…</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> </div>
+        <div><strong style="color:#166534;">Correction:</strong> </div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Jiang Qing insist on replacing centuries of opera and Western music with just Eight Model Operas?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review [1.1]–[2.2] with Source B (Jiang Qing Forum) and Red Detachment lithograph.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Use the 3-phase Continuity Organiser tracking Early Caution (1949–57) → Peak Assault (1964–76) → Hidden Survival.</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Connect directly to the KT4 Section B enquiry comparing societal transformation vs deep cultural continuity.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Over eighty percent • Q2: Linguist Zhou Youguang • Q3: He feared schools created proud &quot;bourgeois… • Q4: Near thirty-five years • Q5: From 35 years up to nearly 65 years
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Source A shows sweeping upturned eaves, carved courtyards, and towering ancient monastery…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Source B shows Jiang Qing condemning nearly all post-1949 plays and films as an &quot;anti-Party…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Source C is useful because it captures calm, open congregational Muslim prayer in 1950 when…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Source D proves public church buildings and Bibles were ruthlessly shut down under threat…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Source E reveals Red Guards targeted Confucius as an ideological symbol who taught…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Recto Topic-Led Deep Thinking Task]</strong>
+          <em></em>
+          &rarr; <strong>Core Model Argument:</strong> 
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>The History Revision Hub &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 17 of 17</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while (page.scrollHeight > page.clientHeight && guard < 36) {
+            guard++;
+            if (guard <= 10) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(1.0, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.2, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(1.0, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.65, 1.2 - guard * 0.055);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 20) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.16, bodyLh - 0.009);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.5, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.13, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.8mm';
+                foot.style.paddingTop = '0.8mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>

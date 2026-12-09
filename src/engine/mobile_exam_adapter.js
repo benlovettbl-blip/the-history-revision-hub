@@ -68,6 +68,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option 30 (1HI0/30)',
   },
   {
+    id: 'maos_china',
+    pillLabel: 'Mao’s China',
+    shortTitle: 'Mao’s China',
+    fullTitle: 'Mao’s China, 1945–76',
+    paperLabel: 'Paper 3 · Modern Depth Study',
+    optionCode: 'Option 32 (1HI0/32)',
+  },
+  {
     id: 'weimar_nazi_germany',
     pillLabel: 'Weimar',
     shortTitle: 'Weimar & Nazi Germany',
@@ -282,6 +290,8 @@ const GCSE_UNIT_ALIASES = {
   germany: 'weimar_nazi_germany',
   russia: 'russia_soviet_union',
   russia_soviet: 'russia_soviet_union',
+  china: 'maos_china',
+  mao: 'maos_china',
   gcse_elizabethan_england: 'eee',
   elizabethan_england: 'eee',
   elizabeth: 'eee',
@@ -328,6 +338,12 @@ const CANONICAL_KT_TITLES = {
     KT2: 'The Bolsheviks in Power, 1917–24',
     KT3: 'Stalin in Power, 1924–41',
     KT4: 'Economy and Society, 1924–41',
+  },
+  maos_china: {
+    KT1: 'Establishing Communist Rule, 1945–57',
+    KT2: 'Agriculture and Industry, 1949–65',
+    KT3: 'The Cultural Revolution and Its Aftermath, 1966–76',
+    KT4: 'Social and Cultural Changes, 1949–76',
   },
   weimar_nazi_germany: {
     KT1: 'The Weimar Republic, 1918–29',

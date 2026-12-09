@@ -97,6 +97,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
   { unitId: 'russia_soviet_union', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Russia & the Soviet Union (1917–1941)' },
+  { unitId: 'maos_china', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Mao’s China (1945–1976)' },
   { unitId: 'weimar_nazi_germany', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Weimar & Nazi Germany (1918–1939)' },
   { unitId: 'usa', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'The USA: Civil Rights & Vietnam (1954–1975)' },
 ];
@@ -1007,6 +1008,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: '1921 Kronstadt & Zhenotdel → Dekulakisation & 1932–33 Ukrainian Famine → 1936 Family Code & 1937–41 Border Deportations (KT2, KT4)',
       lessonsCovered: [2, 4],
+    },
+  ],
+
+  maos_china: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Civil War Victory & Party Consolidation to Cultural Revolution',
+      color: '#1e3a8a',
+      trajectory: '1945–49 Civil War & PRC State → Hundred Flowers & Anti-Rightist Purge → 1966 Cultural Revolution, Gang of Four & 1976 Transition (KT1, KT3)',
+      lessonsCovered: [1, 3],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Land Reform & Five-Year Plans to Great Leap & Liu–Deng Recovery',
+      color: '#0369a1',
+      trajectory: '1950 Land Reform & 1953 Five-Year Plan → 1958 People’s Communes, Backyard Steel & Famine → 1961–65 Liu Shaoqi & Deng Xiaoping Pragmatic Recovery (KT2)',
+      lessonsCovered: [2],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Thought Reform & Little Red Book to Cultural Control & Religion',
+      color: '#b91c1c',
+      trajectory: 'Yan’an & Thought Reform → Cult of Mao, Jiang Qing Model Operas & Propaganda → Smashing the Four Olds & Suppression of Faith (KT1, KT3, KT4)',
+      lessonsCovered: [1, 3, 4],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Marriage Reform & Barefoot Doctors to Peasant & Youth Experience',
+      color: '#15803d',
+      trajectory: '1950 Marriage Law & Female Labour → Barefoot Doctors & Literacy Expansion → Up to the Mountains Youth Exile & Dissident Voices (KT2–KT4)',
+      lessonsCovered: [2, 3, 4],
     },
   ],
 
