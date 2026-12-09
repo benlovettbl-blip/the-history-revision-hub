@@ -115,12 +115,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     if (sentBtn) {
       sentBtn.classList.toggle('is-speaking', speakingKind === 'sentence');
       sentBtn.setAttribute('aria-busy', speakingKind === 'sentence' ? 'true' : 'false');
-      sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}`;
+      sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'In Sentence'}`;
     }
     if (soundOutBtn) {
       soundOutBtn.classList.toggle('is-speaking', speakingKind === 'soundout');
       soundOutBtn.setAttribute('aria-busy', speakingKind === 'soundout' ? 'true' : 'false');
-      soundOutBtn.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding out...' : 'Sound Out Slowly'}`;
+      soundOutBtn.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding...' : 'Sound Out'}`;
     }
     if (defBtn) {
       defBtn.classList.toggle('is-speaking', speakingKind === 'def');
@@ -738,6 +738,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
             Clean Streak: ${cleanStreak}
           </span>
         </div>
+        <div class="lf-progress-inline">
+          <div class="lf-readiness-label">${escHtml(progressLabel)}</div>
+          <div class="lf-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${readiness.readinessPct}" aria-label="${escHtml(progressLabel)}">
+            <div class="lf-progress-fill" style="width:${readiness.readinessPct}%;"></div>
+          </div>
+        </div>
         <div class="lf-controls-row">
           <button type="button" id="lf-silent-btn" class="lf-ctrl-btn" aria-pressed="${prefs.silentRoom ? 'true' : 'false'}" title="Mute automatic audio playback">
             ${prefs.silentRoom ? 'Muted' : 'Auto-Voice'}
@@ -747,12 +753,6 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           </button>
         </div>
       </header>
-      <div class="lf-progress-wrap">
-        <div class="lf-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${readiness.readinessPct}" aria-label="${escHtml(progressLabel)}">
-          <div class="lf-progress-fill" style="width:${readiness.readinessPct}%;"></div>
-        </div>
-        <div class="lf-readiness-label">${escHtml(progressLabel)}</div>
-      </div>
     `;
   }
 
@@ -1083,29 +1083,33 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           <span class="lf-word-class-tag">${escHtml(WORD_CLASS_LABELS[w.word_class] || 'History Term')}</span>
         </div>
 
-        <div class="lf-audio-bar">
-          <button type="button" id="lf-play-word-btn" class="lf-audio-btn ${speakingKind === 'word' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'word' ? 'true' : 'false'}">
-            <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'word' ? 'Speaking...' : 'Play Word'}
-          </button>
-          <button type="button" id="lf-play-sentence-btn" class="lf-audio-btn lf-audio-btn--secondary ${speakingKind === 'sentence' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'sentence' ? 'true' : 'false'}">
-            <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'Play in Sentence'}
-          </button>
-          <button type="button" id="lf-sound-out-btn" class="lf-audio-btn lf-audio-btn--soundout ${speakingKind === 'soundout' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'soundout' ? 'true' : 'false'}">
-            <i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding out...' : 'Sound Out Slowly'}
-          </button>
-        </div>
+        <div class="lf-workspace">
+          <section class="lf-context-pane" aria-label="Historical context and audio">
+            <div class="lf-context-box">
+              <p class="lf-context-sentence">${renderContextHtml(w, isSolved)}</p>
+              <div class="lf-def-row">
+                <p class="lf-definition-text">${hasDuplicateDefCloze ? '' : `<strong>Meaning:</strong> ${escHtml(w.definition)}`}</p>
+                <button type="button" id="lf-play-def-btn" class="lf-hear-def-btn ${speakingKind === 'def' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'def' ? 'true' : 'false'}">
+                  <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'def' ? 'Speaking' : 'Hear'}
+                </button>
+              </div>
+            </div>
 
-        <div class="lf-context-box">
-          <p class="lf-context-sentence">${renderContextHtml(w, isSolved)}</p>
-          <div class="lf-def-row">
-            <p class="lf-definition-text">${hasDuplicateDefCloze ? '' : `<strong>Meaning:</strong> ${escHtml(w.definition)}`}</p>
-            <button type="button" id="lf-play-def-btn" class="lf-hear-def-btn ${speakingKind === 'def' ? 'is-speaking' : ''}" aria-busy="${speakingKind === 'def' ? 'true' : 'false'}">
-              <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'def' ? 'Speaking' : 'Hear'}
-            </button>
-          </div>
-        </div>
+            <div class="lf-audio-bar">
+              <button type="button" id="lf-play-word-btn" class="lf-audio-btn ${speakingKind === 'word' ? 'is-speaking' : ''}" aria-label="Play word aloud" aria-busy="${speakingKind === 'word' ? 'true' : 'false'}">
+                <i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'word' ? 'Speaking...' : 'Play Word'}
+              </button>
+              <button type="button" id="lf-play-sentence-btn" class="lf-audio-btn lf-audio-btn--secondary ${speakingKind === 'sentence' ? 'is-speaking' : ''}" aria-label="Play word in sentence" aria-busy="${speakingKind === 'sentence' ? 'true' : 'false'}">
+                <i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'In Sentence'}
+              </button>
+              <button type="button" id="lf-sound-out-btn" class="lf-audio-btn lf-audio-btn--soundout ${speakingKind === 'soundout' ? 'is-speaking' : ''}" aria-label="Sound out word slowly" aria-busy="${speakingKind === 'soundout' ? 'true' : 'false'}">
+                <i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding...' : 'Sound Out'}
+              </button>
+            </div>
+          </section>
 
-        ${renderInteractionStageHtml(w, effectiveStage, isSolved)}
+          ${renderInteractionStageHtml(w, effectiveStage, isSolved)}
+        </div>
       </main>
     `;
   }

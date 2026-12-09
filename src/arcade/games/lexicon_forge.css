@@ -28,9 +28,10 @@
   color: var(--lf-ink);
   border: 1px solid var(--lf-border);
   border-radius: 16px;
-  padding: 18px 18px 24px;
-  max-width: 780px;
-  margin: 0 auto;
+  padding: 14px 18px 16px;
+  width: 100%;
+  max-width: 1120px;
+  margin: auto;
   font-family: 'Atkinson Hyperlegible', Verdana, 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 18px;
   line-height: 1.55;
@@ -69,15 +70,15 @@
   white-space: nowrap !important;
 }
 
-/* Top Control Bar (Zero-Jump Fixed Row & Fixed Button Widths) */
+/* Single-Row Integrated Top Control Bar (Zero-Jump Fixed Row & Widths) */
 .lf-topbar {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  min-height: 52px;
-  padding-bottom: 12px;
+  gap: 12px;
+  min-height: 46px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--lf-border);
   margin-bottom: 12px;
 }
@@ -144,11 +145,11 @@
 }
 
 #lf-silent-btn {
-  min-width: 142px;
+  min-width: 126px;
 }
 
 #lf-wall-btn {
-  min-width: 148px;
+  min-width: 144px;
 }
 
 .lf-ctrl-btn:hover {
@@ -161,18 +162,19 @@
   color: #ffffff;
 }
 
-/* Calm Progress & SPaG Readiness Strip */
-.lf-progress-wrap {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 14px;
+/* Compact Inline Progress & SPaG Readiness Strip */
+.lf-progress-inline {
+  flex: 1 1 200px;
+  max-width: 340px;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .lf-progress-track {
   width: 100%;
-  height: 10px;
+  height: 8px;
   border-radius: 999px;
   background: #e7e0d2;
   overflow: hidden;
@@ -192,10 +194,12 @@
 }
 
 .lf-readiness-label {
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--lf-muted);
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Main Card */
@@ -203,7 +207,7 @@
   background: var(--lf-card);
   border: 1.5px solid var(--lf-border);
   border-radius: 14px;
-  padding: 18px 20px;
+  padding: 14px 16px;
   box-shadow: 0 2px 8px rgba(45, 41, 36, 0.04);
 }
 
@@ -213,8 +217,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  min-height: 30px;
-  margin-bottom: 12px;
+  min-height: 28px;
+  margin-bottom: 10px;
 }
 
 .lf-stage-title {
@@ -235,43 +239,51 @@
   border: 1px solid var(--lf-border);
 }
 
-/* Fixed Audio Bar (Zero-Jump Widths) */
-.lf-audio-bar {
+/* Widescreen 2-Column Workspace */
+.lf-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+  gap: 16px;
+  align-items: stretch;
+  min-height: 328px;
+}
+
+.lf-context-pane {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+/* Equal-Width 3-Column Audio Bar (Zero-Jump Grid) */
+.lf-audio-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: center;
-  gap: 10px;
-  min-height: 46px;
-  margin-bottom: 14px;
+  gap: 8px;
+  min-height: 44px;
+  margin-bottom: 0;
+  flex-shrink: 0;
 }
 
 .lf-audio-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
   min-height: var(--lf-hit-min);
-  padding: 10px 14px;
+  padding: 8px 10px;
   border-radius: 11px;
   border: 1.5px solid var(--lf-primary);
   background: var(--lf-primary-soft);
   color: var(--lf-primary-dark);
-  font-size: 0.92rem;
+  font-size: 0.86rem;
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
-}
-
-#lf-play-word-btn {
-  min-width: 138px;
-}
-
-#lf-play-sentence-btn {
-  min-width: 178px;
-}
-
-#lf-sound-out-btn {
-  min-width: 184px;
 }
 
 .lf-audio-btn:hover {
@@ -310,18 +322,19 @@
   border-color: #b45309;
 }
 
-/* Fixed Context Box (Zero-Jump Min-Height) */
+/* Fixed Context Box inside Left Pane */
 .lf-context-box {
   background: var(--lf-bg);
   border: 1px solid var(--lf-border);
   border-radius: 12px;
   padding: 14px 16px;
-  min-height: 174px;
+  flex: 1 1 auto;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 0;
 }
 
 .lf-context-sentence {
@@ -403,26 +416,27 @@
   border: 1px solid #fcd34d;
 }
 
-/* Rock-Solid Interaction Stage (Fixed Geometry Across All States) */
+/* Rock-Solid Interaction Stage (2px Border Parity Across All States) */
 .lf-interaction-stage {
-  min-height: 276px;
+  min-height: 328px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 16px;
+  padding: 14px 16px;
   border-radius: 12px;
   background: var(--lf-card-alt);
-  border: 1.5px solid var(--lf-border-strong);
+  border: 2px solid var(--lf-border-strong);
 }
 
 .lf-interaction-stage.is-repair {
   background: var(--lf-bg);
-  border: 2px solid var(--lf-amber);
+  border-color: var(--lf-amber);
 }
 
 .lf-interaction-stage.is-success {
   background: var(--lf-sapphire-soft);
-  border: 1.5px solid var(--lf-primary-border);
+  border-color: var(--lf-primary);
 }
 
 .lf-stage-eyebrow {
@@ -452,7 +466,7 @@
 
 .lf-stage-footer {
   margin-top: auto;
-  padding-top: 14px;
+  padding-top: 12px;
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -532,8 +546,8 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  min-height: 68px;
-  padding: 10px 14px;
+  min-height: 58px;
+  padding: 8px 12px;
   border-radius: 12px;
   border: 2px dashed var(--lf-border-strong);
   background: var(--lf-bg);
@@ -884,25 +898,46 @@
   }
 }
 
+@media (max-width: 879px) {
+  .lf-shell {
+    margin: 0 auto;
+  }
+  .lf-topbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .lf-progress-inline {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .lf-workspace {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    gap: 12px;
+  }
+  .lf-interaction-stage {
+    min-height: 256px;
+  }
+}
+
 @media (max-width: 480px) {
   .lf-shell {
-    padding: 12px 10px 18px;
+    padding: 10px 10px 14px;
     border-radius: 12px;
   }
   .lf-card {
-    padding: 14px 12px;
+    padding: 12px;
   }
   #lf-silent-btn,
-  #lf-wall-btn,
-  #lf-play-word-btn,
-  #lf-play-sentence-btn,
-  #lf-sound-out-btn {
+  #lf-wall-btn {
     min-width: 0;
     flex: 1 1 auto;
   }
-  .lf-progress-wrap {
-    grid-template-columns: 1fr;
-    gap: 6px;
+  .lf-audio-btn {
+    padding: 8px 4px;
+    font-size: 0.78rem;
+    gap: 4px;
   }
   .lf-tile-btn {
     flex: 1 1 auto;
