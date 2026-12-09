@@ -525,7 +525,7 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
         </div>
         ${
           norm.outcome
-            ? `<div class="vo-outcome-bar vo-maskable" data-vo-mask="1"><strong>Outcome:</strong> ${escHtml(norm.outcome)}</div>`
+            ? `<div class="vo-outcome-bar vo-maskable${isEnlarged ? ' vo-step-outcome' : ''}" data-vo-mask="1"${isEnlarged ? ` data-vo-step="${norm.rows.length}"` : ''}><strong>Outcome:</strong> ${escHtml(norm.outcome)}</div>`
             : ''
         }
       </div>
@@ -640,7 +640,7 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
         </div>
         ${
           norm.continuity_anchor
-            ? `<div class="vo-continuity-anchor vo-maskable" data-vo-mask="1">
+            ? `<div class="vo-continuity-anchor vo-maskable${isEnlarged ? ' vo-step-outcome' : ''}" data-vo-mask="1"${isEnlarged ? ` data-vo-step="${norm.shift_nodes.length}"` : ''}>
                 <span class="vo-anchor-pill">Stayed the Same</span>
                 <span>${escHtml(norm.continuity_anchor)}</span>
               </div>`
@@ -690,8 +690,8 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
     `;
   }
 
-  return `
-    <div class="hh-vo-toolbar no-print">
+  const presenterToolbarHTML = !isEnlarged
+    ? `<div class="hh-vo-toolbar no-print">
       <div class="hh-vo-toolbar-left">
         ${
           stepTotal > 1
@@ -711,15 +711,15 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
         <button type="button" class="hh-vo-tool-btn" data-vo-test-me="1" aria-pressed="false" title="Blur details for self-testing and tap any item to reveal">
           <i class="fa-solid fa-eye-slash"></i> <span>Test Me</span>
         </button>
-        ${
-          !isEnlarged
-            ? `<button type="button" class="hh-vo-tool-btn" data-vo-enlarge="1" title="Enlarge for Whiteboard (Arrow keys / Space to step)">
-                <i class="fa-solid fa-up-right-and-down-left-from-center"></i> <span>Enlarge</span>
-              </button>`
-            : ''
-        }
+        <button type="button" class="hh-vo-tool-btn" data-vo-enlarge="1" title="Enlarge for Whiteboard (Arrow keys / Space to step)">
+          <i class="fa-solid fa-up-right-and-down-left-from-center"></i> <span>Enlarge</span>
+        </button>
       </div>
-    </div>
+    </div>`
+    : '';
+
+  return `
+    ${presenterToolbarHTML}
     ${norm.archive_source ? `<div class="hh-vo-archive-bar"><i class="fa-solid fa-building-columns"></i> <span>${escHtml(norm.archive_source)}</span></div>` : ''}
     <div class="hh-vo-canvas" data-vo-canvas="1">
       ${inner}
@@ -727,9 +727,16 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
     ${norm.caption ? `<div class="hh-vo-caption">${escHtml(norm.caption)}</div>` : ''}
     ${
       norm.discussion_prompt
-        ? `<div class="hh-vo-discussion">
+        ? `<div class="hh-vo-discussion"${isEnlarged ? ' data-vo-discussion-bar="1"' : ''}>
             <span class="hh-vo-disc-pill"><i class="fa-solid fa-comments"></i> ${isKs2 ? 'Talk About It' : 'Class Discussion'}</span>
             <span class="hh-vo-disc-text">${escHtml(norm.discussion_prompt)}</span>
+            ${
+              isEnlarged
+                ? `<button type="button" class="hh-vo-disc-spotlight-btn" data-vo-spotlight-open="1" title="Focus the whiteboard on this discussion question (D)">
+                    <i class="fa-solid fa-expand"></i> <span>Spotlight</span>
+                  </button>`
+                : ''
+            }
           </div>`
         : ''
     }
@@ -771,7 +778,27 @@ export function renderVisualOrganiserDrawerHTML(
   `;
 }
 
-function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = false } = {}) {
+const PRESENTER_ZOOM_LEVELS = [0.85, 1, 1.15, 1.3];
+
+function getSavedPresenterTheme() {
+  try {
+    return sessionStorage.getItem('hh_vo_presenter_theme') === 'dark' ? 'dark' : 'light';
+  } catch {
+    return 'light';
+  }
+}
+
+function getSavedPresenterZoom() {
+  try {
+    const raw = Number(sessionStorage.getItem('hh_vo_presenter_zoom'));
+    if (PRESENTER_ZOOM_LEVELS.includes(raw)) return raw;
+  } catch {
+    // ignore storage errors
+  }
+  return 1;
+}
+
+function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = false, isPresenter = false } = {}) {
   if (!rootEl || rootEl.dataset.voBound === '1') return;
   rootEl.dataset.voBound = '1';
 
@@ -786,8 +813,22 @@ function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = fals
   const nextBtn = rootEl.querySelector('[data-vo-next]');
   const counterEl = rootEl.querySelector('[data-vo-counter]');
   const testMeBtn = rootEl.querySelector('[data-vo-test-me]');
+  const hideSideBBtn = rootEl.querySelector('[data-vo-hide-side-b]');
+  const revealHintEl = rootEl.querySelector('[data-vo-reveal-hint]');
   const enlargeBtn = rootEl.querySelector('[data-vo-enlarge]');
   const focusRows = Array.from(rootEl.querySelectorAll('.vo-focus-row'));
+
+  const syncRevealHint = () => {
+    if (!revealHintEl) return;
+    const anyMaskActive =
+      rootEl.classList.contains('vo-test-me-active') ||
+      rootEl.classList.contains('vo-hide-side-b-active');
+    if (anyMaskActive) {
+      revealHintEl.removeAttribute('hidden');
+    } else {
+      revealHintEl.setAttribute('hidden', 'hidden');
+    }
+  };
 
   const applyStepVisibility = () => {
     modeBtns.forEach((b) => {
@@ -802,15 +843,31 @@ function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = fals
         stepNav.setAttribute('hidden', 'hidden');
       }
     }
+    let currentEl = null;
     stepEls.forEach((el) => {
       const idx = Number(el.getAttribute('data-vo-step'));
-      const hidden = revealMode === 'step' && idx > revealedUpTo;
+      const isStepMode = revealMode === 'step';
+      const hidden = isStepMode && idx > revealedUpTo;
+      const current = isStepMode && idx === revealedUpTo;
+      const past = isStepMode && idx < revealedUpTo;
       el.classList.toggle('is-vo-step-hidden', hidden);
-      el.classList.toggle('is-vo-step-current', revealMode === 'step' && idx === revealedUpTo);
+      el.classList.toggle('is-vo-step-current', current);
+      el.classList.toggle('is-vo-step-past', past);
+      if (current) currentEl = el;
     });
-    if (counterEl) counterEl.textContent = `${revealedUpTo + 1} / ${total}`;
+    if (counterEl) {
+      if (currentEl && currentEl.classList.contains('vo-step-outcome')) {
+        const outcomeLbl = norm.layout === 'continuity' ? 'Anchor' : 'Outcome';
+        counterEl.textContent = `${revealedUpTo + 1} / ${total} · ${outcomeLbl}`;
+      } else {
+        counterEl.textContent = `${revealedUpTo + 1} / ${total}`;
+      }
+    }
     if (prevBtn) prevBtn.disabled = revealedUpTo <= 0;
     if (nextBtn) nextBtn.disabled = revealedUpTo >= total - 1;
+    if (isPresenter && currentEl && typeof currentEl.scrollIntoView === 'function') {
+      currentEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
   };
 
   modeBtns.forEach((btn) => {
@@ -844,30 +901,69 @@ function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = fals
   if (prevBtn) prevBtn.addEventListener('click', stepBackward);
   if (nextBtn) nextBtn.addEventListener('click', stepForward);
 
-  const toggleTestMe = () => {
-    const active = rootEl.classList.toggle('vo-test-me-active');
+  const clearRevealedMasks = () => {
+    rootEl.querySelectorAll('.vo-maskable.is-revealed').forEach((m) => m.classList.remove('is-revealed'));
+  };
+
+  const setHideSideB = (active) => {
+    rootEl.classList.toggle('vo-hide-side-b-active', active);
+    if (hideSideBBtn) {
+      hideSideBBtn.classList.toggle('is-active', active);
+      hideSideBBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+  };
+
+  const setTestMe = (active) => {
+    rootEl.classList.toggle('vo-test-me-active', active);
     if (testMeBtn) {
       testMeBtn.classList.toggle('is-active', active);
       testMeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
       const lbl = testMeBtn.querySelector('span');
       if (lbl) lbl.textContent = active ? 'Show All Details' : 'Test Me';
     }
-    if (!active) {
-      rootEl.querySelectorAll('.vo-maskable.is-revealed').forEach((m) => m.classList.remove('is-revealed'));
+  };
+
+  const toggleTestMe = () => {
+    const nextActive = !rootEl.classList.contains('vo-test-me-active');
+    if (nextActive) {
+      setHideSideB(false);
     }
+    setTestMe(nextActive);
+    clearRevealedMasks();
+    syncRevealHint();
+  };
+
+  const toggleHideSideB = () => {
+    const nextActive = !rootEl.classList.contains('vo-hide-side-b-active');
+    if (nextActive) {
+      setTestMe(false);
+    }
+    setHideSideB(nextActive);
+    clearRevealedMasks();
+    syncRevealHint();
   };
 
   if (testMeBtn) {
     testMeBtn.addEventListener('click', toggleTestMe);
   }
+  if (hideSideBBtn) {
+    hideSideBBtn.addEventListener('click', toggleHideSideB);
+  }
 
-  // Click any blurred item in Test Me mode to reveal/hide individually
+  // Click any blurred item in Test Me or Hide Side B mode to reveal/hide individually
   rootEl.addEventListener('click', (ev) => {
-    if (!rootEl.classList.contains('vo-test-me-active')) return;
+    const isTestMe = rootEl.classList.contains('vo-test-me-active');
+    const isHideSideB = rootEl.classList.contains('vo-hide-side-b-active');
+    if (!isTestMe && !isHideSideB) return;
     const maskEl = ev.target.closest('.vo-maskable');
-    if (maskEl && rootEl.contains(maskEl)) {
-      maskEl.classList.toggle('is-revealed');
+    if (!maskEl || !rootEl.contains(maskEl)) return;
+    if (!isTestMe && isHideSideB) {
+      const isSideBMaskable =
+        (maskEl.classList.contains('vo-clash-cell') && maskEl.classList.contains('is-side-b')) ||
+        maskEl.classList.contains('vo-outcome-bar');
+      if (!isSideBMaskable) return;
     }
+    maskEl.classList.toggle('is-revealed');
   });
 
   // Cross-row focus highlight for Clash & Continuity tables
@@ -895,52 +991,271 @@ function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = fals
   if (allowEnlarge && enlargeBtn) {
     enlargeBtn.addEventListener('click', () => {
       const existing = document.getElementById('hh-vo-lightbox');
-      if (existing) existing.remove();
-      const prevOverflow = document.body.style.overflow || '';
-      document.body.style.overflow = 'hidden';
+      if (existing) {
+        if (typeof existing.close === 'function' && existing.open) existing.close();
+        existing.remove();
+      }
 
       const layoutBadge = getLayoutMeta(norm.layout, { isKs2, count: norm.stepCount });
-      const modal = document.createElement('div');
+      const presenterStepsTotal =
+        norm.stepCount +
+        ((norm.layout === 'clash' && norm.outcome) || (norm.layout === 'continuity' && norm.continuity_anchor)
+          ? 1
+          : 0);
+      const initialTheme = getSavedPresenterTheme();
+      let currentZoom = getSavedPresenterZoom();
+
+      const modal = document.createElement('dialog');
       modal.id = 'hh-vo-lightbox';
-      modal.className = `slide-compare-lightbox hh-vo-lightbox hh-vo-theme-${escAttr(norm.layout)} no-print`;
-      modal.setAttribute('role', 'dialog');
-      modal.setAttribute('aria-modal', 'true');
+      modal.className = `hh-vo-presenter-dialog hh-vo-theme-${escAttr(norm.layout)} no-print`;
+      modal.dataset.theme = initialTheme;
+      modal.style.setProperty('--vo-zoom', String(currentZoom));
+      modal.setAttribute('aria-labelledby', 'hh-vo-presenter-title');
+
+      const themeIcon = initialTheme === 'dark' ? 'fa-sun' : 'fa-moon';
+      const themeLabel = initialTheme === 'dark' ? 'Light' : 'Dark';
+      const hasDiscussion = Boolean(norm.discussion_prompt);
+      const discLabel = isKs2 ? 'Talk About It' : 'Class Discussion';
+
       modal.innerHTML = `
-        <div class="sc-lightbox-header">
-          <div class="sc-lightbox-title-wrap">
-            <span class="sc-lightbox-badge">${escHtml(layoutBadge)}</span>
-            <h2 class="sc-lightbox-title">${escHtml(norm.title)}</h2>
+        <header class="hh-vo-presenter-header">
+          <div class="hh-vo-p-title-group">
+            <span class="hh-vo-p-badge">${escHtml(layoutBadge)}</span>
+            <h1 id="hh-vo-presenter-title" class="hh-vo-presenter-title">${escHtml(norm.title)}</h1>
           </div>
-          <div class="sc-lightbox-actions">
-            <span class="hh-vo-kb-hint">&larr;/&rarr; Step &middot; T Test Me &middot; Esc Close</span>
-            <button type="button" class="sc-lightbox-close-btn" data-vo-close="1" title="Close (Esc)">
-              <span>Esc</span> <span style="font-size: 1.15rem; line-height: 1;">&times;</span>
+          <div class="hh-vo-presenter-controls">
+            ${
+              presenterStepsTotal > 1
+                ? `<div class="hh-vo-mode-seg hh-vo-p-seg" role="group" aria-label="Reveal mode">
+                    <button type="button" class="hh-vo-mode-btn is-active" data-vo-mode="all" aria-pressed="true">Show All</button>
+                    <button type="button" class="hh-vo-mode-btn" data-vo-mode="step" aria-pressed="false">Step-by-Step</button>
+                  </div>
+                  <div class="hh-vo-step-nav" data-vo-step-nav="1" hidden>
+                    <button type="button" class="hh-vo-nav-btn" data-vo-prev="1" title="Previous step (&larr;)">&lsaquo; Prev</button>
+                    <span class="hh-vo-step-counter" data-vo-counter="1">1 / ${presenterStepsTotal}</span>
+                    <button type="button" class="hh-vo-nav-btn is-primary" data-vo-next="1" title="Reveal next step (&rarr; / Space)">Next &rsaquo;</button>
+                  </div>`
+                : ''
+            }
+            <button type="button" class="hh-vo-tool-btn" data-vo-test-me="1" aria-pressed="false" title="Blur all details and click any cell to reveal (T)">
+              <i class="fa-solid fa-eye-slash"></i> <span>Test Me</span>
+            </button>
+            ${
+              norm.layout === 'clash'
+                ? `<button type="button" class="hh-vo-tool-btn" data-vo-hide-side-b="1" aria-pressed="false" title="Hide Side B &amp; Outcome for cold-calling predictions">
+                    <i class="fa-solid fa-shield-halved"></i> <span>Hide Side B</span>
+                  </button>`
+                : ''
+            }
+            <div class="hh-vo-p-zoom-group" role="group" aria-label="Text size">
+              <button type="button" class="hh-vo-tool-btn hh-vo-p-zoom-btn" data-vo-zoom-out="1" title="Decrease diagram text size (-)">A&minus;</button>
+              <button type="button" class="hh-vo-tool-btn hh-vo-p-zoom-btn" data-vo-zoom-in="1" title="Increase diagram text size (+)">A+</button>
+            </div>
+            <button type="button" class="hh-vo-tool-btn" data-vo-theme-toggle="1" aria-pressed="${initialTheme === 'dark' ? 'true' : 'false'}" title="Switch between Light Board and Dark Stage">
+              <i class="fa-solid ${themeIcon}" data-vo-theme-icon="1"></i> <span data-vo-theme-label="1">${themeLabel}</span>
+            </button>
+            <button type="button" class="hh-vo-p-close" data-vo-close="1" title="Close (Esc)">
+              <span>Esc</span> <span class="hh-vo-p-close-x" aria-hidden="true">&times;</span>
             </button>
           </div>
-        </div>
-        <div class="sc-lightbox-body">
-          <div class="hh-vo-lightbox-card hh-vo-theme-${escAttr(norm.layout)}" id="hh-vo-lightbox-mount">
+        </header>
+        <div class="hh-vo-presenter-stage">
+          <div class="hh-vo-presenter-canvas-wrap">
+            <div class="hh-vo-reveal-hint" data-vo-reveal-hint="1" hidden>
+              <i class="fa-solid fa-hand-pointer"></i> <span>Tap any blurred item to reveal it for the class</span>
+            </div>
             ${renderVisualOrganiserBodyHTML(norm, { isEnlarged: true, isKs2 })}
           </div>
+          <div class="hh-vo-presenter-footer-hint">
+            <span>&larr; / &rarr; Step</span>
+            <span>&middot;</span>
+            <span>T Test Me</span>
+            ${hasDiscussion ? '<span>&middot;</span><span>D Discussion Spotlight</span>' : ''}
+            <span>&middot;</span>
+            <span>+/&minus; Text Size</span>
+            <span>&middot;</span>
+            <span>Esc Close</span>
+          </div>
+          ${
+            hasDiscussion
+              ? `<div class="hh-vo-spotlight-overlay" data-vo-spotlight="1" hidden>
+                  <div class="hh-vo-spotlight-card">
+                    <div class="hh-vo-spotlight-meta">
+                      <span class="hh-vo-disc-pill hh-vo-spotlight-pill"><i class="fa-solid fa-comments"></i> ${escHtml(discLabel)}</span>
+                      <span class="hh-vo-spotlight-topic">${escHtml(norm.title)}</span>
+                    </div>
+                    <p class="hh-vo-spotlight-prompt">${escHtml(norm.discussion_prompt)}</p>
+                    <div class="hh-vo-spotlight-actions">
+                      <div class="hh-vo-spotlight-timer-group" role="group" aria-label="Think-Pair-Share Timer">
+                        <button type="button" class="hh-vo-tool-btn" data-vo-timer-start="60"><i class="fa-regular fa-clock"></i> <span>60s</span></button>
+                        <button type="button" class="hh-vo-tool-btn" data-vo-timer-start="120"><i class="fa-regular fa-clock"></i> <span>2m</span></button>
+                        <span class="hh-vo-spotlight-countdown" data-vo-timer-display="1" hidden>01:00</span>
+                        <button type="button" class="hh-vo-tool-btn" data-vo-timer-reset="1" hidden title="Reset timer"><i class="fa-solid fa-rotate-left"></i></button>
+                      </div>
+                      <button type="button" class="hh-vo-spotlight-back-btn" data-vo-spotlight-close="1">
+                        <i class="fa-solid fa-arrow-left"></i> <span>Back to Diagram</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>`
+              : ''
+          }
         </div>
       `;
+
       document.body.appendChild(modal);
+      modal.showModal();
 
-      const mount = modal.querySelector('#hh-vo-lightbox-mount');
-      const modalCtrl = mount ? bindOrganiserInstance(mount, norm, { allowEnlarge: false, isKs2 }) : null;
+      const modalCtrl = bindOrganiserInstance(modal, norm, {
+        allowEnlarge: false,
+        isKs2,
+        isPresenter: true,
+      });
 
-      const closeModal = () => {
-        document.removeEventListener('keydown', onKey);
-        document.body.style.overflow = prevOverflow;
-        modal.remove();
+      const zoomOutBtn = modal.querySelector('[data-vo-zoom-out]');
+      const zoomInBtn = modal.querySelector('[data-vo-zoom-in]');
+      const themeBtn = modal.querySelector('[data-vo-theme-toggle]');
+      const themeIconEl = modal.querySelector('[data-vo-theme-icon]');
+      const themeLabelEl = modal.querySelector('[data-vo-theme-label]');
+      const spotlightEl = modal.querySelector('[data-vo-spotlight]');
+      const spotlightOpenBtn = modal.querySelector('[data-vo-spotlight-open]');
+      const spotlightCloseBtn = modal.querySelector('[data-vo-spotlight-close]');
+      const timerBtns = Array.from(modal.querySelectorAll('[data-vo-timer-start]'));
+      const timerDisplay = modal.querySelector('[data-vo-timer-display]');
+      const timerResetBtn = modal.querySelector('[data-vo-timer-reset]');
+
+      let timerInterval = null;
+
+      const stopTimer = () => {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+        if (timerDisplay) {
+          timerDisplay.setAttribute('hidden', 'hidden');
+          timerDisplay.classList.remove('is-finished');
+        }
+        if (timerResetBtn) timerResetBtn.setAttribute('hidden', 'hidden');
       };
 
+      const startTimer = (seconds) => {
+        stopTimer();
+        let remaining = Number(seconds) || 60;
+        const formatTime = (sec) => {
+          const m = Math.floor(sec / 60);
+          const s = sec % 60;
+          return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+        };
+        if (timerDisplay) {
+          timerDisplay.textContent = formatTime(remaining);
+          timerDisplay.removeAttribute('hidden');
+        }
+        if (timerResetBtn) timerResetBtn.removeAttribute('hidden');
+        timerInterval = setInterval(() => {
+          remaining = Math.max(0, remaining - 1);
+          if (timerDisplay) {
+            timerDisplay.textContent = remaining === 0 ? 'Time!' : formatTime(remaining);
+            if (remaining === 0) timerDisplay.classList.add('is-finished');
+          }
+          if (remaining === 0 && timerInterval) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+          }
+        }, 1000);
+      };
+
+      timerBtns.forEach((b) => {
+        b.addEventListener('click', () => startTimer(b.getAttribute('data-vo-timer-start')));
+      });
+      if (timerResetBtn) timerResetBtn.addEventListener('click', stopTimer);
+
+      const syncZoomButtons = () => {
+        const idx = PRESENTER_ZOOM_LEVELS.indexOf(currentZoom);
+        if (zoomOutBtn) zoomOutBtn.disabled = idx <= 0;
+        if (zoomInBtn) zoomInBtn.disabled = idx >= PRESENTER_ZOOM_LEVELS.length - 1;
+      };
+
+      const stepZoom = (delta) => {
+        const idx = PRESENTER_ZOOM_LEVELS.indexOf(currentZoom);
+        const curIdx = idx === -1 ? 1 : idx;
+        const nextIdx = Math.max(0, Math.min(PRESENTER_ZOOM_LEVELS.length - 1, curIdx + delta));
+        currentZoom = PRESENTER_ZOOM_LEVELS[nextIdx];
+        modal.style.setProperty('--vo-zoom', String(currentZoom));
+        try {
+          sessionStorage.setItem('hh_vo_presenter_zoom', String(currentZoom));
+        } catch {
+          // ignore
+        }
+        syncZoomButtons();
+      };
+
+      if (zoomOutBtn) zoomOutBtn.addEventListener('click', () => stepZoom(-1));
+      if (zoomInBtn) zoomInBtn.addEventListener('click', () => stepZoom(1));
+      syncZoomButtons();
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const nextTheme = modal.dataset.theme === 'dark' ? 'light' : 'dark';
+          modal.dataset.theme = nextTheme;
+          themeBtn.setAttribute('aria-pressed', nextTheme === 'dark' ? 'true' : 'false');
+          if (themeIconEl) {
+            themeIconEl.classList.toggle('fa-sun', nextTheme === 'dark');
+            themeIconEl.classList.toggle('fa-moon', nextTheme !== 'dark');
+          }
+          if (themeLabelEl) {
+            themeLabelEl.textContent = nextTheme === 'dark' ? 'Light' : 'Dark';
+          }
+          try {
+            sessionStorage.setItem('hh_vo_presenter_theme', nextTheme);
+          } catch {
+            // ignore
+          }
+        });
+      }
+
+      const isSpotlightOpen = () => Boolean(spotlightEl && !spotlightEl.hasAttribute('hidden'));
+
+      const openSpotlight = () => {
+        if (!spotlightEl) return;
+        spotlightEl.removeAttribute('hidden');
+        modal.classList.add('is-spotlight-open');
+        if (spotlightCloseBtn) spotlightCloseBtn.focus();
+      };
+
+      const closeSpotlight = () => {
+        if (!spotlightEl) return;
+        spotlightEl.setAttribute('hidden', 'hidden');
+        modal.classList.remove('is-spotlight-open');
+        stopTimer();
+        if (spotlightOpenBtn) spotlightOpenBtn.focus();
+      };
+
+      if (spotlightOpenBtn) spotlightOpenBtn.addEventListener('click', openSpotlight);
+      if (spotlightCloseBtn) spotlightCloseBtn.addEventListener('click', closeSpotlight);
+
       const onKey = (ev) => {
-        if (ev.key === 'Escape') {
+        if (ev.target && /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+        if (ev.key === 'd' || ev.key === 'D') {
+          if (spotlightEl) {
+            ev.preventDefault();
+            if (isSpotlightOpen()) closeSpotlight();
+            else openSpotlight();
+          }
+          return;
+        }
+        if (ev.key === '+' || ev.key === '=') {
           ev.preventDefault();
-          closeModal();
-        } else if (ev.key === 'ArrowRight' || ev.key === 'PageDown' || ev.key === ' ') {
-          if (ev.target && /BUTTON|INPUT|TEXTAREA/.test(ev.target.tagName) && ev.key === ' ') return;
+          stepZoom(1);
+          return;
+        }
+        if (ev.key === '-' || ev.key === '_') {
+          ev.preventDefault();
+          stepZoom(-1);
+          return;
+        }
+        if (isSpotlightOpen()) return;
+        if (ev.key === 'ArrowRight' || ev.key === 'PageDown' || ev.key === ' ') {
+          if (ev.target && ev.target.tagName === 'BUTTON' && ev.key === ' ') return;
           ev.preventDefault();
           if (modalCtrl) modalCtrl.stepForward();
         } else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') {
@@ -952,15 +1267,26 @@ function bindOrganiserInstance(rootEl, norm, { allowEnlarge = true, isKs2 = fals
         }
       };
 
-      document.addEventListener('keydown', onKey);
-      modal.querySelectorAll('[data-vo-close]').forEach((c) => c.addEventListener('click', closeModal));
-      modal.addEventListener('click', (ev) => {
-        if (ev.target === modal) closeModal();
+      modal.addEventListener('keydown', onKey);
+      modal.addEventListener('cancel', (ev) => {
+        if (isSpotlightOpen()) {
+          ev.preventDefault();
+          closeSpotlight();
+        }
+      });
+      modal.addEventListener('close', () => {
+        stopTimer();
+        modal.removeEventListener('keydown', onKey);
+        modal.remove();
+      });
+      modal.querySelectorAll('[data-vo-close]').forEach((c) => {
+        c.addEventListener('click', () => modal.close());
       });
     });
   }
 
   applyStepVisibility();
+  syncRevealHint();
   return { stepForward, stepBackward, toggleTestMe };
 }
 
