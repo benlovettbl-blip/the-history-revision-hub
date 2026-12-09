@@ -12,7 +12,7 @@
   html, body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #111827; background: #d6d3cd; font-feature-settings: 'lnum' 1; font-variant-numeric: lining-nums; }
   :root { --accent: #4c1d95; --accent-soft: #ede8f4; --accent-mid: #ae99cf; --gold: #b08d3c; --rule: #7b8190;
-    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; }
+    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; --ins: 1; }
   .toolbar { position: sticky; top: 0; z-index: 9; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 18px; background: #111827; color: #fff; font-size: 13px; font-weight: 600; }
   .toolbar a, .toolbar button { background: #4c1d95; color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; padding: 6px 12px; font: inherit; text-decoration: none; cursor: pointer; margin-left: 6px; }
   .page { width: 210mm; height: 297mm; background: #fff; margin: 10mm auto; position: relative; overflow: hidden; display: flex; flex-direction: column;
@@ -119,11 +119,26 @@
   .lg-sig { width: 24mm; }
   .in-body { justify-content: flex-start; }
   .lg-pg { width: 12mm; text-align: center; color: #374151; font-weight: 600; }
-  .gaps { flex: 1 1 auto; min-height: 16mm; display: flex; flex-direction: column; margin-top: 4mm; }
+  .gaps { flex: 1 1 auto; min-height: 20mm; display: flex; flex-direction: column; margin-top: 3mm; }
+  .bk-gaps { margin-top: 0; min-height: 18mm; }
   .gaps-h { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 11pt; color: var(--accent); margin-bottom: 1.4mm; }
   .gaps-h span { font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 600; color: #4b5563; margin-left: 2mm; }
-  .gaps-area { flex: 1; min-height: 10mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
+  .gaps-area { flex: 1; min-height: 12mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
     background-image: linear-gradient(to bottom, transparent calc(100% - 0.9pt), #9aa0ab calc(100% - 0.9pt)); background-size: 100% 8.6mm; background-repeat: repeat-y; background-position: 0 1mm; }
+  .in-hero { flex-shrink: 0; margin-bottom: 2.5mm; }
+  .in-title { font-family: 'Playfair Display', serif; font-weight: 800; font-size: calc(18pt * var(--ins)); line-height: 1.12; color: #0b0f19; margin-bottom: 1.2mm; text-wrap: balance; }
+  .in-bigq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(10.6pt * var(--ins)); line-height: 1.36; color: #374151; border-left: 1.2mm solid var(--gold); padding-left: 3.6mm; margin-bottom: 2.4mm; }
+  .in-about { font-size: calc(9.2pt * var(--ins)); line-height: 1.46; color: #1f2937; margin-bottom: 2.4mm; }
+  .in-about b { color: var(--accent); }
+  .in-bridge { margin-bottom: 1.4mm; }
+  .in-route-list { display: flex; flex-direction: column; gap: 1.8mm; margin-bottom: 1.5mm; }
+  .in-step { border-left: 1mm solid var(--accent-mid); background: #f8fafc; padding: 1.6mm 3mm; border-radius: 0 1.2mm 1.2mm 0; }
+  .in-step-top { display: flex; align-items: baseline; gap: 2.4mm; }
+  .in-code { flex-shrink: 0; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent); min-width: 17mm; }
+  .in-step-t { flex: 1; font-size: calc(9.6pt * var(--ins)); font-weight: 700; color: #111827; line-height: 1.25; }
+  .in-pg { flex-shrink: 0; font-size: 8pt; font-weight: 700; color: #4b5563; }
+  .in-enq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(8.6pt * var(--ins)); line-height: 1.32; color: #4b5563; margin-top: 0.6mm; }
+  .in-route-grid { margin-bottom: 1.5mm; font-size: calc(8.6pt * var(--ins)); }
   .bk-about { font-size: 9.6pt; line-height: 1.5; color: #1f2937; margin-bottom: 4mm; }
   .bk-about b { color: var(--accent); }
   .bk-contents { columns: 2; column-gap: 7mm; margin-bottom: 4mm; }
@@ -266,19 +281,34 @@
 .page[data-fit="ks2a"][data-level="4"]{--mbfs:9.4pt;}
 .page[data-fit="ks2a"][data-level="5"]{--mbfs:9pt;}
 .page[data-fit="back"][data-level="0"]{--bks:1;}
-.page[data-fit="back"][data-level="1"]{--bks:0.94;}
-.page[data-fit="back"][data-level="2"]{--bks:0.88;}
-.page[data-fit="back"][data-level="3"]{--bks:0.83;}
+.page[data-fit="back"][data-level="1"]{--bks:1;}
+.page[data-fit="back"][data-level="1"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="2"]{--bks:0.94;}
+.page[data-fit="back"][data-level="2"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="3"]{--bks:0.88;}
+.page[data-fit="back"][data-level="3"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="4"]{--bks:0.83;}
-.page[data-fit="back"][data-level="4"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="4"] .ht-tiers{display:none}.page[data-fit="back"][data-level="4"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="5"]{--bks:0.8;}
+.page[data-fit="back"][data-level="4"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="5"]{--bks:0.83;}
+.page[data-fit="back"][data-level="5"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="5"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="5"] .ht-tiers{display:none}.page[data-fit="back"][data-level="5"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="6"]{--bks:0.8;}
+.page[data-fit="back"][data-level="6"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="6"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="6"] .ht-tiers{display:none}.page[data-fit="back"][data-level="6"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="6"] .bk-sched{display:none}
-.page[data-fit="back"][data-level="7"]{--bks:0.76;}
+.page[data-fit="back"][data-level="7"]{--bks:0.8;}
+.page[data-fit="back"][data-level="7"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="7"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="7"] .ht-tiers{display:none}.page[data-fit="back"][data-level="7"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="7"] .bk-sched{display:none}
+.page[data-fit="back"][data-level="8"]{--bks:0.76;}
+.page[data-fit="back"][data-level="8"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="8"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="8"] .ht-tiers{display:none}.page[data-fit="back"][data-level="8"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
+.page[data-fit="back"][data-level="8"] .bk-sched{display:none}
+.page[data-fit="inside"][data-level="0"]{--ins:1;}
+.page[data-fit="inside"][data-level="1"]{--ins:0.94;}
+.page[data-fit="inside"][data-level="2"]{--ins:0.88;}
+.page[data-fit="inside"][data-level="2"] .in-enq{display:none}
+.page[data-fit="inside"][data-level="3"]{--ins:0.84;}
+.page[data-fit="inside"][data-level="3"] .in-enq{display:none}
 
   </style>
 </head>
@@ -952,7 +982,7 @@
     <footer class="pg-foot"><span class="pf-l">Full answers · nothing cut short</span><span class="pf-n">31</span><span class="pf-r">The History Revision Hub</span></footer>
   </section>
 
-  <section class="page back verso" data-kind="back" data-fit="back" data-level="4">
+  <section class="page back verso" data-kind="back" data-fit="back" data-level="5">
     <div class="pg-body bk-body">
       <div><h2 class="sec-h">How to use this companion</h2>
     <div class="ht ht-compact">

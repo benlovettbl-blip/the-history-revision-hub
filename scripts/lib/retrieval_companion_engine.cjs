@@ -657,19 +657,43 @@ function renderLedger(meta, sets, compact = false, questionPages = null) {
 }
 
 function renderInsideCover(meta, ctx, pageNo) {
+  const nLessons = ctx.sets.length;
+  const nQs = ctx.sets.reduce((a, s) => a + s.items.length + s.throwbacks.length, 0);
+  const unitWord = meta.stage === 'gcse' ? 'lesson' : 'enquiry';
+  const showEnq = nLessons <= 9;
+  const about = `<p class="in-about">This companion turns <b>${nLessons} ${unitWord === 'lesson' ? 'lessons' : 'enquiries'}</b> into <b>${nQs} retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole ${unitWord}, then throws back to earlier ${unitWord === 'lesson' ? 'lessons' : 'enquiries'} so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p>`;
+  const bridge =
+    meta.stage === 'gcse'
+      ? `<div class="bk-bridge in-bridge"><b>From recall to exam answers.</b> Secure facts free your working memory for argument. When your scores are strong, take the same knowledge into your <b>Mastery Exam Pack</b> and timed practice questions.</div>`
+      : '';
+  const routeHtml = showEnq
+    ? `<div class="in-route-list">${ctx.sets
+        .map(
+          (s) =>
+            `<div class="in-step"><div class="in-step-top"><span class="in-code">${esc(s.code)}</span><span class="in-step-t">${esc(s.title)}</span><span class="in-pg">p.${ctx.questionPages.get(s.number)}</span></div>${s.enquiry ? `<div class="in-enq">${esc(s.enquiry)}</div>` : ''}</div>`,
+        )
+        .join('')}</div>`
+    : `<div class="bk-contents in-route-grid">${ctx.sets
+        .map((s) => `<div class="bk-ct"><b>${esc(s.code)}</b><span>${esc(s.title)}</span><i>p.${ctx.questionPages.get(s.number)}</i></div>`)
+        .join('')}</div>`;
   return `
-  <section class="page inside verso" data-kind="inside" data-fit="back" data-level="0">
-    <div class="pg-head"><div class="rh"><span>How to use this companion</span><span class="rh-long">${esc(meta.title)}</span></div></div>
+  <section class="page inside verso" data-kind="inside" data-fit="inside" data-level="0">
+    <div class="pg-head"><div class="rh"><span>Course map &amp; revision notes</span><span class="rh-long">${esc(meta.title)}</span></div></div>
     <div class="pg-body in-body">
-      <h2 class="sec-h">Retrieval practice: the four-step routine</h2>
-      ${renderHowTo(meta)}
-      ${renderHonesty(meta)}
-      <h2 class="sec-h">Progress ledger</h2>
-      ${renderLedger(meta, ctx.sets, false, ctx.questionPages)}
-      <div class="gaps"><div class="gaps-h">My re-test list <span>Questions I keep forgetting (write the page and number)</span></div><div class="gaps-area"></div></div>
+      <div class="in-hero">
+        <h2 class="in-title">${esc(meta.title)}</h2>
+        ${meta.enquiry ? `<p class="in-bigq">${esc(meta.enquiry)}</p>` : ''}
+        ${about}
+        ${bridge}
+      </div>
+      <div>
+        <h2 class="sec-h">${meta.stage === 'gcse' ? 'Course roadmap' : 'Enquiry roadmap'}</h2>
+        ${routeHtml}
+      </div>
+      <div class="gaps"><div class="gaps-h">My tricky dates, terms &amp; revision notes <span>Jot down stubborn spellings, dates or links you want to revisit</span></div><div class="gaps-area"></div></div>
       ${meta.nonEndorsement ? `<p class="fine">${esc(meta.nonEndorsement)}</p>` : ''}
     </div>
-    ${foot(pageNo, 'Inside front cover')}
+    ${foot(pageNo, 'Course map & revision notes')}
   </section>`;
 }
 
@@ -828,10 +852,11 @@ function renderBrainDump(meta, group, pageNo, side) {
 
 function renderBackCover(meta, ctx, pageNo, withLedger) {
   const isKs2 = meta.stage === 'ks2';
+  const fifthLabel = meta.stage === 'ks3' ? 'End of unit' : 'Before exams';
   const schedule = `<div class="bk-sched">
       <div class="bk-sched-h">${isKs2 ? 'Remember it for longer' : 'Make it stick: the spacing schedule'}</div>
       <div class="bk-days">
-        ${(isKs2 ? [['Day 1', 'Answer'], ['Day 3', 'Try again'], ['Day 7', 'Beat your score']] : [['Day 1', 'Retrieve & mark'], ['Day 3', 'Re-test the gaps'], ['Day 7', 'Full re-test'], ['Day 21', 'Brain dump'], ['Before exams', 'Mixed throwbacks']])
+        ${(isKs2 ? [['Day 1', 'Answer'], ['Day 3', 'Try again'], ['Day 7', 'Beat your score']] : [['Day 1', 'Retrieve & mark'], ['Day 3', 'Re-test the gaps'], ['Day 7', 'Full re-test'], ['Day 21', 'Brain dump'], [fifthLabel, 'Mixed throwbacks']])
           .map(([d, s]) => `<div class="bk-day"><b>${d}</b><span>${s}</span></div>`)
           .join('')}
       </div>
@@ -849,8 +874,12 @@ function renderBackCover(meta, ctx, pageNo, withLedger) {
   const contents = `<div class="bk-contents">${ctx.sets
     .map((s) => `<div class="bk-ct"><b>${esc(s.code)}</b><span>${esc(s.title)}</span>${ctx.questionPages ? `<i>p.${ctx.questionPages.get(s.number)}</i>` : ''}</div>`)
     .join('')}</div>`;
+  const bkGaps =
+    !isKs2 && nLessons <= 10
+      ? `<div class="gaps bk-gaps"><div class="gaps-h">My re-test list <span>Questions, dates or spellings I keep forgetting</span></div><div class="gaps-area"></div></div>`
+      : '';
   const body = withLedger
-    ? `<div><h2 class="sec-h">How to use this companion</h2>${renderHowTo(meta, true)}${renderHonesty(meta)}</div><div><h2 class="sec-h">Progress ledger</h2>${renderLedger(meta, ctx.sets, true, ctx.questionPages)}</div>${schedule}`
+    ? `<div><h2 class="sec-h">How to use this companion</h2>${renderHowTo(meta, true)}${renderHonesty(meta)}</div><div><h2 class="sec-h">Progress ledger</h2>${renderLedger(meta, ctx.sets, true, ctx.questionPages)}</div>${bkGaps}${schedule}`
     : `<div><div class="bk-title">${esc(meta.title)}</div>${meta.enquiry ? `<div class="bk-quote">${esc(meta.enquiry)}</div>` : ''}${about}</div><div><h2 class="sec-h">What’s inside</h2>${contents}</div>${schedule}${bridge}`;
   return `
   <section class="page back verso" data-kind="back" data-fit="back" data-level="0">
@@ -896,7 +925,8 @@ const FIT_LEVELS = {
   ],
   mb: [{ fs: 9.8 }, { fs: 9.5 }, { fs: 9.2 }, { fs: 8.9 }, { fs: 8.6 }, { fs: 8.3 }, { fs: 8.0 }],
   ks2a: [{ fs: 11 }, { fs: 10.6 }, { fs: 10.2 }, { fs: 9.8 }, { fs: 9.4 }, { fs: 9.0 }],
-  back: [{ fs: 1 }, { fs: 0.94 }, { fs: 0.88 }, { fs: 0.83 }, { fs: 0.83, noTiers: true }, { fs: 0.8, noTiers: true }, { fs: 0.8, noTiers: true, noSched: true }, { fs: 0.76, noTiers: true, noSched: true }],
+  back: [{ fs: 1 }, { fs: 1, noGaps: true }, { fs: 0.94, noGaps: true }, { fs: 0.88, noGaps: true }, { fs: 0.83, noGaps: true }, { fs: 0.83, noGaps: true, noTiers: true }, { fs: 0.8, noGaps: true, noTiers: true }, { fs: 0.8, noGaps: true, noTiers: true, noSched: true }, { fs: 0.76, noGaps: true, noTiers: true, noSched: true }],
+  inside: [{ fs: 1 }, { fs: 0.94 }, { fs: 0.88, noEnq: true }, { fs: 0.84, noEnq: true }],
 };
 
 function fitCss() {
@@ -917,8 +947,13 @@ function fitCss() {
   });
   FIT_LEVELS.back.forEach((l, i) => {
     css += `.page[data-fit="back"][data-level="${i}"]{--bks:${l.fs};}\n`;
+    if (l.noGaps) css += `.page[data-fit="back"][data-level="${i}"] .bk-gaps{display:none}\n`;
     if (l.noTiers) css += `.page[data-fit="back"][data-level="${i}"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="${i}"] .ht-tiers{display:none}.page[data-fit="back"][data-level="${i}"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}\n`;
     if (l.noSched) css += `.page[data-fit="back"][data-level="${i}"] .bk-sched{display:none}\n`;
+  });
+  FIT_LEVELS.inside.forEach((l, i) => {
+    css += `.page[data-fit="inside"][data-level="${i}"]{--ins:${l.fs};}\n`;
+    if (l.noEnq) css += `.page[data-fit="inside"][data-level="${i}"] .in-enq{display:none}\n`;
   });
   return css;
 }
@@ -934,7 +969,7 @@ function styles(meta) {
   html, body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #111827; background: #d6d3cd; font-feature-settings: 'lnum' 1; font-variant-numeric: lining-nums; }
   :root { --accent: ${A}; --accent-soft: ${meta.accentSoft}; --accent-mid: ${meta.accentMid}; --gold: #b08d3c; --rule: #7b8190;
-    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; }
+    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; --ins: 1; }
   .toolbar { position: sticky; top: 0; z-index: 9; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 18px; background: #111827; color: #fff; font-size: 13px; font-weight: 600; }
   .toolbar a, .toolbar button { background: ${A}; color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; padding: 6px 12px; font: inherit; text-decoration: none; cursor: pointer; margin-left: 6px; }
   .page { width: 210mm; height: 297mm; background: #fff; margin: 10mm auto; position: relative; overflow: hidden; display: flex; flex-direction: column;
@@ -1041,11 +1076,26 @@ function styles(meta) {
   .lg-sig { width: 24mm; }
   .in-body { justify-content: flex-start; }
   .lg-pg { width: 12mm; text-align: center; color: #374151; font-weight: 600; }
-  .gaps { flex: 1 1 auto; min-height: 16mm; display: flex; flex-direction: column; margin-top: 4mm; }
+  .gaps { flex: 1 1 auto; min-height: 20mm; display: flex; flex-direction: column; margin-top: 3mm; }
+  .bk-gaps { margin-top: 0; min-height: 18mm; }
   .gaps-h { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 11pt; color: var(--accent); margin-bottom: 1.4mm; }
   .gaps-h span { font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 600; color: #4b5563; margin-left: 2mm; }
-  .gaps-area { flex: 1; min-height: 10mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
+  .gaps-area { flex: 1; min-height: 12mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
     background-image: linear-gradient(to bottom, transparent calc(100% - 0.9pt), #9aa0ab calc(100% - 0.9pt)); background-size: 100% 8.6mm; background-repeat: repeat-y; background-position: 0 1mm; }
+  .in-hero { flex-shrink: 0; margin-bottom: 2.5mm; }
+  .in-title { font-family: 'Playfair Display', serif; font-weight: 800; font-size: calc(18pt * var(--ins)); line-height: 1.12; color: #0b0f19; margin-bottom: 1.2mm; text-wrap: balance; }
+  .in-bigq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(10.6pt * var(--ins)); line-height: 1.36; color: #374151; border-left: 1.2mm solid var(--gold); padding-left: 3.6mm; margin-bottom: 2.4mm; }
+  .in-about { font-size: calc(9.2pt * var(--ins)); line-height: 1.46; color: #1f2937; margin-bottom: 2.4mm; }
+  .in-about b { color: var(--accent); }
+  .in-bridge { margin-bottom: 1.4mm; }
+  .in-route-list { display: flex; flex-direction: column; gap: 1.8mm; margin-bottom: 1.5mm; }
+  .in-step { border-left: 1mm solid var(--accent-mid); background: #f8fafc; padding: 1.6mm 3mm; border-radius: 0 1.2mm 1.2mm 0; }
+  .in-step-top { display: flex; align-items: baseline; gap: 2.4mm; }
+  .in-code { flex-shrink: 0; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent); min-width: 17mm; }
+  .in-step-t { flex: 1; font-size: calc(9.6pt * var(--ins)); font-weight: 700; color: #111827; line-height: 1.25; }
+  .in-pg { flex-shrink: 0; font-size: 8pt; font-weight: 700; color: #4b5563; }
+  .in-enq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(8.6pt * var(--ins)); line-height: 1.32; color: #4b5563; margin-top: 0.6mm; }
+  .in-route-grid { margin-bottom: 1.5mm; font-size: calc(8.6pt * var(--ins)); }
   .bk-about { font-size: 9.6pt; line-height: 1.5; color: #1f2937; margin-bottom: 4mm; }
   .bk-about b { color: var(--accent); }
   .bk-contents { columns: 2; column-gap: 7mm; margin-bottom: 4mm; }
@@ -1235,7 +1285,7 @@ async function buildCompanion(unitId, variant = { kind: 'main' }, options = {}) 
       const n = mbStart + gi;
       pages.push(renderMarkingBankPage(meta, g, n, sideOf(n), questionPages));
     });
-    pages.push(renderBackCover(meta, { sets, questionPages }, plan.total, !plan.inside));
+    pages.push(renderBackCover(meta, { sets, questionPages }, plan.total, true));
   }
 
   if (pages.length !== plan.total) throw new Error(`${unitId}: rendered ${pages.length} pages but plan expects ${plan.total}`);

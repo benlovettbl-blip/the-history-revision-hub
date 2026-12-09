@@ -31,8 +31,8 @@ Activate whenever generating, modifying or auditing a Master Knowledge Retrieval
 - **Zero giveaways:** no Key Term Vaults, no vocabulary banks or answer stems on question pages.
 
 ## 3. Page Architecture & Saddle-Stitch Planning
-- **GCSE / KS3:** Cover → (Inside front cover: 4-step routine, tiers, honesty code, progress ledger with page numbers, re-test list) → 1 lesson per A4 page → optional Brain-Dump free-recall pages → Answer Bank (2 lessons per page, always) → Back cover.
-- `planSecondary()` picks the smallest multiple of 4; when the inside cover is dropped the how-to + ledger move onto the outside back cover (Homework Passport position). Typical results: 12 lessons = 20p, 13 = 24p, 16 = 28p, 20 = 32p; KS3 5–6 lessons = 12p, 7 = 16p; HE packs 4 lessons = 8p, 6 lessons = 12p.
+- **GCSE / KS3:** Cover → (Optional Page 2 Inside Front Cover: Course Map & Revision Notes — syllabus/enquiry roadmap + tricky dates/terms lined workspace) → 1 lesson per A4 page → optional Brain-Dump free-recall pages → Answer Bank (2 lessons per page, always) → Outside Back Cover (Homework Passport on every booklet: 4-step routine, tiers, honesty code, progress ledger with page numbers & 3-question spot-check, compact re-test list on `<= 10`-lesson units, and spacing schedule).
+- `planSecondary()` picks the smallest multiple of 4 (`plan.inside` toggles whether Page 2 carries the Course Map & Revision Notes). Typical results: 12 lessons = 20p, 13 = 24p, 16 = 28p, 20 = 32p; KS3 5–6 lessons = 12p, 7 = 16p; HE packs 4 lessons = 8p, 6 lessons = 12p.
 - **KS2:** Cover → 2 enquiries per question page → filler memory map if needed → Answer Key (3 enquiries per page, for grown-ups) → back cover. 6 enquiries = 8p, 11 = 12p.
 - **Historic Environment packs** (`crime_punishment_whitechapel`, `edexcel_medicine_western_front`, `migrants_britain_notting_hill`, `warfare_british_society_london_ww2`): Key Topic 5 lessons only; main companion covers KT1–4. HE cover uses the first KT5 lesson banner + its caption.
 

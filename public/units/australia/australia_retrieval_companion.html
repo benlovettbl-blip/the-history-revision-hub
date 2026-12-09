@@ -12,7 +12,7 @@
   html, body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #111827; background: #d6d3cd; font-feature-settings: 'lnum' 1; font-variant-numeric: lining-nums; }
   :root { --accent: #833a0d; --accent-soft: #f3ebe7; --accent-mid: #c7a692; --gold: #b08d3c; --rule: #7b8190;
-    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; }
+    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; --ins: 1; }
   .toolbar { position: sticky; top: 0; z-index: 9; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 18px; background: #111827; color: #fff; font-size: 13px; font-weight: 600; }
   .toolbar a, .toolbar button { background: #833a0d; color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; padding: 6px 12px; font: inherit; text-decoration: none; cursor: pointer; margin-left: 6px; }
   .page { width: 210mm; height: 297mm; background: #fff; margin: 10mm auto; position: relative; overflow: hidden; display: flex; flex-direction: column;
@@ -119,11 +119,26 @@
   .lg-sig { width: 24mm; }
   .in-body { justify-content: flex-start; }
   .lg-pg { width: 12mm; text-align: center; color: #374151; font-weight: 600; }
-  .gaps { flex: 1 1 auto; min-height: 16mm; display: flex; flex-direction: column; margin-top: 4mm; }
+  .gaps { flex: 1 1 auto; min-height: 20mm; display: flex; flex-direction: column; margin-top: 3mm; }
+  .bk-gaps { margin-top: 0; min-height: 18mm; }
   .gaps-h { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 11pt; color: var(--accent); margin-bottom: 1.4mm; }
   .gaps-h span { font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 600; color: #4b5563; margin-left: 2mm; }
-  .gaps-area { flex: 1; min-height: 10mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
+  .gaps-area { flex: 1; min-height: 12mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
     background-image: linear-gradient(to bottom, transparent calc(100% - 0.9pt), #9aa0ab calc(100% - 0.9pt)); background-size: 100% 8.6mm; background-repeat: repeat-y; background-position: 0 1mm; }
+  .in-hero { flex-shrink: 0; margin-bottom: 2.5mm; }
+  .in-title { font-family: 'Playfair Display', serif; font-weight: 800; font-size: calc(18pt * var(--ins)); line-height: 1.12; color: #0b0f19; margin-bottom: 1.2mm; text-wrap: balance; }
+  .in-bigq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(10.6pt * var(--ins)); line-height: 1.36; color: #374151; border-left: 1.2mm solid var(--gold); padding-left: 3.6mm; margin-bottom: 2.4mm; }
+  .in-about { font-size: calc(9.2pt * var(--ins)); line-height: 1.46; color: #1f2937; margin-bottom: 2.4mm; }
+  .in-about b { color: var(--accent); }
+  .in-bridge { margin-bottom: 1.4mm; }
+  .in-route-list { display: flex; flex-direction: column; gap: 1.8mm; margin-bottom: 1.5mm; }
+  .in-step { border-left: 1mm solid var(--accent-mid); background: #f8fafc; padding: 1.6mm 3mm; border-radius: 0 1.2mm 1.2mm 0; }
+  .in-step-top { display: flex; align-items: baseline; gap: 2.4mm; }
+  .in-code { flex-shrink: 0; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent); min-width: 17mm; }
+  .in-step-t { flex: 1; font-size: calc(9.6pt * var(--ins)); font-weight: 700; color: #111827; line-height: 1.25; }
+  .in-pg { flex-shrink: 0; font-size: 8pt; font-weight: 700; color: #4b5563; }
+  .in-enq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(8.6pt * var(--ins)); line-height: 1.32; color: #4b5563; margin-top: 0.6mm; }
+  .in-route-grid { margin-bottom: 1.5mm; font-size: calc(8.6pt * var(--ins)); }
   .bk-about { font-size: 9.6pt; line-height: 1.5; color: #1f2937; margin-bottom: 4mm; }
   .bk-about b { color: var(--accent); }
   .bk-contents { columns: 2; column-gap: 7mm; margin-bottom: 4mm; }
@@ -266,19 +281,34 @@
 .page[data-fit="ks2a"][data-level="4"]{--mbfs:9.4pt;}
 .page[data-fit="ks2a"][data-level="5"]{--mbfs:9pt;}
 .page[data-fit="back"][data-level="0"]{--bks:1;}
-.page[data-fit="back"][data-level="1"]{--bks:0.94;}
-.page[data-fit="back"][data-level="2"]{--bks:0.88;}
-.page[data-fit="back"][data-level="3"]{--bks:0.83;}
+.page[data-fit="back"][data-level="1"]{--bks:1;}
+.page[data-fit="back"][data-level="1"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="2"]{--bks:0.94;}
+.page[data-fit="back"][data-level="2"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="3"]{--bks:0.88;}
+.page[data-fit="back"][data-level="3"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="4"]{--bks:0.83;}
-.page[data-fit="back"][data-level="4"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="4"] .ht-tiers{display:none}.page[data-fit="back"][data-level="4"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="5"]{--bks:0.8;}
+.page[data-fit="back"][data-level="4"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="5"]{--bks:0.83;}
+.page[data-fit="back"][data-level="5"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="5"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="5"] .ht-tiers{display:none}.page[data-fit="back"][data-level="5"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="6"]{--bks:0.8;}
+.page[data-fit="back"][data-level="6"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="6"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="6"] .ht-tiers{display:none}.page[data-fit="back"][data-level="6"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="6"] .bk-sched{display:none}
-.page[data-fit="back"][data-level="7"]{--bks:0.76;}
+.page[data-fit="back"][data-level="7"]{--bks:0.8;}
+.page[data-fit="back"][data-level="7"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="7"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="7"] .ht-tiers{display:none}.page[data-fit="back"][data-level="7"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="7"] .bk-sched{display:none}
+.page[data-fit="back"][data-level="8"]{--bks:0.76;}
+.page[data-fit="back"][data-level="8"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="8"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="8"] .ht-tiers{display:none}.page[data-fit="back"][data-level="8"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
+.page[data-fit="back"][data-level="8"] .bk-sched{display:none}
+.page[data-fit="inside"][data-level="0"]{--ins:1;}
+.page[data-fit="inside"][data-level="1"]{--ins:0.94;}
+.page[data-fit="inside"][data-level="2"]{--ins:0.88;}
+.page[data-fit="inside"][data-level="2"] .in-enq{display:none}
+.page[data-fit="inside"][data-level="3"]{--ins:0.84;}
+.page[data-fit="inside"][data-level="3"] .in-enq{display:none}
 
   </style>
 </head>
@@ -327,40 +357,23 @@
     </footer>
   </section>
 
-  <section class="page inside verso" data-kind="inside" data-fit="back" data-level="0">
-    <div class="pg-head"><div class="rh"><span>How to use this companion</span><span class="rh-long">The History of Australia: First Nations, Colonisation &amp; Resistance</span></div></div>
+  <section class="page inside verso" data-kind="inside" data-fit="inside" data-level="0">
+    <div class="pg-head"><div class="rh"><span>Course map &amp; revision notes</span><span class="rh-long">The History of Australia: First Nations, Colonisation &amp; Resistance</span></div></div>
     <div class="pg-body in-body">
-      <h2 class="sec-h">Retrieval practice: the four-step routine</h2>
-      
-    <div class="ht">
-      <div class="ht-steps">
-        <div class="ht-step"><span class="ht-n">1</span><div><b>Learn the lesson</b><p>Read the lesson or scan its QR code for the audio read-aloud.</p></div></div><div class="ht-step"><span class="ht-n">2</span><div><b>Retrieve, don’t look</b><p>Close every book. Answer in blue or black pen from memory only. Leave gaps blank.</p></div></div><div class="ht-step"><span class="ht-n">3</span><div><b>Mark in green</b><p>Use the Answer Bank. Tick, correct and fill every gap in green pen.</p></div></div><div class="ht-step"><span class="ht-n">4</span><div><b>Re-test &amp; space it</b><p>Re-try missed questions after 2 days, then 7 days. Log both scores in the ledger.</p></div></div>
+      <div class="in-hero">
+        <h2 class="in-title">The History of Australia: First Nations, Colonisation &amp; Resistance</h2>
+        <p class="in-bigq">Invasion, Settlement, or Survival? How did British colonisation transform Australia?</p>
+        <p class="in-about">This companion turns <b>5 enquiries</b> into <b>58 retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole enquiry, then throws back to earlier enquiries so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p>
+        
       </div>
-      <div class="ht-tiers">
-        <div class="ht-tier"><span><span class="pip pip-0" aria-label="1 tier">▸</span></span><div><b>Core recall</b><p>Names, dates, terms and events. One crisp line.</p></div></div>
-        <div class="ht-tier"><span><span class="pip pip-1" aria-label="2 tier">▸▸</span></span><div><b>Cause &amp; consequence</b><p>Explain how or why something happened. Two lines.</p></div></div>
-        <div class="ht-tier"><span><span class="pip pip-2" aria-label="3 tier">▸▸▸</span></span><div><b>Big-picture link</b><p>Connect ideas across the lesson: causes, links and significance. Full sentences.</p></div></div>
-        <div class="ht-tier"><span class="pip pip-tb">↺</span><div><b>Spaced throwback</b><p>Two questions from earlier lessons on every page from Lesson 2. Forgetting a little, then remembering, is what makes it stick.</p></div></div>
+      <div>
+        <h2 class="sec-h">Enquiry roadmap</h2>
+        <div class="in-route-list"><div class="in-step"><div class="in-step-top"><span class="in-code">Enquiry 1</span><span class="in-step-t">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</span><span class="in-pg">p.3</span></div><div class="in-enq">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div></div><div class="in-step"><div class="in-step-top"><span class="in-code">Enquiry 2</span><span class="in-step-t">The First Fleet &amp; The Convict Penal Colony (1783–1792)</span><span class="in-pg">p.4</span></div><div class="in-enq">Whose story do we tell about the founding of the first British penal colony in Australia?</div></div><div class="in-step"><div class="in-step-top"><span class="in-code">Enquiry 3</span><span class="in-step-t">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</span><span class="in-pg">p.5</span></div><div class="in-enq">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div></div><div class="in-step"><div class="in-step-top"><span class="in-code">Enquiry 4</span><span class="in-step-t">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</span><span class="in-pg">p.6</span></div><div class="in-enq">How did pastoral expansion and frontier conflict transform colonial Australia?</div></div><div class="in-step"><div class="in-step-top"><span class="in-code">Enquiry 5</span><span class="in-step-t">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</span><span class="in-pg">p.7</span></div><div class="in-enq">How did the 1851 Gold Rush and the Eureka Stockade transform Australian society and democracy?</div></div></div>
       </div>
-    </div>
-      <div class="hon">
-    <div class="hon-h">The honesty code</div>
-    <div class="hon-grid">
-      <div><span class="pen pen-k"></span><b>Blue / black pen</b> = what you remembered</div>
-      <div><span class="pen pen-g"></span><b>Green pen</b> = what you checked or fixed</div>
-    </div>
-    <p>A filled page alone earns nothing. Your teacher runs a quick <b>3-question cold spot-check</b> in class. Honest gaps fixed in green beat a perfect copied page every time.</p>
-  </div>
-      <h2 class="sec-h">Progress ledger</h2>
-      
-    <table class="ledger">
-      <thead><tr><th>Enquiry</th><th class="lg-title">Title</th><th>Page</th><th>1st try</th><th>Re-test</th><th>Parent / carer</th><th>Spot-check</th></tr></thead>
-      <tbody><tr><td class="lg-code">Enquiry 1</td><td class="lg-title">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</td><td class="lg-pg">p.3</td><td class="lg-box">/ 10</td><td class="lg-box">/ 10</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 2</td><td class="lg-title">The First Fleet &amp; The Convict Penal Colony (1783–1792)</td><td class="lg-pg">p.4</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 3</td><td class="lg-title">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</td><td class="lg-pg">p.5</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 4</td><td class="lg-title">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</td><td class="lg-pg">p.6</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 5</td><td class="lg-title">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</td><td class="lg-pg">p.7</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr></tbody>
-    </table>
-      <div class="gaps"><div class="gaps-h">My re-test list <span>Questions I keep forgetting (write the page and number)</span></div><div class="gaps-area"></div></div>
+      <div class="gaps"><div class="gaps-h">My tricky dates, terms &amp; revision notes <span>Jot down stubborn spellings, dates or links you want to revisit</span></div><div class="gaps-area"></div></div>
       
     </div>
-    <footer class="pg-foot"><span class="pf-l">Inside front cover</span><span class="pf-n">2</span><span class="pf-r">The History Revision Hub</span></footer>
+    <footer class="pg-foot"><span class="pf-l">Course map &amp; revision notes</span><span class="pf-n">2</span><span class="pf-r">The History Revision Hub</span></footer>
   </section>
 
   <section class="page lesson recto" data-kind="lesson" data-fit="lesson" data-level="0">
@@ -535,10 +548,32 @@
 
   <section class="page back verso" data-kind="back" data-fit="back" data-level="0">
     <div class="pg-body bk-body">
-      <div><div class="bk-title">The History of Australia: First Nations, Colonisation &amp; Resistance</div><div class="bk-quote">Invasion, Settlement, or Survival? How did British colonisation transform Australia?</div><p class="bk-about">This companion turns <b>5 enquiries</b> into <b>58 retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole enquiry, then throws back to earlier enquiries so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p></div><div><h2 class="sec-h">What’s inside</h2><div class="bk-contents"><div class="bk-ct"><b>Enquiry 1</b><span>Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</span><i>p.3</i></div><div class="bk-ct"><b>Enquiry 2</b><span>The First Fleet &amp; The Convict Penal Colony (1783–1792)</span><i>p.4</i></div><div class="bk-ct"><b>Enquiry 3</b><span>Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</span><i>p.5</i></div><div class="bk-ct"><b>Enquiry 4</b><span>The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</span><i>p.6</i></div><div class="bk-ct"><b>Enquiry 5</b><span>The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</span><i>p.7</i></div></div></div><div class="bk-sched">
+      <div><h2 class="sec-h">How to use this companion</h2>
+    <div class="ht ht-compact">
+      <div class="ht-steps">
+        <div class="ht-step"><span class="ht-n">1</span><div><b>Learn the lesson</b><p>Read the lesson or scan its QR code for the audio read-aloud.</p></div></div><div class="ht-step"><span class="ht-n">2</span><div><b>Retrieve, don’t look</b><p>Close every book. Answer in blue or black pen from memory only. Leave gaps blank.</p></div></div><div class="ht-step"><span class="ht-n">3</span><div><b>Mark in green</b><p>Use the Answer Bank. Tick, correct and fill every gap in green pen.</p></div></div><div class="ht-step"><span class="ht-n">4</span><div><b>Re-test &amp; space it</b><p>Re-try missed questions after 2 days, then 7 days. Log both scores in the ledger.</p></div></div>
+      </div>
+      <div class="ht-tiers">
+        <div class="ht-tier"><span><span class="pip pip-0" aria-label="1 tier">▸</span></span><div><b>Core recall</b><p>Names, dates, terms and events. One crisp line.</p></div></div>
+        <div class="ht-tier"><span><span class="pip pip-1" aria-label="2 tier">▸▸</span></span><div><b>Cause &amp; consequence</b><p>Explain how or why something happened. Two lines.</p></div></div>
+        <div class="ht-tier"><span><span class="pip pip-2" aria-label="3 tier">▸▸▸</span></span><div><b>Big-picture link</b><p>Connect ideas across the lesson: causes, links and significance. Full sentences.</p></div></div>
+        <div class="ht-tier"><span class="pip pip-tb">↺</span><div><b>Spaced throwback</b><p>Two questions from earlier lessons on every page from Lesson 2. Forgetting a little, then remembering, is what makes it stick.</p></div></div>
+      </div>
+    </div><div class="hon">
+    <div class="hon-h">The honesty code</div>
+    <div class="hon-grid">
+      <div><span class="pen pen-k"></span><b>Blue / black pen</b> = what you remembered</div>
+      <div><span class="pen pen-g"></span><b>Green pen</b> = what you checked or fixed</div>
+    </div>
+    <p>A filled page alone earns nothing. Your teacher runs a quick <b>3-question cold spot-check</b> in class. Honest gaps fixed in green beat a perfect copied page every time.</p>
+  </div></div><div><h2 class="sec-h">Progress ledger</h2>
+    <table class="ledger ledger-compact">
+      <thead><tr><th>Enquiry</th><th class="lg-title">Title</th><th>Page</th><th>1st try</th><th>Re-test</th><th>Parent / carer</th><th>Spot-check</th></tr></thead>
+      <tbody><tr><td class="lg-code">Enquiry 1</td><td class="lg-title">Claiming Australia: Captain Cook, Tupaia &amp; The Myth of Terra Nullius (1768–1770)</td><td class="lg-pg">p.3</td><td class="lg-box">/ 10</td><td class="lg-box">/ 10</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 2</td><td class="lg-title">The First Fleet &amp; The Convict Penal Colony (1783–1792)</td><td class="lg-pg">p.4</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 3</td><td class="lg-title">Frontier Warfare: Smallpox, Bennelong &amp; Pemulwuy’s Resistance (1788–1802)</td><td class="lg-pg">p.5</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 4</td><td class="lg-title">The Frontier Wars, Pastoral Expansion &amp; The Black War (1803–1840)</td><td class="lg-pg">p.6</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">Enquiry 5</td><td class="lg-title">The Gold Rush, Eureka Stockade &amp; The Legacy of Colonisation (1851–Present)</td><td class="lg-pg">p.7</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr></tbody>
+    </table></div><div class="gaps bk-gaps"><div class="gaps-h">My re-test list <span>Questions, dates or spellings I keep forgetting</span></div><div class="gaps-area"></div></div><div class="bk-sched">
       <div class="bk-sched-h">Make it stick: the spacing schedule</div>
       <div class="bk-days">
-        <div class="bk-day"><b>Day 1</b><span>Retrieve &amp; mark</span></div><div class="bk-day"><b>Day 3</b><span>Re-test the gaps</span></div><div class="bk-day"><b>Day 7</b><span>Full re-test</span></div><div class="bk-day"><b>Day 21</b><span>Brain dump</span></div><div class="bk-day"><b>Before exams</b><span>Mixed throwbacks</span></div>
+        <div class="bk-day"><b>Day 1</b><span>Retrieve &amp; mark</span></div><div class="bk-day"><b>Day 3</b><span>Re-test the gaps</span></div><div class="bk-day"><b>Day 7</b><span>Full re-test</span></div><div class="bk-day"><b>Day 21</b><span>Brain dump</span></div><div class="bk-day"><b>End of unit</b><span>Mixed throwbacks</span></div>
       </div>
     </div>
     </div>

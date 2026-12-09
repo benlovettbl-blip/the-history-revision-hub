@@ -12,7 +12,7 @@
   html, body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; color: #111827; background: #d6d3cd; font-feature-settings: 'lnum' 1; font-variant-numeric: lining-nums; }
   :root { --accent: #0c4a6e; --accent-soft: #e7edf1; --accent-mid: #92aebe; --gold: #b08d3c; --rule: #7b8190;
-    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; }
+    --qfs: 10pt; --pitch: 8.4mm; --mbfs: 9pt; --bks: 1; --ins: 1; }
   .toolbar { position: sticky; top: 0; z-index: 9; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 18px; background: #111827; color: #fff; font-size: 13px; font-weight: 600; }
   .toolbar a, .toolbar button { background: #0c4a6e; color: #fff; border: 1px solid rgba(255,255,255,0.35); border-radius: 6px; padding: 6px 12px; font: inherit; text-decoration: none; cursor: pointer; margin-left: 6px; }
   .page { width: 210mm; height: 297mm; background: #fff; margin: 10mm auto; position: relative; overflow: hidden; display: flex; flex-direction: column;
@@ -119,11 +119,26 @@
   .lg-sig { width: 24mm; }
   .in-body { justify-content: flex-start; }
   .lg-pg { width: 12mm; text-align: center; color: #374151; font-weight: 600; }
-  .gaps { flex: 1 1 auto; min-height: 16mm; display: flex; flex-direction: column; margin-top: 4mm; }
+  .gaps { flex: 1 1 auto; min-height: 20mm; display: flex; flex-direction: column; margin-top: 3mm; }
+  .bk-gaps { margin-top: 0; min-height: 18mm; }
   .gaps-h { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 11pt; color: var(--accent); margin-bottom: 1.4mm; }
   .gaps-h span { font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 600; color: #4b5563; margin-left: 2mm; }
-  .gaps-area { flex: 1; min-height: 10mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
+  .gaps-area { flex: 1; min-height: 12mm; border: 0.8pt solid #d1d5db; border-radius: 1.4mm;
     background-image: linear-gradient(to bottom, transparent calc(100% - 0.9pt), #9aa0ab calc(100% - 0.9pt)); background-size: 100% 8.6mm; background-repeat: repeat-y; background-position: 0 1mm; }
+  .in-hero { flex-shrink: 0; margin-bottom: 2.5mm; }
+  .in-title { font-family: 'Playfair Display', serif; font-weight: 800; font-size: calc(18pt * var(--ins)); line-height: 1.12; color: #0b0f19; margin-bottom: 1.2mm; text-wrap: balance; }
+  .in-bigq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(10.6pt * var(--ins)); line-height: 1.36; color: #374151; border-left: 1.2mm solid var(--gold); padding-left: 3.6mm; margin-bottom: 2.4mm; }
+  .in-about { font-size: calc(9.2pt * var(--ins)); line-height: 1.46; color: #1f2937; margin-bottom: 2.4mm; }
+  .in-about b { color: var(--accent); }
+  .in-bridge { margin-bottom: 1.4mm; }
+  .in-route-list { display: flex; flex-direction: column; gap: 1.8mm; margin-bottom: 1.5mm; }
+  .in-step { border-left: 1mm solid var(--accent-mid); background: #f8fafc; padding: 1.6mm 3mm; border-radius: 0 1.2mm 1.2mm 0; }
+  .in-step-top { display: flex; align-items: baseline; gap: 2.4mm; }
+  .in-code { flex-shrink: 0; font-size: 7.8pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent); min-width: 17mm; }
+  .in-step-t { flex: 1; font-size: calc(9.6pt * var(--ins)); font-weight: 700; color: #111827; line-height: 1.25; }
+  .in-pg { flex-shrink: 0; font-size: 8pt; font-weight: 700; color: #4b5563; }
+  .in-enq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: calc(8.6pt * var(--ins)); line-height: 1.32; color: #4b5563; margin-top: 0.6mm; }
+  .in-route-grid { margin-bottom: 1.5mm; font-size: calc(8.6pt * var(--ins)); }
   .bk-about { font-size: 9.6pt; line-height: 1.5; color: #1f2937; margin-bottom: 4mm; }
   .bk-about b { color: var(--accent); }
   .bk-contents { columns: 2; column-gap: 7mm; margin-bottom: 4mm; }
@@ -266,19 +281,34 @@
 .page[data-fit="ks2a"][data-level="4"]{--mbfs:9.4pt;}
 .page[data-fit="ks2a"][data-level="5"]{--mbfs:9pt;}
 .page[data-fit="back"][data-level="0"]{--bks:1;}
-.page[data-fit="back"][data-level="1"]{--bks:0.94;}
-.page[data-fit="back"][data-level="2"]{--bks:0.88;}
-.page[data-fit="back"][data-level="3"]{--bks:0.83;}
+.page[data-fit="back"][data-level="1"]{--bks:1;}
+.page[data-fit="back"][data-level="1"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="2"]{--bks:0.94;}
+.page[data-fit="back"][data-level="2"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="3"]{--bks:0.88;}
+.page[data-fit="back"][data-level="3"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="4"]{--bks:0.83;}
-.page[data-fit="back"][data-level="4"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="4"] .ht-tiers{display:none}.page[data-fit="back"][data-level="4"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="5"]{--bks:0.8;}
+.page[data-fit="back"][data-level="4"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="5"]{--bks:0.83;}
+.page[data-fit="back"][data-level="5"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="5"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="5"] .ht-tiers{display:none}.page[data-fit="back"][data-level="5"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="6"]{--bks:0.8;}
+.page[data-fit="back"][data-level="6"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="6"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="6"] .ht-tiers{display:none}.page[data-fit="back"][data-level="6"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
-.page[data-fit="back"][data-level="6"] .bk-sched{display:none}
-.page[data-fit="back"][data-level="7"]{--bks:0.76;}
+.page[data-fit="back"][data-level="7"]{--bks:0.8;}
+.page[data-fit="back"][data-level="7"] .bk-gaps{display:none}
 .page[data-fit="back"][data-level="7"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="7"] .ht-tiers{display:none}.page[data-fit="back"][data-level="7"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
 .page[data-fit="back"][data-level="7"] .bk-sched{display:none}
+.page[data-fit="back"][data-level="8"]{--bks:0.76;}
+.page[data-fit="back"][data-level="8"] .bk-gaps{display:none}
+.page[data-fit="back"][data-level="8"] .ht{grid-template-columns:1fr 1fr;}.page[data-fit="back"][data-level="8"] .ht-tiers{display:none}.page[data-fit="back"][data-level="8"] .ht-steps{display:grid;grid-template-columns:1fr 1fr;grid-column:1 / -1}
+.page[data-fit="back"][data-level="8"] .bk-sched{display:none}
+.page[data-fit="inside"][data-level="0"]{--ins:1;}
+.page[data-fit="inside"][data-level="1"]{--ins:0.94;}
+.page[data-fit="inside"][data-level="2"]{--ins:0.88;}
+.page[data-fit="inside"][data-level="2"] .in-enq{display:none}
+.page[data-fit="inside"][data-level="3"]{--ins:0.84;}
+.page[data-fit="inside"][data-level="3"] .in-enq{display:none}
 
   </style>
 </head>
@@ -327,40 +357,23 @@
     </footer>
   </section>
 
-  <section class="page inside verso" data-kind="inside" data-fit="back" data-level="0">
-    <div class="pg-head"><div class="rh"><span>How to use this companion</span><span class="rh-long">Conflict in the Middle East, 1945–1995</span></div></div>
+  <section class="page inside verso" data-kind="inside" data-fit="inside" data-level="0">
+    <div class="pg-head"><div class="rh"><span>Course map &amp; revision notes</span><span class="rh-long">Conflict in the Middle East, 1945–1995</span></div></div>
     <div class="pg-body in-body">
-      <h2 class="sec-h">Retrieval practice: the four-step routine</h2>
-      
-    <div class="ht">
-      <div class="ht-steps">
-        <div class="ht-step"><span class="ht-n">1</span><div><b>Learn the lesson</b><p>Read the lesson or scan its QR code for the audio read-aloud.</p></div></div><div class="ht-step"><span class="ht-n">2</span><div><b>Retrieve, don’t look</b><p>Close every book. Answer in blue or black pen from memory only. Leave gaps blank.</p></div></div><div class="ht-step"><span class="ht-n">3</span><div><b>Mark in green</b><p>Use the Answer Bank. Tick, correct and fill every gap in green pen.</p></div></div><div class="ht-step"><span class="ht-n">4</span><div><b>Re-test &amp; space it</b><p>Re-try missed questions after 2 days, then 7 days. Log both scores in the ledger.</p></div></div>
+      <div class="in-hero">
+        <h2 class="in-title">Conflict in the Middle East, 1945–1995</h2>
+        <p class="in-bigq">Why has peace proved so difficult to achieve in the Middle East?</p>
+        <p class="in-about">This companion turns <b>13 lessons</b> into <b>154 retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole lesson, then throws back to earlier lessons so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p>
+        <div class="bk-bridge in-bridge"><b>From recall to exam answers.</b> Secure facts free your working memory for argument. When your scores are strong, take the same knowledge into your <b>Mastery Exam Pack</b> and timed practice questions.</div>
       </div>
-      <div class="ht-tiers">
-        <div class="ht-tier"><span><span class="pip pip-0" aria-label="1 tier">▸</span></span><div><b>Core recall</b><p>Names, dates, terms and events. One crisp line.</p></div></div>
-        <div class="ht-tier"><span><span class="pip pip-1" aria-label="2 tier">▸▸</span></span><div><b>Cause &amp; consequence</b><p>Explain how or why something happened. Two lines.</p></div></div>
-        <div class="ht-tier"><span><span class="pip pip-2" aria-label="3 tier">▸▸▸</span></span><div><b>Schema link</b><p>Connect ideas across the lesson: causes, links and significance. Full sentences.</p></div></div>
-        <div class="ht-tier"><span class="pip pip-tb">↺</span><div><b>Spaced throwback</b><p>Two questions from earlier lessons on every page from Lesson 2. Forgetting a little, then remembering, is what makes it stick.</p></div></div>
+      <div>
+        <h2 class="sec-h">Course roadmap</h2>
+        <div class="bk-contents in-route-grid"><div class="bk-ct"><b>KT 1.0</b><span>Imperial Promises &amp; The British Mandate, 1915–1939</span><i>p.3</i></div><div class="bk-ct"><b>KT 1.1</b><span>The End of the British Mandate, 1945–1947</span><i>p.4</i></div><div class="bk-ct"><b>KT 1.2</b><span>The Creation of Israel &amp; The 1948–49 War</span><i>p.5</i></div><div class="bk-ct"><b>KT 1.3</b><span>Nasser and the Suez Crisis, 1955–1957</span><i>p.6</i></div><div class="bk-ct"><b>KT 2.1</b><span>Rising Tensions: Water &amp; Border Raids, 1964–1967</span><i>p.7</i></div><div class="bk-ct"><b>KT 2.2</b><span>The Six-Day War, May–June 1967</span><i>p.8</i></div><div class="bk-ct"><b>KT 2.3</b><span>Occupied Territories &amp; UN Resolution 242</span><i>p.9</i></div><div class="bk-ct"><b>KT 2.4</b><span>The PLO, Black September &amp; Munich, 1968–1972</span><i>p.10</i></div><div class="bk-ct"><b>KT 2.5</b><span>The War of Attrition &amp; Yom Kippur War, 1969–1973</span><i>p.11</i></div><div class="bk-ct"><b>KT 3.1</b><span>Shuttle Diplomacy to Camp David, 1974–1981</span><i>p.12</i></div><div class="bk-ct"><b>KT 3.2</b><span>The PLO in Lebanon &amp; The 1982 Invasion, 1974–1985</span><i>p.13</i></div><div class="bk-ct"><b>KT 3.3</b><span>The Occupied Territories, First Intifada &amp; 1988 UN Speech, 1987–1993</span><i>p.14</i></div><div class="bk-ct"><b>KT 3.4</b><span>Superpower Shifts, the Oslo Accords &amp; Oslo II, 1989–1995</span><i>p.15</i></div></div>
       </div>
-    </div>
-      <div class="hon">
-    <div class="hon-h">The honesty code</div>
-    <div class="hon-grid">
-      <div><span class="pen pen-k"></span><b>Blue / black pen</b> = what you remembered</div>
-      <div><span class="pen pen-g"></span><b>Green pen</b> = what you checked or fixed</div>
-    </div>
-    <p>A filled page alone earns nothing. Your teacher runs a quick <b>3-question cold spot-check</b> in class. Honest gaps fixed in green beat a perfect copied page every time.</p>
-  </div>
-      <h2 class="sec-h">Progress ledger</h2>
-      
-    <table class="ledger">
-      <thead><tr><th>Lesson</th><th class="lg-title">Title</th><th>Page</th><th>1st try</th><th>Re-test</th><th>Parent / carer</th><th>Spot-check</th></tr></thead>
-      <tbody><tr><td class="lg-code">KT 1.0</td><td class="lg-title">Imperial Promises &amp; The British Mandate, 1915–1939</td><td class="lg-pg">p.3</td><td class="lg-box">/ 10</td><td class="lg-box">/ 10</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.1</td><td class="lg-title">The End of the British Mandate, 1945–1947</td><td class="lg-pg">p.4</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.2</td><td class="lg-title">The Creation of Israel &amp; The 1948–49 War</td><td class="lg-pg">p.5</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.3</td><td class="lg-title">Nasser and the Suez Crisis, 1955–1957</td><td class="lg-pg">p.6</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.1</td><td class="lg-title">Rising Tensions: Water &amp; Border Raids, 1964–1967</td><td class="lg-pg">p.7</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.2</td><td class="lg-title">The Six-Day War, May–June 1967</td><td class="lg-pg">p.8</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.3</td><td class="lg-title">Occupied Territories &amp; UN Resolution 242</td><td class="lg-pg">p.9</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.4</td><td class="lg-title">The PLO, Black September &amp; Munich, 1968–1972</td><td class="lg-pg">p.10</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.5</td><td class="lg-title">The War of Attrition &amp; Yom Kippur War, 1969–1973</td><td class="lg-pg">p.11</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.1</td><td class="lg-title">Shuttle Diplomacy to Camp David, 1974–1981</td><td class="lg-pg">p.12</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.2</td><td class="lg-title">The PLO in Lebanon &amp; The 1982 Invasion, 1974–1985</td><td class="lg-pg">p.13</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.3</td><td class="lg-title">The Occupied Territories, First Intifada &amp; 1988 UN Speech, 1987–1993</td><td class="lg-pg">p.14</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.4</td><td class="lg-title">Superpower Shifts, the Oslo Accords &amp; Oslo II, 1989–1995</td><td class="lg-pg">p.15</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr></tbody>
-    </table>
-      <div class="gaps"><div class="gaps-h">My re-test list <span>Questions I keep forgetting (write the page and number)</span></div><div class="gaps-area"></div></div>
+      <div class="gaps"><div class="gaps-h">My tricky dates, terms &amp; revision notes <span>Jot down stubborn spellings, dates or links you want to revisit</span></div><div class="gaps-area"></div></div>
       <p class="fine">Independent resource authored by The History Revision Hub. Not produced or endorsed by Pearson Edexcel.</p>
     </div>
-    <footer class="pg-foot"><span class="pf-l">Inside front cover</span><span class="pf-n">2</span><span class="pf-r">The History Revision Hub</span></footer>
+    <footer class="pg-foot"><span class="pf-l">Course map &amp; revision notes</span><span class="pf-n">2</span><span class="pf-r">The History Revision Hub</span></footer>
   </section>
 
   <section class="page lesson recto" data-kind="lesson" data-fit="lesson" data-level="0">
@@ -785,14 +798,36 @@
     <footer class="pg-foot"><span class="pf-l">Full answers · nothing cut short</span><span class="pf-n">23</span><span class="pf-r">The History Revision Hub</span></footer>
   </section>
 
-  <section class="page back verso" data-kind="back" data-fit="back" data-level="0">
+  <section class="page back verso" data-kind="back" data-fit="back" data-level="3">
     <div class="pg-body bk-body">
-      <div><div class="bk-title">Conflict in the Middle East, 1945–1995</div><div class="bk-quote">Why has peace proved so difficult to achieve in the Middle East?</div><p class="bk-about">This companion turns <b>13 lessons</b> into <b>154 retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole lesson, then throws back to earlier lessons so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p></div><div><h2 class="sec-h">What’s inside</h2><div class="bk-contents"><div class="bk-ct"><b>KT 1.0</b><span>Imperial Promises &amp; The British Mandate, 1915–1939</span><i>p.3</i></div><div class="bk-ct"><b>KT 1.1</b><span>The End of the British Mandate, 1945–1947</span><i>p.4</i></div><div class="bk-ct"><b>KT 1.2</b><span>The Creation of Israel &amp; The 1948–49 War</span><i>p.5</i></div><div class="bk-ct"><b>KT 1.3</b><span>Nasser and the Suez Crisis, 1955–1957</span><i>p.6</i></div><div class="bk-ct"><b>KT 2.1</b><span>Rising Tensions: Water &amp; Border Raids, 1964–1967</span><i>p.7</i></div><div class="bk-ct"><b>KT 2.2</b><span>The Six-Day War, May–June 1967</span><i>p.8</i></div><div class="bk-ct"><b>KT 2.3</b><span>Occupied Territories &amp; UN Resolution 242</span><i>p.9</i></div><div class="bk-ct"><b>KT 2.4</b><span>The PLO, Black September &amp; Munich, 1968–1972</span><i>p.10</i></div><div class="bk-ct"><b>KT 2.5</b><span>The War of Attrition &amp; Yom Kippur War, 1969–1973</span><i>p.11</i></div><div class="bk-ct"><b>KT 3.1</b><span>Shuttle Diplomacy to Camp David, 1974–1981</span><i>p.12</i></div><div class="bk-ct"><b>KT 3.2</b><span>The PLO in Lebanon &amp; The 1982 Invasion, 1974–1985</span><i>p.13</i></div><div class="bk-ct"><b>KT 3.3</b><span>The Occupied Territories, First Intifada &amp; 1988 UN Speech, 1987–1993</span><i>p.14</i></div><div class="bk-ct"><b>KT 3.4</b><span>Superpower Shifts, the Oslo Accords &amp; Oslo II, 1989–1995</span><i>p.15</i></div></div></div><div class="bk-sched">
+      <div><h2 class="sec-h">How to use this companion</h2>
+    <div class="ht ht-compact">
+      <div class="ht-steps">
+        <div class="ht-step"><span class="ht-n">1</span><div><b>Learn the lesson</b><p>Read the lesson or scan its QR code for the audio read-aloud.</p></div></div><div class="ht-step"><span class="ht-n">2</span><div><b>Retrieve, don’t look</b><p>Close every book. Answer in blue or black pen from memory only. Leave gaps blank.</p></div></div><div class="ht-step"><span class="ht-n">3</span><div><b>Mark in green</b><p>Use the Answer Bank. Tick, correct and fill every gap in green pen.</p></div></div><div class="ht-step"><span class="ht-n">4</span><div><b>Re-test &amp; space it</b><p>Re-try missed questions after 2 days, then 7 days. Log both scores in the ledger.</p></div></div>
+      </div>
+      <div class="ht-tiers">
+        <div class="ht-tier"><span><span class="pip pip-0" aria-label="1 tier">▸</span></span><div><b>Core recall</b><p>Names, dates, terms and events. One crisp line.</p></div></div>
+        <div class="ht-tier"><span><span class="pip pip-1" aria-label="2 tier">▸▸</span></span><div><b>Cause &amp; consequence</b><p>Explain how or why something happened. Two lines.</p></div></div>
+        <div class="ht-tier"><span><span class="pip pip-2" aria-label="3 tier">▸▸▸</span></span><div><b>Schema link</b><p>Connect ideas across the lesson: causes, links and significance. Full sentences.</p></div></div>
+        <div class="ht-tier"><span class="pip pip-tb">↺</span><div><b>Spaced throwback</b><p>Two questions from earlier lessons on every page from Lesson 2. Forgetting a little, then remembering, is what makes it stick.</p></div></div>
+      </div>
+    </div><div class="hon">
+    <div class="hon-h">The honesty code</div>
+    <div class="hon-grid">
+      <div><span class="pen pen-k"></span><b>Blue / black pen</b> = what you remembered</div>
+      <div><span class="pen pen-g"></span><b>Green pen</b> = what you checked or fixed</div>
+    </div>
+    <p>A filled page alone earns nothing. Your teacher runs a quick <b>3-question cold spot-check</b> in class. Honest gaps fixed in green beat a perfect copied page every time.</p>
+  </div></div><div><h2 class="sec-h">Progress ledger</h2>
+    <table class="ledger ledger-compact">
+      <thead><tr><th>Lesson</th><th class="lg-title">Title</th><th>Page</th><th>1st try</th><th>Re-test</th><th>Parent / carer</th><th>Spot-check</th></tr></thead>
+      <tbody><tr><td class="lg-code">KT 1.0</td><td class="lg-title">Imperial Promises &amp; The British Mandate, 1915–1939</td><td class="lg-pg">p.3</td><td class="lg-box">/ 10</td><td class="lg-box">/ 10</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.1</td><td class="lg-title">The End of the British Mandate, 1945–1947</td><td class="lg-pg">p.4</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.2</td><td class="lg-title">The Creation of Israel &amp; The 1948–49 War</td><td class="lg-pg">p.5</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 1.3</td><td class="lg-title">Nasser and the Suez Crisis, 1955–1957</td><td class="lg-pg">p.6</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.1</td><td class="lg-title">Rising Tensions: Water &amp; Border Raids, 1964–1967</td><td class="lg-pg">p.7</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.2</td><td class="lg-title">The Six-Day War, May–June 1967</td><td class="lg-pg">p.8</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.3</td><td class="lg-title">Occupied Territories &amp; UN Resolution 242</td><td class="lg-pg">p.9</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.4</td><td class="lg-title">The PLO, Black September &amp; Munich, 1968–1972</td><td class="lg-pg">p.10</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 2.5</td><td class="lg-title">The War of Attrition &amp; Yom Kippur War, 1969–1973</td><td class="lg-pg">p.11</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.1</td><td class="lg-title">Shuttle Diplomacy to Camp David, 1974–1981</td><td class="lg-pg">p.12</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.2</td><td class="lg-title">The PLO in Lebanon &amp; The 1982 Invasion, 1974–1985</td><td class="lg-pg">p.13</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.3</td><td class="lg-title">The Occupied Territories, First Intifada &amp; 1988 UN Speech, 1987–1993</td><td class="lg-pg">p.14</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr><tr><td class="lg-code">KT 3.4</td><td class="lg-title">Superpower Shifts, the Oslo Accords &amp; Oslo II, 1989–1995</td><td class="lg-pg">p.15</td><td class="lg-box">/ 12</td><td class="lg-box">/ 12</td><td class="lg-sig"></td><td class="lg-box">/ 3</td></tr></tbody>
+    </table></div><div class="bk-sched">
       <div class="bk-sched-h">Make it stick: the spacing schedule</div>
       <div class="bk-days">
         <div class="bk-day"><b>Day 1</b><span>Retrieve &amp; mark</span></div><div class="bk-day"><b>Day 3</b><span>Re-test the gaps</span></div><div class="bk-day"><b>Day 7</b><span>Full re-test</span></div><div class="bk-day"><b>Day 21</b><span>Brain dump</span></div><div class="bk-day"><b>Before exams</b><span>Mixed throwbacks</span></div>
       </div>
-    </div><div class="bk-bridge"><b>From recall to exam answers.</b> Secure facts free your working memory for argument. When your scores are strong, take the same knowledge into your <b>Mastery Exam Pack</b> and timed practice questions.</div>
+    </div>
     </div>
     <footer class="bk-foot">
       <div class="bk-qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 35 35" shape-rendering="crispEdges" preserveAspectRatio="xMidYMid meet"><rect x="-1" y="-1" width="35" height="35" fill="#fff"></rect><path fill="#000" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM10,0h1v1h-1zM11,0h1v1h-1zM12,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM22,0h1v1h-1zM23,0h1v1h-1zM26,0h1v1h-1zM27,0h1v1h-1zM28,0h1v1h-1zM29,0h1v1h-1zM30,0h1v1h-1zM31,0h1v1h-1zM32,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM10,1h1v1h-1zM12,1h1v1h-1zM14,1h1v1h-1zM16,1h1v1h-1zM21,1h1v1h-1zM22,1h1v1h-1zM23,1h1v1h-1zM24,1h1v1h-1zM26,1h1v1h-1zM32,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM9,2h1v1h-1zM10,2h1v1h-1zM11,2h1v1h-1zM13,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM18,2h1v1h-1zM19,2h1v1h-1zM22,2h1v1h-1zM23,2h1v1h-1zM24,2h1v1h-1zM26,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM32,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM9,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM12,3h1v1h-1zM17,3h1v1h-1zM19,3h1v1h-1zM22,3h1v1h-1zM23,3h1v1h-1zM24,3h1v1h-1zM26,3h1v1h-1zM28,3h1v1h-1zM29,3h1v1h-1zM30,3h1v1h-1zM32,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM10,4h1v1h-1zM11,4h1v1h-1zM13,4h1v1h-1zM16,4h1v1h-1zM19,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM28,4h1v1h-1zM29,4h1v1h-1zM30,4h1v1h-1zM32,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM22,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM32,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM29,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM16,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM24,7h1v1h-1zM0,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM9,8h1v1h-1zM10,8h1v1h-1zM14,8h1v1h-1zM15,8h1v1h-1zM16,8h1v1h-1zM17,8h1v1h-1zM18,8h1v1h-1zM21,8h1v1h-1zM23,8h1v1h-1zM26,8h1v1h-1zM29,8h1v1h-1zM31,8h1v1h-1zM32,8h1v1h-1zM3,9h1v1h-1zM4,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM9,9h1v1h-1zM10,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM16,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM23,9h1v1h-1zM26,9h1v1h-1zM27,9h1v1h-1zM29,9h1v1h-1zM30,9h1v1h-1zM31,9h1v1h-1zM32,9h1v1h-1zM1,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM7,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM11,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM16,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM21,10h1v1h-1zM23,10h1v1h-1zM25,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM32,10h1v1h-1zM0,11h1v1h-1zM1,11h1v1h-1zM2,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM12,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM24,11h1v1h-1zM27,11h1v1h-1zM29,11h1v1h-1zM32,11h1v1h-1zM0,12h1v1h-1zM1,12h1v1h-1zM2,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM10,12h1v1h-1zM11,12h1v1h-1zM12,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM17,12h1v1h-1zM20,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM28,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM32,12h1v1h-1zM2,13h1v1h-1zM3,13h1v1h-1zM4,13h1v1h-1zM5,13h1v1h-1zM7,13h1v1h-1zM8,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM24,13h1v1h-1zM30,13h1v1h-1zM31,13h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM22,14h1v1h-1zM24,14h1v1h-1zM26,14h1v1h-1zM27,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM0,15h1v1h-1zM1,15h1v1h-1zM4,15h1v1h-1zM7,15h1v1h-1zM8,15h1v1h-1zM11,15h1v1h-1zM13,15h1v1h-1zM16,15h1v1h-1zM18,15h1v1h-1zM20,15h1v1h-1zM21,15h1v1h-1zM22,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM5,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM10,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM18,16h1v1h-1zM21,16h1v1h-1zM22,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM0,17h1v1h-1zM2,17h1v1h-1zM5,17h1v1h-1zM7,17h1v1h-1zM10,17h1v1h-1zM12,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM20,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM25,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM31,17h1v1h-1zM32,17h1v1h-1zM0,18h1v1h-1zM1,18h1v1h-1zM3,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM20,18h1v1h-1zM22,18h1v1h-1zM25,18h1v1h-1zM26,18h1v1h-1zM27,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM0,19h1v1h-1zM1,19h1v1h-1zM2,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM8,19h1v1h-1zM9,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM20,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM31,19h1v1h-1zM0,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM18,20h1v1h-1zM20,20h1v1h-1zM21,20h1v1h-1zM24,20h1v1h-1zM27,20h1v1h-1zM29,20h1v1h-1zM30,20h1v1h-1zM31,20h1v1h-1zM32,20h1v1h-1zM0,21h1v1h-1zM1,21h1v1h-1zM3,21h1v1h-1zM9,21h1v1h-1zM10,21h1v1h-1zM13,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM26,21h1v1h-1zM29,21h1v1h-1zM30,21h1v1h-1zM32,21h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM11,22h1v1h-1zM13,22h1v1h-1zM16,22h1v1h-1zM17,22h1v1h-1zM21,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM27,22h1v1h-1zM29,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM32,22h1v1h-1zM1,23h1v1h-1zM2,23h1v1h-1zM3,23h1v1h-1zM4,23h1v1h-1zM5,23h1v1h-1zM7,23h1v1h-1zM10,23h1v1h-1zM12,23h1v1h-1zM19,23h1v1h-1zM22,23h1v1h-1zM23,23h1v1h-1zM25,23h1v1h-1zM27,23h1v1h-1zM28,23h1v1h-1zM29,23h1v1h-1zM32,23h1v1h-1zM0,24h1v1h-1zM2,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM11,24h1v1h-1zM12,24h1v1h-1zM14,24h1v1h-1zM15,24h1v1h-1zM17,24h1v1h-1zM19,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM32,24h1v1h-1zM8,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM15,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM24,25h1v1h-1zM28,25h1v1h-1zM29,25h1v1h-1zM0,26h1v1h-1zM1,26h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM16,26h1v1h-1zM17,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM26,26h1v1h-1zM28,26h1v1h-1zM0,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM11,27h1v1h-1zM14,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM31,27h1v1h-1zM0,28h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM6,28h1v1h-1zM10,28h1v1h-1zM13,28h1v1h-1zM18,28h1v1h-1zM20,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM25,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM32,28h1v1h-1zM0,29h1v1h-1zM2,29h1v1h-1zM3,29h1v1h-1zM4,29h1v1h-1zM6,29h1v1h-1zM8,29h1v1h-1zM11,29h1v1h-1zM12,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM20,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM27,29h1v1h-1zM30,29h1v1h-1zM32,29h1v1h-1zM0,30h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM9,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM14,30h1v1h-1zM15,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1zM0,31h1v1h-1zM6,31h1v1h-1zM9,31h1v1h-1zM15,31h1v1h-1zM16,31h1v1h-1zM17,31h1v1h-1zM18,31h1v1h-1zM19,31h1v1h-1zM22,31h1v1h-1zM24,31h1v1h-1zM25,31h1v1h-1zM26,31h1v1h-1zM27,31h1v1h-1zM28,31h1v1h-1zM32,31h1v1h-1zM0,32h1v1h-1zM1,32h1v1h-1zM2,32h1v1h-1zM3,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM10,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM14,32h1v1h-1zM15,32h1v1h-1zM16,32h1v1h-1zM17,32h1v1h-1zM18,32h1v1h-1zM20,32h1v1h-1zM21,32h1v1h-1zM23,32h1v1h-1zM28,32h1v1h-1zM30,32h1v1h-1z"></path></svg></div>
