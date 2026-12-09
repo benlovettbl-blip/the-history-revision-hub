@@ -163,6 +163,25 @@ function setSavedVleMode(mode) {
   } catch (_) {}
 }
 
+const rotationUnitLessonsCache = new Map();
+const rotationUnitLoading = new Set();
+
+function normalizeRevisionPool(rawPool) {
+  if (!Array.isArray(rawPool)) return [];
+  const seen = new Set();
+  const out = [];
+  for (const rawId of rawPool) {
+    const clean = String(rawId || '').trim();
+    if (!clean) continue;
+    const canon = resolveCanonicalUnitId(clean);
+    if (!canon || seen.has(canon)) continue;
+    seen.add(canon);
+    out.push(canon);
+    if (out.length >= 8) break;
+  }
+  return out;
+}
+
 export function loadClassRoster() {
   try {
     const raw = localStorage.getItem(CLASS_ROSTER_STORAGE_KEY);
@@ -172,10 +191,11 @@ export function loadClassRoster() {
         return parsed
           .map((item) =>
             typeof item === 'string'
-              ? { name: item.trim().slice(0, 24), unitId: '' }
+              ? { name: item.trim().slice(0, 24), unitId: '', revisionPool: [] }
               : {
                   name: String(item?.name || '').trim().slice(0, 24),
                   unitId: String(item?.unitId || '').trim(),
+                  revisionPool: normalizeRevisionPool(item?.revisionPool),
                 },
           )
           .filter((x) => x.name);
@@ -187,7 +207,7 @@ export function loadClassRoster() {
     if (Array.isArray(legacy) && legacy.length > 0) {
       return legacy
         .filter((x) => typeof x === 'string' && x.trim())
-        .map((name) => ({ name: name.trim().slice(0, 24), unitId: '' }));
+        .map((name) => ({ name: name.trim().slice(0, 24), unitId: '', revisionPool: [] }));
     }
   } catch (_) {}
   return [];
@@ -205,6 +225,7 @@ function saveClassRoster(roster, { skipCloud = false } = {}) {
     clean.push({
       name,
       unitId: typeof item === 'object' && item?.unitId ? resolveCanonicalUnitId(item.unitId) : '',
+      revisionPool: typeof item === 'object' ? normalizeRevisionPool(item?.revisionPool) : [],
     });
     if (clean.length >= 24) break;
   }
@@ -222,6 +243,47 @@ function getSavedClasses() {
   return loadClassRoster().map((c) => c.name);
 }
 
+function getClassRosterItem(clsName) {
+  const target = String(clsName || '').trim().toLowerCase();
+  if (!target) return null;
+  return loadClassRoster().find((c) => c.name.toLowerCase() === target) || null;
+}
+
+function addUnitToClassRevisionPool(clsName, unitId) {
+  const cleanName = String(clsName || '').trim().slice(0, 24);
+  const canonUnit = unitId ? resolveCanonicalUnitId(unitId) : '';
+  if (!cleanName || !canonUnit) return false;
+  const roster = loadClassRoster();
+  let item = roster.find((c) => c.name.toLowerCase() === cleanName.toLowerCase());
+  if (!item) {
+    item = { name: cleanName, unitId: '', revisionPool: [] };
+    roster.push(item);
+  }
+  const pool = normalizeRevisionPool(item.revisionPool);
+  if (!pool.includes(canonUnit)) {
+    if (pool.length >= 8) {
+      showShareToast('Maximum 8 prior units per class rotation.');
+      return false;
+    }
+    pool.push(canonUnit);
+  }
+  item.revisionPool = pool;
+  saveClassRoster(roster);
+  ensureRotationPoolUnitsLoaded(pool);
+  return true;
+}
+
+function removeUnitFromClassRevisionPool(clsName, unitId) {
+  const cleanName = String(clsName || '').trim().toLowerCase();
+  const canonUnit = unitId ? resolveCanonicalUnitId(unitId) : '';
+  if (!cleanName || !canonUnit) return;
+  const roster = loadClassRoster();
+  const item = roster.find((c) => c.name.toLowerCase() === cleanName);
+  if (!item) return;
+  item.revisionPool = normalizeRevisionPool(item.revisionPool).filter((u) => u !== canonUnit);
+  saveClassRoster(roster);
+}
+
 function saveClassLabel(className, unitId = '') {
   const parts = parseClassListString(className);
   if (parts.length === 0) return;
@@ -230,8 +292,13 @@ function saveClassLabel(className, unitId = '') {
     const idx = roster.findIndex((c) => c.name.toLowerCase() === clean.toLowerCase());
     if (idx >= 0) {
       if (unitId) roster[idx].unitId = resolveCanonicalUnitId(unitId);
+      roster[idx].revisionPool = normalizeRevisionPool(roster[idx].revisionPool);
     } else {
-      roster.push({ name: clean, unitId: unitId ? resolveCanonicalUnitId(unitId) : '' });
+      roster.push({
+        name: clean,
+        unitId: unitId ? resolveCanonicalUnitId(unitId) : '',
+        revisionPool: [],
+      });
     }
   });
   saveClassRoster(roster);
@@ -320,9 +387,13 @@ async function syncDiaryFromCloud({ silent = true } = {}) {
       if (!name) return;
       const key = name.toLowerCase();
       const prev = mergedClassMap.get(key);
+      const localPool = normalizeRevisionPool(prev?.revisionPool);
+      const remotePool = normalizeRevisionPool(c?.revisionPool);
+      const mergedPool = normalizeRevisionPool([...remotePool, ...localPool]);
       mergedClassMap.set(key, {
         name: prev?.name || name,
         unitId: c?.unitId || prev?.unitId || '',
+        revisionPool: mergedPool,
       });
     });
     const mergedClasses = Array.from(mergedClassMap.values());
@@ -360,6 +431,10 @@ async function syncDiaryFromCloud({ silent = true } = {}) {
     diaryCloudStatus = { state: 'local', message: 'Local browser only', updatedAt: Date.now() };
     return false;
   }
+}
+
+export async function syncTeacherHomeworkCloudOnLogin() {
+  return syncDiaryFromCloud({ silent: true });
 }
 
 async function pushDiaryToCloud() {
@@ -423,6 +498,229 @@ async function fetchUnitDataSafely(unitId) {
   } catch (_) {
     return null;
   }
+}
+
+function extractLessonsMetaFromUnitData(unitId, unitData) {
+  const canon = resolveCanonicalUnitId(unitId);
+  const rawLessons = Array.isArray(unitData?.lessons)
+    ? unitData.lessons
+    : Array.isArray(unitData?.subtopics)
+      ? unitData.subtopics
+      : [];
+  const meta = rawLessons.map((lesson, idx) => {
+    const rawTitle = stripHtmlTags(lesson?.title || `Lesson ${idx + 1}`);
+    const cleanTitle = rawTitle.replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim() || rawTitle;
+    const rawQuiz = lesson?.quiz || lesson?.quick_quiz || lesson?.quiz_questions || [];
+    const hasQuiz = Array.isArray(rawQuiz) && rawQuiz.length > 0;
+    const hasCloze = Boolean(lesson?.vocab_cloze_text && String(lesson.vocab_cloze_text).includes('['));
+    return {
+      index: idx,
+      id: lesson?.id || `lesson_${idx + 1}`,
+      title: cleanTitle,
+      fullTitle: rawTitle,
+      hasStory: true,
+      hasQuiz,
+      hasCloze,
+    };
+  });
+  rotationUnitLessonsCache.set(canon, meta);
+  return meta;
+}
+
+function getCachedRotationUnitLessons(unitId) {
+  const canon = resolveCanonicalUnitId(unitId);
+  if (rotationUnitLessonsCache.has(canon)) {
+    return rotationUnitLessonsCache.get(canon);
+  }
+  const existing = getUnitFromStateOrWindow(canon);
+  if (existing) {
+    return extractLessonsMetaFromUnitData(canon, existing);
+  }
+  return null;
+}
+
+async function ensureRotationPoolUnitsLoaded(unitIds) {
+  const pending = [];
+  for (const rawId of unitIds || []) {
+    const canon = resolveCanonicalUnitId(rawId);
+    if (!canon) continue;
+    if (getCachedRotationUnitLessons(canon)) continue;
+    if (rotationUnitLoading.has(canon)) continue;
+    rotationUnitLoading.add(canon);
+    pending.push(
+      fetchUnitDataSafely(canon)
+        .then((uData) => {
+          if (uData) extractLessonsMetaFromUnitData(canon, uData);
+        })
+        .catch(() => {})
+        .finally(() => {
+          rotationUnitLoading.delete(canon);
+        }),
+    );
+  }
+  if (pending.length > 0) {
+    await Promise.all(pending);
+    updateStudioDom();
+    updateDrawerDom();
+  }
+}
+
+function computeClassRotationPlan(className, { excludeBursts = [], skipOffset = 0 } = {}) {
+  const rosterItem = getClassRosterItem(className);
+  const pool = normalizeRevisionPool(rosterItem?.revisionPool);
+  if (!className || pool.length === 0) {
+    return { className: className || '', pool: [], loading: false, unitStats: [], queue: [] };
+  }
+
+  const entries = loadTeacherHomeworkDiary().filter((e) => entryMatchesClass(e, className));
+  const lessonHistory = new Map();
+  const unitLastAt = new Map();
+  const unitTotalBursts = new Map();
+
+  entries.forEach((entry) => {
+    const ts = new Date(entry.createdAt || 0).getTime() || 0;
+    const bursts = Array.isArray(entry.rotationBursts)
+      ? entry.rotationBursts
+      : Array.isArray(entry.stateSnapshot?.rotationBursts)
+        ? entry.stateSnapshot.rotationBursts
+        : [];
+    bursts.forEach((b) => {
+      if (!b || !b.unitId) return;
+      const canonU = resolveCanonicalUnitId(b.unitId);
+      const li = typeof b.lessonIndex === 'number' && b.lessonIndex >= 0 ? Math.floor(b.lessonIndex) : 0;
+      const key = `${canonU}:${li}`;
+      const prev = lessonHistory.get(key) || { count: 0, lastAt: 0 };
+      lessonHistory.set(key, {
+        count: prev.count + 1,
+        lastAt: Math.max(prev.lastAt, ts),
+      });
+      unitLastAt.set(canonU, Math.max(unitLastAt.get(canonU) || 0, ts));
+      unitTotalBursts.set(canonU, (unitTotalBursts.get(canonU) || 0) + 1);
+    });
+  });
+
+  let loading = false;
+  const missingUnits = [];
+  const unitStats = [];
+  const perUnitCandidates = [];
+
+  pool.forEach((canonU, poolIdx) => {
+    const lessons = getCachedRotationUnitLessons(canonU);
+    const unitTitle = getCanonicalUnitTitle(canonU, canonU);
+    if (!lessons) {
+      loading = true;
+      missingUnits.push(canonU);
+      unitStats.push({
+        unitId: canonU,
+        unitTitle,
+        total: 0,
+        revised: 0,
+        passNum: 1,
+        pct: 0,
+      });
+      return;
+    }
+    let revised = 0;
+    let minCount = lessons.length > 0 ? Infinity : 0;
+    const candidates = lessons.map((ls) => {
+      const rec = lessonHistory.get(`${canonU}:${ls.index}`) || { count: 0, lastAt: 0 };
+      if (rec.count > 0) revised++;
+      if (rec.count < minCount) minCount = rec.count;
+      return {
+        unitId: canonU,
+        unitTitle,
+        lessonIndex: ls.index,
+        title: ls.title,
+        fullTitle: ls.fullTitle,
+        hasStory: true,
+        hasQuiz: ls.hasQuiz,
+        hasCloze: ls.hasCloze,
+        count: rec.count,
+        lastAt: rec.lastAt,
+      };
+    });
+    const total = lessons.length;
+    const pct = total > 0 ? Math.round((revised / total) * 100) : 0;
+    unitStats.push({
+      unitId: canonU,
+      unitTitle,
+      total,
+      revised,
+      passNum: (Number.isFinite(minCount) ? minCount : 0) + 1,
+      pct,
+    });
+    candidates.sort((a, b) => a.count - b.count || a.lastAt - b.lastAt || a.lessonIndex - b.lessonIndex);
+    perUnitCandidates.push({
+      unitId: canonU,
+      poolIdx,
+      lastAt: unitLastAt.get(canonU) || 0,
+      totalBursts: unitTotalBursts.get(canonU) || 0,
+      candidates,
+    });
+  });
+
+  if (missingUnits.length > 0) {
+    ensureRotationPoolUnitsLoaded(missingUnits);
+  }
+
+  perUnitCandidates.sort(
+    (a, b) => a.lastAt - b.lastAt || a.totalBursts - b.totalBursts || a.poolIdx - b.poolIdx,
+  );
+
+  const interleaved = [];
+  const maxLen = perUnitCandidates.reduce((m, u) => Math.max(m, u.candidates.length), 0);
+  for (let round = 0; round < maxLen; round++) {
+    for (const u of perUnitCandidates) {
+      if (u.candidates[round]) {
+        interleaved.push(u.candidates[round]);
+      }
+    }
+  }
+
+  const excludedSet = new Set(
+    (excludeBursts || []).map((b) => `${resolveCanonicalUnitId(b.unitId)}:${b.lessonIndex}`),
+  );
+  const availableQueue = interleaved.filter(
+    (c) => !excludedSet.has(`${c.unitId}:${c.lessonIndex}`),
+  );
+
+  let rotatedQueue = availableQueue;
+  if (availableQueue.length > 1 && skipOffset > 0) {
+    const shift = skipOffset % availableQueue.length;
+    rotatedQueue = [...availableQueue.slice(shift), ...availableQueue.slice(0, shift)];
+  }
+
+  return {
+    className,
+    pool,
+    loading,
+    unitStats,
+    queue: rotatedQueue,
+  };
+}
+
+function createRotationBurstObject(candidate) {
+  return {
+    unitId: resolveCanonicalUnitId(candidate.unitId),
+    lessonIndex: typeof candidate.lessonIndex === 'number' ? candidate.lessonIndex : 0,
+    title: candidate.title || `Lesson ${(candidate.lessonIndex || 0) + 1}`,
+    story: true,
+    quiz: true,
+    cloze: candidate.hasCloze !== false,
+  };
+}
+
+function getPrimarySelectedClassForState(hwState) {
+  const selected = getSelectedClassesFromState(hwState);
+  if (selected.length === 0) return '';
+  for (const cls of selected) {
+    const item = getClassRosterItem(cls);
+    if (item && Array.isArray(item.revisionPool) && item.revisionPool.length > 0) {
+      return item.name;
+    }
+  }
+  const firstRoster = getClassRosterItem(selected[0]);
+  return firstRoster ? firstRoster.name : selected[0];
 }
 
 /**
@@ -1028,6 +1326,85 @@ export function buildHomeworkPackage(hwState) {
     });
   }
 
+  // Optional Per-Class Lesson-by-Lesson Spaced Revision Rotation Bursts
+  const rotationBursts = Array.isArray(hwState.rotationBursts) ? hwState.rotationBursts : [];
+  rotationBursts.forEach((burst) => {
+    if (!burst || !burst.unitId) return;
+    const canonBurstUnit = resolveCanonicalUnitId(burst.unitId);
+    const burstUnitData = getUnitFromStateOrWindow(canonBurstUnit);
+    const burstModel = extractLessonHomeworkModel(canonBurstUnit, burst.lessonIndex, burstUnitData);
+    const burstLinks = [];
+    const lessonDisplayTitle = burst.title || burstModel.lessonTitle;
+
+    if (burst.story !== false) {
+      burstLinks.push({
+        baseLabel: 'Watch/Listen: Quick Story (90s)',
+        shortLabel: 'Quick Story',
+        url: buildPublicShareUrl({
+          unitId: canonBurstUnit,
+          lessonIndex: burst.lessonIndex,
+          unitData: burstUnitData,
+          section: 'story',
+        }),
+      });
+    }
+    if (burst.quiz !== false) {
+      burstLinks.push({
+        baseLabel: 'Test Yourself: Lesson Quiz (aim for 80%+)',
+        shortLabel: 'Lesson Quiz',
+        url: buildPublicShareUrl({
+          unitId: canonBurstUnit,
+          lessonIndex: burst.lessonIndex,
+          unitData: burstUnitData,
+          section: 'consolidate',
+          tab: 'quiz',
+        }),
+      });
+    }
+    if (burst.cloze) {
+      burstLinks.push({
+        baseLabel: 'Lock In Key Terms: Gap Fill',
+        shortLabel: 'Gap Fill',
+        url: buildPublicShareUrl({
+          unitId: canonBurstUnit,
+          lessonIndex: burst.lessonIndex,
+          unitData: burstUnitData,
+          section: 'consolidate',
+          tab: 'cloze',
+        }),
+      });
+    }
+
+    if (burstLinks.length === 0) return;
+
+    const numberedLinks = burstLinks.map((lk, idx) => ({
+      ...lk,
+      label: `${idx + 1}. ${lk.baseLabel}`,
+    }));
+
+    const burstHeading = `${burstModel.unitTitle} (Lesson ${burst.lessonIndex + 1}: ${lessonDisplayTitle})`;
+    const plainLinks = numberedLinks.map((lk) => `   - ${lk.label}: ${lk.url}`).join('\n');
+    stepsPlain.push(
+      `${stepCounter}. Spaced Revision — ${burstHeading} (~5 mins):\n${plainLinks}`,
+    );
+
+    const htmlLinks = numberedLinks
+      .map((lk) => `<li><a href="${escHtml(lk.url)}">${escHtml(lk.label)}</a></li>`)
+      .join('');
+    stepsHtml.push(
+      `<li><strong>Spaced Revision — ${escHtml(burstHeading)}</strong> <em>(~5 mins)</em>:<ul>${htmlLinks}</ul></li>`,
+    );
+
+    numberedLinks.forEach((lk) => {
+      missionSteps.push({
+        l: `Revision (${burstModel.unitTitle} L${burst.lessonIndex + 1}): ${lk.shortLabel}`,
+        d: lessonDisplayTitle,
+        u: toRelativeAppUrl(lk.url),
+      });
+    });
+    stepCounter++;
+  });
+
   // Optional Whole-Unit or Cross-Unit Spaced Revision Blocks
   const spacedUnits = Array.isArray(hwState.spacedUnits) ? hwState.spacedUnits : [];
   const canonPrimaryUnit = resolveCanonicalUnitId(hwState.unitId);
@@ -1249,6 +1626,8 @@ function createInitialHomeworkState({
     includeProof: initialTab === 'revision',
     timeBudget: initialTab === 'revision' ? '30 mins' : '25 mins',
     customNote: '',
+    rotationBursts: [],
+    rotationSkipOffset: 0,
     spacedUnits: [],
     vleMode: getSavedVleMode(),
     customPlainOverride: null,
@@ -1263,13 +1642,8 @@ function injectHomeworkStudioStyles() {
   const style = document.createElement('style');
   style.id = 'hh-hw-studio-styles';
   style.textContent = `
-    body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn {
+    body:not(.hh-staff-verified) .hh-hw-trigger-btn {
       display: none !important;
-    }
-    @media (max-width: 932px) {
-      body:not(.staff-mode-active) .hh-hw-trigger-btn {
-        display: none !important;
-      }
     }
 
     /* Calm Slide-Over Drawer */
@@ -1669,6 +2043,11 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
       summaryParts.push('5m Lock-In');
     }
   }
+  if (Array.isArray(hwState.rotationBursts) && hwState.rotationBursts.length > 0) {
+    summaryParts.push(
+      `+${hwState.rotationBursts.length} Rotation Lesson${hwState.rotationBursts.length > 1 ? 's' : ''}`,
+    );
+  }
   if (Array.isArray(hwState.spacedUnits) && hwState.spacedUnits.length > 0) {
     summaryParts.push(`+${hwState.spacedUnits.length} Spaced Unit${hwState.spacedUnits.length > 1 ? 's' : ''}`);
   }
@@ -1688,8 +2067,21 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
     plainText: plainToCopy,
     htmlText: htmlToCopy,
     missionUrl: pkg.missionUrl,
+    rotationBursts: Array.isArray(hwState.rotationBursts)
+      ? hwState.rotationBursts.map((b) => ({
+          unitId: resolveCanonicalUnitId(b.unitId),
+          lessonIndex: typeof b.lessonIndex === 'number' ? b.lessonIndex : 0,
+          title: String(b.title || '').slice(0, 140),
+          story: b.story !== false,
+          quiz: b.quiz !== false,
+          cloze: Boolean(b.cloze),
+        }))
+      : [],
     stateSnapshot: JSON.parse(JSON.stringify(hwState)),
   });
+
+  updateStudioDom();
+  updateDrawerDom();
 
   copyDualToClipboard(htmlToCopy, plainToCopy, effectiveVle).then(() => {
     const label =
@@ -1715,8 +2107,201 @@ function closeLessonHomeworkDrawer() {
   }
 }
 
+function renderRotationPanelHtml({ hwState, surface = 'studio', availableUnits = [] } = {}) {
+  const isDrawer = surface === 'drawer';
+  const activeCls = getPrimarySelectedClassForState(hwState);
+  const attachList = Array.isArray(hwState?.rotationBursts) ? hwState.rotationBursts : [];
+  const selectId = isDrawer ? 'hh-rot-pool-select-drawer' : 'hh-rot-pool-select-studio';
+
+  if (!activeCls) {
+    return `
+      <div style="border:1.5px dashed #cbd5e1;border-radius:10px;padding:${isDrawer ? '10px 12px' : '12px 14px'};background:#f8fafc;">
+        <div style="font-size:0.8rem;font-weight:700;color:#334155;">
+          <i class="fa-solid fa-rotate" style="color:#059669;margin-right:6px;"></i>Spaced Revision Rotation
+        </div>
+        <div style="font-size:0.75rem;color:#64748b;margin-top:3px;">
+          Select a class above to see its methodical lesson-by-lesson revision queue.
+        </div>
+      </div>
+    `;
+  }
+
+  const plan = computeClassRotationPlan(activeCls, {
+    excludeBursts: attachList,
+    skipOffset: hwState?.rotationSkipOffset || 0,
+  });
+
+  const poolChoices = availableUnits.filter(
+    (u) => u.id !== resolveCanonicalUnitId(hwState?.unitId) && !plan.pool.includes(u.id),
+  );
+  const fallbackPoolChoices = availableUnits.filter((u) => !plan.pool.includes(u.id));
+  const selectChoices = poolChoices.length > 0 ? poolChoices : fallbackPoolChoices;
+
+  const attachedHtml =
+    attachList.length > 0
+      ? `
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:${isDrawer ? '8px' : '10px'};">
+          ${attachList
+            .map((burst, bIdx) => {
+              const canonU = resolveCanonicalUnitId(burst.unitId);
+              const uTitle = getCanonicalUnitTitle(canonU, canonU);
+              const cachedLessons = getCachedRotationUnitLessons(canonU) || [];
+              const lessonMeta = cachedLessons[burst.lessonIndex] || null;
+              const displayTitle = burst.title || lessonMeta?.title || `Lesson ${burst.lessonIndex + 1}`;
+              return `
+                <div style="border:1.5px solid #a7f3d0;background:#ecfdf5;border-radius:10px;padding:${isDrawer ? '9px 10px' : '10px 12px'};">
+                  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                    <div style="min-width:0;flex:1;">
+                      <div style="font-size:0.71rem;font-weight:800;color:#047857;text-transform:uppercase;letter-spacing:0.03em;">
+                        <i class="fa-solid fa-rotate" style="margin-right:4px;"></i>${escHtml(uTitle)} • Lesson ${burst.lessonIndex + 1}
+                      </div>
+                      ${
+                        !isDrawer && cachedLessons.length > 0
+                          ? `<select class="hh-studio-select" style="margin-top:4px;padding:4px 8px;font-size:0.78rem;background:#ffffff;" onchange="window.__hhRotationChangeLesson('${surface}', ${bIdx}, this.value)">
+                              ${cachedLessons
+                                .map(
+                                  (ls) =>
+                                    `<option value="${ls.index}" ${ls.index === burst.lessonIndex ? 'selected' : ''}>L${ls.index + 1}: ${escHtml(ls.title)}</option>`,
+                                )
+                                .join('')}
+                            </select>`
+                          : `<div style="font-size:0.82rem;font-weight:700;color:#0f172a;margin-top:2px;line-height:1.3;">${escHtml(displayTitle)}</div>`
+                      }
+                    </div>
+                    <button type="button" class="hh-hw-close-btn" style="padding:3px 7px;" title="Remove rotation lesson" onclick="window.__hhRotationRemoveBurst('${surface}', ${bIdx})">
+                      <i class="fa-solid fa-xmark"></i>
+                    </button>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;">
+                    ${[
+                      { key: 'story', label: 'Quick Story', active: burst.story !== false },
+                      { key: 'quiz', label: 'Lesson Quiz', active: burst.quiz !== false },
+                      { key: 'cloze', label: 'Gap Fill', active: Boolean(burst.cloze) },
+                    ]
+                      .map(
+                        (act) => `
+                          <button type="button" class="hh-hw-chip ${act.active ? 'is-active' : ''}" style="padding:3px 9px;font-size:0.72rem;" onclick="window.__hhRotationToggleActivity('${surface}', ${bIdx}, '${act.key}')">
+                            ${act.active ? '✓ ' : ''}${act.label}
+                          </button>
+                        `,
+                      )
+                      .join('')}
+                  </div>
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `
+      : '';
+
+  if (plan.pool.length === 0) {
+    return `
+      <div style="border:1.5px solid #cbd5e1;border-radius:10px;padding:${isDrawer ? '10px 12px' : '12px 14px'};background:#f8fafc;">
+        <div style="font-size:0.82rem;font-weight:800;color:#0f172a;">
+          <i class="fa-solid fa-rotate" style="color:#059669;margin-right:6px;"></i>Set ${escHtml(activeCls)}’s Prior Units to Rotate
+        </div>
+        <div style="font-size:0.74rem;color:#475569;margin-top:2px;margin-bottom:8px;">
+          Pick units ${escHtml(activeCls)} already studied so every homework can attach a 5-min Quick Story + Quiz + Gap Fill burst.
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <select id="${selectId}" class="hh-studio-select" style="flex:1;min-width:170px;padding:6px 9px;font-size:0.78rem;background:#ffffff;">
+            ${renderUnitOptionsHtml(selectChoices, selectChoices[0]?.id || '')}
+          </select>
+          <button type="button" class="hh-hw-primary-btn" style="padding:7px 12px;font-size:0.76rem;" onclick="window.__hhRotationAddPoolUnit('${surface}', '${escHtml(activeCls)}', '${selectId}')">
+            <i class="fa-solid fa-plus"></i> <span>Add Unit</span>
+          </button>
+        </div>
+        ${attachedHtml}
+      </div>
+    `;
+  }
+
+  const next1 = plan.queue[0] || null;
+  const next2 = plan.queue[1] || null;
+  const statsHtml = plan.unitStats
+    .map((st) => {
+      const label = st.total > 0 ? `${st.revised}/${st.total}` : '…';
+      return `
+        <span style="display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:999px;background:#ffffff;border:1px solid #cbd5e1;font-size:0.71rem;font-weight:700;color:#0f172a;">
+          <span style="color:#047857;">${escHtml(st.unitTitle)}</span>
+          <span style="color:#64748b;">${label}${st.passNum > 1 ? ` • Pass ${st.passNum}` : ''}</span>
+          ${
+            !isDrawer
+              ? `<button type="button" title="Remove from ${escHtml(activeCls)} rotation" onclick="window.__hhRotationRemovePoolUnit('${surface}', '${escHtml(activeCls)}', '${escHtml(st.unitId)}')" style="border:none;background:transparent;color:#94a3b8;cursor:pointer;padding:0 2px;font-size:0.72rem;line-height:1;">&times;</button>`
+              : ''
+          }
+        </span>
+      `;
+    })
+    .join('');
+
+  return `
+    <div style="border:1.5px solid #bfdbfe;border-radius:10px;padding:${isDrawer ? '10px 12px' : '12px 14px'};background:#f8fafc;">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:6px;">
+        <div style="font-size:0.82rem;font-weight:800;color:#0f172a;">
+          <i class="fa-solid fa-rotate" style="color:#059669;margin-right:6px;"></i>${escHtml(activeCls)} Rotation Queue
+        </div>
+        <span style="font-size:0.7rem;color:#475569;font-weight:600;">Quick Story + Quiz + Gap Fill</span>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;">
+        ${statsHtml}
+      </div>
+
+      ${
+        plan.loading && !next1
+          ? `<div style="font-size:0.75rem;color:#64748b;padding:4px 0;"><i class="fa-solid fa-spinner fa-spin" style="margin-right:5px;"></i>Loading unit lessons for ${escHtml(activeCls)}…</div>`
+          : next1
+            ? `
+              <div style="background:#ffffff;border:1px solid #dbeafe;border-radius:8px;padding:8px 10px;">
+                <div style="font-size:0.72rem;font-weight:700;color:#1d4ed8;margin-bottom:4px;">
+                  Up Next:
+                  <span style="color:#0f172a;">${escHtml(next1.unitTitle)} L${next1.lessonIndex + 1} (${escHtml(truncateText(next1.title, 44))})</span>
+                  ${next2 ? `<span style="color:#64748b;"> • Then ${escHtml(next2.unitTitle)} L${next2.lessonIndex + 1}</span>` : ''}
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  <button type="button" class="hh-hw-primary-btn" style="padding:5px 10px;font-size:0.74rem;" onclick="window.__hhRotationAttachNext('${surface}', 1)">
+                    <i class="fa-solid fa-plus"></i> <span>Attach Next 1</span>
+                  </button>
+                  ${
+                    next2
+                      ? `<button type="button" class="hh-hw-secondary-btn" style="padding:5px 10px;font-size:0.74rem;" onclick="window.__hhRotationAttachNext('${surface}', 2)">
+                          <i class="fa-solid fa-layer-group" style="color:#2563eb;"></i> <span>Attach Next 2</span>
+                        </button>`
+                      : ''
+                  }
+                  <button type="button" class="hh-hw-secondary-btn" style="padding:5px 9px;font-size:0.74rem;" onclick="window.__hhRotationSkipNext('${surface}')" title="Skip to the next lesson in queue">
+                    <span>Skip &rarr;</span>
+                  </button>
+                </div>
+              </div>
+            `
+            : `<div style="font-size:0.75rem;color:#475569;">All lessons in the current queue are already attached below.</div>`
+      }
+
+      ${attachedHtml}
+
+      ${
+        selectChoices.length > 0 && plan.pool.length < 8
+          ? `<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px;padding-top:8px;border-top:1px dashed #cbd5e1;">
+              <select id="${selectId}" class="hh-studio-select" style="flex:1;min-width:150px;padding:4px 8px;font-size:0.74rem;background:#ffffff;">
+                ${renderUnitOptionsHtml(selectChoices, selectChoices[0]?.id || '')}
+              </select>
+              <button type="button" class="hh-hw-secondary-btn" style="padding:4px 9px;font-size:0.73rem;" onclick="window.__hhRotationAddPoolUnit('${surface}', '${escHtml(activeCls)}', '${selectId}')">
+                <i class="fa-solid fa-plus" style="color:#059669;"></i> <span>Add Unit</span>
+              </button>
+            </div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
 function renderDrawerBodyHtml() {
   if (!drawerState) return '';
+  const restrictKs2 = isKs2SafeguardRestricted(drawerState.unitId);
+  const availableUnits = getAvailableUnitsList(restrictKs2);
   const unitData = getUnitFromStateOrWindow(drawerState.unitId);
   const model = extractLessonHomeworkModel(drawerState.unitId, drawerState.lessonIndex, unitData);
   const rev = getUnitRevisionResources(drawerState.unitId, {
@@ -1724,6 +2309,11 @@ function renderDrawerBodyHtml() {
     unitData,
   });
   const savedClasses = getSavedClasses();
+  const rotationPanelHtml = renderRotationPanelHtml({
+    hwState: drawerState,
+    surface: 'drawer',
+    availableUnits,
+  });
 
   const selectedDrawerClasses = getSelectedClassesFromState(drawerState);
   const classSectionHtml = `
@@ -1826,6 +2416,11 @@ function renderDrawerBodyHtml() {
       }
 
       <div>
+        <div class="hh-hw-section-title"><span>Spaced Revision Rotation (5–10 mins)</span></div>
+        ${rotationPanelHtml}
+      </div>
+
+      <div>
         <div class="hh-hw-section-title"><span>Active Retrieval Lock-In (Recommended)</span></div>
         <label class="hh-hw-check-row ${drawerState.includeLockIn ? 'is-checked' : ''}">
           <input type="checkbox" ${drawerState.includeLockIn ? 'checked' : ''} onchange="window.__hhHwDrawerToggleLockIn()" />
@@ -1873,6 +2468,11 @@ function renderDrawerBodyHtml() {
     </div>
 
     <div>
+      <div class="hh-hw-section-title"><span>Spaced Revision Rotation (5–10 mins)</span></div>
+      ${rotationPanelHtml}
+    </div>
+
+    <div>
       <div class="hh-hw-section-title"><span>Accountability Check</span></div>
       <label class="hh-hw-check-row ${drawerState.includeProof ? 'is-checked' : ''}">
         <input type="checkbox" ${drawerState.includeProof ? 'checked' : ''} onchange="window.__hhHwDrawerToggleProof()" />
@@ -1903,8 +2503,17 @@ export async function openLessonHomeworkDrawer({
   lessonIndex = null,
   initialTab = 'lesson',
 } = {}) {
+  if (!hasVerifiedStaffSession()) {
+    if (typeof window !== 'undefined' && typeof window.toggleVerifiedStaffLogin === 'function') {
+      window.toggleVerifiedStaffLogin();
+    }
+    return;
+  }
   injectHomeworkStudioStyles();
   closeLessonHomeworkDrawer();
+  if (loadClassRoster().length === 0) {
+    await syncDiaryFromCloud({ silent: true });
+  }
 
   const targetUnit = resolveCanonicalUnitId(
     unitId || state.selectedUnitId || (typeof window !== 'undefined' && window.currentUnitId) || 'weimar_nazi_germany',
@@ -2012,12 +2621,18 @@ if (typeof window !== 'undefined') {
   window.__hhHwDrawerToggleClass = (cls) => {
     if (!drawerState) return;
     toggleClassOnState(drawerState, cls);
+    drawerState.rotationSkipOffset = 0;
+    const item = getClassRosterItem(getPrimarySelectedClassForState(drawerState));
+    if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
     updateDrawerDom();
   };
   window.__hhHwDrawerSetClass = (val) => {
     if (!drawerState) return;
     drawerState.className = String(val || '').slice(0, 60);
     drawerState.selectedClasses = parseClassListString(drawerState.className);
+    drawerState.rotationSkipOffset = 0;
+    const item = getClassRosterItem(getPrimarySelectedClassForState(drawerState));
+    if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
   };
   window.__hhHwDrawerPreset = (preset) => {
     if (!drawerState) return;
@@ -2292,58 +2907,67 @@ function renderStudioBuilderHtml() {
           }
         </section>
 
-        <!-- Card 2: Cross-Unit Spaced Revision -->
+        <!-- Card 2: Per-Class Spaced Revision Rotation + Optional Whole-Unit Revision -->
         <section class="hh-studio-card">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;font-size:1rem;font-weight:800;color:#0f172a;">2. Add Spaced Revision <span style="font-weight:500;font-size:0.82rem;color:#64748b;">(Optional)</span></h2>
-              <div style="font-size:0.76rem;color:#475569;margin-top:2px;">Pair today’s work with 10 minutes of retrieval from a unit studied last term or last year.</div>
+              <h2 style="margin:0;font-size:1rem;font-weight:800;color:#0f172a;">2. Spaced Revision Rotation <span style="font-weight:500;font-size:0.82rem;color:#64748b;">(Lesson-by-Lesson)</span></h2>
+              <div style="font-size:0.76rem;color:#475569;margin-top:2px;">Methodically rotate prior units lesson by lesson (Quick Story + Lesson Quiz + Gap Fill) without forgetting what was covered.</div>
             </div>
-            ${
-              studioState.spacedUnits.length < 2
-                ? `<button type="button" class="hh-hw-secondary-btn" onclick="window.__hhStudioAddSpacedUnit()">
-                    <i class="fa-solid fa-plus" style="color:#2563eb;"></i> <span>Add Past Unit</span>
-                  </button>`
-                : ''
-            }
           </div>
 
-          ${
-            studioState.spacedUnits.length === 0
-              ? `<div style="font-size:0.78rem;color:#64748b;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:9px;padding:10px 12px;">No extra revision unit added. Click <strong>+ Add Past Unit</strong> above to interleave an earlier topic.</div>`
-              : studioState.spacedUnits
-                  .map((sp, spIdx) => {
-                    const spRes = getUnitRevisionResources(sp.unitId);
-                    return `
-                      <div style="border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;background:#f8fafc;margin-top:10px;">
-                        <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
-                          <select class="hh-studio-select" style="flex:1;padding:7px 10px;" onchange="window.__hhStudioChangeSpacedUnit(${spIdx}, this.value)">
-                            ${renderUnitOptionsHtml(availableUnits, sp.unitId)}
-                          </select>
-                          <button type="button" class="hh-hw-close-btn" title="Remove spaced unit" onclick="window.__hhStudioRemoveSpacedUnit(${spIdx})">
-                            <i class="fa-solid fa-xmark"></i>
-                          </button>
-                        </div>
-                        <div style="display:flex;flex-wrap:wrap;gap:6px;">
-                          ${[
-                            { key: 'quiz', label: 'Quiz & Flashcards', show: true },
-                            { key: 'timeline', label: 'Living Timeline', show: true },
-                            { key: 'mindmap', label: 'Mind Map', show: true },
-                            { key: 'arcade', label: 'Games Sprint', show: true },
-                            { key: 'exam', label: 'Exam Practice', show: spRes.hasExamHub },
-                          ]
-                            .filter((a) => a.show)
-                            .map((a) => {
-                              const on = Boolean(sp[a.key]);
-                              return `<button type="button" class="hh-hw-chip ${on ? 'is-active' : ''}" onclick="window.__hhStudioToggleSpacedAct(${spIdx}, '${a.key}')">${on ? '✓ ' : ''}${a.label}</button>`;
-                            })
-                            .join('')}
-                        </div>
-                      </div>
-                    `;
-                  })
-                  .join('')
-          }
+          ${renderRotationPanelHtml({ hwState: studioState, surface: 'studio', availableUnits })}
+
+          <details style="margin-top:12px;" ${studioState.spacedUnits.length > 0 ? 'open' : ''}>
+            <summary style="cursor:pointer;font-size:0.78rem;font-weight:700;color:#475569;user-select:none;">
+              Optional: Add Whole-Unit Revision Link (${studioState.spacedUnits.length}/2)
+            </summary>
+            <div style="margin-top:8px;">
+              ${
+                studioState.spacedUnits.length < 2
+                  ? `<button type="button" class="hh-hw-secondary-btn" style="margin-bottom:8px;" onclick="window.__hhStudioAddSpacedUnit()">
+                      <i class="fa-solid fa-plus" style="color:#2563eb;"></i> <span>Add Whole Past Unit</span>
+                    </button>`
+                  : ''
+              }
+              ${
+                studioState.spacedUnits.length === 0
+                  ? ''
+                  : studioState.spacedUnits
+                      .map((sp, spIdx) => {
+                        const spRes = getUnitRevisionResources(sp.unitId);
+                        return `
+                          <div style="border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;background:#f8fafc;margin-top:8px;">
+                            <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+                              <select class="hh-studio-select" style="flex:1;padding:7px 10px;" onchange="window.__hhStudioChangeSpacedUnit(${spIdx}, this.value)">
+                                ${renderUnitOptionsHtml(availableUnits, sp.unitId)}
+                              </select>
+                              <button type="button" class="hh-hw-close-btn" title="Remove spaced unit" onclick="window.__hhStudioRemoveSpacedUnit(${spIdx})">
+                                <i class="fa-solid fa-xmark"></i>
+                              </button>
+                            </div>
+                            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                              ${[
+                                { key: 'quiz', label: 'Quiz & Flashcards', show: true },
+                                { key: 'timeline', label: 'Living Timeline', show: true },
+                                { key: 'mindmap', label: 'Mind Map', show: true },
+                                { key: 'arcade', label: 'Games Sprint', show: true },
+                                { key: 'exam', label: 'Exam Practice', show: spRes.hasExamHub },
+                              ]
+                                .filter((a) => a.show)
+                                .map((a) => {
+                                  const on = Boolean(sp[a.key]);
+                                  return `<button type="button" class="hh-hw-chip ${on ? 'is-active' : ''}" onclick="window.__hhStudioToggleSpacedAct(${spIdx}, '${a.key}')">${on ? '✓ ' : ''}${a.label}</button>`;
+                                })
+                                .join('')}
+                            </div>
+                          </div>
+                        `;
+                      })
+                      .join('')
+              }
+            </div>
+          </details>
         </section>
 
         <!-- Card 3: Class, Time & Optional Note -->
@@ -2529,22 +3153,55 @@ function renderStudioDiaryHtml() {
         ${
           roster.length === 0
             ? `<div style="font-size:0.76rem;color:#64748b;">No classes saved yet — paste your list above to populate your tracker.</div>`
-            : `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:8px;">
+            : `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px;">
                 ${roster
-                  .map(
-                    (c) => `
-                    <div style="display:flex;align-items:center;gap:6px;background:#ffffff;border:1px solid #cbd5e1;border-radius:8px;padding:6px 8px;">
-                      <span style="font-size:0.78rem;font-weight:800;color:#1d4ed8;min-width:58px;">${escHtml(c.name)}</span>
-                      <select style="flex:1;min-width:0;font-size:0.74rem;padding:4px 6px;border:1px solid #e2e8f0;border-radius:6px;background:#f8fafc;color:#334155;" onchange="window.__hhDiarySetClassUnit('${escHtml(c.name)}', this.value)">
-                        <option value="">No unit pinned</option>
-                        ${renderUnitOptionsHtml(availableUnits, c.unitId || '')}
-                      </select>
-                      <button type="button" title="Remove class" onclick="window.__hhDiaryRemoveClass('${escHtml(c.name)}')" style="border:none;background:transparent;color:#94a3b8;cursor:pointer;padding:2px 4px;font-size:0.8rem;">
-                        <i class="fa-solid fa-xmark"></i>
-                      </button>
+                  .map((c) => {
+                    const pool = normalizeRevisionPool(c.revisionPool);
+                    const poolOptions = availableUnits.filter(
+                      (u) => u.id !== resolveCanonicalUnitId(c.unitId) && !pool.includes(u.id),
+                    );
+                    return `
+                    <div style="display:flex;flex-direction:column;gap:7px;background:#ffffff;border:1px solid #cbd5e1;border-radius:9px;padding:8px 10px;">
+                      <div style="display:flex;align-items:center;gap:6px;">
+                        <span style="font-size:0.8rem;font-weight:800;color:#1d4ed8;min-width:54px;">${escHtml(c.name)}</span>
+                        <select style="flex:1;min-width:0;font-size:0.74rem;padding:4px 6px;border:1px solid #e2e8f0;border-radius:6px;background:#f8fafc;color:#334155;" onchange="window.__hhDiarySetClassUnit('${escHtml(c.name)}', this.value)" title="Current unit being taught">
+                          <option value="">No current unit pinned</option>
+                          ${renderUnitOptionsHtml(availableUnits, c.unitId || '')}
+                        </select>
+                        <button type="button" title="Remove class" onclick="window.__hhDiaryRemoveClass('${escHtml(c.name)}')" style="border:none;background:transparent;color:#94a3b8;cursor:pointer;padding:2px 4px;font-size:0.8rem;">
+                          <i class="fa-solid fa-xmark"></i>
+                        </button>
+                      </div>
+                      <div style="border-top:1px dashed #e2e8f0;padding-top:6px;">
+                        <div style="font-size:0.69rem;font-weight:700;color:#475569;margin-bottom:4px;">Rotate prior units:</div>
+                        ${
+                          pool.length > 0
+                            ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px;">
+                                ${pool
+                                  .map(
+                                    (uId) => `
+                                    <span style="display:inline-flex;align-items:center;gap:4px;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;border-radius:999px;padding:2px 7px;font-size:0.69rem;font-weight:700;">
+                                      ${escHtml(getCanonicalUnitTitle(uId, uId))}
+                                      <button type="button" title="Remove from rotation" onclick="window.__hhDiaryRemoveClassRevUnit('${escHtml(c.name)}', '${escHtml(uId)}')" style="border:none;background:transparent;color:#047857;cursor:pointer;padding:0;font-size:0.74rem;line-height:1;">&times;</button>
+                                    </span>
+                                  `,
+                                  )
+                                  .join('')}
+                              </div>`
+                            : ''
+                        }
+                        ${
+                          pool.length < 8 && poolOptions.length > 0
+                            ? `<select style="width:100%;font-size:0.72rem;padding:4px 6px;border:1px solid #cbd5e1;border-radius:6px;background:#f8fafc;color:#334155;" onchange="if(this.value){window.__hhDiaryAddClassRevUnit('${escHtml(c.name)}', this.value);this.value='';}">
+                                <option value="">+ Add prior unit to rotate…</option>
+                                ${renderUnitOptionsHtml(poolOptions, '')}
+                              </select>`
+                            : ''
+                        }
+                      </div>
                     </div>
-                  `,
-                  )
+                  `;
+                  })
                   .join('')}
               </div>`
         }
@@ -2627,6 +3284,11 @@ function renderStudioDiaryHtml() {
                     })
                   : '';
                 const isSelectedFilter = diaryClassFilter === clsName;
+                const rotPlan =
+                  rosterEntry && Array.isArray(rosterEntry.revisionPool) && rosterEntry.revisionPool.length > 0
+                    ? computeClassRotationPlan(clsName)
+                    : null;
+                const rotNext = rotPlan?.queue?.[0] || null;
                 return `
                   <div style="border:1.5px solid ${isSelectedFilter ? '#2563eb' : '#e2e8f0'};border-radius:11px;padding:11px 13px;background:${isSelectedFilter ? '#eff6ff' : '#ffffff'};display:flex;flex-direction:column;gap:6px;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -2643,6 +3305,32 @@ function renderStudioDiaryHtml() {
                         ? `<div style="font-size:0.78rem;font-weight:700;color:#0f172a;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${escHtml(latest.title)}</div>
                            <div style="font-size:0.71rem;color:#475569;">Last set: <strong>${escHtml(latestDate)}</strong>${latest.dueDate ? ` • Due ${escHtml(latest.dueDate)}` : ''}</div>`
                         : `<div style="font-size:0.76rem;color:#94a3b8;font-style:italic;">No homework logged yet</div>`
+                    }
+                    ${
+                      rotPlan
+                        ? `<div style="border-top:1px dashed #cbd5e1;padding-top:6px;margin-top:2px;display:flex;flex-direction:column;gap:4px;">
+                            ${rotPlan.unitStats
+                              .map(
+                                (st) => `
+                                <div>
+                                  <div style="display:flex;justify-content:space-between;font-size:0.68rem;font-weight:700;color:#334155;">
+                                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:155px;">${escHtml(st.unitTitle)}</span>
+                                    <span style="color:#047857;">${st.total > 0 ? `${st.revised}/${st.total} (${st.pct}%)` : '…'}</span>
+                                  </div>
+                                  <div style="height:4px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin-top:2px;">
+                                    <div style="height:100%;width:${st.pct}%;background:#10b981;border-radius:999px;"></div>
+                                  </div>
+                                </div>
+                              `,
+                              )
+                              .join('')}
+                            ${
+                              rotNext
+                                ? `<div style="font-size:0.69rem;color:#1d4ed8;font-weight:700;">Up next: ${escHtml(rotNext.unitTitle)} L${rotNext.lessonIndex + 1}</div>`
+                                : ''
+                            }
+                          </div>`
+                        : ''
                     }
                     <div style="display:flex;gap:6px;margin-top:auto;padding-top:4px;">
                       <button type="button" class="hh-hw-secondary-btn" style="flex:1;padding:5px 8px;font-size:0.72rem;" onclick="window.__hhDiaryStartForClass('${escHtml(clsName)}', '${escHtml(unitId)}')">
@@ -2737,6 +3425,16 @@ function renderStudioDiaryHtml() {
                             <span style="font-size:0.74rem;color:#64748b;font-weight:600;">${escHtml(dateLabel)}</span>
                             ${e.dueDate ? `<span style="font-size:0.72rem;color:#b45309;background:#fffbeb;border:1px solid #fde68a;padding:1px 7px;border-radius:5px;font-weight:700;">Due ${escHtml(e.dueDate)}</span>` : ''}
                             <span style="font-size:0.72rem;color:#475569;background:#f1f5f9;padding:2px 7px;border-radius:5px;font-weight:600;">${escHtml(e.summary || '')}</span>
+                            ${
+                              Array.isArray(e.rotationBursts) && e.rotationBursts.length > 0
+                                ? e.rotationBursts
+                                    .map(
+                                      (b) =>
+                                        `<span style="font-size:0.7rem;color:#047857;background:#ecfdf5;border:1px solid #a7f3d0;padding:1px 7px;border-radius:999px;font-weight:700;">↻ ${escHtml(getCanonicalUnitTitle(b.unitId, b.unitId))} L${(b.lessonIndex || 0) + 1}</span>`,
+                                    )
+                                    .join('')
+                                : ''
+                            }
                           </div>
                           <div style="font-size:0.92rem;font-weight:800;color:#0f172a;">${escHtml(e.title)}</div>
                         </div>
@@ -2854,6 +3552,21 @@ export async function renderHomeworkStudioView(container, options = {}) {
   if (options && options.seedState) {
     studioState = JSON.parse(JSON.stringify(options.seedState));
     studioTab = 'build';
+  } else if (options && options.fromContext && options.unitId) {
+    const prevClasses = Array.isArray(studioState?.selectedClasses)
+      ? [...studioState.selectedClasses]
+      : [];
+    const prevClassName = studioState?.className || '';
+    const unitId = resolveCanonicalUnitId(options.unitId);
+    await fetchUnitDataSafely(unitId);
+    studioState = createInitialHomeworkState({
+      unitId,
+      lessonIndex: options?.lessonIndex ?? null,
+      initialTab: options?.initialTab || 'lesson',
+    });
+    if (prevClasses.length) studioState.selectedClasses = prevClasses;
+    if (prevClassName) studioState.className = prevClassName;
+    studioTab = 'build';
   } else if (!studioState) {
     const unitId = resolveCanonicalUnitId(
       options?.unitId || state.selectedUnitId || (typeof window !== 'undefined' && window.currentUnitId) || 'weimar_nazi_germany',
@@ -2930,9 +3643,12 @@ if (typeof window !== 'undefined') {
     const canon = resolveCanonicalUnitId(nextUnitId);
     const unitData = await fetchUnitDataSafely(canon);
     const keepClass = studioState.className;
+    const keepSelectedClasses = studioState.selectedClasses;
     const keepVle = studioState.vleMode;
     const keepMode = studioState.mode;
     const keepSpaced = studioState.spacedUnits;
+    const keepRotationBursts = studioState.rotationBursts;
+    const keepRotationSkip = studioState.rotationSkipOffset;
     studioState = createInitialHomeworkState({
       unitId: canon,
       lessonIndex: 0,
@@ -2940,8 +3656,11 @@ if (typeof window !== 'undefined') {
       unitData,
     });
     studioState.className = keepClass;
+    studioState.selectedClasses = keepSelectedClasses;
     studioState.vleMode = keepVle;
     studioState.spacedUnits = keepSpaced;
+    studioState.rotationBursts = keepRotationBursts;
+    studioState.rotationSkipOffset = keepRotationSkip;
     updateStudioDom();
   };
   window.__hhStudioChangeLesson = (val) => {
@@ -3063,6 +3782,10 @@ if (typeof window !== 'undefined') {
     if (result?.ok) {
       if (typeof document !== 'undefined') {
         document.body.classList.add('staff-mode-active');
+        document.body.classList.add('hh-staff-verified');
+      }
+      if (typeof window !== 'undefined' && typeof window.syncVerifiedStaffUi === 'function') {
+        window.syncVerifiedStaffUi();
       }
       await renderHomeworkStudioView(lastStudioRenderTarget, lastStudioRenderOptions);
     } else {
@@ -3076,14 +3799,20 @@ if (typeof window !== 'undefined') {
   window.__hhStudioToggleClass = (cls) => {
     if (!studioState) return;
     toggleClassOnState(studioState, cls);
+    studioState.rotationSkipOffset = 0;
     studioState.customPlainOverride = null;
+    const item = getClassRosterItem(getPrimarySelectedClassForState(studioState));
+    if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
     updateStudioDom();
   };
   window.__hhStudioSetClass = (val) => {
     if (!studioState) return;
     studioState.className = String(val || '').slice(0, 60);
     studioState.selectedClasses = parseClassListString(studioState.className);
+    studioState.rotationSkipOffset = 0;
     studioState.customPlainOverride = null;
+    const item = getClassRosterItem(getPrimarySelectedClassForState(studioState));
+    if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
     const preview = document.querySelector('#hh-homework-studio-root .hh-preview-paper');
     if (preview && !studioState.editPreviewOpen) {
       const pkg = buildHomeworkPackage(studioState);
@@ -3192,12 +3921,105 @@ if (typeof window !== 'undefined') {
     const roster = loadClassRoster();
     names.forEach((name) => {
       if (!roster.some((c) => c.name.toLowerCase() === name.toLowerCase())) {
-        roster.push({ name, unitId: '' });
+        roster.push({ name, unitId: '', revisionPool: [] });
       }
     });
     saveClassRoster(roster);
     showShareToast(`Saved ${names.length} class${names.length > 1 ? 'es' : ''} to your private roster.`);
     updateStudioDom();
+  };
+  window.__hhDiaryAddClassRevUnit = (className, unitId) => {
+    if (addUnitToClassRevisionPool(className, unitId)) {
+      updateStudioDom();
+      updateDrawerDom();
+    }
+  };
+  window.__hhDiaryRemoveClassRevUnit = (className, unitId) => {
+    removeUnitFromClassRevisionPool(className, unitId);
+    updateStudioDom();
+    updateDrawerDom();
+  };
+  const getSurfaceState = (surface) => (surface === 'drawer' ? drawerState : studioState);
+  const refreshSurface = (surface) => {
+    const st = getSurfaceState(surface);
+    if (st) st.customPlainOverride = null;
+    if (surface === 'drawer') updateDrawerDom();
+    else updateStudioDom();
+  };
+  window.__hhRotationAddPoolUnit = (surface, className, selectId) => {
+    const sel = document.getElementById(selectId);
+    const val = sel?.value || '';
+    if (!val) return;
+    if (addUnitToClassRevisionPool(className, val)) {
+      refreshSurface(surface);
+    }
+  };
+  window.__hhRotationRemovePoolUnit = (surface, className, unitId) => {
+    removeUnitFromClassRevisionPool(className, unitId);
+    refreshSurface(surface);
+  };
+  window.__hhRotationAttachNext = async (surface, count = 1) => {
+    const st = getSurfaceState(surface);
+    if (!st) return;
+    const activeCls = getPrimarySelectedClassForState(st);
+    if (!activeCls) return;
+    const plan = computeClassRotationPlan(activeCls, {
+      excludeBursts: st.rotationBursts || [],
+      skipOffset: st.rotationSkipOffset || 0,
+    });
+    if (plan.loading && plan.queue.length === 0) {
+      await ensureRotationPoolUnitsLoaded(plan.pool);
+    }
+    const updatedPlan = computeClassRotationPlan(activeCls, {
+      excludeBursts: st.rotationBursts || [],
+      skipOffset: st.rotationSkipOffset || 0,
+    });
+    const toAdd = updatedPlan.queue.slice(0, Math.max(1, Number(count) || 1));
+    if (toAdd.length === 0) return;
+    if (!Array.isArray(st.rotationBursts)) st.rotationBursts = [];
+    toAdd.forEach((cand) => {
+      if (st.rotationBursts.length < 6) {
+        st.rotationBursts.push(createRotationBurstObject(cand));
+      }
+    });
+    st.rotationSkipOffset = 0;
+    await ensureRotationPoolUnitsLoaded(st.rotationBursts.map((b) => b.unitId));
+    refreshSurface(surface);
+  };
+  window.__hhRotationSkipNext = (surface) => {
+    const st = getSurfaceState(surface);
+    if (!st) return;
+    st.rotationSkipOffset = (st.rotationSkipOffset || 0) + 1;
+    refreshSurface(surface);
+  };
+  window.__hhRotationToggleActivity = (surface, burstIdx, key) => {
+    const st = getSurfaceState(surface);
+    const burst = st?.rotationBursts?.[burstIdx];
+    if (!burst) return;
+    if (key === 'story') burst.story = burst.story === false;
+    else if (key === 'quiz') burst.quiz = burst.quiz === false;
+    else if (key === 'cloze') burst.cloze = !burst.cloze;
+    refreshSurface(surface);
+  };
+  window.__hhRotationChangeLesson = (surface, burstIdx, lessonIdx) => {
+    const st = getSurfaceState(surface);
+    const burst = st?.rotationBursts?.[burstIdx];
+    if (!burst) return;
+    const idx = Math.max(0, parseInt(lessonIdx, 10) || 0);
+    const lessons = getCachedRotationUnitLessons(burst.unitId) || [];
+    const meta = lessons[idx];
+    burst.lessonIndex = idx;
+    if (meta) {
+      burst.title = meta.title;
+      if (!meta.hasCloze) burst.cloze = false;
+    }
+    refreshSurface(surface);
+  };
+  window.__hhRotationRemoveBurst = (surface, burstIdx) => {
+    const st = getSurfaceState(surface);
+    if (!st || !Array.isArray(st.rotationBursts)) return;
+    st.rotationBursts.splice(burstIdx, 1);
+    refreshSurface(surface);
   };
   window.__hhDiarySetClassUnit = (className, unitId) => {
     const roster = loadClassRoster();

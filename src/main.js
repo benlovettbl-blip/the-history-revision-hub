@@ -123,6 +123,7 @@ if (typeof window !== 'undefined') {
     if (hasHandle) {
       let seasonPts = 0;
       let chessPts = 0;
+      let matchedOnBoard = false;
       try {
         const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
         const entries = Array.isArray(board?.entries) ? board.entries : [];
@@ -133,6 +134,7 @@ if (typeof window !== 'undefined') {
             e.callsign.toLowerCase() === rawCallsign.toLowerCase(),
         );
         if (match) {
+          matchedOnBoard = true;
           seasonPts = Math.max(
             0,
             Math.floor(
@@ -147,8 +149,13 @@ if (typeof window !== 'undefined') {
         }
       } catch (_) {}
 
-      const displayPts = seasonPts > 0 ? seasonPts : chessPts > 0 ? chessPts : gami.xp;
-      const ptsSuffix = seasonPts > 0 ? 'pts' : chessPts > 0 ? 'Chess XP' : 'XP';
+      const useChessOnly = matchedOnBoard && seasonPts === 0 && chessPts > 0;
+      const displayPts = useChessOnly ? chessPts : seasonPts;
+      const ptsSuffix = useChessOnly ? 'Chess XP' : 'pts';
+      const ptsSegmentHtml = matchedOnBoard
+        ? `<span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>`
+        : '';
+      const ptsTitlePart = matchedOnBoard ? ` • ${displayPts} ${ptsSuffix}` : '';
       const legacyBadgeHtml = isLegacyHandle
         ? `<span class="hh-hp-legacy" style="background:#f59e0b;color:#111827;padding:1px 6px;border-radius:999px;font-size:0.68rem;font-weight:800;margin-left:4px;">Swap Title</span>`
         : '';
@@ -156,9 +163,9 @@ if (typeof window !== 'undefined') {
       btn.classList.add('is-logged-in');
       btn.removeAttribute('aria-label');
       btn.title = isLegacyHandle
-        ? `Logged in as ${rawCallsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix} — your points are still banking! Click to swap to a new Historical Title with zero point loss.`
-        : `Logged in as ${rawCallsign} (${passport.yearGroup || ''}) • ${displayPts} ${ptsSuffix}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
-      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(rawCallsign)}</span><span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}${legacyBadgeHtml}`;
+        ? `Logged in as ${rawCallsign} (${passport.yearGroup || ''})${ptsTitlePart} — your points are still banking! Click to swap to a new Historical Title with zero point loss.`
+        : `Logged in as ${rawCallsign} (${passport.yearGroup || ''})${ptsTitlePart}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
+      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(rawCallsign)}</span>${ptsSegmentHtml}${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}${legacyBadgeHtml}`;
     } else {
       btn.classList.remove('is-logged-in');
       if (gami.xp > 0 || gami.streak > 0) {
@@ -316,6 +323,9 @@ function purgeGDPRHistoricalCache() {
 
 export function syncStaffUiState() {
   const active = isStaffModeActive();
+  const staffVerified =
+    typeof staffAuthModule.hasVerifiedStaffSession === 'function' &&
+    staffAuthModule.hasVerifiedStaffSession();
   let isPreviewPupil = false;
   try {
     isPreviewPupil =
@@ -326,6 +336,7 @@ export function syncStaffUiState() {
   if (typeof document !== 'undefined' && document.body) {
     document.body.classList.remove('teacher-mode-active');
     document.body.classList.toggle('staff-mode-active', Boolean(active));
+    document.body.classList.toggle('hh-staff-verified', Boolean(staffVerified));
     document.querySelectorAll('.teacher-only-plenary-btn').forEach((btn) => {
       btn.style.display = active ? 'inline-flex' : 'none';
     });
@@ -371,6 +382,33 @@ export function syncStaffUiState() {
   const headerStaffBtn = document.getElementById('btn-header-staff-toggle');
   if (toggleBtn) toggleBtn.style.display = 'none';
   if (headerStaffBtn) headerStaffBtn.style.display = 'none';
+
+  const hwStudioHeaderBtn = document.getElementById('btn-header-homework-studio');
+  if (hwStudioHeaderBtn) {
+    hwStudioHeaderBtn.style.display = staffVerified ? 'inline-flex' : 'none';
+  }
+  const staffAuthBtn = document.getElementById('btn-header-staff-auth');
+  const staffAuthIcon = document.getElementById('btn-header-staff-auth-icon');
+  const staffAuthLabel = document.getElementById('btn-header-staff-auth-label');
+  if (staffAuthBtn) {
+    if (staffVerified) {
+      staffAuthBtn.title = 'Signed in as Staff — click to sign out';
+      staffAuthBtn.setAttribute('aria-label', 'Signed in as Staff — click to sign out');
+      staffAuthBtn.style.borderColor = 'rgba(16, 185, 129, 0.5)';
+      staffAuthBtn.style.color = '#047857';
+      staffAuthBtn.style.background = 'rgba(236, 253, 245, 0.9)';
+      if (staffAuthIcon) staffAuthIcon.className = 'fa-solid fa-lock-open';
+      if (staffAuthLabel) staffAuthLabel.textContent = 'Staff';
+    } else {
+      staffAuthBtn.title = 'Staff Login — Unlock Homework Studio & Teacher Diary';
+      staffAuthBtn.setAttribute('aria-label', 'Staff Login');
+      staffAuthBtn.style.borderColor = 'rgba(148, 163, 184, 0.45)';
+      staffAuthBtn.style.color = '#64748b';
+      staffAuthBtn.style.background = '';
+      if (staffAuthIcon) staffAuthIcon.className = 'fa-solid fa-lock';
+      if (staffAuthLabel) staffAuthLabel.textContent = 'Staff';
+    }
+  }
   if (typeof document !== 'undefined') {
     document.querySelectorAll('.btn-fullwidth-staff-toggle').forEach((b) => {
       b.style.display = 'none';
@@ -1127,15 +1165,130 @@ const bootHistoryHubApp = async () => {
   }
 
   if (typeof window !== 'undefined') {
+    window.syncVerifiedStaffUi = () => syncStaffUiState();
+    window.toggleVerifiedStaffLogin = () => {
+      if (staffAuthModule.hasVerifiedStaffSession()) {
+        const ok = window.confirm(
+          'Sign out of Staff Login? Homework Studio and lesson HW pills will be hidden.',
+        );
+        if (!ok) return;
+        staffAuthModule.clearStaffSyncAuthDigest();
+        syncStaffUiState();
+        const curView = (window.state && window.state.currentView) || '';
+        if (curView === 'homework-studio' && typeof window.switchView === 'function') {
+          window.switchView('dashboard');
+        }
+        return;
+      }
+
+      const existing = document.getElementById('hh-staff-login-modal-backdrop');
+      if (existing) existing.remove();
+
+      const backdrop = document.createElement('div');
+      backdrop.id = 'hh-staff-login-modal-backdrop';
+      backdrop.style.cssText =
+        'position:fixed;inset:0;z-index:10095;background:rgba(15,23,42,0.5);backdrop-filter:blur(2px);display:flex;align-items:center;justify-content:center;padding:16px;';
+      backdrop.innerHTML = `
+        <div role="dialog" aria-modal="true" aria-labelledby="hh-staff-login-title" style="width:min(400px,100%);background:#ffffff;color:#0f172a;border-radius:14px;border:1px solid #cbd5e1;box-shadow:0 20px 50px rgba(15,23,42,0.28);padding:24px;font-family:'Inter',system-ui,sans-serif;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span style="width:36px;height:36px;border-radius:10px;background:#eff6ff;color:#1d4ed8;display:inline-flex;align-items:center;justify-content:center;font-size:1rem;">
+                <i class="fa-solid fa-lock"></i>
+              </span>
+              <h2 id="hh-staff-login-title" style="margin:0;font-size:1.05rem;font-weight:800;color:#0f172a;">Staff Login</h2>
+            </div>
+            <button type="button" id="hh-staff-login-close" aria-label="Close" style="background:transparent;border:none;color:#64748b;font-size:1.1rem;cursor:pointer;padding:4px 8px;">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+          <p style="margin:0 0 14px 0;font-size:0.84rem;color:#475569;line-height:1.5;">
+            Enter your Staff Passkey to unlock the <strong>Homework Studio</strong>, lesson <strong>HW</strong> pills, and your cloud-synced classes.
+          </p>
+          <form id="hh-staff-login-form" style="display:flex;flex-direction:column;gap:10px;">
+            <input type="password" id="hh-staff-login-input" placeholder="Enter Staff Passkey" autocomplete="current-password" required style="width:100%;box-sizing:border-box;padding:10px 12px;border:1.5px solid #cbd5e1;border-radius:8px;font-size:16px;color:#0f172a;outline:none;" />
+            <div id="hh-staff-login-error" style="display:none;font-size:0.8rem;color:#b91c1c;font-weight:600;"></div>
+            <button type="submit" id="hh-staff-login-submit" style="width:100%;padding:10px 14px;border:none;border-radius:8px;background:#1d4ed8;color:#ffffff;font-weight:700;font-size:0.9rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;">
+              <i class="fa-solid fa-key"></i> <span>Unlock Staff Tools</span>
+            </button>
+          </form>
+        </div>
+      `;
+
+      const close = () => backdrop.remove();
+      backdrop.addEventListener('click', (e) => {
+        if (e.target === backdrop) close();
+      });
+      document.body.appendChild(backdrop);
+
+      const closeBtn = backdrop.querySelector('#hh-staff-login-close');
+      const form = backdrop.querySelector('#hh-staff-login-form');
+      const input = backdrop.querySelector('#hh-staff-login-input');
+      const errEl = backdrop.querySelector('#hh-staff-login-error');
+      const submitBtn = backdrop.querySelector('#hh-staff-login-submit');
+      if (closeBtn) closeBtn.addEventListener('click', close);
+      if (input) setTimeout(() => input.focus(), 30);
+
+      if (form) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const key = String(input?.value || '').trim();
+          if (!key) return;
+          if (submitBtn) submitBtn.disabled = true;
+          if (errEl) errEl.style.display = 'none';
+          const result = await staffAuthModule.verifyStaffPasskeyAsync(key, { persist: true });
+          if (result?.ok) {
+            close();
+            syncStaffUiState();
+            import('./homework_studio.js')
+              .then((m) => m.syncTeacherHomeworkCloudOnLogin?.())
+              .catch(() => {});
+          } else {
+            if (submitBtn) submitBtn.disabled = false;
+            if (errEl) {
+              errEl.textContent = result?.error || 'Staff passkey not recognised.';
+              errEl.style.display = 'block';
+            }
+          }
+        });
+      }
+    };
+
     window.openLessonHomeworkDrawer = async (opts = {}) => {
       const m = await import('./homework_studio.js');
       return m.openLessonHomeworkDrawer(opts);
     };
     window.openHomeworkStudio = (opts = {}) => {
+      const resolvedOpts = { ...(opts || {}) };
+      const hasExplicitTarget = Boolean(
+        resolvedOpts.seedState ||
+          resolvedOpts.unitId ||
+          resolvedOpts.initialTab ||
+          typeof resolvedOpts.lessonIndex === 'number',
+      );
+      if (!hasExplicitTarget) {
+        const activeUnitId = state.selectedUnitId || null;
+        const activeLessonIndex =
+          typeof window.currentLessonIndex === 'number' && window.currentLessonIndex >= 0
+            ? window.currentLessonIndex
+            : null;
+        if (activeUnitId) {
+          resolvedOpts.unitId = activeUnitId;
+          resolvedOpts.lessonIndex = activeLessonIndex;
+          resolvedOpts.initialTab = 'lesson';
+          resolvedOpts.fromContext = true;
+        } else {
+          resolvedOpts.initialTab = 'diary';
+        }
+      }
       if (typeof window.switchView === 'function') {
-        window.switchView('homework-studio', null, false, opts);
+        window.switchView('homework-studio', null, false, resolvedOpts);
       }
     };
+    if (staffAuthModule.hasVerifiedStaffSession()) {
+      import('./homework_studio.js')
+        .then((m) => m.syncTeacherHomeworkCloudOnLogin?.())
+        .catch(() => {});
+    }
   }
 
   let hasActiveHwMission = Boolean(urlParams.get('hw'));

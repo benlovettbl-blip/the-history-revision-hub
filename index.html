@@ -83,6 +83,12 @@
         });
       })();
     </script>
+    <script>
+      window.__infographicsManifestPromise = fetch('/data/infographics_manifest.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (m) { if (m) window.__INFOGRAPHICS_MANIFEST__ = m; return m; })
+        .catch(function () { return null; });
+    </script>
     <style>
       .hh-js-boot .seo-prerender-directory,
       .hh-js-boot [class*="seo-"][class*="prerender"] {
@@ -113,6 +119,10 @@
       }
       body.staff-mode-active .staff-only-footer-link {
         display: inline;
+      }
+      body:not(.hh-staff-verified) .hh-hw-trigger-btn,
+      body:not(.hh-staff-verified) #btn-header-homework-studio {
+        display: none !important;
       }
     </style>
 
@@ -525,6 +535,15 @@
                 </div>
                 <div
                   class="nav-item"
+                  id="nav-homework-studio"
+                  onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-clipboard-list" style="color: #60a5fa"></i>
+                  <span>Homework Studio</span>
+                </div>
+                <div
+                  class="nav-item"
                   id="nav-school-controls"
                   onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
                   style="opacity: 0.92"
@@ -834,6 +853,34 @@
             >
               <i class="fa-solid fa-share-nodes"></i>
               <span class="btn-text" id="copy-class-link-label">Share</span>
+            </button>
+
+            <!-- Verified Staff Only: Global Homework Studio & Teacher Diary Shortcut -->
+            <button
+              type="button"
+              id="btn-header-homework-studio"
+              class="header-tool-btn"
+              onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
+              title="Open Homework Studio &amp; Teacher Diary (pre-loads current lesson)"
+              aria-label="Open Homework Studio"
+              style="display: none; white-space: nowrap; border-color: rgba(37, 99, 235, 0.45); color: #1d4ed8; background: rgba(239, 246, 255, 0.85); font-weight: 700;"
+            >
+              <i class="fa-solid fa-clipboard-list"></i>
+              <span class="btn-text">Homework Studio</span>
+            </button>
+
+            <!-- Discreet Staff Login / Sign-Out Button (Unlocks Homework Studio & Lesson HW pills) -->
+            <button
+              type="button"
+              id="btn-header-staff-auth"
+              class="header-tool-btn"
+              onclick="window.toggleVerifiedStaffLogin && window.toggleVerifiedStaffLogin()"
+              title="Staff Login — Unlock Homework Studio &amp; Teacher Diary"
+              aria-label="Staff Login"
+              style="border-color: rgba(148, 163, 184, 0.45); color: #64748b;"
+            >
+              <i class="fa-solid fa-lock" id="btn-header-staff-auth-icon"></i>
+              <span class="btn-text" id="btn-header-staff-auth-label">Staff</span>
             </button>
 
             <!-- Staff Mode toggle retired: open by default on desktop (>= 933px) -->

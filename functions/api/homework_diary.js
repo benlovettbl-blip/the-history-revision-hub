@@ -187,7 +187,17 @@ function sanitizeClassList(raw) {
       typeof item === 'object' && item && typeof item.unitId === 'string'
         ? item.unitId.replace(/[^a-z0-9_]/gi, '').slice(0, 48)
         : '';
-    out.push({ name, unitId });
+    const revisionPool =
+      typeof item === 'object' && item && Array.isArray(item.revisionPool)
+        ? Array.from(
+            new Set(
+              item.revisionPool
+                .map((u) => String(u || '').replace(/[^a-z0-9_]/gi, '').slice(0, 48))
+                .filter(Boolean),
+            ),
+          ).slice(0, 8)
+        : [];
+    out.push({ name, unitId, revisionPool });
     if (out.length >= 24) break;
   }
   return out;
@@ -217,6 +227,19 @@ function sanitizeEntries(raw) {
       htmlText: String(e.htmlText || '').slice(0, 6000),
       missionUrl: String(e.missionUrl || '').slice(0, 1800),
       vleMode: e.vleMode === 'plain' ? 'plain' : 'rich',
+      rotationBursts: Array.isArray(e.rotationBursts)
+        ? e.rotationBursts
+            .filter((b) => b && typeof b === 'object' && b.unitId)
+            .slice(0, 6)
+            .map((b) => ({
+              unitId: String(b.unitId || '').replace(/[^a-z0-9_]/gi, '').slice(0, 48),
+              lessonIndex: typeof b.lessonIndex === 'number' && b.lessonIndex >= 0 ? Math.floor(b.lessonIndex) : 0,
+              title: String(b.title || '').trim().slice(0, 140),
+              story: b.story !== false,
+              quiz: b.quiz !== false,
+              cloze: Boolean(b.cloze),
+            }))
+        : [],
     });
     if (out.length >= 150) break;
   }
