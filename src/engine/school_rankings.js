@@ -661,6 +661,7 @@ export async function migratePupilPassportOnCloud({ oldCallsign = '', newCallsig
       return {
         ok: false,
         alreadyTaken: Boolean(data?.alreadyTaken),
+        notFound: Boolean(data?.notFound),
         board: refreshedBoard,
         error: data?.error || 'Could not swap your Callsign right now. Please try again.',
       };
@@ -2711,12 +2712,49 @@ function buildMilestoneStripHtml(eligibleEntries) {
   `;
 }
 
+function isLegacyHandleAbsentFromBoard(board, legacyCallsign) {
+  const legacyName = String(legacyCallsign || '').trim();
+  if (!legacyName) return false;
+  const entries = Array.isArray(board?.entries) ? board.entries : [];
+  if (entries.length === 0 || rankingsState.isRefreshing) return false;
+  return !entries.some(
+    (e) => e && e.callsign && e.callsign.toLowerCase() === legacyName.toLowerCase(),
+  );
+}
+
 function buildLegacyMigrationBannerHtml(board, passport, idPrefix = 'wsr-mig') {
   const legacyName = String(passport?.legacyCallsign || '').trim();
   if (!legacyName) return '';
   const matched = (Array.isArray(board?.entries) ? board.entries : []).find(
     (e) => e && e.callsign && e.callsign.toLowerCase() === legacyName.toLowerCase(),
   );
+  if (isLegacyHandleAbsentFromBoard(board, legacyName)) {
+    const isDialog = idPrefix === 'wsr-dlg-mig';
+    return `
+      <section class="wsr-migrate-banner" id="${idPrefix}-banner" aria-label="Already swapped on another device">
+        <div class="wsr-migrate-head">
+          <div class="wsr-migrate-badge">🔄 Already Swapped on Another Device?</div>
+          <div class="wsr-migrate-pts-pill">
+            <strong>${escapeHtml(legacyName)}</strong>
+            <span>&bull; Retired handle</span>
+          </div>
+        </div>
+        <h2 class="wsr-migrate-title">Log In With Your New Historical Title</h2>
+        <p class="wsr-migrate-copy"${isDialog ? ' style="margin-bottom:0;"' : ''}>
+          <strong>${escapeHtml(legacyName)}</strong> is no longer on the live board &mdash; if you already swapped to a new Historical Title on another device (like a desktop or laptop), simply log in with your new Title and 4-digit PIN to sync this device.
+        </p>
+        ${
+          isDialog
+            ? ''
+            : `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+                <button type="button" class="wsr-save-btn" onclick="window.wsrOpenReturningLoginFromLegacy();">
+                  🔑 Log In With My New Title
+                </button>
+              </div>`
+        }
+      </section>
+    `;
+  }
   const savedPts = matched ? getAcademicSeasonTotal(matched) : 0;
   const savedChess = Number(matched?.chessPts) || 0;
   const myHouse = SIEGE_HOUSES[matched?.house || passport?.house] || SIEGE_HOUSES.victory;
@@ -2877,6 +2915,10 @@ export async function renderSchoolRankingsPage(options = {}) {
   const fresh = await fetchWholeSchoolRankings();
   rankingsState.isRefreshing = false;
   rankingsState.board = fresh;
+  const refreshedPassport = loadUnifiedPupilPassport(isKs2Context());
+  if (refreshedPassport.legacyCallsign && isLegacyHandleAbsentFromBoard(fresh, refreshedPassport.legacyCallsign)) {
+    rankingsState.passportMode = 'login';
+  }
   if (isPageMounted()) {
     renderSchoolRankingsPageDOM();
   }
@@ -3272,21 +3314,27 @@ function renderPassportDialogDOM() {
   const staffOn = isStaffActive();
   const passport = loadUnifiedPupilPassport(isKs2);
   const hasLegacy = Boolean(passport.legacyCallsign);
+  const legacyAlreadyGone = hasLegacy && isLegacyHandleAbsentFromBoard(board, passport.legacyCallsign);
+  const showDirectLoginForm = legacyAlreadyGone || Boolean(rankingsState.loginPrefill);
 
   dlg.innerHTML = `
     <div class="wsr-passport-dlg-head">
       <div class="wsr-passport-dlg-title-wrap">
         <h2 id="wsr-passport-dlg-title">${
-          hasLegacy
-            ? 'Swap Your Historical Title'
-            : passport.callsign
-              ? 'My Pupil Passport'
-              : 'Claim Callsign or Log In'
+          legacyAlreadyGone
+            ? 'Log In With Your New Title'
+            : hasLegacy && !showDirectLoginForm
+              ? 'Swap Your Historical Title'
+              : passport.callsign
+                ? 'My Pupil Passport'
+                : 'Claim Callsign or Log In'
         }</h2>
         <span>${
-          hasLegacy
-            ? 'All of your points, House total &amp; 4-Digit PIN carry straight across'
-            : '100% Anonymous &bull; Synced with 4-Digit PIN'
+          legacyAlreadyGone
+            ? 'Already swapped on another device? Sign in below to sync this device'
+            : hasLegacy && !showDirectLoginForm
+              ? 'All of your points, House total &amp; 4-Digit PIN carry straight across'
+              : '100% Anonymous &bull; Synced with 4-Digit PIN'
         }</span>
       </div>
       <button type="button" class="wsr-close-btn" aria-label="Close Pupil Passport" onclick="window.wsrClosePassportDialog();">
@@ -3296,21 +3344,24 @@ function renderPassportDialogDOM() {
     </div>
     <div class="wsr-passport-dlg-body">
       ${
-        hasLegacy
-          ? `${buildLegacyMigrationBannerHtml(board, passport, 'wsr-dlg-mig')}
-             <details class="wsr-guide-box" style="margin-top:14px;">
-               <summary class="wsr-guide-summary">
-                 <span>Not ${escapeHtml(passport.legacyCallsign)}? Switch account or sign in differently</span>
-                 <span class="wsr-guide-toggle" aria-hidden="true">
-                   <span class="wsr-guide-toggle-closed">Expand ▾</span>
-                   <span class="wsr-guide-toggle-open">Hide ▴</span>
-                 </span>
-               </summary>
-               <div style="margin-top:12px;">
-                 ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: false, staffOn })}
-               </div>
-             </details>`
-          : buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: true, staffOn })
+        hasLegacy && showDirectLoginForm
+          ? `${legacyAlreadyGone ? `<div style="margin-bottom:14px;">${buildLegacyMigrationBannerHtml(board, passport, 'wsr-dlg-mig')}</div>` : ''}
+             ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: false, staffOn })}`
+          : hasLegacy
+            ? `${buildLegacyMigrationBannerHtml(board, passport, 'wsr-dlg-mig')}
+               <details class="wsr-guide-box" style="margin-top:14px;">
+                 <summary class="wsr-guide-summary">
+                   <span>Already swapped on another device, or not ${escapeHtml(passport.legacyCallsign)}? Log in or switch account</span>
+                   <span class="wsr-guide-toggle" aria-hidden="true">
+                     <span class="wsr-guide-toggle-closed">Expand ▾</span>
+                     <span class="wsr-guide-toggle-open">Hide ▴</span>
+                   </span>
+                 </summary>
+                 <div style="margin-top:12px;">
+                   ${buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: false, staffOn })}
+                 </div>
+               </details>`
+            : buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding: true, staffOn })
       }
     </div>
   `;
@@ -3319,6 +3370,11 @@ function renderPassportDialogDOM() {
 function openPassportDialog() {
   const dlg = ensurePassportDialog();
   if (!dlg) return;
+  const board = rankingsState.board || readLocalSchoolBoard();
+  const passport = loadUnifiedPupilPassport(isKs2Context());
+  if (passport.legacyCallsign && isLegacyHandleAbsentFromBoard(board, passport.legacyCallsign)) {
+    rankingsState.passportMode = 'login';
+  }
   rankingsState.passportOpen = true;
   renderPassportDialogDOM();
   if (typeof dlg.showModal === 'function') {
@@ -3727,6 +3783,28 @@ if (typeof window !== 'undefined') {
       rankingsState.loginPrefill = null;
     }
     rerenderActiveRankingsSurface();
+  };
+
+  window.wsrOpenReturningLoginFromLegacy = function () {
+    rankingsState.passportMode = 'login';
+    rankingsState.passportOpen = true;
+    rankingsState.loginPrefill = null;
+    rankingsState.statusMsg = {
+      ok: true,
+      text: '🔑 Pick your new Historical Title & Year Group below and enter your 4-digit PIN to sync this device!',
+    };
+    if (isModalMounted() && !isPageMounted()) {
+      rerenderActiveRankingsSurface();
+      setTimeout(() => {
+        const box = document.getElementById('wsr-passport-box');
+        if (box) {
+          box.open = true;
+          box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }, 30);
+      return;
+    }
+    openPassportDialog();
   };
 
   window.wsrQuickLoginFromRow = function (callsign, yearGroup, house) {
@@ -4264,7 +4342,15 @@ if (typeof window !== 'undefined') {
       };
     } else {
       if (res.board) rankingsState.board = res.board;
-      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      if (res.notFound) {
+        rankingsState.passportMode = 'login';
+        rankingsState.statusMsg = {
+          ok: true,
+          text: `ℹ️ "${oldCallsign}" has already been swapped on another device. Log in below with your new Historical Title and 4-digit PIN to sync this device!`,
+        };
+      } else {
+        rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      }
     }
     rerenderActiveRankingsSurface();
   };
@@ -4297,7 +4383,15 @@ if (typeof window !== 'undefined') {
       };
     } else {
       if (res.board) rankingsState.board = res.board;
-      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      if (res.notFound) {
+        rankingsState.passportMode = 'login';
+        rankingsState.statusMsg = {
+          ok: true,
+          text: `ℹ️ "${oldCallsign}" has already been swapped on another device. Log in below with your new Historical Title and 4-digit PIN to sync this device!`,
+        };
+      } else {
+        rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      }
     }
     rerenderActiveRankingsSurface();
   };
@@ -4333,7 +4427,15 @@ if (typeof window !== 'undefined') {
       };
     } else {
       if (res.board) rankingsState.board = res.board;
-      rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      if (res.notFound) {
+        rankingsState.passportMode = 'login';
+        rankingsState.statusMsg = {
+          ok: true,
+          text: `ℹ️ "${oldCallsign}" has already been swapped on another device. Log in below with your new Historical Title and 4-digit PIN to sync this device!`,
+        };
+      } else {
+        rankingsState.statusMsg = { ok: false, text: `⚠️ ${res.error}` };
+      }
     }
     rerenderActiveRankingsSurface();
   };
