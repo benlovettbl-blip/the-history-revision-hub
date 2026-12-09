@@ -3,6 +3,10 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  ESCAPE_ROOMS_GALLERY_SEO,
+  ESCAPE_ROOMS_CATALOG,
+  RESEARCH_LABS_HUB_SEO,
+  RESEARCH_LABS_SEO_PAGES,
   SITE_ORIGIN,
   getLessonSeoSlugList,
 } from '../src/data/seo_routes.js';
@@ -114,6 +118,75 @@ for (const route of SEO_UNIT_ROUTES) {
   });
 }
 
+// Verify /research-labs/ hub + dedicated lab SEO pages + zero duplicate /research-labs/escape-rooms/
+const researchHubHtmlPath = path.join(distDir, RESEARCH_LABS_HUB_SEO.slug, 'index.html');
+const researchHubCanonical = `${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/`;
+if (!fs.existsSync(researchHubHtmlPath)) {
+  seoErrors.push(`Missing static SEO page: dist/${RESEARCH_LABS_HUB_SEO.slug}/index.html`);
+} else {
+  const rHubHtml = fs.readFileSync(researchHubHtmlPath, 'utf8');
+  if (!rHubHtml.includes(`rel="canonical" href="${researchHubCanonical}"`)) {
+    seoErrors.push(`Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/index.html (expected ${researchHubCanonical})`);
+  }
+}
+if (!sitemap.includes(`<loc>${researchHubCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${researchHubCanonical}`);
+}
+if (!headersTxt.includes(`/${RESEARCH_LABS_HUB_SEO.slug}*`)) {
+  seoErrors.push(`Missing edge cache rule in _headers for /${RESEARCH_LABS_HUB_SEO.slug}*`);
+}
+for (const lab of RESEARCH_LABS_SEO_PAGES) {
+  const labHtmlPath = path.join(distDir, RESEARCH_LABS_HUB_SEO.slug, lab.labSlug, 'index.html');
+  const labCanonical = `${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/`;
+  if (!fs.existsSync(labHtmlPath)) {
+    seoErrors.push(`Missing static SEO page: dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html`);
+  } else {
+    const labHtml = fs.readFileSync(labHtmlPath, 'utf8');
+    if (!labHtml.includes(`rel="canonical" href="${labCanonical}"`)) {
+      seoErrors.push(`Canonical mismatch on dist/${RESEARCH_LABS_HUB_SEO.slug}/${lab.labSlug}/index.html (expected ${labCanonical})`);
+    }
+  }
+  if (!sitemap.includes(`<loc>${labCanonical}</loc>`)) {
+    seoErrors.push(`Missing from dist/sitemap.xml: ${labCanonical}`);
+  }
+}
+if (sitemap.includes(`<loc>${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/escape-rooms/</loc>`)) {
+  seoErrors.push(`Duplicate Escape Rooms URL found in dist/sitemap.xml (/research-labs/escape-rooms/)`);
+}
+
+// Verify /escape-rooms/ gallery + individual mission SEO pages
+const escapeGalleryHtmlPath = path.join(distDir, ESCAPE_ROOMS_GALLERY_SEO.slug, 'index.html');
+const escapeGalleryCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/`;
+if (!fs.existsSync(escapeGalleryHtmlPath)) {
+  seoErrors.push(`Missing static SEO page: dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/index.html`);
+} else {
+  const eGalleryHtml = fs.readFileSync(escapeGalleryHtmlPath, 'utf8');
+  if (!eGalleryHtml.includes(`rel="canonical" href="${escapeGalleryCanonical}"`)) {
+    seoErrors.push(`Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/index.html (expected ${escapeGalleryCanonical})`);
+  }
+}
+if (!sitemap.includes(`<loc>${escapeGalleryCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${escapeGalleryCanonical}`);
+}
+if (!headersTxt.includes(`/${ESCAPE_ROOMS_GALLERY_SEO.slug}*`)) {
+  seoErrors.push(`Missing edge cache rule in _headers for /${ESCAPE_ROOMS_GALLERY_SEO.slug}*`);
+}
+for (const item of ESCAPE_ROOMS_CATALOG) {
+  const itemHtmlPath = path.join(distDir, ESCAPE_ROOMS_GALLERY_SEO.slug, item.slug, 'index.html');
+  const itemCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/`;
+  if (!fs.existsSync(itemHtmlPath)) {
+    seoErrors.push(`Missing static SEO page: dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html`);
+  } else {
+    const itemHtml = fs.readFileSync(itemHtmlPath, 'utf8');
+    if (!itemHtml.includes(`rel="canonical" href="${itemCanonical}"`)) {
+      seoErrors.push(`Canonical mismatch on dist/${ESCAPE_ROOMS_GALLERY_SEO.slug}/${item.slug}/index.html (expected ${itemCanonical})`);
+    }
+  }
+  if (!sitemap.includes(`<loc>${itemCanonical}</loc>`)) {
+    seoErrors.push(`Missing from dist/sitemap.xml: ${itemCanonical}`);
+  }
+}
+
 if (overAsset.length || overJs.length || seoErrors.length) {
   if (overAsset.length) console.error('❌ Oversized Cloudflare assets (>25 MiB):', overAsset);
   if (overJs.length) console.error('❌ Oversized JS chunks (>500 kB):', overJs);
@@ -122,5 +195,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
 );

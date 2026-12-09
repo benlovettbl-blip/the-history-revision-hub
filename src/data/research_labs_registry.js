@@ -46,12 +46,37 @@ export const RESEARCH_LAB_STAGE_MAP = Object.fromEntries(
   RESEARCH_LAB_STAGES.map((stage) => [stage.id, stage]),
 );
 
+export const RESEARCH_LABS_HUB_SEO = {
+  slug: 'research-labs',
+  aliases: ['research-lab', 'research_labs', 'labs', 'history-research-labs'],
+  heading: 'History Research Labs — Interactive Archival & Source Enquiry Studio',
+  seoTitle:
+    'History Research Labs | GCSE & KS3 Source Analysis, Evidence Audit & Cross-Archive | The History Revision Hub',
+  metaDescription:
+    'Explore free, zero-login History Research Labs for KS3 and GCSE History (Edexcel, AQA & OCR): Evidence Audit AI fact-checking, Cross-Archive Explorer across 2,056 primary sources, History Escape Rooms, and The Historian’s Cut.',
+  priority: '0.92',
+};
+
 export const RESEARCH_LABS_REGISTRY = [
   {
     tabId: 'audit',
     labSlug: 'evidence-audit',
+    hasDedicatedSeoPage: true,
+    keyStages: ['KS3', 'GCSE'],
     title: 'Evidence Audit',
     tabLabel: 'Evidence Audit',
+    seoTitle:
+      'Evidence Audit: Fact-Check AI History Against Primary Sources (KS3 & GCSE) | The History Revision Hub',
+    metaDescription:
+      'Free GCSE & KS3 History Research Lab: put AI-written history summaries on trial against real primary sources across 112 verified cases and 38 UK History courses (Edexcel, AQA & OCR).',
+    keywords: [
+      'history evidence audit',
+      'gcse history source analysis game',
+      'fact check ai history primary sources',
+      'edexcel aqa gcse ao3 sources',
+      'ks3 history source evaluation',
+      'history research labs',
+    ],
     icon: 'fa-scale-balanced',
     iconTone: 'is-indigo',
     stage: 'graduating',
@@ -96,8 +121,22 @@ export const RESEARCH_LABS_REGISTRY = [
   {
     tabId: 'xarch',
     labSlug: 'cross-archive',
+    hasDedicatedSeoPage: true,
+    keyStages: ['KS3', 'GCSE'],
     title: 'Cross-Archive Explorer',
     tabLabel: 'Cross-Archive Explorer',
+    seoTitle:
+      'Cross-Archive Explorer: Compare 2,056 Primary Sources Across Centuries (KS3 & GCSE) | The History Revision Hub',
+    metaDescription:
+      'Free History Research Lab indexing 2,056 primary sources across 37 UK KS3 & GCSE History courses. Compare historical sources across centuries and audit whose voices are preserved or silenced.',
+    keywords: [
+      'cross archive history explorer',
+      'compare primary sources gcse history',
+      'historical archival silences classroom tool',
+      'gcse thematic study change over time',
+      'ks3 primary source comparison',
+      'history research labs',
+    ],
     icon: 'fa-compass',
     iconTone: 'is-sky',
     stage: 'graduating',
@@ -142,8 +181,20 @@ export const RESEARCH_LABS_REGISTRY = [
   {
     tabId: 'escape',
     labSlug: 'escape-rooms',
+    hasDedicatedSeoPage: false,
+    canonicalPath: '/escape-rooms/',
+    keyStages: ['KS2', 'KS3', 'GCSE'],
     title: 'History Escape Rooms',
     tabLabel: 'Escape Rooms',
+    seoTitle:
+      'History Escape Rooms & Archival Missions | GCSE, KS3 & KS2 | The History Revision Hub',
+    metaDescription:
+      'Play free, zero-login UK History Escape Rooms grounded in real museum documents, maps, and ciphers.',
+    keywords: [
+      'history escape rooms',
+      'gcse history escape room',
+      'ks3 history escape room',
+    ],
     icon: 'fa-key',
     iconTone: 'is-gold',
     stage: 'trial',
@@ -184,8 +235,22 @@ export const RESEARCH_LABS_REGISTRY = [
   {
     tabId: 'hcut',
     labSlug: 'historians-cut',
+    hasDedicatedSeoPage: true,
+    keyStages: ['KS3', 'GCSE'],
     title: "The Historian's Cut",
     tabLabel: "The Historian's Cut",
+    seoTitle:
+      "The Historian's Cut: Why Historians Disagree Using the Same Archive (KS3 & GCSE AO4) | The History Revision Hub",
+    metaDescription:
+      'Free KS3 & GCSE History interpretations lab (AO4): sort the exact same primary archive into two rival historical accounts to see why historians reach different conclusions without falling into simple bias.',
+    keywords: [
+      'historians cut history lab',
+      'why historians disagree gcse ao4',
+      'gcse history interpretations activity',
+      'ks3 historical interpretations lesson',
+      'same archive different interpretations',
+      'history research labs',
+    ],
     icon: 'fa-scissors',
     iconTone: 'is-amber',
     stage: 'prototype',
@@ -223,6 +288,10 @@ export const RESEARCH_LABS_REGISTRY = [
   },
 ];
 
+export const RESEARCH_LABS_SEO_PAGES = RESEARCH_LABS_REGISTRY.filter(
+  (lab) => lab.hasDedicatedSeoPage !== false,
+);
+
 export const RESEARCH_LAB_BY_TAB = Object.fromEntries(
   RESEARCH_LABS_REGISTRY.map((lab) => [lab.tabId, lab]),
 );
@@ -231,12 +300,68 @@ export const RESEARCH_LAB_BY_SLUG = Object.fromEntries(
   RESEARCH_LABS_REGISTRY.map((lab) => [lab.labSlug, lab]),
 );
 
+const RESEARCH_LAB_HUB_SLUGS = new Set([
+  RESEARCH_LABS_HUB_SEO.slug,
+  ...RESEARCH_LABS_HUB_SEO.aliases,
+]);
+
+export function normalizeResearchLabSlug(raw = '') {
+  const s = String(raw || '').trim().toLowerCase();
+  if (!s || s === 'overview') return '';
+  if (s === 'audit' || s === 'evidence-audit' || s === 'evidence_audit' || s === 'catch-the-ai') {
+    return 'evidence-audit';
+  }
+  if (
+    s === 'xarch' ||
+    s === 'cross-archive' ||
+    s === 'cross_archive' ||
+    s === 'cross-archive-explorer'
+  ) {
+    return 'cross-archive';
+  }
+  if (s === 'hcut' || s === 'historians-cut' || s === 'historians_cut') {
+    return 'historians-cut';
+  }
+  if (s === 'escape' || s === 'escape-rooms' || s === 'escape_rooms' || s === 'missions') {
+    return 'escape-rooms';
+  }
+  return '';
+}
+
 export function getResearchLabByTabId(tabId) {
   return RESEARCH_LAB_BY_TAB[String(tabId || '')] || null;
 }
 
 export function getResearchLabBySlug(slug) {
-  return RESEARCH_LAB_BY_SLUG[String(slug || '')] || null;
+  const norm = normalizeResearchLabSlug(slug);
+  return (norm && RESEARCH_LAB_BY_SLUG[norm]) || RESEARCH_LAB_BY_SLUG[String(slug || '')] || null;
+}
+
+export function getResearchLabCleanPath(labOrSlug) {
+  const lab =
+    typeof labOrSlug === 'object' && labOrSlug !== null
+      ? labOrSlug
+      : getResearchLabByTabId(labOrSlug) || getResearchLabBySlug(labOrSlug);
+  if (!lab || !lab.labSlug) return '/research-labs/';
+  if (lab.canonicalPath) return lab.canonicalPath;
+  return `/research-labs/${lab.labSlug}/`;
+}
+
+export function resolveResearchLabPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return null;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (!cleaned) return null;
+  if (RESEARCH_LAB_HUB_SLUGS.has(cleaned)) {
+    return { isHub: true, lab: null, labSlug: '' };
+  }
+  const parts = cleaned.split('/').filter(Boolean);
+  if (parts.length === 2 && RESEARCH_LAB_HUB_SLUGS.has(parts[0])) {
+    const slug = normalizeResearchLabSlug(parts[1]);
+    const matched = slug ? RESEARCH_LAB_BY_SLUG[slug] || null : null;
+    if (matched) return { isHub: false, lab: matched, labSlug: matched.labSlug };
+    return { isHub: true, lab: null, labSlug: '' };
+  }
+  return null;
 }
 
 export const RESEARCH_LABS_GLOBAL_CHANGELOG = [

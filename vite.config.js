@@ -6,6 +6,10 @@ import {
   SCHOOLS_SEO_PAGE,
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,
+  RESEARCH_LABS_HUB_SEO,
+  RESEARCH_LABS_REGISTRY,
+  RESEARCH_LABS_SEO_PAGES,
+  getResearchLabCleanPath,
   SITE_ORIGIN,
   getLessonSeoSlugList,
   getReadingSeoSlugList,
@@ -160,6 +164,14 @@ function seoCoursePagesPlugin() {
           <section class="seo-prerender-directory" style="max-width: 920px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.6rem; margin-bottom: 8px;">The History Revision Hub — UK KS2, KS3 &amp; GCSE History (Edexcel, AQA &amp; OCR)</h1>
             <p style="margin-bottom: 18px; line-height: 1.6;">Interactive History lessons, archival primary sources, studio audio read-alouds, retrieval quizzes, and printable classroom Textbooks, Pupil Workbooks, and Knowledge Retrieval Companions across Key Stage 2, Key Stage 3, and GCSE History (Pearson Edexcel, AQA, and OCR).</p>
+            <nav aria-label="Interactive History Studios &amp; Schools" style="margin-bottom: 18px; line-height: 1.8;">
+              <a href="/research-labs/" style="font-weight: 700; margin-right: 12px;">History Research Labs</a>
+              <a href="/research-labs/evidence-audit/" style="margin-right: 12px;">Evidence Audit</a>
+              <a href="/research-labs/cross-archive/" style="margin-right: 12px;">Cross-Archive Explorer</a>
+              <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
+              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
+              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+            </nav>
             <nav aria-label="History Courses Directory">
               <ul style="line-height: 1.8; padding-left: 20px;">
                 ${SEO_UNIT_ROUTES.map(
@@ -695,6 +707,8 @@ function seoCoursePagesPlugin() {
             <p style="margin-bottom: 20px;">Department enquiries: <a href="mailto:contact@historyrevisionhub.co.uk"><strong>contact@historyrevisionhub.co.uk</strong></a></p>
             <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
+              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
               ${SEO_UNIT_ROUTES.map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`).join('\n              ')}
             </nav>
           </article>`;
@@ -775,6 +789,7 @@ function seoCoursePagesPlugin() {
             </ul>
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
               <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
             </nav>
           </article>`;
@@ -900,11 +915,199 @@ function seoCoursePagesPlugin() {
         escapeSitemapUrls.push(itemCanonical);
       }
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /escape-rooms/ (Zero Drift)
+      // 3c. Generate dedicated static SEO hub (/research-labs/) + individual lab pages
+      const researchLabsHubCanonical = `${SITE_ORIGIN}/${RESEARCH_LABS_HUB_SEO.slug}/`;
+      const researchLabsHubSchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: RESEARCH_LABS_HUB_SEO.heading,
+                item: researchLabsHubCanonical,
+              },
+            ],
+          },
+          {
+            '@type': 'CollectionPage',
+            name: RESEARCH_LABS_HUB_SEO.seoTitle,
+            description: RESEARCH_LABS_HUB_SEO.metaDescription,
+            url: researchLabsHubCanonical,
+            inLanguage: 'en-GB',
+            mainEntity: {
+              '@type': 'ItemList',
+              itemListElement: RESEARCH_LABS_REGISTRY.map((lab, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: lab.title,
+                url: `${SITE_ORIGIN}${getResearchLabCleanPath(lab)}`,
+              })),
+            },
+          },
+        ],
+      };
+      const researchLabsHubBodyHtml = `
+          <article class="seo-research-labs-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(RESEARCH_LABS_HUB_SEO.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 18px;">${escapeHtml(RESEARCH_LABS_HUB_SEO.metaDescription)}</p>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 20px;">
+              ${RESEARCH_LABS_REGISTRY.map(
+                (lab) =>
+                  `<li><a href="${escapeHtml(getResearchLabCleanPath(lab))}"><strong>${escapeHtml(lab.title)}</strong></a> — ${escapeHtml(stripPlainText(lab.overviewSummary))}${lab.researchLog?.hypothesis ? ` ${escapeHtml(stripPlainText(lab.researchLog.hypothesis))}` : ''}</li>`,
+              ).join('\n              ')}
+            </ul>
+            <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
+              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+            </nav>
+          </article>`;
+      const researchLabsHubHtml = baseHtml
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(RESEARCH_LABS_HUB_SEO.seoTitle)}</title>`)
+        .replace(
+          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+          `<meta name="description" content="${escapeHtml(RESEARCH_LABS_HUB_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+          `<link rel="canonical" href="${escapeHtml(researchLabsHubCanonical)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:title" content="${escapeHtml(RESEARCH_LABS_HUB_SEO.seoTitle)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:description" content="${escapeHtml(RESEARCH_LABS_HUB_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:url" content="${escapeHtml(researchLabsHubCanonical)}" />`,
+        )
+        .replace(
+          '</head>',
+          `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(researchLabsHubSchema)}</script>\n  </head>`,
+        )
+        .replace(
+          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content">${researchLabsHubBodyHtml}\n        </div>`,
+        );
+      const researchLabsBaseDir = path.join(distDir, RESEARCH_LABS_HUB_SEO.slug);
+      fs.mkdirSync(researchLabsBaseDir, { recursive: true });
+      fs.writeFileSync(path.join(researchLabsBaseDir, 'index.html'), researchLabsHubHtml, 'utf8');
+
+      const researchLabSitemapUrls = [researchLabsHubCanonical];
+
+      for (const lab of RESEARCH_LABS_SEO_PAGES) {
+        const labCanonical = `${SITE_ORIGIN}${getResearchLabCleanPath(lab)}`;
+        const labSchema = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
+                { '@type': 'ListItem', position: 2, name: 'History Research Labs', item: researchLabsHubCanonical },
+                { '@type': 'ListItem', position: 3, name: lab.title, item: labCanonical },
+              ],
+            },
+            {
+              '@type': 'LearningResource',
+              name: lab.title,
+              headline: lab.seoTitle,
+              description: lab.metaDescription,
+              url: labCanonical,
+              inLanguage: 'en-GB',
+              isAccessibleForFree: true,
+              learningResourceType: 'Interactive History Research Lab',
+              educationalLevel: (lab.keyStages || ['KS3', 'GCSE']).join(', '),
+              keywords: (lab.keywords || []).join(', '),
+              provider: {
+                '@type': 'EducationalOrganization',
+                name: 'The History Revision Hub',
+                url: `${SITE_ORIGIN}/`,
+              },
+            },
+          ],
+        };
+        const groundingList = Array.isArray(lab.researchLog?.grounding)
+          ? lab.researchLog.grounding
+              .map((g) => `<li>${escapeHtml(stripPlainText(g))}</li>`)
+              .join('\n              ')
+          : '';
+        const otherLabsNav = RESEARCH_LABS_REGISTRY.filter((other) => other.labSlug !== lab.labSlug)
+          .map(
+            (other) =>
+              `<a href="${escapeHtml(getResearchLabCleanPath(other))}" style="margin-right: 12px;">${escapeHtml(other.title)}</a>`,
+          )
+          .join('\n              ');
+        const labBodyHtml = `
+          <article class="seo-research-lab-prerender" style="max-width: 920px; margin: 24px auto; padding: 20px;">
+            <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 6px;">The History Revision Hub &bull; History Research Labs &bull; ${escapeHtml((lab.keyStages || ['KS3', 'GCSE']).join(' &amp; '))}</p>
+            <h1 style="font-size: 1.8rem; margin-bottom: 10px;">${escapeHtml(lab.title)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 14px;">${escapeHtml(stripPlainText(lab.heroSubtitle || lab.metaDescription))}</p>
+            ${
+              lab.researchLog?.hypothesis
+                ? `<h2 style="font-size: 1.15rem; margin-bottom: 8px;">Research &amp; Pedagogical Grounding</h2>
+            <p style="line-height: 1.6; margin-bottom: 12px;">${escapeHtml(stripPlainText(lab.researchLog.hypothesis))}</p>`
+                : ''
+            }
+            ${groundingList ? `<ul style="line-height: 1.7; padding-left: 22px; margin-bottom: 18px;">\n              ${groundingList}\n            </ul>` : ''}
+            <nav aria-label="Research Labs Navigation" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">&larr; All History Research Labs</a>
+              ${otherLabsNav}
+              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+            </nav>
+          </article>`;
+        const labHtml = baseHtml
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(lab.seoTitle)}</title>`)
+          .replace(
+            /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+            `<meta name="description" content="${escapeHtml(lab.metaDescription)}" />`,
+          )
+          .replace(
+            /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+            `<link rel="canonical" href="${escapeHtml(labCanonical)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:title" content="${escapeHtml(lab.seoTitle)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:description" content="${escapeHtml(lab.metaDescription)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:url" content="${escapeHtml(labCanonical)}" />`,
+          )
+          .replace(
+            '</head>',
+            `    <meta name="keywords" content="${escapeHtml((lab.keywords || []).join(', '))}" />\n    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(labSchema)}</script>\n  </head>`,
+          )
+          .replace(
+            /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
+            `<div class="content-container" id="main-content">${labBodyHtml}\n        </div>`,
+          );
+        const labOutDir = path.join(researchLabsBaseDir, lab.labSlug);
+        fs.mkdirSync(labOutDir, { recursive: true });
+        fs.writeFileSync(path.join(labOutDir, 'index.html'), labHtml, 'utf8');
+        researchLabSitemapUrls.push(labCanonical);
+      }
+
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /research-labs/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${SCHOOLS_SEO_PAGE.priority}</priority>\n  </url>`,
+        ...researchLabSitemapUrls.map(
+          (u, idx) =>
+            `  <url>\n    <loc>${escapeHtml(u)}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${idx === 0 ? RESEARCH_LABS_HUB_SEO.priority : '0.88'}</priority>\n  </url>`,
+        ),
         ...escapeSitemapUrls.map(
           (u, idx) =>
             `  <url>\n    <loc>${escapeHtml(u)}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${idx === 0 ? ESCAPE_ROOMS_GALLERY_SEO.priority : '0.88'}</priority>\n  </url>`,
@@ -927,7 +1130,7 @@ function seoCoursePagesPlugin() {
       fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf8');
 
       console.log(
-        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As) + /schools/ + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + escapeSitemapUrls.length + 2} URLs) in dist/.`,
+        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As) + /schools/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 2} URLs) in dist/.`,
       );
     },
   };

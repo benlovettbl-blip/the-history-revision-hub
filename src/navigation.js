@@ -46,6 +46,11 @@ import {
   resolveEscapeRoomPathname,
   getEscapeRoomById,
   getEscapeRoomCleanPath,
+  RESEARCH_LABS_HUB_SEO,
+  getResearchLabByTabId,
+  getResearchLabBySlug,
+  getResearchLabCleanPath,
+  resolveResearchLabPathname,
   SITE_ORIGIN,
 } from './data/seo_routes.js';
 import {
@@ -68,42 +73,63 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
   const isEscapeGallery = viewName === 'escape-rooms';
+  const isResearchLabs = viewName === 'research-labs';
   const isRankings = viewName === 'rankings';
   const activeEscape =
     viewName === 'arcade' && options?.game ? getEscapeRoomById(options.game) : null;
+  const activeResearchLab =
+    isResearchLabs && options?.lab && options.lab !== 'overview'
+      ? getResearchLabByTabId(options.lab) || getResearchLabBySlug(options.lab)
+      : null;
   const route =
-    !isSchools && !isEscapeGallery && !activeEscape && !isRankings && viewName !== 'dashboard' && unitId
+    !isSchools &&
+    !isEscapeGallery &&
+    !isResearchLabs &&
+    !activeEscape &&
+    !isRankings &&
+    viewName !== 'dashboard' &&
+    unitId
       ? getSeoRouteForUnit(unitId)
       : null;
   const nextTitle = isSchools
     ? SCHOOLS_SEO_PAGE.seoTitle
     : isEscapeGallery
       ? ESCAPE_ROOMS_GALLERY_SEO.seoTitle
-      : activeEscape
-        ? activeEscape.seoTitle
-        : isRankings
-          ? 'School Rankings & House Cup | The History Revision Hub'
-          : route
-            ? route.seoTitle
-            : DEFAULT_DOCUMENT_TITLE;
+      : isResearchLabs
+        ? activeResearchLab
+          ? activeResearchLab.seoTitle
+          : RESEARCH_LABS_HUB_SEO.seoTitle
+        : activeEscape
+          ? activeEscape.seoTitle
+          : isRankings
+            ? 'School Rankings & House Cup | The History Revision Hub'
+            : route
+              ? route.seoTitle
+              : DEFAULT_DOCUMENT_TITLE;
   const nextDesc = isSchools
     ? SCHOOLS_SEO_PAGE.metaDescription
     : isEscapeGallery
       ? ESCAPE_ROOMS_GALLERY_SEO.metaDescription
-      : activeEscape
-        ? activeEscape.metaDescription
-        : route
-          ? route.metaDescription
-          : DEFAULT_META_DESCRIPTION;
+      : isResearchLabs
+        ? activeResearchLab
+          ? activeResearchLab.metaDescription
+          : RESEARCH_LABS_HUB_SEO.metaDescription
+        : activeEscape
+          ? activeEscape.metaDescription
+          : route
+            ? route.metaDescription
+            : DEFAULT_META_DESCRIPTION;
   const nextCanonical = isSchools
     ? `${SITE_ORIGIN}/schools/`
     : isEscapeGallery
       ? `${SITE_ORIGIN}/escape-rooms/`
-      : activeEscape
-        ? `${SITE_ORIGIN}${getEscapeRoomCleanPath(activeEscape)}`
-        : route
-          ? `${SITE_ORIGIN}/${route.slug}/`
-          : `${SITE_ORIGIN}/`;
+      : isResearchLabs
+        ? `${SITE_ORIGIN}${activeResearchLab ? getResearchLabCleanPath(activeResearchLab) : '/research-labs/'}`
+        : activeEscape
+          ? `${SITE_ORIGIN}${getEscapeRoomCleanPath(activeEscape)}`
+          : route
+            ? `${SITE_ORIGIN}/${route.slug}/`
+            : `${SITE_ORIGIN}/`;
 
   document.title = nextTitle;
   const descEl = document.querySelector('meta[name="description"]');
@@ -776,8 +802,15 @@ export function initNavigationUI() {
 
       const currentUrlParams = new URLSearchParams(window.location.search);
       const popEscape = resolveEscapeRoomPathname(window.location.pathname);
-      const popReading = popEscape ? null : resolveReadingPathname(window.location.pathname, state.db || null);
-      const popRoute = popEscape || popReading ? null : resolveRouteFromPathname(window.location.pathname);
+      const popResearchLab = popEscape ? null : resolveResearchLabPathname(window.location.pathname);
+      const popReading =
+        popEscape || popResearchLab
+          ? null
+          : resolveReadingPathname(window.location.pathname, state.db || null);
+      const popRoute =
+        popEscape || popResearchLab || popReading
+          ? null
+          : resolveRouteFromPathname(window.location.pathname);
       const pathUnit = popEscape?.item
         ? popEscape.item.defaultUnitId
         : popReading
@@ -793,11 +826,13 @@ export function initNavigationUI() {
           ? popEscape.isGallery
             ? 'escape-rooms'
             : 'arcade'
-          : popReading
-            ? 'reading'
-            : pathIsSchools
-              ? 'schools'
-              : pathUnlisted || null);
+          : popResearchLab
+            ? 'research-labs'
+            : popReading
+              ? 'reading'
+              : pathIsSchools
+                ? 'schools'
+                : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
       const targetScrollY = typeof poppedState.scrollY === 'number' ? poppedState.scrollY : 0;
@@ -818,7 +853,7 @@ export function initNavigationUI() {
               ? { readingIndex: popReading.readingIndex }
               : {};
       if (targetView === 'research-labs') {
-        targetOpts.lab = currentUrlParams.get('lab') || targetOpts.lab || '';
+        targetOpts.lab = currentUrlParams.get('lab') || targetOpts.lab || popResearchLab?.labSlug || '';
         targetOpts.caseId = currentUrlParams.get('case') || targetOpts.caseId || '';
         if (targetOpts.caseId) {
           targetOpts.fromUrlBoot = true;
@@ -1821,6 +1856,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const isPureDashboard = viewName === 'dashboard' && !effectiveTargetUnit && !isLockedSession;
     const isPureSchools = viewName === 'schools' && !isLockedSession;
     const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
+    const isPureResearchLabs = viewName === 'research-labs' && !isLockedSession;
     const activeEscapeRoomMeta =
       viewName === 'arcade' && options?.game && !isLockedSession
         ? getEscapeRoomById(options.game)
@@ -1840,6 +1876,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     } else if (isPureEscapeRooms) {
       url.pathname = '/escape-rooms/';
       url.search = '';
+    } else if (isPureResearchLabs) {
+      url.pathname = getResearchLabCleanPath(options?.lab || '');
+      url.search = '';
+      const optCase = String(options?.caseId || options?.case || '').trim();
+      if (optCase) {
+        url.searchParams.set('case', optCase);
+      }
     } else if (activeEscapeRoomMeta) {
       url.pathname = getEscapeRoomCleanPath(activeEscapeRoomMeta);
       url.search = '';
@@ -2371,7 +2414,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (viewName === 'escape-rooms') {
         document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
       } else if (viewName === 'research-labs') {
-        document.title = 'History Research Labs — Open History R&D | The History Revision Hub';
+        const activeLabMeta =
+          options?.lab && options.lab !== 'overview'
+            ? getResearchLabByTabId(options.lab) || getResearchLabBySlug(options.lab)
+            : null;
+        document.title = activeLabMeta ? activeLabMeta.seoTitle : RESEARCH_LABS_HUB_SEO.seoTitle;
       } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
         document.title = unitTitleClean
           ? `Mock Exams & Mark Schemes — ${unitTitleClean}`

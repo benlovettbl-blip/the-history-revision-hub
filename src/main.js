@@ -36,6 +36,7 @@ import {
   resolveRouteFromPathname,
   resolveReadingPathname,
   resolveEscapeRoomPathname,
+  resolveResearchLabPathname,
   resolveUnlistedPathname,
   isSchoolsPathname,
   getLessonSeoSlugList,
@@ -637,8 +638,13 @@ const bootHistoryHubApp = async () => {
     await ensureUnitLoaded(pathReadingRoute.unitId);
   }
   const pathEscapeRoute = resolveEscapeRoomPathname(window.location.pathname);
+  const pathResearchLabRoute = pathEscapeRoute
+    ? null
+    : resolveResearchLabPathname(window.location.pathname);
   const pathRoute =
-    pathEscapeRoute || pathReadingRoute ? null : resolveRouteFromPathname(window.location.pathname);
+    pathEscapeRoute || pathReadingRoute || pathResearchLabRoute
+      ? null
+      : resolveRouteFromPathname(window.location.pathname);
   const pathUnit = pathEscapeRoute?.item
     ? pathEscapeRoute.item.defaultUnitId
     : pathReadingRoute
@@ -659,11 +665,13 @@ const bootHistoryHubApp = async () => {
       ? pathEscapeRoute.isGallery
         ? 'escape-rooms'
         : 'arcade'
-      : pathReadingRoute
-        ? 'reading'
-        : pathIsSchools
-          ? 'schools'
-          : pathUnlistedView || null);
+      : pathResearchLabRoute
+        ? 'research-labs'
+        : pathReadingRoute
+          ? 'reading'
+          : pathIsSchools
+            ? 'schools'
+            : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
   const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
@@ -986,6 +994,7 @@ const bootHistoryHubApp = async () => {
   } else if (view === 'research-labs') {
     const rawLab =
       urlParams.get('lab') ||
+      pathResearchLabRoute?.labSlug ||
       (initialRawView === 'historians-cut' || initialRawView === 'historians_cut'
         ? 'historians-cut'
         : initialRawView === 'cross-archive' ||
@@ -1215,7 +1224,9 @@ const bootHistoryHubApp = async () => {
 
     const currentUrlParams = new URLSearchParams(window.location.search);
     const popEscape = resolveEscapeRoomPathname(window.location.pathname);
-    const popRoute = popEscape ? null : resolveRouteFromPathname(window.location.pathname);
+    const popResearchLab = popEscape ? null : resolveResearchLabPathname(window.location.pathname);
+    const popRoute =
+      popEscape || popResearchLab ? null : resolveRouteFromPathname(window.location.pathname);
     const pathUnit = popEscape?.item
       ? popEscape.item.defaultUnitId
       : popRoute
@@ -1229,9 +1240,11 @@ const bootHistoryHubApp = async () => {
         ? popEscape.isGallery
           ? 'escape-rooms'
           : 'arcade'
-        : pathIsSchools
-          ? 'schools'
-          : pathUnlisted || null);
+        : popResearchLab
+          ? 'research-labs'
+          : pathIsSchools
+            ? 'schools'
+            : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;

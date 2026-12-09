@@ -138,9 +138,7 @@ export function buildResearchLabShareUrl(lab = 'evidence-audit', caseId = '') {
     (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
   const origin = isLocal ? window.location.origin : SITE_ORIGIN;
   const normLab = normalizeResearchLabSlug(lab);
-  const urlObj = new URL('/', origin);
-  urlObj.searchParams.set('view', 'research-labs');
-  urlObj.searchParams.set('lab', normLab);
+  const urlObj = new URL(`/research-labs/${normLab}/`, origin);
   if (caseId) {
     urlObj.searchParams.set('case', String(caseId));
   }

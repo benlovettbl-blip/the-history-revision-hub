@@ -1079,3 +1079,13 @@ export {
   getEscapeRoomCleanPath,
   resolveEscapeRoomPathname,
 } from './escape_rooms_catalog.js';
+
+export {
+  RESEARCH_LABS_HUB_SEO,
+  RESEARCH_LABS_REGISTRY,
+  RESEARCH_LABS_SEO_PAGES,
+  getResearchLabByTabId,
+  getResearchLabBySlug,
+  getResearchLabCleanPath,
+  resolveResearchLabPathname,
+} from './research_labs_registry.js';

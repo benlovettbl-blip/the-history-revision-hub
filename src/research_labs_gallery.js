@@ -29,7 +29,9 @@ import {
   RESEARCH_LAB_STAGES,
   RESEARCH_LAB_STAGE_MAP,
   RESEARCH_LABS_REGISTRY,
+  RESEARCH_LABS_HUB_SEO,
   getResearchLabByTabId,
+  getResearchLabCleanPath,
 } from './data/research_labs_registry.js';
 import { hasVerifiedStaffSession, getStaffSyncAuthHeader } from './engine/staff_auth.js';
 
@@ -1689,15 +1691,39 @@ export async function renderResearchLabsGallery(options = {}) {
       const nextMeta = nextLab === 'overview' ? null : getResearchLabByTabId(nextLab);
       const labSlug = nextMeta ? nextMeta.labSlug : '';
       if (typeof document !== 'undefined') {
-        document.title = nextMeta
-          ? `Research Labs — ${nextMeta.title} | The History Revision Hub`
-          : 'History Research Labs — Open History R&D | The History Revision Hub';
+        document.title = nextMeta ? nextMeta.seoTitle : RESEARCH_LABS_HUB_SEO.seoTitle;
+        const descEl = document.querySelector('meta[name="description"]');
+        if (descEl) {
+          descEl.setAttribute(
+            'content',
+            nextMeta ? nextMeta.metaDescription : RESEARCH_LABS_HUB_SEO.metaDescription,
+          );
+        }
+        const canonicalEl = document.querySelector('link[rel="canonical"]');
+        if (canonicalEl) {
+          canonicalEl.setAttribute(
+            'href',
+            `https://historyrevisionhub.co.uk${getResearchLabCleanPath(labSlug)}`,
+          );
+        }
       }
       if (typeof window !== 'undefined' && window.history?.replaceState) {
         try {
-          const tabUrl = new URL('/', window.location.origin);
-          tabUrl.searchParams.set('view', 'research-labs');
-          if (labSlug) tabUrl.searchParams.set('lab', labSlug);
+          const curParams = new URLSearchParams(window.location.search);
+          const isLocked =
+            curParams.get('locked') === 'true' ||
+            curParams.get('mode') === 'pupil' ||
+            curParams.get('safeguard') === 'true';
+          const tabUrl = new URL(window.location.href);
+          if (isLocked) {
+            tabUrl.pathname = '/';
+            tabUrl.searchParams.set('view', 'research-labs');
+            if (labSlug) tabUrl.searchParams.set('lab', labSlug);
+            else tabUrl.searchParams.delete('lab');
+          } else {
+            tabUrl.pathname = getResearchLabCleanPath(labSlug);
+            tabUrl.search = '';
+          }
           window.history.replaceState(
             { ...(window.history.state || {}), hhNav: true, view: 'research-labs', opts: { lab: labSlug } },
             '',
