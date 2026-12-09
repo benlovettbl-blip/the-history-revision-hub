@@ -376,6 +376,13 @@ function ensureTourStyles() {
       display: flex;
       flex-direction: column;
     }
+    .hrh-tour-dialog:fullscreen,
+    .hrh-tour-dialog:-webkit-full-screen {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      background: #020617;
+    }
     .hrh-tour-header {
       display: flex;
       align-items: center;
@@ -1081,6 +1088,12 @@ function ensureTourStyles() {
     }
     .hrh-tour-dialog.is-visual-only.is-chrome-idle .hrh-tour-watch-strip {
       top: 14px;
+      background: rgba(15, 23, 42, 0.62);
+      border-color: rgba(251, 191, 36, 0.24);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
+    }
+    .hrh-tour-dialog.is-visual-only.is-solemn.is-chrome-idle .hrh-tour-watch-strip {
+      border-color: rgba(148, 163, 184, 0.24);
     }
     .hrh-tour-dialog.is-question-hidden .hrh-tour-watch-strip {
       display: none;
@@ -1330,7 +1343,12 @@ export function openSourceTour(tourId) {
   const imgUrl = getAssetUrl(tour.image);
   const audioUrl = getAssetUrl(tour.audio);
   const scoreAudioUrl = hasScore ? getAssetUrl(tour.scoreAudio) : '';
-  const canFullscreen = Boolean(document.fullscreenEnabled || modal.requestFullscreen);
+  const canFullscreen = Boolean(
+    document.fullscreenEnabled ||
+      document.webkitFullscreenEnabled ||
+      HTMLElement.prototype.requestFullscreen ||
+      HTMLElement.prototype.webkitRequestFullscreen,
+  );
 
   let musicEnabled = false;
   if (hasScore && !solemn) {
@@ -1951,9 +1969,15 @@ export function openSourceTour(tourId) {
     });
   });
 
+  const getFullscreenEl = () =>
+    document.fullscreenElement || document.webkitFullscreenElement || null;
+
   const updateFullscreenIcon = () => {
     if (!fullscreenBtn) return;
-    const isFs = document.fullscreenElement === modal;
+    const fsEl = getFullscreenEl();
+    const isFs = Boolean(
+      fsEl && (fsEl === dialogEl || fsEl === modal || fsEl === document.documentElement),
+    );
     fullscreenBtn.innerHTML = isFs
       ? '<i class="fa-solid fa-compress"></i>'
       : '<i class="fa-solid fa-expand"></i>';
@@ -1962,10 +1986,24 @@ export function openSourceTour(tourId) {
 
   const toggleBrowserFullscreen = () => {
     if (!canFullscreen) return;
-    if (document.fullscreenElement === modal) {
-      document.exitFullscreen?.().catch(() => {});
-    } else {
-      modal.requestFullscreen?.().catch(() => {});
+    const fsEl = getFullscreenEl();
+    if (fsEl) {
+      if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      } else if (document.webkitExitFullscreen) {
+        document.webkitExitFullscreen();
+      }
+      return;
+    }
+    const target = dialogEl || document.documentElement;
+    if (target?.requestFullscreen) {
+      target.requestFullscreen().catch(() => {
+        document.documentElement?.requestFullscreen?.().catch(() => {});
+      });
+    } else if (target?.webkitRequestFullscreen) {
+      target.webkitRequestFullscreen();
+    } else if (document.documentElement?.requestFullscreen) {
+      document.documentElement.requestFullscreen().catch(() => {});
     }
   };
 
@@ -1976,6 +2014,7 @@ export function openSourceTour(tourId) {
     });
   }
   document.addEventListener('fullscreenchange', updateFullscreenIcon);
+  document.addEventListener('webkitfullscreenchange', updateFullscreenIcon);
 
   if (headerEl) {
     headerEl.addEventListener('pointerenter', () => {
@@ -2693,8 +2732,17 @@ export function openSourceTour(tourId) {
     if (window.__hrhActiveTourAudio === audio) window.__hrhActiveTourAudio = null;
     document.removeEventListener('keydown', onKeyDown);
     document.removeEventListener('fullscreenchange', updateFullscreenIcon);
-    if (document.fullscreenElement === modal) {
-      document.exitFullscreen?.().catch(() => {});
+    document.removeEventListener('webkitfullscreenchange', updateFullscreenIcon);
+    const activeFs = getFullscreenEl();
+    if (
+      activeFs &&
+      (activeFs === dialogEl || activeFs === modal || activeFs === document.documentElement)
+    ) {
+      if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      } else if (document.webkitExitFullscreen) {
+        document.webkitExitFullscreen();
+      }
     }
     if (modal.open && typeof modal.close === 'function') {
       try {
