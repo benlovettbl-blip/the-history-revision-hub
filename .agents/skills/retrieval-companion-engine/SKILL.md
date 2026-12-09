@@ -33,7 +33,10 @@ Activate this skill whenever generating, modifying, or auditing Master Knowledge
    - **Tier 1 (`▸` `#047857` • Q1–Q4):** *Core Substantive Recall* (Foundation — names, dates, acts, definitions).
    - **Tier 2 (`▸▸` `#b45309` • Q5–Q7):** *Causal Mechanism & Explanation* (Intermediate — motives, tensions, consequences).
    - **Tier 3 (`▸▸▸` `#b91c1c` • Q8–Q10+):** *Synoptic Significance & Evaluation* (Higher — turning points, relative importance, precedent).
-4. **Header Legend & Synchronized Rear Marking Bank:**
+4. **Shared Overlap-Free & Cognitive-Ramp Selection (`scripts/lib/retrieval_selector.cjs`):**
+   - For all **new or recompiled** Retrieval Companions pulling from `lesson.quiz`, use `selectLessonRetrievalQuestions(lesson.quiz, targetCount)` from `scripts/lib/retrieval_selector.cjs` (mirroring `src/engine/retrieval_selector.js`) instead of raw `stageQs.slice(0, 2)`.
+   - This enforces soft answer-overlap & stem-giveaway deprioritisation alongside the automatic `Anchor -> Causal -> Schema` ramp (preserving Stage 1→5 flow inside each band) so printed Quiz Packs stay 1-to-1 aligned with the live Do Now engine without disturbing already-frozen PDFs.
+5. **Header Legend & Synchronized Rear Marking Bank:**
    - Render the compact progression legend strip above question blocks without sacrificing writing space.
    - Display matching `.mb-pip` badges in the rear **Department Marking Bank** alongside `[✓][✗]` DIRT self-assessment checkboxes.
 

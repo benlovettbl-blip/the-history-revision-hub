@@ -29,6 +29,7 @@ import {
   initSoloBlitzSession,
   isSoloBlitzActive,
 } from './rapid_fire_blitz.js';
+import { selectNonOverlappingRetrieval } from './retrieval_selector.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
@@ -688,7 +689,7 @@ export function getCurrentLessonQuestions(activeUnit, currentLesson, seed = null
   }
 
   const stratified = stratifyPoolByStage(pool, seed);
-  const finalQuestions = stratified.slice(0, count);
+  const finalQuestions = selectNonOverlappingRetrieval(stratified, count);
   const cleanTitle = cleanLessonTopicTitle(currentLesson.title, lessonNum);
 
   return {
@@ -768,7 +769,8 @@ export function getPreviousLessonQuestions(
       }
     });
 
-    const finalItems = (seed !== null ? shuffleArray(items, seed) : items).slice(0, count);
+    const orderedBase = seed !== null ? shuffleArray(items, seed) : items;
+    const finalItems = selectNonOverlappingRetrieval(orderedBase, count);
     const displayLessonNum = currentIndex >= 0 ? currentIndex + 1 : 1;
     const cleanTitle = cleanLessonTopicTitle(currentLesson.title, displayLessonNum);
     return {
@@ -850,7 +852,7 @@ export function getPreviousLessonQuestions(
   }
 
   const stratified = stratifyPoolByStage(pool, seed);
-  const finalQuestions = stratified.slice(0, count);
+  const finalQuestions = selectNonOverlappingRetrieval(stratified, count);
   const prevTitle = cleanLessonTopicTitle(prevLesson.title, prevLessonNum);
 
   return {
@@ -913,12 +915,16 @@ export function getUnitInterleavedQuestions(activeUnit, currentLesson, seed = nu
     pool.push(...sampled);
   });
 
-  const finalQuestions =
+  const interleavedPool =
     seed !== null
-      ? shuffleArray(pool, seed).slice(0, count)
+      ? shuffleArray(pool, seed)
       : pool.length > count
-        ? Array.from({ length: count }, (_, i) => pool[Math.floor((i * pool.length) / count)])
-        : pool.slice(0, count);
+        ? [
+            ...Array.from({ length: count }, (_, i) => pool[Math.floor((i * pool.length) / count)]),
+            ...pool,
+          ]
+        : pool;
+  const finalQuestions = selectNonOverlappingRetrieval(interleavedPool, count);
 
   return {
     mode: 'unit',
