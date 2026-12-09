@@ -55,6 +55,36 @@ const WORD_CLASS_LABELS = {
   confusable: 'Meaning & Context',
 };
 
+const lexiconAudioManifestCache = new Map();
+const lexiconAudioManifestInflight = new Map();
+
+function loadUnitLexiconAudioManifest(unitId) {
+  if (!unitId || typeof fetch !== 'function') return Promise.resolve(null);
+  if (lexiconAudioManifestCache.has(unitId)) {
+    return Promise.resolve(lexiconAudioManifestCache.get(unitId));
+  }
+  if (lexiconAudioManifestInflight.has(unitId)) {
+    return lexiconAudioManifestInflight.get(unitId);
+  }
+  const url = `/data/lexicon_audio/${encodeURIComponent(unitId)}.json`;
+  const req = fetch(url, { headers: { Accept: 'application/json' } })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((json) => {
+      const terms = json && json.terms && typeof json.terms === 'object' ? json.terms : null;
+      lexiconAudioManifestCache.set(unitId, terms);
+      return terms;
+    })
+    .catch(() => {
+      lexiconAudioManifestCache.set(unitId, null);
+      return null;
+    })
+    .finally(() => {
+      lexiconAudioManifestInflight.delete(unitId);
+    });
+  lexiconAudioManifestInflight.set(unitId, req);
+  return req;
+}
+
 const QUICK_REACTION_PILLS = [
   {
     id: 'helped',
@@ -97,6 +127,16 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   let prefs = loadForgePrefs();
   let progressMap = loadForgeProgress();
   const cohortCfg = getCohortConfig(unitId);
+  let manifestTerms = lexiconAudioManifestCache.has(unitId)
+    ? lexiconAudioManifestCache.get(unitId)
+    : undefined;
+  const manifestPromise =
+    manifestTerms === undefined
+      ? loadUnitLexiconAudioManifest(unitId).then((terms) => {
+          manifestTerms = terms;
+          return terms;
+        })
+      : Promise.resolve(manifestTerms);
 
   let destroyed = false;
   const activeTimers = new Set();
@@ -444,20 +484,54 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     }
   }
 
+  function resolveWordAudio(w) {
+    if (!w) return {};
+    const base = w.audio && typeof w.audio === 'object' ? w.audio : {};
+    const low = String(w.term || '').trim().toLowerCase();
+    const coreLow = String(w.coreTerm || '').trim().toLowerCase();
+    const fromManifest =
+      (manifestTerms && (manifestTerms[low] || (coreLow ? manifestTerms[coreLow] : null))) || null;
+    if (!fromManifest) return base;
+    return {
+      word_url: base.word_url || fromManifest.word_url || null,
+      slow_url: base.slow_url || fromManifest.slow_url || null,
+      sentence_url: base.sentence_url || fromManifest.sentence_url || null,
+      def_url: base.def_url || fromManifest.def_url || null,
+    };
+  }
+
+  function withAudioManifestReady(fn) {
+    if (manifestTerms !== undefined) {
+      fn();
+      return;
+    }
+    Promise.race([
+      manifestPromise,
+      new Promise((resolve) => addTimer(resolve, 450)),
+    ]).then(() => {
+      if (!destroyed) fn();
+    });
+  }
+
   function playCurrentWord({ includeSentenceAfter = false } = {}) {
     if (!currentCard?.word) return;
     const w = currentCard.word;
     const spokenSentence = w.context_cloze.replace(/_____/g, w.term);
-    speakText(w.term, {
-      audioUrl: w.audio?.word_url || null,
-      kind: 'word',
-      onEnd: () => {
-        if (includeSentenceAfter && !prefs.silentRoom && !destroyed) {
-          addTimer(() => {
-            speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null, kind: 'sentence' });
-          }, 260);
-        }
-      },
+    withAudioManifestReady(() => {
+      if (!currentCard?.word || currentCard.word.id !== w.id) return;
+      const audio = resolveWordAudio(w);
+      speakText(w.term, {
+        audioUrl: audio.word_url || null,
+        kind: 'word',
+        onEnd: () => {
+          if (includeSentenceAfter && !prefs.silentRoom && !destroyed) {
+            addTimer(() => {
+              if (!currentCard?.word || currentCard.word.id !== w.id) return;
+              speakText(spokenSentence, { audioUrl: audio.sentence_url || null, kind: 'sentence' });
+            }, 260);
+          }
+        },
+      });
     });
   }
 
@@ -465,53 +539,77 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     if (!currentCard?.word) return;
     const w = currentCard.word;
     const spokenSentence = w.context_cloze.replace(/_____/g, w.term);
-    speakText(spokenSentence, { audioUrl: w.audio?.sentence_url || null, kind: 'sentence' });
+    withAudioManifestReady(() => {
+      if (!currentCard?.word || currentCard.word.id !== w.id) return;
+      const audio = resolveWordAudio(w);
+      speakText(spokenSentence, { audioUrl: audio.sentence_url || null, kind: 'sentence' });
+    });
   }
 
   function playDefinitionAloud() {
     if (!currentCard?.word?.definition) return;
-    speakText(currentCard.word.definition, { rate: 0.88, kind: 'def' });
+    const w = currentCard.word;
+    withAudioManifestReady(() => {
+      if (!currentCard?.word || currentCard.word.id !== w.id) return;
+      const audio = resolveWordAudio(w);
+      speakText(w.definition, {
+        audioUrl: audio.def_url || null,
+        rate: 0.88,
+        kind: 'def',
+      });
+    });
   }
 
   function playSoundOutSlowly() {
     if (!currentCard?.word) return;
     const w = currentCard.word;
-    const chunks = (w.chunks || []).map((c) => c.text.replace(/[\-\s]+$/g, '')).filter(Boolean);
-    if (chunks.length === 0) {
-      playCurrentWord();
-      return;
-    }
-    const token = ++soundOutToken;
-    const steps = [
-      ...chunks.map((ch) => ({ text: ch, rate: 0.72 })),
-      { text: w.term, rate: 0.86 },
-    ];
-    let stepIdx = 0;
-    const runNext = () => {
-      if (destroyed || token !== soundOutToken || stepIdx >= steps.length) {
-        if (speakingKind === 'soundout') {
-          speakingKind = null;
-          syncAudioButtonsDom();
-        }
+    withAudioManifestReady(() => {
+      if (!currentCard?.word || currentCard.word.id !== w.id) return;
+      const audio = resolveWordAudio(w);
+      if (audio.slow_url) {
+        speakText(w.term, {
+          audioUrl: audio.slow_url,
+          kind: 'soundout',
+        });
         return;
       }
-      const step = steps[stepIdx++];
-      speakText(step.text, {
-        rate: step.rate,
-        kind: 'soundout',
-        preserveSoundOutToken: true,
-        onEnd: () => {
-          if (destroyed || token !== soundOutToken) return;
-          if (stepIdx < steps.length) {
-            addTimer(runNext, 280);
-          } else {
+      const chunks = (w.chunks || []).map((c) => c.text.replace(/[\-\s]+$/g, '')).filter(Boolean);
+      if (chunks.length === 0) {
+        playCurrentWord();
+        return;
+      }
+      const token = ++soundOutToken;
+      const steps = [
+        ...chunks.map((ch) => ({ text: ch, rate: 0.72 })),
+        { text: w.term, rate: 0.86 },
+      ];
+      let stepIdx = 0;
+      const runNext = () => {
+        if (destroyed || token !== soundOutToken || stepIdx >= steps.length) {
+          if (speakingKind === 'soundout') {
             speakingKind = null;
             syncAudioButtonsDom();
           }
-        },
-      });
-    };
-    runNext();
+          return;
+        }
+        const step = steps[stepIdx++];
+        speakText(step.text, {
+          rate: step.rate,
+          kind: 'soundout',
+          preserveSoundOutToken: true,
+          onEnd: () => {
+            if (destroyed || token !== soundOutToken) return;
+            if (stepIdx < steps.length) {
+              addTimer(runNext, 280);
+            } else {
+              speakingKind = null;
+              syncAudioButtonsDom();
+            }
+          },
+        });
+      };
+      runNext();
+    });
   }
 
   function buildTileBankForCard(word, activeStage) {
@@ -1389,7 +1487,10 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         markGestureUnlocked();
         const term = btn.dataset.term || '';
         const found = pool.find((w) => w.term === term);
-        speakText(term, { audioUrl: found?.audio?.word_url || null, kind: 'word' });
+        withAudioManifestReady(() => {
+          const audio = resolveWordAudio(found);
+          speakText(term, { audioUrl: audio.word_url || null, kind: 'word' });
+        });
       });
     });
 

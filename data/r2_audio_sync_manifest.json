@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-06T14:04:29.031Z",
+  "updatedAt": "2026-12-09T11:06:00.653Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -76757,6 +76757,2694 @@
       "bytes": 1738988,
       "mtimeMs": 1796565867166,
       "uploadedAt": "2026-12-06T14:04:28.966Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/attrition_slow.mp3": {
+      "sha256": "5dd4161ccd319cfc8fad23f0cadc408f16553ad0457625dc5716b6cecebfa603",
+      "md5": "6d61d898e00cf11b452f7530d6729e65",
+      "bytes": 14256,
+      "mtimeMs": 1796814232663,
+      "uploadedAt": "2026-12-09T11:05:53.900Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/abbot_turold_def.mp3": {
+      "sha256": "71fe418e2c6453973ae02e873df72b659ecba392d1a0a83311cc0aa690627a44",
+      "md5": "5ae5abccc1515f1904b68aa68e0c46b0",
+      "bytes": 43776,
+      "mtimeMs": 1796814262281,
+      "uploadedAt": "2026-12-09T11:05:53.987Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/abbot_turold_slow.mp3": {
+      "sha256": "e1942d5c9ef54e45446e23fe63c3e847bf2feefe45314e72e7c3a339507a2708",
+      "md5": "8955ae1618439e8ee64a2d6cd906dce7",
+      "bytes": 16560,
+      "mtimeMs": 1796814260031,
+      "uploadedAt": "2026-12-09T11:05:54.002Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bailey_sent.mp3": {
+      "sha256": "c394658920f571da23ff284cac80550493933b359670cd91248c0b077d7c863d",
+      "md5": "59ce1008bf2f3f9456c5354dcac898d1",
+      "bytes": 53712,
+      "mtimeMs": 1796814249174,
+      "uploadedAt": "2026-12-09T11:05:54.231Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bailey_def.mp3": {
+      "sha256": "5320ba2131078b9307fb6f7b9e9fcd46d8a13b05422c93e70d1c0a4d7f65356c",
+      "md5": "4070dfef8100360b81ad9a4476b51d50",
+      "bytes": 47376,
+      "mtimeMs": 1796814250735,
+      "uploadedAt": "2026-12-09T11:05:54.273Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bailey_slow.mp3": {
+      "sha256": "d3c1730072dbc52d83fc46c34cb5092466b837263b9672e3cee8df112acbca47",
+      "md5": "4a688b8eb09244f3ff2b29d949839afc",
+      "bytes": 12672,
+      "mtimeMs": 1796814248285,
+      "uploadedAt": "2026-12-09T11:05:54.284Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aethling_word.mp3": {
+      "sha256": "17e6c69cb57e9fa2016ee00c141fc05cea5e2a1168f3917f8b62645b9ddefaf9",
+      "md5": "9a8cca450c83987aa35371f17c403669",
+      "bytes": 11232,
+      "mtimeMs": 1796814220210,
+      "uploadedAt": "2026-12-09T11:05:54.305Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aldreth_causeway_slow.mp3": {
+      "sha256": "fda09bf385b0370a50e23b13ee1671b87c5fa020445043cb62aab5030263fe53",
+      "md5": "ee9f2dec94b0960c153ae22e03d2f36e",
+      "bytes": 19728,
+      "mtimeMs": 1796814261118,
+      "uploadedAt": "2026-12-09T11:05:54.319Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aldreth_causeway_sent.mp3": {
+      "sha256": "089af9fbfdc01345f084900dc6ebf5059ba203a7648fa04e1e8479d766d51cd1",
+      "md5": "26912faab021232d6a46a52a4caca191",
+      "bytes": 75168,
+      "mtimeMs": 1796814261031,
+      "uploadedAt": "2026-12-09T11:05:54.424Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/berkhamsted_def.mp3": {
+      "sha256": "cc42fbf1082b012620a3f4f5f405ec02534ca656ce618bdd5259256e3a2e7034",
+      "md5": "af2ec24034c288396c58f8ad566b6b04",
+      "bytes": 60192,
+      "mtimeMs": 1796814245824,
+      "uploadedAt": "2026-12-09T11:05:54.474Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aldreth_causeway_word.mp3": {
+      "sha256": "4600f0a96e1eefd14789c3e22e0737e9a22daa76e33d0ec3bed088a48ad0844b",
+      "md5": "b930242a023c8c793c6acaa3079ea6dc",
+      "bytes": 14400,
+      "mtimeMs": 1796814261775,
+      "uploadedAt": "2026-12-09T11:05:54.483Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/attrition_word.mp3": {
+      "sha256": "2708fb03fe970e0a2ab145e6abac6994fb732c2d9b89d3a898a9f18a19af89d2",
+      "md5": "e8451310439df731ae1b5f63cd8ec70c",
+      "bytes": 11232,
+      "mtimeMs": 1796814232558,
+      "uploadedAt": "2026-12-09T11:05:54.488Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bailey_word.mp3": {
+      "sha256": "0febce2556b56a3aed61e984cea97b5d10163edeaff9b6789cd6f5cb5b75568a",
+      "md5": "9d1d57b6c27dee86ba2914ac71dd9d40",
+      "bytes": 11232,
+      "mtimeMs": 1796814247358,
+      "uploadedAt": "2026-12-09T11:05:54.498Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/berkhamsted_sent.mp3": {
+      "sha256": "39804fa4ec4dde9e68eb8c207716308abf258995537f278c940e5f45d8591fb2",
+      "md5": "6bb8e757df38ab5294b0fb383e1e7eaf",
+      "bytes": 77760,
+      "mtimeMs": 1796814245452,
+      "uploadedAt": "2026-12-09T11:05:54.514Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aethling_slow.mp3": {
+      "sha256": "a4aa954162f9ad6957632c06b33b024b3d48b4950b7ffc3cb6541835b24aeba6",
+      "md5": "ad80be59e997c60c95db18ee610c0606",
+      "bytes": 13824,
+      "mtimeMs": 1796814220558,
+      "uploadedAt": "2026-12-09T11:05:54.523Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/abbot_turold_sent.mp3": {
+      "sha256": "b3d546ed2ab1820bbdc51db2a3ea14f31748553ecfa4bc18363b1eb66632b35b",
+      "md5": "34aeb0de7f9051031bc030f74ef453ba",
+      "bytes": 75168,
+      "mtimeMs": 1796814259872,
+      "uploadedAt": "2026-12-09T11:05:54.534Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/berkhamsted_slow.mp3": {
+      "sha256": "7835e7f79ada0ce59abd4b35396ef43a69a27fa6acf46ad4a90badd140291ff5",
+      "md5": "70d6ab9b9be9f59f64bfa21943ad3a87",
+      "bytes": 16704,
+      "mtimeMs": 1796814243229,
+      "uploadedAt": "2026-12-09T11:05:54.566Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aethling_sent.mp3": {
+      "sha256": "dcbee34ad6308fb513d7814be42ea3ece18b463bab5b25c9b84d24d766508ba8",
+      "md5": "d2a0ad4042cae9bff8d38453e6fe3871",
+      "bytes": 63072,
+      "mtimeMs": 1796814224498,
+      "uploadedAt": "2026-12-09T11:05:54.653Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/berkhamsted_word.mp3": {
+      "sha256": "4329d3a413c27c5f455bdee5797700a6f3461a0a59dcc8f34b480801ec6ddb0b",
+      "md5": "7af2a808de0389b1534125abf4153fd8",
+      "bytes": 12240,
+      "mtimeMs": 1796814242523,
+      "uploadedAt": "2026-12-09T11:05:54.664Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bishop_wulfstan_def.mp3": {
+      "sha256": "42be895d13ec21cbca007c2623d70094fdc694da0b0dd4868571b3d8645bfee4",
+      "md5": "399f96938b9af2a9e0e378a7c9205c71",
+      "bytes": 49104,
+      "mtimeMs": 1796814282084,
+      "uploadedAt": "2026-12-09T11:05:54.708Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/abbot_turold_word.mp3": {
+      "sha256": "6efcc11fa673e61ade402ee2cabf9afc75d3d7c156394013211dab8e1131e39b",
+      "md5": "6d8018ab75d82ae3b4c349692a624f17",
+      "bytes": 12096,
+      "mtimeMs": 1796814259649,
+      "uploadedAt": "2026-12-09T11:05:54.720Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bishop_wulfstan_slow.mp3": {
+      "sha256": "2ecb590eb6d9ad203a0f2504a206cff6a8d5c64ff9b891883e4624cd03065349",
+      "md5": "0757b013bae7c8f318e9deba72c17b85",
+      "bytes": 18288,
+      "mtimeMs": 1796814279867,
+      "uploadedAt": "2026-12-09T11:05:54.728Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bookland_sent.mp3": {
+      "sha256": "3b58ab775359ef93c98cfa747cb4e609c2c96353d384603ab76d9166d39082c5",
+      "md5": "873bcc52ce3d94e682f49f9c0202447e",
+      "bytes": 68112,
+      "mtimeMs": 1796814266965,
+      "uploadedAt": "2026-12-09T11:05:54.733Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bishop_wulfstan_sent.mp3": {
+      "sha256": "f2fcc826f0c1228296c7903687dd2a7daf8a559d941956f7ee1df0ac178abe04",
+      "md5": "c8aa8603c320129b0eabfb56e9985480",
+      "bytes": 49968,
+      "mtimeMs": 1796814281705,
+      "uploadedAt": "2026-12-09T11:05:54.735Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bookland_slow.mp3": {
+      "sha256": "199c7401062968515e864415146cf0b1a7dea270dd51faf035e9a6f31d237549",
+      "md5": "63801ace046370f2cca873520831d1a1",
+      "bytes": 15120,
+      "mtimeMs": 1796814266326,
+      "uploadedAt": "2026-12-09T11:05:54.764Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bookland_word.mp3": {
+      "sha256": "1c417876cd430f0ff3efd42df9b5ab81ed8e4abce4b4c3209c24d273634a767f",
+      "md5": "c78e6e23a9e9ffba85bacdaaeebf075d",
+      "bytes": 11232,
+      "mtimeMs": 1796814265644,
+      "uploadedAt": "2026-12-09T11:05:54.781Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bishop_wulfstan_word.mp3": {
+      "sha256": "f0f11d81596dee58f76eccf3f30a0fa1713b0d4095531bcd067d7bee14fbdc24",
+      "md5": "56a066cbd4aa70022ce811e9b9cea19e",
+      "bytes": 13392,
+      "mtimeMs": 1796814280414,
+      "uploadedAt": "2026-12-09T11:05:54.851Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/burhs_slow.mp3": {
+      "sha256": "2a04ed02f12fd9344b1adb146d8230dbdc1e6ab1ec0bbfab55e6f31dc61524ea",
+      "md5": "98288f9a0009e0ea60c2011ad4bd8230",
+      "bytes": 13824,
+      "mtimeMs": 1796814211384,
+      "uploadedAt": "2026-12-09T11:05:54.879Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/attrition_def.mp3": {
+      "sha256": "00d0cd4850638c71c1d6d2c75af603209b9f0153f263a021a15879f9e12b028c",
+      "md5": "ea5577b10fd7c7a9838edc0184e780dc",
+      "bytes": 42624,
+      "mtimeMs": 1796814236132,
+      "uploadedAt": "2026-12-09T11:05:54.889Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/burhs_sent.mp3": {
+      "sha256": "0503df8a24a5316271a84f27ce8c5a97f034d85b20a71064d1a54e3d2a51d45d",
+      "md5": "05f60ff96bf6d96dc6be50d7f91094ae",
+      "bytes": 73296,
+      "mtimeMs": 1796814214463,
+      "uploadedAt": "2026-12-09T11:05:54.897Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/bookland_def.mp3": {
+      "sha256": "3bed42401af18f93d8235240924a5751aa536115111dbd19fb33cda36889333f",
+      "md5": "7aa1f3f90a8a049ab03a51a6706d4879",
+      "bytes": 49824,
+      "mtimeMs": 1796814269581,
+      "uploadedAt": "2026-12-09T11:05:54.905Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aethling_def.mp3": {
+      "sha256": "002a16d36df9d9c2a2bf0b6f72332a734fbcf079e7f64a4bbf41bcd7c7499057",
+      "md5": "2d9fa6ddb44a0284136dbc3cfdacd0cd",
+      "bytes": 44064,
+      "mtimeMs": 1796814222265,
+      "uploadedAt": "2026-12-09T11:05:54.932Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castellan_slow.mp3": {
+      "sha256": "05d4a421ea3ed2bd7b78ddefa22b4ef9e4826565d80a07098bfae4fca0decba5",
+      "md5": "ec60d487f88163aae56627ef64a66413",
+      "bytes": 15120,
+      "mtimeMs": 1796814251054,
+      "uploadedAt": "2026-12-09T11:05:54.941Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/burhs_def.mp3": {
+      "sha256": "889f5748d87ed8a08a1699059e415ea82edd6b12fe2e01e893503718b08e1bf7",
+      "md5": "6d782ae5bd8a044e67d43128dc625c31",
+      "bytes": 47376,
+      "mtimeMs": 1796814213928,
+      "uploadedAt": "2026-12-09T11:05:54.958Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castlery_def.mp3": {
+      "sha256": "5decaacf0ea99d10c584d33e6ebc3f7701f0f239a5a64563b22ad1e580e92a1e",
+      "md5": "a34dc6e5f346fcfd39445487f75fa6ca",
+      "bytes": 55440,
+      "mtimeMs": 1796814272847,
+      "uploadedAt": "2026-12-09T11:05:54.966Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castellan_def.mp3": {
+      "sha256": "1dce2013fe141d3c792d19212f146c7ab455cf898818ca481eceade5d6f57ea6",
+      "md5": "6342d0beac5dbf924d4f4f56bfa00706",
+      "bytes": 41184,
+      "mtimeMs": 1796814253466,
+      "uploadedAt": "2026-12-09T11:05:54.981Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/burhs_word.mp3": {
+      "sha256": "9637c7cc18e5e2897fcc0ede6b81cce38f0ca871d83218be100b7cc7d858ee84",
+      "md5": "b72411ba36fbcd84614688a29da3bb0a",
+      "bytes": 11232,
+      "mtimeMs": 1796814211112,
+      "uploadedAt": "2026-12-09T11:05:55.007Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/attrition_sent.mp3": {
+      "sha256": "8647c2a7d6e7f18f9a75abdbc8b4d90405b53a3dd79b24c1a4dff6aff9befb70",
+      "md5": "f25b94a6cdb7042e2a102622e19c82fe",
+      "bytes": 71568,
+      "mtimeMs": 1796814232386,
+      "uploadedAt": "2026-12-09T11:05:55.036Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castlery_sent.mp3": {
+      "sha256": "9fe7043daff7810afbe195237a6a20a24bfe6b2fff5a8a1fa6fe737ba59e3fd5",
+      "md5": "565f885503264492de971c3e170ff0c5",
+      "bytes": 68112,
+      "mtimeMs": 1796814269322,
+      "uploadedAt": "2026-12-09T11:05:55.082Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castlery_word.mp3": {
+      "sha256": "90d9fd33b6578f6b9662c931b62bde410f097ccc72f6af315ad775ca6eb3bd29",
+      "md5": "18285ff0b62bdde70a3ec9f6dc85c04a",
+      "bytes": 11232,
+      "mtimeMs": 1796814268089,
+      "uploadedAt": "2026-12-09T11:05:55.117Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ceorls_sent.mp3": {
+      "sha256": "dde5631c8cac40f99fe75e2184fa65ab6bdb20049f5788e80f44f48d44b15a45",
+      "md5": "752d99ff59206e2c7bd05795c7252162",
+      "bytes": 36576,
+      "mtimeMs": 1796814206565,
+      "uploadedAt": "2026-12-09T11:05:55.164Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castlery_slow.mp3": {
+      "sha256": "afe6472f9e8539730248dd1fc1bda13ba3e33fc21ec5d619be047fc5f03fa645",
+      "md5": "58750a01df376deef2a657cfa55bcc57",
+      "bytes": 14544,
+      "mtimeMs": 1796814268847,
+      "uploadedAt": "2026-12-09T11:05:55.170Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castellan_sent.mp3": {
+      "sha256": "681049584ce79f79500ed6eaec6cb964d09c53d71be76dcad445e512fc74289f",
+      "md5": "6aa04f288564fecd0c1e3c956106ff69",
+      "bytes": 53712,
+      "mtimeMs": 1796814251332,
+      "uploadedAt": "2026-12-09T11:05:55.176Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/celibacy_word.mp3": {
+      "sha256": "31d5230a4f565ddcf76e861ba8317ab4c659d5c5cfbae35163e86fc7f477b2ea",
+      "md5": "ac9f8d2f026605a960d6012b3f64ee64",
+      "bytes": 11232,
+      "mtimeMs": 1796814296985,
+      "uploadedAt": "2026-12-09T11:05:55.181Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/celibacy_sent.mp3": {
+      "sha256": "e31cdaf58819f3ba8bc5ecde08acab8ba3c1fff1328fa83705800789e383cdf5",
+      "md5": "27672437590003f166814ca7fc024e99",
+      "bytes": 55008,
+      "mtimeMs": 1796814296450,
+      "uploadedAt": "2026-12-09T11:05:55.186Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/celibacy_slow.mp3": {
+      "sha256": "c547f290c08a74840e2dca7566ce47945fb50255ca304290b2291c2046c042d8",
+      "md5": "bf09a52c823560a300688dccc17e3a9f",
+      "bytes": 14832,
+      "mtimeMs": 1796814296657,
+      "uploadedAt": "2026-12-09T11:05:55.199Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/aldreth_causeway_def.mp3": {
+      "sha256": "26886aa8180e7d0919c9a120f01216b24cbb7514224d2a8870d88f3b5dcbc071",
+      "md5": "50d23432b97a755a2652012d91626c1a",
+      "bytes": 54576,
+      "mtimeMs": 1796814262171,
+      "uploadedAt": "2026-12-09T11:05:55.206Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/chivalry_def.mp3": {
+      "sha256": "69f8443fa2ccb8745b7774d2b3229a87fd0e7a5562b4821a536a0e3365ced4eb",
+      "md5": "fb49b1fdb46752d12444714d04d2ed0d",
+      "bytes": 55584,
+      "mtimeMs": 1796814302370,
+      "uploadedAt": "2026-12-09T11:05:55.210Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ceorls_word.mp3": {
+      "sha256": "8ba2fa8a7582ed5f9dec97749ca619e84e9c14930bdf22e519f9f3d6924fce73",
+      "md5": "f5ea9ca8870f470959f40a195ed4dd43",
+      "bytes": 11232,
+      "mtimeMs": 1796814206192,
+      "uploadedAt": "2026-12-09T11:05:55.253Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ceorls_def.mp3": {
+      "sha256": "afca69a724079e0ffdae042f8b2c2edd29a298e9a9feb6c4684333916e461b27",
+      "md5": "9cee80208024e87b497fd361a5392489",
+      "bytes": 41328,
+      "mtimeMs": 1796814207611,
+      "uploadedAt": "2026-12-09T11:05:55.269Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/castellan_word.mp3": {
+      "sha256": "240c636741411baa58798422f369ccec240b94b56edb2e6054f6b0295c1a2262",
+      "md5": "4b140f7243f6c6cea5b4e54c324e2996",
+      "bytes": 11232,
+      "mtimeMs": 1796814250921,
+      "uploadedAt": "2026-12-09T11:05:55.273Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ceorls_slow.mp3": {
+      "sha256": "db8e2ff37d0f628fc1376a09bf21e6e3f0eed03f5723df20fc9b79a30f31f87a",
+      "md5": "c24434c2b0322f7280a03853e0a53981",
+      "bytes": 14688,
+      "mtimeMs": 1796814206185,
+      "uploadedAt": "2026-12-09T11:05:55.281Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/chivalry_slow.mp3": {
+      "sha256": "c14edecfc4144a9f21525a2f93efbfcde545cbd622697ac203e38fcbf351fc04",
+      "md5": "35b4bde3767d8ea08da315249dc0e75b",
+      "bytes": 13824,
+      "mtimeMs": 1796814299458,
+      "uploadedAt": "2026-12-09T11:05:55.335Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/chivalry_word.mp3": {
+      "sha256": "ca7bd2386438984b8bd1588b450c2569f56950fe3fd6eb229ade8aacfa7ec38b",
+      "md5": "66e7ab053c63f2de1dbd8945b120a37d",
+      "bytes": 11232,
+      "mtimeMs": 1796814300058,
+      "uploadedAt": "2026-12-09T11:05:55.339Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_ports_slow.mp3": {
+      "sha256": "24bfb62873a165f088607ddfca55bbffef2d6f9a0811c2a1f930f2e514e9755e",
+      "md5": "d5858ccbc36fd955bd44c13fbe00c74b",
+      "bytes": 16704,
+      "mtimeMs": 1796814242683,
+      "uploadedAt": "2026-12-09T11:05:55.358Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_ports_sent.mp3": {
+      "sha256": "8d2442fc80399af1d9a93f575d690d8b0d7e629462fb79787bb82d26eafc43bb",
+      "md5": "d18e2e4b5b763a9c85c067868bd7592a",
+      "bytes": 62208,
+      "mtimeMs": 1796814242562,
+      "uploadedAt": "2026-12-09T11:05:55.363Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/chivalry_sent.mp3": {
+      "sha256": "7e843af60bb8ce55896dcaa957fdd02bfaa94d4db44fce26484fb50f240bc073",
+      "md5": "c50899ebd66db16ef708aac517e1c7b4",
+      "bytes": 67968,
+      "mtimeMs": 1796814301460,
+      "uploadedAt": "2026-12-09T11:05:55.381Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_ports_word.mp3": {
+      "sha256": "eff58b974fed3e850cf0d5419d94d9361dd6be8d965f899f31b270d1a94ad528",
+      "md5": "8faa656dc2ec8d8c961a19d76cfcfe7e",
+      "bytes": 12240,
+      "mtimeMs": 1796814241424,
+      "uploadedAt": "2026-12-09T11:05:55.421Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/clamores_word.mp3": {
+      "sha256": "69782ebffc4470b236e5a5676dffc48576ee2a8b17a69f92b8aa8500ff2ac2a0",
+      "md5": "d7947ddbb5ed61c1520180d3d13652fd",
+      "bytes": 12384,
+      "mtimeMs": 1796814309925,
+      "uploadedAt": "2026-12-09T11:05:55.430Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_ports_def.mp3": {
+      "sha256": "9c6ecca8e0630ab0c2ad843b03064ea60484123827c2a9e7885af2ee35306838",
+      "md5": "fb151c63c841461f527c79238d03f137",
+      "bytes": 48528,
+      "mtimeMs": 1796814244428,
+      "uploadedAt": "2026-12-09T11:05:55.438Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/clamores_def.mp3": {
+      "sha256": "8b89284afb6475aff9eb7037fd35e444b6a5e6962b2d37d23ae6865261a71867",
+      "md5": "68caf089d0a050bd457274ebd6a48b45",
+      "bytes": 47520,
+      "mtimeMs": 1796814311995,
+      "uploadedAt": "2026-12-09T11:05:55.442Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/clamores_slow.mp3": {
+      "sha256": "610e9e3185182a02eb962957811e78eab4e7c40bbec2516fe380c934f961b0d6",
+      "md5": "d24b325c8456b30cc4760a390029272b",
+      "bytes": 16992,
+      "mtimeMs": 1796814310451,
+      "uploadedAt": "2026-12-09T11:05:55.447Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/celibacy_def.mp3": {
+      "sha256": "1fca419fbe097c1cfc99e8c43c56e93f6b0ab2dd2278f8c498a2231c147ecd4b",
+      "md5": "a4d08a425d5c2003d96e2e2f31ef1bdc",
+      "bytes": 47088,
+      "mtimeMs": 1796814297958,
+      "uploadedAt": "2026-12-09T11:05:55.467Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/combined_arms_def.mp3": {
+      "sha256": "5b7d87955048adc90b814e924a25a7a0ecbe0ff3efb843fa7f4f4528fa422566",
+      "md5": "a036bd9c9cf078b7e99d6111965089d7",
+      "bytes": 52992,
+      "mtimeMs": 1796814239425,
+      "uploadedAt": "2026-12-09T11:05:55.480Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/combined_arms_sent.mp3": {
+      "sha256": "526feaeeef2b8b7bedfb501892f2edc8e3ad2c8302bf8b3469a22b9c70d3c2f9",
+      "md5": "22f9d9310d07160b8287402a3a07811d",
+      "bytes": 50688,
+      "mtimeMs": 1796814241235,
+      "uploadedAt": "2026-12-09T11:05:55.497Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/clamores_sent.mp3": {
+      "sha256": "b031b397d9f856297854528a77110c544aec598af11854534495d60ee9c4b389",
+      "md5": "765abda5af559dbb20a415fec2de4c34",
+      "bytes": 102528,
+      "mtimeMs": 1796814314313,
+      "uploadedAt": "2026-12-09T11:05:55.505Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/combined_arms_word.mp3": {
+      "sha256": "0a0c8ef8c0da9801eb4a7ac24a0ba0580a0547a4dabdb67cc646d4e2f591106c",
+      "md5": "9ec0cf7b3fc47497acc4fb8d3f0b3376",
+      "bytes": 13392,
+      "mtimeMs": 1796814238603,
+      "uploadedAt": "2026-12-09T11:05:55.531Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/combined_arms_slow.mp3": {
+      "sha256": "f9e23fa499c00a3ee0e00bea93fc7f0edba7ec9ae78c1d790e2843350fb6c298",
+      "md5": "a4fa939f792ce5860c2d25ec7753501c",
+      "bytes": 18432,
+      "mtimeMs": 1796814238599,
+      "uploadedAt": "2026-12-09T11:05:55.535Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_abbey_def.mp3": {
+      "sha256": "0215a5e6df9970b861fa031a6e4ce01ece2c5a3c151e1f63d665ebe58461a0db",
+      "md5": "62c698e035e58432849093f59f5064f5",
+      "bytes": 43056,
+      "mtimeMs": 1796814284373,
+      "uploadedAt": "2026-12-09T11:05:55.564Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/couched_lance_slow.mp3": {
+      "sha256": "56f380223fd13e9a6ae178f3afa8669db8a625ee65a86bb61b8be5ff51c00af2",
+      "md5": "7b29d9ee11f2649f3c983787ade7e621",
+      "bytes": 16272,
+      "mtimeMs": 1796814236501,
+      "uploadedAt": "2026-12-09T11:05:55.570Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/couched_lance_word.mp3": {
+      "sha256": "3b8ebe057c3d8728ebc1177fe311c53d9cc113be9d7555df681a50228cfcee1d",
+      "md5": "16fb67452043705618fb6cd82361666b",
+      "bytes": 11808,
+      "mtimeMs": 1796814236363,
+      "uploadedAt": "2026-12-09T11:05:55.579Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/couched_lance_sent.mp3": {
+      "sha256": "0315e0c9383924e2567ee16c9077e6e7024cac9f96fd59dfc1d8290b4972d13a",
+      "md5": "777dd9d08371b64b1f371f3b2a0eb429",
+      "bytes": 72720,
+      "mtimeMs": 1796814235900,
+      "uploadedAt": "2026-12-09T11:05:55.588Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/couched_lance_def.mp3": {
+      "sha256": "a6cf8d18715bd96aba445b16c1545835b25ec5e3f0cce8da3a75faa5f410dbb3",
+      "md5": "d1eea4197363af217d000d5ecabfe527",
+      "bytes": 41472,
+      "mtimeMs": 1796814237810,
+      "uploadedAt": "2026-12-09T11:05:55.599Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_abbey_slow.mp3": {
+      "sha256": "04f86de130083093a416d25b03b250d3ba119225287b0941fa0cf93f30daf6e0",
+      "md5": "8f371e602954753d6b1ca60bb8e06a40",
+      "bytes": 16848,
+      "mtimeMs": 1796814282869,
+      "uploadedAt": "2026-12-09T11:05:55.659Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_abbey_word.mp3": {
+      "sha256": "7a889edca2436ec407977ccec57bd9c5a2c204e010c8a99fc0fec2632643ff94",
+      "md5": "c884b0f2cd05a12809ee6a3a3c6b45b6",
+      "bytes": 12240,
+      "mtimeMs": 1796814282576,
+      "uploadedAt": "2026-12-09T11:05:55.679Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crown_wearings_word.mp3": {
+      "sha256": "5ad84e71be3d256224578d0a28349454b8b3210e4c5e2b09b2d1205ee1cbe918",
+      "md5": "906bc7ea92a7c2038f34d9450b845e70",
+      "bytes": 12960,
+      "mtimeMs": 1796814271201,
+      "uploadedAt": "2026-12-09T11:05:55.682Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_abbey_sent.mp3": {
+      "sha256": "001237135de907b5a68f1ecdb6ee5a719ef0dc468b5a2f36f3df3f5532714de2",
+      "md5": "83698bc991362bb29a7182206d401f27",
+      "bytes": 69840,
+      "mtimeMs": 1796814283346,
+      "uploadedAt": "2026-12-09T11:05:55.686Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crown_wearings_def.mp3": {
+      "sha256": "57acf1e611ca466fc59fe67303d72d33d9977ad945c12f52310eaf1768a159e7",
+      "md5": "26c47b54be0baf7021e2bdc7a3cf2b85",
+      "bytes": 58464,
+      "mtimeMs": 1796814275117,
+      "uploadedAt": "2026-12-09T11:05:55.722Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crown_wearings_slow.mp3": {
+      "sha256": "73b938e13035fc336df4a7a3b9f2ee61e82d7e706c48400e4e13d1ed34dc7707",
+      "md5": "63ac946d149c0623f8efc17d6c3366f0",
+      "bytes": 17856,
+      "mtimeMs": 1796814271741,
+      "uploadedAt": "2026-12-09T11:05:55.740Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/crown_wearings_sent.mp3": {
+      "sha256": "da967261fab321897a90ed05214702f5e71f085127142b960db3802f0e42980e",
+      "md5": "9b4c62c4e6b410e86d8a0ff1c19ea0e3",
+      "bytes": 61344,
+      "mtimeMs": 1796814273689,
+      "uploadedAt": "2026-12-09T11:05:55.746Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/danish_battle_axe_def.mp3": {
+      "sha256": "216971a389ae47ab24e38d883e55d12fc29af8c0777c0db693aaeaac336578c0",
+      "md5": "7a456dd187d70d75839639e398c3490b",
+      "bytes": 49248,
+      "mtimeMs": 1796814236477,
+      "uploadedAt": "2026-12-09T11:05:55.751Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/danish_battle_axe_sent.mp3": {
+      "sha256": "190dce57552d7954de249b81848b89f8c824efcb611de3012041874e2568af34",
+      "md5": "50c15746ecbce0ab31560b651a806c04",
+      "bytes": 72720,
+      "mtimeMs": 1796814240114,
+      "uploadedAt": "2026-12-09T11:05:55.755Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_book_word.mp3": {
+      "sha256": "bfd2d3eda93c1cf3f817fba4e3e9a6afa9f4dbeb3ee7617575e24e5692b68faa",
+      "md5": "839b180a58d027da97505a849aaa1d99",
+      "bytes": 12096,
+      "mtimeMs": 1796814307618,
+      "uploadedAt": "2026-12-09T11:05:55.765Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/danish_battle_axe_word.mp3": {
+      "sha256": "b66bded78736b477556856ba256c296d63c425c4a1e030e7e52a2dd0fceed1e1",
+      "md5": "eaf6eccd96bc888d5e5056188ffdae7e",
+      "bytes": 14112,
+      "mtimeMs": 1796814234350,
+      "uploadedAt": "2026-12-09T11:05:55.784Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/danish_battle_axe_slow.mp3": {
+      "sha256": "929e9a7343f4f3529bfba1bb9195b857bd1d0213cfd80889e61300e8fbcf62b3",
+      "md5": "a5e5c7a33e1378a7ef690b3754c9462c",
+      "bytes": 19296,
+      "mtimeMs": 1796814234540,
+      "uploadedAt": "2026-12-09T11:05:55.786Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_book_sent.mp3": {
+      "sha256": "48693eddb52757155f57ea71b894798a0df35652530728442f336372cfe88022",
+      "md5": "c8b1fe386a390d64b50ae05d6cc81d14",
+      "bytes": 102528,
+      "mtimeMs": 1796814310735,
+      "uploadedAt": "2026-12-09T11:05:55.792Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_book_slow.mp3": {
+      "sha256": "c1f905909f4c737436da3870f5fc8b0e537944f2b7914dbaf41fc8f63c557950",
+      "md5": "1be71aded5a1fc4f0512cb33a903ccf4",
+      "bytes": 16560,
+      "mtimeMs": 1796814308088,
+      "uploadedAt": "2026-12-09T11:05:55.798Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/dysentery_word.mp3": {
+      "sha256": "117f192623f6ab5b4ac6205641c5a1be34024c5c55a896bbccb08ee0e100d4d2",
+      "md5": "93a274313355a84e375a9fa44fb07c70",
+      "bytes": 11232,
+      "mtimeMs": 1796814241094,
+      "uploadedAt": "2026-12-09T11:05:55.898Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/dysentery_slow.mp3": {
+      "sha256": "54085ee698a80b3a0912c2b43e973a711aaf3b771908d13ea103d1905ac02796",
+      "md5": "09ccdee86e3a9582812a383938409159",
+      "bytes": 14544,
+      "mtimeMs": 1796814241927,
+      "uploadedAt": "2026-12-09T11:05:55.907Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/dysentery_sent.mp3": {
+      "sha256": "c9505f9c35c9583145280edf6fbd9cf4577c0a49120c9c7638db9c0852b15ce6",
+      "md5": "7c16a528d6ab933ba5e57897366e3bb3",
+      "bytes": 62208,
+      "mtimeMs": 1796814241244,
+      "uploadedAt": "2026-12-09T11:05:55.921Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/dysentery_def.mp3": {
+      "sha256": "e53ccea340ef2472fea112170b497952d72ba23ccba592efaf371aab2489cceb",
+      "md5": "546d3099c9444e9d515c34045ff76b7e",
+      "bytes": 44496,
+      "mtimeMs": 1796814243233,
+      "uploadedAt": "2026-12-09T11:05:55.925Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_book_def.mp3": {
+      "sha256": "c1898e42ac81a1f6bc4deb9a489e0b3e44080555e2cd486a665dc97c7db4baae",
+      "md5": "3ef7a9ce0dc4e0e8a737e5aed2070a1b",
+      "bytes": 64224,
+      "mtimeMs": 1796814310114,
+      "uploadedAt": "2026-12-09T11:05:55.950Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/earl_waltheof_slow.mp3": {
+      "sha256": "68ddba3f7ebe0af6ca2723c832dcf9ddb97f3c7a0224c29b830cf5aa203c6f83",
+      "md5": "5c2cf25c86790fbd01412450e30944b8",
+      "bytes": 17424,
+      "mtimeMs": 1796814278685,
+      "uploadedAt": "2026-12-09T11:05:55.954Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/excommunication_sent.mp3": {
+      "sha256": "781748716ae80f8d6ab33011e8ff220c9b22cb46186f48522047403ec627e42a",
+      "md5": "16cd960079c3d415ab731a1d242bbcec",
+      "bytes": 49968,
+      "mtimeMs": 1796814281057,
+      "uploadedAt": "2026-12-09T11:05:55.992Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/embassy_slow.mp3": {
+      "sha256": "c389182342351a65b05af162e3bc6c891032aebf02c7c7cb690536d310d97c41",
+      "md5": "a8be833cb350f969efb1f75b2181c3f6",
+      "bytes": 13536,
+      "mtimeMs": 1796814216279,
+      "uploadedAt": "2026-12-09T11:05:56.000Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/earl_waltheof_def.mp3": {
+      "sha256": "7c48386ed452b6bdc025f1b2299f71cf26f86d0a1729ca6885bbe8df8f8ab22b",
+      "md5": "afe5bde28bb8f597640f619ef387a9f9",
+      "bytes": 60768,
+      "mtimeMs": 1796814279822,
+      "uploadedAt": "2026-12-09T11:05:56.004Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/earl_waltheof_sent.mp3": {
+      "sha256": "66ca9325bae968ee30936bc2c6479ac184c4284f6ef2e2159dc588426d733bce",
+      "md5": "1334dd2a7e974776ecbbcf9af51024a1",
+      "bytes": 60768,
+      "mtimeMs": 1796814278211,
+      "uploadedAt": "2026-12-09T11:05:56.008Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/earl_waltheof_word.mp3": {
+      "sha256": "d79ee2dd7ac68be3b16c79b5d03718ed6a86b3ed10ab63c7e4e57fc30678a446",
+      "md5": "523948cc503b394c0db55b3e38b03477",
+      "bytes": 12672,
+      "mtimeMs": 1796814277903,
+      "uploadedAt": "2026-12-09T11:05:56.013Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/excommunication_slow.mp3": {
+      "sha256": "44660c457503f8a71c314019f9ba9649b0521137aae9e313067eb8e38872bae6",
+      "md5": "e26825d9e8aa5445c42002c8e7d4fd5e",
+      "bytes": 18720,
+      "mtimeMs": 1796814279543,
+      "uploadedAt": "2026-12-09T11:05:56.020Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/embassy_def.mp3": {
+      "sha256": "1d136af589f0005a88e3606806fc6b5e39ca0ca4b77aac925181fd13ff6341a1",
+      "md5": "27bc9e19d26f85b6612cfd46f4169f87",
+      "bytes": 49536,
+      "mtimeMs": 1796814217357,
+      "uploadedAt": "2026-12-09T11:05:56.023Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/excommunication_def.mp3": {
+      "sha256": "46eb30b0948872e6fb0aa9a26f6c8ffefe93f2f16ae80b4b7c74ffb8bc606e1c",
+      "md5": "ab729f3f7314e45e9ff2e22a5807f209",
+      "bytes": 55296,
+      "mtimeMs": 1796814280930,
+      "uploadedAt": "2026-12-09T11:05:56.025Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/embassy_word.mp3": {
+      "sha256": "f0a6eefdd41378d1726a41e49434cafc481dcc94468d80ba5fe6e40256d5a0d0",
+      "md5": "a3e67ba40424e2abfc362c2eaacab233",
+      "bytes": 11232,
+      "mtimeMs": 1796814215870,
+      "uploadedAt": "2026-12-09T11:05:56.052Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/excommunication_word.mp3": {
+      "sha256": "9d7accf8a857864a878c4814fd856987f4c4484e595f7aa1ade160ca4a97bbe3",
+      "md5": "9f927eb5a9e822dbfa26bf56bb03bf89",
+      "bytes": 13680,
+      "mtimeMs": 1796814279073,
+      "uploadedAt": "2026-12-09T11:05:56.076Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/exile_sent.mp3": {
+      "sha256": "594b9afa3fdaf12ffb1dbc9032da007d87be14517433b66fb54f4d81b1f231be",
+      "md5": "ee758c60db79d6afb37531343677891c",
+      "bytes": 33264,
+      "mtimeMs": 1796814221507,
+      "uploadedAt": "2026-12-09T11:05:56.083Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/embassy_sent.mp3": {
+      "sha256": "f394803ee8f3e69fa12172f52f76034e1daae44210f01ca22447fd283f973f1f",
+      "md5": "bd12eca038f90b05aa7640e16c59b9f0",
+      "bytes": 56304,
+      "mtimeMs": 1796814217332,
+      "uploadedAt": "2026-12-09T11:05:56.123Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/exile_word.mp3": {
+      "sha256": "48e66b38f53639b3532121ce2e72fdbc1a216b1b67c5bf69ef5ae825329f52ee",
+      "md5": "fe19b6d56b3480f72197f6c0e66295fd",
+      "bytes": 11232,
+      "mtimeMs": 1796814219237,
+      "uploadedAt": "2026-12-09T11:05:56.158Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/exile_slow.mp3": {
+      "sha256": "058c770a94e08637d5f9c0f997d2fc801f83edd6875712885777d65f7179ab5b",
+      "md5": "beb64a185c55a59645f06054ba90f28b",
+      "bytes": 15408,
+      "mtimeMs": 1796814219043,
+      "uploadedAt": "2026-12-09T11:05:56.166Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_retreat_slow.mp3": {
+      "sha256": "5c35a1d7f631ff8a4c2d1c756f215e3442b31481fb05c0f27514d40b036159ac",
+      "md5": "8636f56a0167850861282f01088d9dd8",
+      "bytes": 17280,
+      "mtimeMs": 1796814237263,
+      "uploadedAt": "2026-12-09T11:05:56.170Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_retreat_def.mp3": {
+      "sha256": "1b183688b5952a5f91e0e74eb16843f0ee9641ac98ac5a34324777159e307edd",
+      "md5": "b7449a2c85cd66223e0651a198a8db77",
+      "bytes": 43200,
+      "mtimeMs": 1796814239381,
+      "uploadedAt": "2026-12-09T11:05:56.197Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_retreat_word.mp3": {
+      "sha256": "5f2799524bcd88d01998a549c0f2356e9b455b0fda13a9f6b8b00faec2338e2e",
+      "md5": "60de44485832758d4e3549e8c6f5063d",
+      "bytes": 12528,
+      "mtimeMs": 1796814237280,
+      "uploadedAt": "2026-12-09T11:05:56.202Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/exile_def.mp3": {
+      "sha256": "23572bb0fc5fb92ef32651ce58209419cd1fb33e9557020a02ef8ef7dd3e8dc6",
+      "md5": "51031e8a273f9ad4811e67a5189132ed",
+      "bytes": 46512,
+      "mtimeMs": 1796814222782,
+      "uploadedAt": "2026-12-09T11:05:56.213Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_hierarchy_def.mp3": {
+      "sha256": "578f5b72ce978a5618bceea6ff74d6591a4d77424b40584ce2abaecaccc88851",
+      "md5": "be59836ee7e37266e6f4d3a07ec74581",
+      "bytes": 43920,
+      "mtimeMs": 1796814284192,
+      "uploadedAt": "2026-12-09T11:05:56.221Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_hierarchy_slow.mp3": {
+      "sha256": "918f8ad088977c13a4a26960178388ac29a60a2c1bffa766a2c0259a49fdf953",
+      "md5": "c29447e24413d9c23f02aa1defa5dafc",
+      "bytes": 18576,
+      "mtimeMs": 1796814283640,
+      "uploadedAt": "2026-12-09T11:05:56.225Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_relief_def.mp3": {
+      "sha256": "47e4ad417789ccdedaa3dcc3f0bd5ba8dbd08bb2a1e550ea7b3127eb991f8689",
+      "md5": "1f32f2b74704f63f56d3b4274e002ff1",
+      "bytes": 44928,
+      "mtimeMs": 1796814273986,
+      "uploadedAt": "2026-12-09T11:05:56.231Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_retreat_sent.mp3": {
+      "sha256": "c5a4628d56d67ec8008bc02a1ccbaeb67170a94c16af74237744bc64ad943b8e",
+      "md5": "c6278aba7f5eeb7b489254bd94d58230",
+      "bytes": 50688,
+      "mtimeMs": 1796814240006,
+      "uploadedAt": "2026-12-09T11:05:56.236Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_hierarchy_sent.mp3": {
+      "sha256": "5ce8a79f8b87a45771095eae62d509a5009e40ac47d3dbd4b17961fe21f01795",
+      "md5": "37d60dcbca8ad6eda459420168de1232",
+      "bytes": 53280,
+      "mtimeMs": 1796814286068,
+      "uploadedAt": "2026-12-09T11:05:56.250Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_hierarchy_word.mp3": {
+      "sha256": "73d0df05c13d37e5fc48f062a5372aca2e6e9eff06e2c63b129faf67e3d24ab6",
+      "md5": "52ff61bc9ae9759cb4479ea80f1cfef9",
+      "bytes": 13536,
+      "mtimeMs": 1796814283195,
+      "uploadedAt": "2026-12-09T11:05:56.263Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_relief_sent.mp3": {
+      "sha256": "396ea4fb399ebf2af09e3e55d54c3ddd691cd8c60f14df6deb0e66469b608a71",
+      "md5": "63e2b92fdf334a97fce1e5dda0e4b323",
+      "bytes": 61344,
+      "mtimeMs": 1796814271603,
+      "uploadedAt": "2026-12-09T11:05:56.280Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_relief_slow.mp3": {
+      "sha256": "14c1c4cc8655b59644a5b3d98f56d68e9f2dc0289fcb3e03fc824152d2534106",
+      "md5": "fac02b97640bd0397587c8e7a939a070",
+      "bytes": 17856,
+      "mtimeMs": 1796814270497,
+      "uploadedAt": "2026-12-09T11:05:56.302Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_relief_word.mp3": {
+      "sha256": "7146c926eedac7a204d849e11086fb7cfce32a60406806fa26e4fc5081fae0a3",
+      "md5": "6a19e8b7d232ddfe8c0200ce0897ba5a",
+      "bytes": 12960,
+      "mtimeMs": 1796814269856,
+      "uploadedAt": "2026-12-09T11:05:56.306Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/forfeiture_def.mp3": {
+      "sha256": "5616462e3a3d4feac7cbe14a72c3140823f36f81c2c206c58f5eeca61be4546a",
+      "md5": "1aa53c7d59968c2823f4207be33c866b",
+      "bytes": 40464,
+      "mtimeMs": 1796814245479,
+      "uploadedAt": "2026-12-09T11:05:56.388Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/forfeiture_slow.mp3": {
+      "sha256": "c51ffcb987ee3b338855a226a9db40fc75fd9a283ab980a0e54e20ecd4bd1e38",
+      "md5": "437d8fe69bce84a912e0703669f24454",
+      "bytes": 15264,
+      "mtimeMs": 1796814244443,
+      "uploadedAt": "2026-12-09T11:05:56.428Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gerberoy_slow.mp3": {
+      "sha256": "bedba337385d3ce92de42d634367ad85e4eb47649d4713691c76026cbeace62f",
+      "md5": "b0f4f6b53b15dedfeb6259ab0620a1e6",
+      "bytes": 15840,
+      "mtimeMs": 1796814316199,
+      "uploadedAt": "2026-12-09T11:05:56.438Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gerberoy_def.mp3": {
+      "sha256": "51306116215df0a90d00d14549a06ac1fdf072ebc4a61106c0ff84f4251d64a4",
+      "md5": "54e40ac76e9061b5f09b85221d4cf699",
+      "bytes": 49392,
+      "mtimeMs": 1796814318393,
+      "uploadedAt": "2026-12-09T11:05:56.444Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_warfare_def.mp3": {
+      "sha256": "1d82ec6f3860373f666d5276f472013fdadd652ab97218588899e03d2746fc37",
+      "md5": "dd4cb0b7d54dc93c0fe2e71f189066a7",
+      "bytes": 44352,
+      "mtimeMs": 1796814261344,
+      "uploadedAt": "2026-12-09T11:05:56.450Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gate_fulford_slow.mp3": {
+      "sha256": "addf09b3f3ccd0c67e65d74786c5bf9c7dfd0ef0f1d35af68f7ab7400940bbe9",
+      "md5": "7e084369fc03957363df76943ab77ac1",
+      "bytes": 15984,
+      "mtimeMs": 1796814228609,
+      "uploadedAt": "2026-12-09T11:05:56.455Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gate_fulford_def.mp3": {
+      "sha256": "71b9f513ec0385872c91779eda3dded7f0dca03d90681c143134fea8327e97cb",
+      "md5": "8ac19c664293025b6135eedae5c3e190",
+      "bytes": 51696,
+      "mtimeMs": 1796814232031,
+      "uploadedAt": "2026-12-09T11:05:56.460Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gerberoy_sent.mp3": {
+      "sha256": "cfde806689c47de5f657eb4667332e06a2a196a98c51f6126a615ae3300968f7",
+      "md5": "d2c61de70c9413754fe8a248f0c7c686",
+      "bytes": 52272,
+      "mtimeMs": 1796814315891,
+      "uploadedAt": "2026-12-09T11:05:56.465Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gate_fulford_sent.mp3": {
+      "sha256": "f02e70aadac25f47411b40e7ff3ed82366b533eae39bd26008f79f815f8d629f",
+      "md5": "dd5ff4a1f82a7cb3f648618bf52999d6",
+      "bytes": 62208,
+      "mtimeMs": 1796814230996,
+      "uploadedAt": "2026-12-09T11:05:56.474Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gerberoy_word.mp3": {
+      "sha256": "8ad5e487f51ddd11f059ac5f204aea01a4c11161bc705a0f9756ecc6eab92938",
+      "md5": "611bf3c3ddcf03d11c71e5c8712476fc",
+      "bytes": 11520,
+      "mtimeMs": 1796814315019,
+      "uploadedAt": "2026-12-09T11:05:56.482Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/gate_fulford_word.mp3": {
+      "sha256": "ce6c4e1dbf68167d0b0cacbe3667c9c6ffc481b2ffa13a7fd313620f1314a92a",
+      "md5": "d96c2ebab66a2816cda367716061dd45",
+      "bytes": 11664,
+      "mtimeMs": 1796814227484,
+      "uploadedAt": "2026-12-09T11:05:56.485Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_warfare_sent.mp3": {
+      "sha256": "0d81d5ba0696f00de9d868fd45b617bfb1298864e6bac7fe218d06316f4a1700",
+      "md5": "cdae0a22fbe64404c9122e670b7a722b",
+      "bytes": 75168,
+      "mtimeMs": 1796814259629,
+      "uploadedAt": "2026-12-09T11:05:56.515Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_warfare_word.mp3": {
+      "sha256": "328a9f3030bdbe3a02aff31510d8694358482722eb5401a06a96dff2549083fd",
+      "md5": "bdebffdb8a6ecd7a2983a015c4e503eb",
+      "bytes": 13104,
+      "mtimeMs": 1796814258324,
+      "uploadedAt": "2026-12-09T11:05:56.526Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_warfare_slow.mp3": {
+      "sha256": "c777ee74a8ac3f74d3b0994d296017a37bc3a14f54fabc59a9240a7b5bb48913",
+      "md5": "7afcf097e5a56ac2d587353c12b42e2d",
+      "bytes": 18000,
+      "mtimeMs": 1796814268676,
+      "uploadedAt": "2026-12-09T11:05:56.530Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/harrying_of_the_north_def.mp3": {
+      "sha256": "f004925241aae8980a19449defd529ca01ef0b91d79a5a733c33cc2117556be4",
+      "md5": "2b8652181a32a02a8f8971f8208d621b",
+      "bytes": 62064,
+      "mtimeMs": 1796814274612,
+      "uploadedAt": "2026-12-09T11:05:56.598Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hereward_the_wake_def.mp3": {
+      "sha256": "d03ffeac98a59a15d7f3bd1377606f951d71b4a1a6adc4957a543c442543509f",
+      "md5": "822250ca4896da10ce58ad8442db669f",
+      "bytes": 57456,
+      "mtimeMs": 1796814258422,
+      "uploadedAt": "2026-12-09T11:05:56.629Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/homage_def.mp3": {
+      "sha256": "884654de17469ec6ce363924a9ddaf75188f6560c9a04cc73307c57b55586633",
+      "md5": "79c9a0d340aab9ddf01c6a2204afeea2",
+      "bytes": 51696,
+      "mtimeMs": 1796814286759,
+      "uploadedAt": "2026-12-09T11:05:56.633Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/forfeiture_sent.mp3": {
+      "sha256": "f2d81ba364bd557cfc3a9e90eacb446dbfcd607e2a5740829fd2332ad6568a44",
+      "md5": "4d418b048ec03bcc2fb5f12d1c5412d4",
+      "bytes": 77760,
+      "mtimeMs": 1796814246117,
+      "uploadedAt": "2026-12-09T11:05:56.640Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/harrying_of_the_north_slow.mp3": {
+      "sha256": "810a15c4a0bd32f1feca29d33a72bb3b3f03a355e50d0ac0d936aba225d854fa",
+      "md5": "30c8e9320b4768e47198f364f894de10",
+      "bytes": 19008,
+      "mtimeMs": 1796814262758,
+      "uploadedAt": "2026-12-09T11:05:56.661Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hereward_the_wake_word.mp3": {
+      "sha256": "30a6ff6da24f4a8da51ee421e8c197644a5a7d1b192c0cfa9672285cb68570d0",
+      "md5": "9f8d2c768dce1280d91cd355ec698bb7",
+      "bytes": 13536,
+      "mtimeMs": 1796814256574,
+      "uploadedAt": "2026-12-09T11:05:56.680Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hereward_the_wake_sent.mp3": {
+      "sha256": "4afb90985651a9540accec7c408605f718a73c01a71f396bebe7c7707a762c57",
+      "md5": "daf9e275fa32b7acbc805c7a4a8c7fdf",
+      "bytes": 75168,
+      "mtimeMs": 1796814258025,
+      "uploadedAt": "2026-12-09T11:05:56.688Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/harrying_of_the_north_sent.mp3": {
+      "sha256": "6f7b0638051733f77b98856766f4b84b5670c4bd4c3ad0dae5cf9dbe78b57aa0",
+      "md5": "3af0f6348bc3af5860ab07c72d75f3e0",
+      "bytes": 70992,
+      "mtimeMs": 1796814273355,
+      "uploadedAt": "2026-12-09T11:05:56.704Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/homage_word.mp3": {
+      "sha256": "b931af1b8a1bbd8b01c3b18a910d0f9ec6b433c1f7f89534a2662ac0dd888095",
+      "md5": "faf53999487fd9fb65331a00776b9af4",
+      "bytes": 11232,
+      "mtimeMs": 1796814284377,
+      "uploadedAt": "2026-12-09T11:05:56.736Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/house_of_godwin_def.mp3": {
+      "sha256": "04c07d6ede1fe432dffe993e90ff33076b63148492c18f01c6d1f928c0df9fe5",
+      "md5": "7ed7077b8d28db0483bbf365cc26c5ef",
+      "bytes": 57024,
+      "mtimeMs": 1796814217361,
+      "uploadedAt": "2026-12-09T11:05:56.741Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/homage_slow.mp3": {
+      "sha256": "7e05eb6780fbc5117a27bafcdcc25d28bf83a54a54f374865890334a78b60ccf",
+      "md5": "6f3f4ce1aaa3ca7874a4aade4fe887c2",
+      "bytes": 13536,
+      "mtimeMs": 1796814284385,
+      "uploadedAt": "2026-12-09T11:05:56.789Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/house_of_godwin_sent.mp3": {
+      "sha256": "d5fca2f402a782dd6ef59fe079ccbecd558f20316655348997eb3534cfda4c9c",
+      "md5": "2f44c2ffb0046671bf466bff19e61306",
+      "bytes": 45936,
+      "mtimeMs": 1796814214409,
+      "uploadedAt": "2026-12-09T11:05:56.803Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/housecarls_def.mp3": {
+      "sha256": "28a6e145c714d55d67cc3461d13484e75ace93b4b37df4617b6baa2ce79d51f5",
+      "md5": "9568ff3f9b9c02bcc45512b48dc0512f",
+      "bytes": 49248,
+      "mtimeMs": 1796814228489,
+      "uploadedAt": "2026-12-09T11:05:56.833Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/house_of_godwin_word.mp3": {
+      "sha256": "bb376935ce792823c3c29f8bca2f40d52b3157150ea53252e4fc07e59206be61",
+      "md5": "a23a307992906eef266bf3be29bd6427",
+      "bytes": 12240,
+      "mtimeMs": 1796814213046,
+      "uploadedAt": "2026-12-09T11:05:56.861Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/housecarls_slow.mp3": {
+      "sha256": "9bd7c1973d0bec32e786c959a9c41dfb0680aa5153463d1d3f1ebd9ab22d909d",
+      "md5": "4e612016bcd32aeb7a27971154060094",
+      "bytes": 16704,
+      "mtimeMs": 1796814226745,
+      "uploadedAt": "2026-12-09T11:05:56.866Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/housecarls_sent.mp3": {
+      "sha256": "1d9a7bcc1f5a770cbcd8120301975455fb80e813987eec18d45815dc4bc285ba",
+      "md5": "9ca776b8f9050f3d19f55be8df3dd9a1",
+      "bytes": 71568,
+      "mtimeMs": 1796814228961,
+      "uploadedAt": "2026-12-09T11:05:56.880Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/housecarls_word.mp3": {
+      "sha256": "2377b7a2a530a34bc22a8f40d7e3af5970135048a3d6230ec54a7e31f7a8dc04",
+      "md5": "be320e9a6e655da2299b83f6c84391fc",
+      "bytes": 12240,
+      "mtimeMs": 1796814226610,
+      "uploadedAt": "2026-12-09T11:05:56.887Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/harrying_of_the_north_word.mp3": {
+      "sha256": "a2718fdc3f2570490782770744e5d22764f8f852ebd920d9faa7c5f11611bc38",
+      "md5": "68ebc0657dfb47a483eb2290bce12967",
+      "bytes": 13824,
+      "mtimeMs": 1796814261656,
+      "uploadedAt": "2026-12-09T11:05:56.895Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hue_and_cry_sent.mp3": {
+      "sha256": "1367f519229411307359c767f191c61ca90e0f898d13fe25d14a9064097f85cd",
+      "md5": "c913bf75bcb8445a401a2fa77f18cb14",
+      "bytes": 73296,
+      "mtimeMs": 1796814212101,
+      "uploadedAt": "2026-12-09T11:05:56.910Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hue_and_cry_def.mp3": {
+      "sha256": "a33e1dc01d2f190b553b0d2dac88d5189f22d66c2bdf4d1aec739681d31b08bc",
+      "md5": "1cf6bd3ba5a202fa0b3cfe0dd4c0c1cd",
+      "bytes": 44064,
+      "mtimeMs": 1796814209841,
+      "uploadedAt": "2026-12-09T11:05:56.918Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hue_and_cry_word.mp3": {
+      "sha256": "9434afedfd3b89ab05072616a7597668f4b43ff3febf8db3fff7cfcdd13fb975",
+      "md5": "3db1176983ab3b3d221c05aa74669485",
+      "bytes": 12816,
+      "mtimeMs": 1796814208826,
+      "uploadedAt": "2026-12-09T11:05:56.950Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hereward_the_wake_slow.mp3": {
+      "sha256": "7c5dbbcf9271e527fa8ec096136d3e428beeb6378338c252ffb4b3c394c8f259",
+      "md5": "054d3011ea54cc607a7cc7eaa850e97d",
+      "bytes": 18576,
+      "mtimeMs": 1796814256858,
+      "uploadedAt": "2026-12-09T11:05:56.954Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/isle_of_ely_def.mp3": {
+      "sha256": "66b6190e4b7cb001263a7054111811b7542f34c4206e6eca49bc41c9e0959b12",
+      "md5": "0204a66fea3a05b80efa23c5d843dceb",
+      "bytes": 59040,
+      "mtimeMs": 1796814259242,
+      "uploadedAt": "2026-12-09T11:05:57.024Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/isle_of_ely_sent.mp3": {
+      "sha256": "824bc4c9a345719219047987d1494fa7e116177e765be87093c9e03ac179a584",
+      "md5": "e0d373cf4a5c318eb9d94e7013895e7b",
+      "bytes": 75168,
+      "mtimeMs": 1796814259636,
+      "uploadedAt": "2026-12-09T11:05:57.037Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/knight_service_def.mp3": {
+      "sha256": "48fd54decf12564f613283b6150a7ec9e95f0535854cd3f9fd674bbfbf3e1a33",
+      "md5": "110fb50ed1d2b5104a9fd79a3f64bc48",
+      "bytes": 44784,
+      "mtimeMs": 1796814288300,
+      "uploadedAt": "2026-12-09T11:05:57.065Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/isle_of_ely_word.mp3": {
+      "sha256": "29c8665549a310d6d59e0924942af57d08830e0dae8f33d812f344abfd801188",
+      "md5": "670daee2c14ac8f83ce6919f7691fd08",
+      "bytes": 11232,
+      "mtimeMs": 1796814257252,
+      "uploadedAt": "2026-12-09T11:05:57.075Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/house_of_godwin_slow.mp3": {
+      "sha256": "aceb4d148996fd76f2bd5277309839bfd3d3342bce0a4493b9a8d9cda4ebb13f",
+      "md5": "1629b638eda2e3dd8621ab3f11038c54",
+      "bytes": 16704,
+      "mtimeMs": 1796814213460,
+      "uploadedAt": "2026-12-09T11:05:57.084Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/labour_service_sent.mp3": {
+      "sha256": "507a7cd66133533601fc145969c2ce8875ea381f268252e44e4add53e7aabd88",
+      "md5": "f751caf8fab7ab0daaf75957cfb8de6e",
+      "bytes": 99216,
+      "mtimeMs": 1796814290836,
+      "uploadedAt": "2026-12-09T11:05:57.099Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/knight_service_slow.mp3": {
+      "sha256": "d10da3d0dffde5a4ef1773f2d12e49257d145d649dc62ff1b0a602c1ee52fbd8",
+      "md5": "a6d61c5504054c159138a55e44770689",
+      "bytes": 17280,
+      "mtimeMs": 1796814285584,
+      "uploadedAt": "2026-12-09T11:05:57.105Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/knight_service_sent.mp3": {
+      "sha256": "d73454f4d20cc2eaa5ebafd9bcc00b4e7fb95964523b5823b6055159f331c2b3",
+      "md5": "9c97c8cd5d4b1e5c1e4fc10e7b12db95",
+      "bytes": 99216,
+      "mtimeMs": 1796814289837,
+      "uploadedAt": "2026-12-09T11:05:57.116Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/labour_service_def.mp3": {
+      "sha256": "061d325dc57214c56f21f6038b9eb11e527e4f1a2f05109b6ba1be38caf7e4db",
+      "md5": "0588b5cadfced6c08d24f6da816ec1f7",
+      "bytes": 51840,
+      "mtimeMs": 1796814288684,
+      "uploadedAt": "2026-12-09T11:05:57.132Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/labour_service_word.mp3": {
+      "sha256": "921250d5c2ceb2e4ad48bf0b7c1ae62d6365261e41e92f468aea40d7fc22552f",
+      "md5": "6489e4bec7f62e534f9aa546e3e3af40",
+      "bytes": 13104,
+      "mtimeMs": 1796814286266,
+      "uploadedAt": "2026-12-09T11:05:57.150Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/labour_service_slow.mp3": {
+      "sha256": "a020da218b79a5e1765f6fbb206f2d4b0cc3c53170597a18262679eee1da9e1e",
+      "md5": "1ddc99adc3322313707dd20f72f49f2a",
+      "bytes": 18000,
+      "mtimeMs": 1796814286916,
+      "uploadedAt": "2026-12-09T11:05:57.155Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/knight_service_word.mp3": {
+      "sha256": "7f01b496784774c9290a7f7710795aa577ffc456adfdf154a9cbd801d0c17bbe",
+      "md5": "4568a316034051bd4e2f8dd806f895fe",
+      "bytes": 12528,
+      "mtimeMs": 1796814285316,
+      "uploadedAt": "2026-12-09T11:05:57.166Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/hue_and_cry_slow.mp3": {
+      "sha256": "8aa29d270f6b9b0c09f9caab5b5642ec3ec461e8f0dcbbc8ed6b8bcf03b1bcd1",
+      "md5": "7793e4a90d4c8a878763b0f473d39f0d",
+      "bytes": 17712,
+      "mtimeMs": 1796814209861,
+      "uploadedAt": "2026-12-09T11:05:57.202Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/homage_sent.mp3": {
+      "sha256": "c1aad489441688ad00138267ec9423b82bdbf6a87ef1ea2133a67c6813606d91",
+      "md5": "f19e06f77d0148677947baab4cb0dd13",
+      "bytes": 53280,
+      "mtimeMs": 1796814286481,
+      "uploadedAt": "2026-12-09T11:05:57.249Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/little_domesday_def.mp3": {
+      "sha256": "5f871fde410d06dd74fa73018faca8b61ad5599eb986449d66b26f205401775f",
+      "md5": "96a6dcf5a0160be2fdd07fc40faefa77",
+      "bytes": 50688,
+      "mtimeMs": 1796814314424,
+      "uploadedAt": "2026-12-09T11:05:57.253Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/mantes_def.mp3": {
+      "sha256": "5c65528fa338c690430aa2d5f5e7fd77ae64087103e57000e010716675bd1b52",
+      "md5": "3db37be336472d3ba84007d24966bd62",
+      "bytes": 50688,
+      "mtimeMs": 1796814320185,
+      "uploadedAt": "2026-12-09T11:05:57.267Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/little_domesday_sent.mp3": {
+      "sha256": "17af2de685db1802191d9cd4504c79af9e089294f92556942cb63c69f1271bd9",
+      "md5": "534552ec2a8de1513c05ff44d42f2b33",
+      "bytes": 102528,
+      "mtimeMs": 1796814311899,
+      "uploadedAt": "2026-12-09T11:05:57.274Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/mantes_slow.mp3": {
+      "sha256": "47b3cfb43c3aef41166b661e289bd75c814dab99a32d8269c270fbcb97676ff1",
+      "md5": "4027f3c94ec5f039ab39b7d66ad936e9",
+      "bytes": 12816,
+      "mtimeMs": 1796814317513,
+      "uploadedAt": "2026-12-09T11:05:57.279Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/little_domesday_word.mp3": {
+      "sha256": "6e012438de86680c42641d8bfed9f0a09922f0de04fababcebdcda8463477f53",
+      "md5": "c010c334f9d40538aaa48dedbf10575a",
+      "bytes": 13248,
+      "mtimeMs": 1796814311249,
+      "uploadedAt": "2026-12-09T11:05:57.287Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/isle_of_ely_slow.mp3": {
+      "sha256": "12a5654d7255ad14dd3ba7c2613cbe5ed5b7b0b542911a208262be5be65dac56",
+      "md5": "21996155842698a775f9f68a7c4d923a",
+      "bytes": 14688,
+      "mtimeMs": 1796814258007,
+      "uploadedAt": "2026-12-09T11:05:57.310Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/march_on_london_sent.mp3": {
+      "sha256": "a80f46625feafa4f33226b6750f0a0f381af364bfba04654726b884706c2901b",
+      "md5": "556c7931a6075057022f58b2801bb1a9",
+      "bytes": 62208,
+      "mtimeMs": 1796814240696,
+      "uploadedAt": "2026-12-09T11:05:57.319Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/little_domesday_slow.mp3": {
+      "sha256": "e5fb8e00618b753409a029e9787a4d1992d0b1aa51875007d304b355caa797c3",
+      "md5": "632595dd828d504f3f2ab4af981e1f2e",
+      "bytes": 18144,
+      "mtimeMs": 1796814311800,
+      "uploadedAt": "2026-12-09T11:05:57.334Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/mantes_sent.mp3": {
+      "sha256": "4343817e628a528de6db1e271e2f64617469df5134e88785cac0a086e3b09ce1",
+      "md5": "cbaa27515619af3935dc4e0425fd9666",
+      "bytes": 68400,
+      "mtimeMs": 1796814321650,
+      "uploadedAt": "2026-12-09T11:05:57.351Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/march_on_london_def.mp3": {
+      "sha256": "42838c4b6499049c9c0abb4ce3ee455fc0b81282aeefc213253d72ac15ed1e45",
+      "md5": "7d063396d8d53cee500ce2886a15037e",
+      "bytes": 49248,
+      "mtimeMs": 1796814251788,
+      "uploadedAt": "2026-12-09T11:05:57.355Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/march_on_london_slow.mp3": {
+      "sha256": "26fc296cd1c2eb79630b8c1c772d5b044b406352f94667a3b2eba82ed4b938fe",
+      "md5": "819b5f78d33a08fc750ea57fc1667c3f",
+      "bytes": 18144,
+      "mtimeMs": 1796814240161,
+      "uploadedAt": "2026-12-09T11:05:57.374Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/march_on_london_word.mp3": {
+      "sha256": "6905203714b455806f086e63b3956c04f358484746165959d3ec1f10eabd679b",
+      "md5": "396350eea438385aac8b3a62ede4f1ca",
+      "bytes": 13248,
+      "mtimeMs": 1796814239709,
+      "uploadedAt": "2026-12-09T11:05:57.403Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/motte_slow.mp3": {
+      "sha256": "3de9db599ead5e89fba3c616cf4300df23d16967af7ee340b2f6d4aa3847bbd9",
+      "md5": "87cd14c13f3572306d81baee5ae422ef",
+      "bytes": 12240,
+      "mtimeMs": 1796814247752,
+      "uploadedAt": "2026-12-09T11:05:57.454Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/motte_def.mp3": {
+      "sha256": "df4d99b8ed05a41dda2074a0256cb6de359d754566030a75e9d4ef09044404d8",
+      "md5": "5032397b19efbcd8b591e17fe61093ec",
+      "bytes": 40608,
+      "mtimeMs": 1796814249110,
+      "uploadedAt": "2026-12-09T11:05:57.472Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_earldoms_def.mp3": {
+      "sha256": "68bbeab83a6227c2ea649c9091ca333a5820264d37bcded01338f7bf71750b44",
+      "md5": "1395f22baf1aa463c3da6241d33fa8c9",
+      "bytes": 57456,
+      "mtimeMs": 1796814249298,
+      "uploadedAt": "2026-12-09T11:05:57.476Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_earldoms_word.mp3": {
+      "sha256": "be82ef36b61b609943ce6a2a0d09e8e6c5ff90f13ae4c09c62bd6c7ad4a3cb8a",
+      "md5": "e4c862412779e1a58ea401ae5cf060f2",
+      "bytes": 13536,
+      "mtimeMs": 1796814245388,
+      "uploadedAt": "2026-12-09T11:05:57.483Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_earldoms_sent.mp3": {
+      "sha256": "9f7213f0402214a0da4504fdd94d75ac89696b9a219dd8df59904ba67557a6fe",
+      "md5": "89552768327e3d27637290b57b888807",
+      "bytes": 41328,
+      "mtimeMs": 1796814246342,
+      "uploadedAt": "2026-12-09T11:05:57.488Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/motte_sent.mp3": {
+      "sha256": "477491fdc86b9e99da160e9a067389b87f1b76276f3c5a95557c89c7597b3b02",
+      "md5": "a354dd9e5a6051d1a29281f78aa6aef2",
+      "bytes": 53712,
+      "mtimeMs": 1796814248791,
+      "uploadedAt": "2026-12-09T11:05:57.497Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_fine_sent.mp3": {
+      "sha256": "45556ea6715654133b903293c98a9dafb051238dc59dd235bd0f66dbe6565a7f",
+      "md5": "0b5776f711ee612c00e603e31b1d3846",
+      "bytes": 99216,
+      "mtimeMs": 1796814292738,
+      "uploadedAt": "2026-12-09T11:05:57.520Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/motte_word.mp3": {
+      "sha256": "df8232a2ea24219d156186279d064bc2972327446bde389a500d923fbbe9a4bd",
+      "md5": "81485388a0e93afa37ed029839abc0ca",
+      "bytes": 11232,
+      "mtimeMs": 1796814246829,
+      "uploadedAt": "2026-12-09T11:05:57.525Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_fine_def.mp3": {
+      "sha256": "473ef24bc9601c06fb5cfd4834da7db10ee276bacd65d7eeca459a953c52c717",
+      "md5": "27e24c3dd154bc62d6689a65a8b27e51",
+      "bytes": 45792,
+      "mtimeMs": 1796814293774,
+      "uploadedAt": "2026-12-09T11:05:57.533Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_earldoms_slow.mp3": {
+      "sha256": "ce65bb2fcfdf2f5a8c4131bdb177a1aa961eb0cdbb301212b3a34e8c68a9cfd6",
+      "md5": "b6e2e107286ecb92a4852457f4fd7d58",
+      "bytes": 18720,
+      "mtimeMs": 1796814246127,
+      "uploadedAt": "2026-12-09T11:05:57.538Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_fine_word.mp3": {
+      "sha256": "2e4af93e6ae5d8e36a808fb01c2da0e756ffe1d15e3b2f5bf98a6700a413fd7b",
+      "md5": "2df9acaac1ae17fb78dd2726e0d7c283",
+      "bytes": 13536,
+      "mtimeMs": 1796814291298,
+      "uploadedAt": "2026-12-09T11:05:57.552Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/new_forest_def.mp3": {
+      "sha256": "843e05d99c631cbf88b4743ad2a1bd9c8f53d1702931f10ede4509aab8da933a",
+      "md5": "7a03b53c9193d0d583af14ce061fd83f",
+      "bytes": 51696,
+      "mtimeMs": 1796814309294,
+      "uploadedAt": "2026-12-09T11:05:57.561Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/mantes_word.mp3": {
+      "sha256": "16ef2b4e74d04d37de42cceb244a7e834dc5229796c6a5ea895c4efe479e25dc",
+      "md5": "f89db9135100f71d84ca37b3dcfb93c7",
+      "bytes": 11232,
+      "mtimeMs": 1796814317295,
+      "uploadedAt": "2026-12-09T11:05:57.571Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_fine_slow.mp3": {
+      "sha256": "1239fdd75cf3862f7d3f1e67956308cf038d9cd72910012bcf8a3f19136964f7",
+      "md5": "27008d5313d7abcd701af34c22eb310f",
+      "bytes": 18576,
+      "mtimeMs": 1796814291812,
+      "uploadedAt": "2026-12-09T11:05:57.600Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/new_forest_sent.mp3": {
+      "sha256": "6d569eecaa50141b975c957fbdbd7e6526d3d9f428f766afc108872429ab8268",
+      "md5": "31ced01b681094e2fab87a4718613986",
+      "bytes": 64944,
+      "mtimeMs": 1796814307319,
+      "uploadedAt": "2026-12-09T11:05:57.630Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/new_forest_slow.mp3": {
+      "sha256": "195653bd65d5120a780f3f616185e146176a5cf6a17fcde6409a4bbe6d051bce",
+      "md5": "25e7e9caa19f24e3ae0293c6ad0fff73",
+      "bytes": 16560,
+      "mtimeMs": 1796814306460,
+      "uploadedAt": "2026-12-09T11:05:57.657Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/new_forest_word.mp3": {
+      "sha256": "e992c2818b8c00e62af322c414a219dff5ad8b4a27cd6386d0af7ccc75397acc",
+      "md5": "ce1510bc947799e8f2d535927f99d9f8",
+      "bytes": 12096,
+      "mtimeMs": 1796814305792,
+      "uploadedAt": "2026-12-09T11:05:57.664Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/nithing_slow.mp3": {
+      "sha256": "c044fe4f6d66c3b2cb494f2d57b9837a1a62d931556cf80b2d61289c352e7e49",
+      "md5": "ab33f223b9f05269a0a192303860df35",
+      "bytes": 13824,
+      "mtimeMs": 1796814320661,
+      "uploadedAt": "2026-12-09T11:05:57.690Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/nithing_def.mp3": {
+      "sha256": "2bb6cb8c516df70aefb0ec5f26f2ac4308b1c26b3c59876748917724fc2db3a2",
+      "md5": "33d83d213ce4e4fba0311953b5ca1907",
+      "bytes": 51984,
+      "mtimeMs": 1796814321925,
+      "uploadedAt": "2026-12-09T11:05:57.717Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_verba_def.mp3": {
+      "sha256": "b50a650551c178fbc7a58fd9b74c1b4bb3e576eb29c854c13569b5ae647684e4",
+      "md5": "665998338da046e0c16d1d264f55bdc0",
+      "bytes": 43344,
+      "mtimeMs": 1796814223827,
+      "uploadedAt": "2026-12-09T11:05:57.722Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_verba_sent.mp3": {
+      "sha256": "ef748860cc803463ac35d1b3043db0962d5def5b75f95de05e311887cc275ba4",
+      "md5": "ca34e91c6c3a68e01e490c2a8cde0bfb",
+      "bytes": 63072,
+      "mtimeMs": 1796814223771,
+      "uploadedAt": "2026-12-09T11:05:57.725Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_verba_word.mp3": {
+      "sha256": "dd45e9932edc173df5f75a89e6880e865d999e87025503dbc10b9b6582c65d66",
+      "md5": "7cc1f348115254d80915e69f2779978b",
+      "bytes": 14112,
+      "mtimeMs": 1796814221302,
+      "uploadedAt": "2026-12-09T11:05:57.740Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/oath_of_salisbury_def.mp3": {
+      "sha256": "8d9f798d658aa8f0679d937c1b49be5bb05c2d0e1c1eb340e1f33776d08202fa",
+      "md5": "9b44d3a69c065ae77ba53aa1f12e293e",
+      "bytes": 54000,
+      "mtimeMs": 1796814315613,
+      "uploadedAt": "2026-12-09T11:05:57.753Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/oath_of_salisbury_slow.mp3": {
+      "sha256": "0e779f312c1d349108086fe9881d9606958601bfe8e7b7b6b61d13dc0d783bc6",
+      "md5": "39191f8516c309a4d8564fdda7af6c0e",
+      "bytes": 17136,
+      "mtimeMs": 1796814313412,
+      "uploadedAt": "2026-12-09T11:05:57.763Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/nithing_sent.mp3": {
+      "sha256": "8656bd97e8d84fdb7d7aa6dfe4a702dcb3e301a28d37414a9ea6445b5c763852",
+      "md5": "66ee3ad551ac5bb62cc14aa9183a5ef7",
+      "bytes": 56880,
+      "mtimeMs": 1796814323205,
+      "uploadedAt": "2026-12-09T11:05:57.784Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/oath_of_salisbury_word.mp3": {
+      "sha256": "f0da702e2097c05addf8627210462330a9a2aa00ac95540e3d146e8b6ef06053",
+      "md5": "926abfd71f8573baf506462ddde788a5",
+      "bytes": 12528,
+      "mtimeMs": 1796814312546,
+      "uploadedAt": "2026-12-09T11:05:57.805Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/oath_of_salisbury_sent.mp3": {
+      "sha256": "d87fd8a8ac44c444ff3cc036a32c6e4780f36a8685bb8dab2960c12ed16e41d2",
+      "md5": "ffbf9bb2a80247d5c85a92e70a9e72b2",
+      "bytes": 102528,
+      "mtimeMs": 1796814313242,
+      "uploadedAt": "2026-12-09T11:05:57.837Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/palisade_slow.mp3": {
+      "sha256": "5c8a2ffa8f6f44e4b1f61f1c11afdf7190d159f5e1a9f9fc8b55e8f6a2ebe803",
+      "md5": "eadd5d4f6a1933e36a4674d21af0dbf1",
+      "bytes": 15552,
+      "mtimeMs": 1796814249847,
+      "uploadedAt": "2026-12-09T11:05:57.840Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/forfeiture_word.mp3": {
+      "sha256": "9e9a62bdb430690726581c4931b9bf298aa81bb34d86059114ae2d8cd6ae20ea",
+      "md5": "534b50f0344e4bc12a3076d52daa1d9c",
+      "bytes": 11232,
+      "mtimeMs": 1796814244022,
+      "uploadedAt": "2026-12-09T11:05:57.858Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/palisade_sent.mp3": {
+      "sha256": "48fac194230e4ca63c5a578dfb48cfe5819353e957417b7d12282e04e37aa382",
+      "md5": "d3036898e005b9a8062c53292e98278f",
+      "bytes": 53712,
+      "mtimeMs": 1796814250585,
+      "uploadedAt": "2026-12-09T11:05:57.872Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/palisade_word.mp3": {
+      "sha256": "22e3200823679da1c33180c7d9c57318650ecd80fd66a37f778cf7b677568ffa",
+      "md5": "85a0c7e60013db73f0aa491688afa50a",
+      "bytes": 11232,
+      "mtimeMs": 1796814249607,
+      "uploadedAt": "2026-12-09T11:05:57.889Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/papal_banner_slow.mp3": {
+      "sha256": "d7d821c1bee29623763532c9e383b3cf9ed7441ac848a1490e42b11968616303",
+      "md5": "b353f18b7a1b5ca082dd0879630dd029",
+      "bytes": 15120,
+      "mtimeMs": 1796814224235,
+      "uploadedAt": "2026-12-09T11:05:57.897Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/palisade_def.mp3": {
+      "sha256": "08762fd4eb1d37109ecf54bf2fd1ccb55f9240837eaa7dc07d54cbd2736b9107",
+      "md5": "e40f812c8db80720832972c28db85f04",
+      "bytes": 40464,
+      "mtimeMs": 1796814251372,
+      "uploadedAt": "2026-12-09T11:05:57.920Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/papal_banner_word.mp3": {
+      "sha256": "b35a2064995378b6a871998ba95af82ff92155ce57d753680ec361b61bec1709",
+      "md5": "65b443898f9a21222bddc13184c4591b",
+      "bytes": 11232,
+      "mtimeMs": 1796814224130,
+      "uploadedAt": "2026-12-09T11:05:57.931Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/papal_banner_def.mp3": {
+      "sha256": "565e38cdc3bb65b0cbeb5f4d47729fd4b96b6bcbccc048896e96625784587847",
+      "md5": "e5456ab699467507cf79289109f3128b",
+      "bytes": 56160,
+      "mtimeMs": 1796814228340,
+      "uploadedAt": "2026-12-09T11:05:57.938Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/papal_banner_sent.mp3": {
+      "sha256": "5fee94c144c438ae99adf88c4c157cf3f80733e726cbeb7ce4117c6b5f5672ca",
+      "md5": "d1a326c1c4934e76430cb9fb9e245038",
+      "bytes": 56880,
+      "mtimeMs": 1796814224660,
+      "uploadedAt": "2026-12-09T11:05:57.942Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/patrimony_def.mp3": {
+      "sha256": "13ca8a6254779cb8c9003c34236fd5b3b06fd1ac4d6da56437df77d4688a6db9",
+      "md5": "7a2822337cacfb6debcaba15dee66110",
+      "bytes": 48816,
+      "mtimeMs": 1796814321728,
+      "uploadedAt": "2026-12-09T11:05:58.006Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_verba_slow.mp3": {
+      "sha256": "060305b48ef663af21f55e0a76555810dc85c539433727b9be48cd48cd716ab5",
+      "md5": "986546b393a5ca2d72cbd0a66945ef19",
+      "bytes": 19440,
+      "mtimeMs": 1796814221589,
+      "uploadedAt": "2026-12-09T11:05:58.022Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/nithing_word.mp3": {
+      "sha256": "7752729d218dc0b72e7dc79d1d1ad27e99534eaccaade188d6547db8dd7f73c6",
+      "md5": "4f11df8abad896e49f97e1fa17a64941",
+      "bytes": 11232,
+      "mtimeMs": 1796814319678,
+      "uploadedAt": "2026-12-09T11:05:58.025Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/patrimony_sent.mp3": {
+      "sha256": "2c1bedb0199e42c3f2d732a50d63d856f51a9b290a1b0d09bfef483ac21b0500",
+      "md5": "d2028eca657b07d7257c11ce2af21a81",
+      "bytes": 68400,
+      "mtimeMs": 1796814320486,
+      "uploadedAt": "2026-12-09T11:05:58.038Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_heath_def.mp3": {
+      "sha256": "9be41776eceefd0520b20df9b909f385051d2d1b48cdf7600379e9ad1cad76f0",
+      "md5": "ca156412363334cff6530d442209cc0a",
+      "bytes": 55584,
+      "mtimeMs": 1796814305943,
+      "uploadedAt": "2026-12-09T11:05:58.041Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/patrimony_word.mp3": {
+      "sha256": "a7eed8f7913ad57fb21e953c4b40d2b98e6ceae735b4a38d40dd4030d80a61be",
+      "md5": "7bd6e6d3d37b8a3c8f099cbffd7bb76e",
+      "bytes": 11232,
+      "mtimeMs": 1796814318439,
+      "uploadedAt": "2026-12-09T11:05:58.056Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_heath_sent.mp3": {
+      "sha256": "a1cf8714659750c5d9d82addfd785f91005c84b572d3da36f39255dd4ceca0c1",
+      "md5": "4383bea8914093437a64e695689d4357",
+      "bytes": 67968,
+      "mtimeMs": 1796814302869,
+      "uploadedAt": "2026-12-09T11:05:58.063Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/patrimony_slow.mp3": {
+      "sha256": "ade83ef7b82d033c68643b721ff2c4be80dbfbad8ff0d94d5750f414bf2cd3bd",
+      "md5": "0239db9fcba94c90fea8f302e7f8bbdd",
+      "bytes": 14832,
+      "mtimeMs": 1796814319305,
+      "uploadedAt": "2026-12-09T11:05:58.072Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/perjury_def.mp3": {
+      "sha256": "58ffe80de1628f045c7798410309cb756c5a1eb359ca83b119a43896396eff6c",
+      "md5": "f04d85b200b05577823947ad769df21c",
+      "bytes": 32832,
+      "mtimeMs": 1796814221012,
+      "uploadedAt": "2026-12-09T11:05:58.099Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/perjury_slow.mp3": {
+      "sha256": "edcd7629e41e3ff5e777b22d26add93ce1dff95cd1a541bf96808bf04d89f665",
+      "md5": "8636562ea4294d83088106ec36d52fbe",
+      "bytes": 14256,
+      "mtimeMs": 1796814219223,
+      "uploadedAt": "2026-12-09T11:05:58.116Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/peter_s_pence_def.mp3": {
+      "sha256": "a41a833b356be0463760d7076eaf5382ca319d6b3b34ec405a9eb00049880dbb",
+      "md5": "edd2f35e23d1d84886e1efa2e1f45470",
+      "bytes": 47520,
+      "mtimeMs": 1796814302139,
+      "uploadedAt": "2026-12-09T11:05:58.131Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/perjury_word.mp3": {
+      "sha256": "797ffbc866c9b975a7d75ce0b203d808948f2bffddb6a82e92d3be39cdc2ad76",
+      "md5": "544286b05fb9c50667a117d361d046ab",
+      "bytes": 11232,
+      "mtimeMs": 1796814218550,
+      "uploadedAt": "2026-12-09T11:05:58.137Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_heath_word.mp3": {
+      "sha256": "4728c47abdfd595ff7e39a989bb5c2762ef4975e703fafec0ffe07a68b3a181e",
+      "md5": "5d344e73b3986b07ea580b018caf4637",
+      "bytes": 13248,
+      "mtimeMs": 1796814302348,
+      "uploadedAt": "2026-12-09T11:05:58.144Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_heath_slow.mp3": {
+      "sha256": "9a8c99c6b81a28e3273fc3cb636a1f6ce87070b043c4e506fb1de83a8f017618",
+      "md5": "df60bd31757596ec6694e0f90cb46c78",
+      "bytes": 18144,
+      "mtimeMs": 1796814302331,
+      "uploadedAt": "2026-12-09T11:05:58.148Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/pluralism_def.mp3": {
+      "sha256": "7f163ce0fe1976f86f9cc3b996b9205af8505a65ddc0743e55aeb0104d4b4160",
+      "md5": "3f57399a3065ded14582feb57b8a92ed",
+      "bytes": 51984,
+      "mtimeMs": 1796814296465,
+      "uploadedAt": "2026-12-09T11:05:58.234Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/pluralism_sent.mp3": {
+      "sha256": "c249afb9c175a2b6176cdbc9d7df2f462689b17ffa666778afa57eb47ecc4a86",
+      "md5": "15a0e26f9466941af434e57c31b255a8",
+      "bytes": 55008,
+      "mtimeMs": 1796814295912,
+      "uploadedAt": "2026-12-09T11:05:58.241Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/pluralism_slow.mp3": {
+      "sha256": "55b1e854ebf0bec4b212700bc9c15f0287c5a9eed16d37d1a877ed20d6eee043",
+      "md5": "f00be58645e7c403502749b612b5fddc",
+      "bytes": 15984,
+      "mtimeMs": 1796814295129,
+      "uploadedAt": "2026-12-09T11:05:58.273Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/peter_s_pence_word.mp3": {
+      "sha256": "df7787eba4b884a461ab3539297b89078c69773e2842d9aba68d386306f7948d",
+      "md5": "c2ff34ca676567293fd92ea16a4ca0ce",
+      "bytes": 12384,
+      "mtimeMs": 1796814300672,
+      "uploadedAt": "2026-12-09T11:05:58.306Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/prince_cnut_sent.mp3": {
+      "sha256": "83971a8dc17ffbecf3706effe6e9c5fc6dc5b0c095d257ef304f99a9555ade3c",
+      "md5": "c0a423ecd824eedc8d7df4d89e9386b9",
+      "bytes": 69840,
+      "mtimeMs": 1796814282120,
+      "uploadedAt": "2026-12-09T11:05:58.322Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/prince_cnut_word.mp3": {
+      "sha256": "43b5525801fcc159236e0831d570a01083246b6b799f37c129e2c8fce5ee5826",
+      "md5": "af823e05ee6c1a0fce69fe20d26e8d2a",
+      "bytes": 12528,
+      "mtimeMs": 1796814281042,
+      "uploadedAt": "2026-12-09T11:05:58.342Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/primogeniture_sent.mp3": {
+      "sha256": "cffa692beb40a9759be75d15e6660a4501d125045f23a7291fce1d820a5443c5",
+      "md5": "932112da97ade7fe5ec0f5432993003b",
+      "bytes": 99216,
+      "mtimeMs": 1796814292725,
+      "uploadedAt": "2026-12-09T11:05:58.349Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/prince_cnut_def.mp3": {
+      "sha256": "44cace7b0f2a103866dbb1c742756f2ab8898662f4379e5e8104d77a9bfeaccc",
+      "md5": "cd0d4a2b1f94b5cb30ae9959d3dffe1c",
+      "bytes": 52848,
+      "mtimeMs": 1796814283451,
+      "uploadedAt": "2026-12-09T11:05:58.361Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/prince_cnut_slow.mp3": {
+      "sha256": "9c49433d3fc9ee5d8205b2ac6956389917c0a6c89897a10cc7e2f00b3e5a0701",
+      "md5": "e1be06044e8041c653e02495c371d932",
+      "bytes": 17136,
+      "mtimeMs": 1796814281345,
+      "uploadedAt": "2026-12-09T11:05:58.367Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/perjury_sent.mp3": {
+      "sha256": "d6a973a6356c34e74e101daa1e2c2f778b2e4e2897fce2e7248944cb127af7cf",
+      "md5": "e20a94f00c65b96582348470b3dfb011",
+      "bytes": 56304,
+      "mtimeMs": 1796814218511,
+      "uploadedAt": "2026-12-09T11:05:58.371Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/peter_s_pence_sent.mp3": {
+      "sha256": "df09aa12653c9ab14aaaa21302dcd3a944552f3e3e319dc9c324618f432a20d5",
+      "md5": "fd77aa20d648426e3545e8fc4d677aae",
+      "bytes": 56448,
+      "mtimeMs": 1796814301809,
+      "uploadedAt": "2026-12-09T11:05:58.429Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ralph_de_gael_sent.mp3": {
+      "sha256": "ae83002399fb9d73c0cafc17d59c612404e54036068729ef4f97dfc20d76f954",
+      "md5": "4bb13cabb8893c9c860c94337f93614f",
+      "bytes": 60768,
+      "mtimeMs": 1796814277363,
+      "uploadedAt": "2026-12-09T11:05:58.437Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/peter_s_pence_slow.mp3": {
+      "sha256": "7f2d8ee6091bf99f0a992b908591c628a5c26399899371440bfd0ee2a26f08f6",
+      "md5": "9ac00b25944e23758cdf6968e28baf1c",
+      "bytes": 16848,
+      "mtimeMs": 1796814300898,
+      "uploadedAt": "2026-12-09T11:05:58.456Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ralph_de_gael_def.mp3": {
+      "sha256": "58d9c67fa944d105f30efc88ee31ed8366737d24ae988164084fef49a62e0965",
+      "md5": "28ab1e3ec018559091ce2fa2dc350ae5",
+      "bytes": 49680,
+      "mtimeMs": 1796814278163,
+      "uploadedAt": "2026-12-09T11:05:58.468Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ralph_de_gael_slow.mp3": {
+      "sha256": "73f9ff00212efdd1a7ec74e9a6cb4933030e5c799af68df1f2fc2b8753ed9190",
+      "md5": "12b6ef2b6932756eca097be4ca3724fb",
+      "bytes": 16992,
+      "mtimeMs": 1796814276200,
+      "uploadedAt": "2026-12-09T11:05:58.474Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/ralph_de_gael_word.mp3": {
+      "sha256": "45b0087bb6e50d42c98c883dbaea845d432450748733f9c33233235a430d36ab",
+      "md5": "2d76f07c7515542cba595da800361e37",
+      "bytes": 12384,
+      "mtimeMs": 1796814275530,
+      "uploadedAt": "2026-12-09T11:05:58.499Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/pluralism_word.mp3": {
+      "sha256": "c125461cb40aae3470839942fa32eff7f3f2cda2eb9ee86915df70b20972583a",
+      "md5": "2a5be0f115797816d0e88d44839aa2a5",
+      "bytes": 11664,
+      "mtimeMs": 1796814293719,
+      "uploadedAt": "2026-12-09T11:05:58.509Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/regents_sent.mp3": {
+      "sha256": "df4e7a296a27b5881f4475e0a59c75e0def9abe2c0af438dacba4e5e65d48bcf",
+      "md5": "652c9082936f3e086ff6abd98995baf0",
+      "bytes": 77760,
+      "mtimeMs": 1796814252386,
+      "uploadedAt": "2026-12-09T11:05:58.517Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/primogeniture_def.mp3": {
+      "sha256": "7adb8a6953e394ce4e22b8893c8076c69a5cc6d5d707729e428ab56d571954f1",
+      "md5": "7d8c465bdd8e3a56b4ab1330b4d039e5",
+      "bytes": 48528,
+      "mtimeMs": 1796814296842,
+      "uploadedAt": "2026-12-09T11:05:58.522Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/regents_def.mp3": {
+      "sha256": "c492ec1703712f0bb33cf7088728c27701e95bec9870a4a4af67c00ce363cd12",
+      "md5": "a0f228f328c736dfa49b4cbef79588ca",
+      "bytes": 56160,
+      "mtimeMs": 1796814255639,
+      "uploadedAt": "2026-12-09T11:05:58.525Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/primogeniture_word.mp3": {
+      "sha256": "a34ee27fece43808701c6da08d38cfa898ec3deb6beaec939f6e08dbf85a1915",
+      "md5": "58d1dfa4e2f838a3031dcf8b287f56ff",
+      "bytes": 13536,
+      "mtimeMs": 1796814292572,
+      "uploadedAt": "2026-12-09T11:05:58.576Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/relics_def.mp3": {
+      "sha256": "3627a1b7e0f91af5245c2b2ed0eb02bdf2bdfbadd5c96a5a36907b1a98e7b0eb",
+      "md5": "f8bd08bbe0a65ac74a4b2706f685d0d6",
+      "bytes": 42192,
+      "mtimeMs": 1796814219622,
+      "uploadedAt": "2026-12-09T11:05:58.599Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/regents_slow.mp3": {
+      "sha256": "0c3af5d7c0c9b0c1b6d363a8d7bf6fc108b893c7e726af78fe37975f32802dc3",
+      "md5": "97eb575e8ba7d8301a5e93e2602ff9f0",
+      "bytes": 15120,
+      "mtimeMs": 1796814252473,
+      "uploadedAt": "2026-12-09T11:05:58.605Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/regents_word.mp3": {
+      "sha256": "941de312c8d6ae2f7f45e273bd54ff5e69655389638c0a2cfff9086bd86a6699",
+      "md5": "ec78837a9c956be0172a071281b50b2a",
+      "bytes": 11232,
+      "mtimeMs": 1796814252092,
+      "uploadedAt": "2026-12-09T11:05:58.613Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/revolt_of_the_earls_def.mp3": {
+      "sha256": "feaa5ab8a5def993561db45333c9c23ce3382e60e5d1374390fafdaf6387b44e",
+      "md5": "9ca3e02e3c0098a691324f9dd4c5c7aa",
+      "bytes": 57600,
+      "mtimeMs": 1796814277179,
+      "uploadedAt": "2026-12-09T11:05:58.643Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/relics_word.mp3": {
+      "sha256": "68fe26da556a0074700502519e342e7bcb3821ab0ea3fdaff611e507b69a88ab",
+      "md5": "dae212b006cba423bbeae062380df3b3",
+      "bytes": 11232,
+      "mtimeMs": 1796814216780,
+      "uploadedAt": "2026-12-09T11:05:58.678Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/relics_slow.mp3": {
+      "sha256": "f35ca0fa877c428e8e75af5202a0b45cc600e8a26d2f0976fa3c0840dd5036f5",
+      "md5": "10f584c0195c502f85a59adb72af11cd",
+      "bytes": 14400,
+      "mtimeMs": 1796814217407,
+      "uploadedAt": "2026-12-09T11:05:58.718Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rival_claimants_def.mp3": {
+      "sha256": "06e50ebbb7eec6f0d2061b3bb2bcfe3064f4205a221fd397e21db4bbee4155b2",
+      "md5": "df224f6d212a6b8b05127c73c28a4a2f",
+      "bytes": 60624,
+      "mtimeMs": 1796814225409,
+      "uploadedAt": "2026-12-09T11:05:58.722Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rival_claimants_sent.mp3": {
+      "sha256": "af6d799e5021e026018ae12485d10d33b9943c402da86cd0665711145bbee7a1",
+      "md5": "77f37cca13105904405e1992105194fa",
+      "bytes": 56880,
+      "mtimeMs": 1796814224241,
+      "uploadedAt": "2026-12-09T11:05:58.724Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/primogeniture_slow.mp3": {
+      "sha256": "c9fddcf242ac909192954ec45f053fb140264bf345068b9d0e952a02007aae28",
+      "md5": "4cb158fcd30a3e911f1dd99678939d52",
+      "bytes": 18576,
+      "mtimeMs": 1796814292934,
+      "uploadedAt": "2026-12-09T11:05:58.730Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/revolt_of_the_earls_sent.mp3": {
+      "sha256": "6d4b95bbd1761e3c3ca2cfbc71fa3a7e44cd72b53c4ca2a5ea3b9b27c79afca5",
+      "md5": "a173bc56a6645275ad3a009d8aef3eac",
+      "bytes": 60768,
+      "mtimeMs": 1796814276208,
+      "uploadedAt": "2026-12-09T11:05:58.735Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rival_claimants_word.mp3": {
+      "sha256": "58954f41192e0d8b6d7a2dc344325f5eb431a2fd6d8c370a01aff8cc8a6d2969",
+      "md5": "6588bb0e52bc4ceaf2decee4b29d4793",
+      "bytes": 13536,
+      "mtimeMs": 1796814222804,
+      "uploadedAt": "2026-12-09T11:05:58.743Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rival_claimants_slow.mp3": {
+      "sha256": "8acdb0879416febab88eafc18dba459fb0c528d2380e592afd8e050b688290c6",
+      "md5": "64bd758846d8d54d18bb4d3e270e1636",
+      "bytes": 18576,
+      "mtimeMs": 1796814223484,
+      "uploadedAt": "2026-12-09T11:05:58.751Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/revolt_of_the_earls_slow.mp3": {
+      "sha256": "5bbd5de21860ce6e877f42115ac9220db7e750f7328503de77cb6c9013b21f8c",
+      "md5": "ffb449d4c4608fd2f7a9610fd77a8b3e",
+      "bytes": 19440,
+      "mtimeMs": 1796814275373,
+      "uploadedAt": "2026-12-09T11:05:58.755Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/relics_sent.mp3": {
+      "sha256": "eb544cd8d1a2e8a43e904862e2f566e3f819ee05b4a5f635a2412353f5381e71",
+      "md5": "7eb574db2eb6c26b73fbc805efb9d07c",
+      "bytes": 56304,
+      "mtimeMs": 1796814217316,
+      "uploadedAt": "2026-12-09T11:05:58.759Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/revolt_of_the_earls_word.mp3": {
+      "sha256": "745e931b45768fdf0c340addade03deedbda8b4ae8c8091f7425ced7bba6bfc9",
+      "md5": "fea97193ff447643b8931999ff2f9f6d",
+      "bytes": 14112,
+      "mtimeMs": 1796814275027,
+      "uploadedAt": "2026-12-09T11:05:58.771Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_cumin_def.mp3": {
+      "sha256": "8d11a8fe96b3fdd3d47077bf0f6dec7b92fca61fde1c46eadf0679dac89cc24a",
+      "md5": "5f82ea535b6fd218bc7afb16c2b04d5e",
+      "bytes": 50688,
+      "mtimeMs": 1796814255159,
+      "uploadedAt": "2026-12-09T11:05:58.780Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_cumin_slow.mp3": {
+      "sha256": "5515dfa8e8cc062e55d1bf075363d7151731e791d824acc6e79808f109705d9d",
+      "md5": "e3566863256367fb477487eaacdff46a",
+      "bytes": 16128,
+      "mtimeMs": 1796814254753,
+      "uploadedAt": "2026-12-09T11:05:58.798Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_cumin_word.mp3": {
+      "sha256": "209948c750256a9d8f24786a39b21ec1e724dbe55342ee9f63f11d576d716480",
+      "md5": "f447aa8834eba0c5b86ed23db7527a42",
+      "bytes": 11808,
+      "mtimeMs": 1796814254443,
+      "uploadedAt": "2026-12-09T11:05:58.824Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_curthose_def.mp3": {
+      "sha256": "cd490180e3332bbb8e105525e419145237d7e64b1c23b13122c0081f8a98ca7e",
+      "md5": "2c1e39b17afe15338ceecbcf96fb602f",
+      "bytes": 63072,
+      "mtimeMs": 1796814317179,
+      "uploadedAt": "2026-12-09T11:05:58.855Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_cumin_sent.mp3": {
+      "sha256": "8622608f0965def8d6a15d0885484b2b1f93cba5522a29b5fd7f8e0467b24240",
+      "md5": "33a5427b736d3668cb85fd3e0c2859df",
+      "bytes": 63792,
+      "mtimeMs": 1796814256005,
+      "uploadedAt": "2026-12-09T11:05:58.859Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_castle_slow.mp3": {
+      "sha256": "0d818d0747b4938e08ed7478c216b03c39345582a25b928cbdaf26b2784dea47",
+      "md5": "1fabf081772b206ee377368256e524af",
+      "bytes": 18720,
+      "mtimeMs": 1796814321809,
+      "uploadedAt": "2026-12-09T11:05:58.889Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_curthose_slow.mp3": {
+      "sha256": "5135a9a9f80b58d6892fb9da23559c1c23100065546e150bc89fbb3533c0d4a2",
+      "md5": "dfc617c0c0b9df3805f2939e162b8374",
+      "bytes": 19296,
+      "mtimeMs": 1796814313896,
+      "uploadedAt": "2026-12-09T11:05:58.897Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/roger_de_breteuil_slow.mp3": {
+      "sha256": "48674324e27ee3392556f55d07b110158e8e76c9567186878bef0bcab1625df6",
+      "md5": "79a53a358da25baeb83c82336f2bbe56",
+      "bytes": 21744,
+      "mtimeMs": 1796814276934,
+      "uploadedAt": "2026-12-09T11:05:58.932Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/roger_de_breteuil_def.mp3": {
+      "sha256": "c0244565517bbb219abe41656404c4b8d4766d52e29904e195e8617f5e80bf1d",
+      "md5": "21ed24ba61b063f34a322ad5128304f3",
+      "bytes": 54864,
+      "mtimeMs": 1796814279443,
+      "uploadedAt": "2026-12-09T11:05:58.941Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_curthose_sent.mp3": {
+      "sha256": "3e0b8919074c561d7c67eda6cdbd2614967a81b3ba7836c4473c241b6f0107f8",
+      "md5": "538df7272992b7dc88c40270f339e676",
+      "bytes": 52272,
+      "mtimeMs": 1796814315721,
+      "uploadedAt": "2026-12-09T11:05:58.952Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_castle_word.mp3": {
+      "sha256": "a29c470158ea6dd7a8f758c3a057559f58252021df5a0d1bacc3ed2f60f06ca2",
+      "md5": "6e70bf69b93965076784cfc02f8fa6f8",
+      "bytes": 13536,
+      "mtimeMs": 1796814322582,
+      "uploadedAt": "2026-12-09T11:05:58.957Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/romanesque_def.mp3": {
+      "sha256": "64f05ab50d00c22fb0df8703caf594cf9d34d0334c5611614290f3ca3f2f29ec",
+      "md5": "ffb40095467b79a0fc59601a156f5ecb",
+      "bytes": 53280,
+      "mtimeMs": 1796814300409,
+      "uploadedAt": "2026-12-09T11:05:58.959Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/roger_de_breteuil_sent.mp3": {
+      "sha256": "2ca61d0762a4e97fba965d6a7d163762e37ec76d3a597da5baf086fa20cfdee9",
+      "md5": "f38f865ee6a1e6cf7fa5eac1023d07d8",
+      "bytes": 60768,
+      "mtimeMs": 1796814278709,
+      "uploadedAt": "2026-12-09T11:05:58.965Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_castle_sent.mp3": {
+      "sha256": "0c45bf54dccd8f812f1b6dbca728d216f0797df5cca4e0b8927efa74cfefaa9c",
+      "md5": "bb913699fa1d34f0ad936cc3b25e22b4",
+      "bytes": 56880,
+      "mtimeMs": 1796814325725,
+      "uploadedAt": "2026-12-09T11:05:58.968Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_castle_def.mp3": {
+      "sha256": "0f0b66cf9424f59f2c95cfc7c7630ee0e4087ea704d77d9612e4cc37f687f63f",
+      "md5": "90f4f46ab30368ec7392b2793ee58c03",
+      "bytes": 50400,
+      "mtimeMs": 1796814323327,
+      "uploadedAt": "2026-12-09T11:05:58.971Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/robert_curthose_word.mp3": {
+      "sha256": "e3d82e1844a9ba01bf986e354ebecd4d10506c86350bf8bc9053ff54f425a6b8",
+      "md5": "1abb9b8a7dbd7e1796d6aa215f81c1a6",
+      "bytes": 14112,
+      "mtimeMs": 1796814313443,
+      "uploadedAt": "2026-12-09T11:05:58.984Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/roger_de_breteuil_word.mp3": {
+      "sha256": "39b13a61d177a2c2896959b8490914e4d79bd54c3f16ffcb3b3dd1fbec202916",
+      "md5": "1201abbede07ff573141ad17001a4393",
+      "bytes": 15840,
+      "mtimeMs": 1796814276622,
+      "uploadedAt": "2026-12-09T11:05:59.009Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/romanesque_slow.mp3": {
+      "sha256": "ffe3f122fc21fa1a62b4baa32db918b830291d067ed110e7f7ae1323b98083b6",
+      "md5": "7cd304dce1b2f5a8044243229773cd9d",
+      "bytes": 15984,
+      "mtimeMs": 1796814299576,
+      "uploadedAt": "2026-12-09T11:05:59.032Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_castle_def.mp3": {
+      "sha256": "c061fae2473bf262016f00fd2f3cb825f689a5260cff372ef7d0534c2d881542",
+      "md5": "35aa850e7391823ca05fc96f61c4a4ac",
+      "bytes": 52272,
+      "mtimeMs": 1796814254115,
+      "uploadedAt": "2026-12-09T11:05:59.081Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_castle_sent.mp3": {
+      "sha256": "184b04705ad0564c5a0107b5662c2a41c0d47553fb2086357da4b6fbf6b3b39b",
+      "md5": "1b3d45d78064bf0cb007a209550c137a",
+      "bytes": 51552,
+      "mtimeMs": 1796814254684,
+      "uploadedAt": "2026-12-09T11:05:59.085Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_castle_slow.mp3": {
+      "sha256": "0abc357c9efb4c387774ab947bd0965bd2d3a29648a4effd4e88b42472f4403f",
+      "md5": "0edb99a264a557960e1b5cfd57e64409",
+      "bytes": 18864,
+      "mtimeMs": 1796814254238,
+      "uploadedAt": "2026-12-09T11:05:59.104Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_demesne_def.mp3": {
+      "sha256": "338ed748b59e193b886021b312b5514dff9f463fdee2eca2856b8b1b4f7cc9fc",
+      "md5": "9917e6873a1dc11d1d4ab2dd48289979",
+      "bytes": 53424,
+      "mtimeMs": 1796814292070,
+      "uploadedAt": "2026-12-09T11:05:59.130Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_demesne_slow.mp3": {
+      "sha256": "0541e2f6d2cf57a1e0e69c590346b8ebc13f7c7cef19337e05720a28a211f47d",
+      "md5": "64da4f270aaf631330d8d45ac484f154",
+      "bytes": 18000,
+      "mtimeMs": 1796814290235,
+      "uploadedAt": "2026-12-09T11:05:59.134Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_castle_word.mp3": {
+      "sha256": "fd84f52f24eeefe4d22f3006026709b3244fcd3ce729b7be8acead8363e14437",
+      "md5": "f78c421d2d34551cae0284baa0cbe353",
+      "bytes": 13824,
+      "mtimeMs": 1796814253320,
+      "uploadedAt": "2026-12-09T11:05:59.138Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_demesne_word.mp3": {
+      "sha256": "26ea7a2f4895e2404703dd317387642facbc4c527312d0c225ac926ab340937b",
+      "md5": "8692b9f9103efc668095c27d01b69419",
+      "bytes": 13104,
+      "mtimeMs": 1796814290279,
+      "uploadedAt": "2026-12-09T11:05:59.144Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_forest_slow.mp3": {
+      "sha256": "a7ebbc3371ec68e1f3ecea5acb8bd505d9287ec684e9fd61fcf4106d12192214",
+      "md5": "386285fcedd20b11689addc0055362ce",
+      "bytes": 17712,
+      "mtimeMs": 1796814303340,
+      "uploadedAt": "2026-12-09T11:05:59.155Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_forest_def.mp3": {
+      "sha256": "707535c0b5f5abaa3bb002aeee05734ee8487d6f113c6bebd667b3938c370c2e",
+      "md5": "0165ffdc05333729cd4e0bf24e01fbdd",
+      "bytes": 53712,
+      "mtimeMs": 1796814306764,
+      "uploadedAt": "2026-12-09T11:05:59.175Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_demesne_sent.mp3": {
+      "sha256": "4adccec2aa141ee57957d33f11f73b70585a0be1a5daf64a42c97c136cb0bdf5",
+      "md5": "76205b6993e90c7fde32696e5d2b911d",
+      "bytes": 53280,
+      "mtimeMs": 1796814290090,
+      "uploadedAt": "2026-12-09T11:05:59.200Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_patronage_def.mp3": {
+      "sha256": "5d0bdfea61f7509817eda6b4a771a8aa89fdccd69176bb0e8a99df1648326c51",
+      "md5": "f6f8118a3ab188ee2a218550d5b91f5f",
+      "bytes": 50112,
+      "mtimeMs": 1796814276815,
+      "uploadedAt": "2026-12-09T11:05:59.206Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_forest_word.mp3": {
+      "sha256": "813e17634688d030c5cec8bbb5d208241316a253916f2be05d5b40b5c4a9fc7a",
+      "md5": "517b07f8a50b4bd32b67948c07148c05",
+      "bytes": 12816,
+      "mtimeMs": 1796814303040,
+      "uploadedAt": "2026-12-09T11:05:59.216Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_forest_sent.mp3": {
+      "sha256": "00a292b50c2ca5937bac8e13af24dff519ab90336ad203e3c34390ee68db3848",
+      "md5": "2b54c5e5886a0e0bcd87aa6815043c7c",
+      "bytes": 64944,
+      "mtimeMs": 1796814305608,
+      "uploadedAt": "2026-12-09T11:05:59.233Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/romanesque_sent.mp3": {
+      "sha256": "215ba2c164bbb7901d3924e09d80122a7e624f9b9ea78343bf4fab1729e570de",
+      "md5": "dd0840f53860b7813d519f8bb6c323bb",
+      "bytes": 56448,
+      "mtimeMs": 1796814301390,
+      "uploadedAt": "2026-12-09T11:05:59.269Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/romanesque_word.mp3": {
+      "sha256": "10dc1eadfbc3d4486ad885cb602e1c9a116a514683d7c18bbc72233910bdada0",
+      "md5": "7572a14c534d1df33d70af9b20fff9e5",
+      "bytes": 11664,
+      "mtimeMs": 1796814298495,
+      "uploadedAt": "2026-12-09T11:05:59.275Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_patronage_word.mp3": {
+      "sha256": "0f3c4b793404836ed0d177dd5ebd5363d1dd6431ce8a9929a97253b8bfd6ae50",
+      "md5": "59d959da658cc5aaf7d73b18de2cb3ee",
+      "bytes": 13680,
+      "mtimeMs": 1796814273422,
+      "uploadedAt": "2026-12-09T11:05:59.284Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_patronage_slow.mp3": {
+      "sha256": "fd679d316c163992986f5b3619563126fcfb71bf92c9f61590f7098e962a1900",
+      "md5": "4ab3ae07401fc02882a09a44357d2a12",
+      "bytes": 18720,
+      "mtimeMs": 1796814273935,
+      "uploadedAt": "2026-12-09T11:05:59.290Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/royal_patronage_sent.mp3": {
+      "sha256": "a916aa32910ec7d484d8f40e481cf4b1a12981f91e92a4767cb407354a86f7e6",
+      "md5": "b9cceedfa55ed2272e6a8f6565cf0f3f",
+      "bytes": 70992,
+      "mtimeMs": 1796814274213,
+      "uploadedAt": "2026-12-09T11:05:59.298Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_word.mp3": {
+      "sha256": "c1aa60fcc24e5fa85cc4f2e4ae26855711d14cc6cb20e8e43c181b313d45f1b3",
+      "md5": "47073ffc751140b2812b241060330282",
+      "bytes": 12672,
+      "mtimeMs": 1796814323616,
+      "uploadedAt": "2026-12-09T11:05:59.302Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_def.mp3": {
+      "sha256": "c434a314f24266d51d64656c7cf0e74711e5a452a7ed91686bab4e15d24e8aec",
+      "md5": "bd5319ea457a3d2ea74bca9d8cc371e9",
+      "bytes": 56592,
+      "mtimeMs": 1796814324426,
+      "uploadedAt": "2026-12-09T11:05:59.305Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/select_fyrd_sent.mp3": {
+      "sha256": "000aff2f5262ed455f24db23fc87ef3265fdb96ece92073270ab66df54da1614",
+      "md5": "077b9f4e2b5ed8143b29978fb85d303c",
+      "bytes": 62208,
+      "mtimeMs": 1796814229483,
+      "uploadedAt": "2026-12-09T11:05:59.312Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_sent.mp3": {
+      "sha256": "5ecfabc9a1ed1ad904f4361d77130efd801152f476a2230d53d1ced3fe7ac427",
+      "md5": "374131547c41576232999aa19de2b280",
+      "bytes": 68400,
+      "mtimeMs": 1796814323244,
+      "uploadedAt": "2026-12-09T11:05:59.331Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_slow.mp3": {
+      "sha256": "06065788d90ca8334936f4c6222a8a6b4bd9c80d4e6ce2d1b9b9854975411c95",
+      "md5": "3f520f42709f0718f659f61900cb9a4c",
+      "bytes": 17424,
+      "mtimeMs": 1796814323682,
+      "uploadedAt": "2026-12-09T11:05:59.336Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_hill_def.mp3": {
+      "sha256": "1b77e91346f05b4be9067366735d7bff34aaee7e11d7bd150159e327eb7e42e3",
+      "md5": "aa4bd5672cdddb9a975eb8a35471ae28",
+      "bytes": 52848,
+      "mtimeMs": 1796814235307,
+      "uploadedAt": "2026-12-09T11:05:59.394Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/select_fyrd_def.mp3": {
+      "sha256": "5a0440a35a6eb67ec3bd81706274806a4e61c77740b6f4f34720edcb25e0fc9c",
+      "md5": "1f898204f9195790ef5b52bda808503a",
+      "bytes": 43200,
+      "mtimeMs": 1796814227746,
+      "uploadedAt": "2026-12-09T11:05:59.402Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/select_fyrd_slow.mp3": {
+      "sha256": "2893efd171d7fa1b9c79d0cc71ac13b9f11f52e9e278068ce4715204162447f1",
+      "md5": "53a610e431b0d2b7845a66781fb37d57",
+      "bytes": 17136,
+      "mtimeMs": 1796814225522,
+      "uploadedAt": "2026-12-09T11:05:59.407Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_hill_slow.mp3": {
+      "sha256": "ee9080fed79ef402e76d290ca9fd972333d9aa7ba6499422e24dad541f3510ab",
+      "md5": "ee1f46f37eabf5b3aba964968ba7f478",
+      "bytes": 17280,
+      "mtimeMs": 1796814233717,
+      "uploadedAt": "2026-12-09T11:05:59.412Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_hill_sent.mp3": {
+      "sha256": "8f5ae5178d92de08cdefbed8cb195cb8b4a9be6affdb54441d6b39298207e12c",
+      "md5": "b5276d26d6b21b8ade74e0481be8a4f0",
+      "bytes": 72720,
+      "mtimeMs": 1796814234558,
+      "uploadedAt": "2026-12-09T11:05:59.431Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/select_fyrd_word.mp3": {
+      "sha256": "49614f9bea25930fa7ddab9c649b3449630fcb708ef28a6ca4ef0be45e3fcce3",
+      "md5": "43276960bb18a8450324f9ac1d7790b2",
+      "bytes": 12528,
+      "mtimeMs": 1796814225290,
+      "uploadedAt": "2026-12-09T11:05:59.442Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_hill_word.mp3": {
+      "sha256": "00fac29b81213416faa8b0837cd788a867a1a658e392407aec78456acb727c56",
+      "md5": "f370a79af5e6f294c51d234aeb238c39",
+      "bytes": 12528,
+      "mtimeMs": 1796814232764,
+      "uploadedAt": "2026-12-09T11:05:59.474Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/seven_circuits_def.mp3": {
+      "sha256": "24a8242a12264f2980bb81ce434a5dba36d86b305def23f6bebcdd32cc8bddf1",
+      "md5": "a1802326fe41c9d9ce05f523dd380ea6",
+      "bytes": 49104,
+      "mtimeMs": 1796814309870,
+      "uploadedAt": "2026-12-09T11:05:59.488Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/seven_circuits_word.mp3": {
+      "sha256": "eade2724cac3ae50baccf2cf8352ae1bef03cd3258466de908e203a6ccaaac36",
+      "md5": "fe4c08eda9665b8d993dbfd06d8d96f2",
+      "bytes": 13392,
+      "mtimeMs": 1796814308725,
+      "uploadedAt": "2026-12-09T11:05:59.511Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/seven_circuits_slow.mp3": {
+      "sha256": "fe3f0d8c5debeceb99625fb84e34376bf435e6a67c5d4249b9350a5b6f492f08",
+      "md5": "88506c3d0a9ea2fcdce53640a4923542",
+      "bytes": 18432,
+      "mtimeMs": 1796814308959,
+      "uploadedAt": "2026-12-09T11:05:59.516Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shield_wall_word.mp3": {
+      "sha256": "651811f9fbf810036fe371cd3e05b077bb4fd1d49b5e8f1380546b37cb69ad33",
+      "md5": "768765a740d1009e7147cc075bdb17a9",
+      "bytes": 11808,
+      "mtimeMs": 1796814230980,
+      "uploadedAt": "2026-12-09T11:05:59.519Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shire_reeve_def.mp3": {
+      "sha256": "94eb02d055f982f63ed4f2043d775f3f1711c66ddbc3b4c4638bca8425d07025",
+      "md5": "80619d8dec41713ce979a82ec545bbd3",
+      "bytes": 55584,
+      "mtimeMs": 1796814210743,
+      "uploadedAt": "2026-12-09T11:05:59.534Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shield_wall_slow.mp3": {
+      "sha256": "bc15225026d563c3855c24ebc7de83c57cf9577c619cd51f81ee34dec299091e",
+      "md5": "75151dac9af0b8b8b5d75355bb4f2cda",
+      "bytes": 16128,
+      "mtimeMs": 1796814231372,
+      "uploadedAt": "2026-12-09T11:05:59.550Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shield_wall_sent.mp3": {
+      "sha256": "4af98cff085db41ff3f720d40697b466c570a4830f4d7d4922e29eb41b79e3ff",
+      "md5": "9ec04ebcccf727d0517f01337bb5e4ce",
+      "bytes": 71568,
+      "mtimeMs": 1796814231620,
+      "uploadedAt": "2026-12-09T11:05:59.554Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/seven_circuits_sent.mp3": {
+      "sha256": "20b9a31127c851e40e5f8491c1b0b57985ddf8caa9037c669e8c53ef50e716b5",
+      "md5": "96b66ab3aeb44f5dcf54463b30a8b997",
+      "bytes": 102528,
+      "mtimeMs": 1796814311293,
+      "uploadedAt": "2026-12-09T11:05:59.565Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shire_reeve_sent.mp3": {
+      "sha256": "cbc32674f64b360a117fd40d70323a102fb2a90c9e76726f1b4c0f870ff45e9b",
+      "md5": "8d713ff0ddd972618213fba94e7f775a",
+      "bytes": 53136,
+      "mtimeMs": 1796814207138,
+      "uploadedAt": "2026-12-09T11:05:59.581Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/simony_def.mp3": {
+      "sha256": "dd2d70b832a136e7668ce29f17e32dcf313047de64717d291884314d78bfce2a",
+      "md5": "6da010ced2ef5996cf261b4b45f5528f",
+      "bytes": 44208,
+      "mtimeMs": 1796814297256,
+      "uploadedAt": "2026-12-09T11:05:59.596Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shire_reeve_word.mp3": {
+      "sha256": "00bd99df971cbbe5a949230ebc0ef61aadc9621aec3e5a55203b8888f15a9626",
+      "md5": "2feda99b703eaa73bf5de9e3076f0cb0",
+      "bytes": 12384,
+      "mtimeMs": 1796814206921,
+      "uploadedAt": "2026-12-09T11:05:59.606Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/simony_slow.mp3": {
+      "sha256": "e44ce5732181ced02f6fe24a6b56e5247ffe367a6ab5882571b7013833ed9c82",
+      "md5": "74bc6f71846d3638e10a257db5c5be46",
+      "bytes": 14256,
+      "mtimeMs": 1796814295043,
+      "uploadedAt": "2026-12-09T11:05:59.625Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/simony_sent.mp3": {
+      "sha256": "f15c6e82b63094822bd145749e92b3ac9921b341d0724e8f32ec751642165144",
+      "md5": "26f02d33057ca9d1f7d85c68af6c6c94",
+      "bytes": 55008,
+      "mtimeMs": 1796814295879,
+      "uploadedAt": "2026-12-09T11:05:59.636Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shire_reeve_slow.mp3": {
+      "sha256": "ec48d1b9ce1d50a60b89939a955b23d1cc8c5379ac52d14a81556489a347d7cf",
+      "md5": "3d06addd79d44c7d4ef4c03bfb34e709",
+      "bytes": 16992,
+      "mtimeMs": 1796814207626,
+      "uploadedAt": "2026-12-09T11:05:59.691Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_bridge_def.mp3": {
+      "sha256": "1de241e5cac5755d073df98872e20ff7ceb720b4eeb562704942d9f0e223858b",
+      "md5": "03226a367f9cede2ed783a9ec9b4939a",
+      "bytes": 54432,
+      "mtimeMs": 1796814231327,
+      "uploadedAt": "2026-12-09T11:05:59.703Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sub_regulus_sent.mp3": {
+      "sha256": "f41aa833bfbaf461aaab53600c530b6b01c0182d2882a6ab562b6ede11937287",
+      "md5": "b2f1ce7bdb63ffa27277cd1ba3b3ae4b",
+      "bytes": 45936,
+      "mtimeMs": 1796814214749,
+      "uploadedAt": "2026-12-09T11:05:59.716Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_bridge_sent.mp3": {
+      "sha256": "49972c55fc4b61ce1b50aa10c5e03cad4cf82fdc6444a97e8952dc7642f90d52",
+      "md5": "76c736dc62894f5581529663d1dad44d",
+      "bytes": 71568,
+      "mtimeMs": 1796814230455,
+      "uploadedAt": "2026-12-09T11:05:59.718Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sub_regulus_def.mp3": {
+      "sha256": "450c78120bed6d3c664acf65a09a8f13b571c49425a1c21b39f5ad12cb365e25",
+      "md5": "a906aef8dfc7341f8cc4f37dbaae7c10",
+      "bytes": 49536,
+      "mtimeMs": 1796814217526,
+      "uploadedAt": "2026-12-09T11:05:59.724Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/simony_word.mp3": {
+      "sha256": "2e4315cbaa20124bcec170dc9ec5b9c922c1b1e33901417c1141cf780e0302e0",
+      "md5": "840536a492e998860a0c30d9b4886611",
+      "bytes": 11232,
+      "mtimeMs": 1796814294979,
+      "uploadedAt": "2026-12-09T11:05:59.742Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sub_regulus_slow.mp3": {
+      "sha256": "8d31c6b8e0f4d70e92fcae142377bacbec71169e9e2a105d2f5fb88217b4810f",
+      "md5": "f1c65e566a7a0c67ddbb9b0a2bfb6e0c",
+      "bytes": 18720,
+      "mtimeMs": 1796814215712,
+      "uploadedAt": "2026-12-09T11:05:59.749Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_bridge_slow.mp3": {
+      "sha256": "afbbfb2adebe7a856ecce77a75d1ad07774997aaca2a69eb925913b4a3dbe90c",
+      "md5": "e7987f2eaadd5a3b0e7509349bc44165",
+      "bytes": 17712,
+      "mtimeMs": 1796814230538,
+      "uploadedAt": "2026-12-09T11:05:59.775Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/subinfeudation_word.mp3": {
+      "sha256": "e5eaa1a0913949748302cf555ddf77950a93055d2acd38f98d5d7be0a8fc8feb",
+      "md5": "34ad3c8f8158d4f47aa629d8b72fe81f",
+      "bytes": 14688,
+      "mtimeMs": 1796814288436,
+      "uploadedAt": "2026-12-09T11:05:59.790Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/subinfeudation_slow.mp3": {
+      "sha256": "021045d4d4ea0ea041c18352cf4bfc788119623d968d1a733719f7f41189d239",
+      "md5": "2f6be091cbaa172de61329de62453001",
+      "bytes": 20160,
+      "mtimeMs": 1796814288086,
+      "uploadedAt": "2026-12-09T11:05:59.797Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/shield_wall_def.mp3": {
+      "sha256": "97c131b5825e96e5cfd482090ccc430d6cb1e3504d142d510ddb3d9d5533703d",
+      "md5": "48db53cce71a3cfcaa6d430e18e70de1",
+      "bytes": 45792,
+      "mtimeMs": 1796814234461,
+      "uploadedAt": "2026-12-09T11:05:59.810Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sub_regulus_word.mp3": {
+      "sha256": "c5af75bbc1c57f2d28fdb8a5d0030f4cef30f65219487b1b0f4aa45de3a4b2f6",
+      "md5": "9fbe6d302f8d20a9028561a6f934f6e5",
+      "bytes": 13536,
+      "mtimeMs": 1796814215250,
+      "uploadedAt": "2026-12-09T11:05:59.815Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/subinfeudation_sent.mp3": {
+      "sha256": "6cd1cdeaa73d1f451ef985f6768a7ccbee1b4e5b468c806f842dc74e182bf861",
+      "md5": "3bf1f75de0d12878b00b8645f9e706a7",
+      "bytes": 99216,
+      "mtimeMs": 1796814295340,
+      "uploadedAt": "2026-12-09T11:05:59.824Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/subinfeudation_def.mp3": {
+      "sha256": "3c4ac1be274284ff76e62cb9c03d56e0b7eb48375ffe4e116bd99a1f96b3fdaa",
+      "md5": "62c39155914889daf400bd627aea7f9f",
+      "bytes": 47232,
+      "mtimeMs": 1796814291055,
+      "uploadedAt": "2026-12-09T11:05:59.852Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sweyn_estrithson_def.mp3": {
+      "sha256": "607c50c58993a222fc50e741c616314ea0cacaae54075da77ac9b2e127cbe889",
+      "md5": "f3967bdef797d51543aa3cdc2ff66797",
+      "bytes": 62496,
+      "mtimeMs": 1796814257910,
+      "uploadedAt": "2026-12-09T11:05:59.863Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sweyn_estrithson_slow.mp3": {
+      "sha256": "46e73f6769f5514f0051b316d42fa0991f8438903db7fe532434d2b5bed3a8e6",
+      "md5": "cb4f0e9cebf1212daf7dcb1aa1e5ff7d",
+      "bytes": 19296,
+      "mtimeMs": 1796814255789,
+      "uploadedAt": "2026-12-09T11:05:59.888Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/synods_sent.mp3": {
+      "sha256": "4315af6bd890ddd1f47342d5cb584f93a9f5add3a6db7dd816015dd51fe39630",
+      "md5": "c0b2ccc7dce69cadbef7c693e6fff876",
+      "bytes": 55008,
+      "mtimeMs": 1796814299271,
+      "uploadedAt": "2026-12-09T11:05:59.891Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sweyn_estrithson_word.mp3": {
+      "sha256": "fd82cf37f0bda7eff53c0fbbc14b4b7d9c3779a16b6016f610c759dc4673659c",
+      "md5": "166cb96c13547cc8f935a8bef2980f3f",
+      "bytes": 13968,
+      "mtimeMs": 1796814255926,
+      "uploadedAt": "2026-12-09T11:05:59.906Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/synods_def.mp3": {
+      "sha256": "74b5f81c34f629b9ed30e9e96dfbbb232834c4c9257b414ee2aa30943337e96f",
+      "md5": "e15f86600f31b452777c86da98c8a538",
+      "bytes": 53136,
+      "mtimeMs": 1796814299612,
+      "uploadedAt": "2026-12-09T11:05:59.923Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_bridge_word.mp3": {
+      "sha256": "30ac87b7f2a9d40f07fec47bdd98a9e6cdec2fdfe7b9a6f352dec30b6a9b9d5b",
+      "md5": "29b2563e9501d28faa79f3ce772478be",
+      "bytes": 12960,
+      "mtimeMs": 1796814229545,
+      "uploadedAt": "2026-12-09T11:05:59.929Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/sweyn_estrithson_sent.mp3": {
+      "sha256": "2075b793afdbbf476a15c9680e44e99991f6d2542e112ffd9c2e9e2769f0d40c",
+      "md5": "2daeb3c2885cbdeddf069d205db2c0b2",
+      "bytes": 63792,
+      "mtimeMs": 1796814257564,
+      "uploadedAt": "2026-12-09T11:05:59.937Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/synods_word.mp3": {
+      "sha256": "33c3e50f82a91b71b67ded6942c306913e85d5dec418ae3d4a90733ba44d0fea",
+      "md5": "4e3a0542a681b2125241ab2c57256378",
+      "bytes": 11232,
+      "mtimeMs": 1796814297634,
+      "uploadedAt": "2026-12-09T11:05:59.957Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tenants_in_chief_def.mp3": {
+      "sha256": "e4376857e08216037e5aee0e92a5b3b2d892550a5ff9aff52ea94b2dc312807b",
+      "md5": "26abbce2d860c6d1935d4366479c1124",
+      "bytes": 54864,
+      "mtimeMs": 1796814267281,
+      "uploadedAt": "2026-12-09T11:05:59.969Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tenants_in_chief_sent.mp3": {
+      "sha256": "f0f04f56ce6eb7f0232fcfb2a7c578d917fd7a42244c3a2a6fe181e3e0e3813b",
+      "md5": "c689b95928fb844d499a56a079487b74",
+      "bytes": 68112,
+      "mtimeMs": 1796814265764,
+      "uploadedAt": "2026-12-09T11:05:59.998Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/synods_slow.mp3": {
+      "sha256": "e9819255e7474c786261eefc2310fd57ef2906f11023d423c5f7980d06520a7f",
+      "md5": "13340d7b880b94b6fcd8db6f0ba5bc66",
+      "bytes": 14832,
+      "mtimeMs": 1796814297780,
+      "uploadedAt": "2026-12-09T11:06:00.001Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/thegns_def.mp3": {
+      "sha256": "ed033332d8cfcf48c5677bb5ab4f1cd5e43f57a18ac8443ced795c1302b865d8",
+      "md5": "1d4588da212104fc9031eabecc759fbb",
+      "bytes": 44640,
+      "mtimeMs": 1796814205861,
+      "uploadedAt": "2026-12-09T11:06:00.023Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/thegns_word.mp3": {
+      "sha256": "41722814daa54e0d802748b6066df591eca713653b0c90be096512e8b1cb5745",
+      "md5": "5182cee469b522b3e35d101cae995c6f",
+      "bytes": 11232,
+      "mtimeMs": 1796814204789,
+      "uploadedAt": "2026-12-09T11:06:00.042Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tithings_sent.mp3": {
+      "sha256": "48b0c1f6fe5efb549db167865ad95cc48807ca0df0f1d66f8fb430906215289c",
+      "md5": "aa3bf7274958b376bb9f84990a7b66d3",
+      "bytes": 73296,
+      "mtimeMs": 1796814212952,
+      "uploadedAt": "2026-12-09T11:06:00.049Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/thegns_slow.mp3": {
+      "sha256": "351b0d146f254a35e7cf134e65328718f2a6793cc5a7969a5d6d737536923165",
+      "md5": "7fd368c62b19f4af82e9447994488508",
+      "bytes": 14400,
+      "mtimeMs": 1796814204572,
+      "uploadedAt": "2026-12-09T11:06:00.060Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tithings_slow.mp3": {
+      "sha256": "a9790415522cd8efb75aa9c7a79bd964d5be6c604fce3b8ee42951097819cfa4",
+      "md5": "402f39b09997793b9e9743e3b5bca50a",
+      "bytes": 14976,
+      "mtimeMs": 1796814207644,
+      "uploadedAt": "2026-12-09T11:06:00.073Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tithings_def.mp3": {
+      "sha256": "323b0eb099c59094c907ae9645cffc57b3ae19f5a737078363475a15059d33ab",
+      "md5": "0992281ea369043c83ed3a270c0488cc",
+      "bytes": 46080,
+      "mtimeMs": 1796814209003,
+      "uploadedAt": "2026-12-09T11:06:00.075Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/thegns_sent.mp3": {
+      "sha256": "81388dfede783183a68425f16bd7b0cb0dcff1c8379d6762f3828e3e2682ca9b",
+      "md5": "ca0a5ab387ec613e973fea9f05376f0b",
+      "bytes": 36576,
+      "mtimeMs": 1796814205562,
+      "uploadedAt": "2026-12-09T11:06:00.111Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/venison_and_vert_sent.mp3": {
+      "sha256": "0c5ede8e6428a35186d4f8e0ecbf98b3be47997941b1ce67193fadf842fdb2e6",
+      "md5": "99d23f0728705a3447a7abc3638da477",
+      "bytes": 64944,
+      "mtimeMs": 1796814306641,
+      "uploadedAt": "2026-12-09T11:06:00.126Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/venison_and_vert_def.mp3": {
+      "sha256": "6cfdd3144115e73262f790c9380e2de6d34e32fc358b2bf4392944486726ab24",
+      "md5": "743f3a395fc02e27368ceac8835df5bf",
+      "bytes": 58752,
+      "mtimeMs": 1796814306114,
+      "uploadedAt": "2026-12-09T11:06:00.130Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tithings_word.mp3": {
+      "sha256": "64eb1c0997928218fb9d8cc40f19da4adf8d94b15dbde6271a80c70286082d2c",
+      "md5": "b28c5d486aee332ba0267355ce05f11e",
+      "bytes": 11232,
+      "mtimeMs": 1796814207899,
+      "uploadedAt": "2026-12-09T11:06:00.134Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/venison_and_vert_word.mp3": {
+      "sha256": "7c36b6ce2c07b3657c345ee154811fe8968c6e317d403a8ce0f6cd7709f4eb67",
+      "md5": "16ce4491b2bb751d21d7f314d04318e2",
+      "bytes": 13680,
+      "mtimeMs": 1796814314405,
+      "uploadedAt": "2026-12-09T11:06:00.148Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wasta_sent.mp3": {
+      "sha256": "6281eef3ea9908bd9e62aa1f1c45ce3f48d6a019066a60ce26d3e4896122ca21",
+      "md5": "e58ddc290508458471ae23c6aec2ccf7",
+      "bytes": 70992,
+      "mtimeMs": 1796814267246,
+      "uploadedAt": "2026-12-09T11:06:00.177Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wasta_slow.mp3": {
+      "sha256": "4d9c37cfda6fc83f15f33f15e0b245cbe6ffbda27eb4fba1d9201f0b633b4938",
+      "md5": "69e98bcb61544c315feb902898528237",
+      "bytes": 13536,
+      "mtimeMs": 1796814263529,
+      "uploadedAt": "2026-12-09T11:06:00.199Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/venison_and_vert_slow.mp3": {
+      "sha256": "a9db6ff2074471a3ebdaf9e22637e71fc9e2c0d5b58933276d54e18cf9f9bf9a",
+      "md5": "6a2de03cdfd5ed9d44ea37808cca317d",
+      "bytes": 18864,
+      "mtimeMs": 1796814304520,
+      "uploadedAt": "2026-12-09T11:06:00.206Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wasta_def.mp3": {
+      "sha256": "057737bf40c61c5809d16573a79c851ebbbb1b61a520193cfa7c863bbc22358f",
+      "md5": "b2a5969700f3bf22843e532474280cce",
+      "bytes": 55872,
+      "mtimeMs": 1796814264867,
+      "uploadedAt": "2026-12-09T11:06:00.219Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wasta_word.mp3": {
+      "sha256": "6cc23c6914ff9d6e755cccba6e41f7f832cdab492c26fe627dc7aea099c6c99e",
+      "md5": "e5648fbbcda6682955b626a5d566cb4a",
+      "bytes": 11232,
+      "mtimeMs": 1796814262804,
+      "uploadedAt": "2026-12-09T11:06:00.221Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tenants_in_chief_slow.mp3": {
+      "sha256": "0510394b7d62b15201a5d25b15d1ec907b5fc0253e253c459ef384d8b5efb5c5",
+      "md5": "cd1b48c54d1005aa7f8fbad1698f57a1",
+      "bytes": 17280,
+      "mtimeMs": 1796814264171,
+      "uploadedAt": "2026-12-09T11:06:00.237Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wergild_def.mp3": {
+      "sha256": "68ea3d9a7718c3a5cc243915722160d7f731d33bb647a05867028d9d306a67ea",
+      "md5": "eb101eb3cbefee35fe5cb11193bb7f8a",
+      "bytes": 45936,
+      "mtimeMs": 1796814214709,
+      "uploadedAt": "2026-12-09T11:06:00.245Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wergild_sent.mp3": {
+      "sha256": "b42350c766c22986d25b1a5033b98afd8859b1fb1f171657fb18736f22f1ea28",
+      "md5": "f31e76904e867f70f704d559563879d8",
+      "bytes": 73296,
+      "mtimeMs": 1796814213084,
+      "uploadedAt": "2026-12-09T11:06:00.258Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/tenants_in_chief_word.mp3": {
+      "sha256": "776c1cae478bfaa18aab8743cedc30ff6791560a9469aecf6f6f2ec22f04f0a4",
+      "md5": "9cd6ac7ff21ed4c124a8f8a15bdef97f",
+      "bytes": 12528,
+      "mtimeMs": 1796814264280,
+      "uploadedAt": "2026-12-09T11:06:00.258Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wergild_word.mp3": {
+      "sha256": "2d51fadc74f74ad2175bab194960a56de2d4b6f85711924e14c5d5a45b616f9d",
+      "md5": "f4e6d9b07d08e094c5dabcf840eecdef",
+      "bytes": 11232,
+      "mtimeMs": 1796814209838,
+      "uploadedAt": "2026-12-09T11:06:00.302Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/william_rufus_slow.mp3": {
+      "sha256": "ce3f5b7ea511d51c529488ab4f51e1118d5878f7432bc9ab8b59c185d8788a68",
+      "md5": "c74fa736fc0ff533a6f141b672c6bf66",
+      "bytes": 18576,
+      "mtimeMs": 1796814316345,
+      "uploadedAt": "2026-12-09T11:06:00.321Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/wergild_slow.mp3": {
+      "sha256": "bc5d4b24c7b769ddf3cccdcf286b5c3d9a1c7e5d1e3c80a908818d324bc4e902",
+      "md5": "87194d34c343a89720323a66bede0198",
+      "bytes": 15552,
+      "mtimeMs": 1796814210624,
+      "uploadedAt": "2026-12-09T11:06:00.325Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/william_rufus_word.mp3": {
+      "sha256": "da5e523405463188c294f5f736127ee3ca563f20286fb1398a550761aca33912",
+      "md5": "6d2adda2cac8374d2f59351514e564b8",
+      "bytes": 13536,
+      "mtimeMs": 1796814316399,
+      "uploadedAt": "2026-12-09T11:06:00.340Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/william_rufus_def.mp3": {
+      "sha256": "7e02781f9341d78bd376f1582921d0962a90f91e264e11a71da4a2d5b1109682",
+      "md5": "ee75aa605d1ae3bbf13008e5bebdb9e6",
+      "bytes": 46512,
+      "mtimeMs": 1796814318794,
+      "uploadedAt": "2026-12-09T11:06:00.343Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/witan_slow.mp3": {
+      "sha256": "cdae6f267481104465c179e9e09e93eb997e9d380d1c5a4aac6421eae57357f7",
+      "md5": "c9c3f3530d60801299420e2f5337528f",
+      "bytes": 13392,
+      "mtimeMs": 1796814204533,
+      "uploadedAt": "2026-12-09T11:06:00.359Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/witan_def.mp3": {
+      "sha256": "bef568d67bd545589114da21220a3b55c23a8800ce10cb27338fa8f4b116b1d6",
+      "md5": "fcf339273435c485b7991b5582a0b255",
+      "bytes": 54864,
+      "mtimeMs": 1796814206140,
+      "uploadedAt": "2026-12-09T11:06:00.370Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/witan_sent.mp3": {
+      "sha256": "d0f055dda7e3e0c8a685c17b46bee0df0983ddd28b34753352ea09af3f04dae3",
+      "md5": "d629958d926b337be02a8d12c21bbe8a",
+      "bytes": 53136,
+      "mtimeMs": 1796814205651,
+      "uploadedAt": "2026-12-09T11:06:00.376Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/witan_word.mp3": {
+      "sha256": "60315a64659628b7c330b288db6acd1adc5a3f4514981c6d14b30767e3523b5f",
+      "md5": "f8467d4780a2c22fc5d161379dbfe27f",
+      "bytes": 11232,
+      "mtimeMs": 1796814205068,
+      "uploadedAt": "2026-12-09T11:06:00.426Z"
+    },
+    "audio/arcade/lexicon_forge/anglo_saxon_norman/william_rufus_sent.mp3": {
+      "sha256": "0221e883733e547bf7c017ed9ede7cf13e0036350ade73890c59bd54af0867b9",
+      "md5": "1f11b36f98ddbca3a4eee694a539da36",
+      "bytes": 52272,
+      "mtimeMs": 1796814316901,
+      "uploadedAt": "2026-12-09T11:06:00.653Z"
     }
   }
 }
