@@ -2357,7 +2357,7 @@ function buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activ
           <span class="wsr-sticky-guest-icon" aria-hidden="true">🎭</span>
           <div class="wsr-sticky-me-text">
             <strong>Join the School Rankings</strong>
-            <span>Save points with a Callsign &amp; House</span>
+            <span>Pick a Callsign to save points</span>
           </div>
         </div>
         <button type="button" class="wsr-action-btn primary wsr-sticky-cta" onclick="window.wsrOpenPassportEditor();">

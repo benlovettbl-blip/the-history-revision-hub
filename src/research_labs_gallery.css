@@ -313,7 +313,7 @@
   margin-bottom: 2px;
 }
 
-.hh-rlab-step-item span {
+.hh-rlab-step-item span:not(.hh-rlab-step-num) {
   font-size: 0.78rem;
   line-height: 1.4;
   color: #475569;
@@ -1173,15 +1173,27 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1px solid #cbd5e1;
   background: #f8fafc;
   color: #475569;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hh-rlab-share-btn[data-icon-only='1'] {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  gap: 0;
+  font-size: 0.82rem;
 }
 
 .hh-rlab-share-btn:hover,
@@ -1811,10 +1823,39 @@
     flex: 1 1 100%;
   }
 
+  .hh-rlab-lab-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .hh-rlab-lab-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hh-rlab-lab-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 8px 12px;
+    font-size: 0.84rem;
+  }
+
   .hh-rlab-grid,
   .hh-rlab-overview-grid,
   .hh-rlab-proto-grid,
   .hh-rlab-steps-strip {
     grid-template-columns: 1fr;
+  }
+
+  .hh-rlab-steps-strip {
+    gap: 8px;
+  }
+
+  .hh-rlab-step-item {
+    padding: 9px 11px;
   }
 }

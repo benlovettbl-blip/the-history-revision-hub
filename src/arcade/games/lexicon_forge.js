@@ -1313,7 +1313,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       const slotHint =
         cohortCfg.showStage3CharSlots || currentCard.inTrickyBeat
           ? `(${span.text.length} letters)`
-          : 'Type missing letters';
+          : 'Missing letters';
       return `
         <div class="lf-interaction-stage">
           <form id="lf-type-form" class="lf-form" novalidate>
