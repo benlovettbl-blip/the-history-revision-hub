@@ -148,16 +148,42 @@
 
 [data-theme='desert'] .app-sidebar #sidebar-units-header span,
 [data-theme='desert'] .app-sidebar #sidebar-unit-links > div > span,
+[data-theme='desert'] .app-sidebar .sidebar-accordion-toggle,
+[data-theme='desert'] .app-sidebar .sidebar-staff-summary,
 [data-theme='desert'] .app-sidebar .sidebar-unit-group-label,
 [data-theme='desert'] .app-sidebar .theme-label {
   color: #5c4b37 !important;
 }
 
+[data-theme='desert'] .app-sidebar .sidebar-accordion-toggle:hover,
+[data-theme='desert'] .app-sidebar .sidebar-staff-summary:hover {
+  background: rgba(96, 108, 56, 0.1) !important;
+  color: #283618 !important;
+}
+
 [data-theme='coral'] .app-sidebar #sidebar-units-header span,
 [data-theme='coral'] .app-sidebar #sidebar-unit-links > div > span,
+[data-theme='coral'] .app-sidebar .sidebar-accordion-toggle,
+[data-theme='coral'] .app-sidebar .sidebar-staff-summary,
 [data-theme='coral'] .app-sidebar .sidebar-unit-group-label,
 [data-theme='coral'] .app-sidebar .theme-label {
   color: #881337 !important;
+}
+
+[data-theme='coral'] .app-sidebar .sidebar-accordion-toggle:hover,
+[data-theme='coral'] .app-sidebar .sidebar-staff-summary:hover {
+  background: rgba(190, 18, 60, 0.08) !important;
+  color: #4c0519 !important;
+}
+
+[data-theme='desert'] .app-sidebar .sidebar-staff-details,
+[data-theme='coral'] .app-sidebar .sidebar-staff-details {
+  border-top-color: rgba(15, 23, 42, 0.12);
+}
+
+[data-theme='desert'] .app-sidebar .sidebar-section-divider,
+[data-theme='coral'] .app-sidebar .sidebar-section-divider {
+  background: rgba(15, 23, 42, 0.12);
 }
 
 [data-theme='desert'] .app-sidebar .sidebar-back-to-hub-btn,
@@ -256,7 +282,7 @@ body {
   flex-shrink: 0;
   background-color: var(--bg-sidebar);
   border-right: 1px solid var(--border-glass);
-  padding: 24px 16px;
+  padding: 18px 14px;
   display: flex;
   flex-direction: column;
   transition: all 0.3s ease;
@@ -292,47 +318,56 @@ body {
 .sidebar-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 40px;
+  gap: 11px;
+  margin-bottom: 18px;
 }
 
 .logo-icon {
-  font-size: 2.2rem;
+  font-size: 1.75rem;
   color: var(--primary);
   background: var(--bg-card);
-  padding: 10px;
+  padding: 8px;
   border-radius: var(--border-radius-sm);
   box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
 }
 
 .sidebar-logo h2 {
-  font-size: 1.2rem;
+  font-size: 1.08rem;
   font-weight: 700;
-  letter-spacing: -0.5px;
+  letter-spacing: -0.4px;
+  line-height: 1.2;
 }
 
 .sidebar-logo span {
-  font-size: 0.8rem;
-  opacity: 0.7;
+  font-size: 0.78rem;
+  opacity: 0.72;
 }
 
 .sidebar-nav {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 4px;
   flex-grow: 1;
 }
 
 .nav-item {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 14px 18px;
+  gap: 11px;
+  padding: 9px 12px;
   border-radius: var(--border-radius-sm);
   cursor: pointer;
   font-weight: 600;
+  font-size: 0.9rem;
   transition: all 0.2s ease;
   color: var(--text-muted);
+}
+
+.app-sidebar .nav-item > i:first-child {
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
 }
 
 .nav-item:hover,
@@ -346,8 +381,8 @@ body {
 .sidebar-back-to-hub-btn {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 9px 14px;
+  gap: 9px;
+  padding: 8px 12px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -357,7 +392,7 @@ body {
   cursor: pointer;
   transition: all 0.2s ease;
   width: 100%;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .sidebar-back-to-hub-btn:hover {
@@ -371,8 +406,8 @@ body {
   background: linear-gradient(135deg, rgba(30, 41, 59, 0.75) 0%, rgba(15, 23, 42, 0.95) 100%);
   border: 1.5px solid rgba(56, 189, 248, 0.35);
   border-radius: 10px;
-  padding: 12px 14px;
-  margin-bottom: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -382,7 +417,7 @@ body {
 .sidebar-unit-card:hover {
   background: linear-gradient(135deg, rgba(30, 58, 138, 0.8) 0%, rgba(15, 23, 42, 0.98) 100%);
   border-color: rgba(56, 189, 248, 0.75);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
 
@@ -400,12 +435,12 @@ body {
   background: rgba(56, 189, 248, 0.15);
   padding: 2px 8px;
   border-radius: 4px;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
 }
 
 .sidebar-unit-title {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 0.95rem;
+  font-size: 0.93rem;
   font-weight: 700;
   color: #f8fafc;
   margin: 0;
@@ -413,7 +448,18 @@ body {
 }
 
 .unit-lesson-count-pill {
-  display: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  flex-shrink: 0;
 }
 
 .nav-item.active .unit-lesson-count-pill {
@@ -458,7 +504,7 @@ body {
   padding: 2px 0 6px 10px;
   margin-left: 12px;
   border-left: 2px solid rgba(255, 255, 255, 0.12);
-  max-height: 540px;
+  max-height: 255px;
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: thin;
@@ -13775,7 +13821,7 @@ body.ks2-mode-active .lesson-hero {
 }
 
 .sidebar-lessons-tree {
-  max-height: min(44vh, 380px);
+  max-height: min(32vh, 255px);
   overflow-y: auto;
   scrollbar-width: thin;
 }
@@ -17180,7 +17226,7 @@ dialog::backdrop {
 
 /* Wave 3: Unit Sidebar Scannable Micro-Groups */
 .sidebar-unit-group-label {
-  padding: 10px 12px 3px 12px;
+  padding: 8px 12px 2px 12px;
   font-size: 0.66rem;
   text-transform: uppercase;
   letter-spacing: 0.09em;
@@ -17191,6 +17237,108 @@ dialog::backdrop {
 
 #sidebar-unit-group-learn {
   padding-top: 2px;
+}
+
+/* Accessible Key Stage Accordion & Collapsible Staff Drawer */
+.sidebar-accordion-toggle {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  margin: 2px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.62);
+  font-weight: 700;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-accordion-toggle:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.sidebar-accordion-chevron,
+.sidebar-staff-chevron {
+  font-size: 0.68rem;
+  opacity: 0.75;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.sidebar-accordion-toggle[aria-expanded='true'] .sidebar-accordion-chevron,
+.sidebar-staff-details[open] .sidebar-staff-chevron {
+  transform: rotate(180deg);
+}
+
+.sidebar-unit-link {
+  padding: 7px 12px !important;
+  margin: 0 4px 2px 4px;
+  border-radius: 6px;
+  gap: 9px !important;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.sidebar-unit-link:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+}
+
+.sidebar-staff-details {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-staff-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(255, 255, 255, 0.52);
+  font-weight: 800;
+  user-select: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-staff-summary::-webkit-details-marker {
+  display: none;
+}
+
+.sidebar-staff-summary:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sidebar-staff-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 2px;
+}
+
+.app-sidebar .nav-item:focus-visible,
+.sidebar-accordion-toggle:focus-visible,
+.sidebar-staff-summary:focus-visible,
+.sidebar-back-to-hub-btn:focus-visible,
+.sidebar-unit-card:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
 }
 
 @supports (position-area: block-end) {

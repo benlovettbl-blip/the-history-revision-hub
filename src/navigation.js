@@ -2055,30 +2055,54 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     const globalNav = document.getElementById('sidebar-global-nav');
     const unitWorkspace = document.getElementById('sidebar-unit-workspace');
+    const staffSection = document.getElementById('sidebar-staff-section');
+    const staffDetails = document.getElementById('sidebar-staff-details');
     if (globalNav) globalNav.style.display = 'flex';
     if (unitWorkspace) unitWorkspace.style.display = 'none';
 
-    if (globalNav) {
-      const researchLabsNavEl = document.getElementById('nav-global-research-labs');
-      if (researchLabsNavEl) {
-        const hideForKs2 = !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
-        researchLabsNavEl.style.display = hideForKs2 ? 'none' : '';
+    const researchLabsNavEl = document.getElementById('nav-global-research-labs');
+    if (researchLabsNavEl) {
+      const hideForKs2 = !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
+      if (hideForKs2) {
+        researchLabsNavEl.dataset.hhHiddenByKs2 = '1';
+        researchLabsNavEl.style.display = 'none';
+      } else {
+        delete researchLabsNavEl.dataset.hhHiddenByKs2;
+        if (researchLabsNavEl.dataset.hhHiddenBySchool !== '1') {
+          researchLabsNavEl.style.display = '';
+        }
       }
-      globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
-      const activeGlobalId =
-        viewName === 'escape-rooms' || viewName === 'research-labs'
-          ? 'nav-global-research-labs'
-          : viewName === 'rankings'
-              ? 'nav-school-rankings'
-              : viewName === 'department-portal' || viewName === 'curriculum'
-                ? 'nav-department-portal'
-                : viewName === 'competitions'
-                  ? 'nav-competitions'
-                  : viewName === 'chess'
-                    ? 'nav-chess'
-                    : 'nav-dashboard';
-      const activeGlobalEl = document.getElementById(activeGlobalId);
-      if (activeGlobalEl) activeGlobalEl.classList.add('active');
+    }
+
+    document
+      .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
+      .forEach((el) => el.classList.remove('active'));
+
+    const activeGlobalId =
+      viewName === 'escape-rooms' || viewName === 'research-labs'
+        ? 'nav-global-research-labs'
+        : viewName === 'rankings'
+          ? 'nav-school-rankings'
+          : viewName === 'department-portal' || viewName === 'curriculum'
+            ? 'nav-department-portal'
+            : viewName === 'masterpiece'
+              ? 'nav-masterpiece'
+              : viewName === 'competitions'
+                ? 'nav-competitions'
+                : viewName === 'chess'
+                  ? 'nav-chess'
+                  : 'nav-dashboard';
+
+    const activeGlobalEl = document.getElementById(activeGlobalId);
+    if (activeGlobalEl) activeGlobalEl.classList.add('active');
+    if (staffDetails && staffSection) {
+      const isStaffActiveView = [
+        'nav-department-portal',
+        'nav-masterpiece',
+        'nav-competitions',
+        'nav-chess',
+      ].includes(activeGlobalId);
+      if (isStaffActiveView) staffDetails.open = true;
     }
 
     [
@@ -2141,16 +2165,19 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
       const globalNav = document.getElementById('sidebar-global-nav');
       const unitWorkspace = document.getElementById('sidebar-unit-workspace');
-      if (globalNav) {
-        globalNav.style.display = 'flex';
-        globalNav.querySelectorAll('.nav-item').forEach((el) => el.classList.remove('active'));
-        const activeId =
-          options?.game && getEscapeRoomById(options.game)
-            ? 'nav-global-research-labs'
-            : 'nav-global-games-hub';
-        document.getElementById(activeId)?.classList.add('active');
-      }
+      if (globalNav) globalNav.style.display = 'flex';
       if (unitWorkspace) unitWorkspace.style.display = 'none';
+      document
+        .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
+        .forEach((el) => el.classList.remove('active'));
+      const activeId =
+        options?.game && getEscapeRoomById(options.game)
+          ? 'nav-global-research-labs'
+          : 'nav-global-games-hub';
+      document.getElementById(activeId)?.classList.add('active');
+      if (typeof window.syncStaffUiState === 'function') {
+        window.syncStaffUiState();
+      }
     }
     const { renderArcadeView } = await import('./arcade_zone.js');
     renderArcadeView({ ...(options || {}), unitId: targetUnit, fromGlobal: isGlobalArcade });
@@ -2572,7 +2599,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
     if (unitBackBtn) {
       unitBackBtn.style.display = 'flex';
-      unitBackBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i><span>Main Dashboard</span>';
+      unitBackBtn.innerHTML = '<i class="fa-solid fa-arrow-left"></i><span>Dashboard</span>';
       unitBackBtn.onclick = (e) => {
         if (e) e.preventDefault();
         switchView('dashboard');
@@ -2642,52 +2669,20 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     unitTitleEl.textContent = getSidebarUnitTitle(unitId, rawTitle);
   }
 
-  // Wire Unit Card click handler (Smart Hybrid Navigation)
+  // Wire Unit Card click handler (Always returns to Unit Overview)
   const unitCard = document.getElementById('sidebar-unit-card');
   if (unitCard) {
     unitCard.setAttribute('role', 'button');
     unitCard.setAttribute('tabindex', '0');
-
-    const updateUnitCardTitle = () => {
-      const currentUrl = new URL(window.location.href);
-      const hasLessonParam = currentUrl.searchParams.has('lesson');
-      const isInsideLesson =
-        hasLessonParam ||
-        (typeof window.currentLessonIndex !== 'undefined' && window.currentLessonIndex !== null) ||
-        Boolean(document.getElementById('lesson-detail-container'));
-      const isNotLessonsView = appStore.state.currentView !== 'lessons';
-
-      unitCard.title =
-        isInsideLesson || isNotLessonsView
-          ? 'Return to Unit Overview'
-          : isKs2Active
-            ? 'Return to KS2 Junior Hub'
-            : 'Return to Main Dashboard';
-    };
-
-    updateUnitCardTitle();
-    unitCard.onmouseenter = updateUnitCardTitle;
+    unitCard.title = 'Return to Unit Overview';
+    unitCard.onmouseenter = null;
 
     const handleUnitCardClick = (e) => {
       if (e) e.preventDefault();
-      const currentUrl = new URL(window.location.href);
-      const hasLessonParam = currentUrl.searchParams.has('lesson');
-      const isInsideLesson =
-        hasLessonParam ||
-        (typeof window.currentLessonIndex !== 'undefined' && window.currentLessonIndex !== null) ||
-        Boolean(document.getElementById('lesson-detail-container'));
-      const isNotLessonsView = appStore.state.currentView !== 'lessons';
-
-      if (isInsideLesson || isNotLessonsView) {
-        // Return to Unit Overview / Unit Homepage
-        window._unitReturnOrigin = null;
-        window.currentLessonIndex = null;
-        switchView('lessons', unitId);
-      } else {
-        // Already on Unit Overview -> return to Main Dashboard / KS2 Junior Hub
-        window._unitReturnOrigin = null;
-        switchView('dashboard');
-      }
+      window._unitReturnOrigin = null;
+      window.currentLessonIndex = null;
+      if (state) state.activeLessonIndex = null;
+      switchView('lessons', unitId);
     };
 
     unitCard.onclick = handleUnitCardClick;
@@ -2702,8 +2697,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const lessons = unitData.lessons || unitData.subtopics || [];
   const lessonCount = lessons.length;
   if (navLessonsCountPill) {
-    navLessonsCountPill.textContent = isTrip ? `${lessonCount} Stops` : `${lessonCount} Lessons`;
-    navLessonsCountPill.style.display = lessonCount > 0 ? 'inline-block' : 'none';
+    navLessonsCountPill.textContent = isTrip ? `${lessonCount} Stops` : `${lessonCount}`;
+    navLessonsCountPill.style.display = lessonCount > 0 ? 'inline-flex' : 'none';
   }
 
   if (isTrip) {
@@ -2764,20 +2759,27 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         topTree.appendChild(item);
       });
 
-      // Show top tree by default when inside unit lessons workspace
-      topTree.style.display = 'flex';
+      // Collapse lesson tree on Unit Overview; auto-expand only when inside a specific lesson
+      const curIdx =
+        state && typeof state.activeLessonIndex === 'number'
+          ? state.activeLessonIndex
+          : typeof window.currentLessonIndex === 'number'
+            ? window.currentLessonIndex
+            : null;
+      const startTreeOpen = curIdx !== null && curIdx >= 0;
+      topTree.style.display = startTreeOpen ? 'flex' : 'none';
+      navLessons.setAttribute('aria-expanded', startTreeOpen ? 'true' : 'false');
       if (chevron) {
         chevron.style.display = 'inline-block';
-        chevron.style.transform = 'rotate(180deg)';
+        chevron.style.transform = startTreeOpen ? 'rotate(180deg)' : 'rotate(0deg)';
       }
       if (typeof window.highlightActiveSidebarLesson === 'function') {
-        const curIdx =
-          state && typeof state.activeLessonIndex === 'number' ? state.activeLessonIndex : null;
         window.highlightActiveSidebarLesson(curIdx);
       }
     } else if (topTree) {
       topTree.style.display = 'none';
       topTree.innerHTML = '';
+      navLessons.setAttribute('aria-expanded', 'false');
       if (chevron) chevron.style.display = 'none';
     }
 
@@ -2787,6 +2789,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       if (!topTree || topTree.children.length === 0) return;
       const isHidden = topTree.style.display === 'none';
       topTree.style.display = isHidden ? 'flex' : 'none';
+      navLessons.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
       if (chevron) chevron.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
     };
 
@@ -2808,6 +2811,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         toggleTree(e);
       } else {
         window.currentLessonIndex = null;
+        if (state) state.activeLessonIndex = null;
         switchView('lessons', unitId);
       }
     };
@@ -2874,20 +2878,28 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const navUnitResearchLabs =
     document.getElementById('nav-unit-research-labs') ||
     document.getElementById('nav-unit-escape-rooms');
+  const hideResearchLabsForKs2 = Boolean(isKs2Active && !isStaffModeActive());
+  const showUnitResearchLabs = !isLocked && isEscapeRoomsEnabledForSchool() && !hideResearchLabsForKs2;
   if (navUnitResearchLabs) {
-    navUnitResearchLabs.style.display = isEscapeRoomsEnabledForSchool() ? 'flex' : 'none';
+    if (hideResearchLabsForKs2) {
+      navUnitResearchLabs.dataset.hhHiddenByKs2 = '1';
+    } else {
+      delete navUnitResearchLabs.dataset.hhHiddenByKs2;
+    }
+    navUnitResearchLabs.style.display = showUnitResearchLabs ? 'flex' : 'none';
   }
   const navUnitRankings = document.getElementById('nav-unit-school-rankings');
+  const showUnitRankings = !isLocked && isRankingsBannerEnabledForSchool();
   if (navUnitRankings) {
-    navUnitRankings.style.display = isRankingsBannerEnabledForSchool() ? 'flex' : 'none';
+    navUnitRankings.style.display = showUnitRankings ? 'flex' : 'none';
   }
   const playGroupLbl = document.getElementById('sidebar-unit-group-play');
   if (playGroupLbl) {
-    const anyPlayVisible =
-      isGamesHubEnabledForSchool() ||
-      isEscapeRoomsEnabledForSchool() ||
-      isRankingsBannerEnabledForSchool();
-    playGroupLbl.style.display = anyPlayVisible ? '' : 'none';
+    playGroupLbl.style.display = isGamesHubEnabledForSchool() ? '' : 'none';
+  }
+  const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
+  if (exploreGroupLbl) {
+    exploreGroupLbl.style.display = showUnitResearchLabs || showUnitRankings ? '' : 'none';
   }
   const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
   if (reviseGroupLbl) {
@@ -2930,30 +2942,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     };
   }
 
-  // Unit PDFs & Booklets (opens single-home Booklets drawer on Unit Overview)
   const catalogEntry = getUnitCatalogEntry(unitId);
-  if (navUnitBooklet && catalogEntry) {
-    navUnitBooklet.style.display = 'flex';
-    delete navUnitBooklet.dataset.action;
-    navUnitBooklet.innerHTML =
-      '<i class="fa-solid fa-file-pdf" style="color: #f59e0b;"></i><span>PDFs &amp; Booklets</span>';
-    navUnitBooklet.onclick = async (e) => {
-      if (e) e.stopPropagation();
-      const curView = appStore.state.currentView || state.currentView;
-      const inLesson = typeof window.currentLessonIndex === 'number' && window.currentLessonIndex >= 0;
-      if (curView !== 'lessons' || inLesson) {
-        window.currentLessonIndex = null;
-        await switchView('lessons', unitId);
-      }
-      setTimeout(() => {
-        if (typeof window.openUnitResourceDrawer === 'function') {
-          window.openUnitResourceDrawer(unitId, 'booklets');
-        }
-      }, 60);
-    };
-  } else if (navUnitBooklet) {
-    navUnitBooklet.style.display = 'none';
-  }
 
   // Unit Infographics (opens single-home Infographics drawer ONLY when unit has infographics)
   const manifestInfos =
@@ -2980,8 +2969,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       const inLesson = typeof window.currentLessonIndex === 'number' && window.currentLessonIndex >= 0;
       if (curView !== 'lessons' || inLesson) {
         window.currentLessonIndex = null;
+        if (state) state.activeLessonIndex = null;
         await switchView('lessons', unitId);
       }
+      document.querySelectorAll('#sidebar-unit-workspace .nav-item').forEach((el) => {
+        el.classList.remove('active');
+      });
+      navUnitInfographics.classList.add('active');
       setTimeout(() => {
         if (typeof window.openUnitResourceDrawer === 'function') {
           window.openUnitResourceDrawer(unitId, 'infographics');
@@ -3044,7 +3038,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navReading.style.display = 'none';
   }
 
-  // Key Individuals & Organisations Dossier Gallery (shown across KS2, KS3 & GCSE whenever unit defines key_individuals)
+  // Key Individuals & Organisations Dossier Gallery (shown in Learn across KS2, KS3 & GCSE whenever unit defines key_individuals)
   const unitAgents = Array.isArray(unitData.key_individuals) ? unitData.key_individuals : [];
   const hasAgentsGallery = unitAgents.length > 0;
   if (navIndividuals && hasAgentsGallery) {
@@ -3052,20 +3046,22 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       /^org/i.test(String(p?.entity_type || p?.entityType || p?.type || '').trim()),
     );
     navIndividuals.classList.add('nav-item');
-    navIndividuals.style.setProperty('display', 'flex', 'important');
+    navIndividuals.style.display = 'flex';
     delete navIndividuals.dataset.action;
     navIndividuals.dataset.view = 'individuals';
     navIndividuals.dataset.unit = unitId;
-    navIndividuals.innerHTML = hasOrgDossiers
-      ? '<i class="fa-solid fa-users-rectangle" style="color: #0d9488;"></i><span>People &amp; Organisations</span>'
-      : '<i class="fa-solid fa-user-tie" style="color: #0d9488;"></i><span>Key Individuals</span>';
+    navIndividuals.innerHTML = isKs2Active
+      ? '<i class="fa-solid fa-users" style="color: #0d9488;"></i><span>People in the Story</span>'
+      : hasOrgDossiers
+        ? '<i class="fa-solid fa-users-rectangle" style="color: #0d9488;"></i><span>People &amp; Organisations</span>'
+        : '<i class="fa-solid fa-user-tie" style="color: #0d9488;"></i><span>Key Individuals</span>';
     navIndividuals.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();
       switchView('individuals', unitId);
     };
   } else if (navIndividuals) {
-    navIndividuals.style.setProperty('display', 'none', 'important');
+    navIndividuals.style.display = 'none';
   }
 
   // Hide secondary / fragmented tabs to preserve clean hierarchy

@@ -50,27 +50,21 @@ export function refreshSidebarUnits() {
     const renderAccordionGroup = (title, unitList, defaultOpen = false) => {
       if (unitList.length === 0) return;
 
-      const header = document.createElement('div');
-      header.innerHTML = `<span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.5); font-weight: 600; display: flex; align-items: center; justify-content: space-between;"><span style="flex-grow: 1;">${title}</span><i class="fa-solid fa-chevron-${defaultOpen ? 'up' : 'down'}" style="transition: transform 0.2s; font-size: 0.7rem;"></i></span>`;
-      header.style.margin = '10px 16px 8px';
-      header.style.cursor = 'pointer';
+      const header = document.createElement('button');
+      header.type = 'button';
+      header.className = 'sidebar-accordion-toggle';
+      header.setAttribute('aria-expanded', defaultOpen ? 'true' : 'false');
+      header.innerHTML = `<span class="sidebar-accordion-title">${title}</span><i class="fa-solid fa-chevron-down sidebar-accordion-chevron" aria-hidden="true"></i>`;
 
       const content = document.createElement('div');
       content.className = 'accordion-content';
       content.style.display = defaultOpen ? 'block' : 'none';
-      content.style.transition = 'all 0.3s ease';
 
       header.addEventListener('click', () => {
         const isOpen = content.style.display === 'block';
-        content.style.display = isOpen ? 'none' : 'block';
-        const icon = header.querySelector('i');
-        if (isOpen) {
-          icon.classList.remove('fa-chevron-up');
-          icon.classList.add('fa-chevron-down');
-        } else {
-          icon.classList.remove('fa-chevron-down');
-          icon.classList.add('fa-chevron-up');
-        }
+        const nextOpen = !isOpen;
+        content.style.display = nextOpen ? 'block' : 'none';
+        header.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
       });
 
       sidebarUnitsContainer.appendChild(header);
@@ -78,32 +72,11 @@ export function refreshSidebarUnits() {
 
       unitList.forEach((unit) => {
         const link = document.createElement('div');
-        link.className = 'nav-item';
+        link.className = 'nav-item sidebar-unit-link';
         link.setAttribute('data-unit-id', unit.id);
-        link.style.cursor = 'pointer';
-        link.style.display = 'flex';
-        link.style.alignItems = 'center';
-        link.style.gap = '8px';
-        link.style.padding = '8px 16px';
-        link.style.borderRadius = '6px';
-        link.style.margin = '0 8px 4px 8px';
-        link.style.color = 'rgba(255,255,255,0.85)';
-
-        link.addEventListener('mouseenter', () => {
-          if (!link.classList.contains('active-unit-tree-item')) {
-            link.style.background = 'rgba(255,255,255,0.1)';
-            link.style.color = '#fff';
-          }
-        });
-        link.addEventListener('mouseleave', () => {
-          if (!link.classList.contains('active-unit-tree-item')) {
-            link.style.background = 'transparent';
-            link.style.color = 'rgba(255,255,255,0.85)';
-          }
-        });
 
         const sidebarLabel = getSidebarUnitTitle(unit.id, unit.title);
-        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.7; width: 20px; text-align: center;"></i> <span style="font-size: 0.85rem; line-height: 1.2;">${sidebarLabel}</span>`;
+        link.innerHTML = `<i class="fa-solid ${unit.id === 'great_war' || unit.id === 'great_war_part2' ? 'fa-helmet-safety' : 'fa-book'}" style="opacity: 0.72;"></i> <span style="font-size: 0.84rem; line-height: 1.25;">${sidebarLabel}</span>`;
         link.addEventListener('click', () => {
           if (window.launchSubApp) window.launchSubApp(unit.id);
         });
@@ -212,12 +185,17 @@ export function bindEvents() {
     };
   }
 
-  // Logo click handler
+  // Logo click handler (ignores mobile close button inside #sidebar-logo)
   const logoBtn = document.getElementById('sidebar-logo');
   if (logoBtn) {
     logoBtn.addEventListener('click', (e) => {
+      if (e.target && e.target.closest && e.target.closest('#sidebar-close-btn')) return;
       e.preventDefault();
-      switchView('dashboard');
+      if (typeof window.handleBrandClick === 'function') {
+        window.handleBrandClick();
+      } else {
+        switchView('dashboard');
+      }
     });
   }
 
@@ -569,30 +547,44 @@ export function bindEvents() {
 
     const closeBtn = document.getElementById('sidebar-close-btn');
     if (closeBtn) {
-      closeBtn.addEventListener('click', () => {
+      closeBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
         sidebar.classList.remove('mobile-open');
         overlay.classList.remove('active');
       });
     }
 
-    // Auto-close on mobile when a navigation item or close button is clicked
-    document
-      .querySelectorAll('.nav-item, #mob-nav-home, #mob-nav-quizzing')
-      .forEach((item) => {
-        item.addEventListener('click', () => {
-          if (window.innerWidth < 933) {
-            sidebar.classList.remove('mobile-open');
-            overlay.classList.remove('active');
-          }
-        });
+    // Auto-close on mobile via delegation so dynamic unit links also close the drawer
+    sidebar.addEventListener('click', (e) => {
+      if (window.innerWidth >= 933) return;
+      if (e.target && e.target.closest('#nav-lessons-chevron')) return;
+      const lessonsBtn = e.target && e.target.closest('#nav-lessons');
+      if (lessonsBtn) {
+        const tree = document.getElementById('sidebar-lessons-tree');
+        if (tree && tree.children.length > 0) return;
+      }
+      if (e.target && e.target.closest('.nav-item, .sidebar-back-to-hub-btn, .sidebar-unit-card')) {
+        sidebar.classList.remove('mobile-open');
+        overlay.classList.remove('active');
+      }
+    });
+
+    document.querySelectorAll('#mob-nav-home, #mob-nav-quizzing').forEach((item) => {
+      item.addEventListener('click', () => {
+        if (window.innerWidth < 933) {
+          sidebar.classList.remove('mobile-open');
+          overlay.classList.remove('active');
+        }
       });
+    });
   }
 
   // Render Sidebar Units
   refreshSidebarUnits();
 }
 
-// Active Unit Highlighting & Auto-Expansion in Lower Sidebar
+// Active Unit Highlighting in Lower Sidebar (keeps Key Stage accordions collapsed by default)
 window.highlightActiveSidebarUnit = function (unitId, activeLessonIndex = null) {
   // Remove any legacy lesson trees in unit catalog to prevent duplication with top workspace
   document
@@ -617,16 +609,12 @@ window.highlightActiveSidebarUnit = function (unitId, activeLessonIndex = null) 
     if (elId === targetId) {
       el.classList.add('active-unit-tree-item');
       const parentAccordion = el.closest('.accordion-content');
-      if (parentAccordion && parentAccordion.style.display !== 'block') {
-        parentAccordion.style.display = 'block';
-        const parentHeader = parentAccordion.previousElementSibling;
-        if (parentHeader) {
-          const icon = parentHeader.querySelector('i');
-          if (icon) {
-            icon.classList.remove('fa-chevron-down');
-            icon.classList.add('fa-chevron-up');
-          }
-        }
+      const parentHeader = parentAccordion ? parentAccordion.previousElementSibling : null;
+      if (parentAccordion && parentHeader && parentHeader.classList.contains('sidebar-accordion-toggle')) {
+        parentHeader.setAttribute(
+          'aria-expanded',
+          parentAccordion.style.display === 'block' ? 'true' : 'false',
+        );
       }
     } else {
       el.classList.remove('active-unit-tree-item');
@@ -639,9 +627,20 @@ window.highlightActiveSidebarUnit = function (unitId, activeLessonIndex = null) 
 };
 
 window.highlightActiveSidebarLesson = function (lessonIndex) {
+  const topTree = document.getElementById('sidebar-lessons-tree');
+  const chevron = document.getElementById('nav-lessons-chevron');
+  const navLessons = document.getElementById('nav-lessons');
+  const hasLesson = typeof lessonIndex === 'number' && !Number.isNaN(lessonIndex) && lessonIndex >= 0;
+
+  if (hasLesson && topTree && topTree.children.length > 0) {
+    topTree.style.display = 'flex';
+    if (chevron) chevron.style.transform = 'rotate(180deg)';
+    if (navLessons) navLessons.setAttribute('aria-expanded', 'true');
+  }
+
   document.querySelectorAll('.sidebar-lesson-item').forEach((el) => {
     const idx = parseInt(el.getAttribute('data-lesson-index'), 10);
-    if (idx === lessonIndex) {
+    if (hasLesson && idx === lessonIndex) {
       el.classList.add('active');
       try {
         el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

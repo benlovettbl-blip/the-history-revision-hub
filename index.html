@@ -336,17 +336,9 @@
         <div class="sidebar-logo" id="sidebar-logo">
           <i
             class="fa-solid fa-graduation-cap logo-icon"
-            onclick="
-              window.handleBrandClick ? window.handleBrandClick() : window.switchView('dashboard')
-            "
             style="cursor: pointer"
           ></i>
-          <div
-            onclick="
-              window.handleBrandClick ? window.handleBrandClick() : window.switchView('dashboard')
-            "
-            style="flex: 1; cursor: pointer"
-          >
+          <div style="flex: 1; cursor: pointer">
             <h2>The History Revision Hub</h2>
             <span>History Portal</span>
           </div>
@@ -392,67 +384,6 @@
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
               <span>School Rankings</span>
             </div>
-
-            <!-- Staff Gateway (Locked behind Staff Mode — hidden in Pupil View) -->
-            <div id="sidebar-staff-section" style="display: none; flex-direction: column; gap: 2px">
-              <div style="margin-top: 14px; padding: 0 12px 2px 12px">
-                <span
-                  style="
-                    font-size: 0.68rem;
-                    text-transform: uppercase;
-                    letter-spacing: 0.08em;
-                    color: rgba(255, 255, 255, 0.35);
-                    font-weight: 700;
-                  "
-                  >Faculty &amp; Staff</span
-                >
-              </div>
-              <div
-                class="nav-item"
-                id="nav-department-portal"
-                onclick="window.switchView('department-portal')"
-                style="opacity: 0.9"
-              >
-                <i class="fa-solid fa-landmark" style="color: #60a5fa"></i>
-                <span>Department Portal</span>
-              </div>
-              <div
-                class="nav-item"
-                id="nav-school-controls"
-                onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
-                style="opacity: 0.92"
-              >
-                <i class="fa-solid fa-sliders" style="color: #34d399"></i>
-                <span>School Controls</span>
-              </div>
-              <div
-                class="nav-item"
-                id="nav-masterpiece"
-                onclick="window.switchView('masterpiece')"
-                style="opacity: 0.9"
-              >
-                <i class="fa-solid fa-palette" style="color: #f59e0b"></i>
-                <span>Masterpiece Gallery</span>
-              </div>
-              <div
-                class="nav-item"
-                id="nav-competitions"
-                onclick="window.switchView('competitions')"
-                style="opacity: 0.9"
-              >
-                <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
-                <span>Competitions &amp; Awards</span>
-              </div>
-              <div
-                class="nav-item"
-                id="nav-chess"
-                onclick="window.switchView('chess')"
-                style="opacity: 0.9"
-              >
-                <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
-                <span>Chess Club</span>
-              </div>
-            </div>
           </div>
 
           <!-- Unit Workspace Mode (Visible when inside a Unit / Scheme of Work) -->
@@ -464,7 +395,7 @@
               onclick="window.switchView('dashboard')"
             >
               <i class="fa-solid fa-arrow-left"></i>
-              <span>Main Dashboard</span>
+              <span>Dashboard</span>
             </button>
 
             <div class="sidebar-unit-card" id="sidebar-unit-card">
@@ -474,7 +405,7 @@
 
             <div class="sidebar-unit-group-label" id="sidebar-unit-group-learn">Learn</div>
 
-            <div class="nav-item" id="nav-lessons" style="display: none">
+            <div class="nav-item" id="nav-lessons" style="display: none" aria-expanded="false">
               <i class="fa-solid fa-book-open"></i>
               <span id="nav-lessons-label">Enquiry Lessons</span>
               <span class="unit-lesson-count-pill" id="nav-lessons-count-pill">--</span>
@@ -494,13 +425,13 @@
               <i class="fa-solid fa-image" style="color: #34d399"></i>
               <span>Quick Stories</span>
             </div>
+            <div class="nav-item" id="nav-individuals" style="display: none">
+              <i class="fa-solid fa-user-tie" style="color: #0d9488"></i>
+              <span>Key Individuals</span>
+            </div>
             <div class="nav-item" id="nav-reading" style="display: none">
               <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
               <span>Literary Companion</span>
-            </div>
-            <div class="nav-item" id="nav-unit-booklet" style="display: none">
-              <i class="fa-solid fa-file-pdf" style="color: #f59e0b"></i>
-              <span>PDFs &amp; Booklets</span>
             </div>
 
             <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise">Revise &amp; Exam</div>
@@ -508,6 +439,10 @@
             <div class="nav-item" id="nav-interactive" style="display: none">
               <i class="fa-solid fa-bolt" style="color: #a78bfa"></i>
               <span>Quizzing &amp; Flashcards</span>
+            </div>
+            <div class="nav-item" id="nav-mock-exams" style="display: none">
+              <i class="fa-solid fa-file-signature" style="color: #6366f1"></i>
+              <span>Exam &amp; Spec Hub</span>
             </div>
             <div class="nav-item" id="nav-timeline" style="display: none">
               <i class="fa-solid fa-clock-rotate-left" style="color: #10b981"></i>
@@ -517,17 +452,16 @@
               <i class="fa-solid fa-diagram-project" style="color: #f59e0b"></i>
               <span>Mind Map Studio</span>
             </div>
-            <div class="nav-item" id="nav-mock-exams" style="display: none">
-              <i class="fa-solid fa-file-signature" style="color: #6366f1"></i>
-              <span>Exam &amp; Spec Hub</span>
-            </div>
 
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-play">Play &amp; Compete</div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-play">Play</div>
 
             <div class="nav-item" id="nav-arcade" style="display: none">
               <i class="fa-solid fa-gamepad" style="color: #38bdf8"></i>
               <span>Games Hub</span>
             </div>
+
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore">Explore Hub</div>
+
             <div
               class="nav-item"
               id="nav-unit-research-labs"
@@ -545,30 +479,89 @@
               <span>School Rankings</span>
             </div>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
+            <div id="nav-unit-booklet" style="display: none !important"></div>
             <div id="nav-decisions" style="display: none !important"></div>
             <div id="nav-taboo" style="display: none !important"></div>
-            <div id="nav-individuals" style="display: none !important"></div>
 
             <div class="sidebar-section-divider"></div>
           </div>
 
           <div
             id="sidebar-units-header"
-            style="margin-top: 14px; padding: 0 16px; margin-bottom: 8px"
+            style="margin-top: 10px; padding: 0 12px; margin-bottom: 4px"
           >
             <span
               style="
-                font-size: 0.75rem;
+                font-size: 0.72rem;
                 text-transform: uppercase;
                 letter-spacing: 0.1em;
                 color: rgba(255, 255, 255, 0.5);
-                font-weight: 600;
+                font-weight: 700;
               "
               >Units of Study</span
             >
           </div>
-          <div id="sidebar-unit-links" style="display: flex; flex-direction: column; gap: 4px">
+          <div id="sidebar-unit-links" style="display: flex; flex-direction: column; gap: 3px">
             <!-- Units injected here -->
+          </div>
+
+          <!-- Staff Gateway (Locked behind Staff Mode — hidden in Pupil View, tucked cleanly below Units of Study) -->
+          <div id="sidebar-staff-section" style="display: none; flex-direction: column; gap: 2px">
+            <details id="sidebar-staff-details" class="sidebar-staff-details">
+              <summary class="sidebar-staff-summary">
+                <span>Faculty &amp; Staff</span>
+                <i class="fa-solid fa-chevron-down sidebar-staff-chevron"></i>
+              </summary>
+              <div class="sidebar-staff-content">
+                <div class="sidebar-unit-group-label">Administration</div>
+                <div
+                  class="nav-item"
+                  id="nav-department-portal"
+                  onclick="window.switchView('department-portal')"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-landmark" style="color: #60a5fa"></i>
+                  <span>Department Portal</span>
+                </div>
+                <div
+                  class="nav-item"
+                  id="nav-school-controls"
+                  onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-sliders" style="color: #34d399"></i>
+                  <span>School Controls</span>
+                </div>
+                <div class="sidebar-unit-group-label">Clubs &amp; Enrichment</div>
+                <div
+                  class="nav-item"
+                  id="nav-masterpiece"
+                  onclick="window.switchView('masterpiece')"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-palette" style="color: #f59e0b"></i>
+                  <span>Masterpiece Gallery</span>
+                </div>
+                <div
+                  class="nav-item"
+                  id="nav-competitions"
+                  onclick="window.switchView('competitions')"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
+                  <span>Competitions &amp; Awards</span>
+                </div>
+                <div
+                  class="nav-item"
+                  id="nav-chess"
+                  onclick="window.switchView('chess')"
+                  style="opacity: 0.92"
+                >
+                  <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
+                  <span>Chess Club</span>
+                </div>
+              </div>
+            </details>
           </div>
         </nav>
 

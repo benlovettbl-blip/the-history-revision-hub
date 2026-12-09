@@ -456,7 +456,9 @@ export function applySchoolBrandingAndNavGuards() {
     if (!el) return;
     if (show) {
       if (el.dataset.hhHiddenBySchool === '1') {
-        el.style.display = '';
+        if (el.dataset.hhHiddenByKs2 !== '1') {
+          el.style.display = '';
+        }
         delete el.dataset.hhHiddenBySchool;
       }
     } else {
@@ -468,6 +470,7 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('nav-global-games-hub', gamesOn);
   toggleEl('hh-bnav-arcade', gamesOn);
   toggleEl('nav-global-escape-rooms', escapeOn);
+  toggleEl('nav-global-research-labs', escapeOn);
   toggleEl('nav-unit-escape-rooms', escapeOn);
   toggleEl('nav-unit-research-labs', escapeOn);
   toggleEl('nav-school-rankings', rankingsOn);
@@ -479,6 +482,19 @@ export function applySchoolBrandingAndNavGuards() {
   if (navArcade && !gamesOn) {
     navArcade.dataset.hhHiddenBySchool = '1';
     navArcade.style.display = 'none';
+  }
+
+  const playGroupLbl = document.getElementById('sidebar-unit-group-play');
+  if (playGroupLbl) {
+    playGroupLbl.style.display = gamesOn ? '' : 'none';
+  }
+  const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
+  if (exploreGroupLbl) {
+    const labsEl = document.getElementById('nav-unit-research-labs');
+    const rankEl = document.getElementById('nav-unit-school-rankings');
+    const labsVis = Boolean(labsEl && labsEl.style.display !== 'none');
+    const rankVis = Boolean(rankEl && rankEl.style.display !== 'none');
+    exploreGroupLbl.style.display = labsVis || rankVis ? '' : 'none';
   }
 }
 

@@ -342,13 +342,14 @@ export function syncStaffUiState() {
     localStorage.removeItem('teacherMode');
   } catch (e) {}
 
-  const staffSection = document.getElementById('sidebar-staff-section');
-  if (staffSection) staffSection.style.display = active ? 'flex' : 'none';
-
   const unitWorkspace = document.getElementById('sidebar-unit-workspace');
+  const inUnit = Boolean(unitWorkspace && unitWorkspace.style.display !== 'none');
+
+  const staffSection = document.getElementById('sidebar-staff-section');
+  if (staffSection) staffSection.style.display = active && !inUnit ? 'flex' : 'none';
+
   const unitShortcut = document.getElementById('nav-staff-portal-shortcut');
   if (unitShortcut) {
-    const inUnit = unitWorkspace && unitWorkspace.style.display !== 'none';
     unitShortcut.style.display = active && inUnit ? 'flex' : 'none';
   }
 
