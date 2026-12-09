@@ -1,350 +1,130 @@
 /**
  * scripts/audit_all_retrieval_companions.cjs
  *
- * Master Knowledge Retrieval Companion Physical Print & Page Budget Audit
+ * Master Knowledge Retrieval Companion — Physical Print & Publishing Gate (Gen-2)
  *
- * Enforces Zero-Spillover Architecture across all Key Stages:
- * 1. Physical PDF inspection with `pdf-parse` (bypassing Skia print-engine traps).
- * 2. Strict adherence to folded-A3 saddle-stitch architecture:
- *    - Key Stage 2: Exactly 4 Pages (1 sheet)
- *    - Key Stage 3: Exactly 8 Pages (2 sheets)
- *    - GCSE / KS4: Exactly 8, 16, or 24 Pages (2, 4, or 6 sheets)
- * 3. Asserts 0 accidental trailing or overflow pages (`numpages % 4 === 0`).
+ * Covers EVERY unit in data/*.json that has lessons with quiz banks (52 units)
+ * plus the 4 Edexcel Historic Environment packs, driven by the manifest written by
+ * the unified engine (`scripts/generate_retrieval_companion.cjs`).
+ *
+ * Gates (any failure exits 1):
+ *   1. Coverage — every quiz-bearing unit (and every Historic Environment pack) has a manifest entry + PDF.
+ *   2. Physical pages via `pdf-parse` === manifest pages (zero Skia spillover) and a multiple of 4.
+ *   3. Stage page budgets — KS2 4–12p, KS3 8–16p, GCSE 8–36p.
+ *   4. Typography floors recorded at compile time — questions >= 9pt, answers >= 8pt.
+ *   5. Content hygiene in the PDF text — no "…" truncation, no legacy netlify domain,
+ *      no school name, no "Key Term Vault" answer giveaways, no "Hinge" labels.
+ *   6. Freshness — every PDF is newer than its unit JSON (warning only).
  *
  * Usage:
  *   node scripts/audit_all_retrieval_companions.cjs
  */
 
+'use strict';
+
 const fs = require('fs');
 const path = require('path');
 const pdfParse = require('pdf-parse');
 
-const ROOT_DIR = path.resolve(__dirname, '..');
-const PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdfs');
+const ROOT = path.resolve(__dirname, '..');
+const MANIFEST = path.join(ROOT, 'scripts', 'retrieval_companion_manifest.json');
+const { HISTORIC_ENVIRONMENT_PACKS } = require('./lib/retrieval_companion_units.cjs');
 
-// Defined catalog of Master Knowledge Retrieval Companions & Quiz Packs
-const COMPANIONS_CATALOG = [
-  // Key Stage 2 (4 Pages)
-  {
-    tier: 'KS2',
-    name: 'KS2: World War II Retrieval Companion',
-    file: 'ks2_ww2_retrieval_companion.pdf',
-    expectedPages: 4,
-    sheets: 1,
-  },
-  {
-    tier: 'KS2',
-    name: 'KS2: Crime and Punishment Retrieval Companion',
-    file: 'ks2_crime_and_punishment_retrieval_companion.pdf',
-    expectedPages: 4,
-    sheets: 1,
-  },
-  {
-    tier: 'KS2',
-    name: 'KS2: Kingdom of Benin Retrieval Companion',
-    file: 'ks2_kingdom_of_benin_retrieval_companion.pdf',
-    expectedPages: 4,
-    sheets: 1,
-  },
-  {
-    tier: 'KS2',
-    name: 'KS2: Victorian Britain Retrieval Companion',
-    file: 'ks2_victorian_britain_retrieval_companion.pdf',
-    expectedPages: 4,
-    sheets: 1,
-  },
-  {
-    tier: 'KS2',
-    name: 'KS2: Local History Detective Retrieval Companion',
-    file: 'ks2_local_history_detective_retrieval_companion.pdf',
-    expectedPages: 4,
-    sheets: 1,
-  },
+const BUDGET = { ks2: [4, 12], ks3: [8, 16], gcse: [8, 36] };
+const BANNED_SCHOOL = new RegExp(['meon', 'cross'].join('\\s*'), 'i');
 
-  // Key Stage 3 (8–12 Pages)
-  {
-    tier: 'KS3',
-    name: 'Causes of the Great War',
-    file: 'great_war_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'The Course of the Great War',
-    file: 'great_war_part2_retrieval_companion.pdf',
-    expectedPages: 12,
-    sheets: 3,
-  },
-  {
-    tier: 'KS3',
-    name: 'Medieval England',
-    file: 'medieval_england_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'Crown, Church or Parliament',
-    file: 'monarchy_religion_power_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'The First British Empire',
-    file: 'first_british_empire_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'The Second British Empire',
-    file: 'second_british_empire_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'Industrialisation, Power & Protest',
-    file: 'industrialisation_and_empire_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'The Shoah / Holocaust',
-    file: 'the_shoah_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'Water & Sanitation Through Time',
-    file: 'water_and_sanitation_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'Rights, Protest & Post-War Britain',
-    file: 'post_war_britain_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'The History of Australia',
-    file: 'australia_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
+function quizUnits() {
+  return fs
+    .readdirSync(path.join(ROOT, 'data'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .filter((id) => {
+      try {
+        const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${id}.json`), 'utf8'));
+        return Array.isArray(d.lessons) && d.lessons.some((l) => Array.isArray(l.quiz) && l.quiz.length);
+      } catch (e) {
+        return false;
+      }
+    })
+    .sort();
+}
 
-  // GCSE / Key Stage 4
-  {
-    tier: 'GCSE',
-    name: 'Conflict in the Middle East',
-    file: 'cme_new_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Medicine Through Time (Thematic)',
-    file: 'edexcel_medicine_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Medicine: Western Front Environment',
-    file: 'edexcel_medicine_western_front_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Crime & Punishment in Britain (Thematic)',
-    file: 'crime_punishment_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Crime & Punishment: Whitechapel Environment',
-    file: 'crime_punishment_whitechapel_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-  {
-    tier: 'KS3',
-    name: 'Superpower Relations & Cold War (KS3)',
-    file: 'cold_war_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Early Elizabethan England',
-    file: 'eee_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Superpower Relations & Cold War (Option P4)',
-    file: 'gcse_cold_war_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'The American West, c1835–c1895 (Option P3)',
-    file: 'american_west_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Weimar & Nazi Germany',
-    file: 'weimar_nazi_germany_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'The USA, 1954–75',
-    file: 'usa_retrieval_companion.pdf',
-    expectedPages: 24,
-    sheets: 6,
-  },
-  {
-    tier: 'GCSE',
-    name: 'OCR J198: The Persian Empire, 559–465 BC',
-    file: 'ocr_persian_empire_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'OCR J198: Alexander the Great, 356–323 BC',
-    file: 'ocr_alexander_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'OCR J198: The Foundations of Rome, 753–440 BC',
-    file: 'ocr_foundations_of_rome_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'OCR J198: Cleopatra: Rome and Egypt, 69–30 BC',
-    file: 'ocr_cleopatra_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'AQA 8145/2B/A: Norman England, c1066–c1100',
-    file: 'aqa_norman_england_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Edexcel 1HI0/30: Russia & the Soviet Union, 1917–41',
-    file: 'russia_soviet_union_retrieval_companion.pdf',
-    expectedPages: 24,
-    sheets: 6,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Edexcel 1HI0/12: Warfare & British Society, c1250–present',
-    file: 'warfare_british_society_retrieval_companion.pdf',
-    expectedPages: 16,
-    sheets: 4,
-  },
-  {
-    tier: 'GCSE',
-    name: 'Edexcel 1HI0/12: London & WWII, 1939–45 (Section A)',
-    file: 'warfare_british_society_london_ww2_retrieval_companion.pdf',
-    expectedPages: 8,
-    sheets: 2,
-  },
-];
+(async () => {
+  console.log('==========================================================================');
+  console.log('📚 MASTER KNOWLEDGE RETRIEVAL COMPANION — GEN-2 PUBLISHING GATE');
+  console.log('==========================================================================\n');
 
-async function runAudit() {
-  console.log('='.repeat(88));
-  console.log(
-    '📚 THE HISTORY REVISION HUB — MASTER KNOWLEDGE RETRIEVAL COMPANION REPROGRAPHICS AUDIT',
-  );
-  console.log('='.repeat(88));
+  if (!fs.existsSync(MANIFEST)) {
+    console.error('❌ Missing scripts/retrieval_companion_manifest.json — run: node scripts/generate_retrieval_companion.cjs --all');
+    process.exit(1);
+  }
+  const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8'));
+  const entries = manifest.companions || {};
+  const failures = [];
+  const warnings = [];
 
-  const table = [];
-  let allPassed = true;
+  // 1. Coverage
+  const units = quizUnits();
+  const expected = [...units];
+  for (const [unit, he] of Object.entries(HISTORIC_ENVIRONMENT_PACKS)) if (units.includes(unit)) expected.push(he.outName);
+  for (const name of expected) if (!entries[name]) failures.push(`${name}: no Gen-2 companion in manifest`);
+
+  const counts = { ks2: 0, ks3: 0, gcse: 0 };
   let totalPages = 0;
-  let totalSheets = 0;
+  let totalQs = 0;
 
-  for (const item of COMPANIONS_CATALOG) {
-    const fullPath = path.join(PDFS_DIR, item.file);
-    if (!fs.existsSync(fullPath)) {
-      console.warn(`❌ Missing PDF: ${item.file}`);
-      table.push({
-        Tier: item.tier,
-        Companion: item.name,
-        'Page Budget': `0/${item.expectedPages}`,
-        'Saddle-Stitch': 'Missing',
-        Status: '❌ MISSING',
-      });
-      allPassed = false;
+  for (const name of Object.keys(entries).sort()) {
+    const e = entries[name];
+    const pdfPath = path.join(ROOT, 'public', e.pdf);
+    const tag = `${e.stage.toUpperCase().padEnd(4)} ${name.padEnd(42)}`;
+    if (!fs.existsSync(pdfPath)) {
+      failures.push(`${name}: PDF missing (${e.pdf})`);
+      console.log(`❌ ${tag} PDF missing`);
       continue;
     }
+    const parsed = await pdfParse(fs.readFileSync(pdfPath));
+    const text = parsed.text || '';
+    const problems = [];
+    if (parsed.numpages !== e.pages) problems.push(`${parsed.numpages}p != manifest ${e.pages}p`);
+    if (parsed.numpages % 4 !== 0) problems.push(`${parsed.numpages}p not a multiple of 4`);
+    const [lo, hi] = BUDGET[e.stage] || [4, 40];
+    if (parsed.numpages < lo || parsed.numpages > hi) problems.push(`${parsed.numpages}p outside ${e.stage} budget ${lo}–${hi}p`);
+    if (e.minQuestionPt !== null && e.minQuestionPt < 8.95) problems.push(`question type ${e.minQuestionPt}pt < 9pt`);
+    if (e.minAnswerPt !== null && e.minAnswerPt < 7.95) problems.push(`answer type ${e.minAnswerPt}pt < 8pt`);
+    if (text.includes('…')) problems.push('truncation ellipsis "…" found');
+    if (/netlify\.app/i.test(text)) problems.push('legacy netlify domain');
+    if (BANNED_SCHOOL.test(text)) problems.push('school name present');
+    if (/key\s*term\s*vault/i.test(text)) problems.push('Key Term Vault giveaway');
+    if (/\bhinge\b/i.test(text)) problems.push('"Hinge" label in print');
+    for (const h of e.html || []) if (!fs.existsSync(path.join(ROOT, h))) problems.push(`HTML missing: ${h}`);
 
-    const dataBuffer = fs.readFileSync(fullPath);
-    const pdfData = await pdfParse(dataBuffer);
-    const actualPages = pdfData.numpages;
-    const actualSheets = actualPages / 4;
-    const isMultipleOf4 = actualPages % 4 === 0;
-    const pageCountPass = actualPages === item.expectedPages;
+    const unitJson = path.join(ROOT, 'data', `${e.unit}.json`);
+    if (fs.existsSync(unitJson) && fs.statSync(unitJson).mtimeMs > fs.statSync(pdfPath).mtimeMs + 1000) {
+      warnings.push(`${name}: data/${e.unit}.json is newer than the PDF — recompile with: node scripts/generate_retrieval_companion.cjs ${e.unit}`);
+    }
 
-    const pass = isMultipleOf4 && pageCountPass;
-    if (!pass) allPassed = false;
-
-    totalPages += actualPages;
-    totalSheets += actualSheets;
-
-    table.push({
-      Tier: item.tier,
-      Companion: item.name,
-      'Page Budget': `${actualPages}/${item.expectedPages}p`,
-      'Saddle-Stitch': `✅ ${actualSheets} sheets`,
-      Size: `${(dataBuffer.length / 1024).toFixed(0)} KB`,
-      Status: pass ? '✅ OPTIMAL' : '❌ FAIL',
-    });
+    if (problems.length) {
+      failures.push(`${name}: ${problems.join('; ')}`);
+      console.log(`❌ ${tag} ${problems.join('; ')}`);
+    } else {
+      counts[e.stage] = (counts[e.stage] || 0) + 1;
+      totalPages += parsed.numpages;
+      totalQs += e.questions || 0;
+      console.log(`✅ ${tag} ${String(parsed.numpages).padStart(2)}p · ${String(e.questions).padStart(3)} Qs · Q≥${e.minQuestionPt}pt · A≥${e.minAnswerPt}pt`);
+    }
   }
 
-  console.table(table);
-  console.log('='.repeat(88));
-  console.log(`📊 AUDIT SUMMARY:`);
-  console.log(`   Total Retrieval Companions Audited : ${COMPANIONS_CATALOG.length}`);
-  console.log(`   Total Physical Pages Verified      : ${totalPages} pages`);
-  console.log(`   Total Folded A3 Print Sheets       : ${totalSheets} sheets`);
-  console.log(`   Zero-Spillover Architecture Status : ${allPassed ? '✅ 100% PASS' : '❌ FAIL'}`);
-  console.log('='.repeat(88));
-
-  if (!allPassed) {
+  console.log('\n--------------------------------------------------------------------------');
+  console.log(`Coverage: ${units.length} quiz units + ${Object.keys(HISTORIC_ENVIRONMENT_PACKS).length} Historic Environment packs = ${expected.length} expected · ${Object.keys(entries).length} in manifest`);
+  console.log(`Passed: KS2 ${counts.ks2} · KS3 ${counts.ks3} · GCSE ${counts.gcse} · ${totalPages} pages · ${totalQs} questions`);
+  if (warnings.length) {
+    console.log(`\n⚠️  ${warnings.length} freshness warning(s):`);
+    warnings.forEach((w) => console.log(`   - ${w}`));
+  }
+  if (failures.length) {
+    console.log(`\n🚨 ${failures.length} FAILURE(S):`);
+    failures.forEach((f) => console.log(`   - ${f}`));
     process.exit(1);
   }
-}
-
-if (require.main === module) {
-  runAudit().catch((err) => {
-    console.error('Fatal audit error:', err);
-    process.exit(1);
-  });
-}
-
-module.exports = { runAudit, COMPANIONS_CATALOG };
+  console.log('\n🎉 ALL RETRIEVAL COMPANIONS PASS THE GEN-2 PUBLISHING GATE');
+})();

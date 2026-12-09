@@ -1,3 +1,12 @@
+// ── Gen-2 guard ─────────────────────────────────────────────────────────────
+// Retired: every Master Knowledge Retrieval Companion is now built by the unified
+// Gen-2 engine (scripts/lib/retrieval_companion_engine.cjs). Running this legacy
+// builder would overwrite the Gen-2 PDF with an outdated edition.
+if (require.main === module && !process.env.ALLOW_LEGACY_COMPANION) {
+  console.error('⛔ Retired legacy companion builder. Run: node scripts/generate_retrieval_companion.cjs <unit> (or --all)');
+  process.exit(1);
+}
+
 /**
  * generate_great_war_part2_quiz_booklet.cjs
  *

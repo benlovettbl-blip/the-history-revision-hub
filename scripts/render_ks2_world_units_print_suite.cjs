@@ -2443,7 +2443,8 @@ async function main() {
         '.wb-page'
       );
 
-      if (buildAll) {
+      // Retrieval Companions are owned by the unified Gen-2 engine: node scripts/generate_retrieval_companion.cjs <unit>
+    if (buildAll && process.env.ALLOW_LEGACY_COMPANION) {
         console.log(`🖨️  [4/6] 4-Page Retrieval Companion (${spec.unitId})...`);
         const rcHtml = buildRetrievalCompanionHtml(spec, unitData);
         await auditAndPrintPdf(

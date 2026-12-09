@@ -15,7 +15,18 @@ const units = fs
   .filter((d) => d.isDirectory() && !d.name.startsWith('.'))
   .map((d) => d.name);
 
+// Units whose quiz_pack.html is produced by the unified Gen-2 Retrieval Companion engine.
+const GEN2_COMPANION_UNITS = (() => {
+  try {
+    const m = JSON.parse(fs.readFileSync(path.join(rootDir, 'scripts', 'retrieval_companion_manifest.json'), 'utf8'));
+    return new Set(Object.values(m.companions || {}).map((c) => c.unit));
+  } catch (e) {
+    return new Set();
+  }
+})();
+
 for (const unitId of units) {
+  if (GEN2_COMPANION_UNITS.has(unitId)) continue;
   const unitDir = path.join(publicUnitsDir, unitId);
   let dataJsPath = path.join(unitDir, 'data.js');
   if (!fs.existsSync(dataJsPath)) {

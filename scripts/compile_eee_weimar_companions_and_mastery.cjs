@@ -200,18 +200,12 @@ async function mergeMasteryPack(unitId, ktFiles, outPdfName, fullHtmlRelPath, un
   });
 
   try {
-    const eeeCompPages = await compileRetrievalCompanion(
-      browser,
-      'eee',
-      'public/units/eee/eee_master_retrieval_companion.html',
-      'eee_retrieval_companion.pdf',
-    );
-    const weimarCompPages = await compileRetrievalCompanion(
-      browser,
-      'weimar_nazi_germany',
-      'public/units/weimar_nazi_germany/weimar_master_retrieval_companion.html',
-      'weimar_nazi_germany_retrieval_companion.pdf',
-    );
+    // Retrieval Companions for eee + weimar are now owned by the unified Gen-2 engine
+    // (node scripts/generate_retrieval_companion.cjs eee weimar_nazi_germany). This script
+    // only merges the Mastery Exam Packs so it can never overwrite the Gen-2 PDFs.
+    void compileRetrievalCompanion;
+    const eeeCompPages = 'gen2-engine';
+    const weimarCompPages = 'gen2-engine';
 
     const eeeFullPages = await mergeMasteryPack(
       'eee',

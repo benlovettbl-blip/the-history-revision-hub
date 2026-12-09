@@ -1,56 +1,51 @@
 ---
 name: Retrieval Companion Engine
-description: Zero-spillover publishing standard and automated Skia PDF page-count gate for KS2 (4-Page), KS3 (8-Page), and GCSE (16-to-28-Page) Master Knowledge Retrieval Companions ("Quiz Packs").
+description: Unified Generation-2 engine, design standard and automated print gate for all KS2, KS3 and GCSE Master Knowledge Retrieval Companions ("Quiz Packs") plus the 4 Edexcel Historic Environment packs — retrieval_selector-driven questions, tier-proportional writing space, spaced throwbacks, 8pt+ untruncated Answer Bank, museum-grade cover and pdf-parse page gate.
 ---
 
-# Master Knowledge Retrieval Companion Engine ("Quiz Packs")
+# Master Knowledge Retrieval Companion Engine (Gen-2, Dec 2026)
 
 ## Trigger
-Activate this skill whenever generating, modifying, or auditing Master Knowledge Retrieval Companions / Quiz Packs (`scripts/generate_*_quiz_booklet.cjs`, `scripts/generate_*_master_retrieval_companion.cjs`, `npm run audit:companions`) across KS2, KS3, or GCSE.
+Activate whenever generating, modifying or auditing a Master Knowledge Retrieval Companion / Quiz Pack, any `public/units/<unit>/quiz_pack.html`, any `public/pdfs/*_retrieval_companion.pdf`, or after editing `lesson.quiz` in `data/<unit>.json`.
 
 ---
 
-## 1. The Dual Print-Engine Trap & Mandatory `pdf-parse` Gate
-1. **DOM vs Skia PDF Reality:** Screen DOM checks (`scrollHeight - clientHeight`) can falsely report `0px` overflow when `overflow: hidden` clips elements visually. Chrome's PDF engine (Skia) ignores `overflow: hidden` across physical page breaks and pushes even `1px` of overflow onto a trailing spillover page.
-2. **Mandatory Physical Page-Count Assertion (`pdf-parse`):**
-   Every companion compilation script MUST parse the final rendered PDF buffer with `pdf-parse` and throw a fatal build error if `pdf.numpages` does not match the exact target signature:
-   - **Key Stage 2:** Exactly `4` pages (`pdf.numpages === 4`)
-   - **Key Stage 3:** Exactly `8` pages (`pdf.numpages === 8`, or approved `12`p legacy active pack)
-   - **GCSE (KS4):** Exact saddle-stitch multiple of 4 (`16`, `20`, `24`, or `28` pages matching unit spec)
-3. **Mandatory `@media print` CSS Guardrails:**
-   - Final page container (`.a5-page:last-of-type`, `.a4-page:last-of-type`, `.page:last-of-type`) MUST set `page-break-after: avoid !important; break-after: avoid !important;`.
-   - Every question row and answer card MUST set `page-break-inside: avoid; break-inside: avoid;`.
+## 1. One Engine Only (Never Hand-Build a Companion)
+- **Engine:** `scripts/lib/retrieval_companion_engine.cjs` · **CLI:** `scripts/generate_retrieval_companion.cjs` · **Presentation config:** `scripts/lib/retrieval_companion_units.cjs` (accent inks, Historic Environment splits, legacy PDF aliases).
+- **Commands:**
+  ```bash
+  node scripts/generate_retrieval_companion.cjs <unit> [<unit> ...]   # unit + its Historic Environment pack
+  node scripts/generate_retrieval_companion.cjs --all                  # all 52 units + 4 HE packs
+  node scripts/generate_retrieval_companion.cjs <unit> --dry --preview=<dir> --all-pages   # compile + gate + PNGs, write nothing
+  npm run audit:companions                                             # Gen-2 publishing gate
+  ```
+- **Single source of truth:** questions are read live from `data/<unit>.json` → `lesson.quiz` via `selectLessonRetrievalQuestions()` (`scripts/lib/retrieval_selector.cjs`, mirror of the live Do Now engine). Never hardcode `QUIZ_DATA`, index lists, or `stageQs.slice(0, 2)`.
+- **Retired:** every `generate_*_retrieval_companion(s).cjs`, `generate_*_quiz_booklet.cjs`, the companion step inside `render_ks2_*_print_suite.cjs`, and the companion half of `compile_eee_weimar_companions_and_mastery.cjs` now refuse to run (`ALLOW_LEGACY_COMPANION=1` override exists only for archaeology). `generate_all_quiz_packs.cjs` skips every unit listed in `scripts/retrieval_companion_manifest.json`.
+- **Outputs:** `public/pdfs/<unit>_retrieval_companion.pdf` (+ alias copies), `public/units/<unit>/quiz_pack.html` + catalog `htmlUrl` path (+ `/units` mirror), and the manifest entry (pages, questions, type floors).
 
----
+## 2. Question Architecture (Agreed Pedagogy)
+- **Per lesson:** GCSE & KS3 = 10 questions (7 Anchor/Causal + 3 Schema); KS2 = 5 (3 + 2). Cognitive ramp `▸` Core recall → `▸▸` Cause & consequence → `▸▸▸` Schema link, from `classifyRetrievalBand()`.
+- **No exam-stem bending:** Q1–Q7 stay clean, stem-free recall and causation; transfer is carried by the `tier: "schema"` Schema Links. Exam-style practice lives in the Mastery Exam Pack / Workbook, never here.
+- **Spaced throwbacks (GCSE + KS3):** from Lesson 2 onwards every lesson page ends with 2 `↺` throwback questions drawn from **unused** quiz items of earlier lessons in the same booklet (sources `i−2` and `⌊(i−3)/2⌋`), collision-checked with `hasRetrievalCollision()`. KS2 has none.
+- **Tier-proportional writing space:** Anchor = 1 line, Causal = 2 lines, Schema = 3 lines (auto-fit may drop to 2). No forced `Fact:` / `Why:` labels. KS2 = 1 line facts, 2 lines for explain/think-deeper.
+- **Zero giveaways:** no Key Term Vaults, no vocabulary banks or answer stems on question pages.
 
-## 2. Dual-Line Retrieval & Universal 3-Tier Cognitive Difficulty Ramp
-1. **Naming Standard:** Refer to these booklets consistently as **Master Knowledge Retrieval Companions** / **Quiz Packs** (4th Curricular Pillar).
-2. **Dual-Line Retrieval Architecture:**
-   - `Line 1:` Core Factual Anchor (date, individual, treaty, mechanism).
-   - `Line 2:` Historical Significance / Explanation.
-3. **3-Tier Cognitive Difficulty Progression (Symbol Pips):**
-   Each enquiry set (8–12 questions) progresses systematically across three cognitive tiers:
-   - **Tier 1 (`▸` `#047857` • Q1–Q4):** *Core Substantive Recall* (Foundation — names, dates, acts, definitions).
-   - **Tier 2 (`▸▸` `#b45309` • Q5–Q7):** *Causal Mechanism & Explanation* (Intermediate — motives, tensions, consequences).
-   - **Tier 3 (`▸▸▸` `#b91c1c` • Q8–Q10+):** *Synoptic Significance & Evaluation* (Higher — turning points, relative importance, precedent).
-4. **Shared Overlap-Free & Cognitive-Ramp Selection (`scripts/lib/retrieval_selector.cjs`):**
-   - For all **new or recompiled** Retrieval Companions pulling from `lesson.quiz`, use `selectLessonRetrievalQuestions(lesson.quiz, targetCount)` from `scripts/lib/retrieval_selector.cjs` (mirroring `src/engine/retrieval_selector.js`) instead of raw `stageQs.slice(0, 2)`.
-   - This enforces soft answer-overlap & stem-giveaway deprioritisation alongside the automatic `Anchor -> Causal -> Schema` ramp (preserving Stage 1→5 flow inside each band) so printed Quiz Packs stay 1-to-1 aligned with the live Do Now engine without disturbing already-frozen PDFs.
-5. **Header Legend & Synchronized Rear Marking Bank:**
-   - Render the compact progression legend strip above question blocks without sacrificing writing space.
-   - Display matching `.mb-pip` badges in the rear **Department Marking Bank** alongside `[✓][✗]` DIRT self-assessment checkboxes.
+## 3. Page Architecture & Saddle-Stitch Planning
+- **GCSE / KS3:** Cover → (Inside front cover: 4-step routine, tiers, honesty code, progress ledger with page numbers, re-test list) → 1 lesson per A4 page → optional Brain-Dump free-recall pages → Answer Bank (2 lessons per page, always) → Back cover.
+- `planSecondary()` picks the smallest multiple of 4; when the inside cover is dropped the how-to + ledger move onto the outside back cover (Homework Passport position). Typical results: 12 lessons = 20p, 13 = 24p, 16 = 28p, 20 = 32p; KS3 5–6 lessons = 12p, 7 = 16p; HE packs 4 lessons = 8p, 6 lessons = 12p.
+- **KS2:** Cover → 2 enquiries per question page → filler memory map if needed → Answer Key (3 enquiries per page, for grown-ups) → back cover. 6 enquiries = 8p, 11 = 12p.
+- **Historic Environment packs** (`crime_punishment_whitechapel`, `edexcel_medicine_western_front`, `migrants_britain_notting_hill`, `warfare_british_society_london_ww2`): Key Topic 5 lessons only; main companion covers KT1–4. HE cover uses the first KT5 lesson banner + its caption.
 
----
+## 4. Museum-Grade Cover Standard
+Masthead band (unit accent ink + gold rule) → eyebrow (board + full spec code, e.g. `AQA 8145/1A/B`, `Pearson Edexcel 1HI0/P5`, `OCR J198/01-A`) → Playfair title (auto-fit, balanced) → full-bleed dark museum mat with the unit cover image at its **true aspect ratio** (`object-fit: contain`, never cropped) + Lora caption → "The big question" → Key Topic strip (GCSE, when space allows) → stats band (lessons, questions, tier pips, pages) → Name / Class / Teacher → QR + white-label `data-department-name` / `.school-brand-target` + "2026 Edition".
 
-## 3. Worst-Case Marking Bank Typography & Photocopier Floor
-1. **High-Density Marking Bank Budgeting (e.g. KS3 18-Item Pages):**
-   Budget typography for worst-case `>= 200`-character answer explanations so long strings never trigger Skia spillover:
-   - `.ans-card` padding `<= 1.2px`, `line-height <= 1.15`, core answer `<= 6.8pt`, explanation `<= 6.3pt`, section header `<= 6.3pt`.
-2. **GCSE A4 Revision Readability Floor:**
-   - Across full-size A4 GCSE Revision Guides, Mastery Exam Packs, and A4 Quiz Packs, maintain high-contrast `#000000` monochrome styling and keep body/caption typography `>= 8.5pt` wherever page density permits.
-3. **Verification Command:**
-   ```bash
-   npm run audit:companions
-   node scripts/verify_sanitization.cjs
-   ```
+## 5. Typography Floors & Auto-Fit (Enforced at Compile)
+- Every page is fitted inside Chromium by stepping down discrete levels (`FIT_LEVELS`) until the body fits; the build **fails** if any page still overflows.
+- **Floors:** questions ≥ 9pt (KS2 ≥ 9.5pt), Answer Bank ≥ 8pt (KS2 ≥ 9pt), ruled pitch ≥ 7.4mm (KS2 ≥ 7.1mm). Answers and explanations are **never truncated** (no `truncateClean`, no `…`). Explanations print for causal + schema items; anchors and throwbacks print the answer only.
+- Mirrored saddle-stitch margins (16mm spine / 12mm outer), `@page { margin: 0 }`, last page `break-after: avoid`, rows/cards `break-inside: avoid`.
 
+## 6. Mandatory Gates
+1. Compile-time: DOM overflow = 0, `pdf-parse` page count === plan and % 4 === 0, no `netlify.app`, no school name, no "Key Term Vault".
+2. `npm run audit:companions` — coverage of every quiz-bearing unit + 4 HE packs, physical pages vs manifest, stage budgets (KS2 4–12p, KS3 8–16p, GCSE 8–36p), type floors, no `…`, no "Hinge" labels, HTML present, freshness warning if `data/<unit>.json` is newer than its PDF.
+3. `node scripts/verify_sanitization.cjs` before committing.
+4. After editing any `lesson.quiz`, recompile that unit: `node scripts/generate_retrieval_companion.cjs <unit>`.
