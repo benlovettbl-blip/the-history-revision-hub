@@ -31,14 +31,24 @@ import {
 import { getLessonTextbookLocator } from './digital_textbook_reader.js';
 import { getWorkbookPageAnchor } from './engine/workbook_page_map.js';
 import { buildPublicShareUrl, showShareToast } from './engine/share_utils.js';
+import {
+  hasVerifiedStaffSession,
+  verifyStaffPasskeyAsync,
+  getStaffSyncAuthHeader,
+} from './engine/staff_auth.js';
 
 const DIARY_STORAGE_KEY = 'hh_teacher_homework_diary_v1';
 const CLASSES_STORAGE_KEY = 'hh_hw_saved_classes_v1';
+const CLASS_ROSTER_STORAGE_KEY = 'hh_hw_class_roster_v1';
 const VLE_MODE_STORAGE_KEY = 'hh_hw_vle_mode_v1';
 const ACTIVE_MISSION_SESSION_KEY = 'hh_active_hw_mission_v1';
 const PUPIL_PROGRESS_PREFIX = 'hh_hw_done_';
 
 let studioState = null;
+let diaryCloudStatus = { state: 'idle', message: '', updatedAt: 0 };
+let diaryShowClassManager = false;
+let diaryShowBackfillForm = false;
+let diaryBackfillDraft = null;
 
 function escHtml(str) {
   return String(str || '')
@@ -61,6 +71,20 @@ function stripHtmlTags(str) {
     .replace(/\*\*([^*]+)\*\*/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function extractCompactTaskBadge(rawBadge, title) {
+  const b = stripHtmlTags(rawBadge || '');
+  if (!b) return '';
+  const tLow = stripHtmlTags(title || '').toLowerCase();
+  const bLow = b.toLowerCase();
+  // If the tariff/badge is already identical to or inside the title, extract just a compact time/mark chip
+  if (bLow === tLow || tLow.includes(bLow) || b.length > 26) {
+    const mMatch = b.match(/(\d+\s*(?:marks?|m|mins?|minutes?))/i);
+    if (mMatch) return mMatch[1];
+    return b.length > 26 ? '' : b;
+  }
+  return b;
 }
 
 function truncateText(str, maxLen = 84) {
@@ -139,24 +163,104 @@ function setSavedVleMode(mode) {
   } catch (_) {}
 }
 
-function getSavedClasses() {
+export function loadClassRoster() {
   try {
-    const raw = localStorage.getItem(CLASSES_STORAGE_KEY);
-    const arr = raw ? JSON.parse(raw) : [];
-    return Array.isArray(arr) ? arr.filter((x) => typeof x === 'string' && x.trim()) : [];
-  } catch (_) {
-    return [];
-  }
+    const raw = localStorage.getItem(CLASS_ROSTER_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        return parsed
+          .map((item) =>
+            typeof item === 'string'
+              ? { name: item.trim().slice(0, 24), unitId: '' }
+              : {
+                  name: String(item?.name || '').trim().slice(0, 24),
+                  unitId: String(item?.unitId || '').trim(),
+                },
+          )
+          .filter((x) => x.name);
+      }
+    }
+    // Migrate legacy string list if present
+    const legacyRaw = localStorage.getItem(CLASSES_STORAGE_KEY);
+    const legacy = legacyRaw ? JSON.parse(legacyRaw) : [];
+    if (Array.isArray(legacy) && legacy.length > 0) {
+      return legacy
+        .filter((x) => typeof x === 'string' && x.trim())
+        .map((name) => ({ name: name.trim().slice(0, 24), unitId: '' }));
+    }
+  } catch (_) {}
+  return [];
 }
 
-function saveClassLabel(className) {
-  const clean = String(className || '').trim().slice(0, 24);
-  if (!clean) return;
+function saveClassRoster(roster, { skipCloud = false } = {}) {
+  const seen = new Set();
+  const clean = [];
+  for (const item of roster || []) {
+    const name = String(typeof item === 'string' ? item : item?.name || '').trim().slice(0, 24);
+    if (!name) continue;
+    const key = name.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    clean.push({
+      name,
+      unitId: typeof item === 'object' && item?.unitId ? resolveCanonicalUnitId(item.unitId) : '',
+    });
+    if (clean.length >= 24) break;
+  }
   try {
-    const existing = getSavedClasses().filter((c) => c.toLowerCase() !== clean.toLowerCase());
-    const next = [clean, ...existing].slice(0, 12);
-    localStorage.setItem(CLASSES_STORAGE_KEY, JSON.stringify(next));
+    localStorage.setItem(CLASS_ROSTER_STORAGE_KEY, JSON.stringify(clean));
+    localStorage.setItem(CLASSES_STORAGE_KEY, JSON.stringify(clean.map((c) => c.name)));
   } catch (_) {}
+  if (!skipCloud) {
+    pushDiaryToCloud();
+  }
+  return clean;
+}
+
+function getSavedClasses() {
+  return loadClassRoster().map((c) => c.name);
+}
+
+function saveClassLabel(className, unitId = '') {
+  const parts = parseClassListString(className);
+  if (parts.length === 0) return;
+  const roster = loadClassRoster();
+  parts.forEach((clean) => {
+    const idx = roster.findIndex((c) => c.name.toLowerCase() === clean.toLowerCase());
+    if (idx >= 0) {
+      if (unitId) roster[idx].unitId = resolveCanonicalUnitId(unitId);
+    } else {
+      roster.push({ name: clean, unitId: unitId ? resolveCanonicalUnitId(unitId) : '' });
+    }
+  });
+  saveClassRoster(roster);
+}
+
+function parseClassListString(raw) {
+  return String(raw || '')
+    .split(/[,/\n;]+/)
+    .map((s) => s.trim().slice(0, 24))
+    .filter(Boolean);
+}
+
+function getSelectedClassesFromState(hwState) {
+  if (!hwState) return [];
+  if (Array.isArray(hwState.selectedClasses) && hwState.selectedClasses.length > 0) {
+    return hwState.selectedClasses;
+  }
+  return parseClassListString(hwState.className);
+}
+
+function toggleClassOnState(hwState, cls) {
+  if (!hwState || !cls) return;
+  const current = getSelectedClassesFromState(hwState);
+  const exists = current.some((c) => c.toLowerCase() === cls.toLowerCase());
+  const next = exists
+    ? current.filter((c) => c.toLowerCase() !== cls.toLowerCase())
+    : [...current, cls];
+  hwState.selectedClasses = next;
+  hwState.className = next.join(' / ');
 }
 
 export function loadTeacherHomeworkDiary() {
@@ -169,17 +273,126 @@ export function loadTeacherHomeworkDiary() {
   }
 }
 
-function saveTeacherHomeworkDiary(entries) {
+function saveTeacherHomeworkDiary(entries, { skipCloud = false } = {}) {
   try {
-    localStorage.setItem(DIARY_STORAGE_KEY, JSON.stringify((entries || []).slice(0, 120)));
+    localStorage.setItem(DIARY_STORAGE_KEY, JSON.stringify((entries || []).slice(0, 150)));
   } catch (_) {}
+  if (!skipCloud) {
+    pushDiaryToCloud();
+  }
 }
 
 function addDiaryEntry(entry) {
   const list = loadTeacherHomeworkDiary();
-  const next = [entry, ...list].slice(0, 120);
+  const next = [entry, ...list].slice(0, 150);
   saveTeacherHomeworkDiary(next);
   return next;
+}
+
+async function syncDiaryFromCloud({ silent = true } = {}) {
+  if (typeof window === 'undefined' || typeof fetch !== 'function' || !hasVerifiedStaffSession()) {
+    return false;
+  }
+  const authHeader = getStaffSyncAuthHeader();
+  if (!authHeader) return false;
+  diaryCloudStatus = { ...diaryCloudStatus, state: 'syncing' };
+  try {
+    const res = await fetch('/api/homework_diary', {
+      method: 'GET',
+      headers: { 'X-Staff-Auth': authHeader },
+    });
+    const ct = (res.headers.get('content-type') || '').toLowerCase();
+    if (!res.ok || !ct.includes('application/json')) {
+      diaryCloudStatus = { state: 'local', message: 'Local browser only', updatedAt: Date.now() };
+      return false;
+    }
+    const data = await res.json();
+    if (!data?.ok) {
+      diaryCloudStatus = { state: 'local', message: 'Local browser only', updatedAt: Date.now() };
+      return false;
+    }
+    // Merge remote classes with local classes
+    const localClasses = loadClassRoster();
+    const remoteClasses = Array.isArray(data.classes) ? data.classes : [];
+    const mergedClassMap = new Map();
+    [...remoteClasses, ...localClasses].forEach((c) => {
+      const name = String(c?.name || '').trim();
+      if (!name) return;
+      const key = name.toLowerCase();
+      const prev = mergedClassMap.get(key);
+      mergedClassMap.set(key, {
+        name: prev?.name || name,
+        unitId: c?.unitId || prev?.unitId || '',
+      });
+    });
+    const mergedClasses = Array.from(mergedClassMap.values());
+    if (mergedClasses.length > 0) {
+      saveClassRoster(mergedClasses, { skipCloud: true });
+    }
+
+    // Merge remote entries with local entries (union by id, newest first)
+    const localEntries = loadTeacherHomeworkDiary();
+    const remoteEntries = Array.isArray(data.entries) ? data.entries : [];
+    const entryMap = new Map();
+    [...remoteEntries, ...localEntries].forEach((e) => {
+      if (e && e.id) entryMap.set(e.id, e);
+    });
+    const mergedEntries = Array.from(entryMap.values())
+      .sort((a, b) => new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime())
+      .slice(0, 150);
+    saveTeacherHomeworkDiary(mergedEntries, { skipCloud: true });
+
+    diaryCloudStatus = {
+      state: data.synced ? 'synced' : 'local',
+      message: data.synced ? 'Synced across devices' : 'Local browser only',
+      updatedAt: data.updatedAt || Date.now(),
+    };
+    if (!silent) {
+      showShareToast(
+        data.synced
+          ? `Homework Diary synced (${mergedClasses.length} classes, ${mergedEntries.length} entries).`
+          : 'Loaded local Homework Diary.',
+      );
+    }
+    updateStudioDom();
+    return true;
+  } catch (_) {
+    diaryCloudStatus = { state: 'local', message: 'Local browser only', updatedAt: Date.now() };
+    return false;
+  }
+}
+
+async function pushDiaryToCloud() {
+  if (typeof window === 'undefined' || typeof fetch !== 'function' || !hasVerifiedStaffSession()) {
+    return false;
+  }
+  const authHeader = getStaffSyncAuthHeader();
+  if (!authHeader) return false;
+  try {
+    const res = await fetch('/api/homework_diary', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Staff-Auth': authHeader,
+      },
+      body: JSON.stringify({
+        classes: loadClassRoster(),
+        entries: loadTeacherHomeworkDiary(),
+      }),
+    });
+    const ct = (res.headers.get('content-type') || '').toLowerCase();
+    if (!res.ok || !ct.includes('application/json')) return false;
+    const data = await res.json();
+    if (data?.ok) {
+      diaryCloudStatus = {
+        state: data.synced ? 'synced' : 'local',
+        message: data.synced ? 'Synced across devices' : 'Local browser only',
+        updatedAt: data.updatedAt || Date.now(),
+      };
+      return true;
+    }
+  } catch (_) {}
+  return false;
 }
 
 function getUnitFromStateOrWindow(unitId) {
@@ -258,10 +471,16 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
 
   const tbLoc = getLessonTextbookLocator(canonUnitId, safeIdx, lesson);
   const wbAnchor = getWorkbookPageAnchor(canonUnitId, lesson, safeIdx);
-  const textbookRef = tbLoc ? `Textbook ${tbLoc.pageLabel}` : '';
-  const workbookRef = wbAnchor
-    ? `Workbook ${wbAnchor.shortLabel || wbAnchor.label || ''}`.trim()
+  const textbookRef = tbLoc
+    ? (tbLoc.fullLabel ? tbLoc.fullLabel.replace(/:\s*/, ' ') : `Textbook ${tbLoc.pageLabel}`)
     : '';
+  let workbookRef = '';
+  if (wbAnchor) {
+    const ktMatch = String(wbAnchor.booklet || '').match(/Key\s*Topic\s*(\d+)|KT\s*(\d+)/i);
+    const ktNum = ktMatch ? ktMatch[1] || ktMatch[2] : '';
+    const wbPrefix = ktNum ? `KT${ktNum} Workbook` : 'Workbook';
+    workbookRef = `${wbPrefix} ${wbAnchor.shortLabel || wbAnchor.spread || ''}`.trim();
+  }
   const pageRefSummary = [workbookRef, textbookRef].filter(Boolean).join(' • ');
 
   const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
@@ -325,13 +544,14 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
     rawTasks.forEach((t, idx) => {
       const num = idx + 1;
       const title = stripHtmlTags(t.title || t.topic || t.tariff || `Written Task ${num}`);
-      const prompt = truncateText(t.question || t.prompt || t.instruction || title, 92);
-      const badge = stripHtmlTags(t.tariff || '');
+      const prompt = truncateText(t.question || t.prompt || t.instruction || title, 110);
+      const badge = extractCompactTaskBadge(t.tariff || t.marks || '', title);
       tasks.push({
         id: `task_${num}`,
         kind: 'task',
         index: num,
         label: title && !prompt.toLowerCase().includes(title.toLowerCase()) ? `${title} — ${prompt}` : prompt,
+        prompt: prompt.toLowerCase() === title.toLowerCase() ? '' : prompt,
         shortLabel: title || `Written Task ${num}`,
         marks: badge,
         url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, taskNum: num }),
@@ -341,13 +561,14 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
     rawExamPractice.forEach((q, idx) => {
       const num = idx + 1;
       const marksVal = q.marks || q.mark_value || '';
-      const marksStr = marksVal ? `${marksVal}m` : stripHtmlTags(q.type || q.q_type_badge || '');
-      const prompt = truncateText(q.question || q.prompt || q.title || `Exam Question ${num}`, 92);
+      const marksStr = marksVal ? `${marksVal}m` : extractCompactTaskBadge(q.type || q.q_type_badge || '', '');
+      const prompt = truncateText(q.question || q.prompt || q.title || `Exam Question ${num}`, 110);
       tasks.push({
         id: `eq_${num}`,
         kind: 'exam',
         index: num,
         label: prompt,
+        prompt,
         shortLabel: `Exam Q${num}${marksStr ? ` (${marksStr})` : ''}`,
         marks: marksStr,
         url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, examQuestionNum: num }),
@@ -358,13 +579,14 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
     filteredWritten.forEach((t, idx) => {
       const num = idx + 1;
       const title = stripHtmlTags(t.title || t.topic || (isKs2 ? `Historian Challenge ${num}` : `Written Task ${num}`));
-      const prompt = truncateText(t.question || t.prompt || t.instruction || title, 92);
-      const badge = stripHtmlTags(t.tariff || t.marks || '');
+      const prompt = truncateText(t.question || t.prompt || t.instruction || title, 110);
+      const badge = extractCompactTaskBadge(t.tariff || t.marks || '', title);
       tasks.push({
         id: `task_${num}`,
         kind: 'task',
         index: num,
         label: title && !prompt.toLowerCase().includes(title.toLowerCase()) ? `${title} — ${prompt}` : prompt,
+        prompt: prompt.toLowerCase() === title.toLowerCase() ? '' : prompt,
         shortLabel: title || `Written Task ${num}`,
         marks: badge,
         url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, taskNum: num }),
@@ -806,58 +1028,66 @@ export function buildHomeworkPackage(hwState) {
     });
   }
 
-  // Optional Cross-Unit Spaced Revision Blocks
+  // Optional Whole-Unit or Cross-Unit Spaced Revision Blocks
   const spacedUnits = Array.isArray(hwState.spacedUnits) ? hwState.spacedUnits : [];
+  const canonPrimaryUnit = resolveCanonicalUnitId(hwState.unitId);
   spacedUnits.forEach((sp) => {
     if (!sp || !sp.unitId) return;
-    const spRes = getUnitRevisionResources(sp.unitId);
+    const canonSpUnit = resolveCanonicalUnitId(sp.unitId);
+    const isSameUnit = canonSpUnit === canonPrimaryUnit;
+    const spRes = getUnitRevisionResources(canonSpUnit);
     const chosenActs = [];
     if (sp.quiz) {
       chosenActs.push({
-        label: `Interactive Quiz & Flashcards (${spRes.unitTitle})`,
+        label: 'Interactive Quiz & Flashcards',
         url: spRes.quickLinks.quizUrl,
       });
     }
     if (sp.timeline) {
       chosenActs.push({
-        label: `Living Timeline (${spRes.unitTitle})`,
+        label: 'Living Timeline',
         url: spRes.quickLinks.timelineUrl,
       });
     }
     if (sp.mindmap) {
       chosenActs.push({
-        label: `5-Ring Mind Map (${spRes.unitTitle})`,
+        label: '5-Ring Mind Map',
         url: spRes.quickLinks.mindmapUrl,
       });
     }
     if (sp.arcade) {
       chosenActs.push({
-        label: `Games Hub Sprint (${spRes.unitTitle})`,
+        label: 'Games Hub Sprint',
         url: spRes.quickLinks.arcadeUrl,
       });
     }
     if (sp.exam && spRes.quickLinks.examUrl) {
       chosenActs.push({
-        label: `Exam Practice (${spRes.unitTitle})`,
+        label: 'Exam Practice',
         url: spRes.quickLinks.examUrl,
       });
     }
     if (chosenActs.length === 0) return;
 
+    const revPrefix = isSameUnit ? 'Whole-Unit Revision' : 'Spaced Revision';
     const plainLinks = chosenActs.map((a) => `   - ${a.label}: ${a.url}`).join('\n');
-    stepsPlain.push(
-      `${stepCounter}. Spaced Revision — ${spRes.unitTitle} (keep earlier knowledge fresh):\n${plainLinks}`,
-    );
+    const plainHeading = isSameUnit
+      ? `${stepCounter}. ${revPrefix} — ${spRes.unitTitle}:`
+      : `${stepCounter}. ${revPrefix} — ${spRes.unitTitle} (keep earlier knowledge fresh):`;
+    stepsPlain.push(`${plainHeading}\n${plainLinks}`);
+
     const htmlLinks = chosenActs
       .map((a) => `<li><a href="${escHtml(a.url)}">${escHtml(a.label)}</a></li>`)
       .join('');
-    stepsHtml.push(
-      `<li><strong>Spaced Revision — ${escHtml(spRes.unitTitle)}</strong> <em>(keep earlier knowledge fresh)</em>:<ul>${htmlLinks}</ul></li>`,
-    );
+    const htmlHeading = isSameUnit
+      ? `<strong>${revPrefix} — ${escHtml(spRes.unitTitle)}</strong>:`
+      : `<strong>${revPrefix} — ${escHtml(spRes.unitTitle)}</strong> <em>(keep earlier knowledge fresh)</em>:`;
+    stepsHtml.push(`<li>${htmlHeading}<ul>${htmlLinks}</ul></li>`);
+
     chosenActs.forEach((a) => {
       missionSteps.push({
-        l: `Spaced Revision: ${a.label}`,
-        d: 'Recall earlier topic knowledge',
+        l: `${revPrefix}: ${a.label} (${spRes.unitTitle})`,
+        d: isSameUnit ? 'Revise the full unit' : 'Recall earlier topic knowledge',
         u: toRelativeAppUrl(a.url),
       });
     });
@@ -905,13 +1135,20 @@ export function buildHomeworkPackage(hwState) {
   const encodedMission = encodeHomeworkMissionPayload(missionPayload);
   const missionUrl = encodedMission ? `${origin}/?hw=${encodedMission}` : lessonModel.lessonUrl;
 
+  const hasPageRefInBody =
+    isLessonMode &&
+    ((hwState.selectedStages || []).length > 0 || (hwState.selectedTasks || []).length > 0);
   const metaParts = [];
   if (timeBudget) metaParts.push(`Suggested time: ${timeBudget}`);
-  if (lessonModel.pageRefSummary && isLessonMode) metaParts.push(lessonModel.pageRefSummary);
+  if (lessonModel.pageRefSummary && isLessonMode && !hasPageRefInBody) {
+    metaParts.push(lessonModel.pageRefSummary);
+  }
 
-  const plainHeader = [headingTitle, metaParts.join(' • ')].filter(Boolean).join('\n');
+  const plainHeaderLines = [headingTitle, metaParts.join(' • ')].filter(Boolean);
+  if (customNote) plainHeaderLines.push(`Teacher note: ${customNote}`);
+  const plainHeader = plainHeaderLines.join('\n');
+
   const plainFooterParts = [];
-  if (customNote) plainFooterParts.push(`Teacher note: ${customNote}`);
   if (proofLine) plainFooterParts.push(`Evidence check: ${proofLine}`);
   plainFooterParts.push(`Interactive Homework Checklist (all steps in one place): ${missionUrl}`);
 
@@ -919,16 +1156,13 @@ export function buildHomeworkPackage(hwState) {
 
   const htmlHeader = `<p><strong>${escHtml(headingTitle)}</strong>${
     metaParts.length ? `<br><em>${escHtml(metaParts.join(' • '))}</em>` : ''
-  }</p>`;
+  }</p>${customNote ? `<p><strong>Teacher note:</strong> ${escHtml(customNote)}</p>` : ''}`;
   const htmlFooterParts = [];
-  if (customNote) {
-    htmlFooterParts.push(`<p><strong>Teacher note:</strong> ${escHtml(customNote)}</p>`);
-  }
   if (proofLine) {
     htmlFooterParts.push(`<p><strong>Evidence check:</strong> ${escHtml(proofLine)}</p>`);
   }
   htmlFooterParts.push(
-    `<p><a href="${escHtml(missionUrl)}">Open Interactive Homework Checklist</a></p>`,
+    `<p><strong><a href="${escHtml(missionUrl)}">Open Interactive Homework Checklist &rarr;</a></strong></p>`,
   );
 
   const htmlText = `${htmlHeader}<ol>${stepsHtml.join('')}</ol>${htmlFooterParts.join('')}`;
@@ -1000,14 +1234,14 @@ function createInitialHomeworkState({
     unitData: resolvedUnit,
   });
 
-  const savedClasses = getSavedClasses();
-
   return {
     unitId: canonUnit,
     lessonIndex: safeLessonIdx,
     mode: initialTab === 'revision' ? 'revision' : 'lesson',
     revScope: hasLesson ? 'lesson' : 'unit',
-    className: savedClasses[0] || '',
+    className: '',
+    selectedClasses: [],
+    dueDate: '',
     selectedStages: model.stages.map((s) => s.num),
     selectedTasks: model.tasks.length > 0 ? [model.tasks[0].id] : [],
     includeLockIn: true,
@@ -1130,6 +1364,7 @@ function injectHomeworkStudioStyles() {
     .hh-hw-drawer-body {
       flex: 1;
       overflow-y: auto;
+      overflow-x: hidden;
       padding: 16px 20px 24px 20px;
       display: flex;
       flex-direction: column;
@@ -1413,8 +1648,11 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
       ? `<p>${escHtml(hwState.customPlainOverride).replace(/\n\n/g, '</p><p>').replace(/\n/g, '<br>')}</p>`
       : pkg.htmlText;
 
-  if (hwState.className) {
-    saveClassLabel(hwState.className);
+  const selectedClasses = getSelectedClassesFromState(hwState);
+  if (selectedClasses.length > 0) {
+    saveClassLabel(selectedClasses.join(', '), hwState.unitId);
+  } else if (hwState.className) {
+    saveClassLabel(hwState.className, hwState.unitId);
   }
 
   const summaryParts = [];
@@ -1438,7 +1676,9 @@ function recordDiaryAndCopy(hwState, pkg, copyModeOverride = null) {
   addDiaryEntry({
     id: `hw_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
     createdAt: new Date().toISOString(),
-    className: hwState.className || 'Unassigned',
+    dueDate: hwState.dueDate || '',
+    className: selectedClasses.length > 0 ? selectedClasses.join(' / ') : hwState.className || 'Unassigned',
+    classes: selectedClasses,
     mode: hwState.mode,
     title: pkg.headingTitle,
     unitId: hwState.unitId,
@@ -1485,20 +1725,21 @@ function renderDrawerBodyHtml() {
   });
   const savedClasses = getSavedClasses();
 
+  const selectedDrawerClasses = getSelectedClassesFromState(drawerState);
   const classSectionHtml = `
     <div>
       <div class="hh-hw-section-title">
-        <span>Class Tag <span style="font-weight:500;text-transform:none;color:#94a3b8;">(Optional — saves to Diary)</span></span>
+        <span>Class(es) <span style="font-weight:500;text-transform:none;color:#94a3b8;">(Tap one or more — logs to Diary)</span></span>
       </div>
       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
         ${savedClasses
-          .slice(0, 6)
+          .slice(0, 12)
           .map((cls) => {
-            const active = drawerState.className.toLowerCase() === cls.toLowerCase();
-            return `<button type="button" class="hh-hw-chip ${active ? 'is-active' : ''}" onclick="window.__hhHwDrawerToggleClass('${escHtml(cls)}')">${escHtml(cls)}</button>`;
+            const active = selectedDrawerClasses.some((c) => c.toLowerCase() === cls.toLowerCase());
+            return `<button type="button" class="hh-hw-chip ${active ? 'is-active' : ''}" onclick="window.__hhHwDrawerToggleClass('${escHtml(cls)}')">${active ? '✓ ' : ''}${escHtml(cls)}</button>`;
           })
           .join('')}
-        <input type="text" value="${escHtml(drawerState.className)}" placeholder="e.g. 10H1" maxlength="20" oninput="window.__hhHwDrawerSetClass(this.value)" style="width:96px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:999px;font-size:16px;font-family:inherit;outline:none;" />
+        <input type="text" value="${escHtml(drawerState.className)}" placeholder="e.g. 10H1" maxlength="60" oninput="window.__hhHwDrawerSetClass(this.value)" style="width:118px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:999px;font-size:16px;font-family:inherit;outline:none;" />
       </div>
     </div>
   `;
@@ -1569,11 +1810,11 @@ function renderDrawerBodyHtml() {
                       <label class="hh-hw-check-row ${checked ? 'is-checked' : ''}">
                         <input type="checkbox" ${checked ? 'checked' : ''} onchange="window.__hhHwDrawerToggleTask('${escHtml(t.id)}')" />
                         <div style="min-width:0;flex:1;">
-                          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
-                            <span style="font-size:0.83rem;font-weight:700;color:#0f172a;">${escHtml(t.shortLabel)}</span>
-                            ${t.marks ? `<span style="font-size:0.68rem;font-weight:800;background:#fffbeb;color:#b45309;border:1px solid #fde68a;padding:1px 6px;border-radius:4px;white-space:nowrap;">${escHtml(t.marks)}</span>` : ''}
+                          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                            <span style="font-size:0.83rem;font-weight:700;color:#0f172a;line-height:1.3;flex:1;min-width:140px;word-break:break-word;">${escHtml(t.shortLabel)}</span>
+                            ${t.marks ? `<span style="font-size:0.68rem;font-weight:800;background:#fffbeb;color:#b45309;border:1px solid #fde68a;padding:1px 7px;border-radius:999px;white-space:nowrap;flex-shrink:0;">${escHtml(t.marks)}</span>` : ''}
                           </div>
-                          <div style="font-size:0.74rem;color:#475569;margin-top:2px;line-height:1.35;">${escHtml(t.label)}</div>
+                          ${(t.prompt || t.label) ? `<div style="font-size:0.74rem;color:#475569;margin-top:3px;line-height:1.35;word-break:break-word;">${escHtml(t.prompt || t.label)}</div>` : ''}
                         </div>
                       </label>
                     `;
@@ -1770,12 +2011,13 @@ if (typeof window !== 'undefined') {
   };
   window.__hhHwDrawerToggleClass = (cls) => {
     if (!drawerState) return;
-    drawerState.className = drawerState.className.toLowerCase() === cls.toLowerCase() ? '' : cls;
+    toggleClassOnState(drawerState, cls);
     updateDrawerDom();
   };
   window.__hhHwDrawerSetClass = (val) => {
     if (!drawerState) return;
-    drawerState.className = String(val || '').slice(0, 24);
+    drawerState.className = String(val || '').slice(0, 60);
+    drawerState.selectedClasses = parseClassListString(drawerState.className);
   };
   window.__hhHwDrawerPreset = (preset) => {
     if (!drawerState) return;
@@ -2006,8 +2248,11 @@ function renderStudioBuilderHtml() {
                                 <label class="hh-hw-check-row ${checked ? 'is-checked' : ''}" style="padding:8px 10px;">
                                   <input type="checkbox" ${checked ? 'checked' : ''} onchange="window.__hhStudioToggleTask('${escHtml(t.id)}')" />
                                   <div style="min-width:0;flex:1;">
-                                    <div style="font-size:0.81rem;font-weight:700;color:#0f172a;">${escHtml(t.shortLabel)}</div>
-                                    <div style="font-size:0.74rem;color:#475569;">${escHtml(t.label)}</div>
+                                    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                                      <span style="font-size:0.81rem;font-weight:700;color:#0f172a;line-height:1.3;flex:1;min-width:140px;word-break:break-word;">${escHtml(t.shortLabel)}</span>
+                                      ${t.marks ? `<span style="font-size:0.68rem;font-weight:800;background:#fffbeb;color:#b45309;border:1px solid #fde68a;padding:1px 7px;border-radius:999px;white-space:nowrap;flex-shrink:0;">${escHtml(t.marks)}</span>` : ''}
+                                    </div>
+                                    ${(t.prompt || t.label) ? `<div style="font-size:0.74rem;color:#475569;margin-top:2px;line-height:1.35;word-break:break-word;">${escHtml(t.prompt || t.label)}</div>` : ''}
                                   </div>
                                 </label>
                               `;
@@ -2106,16 +2351,18 @@ function renderStudioBuilderHtml() {
           <h2 style="margin:0 0 12px 0;font-size:1rem;font-weight:800;color:#0f172a;">3. Class, Timing &amp; Evidence <span style="font-weight:500;font-size:0.82rem;color:#64748b;">(Optional)</span></h2>
           <div style="display:flex;flex-direction:column;gap:12px;">
             <div>
-              <label style="display:block;font-size:0.74rem;font-weight:700;color:#475569;margin-bottom:5px;">Class Name (saved locally in Homework Diary)</label>
+              <label style="display:block;font-size:0.74rem;font-weight:700;color:#475569;margin-bottom:5px;">Class(es) — tap one or more (logs to Homework Diary)</label>
               <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
                 ${savedClasses
-                  .slice(0, 8)
+                  .slice(0, 14)
                   .map((cls) => {
-                    const active = studioState.className.toLowerCase() === cls.toLowerCase();
-                    return `<button type="button" class="hh-hw-chip ${active ? 'is-active' : ''}" onclick="window.__hhStudioToggleClass('${escHtml(cls)}')">${escHtml(cls)}</button>`;
+                    const active = getSelectedClassesFromState(studioState).some(
+                      (c) => c.toLowerCase() === cls.toLowerCase(),
+                    );
+                    return `<button type="button" class="hh-hw-chip ${active ? 'is-active' : ''}" onclick="window.__hhStudioToggleClass('${escHtml(cls)}')">${active ? '✓ ' : ''}${escHtml(cls)}</button>`;
                   })
                   .join('')}
-                <input type="text" class="hh-studio-input" style="width:120px;padding:6px 10px;" value="${escHtml(studioState.className)}" placeholder="e.g. 10H1" maxlength="20" oninput="window.__hhStudioSetClass(this.value)" />
+                <input type="text" class="hh-studio-input" style="width:150px;padding:6px 10px;" value="${escHtml(studioState.className)}" placeholder="e.g. 11A / 11B" maxlength="60" oninput="window.__hhStudioSetClass(this.value)" />
               </div>
             </div>
 
@@ -2198,41 +2445,261 @@ function renderStudioBuilderHtml() {
   `;
 }
 
+function entryMatchesClass(entry, className) {
+  const target = String(className || '').trim().toLowerCase();
+  if (!target) return false;
+  if (Array.isArray(entry?.classes) && entry.classes.length > 0) {
+    return entry.classes.some((c) => String(c || '').trim().toLowerCase() === target);
+  }
+  return parseClassListString(entry?.className).some((c) => c.toLowerCase() === target);
+}
+
+function getEntryClasses(entry) {
+  if (Array.isArray(entry?.classes) && entry.classes.length > 0) {
+    return entry.classes.filter(Boolean);
+  }
+  const parsed = parseClassListString(entry?.className);
+  return parsed.length > 0 ? parsed : ['Unassigned'];
+}
+
+function ensureBackfillDraft() {
+  if (!diaryBackfillDraft) {
+    const today = new Date().toISOString().slice(0, 10);
+    diaryBackfillDraft = {
+      selectedClasses: [],
+      unitId: studioState?.unitId || 'edexcel_medicine',
+      title: '',
+      dateSet: today,
+      dueDate: '',
+    };
+  }
+  return diaryBackfillDraft;
+}
+
 function renderStudioDiaryHtml() {
   const entries = loadTeacherHomeworkDiary();
-  const classes = Array.from(
-    new Set(entries.map((e) => e.className).filter((c) => c && c !== 'Unassigned')),
-  );
+  const roster = loadClassRoster();
+  const availableUnits = getAvailableUnitsList(false);
+
+  // Combine roster classes + any class seen in historical entries
+  const classNameSet = new Map();
+  roster.forEach((c) => classNameSet.set(c.name.toLowerCase(), c.name));
+  entries.forEach((e) => {
+    getEntryClasses(e).forEach((c) => {
+      if (c && c !== 'Unassigned' && !classNameSet.has(c.toLowerCase())) {
+        classNameSet.set(c.toLowerCase(), c);
+      }
+    });
+  });
+  const allClasses = Array.from(classNameSet.values());
+
   const filtered =
     diaryClassFilter === 'all'
       ? entries
-      : entries.filter((e) => (e.className || 'Unassigned') === diaryClassFilter);
+      : entries.filter((e) => entryMatchesClass(e, diaryClassFilter));
 
   const savedClasses = getSavedClasses();
+  const backfill = ensureBackfillDraft();
+
+  const syncBadgeHtml =
+    diaryCloudStatus.state === 'synced'
+      ? `<span style="display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:0.72rem;font-weight:700;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;"><i class="fa-solid fa-cloud"></i> Synced across devices</span>`
+      : diaryCloudStatus.state === 'syncing'
+        ? `<span style="display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:0.72rem;font-weight:700;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;"><i class="fa-solid fa-rotate fa-spin"></i> Syncing…</span>`
+        : `<span style="display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:0.72rem;font-weight:700;background:#f8fafc;color:#475569;border:1px solid #cbd5e1;"><i class="fa-solid fa-lock"></i> Private to your Staff Passkey</span>`;
+
+  const classManagerHtml = diaryShowClassManager
+    ? `
+      <div style="background:#f8fafc;border:1.5px solid #bfdbfe;border-radius:12px;padding:14px 16px;margin-bottom:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+          <div style="font-size:0.86rem;font-weight:800;color:#0f172a;">
+            <i class="fa-solid fa-users-rectangle" style="color:#2563eb;margin-right:6px;"></i>My Classes Setup
+          </div>
+          <button type="button" class="hh-hw-close-btn" onclick="window.__hhDiaryToggleClassManager()" aria-label="Close Class Manager"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div style="font-size:0.76rem;color:#475569;margin-bottom:8px;">
+          Paste your timetable sets separated by commas or new lines (e.g. <code>11A, 11B, 10H1, 9A</code>). Stored privately to your account only.
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+          <input type="text" id="hh-roster-bulk-input" class="hh-studio-input" style="flex:1;min-width:220px;" placeholder="e.g. 11A, 11B, 10H1, 9A, 9B, 8A, 7A" />
+          <button type="button" class="hh-hw-primary-btn" style="padding:8px 14px;font-size:0.8rem;" onclick="window.__hhDiaryBulkAddClasses()">
+            <i class="fa-solid fa-plus"></i> <span>Add Classes</span>
+          </button>
+        </div>
+        ${
+          roster.length === 0
+            ? `<div style="font-size:0.76rem;color:#64748b;">No classes saved yet — paste your list above to populate your tracker.</div>`
+            : `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:8px;">
+                ${roster
+                  .map(
+                    (c) => `
+                    <div style="display:flex;align-items:center;gap:6px;background:#ffffff;border:1px solid #cbd5e1;border-radius:8px;padding:6px 8px;">
+                      <span style="font-size:0.78rem;font-weight:800;color:#1d4ed8;min-width:58px;">${escHtml(c.name)}</span>
+                      <select style="flex:1;min-width:0;font-size:0.74rem;padding:4px 6px;border:1px solid #e2e8f0;border-radius:6px;background:#f8fafc;color:#334155;" onchange="window.__hhDiarySetClassUnit('${escHtml(c.name)}', this.value)">
+                        <option value="">No unit pinned</option>
+                        ${renderUnitOptionsHtml(availableUnits, c.unitId || '')}
+                      </select>
+                      <button type="button" title="Remove class" onclick="window.__hhDiaryRemoveClass('${escHtml(c.name)}')" style="border:none;background:transparent;color:#94a3b8;cursor:pointer;padding:2px 4px;font-size:0.8rem;">
+                        <i class="fa-solid fa-xmark"></i>
+                      </button>
+                    </div>
+                  `,
+                  )
+                  .join('')}
+              </div>`
+        }
+      </div>
+    `
+    : '';
+
+  const backfillFormHtml = diaryShowBackfillForm
+    ? `
+      <div style="background:#fffbeb;border:1.5px solid #fde68a;border-radius:12px;padding:14px 16px;margin-bottom:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+          <div style="font-size:0.86rem;font-weight:800;color:#92400e;">
+            <i class="fa-solid fa-clock-rotate-left" style="margin-right:6px;"></i>Log Already-Set Homework (Backfill)
+          </div>
+          <button type="button" class="hh-hw-close-btn" onclick="window.__hhDiaryToggleBackfill()" aria-label="Close Backfill Form"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div>
+            <div style="font-size:0.74rem;font-weight:700;color:#78350f;margin-bottom:5px;">1. Select Class(es)</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+              ${allClasses
+                .map((c) => {
+                  const on = backfill.selectedClasses.some((x) => x.toLowerCase() === c.toLowerCase());
+                  return `<button type="button" class="hh-hw-chip ${on ? 'is-active' : ''}" onclick="window.__hhBackfillToggleClass('${escHtml(c)}')">${on ? '✓ ' : ''}${escHtml(c)}</button>`;
+                })
+                .join('')}
+              <input type="text" id="hh-backfill-extra-class" placeholder="+ other class" maxlength="36" style="width:125px;padding:5px 9px;border:1px solid #fcd34d;border-radius:999px;font-size:16px;background:#ffffff;" />
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:700;color:#78350f;margin-bottom:4px;">2. Unit</label>
+              <select class="hh-studio-select" onchange="window.__hhBackfillSetField('unitId', this.value)">
+                ${renderUnitOptionsHtml(availableUnits, backfill.unitId)}
+              </select>
+            </div>
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:700;color:#78350f;margin-bottom:4px;">3. What was set? (e.g. Western Front Lessons 1 &amp; 2)</label>
+              <input type="text" id="hh-backfill-title" class="hh-studio-input" value="${escHtml(backfill.title)}" placeholder="e.g. Western Front Lessons 1 & 2" maxlength="140" oninput="window.__hhBackfillSetField('title', this.value)" />
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:700;color:#78350f;margin-bottom:4px;">Date Set</label>
+              <input type="date" class="hh-studio-input" style="width:165px;padding:6px 10px;" value="${escHtml(backfill.dateSet)}" onchange="window.__hhBackfillSetField('dateSet', this.value)" />
+            </div>
+            <div>
+              <label style="display:block;font-size:0.74rem;font-weight:700;color:#78350f;margin-bottom:4px;">Due Date (optional)</label>
+              <input type="date" class="hh-studio-input" style="width:165px;padding:6px 10px;" value="${escHtml(backfill.dueDate)}" onchange="window.__hhBackfillSetField('dueDate', this.value)" />
+            </div>
+            <button type="button" class="hh-hw-primary-btn" style="padding:8px 16px;font-size:0.82rem;" onclick="window.__hhBackfillSave()">
+              <i class="fa-solid fa-check"></i> <span>Save to Diary</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    `
+    : '';
+
+  const atAGlanceGridHtml =
+    allClasses.length > 0
+      ? `
+        <div style="margin-bottom:18px;">
+          <div class="hh-hw-section-title" style="margin-bottom:8px;">
+            <span>At-a-Glance Class Tracker (${allClasses.length} classes)</span>
+            <span style="font-weight:500;text-transform:none;color:#64748b;">Latest homework set per group</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;">
+            ${allClasses
+              .map((clsName) => {
+                const rosterEntry = roster.find((r) => r.name.toLowerCase() === clsName.toLowerCase());
+                const classEntries = entries.filter((e) => entryMatchesClass(e, clsName));
+                const latest = classEntries[0] || null;
+                const unitId = latest?.unitId || rosterEntry?.unitId || '';
+                const unitLabel = unitId ? getCanonicalUnitTitle(unitId, '') : '';
+                const latestDate = latest?.createdAt
+                  ? new Date(latest.createdAt).toLocaleDateString('en-GB', {
+                      day: 'numeric',
+                      month: 'short',
+                    })
+                  : '';
+                const isSelectedFilter = diaryClassFilter === clsName;
+                return `
+                  <div style="border:1.5px solid ${isSelectedFilter ? '#2563eb' : '#e2e8f0'};border-radius:11px;padding:11px 13px;background:${isSelectedFilter ? '#eff6ff' : '#ffffff'};display:flex;flex-direction:column;gap:6px;">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+                      <span style="background:#1d4ed8;color:#ffffff;padding:2px 9px;border-radius:999px;font-size:0.74rem;font-weight:800;">${escHtml(clsName)}</span>
+                      <span style="font-size:0.72rem;color:#64748b;font-weight:700;">${classEntries.length} logged</span>
+                    </div>
+                    ${
+                      unitLabel
+                        ? `<div style="font-size:0.72rem;color:#0284c7;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(unitLabel)}</div>`
+                        : ''
+                    }
+                    ${
+                      latest
+                        ? `<div style="font-size:0.78rem;font-weight:700;color:#0f172a;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">${escHtml(latest.title)}</div>
+                           <div style="font-size:0.71rem;color:#475569;">Last set: <strong>${escHtml(latestDate)}</strong>${latest.dueDate ? ` • Due ${escHtml(latest.dueDate)}` : ''}</div>`
+                        : `<div style="font-size:0.76rem;color:#94a3b8;font-style:italic;">No homework logged yet</div>`
+                    }
+                    <div style="display:flex;gap:6px;margin-top:auto;padding-top:4px;">
+                      <button type="button" class="hh-hw-secondary-btn" style="flex:1;padding:5px 8px;font-size:0.72rem;" onclick="window.__hhDiaryStartForClass('${escHtml(clsName)}', '${escHtml(unitId)}')">
+                        <i class="fa-solid fa-plus" style="color:#2563eb;"></i> Set HW
+                      </button>
+                      <button type="button" class="hh-hw-secondary-btn" style="padding:5px 9px;font-size:0.72rem;" onclick="window.__hhDiarySetFilter('${isSelectedFilter ? 'all' : escHtml(clsName)}')">
+                        ${isSelectedFilter ? 'Show All' : 'History'}
+                      </button>
+                    </div>
+                  </div>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `
+      : '';
 
   return `
     <div class="hh-studio-card">
       <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
         <div>
-          <h2 style="margin:0;font-size:1.05rem;font-weight:800;color:#0f172a;">Teacher Homework Diary</h2>
-          <div style="font-size:0.78rem;color:#475569;margin-top:2px;">Saved locally on this browser (class labels only — zero pupil names or PII).</div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h2 style="margin:0;font-size:1.05rem;font-weight:800;color:#0f172a;">Teacher Homework Diary</h2>
+            ${syncBadgeHtml}
+          </div>
+          <div style="font-size:0.78rem;color:#475569;margin-top:3px;">Private to your Staff Passkey (class labels &amp; dates only — zero pupil names or PII).</div>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="hh-hw-secondary-btn" onclick="window.__hhDiaryExportJson()">
-            <i class="fa-solid fa-download"></i> <span>Export Backup</span>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <button type="button" class="hh-hw-primary-btn" style="padding:7px 12px;font-size:0.78rem;" onclick="window.__hhDiaryToggleBackfill()">
+            <i class="fa-solid fa-clock-rotate-left"></i> <span>Log Past HW</span>
           </button>
-          <label class="hh-hw-secondary-btn" style="margin:0;">
+          <button type="button" class="hh-hw-secondary-btn" style="padding:7px 11px;font-size:0.78rem;" onclick="window.__hhDiaryToggleClassManager()">
+            <i class="fa-solid fa-users-rectangle" style="color:#2563eb;"></i> <span>My Classes (${roster.length})</span>
+          </button>
+          <button type="button" class="hh-hw-secondary-btn" style="padding:7px 11px;font-size:0.78rem;" onclick="window.__hhDiarySyncNow()" title="Sync classes & diary with Cloudflare">
+            <i class="fa-solid fa-cloud-arrow-down" style="color:#059669;"></i> <span>Sync</span>
+          </button>
+          <button type="button" class="hh-hw-secondary-btn" style="padding:7px 11px;font-size:0.78rem;" onclick="window.__hhDiaryExportJson()">
+            <i class="fa-solid fa-download"></i> <span>Export</span>
+          </button>
+          <label class="hh-hw-secondary-btn" style="margin:0;padding:7px 11px;font-size:0.78rem;">
             <i class="fa-solid fa-upload"></i> <span>Import</span>
             <input type="file" accept="application/json,.json" style="display:none;" onchange="window.__hhDiaryImportJson(event)" />
           </label>
         </div>
       </div>
 
+      ${classManagerHtml}
+      ${backfillFormHtml}
+      ${atAGlanceGridHtml}
+
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
         <button type="button" class="hh-hw-chip ${diaryClassFilter === 'all' ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('all')">All Classes (${entries.length})</button>
-        ${classes
+        ${allClasses
           .map((c) => {
-            const cnt = entries.filter((e) => e.className === c).length;
+            const cnt = entries.filter((e) => entryMatchesClass(e, c)).length;
             return `<button type="button" class="hh-hw-chip ${diaryClassFilter === c ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('${escHtml(c)}')">${escHtml(c)} (${cnt})</button>`;
           })
           .join('')}
@@ -2241,8 +2708,8 @@ function renderStudioDiaryHtml() {
       ${
         filtered.length === 0
           ? `<div style="text-align:center;padding:34px 16px;background:#f8fafc;border:1.5px dashed #cbd5e1;border-radius:12px;color:#64748b;">
-              <div style="font-size:0.95rem;font-weight:700;color:#334155;margin-bottom:4px;">No homework entries yet</div>
-              <div style="font-size:0.8rem;">Every time you click <strong>Copy Homework</strong>, it is logged here so you can re-copy or clone it for another class in one click.</div>
+              <div style="font-size:0.95rem;font-weight:700;color:#334155;margin-bottom:4px;">No homework entries${diaryClassFilter !== 'all' ? ` for ${escHtml(diaryClassFilter)}` : ' yet'}</div>
+              <div style="font-size:0.8rem;">Click <strong>Copy Homework</strong> in the Builder or use <strong>Log Past HW</strong> above to record work you already set on Firefly.</div>
             </div>`
           : `<div style="display:flex;flex-direction:column;gap:10px;">
               ${filtered
@@ -2255,24 +2722,39 @@ function renderStudioDiaryHtml() {
                       })
                     : '';
                   const isCloning = diaryCloneTargetId === e.id;
+                  const entryClasses = getEntryClasses(e);
                   return `
                     <div style="border:1.5px solid #e2e8f0;border-radius:11px;padding:13px 15px;background:#ffffff;display:flex;flex-direction:column;gap:10px;">
                       <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:10px;">
                         <div style="min-width:0;flex:1;">
-                          <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:4px;">
-                            <span style="background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;padding:2px 8px;border-radius:999px;font-size:0.72rem;font-weight:800;">${escHtml(e.className || 'Unassigned')}</span>
+                          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+                            ${entryClasses
+                              .map(
+                                (c) =>
+                                  `<span style="background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;padding:2px 8px;border-radius:999px;font-size:0.72rem;font-weight:800;">${escHtml(c)}</span>`,
+                              )
+                              .join('')}
                             <span style="font-size:0.74rem;color:#64748b;font-weight:600;">${escHtml(dateLabel)}</span>
+                            ${e.dueDate ? `<span style="font-size:0.72rem;color:#b45309;background:#fffbeb;border:1px solid #fde68a;padding:1px 7px;border-radius:5px;font-weight:700;">Due ${escHtml(e.dueDate)}</span>` : ''}
                             <span style="font-size:0.72rem;color:#475569;background:#f1f5f9;padding:2px 7px;border-radius:5px;font-weight:600;">${escHtml(e.summary || '')}</span>
                           </div>
                           <div style="font-size:0.92rem;font-weight:800;color:#0f172a;">${escHtml(e.title)}</div>
                         </div>
                         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                          <button type="button" class="hh-hw-secondary-btn" style="padding:6px 11px;font-size:0.76rem;" onclick="window.__hhDiaryRecopy('${escHtml(e.id)}')">
-                            <i class="fa-solid fa-copy" style="color:#2563eb;"></i> <span>Re-Copy</span>
-                          </button>
-                          <button type="button" class="hh-hw-secondary-btn" style="padding:6px 11px;font-size:0.76rem;" onclick="window.__hhDiaryToggleClone('${escHtml(e.id)}')">
-                            <i class="fa-solid fa-clone" style="color:#059669;"></i> <span>Clone to Class</span>
-                          </button>
+                          ${
+                            e.plainText
+                              ? `<button type="button" class="hh-hw-secondary-btn" style="padding:6px 11px;font-size:0.76rem;" onclick="window.__hhDiaryRecopy('${escHtml(e.id)}')">
+                                  <i class="fa-solid fa-copy" style="color:#2563eb;"></i> <span>Re-Copy</span>
+                                </button>`
+                              : ''
+                          }
+                          ${
+                            e.stateSnapshot
+                              ? `<button type="button" class="hh-hw-secondary-btn" style="padding:6px 11px;font-size:0.76rem;" onclick="window.__hhDiaryToggleClone('${escHtml(e.id)}')">
+                                  <i class="fa-solid fa-clone" style="color:#059669;"></i> <span>Clone to Class</span>
+                                </button>`
+                              : ''
+                          }
                           <button type="button" class="hh-hw-close-btn" title="Delete entry" onclick="window.__hhDiaryDelete('${escHtml(e.id)}')">
                             <i class="fa-solid fa-trash-can"></i>
                           </button>
@@ -2283,14 +2765,14 @@ function renderStudioDiaryHtml() {
                           ? `<div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:10px 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                               <span style="font-size:0.76rem;font-weight:700;color:#334155;">Clone for class:</span>
                               ${savedClasses
-                                .filter((c) => c !== e.className)
-                                .slice(0, 6)
+                                .filter((c) => !entryMatchesClass(e, c))
+                                .slice(0, 8)
                                 .map(
                                   (c) =>
                                     `<button type="button" class="hh-hw-chip" onclick="window.__hhDiaryConfirmClone('${escHtml(e.id)}', '${escHtml(c)}')">${escHtml(c)}</button>`,
                                 )
                                 .join('')}
-                              <input type="text" id="hh-clone-input-${escHtml(e.id)}" placeholder="e.g. 10H2" maxlength="20" style="width:105px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:7px;font-size:16px;" />
+                              <input type="text" id="hh-clone-input-${escHtml(e.id)}" placeholder="e.g. 10H2" maxlength="24" style="width:105px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:7px;font-size:16px;" />
                               <button type="button" class="hh-hw-primary-btn" style="padding:6px 12px;font-size:0.76rem;" onclick="window.__hhDiaryConfirmCloneInput('${escHtml(e.id)}')">Clone &amp; Copy</button>
                             </div>`
                           : ''
@@ -2325,6 +2807,33 @@ function updateStudioDom() {
   }
 }
 
+let lastStudioRenderTarget = null;
+let lastStudioRenderOptions = {};
+
+function renderStaffPasskeyGateHtml() {
+  return `
+    <div id="hh-homework-studio-root" class="hh-studio-shell" style="max-width:520px;margin:36px auto;">
+      <div class="hh-studio-card" style="text-align:center;padding:28px 24px;">
+        <div style="width:48px;height:48px;border-radius:12px;background:#eff6ff;color:#1d4ed8;display:inline-flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:12px;">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+        <h1 style="margin:0 0 6px 0;font-family:'Playfair Display',Georgia,serif;font-size:1.35rem;font-weight:800;color:#0f172a;">Teacher Homework Studio &amp; Diary</h1>
+        <p style="margin:0 0 18px 0;font-size:0.84rem;color:#475569;line-height:1.5;">
+          This page is locked to your Staff Passkey so only you can view or sync your classes and homework tracker. Pupils' checklist links still open publicly with zero login.
+        </p>
+        <form onsubmit="event.preventDefault();window.__hhStudioUnlockPasskey();" style="display:flex;flex-direction:column;gap:10px;text-align:left;">
+          <label for="hh-studio-passkey-input" style="font-size:0.75rem;font-weight:700;color:#334155;">Staff Passkey</label>
+          <input type="password" id="hh-studio-passkey-input" class="hh-studio-input" placeholder="Enter your Staff Passkey" autocomplete="current-password" required />
+          <div id="hh-studio-passkey-error" style="display:none;font-size:0.78rem;color:#b91c1c;font-weight:600;"></div>
+          <button type="submit" id="hh-studio-unlock-btn" class="hh-hw-primary-btn" style="width:100%;margin-top:4px;">
+            <i class="fa-solid fa-key"></i> <span>Unlock Homework Studio</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  `;
+}
+
 export async function renderHomeworkStudioView(container, options = {}) {
   injectHomeworkStudioStyles();
   const target =
@@ -2332,6 +2841,15 @@ export async function renderHomeworkStudioView(container, options = {}) {
     document.getElementById('content-area') ||
     document.getElementById('main-content');
   if (!target) return;
+
+  lastStudioRenderTarget = target;
+  lastStudioRenderOptions = options || {};
+
+  // Strict Staff Passkey Gate: only verified staff sessions can access the Homework Studio & Diary
+  if (!hasVerifiedStaffSession()) {
+    target.innerHTML = renderStaffPasskeyGateHtml();
+    return;
+  }
 
   if (options && options.seedState) {
     studioState = JSON.parse(JSON.stringify(options.seedState));
@@ -2391,6 +2909,9 @@ export async function renderHomeworkStudioView(container, options = {}) {
       </div>
     </div>
   `;
+
+  // Pull latest private cloud diary in the background once unlocked
+  syncDiaryFromCloud({ silent: true });
 }
 
 if (typeof window !== 'undefined') {
@@ -2524,15 +3045,44 @@ if (typeof window !== 'undefined') {
     studioState.customPlainOverride = null;
     updateStudioDom();
   };
+  window.__hhStudioUnlockPasskey = async () => {
+    const inp = document.getElementById('hh-studio-passkey-input');
+    const errEl = document.getElementById('hh-studio-passkey-error');
+    const btn = document.getElementById('hh-studio-unlock-btn');
+    const key = String(inp?.value || '').trim();
+    if (!key) {
+      if (errEl) {
+        errEl.textContent = 'Please enter your Staff Passkey.';
+        errEl.style.display = 'block';
+      }
+      return;
+    }
+    if (btn) btn.disabled = true;
+    if (errEl) errEl.style.display = 'none';
+    const result = await verifyStaffPasskeyAsync(key, { persist: true });
+    if (result?.ok) {
+      if (typeof document !== 'undefined') {
+        document.body.classList.add('staff-mode-active');
+      }
+      await renderHomeworkStudioView(lastStudioRenderTarget, lastStudioRenderOptions);
+    } else {
+      if (btn) btn.disabled = false;
+      if (errEl) {
+        errEl.textContent = result?.error || 'Incorrect Staff Passkey. Please try again.';
+        errEl.style.display = 'block';
+      }
+    }
+  };
   window.__hhStudioToggleClass = (cls) => {
     if (!studioState) return;
-    studioState.className = studioState.className.toLowerCase() === cls.toLowerCase() ? '' : cls;
+    toggleClassOnState(studioState, cls);
     studioState.customPlainOverride = null;
     updateStudioDom();
   };
   window.__hhStudioSetClass = (val) => {
     if (!studioState) return;
-    studioState.className = String(val || '').slice(0, 24);
+    studioState.className = String(val || '').slice(0, 60);
+    studioState.selectedClasses = parseClassListString(studioState.className);
     studioState.customPlainOverride = null;
     const preview = document.querySelector('#hh-homework-studio-root .hh-preview-paper');
     if (preview && !studioState.editPreviewOpen) {
@@ -2621,10 +3171,133 @@ if (typeof window !== 'undefined') {
     }
   };
 
-  // Diary actions
+  // Diary, Class Roster, Backfill & Sync actions
   window.__hhDiarySetFilter = (cls) => {
     diaryClassFilter = cls || 'all';
     updateStudioDom();
+  };
+  window.__hhDiaryToggleClassManager = () => {
+    diaryShowClassManager = !diaryShowClassManager;
+    if (diaryShowClassManager) diaryShowBackfillForm = false;
+    updateStudioDom();
+  };
+  window.__hhDiaryBulkAddClasses = () => {
+    const inp = document.getElementById('hh-roster-bulk-input');
+    const raw = String(inp?.value || '').trim();
+    const names = parseClassListString(raw);
+    if (names.length === 0) {
+      showShareToast('Paste one or more class names separated by commas.');
+      return;
+    }
+    const roster = loadClassRoster();
+    names.forEach((name) => {
+      if (!roster.some((c) => c.name.toLowerCase() === name.toLowerCase())) {
+        roster.push({ name, unitId: '' });
+      }
+    });
+    saveClassRoster(roster);
+    showShareToast(`Saved ${names.length} class${names.length > 1 ? 'es' : ''} to your private roster.`);
+    updateStudioDom();
+  };
+  window.__hhDiarySetClassUnit = (className, unitId) => {
+    const roster = loadClassRoster();
+    const item = roster.find((c) => c.name.toLowerCase() === String(className || '').toLowerCase());
+    if (item) {
+      item.unitId = unitId ? resolveCanonicalUnitId(unitId) : '';
+      saveClassRoster(roster);
+      updateStudioDom();
+    }
+  };
+  window.__hhDiaryRemoveClass = (className) => {
+    const next = loadClassRoster().filter(
+      (c) => c.name.toLowerCase() !== String(className || '').toLowerCase(),
+    );
+    saveClassRoster(next);
+    if (diaryClassFilter.toLowerCase() === String(className || '').toLowerCase()) {
+      diaryClassFilter = 'all';
+    }
+    updateStudioDom();
+  };
+  window.__hhDiaryToggleBackfill = () => {
+    diaryShowBackfillForm = !diaryShowBackfillForm;
+    if (diaryShowBackfillForm) {
+      diaryShowClassManager = false;
+      ensureBackfillDraft();
+    }
+    updateStudioDom();
+  };
+  window.__hhBackfillToggleClass = (cls) => {
+    const draft = ensureBackfillDraft();
+    const exists = draft.selectedClasses.some((c) => c.toLowerCase() === cls.toLowerCase());
+    draft.selectedClasses = exists
+      ? draft.selectedClasses.filter((c) => c.toLowerCase() !== cls.toLowerCase())
+      : [...draft.selectedClasses, cls];
+    updateStudioDom();
+  };
+  window.__hhBackfillSetField = (field, val) => {
+    const draft = ensureBackfillDraft();
+    draft[field] = String(val || '');
+  };
+  window.__hhBackfillSave = () => {
+    const draft = ensureBackfillDraft();
+    const extraInput = document.getElementById('hh-backfill-extra-class');
+    const titleInput = document.getElementById('hh-backfill-title');
+    const extraClasses = parseClassListString(extraInput?.value || '');
+    const selected = Array.from(new Set([...draft.selectedClasses, ...extraClasses]));
+    const titleText = String(titleInput?.value || draft.title || '').trim();
+    if (selected.length === 0) {
+      showShareToast('Select or type at least one class first.');
+      return;
+    }
+    if (!titleText) {
+      showShareToast('Enter what homework was set (e.g. Western Front Lessons 1 & 2).');
+      return;
+    }
+    const canonUnit = draft.unitId ? resolveCanonicalUnitId(draft.unitId) : '';
+    const unitTitle = canonUnit ? getCanonicalUnitTitle(canonUnit, '') : '';
+    saveClassLabel(selected.join(', '), canonUnit);
+    const createdAtIso = draft.dateSet
+      ? new Date(`${draft.dateSet}T12:00:00`).toISOString()
+      : new Date().toISOString();
+    addDiaryEntry({
+      id: `hw_bf_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+      createdAt: createdAtIso,
+      dueDate: draft.dueDate || '',
+      className: selected.join(' / '),
+      classes: selected,
+      mode: 'backfill',
+      title: `[${selected.join(' / ')}] ${titleText}`,
+      unitId: canonUnit,
+      lessonIndex: -1,
+      vleMode: 'rich',
+      summary: unitTitle ? `${unitTitle} • Logged Past HW` : 'Logged Past HW',
+      plainText: '',
+      htmlText: '',
+      missionUrl: '',
+    });
+    diaryBackfillDraft = null;
+    diaryShowBackfillForm = false;
+    showShareToast(`Logged past homework for ${selected.join(' / ')}!`);
+    updateStudioDom();
+  };
+  window.__hhDiaryStartForClass = async (clsName, unitId) => {
+    const targetUnit = unitId
+      ? resolveCanonicalUnitId(unitId)
+      : studioState?.unitId || 'weimar_nazi_germany';
+    const unitData = await fetchUnitDataSafely(targetUnit);
+    studioState = createInitialHomeworkState({
+      unitId: targetUnit,
+      lessonIndex: 0,
+      initialTab: 'lesson',
+      unitData,
+    });
+    studioState.selectedClasses = [clsName];
+    studioState.className = clsName;
+    studioTab = 'build';
+    updateStudioDom();
+  };
+  window.__hhDiarySyncNow = () => {
+    syncDiaryFromCloud({ silent: false });
   };
   window.__hhDiaryRecopy = (id) => {
     const entry = loadTeacherHomeworkDiary().find((x) => x.id === id);
@@ -2643,6 +3316,7 @@ if (typeof window !== 'undefined') {
     const snap = entry.stateSnapshot ? JSON.parse(JSON.stringify(entry.stateSnapshot)) : null;
     if (snap) {
       snap.className = targetClass;
+      snap.selectedClasses = parseClassListString(targetClass);
       const pkg = buildHomeworkPackage(snap);
       diaryCloneTargetId = null;
       recordDiaryAndCopy(snap, pkg, entry.vleMode || snap.vleMode);
@@ -2664,7 +3338,16 @@ if (typeof window !== 'undefined') {
     updateStudioDom();
   };
   window.__hhDiaryExportJson = () => {
-    const data = JSON.stringify(loadTeacherHomeworkDiary(), null, 2);
+    const data = JSON.stringify(
+      {
+        version: 2,
+        exportedAt: new Date().toISOString(),
+        classes: loadClassRoster(),
+        entries: loadTeacherHomeworkDiary(),
+      },
+      null,
+      2,
+    );
     const blob = new Blob([data], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -2679,14 +3362,30 @@ if (typeof window !== 'undefined') {
     const reader = new FileReader();
     reader.onload = () => {
       try {
-        const imported = JSON.parse(String(reader.result || '[]'));
-        if (!Array.isArray(imported)) return;
-        const existing = loadTeacherHomeworkDiary();
-        const existingIds = new Set(existing.map((x) => x.id));
-        const merged = [...existing, ...imported.filter((x) => x && x.id && !existingIds.has(x.id))].slice(0, 120);
-        saveTeacherHomeworkDiary(merged);
+        const parsed = JSON.parse(String(reader.result || '{}'));
+        const importedEntries = Array.isArray(parsed)
+          ? parsed
+          : Array.isArray(parsed?.entries)
+            ? parsed.entries
+            : [];
+        const importedClasses = Array.isArray(parsed?.classes) ? parsed.classes : [];
+        if (importedClasses.length > 0) {
+          const existingRoster = loadClassRoster();
+          saveClassRoster([...existingRoster, ...importedClasses]);
+        }
+        if (importedEntries.length > 0) {
+          const existing = loadTeacherHomeworkDiary();
+          const existingIds = new Set(existing.map((x) => x.id));
+          const merged = [
+            ...existing,
+            ...importedEntries.filter((x) => x && x.id && !existingIds.has(x.id)),
+          ].slice(0, 150);
+          saveTeacherHomeworkDiary(merged);
+        }
         updateStudioDom();
-        showShareToast(`Imported ${imported.length} diary entries.`);
+        showShareToast(
+          `Imported ${importedClasses.length} classes and ${importedEntries.length} diary entries.`,
+        );
       } catch (_) {
         showShareToast('Could not read backup JSON file.');
       }
