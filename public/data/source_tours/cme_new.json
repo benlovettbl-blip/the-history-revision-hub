@@ -87,7 +87,8 @@
           "originY": 48,
           "subtitle": "Between sightseeing excursions in Cairo, Churchill’s forty British advisers mapped new borders and monarchies across Iraq and Transjordan without a single Palestinian delegate."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cme_l0_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 83,
           "subtitle": "Notice the heavy telephone in the foreground. President Truman’s public calls to admit a hundred thousand Jewish refugees left Bevin squeezed between Washington and Palestine."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "cme_l1_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 92,
           "subtitle": "A fine watch chain crosses his waistcoat pocket. Having won President Truman’s swift diplomatic recognition, Weizmann held ceremonial office while David Ben-Gurion directed the war."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cme_l2_src": {
       "mode": "source_tour",
@@ -497,7 +500,8 @@
           "originY": 10,
           "subtitle": "Look up at the crowded apartment balconies overhead. After America and Britain cancelled funding for his Aswan High Dam, Nasser seized canal tolls to build it himself."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cme_l3_src": {
       "mode": "source_tour",
@@ -633,7 +637,8 @@
           "originY": 88,
           "subtitle": "Look at Eshkol’s hand braced firmly on the rail alongside Rabin’s wristwatch. Publicly mocked as hesitant, Eshkol quietly modernised the army with American tanks and French jets."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cme_l4_src": {
       "mode": "source_tour",
@@ -769,7 +774,8 @@
           "originY": 68,
           "subtitle": "Beside Dayan smiles Central Command chief General Uzi Narkiss in dark sunglasses while an aide holds a microphone, broadcasting triumph after weeks of public panic."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cme_l5_src": {
       "mode": "source_tour",
@@ -905,7 +911,8 @@
           "originY": 42,
           "subtitle": "Thousands pack the stone amphitheatre behind him. Within weeks, Arab leaders at Khartoum vowed no negotiations while Israelis argued fiercely over settling captured land."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cme_l6_src": {
       "mode": "source_tour",
@@ -1041,7 +1048,8 @@
           "originY": 26,
           "subtitle": "Notice the dark-suited palace official watching closely behind him. Having survived assassination attempts, Hussein would use his army in September 1970 to drive the PLO out."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cme_l7_src": {
       "mode": "source_tour",
@@ -1177,7 +1185,8 @@
           "originY": 32,
           "subtitle": "On the right stands a helmeted military policeman wearing an Arabic armband, reflecting the deception plan that disguised Egypt’s real attack as routine autumn exercises."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cme_l8_src": {
       "mode": "source_tour",
@@ -1313,7 +1322,8 @@
           "originY": 46,
           "subtitle": "Beside him, Anwar Sadat clutches his pipe and spectacle case with a guarded smile. Locked away in the woods for thirteen days, could Carter even keep them talking?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cme_l9_src": {
       "mode": "source_tour",
@@ -1469,7 +1479,8 @@
           "originY": 28,
           "subtitle": "Behind them gapes a concrete house stripped of its front wall. Why did the PLO’s move from Jordan into Lebanon trap civilian families at the centre of war?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cme_l10_src_b": {
       "mode": "source_tour",
@@ -1713,7 +1724,8 @@
           "originY": 86,
           "subtitle": "Beside the conference water bottles, a huge decision loomed: would Arafat publicly accept Israel’s right to exist and renounce terrorism to unlock talks with America?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cme_l11_src_a": {
       "mode": "source_tour",
@@ -1898,7 +1910,8 @@
           "originY": 42,
           "subtitle": "Across from President Clinton stands PLO Chairman Yasser Arafat in his chequered keffiyeh. With hardliners on both sides furious at every compromise, could this fragile deal possibly hold?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cme_l12_src": {
       "mode": "source_tour",

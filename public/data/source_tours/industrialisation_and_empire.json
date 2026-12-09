@@ -273,7 +273,8 @@
           "originY": 44,
           "subtitle": "Behind him sits raw mineral ore under glass — a quiet boast that British coal, metal, and steam now sold power to the world."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "iae_l1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 48,
           "subtitle": "Arkwright did not invent spinning from scratch, yet his strict twelve-hour shifts and locked mill gates created the modern factory system."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "iae_l2_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 90,
           "subtitle": "Look at his signature from 1856 below. Snow died just two years later, moments before London’s Great Stink finally proved him right."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "iae_l3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 72,
           "subtitle": "Even after Parliament jailed Hunt and gagged radical newspapers, the words Hunt and Liberty turned cottage kitchen shelves into quiet acts of protest."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "iae_l4_src": {
       "mode": "source_tour",
@@ -817,7 +821,8 @@
           "originY": 48,
           "subtitle": "Engraved in 1847 when Nottingham voters elected him an MP, he carried the Chartists’ giant 1848 petition for working-class votes straight into Parliament."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "iae_l5_src": {
       "mode": "source_tour",

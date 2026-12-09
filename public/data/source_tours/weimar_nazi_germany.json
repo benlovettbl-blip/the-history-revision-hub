@@ -87,7 +87,8 @@
           "originY": 50,
           "subtitle": "Yet Ebert's calm expression hid fierce anxiety. Within twenty-four hours, he struck the Ebert-Groener Pact, relying on conservative army generals to prevent communist revolution."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "wng_l01_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 26,
           "subtitle": "Behind him rise stone conference steps. Five months after this photograph, far-right Organisation Consul gunmen ambushed his open car in Berlin with grenades and submachine guns."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l02_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 66,
           "subtitle": "Look at the long evening shadows slanting across the carpet. Stresemann himself warned that Germany was 'dancing on a volcano' built on short-term American loans."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l03_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 28,
           "subtitle": "Notice the stark, unadorned white backdrop. While Weimar's constitution freed artists from censorship, nationalist critics attacked Bauhaus modernism as rootless and 'degenerate'."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "wng_l04_src": {
       "mode": "source_tour",
@@ -631,7 +635,8 @@
           "originY": 88,
           "subtitle": "Down on his dark lapel glints a small party pin. By July 1921, Hitler had ousted Anton Drexler and imposed the Führerprinzip—unchallenged personal command."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l05_src": {
       "mode": "source_tour",
@@ -767,7 +772,8 @@
           "originY": 75,
           "subtitle": "Look at the long ribbon bar on his chest. Even after marching straight into police gunfire, conservative treason judges acquitted Ludendorff completely in April 1924."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "wng_l06_src": {
       "mode": "source_tour",
@@ -903,7 +909,8 @@
           "originY": 56,
           "subtitle": "Lacking a Reichstag majority, Brüning bypassed parliament using President Hindenburg's Article 48 decrees—sixty-six times by 1932—weakening democracy before Hitler ever took office."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "wng_l07_src": {
       "mode": "source_tour",
@@ -1039,7 +1046,8 @@
           "originY": 84,
           "subtitle": "Reassured by Papen that conservatives would outnumber Nazis in cabinet and 'push Hitler into a corner', Hindenburg appointed him Chancellor on 30 January 1933."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "wng_l08_src": {
       "mode": "source_tour",
@@ -1175,7 +1183,8 @@
           "originY": 50,
           "subtitle": "Between them watches a steel-helmeted Reichswehr soldier. Staged by Goebbels, this show of humility helped persuade Centre and Nationalist deputies to pass the Enabling Act."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "wng_l09_src": {
       "mode": "source_tour",
@@ -1312,7 +1321,8 @@
           "originY": 58,
           "subtitle": "Together they expanded Dachau into a nationwide concentration camp network, using 'protective custody' and neighbourly denunciations to silence political and religious dissent."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "wng_l10_src": {
       "mode": "source_tour",
@@ -1449,7 +1459,8 @@
           "originY": 52,
           "subtitle": "Look left at loose white pages littering the stones. Works by Jewish, pacifist, and socialist thinkers—from Albert Einstein to Erich Maria Remarque—were consigned to ash."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l11_src": {
       "mode": "source_tour",
@@ -1585,7 +1596,8 @@
           "originY": 88,
           "subtitle": "At the foot sits the bold ink signature 'Niemöller'. Former U-boat commander Pastor Martin Niemöller was arrested in 1937 and held in Sachsenhausen and Dachau."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l12_src": {
       "mode": "source_tour",
@@ -1721,7 +1733,8 @@
           "originY": 88,
           "subtitle": "Red lettering urges Germans to donate for 'Mother and Child'—yet marriage loans and welfare grants excluded Jewish families and those judged 'hereditarily diseased'."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "wng_l13_src": {
       "mode": "source_tour",
@@ -1857,7 +1870,8 @@
           "originY": 22,
           "subtitle": "Behind them rise packed stadium tiers. By March 1939, compulsory Youth Service decrees forced reluctant teenagers—though secret Edelweiss Pirates and Swing Youth still rebelled."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l14_src": {
       "mode": "source_tour",
@@ -1993,7 +2007,8 @@
           "originY": 88,
           "subtitle": "While Autobahn builds and rearmament cut official joblessness near zero, Nazi figures hid sacked Jewish citizens, young men in labour service, and women."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "wng_l15_src": {
       "mode": "source_tour",
@@ -2131,7 +2146,8 @@
           "originY": 42,
           "subtitle": "Beside the gangway waits a British policeman. Nearly ten thousand children reached safety before war broke out, while persecution inside Germany intensified relentlessly."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "wng_l16_src": {
       "mode": "source_tour",

@@ -87,7 +87,8 @@
           "originY": 22,
           "subtitle": "Around the rim runs the year AD 787. Merchants trusted Baghdad’s pure gold coins thousands of miles away."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "baghdad_l1_src": {
       "mode": "source_tour",
@@ -316,7 +317,8 @@
           "originY": 14,
           "subtitle": "Look at the red ink headings above. Al-Khwarizmi also championed zero and the digits zero to nine."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "baghdad_l3_src": {
       "mode": "source_tour",
@@ -452,7 +454,8 @@
           "originY": 62,
           "subtitle": "Here is the big surprise: archaeologists have dug up thousands of these Arabic silver coins inside Viking hoards in Yorkshire!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "baghdad_l4_src": {
       "mode": "source_tour",
@@ -588,7 +591,8 @@
           "originY": 62,
           "subtitle": "Inside sat a small cup of water and olive oil. When lit, a floating wick made the gold patterns glow."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "baghdad_l5_src": {
       "mode": "source_tour",

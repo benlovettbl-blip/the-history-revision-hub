@@ -459,7 +459,8 @@
           "originY": 84,
           "subtitle": "Look at his calm clasped hands. Amazingly, Nicky kept his rescue secret in an attic scrapbook for fifty years!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ww2_l5_src": {
       "mode": "source_tour",
@@ -598,7 +599,8 @@
           "originY": 50,
           "subtitle": "On the right stand hollow ruined walls open to the sky. Seeing St Paul’s still standing gave Londoners hope."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ww2_l6_src": {
       "mode": "source_tour",
@@ -920,7 +922,8 @@
           "originY": 52,
           "subtitle": "Yet Turing designed whirring codebreaking machines at Bletchley Park and dreamed up ideas behind every computer we use!"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ww2_l9_src": {
       "mode": "source_tour",

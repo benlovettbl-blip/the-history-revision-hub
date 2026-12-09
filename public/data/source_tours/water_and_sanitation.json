@@ -87,7 +87,8 @@
           "originY": 50,
           "subtitle": "To prove his strength, Claudius invaded Britain in AD 43 — and his governors built stone aqueducts and bathhouses to win conquered chiefs over."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "was_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 52,
           "subtitle": "Edward believed rotting filth poisoned the air with deadly miasma. Even without knowing about germs, why couldn't town councils enforce his clean-up law?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "was_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 50,
           "subtitle": "Even royal palaces grew so foul from overflowing cesspits that Elizabeth’s entire court packed up every few weeks so servants could scrub them clean."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "was_l3_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 50,
           "subtitle": "Every white card vanished before sinking an inch. Faraday warned The Times immediately, three full years before the Great Stink forced MPs to act."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "was_l4_src": {
       "mode": "source_tour",
@@ -631,7 +635,8 @@
           "originY": 50,
           "subtitle": "Using chemical dyes and glass slides in 1884, Koch finally isolated the comma-shaped cholera bacterium in polluted water, silencing miasma doubters forever."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "was_l5_src": {
       "mode": "source_tour",
@@ -767,7 +772,8 @@
           "originY": 50,
           "subtitle": "Disraeli’s landmark 1875 Public Health Act finally ended government laissez-faire, forcing every local council in Britain by law to provide clean water and sewers."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "was_l6_src": {
       "mode": "source_tour",

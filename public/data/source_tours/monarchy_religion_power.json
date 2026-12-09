@@ -273,7 +273,8 @@
           "originY": 92,
           "subtitle": "Down at the bottom edge, his ringed fingers clench tight around kidskin gloves: a ruler who crushed ministers, wives, and monks alike."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mrp_l1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 54,
           "subtitle": "Tucked quietly on the crimson cushion behind her elbow rests England’s imperial crown, reminding Catholic rivals across Europe who truly ruled."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "mrp_l2_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 90,
           "subtitle": "Even on his tomb, Tudors could not resist mocking Philip’s defeated fleet, spelling out how Howard beat Spain’s so-called Invincible Navy."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mrp_l3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 32,
           "subtitle": "Yet this country squire who helped execute Charles the First ended up dismissing MPs by force, ruling Britain as Lord Protector."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mrp_l4_src": {
       "mode": "source_tour",
@@ -817,7 +821,8 @@
           "originY": 28,
           "subtitle": "Published in 1689, his books argued a revolutionary truth: governments rule only by the people’s consent, and citizens may remove a tyrant."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mrp_l5_src": {
       "mode": "source_tour",

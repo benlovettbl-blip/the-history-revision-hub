@@ -87,7 +87,8 @@
           "originY": 48,
           "subtitle": "By threatening a hundred-thousand-strong wartime march on Washington, Randolph forced two presidents to open defence factories and desegregate the armed forces."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l01_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 32,
           "subtitle": "Thirteen Topeka families sued together in 1951, yet Oliver Brown stood near the top of the list—linking Linda’s name forever to the end of legal classroom segregation."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "usa_l02_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 28,
           "subtitle": "Far from a tired accidental protester, Parks had served twelve years as Montgomery NAACP branch secretary and trained at the activist Highlander Folk School."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "usa_l03_src": {
       "mode": "source_tour",
@@ -496,7 +499,8 @@
           "originY": 50,
           "subtitle": "One year later, he spoke non-stop on the Senate floor for twenty-four hours and eighteen minutes trying to block the Civil Rights Act of 1957."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l04_src": {
       "mode": "source_tour",
@@ -632,7 +636,8 @@
           "originY": 72,
           "subtitle": "Dressed in a dark suit and narrow tie, Lewis had already survived brutal mob beatings as one of the thirteen original May 1961 Freedom Riders."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "usa_l05_src": {
       "mode": "source_tour",
@@ -771,7 +776,8 @@
           "originY": 16,
           "subtitle": "Johnson deliberately chose this ornate President’s Room because Abraham Lincoln had signed the first emancipation measure freeing enslaved soldiers here in 1861."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l06_src": {
       "mode": "source_tour",
@@ -907,7 +913,8 @@
           "originY": 80,
           "subtitle": "Alongside armed police patrols and their Ten-Point Programme, the Panthers ran free children’s breakfast clinics—and in 1973 Seale nearly won election as Mayor of Oakland."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "usa_l07_src": {
       "mode": "source_tour",
@@ -1044,7 +1051,8 @@
           "originY": 68,
           "subtitle": "Supporting striking Black sanitation workers in Memphis cost him his life at thirty-nine—just seven days before Congress passed the Fair Housing Act."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l08_src": {
       "mode": "source_tour",
@@ -1180,7 +1188,8 @@
           "originY": 62,
           "subtitle": "Six years after this red-carpet welcome, exasperated Kennedy officials quietly cleared the way for Saigon generals to overthrow him in November 1963."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l09_src": {
       "mode": "source_tour",
@@ -1316,7 +1325,8 @@
           "originY": 52,
           "subtitle": "Three days later Congress passed the Gulf of Tonkin Resolution by 416 to nil in the House—a blank cheque Johnson privately joked covered everything like grandma’s nightshirt."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "usa_l10_src": {
       "mode": "source_tour",
@@ -1452,7 +1462,8 @@
           "originY": 54,
           "subtitle": "Trained in Second World War artillery warfare, Westmoreland measured victory by enemy 'body counts' rather than winning rural villagers’ loyalty."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "usa_l11_src": {
       "mode": "source_tour",
@@ -1588,7 +1599,8 @@
           "originY": 62,
           "subtitle": "Behind this composed pose, Nixon privately urged aides to convince Hanoi he might use extreme force—secretly bombing Cambodia under Operation Menu."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "usa_l12_src": {
       "mode": "source_tour",
@@ -1724,7 +1736,8 @@
           "originY": 56,
           "subtitle": "Fined ten thousand dollars and banned for over three years, Ali asked why Black Americans denied rights at home should shoot farmers ten thousand miles away."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "usa_l13_src": {
       "mode": "source_tour",
@@ -1862,7 +1875,8 @@
           "originY": 52,
           "subtitle": "By replacing student draft deferments with a birthdate lottery and steadily cutting troop numbers, Nixon defused middle-class anger while isolating radical protesters."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "usa_l14_src": {
       "mode": "source_tour",
@@ -1998,7 +2012,8 @@
           "originY": 52,
           "subtitle": "Awarded the 1973 Nobel Peace Prize jointly for the Paris Accords, Le Duc Tho refused his medal—insisting real peace had still not arrived in Vietnam."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "usa_l15_src": {
       "mode": "source_tour",
@@ -2134,7 +2149,8 @@
           "originY": 54,
           "subtitle": "Yet domestic time had already run out: instead of winning the war, Abrams spent four years managing troop withdrawals and declining conscript morale."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "usa_l16_src": {
       "mode": "source_tour",

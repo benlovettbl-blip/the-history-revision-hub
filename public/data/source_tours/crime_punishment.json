@@ -273,7 +273,8 @@
           "originY": 52,
           "subtitle": "Opposite sits armed Count Robert. Before these Norman warlords arrived in 1066, English shires already ran one of Europe’s most organised legal systems."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cp_l1_1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 54,
           "subtitle": "Entries below even tally ruined houses in Barnstaple, showing why Norman kings could scrap family wergild and divert heavy murdrum fines straight into royal coffers."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l1_2_src": {
       "mode": "source_tour",
@@ -638,7 +640,8 @@
           "originY": 43,
           "subtitle": "At the Fourth Lateran Council in November 1215, Innocent banned clergy from blessing water or hot iron — forcing Henry III’s judges toward trial by jury."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l1_4_src": {
       "mode": "source_tour",
@@ -774,7 +777,8 @@
           "originY": 91,
           "subtitle": "Reprinted in London in 1603, James’s royal book prepared Parliament to pass the harsher 1604 Witchcraft Act within a single year."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cp_l2_1_src": {
       "mode": "source_tour",
@@ -997,7 +1001,8 @@
           "originY": 45,
           "subtitle": "On the left platform beside billowing brazier smoke, hanging, drawing, and quartering turned treason punishment into an unforgettable public warning."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cp_l2_3_src": {
       "mode": "source_tour",
@@ -1133,7 +1138,8 @@
           "originY": 83,
           "subtitle": "Above horned Vinegar Tom, Hopkins published this 1647 pamphlet to justify his steep town payments once clergymen like John Gaule exposed his abuses."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cp_l2_4_src": {
       "mode": "source_tour",
@@ -1266,7 +1272,8 @@
           "originY": 68,
           "subtitle": "Waiting packhorses and a covered cart show organised distribution: even parsons and squires bought smuggled tea, making Bloody Code hangings powerless until duties fell."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cp_l3_1_src": {
       "mode": "source_tour",
@@ -1495,7 +1502,8 @@
           "originY": 94,
           "subtitle": "Armed only with a hidden wooden truncheon and rattle, Peel’s three thousand Peelers patrolled set beats to prevent crime before it happened."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cp_l3_3_src": {
       "mode": "source_tour",
@@ -1631,7 +1639,8 @@
           "originY": 66,
           "subtitle": "Inspired by John Howard and Elizabeth Fry yet taken to extremes, twenty-three hours of daily solitude triggered hallucinations, psychosis, and suicides."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l3_4_src": {
       "mode": "source_tour",
@@ -1767,7 +1776,8 @@
           "originY": 18,
           "subtitle": "Beneath roof sirens and blue lightbars, mass car ownership created new statutory offences — from joyriding and uninsured driving to the 1967 breathalyser limit."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l4_1_src": {
       "mode": "source_tour",
@@ -1900,7 +1910,8 @@
           "originY": 64,
           "subtitle": "Refined by Edward Henry’s filing code, Galton’s classification allowed Scotland Yard to launch its Fingerprint Branch in 1901 and secure its first murder conviction by 1905."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l4_2_src": {
       "mode": "source_tour",
@@ -2036,7 +2047,8 @@
           "originY": 88,
           "subtitle": "Yet that giant Attest Now banner below betrays the poster’s real aim: wartime tribunals rejected most absolutists, sending over a thousand to solitary hard labour."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "cp_l4_3_src": {
       "mode": "source_tour",
@@ -2262,7 +2274,8 @@
           "originY": 28,
           "subtitle": "Compiled from School Board visitor books and H Division police escorts, Booth’s map offers rich street evidence while branding black blocks vicious and semi-criminal."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l5_1_src": {
       "mode": "source_tour",
@@ -2398,7 +2411,8 @@
           "originY": 72,
           "subtitle": "Down that narrow cobbled canyon off Miller’s Court, up to three shifts used the same mattress daily — making fixed addresses and witness tracing nearly impossible."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cp_l5_2_src": {
       "mode": "source_tour",
@@ -2670,7 +2684,8 @@
           "originY": 50,
           "subtitle": "Later medieval monarchs added Justices of the Peace in 1361 and the 1351 Statute of Labourers after the Black Death. How rapidly was royal authority replacing local community custom?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l2_2_cameo": {
       "mode": "cameo_intro",
@@ -2713,7 +2728,8 @@
           "originY": 48,
           "subtitle": "Population growth, bad harvests, and closed monasteries flooded roads with jobless poor until Elizabeth’s 1601 Poor Law split “deserving” local elderly from whipped “idle” wanderers."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cp_l3_2_cameo": {
       "mode": "cameo_intro",
@@ -2756,7 +2772,8 @@
           "originY": 50,
           "subtitle": "Sentenced to seven years’ transportation in Australia, the six Tolpuddle Martyrs sparked eight-hundred-thousand-signature petitions and huge London marches demanding a royal pardon."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cp_l4_4_cameo": {
       "mode": "cameo_intro",
@@ -2799,7 +2816,8 @@
           "originY": 50,
           "subtitle": "Craig was too young to hang, so joint-enterprise law condemned Bentley. Despite the jury’s mercy plea and two hundred MPs, Maxwell Fyfe refused a reprieve."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cp_l5_3_cameo": {
       "mode": "cameo_intro",
@@ -2842,7 +2860,8 @@
           "originY": 50,
           "subtitle": "With under six hundred officers covering violent rookeries, hostility after 1887 Bloody Sunday, and predictable beat routes, why was H Division stretched so thin?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cp_l5_4_cameo": {
       "mode": "cameo_intro",
@@ -2885,7 +2904,8 @@
           "originY": 84,
           "subtitle": "Lacking fingerprinting or blood-typing—and hindered by press hoax letters and rivalry between Met and City Police—how fairly does Punch judge 1888 detectives?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cp_l5_1_wb_src_a": {
       "mode": "source_tour",

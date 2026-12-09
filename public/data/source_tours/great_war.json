@@ -278,7 +278,8 @@
           "originY": 10,
           "subtitle": "Notice Franz von Lenbach’s 1890 signature in the top corner. That very year, young Kaiser Wilhelm II forced this cautious alliance-builder from office."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "gw1_l1_src": {
       "mode": "source_tour",
@@ -414,7 +415,8 @@
           "originY": 84,
           "subtitle": "Beneath heavy braided shoulder boards hangs Prussia’s crowned Pour le Mérite cross — worn by a ruler whose theatrical threats repeatedly rattled his neighbours."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gw1_l2_src": {
       "mode": "source_tour",
@@ -550,7 +552,8 @@
           "originY": 88,
           "subtitle": "At his throat hangs the crossed-sword badge reading ‘For Merit’. HMS Dreadnought had been built at Portsmouth in just a year and a day."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "gw1_l3_src": {
       "mode": "source_tour",
@@ -686,7 +689,8 @@
           "originY": 72,
           "subtitle": "In 1905, Schlieffen planned to knock France out in six weeks by sweeping through neutral Belgium. That gamble risked dragging Britain into war."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gw1_l4_src": {
       "mode": "source_tour",
@@ -822,7 +826,8 @@
           "originY": 68,
           "subtitle": "Here lies the cruel irony of June 1914: inside Vienna’s court, Franz Ferdinand had actually opposed war with Serbia — until his murder silenced restraint."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gw1_l5_src": {
       "mode": "source_tour",
@@ -958,7 +963,8 @@
           "originY": 86,
           "subtitle": "Notice his tightly interlaced fingers on the table. On 30 July 1914, after agonised hesitation, Nicholas signed Russia’s general mobilisation order to defend Serbia."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "gw1_l6_src": {
       "mode": "source_tour",

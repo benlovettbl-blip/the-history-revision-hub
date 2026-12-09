@@ -1159,7 +1159,8 @@
           "originY": 48,
           "subtitle": "Across the Paris table sat France’s Georges Clemenceau demanding permanent security on the Rhine, and Britain’s David Lloyd George torn between voters shouting “Make Germany Pay” and reviving European trade. Whose vision would prevail?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqaci_l02_cameo": {
       "mode": "cameo_intro",
@@ -1202,7 +1203,8 @@
           "originY": 48,
           "subtitle": "Stripped of thirteen percent of territory, all overseas colonies, conscription, tanks, submarines, and the Polish Corridor—with reparations still unnumbered—Germany received a five-day ultimatum. Sign, or face Allied invasion?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqaci_l03_cameo": {
       "mode": "cameo_intro",
@@ -1245,7 +1247,8 @@
           "originY": 48,
           "subtitle": "German newspapers framed their front pages in black mourning, Economist John Maynard Keynes warned reparations would ruin Europe, yet French voters voted Clemenceau out for leaving Germany united! Could any treaty have satisfied 1919?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqaci_l04_cameo": {
       "mode": "cameo_intro",
@@ -1288,7 +1291,8 @@
           "originY": 48,
           "subtitle": "Sister treaties carved Austria-Hungary, Bulgaria, and Ottoman lands into fragile states—until Turkish nationalists overturned Sèvres by force at Lausanne. What precedent had been set?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqaci_l05_cameo": {
       "mode": "cameo_intro",
@@ -1331,7 +1335,8 @@
           "originY": 48,
           "subtitle": "Yet the US Senate rejected League membership, Russia and Germany stood excluded, Council votes required unanimity, and Geneva possessed no army of its own."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqaci_l06_cameo": {
       "mode": "cameo_intro",
@@ -1374,7 +1379,8 @@
           "originY": 48,
           "subtitle": "Yet when Poland seized Vilna in 1920 and Mussolini bombarded Corfu in 1923, Britain and France sidelined Geneva. Could the League restrain great powers?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqaci_l07_cameo": {
       "mode": "cameo_intro",
@@ -1417,7 +1423,8 @@
           "originY": 48,
           "subtitle": "Notice what Locarno omitted: Germany gave zero guarantee over Poland’s or Czechoslovakia’s borders—and both pacts were negotiated completely outside the League!"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqaci_l08_cameo": {
       "mode": "cameo_intro",
@@ -1460,7 +1467,8 @@
           "originY": 48,
           "subtitle": "Looking straight at delegates hoping to keep Mussolini against Hitler, Selassie issued a stark prophecy: “It is us today. It will be you tomorrow.”"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqaci_l09_cameo": {
       "mode": "cameo_intro",
@@ -1503,7 +1511,8 @@
           "originY": 50,
           "subtitle": "Two months later Hitler unveiled open conscription and won the Anglo-German Naval Agreement. Why did Britain help revise Versailles behind France’s back?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqaci_l10_cameo": {
       "mode": "cameo_intro",
@@ -1546,7 +1555,8 @@
           "originY": 48,
           "subtitle": "With Mussolini now his partner rather than rival, Hitler bullied Austrian leaders and marched into Vienna in March 1938. Who could stop him next?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqaci_l11_cameo": {
       "mode": "cameo_intro",
@@ -1589,7 +1599,8 @@
           "originY": 48,
           "subtitle": "Forced to surrender the Sudeten forts or fight alone while Chamberlain hailed “Peace for our time,” Beneš resigned. Was Appeasement betrayal—or buying vital rearmament time?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqaci_l12_cameo": {
       "mode": "cameo_intro",
@@ -1632,7 +1643,8 @@
           "originY": 48,
           "subtitle": "On 23 August 1939 arch-enemies signed the Nazi–Soviet Non-Aggression Pact with a secret protocol carving up Poland. Nine days later, German tanks crossed the border."
         }
-      ]
+      ],
+      "targetStage": 2
     }
   }
 }

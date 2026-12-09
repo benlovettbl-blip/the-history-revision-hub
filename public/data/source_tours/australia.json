@@ -272,7 +272,8 @@
           "originY": 46,
           "subtitle": "Yet nine years later, Banks ignored what he saw at Kamay and told Parliament that Botany Bay would make an ideal convict colony."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aus_l1_src": {
       "mode": "source_tour",
@@ -407,7 +408,8 @@
           "originY": 83,
           "subtitle": "Now read the unrolled paper in Phillip’s hand: labelled New South Wales 1787, it sketches fortress walls for Eora land Britain had barely seen."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aus_l2_src": {
       "mode": "source_tour",
@@ -543,7 +545,8 @@
           "originY": 78,
           "subtitle": "In May 1801, King issued a government order offering a reward for Bidjigal warrior Pemulwuy dead or alive, before Pemulwuy was shot in 1802."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aus_l3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 52,
           "subtitle": "Gripping his hunting spear in 1834, Woureddy negotiated peace to save his people — only for British officials to exile them to Wybalenna on Flinders Island."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aus_l4_src": {
       "mode": "source_tour",
@@ -818,7 +822,8 @@
           "originY": 68,
           "subtitle": "Shattered by a musket ball at Eureka, Lalor’s left arm was amputated in hiding — yet within a year, voters elected this former outlaw to Parliament."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aus_l5_src": {
       "mode": "source_tour",

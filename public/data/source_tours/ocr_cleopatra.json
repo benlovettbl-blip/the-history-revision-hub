@@ -87,7 +87,8 @@
           "originY": 50,
           "subtitle": "Unlike Roman matrons barred from office, Ptolemaic queens minted gold, commanded fleets, and co-ruled Egypt—often violently. What survival lessons did Cleopatra inherit from her royal foremothers?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ocr_cleo_l1_2_banner": {
       "mode": "banner_intro",
@@ -174,7 +175,8 @@
           "originY": 66,
           "subtitle": "Roman orators sneered at Auletes bribing senators on loan from banker Rabirius Postumus, yet he kept Egypt un-annexed and named Rome executor of his will in 51 BC. Was bribery smart statecraft?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_cleo_l1_3_banner": {
       "mode": "banner_intro",
@@ -261,7 +263,8 @@
           "originY": 68,
           "subtitle": "Plutarch insists Cleopatra’s power lay not in matchless beauty, but in irresistible wit, multi-lingual charm, and political nerve. How would she turn exile into comeback in 48 BC?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ocr_cleo_l2_1_banner": {
       "mode": "banner_intro",
@@ -348,7 +351,8 @@
           "originY": 68,
           "subtitle": "As former patron of Cleopatra’s father, Pompey expected gratitude from Egypt’s boy-king. Why did Pothinus and Theodotus gamble that killing Pompey would win Julius Caesar’s favour?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_cleo_l2_2_banner": {
       "mode": "banner_intro",
@@ -435,7 +439,8 @@
           "originY": 68,
           "subtitle": "Caesar restored Cyprus to Ptolemaic rule, recognised Cleopatra as Friend and Ally of Rome, and stationed three legions in Egypt. Who needed whom more between 47 and 44 BC?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_cleo_l2_3_banner": {
       "mode": "banner_intro",
@@ -522,7 +527,8 @@
           "originY": 48,
           "subtitle": "Rumours swirled that Caesar planned to wear a royal diadem abroad—or move power east toward Alexandria. How did his murder plunge Cleopatra straight into Rome’s next civil war?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_cleo_l3_1_banner": {
       "mode": "banner_intro",
@@ -609,7 +615,8 @@
           "originY": 50,
           "subtitle": "What delighted Ephesus and Alexandria handed Octavian potent ammunition back in Italy. Could Antony rule the Hellenistic East effectively without alienating traditional Roman opinion?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_cleo_l3_2_banner": {
       "mode": "banner_intro",
@@ -696,7 +703,8 @@
           "originY": 68,
           "subtitle": "When Octavia sailed east in 35 BC with troops and supplies only for Antony to order her home from Athens, Octavian gained a priceless moral grievance. Had Octavian set a political trap?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_cleo_l3_3_banner": {
       "mode": "banner_intro",
@@ -783,7 +791,8 @@
           "originY": 62,
           "subtitle": "While Roman poets painted a drunken sorceress, this working decree shows an acute administrator binding Roman generals to Egypt’s treasury on the eve of Actium."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_cleo_l4_1_banner": {
       "mode": "banner_intro",
@@ -870,7 +879,8 @@
           "originY": 50,
           "subtitle": "Roman officers demanded Cleopatra leave Greece; yet without Egyptian ships, grain, and silver coins like this, Antony’s campaign collapsed immediately. Could he satisfy both camps?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ocr_cleo_l4_2_banner": {
       "mode": "banner_intro",
@@ -957,7 +967,8 @@
           "originY": 50,
           "subtitle": "Ancient writers admit nobody knew whether a cobra or hairpin poison killed Cleopatra, while young Caesarion was swiftly hunted down. Why couldn’t Octavian spare Julius Caesar’s son?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_cleo_l4_3_banner": {
       "mode": "banner_intro",
@@ -1044,7 +1055,8 @@
           "originY": 78,
           "subtitle": "Down by his right ankle rides tiny Cupid on a sea-dolphin, reminding viewers of Venus’s divine blood—and naval victory at Actium. By destroying Egypt’s last monarch, had Rome inadvertently crowned an emperor of its own?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_cleo_l1_1_auletes_coin": {
       "mode": "source_tour",

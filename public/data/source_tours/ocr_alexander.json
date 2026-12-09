@@ -87,7 +87,8 @@
           "originY": 52,
           "subtitle": "As a princess of Molossian Epirus, Olympias taught Alexander that Achilles’ heroic blood ran in his veins—and whispered divine omens around his birth. How deeply did her myths drive him?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ocr_alex_l1_2_banner": {
       "mode": "banner_intro",
@@ -174,7 +175,8 @@
           "originY": 50,
           "subtitle": "Gold coinage, sarissa phalanxes, and the League of Corinth were all Philip’s creations. Without Philip’s groundwork, could twenty-year-old Alexander ever have invaded Asia?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_alex_l1_3_banner": {
       "mode": "banner_intro",
@@ -261,7 +263,8 @@
           "originY": 50,
           "subtitle": "Macedon’s Argead kings claimed direct descent from Heracles, son of Zeus. By minting this fearless face across millions of silver coins, what message was Alexander sending?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ocr_alex_l2_1_banner": {
       "mode": "banner_intro",
@@ -348,7 +351,8 @@
           "originY": 68,
           "subtitle": "Ephesus had politely refused Alexander’s offer to pay for Artemis’s temple, yet Priene gladly accepted his cash and title. How did temple patronage cement political control?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_alex_l2_2_banner": {
       "mode": "banner_intro",
@@ -435,7 +439,8 @@
           "originY": 58,
           "subtitle": "At Issus in 333 BC, Alexander led his Companion cavalry straight toward Darius III’s royal chariot. Was leading every assault heroic genius—or reckless gamble?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ocr_alex_l2_3_banner": {
       "mode": "banner_intro",
@@ -522,7 +527,8 @@
           "originY": 68,
           "subtitle": "By 330 BC Alexander called himself King of Asia, yet Greek allies expected vengeance for Xerxes’ 480 BC invasion. Could one ruler embody both roles at once?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_alex_l3_1_banner": {
       "mode": "banner_intro",
@@ -609,7 +615,8 @@
           "originY": 66,
           "subtitle": "Found near the River Oxus where Alexander hunted down Bessus, court splendour like this infuriated Philip’s scarred Macedonian veterans. What pushed Parmenion, Philotas, and Cleitus over the brink?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_alex_l3_2_banner": {
       "mode": "banner_intro",
@@ -696,7 +703,8 @@
           "originY": 68,
           "subtitle": "For Persians, bowing before the king was polite social protocol; for free Macedonians and Greeks, proskynesis belonged to gods alone. How dangerously had court trust eroded by 327 BC?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_alex_l3_3_banner": {
       "mode": "banner_intro",
@@ -783,7 +791,8 @@
           "originY": 54,
           "subtitle": "Before leaving Bactria in 327 BC, Alexander ordered thirty thousand local Iranian boys trained in Greek speech and Macedonian weapons—his Epigonoi, or “Successors.” How would his own veterans react?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_alex_l4_1_banner": {
       "mode": "banner_intro",
@@ -870,7 +879,8 @@
           "originY": 50,
           "subtitle": "Fighting Porus on the muddy banks of the Hydaspes pushed Alexander’s tactical ingenuity to its limit—and broke his beloved horse Bucephalus. What price did his army pay on the march home?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_alex_l4_2_banner": {
       "mode": "banner_intro",
@@ -957,7 +967,8 @@
           "originY": 66,
           "subtitle": "Elevated to Grand Vizier—chiliarch—and married alongside Alexander at Susa, Hephaestion stood second only to the throne. How deeply did losing him destabilise Alexander’s final months?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ocr_alex_l4_3_banner": {
       "mode": "banner_intro",
@@ -1044,7 +1055,8 @@
           "originY": 66,
           "subtitle": "By 323 BC Greek cities were debating divine honours for Alexander while Persian nobles guarded his tent. Had conquest created a shared world, or merely swapped one autocrat for another?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ocr_alex_l1_1_lysimachus_coin": {
       "mode": "source_tour",

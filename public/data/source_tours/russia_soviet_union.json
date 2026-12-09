@@ -269,7 +269,9 @@
           "originY": 46,
           "subtitle": "That fateful choice meant every military collapse, rifle shortage, and hungry winter queue fell squarely on the Tsar’s own shoulders."
         }
-      ]
+      ],
+      "targetStage": 4,
+      "shortTitle": "Tsar Nicholas II"
     },
     "rsu_l01_src_a": {
       "mode": "source_tour",
@@ -454,7 +456,9 @@
           "originY": 46,
           "subtitle": "Even after Russian nobles murdered Rasputin in December 1916, irreparable damage to the Romanov monarchy had already been done."
         }
-      ]
+      ],
+      "targetStage": 4,
+      "shortTitle": "Grigory Rasputin"
     },
     "rsu_l02_src_a": {
       "mode": "source_tour",
@@ -590,7 +594,9 @@
           "originY": 46,
           "subtitle": "Yet by continuing an exhausting war and delaying peasant land reform, Kerensky squandered his popularity within seven turbulent months."
         }
-      ]
+      ],
+      "targetStage": 4,
+      "shortTitle": "Alexander Kerensky"
     },
     "rsu_l03_src_d": {
       "mode": "source_tour",
@@ -726,7 +732,9 @@
           "originY": 46,
           "subtitle": "By promising Peace, Bread and Land, Lenin outflanked moderate socialists and turned an urban party minority into rulers of Russia."
         }
-      ]
+      ],
+      "targetStage": 1,
+      "shortTitle": "Vladimir Lenin"
     },
     "rsu_l04_src_b": {
       "mode": "source_tour",
@@ -911,7 +919,9 @@
           "originY": 46,
           "subtitle": "Operating beyond regular law courts, Dzerzhinsky’s Cheka silenced opposition presses, arrested Kadets, and laid the template for Soviet terror."
         }
-      ]
+      ],
+      "targetStage": 2,
+      "shortTitle": "Felix Dzerzhinsky"
     },
     "rsu_l05_src_a": {
       "mode": "source_tour",
@@ -1096,7 +1106,9 @@
           "originY": 46,
           "subtitle": "By pairing former tsarist officers with vigilant political commissars, he out-fought divided White generals across internal railway lines."
         }
-      ]
+      ],
+      "targetStage": 3,
+      "shortTitle": "Leon Trotsky"
     },
     "rsu_l06_src_a": {
       "mode": "source_tour",
@@ -1282,7 +1294,9 @@
           "originY": 46,
           "subtitle": "Although Kornilov’s August revolt failed before reaching the capital, White generals adopted his uncompromising counter-revolutionary spirit in 1918."
         }
-      ]
+      ],
+      "targetStage": 1,
+      "shortTitle": "General Lavr Kornilov"
     },
     "rsu_l07_src_a": {
       "mode": "source_tour",
@@ -1467,7 +1481,9 @@
           "originY": 46,
           "subtitle": "Yet NEP budget cuts and persistent workplace sexism left full social liberation far behind Moscow’s glowing written promises."
         }
-      ]
+      ],
+      "targetStage": 3,
+      "shortTitle": "Aleksandra Kollontai"
     },
     "rsu_l08_src_b": {
       "mode": "source_tour",
@@ -1603,7 +1619,9 @@
           "originY": 46,
           "subtitle": "Yet once the 1928 grain crisis struck, Stalin turned on Bukharin relentlessly—sidelining him in 1929 and executing him nine years later."
         }
-      ]
+      ],
+      "targetStage": 5,
+      "shortTitle": "Nikolai Bukharin"
     },
     "rsu_l09_src_a": {
       "mode": "source_tour",
@@ -1788,7 +1806,9 @@
           "originY": 46,
           "subtitle": "Once Stalin blamed Yezhov for purges going too far, the feared police chief was arrested, shot in 1940, and airbrushed from state photos."
         }
-      ]
+      ],
+      "targetStage": 3,
+      "shortTitle": "Nikolai Yezhov"
     },
     "rsu_l10_src_a": {
       "mode": "source_tour",
@@ -1974,7 +1994,9 @@
           "originY": 46,
           "subtitle": "When a gunman assassinated Kirov in December 1934, Stalin seized his funeral as the pretext for sweeping anti-terrorist purge decrees."
         }
-      ]
+      ],
+      "targetStage": 4,
+      "shortTitle": "Sergei Kirov"
     },
     "rsu_l11_src_a": {
       "mode": "source_tour",
@@ -2159,7 +2181,9 @@
           "originY": 46,
           "subtitle": "By controlling textbooks, youth leagues, and Short Course history, Stalin remade Soviet memory itself around his own sole leadership."
         }
-      ]
+      ],
+      "targetStage": 3,
+      "shortTitle": "Joseph Stalin"
     },
     "rsu_l12_src_a": {
       "mode": "source_tour",
@@ -2344,7 +2368,9 @@
           "originY": 46,
           "subtitle": "Stalin’s campaign shattered traditional village agriculture and triggered the devastating 1932–33 famine across Soviet Ukraine and Kazakhstan."
         }
-      ]
+      ],
+      "targetStage": 5,
+      "shortTitle": "Dekulakised Ukrainian Peasant Family"
     },
     "rsu_l13_src_a": {
       "mode": "source_tour",
@@ -2529,7 +2555,9 @@
           "originY": 46,
           "subtitle": "While Stakhanovites received bonuses and flats, ordinary workers deeply resented higher factory quotas triggered by stage-managed records."
         }
-      ]
+      ],
+      "targetStage": 5,
+      "shortTitle": "Alexei Stakhanov"
     },
     "rsu_l14_src_a": {
       "mode": "source_tour",
@@ -2714,7 +2742,9 @@
           "originY": 46,
           "subtitle": "Yet climb back up the escalators and urban families squeezed into one-room communal kitchens while rural peasants lacked passports altogether."
         }
-      ]
+      ],
+      "targetStage": 5,
+      "shortTitle": "Kievskaya Metro Station, Moscow"
     },
     "rsu_l15_src_a": {
       "mode": "source_tour",
@@ -2948,7 +2978,9 @@
           "originY": 46,
           "subtitle": "Despite constitutional talk of fraternal equality, Stalin treated whole nationalities along vulnerable borders as collective security threats."
         }
-      ]
+      ],
+      "targetStage": 5,
+      "shortTitle": "Aulie-Ata Rail Hub, Kazakhstan"
     },
     "rsu_l16_src_a": {
       "mode": "source_tour",

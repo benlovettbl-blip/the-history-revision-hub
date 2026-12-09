@@ -282,7 +282,8 @@
           "originY": 66,
           "subtitle": "Now look down in the bottom-left corner: there waits King James I of England, reminding us that English traders arrived in India as humble petitioners."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "fbe_l1_src": {
       "mode": "source_tour",
@@ -418,7 +419,8 @@
           "originY": 72,
           "subtitle": "In 1783, freed African author Olaudah Equiano brought news of the Zong ship killings straight to Sharp, turning a courtroom insurance dispute into public outrage."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "fbe_l2_src": {
       "mode": "source_tour",
@@ -555,7 +557,8 @@
           "originY": 48,
           "subtitle": "When English troops invaded Jamaica, retreating Spaniards freed and armed enslaved Africans — founding the Maroon communities who defied British rule for decades."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "fbe_l3_src": {
       "mode": "source_tour",
@@ -690,7 +693,8 @@
           "originY": 48,
           "subtitle": "Beside his hand glints the crown on the right. When Westminster taxed the Thirteen Colonies without representation, American loyalty fractured."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "fbe_l4_src": {
       "mode": "source_tour",
@@ -825,7 +829,8 @@
           "originY": 42,
           "subtitle": "Yet behind this republican ideal lay a deep contradiction: on his Virginia estate at Mount Vernon, Washington held over three hundred people in slavery."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "fbe_l5_src": {
       "mode": "source_tour",
@@ -960,7 +965,8 @@
           "originY": 46,
           "subtitle": "His victories destroyed tens of thousands of British troops in the Caribbean, forcing Westminster politicians to rethink the survival of the slave trade."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "fbe_l6_src": {
       "mode": "source_tour",
@@ -1097,7 +1103,8 @@
           "originY": 70,
           "subtitle": "Yet to pass the 1833 Abolition Act, Parliament struck a shocking deal: twenty million pounds for slave-owners, and unpaid apprenticeship for the freed."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "fbe_l7_src": {
       "mode": "source_tour",

@@ -2096,7 +2096,8 @@
           "originY": 74,
           "subtitle": "Scandinavian farmers settled Yorkshire and East Anglia in thousands, whereas 1066 Normans arrived as a tiny ruling elite. Why did those two migrations reshape England so differently?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mb_l2_cameo": {
       "mode": "cameo_intro",
@@ -2139,7 +2140,8 @@
           "originY": 50,
           "subtitle": "Flemish weavers boosted England’s wool boom while Lombard bankers served kings, yet medieval status depended strictly on royal charters. What happened when royal favour turned sour?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "mb_l3_cameo": {
       "mode": "cameo_intro",
@@ -2183,7 +2185,8 @@
           "originY": 48,
           "subtitle": "Having turned to Italian Ricciardi bankers and banned Jewish lending in 1275, Edward signed Europe’s first state-wide Edict of Expulsion in July 1290 in return for parliamentary taxes."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "mb_l4_cameo": {
       "mode": "cameo_intro",
@@ -2226,7 +2229,8 @@
           "originY": 50,
           "subtitle": "From Jorvik’s packed workshops came Baltic amber, Red Sea cowrie shells, and Old Norse street-names ending in “-gate.” How thoroughly had raiders become Yorkshire townsfolk?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "mb_l5_cameo": {
       "mode": "cameo_intro",
@@ -2269,7 +2273,8 @@
           "originY": 66,
           "subtitle": "Tudor and Stuart governments welcomed Protestant “Strangers” not out of charity alone, but for silk-weaving, printing, drainage, and ironworking skills England lacked."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "mb_l6_cameo": {
       "mode": "cameo_intro",
@@ -2312,7 +2317,8 @@
           "originY": 48,
           "subtitle": "While African artisans were baptised in parish churches and Cromwell allowed Jewish resettlement in 1656, Tudor statutes harshly persecuted Romani Gypsies. Why did early modern experiences diverge so sharply?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "mb_l7_cameo": {
       "mode": "cameo_intro",
@@ -2355,7 +2361,8 @@
           "originY": 56,
           "subtitle": "Booming textile exports enriched Kentish ports, yet English apprentices and guilds soon complained Strangers undercut local trades. How did Sandwich and Canterbury authorities balance boom with backlash?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l8_cameo": {
       "mode": "cameo_intro",
@@ -2398,7 +2405,8 @@
           "originY": 48,
           "subtitle": "King James II reluctantly authorised a national church-brief charity collection raising huge sums for Protestant refugees. Why did Huguenots integrate faster than almost any earlier migrant group?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l9_cameo": {
       "mode": "cameo_intro",
@@ -2441,7 +2449,8 @@
           "originY": 50,
           "subtitle": "Between 1700 and 1900, transatlantic Empire, the 1845 Irish Great Famine, Russian pogroms, and cheap steamships transformed migration’s scale. What pulled—and pushed—millions toward industrial Britain?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "mb_l10_cameo": {
       "mode": "cameo_intro",
@@ -2484,7 +2493,8 @@
           "originY": 50,
           "subtitle": "Alongside Seacole, Irish navvies dug Britain’s canals and railways, Lascars crewed East India steamships, German scholars enriched science, and Italian street musicians animated Clerkenwell."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l11_cameo": {
       "mode": "cameo_intro",
@@ -2527,7 +2537,8 @@
           "originY": 30,
           "subtitle": "Down by Liverpool’s docks Irish dockers worked alongside Kru sailors from West Africa, Chinese seamen on Pitt Street, and Indian Lascars—forging Britain’s most global port city."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l12_cameo": {
       "mode": "cameo_intro",
@@ -2570,7 +2581,8 @@
           "originY": 48,
           "subtitle": "Though Jewish Board of Guardians charities and tailoring workshops kept newcomers off parish poor relief, anti-immigrant British Brothers’ League rallies pressured Parliament into passing peacetime immigration controls in 1905."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mb_l13_cameo": {
       "mode": "cameo_intro",
@@ -2613,7 +2625,8 @@
           "originY": 50,
           "subtitle": "Alongside Belgian and Kindertransport war refugees, Polish airmen, South Asian workers, and post-2004 EU citizens, why did Parliament swing after 1962 toward strict voucher and points laws?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mb_l14_cameo": {
       "mode": "cameo_intro",
@@ -2656,7 +2669,8 @@
           "originY": 50,
           "subtitle": "From Race Relations Acts in 1965, 1968, and 1976 to Jayaben Desai’s Grunwick strikers and Rock Against Racism, how did migrant activism reshape British law and culture?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l15_cameo": {
       "mode": "cameo_intro",
@@ -2699,7 +2713,8 @@
           "originY": 52,
           "subtitle": "After sixty days the company scrapped its colour bar on 28 August 1963, directly inspiring Harold Wilson’s 1965 Race Relations Act."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "mb_l16_cameo": {
       "mode": "cameo_intro",
@@ -2742,7 +2757,8 @@
           "originY": 34,
           "subtitle": "Arriving anyway with business skills and family networks, Ugandan Asian families overcame National Front marches and turned Belgrave Road into a thriving cultural hub."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l17_cameo": {
       "mode": "cameo_intro",
@@ -2785,7 +2801,8 @@
           "originY": 74,
           "subtitle": "Exploited in Notting Dale slums by landlord Peter Rachman, how did Caribbean families pool weekly “pardner” savings to buy houses of their own?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "mb_l18_cameo": {
       "mode": "cameo_intro",
@@ -2828,7 +2845,8 @@
           "originY": 50,
           "subtitle": "From Trinidadian cafés, barbershops, and churches to Frank Crichlow’s El Rio and Mangrove restaurants on All Saints Road, how did culture sustain Notting Hill?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l19_cameo": {
       "mode": "cameo_intro",
@@ -2872,7 +2890,8 @@
           "originY": 50,
           "subtitle": "No killer was ever convicted, yet twelve hundred Black and white mourners walked behind his coffin—galvanising Claudia Jones’s West Indian Gazette and community defence."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l20_cameo": {
       "mode": "cameo_intro",
@@ -2915,7 +2934,8 @@
           "originY": 56,
           "subtitle": "For the first time in British history, the judge acknowledged “racial hatred” inside the Metropolitan Police—alongside Notting Hill Carnival, transforming West London forever."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "mb_l17_wb_src_a": {
       "mode": "source_tour",

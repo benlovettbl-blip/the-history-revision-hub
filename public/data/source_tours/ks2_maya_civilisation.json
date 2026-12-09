@@ -180,7 +180,8 @@
           "originY": 68,
           "subtitle": "Check his beaded wrist cuffs and chunky jade finger rings! Buried inside a pyramid, they showed Pakal’s royal power."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "maya_l2_src": {
       "mode": "source_tour",
@@ -316,7 +317,8 @@
           "originY": 63,
           "subtitle": "Beside the numbers kneels a painted god holding sharp darts. These star tables predicted eclipses and rainy planting seasons."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "maya_l3_src": {
       "mode": "source_tour",
@@ -452,7 +454,8 @@
           "originY": 80,
           "subtitle": "Scientists found real chocolate traces inside Maya vessels! Dried cacao beans were so valuable that traders spent them like coins."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "maya_l4_src": {
       "mode": "source_tour",
@@ -588,7 +591,8 @@
           "originY": 18,
           "subtitle": "Above rises a tall crown of carved creatures. Fragrant smoke curled upwards to carry prayers to the sky gods."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "maya_l5_src": {
       "mode": "source_tour",

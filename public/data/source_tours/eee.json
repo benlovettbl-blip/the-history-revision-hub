@@ -263,7 +263,8 @@
           "originY": 52,
           "subtitle": "Gold braid and looped pearls project unshakeable majesty, deliberately hiding how fragile her legitimacy and finances really were at her accession."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "eee_l1_src": {
       "mode": "source_tour",
@@ -399,7 +400,8 @@
           "originY": 24,
           "subtitle": "Under her 1559 Act of Supremacy, Elizabeth chose the title Supreme Governor rather than Supreme Head, calming moderates while ending papal authority."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "eee_l2_src": {
       "mode": "source_tour",
@@ -535,7 +537,8 @@
           "originY": 78,
           "subtitle": "Although the papacy forbade attending Protestant services in 1566, lack of firm papal action kept English Catholic resistance largely passive during Elizabeth’s first decade."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "eee_l3_src": {
       "mode": "source_tour",
@@ -671,7 +674,8 @@
           "originY": 91,
           "subtitle": "Look at her ringed hand below: freeing Mary risked a French or Spanish alliance, yet keeping her captive made her the magnet for Catholic plots."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "eee_l4_src": {
       "mode": "source_tour",
@@ -807,7 +811,8 @@
           "originY": 19,
           "subtitle": "Beside the crossed papal keys on his throne, that decree arrived too late for the Northern Earls, yet inspired the Ridolfi, Throckmorton, and Babington plots."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "eee_l5_src": {
       "mode": "source_tour",
@@ -943,7 +948,8 @@
           "originY": 42,
           "subtitle": "Behind her left shoulder glows a globe crowded with ships and an Italian motto meaning I see everything, signalling bold English commercial ambition."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "eee_l6_src": {
       "mode": "source_tour",
@@ -1079,7 +1085,8 @@
           "originY": 87,
           "subtitle": "Read the coffin inscription copied at the foot: it honours him as General of Queen Elizabeth’s Navy Royal against Spain’s self-styled Invincible Navy."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "eee_l7_src": {
       "mode": "source_tour",
@@ -1215,7 +1222,8 @@
           "originY": 24,
           "subtitle": "Hardened in Atlantic storms, Frobisher fought so fiercely off Portland Bill and Gravelines that Lord Howard knighted him at sea immediately afterward."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "eee_l8_src": {
       "mode": "source_tour",
@@ -1351,7 +1359,8 @@
           "originY": 75,
           "subtitle": "Her steady hands checked every household ledger personally, showing how educated noblewomen exercised immense economic power even while universities barred women."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "eee_l9_src": {
       "mode": "source_tour",
@@ -1487,7 +1496,8 @@
           "originY": 12,
           "subtitle": "Spot the tiny hand mintmark at top right: despite purer silver, rapid population growth from three to four million still pushed food prices past wages."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "eee_l10_src": {
       "mode": "source_tour",
@@ -1623,7 +1633,8 @@
           "originY": 71,
           "subtitle": "Down at the bottom-left table rests a gridded globe, reflecting how printed charts, compasses, and astrolabes opened the Americas and Asia to English trade."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "eee_l11_src": {
       "mode": "source_tour",
@@ -1759,7 +1770,8 @@
           "originY": 42,
           "subtitle": "Instead, he raised merchant investment, hired scientist Thomas Harriot and painter John White, and promoted Virginia as an English base against Spanish shipping."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "eee_l12_src": {
       "mode": "source_tour",

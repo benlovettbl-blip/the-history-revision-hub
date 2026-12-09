@@ -87,7 +87,8 @@
           "originY": 44,
           "subtitle": "Weighing over a kilogram, it was ploughed up in a Norfolk field, proving Iron Age Britons were master metalworkers!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "rom_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 52,
           "subtitle": "Look at that stern jaw! Claudius invaded Britain in AD 43—bringing war elephants—to win respect from Rome’s army."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "rom_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 46,
           "subtitle": "Two powerful horses rear into battle! Sculpted nineteen centuries later, this monument celebrates how fiercely Boudicca shook Roman Britain."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "rom_l3_src": {
       "mode": "source_tour",
@@ -588,7 +591,8 @@
           "originY": 60,
           "subtitle": "Notice the twisted rope borders and two-handled wine cups. Rich villa owners loved showing off grand Mediterranean art!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "rom_l5_src": {
       "mode": "source_tour",
@@ -724,7 +728,8 @@
           "originY": 89,
           "subtitle": "Read the words along the base: By this sign conquer! Constantine made Christianity legal across the Roman Empire."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "rom_l6_src": {
       "mode": "source_tour",

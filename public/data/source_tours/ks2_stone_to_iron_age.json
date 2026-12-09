@@ -87,7 +87,8 @@
           "originY": 48,
           "subtitle": "The inside was scraped smooth to make it lighter. Was it a stalking disguise, or a special campfire costume?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "stone_l1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 90,
           "subtitle": "Spot the neat pin-sized holes along the bottom edge! Those stitched the thin gold onto a leather lining."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "stone_l4_src": {
       "mode": "source_tour",
@@ -638,7 +640,8 @@
           "originY": 75,
           "subtitle": "See how wafer-thin the bronze rim is! Too delicate for battle, it likely shone as a sacred river gift."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "stone_l6_src": {
       "mode": "source_tour",

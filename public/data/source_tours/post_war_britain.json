@@ -273,7 +273,8 @@
           "originY": 71,
           "subtitle": "Her hands rest quietly around folded eyeglasses, projecting calm resolve even while police repeatedly arrested her under the Cat and Mouse Act."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "pwb_l1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 74,
           "subtitle": "Seated listeners on the left look up intently as he defends a bold promise: medical care paid through taxes, free when you need it."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "pwb_l2_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 18,
           "subtitle": "Behind her hangs a busy office wall calendar. In Brixton, she founded the West Indian Gazette and launched London’s first Caribbean Carnival."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "pwb_l3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 50,
           "subtitle": "Once elected Prime Minister, his government passed the 1965 and 1968 Race Relations Acts, making racial discrimination illegal in jobs and housing."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "pwb_l4_src": {
       "mode": "source_tour",
@@ -817,7 +821,8 @@
           "originY": 62,
           "subtitle": "Though dressed like a quiet professor in pinstripes, Russell co-founded CND in 1958 and went to prison aged eighty-nine for anti-nuclear sit-downs."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "pwb_l5_src": {
       "mode": "source_tour",

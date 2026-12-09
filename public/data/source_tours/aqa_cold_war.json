@@ -78,7 +78,8 @@
           "originY": 72,
           "subtitle": "Within three months, this blunt newcomer faced Stalin at Potsdam armed with world-changing news. How did Truman’s nuclear gamble reshape trust in August 1945?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqacw_l01_src_c": {
       "mode": "source_tour",
@@ -256,7 +257,8 @@
           "originY": 48,
           "subtitle": "While Poland, Hungary, and Czechoslovakia fell under Moscow’s thumb, Tito stayed firmly Communist yet refused Stalin’s orders. How did one small state survive expulsion in 1948?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqacw_l02_src_a": {
       "mode": "source_tour",
@@ -383,7 +385,8 @@
           "originY": 50,
           "subtitle": "Between 1948 and 1951, thirteen point three billion American dollars revived European recovery—provoking Stalin to strike back with Cominform and Comecon."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqacw_l03_src_a": {
       "mode": "source_tour",
@@ -510,7 +513,8 @@
           "originY": 55,
           "subtitle": "In June 1948, outraged by Western currency reform, Stalin cut Berlin’s roads, rails, and power. Why did his gamble backfire into permanent defeat?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqacw_l04_src_b": {
       "mode": "source_tour",
@@ -637,7 +641,8 @@
           "originY": 55,
           "subtitle": "Within months he signed the 1950 Sino-Soviet Treaty with Stalin—transforming US containment from a European policy into war across Korea."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqacw_l05_src_c": {
       "mode": "source_tour",
@@ -764,7 +769,8 @@
           "originY": 55,
           "subtitle": "Washington saw a puppet of Moscow and Beijing; Ho Chi Minh saw foreign empires refusing to leave. Why could America’s vast firepower not break his movement?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqacw_l06_src_d": {
       "mode": "source_tour",
@@ -891,7 +897,8 @@
           "originY": 34,
           "subtitle": "One hundred and eight minutes circling Earth inside Vostok 1 handed Moscow astonishing global prestige—and panicked the White House into launching Apollo."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqacw_l07_src_a": {
       "mode": "source_tour",
@@ -1068,7 +1075,8 @@
           "originY": 55,
           "subtitle": "Yet when revolutionary crowds demanded democracy, Nagy pledged free elections and announced Hungary would leave the Warsaw Pact. Why could Moscow never tolerate that border crossing?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqacw_l08_src_b": {
       "mode": "source_tour",
@@ -1246,7 +1254,8 @@
           "originY": 55,
           "subtitle": "When East Germany fenced off East Berlin instead of West Berlin, Kennedy muttered privately that a wall was a hell of a lot better than a war. Why did he defend Berlin yet never tear the wire down?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqacw_l09_src_a": {
       "mode": "source_tour",
@@ -1373,7 +1382,8 @@
           "originY": 58,
           "subtitle": "Inside sweltering, airless dark where his exhausted captain ordered a nuclear torpedo armed, only Arkhipov’s calm refusal stopped Third World War at sea. Discover how Black Saturday unfolded."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqacw_l10_src_a": {
       "mode": "source_tour",
@@ -1501,7 +1511,8 @@
           "originY": 58,
           "subtitle": "He promised socialism with a human face while staying loyal to Moscow. Why did Leonid Brezhnev respond with tanks and the Brezhnev Doctrine instead?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqacw_l11_src_c": {
       "mode": "source_tour",
@@ -1630,7 +1641,8 @@
           "originY": 56,
           "subtitle": "Co-founding the Moscow Human Rights Committee in 1970, Andrei Sakharov insisted genuine peace required domestic freedom too. Why did repression worsen even as summits began?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqacw_l12_src_c": {
       "mode": "source_tour",

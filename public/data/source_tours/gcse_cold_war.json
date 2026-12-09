@@ -87,7 +87,8 @@
           "originY": 34,
           "subtitle": "Behind Stalin’s shoulder stand Red Army officers whose troops already occupied Poland. Friendly Allied poses masked fierce bargaining over post-war Eastern Europe."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "gcw_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 42,
           "subtitle": "Beside him, President Truman waves his pale fedora. By sharing the platform at Fulton, Truman quietly endorsed Churchill’s stark warning of a Soviet Iron Curtain."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 20,
           "subtitle": "Overhead hang dozens of handmade chutes ready for his next flight. Operation Little Vittles turned Western military logistics into an unforgettable Cold War propaganda triumph."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l3_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 82,
           "subtitle": "On 1 November 1956, Nagy announced Hungary would leave the Warsaw Pact. That bold step triggered Soviet invasion, his arrest, and his execution in 1958."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "gcw_l4_src": {
       "mode": "source_tour",
@@ -631,7 +635,8 @@
           "originY": 46,
           "subtitle": "Sensing youthful weakness, Khrushchev reissued his six-month ultimatum over Berlin. Yet Kennedy refused to surrender Western rights, accelerating the August border closure."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "gcw_l5_src": {
       "mode": "source_tour",
@@ -767,7 +772,8 @@
           "originY": 62,
           "subtitle": "Across the paper-strewn table, hawkish generals urged immediate bombing of Cuba, yet careful deliberation gave Khrushchev space to turn his ships around."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "gcw_l6_src": {
       "mode": "source_tour",
@@ -903,7 +909,8 @@
           "originY": 26,
           "subtitle": "Photographed here in later life with silver hair, Dubček endured two decades demoted to a forestry clerk before witnessing Communism’s peaceful fall."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l7_src": {
       "mode": "source_tour",
@@ -1039,7 +1046,8 @@
           "originY": 48,
           "subtitle": "Behind his radio aerial hangs a neighbourhood cinema sign reading Kino beside curtained flat windows, capturing ordinary city life suddenly frozen under military occupation."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l8_src": {
       "mode": "source_tour",
@@ -1175,7 +1183,8 @@
           "originY": 48,
           "subtitle": "Behind them stand grim-faced Politburo veterans Alexei Kosygin and Nikolai Podgorny. Crucially, SALT One left multi-warhead MIRV missiles uncapped, keeping rivalry alive beneath Détente."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l9_src": {
       "mode": "source_tour",
@@ -1311,7 +1320,8 @@
           "originY": 50,
           "subtitle": "Hailing them publicly as freedom fighters, Washington channelled billions in covert CIA weapons and shoulder-fired Stinger missiles to bleed the Red Army in Afghanistan."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "gcw_l10_src": {
       "mode": "source_tour",
@@ -1447,7 +1457,8 @@
           "originY": 38,
           "subtitle": "Notice the plain sea window and small bronze sculptures behind them. Unscripted personal candour here paved the road to the 1987 Washington INF Treaty."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "gcw_l11_src": {
       "mode": "source_tour",
@@ -1583,7 +1594,8 @@
           "originY": 36,
           "subtitle": "The night before, official Günter Schabowski had misread travel rules live on television, sending thousands to the checkpoints and ending Berlin’s division in hours."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gcw_l12_src": {
       "mode": "source_tour",

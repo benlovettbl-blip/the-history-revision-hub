@@ -87,7 +87,8 @@
           "originY": 48,
           "subtitle": "Her ringed hand rests calmly on a folded fan. During her long reign, steam and new inventions transformed Britain."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "vb_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 82,
           "subtitle": "Spot the shipyard mud splashed on his trousers. Brunel inspected building sites himself rather than sitting in an office."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "vb_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 42,
           "subtitle": "He also led free Ragged Schools for barefoot street children. Thousands of Londoners cheered him as their truest friend."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "vb_l3_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 93,
           "subtitle": "Spot his neat ink signature at the bottom corner. Barnardo promised that no homeless child would ever be turned away."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "vb_l4_src": {
       "mode": "source_tour",
@@ -631,7 +635,8 @@
           "originY": 64,
           "subtitle": "Wearing her bright red scarf, she funded her own trip to nurse sick and wounded troops near the battlefield."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "vb_l5_src": {
       "mode": "source_tour",
@@ -767,7 +772,8 @@
           "originY": 65,
           "subtitle": "In 1843, Ada wrote step-by-step instructions for that machine, imagining modern computers a whole century before electronics!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "vb_l6_src": {
       "mode": "source_tour",

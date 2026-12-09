@@ -87,7 +87,8 @@
           "originY": 52,
           "subtitle": "His clerks rode across England, recording over thirteen thousand place-names, mills, and farms inside the Domesday Book!"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_lhd_l1_src": {
       "mode": "source_tour",
@@ -224,7 +225,8 @@
           "originY": 68,
           "subtitle": "Inside the round base sits a three-foot brass circle for measuring angles, founding Britain’s Ordnance Survey maps!"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_lhd_l2_src": {
       "mode": "source_tour",
@@ -361,7 +363,8 @@
           "originY": 64,
           "subtitle": "Each census stayed locked for one hundred years for privacy — before opening up to local history detectives!"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_lhd_l3_src": {
       "mode": "source_tour",
@@ -498,7 +501,8 @@
           "originY": 82,
           "subtitle": "Spot Edward Clifford’s 1877 signature on the right. In 1895, Octavia co-founded the National Trust to protect heritage!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_lhd_l4_src": {
       "mode": "source_tour",
@@ -635,7 +639,8 @@
           "originY": 82,
           "subtitle": "See the wooden cross in front? Ware’s Commission gave generals and privates identical white headstones for equal honour."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_lhd_l5_src": {
       "mode": "source_tour",
@@ -772,7 +777,8 @@
           "originY": 78,
           "subtitle": "Inside acid-free boxes rest Victorian school logbooks, old street maps, and written records of spoken local memories!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_lhd_l6_src": {
       "mode": "source_tour",

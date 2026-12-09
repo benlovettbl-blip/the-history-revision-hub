@@ -268,7 +268,8 @@
           "originY": 60,
           "subtitle": "Yet within twelve years, Nazi racial decrees forced Einstein into permanent exile, proving that neither fame nor service protected German Jews from persecution."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "shoah_l1_src": {
       "mode": "source_tour",
@@ -405,7 +406,8 @@
           "originY": 76,
           "subtitle": "Repeatedly offered safe university posts overseas, Baeck declined to leave while a single Jew remained in Germany, enduring deportation to Theresienstadt in 1943."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "shoah_l2_src": {
       "mode": "source_tour",
@@ -542,7 +544,8 @@
           "originY": 50,
           "subtitle": "When SS guards ordered the orphanage deported to Treblinka in August 1942, Korczak refused personal rescue so his children would not face terror alone."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "shoah_l3_src": {
       "mode": "source_tour",
@@ -679,7 +682,8 @@
           "originY": 70,
           "subtitle": "Addressing the courtroom microphone, Ferencz called no eyewitnesses, proving from the perpetrators' own signed dispatches the murder of over one million civilians."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "shoah_l4_src": {
       "mode": "source_tour",
@@ -816,7 +820,8 @@
           "originY": 52,
           "subtitle": "After escaping through flooded sewers, Edelman became a cardiologist in Poland, remaining behind to honour fallen comrades and defend human rights."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "shoah_l5_src": {
       "mode": "source_tour",
@@ -953,7 +958,8 @@
           "originY": 54,
           "subtitle": "Wallenberg personally climbed onto deportation trains and marched beside forced labour columns to hand out papers, saving tens of thousands before vanishing in 1945."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "shoah_l6_src": {
       "mode": "source_tour",
@@ -1090,7 +1096,8 @@
           "originY": 74,
           "subtitle": "Insisting on documented proof rather than summary executions, Jackson built a public evidentiary record so future generations could never deny Nazi crimes."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "shoah_l7_src": {
       "mode": "source_tour",

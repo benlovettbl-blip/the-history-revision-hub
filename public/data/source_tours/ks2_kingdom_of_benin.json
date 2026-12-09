@@ -87,7 +87,8 @@
           "originY": 63,
           "subtitle": "Around AD 1440, Ewuare rebuilt Benin City with wide streets, nine guarded gates, and royal craft guilds."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "benin_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 77,
           "subtitle": "Dozens of tight coral-bead rings form her royal collar, celebrating the first woman granted her own palace court."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "benin_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 74,
           "subtitle": "Under Oba Esigie in the 1500s, booming overseas trade brought tons of fresh brass to Benin’s royal workshops."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "benin_l3_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 82,
           "subtitle": "Working solely by royal command, this hereditary guild shaped Benin’s greatest treasures across the centuries."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "benin_l4_src": {
       "mode": "source_tour",
@@ -632,7 +636,8 @@
           "originY": 73,
           "subtitle": "Photographed here in a woven royal wrapper aboard ship, he faced forced British exile to Calabar with quiet dignity."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "benin_l5_src": {
       "mode": "source_tour",
@@ -768,7 +773,8 @@
           "originY": 22,
           "subtitle": "Surrounded by palace chiefs, the Oba leads Edo calls for stolen royal artworks to return to Nigeria."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "benin_l6_src": {
       "mode": "source_tour",

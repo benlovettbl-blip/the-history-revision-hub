@@ -87,7 +87,8 @@
           "originY": 64,
           "subtitle": "His other hand holds a little water pot to wash the pharaoh’s bare feet on holy ground!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_egypt_l1_src": {
       "mode": "source_tour",
@@ -316,7 +317,8 @@
           "originY": 76,
           "subtitle": "At the bottom sit Ancient Greek capital letters. Because scholars still knew Greek, they finally unlocked Egypt’s lost writing!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_egypt_l3_src": {
       "mode": "source_tour",
@@ -452,7 +454,8 @@
           "originY": 66,
           "subtitle": "Down in front, a tiny bronze worshipper kneels with raised hands beside two protective cobras."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_egypt_l4_src": {
       "mode": "source_tour",
@@ -588,7 +591,8 @@
           "originY": 78,
           "subtitle": "Around her graceful neck, original red, green, and blue paints still glow like fresh flower petals."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_egypt_l5_src": {
       "mode": "source_tour",
@@ -724,7 +728,8 @@
           "originY": 66,
           "subtitle": "His long plaited beard curls forward at the tip, showing the boy-king had joined the gods forever."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_egypt_l6_src": {
       "mode": "source_tour",

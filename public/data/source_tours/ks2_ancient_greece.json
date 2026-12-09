@@ -180,7 +180,8 @@
           "originY": 84,
           "subtitle": "Chiselled capital letters on the stone pillar spell out 'Pericles, son of Xanthippus, the Athenian'."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_greece_l2_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 62,
           "subtitle": "Carved around 480 BC, people linked this statue to Spartan King Leonidas, who stood firm at Thermopylae."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_greece_l4_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 64,
           "subtitle": "His name carved below still inspires the Hippocratic Oath, promising never to harm a patient on purpose!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_greece_l5_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 50,
           "subtitle": "Millions of coins like this carried twenty-something King Alexander’s fearless image from Greece all the way to Egypt and India."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_greece_l6_src": {
       "mode": "source_tour",

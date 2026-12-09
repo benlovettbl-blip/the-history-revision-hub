@@ -1162,7 +1162,8 @@
           "originY": 50,
           "subtitle": "Yet inside the Reichstag, the Social Democratic Party grew into Germany’s largest bloc while indirect taxes pushed up food prices for workers. Could foreign naval pride paper over class conflict at home?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l2_cameo": {
       "mode": "cameo_intro",
@@ -1205,7 +1206,8 @@
           "originY": 48,
           "subtitle": "Signing the Armistice and drafting Europe’s most democratic constitution at Weimar gave Germany proportional voting and emergency Article 48 powers. Had Ebert saved democracy—or handed nationalists a “stab-in-the-back” myth?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l3_cameo": {
       "mode": "cameo_intro",
@@ -1248,7 +1250,8 @@
           "originY": 48,
           "subtitle": "Soon Freikorps brigades staged the 1920 Kapp Putsch, France occupied the Ruhr in 1923, and hyperinflation wiped out savings. How could the young Weimar Republic possibly survive?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqag_l4_cameo": {
       "mode": "cameo_intro",
@@ -1291,7 +1294,8 @@
           "originY": 48,
           "subtitle": "Yet outside big cities, traditionalists condemned cabaret modernity as moral decay—and Stresemann himself warned Germany was “dancing on a volcano” of short-term US debt. What happened if Wall Street crashed?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l5_cameo": {
       "mode": "cameo_intro",
@@ -1334,7 +1338,8 @@
           "originY": 48,
           "subtitle": "Dubbed the “Hunger Chancellor” as unemployment climbed toward six million, Brüning watched Communist and Nazi seats surge overnight. Had Article 48 killed parliamentary democracy before Hitler even took office?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqag_l6_cameo": {
       "mode": "cameo_intro",
@@ -1377,7 +1382,8 @@
           "originY": 48,
           "subtitle": "Yet in January 1933 ousted ex-Chancellor Franz von Papen assured Hindenburg that conservative ministers could hire Hitler and “push him into a corner until he squeaks.” Why did Germany’s elite miscalculate so fatally?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l7_cameo": {
       "mode": "cameo_intro",
@@ -1420,7 +1426,8 @@
           "originY": 48,
           "subtitle": "Ninety-four SPD deputies voted No, yet Centre Party support passed the Enabling Act. How did Hitler turn legal emergency decrees into total dictatorship by August 1934?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqag_l8_cameo": {
       "mode": "cameo_intro",
@@ -1463,7 +1470,8 @@
           "originY": 48,
           "subtitle": "Yet behind Goebbels stood Himmler’s SS, People’s Courts, concentration camps, and neighbourly denunciations to a surprisingly small Gestapo force. Did Nazi control rest more on fear—or genuine consent?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqag_l9_cameo": {
       "mode": "cameo_intro",
@@ -1506,7 +1514,8 @@
           "originY": 48,
           "subtitle": "Official unemployment fell to near zero via Autobahn shovels, conscription, and removing women and Jews from statistics—before Göring’s Four-Year Plan demanded guns over butter. Did ordinary workers actually live better?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqag_l10_cameo": {
       "mode": "cameo_intro",
@@ -1549,7 +1558,8 @@
           "originY": 48,
           "subtitle": "Arrested in 1937 while Nazis reshaped family roles, school textbooks, and compulsory Hitler Youth, Niemöller spent eight years in Sachsenhausen and Dachau. Why did churches resist intrusion into doctrine—yet hesitate so long elsewhere?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l11_cameo": {
       "mode": "cameo_intro",
@@ -1593,7 +1603,8 @@
           "originY": 48,
           "subtitle": "“I shall bear witness, precise witness, to the very end,” he wrote. How did 1933 boycotts and Nuremberg Laws escalate through Kristallnacht into ghettos and death camps?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqag_l12_cameo": {
       "mode": "cameo_intro",
@@ -1636,7 +1647,8 @@
           "originY": 48,
           "subtitle": "Spotted by a caretaker, tried by Roland Freisler’s People’s Court, and executed four days later, the Scholls stood alongside Edelweiss Pirates, Bishop Galen, and Colonel Stauffenberg’s July Bomb Plot. Why was German resistance so fragmented—yet never extinguished?"
         }
-      ]
+      ],
+      "targetStage": 5
     }
   }
 }

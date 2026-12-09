@@ -1159,7 +1159,8 @@
           "originY": 50,
           "subtitle": "Eighteen-year-old Henry VIII immediately arrested his father’s hated tax collectors, married Catherine of Aragon, and dreamed of Agincourt glory. Who would do the grinding paperwork while the young king jousted?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "h8_l2_cameo": {
       "mode": "cameo_intro",
@@ -1202,7 +1203,8 @@
           "originY": 50,
           "subtitle": "As Lord Chancellor and Cardinal Legate, Wolsey hauled arrogant nobles before Star Chamber and investigated enclosures. Yet what happened in 1525 when his Amicable Grant demanded unparliamentary cash?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "h8_l3_cameo": {
       "mode": "cameo_intro",
@@ -1245,7 +1247,8 @@
           "originY": 42,
           "subtitle": "Dwarfed by Francis I’s Valois France and Charles V’s Habsburg Empire, Wolsey staged glittering treaties at London in 1518 and the Field of Cloth of Gold. Could England stay kingmaker once Charles V crushed France at Pavia?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "h8_l4_cameo": {
       "mode": "cameo_intro",
@@ -1288,7 +1291,8 @@
           "originY": 50,
           "subtitle": "Look at Wolsey’s fatal bad timing: in May 1527 mutinous troops of Emperor Charles V—Catherine’s devoted nephew—sacked Rome and trapped Clement VII inside Castel Sant’Angelo. How could Clement possibly grant Henry’s wish?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "h8_l5_cameo": {
       "mode": "cameo_intro",
@@ -1331,7 +1335,8 @@
           "originY": 68,
           "subtitle": "When Campeggio suddenly adjourned Blackfriars in July for the Roman summer recess, Anne Boleyn and aristocratic rivals blamed Wolsey. How fast would praemunire charges strip the Cardinal of York?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "h8_l6_cameo": {
       "mode": "cameo_intro",
@@ -1374,7 +1379,8 @@
           "originY": 68,
           "subtitle": "While Cranmer declared Catherine’s marriage void and crowned pregnant Anne Boleyn, lawyer Thomas Cromwell drafted the Act in Restraint of Appeals declaring England an “Empire.” How did Parliament replace the Pope?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "h8_l7_cameo": {
       "mode": "cameo_intro",
@@ -1417,7 +1423,8 @@
           "originY": 26,
           "subtitle": "In April 1536 Anne clashed openly with Thomas Cromwell over foreign alliances and monastery revenues. Within weeks, musician Mark Smeaton and four courtiers stood accused of treasonous adultery. Was Cromwell orchestrating a judicial coup?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "h8_l8_cameo": {
       "mode": "cameo_intro",
@@ -1460,7 +1467,8 @@
           "originY": 50,
           "subtitle": "Just weeks after being created Earl of Essex in April 1540, Cromwell had the Captain of the Guard rip the George medal from his neck in Council. How did Norfolk exploit Cleves and religion to destroy him?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "h8_l9_cameo": {
       "mode": "cameo_intro",
@@ -1503,7 +1511,8 @@
           "originY": 52,
           "subtitle": "Cromwell and Cranmer placed English Great Bibles in every parish church in 1538—yet in 1539 Norfolk championed the Act of Six Articles defending transubstantiation by fire. What did Henry VIII himself actually believe?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "h8_l10_cameo": {
       "mode": "cameo_intro",
@@ -1546,7 +1555,8 @@
           "originY": 84,
           "subtitle": "In 1534 More refused to swear the Oath of Succession repudiating papal authority, trusting legal silence would save his life. How did Cromwell’s 1534 Treason Act turn even unspoken refusal into high treason?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "h8_l11_cameo": {
       "mode": "cameo_intro",
@@ -1589,7 +1599,8 @@
           "originY": 32,
           "subtitle": "Between 1536 and 1540 Cromwell’s Valor Ecclesiasticus surveyors and commissioners closed over eight hundred monasteries, doubling Crown income overnight. Were abbeys dissolved for godly reform—or royal cash?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "h8_l12_cameo": {
       "mode": "cameo_intro",
@@ -1632,7 +1643,8 @@
           "originY": 74,
           "subtitle": "Outnumbering Norfolk’s royal army five to one at Doncaster in December 1536, Aske accepted Henry’s pardon and promise of a northern Parliament. Why did disbanding peacefully seal the Pilgrims’ doom?"
         }
-      ]
+      ],
+      "targetStage": 2
     }
   }
 }

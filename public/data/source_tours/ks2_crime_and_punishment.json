@@ -87,7 +87,8 @@
           "originY": 68,
           "subtitle": "They dropped it into Bath’s steaming spring, begging goddess Sulis Minerva to punish whoever stole their cloak!"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_cp_l1_src": {
       "mode": "source_tour",
@@ -224,7 +225,8 @@
           "originY": 61,
           "subtitle": "Beside his knee rests a bossed shield. Alfred used silver wergild fines to stop angry family blood feuds."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_cp_l2_src": {
       "mode": "source_tour",
@@ -361,7 +363,8 @@
           "originY": 90,
           "subtitle": "Check the bottom fold — there is zero pen signature! King John pressed a heavy beeswax seal instead."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_cp_l3_src": {
       "mode": "source_tour",
@@ -498,7 +501,8 @@
           "originY": 78,
           "subtitle": "Beside it lies the detached candle cap. Fawkes needed hidden light near thirty-six barrels of explosive gunpowder!"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "ks2_cp_l4_src": {
       "mode": "source_tour",
@@ -635,7 +639,8 @@
           "originY": 38,
           "subtitle": "Spot her calm folded hand. She started sewing work and a prison schoolroom so women and children had hope."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ks2_cp_l5_src": {
       "mode": "source_tour",
@@ -772,7 +777,8 @@
           "originY": 94,
           "subtitle": "Read his name engraved along the bottom. Londoners nicknamed officers Peelers and Bobbies straight after Robert Peel!"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ks2_cp_l6_src": {
       "mode": "source_tour",

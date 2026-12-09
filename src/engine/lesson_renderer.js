@@ -1168,14 +1168,19 @@ export function renderLesson(lesson) {
     `
     : '';
 
-  const cameoShortName = String(
-    (cameoTour && (cameoTour.shortTitle || cameoTour.title)) ||
-      (iconicVisuals && iconicVisuals.cameoAlt) ||
-      'Portrait Audio',
-  )
-    .replace(/\s*\([^)]*\)\s*/g, ' ')
-    .replace(/\s*[—–\-:].*$/, '')
-    .trim();
+  const cameoShortName =
+    cameoTour && cameoTour.shortTitle && String(cameoTour.shortTitle).trim()
+      ? String(cameoTour.shortTitle).trim()
+      : String(
+          (cameoTour && cameoTour.title) ||
+            (iconicVisuals && iconicVisuals.cameoAlt) ||
+            'Portrait Audio',
+        )
+          .replace(/\s*\([^)]*\)\s*/g, ' ')
+          .replace(/\s+(?:—|–|-)\s+.*$/, '')
+          .replace(/\s*(?:—|:).*$/, '')
+          .replace(/\s{2,}/g, ' ')
+          .trim();
 
   const heroListenLessonPillHtml = !isTrip
     ? `<button type="button" class="lesson-hero-inline-pill hh-hero-listen-pill no-print" onclick="event.stopPropagation(); window.hhPlayFullLessonPodcast && window.hhPlayFullLessonPodcast(this);" title="Listen to the full lesson read aloud hands-free">
@@ -4326,42 +4331,58 @@ export function renderLesson(lesson) {
         'photo_slider',
         'flip_card_gallery',
       ]);
-      const STOP_WORDS = new Set([
-        'the', 'and', 'for', 'with', 'from', 'that', 'this', 'into', 'over', 'after', 'before',
-        'portrait', 'photograph', 'photo', 'painting', 'engraving', 'statue', 'bust', 'plate',
-        'drawing', 'sketch', 'image', 'scene', 'view', 'audio', 'story', 'king', 'queen', 'lord',
-        'lady', 'general', 'emperor', 'president', 'prime', 'minister', 'doctor', 'saint',
-      ]);
-      const normPhrase = String(cameoShortName || '').toLowerCase().trim();
-      const rawTokens = `${cameoShortName || ''} ${(cameoTour && cameoTour.title) || ''} ${(iconicVisuals && iconicVisuals.cameoAlt) || ''}`
-        .toLowerCase()
-        .replace(/[^a-z0-9\s'-]/g, ' ')
-        .split(/\s+/)
-        .filter((w) => w.length >= 4 && !STOP_WORDS.has(w));
-      const uniqueTokens = Array.from(new Set(rawTokens));
-
-      let firstProseIdx = -1;
-      let bestScore = 0;
+      const proseBlockIndices = [];
       lesson.narrative_blocks.forEach((b, idx) => {
         if (!b || NON_PROSE_TYPES.has(b.type)) return;
         const rawText = String(b.text || b.content || '');
         if (/^\[Key (?:Individual|Organisation|Organization):/i.test(rawText.trim())) return;
-        if (firstProseIdx === -1) firstProseIdx = idx;
-        const hay = `${b.title || ''} ${b.heading || ''} ${rawText}`.toLowerCase();
-        let score = 0;
-        if (normPhrase.length >= 4 && hay.includes(normPhrase)) {
-          score += 10;
-        }
-        uniqueTokens.forEach((tok) => {
-          if (hay.includes(tok)) score += 2;
-        });
-        if (score > bestScore) {
-          bestScore = score;
-          cameoTargetBlockIdx = idx;
-        }
+        proseBlockIndices.push(idx);
       });
-      if (cameoTargetBlockIdx === -1) {
-        cameoTargetBlockIdx = firstProseIdx;
+
+      const explicitStage = Number(cameoTour && cameoTour.targetStage);
+      if (Number.isInteger(explicitStage) && explicitStage >= 1 && proseBlockIndices.length > 0) {
+        cameoTargetBlockIdx =
+          proseBlockIndices[Math.min(explicitStage, proseBlockIndices.length) - 1];
+      }
+
+      if (cameoTargetBlockIdx === -1 && proseBlockIndices.length > 0) {
+        const STOP_WORDS = new Set([
+          'the', 'and', 'for', 'with', 'from', 'that', 'this', 'into', 'over', 'after', 'before',
+          'portrait', 'photograph', 'photo', 'painting', 'engraving', 'statue', 'bust', 'plate',
+          'drawing', 'sketch', 'image', 'scene', 'view', 'audio', 'story', 'king', 'queen', 'lord',
+          'lady', 'general', 'emperor', 'president', 'prime', 'minister', 'doctor', 'saint',
+        ]);
+        const normPhrase = String(cameoShortName || '').toLowerCase().trim();
+        const beatText = Array.isArray(cameoTour.beats)
+          ? cameoTour.beats.map((bt) => (bt && bt.subtitle ? bt.subtitle : '')).join(' ')
+          : '';
+        const rawTokens = `${cameoShortName || ''} ${(cameoTour && cameoTour.title) || ''} ${(iconicVisuals && iconicVisuals.cameoAlt) || ''} ${beatText}`
+          .toLowerCase()
+          .replace(/[^a-z0-9\s'-]/g, ' ')
+          .split(/\s+/)
+          .filter((w) => w.length >= 4 && !STOP_WORDS.has(w));
+        const uniqueTokens = Array.from(new Set(rawTokens));
+
+        let bestScore = 0;
+        proseBlockIndices.forEach((idx) => {
+          const b = lesson.narrative_blocks[idx];
+          const rawText = String(b.text || b.content || '');
+          const hay = `${b.title || ''} ${b.heading || ''} ${rawText}`.toLowerCase();
+          let score = 0;
+          if (normPhrase.length >= 4 && hay.includes(normPhrase)) {
+            score += 10;
+          }
+          uniqueTokens.forEach((tok) => {
+            if (hay.includes(tok)) score += 2;
+          });
+          if (score > 0 && score >= bestScore) {
+            bestScore = score;
+            cameoTargetBlockIdx = idx;
+          }
+        });
+        if (cameoTargetBlockIdx === -1) {
+          cameoTargetBlockIdx = proseBlockIndices[0];
+        }
       }
     }
 

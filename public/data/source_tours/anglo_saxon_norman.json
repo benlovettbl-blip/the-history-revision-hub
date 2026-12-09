@@ -1329,7 +1329,8 @@
           "originY": 50,
           "subtitle": "Norman chroniclers dismissed pre-1066 England as rustic and backward. Yet what kind of society forged silverwork, shire courts, and royal mints coveted across eleventh-century Europe?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "asn_l2_cameo": {
       "mode": "cameo_intro",
@@ -1372,7 +1373,8 @@
           "originY": 50,
           "subtitle": "Weapons of this status belonged to wealthy thegns and earls sworn to pious King Edward the Confessor. When childless Edward died in January 1066, whose sword would claim the crown?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "asn_l3_cameo": {
       "mode": "cameo_intro",
@@ -1415,7 +1417,8 @@
           "originY": 58,
           "subtitle": "Stamford Bridge shattered the last great Viking invasion of England—yet just three days later, the Channel wind turned south. Could Harold’s battered housecarls race back in time?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "asn_l4_cameo": {
       "mode": "cameo_intro",
@@ -1458,7 +1461,8 @@
           "originY": 50,
           "subtitle": "All morning English housecarls held the high ridge against uphill cavalry charges. How did feigned retreats finally lure defenders out of their unbreakable wall?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "asn_l5_cameo": {
       "mode": "cameo_intro",
@@ -1501,7 +1505,8 @@
           "originY": 54,
           "subtitle": "Even after Hastings, the Witan proclaimed young Edgar Aetheling king in London. Why did English earls and bishops submit at Berkhamsted instead of defending the Thames?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "asn_l6_cameo": {
       "mode": "cameo_intro",
@@ -1544,7 +1549,8 @@
           "originY": 66,
           "subtitle": "Barely eight thousand Normans occupied a kingdom of two million Anglo-Saxons, sparking revolts from Exeter and Mercia to Hereward’s Ely marshes. How did motte-and-bailey castles tip the balance?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "asn_l7_cameo": {
       "mode": "cameo_intro",
@@ -1587,7 +1593,8 @@
           "originY": 50,
           "subtitle": "Sixteen years later Domesday Book still listed hundreds of Yorkshire manors as “waste.” Why did William unleash scorched-earth terror in the North—and why did Anglo-Norman chronicler Orderic Vitalis condemn it?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "asn_l8_cameo": {
       "mode": "cameo_intro",
@@ -1630,7 +1637,8 @@
           "originY": 74,
           "subtitle": "By 1070 Stigand was deposed and imprisoned while four thousand Anglo-Saxon thegns lost their estates to fewer than two hundred Norman barons. How did feudal land tenure remake England from top to bottom?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "asn_l9_cameo": {
       "mode": "cameo_intro",
@@ -1673,7 +1681,8 @@
           "originY": 50,
           "subtitle": "Without waiting for the king’s return, Lanfranc coordinated royal garrisons, excommunicated rebel earls, and saw Anglo-Saxon fyrdmen fight alongside Normans. Why had rebellion’s character changed completely by 1075?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "asn_l10_cameo": {
       "mode": "cameo_intro",
@@ -1716,7 +1725,8 @@
           "originY": 50,
           "subtitle": "Under Archbishop Lanfranc, wooden Saxon minsters gave way to towering Romanesque cathedrals, married village priests faced celibacy rules, and church courts split from hundred courts. Who gained most—Pope, or King?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "asn_l11_cameo": {
       "mode": "cameo_intro",
@@ -1759,7 +1769,8 @@
           "originY": 48,
           "subtitle": "By Christmas 1085, fear of Danish invasion drove William to survey every hide, mill, sheriff’s fee, and plough-team across England. Was Domesday Book a tax squeeze—or legal title deed?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "asn_l12_cameo": {
       "mode": "cameo_intro",
@@ -1802,7 +1813,8 @@
           "originY": 52,
           "subtitle": "Dying in Rouen, William I left Normandy to eldest son Robert Curthose and England to Rufus. How would barons holding cross-Channel lands react in Bishop Odo’s 1088 revolt?"
         }
-      ]
+      ],
+      "targetStage": 4
     }
   }
 }

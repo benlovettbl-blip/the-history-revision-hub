@@ -87,7 +87,8 @@
           "originY": 31,
           "subtitle": "Beside his wooden desk rack sits neat paperwork. Circulated to Western allies in 1942, this reassuring 'Uncle Joe' portrait masked ruthless one-party police terror."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cw_l1_src": {
       "mode": "source_tour",
@@ -223,7 +224,8 @@
           "originY": 44,
           "subtitle": "Look at the firm, unsmiling set of his mouth. Armed with atomic power at Potsdam, Truman vowed to stop Soviet expansion in Eastern Europe."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cw_l2_src": {
       "mode": "source_tour",
@@ -359,7 +361,8 @@
           "originY": 75,
           "subtitle": "Below the railing hangs the Capitol badge of the Baltimore and Ohio Special. Next afternoon in Fulton, Churchill declared an Iron Curtain had split Europe."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "cw_l3_src": {
       "mode": "source_tour",
@@ -495,7 +498,8 @@
           "originY": 40,
           "subtitle": "Notice the fine tension lines around his eyes. Judging young Kennedy inexperienced, Khrushchev gambled on sneaking Soviet nuclear missiles ninety miles from Florida."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "cw_l4_src": {
       "mode": "source_tour",
@@ -631,7 +635,8 @@
           "originY": 46,
           "subtitle": "Turned away by Western democracies, he embraced Lenin’s anti-colonial communism—building a movement that defeated both French empire and American containment."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "cw_l5_src": {
       "mode": "source_tour",
@@ -767,7 +772,8 @@
           "originY": 42,
           "subtitle": "Crucially, when Eastern Europeans marched for freedom in 1989, Gorbachev refused to send Red Army tanks—ending the Cold War peacefully before the USSR itself dissolved."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "cw_l6_src": {
       "mode": "source_tour",
@@ -903,7 +909,8 @@
           "originY": 54,
           "subtitle": "Yet Gagarin rode into space atop a modified R-7 intercontinental ballistic missile—proving every Space Race triumph also measured nuclear strike reach."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "cw_l7_src": {
       "mode": "source_tour",

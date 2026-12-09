@@ -180,7 +180,8 @@
           "originY": 24,
           "subtitle": "Above the brow, tiny stamped warriors wave twin spears. Only a mighty ruler wore a mask like this."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "asv_l2_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 62,
           "subtitle": "Dug up in Somerset near Alfred’s marsh hideout, this treasure shows how fiercely he championed books and learning."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "asv_l4_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 66,
           "subtitle": "Curved cheek-plates and chainmail still hang round the sides, surviving twelve hundred years underground!"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "asv_l5_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 46,
           "subtitle": "Saint Cuthbert raises one hand in blessing beside a tiled church. Athelstan united Saxon and Viking lands into one England."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "asv_l6_src": {
       "mode": "source_tour",

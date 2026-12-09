@@ -273,7 +273,8 @@
           "originY": 60,
           "subtitle": "Massive yellow hickory wheels and thick oxhide suspension straps cushioned rutted mountain passes, where slow climbs left stagecoaches vulnerable to masked road agents."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aw_l3_src": {
       "mode": "source_tour",
@@ -688,7 +689,8 @@
           "originY": 44,
           "subtitle": "Yet Hickok policed largely from gambling tables and accidentally shot his own deputy dead, prompting Abilene’s council to dismiss him that December."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aw_l7_src": {
       "mode": "source_tour",
@@ -825,7 +827,8 @@
           "originY": 24,
           "subtitle": "Behind them crowd tipis where over sixteen hundred Dakota women, elders, and children suffered disease and cold before forced expulsion from Minnesota."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aw_l8_src": {
       "mode": "source_tour",
@@ -1147,7 +1150,8 @@
           "originY": 86,
           "subtitle": "Down by his hooves, John Grabill’s placard labels Custer’s defeat a massacre, fuelling public demands to crush Lakota independence completely."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aw_l11_src": {
       "mode": "source_tour",
@@ -1337,7 +1341,8 @@
           "originY": 50,
           "subtitle": "Because Lakota bands moved tipis seasonally behind the buffalo, ruled by consensus councils, and refused private land sales, white Americans dismissed the Plains as “unused wilderness.” Why was collision inevitable?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aw_l2_cameo": {
       "mode": "cameo_intro",
@@ -1380,7 +1385,8 @@
           "originY": 50,
           "subtitle": "With church-controlled water irrigation and the Perpetual Emigrating Fund, Young built a desert Zion—just as the 1848 Mexican War made Utah US territory!"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aw_l4_cameo": {
       "mode": "cameo_intro",
@@ -1423,7 +1429,8 @@
           "originY": 50,
           "subtitle": "Washington promised annuities for safe trail passage and forts, yet no single chief could bind warrior societies, and English clauses hid fatal contradictions."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aw_l5_cameo": {
       "mode": "cameo_intro",
@@ -1466,7 +1473,8 @@
           "originY": 62,
           "subtitle": "Twelve thousand Chinese workers who blasted Sierra tunnels were pushed out of this photo—while iron rails sliced Plains buffalo hunting grounds in two."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aw_l6_cameo": {
       "mode": "cameo_intro",
@@ -1509,7 +1517,8 @@
           "originY": 50,
           "subtitle": "Cattle barons soon stocked open northern Plains ranches—until overstocking and the freezing “Great Die-Up” winter of 1886–87 ended the open-range era."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aw_l9_cameo": {
       "mode": "cameo_intro",
@@ -1552,7 +1561,8 @@
           "originY": 48,
           "subtitle": "Left with dry upland plots picked over by railroads, how did wind pumps, barbed wire, Turkey Red wheat, and mutual aid keep Plains farms alive?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aw_l10_cameo": {
       "mode": "cameo_intro",
@@ -1595,7 +1605,8 @@
           "originY": 50,
           "subtitle": "From Billy the Kid in Lincoln County to rich Wyoming cattle barons hiring Texas gunmen in Johnson County, what happened when lawmen served rival factions?"
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aw_l12_cameo": {
       "mode": "cameo_intro",
@@ -1638,7 +1649,8 @@
           "originY": 76,
           "subtitle": "With buffalo herds exterminated by 1885, the 1887 Dawes Act broke tribal reservations into small individual plots—pushing Plains despair toward Wounded Knee in 1890."
         }
-      ]
+      ],
+      "targetStage": 5
     }
   }
 }

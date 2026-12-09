@@ -688,7 +688,8 @@
           "originY": 48,
           "subtitle": "Before Cyrus rode out of Anshan, Persia was a modest highland kingdom. Where did the early Achaemenids acquire the gold, artisans, and ambition behind luxury like this?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_persia_l1_2_banner": {
       "mode": "banner_intro",
@@ -775,7 +776,8 @@
           "originY": 68,
           "subtitle": "By exalting the moon god Sin and spending ten years at desert Tayma, Nabonidus alienated Marduk’s powerful temple elite. Could Cyrus exploit that religious rift?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ocr_persia_l1_3_banner": {
       "mode": "banner_intro",
@@ -862,7 +864,8 @@
           "originY": 28,
           "subtitle": "Herodotus writes that Queen Tomyris of the Massagetae warned Cyrus never to cross into nomadic grazing lands. How reliable is that famous tale of royal hubris?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_persia_l2_1_banner": {
       "mode": "banner_intro",
@@ -949,7 +952,8 @@
           "originY": 50,
           "subtitle": "Polycrates had long been allied to Pharaoh Amasis, yet in 525 BC he abruptly offered forty triremes to Cambyses. Why did Aegean sea-lords abandon Egypt?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_persia_l2_2_banner": {
       "mode": "banner_intro",
@@ -1036,7 +1040,8 @@
           "originY": 56,
           "subtitle": "Herodotus claims Cambyses stabbed the living Apis bull in fury and mocked its priests. What did archaeologists actually find carved inside the underground Serapeum vaults?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_persia_l2_3_banner": {
       "mode": "banner_intro",
@@ -1123,7 +1128,8 @@
           "originY": 52,
           "subtitle": "Rebellions erupted across nine provinces the moment Darius seized power in 522 BC. How did a distant cousin of Cyrus turn crisis into a brand-new imperial dynasty?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_persia_l3_1_banner": {
       "mode": "banner_intro",
@@ -1210,7 +1216,8 @@
           "originY": 62,
           "subtitle": "Greek writers imagined Persian subjects as voiceless slaves of the King. What do Persia’s own ration tablets reveal about paid labour, women supervisors, and state organisation?"
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "ocr_persia_l3_2_banner": {
       "mode": "banner_intro",
@@ -1297,7 +1304,8 @@
           "originY": 56,
           "subtitle": "Two tapered incense burners separate the sacred monarch from a bowing official’s breath. How did ceremony, truth, and divine favour justify endless frontier expansion?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_persia_l3_3_banner": {
       "mode": "banner_intro",
@@ -1384,7 +1392,8 @@
           "originY": 30,
           "subtitle": "Before leading Athens against Persia, Miltiades had ruled the Thracian Chersonese under Darius’s own authority. How did the Ionian Revolt turn frontier insiders into mortal enemies?"
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "ocr_persia_l4_1_banner": {
       "mode": "banner_intro",
@@ -1471,7 +1480,8 @@
           "originY": 48,
           "subtitle": "Darius died in 486 BC while Egypt was in revolt and Athens remained unpunished. Would his son Xerxes abandon western expansion, or muster the whole empire?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "ocr_persia_l4_2_banner": {
       "mode": "banner_intro",
@@ -1558,7 +1568,8 @@
           "originY": 58,
           "subtitle": "Greek tragedy remembered Xerxes as an arrogant despot whipping the Hellespont waters. Yet how carefully had Persian engineers dug canals, bridged straits, and stockpiled grain?"
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "ocr_persia_l4_3_banner": {
       "mode": "banner_intro",
@@ -1645,7 +1656,8 @@
           "originY": 44,
           "subtitle": "When terrified Athenian envoys consulted Delphi in 480 BC, the oracle promised safety only inside a “wooden wall.” Did Apollo mean a thorn-palisade—or warships?"
         }
-      ]
+      ],
+      "targetStage": 5
     }
   }
 }

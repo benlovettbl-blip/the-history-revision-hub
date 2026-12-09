@@ -273,7 +273,8 @@
           "originY": 68,
           "subtitle": "Eight years later, wearing the silver star on his coat, Nelson won Cape Trafalgar and gave Britain a century of unchallenged sea power."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "sbe_l1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 64,
           "subtitle": "Clive shipped vast personal treasure back to Britain, sparking fierce parliamentary inquiries into how a private trading company plundered a whole province."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "sbe_l2_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 58,
           "subtitle": "Astride her rearing white charger, she defied Company annexation to the death — becoming an enduring Indian symbol of resistance to British rule."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "sbe_l3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 90,
           "subtitle": "Beneath the portrait sits his bold signature: Rhodes even stamped his own surname across southern African lands, naming his company colony Rhodesia."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "sbe_l4_src": {
       "mode": "source_tour",
@@ -817,7 +821,8 @@
           "originY": 62,
           "subtitle": "Curzon praised British railways and administration as a civilising mission, even as severe famines and Indian nationalists challenged who empire truly served."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "sbe_l5_src": {
       "mode": "source_tour",

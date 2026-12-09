@@ -323,7 +323,8 @@
           "originY": 55,
           "subtitle": "Notice how Edward leans forward to address Earl Harold beside him—leaving Normandy and Wessex to quarrel bitterly over what the dying monarch promised."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l01_src_b": {
       "mode": "source_tour",
@@ -450,7 +451,8 @@
           "originY": 50,
           "subtitle": "Across the reverse sits the single Latin word PAX—peace. Within nine months, that crowned king marched twice across England and died at Senlac."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l02_src_c": {
       "mode": "source_tour",
@@ -577,7 +579,8 @@
           "originY": 55,
           "subtitle": "Directly beside him sit his half-brothers Bishop Odo on the left and Count Robert of Mortain pointing outward on the right—already planning earthwork castles."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "aqanorm_l03_src_a": {
       "mode": "source_tour",
@@ -704,7 +707,8 @@
           "originY": 62,
           "subtitle": "Made Earl of Kent and trusted regent by William I, Odo later backed Robert Curthose in the 1088 Baronial Rebellion against William II Rufus."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "aqanorm_l04_src_c": {
       "mode": "source_tour",
@@ -831,7 +835,8 @@
           "originY": 62,
           "subtitle": "Rewarded with nearly eight hundred English manors across twenty shires, Mortain proved how richly loyal kin profited from Anglo-Saxon dispossession."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l05_src_a": {
       "mode": "source_tour",
@@ -958,7 +963,8 @@
           "originY": 38,
           "subtitle": "Why did men call this audit Domesday—Judgement Day? Because once recorded inside those volumes, royal tax demands and baronial titles allowed zero appeal."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l06_src_a": {
       "mode": "source_tour",
@@ -1085,7 +1091,8 @@
           "originY": 52,
           "subtitle": "Behind walks the peasant driver with a long goad while his mate scatters winter seed—reminding historians that rural labour stayed stubbornly continuous."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "aqanorm_l07_src_a": {
       "mode": "source_tour",
@@ -1212,7 +1219,8 @@
           "originY": 52,
           "subtitle": "Beside them stands a kite-shielded horseman in conical nasal helm—mirroring French chivalry and Latin-French words reshaping noble speech after 1066."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l08_src_a": {
       "mode": "source_tour",
@@ -1339,7 +1347,8 @@
           "originY": 64,
           "subtitle": "Born in Lombardy and famed as abbot of Bec and Caen, Lanfranc served King William I loyally—reforming clergy without surrendering royal power to Rome."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqanorm_l09_src_a": {
       "mode": "source_tour",
@@ -1559,7 +1568,8 @@
           "originY": 64,
           "subtitle": "Fierce in battle and greedy for revenue, Rufus kept bishoprics empty for years with Ranulf Flambard until driving Archbishop Anselm into continental exile in 1097."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l11_src_a": {
       "mode": "source_tour",
@@ -1686,7 +1696,8 @@
           "originY": 62,
           "subtitle": "Between 1070 and 1100, Norman scriptoria multiplied Bibles, patristic theology, and abbey chronicles in crisp Caroline minuscule Latin—eclipsing Old English books."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "aqanorm_l12_src_a": {
       "mode": "source_tour",
@@ -1813,7 +1824,8 @@
           "originY": 62,
           "subtitle": "Local tradition placed Battle Abbey’s high altar over the very crest where Harold’s standard fell—turning bloody military terrain into permanent Norman triumph."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "aqanorm_l13_src_b": {
       "mode": "source_tour",

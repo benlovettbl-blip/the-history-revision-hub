@@ -273,7 +273,8 @@
           "originY": 68,
           "subtitle": "While politicians promised victory by Christmas, this veteran soldier shocked the Cabinet by warning that Britain faced a brutal three-year war needing millions of men."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "gw2_l1_src": {
       "mode": "source_tour",
@@ -406,7 +407,8 @@
           "originY": 72,
           "subtitle": "Beneath his gleaming campaign stars lies our central debate: was Haig a callous butcher on the Somme, or a general learning industrial combined-arms warfare?"
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "gw2_l2_src": {
       "mode": "source_tour",
@@ -539,7 +541,8 @@
           "originY": 68,
           "subtitle": "Already sixty-nine in 1914, he refused to stay home, sailing to Flanders alongside over a million Indian soldiers who served across the war."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gw2_l3_src": {
       "mode": "source_tour",
@@ -672,7 +675,8 @@
           "originY": 65,
           "subtitle": "Notice how the artist left the lower coat unfinished, capturing the restless speed of a Prime Minister governing every workplace, farm, and kitchen."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "gw2_l4_src": {
       "mode": "source_tour",
@@ -805,7 +809,8 @@
           "originY": 62,
           "subtitle": "Having lived through two devastating German invasions of France, in 1870 and 1914, Clemenceau demanded harsh reparations and a permanently weakened neighbour."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "gw2_l5_src": {
       "mode": "source_tour",

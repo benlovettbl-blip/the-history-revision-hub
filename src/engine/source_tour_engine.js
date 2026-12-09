@@ -1237,6 +1237,53 @@ function ensureTourStyles() {
       background: rgba(148, 163, 184, 0.18);
       border-color: rgba(203, 213, 225, 0.36);
     }
+    .hrh-tour-cameo-endbar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 18px;
+      z-index: 12;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      box-sizing: border-box;
+    }
+    .hrh-tour-cameo-endbar.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .hrh-tour-cameo-endpill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.48);
+      pointer-events: auto;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-cameo-endpill {
+      border-color: rgba(148, 163, 184, 0.44);
+    }
+    .hrh-tour-cameo-return {
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      border-radius: 999px;
+    }
+    .hrh-tour-cameo-endpill .hrh-tour-btn-secondary {
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 0.86rem;
+    }
     .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-stage {
       flex-direction: row;
       align-items: stretch;
@@ -1388,6 +1435,10 @@ function ensureTourStyles() {
       .hrh-overture-enquiry-pill { font-size: 0.68rem; padding: 4px 8px; }
       .hrh-overture-start-btn { padding: 8px 14px; font-size: 0.82rem; }
       .hrh-tour-controls { padding: 8px 12px 10px; gap: 7px; }
+      .hrh-tour-cameo-endbar { bottom: 12px; }
+      .hrh-tour-cameo-endpill { border-radius: 20px; padding: 7px 10px; gap: 8px; }
+      .hrh-tour-cameo-return { padding: 7px 13px; font-size: 0.82rem; }
+      .hrh-tour-cameo-endpill .hrh-tour-btn-secondary { padding: 7px 12px; font-size: 0.8rem; }
       .hrh-tour-transport { flex-wrap: wrap; gap: 8px; }
       .hrh-tour-progress { order: 10; flex: 1 1 100%; }
       .hrh-tour-credit { font-size: 0.68rem; }
@@ -1395,7 +1446,8 @@ function ensureTourStyles() {
     @media (prefers-reduced-motion: reduce) {
       .hrh-tour-hold-overlay,
       .hrh-tour-hold-card,
-      .hrh-tour-watch-strip {
+      .hrh-tour-watch-strip,
+      .hrh-tour-cameo-endbar {
         transition-duration: 0.1s;
         transform: none;
       }
@@ -1469,8 +1521,16 @@ export function openSourceTour(tourId) {
     tour.isOverture || tour.scoreAudio || (tour.beats || []).some((b) => b.image),
   );
   const isSourceTour = tour.mode === 'source_tour';
+  const isCameoTour = tour.mode === 'cameo_intro';
   const isKs2 = String(tour.unitId || '').toLowerCase().startsWith('ks2_');
   const hasScore = Boolean(tour.scoreAudio);
+  const openedFromKeyIndividuals = Boolean(
+    typeof document !== 'undefined' &&
+      document.activeElement &&
+      typeof document.activeElement.closest === 'function' &&
+      document.activeElement.closest('.ki-portrait-audio-btn, .key-individuals-section, #key-individuals-view'),
+  );
+  const cameoReturnLabel = openedFromKeyIndividuals ? 'Back to Key Individuals' : 'Return to Lesson';
   let viewMode = getSavedTourViewMode(); // 'full' (Words & Controls) | 'visual' (Visual Only)
 
   const findSourceDrawer = () => {
@@ -1707,10 +1767,27 @@ export function openSourceTour(tourId) {
       </div>`
     : '';
 
+  const cameoEndBarHtml =
+    isCameoTour && !watchPrompt && !dilemmaHtml
+      ? `
+      <div class="hrh-tour-cameo-endbar" data-tour-cameo-end aria-hidden="true">
+        <div class="hrh-tour-cameo-endpill">
+          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-cameo-replay>
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+            <span>Replay</span>
+          </button>
+          <button type="button" class="hrh-overture-start-btn hrh-tour-cameo-return" data-tour-cameo-close>
+            <span>${escTourHtml(cameoReturnLabel)}</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>`
+      : '';
+
   const pupilEyebrow = formatPupilEyebrow(tour.eyebrow);
 
   modal.innerHTML = `
-    <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${isSourceTour ? 'is-source-tour' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
+    <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${isSourceTour ? 'is-source-tour' : ''} ${isCameoTour ? 'is-cameo-tour' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
         <div class="hrh-tour-header-title-wrap">
           ${pupilEyebrow ? `<div class="hrh-tour-eyebrow">${escTourHtml(pupilEyebrow)}</div>` : ''}
@@ -1762,8 +1839,9 @@ export function openSourceTour(tourId) {
         ${closingTitleHtml}
         ${dilemmaHtml}
         ${watchHoldHtml}
+        ${cameoEndBarHtml}
       </div>
-      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
+      <div class="hrh-tour-subtitle-bar is-idle" aria-live="polite">${isOverture ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to launch the Unit Trailer&hellip;') : isCameoTour ? (solemn ? 'Press Play or Space to begin the Archival Context&hellip;' : 'Press Play or Space to begin the Closer Look Audio&hellip;') : 'Press Play or Space to begin the Guided Source Tour&hellip;'}</div>
       <div class="hrh-tour-controls">
         <div class="hrh-tour-chapters">
           ${tour.beats
@@ -1814,6 +1892,9 @@ export function openSourceTour(tourId) {
   const closingTitleEl = modal.querySelector('[data-overture-closing-title]');
   const dilemmaEl = modal.querySelector('[data-overture-dilemma]');
   const watchHoldEl = modal.querySelector('[data-tour-watch-hold]');
+  const cameoEndEl = modal.querySelector('[data-tour-cameo-end]');
+  const cameoCloseBtn = modal.querySelector('[data-tour-cameo-close]');
+  const cameoReplayBtn = modal.querySelector('[data-tour-cameo-replay]');
   const watchStripEl = modal.querySelector('[data-tour-watch-strip]');
   const watchBadgeEl = modal.querySelector('[data-tour-watch-badge]');
   const watchTextEl = modal.querySelector('[data-tour-watch-text]');
@@ -2149,6 +2230,35 @@ export function openSourceTour(tourId) {
         e.stopPropagation();
         holdDismissedToFullImage = true;
         setWatchHoldVisible(false);
+      });
+    }
+  }
+
+  let cameoEndTimer = null;
+  const cancelCameoEndTimer = () => {
+    if (cameoEndTimer) {
+      clearTimeout(cameoEndTimer);
+      cameoEndTimer = null;
+    }
+  };
+  const setCameoEndVisible = (show) => {
+    if (!cameoEndEl) return;
+    const vis = Boolean(show);
+    cameoEndEl.classList.toggle('is-visible', vis);
+    cameoEndEl.setAttribute('aria-hidden', String(!vis));
+  };
+  if (cameoEndEl) {
+    cameoEndEl.addEventListener('click', (e) => e.stopPropagation());
+    if (cameoCloseBtn) {
+      cameoCloseBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeSourceTour();
+      });
+    }
+    if (cameoReplayBtn) {
+      cameoReplayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        replayBtn.click();
       });
     }
   }
@@ -2599,9 +2709,11 @@ export function openSourceTour(tourId) {
     if (!beat) return;
     cancelIntroHold();
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
+    setCameoEndVisible(false);
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
     currentBeatIdx = idx;
     const didSwap = swapCanvasIfNeeded(beat.image, beat, { instant });
@@ -2626,9 +2738,11 @@ export function openSourceTour(tourId) {
     cancelIntroHold();
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
+    setCameoEndVisible(false);
     currentBeatIdx = 0;
     if (isOverture && beat0.image && beat0.image !== activeImgRelSrc) {
       swapCanvasIfNeeded(beat0.image, { ...beat0, scale: beat0.startScale || 1.03 }, { instant: true });
@@ -2779,9 +2893,11 @@ export function openSourceTour(tourId) {
     const myToken = ++playAttemptToken;
     pauseAllOtherPageAudio(audio, scoreAudio);
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
+    setCameoEndVisible(false);
     if (scoreAudio && musicEnabled) {
       initScoreWebAudio();
     }
@@ -2839,8 +2955,10 @@ export function openSourceTour(tourId) {
     if (!beat) return;
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setWatchHoldVisible(false);
+    setCameoEndVisible(false);
     revealTourNarration();
     const targetTime =
       isOverture && clamped === 0 && typeof beat.speechStartSec === 'number'
@@ -2922,6 +3040,21 @@ export function openSourceTour(tourId) {
           setWatchHoldVisible(true);
         }
       }, 450);
+    } else if (cameoEndEl) {
+      cancelCameoEndTimer();
+      cameoEndTimer = setTimeout(() => {
+        cameoEndTimer = null;
+        if (!isCleanedUp && audio.ended) {
+          setCameoEndVisible(true);
+          if (cameoCloseBtn && typeof cameoCloseBtn.focus === 'function') {
+            try {
+              cameoCloseBtn.focus({ preventScroll: true });
+            } catch (_) {
+              cameoCloseBtn.focus();
+            }
+          }
+        }
+      }, 350);
     }
   });
 
@@ -2933,7 +3066,8 @@ export function openSourceTour(tourId) {
     });
   }
   if (stageEl) {
-    stageEl.addEventListener('click', () => {
+    stageEl.addEventListener('click', (e) => {
+      if (e.target?.closest?.('.hrh-tour-cameo-endpill')) return;
       if (
         viewMode === 'visual' &&
         (!dilemmaEl || !dilemmaEl.classList.contains('is-visible')) &&
@@ -2945,6 +3079,8 @@ export function openSourceTour(tourId) {
   }
 
   replayBtn.addEventListener('click', () => {
+    cancelCameoEndTimer();
+    setCameoEndVisible(false);
     revealTourNarration();
     audio.currentTime = 0;
     if (scoreAudio) scoreAudio.currentTime = 0;
@@ -2955,8 +3091,10 @@ export function openSourceTour(tourId) {
   progressEl.addEventListener('input', () => {
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     holdDismissedToFullImage = false;
     setWatchHoldVisible(false);
+    setCameoEndVisible(false);
     const t = Number(progressEl.value);
     audio.currentTime = t;
     if (scoreAudio) {
@@ -3009,6 +3147,7 @@ export function openSourceTour(tourId) {
     cancelIntroHold();
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    cancelCameoEndTimer();
     stopDuckLoop();
     clearChromeIdleTimer();
     if (stageResizeObserver) {

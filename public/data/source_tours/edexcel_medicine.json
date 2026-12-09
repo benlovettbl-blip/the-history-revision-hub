@@ -273,7 +273,8 @@
           "originY": 74,
           "subtitle": "Yet his coarse friar’s hood carries a warning: Church authorities confined Bacon in the late 1270s, showing how fiercely medieval institutions policed new medical enquiry."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l1_1_src": {
       "mode": "source_tour",
@@ -409,7 +410,8 @@
           "originY": 86,
           "subtitle": "Read the Latin scroll beneath: translated in twelfth-century Toledo, Ibn Sina’s synthesis preserved classical Greek medicine and anchored European university lectures for centuries."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l1_2_src": {
       "mode": "source_tour",
@@ -545,7 +547,8 @@
           "originY": 50,
           "subtitle": "Beside fresh chamomile and an artist sketching leaves, this scene explains why medieval wise women and apothecaries relied on classical herbal manuals for centuries."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l1_3_src": {
       "mode": "source_tour",
@@ -681,7 +684,8 @@
           "originY": 22,
           "subtitle": "Alongside the gilded Middle English verse, this tiny portrait reminds us why ordinary villagers relied on barber-surgeons, apothecaries, and household wise women instead."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l1_4_src": {
       "mode": "source_tour",
@@ -817,7 +821,8 @@
           "originY": 76,
           "subtitle": "Yet despite his royal ermine mantle, medieval parish officials lacked paid street-cleaners or tax budgets, so municipal rules rarely outlasted an immediate crisis."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l1_5_src": {
       "mode": "source_tour",
@@ -953,7 +958,8 @@
           "originY": 62,
           "subtitle": "Through its journal Philosophical Transactions, launched in 1665, fellows like Boyle published repeatable experiments in plain English for scholars everywhere to test."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l2_1_src": {
       "mode": "source_tour",
@@ -1089,7 +1095,8 @@
           "originY": 36,
           "subtitle": "Those shared clinical notebooks shaped both Sydenham’s disease classifications and Locke’s famous argument that human knowledge begins with direct sensory observation."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l2_2_src": {
       "mode": "source_tour",
@@ -1225,7 +1232,8 @@
           "originY": 86,
           "subtitle": "Vesalius dedicated his 1543 Fabrica directly to Charles V, who appointed the twenty-nine-year-old anatomist his personal Imperial Physician the very next year."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l2_3_src": {
       "mode": "source_tour",
@@ -1361,7 +1369,8 @@
           "originY": 90,
           "subtitle": "In 1603 Fabricius published drawings of tiny flap-like valves inside human veins, yet missed their true purpose, leaving Harvey to prove they directed blood one way."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l2_4_src": {
       "mode": "source_tour",
@@ -1497,7 +1506,8 @@
           "originY": 62,
           "subtitle": "Each night in secret shorthand, Pepys recorded red crosses painted on locked doors, grass growing in Whitehall, and chewing tobacco to ward off miasma."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "med_l2_5_src": {
       "mode": "source_tour",
@@ -1633,7 +1643,8 @@
           "originY": 86,
           "subtitle": "Notice his carefully clasped hands: a severe stroke at forty-six paralysed Pasteur’s left side, yet his greatest anthrax and rabies vaccines still lay ahead."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "med_l3_1_src": {
       "mode": "source_tour",
@@ -1769,7 +1780,8 @@
           "originY": 78,
           "subtitle": "After the Royal Society declined his paper, Jenner privately printed his 1798 Inquiry with this quill, gifting vaccination freely without patenting his method."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "med_l3_2_src": {
       "mode": "source_tour",
@@ -1905,7 +1917,8 @@
           "originY": 68,
           "subtitle": "Still believing miasma caused disease, her Notes on Nursing and 1860 St Thomas’s training school enforced fresh air, pavilion wards, and strict nursing discipline."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l3_3_src": {
       "mode": "source_tour",
@@ -2041,7 +2054,8 @@
           "originY": 74,
           "subtitle": "Behind his calm Victorian bow tie lay years of fierce debate: rivals complained carbolic cracked their skin until Lister’s plummeting ward death rates proved undeniable."
         }
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l3_4_src": {
       "mode": "source_tour",
@@ -2177,7 +2191,8 @@
           "originY": 48,
           "subtitle": "Persuading parish guardians to remove the Broad Street pump handle halted local deaths, though officials rejected his waterborne proof until Pasteur and Koch."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "med_l3_5_src": {
       "mode": "source_tour",
@@ -2313,7 +2328,8 @@
           "originY": 68,
           "subtitle": "Yet their 1953 model depended crucially on Photograph 51, high-resolution X-ray diffraction evidence captured in London by Rosalind Franklin alongside Maurice Wilkins."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "med_l4_1_src": {
       "mode": "source_tour",
@@ -2449,7 +2465,8 @@
           "originY": 84,
           "subtitle": "Like Edward Jenner a century earlier, Röntgen refused to patent X-ray machines so hospital radiology departments could adopt them immediately within months."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l4_2_src": {
       "mode": "source_tour",
@@ -2585,7 +2602,8 @@
           "originY": 48,
           "subtitle": "Queues formed outside stationery shops during wartime rationing to buy his report, creating unstoppable public demand for a tax-funded National Health Service."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "med_l4_3_src": {
       "mode": "source_tour",
@@ -2721,7 +2739,8 @@
           "originY": 66,
           "subtitle": "Refusing on ethical grounds to patent penicillin in Britain, Florey shared the 1945 Nobel Prize with Chain and Fleming as the first true antibiotic saved millions."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l4_4_src": {
       "mode": "source_tour",
@@ -2857,7 +2876,8 @@
           "originY": 44,
           "subtitle": "Alongside fellow medical researcher Dr Joan Faulkner on the right, Doll went on to track thirty-four thousand British doctors across fifty years of overwhelming statistical proof."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l4_5_src": {
       "mode": "source_tour",
@@ -2993,7 +3013,8 @@
           "originY": 88,
           "subtitle": "Spot the two tiny soldiers standing amid shattered stone at bottom right: every ambulance convoy evacuating Salient casualties had to thread bottlenecks like this."
         }
-      ]
+      ],
+      "targetStage": 1
     },
     "med_l5_1_src": {
       "mode": "source_tour",
@@ -3131,7 +3152,8 @@
           "originY": 70,
           "subtitle": "Refusing to leave his Passchendaele Aid Post despite fatal shell wounds in August 1917, Chavasse became the war’s only man awarded two Victoria Crosses."
         }
-      ]
+      ],
+      "targetStage": 2
     },
     "med_l5_2_src": {
       "mode": "source_tour",
@@ -3267,7 +3289,8 @@
           "originY": 36,
           "subtitle": "Repeatedly breathing experimental poison gases himself to test filters weakened his lungs, and Harrison died of influenza and pneumonia days before the 1918 Armistice."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l5_3_src": {
       "mode": "source_tour",
@@ -3407,7 +3430,8 @@
           "originY": 46,
           "subtitle": "Behind them wait heavy open-cab motor ambulances. Women drivers cranked frozen engines, repaired tyres, and ferried wounded men from railheads to coastal hospitals."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l5_4_src": {
       "mode": "source_tour",
@@ -3546,7 +3570,8 @@
           "originY": 68,
           "subtitle": "When his nephew Sir Robert Jones trained Western Front stretcher-bearers to fit the Thomas Splint from December 1915, compound femur deaths plunged below twenty per cent."
         }
-      ]
+      ],
+      "targetStage": 3
     },
     "med_l5_5_src": {
       "mode": "source_tour",
@@ -3682,7 +3707,8 @@
           "originY": 84,
           "subtitle": "Below George Belcher’s sketch, Punch praised his plastic art: at Sidcup, Gillies’s teams performed over eleven thousand operations on five thousand wounded servicemen."
         }
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l5_6_src": {
       "mode": "source_tour",

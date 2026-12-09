@@ -326,7 +326,8 @@
       "voice": "British Male Historian",
       "matchSourceIds": [
         "medieval_england_lesson_2_cameo"
-      ]
+      ],
+      "targetStage": 5
     },
     "med_l3_canterbury_cloisters_banner": {
       "mode": "banner_intro",
@@ -419,7 +420,8 @@
       "voice": "British Female Historian",
       "matchSourceIds": [
         "medieval_england_lesson_3_cameo"
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l4_runnymede_banner": {
       "mode": "banner_intro",
@@ -512,7 +514,8 @@
       "voice": "British Male Historian",
       "matchSourceIds": [
         "medieval_england_lesson_4_cameo"
-      ]
+      ],
+      "targetStage": 4
     },
     "med_l5_danse_macabre_banner": {
       "mode": "banner_intro",
@@ -605,7 +608,8 @@
       "voice": "British Female Historian",
       "matchSourceIds": [
         "medieval_england_lesson_5_cameo"
-      ]
+      ],
+      "targetStage": 5
     },
     "bayeux_scene30_coronation": {
       "mode": "cameo_intro",
@@ -651,7 +655,8 @@
       "voice": "British Female Historian",
       "matchSourceIds": [
         "medieval_england_lesson_1_cameo"
-      ]
+      ],
+      "targetStage": 1
     },
     "bayeux_scene23": {
       "mode": "source_tour",
