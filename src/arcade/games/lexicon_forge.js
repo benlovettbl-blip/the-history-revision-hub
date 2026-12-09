@@ -23,6 +23,7 @@ import {
 } from './lexicon_forge_engine.js';
 import { arcadeAudio, saveArcadePersonalBest } from '../arcade_audio.js';
 import { shuffleList } from '../arcade_data_adapter.js';
+import { resolveAudioUrl } from '../../engine/assets.js';
 import { recordQuestionResult } from '../../storage.js';
 
 function escHtml(str) {
@@ -62,9 +63,13 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
 
   let destroyed = false;
   const activeTimers = new Set();
+  const failedVoiceURIs = new Set();
   let activeAudioEl = null;
   let activeUtterance = null;
   let speakingKind = null; // null | 'word' | 'sentence' | 'soundout' | 'def'
+  let lastAttemptedKind = null;
+  let ttsStatusError = '';
+  let synthRunToken = 0;
   let soundOutToken = 0;
   let audioUnlockedByGesture = false;
 
@@ -107,30 +112,36 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     const sentBtn = stageEl.querySelector('#lf-play-sentence-btn');
     const soundOutBtn = stageEl.querySelector('#lf-sound-out-btn');
     const defBtn = stageEl.querySelector('#lf-play-def-btn');
+    const errText = ttsStatusError && !speakingKind ? ttsStatusError : '';
     if (wordBtn) {
       wordBtn.classList.toggle('is-speaking', speakingKind === 'word');
       wordBtn.setAttribute('aria-busy', speakingKind === 'word' ? 'true' : 'false');
-      wordBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'word' ? 'Speaking...' : 'Play Word'}`;
+      const label = speakingKind === 'word' ? 'Speaking...' : errText && lastAttemptedKind === 'word' ? errText : 'Play Word';
+      wordBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${escHtml(label)}`;
     }
     if (sentBtn) {
       sentBtn.classList.toggle('is-speaking', speakingKind === 'sentence');
       sentBtn.setAttribute('aria-busy', speakingKind === 'sentence' ? 'true' : 'false');
-      sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${speakingKind === 'sentence' ? 'Speaking...' : 'In Sentence'}`;
+      const label = speakingKind === 'sentence' ? 'Speaking...' : errText && lastAttemptedKind === 'sentence' ? errText : 'In Sentence';
+      sentBtn.innerHTML = `<i class="fa-solid fa-comment-dots" aria-hidden="true"></i> ${escHtml(label)}`;
     }
     if (soundOutBtn) {
       soundOutBtn.classList.toggle('is-speaking', speakingKind === 'soundout');
       soundOutBtn.setAttribute('aria-busy', speakingKind === 'soundout' ? 'true' : 'false');
-      soundOutBtn.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${speakingKind === 'soundout' ? 'Sounding...' : 'Sound Out'}`;
+      const label = speakingKind === 'soundout' ? 'Sounding...' : errText && lastAttemptedKind === 'soundout' ? errText : 'Sound Out';
+      soundOutBtn.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${escHtml(label)}`;
     }
     if (defBtn) {
       defBtn.classList.toggle('is-speaking', speakingKind === 'def');
       defBtn.setAttribute('aria-busy', speakingKind === 'def' ? 'true' : 'false');
-      defBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${speakingKind === 'def' ? 'Speaking' : 'Hear'}`;
+      const label = speakingKind === 'def' ? 'Speaking' : errText && lastAttemptedKind === 'def' ? errText : 'Hear';
+      defBtn.innerHTML = `<i class="fa-solid fa-volume-high" aria-hidden="true"></i> ${escHtml(label)}`;
     }
   }
 
   function stopSpeechAndAudio(preserveSoundOutToken = false) {
     if (!preserveSoundOutToken) soundOutToken += 1;
+    synthRunToken += 1;
     let hadActiveSynth = false;
     if (activeAudioEl) {
       try {
@@ -140,10 +151,17 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       activeAudioEl = null;
     }
     activeUtterance = null;
+    if (typeof window !== 'undefined') {
+      window._lfActiveUtterance = null;
+    }
     speakingKind = null;
     if (typeof window !== 'undefined' && window.speechSynthesis) {
       try {
-        hadActiveSynth = Boolean(window.speechSynthesis.speaking || window.speechSynthesis.pending);
+        hadActiveSynth = Boolean(
+          window.speechSynthesis.speaking ||
+            window.speechSynthesis.pending ||
+            window.speechSynthesis.paused,
+        );
         if (hadActiveSynth) {
           window.speechSynthesis.cancel();
         }
@@ -153,19 +171,42 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     return hadActiveSynth;
   }
 
-  function pickBritishVoice() {
-    if (typeof window === 'undefined' || !window.speechSynthesis) return null;
-    const voices = window.speechSynthesis.getVoices() || [];
-    return (
-      voices.find((v) => /^en[-_]GB/i.test(v.lang) && /neural|natural|google|libby|ryan|serena|daniel|kate/i.test(v.name)) ||
-      voices.find((v) => /^en[-_]GB/i.test(v.lang)) ||
-      voices.find((v) => /^en/i.test(v.lang)) ||
-      null
+  function getVoiceCandidates() {
+    if (typeof window === 'undefined' || !window.speechSynthesis) return [null];
+    const voices = (window.speechSynthesis.getVoices() || []).filter(
+      (v) => v && !failedVoiceURIs.has(v.voiceURI),
     );
+    const seen = new Set();
+    const ordered = [];
+    const pushUnique = (list) => {
+      for (const v of list) {
+        const key = v.voiceURI || `${v.name}|${v.lang}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          ordered.push(v);
+        }
+      }
+    };
+
+    const isGb = (v) => /^en[-_]GB/i.test(v.lang || '');
+    const isEn = (v) => /^en/i.test(v.lang || '');
+    const isNatural = (v) => /natural|neural|google|sonia|libby|ryan|serena|daniel|kate/i.test(v.name || '');
+
+    // Tier 1: Local OS en-GB voices (instant, offline-safe, school-firewall-proof)
+    pushUnique(voices.filter((v) => v.localService === true && isGb(v) && !/espeak/i.test(v.name || '')));
+    // Tier 2: Online/Natural en-GB voices
+    pushUnique(voices.filter((v) => isGb(v) && isNatural(v)));
+    // Tier 3: Any other en-GB, local English, then any English voice
+    pushUnique(voices.filter((v) => isGb(v)));
+    pushUnique(voices.filter((v) => v.localService === true && isEn(v) && !/espeak/i.test(v.name || '')));
+    pushUnique(voices.filter((v) => isEn(v)));
+    // Tier 4: System default voice
+    ordered.push(null);
+    return ordered;
   }
 
   const onVoicesChanged = () => {
-    pickBritishVoice();
+    getVoiceCandidates();
   };
   if (typeof window !== 'undefined' && window.speechSynthesis) {
     try {
@@ -177,12 +218,15 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   function speakText(text, { audioUrl = null, rate = null, kind = 'word', preserveSoundOutToken = false, onEnd = null } = {}) {
     if (destroyed) return;
     const hadActiveSynth = stopSpeechAndAudio(preserveSoundOutToken);
+    ttsStatusError = '';
+    lastAttemptedKind = kind;
     speakingKind = kind;
     syncAudioButtonsDom();
 
-    if (audioUrl && typeof Audio !== 'undefined') {
+    const resolvedUrl = audioUrl ? resolveAudioUrl(audioUrl) : '';
+    if (resolvedUrl && typeof Audio !== 'undefined') {
       try {
-        const audio = new Audio(audioUrl);
+        const audio = new Audio(resolvedUrl);
         activeAudioEl = audio;
         audio.onended = () => {
           if (activeAudioEl === audio) activeAudioEl = null;
@@ -214,50 +258,146 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       return;
     }
 
-    const startSpeak = () => {
-      if (destroyed) return;
-      try {
-        if (window.speechSynthesis.paused) {
-          window.speechSynthesis.resume();
+    const candidates = getVoiceCandidates();
+    let candidateIdx = 0;
+    const runToken = ++synthRunToken;
+    let remainingOnEnd = onEnd;
+
+    const tryCandidate = () => {
+      if (destroyed || runToken !== synthRunToken) return;
+
+      if (candidateIdx >= candidates.length) {
+        console.warn('[Lexicon Forge TTS] All speech candidates failed for:', text);
+        activeUtterance = null;
+        window._lfActiveUtterance = null;
+        speakingKind = null;
+        ttsStatusError = 'No Voice';
+        lastAttemptedKind = kind;
+        syncAudioButtonsDom();
+        addTimer(() => {
+          if (ttsStatusError && speakingKind === null) {
+            ttsStatusError = '';
+            lastAttemptedKind = null;
+            syncAudioButtonsDom();
+          }
+        }, 2200);
+        if (typeof remainingOnEnd === 'function') {
+          const cb = remainingOnEnd;
+          remainingOnEnd = null;
+          cb();
         }
+        return;
+      }
+
+      const voice = candidates[candidateIdx++];
+      try {
         const utter = new SpeechSynthesisUtterance(String(text));
         activeUtterance = utter;
+        window._lfActiveUtterance = utter;
         speakingKind = kind;
-        const voice = pickBritishVoice();
-        if (voice) utter.voice = voice;
-        utter.lang = 'en-GB';
-        utter.rate = rate || (cohortCfg.isKs2 ? 0.88 : 0.94);
+
+        if (voice) {
+          utter.voice = voice;
+          utter.lang = voice.lang || 'en-GB';
+        } else {
+          utter.lang = 'en-GB';
+        }
+        utter.volume = 1.0;
         utter.pitch = 1.0;
+        utter.rate = rate || (cohortCfg.isKs2 ? 0.88 : 0.94);
+
+        let hasStarted = false;
+        let settled = false;
+        let startupTimer = null;
+        let safetyTimer = null;
+
+        const clearWatchdogs = () => {
+          if (startupTimer !== null) {
+            clearTimeout(startupTimer);
+            activeTimers.delete(startupTimer);
+            startupTimer = null;
+          }
+          if (safetyTimer !== null) {
+            clearTimeout(safetyTimer);
+            activeTimers.delete(safetyTimer);
+            safetyTimer = null;
+          }
+        };
+
         const finishSpeak = () => {
+          if (settled) return;
+          settled = true;
+          clearWatchdogs();
           if (activeUtterance === utter) activeUtterance = null;
-          if (speakingKind === kind) {
+          if (window._lfActiveUtterance === utter) window._lfActiveUtterance = null;
+          if (runToken === synthRunToken && speakingKind === kind) {
             speakingKind = null;
             syncAudioButtonsDom();
           }
-          if (!destroyed && typeof onEnd === 'function') {
-            const cb = onEnd;
-            onEnd = null;
+          if (!destroyed && runToken === synthRunToken && typeof remainingOnEnd === 'function') {
+            const cb = remainingOnEnd;
+            remainingOnEnd = null;
             cb();
           }
         };
+
+        const failAndFallback = () => {
+          if (settled) return;
+          settled = true;
+          clearWatchdogs();
+          if (activeUtterance === utter) activeUtterance = null;
+          if (window._lfActiveUtterance === utter) window._lfActiveUtterance = null;
+          if (destroyed || runToken !== synthRunToken) return;
+          if (voice?.voiceURI) failedVoiceURIs.add(voice.voiceURI);
+          try {
+            window.speechSynthesis.cancel();
+          } catch (_) {}
+          addTimer(tryCandidate, 30);
+        };
+
+        utter.onstart = () => {
+          if (destroyed || runToken !== synthRunToken || activeUtterance !== utter) return;
+          hasStarted = true;
+          if (startupTimer !== null) {
+            clearTimeout(startupTimer);
+            activeTimers.delete(startupTimer);
+            startupTimer = null;
+          }
+          safetyTimer = addTimer(() => {
+            if (activeUtterance === utter && !settled) finishSpeak();
+          }, kind === 'sentence' ? 12000 : 5000);
+        };
         utter.onend = finishSpeak;
-        utter.onerror = finishSpeak;
-        addTimer(() => {
-          if (activeUtterance === utter) finishSpeak();
-        }, kind === 'sentence' ? 6500 : 2500);
+        utter.onerror = (e) => {
+          const errName = String(e?.error || '');
+          if (errName === 'canceled' || errName === 'interrupted') {
+            finishSpeak();
+            return;
+          }
+          failAndFallback();
+        };
+
+        startupTimer = addTimer(() => {
+          if (!hasStarted && !settled && runToken === synthRunToken && activeUtterance === utter) {
+            failAndFallback();
+          }
+        }, 900);
+
         syncAudioButtonsDom();
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
         window.speechSynthesis.speak(utter);
       } catch (_) {
-        speakingKind = null;
-        syncAudioButtonsDom();
-        if (typeof onEnd === 'function') onEnd();
+        if (voice?.voiceURI) failedVoiceURIs.add(voice.voiceURI);
+        addTimer(tryCandidate, 30);
       }
     };
 
     if (deferAfterCancel) {
-      addTimer(startSpeak, 45);
+      addTimer(tryCandidate, 35);
     } else {
-      startSpeak();
+      tryCandidate();
     }
   }
 
@@ -420,7 +560,8 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
     liveAnnouncement = `Word ${Math.min(completedSet.size + 1, initialBurstCount)} of ${initialBurstCount}. ${STAGE_META[currentCard.activeStage].name}.`;
     render();
 
-    if (!prefs.silentRoom && audioUnlockedByGesture) {
+    const canAutoSpeak = audioUnlockedByGesture || Boolean(typeof navigator !== 'undefined' && navigator?.userActivation?.hasBeenActive);
+    if (!prefs.silentRoom && canAutoSpeak) {
       addTimer(() => {
         playCurrentWord({ includeSentenceAfter: cohortCfg.autoReadSentence });
       }, 140);
