@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medieval England: 1066–1485 — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #7f1d1d; --accent-soft: #f2e8e8; --accent-mid: #c59999; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">Key Stage 3 History · Interactive Answer Key</div>
+    <h1>Medieval England: 1066–1485</h1>
+    <p class="bigq">How was power won, maintained, and contested in Medieval England?</p>
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/medieval_england_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=medieval_england">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Big-picture link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-1">Enquiry 1</a><a class="pill" href="#lesson-2">Enquiry 2</a><a class="pill" href="#lesson-3">Enquiry 3</a><a class="pill" href="#lesson-4">Enquiry 4</a><a class="pill" href="#lesson-5">Enquiry 5</a></nav>
+  
+      <section class="lesson-sec" id="lesson-1">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>1066 &amp; The Battle of Hastings</h2>
+              <p class="sec-enq">Why did William of Normandy win the Battle of Hastings in 1066?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Anglo-Saxon royal council held the constitutional right to elect the next monarch?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Witan</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Duke William of Normandy claim Edward the Confessor had promised him the throne?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1051</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">On what sacred objects had Harold Godwinson allegedly sworn to support William's claim in 1064?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Holy relics</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who was the Viking King of Norway who invaded northern England in September 1066?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Harald Hardrada</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">On what hill near Hastings did King Harold deploy his Anglo-Saxon army on 14 October 1066?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Senlac Hill</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did the death of King Edward the Confessor in January 1066 plunge England into a dangerous succession crisis?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">He died childless with no direct heir, leaving rival claimants to fight over the throne</div>
+              <div class="ans-exp">Because Edward the Confessor died childless, the Witan's election of Harold Godwinson was immediately challenged by foreign rivals Duke William and Harald Hardrada.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did fighting the Battle of Stamford Bridge weaken King Harold's army before the Battle of Hastings?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Harold force-marched his exhausted troops 250 miles south without resting in London</div>
+              <div class="ans-exp">Two days after crushing the Vikings at Stamford Bridge, William landed at Pevensey Bay, forcing Harold to march his weary men 250 miles south straight into battle at Hastings.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did King Harold II face a dangerous two-front crisis soon after taking the throne?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Two foreign rulers in Normandy and Scandinavia claimed the English crown</div>
+              <div class="ans-exp">Harold had barely taken the throne when both Duke William of Normandy and the Norwegian king challenged his right to rule.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did victory in Yorkshire leave King Harold's army vulnerable in Sussex?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Heavy northern losses and a 250-mile forced march exhausted his troops</div>
+              <div class="ans-exp">Fighting a fierce battle in Yorkshire and marching south without rest depleted Harold's best warriors before Hastings.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Duke William finally break the Saxon line after five hours of failure?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Pretending to flee lured Saxon fighters down onto flat ground</div>
+              <div class="ans-exp">William's fake retreats tempted defenders away from their strong ridge position, allowing Norman horsemen to encircle them.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-2">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 2</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Castles, Terror &amp; The Domesday Book (1066–1086)</h2>
+              <p class="sec-enq">How did fewer than 10,000 Normans control two million Anglo-Saxons?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which northern city was captured by English rebels and Danish allies in 1069, slaughtering its Norman garrison?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">York</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the brutal military campaign launched by William in the winter of 1069–1070 called?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Harrying of the North</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which 3rd-century Roman Saxon Shore fort was adapted by Norman engineers to construct a stone castle keep?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Portchester Castle</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How many storeys high was the thick limestone keep built inside the Roman walls at Portchester?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Four storeys</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which festive court did King William commission the great Domesday survey?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Christmas 1085</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">To roughly how many Norman tenants-in-chief was confiscated Anglo-Saxon land redistributed?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Roughly 200 tenants-in-chief</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did William the Conqueror launch an immediate blitz of over 500 Motte and Bailey castles after his coronation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">To let fewer than 10,000 Normans control two million hostile Anglo-Saxons</div>
+              <div class="ans-exp">Heavily outnumbered by two million Anglo-Saxons, William used forced Saxon labour to throw up over 500 timber Motte and Bailey fortresses to impose instant military control.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why were quick timber castles not enough on their own to stop northern rebellion?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Rebels joined Danish allies in 1069 and slaughtered a northern garrison</div>
+              <div class="ans-exp">Even with hundreds of timber forts, rebels backed by Denmark overran a northern stronghold, driving William to scorched-earth terror.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Norman builders replace timber watchtowers with limestone keeps between 1070 and 1100?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Damp rain rotted wood and fires burned early fences easily</div>
+              <div class="ans-exp">Stone keeps resisted rot and rebel arson, turning temporary invasion forts into permanent symbols of Norman control.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did William's great shire survey strengthen both royal taxes and land control?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It stopped lords hiding wealth while confirming Norman barons held English manors</div>
+              <div class="ans-exp">The survey prevented tax evasion during a Viking scare while sealing the massive transfer of English estates to Norman followers.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How many miles did King Harold march his army north from London to Stamford Bridge in just four days? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">190 miles</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What elite two-handed axemen formed the front line of King Harold's shield wall? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Housecarls</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-3">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 3</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Crown vs Church: Henry II &amp; Thomas Becket (1154–1174)</h2>
+              <p class="sec-enq">Why did the quarrel between Henry II and Becket end in murder?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What government post did Thomas Becket hold before being appointed Archbishop of Canterbury?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Lord Chancellor</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did young King Henry II appoint his close friend Thomas Becket as Chancellor of England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1154</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What garment did Thomas Becket secretly wear beneath his archbishop's vestments to show strict religious devotion?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A scratchy goat hairshirt infested with lice</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What legal code governed the Catholic Church courts in medieval England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Canon Law</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What legal privilege allowed literate churchmen to be tried in Church courts rather than royal courts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Benefit of Clergy</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">To which country did Thomas Becket flee into exile for six years?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">France</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How quickly was Thomas Becket canonised as a saint by Pope Alexander III?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Just three years later</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Thomas Becket's appointment in 1162 backfire on King Henry II?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Becket resigned his royal post and placed Catholic Church authority above the crown</div>
+              <div class="ans-exp">Henry expected his old friend to obey royal wishes, yet Becket transformed into a fierce defender of independent Church power.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Henry II view separate Church courts as a threat to royal justice?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Literate clergy escaped royal hanging simply by reading a Latin psalm</div>
+              <div class="ans-exp">Because Church courts could not shed blood, clergymen accused of violent crimes avoided royal execution through Benefit of Clergy.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Becket's murder in Canterbury Cathedral reshape the power struggle between Crown and Church?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Horror across Europe forced Henry into humble penance while Church courts kept privileges</div>
+              <div class="ans-exp">Outrage at the killing turned Becket into a saint, forcing Henry to do public penance and leave Church court privileges intact.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">In what year was the nationwide Domesday Book survey completed? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">1086</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Where did Duke William's Norman invasion fleet land unopposed on the southern coast? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Pevensey Bay</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-4">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 4</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>King John &amp; Magna Carta (1199–1225)</h2>
+              <p class="sec-enq">Was Magna Carta a victory for liberty or a barons’ power grab?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did King John inherit the throne of England following the death of Richard the Lionheart?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1199</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which King of France outmanoeuvred King John and captured Normandy in 1204?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">King Philip II of France</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Whom did Pope Innocent III appoint as Archbishop of Canterbury, provoking a bitter feud with King John?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Stephen Langton</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What papal penalty was imposed upon England between 1208 and 1213?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Papal Interdict</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which battle in Flanders in July 1214 was King John's coalition decisively defeated by the French king?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Battle of Bouvines</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What foundational principle of English common law was established by Clause 39 of Magna Carta?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">No free man could be imprisoned without lawful judgement of his equals</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Beside which river is the water-meadow of Runnymede located?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The River Thames</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did losing lands in France directly trigger King John's quarrel with English barons?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">John squeezed nobles with ruthless taxes to finance an invasion army</div>
+              <div class="ans-exp">After defeat in France, John taxed barons mercilessly to pay for new campaigns, turning noble humiliation into open rebellion.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did defeat at Bouvines in 1214 lead straight to the sealing of Magna Carta?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Broke after defeat, John kept taxing nobles until armed rebels cornered him</div>
+              <div class="ans-exp">Defeat in Flanders bankrupted John; his continued tax demands united angry barons in armed revolt, forcing him to accept the charter.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Magna Carta survive as a lasting limit on kings after collapsing into war in 1215?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">John died in 1216 and a wise regent reissued it for peace</div>
+              <div class="ans-exp">Although John had the 1215 charter annulled, his death in 1216 allowed Henry III's regent to reissue it and win rebel support.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">In which English city did William gather his royal council at Midwinter 1085 to commission the Domesday survey? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Gloucester</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How many Viking longships brought Harald Hardrada's invasion army to the Yorkshire coast? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">300 longships</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-5">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 5</span>
+            <span class="sec-pg">Booklet p.7</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Black Death &amp; The Peasants’ Revolt (1348–1381)</h2>
+              <p class="sec-enq">How did the Black Death spark the Peasants’ Revolt of 1381?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did the Black Death arrive in England aboard a ship from Gascony?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1348</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which Dorset port did the ship carrying the Black Death first dock in England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Melcombe Regis</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What proportion of England's entire population is estimated to have perished during the Black Death by 1350?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Between 35% and 50%</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What parliamentary law was passed in 1351 to freeze wages and prevent peasants from changing employers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Statute of Labourers</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What form of taxation provoked the outbreak of the Peasants' Revolt in 1381?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Poll Tax</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Approximately how many armed peasants marched on London in June 1381?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 30,000 peasants</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did surviving agricultural labourers gain sudden economic bargaining power after the Black Death?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A severe labour shortage meant landlords were desperate for workers to harvest crops</div>
+              <div class="ans-exp">With half the labour force dead, basic laws of supply and demand allowed surviving peasants to demand higher wages.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament pass strict wage and clothing laws in the decades after 1348?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Wealthy lords struck back against rising wages and peasants dressing above rank</div>
+              <div class="ans-exp">After plague deaths gave workers rare bargaining power, landowners used Parliament to freeze pay and enforce traditional class boundaries.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the flat-rate head taxes of 1377 to 1381 anger ordinary villagers across southern England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Each flat tax charged poor farmhands the same amount as a rich duke</div>
+              <div class="ans-exp">Because the tax ignored wealth, struggling rural families saw it as deeply unjust on top of decades of frozen wages.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the Peasants' Revolt still reshape English society even after rebel leaders were hanged?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Unfair head taxes ended permanently and English serfdom slowly withered away</div>
+              <div class="ans-exp">Though the Crown broke its promises and executed leaders, landlords stopped pushing flat head taxes and unfree serfdom faded.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How many monks whipped King Henry II with birch rods during his barefoot penance at Canterbury in July 1174? <span class="tb-from">(Enquiry 3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Eighty monks</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What noble title did Harold Godwinson hold as England's wealthiest nobleman before being crowned King Harold II? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Earl of Wessex</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · Medieval England: 1066–1485</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

@@ -8,11 +8,11 @@
  * the unified engine (`scripts/generate_retrieval_companion.cjs`).
  *
  * Gates (any failure exits 1):
- *   1. Coverage — every quiz-bearing unit (and every Historic Environment pack) has a manifest entry + PDF.
- *   2. Physical pages via `pdf-parse` === manifest pages (zero Skia spillover) and a multiple of 4.
- *   3. Stage page budgets — KS2 4–12p, KS3 8–16p, GCSE 8–36p.
+ *   1. Coverage — every quiz-bearing unit (and every Historic Environment pack) has a manifest entry + PDF + Answer Key PDF + Web Answer Key HTML.
+ *   2. Physical pages via `pdf-parse` === manifest pages (zero Skia spillover) and a multiple of 4 (slim booklet) + exact Answer Key pages.
+ *   3. Stage page budgets — slim booklet: KS2 4–8p, KS3 8–12p, GCSE 8–24p.
  *   4. Typography floors recorded at compile time — questions >= 9pt, answers >= 8pt.
- *   5. Content hygiene in the PDF text — no "…" truncation, no legacy netlify domain,
+ *   5. Content hygiene in slim & Answer Key PDF/HTML — no "…" truncation, no legacy netlify domain,
  *      no school name, no "Key Term Vault" answer giveaways, no "Hinge" labels.
  *   6. Freshness — every PDF is newer than its unit JSON (warning only).
  *
@@ -30,7 +30,7 @@ const ROOT = path.resolve(__dirname, '..');
 const MANIFEST = path.join(ROOT, 'scripts', 'retrieval_companion_manifest.json');
 const { HISTORIC_ENVIRONMENT_PACKS } = require('./lib/retrieval_companion_units.cjs');
 
-const BUDGET = { ks2: [4, 12], ks3: [8, 16], gcse: [8, 36] };
+const BUDGET = { ks2: [4, 8], ks3: [8, 12], gcse: [8, 24] };
 const BANNED_SCHOOL = new RegExp(['meon', 'cross'].join('\\s*'), 'i');
 
 function quizUnits() {
@@ -71,6 +71,7 @@ function quizUnits() {
 
   const counts = { ks2: 0, ks3: 0, gcse: 0 };
   let totalPages = 0;
+  let totalAkPages = 0;
   let totalQs = 0;
 
   for (const name of Object.keys(entries).sort()) {
@@ -98,6 +99,30 @@ function quizUnits() {
     if (/\bhinge\b/i.test(text)) problems.push('"Hinge" label in print');
     for (const h of e.html || []) if (!fs.existsSync(path.join(ROOT, h))) problems.push(`HTML missing: ${h}`);
 
+    let akPagesActual = 0;
+    const akPdfPath = e.answerKeyPdf ? path.join(ROOT, 'public', e.answerKeyPdf) : '';
+    if (!e.answerKeyPdf || !fs.existsSync(akPdfPath)) {
+      problems.push(`Answer Key PDF missing (${e.answerKeyPdf || 'unset'})`);
+    } else {
+      const akParsed = await pdfParse(fs.readFileSync(akPdfPath));
+      const akText = akParsed.text || '';
+      akPagesActual = akParsed.numpages;
+      if (akParsed.numpages !== e.answerKeyPages) problems.push(`AK ${akParsed.numpages}p != manifest ${e.answerKeyPages}p`);
+      if (akText.includes('…')) problems.push('AK truncation ellipsis "…" found');
+      if (/netlify\.app/i.test(akText)) problems.push('AK legacy netlify domain');
+      if (BANNED_SCHOOL.test(akText)) problems.push('AK school name present');
+      if (/\bhinge\b/i.test(akText)) problems.push('AK "Hinge" label in print');
+    }
+
+    const akWebPath = e.answerKeyWebHtml ? path.join(ROOT, e.answerKeyWebHtml) : '';
+    if (!e.answerKeyWebHtml || !fs.existsSync(akWebPath)) {
+      problems.push(`Answer Key Web HTML missing (${e.answerKeyWebHtml || 'unset'})`);
+    } else {
+      const akWebText = fs.readFileSync(akWebPath, 'utf8');
+      if (/netlify\.app/i.test(akWebText)) problems.push('Web AK legacy netlify domain');
+      if (BANNED_SCHOOL.test(akWebText)) problems.push('Web AK school name present');
+    }
+
     const unitJson = path.join(ROOT, 'data', `${e.unit}.json`);
     if (fs.existsSync(unitJson) && fs.statSync(unitJson).mtimeMs > fs.statSync(pdfPath).mtimeMs + 1000) {
       warnings.push(`${name}: data/${e.unit}.json is newer than the PDF — recompile with: node scripts/generate_retrieval_companion.cjs ${e.unit}`);
@@ -109,14 +134,15 @@ function quizUnits() {
     } else {
       counts[e.stage] = (counts[e.stage] || 0) + 1;
       totalPages += parsed.numpages;
+      totalAkPages += akPagesActual;
       totalQs += e.questions || 0;
-      console.log(`✅ ${tag} ${String(parsed.numpages).padStart(2)}p · ${String(e.questions).padStart(3)} Qs · Q≥${e.minQuestionPt}pt · A≥${e.minAnswerPt}pt`);
+      console.log(`✅ ${tag} ${String(parsed.numpages).padStart(2)}p + AK ${String(akPagesActual).padStart(2)}p · ${String(e.questions).padStart(3)} Qs · Q≥${e.minQuestionPt}pt · A≥${e.minAnswerPt}pt`);
     }
   }
 
   console.log('\n--------------------------------------------------------------------------');
   console.log(`Coverage: ${units.length} quiz units + ${Object.keys(HISTORIC_ENVIRONMENT_PACKS).length} Historic Environment packs = ${expected.length} expected · ${Object.keys(entries).length} in manifest`);
-  console.log(`Passed: KS2 ${counts.ks2} · KS3 ${counts.ks3} · GCSE ${counts.gcse} · ${totalPages} pages · ${totalQs} questions`);
+  console.log(`Passed: KS2 ${counts.ks2} · KS3 ${counts.ks3} · GCSE ${counts.gcse} · ${totalPages} slim pages (+ ${totalAkPages} Answer Key pages) · ${totalQs} questions`);
   if (warnings.length) {
     console.log(`\n⚠️  ${warnings.length} freshness warning(s):`);
     warnings.forEach((w) => console.log(`   - ${w}`));

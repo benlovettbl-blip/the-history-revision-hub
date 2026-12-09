@@ -7,13 +7,16 @@
       "stage": "gcse",
       "title": "The American West, c1835–c1895",
       "pdf": "pdfs/american_west_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/american_west_retrieval_answer_key.pdf",
       "html": [
         "public/units/american_west/quiz_pack.html",
         "public/units/american_west/american_west_master_retrieval_companion.html",
         "units/american_west/quiz_pack.html",
         "units/american_west/american_west_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/american_west/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -28,11 +31,14 @@
       "stage": "gcse",
       "title": "Anglo-Saxon & Norman England, c1060–88",
       "pdf": "pdfs/anglo_saxon_norman_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/anglo_saxon_norman_retrieval_answer_key.pdf",
       "html": [
         "public/units/anglo_saxon_norman/quiz_pack.html",
         "units/anglo_saxon_norman/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/anglo_saxon_norman/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -47,18 +53,21 @@
       "stage": "gcse",
       "title": "America, 1920–1973: Opportunity and inequality",
       "pdf": "pdfs/aqa_america_opportunity_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_america_opportunity_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_america_opportunity/quiz_pack.html",
         "units/aqa_america_opportunity/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/aqa_america_opportunity/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
       "schemaQuestions": 36,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.2
     },
     "aqa_cold_war": {
       "unit": "aqa_cold_war",
@@ -66,11 +75,14 @@
       "stage": "gcse",
       "title": "Conflict and Tension between East and West, 1945–1972",
       "pdf": "pdfs/aqa_cold_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_cold_war_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_cold_war/quiz_pack.html",
         "units/aqa_cold_war/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/aqa_cold_war/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -85,11 +97,14 @@
       "stage": "gcse",
       "title": "Conflict and Tension: The Inter-War Years, 1918–1939",
       "pdf": "pdfs/aqa_conflict_interwar_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_conflict_interwar_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_conflict_interwar/quiz_pack.html",
         "units/aqa_conflict_interwar/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/aqa_conflict_interwar/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -104,11 +119,14 @@
       "stage": "gcse",
       "title": "Conflict and Tension: The First World War, 1894–1918",
       "pdf": "pdfs/aqa_conflict_ww1_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_conflict_ww1_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_conflict_ww1/quiz_pack.html",
         "units/aqa_conflict_ww1/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/aqa_conflict_ww1/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -123,18 +141,21 @@
       "stage": "gcse",
       "title": "Elizabethan England, c1568–1603",
       "pdf": "pdfs/aqa_elizabethan_england_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_elizabethan_england_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_elizabethan_england/quiz_pack.html",
         "units/aqa_elizabethan_england/quiz_pack.html"
       ],
-      "pages": 24,
+      "answerKeyWebHtml": "public/units/aqa_elizabethan_england/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 7,
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
       "schemaQuestions": 39,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.2
+      "minAnswerPt": 8.9
     },
     "aqa_germany": {
       "unit": "aqa_germany",
@@ -142,18 +163,21 @@
       "stage": "gcse",
       "title": "Germany, 1890–1945: Democracy and Dictatorship",
       "pdf": "pdfs/aqa_germany_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_germany_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_germany/quiz_pack.html",
         "units/aqa_germany/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/aqa_germany/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
       "schemaQuestions": 36,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.2
     },
     "aqa_health_people": {
       "unit": "aqa_health_people",
@@ -161,11 +185,14 @@
       "stage": "gcse",
       "title": "Britain: Health and the People, c1000 to the Present Day",
       "pdf": "pdfs/aqa_health_people_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_health_people_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_health_people/quiz_pack.html",
         "units/aqa_health_people/quiz_pack.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/aqa_health_people/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -180,11 +207,14 @@
       "stage": "gcse",
       "title": "Norman England, c1066–c1100",
       "pdf": "pdfs/aqa_norman_england_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_norman_england_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_norman_england/quiz_pack.html",
         "units/aqa_norman_england/quiz_pack.html"
       ],
-      "pages": 24,
+      "answerKeyWebHtml": "public/units/aqa_norman_england/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 7,
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
@@ -199,18 +229,21 @@
       "stage": "gcse",
       "title": "Britain: Power and the people: c1170 to the present day",
       "pdf": "pdfs/aqa_power_people_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/aqa_power_people_retrieval_answer_key.pdf",
       "html": [
         "public/units/aqa_power_people/quiz_pack.html",
         "units/aqa_power_people/quiz_pack.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/aqa_power_people/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
       "schemaQuestions": 48,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.6,
-      "minAnswerPt": 9.8
+      "minAnswerPt": 9.5
     },
     "australia": {
       "unit": "australia",
@@ -218,11 +251,14 @@
       "stage": "ks3",
       "title": "The History of Australia: First Nations, Colonisation & Resistance",
       "pdf": "pdfs/australia_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/australia_retrieval_answer_key.pdf",
       "html": [
         "public/units/australia/quiz_pack.html",
         "public/units/australia/australia_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/australia/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -237,12 +273,15 @@
       "stage": "gcse",
       "title": "Conflict in the Middle East, 1945–1995",
       "pdf": "pdfs/cme_new_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cme_new_retrieval_answer_key.pdf",
       "html": [
         "public/units/cme_new/quiz_pack.html",
         "public/units/cme_new/cme_master_retrieval_companion.html",
         "units/cme_new/cme_master_retrieval_companion.html"
       ],
-      "pages": 24,
+      "answerKeyWebHtml": "public/units/cme_new/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 7,
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
@@ -257,11 +296,14 @@
       "stage": "ks3",
       "title": "The Cold War & Global Flashpoints",
       "pdf": "pdfs/cold_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cold_war_retrieval_answer_key.pdf",
       "html": [
         "public/units/cold_war/quiz_pack.html",
         "public/units/cold_war/cold_war_master_retrieval_companion.html"
       ],
-      "pages": 16,
+      "answerKeyWebHtml": "public/units/cold_war/retrieval_answers.html",
+      "pages": 12,
+      "answerKeyPages": 4,
       "lessons": 7,
       "questions": 82,
       "throwbacks": 12,
@@ -276,12 +318,15 @@
       "stage": "gcse",
       "title": "Crime and Punishment in Britain, c1000–present",
       "pdf": "pdfs/crime_punishment_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/crime_punishment_retrieval_answer_key.pdf",
       "html": [
         "public/units/crime_punishment/quiz_pack.html",
         "public/units/crime_punishment/crime_punishment_master_retrieval_companion.html",
         "units/crime_punishment/crime_punishment_master_retrieval_companion.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/crime_punishment/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -296,17 +341,20 @@
       "stage": "gcse",
       "title": "Whitechapel, c1870–c1900: Crime, Policing & the Inner City",
       "pdf": "pdfs/crime_punishment_whitechapel_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/crime_punishment_whitechapel_retrieval_answer_key.pdf",
       "html": [
         "public/units/crime_punishment/crime_punishment_whitechapel_retrieval_companion.html"
       ],
+      "answerKeyWebHtml": "public/units/crime_punishment/crime_punishment_whitechapel_answers.html",
       "pages": 8,
+      "answerKeyPages": 2,
       "lessons": 4,
       "questions": 46,
       "throwbacks": 6,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.2,
-      "minAnswerPt": 9.2
+      "minAnswerPt": 8.9
     },
     "edexcel_medicine": {
       "unit": "edexcel_medicine",
@@ -314,19 +362,22 @@
       "stage": "gcse",
       "title": "Medicine Through Time",
       "pdf": "pdfs/edexcel_medicine_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/edexcel_medicine_retrieval_answer_key.pdf",
       "html": [
         "public/units/edexcel_medicine/quiz_pack.html",
         "public/units/edexcel_medicine/medicine_master_retrieval_companion.html",
         "units/edexcel_medicine/quiz_pack.html"
       ],
-      "pages": 32,
+      "answerKeyWebHtml": "public/units/edexcel_medicine/retrieval_answers.html",
+      "pages": 24,
+      "answerKeyPages": 10,
       "lessons": 20,
       "questions": 238,
       "throwbacks": 38,
       "schemaQuestions": 60,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.6,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.2
     },
     "edexcel_medicine_western_front": {
       "unit": "edexcel_medicine",
@@ -334,10 +385,13 @@
       "stage": "gcse",
       "title": "The British Sector of the Western Front, 1914–18",
       "pdf": "pdfs/edexcel_medicine_western_front_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/edexcel_medicine_western_front_retrieval_answer_key.pdf",
       "html": [
         "public/units/edexcel_medicine/edexcel_medicine_western_front_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/edexcel_medicine/edexcel_medicine_western_front_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 6,
       "questions": 70,
       "throwbacks": 10,
@@ -352,11 +406,14 @@
       "stage": "gcse",
       "title": "Early Elizabethan England, 1558–88",
       "pdf": "pdfs/eee_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/eee_retrieval_answer_key.pdf",
       "html": [
         "public/units/eee/quiz_pack.html",
         "public/units/eee/eee_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/eee/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -371,12 +428,15 @@
       "stage": "ks3",
       "title": "The First British Empire",
       "pdf": "pdfs/first_british_empire_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/first_british_empire_retrieval_answer_key.pdf",
       "html": [
         "public/units/first_british_empire/quiz_pack.html",
         "public/units/first_british_empire/first_british_empire_retrieval_companion.html",
         "units/first_british_empire/first_british_empire_retrieval_companion.html"
       ],
-      "pages": 16,
+      "answerKeyWebHtml": "public/units/first_british_empire/retrieval_answers.html",
+      "pages": 12,
+      "answerKeyPages": 4,
       "lessons": 7,
       "questions": 82,
       "throwbacks": 12,
@@ -391,19 +451,22 @@
       "stage": "gcse",
       "title": "Superpower Relations and the Cold War, 1941–91",
       "pdf": "pdfs/gcse_cold_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/gcse_cold_war_retrieval_answer_key.pdf",
       "html": [
         "public/units/gcse_cold_war/quiz_pack.html",
         "public/units/gcse_cold_war/gcse_cold_war_master_retrieval_companion.html",
         "units/gcse_cold_war/gcse_cold_war_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/gcse_cold_war/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
       "schemaQuestions": 36,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.8
+      "minAnswerPt": 9.5
     },
     "great_war": {
       "unit": "great_war",
@@ -411,11 +474,14 @@
       "stage": "ks3",
       "title": "Causes of the Great War",
       "pdf": "pdfs/great_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/great_war_retrieval_answer_key.pdf",
       "html": [
         "public/units/great_war/quiz_pack.html",
         "public/units/great_war/great_war_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/great_war/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 6,
       "questions": 70,
       "throwbacks": 10,
@@ -430,11 +496,14 @@
       "stage": "ks3",
       "title": "The Great War — Apocalypse & Aftermath",
       "pdf": "pdfs/great_war_part2_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/great_war_part2_retrieval_answer_key.pdf",
       "html": [
         "public/units/great_war_part2/quiz_pack.html",
         "public/units/great_war_part2/great_war_part2_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/great_war_part2/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -449,18 +518,21 @@
       "stage": "gcse",
       "title": "Henry VIII & his Ministers, 1509–40",
       "pdf": "pdfs/henry_viii_ministers_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/henry_viii_ministers_retrieval_answer_key.pdf",
       "html": [
         "public/units/henry_viii_ministers/quiz_pack.html",
         "units/henry_viii_ministers/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/henry_viii_ministers/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
       "schemaQuestions": 36,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 8.6
+      "minAnswerPt": 8.3
     },
     "industrialisation_and_empire": {
       "unit": "industrialisation_and_empire",
@@ -468,11 +540,14 @@
       "stage": "ks3",
       "title": "The Industrial Revolution",
       "pdf": "pdfs/industrialisation_and_empire_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/industrialisation_and_empire_retrieval_answer_key.pdf",
       "html": [
         "public/units/industrialisation_and_empire/quiz_pack.html",
         "public/units/industrialisation_and_empire/industrialisation_and_empire_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/industrialisation_and_empire/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -487,17 +562,20 @@
       "stage": "ks2",
       "title": "Ancient Egypt — The River Nile, Pyramids, Pharaohs & The Afterlife",
       "pdf": "pdfs/ks2_ancient_egypt_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_ancient_egypt_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_ancient_egypt/quiz_pack.html",
         "units/ks2_ancient_egypt/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_ancient_egypt/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
+      "minQuestionPt": 10.3,
       "minAnswerPt": 10.6
     },
     "ks2_ancient_greece": {
@@ -506,11 +584,14 @@
       "stage": "ks2",
       "title": "Ancient Greece — City-States, Democracy, Myths & Lasting Legacy",
       "pdf": "pdfs/ks2_ancient_greece_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_ancient_greece_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_ancient_greece/quiz_pack.html",
         "units/ks2_ancient_greece/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_ancient_greece/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
@@ -525,17 +606,20 @@
       "stage": "ks2",
       "title": "Anglo-Saxons & Vikings — Struggle for the Kingdom of England",
       "pdf": "pdfs/ks2_anglo_saxons_vikings_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_anglo_saxons_vikings_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_anglo_saxons_vikings/quiz_pack.html",
         "units/ks2_anglo_saxons_vikings/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_anglo_saxons_vikings/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
+      "minQuestionPt": 10,
       "minAnswerPt": 10.2
     },
     "ks2_crime_and_punishment": {
@@ -544,16 +628,19 @@
       "stage": "ks2",
       "title": "Crime and Punishment Through Time — Roman Courts to Modern Forensics",
       "pdf": "pdfs/ks2_crime_and_punishment_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_crime_and_punishment_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_crime_and_punishment/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_crime_and_punishment/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
+      "minQuestionPt": 10.3,
       "minAnswerPt": 10.6
     },
     "ks2_early_islamic_baghdad": {
@@ -562,17 +649,20 @@
       "stage": "ks2",
       "title": "Early Islamic Civilisation — Round City of Baghdad, Silk Roads & House of Wisdom",
       "pdf": "pdfs/ks2_early_islamic_baghdad_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_early_islamic_baghdad_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_early_islamic_baghdad/quiz_pack.html",
         "units/ks2_early_islamic_baghdad/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_early_islamic_baghdad/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
+      "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
     "ks2_kingdom_of_benin": {
@@ -581,16 +671,19 @@
       "stage": "ks2",
       "title": "The Kingdom of Benin — Rainforest Earthworks, Royal Oba Court and Master Bronzes",
       "pdf": "pdfs/ks2_kingdom_of_benin_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_kingdom_of_benin_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_kingdom_of_benin/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_kingdom_of_benin/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
+      "minQuestionPt": 10.3,
       "minAnswerPt": 11
     },
     "ks2_local_history_detective": {
@@ -599,16 +692,19 @@
       "stage": "ks2",
       "title": "History on Our Doorstep — Local History Detective Toolkit (Roman Towns to Living Memory)",
       "pdf": "pdfs/ks2_local_history_detective_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_local_history_detective_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_local_history_detective/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_local_history_detective/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.3,
+      "minQuestionPt": 10,
       "minAnswerPt": 10.6
     },
     "ks2_maya_civilisation": {
@@ -617,17 +713,20 @@
       "stage": "ks2",
       "title": "The Ancient Maya — Rainforest Cities, Calendar Maths, Cacao & Pok-ta-Pok",
       "pdf": "pdfs/ks2_maya_civilisation_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_maya_civilisation_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_maya_civilisation/quiz_pack.html",
         "units/ks2_maya_civilisation/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_maya_civilisation/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 11,
+      "minQuestionPt": 10.6,
       "minAnswerPt": 10.6
     },
     "ks2_romans": {
@@ -636,17 +735,20 @@
       "stage": "ks2",
       "title": "The Romans in Britain — Invasion, Resistance & Legacy",
       "pdf": "pdfs/ks2_romans_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_romans_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_romans/quiz_pack.html",
         "units/ks2_romans/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_romans/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.3,
+      "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
     "ks2_stone_to_iron_age": {
@@ -655,18 +757,21 @@
       "stage": "ks2",
       "title": "Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts",
       "pdf": "pdfs/ks2_stone_to_iron_age_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_stone_to_iron_age_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_stone_to_iron_age/quiz_pack.html",
         "units/ks2_stone_to_iron_age/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_stone_to_iron_age/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.6,
-      "minAnswerPt": 10.2
+      "minQuestionPt": 10,
+      "minAnswerPt": 9.8
     },
     "ks2_victorian_britain": {
       "unit": "ks2_victorian_britain",
@@ -674,16 +779,19 @@
       "stage": "ks2",
       "title": "Victorian Britain — Steam Railways, Factories, Workhouses and Classrooms",
       "pdf": "pdfs/ks2_victorian_britain_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_victorian_britain_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_victorian_britain/quiz_pack.html"
       ],
-      "pages": 8,
+      "answerKeyWebHtml": "public/units/ks2_victorian_britain/retrieval_answers.html",
+      "pages": 4,
+      "answerKeyPages": 2,
       "lessons": 6,
       "questions": 30,
       "throwbacks": 0,
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 3,
-      "minQuestionPt": 10.3,
+      "minQuestionPt": 10,
       "minAnswerPt": 10.2
     },
     "ks2_ww2": {
@@ -692,11 +800,14 @@
       "stage": "ks2",
       "title": "World War II & The Home Front",
       "pdf": "pdfs/ks2_ww2_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ks2_ww2_retrieval_answer_key.pdf",
       "html": [
         "public/units/ks2_ww2/quiz_pack.html",
         "units/ks2_ww2/quiz_pack.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/ks2_ww2/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 4,
       "lessons": 11,
       "questions": 55,
       "throwbacks": 0,
@@ -711,12 +822,15 @@
       "stage": "gcse",
       "title": "Mao’s China, 1945–76",
       "pdf": "pdfs/maos_china_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/maos_china_retrieval_answer_key.pdf",
       "html": [
         "public/units/maos_china/quiz_pack.html",
         "public/units/maos_china/retrieval_companion.html",
         "units/maos_china/retrieval_companion.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/maos_china/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -731,11 +845,14 @@
       "stage": "ks3",
       "title": "Medieval England: 1066–1485",
       "pdf": "pdfs/medieval_england_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/medieval_england_retrieval_answer_key.pdf",
       "html": [
         "public/units/medieval_england/quiz_pack.html",
         "public/units/medieval_england/medieval_england_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/medieval_england/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -750,11 +867,14 @@
       "stage": "gcse",
       "title": "Migrants in Britain, c800–present",
       "pdf": "pdfs/migrants_britain_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/migrants_britain_retrieval_answer_key.pdf",
       "html": [
         "public/units/migrants_britain/quiz_pack.html",
         "units/migrants_britain/quiz_pack.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/migrants_britain/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -769,10 +889,13 @@
       "stage": "gcse",
       "title": "Notting Hill, c1948–c1970",
       "pdf": "pdfs/migrants_britain_notting_hill_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/migrants_britain_notting_hill_retrieval_answer_key.pdf",
       "html": [
         "public/units/migrants_britain/migrants_britain_notting_hill_retrieval_companion.html"
       ],
+      "answerKeyWebHtml": "public/units/migrants_britain/migrants_britain_notting_hill_answers.html",
       "pages": 8,
+      "answerKeyPages": 2,
       "lessons": 4,
       "questions": 46,
       "throwbacks": 6,
@@ -787,11 +910,14 @@
       "stage": "ks3",
       "title": "Crown, Church, or Parliament",
       "pdf": "pdfs/monarchy_religion_power_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/monarchy_religion_power_retrieval_answer_key.pdf",
       "html": [
         "public/units/monarchy_religion_power/quiz_pack.html",
         "public/units/monarchy_religion_power/monarchy_religion_power_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/monarchy_religion_power/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -806,13 +932,16 @@
       "stage": "gcse",
       "title": "Alexander the Great, 356–323 BC",
       "pdf": "pdfs/ocr_alexander_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ocr_alexander_retrieval_answer_key.pdf",
       "html": [
         "public/units/ocr_alexander/quiz_pack.html",
         "public/units/ocr_alexander/ocr_alexander_master_retrieval_companion.html",
         "units/ocr_alexander/quiz_pack.html",
         "units/ocr_alexander/ocr_alexander_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/ocr_alexander/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -827,13 +956,16 @@
       "stage": "gcse",
       "title": "Cleopatra — Rome and Egypt, 69–30 BC",
       "pdf": "pdfs/ocr_cleopatra_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ocr_cleopatra_retrieval_answer_key.pdf",
       "html": [
         "public/units/ocr_cleopatra/quiz_pack.html",
         "public/units/ocr_cleopatra/ocr_cleopatra_master_retrieval_companion.html",
         "units/ocr_cleopatra/quiz_pack.html",
         "units/ocr_cleopatra/ocr_cleopatra_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/ocr_cleopatra/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -848,13 +980,16 @@
       "stage": "gcse",
       "title": "The Foundations of Rome: From Kingship to Republic, 753–440 BC",
       "pdf": "pdfs/ocr_foundations_of_rome_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ocr_foundations_of_rome_retrieval_answer_key.pdf",
       "html": [
         "public/units/ocr_foundations_of_rome/quiz_pack.html",
         "public/units/ocr_foundations_of_rome/ocr_foundations_of_rome_master_retrieval_companion.html",
         "units/ocr_foundations_of_rome/quiz_pack.html",
         "units/ocr_foundations_of_rome/ocr_foundations_of_rome_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/ocr_foundations_of_rome/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -869,13 +1004,16 @@
       "stage": "gcse",
       "title": "The Persian Empire, 559–465 BC",
       "pdf": "pdfs/ocr_persian_empire_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/ocr_persian_empire_retrieval_answer_key.pdf",
       "html": [
         "public/units/ocr_persian_empire/quiz_pack.html",
         "public/units/ocr_persian_empire/ocr_persian_empire_master_retrieval_companion.html",
         "units/ocr_persian_empire/quiz_pack.html",
         "units/ocr_persian_empire/ocr_persian_empire_master_retrieval_companion.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/ocr_persian_empire/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
@@ -890,11 +1028,14 @@
       "stage": "ks3",
       "title": "Rights, Protest, and Post-War Britain",
       "pdf": "pdfs/post_war_britain_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/post_war_britain_retrieval_answer_key.pdf",
       "html": [
         "public/units/post_war_britain/quiz_pack.html",
         "public/units/post_war_britain/post_war_britain_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/post_war_britain/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -909,18 +1050,21 @@
       "stage": "gcse",
       "title": "King Richard I & King John, 1189–1216",
       "pdf": "pdfs/richard_and_john_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/richard_and_john_retrieval_answer_key.pdf",
       "html": [
         "public/units/richard_and_john/quiz_pack.html",
         "units/richard_and_john/quiz_pack.html"
       ],
-      "pages": 20,
+      "answerKeyWebHtml": "public/units/richard_and_john/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
       "schemaQuestions": 36,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.6,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.2
     },
     "russia_soviet_union": {
       "unit": "russia_soviet_union",
@@ -928,12 +1072,15 @@
       "stage": "gcse",
       "title": "Russia and the Soviet Union, 1917–41",
       "pdf": "pdfs/russia_soviet_union_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/russia_soviet_union_retrieval_answer_key.pdf",
       "html": [
         "public/units/russia_soviet_union/quiz_pack.html",
         "public/units/russia_soviet_union/retrieval_companion.html",
         "units/russia_soviet_union/retrieval_companion.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/russia_soviet_union/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -948,11 +1095,14 @@
       "stage": "ks3",
       "title": "The Second British Empire",
       "pdf": "pdfs/second_british_empire_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/second_british_empire_retrieval_answer_key.pdf",
       "html": [
         "public/units/second_british_empire/quiz_pack.html",
         "public/units/second_british_empire/second_british_empire_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/second_british_empire/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
@@ -967,11 +1117,14 @@
       "stage": "ks3",
       "title": "The Shoah",
       "pdf": "pdfs/the_shoah_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/the_shoah_retrieval_answer_key.pdf",
       "html": [
         "public/units/the_shoah/quiz_pack.html",
         "public/units/the_shoah/the_shoah_retrieval_companion.html"
       ],
-      "pages": 16,
+      "answerKeyWebHtml": "public/units/the_shoah/retrieval_answers.html",
+      "pages": 12,
+      "answerKeyPages": 4,
       "lessons": 7,
       "questions": 82,
       "throwbacks": 12,
@@ -986,11 +1139,14 @@
       "stage": "gcse",
       "title": "Conflict at Home and Abroad: the USA, 1954–75",
       "pdf": "pdfs/usa_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/usa_retrieval_answer_key.pdf",
       "html": [
         "public/units/usa/quiz_pack.html",
         "public/units/usa/usa_master_retrieval_companion.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/usa/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -1005,11 +1161,14 @@
       "stage": "gcse",
       "title": "Warfare and British society, c1250–present",
       "pdf": "pdfs/warfare_british_society_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/warfare_british_society_retrieval_answer_key.pdf",
       "html": [
         "public/units/warfare_british_society/quiz_pack.html",
         "units/warfare_british_society/quiz_pack.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/warfare_british_society/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -1024,10 +1183,13 @@
       "stage": "gcse",
       "title": "London and the Second World War, 1939–45",
       "pdf": "pdfs/warfare_british_society_london_ww2_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/warfare_british_society_london_ww2_retrieval_answer_key.pdf",
       "html": [
         "public/units/warfare_british_society/warfare_british_society_london_ww2_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/warfare_british_society/warfare_british_society_london_ww2_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 6,
       "questions": 70,
       "throwbacks": 10,
@@ -1042,11 +1204,14 @@
       "stage": "ks3",
       "title": "Water and Sanitation Through Time",
       "pdf": "pdfs/water_and_sanitation_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/water_and_sanitation_retrieval_answer_key.pdf",
       "html": [
         "public/units/water_and_sanitation/quiz_pack.html",
         "public/units/water_and_sanitation/water_and_sanitation_retrieval_companion.html"
       ],
-      "pages": 12,
+      "answerKeyWebHtml": "public/units/water_and_sanitation/retrieval_answers.html",
+      "pages": 8,
+      "answerKeyPages": 3,
       "lessons": 6,
       "questions": 70,
       "throwbacks": 10,
@@ -1061,11 +1226,14 @@
       "stage": "gcse",
       "title": "Weimar and Nazi Germany, 1918–39",
       "pdf": "pdfs/weimar_nazi_germany_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/weimar_nazi_germany_retrieval_answer_key.pdf",
       "html": [
         "public/units/weimar_nazi_germany/quiz_pack.html",
         "public/units/weimar_nazi_germany/weimar_master_retrieval_companion.html"
       ],
-      "pages": 28,
+      "answerKeyWebHtml": "public/units/weimar_nazi_germany/retrieval_answers.html",
+      "pages": 20,
+      "answerKeyPages": 8,
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
@@ -1075,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-09T22:43:37.575Z"
+  "generatedAt": "2026-12-09T23:23:08.204Z"
 }

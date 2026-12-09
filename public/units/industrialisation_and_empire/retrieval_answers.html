@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Industrial Revolution — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #44403c; --accent-soft: #ececec; --accent-mid: #aba9a7; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">Key Stage 3 History · Interactive Answer Key</div>
+    <h1>The Industrial Revolution</h1>
+    <p class="bigq">How did steam, factories, and the fight for democracy transform Britain?</p>
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/industrialisation_and_empire_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=industrialisation_and_empire">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Big-picture link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-1">Enquiry 1</a><a class="pill" href="#lesson-2">Enquiry 2</a><a class="pill" href="#lesson-3">Enquiry 3</a><a class="pill" href="#lesson-4">Enquiry 4</a><a class="pill" href="#lesson-5">Enquiry 5</a></nav>
+  
+      <section class="lesson-sec" id="lesson-1">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Steam, Coal &amp; Henry Cort’s Iron Revolution (1750–1800)</h2>
+              <p class="sec-enq">How did steam power and Hampshire ironmaking drive Britain’s Industrial Revolution?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Immense demand for what traditional smelting fuel caused severe deforestation of English oak woodlands by 1750?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Timber charcoal</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What brittle, crude metal did early coal-fired blast furnaces produce that fractured under pressure?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Impure pig iron</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Scottish inventor patented the separate condenser in 1769 to slash steam engine fuel consumption?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">James Watt</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Whose earlier atmospheric steam engine did James Watt’s 1769 separate condenser dramatically improve?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Thomas Newcomen</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Fareham ironmaster leased Funtley iron mill in Hampshire in 1775 to solve Britain’s iron bottleneck?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Henry Cort</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">By what factor did Cort’s heavy grooved rollers speed up iron processing compared with forge hammering?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fifteen-fold</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did the Royal Navy conduct exhaustive forge tests on Cort’s Funtley iron at Portsmouth Dockyard?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1787</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did puddling solve the contamination problem that made early coal-smelted iron brittle?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Arched brick bounced coal heat onto molten metal without dirty smoke touching</div>
+              <div class="ans-exp">By separating burning coal from the molten bath and stirring in fresh air, Cort refined tough wrought iron using cheap British coal.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did mechanical innovation between 1781 and 1783 speed up both ironworks and factories?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Smooth steam power freed mills from rivers while grooved cylinders shaped iron faster</div>
+              <div class="ans-exp">Watt's rotary steam engines let works operate away from fast rivers, while Cort's grooved rollers shaped uniform iron bars fifteen times quicker than hammers.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why were the 1787 Royal Navy dockyard trials a turning point for Britain's war fleets?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Home-made iron proved tougher than costly imports, giving Britain naval independence</div>
+              <div class="ans-exp">When Admiralty tests showed Cort's coal-refined iron outperformed Swedish metal, the Royal Navy could arm its ships without foreign supplies.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-2">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 2</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Factory Mills, Child Labour &amp; The 1833 Factory Act</h2>
+              <p class="sec-enq">How harsh was factory life, and why did Parliament pass the 1833 Act?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">On what cottage equipment did rural weaving families produce cloth before centralised steam mills?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Domestic home handlooms</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What machines housed in centralised steam factories replaced rural cottage weaving?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Powerlooms</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What strict timekeeping device governed fourteen-hour shifts inside Victorian textile mills?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Factory clock</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From where did Poor Law parish authorities transport destitute orphans to work as indentured northern mill hands?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Southern workhouses</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What hazardous factory job required tiny children to crawl beneath moving machinery to gather loose cotton?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Scavengers</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Whose 1832 parliamentary committee investigated the physical toll of child labour in British textile mills?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Michael Sadler</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which humanitarian nobleman led the parliamentary campaign for the 1833 Factory Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Lord Ashley, Earl of Shaftesbury</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did moving cloth-making from cottages into steam mills change daily life for workers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Workers lost control of their hours and obeyed strict bells across fourteen-hour shifts</div>
+              <div class="ans-exp">Cottage weavers had set their own pace, whereas steam mills enforced rigid fourteen-hour shifts policed by bells and wage fines.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did northern mill owners target parish orphans from the south for dangerous jobs?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Unpaid bound orphans had nobody to protect them around unguarded iron gears</div>
+              <div class="ans-exp">Destitute children sent from southern poorhouses worked under binding contracts without pay or family protection beside lethal moving machinery.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why was the 1833 Factory Act a turning point despite having only four inspectors?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Shocking testimony shamed MPs into breaking mill owners' unchecked rule by law</div>
+              <div class="ans-exp">Even with too few inspectors to police every mill, the 1833 law overturned laissez-faire resistance and set legal limits on child exploitation.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Into what malleable, high-grade metal did Henry Cort’s puddling process convert cheap British pig iron? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Wrought iron</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What slow, labour-intensive forge machinery did Henry Cort replace in 1783 with water-driven grooved cylinders? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Trip-hammers</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-3">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 3</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Industrial Boomtowns, Cholera &amp; Sanitary Reform (1800–1865)</h2>
+              <p class="sec-enq">Did rapid industrial growth make Victorian cities unlivable—and how did they change?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which three northern industrial towns are cited as being overwhelmed by rural migration between 1800 and 1850?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Manchester, Leeds, and Sheffield</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What cramped, unventilated houses did speculative landlords pack along narrow, sunless courts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Back-to-back dwellings</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What single overflowing toilet facility did dozens of slum families share in crowded courtyards?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Outdoor earth closet</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Into what foul heaps did uncollected human waste accumulate beside front doors for months?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Nightsoil dunghills</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which deadly waterborne bacterial disease first struck British towns in 1831 through contaminated pumps?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Asiatic cholera</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which pioneering civil servant published the landmark 1842 Sanitary Report on the labouring population?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Edwin Chadwick</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What July 1858 crisis caused by heatwave sewage fermentation in the Thames forced Parliament to act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Great Stink</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did rapid urban building turn cramped northern courts into breeding grounds for filth?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Newcomers outnumbered drains while stingy landlords let raw waste seep into wells</div>
+              <div class="ans-exp">Speculative builders packed airless houses without sewers, leaving uncollected courtyard waste to soak down into families' drinking water.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the 1842 Sanitary Report persuade tight-fisted ratepayers to back clean water?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">He proved epidemics from street filth cost poor taxes and shortened working lives</div>
+              <div class="ans-exp">By linking open sewage to soaring Poor Law bills and halved urban lifespans, Chadwick argued sanitation saved money as well as lives.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament finally fund London's underground sewers in 1858 after ten years of delay?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Heatwave fumes from fermented Thames waste drove fleeing MPs to vote funds</div>
+              <div class="ans-exp">When the 1858 heatwave filled Westminster Palace with raw sewage stench, politicians abandoned delay and approved £3 million within eighteen days.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What chronic lung illness afflicted cotton mill workers inhaling choking dust behind locked workroom doors? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Byssinosis</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Imports from which European country did Britain depend upon for refined bar iron to supply Royal Navy anchors? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Swedish imports</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-4">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 4</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Luddites, Peterloo, Swing Riots &amp; Tolpuddle (1811–1834)</h2>
+              <p class="sec-enq">Why did working people protest between 1811 and 1834, and how did rulers respond?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under what mythical leader’s name did northern textile craftsmen smash mechanised frames between 1811 and 1816?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">General Ned Ludd</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What heavy tool did Luddite raiders use during midnight attacks to smash industrial weaving frames?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sledgehammer</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">On 16 August 1819, how many peaceful working-class citizens gathered at St Peter’s Field in Manchester?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sixty thousand</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which armed force charged with drawn sabres into the peaceful crowd during the 1819 Peterloo Massacre?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Manchester Yeomanry</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under what pseudonym were threatening letters sent to southern landlords during the autumn 1830 harvest riots?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Captain Swing</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where in Hampshire were three hundred agricultural workers put on trial by Special Assize judges in December 1830?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Winchester Great Hall</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which Dorset village did six farm labourers form a friendly society union in 1834 to resist wage cuts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Tolpuddle, Dorset</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did British protest tactics shift between the 1811 Luddite raids and the 1819 Manchester rally?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Desperate weavers shifted from midnight frame smashing to peaceful daytime vote rallies</div>
+              <div class="ans-exp">Blocked from forming unions, craftsmen first broke machines by night, whereas by 1819 tens of thousands rallied openly for parliamentary reform.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did southern farmworkers in 1830 imitate northern machine breakers by using hammers at night?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Landowners bought mechanical equipment that replaced winter flail work and caused destitution</div>
+              <div class="ans-exp">Like northern weavers facing powerlooms, southern farmhands saw mechanical threshers steal their essential winter income and fought back for a living wage.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did public reaction to the 1834 Tolpuddle sentences differ from the 1830 Winchester trials?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">National outrage and mass union marches forced royal pardons instead of silent fear</div>
+              <div class="ans-exp">Whereas courtroom terror silenced southern villages in 1830, punishing peaceful Dorset unionists in 1834 sparked nationwide trade union protests that won pardons.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which former child operative testified in 1832 about working sixteen-hour days in Yorkshire mills from age eight? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Matthew Crabtree</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which Birmingham entrepreneur partnered with James Watt at the Soho Manufactory? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Matthew Boulton</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-5">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 5</span>
+            <span class="sec-pg">Booklet p.7</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Rotten Boroughs, Chartism &amp; Winning the Vote (1800–1872)</h2>
+              <p class="sec-enq">How did protest and reform gradually expand the right to vote by 1872?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What tiny share of the population held the parliamentary vote in Britain’s aristocratic electorate in 1830?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Under five percent</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which parliamentary chamber triggered nationwide riots in October 1831 by rejecting the Whig Reform Bill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Tory House of Lords</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which city did October 1831 reform rioters burn the Bishop’s Palace and free imprisoned radicals?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Bristol</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How many corrupt rotten boroughs lost their MPs under the 1832 Great Reform Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fifty-six corrupt rotten boroughs</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What property threshold restricted borough voting rights to middle-class householders under the 1832 Great Reform Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Ten-pound property qualification</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What landmark working-class democratic programme was published in 1838 in response to exclusion from the 1832 Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">People’s Charter</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">On what open wooden platforms did British voters have to declare their choice publicly before 1872?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Public hustings</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did reformers finally break upper-chamber opposition during the 1832 crisis?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A threatened gold bank run and royal peer creation forced lords to surrender</div>
+              <div class="ans-exp">Placards urging savers to drain Bank of England gold alongside the King's threat to pack the Lords broke aristocratic resistance.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Britain's first mass working-class movement emerge straight after the 1832 Great Reform Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Property rules barred manual labourers and sparked mass rallies for universal male suffrage</div>
+              <div class="ans-exp">Because the 1832 Act enfranchised middle-class property owners while shutting out workers, Chartists organised nationally to demand universal male suffrage and equal rights.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did winning the vote remain hollow for many workers until the 1872 Ballot Act?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Public shouting let bosses and estate agents punish workers who voted against them</div>
+              <div class="ans-exp">Before private booths and sealed ballots arrived in 1872, open voting exposed tenants and mill hands to economic retaliation from landlords and employers.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What political doctrine of government non-interference collapsed as cholera epidemics terrified British cities? <span class="tb-from">(Enquiry 3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Laissez-faire</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What unwanted waste was squeezed out of red-hot puddled iron by the heavy pressure of Cort’s rollers? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Slag impurities</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · The Industrial Revolution</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

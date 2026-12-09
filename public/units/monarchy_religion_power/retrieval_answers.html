@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crown, Church, or Parliament — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #5b21b6; --accent-soft: #efe9f8; --accent-mid: #b59bde; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">Key Stage 3 History · Interactive Answer Key</div>
+    <h1>Crown, Church, or Parliament</h1>
+    <p class="bigq">Who had the right to rule Britain: King, Church, or Parliament?</p>
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/monarchy_religion_power_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=monarchy_religion_power">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Big-picture link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-1">Enquiry 1</a><a class="pill" href="#lesson-2">Enquiry 2</a><a class="pill" href="#lesson-3">Enquiry 3</a><a class="pill" href="#lesson-4">Enquiry 4</a><a class="pill" href="#lesson-5">Enquiry 5</a></nav>
+  
+      <section class="lesson-sec" id="lesson-1">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Reformation &amp; The Break with Rome (1517–1547)</h2>
+              <p class="sec-enq">Why did Henry VIII break with Rome and destroy the monasteries?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Martin Luther nail his 95 Theses to the church door in Wittenberg?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1517</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What corrupt certificate sold by Catholic friars promised that deceased souls would escape Purgatory for cash?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">An indulgence</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Spanish queen failed to give Henry VIII a surviving male heir, triggering his &quot;Great Matter&quot;?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Catherine of Aragon</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which imperial ruler held Pope Clement VII captive in Rome in 1527, blocking Henry’s annulment?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Emperor Charles V</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which fortress in Rome was Pope Clement VII held hostage following the Sack of Rome in 1527?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Castel Sant’Angelo</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What 1534 law officially made King Henry VIII the Supreme Head of the Church of England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Act of Supremacy</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which former Lord Chancellor was executed in 1535 for refusing to swear the Oath of Supremacy?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sir Thomas More</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did King Henry VIII's attitude toward the Pope reverse dramatically between 1521 and 1527?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fearing civil war without a male heir, Henry demanded a royal annulment</div>
+              <div class="ans-exp">Henry had defended Catholic teaching in 1521, yet his urgent need for a male heir led him to clash with Rome over ending his first marriage.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could Rome not grant Henry VIII the marriage annulment he demanded in 1527?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Imperial soldiers held the Pope prisoner and warned him against shaming Catherine</div>
+              <div class="ans-exp">Because Catherine's nephew Emperor Charles V controlled Rome militarily after 1527, the captive Pope dared not annul the marriage.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did breaking with Rome permanently reshape both English law and landownership by 1540?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Parliament outlawed papal appeals and handed church authority to the English king</div>
+              <div class="ans-exp">Using statute law to make the monarch head of the English Church and selling abbey estates tied Parliament and gentry landowners to the Reformation.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-2">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 2</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Elizabeth I &amp; The Middle Way (1558–1588)</h2>
+              <p class="sec-enq">How did Elizabeth I try to settle England’s religious divisions after 1558?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How old was Elizabeth Tudor when she inherited the English throne in November 1558?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Twenty-five years old</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which parliamentary law of early 1559 restored royal authority over the English Church under Elizabeth I?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The 1559 Act of Supremacy</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What penalty was imposed on recusants who refused to attend Church of England services on Sundays?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A steep 12d fine</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the Latin name for Elizabeth’s strategic religious compromise between Protestantism and Catholicism?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Via Media</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Pope Pius V issue the Papal Bull Regnans in Excelsis excommunicating Elizabeth?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1570</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What armed uprising in northern England in 1569 sought to depose Elizabeth and place Mary Queen of Scots on the throne?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Northern Earls Rebellion</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who served as Elizabeth I’s ruthless Principal Secretary and spymaster, uncovering the Babington Plot?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sir Francis Walsingham</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Elizabeth I urgently need a careful religious compromise when taking the throne in 1558?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">To prevent civil war between returning Protestant reformers and devout Catholics</div>
+              <div class="ans-exp">Mary I's burnings left deep divisions, with returning reformers demanding full Protestant change and Catholics resisting.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Elizabeth I's religious settlement balance royal authority with leniency toward ordinary subjects?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It made Sunday attendance compulsory while refusing to police private secret thoughts</div>
+              <div class="ans-exp">Elizabeth enforced outward conformity at Sunday worship so moderate Protestants and Catholics could share parish churches without violent persecution.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the arrival and execution of Elizabeth's Scottish cousin escalate conflict abroad?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Deadly Catholic plots gathered round her until her death gave Spain war excuse</div>
+              <div class="ans-exp">Mary became a rallying point for conspiracies like the Babington Plot, and her execution gave Philip II his excuse to launch the Armada.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What church taxes formerly paid to Rome were halted by Thomas Cromwell during the Reformation Parliament? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Annates</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which book of the Bible did Henry VIII cite to argue that his marriage to Catherine of Aragon was cursed? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Leviticus</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-3">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 3</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Spanish Armada &amp; Naval Warfare (1588)</h2>
+              <p class="sec-enq">Why did Philip II’s Spanish Armada fail to invade England in 1588?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Sir Francis Drake carry out his raid on Cadiz, &quot;singeing the King of Spain’s beard&quot;?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1587</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What popular nickname was given to the violent Atlantic storms that wrecked Spanish ships around Scotland and Ireland?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Protestant Wind</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which Spanish naval port did Sir Francis Drake attack and destroy over thirty transports in April 1587?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cadiz</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What defensive formation did the 130 ships of the Spanish Armada sail in up the English Channel?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A crescent formation</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who designed the faster, lower &quot;race-built&quot; galleons that gave the English navy superior maneuverability?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sir John Hawkins</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Spanish general’s army in the Netherlands was the Armada supposed to transport across to invade England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Duke of Parma</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What decisive naval battle took place on 8 August 1588 after the fireships scattered the Armada?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Battle of Gravelines</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Francis Drake's surprise port raid weaken Spain's fleet long before battle?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It bought coastal defence time and ruined Spanish ship water and bread</div>
+              <div class="ans-exp">Burning warships and seasoned barrel timber in Cadiz bought England vital time and forced Spanish sailors to store food in leaky green-wood casks.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could nimble English ships batter the Armada from afar without being boarded?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Faster lower galleons stayed beyond reach while firing rapid long-range cannon broadsides</div>
+              <div class="ans-exp">Hawkins's race-built ships could outsail heavier Spanish vessels, keeping out of grappling range while pounding hulls with long-range guns.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did midnight panic off the French coast turn into total disaster for the Armada?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fireships scattered anchored Spanish vessels into close-range cannon fire and Atlantic storms</div>
+              <div class="ans-exp">Cutting anchor cables to flee the fireships destroyed Spain's protective formation, exposing isolated ships to close-range English fire at Gravelines and Atlantic gales.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which strict militant Calvinist group returned from European exile in 1558 demanding Elizabeth purge all Catholic ritual and bishops? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Puritans</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">With whom had Henry VIII fallen deeply in love by 1527 while seeking to end his first marriage? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Anne Boleyn</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-4">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 4</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Civil War, Regicide &amp; The Bill of Rights (1642–1689)</h2>
+              <p class="sec-enq">Why did conflict with Parliament cost King Charles I his head—and reshape monarchy?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What belief held that kings were appointed directly by God and could not be questioned by Parliament?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Divine Right of Kings</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What ancient coastal tax did Charles I illegally force inland towns to pay during his Personal Rule?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Ship Money</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where did King Charles I raise his Royal Standard in August 1642, officially beginning the Civil War?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Nottingham</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Rebellion in which kingdom forced King Charles I to end his Personal Rule and recall Parliament in 1640?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Scottish rebellion</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Oliver Cromwell form the disciplined, merit-based New Model Army?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1645</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">For what unprecedented crime was King Charles I put on trial and found guilty by the High Court of Justice in January 1649?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">High treason against his own people</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Protestant leader was invited by seven leading nobles in 1688 to invade England in the Glorious Revolution?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">William of Orange</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did King Charles I's eleven-year rule without Parliament collapse in 1640?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Rebellion over prayer books bankrupted Charles and forced him to recall Parliament</div>
+              <div class="ans-exp">Without parliamentary taxes, Charles could not afford to fight the 1640 rebellion triggered by his new prayer books, forcing him to summon MPs.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament's forces struggle early in the Civil War until 1645?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Local militias hated marching far until a professional merit-based national army formed</div>
+              <div class="ans-exp">Part-time local forces would not campaign outside their counties until Fairfax and Cromwell built a disciplined full-time army promoted by skill.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did nobles invite a Dutch ruler to invade England in 1688 despite restoring the monarchy in 1660?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fear returned under a Catholic monarch, sparking a swift Protestant succession revolution</div>
+              <div class="ans-exp">Fearing an absolute Catholic monarchy after 1685, seven nobles invited William of Orange to take the throne and accept strict parliamentary limits.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What cryptanalytic method did Sir Francis Walsingham's espionage network use to intercept Mary's correspondence? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Secret ciphers</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Who was the only surviving child born to King Henry VIII and Catherine of Aragon? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Princess Mary</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-5">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 5</span>
+            <span class="sec-pg">Booklet p.7</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Shifting Power: Crown, Church &amp; Parliament (1517–1689)</h2>
+              <p class="sec-enq">Which turning point shifted power most decisively from monarchs to Parliament?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In 1517, to which foreign spiritual leader did the English Church and King legally answer?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Pope in Rome</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What term describes the system where British laws are enacted jointly by the monarch, Lords, and Commons?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The King-in-Parliament</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under Elizabeth I, what delicate partnership formed the unshakeable core of English national identity?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Protestantism and parliamentary partnership</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What illegal levy did Charles I collect from inland counties during his eleven-year Personal Rule (1629–1640)?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Ship Money</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What radical principle was established by the public trial and execution of King Charles I in 1649?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Monarchs are legally accountable to the law and their people</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What revolutionary republic was established following Pride's Purge and the execution of the King?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A revolutionary Commonwealth republic</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What form of government was permanently established in Britain following the 1689 Bill of Rights?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Constitutional Monarchy</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Henry VIII's break with Rome strengthen Parliament's long-term role in government?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Using statute laws to change religion made Parliament a partner in governing</div>
+              <div class="ans-exp">By inviting MPs to pass laws altering religion and the succession, Henry made statute law and Parliament essential to governing England.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Stuart harmony with Parliament collapse after 1603 compared with Elizabeth I's reign?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">James I and Charles I claimed absolutism rather than sharing lawmaking with MPs</div>
+              <div class="ans-exp">Whereas Elizabeth worked through King-in-Parliament, James I and Charles I insisted on royal absolutism and ruled without MPs for eleven years.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the journey from 1649 to 1689 permanently transform royal power in Britain?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Trial and revolution ended royal vetoes and unapproved taxes under parliamentary law</div>
+              <div class="ans-exp">Regicide proved kings were accountable to law, and the 1689 settlement shifted supreme authority decisively from the Crown to Parliament.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">For how long did Francis Drake's April 1587 raid on Cadiz delay the launch of the Spanish invasion fleet? <span class="tb-from">(Enquiry 3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">A year</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Who was appointed Archbishop of Canterbury in 1533 to declare Henry's marriage to Catherine null and void? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Thomas Cranmer</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · Crown, Church, or Parliament</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

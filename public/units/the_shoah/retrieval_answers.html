@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Shoah — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #1e293b; --accent-soft: #e9eaeb; --accent-mid: #9a9fa7; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">Key Stage 3 History · Interactive Answer Key</div>
+    <h1>The Shoah</h1>
+    <p class="bigq">How and why did the Holocaust happen, and what was lost?</p>
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/the_shoah_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=the_shoah">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Big-picture link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-1">Enquiry 1</a><a class="pill" href="#lesson-2">Enquiry 2</a><a class="pill" href="#lesson-3">Enquiry 3</a><a class="pill" href="#lesson-4">Enquiry 4</a><a class="pill" href="#lesson-5">Enquiry 5</a><a class="pill" href="#lesson-6">Enquiry 6</a><a class="pill" href="#lesson-7">Enquiry 7</a></nav>
+  
+      <section class="lesson-sec" id="lesson-1">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Pre-War Diversity &amp; Antisemitism</h2>
+              <p class="sec-enq">Who were the Jews of Europe before the Second World War?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Approximately how many Jewish people lived across continental Europe in the early 1930s?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">9.5 million</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What name do historians use to describe the vibrant Yiddish-speaking cultural heartland of Eastern Europe?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Yiddishland</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What were shtetls across the countryside of Eastern Europe?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Small market towns</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did Jewish people in Germany achieve full legal emancipation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1871</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Over how many German Jewish soldiers served loyally in Germany’s imperial armed forces during the First World War?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 100,000</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">By what name were the Jewish communities of Greece, the Balkans, and Turkey whose ancestors were expelled from Spain in 1492 known?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sephardic Jewish communities</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under medieval Christian religious anti-Judaism, how could a Jewish person theoretically escape persecution?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Christian baptism</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Jewish life vary widely across Europe during the early 1930s?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Some kept strict religious traditions while others lived modern city lives across Europe</div>
+              <div class="ans-exp">Before the Shoah, Europe's 9.5 million Jews ranged from Yiddish-speaking shtetls and Talmudic centres in the east to secular professionals in western capitals.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did families in Berlin, Cologne, and Greek ports feel rooted before persecution?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Families spoke local languages, fought as soldiers, and ran waterfront trades for centuries</div>
+              <div class="ans-exp">From Sephardic families in Thessaloniki since 1492 to German Jewish veterans awarded the Iron Cross, communities were integral to European society.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why was late nineteenth-century racial antisemitism even deadlier than earlier medieval religious persecution?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Defining Jewishness as fixed meant no conversion, loyalty, or service could shield families</div>
+              <div class="ans-exp">Unlike religious anti-Judaism, which permitted conversion, modern racial antisemitism treated Jewishness as permanent biology, leaving no escape from persecution.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-2">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 2</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Stripping Rights &amp; Kristallnacht (1933–1939)</h2>
+              <p class="sec-enq">How were German Jews progressively stripped of citizenship and rights (1933–1939)?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the immediate consequence for German Jews after Adolf Hitler became Chancellor in 1933?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Nazi state rapidly turned antisemitic ideology into nationwide boycotts and discriminatory laws</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">To what inferior legal status did the 1935 Reich Citizenship Law reduce German Jews after revoking their citizenship?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Subjects of the state</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Over how many separate anti-Jewish decrees did the Nazi state enact between 1933 and 1938?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 400</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What Nazi policy forced Jewish owners to sell their shops and factories to non-Jewish Germans at rock-bottom prices?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Aryanisation of businesses</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What harsh financial punishment did the Nazi state impose on the Jewish community after Kristallnacht?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A one-billion-mark fine forcing Jews to pay for the destruction of their own property</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Nazi Propaganda Minister unleashed the SA, SS, and Hitler Youth to carry out the November 1938 pogrom?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Joseph Goebbels</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Delegates from how many countries met at the Évian Conference in France in July 1938 to discuss Jewish refugees?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">32 nations</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Nazi persecution escalate between April 1933 and September 1935?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">State decrees progressed from shop boycotts and job sackings to stripping citizenship</div>
+              <div class="ans-exp">Beginning with the 1 April boycott and April civil service purge, the regime moved by 1935 to strip citizenship and ban mixed marriages in law.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Nazi decrees between 1933 and 1938 isolate German Jews before physical pogroms?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Owners had to sell shops for tiny sums while parks and cinemas barred them</div>
+              <div class="ans-exp">Through forced business sales and bans from parks, schools, and daily life, the regime impoverished Jews and severed social bonds.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could most desperate Jewish families not escape Germany even after the November 1938 terror?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Foreign governments offered polite sympathy yet kept strict entry limits blocking exit visas</div>
+              <div class="ans-exp">Despite widespread horror after Kristallnacht, nations at the 1938 Évian Conference maintained tight immigration quotas, leaving most families trapped.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which city was celebrated as the &quot;Jerusalem of the North&quot; for its thriving Jewish intellectual and cultural life? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Vilna</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How many German Jewish soldiers died on European battlefields fighting for Germany in the First World War? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">12,000</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-3">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 3</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>WWII Outbreak &amp; Ghettoisation (1939–1941)</h2>
+              <p class="sec-enq">How did the outbreak of WWII transform Nazi anti-Jewish policy (1939–1941)?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From what age were Jewish people in occupied Poland ordered in November 1939 to wear an identifying armband?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Aged ten and older</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What identifying badge were Polish Jews forced to wear on their sleeves from November 1939?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">White armband bearing a blue Star of David</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">To how many calories a day did Nazi authorities restrict official food rations for Jews in the Warsaw Ghetto?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">180 to 220 calories a day</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Roughly what percentage of an adult’s daily caloric survival requirement did official ghetto rations provide?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Eight percent</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which historian founded the secret underground archive inside the Warsaw Ghetto?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Emanuel Ringelblum</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the codename of Emanuel Ringelblum’s secret Warsaw Ghetto archive meaning &quot;Joy of the Sabbath&quot;?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Oyneg Shabes</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why was the 1939 German invasion of Poland a major turning point in Nazi persecution of Jews?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It placed over two million Polish Jews under Nazi rule</div>
+              <div class="ans-exp">Conquering Poland placed more than two million Polish Jews under Nazi rule, prompting Reinhard Heydrich to order their rapid concentration in cities with major railway hubs.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Nazi security leaders order rural Polish Jews driven into large cities in September 1939?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Direct rail links turned overcrowded cities into hubs making later mass deportations simple</div>
+              <div class="ans-exp">Conquest placed over two million Polish Jews under Nazi control; concentrating families beside rail lines paved the way for later deportations.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Nazi authorities deliberately weaken trapped families inside sealed ghettos between 1940 and 1942?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Extreme overcrowding and tiny starvation rations bred deadly typhus fever inside sealed districts</div>
+              <div class="ans-exp">By packing hundreds of thousands into tiny walled districts on around eight percent of daily food needs, Nazi policy turned hunger and typhus into lethal weapons.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did trapped ghetto residents resist Nazi dehumanisation without firearms between 1940 and 1942?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Food runs, cultural concerts, and buried eyewitness pages preserved ghetto humanity and history</div>
+              <div class="ans-exp">Despite brutal deprivation, residents sustained mutual aid, education, and secret archives like Oyneg Shabes so their testimony would survive.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which uniformed Nazi paramilitaries stood outside storefronts on 1 April 1933 smearing &quot;Jude&quot; on windows? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Uniformed SA</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What everyday mother tongue was spoken by millions of Jewish people across Central and Eastern Europe? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Yiddish</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-4">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 4</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Barbarossa &amp; The Holocaust by Bullets (1941–1942)</h2>
+              <p class="sec-enq">How and why did persecution turn into systematic mass murder (1941–1942)?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What German term describes how Nazi leaders conceived Operation Barbarossa as a racial war of extermination?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Vernichtungskrieg</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What were the four mobile SS paramilitary killing squads (A, B, C, and D) that followed the Wehrmacht in June 1941?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">SS Einsatzgruppen</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Outside which Ukrainian capital city did the infamous Babyn Yar (Babi Yar) ravine massacre occur in September 1941?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Kyiv</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which SS unit alongside Order Police battalions carried out the September 1941 executions at Babyn Yar?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sonderkommando 4a</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Nearly how many Jewish victims did Einsatzgruppe A murder across the Baltic states within six months?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Nearly 250,000 Jewish victims</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Over how many people had the Einsatzgruppen and police battalions shot by the winter of 1941?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 500,000 people</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why was Operation Barbarossa fundamentally different from a conventional military invasion?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Hitler conceived it as a racial war of extermination targeting Jews and Soviet political officers</div>
+              <div class="ans-exp">Operation Barbarossa was planned as a racial war of extermination (Vernichtungskrieg), backed by the Commissar Order and the false Judeo-Bolshevism conspiracy myth.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Nazi killing orders in the occupied Soviet Union widen after June 1941?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Squads moved from shooting mainly adult men to murdering entire communities including children</div>
+              <div class="ans-exp">Within two months of invading the USSR, mobile killing units expanded mass shootings from Jewish men and political officers to whole families.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could relatively small German killing squads wipe out entire Baltic Jewish communities within months?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Local Lithuanian and Latvian volunteers helped German squads identify and shoot neighbours</div>
+              <div class="ans-exp">Because the four Einsatzgruppen numbered only around 3,000 men, German commanders relied heavily on local collaborators to locate and murder communities.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did SS leadership shift from open-air shooting pits toward sealed gas vans by late 1941?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Officers wanted to distance executioners from direct murder after seeing physical strain</div>
+              <div class="ans-exp">Seeking to protect perpetrators from psychological distress rather than spare victims, SS leaders turned to impersonal gas technology at Chełmno.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What term describes the gradual, systematic erasure of German Jews from everyday public and social life before 1939? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Social death</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which northern Greek port city, where over half the population was Jewish, was called the &quot;Mother of Israel&quot;? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Thessaloniki</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-5">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 5</span>
+            <span class="sec-pg">Booklet p.7</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The &quot;Final Solution&quot; &amp; Armed Resistance (1942–1944)</h2>
+              <p class="sec-enq">How did the &quot;Final Solution&quot; operate, and how did Jews resist?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the main purpose of the ninety-minute Wannsee Conference held by senior Nazi and ministry officials in 1942?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">To coordinate government logistics and railway cooperation to carry out the 'Final Solution'</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which senior SS official chaired the ninety-minute Wannsee Conference in Berlin?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Reinhard Heydrich</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the top-secret SS codename for exterminating all 2.2 million Jews in the General Government of Poland?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Operation Reinhard</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who stood on the railway ramp at Auschwitz-Birkenau conducting selections of arriving deportees?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">SS doctors</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">When did Jewish fighters inside the Warsaw Ghetto ambush SS troops entering to liquidate the remaining 60,000 residents?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">April 1943</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who was the 24-year-old commander of the Jewish Combat Organisation (ŻOB) in the Warsaw Ghetto Uprising?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Mordechai Anielewicz</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which death camp in August 1943 did prisoners raid the armoury, burn buildings, and launch a 300-inmate breakout?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Treblinka</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the three secret 1942 Polish killing centres differ from Nazi prison camps?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">They held zero slave-labour selection and existed solely for immediate murder by gas</div>
+              <div class="ans-exp">Unlike multi-purpose labour camps, Bełżec, Sobibór, and Treblinka were built strictly for deception and rapid murder.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did life-or-death ramp selections determine the fate of deportees arriving at Birkenau?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Strong adults entered freezing slave labour while young children and elders faced gas</div>
+              <div class="ans-exp">Serving both as a slave-labour complex and an extermination centre, Auschwitz-Birkenau murdered mothers, children, and older adults immediately.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did prisoners rise up inside ghettos and death camps in 1943–1944 despite impossible odds?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fighters refused passive deportation and chose to defend human dignity against murder</div>
+              <div class="ans-exp">Knowing escape or survival was rare, young ghetto fighters and camp prisoners fought back to disrupt murder operations and uphold human dignity.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Inside what everyday containers was the secret Warsaw Ghetto archive buried deep beneath basements? <span class="tb-from">(Enquiry 3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Milk cans</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What proportion of European Jews lived in Central and Eastern Europe, including Poland, Hungary, Romania, and the Soviet Union? <span class="tb-from">(Enquiry 1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Over sixty percent</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-6">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 6</span>
+            <span class="sec-pg">Booklet p.8</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Responsibility, Complicity &amp; Rescue across Europe</h2>
+              <p class="sec-enq">Who was responsible, who collaborated, and who tried to save?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 6</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which historian wrote The Destruction of the European Jews, proving the Holocaust relied on modern state bureaucracy?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Raul Hilberg</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What German term meaning &quot;desk murderers&quot; describes officials who drafted decrees and train timetables from offices?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Schreibtischtäter</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which collaborationist French regime enacted antisemitic laws and used French police to round up Jews?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Vichy regime</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Over how many Jewish people were arrested by French police in Paris during the July 1942 Vel’ d’Hiv roundup?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 13,000 Jews</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What term describes the vast majority of people across occupied Europe who watched neighbours taken without intervening?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Bystanders</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which Nazi-occupied country did citizens mobilise in October 1943 to save over 99% of the Jewish community?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Denmark</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Polish underground courier entered the Warsaw Ghetto in disguise before bringing eyewitness reports to London and Washington?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Jan Karski</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could small German SS teams empty entire Jewish communities across Europe so rapidly between 1942 and 1944?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Civil servants, railway clerks, and local collaborating police carried out roundups and trains</div>
+              <div class="ans-exp">As Raul Hilberg showed, bureaucratic desk perpetrators, state railway timetables, and local police in France and Hungary made continent-wide deportation possible.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did ordinary civilians’ reactions across occupied Europe range from complicity to rescue?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Many profited or watched in silence, yet brave rescuers hid hunted neighbours</div>
+              <div class="ans-exp">While moral indifference and material greed greased the machinery of deportation, collective rescues in Denmark and Le Chambon proved choice remained possible.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Britain and America decline to bomb camp railways in 1944 despite eyewitness pleas?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Commanders argued defeating Germany’s armies first was the surest way to end camps</div>
+              <div class="ans-exp">Although the Allies condemned Nazi extermination in December 1942, military leaders prioritised total victory over targeted strikes on death-camp rail infrastructure.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Exactly how many Jewish people did German reports record shooting at Babyn Yar starting on 29 September 1941? <span class="tb-from">(Enquiry 4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">33,771</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Alongside exclusion from parks, schools, and cinemas, what everyday items or companions were Jews forbidden to own? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Radios or pets</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-7">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">Enquiry 7</span>
+            <span class="sec-pg">Booklet p.9</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Liberation, Aftermath &amp; Legacy of Memory (1944–1948)</h2>
+              <p class="sec-enq">What was lost, and what does survivor testimony teach us?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in Enquiry 7</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which SS chief ordered the brutal evacuation of concentration camps as Allied armies closed in during 1944–1945?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Heinrich Himmler</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which British Army division liberated Bergen-Belsen in northern Germany on 15 April 1945?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">British 11th Armoured</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Over how many homeless Jewish survivors waited for years in Displaced Persons (DP) camps in Germany and Austria?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over 250,000 in DP camps</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which refugee ship carrying Holocaust survivors was turned back from Palestine by British warships in 1947?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">SS Exodus</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What legal excuse did the Nuremberg tribunal permanently reject as a defence for committing war crimes?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Following superior orders</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Approximately how many Jewish people—two-thirds of European Jewry—were murdered in the Shoah?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Six million</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why were Allied soldiers completely unprepared for what they discovered when liberating camps such as Auschwitz and Bergen-Belsen?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">They expected ordinary prisoner-of-war camps, not starving prisoners alongside unburied corpses</div>
+              <div class="ans-exp">British soldiers entering Bergen-Belsen expected a prisoner-of-war camp, but instead confronted 60,000 starving survivors and 13,000 unburied bodies, forcing the army to use bulldozers for mass graves.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did SS guards force starving prisoners onto brutal winter evacuations as Allied armies advanced?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">To hide Nazi crimes and keep surviving slave labourers under control before defeat</div>
+              <div class="ans-exp">Even as defeat approached, Himmler ordered camps emptied to conceal evidence of murder and exploit remaining slave labour.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Allied liberation bring ongoing trauma rather than instant safety for surviving camp prisoners?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Thousands stayed too weak to survive while homeless survivors met tight foreign borders</div>
+              <div class="ans-exp">Liberation revealed devastating disease and starvation, and with homes destroyed and borders restricted, hundreds of thousands remained in Displaced Persons camps.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did post-war international law respond to the crimes revealed across Nazi-occupied Europe?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Tribunals held leaders personally responsible and a United Nations treaty outlawed deliberate destruction</div>
+              <div class="ans-exp">The Nuremberg Trials rejected the 'superior orders' defence, while Raphael Lemkin's campaign secured the 1948 UN Genocide Convention.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What lethal chemical pellets were dropped through ceiling vents into the gas chambers at Auschwitz-Birkenau? <span class="tb-from">(Enquiry 5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Zyklon B</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which British rescue initiative brought unaccompanied Jewish refugee children to safety between December 1938 and August 1939? <span class="tb-from">(Enquiry 2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Kindertransport</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · The Shoah</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

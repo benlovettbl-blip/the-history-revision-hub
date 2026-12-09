@@ -1,0 +1,3361 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicine Through Time — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #4c1d95; --accent-soft: #ede8f4; --accent-mid: #ae99cf; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">GCSE (9–1) History · Pearson Edexcel 1HI0/11 · Interactive Answer Key</div>
+    <h1>Medicine Through Time</h1>
+    <p class="bigq">From humours to DNA: What drove the biggest breakthroughs in medical history?</p>
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/edexcel_medicine_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=edexcel_medicine">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Schema link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-1">KT 1.1</a><a class="pill" href="#lesson-2">KT 1.2</a><a class="pill" href="#lesson-3">KT 1.3</a><a class="pill" href="#lesson-4">KT 1.4</a><a class="pill" href="#lesson-5">KT 1.5</a><a class="pill" href="#lesson-6">KT 2.1</a><a class="pill" href="#lesson-7">KT 2.2</a><a class="pill" href="#lesson-8">KT 2.3</a><a class="pill" href="#lesson-9">KT 2.4</a><a class="pill" href="#lesson-10">KT 2.5</a><a class="pill" href="#lesson-11">KT 3.1</a><a class="pill" href="#lesson-12">KT 3.2</a><a class="pill" href="#lesson-13">KT 3.3</a><a class="pill" href="#lesson-14">KT 3.4</a><a class="pill" href="#lesson-15">KT 3.5</a><a class="pill" href="#lesson-16">KT 4.1</a><a class="pill" href="#lesson-17">KT 4.2</a><a class="pill" href="#lesson-18">KT 4.3</a><a class="pill" href="#lesson-19">KT 4.4</a><a class="pill" href="#lesson-20">KT 4.5</a></nav>
+  
+      <section class="lesson-sec" id="lesson-1">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 1.1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Supernatural &amp; Religious Explanations of Disease (c1250–c1500)</h2>
+              <p class="sec-enq">Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 1.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In medieval Christian teaching rooted in original sin, why did people believe God sent sickness?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Divine punishment for sin or to test faith</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In medieval society, what did people believe leprosy was an outward physical sign of?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Internal corruption and sinful lust</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who diagnosed medieval leprosy sufferers and conducted formal religious separation ceremonies?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Parish priests or bishops</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What illustrated parchment diagrams mapped zodiac constellations directly onto specific human organs?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Zodiac Man parchment charts</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which translated body of scholarship helped spread astrological medicine into medieval Europe?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Translated Arabic scholarship</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">To which famous English cathedral shrine did sick pilgrims travel to pray at Archbishop Thomas Becket's tomb?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Canterbury</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where did the Catholic Church preserve and copy ancient Latin medical manuscripts by hand?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Monastic scriptoria</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did medieval sufferers turn first to churches and pilgrimage shrines when epidemics struck?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Bodily suffering was viewed as spiritual judgment, making Christian devotion stronger than earthly medicine</div>
+              <div class="ans-exp">Because Christian teaching linked bodily suffering to original sin and Purgatory, appeasing God through repentance and saintly intercession took priority over physical medicine.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did medieval Christian beliefs about sin justify isolating people with disfiguring skin sores?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Neighbours blamed sores on internal corruption, so priests declared sufferers legally dead</div>
+              <div class="ans-exp">Fusing physical disease with moral guilt led communities to treat leprosy as visible proof of sin, enforcing burial-style separation rites and exile to Lazar houses.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did monastic control over shrines and manuscript libraries reinforce religious authority in medicine?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Monks promoted saintly healing grace while condemning scholars who questioned approved Latin books</div>
+              <div class="ans-exp">By controlling both miraculous relic shrines and hand-copied Latin scriptoria, the Church kept healing rooted in devotion while suppressing independent scientific observation.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-2">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 1.2</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Rational Explanations: Galen, The Four Humours &amp; Miasma (c1250–c1500)</h2>
+              <p class="sec-enq">Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 1.2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which ancient Roman physician’s Latin treatises formed the core curriculum of English universities between 1250 and 1500?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Claudius Galen</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What did classical rational explanations emphasise instead of attributing every sickness purely to angry spirits?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Physical natural causes and bodily fluid imbalances</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What were the four essential bodily fluids in the classical Theory of the Four Humours?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Blood, phlegm, yellow bile, and black bile</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which four universal elements corresponded directly to the Four Humours?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Air, fire, water, and earth</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under Galen's Theory of Opposites, what cooling remedy was prescribed to treat a hot inflammatory fever?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cooling cucumber</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What pear-shaped glass flask resembling a bladder was the medieval physician's primary diagnostic tool?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A matula (uroscopy urine flask)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What did the classical and medieval miasma theory blame for widespread epidemic outbreaks?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Poisonous bad air rising from decaying organic waste</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did medieval university doctors fail to spot anatomical mistakes in classical Roman texts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Professors treated ancient books as fixed truth rather than testing ideas in dissections</div>
+              <div class="ans-exp">University training revolved around debating hand-copied Latin books rather than practical cutting, leaving centuries-old animal dissection errors unchallenged.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did medieval doctors decide whether to prescribe warming spices or cooling herbs?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">They matched hot or cold remedies to rebalance excess seasonal bodily humours</div>
+              <div class="ans-exp">Combining the Four Humours with the Theory of Opposites meant doctors treated excess winter phlegm with hot pepper and hot summer fevers with cooling cucumber.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did learned doctors' diagnostic tools and town street fires fail to stop epidemics?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Doctors knew nothing of microscopic germs and blamed foul air from open sewage</div>
+              <div class="ans-exp">Without germ theory, uroscopy flasks and miasma-clearing tar barrels targeted symptoms and bad smells rather than real microscopic pathogens.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What offence were medieval scholars accused of if they questioned Galen's anatomical accuracy? <span class="tb-from">(KT 1.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Heresy</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">According to medieval Church teaching, enduring earthly illness patiently could shorten a soul's time in which realm? <span class="tb-from">(KT 1.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Purgatory</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-3">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 1.3</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Approaches to Prevention &amp; Treatment: Rituals, Bleeding &amp; Purging (c1250–c1500)</h2>
+              <p class="sec-enq">Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 1.3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What bedside religious practices did communities and monastic clergy perform for sick patients?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Penance, fasting, chanted Latin prayers, and intercessory masses</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the most widespread rational physical treatment in medieval medicine to remove excess blood?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Phlebotomy (bloodletting)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What specialised metal blade or living creature did surgeons use to draw blood during phlebotomy?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Specialised iron fleams or freshwater leeches</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What bitter herbal and mineral potions did physicians prescribe as emetics to induce violent vomiting?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Black hellebore, bitter herbs, and antimony potions</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which classical botanical manuscript guided medieval healers preparing everyday herbal remedies?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Dioscorides' Herbal Materia Medica</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which widely translated preventative health guide originated from the medical school at Salerno?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Regimen Sanitatis</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why were religious treatments considered mandatory before physical medicines in medieval England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sickness was interpreted as a trial or punishment from God</div>
+              <div class="ans-exp">Because illness was viewed as God's punishment or spiritual test, patients first sought divine reconciliation.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did heavy medieval bloodletting often leave sick patients weaker instead of cured?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Doctors drained fluid from frail bodies believing excess blood caused fevers and inflammation</div>
+              <div class="ans-exp">Guided by humoral theory, practitioners cut veins or applied heated cupping vessels even to weak patients, causing dangerous blood loss.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did violent vomiting and purging convince medieval healers that bodily harmony was returning?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Dramatic evacuation of stomach and gut fluids seemed clear proof of internal cleansing</div>
+              <div class="ans-exp">Because healers judged treatments by visible fluid loss, forceful emetics and clysters appeared to flush out excess yellow or black bile.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why could wealthy nobles follow preventative lifestyle rules and buy exotic antidotes more easily?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Expensive apothecary antidotes and moderate daily habits demanded wealth beyond peasant families</div>
+              <div class="ans-exp">Luxury 70-ingredient theriac, silver pomanders, and balanced leisure under Salerno's health rules were far out of reach for working peasants.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Under the seasonal balance system, which humour increased during cold, wet winter weather to cause coughs? <span class="tb-from">(KT 1.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Phlegm</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which English Franciscan friar was imprisoned around 1277 for advocating scientific experiment and observation? <span class="tb-from">(KT 1.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Roger Bacon</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-4">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 1.4</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Medical Care Providers &amp; Monastic Hospitals: ‘Care Not Cure’ (c1250–c1500)</h2>
+              <p class="sec-enq">How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 1.4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which European universities did elite medieval physicians spend up to ten years studying Latin texts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Oxford, Cambridge, Paris, or Bologna</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Roughly how many university-trained physicians practised across all of England by 1300?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fewer than one hundred</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What everyday practical procedures did medieval guild barber-surgeons perform in towns?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Bloodletting, tooth extraction, lancing boils, and stitching wounds</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What dangerous emergency operations did barber-surgeons perform using iron scoops and saws?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Amputations, cauterisation, and removing bladder stones</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which two famous London hospitals were operated by Catholic monks and nuns in the Middle Ages?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">St Bartholomew's and St Thomas'</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did medieval guild apothecaries train instead of attending university medical faculties?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Through rigorous guild apprenticeships</div>
+              <div class="ans-exp">Operating under strict guild regulations, apothecaries learned botanical compounding through practical apprenticeships.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why were apothecary shops the first port of call for ordinary urban merchants and craftspeople?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">They provided cheaper urban access without a physician's fee</div>
+              <div class="ans-exp">Townspeople consulted apothecaries directly to buy affordable herbal purgatives and cordials without paying physician fees.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did ordinary townspeople visit guild apothecaries rather than elite university physicians?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Town shop mixers blended local garden herbs without charging a physician's exorbitant diagnostic fee</div>
+              <div class="ans-exp">With fewer than one hundred university physicians in England charging steep fees, urban merchants relied on guild-trained apothecaries for affordable access.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did medieval monastic hospitals offer warmth and broth instead of bold surgical cures?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Religious orders valued immortal souls above physical cures and barred contagious plague victims</div>
+              <div class="ans-exp">Guided by 'care not cure', monastic hospitals focused on clean linen, wholesome broth, and viewing the chapel Mass rather than risky operations.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did rural English villagers rely on mothers and wise women for everyday nursing?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Most people lived in rural villages far from town guilds and costly doctors</div>
+              <div class="ans-exp">With over ninety percent of the population living in the countryside and male physicians avoiding childbirth, free household care fell to village women.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which humour was believed to rise during hot summer weather, causing dry inflammatory fevers? <span class="tb-from">(KT 1.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Yellow bile</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Where were segregated leprosy sufferers forced to live in permanent exile? <span class="tb-from">(KT 1.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Isolated Lazar houses outside city walls</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-5">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 1.5</span>
+            <span class="sec-pg">Booklet p.7</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Case Study: Dealing with the Black Death (1348–1349)</h2>
+              <p class="sec-enq">Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 1.5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which Dorset port did the Black Death first arrive in England in June 1348?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Melcombe Regis</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From which wine-trading region had the plague-carrying merchant cog sailed before docking in Dorset?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Gascony</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which lethal form of the plague attacked the lungs and spread directly through bloody coughing?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Pneumonic plague</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What sympathetic folk cure was strapped directly onto swollen plague buboes to draw out poison?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Live plucked hens or warm dried toads</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which English town councils introduced rudimentary quarantine isolation rules during the Black Death?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Gloucester and London</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where outside London's walls were deep mass burial trenches dug to stack coffins five deep?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">East Smithfield</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did locking infected medieval families inside timber houses fail to save them from the plague?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Trapped families remained shut inside with flea-infested rats</div>
+              <div class="ans-exp">Because authorities knew nothing of rat fleas, quarantining families inside flea-infested timber homes doomed whole households.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did coughing lung infection wipe out whole rural households faster than groin swellings?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Coughing sprayed bacteria directly into shared cottage air without needing rat flea bites</div>
+              <div class="ans-exp">While bubonic plague depended on flea bites from shipborne black rats, pneumonic plague attacked the lungs and passed directly from person to person through breathing.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did desperate medieval treatments and locking houses shut fail to stop mortality?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Healers targeted divine wrath and foul air while boarding homes shut doomed healthy relatives</div>
+              <div class="ans-exp">Every remedy targeted divine wrath or foul air instead of Yersinia pestis, and boarding up timber homes kept people shut inside with plague-carrying rodents.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did massive plague death tolls transform surviving peasants' bargaining power after 1349?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Acute farm labour shortages enabled surviving villagers to demand higher wages and leave manors</div>
+              <div class="ans-exp">Killing between one-third and one-half of England's population left manors short of workers, driving wage demands that Parliament tried to cap in 1351.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What legendary universal antidote of 70 ingredients was compounded by apothecaries for wealthy elites? <span class="tb-from">(KT 1.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Theriac</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What spiritual services did wealthy medieval families fund to hasten healing or purge sins? <span class="tb-from">(KT 1.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Perpetual chantry masses and indulgences</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-6">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 2.1</span>
+            <span class="sec-pg">Booklet p.8</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society (c1500–c1700)</h2>
+              <p class="sec-enq">How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 2.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who developed the movable metal-type printing press in Mainz around 1440?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Johannes Gutenberg</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Renaissance intellectual movement encouraged critical thinking and direct human observation over Church dogma?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Renaissance Humanism</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which major event in 1453 helped scatter classical Greek manuscripts into Western European scholarship?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The fall of Constantinople</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year was the Royal Society founded at Gresham College in London?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1660</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which monarch granted the Royal Society its official Royal Charter in 1662?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">King Charles II</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What pioneering scientific periodical was launched by the Royal Society in 1665?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Philosophical Transactions</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which lavishly illustrated 1665 book by Robert Hooke presented magnified engravings of fleas and lice?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Micrographia</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did movable metal-type printing combine with critical scholar inquiry to challenge old medical dogma?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Error-free printed texts spread Greek recoveries and urged doctors to test claims directly</div>
+              <div class="ans-exp">Eliminating monk copyist errors while recovering original Greek texts exposed medieval translation distortions and sparked direct anatomical testing.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the Royal Society's monthly journal strengthen scientific reliability across Europe?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Expert committees checked papers before printing so distant scholars could replicate laboratory trials</div>
+              <div class="ans-exp">Peer evaluation filtered out unverified claims and fast English and Latin publishing let scientists replicate experiments within weeks.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did discovering microscopic organisms in the 1670s fail to change bedside medical cures?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Blurred glass lenses prevented tracking microbes in tissue and doctors missed any disease link</div>
+              <div class="ans-exp">Chromatic blurring hid microbial detail inside tissue, and nobody yet connected pond and plaque animalcules with causing human illness.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What name was given to the handwritten household recipe books passed down by medieval women healers? <span class="tb-from">(KT 1.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Leechbooks</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">After checking the urine wheel, what did physicians consult before prescribing bloodletting or purging? <span class="tb-from">(KT 1.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Planetary positions for Zodiac Man alignment</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-7">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 2.2</span>
+            <span class="sec-pg">Booklet p.9</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Thomas Sydenham &amp; The Art of Bedside Observation (1676)</h2>
+              <p class="sec-enq">How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 2.2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">By what common name was malaria known in seventeenth-century England?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Ague</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which imported South American remedy did Sydenham popularise as a specific cure for malaria (ague)?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cinchona bark (quinine)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What dangerous traditional treatment did Galenic doctors prescribe for smallpox fevers before Sydenham?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The sweating method in sealed rooms under heavy blankets</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the key method of Sydenham's 'cool therapy' for smallpox patients?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fresh bedroom ventilation, removing heavy quilts, and serving light broths</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From which natural science did Sydenham borrow principles to classify diseases into families and species?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Medical botany taxonomy</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which conservative London medical body denounced Sydenham and repeatedly denied him senior fellowship?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Royal College of Physicians</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did Dr Thomas Sydenham urge seventeenth-century physicians to learn about illness?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">From observing patients directly at the bedside and recording symptoms</div>
+              <div class="ans-exp">Sydenham insisted true medical skill came from close bedside observation and detailed case notes rather than blindly repeating ancient books.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did careful daily sickbed case notes overturn ancient beliefs about individual humoral mixes?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Tracking pulse and fever patterns proved patients with the same disease shared core symptoms</div>
+              <div class="ans-exp">Logging hundreds of cases allowed Sydenham to classify illnesses as uniform species rather than unique personal fluid imbalances.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did South American tree bark and cool bedroom ventilation undermine traditional humoral treatments?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Practical clinical outcomes halted shivering malaria and smallpox fevers without bleeding or sweating</div>
+              <div class="ans-exp">Cinchona bark stopped malaria without fitting classical categories, while cool therapy saved smallpox patients whom Galenic sweating killed by heatstroke.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did everyday bleeding and purging persist for a century despite bedside clinical breakthroughs?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Conservative university resistance and ignorance of bacteria kept doctors blaming atmospheric miasma</div>
+              <div class="ans-exp">Medical elites clung to Galenic exams, and without microscope proof of bacteria even reformers still blamed epidemics on miasma and purged non-feverish patients.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which microscopic bacterium actually caused the 1348 Black Death pandemic? <span class="tb-from">(KT 1.5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Yersinia pestis</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What features of medieval town streets intensified fears of corrupt miasmatic stenches? <span class="tb-from">(KT 1.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Open sewage, cesspools, and rotting butchery offal</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-8">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 2.3</span>
+            <span class="sec-pg">Booklet p.10</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Andreas Vesalius &amp; The Anatomical Revolution (1543)</h2>
+              <p class="sec-enq">Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 2.3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which Italian university was Andreas Vesalius appointed Professor of Surgery and Anatomy in 1537?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">University of Padua</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What monumental anatomical textbook did twenty-eight-year-old Andreas Vesalius publish in 1543?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">De Humani Corporis Fabrica</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What did Vesalius prove about the human lower jawbone, refuting Galen's dog-based claim?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It is a single fused bone rather than two halves</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How many segments did Vesalius prove the human breastbone (sternum) has, correcting Galen's monkey-based claim of seven?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Three segments</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which conservative Paris anatomy professor fiercely attacked Vesalius out of loyalty to Galen?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Jacobus Sylvius</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which royal engraver reproduced Vesalius's anatomical illustrations in London in 1545?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Thomas Geminus</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did Vesalius break with medieval university custom inside the Padua dissection theatre?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">He performed direct personal dissections with his own hands</div>
+              <div class="ans-exp">Instead of sitting high above while barber-surgeons cut cadavers, Vesalius personally dissected human bodies before students.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did combining personal human dissection with Basel printing reshape Renaissance medical training?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Identical numbered woodcut plates let students anywhere study accurate organs beyond Padua's theatre</div>
+              <div class="ans-exp">Stepping down to dissect personally corrected around 300 animal-based errors, while Oporinus's error-free printing spread Titian-studio woodcuts across Europe.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did proving the heart's dividing wall solid provoke fierce hostility from Paris professors?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Exposing animal-based errors threatened fifteen centuries of revered classical texts taught as untouchable</div>
+              <div class="ans-exp">Traditionalists treated Galen as infallible, so proving human jawbones, sternums, and septums differed from animal books provoked bitter accusations of arrogance.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Vesalian discoveries still advance Tudor surgery after the anatomist resigned in 1544?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">London engravings and English translations guided public felon dissections for non-Latinate barber-surgeons</div>
+              <div class="ans-exp">Even after Vesalius left academia, Geminus's 1545 engravings and Udall's 1553 English edition trained London surgeons during annual public dissections.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What fundamental biological term did Robert Hooke coin after examining slivers of cork tree bark? <span class="tb-from">(KT 2.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Cell</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which corrupt humour were emetic vomiting potions specifically intended to expel from the stomach? <span class="tb-from">(KT 1.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Yellow bile</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-9">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 2.4</span>
+            <span class="sec-pg">Booklet p.11</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>William Harvey &amp; The Circulation of the Blood (1628)</h2>
+              <p class="sec-enq">Why did William Harvey's discovery of blood circulation meet fierce medical resistance?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 2.4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Under which Padua anatomist did William Harvey study, learning about tiny flap valves inside veins?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Girolamo Fabricius</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What true mechanical purpose did Harvey suspect venous valves served inside human veins?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Ensuring one-way blood flow toward the heart</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At seventy beats per minute, over how many pints of blood did Harvey calculate the heart pumped per hour?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over five hundred pints of blood</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year and city did William Harvey publish his masterpiece De Motu Cordis?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1628 in Frankfurt</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What public experiment on a living human arm did Harvey use to demonstrate arterial and venous blood flow?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The forearm tight-ligature (tourniquet) test</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">With what mocking Latin pun meaning 'wandering quack' did conservative doctors ridicule William Harvey?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Circulator</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What major anatomical gap could William Harvey not explain because he lacked powerful microscopes?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">How blood crossed from arteries into veins through capillaries</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did measuring heart output mathematically disprove the classical organ model of fresh blood?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Expelling three times adult body weight hourly exceeded food capacity, proving continuous blood circulation</div>
+              <div class="ans-exp">Calculating that two ounces per beat equalled over 500 pints per hour showed food could never generate so much new blood, proving continuous circulation.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did repeatable arm-ligature proofs fail to change everyday fever treatments across England for generations?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Doctors feared rejecting classical books and lacked germ or blood-group knowledge to replace bleeding</div>
+              <div class="ans-exp">Conservative distrust cost Harvey private clients and delayed university adoption for fifty years, while ignorance of germs and blood groups left bedside cures untouched.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did a 1661 compound microscope discovery finally resolve conservative doubts about blood circulation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Observing microscopic vessels linking arteries to veins proved circulation worked inside continuous tubes</div>
+              <div class="ans-exp">Harvey could only guess how blood crossed from arteries to veins, until Malpighi observed tiny capillaries in thin frog lungs completing the closed circuit.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What reliable pain-relieving medicine did Sydenham develop by dissolving opium in sherry? <span class="tb-from">(KT 2.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Laudanum</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which herbal remedy offered genuine mild anti-inflammatory relief even though compounds failed against bacteria? <span class="tb-from">(KT 1.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Willow bark</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-10">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 2.5</span>
+            <span class="sec-pg">Booklet p.12</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Continuity in Treatment &amp; The Great Plague of London (1665)</h2>
+              <p class="sec-enq">Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 2.5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In which impoverished suburban parish outside London's walls did the 1665 Great Plague outbreak begin?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">St Giles parish</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What rodents and parasites multiplied in 1665 London's raw sewage and rubbish heaps to spread plague?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Black rats carrying plague-infected fleas</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What two causes did most citizens blame for the 1665 Great Plague, showing continuity with medieval beliefs?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The wrath of God and poisonous miasma</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which celestial events were interpreted in 1665 as signs of God's vengeance upon sinful London?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Planetary alignments, comets, and solar eclipses</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">For how many days did the Lord Mayor's 1665 quarantine orders nail infected London houses shut?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Forty days</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which disastrous civic animal cull ordered by the Lord Mayor in 1665 worsened the plague?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The mass slaughter of 200,000 dogs and cats</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At the height of the plague in September 1665, weekly London deaths surpassed what grim figure?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Eight thousand deaths per week</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did royal flight and strict quarantine rules deepen hardship for London's poor in 1665?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Wealthy physicians fled while poor residents stayed locked inside crowded tenements guarded by watchmen</div>
+              <div class="ans-exp">As the court and over thirty doctors escaped to rural estates, trapped poor families faced forty-day household shutdowns with severe pest-house bed shortages.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did municipal faith in foul-air miasma accidentally accelerate the 1665 plague outbreak?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Blaming pet fur wiped out urban rat-hunters, letting rodent populations multiply unchecked across parishes</div>
+              <div class="ans-exp">Ordering the cull of 200,000 dogs and cats to fight miasma and pet fur eliminated natural predators, allowing flea-infested rodents to thrive.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the Great Plague only subside in winter despite months of remedies and prayers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Freezing December weather finally killed off fleas, proving Renaissance medicine remained powerless against epidemics</div>
+              <div class="ans-exp">Despite Vesalius and Harvey's anatomical breakthroughs, neither prayer, pomanders, nor street braziers halted plague until winter frost killed the flea vectors.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Whose later cardiovascular breakthrough was paved for by Vesalius disproving invisible septum pores? <span class="tb-from">(KT 2.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">William Harvey</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What phrase summarises why medieval monastic hospitals focused on warmth, food, and prayer rather than surgery? <span class="tb-from">(KT 1.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Care not cure</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-11">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 3.1</span>
+            <span class="sec-pg">Booklet p.13</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Ideas on Causes: Pasteur’s Germ Theory &amp; Koch’s Microbe Hunters (c.1861–c.1883)</h2>
+              <p class="sec-enq">Why did it take over two decades for British doctors to accept Louis Pasteur’s Germ Theory?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 3.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Alongside spontaneous generation, what environmental cause did early-19th-century doctors blame for cholera and typhus?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Foul miasma stenches rising from cesspools</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year did French chemist Louis Pasteur publish his foundational Germ Theory?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1861</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What industrial problem in Lille first led Louis Pasteur to investigate microscopic fermentation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Vats of beetroot alcohol turning sour</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which prominent London physician led fierce British medical opposition to Pasteur's Germ Theory?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Dr Charlton Bastian</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which German bacteriologist established the exact laboratory methods linking specific microbes to specific human diseases?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Robert Koch</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What false traditional assumption about tuberculosis did Koch's 1882 discovery overturn?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">That tuberculosis was an inherited hereditary family weakness</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did conservative British doctors initially dismiss Pasteur's findings on fermentation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Pasteur was a laboratory chemist studying wine fermentation rather than human pathology</div>
+              <div class="ans-exp">Critics argued a laboratory chemist studying wine fermentation held no relevance for human pathology.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did curved glass necks in French laboratory experiments overturn the older medical view of rotting tissue?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Trapping airborne dust kept broth sterile, proving external germs caused decay rather than rot</div>
+              <div class="ans-exp">Curved swan-neck flasks let air enter while trapping dust, proving decay only occurred when external airborne germs reached sterile broth.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did breeding microbes on solid jelly and using dyes advance medical science beyond fermentation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Isolating pure single-strain cultures and staining transparent walls linked specific bacteria to specific diseases</div>
+              <div class="ans-exp">Koch's agar plates separated individual bacterial strains and chemical stains revealed microbes clearly, proving one bacterium caused one specific illness.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did isolating waterborne bacilli in 1883 resolve the long debate over atmospheric miasma?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Microscope photographs of stained bacteria from polluted water gave visual proof against bad air</div>
+              <div class="ans-exp">Photographing stained Vibrio cholerae bacilli in polluted water vindicated waterborne transmission and gave indisputable visual evidence silencing miasma sceptics.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which Italian anatomist finally observed microscopic capillary vessels in 1661, four years after Harvey's death? <span class="tb-from">(KT 2.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Marcello Malpighi</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What dangerous accusation could rural wise women face if their herbal treatments failed to save a patient? <span class="tb-from">(KT 1.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Accusations of witchcraft</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-12">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 3.2</span>
+            <span class="sec-pg">Booklet p.14</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Approaches to Prevention: Edward Jenner &amp; The Smallpox Vaccine (1796–1853)</h2>
+              <p class="sec-enq">Why did Edward Jenner’s smallpox vaccine face ferocious opposition despite proving scientifically successful?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 3.2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Roughly how many people in Britain died annually from smallpox during the eighteenth century?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Roughly forty thousand people annually</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who introduced smallpox variolation (inoculation) to England from the Ottoman Empire in 1721?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Lady Mary Wortley Montagu</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In what year and county did country physician Edward Jenner carry out the first cowpox vaccination?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1796 in Gloucestershire</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From which dairymaid's cowpox pustules did Edward Jenner extract fresh pus in May 1796?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sarah Nelmes</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How much public money in total did Parliament grant Edward Jenner in 1802 and 1807?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">£30,000</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which landmark statute made smallpox vaccination compulsory for all British infants within three months of birth?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Compulsory Vaccination Act (1853)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did the Royal Society refuse to publish Edward Jenner's vaccination paper in 1798?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Jenner could not explain biologically how cowpox vaccination worked</div>
+              <div class="ans-exp">Because Germ Theory was unknown, Jenner could not explain the biological mechanism behind immunity.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why was using mild cowpox matter safer for communities than rubbing live smallpox pus into skin?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cowpox conferred lasting immunity without making patients contagious or sparking fresh urban epidemics</div>
+              <div class="ans-exp">Traditional variolation kept patients dangerously contagious in crowded slums, whereas cowpox protected individuals safely without spreading smallpox.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament grant public funds and outlaw older inoculation methods despite early Royal Society doubts?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Falling smallpox deaths proved cowpox safer and cheaper than variolation that spread lethal outbreaks</div>
+              <div class="ans-exp">Even before Germ Theory explained immunity, dramatic declines in deaths and army successes convinced MPs to fund free clinics and criminalise variolation.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did parliamentary law shift from offering free infant jabs in 1840 to sparking street protests?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Fines and prosecuting non-compliant parents turned voluntary free care into compulsory state overreach</div>
+              <div class="ans-exp">While the 1840 Act funded free voluntary vaccination, the 1853 compulsion and 1871 prosecutions triggered fierce opposition from parents defending bodily liberty.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What primitive wooden isolation barracks did authorities build in open fields outside London's walls? <span class="tb-from">(KT 2.5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Parish pest houses</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How rapidly did pneumonic plague typically kill victims after the onset of initial fever? <span class="tb-from">(KT 1.5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Within three days</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-13">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 3.3</span>
+            <span class="sec-pg">Booklet p.15</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Improvements in Hospital Care: Florence Nightingale &amp; British Nursing Reform (1854–1890s)</h2>
+              <p class="sec-enq">How did nursing pioneers and sanitary reform transform 19th-century hospital care?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 3.3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which deadly wound infections spread rapidly across filthy early-19th-century British voluntary hospitals?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Erysipelas and pyaemia</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Minister for War invited Florence Nightingale to lead thirty-eight volunteer nurses to Scutari?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sidney Herbert</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What bestselling plain-English handbook did Florence Nightingale publish in 1859 for ordinary homemakers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Notes on Nursing</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which five essential environmental conditions did Nightingale state were required for patients to heal?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Clean air, pure water, efficient drainage, cleanliness, and natural light</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which 1859 book by Florence Nightingale established new architectural standards for Victorian hospitals?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Notes on Hospitals</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where did Florence Nightingale establish her professional nurse training school in 1860, and how was it funded?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">St Thomas' Hospital in London, financed by the £44,000 Nightingale Fund</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did early-19th-century hospital doctors unknowingly spread cross-infection between patients?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Moving between autopsies and operations in blood-encrusted coats without washing hands</div>
+              <div class="ans-exp">Doctors wore blood-stiffened operating coats straight from post-mortem autopsies without washing their hands.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did overseas wartime hospital experience force parliamentary action on British civilian infirmaries?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Statistical tables proved bad sanitation in overcrowded infirmaries killed more patients than operations</div>
+              <div class="ans-exp">Returning from Scutari in 1856, Nightingale used Royal Commission statistics to prove foul sanitation inside British hospitals was killing avoidable numbers.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Victorian brick hospital design directly counter the cross-infection that plagued earlier pauper wards?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Spaced single-storey brick wings with opposite windows and washable tiles blocked fever spread</div>
+              <div class="ans-exp">Detached airy wings, cross-ventilation breezes, and non-porous tiled surfaces prevented contagious fevers from sweeping into surgical wards.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did middle-class women increasingly view hospital nursing as a respected vocation by 1900?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Funded clinical training under disciplined matrons replaced untrained poorhouse cleaners with skilled care</div>
+              <div class="ans-exp">Backed by the £44,000 Nightingale Fund, structured training at St Thomas' transformed nursing from drunken unskilled labour into a scientific profession.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which physicist conducted 1870s experiments proving airborne particles carried microbes, countering Bastian? <span class="tb-from">(KT 3.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">John Tyndall</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What costly apothecary potion ingredient was dissolved in vinegar and fed to wealthy noble plague patients? <span class="tb-from">(KT 1.5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Crushed gemstones</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-14">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 3.4</span>
+            <span class="sec-pg">Booklet p.16</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Surgical Revolution: Ether (1846), Chloroform &amp; Antisepsis (1846–1890s)</h2>
+              <p class="sec-enq">How did 19th-century surgeons overcome the twin killers of pain and infection?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 3.4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which renowned pre-anaesthetic surgeon could amputate a human leg in under thirty seconds?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Robert Liston</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Edinburgh professor discovered the potent anaesthetic properties of chloroform in November 1847?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">James Young Simpson</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which Scottish hospital did Joseph Lister pioneer antiseptic surgery in 1865?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Glasgow Royal Infirmary</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What two insights inspired Joseph Lister to test carbolic acid on surgical wounds?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Pasteur's 1861 Germ Theory and carbolic acid treating raw sewage in Carlisle</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What practical drawbacks made surgeons dislike Joseph Lister's continuous carbolic acid spray?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It cracked surgeons' hands, irritated lungs, and made instruments slippery</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why were surgeons before 1846 judged almost entirely on raw operating speed?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Patients were fully conscious and suffered unimaginable pain</div>
+              <div class="ans-exp">Without effective anaesthesia, surgeons raced against time while orderlies pinned conscious patients down.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did surgical infections increase immediately after anaesthetics allowed pain-free operations?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Surgeons attempted longer, deeper invasive abdominal operations with unsterilised tools</div>
+              <div class="ans-exp">With patients unconscious, surgeons operated deeper inside the abdomen for longer while still using dirty hands and tools.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did chloroform replace earlier ether anaesthetic despite frightening early overdose deaths?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Smooth vapour avoided lung irritation and fire, while royal childbirth use ended moral doubts</div>
+              <div class="ans-exp">Unlike lung-irritating, flammable ether, chloroform induced smooth sleep, and Queen Victoria's endorsement in 1853 overcame religious and safety resistance.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did painless unconscious surgery paradoxically drive post-operative hospital mortality upward between 1847 and 1865?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Extra operating time encouraged deeper internal incisions with unsterilised tools, pushing bacteria inside wounds</div>
+              <div class="ans-exp">Because relaxed patients no longer screamed, surgeons attempted slower, deeper operations before accepting Germ Theory, driving hospital gangrene up to 50%.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did surgical teams replace continuous carbolic acid misting with theatre sterilisation by the 1890s?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Harsh spray cracked hands, whereas pressurised steam and sterile gloves excluded microbes beforehand</div>
+              <div class="ans-exp">Although Lister's antiseptic spray slashed mortality to 15%, its skin and lung irritation led 1890s surgeons to adopt germ-free aseptic theatres.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Who was the healthy eight-year-old boy vaccinated by Edward Jenner in May 1796? <span class="tb-from">(KT 3.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">James Phipps</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What was the Royal Society's famous Latin motto meaning 'Take nobody's word for it'? <span class="tb-from">(KT 2.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Nullius in Verba</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-15">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 3.5</span>
+            <span class="sec-pg">Booklet p.17</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Public Health &amp; Cholera: John Snow, The Broad Street Pump &amp; The 1875 Public Health Act (1854–1875)</h2>
+              <p class="sec-enq">Why did the British government abandon its laissez-faire policy to pass the compulsory 1875 Public Health Act?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 3.5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Between which years did devastating cholera epidemics repeatedly strike Britain's industrial slums?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Between 1831 and 1854</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which social reformer published an influential 1842 report linking urban squalor to disease?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Edwin Chadwick</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How many people died within ten days when cholera struck London's Soho district in August 1854?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Over five hundred people</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Rejecting miasma theory, how did Dr John Snow argue cholera entered and attacked the human body?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">As an ingested waterborne poison attacking the digestive intestines</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which two rival south London water companies did John Snow compare in his 'Grand Experiment'?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Southwark and Vauxhall versus Lambeth</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What sweltering summer crisis along the River Thames finally forced Parliament to fund London's sewers within eighteen days?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Great Stink of 1858</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which two developments by the 1870s pushed British politicians to abandon laissez-faire on sanitation?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The 1867 Reform Act enfranchising working-class men and Pasteur's 1861 Germ Theory</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament's permissive 1848 health law fail while its 1875 law compelled nationwide drainage?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Voluntary rules let councils ignore costs, whereas working-class votes and germ science forced duty</div>
+              <div class="ans-exp">Without compulsion or germ proof, 1848 ratepayers stalled drainage, until newly enfranchised urban voters and Pasteur's Germ Theory ended laissez-faire in 1875.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did comparing two south London water companies prove cholera spread through drinking water rather than air?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Neighbours breathing identical street air suffered eightfold higher deaths when drinking sewage-polluted river supplies</div>
+              <div class="ans-exp">Piping different water supplies into identical streets eliminated miasma as a variable and proved contaminated Thames water caused the 8x mortality spike.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Parliament rush through £3 million for London sewers in 1858 despite resisting medical proof earlier?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Summer heat baked untreated sewage until suffocating stench filled Parliament, rushing emergency sewer funding</div>
+              <div class="ans-exp">Ironically, politicians who ignored Snow's scientific evidence funded Bazalgette's giant sewer network within eighteen days because the Thames stank inside Parliament.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which satirical Charles Dickens character symbolised the drunken, untrained reputation of pre-modern nurses? <span class="tb-from">(KT 3.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Betsy Prig</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which Dutch draper discovered microscopic bacteria and protozoa in dental scrapings during the 1670s? <span class="tb-from">(KT 2.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Antony van Leeuwenhoek</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-16">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 4.1</span>
+            <span class="sec-pg">Booklet p.18</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Ideas on Causes: Genetics, DNA &amp; The Human Genome Project (c.1953–present)</h2>
+              <p class="sec-enq">How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 4.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which inherited family blood disorder showed early-20th-century doctors that Germ Theory could not explain every illness?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Haemophilia</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Whose 1866 pea-plant cross-breeding experiments on heredity were rediscovered by scientists in 1900?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Gregor Mendel</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which physical chemist joined King's College London in 1951 to study DNA's molecular structure?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Rosalind Franklin</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At which Cambridge laboratory did James Watson and Francis Crick build their wire-and-metal DNA model?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Cavendish Laboratory</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What three-dimensional shape did Watson and Crick prove DNA formed in 1953?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A twisting double helix structure resembling a spiralling ladder</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Between which years did the international Human Genome Project map the complete human genetic code?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">1990 to 2003</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which genetic test allows women with family histories of breast cancer to assess inherited risk?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">BRCA1/2 gene testing</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did King's College basement X-ray beams solve a problem ordinary microscopes could not crack?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Atomic shadow patterns revealed DNA's double-stranded spiral backbone where early glass lenses failed</div>
+              <div class="ans-exp">While light microscopes only showed whole chromosomes, X-ray crystallography captured atomic diffraction shadows proving DNA's helical structure.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did solving DNA's base-pairing blueprint enable the international sequencing project completed in 2003?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Automated supercomputers read all three billion paired letters, publishing sequences nightly to speed research</div>
+              <div class="ans-exp">Understanding the four-base copying code enabled automated computers to map all three billion base pairs and share faulty-gene data freely worldwide.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why does modern genetics transform cancer prevention more easily than it cures inherited illnesses?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Spotting faulty genes guides early risk choices, whereas rewriting defective adult tissue remains difficult</div>
+              <div class="ans-exp">Cheap DNA screening enables proactive risk management long before tumours form, whereas repairing faulty DNA inside living adult organs remains technically hard.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Up to what proportion of surgical patients died from hospital gangrene, pyaemia, and sepsis in the Black Period? <span class="tb-from">(KT 3.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Up to fifty percent of surgical patients</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What fatal complication did traditional Galenic 'sweating' regimens often trigger in delirious smallpox patients? <span class="tb-from">(KT 2.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Fatal heatstroke</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-17">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 4.2</span>
+            <span class="sec-pg">Booklet p.19</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Lifestyle Factors &amp; The Technological Revolution in Diagnosis (c.1900–present)</h2>
+              <p class="sec-enq">How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 4.2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which German physicist discovered X-rays in 1895 while experimenting with cathode-ray tubes?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Wilhelm Röntgen</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What mid-twentieth-century blood advances allowed doctors to check diabetes, detect anaemia, and match transfusions?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Routine blood testing and ABO blood-group typing</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which laboratory techniques enabled pathologists to detect cancerous cellular changes without major surgery?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Centrifuges and tissue biopsies</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What major limitation prevented conventional X-rays from diagnosing brain tumours or soft-organ bleeding?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Conventional X-rays could not depict soft internal organs hidden behind bone shadows</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which British electrical engineer invented the CT body scanner at EMI in 1971?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Godfrey Hounsfield</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which three breakthroughs brought infectious fevers under control in Britain by the mid-twentieth century?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Clean municipal water, compulsory childhood immunisations, and antibiotics</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which statutory safety measure did Parliament introduce in 1983 to slash motor vehicle trauma?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Mandatory seatbelt legislation</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did twentieth-century hospitals add computerised 3D scanners alongside traditional flat X-ray plates?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Flat radiographs missed soft organs behind bone shadows, whereas rotating beams built 3D slices</div>
+              <div class="ans-exp">Conventional X-rays showed bone and metal well, but CT and MRI scanners were required to image soft organs hidden behind ribs and skulls.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did slim optical tubes and blood tests reduce post-operative infection in post-war hospitals?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Inspecting organs through natural openings and microscopic biopsies largely ended open-cavity exploratory surgery</div>
+              <div class="ans-exp">Flexible fibre-optic endoscopes with tiny biopsy clips let clinicians inspect internal airways and guts without cutting open body cavities.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did rising life expectancy shift Whitehall's health strategy toward taxes and public bans?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Longer lives multiplied chronic lifestyle illnesses, draining NHS budgets unless prevented before hospitalisation</div>
+              <div class="ans-exp">Defeating infectious killers left an older population prone to heart disease, stroke, and cancer, making state prevention vital to protect NHS budgets.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Where upstream on the River Thames did the Lambeth company draw its clean water supply? <span class="tb-from">(KT 3.5)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Thames Ditton</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Because seventeenth-century doctors knew nothing of bacteria, what did Sydenham still blame for epidemic outbreaks? <span class="tb-from">(KT 2.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Atmospheric miasma</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-18">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 4.3</span>
+            <span class="sec-pg">Booklet p.20</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>The Search for Magic Bullets, High-Tech Treatments &amp; The Birth of the NHS (1909–1948)</h2>
+              <p class="sec-enq">How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 4.3</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which German scientist pioneered chemotherapy and coined the 'magic bullet' concept?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Paul Ehrlich</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was a 'magic bullet' designed to do inside a living patient's body?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Seek out and destroy specific microbes while leaving body tissues unharmed</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which German pathologist discovered in 1932 that the bright-red dye Prontosil killed streptococcal bacteria?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Gerhard Domagk</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which shared Second World War home-front experiences built public solidarity for universal welfare reform?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Blitz, mass evacuation, and food rationing</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which former Welsh coalminer was appointed Minister of Health in 1945 to create the NHS?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Aneurin Bevan</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which surgeon perfected low-friction hip replacement surgery in Britain in 1962?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sir John Charnley</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did Britain's 1911 National Insurance Act leave healthcare deeply unequal before 1948?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Only insured male workers received GP care, excluding wives, children, and the elderly</div>
+              <div class="ans-exp">Wives, children, and elderly citizens lacked cover under the 1911 Act and relied on charity or personal savings.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did chemical dye research progress from curing syphilis to treating everyday streptococcal infections?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Selective dyes inspired synthetic arsenic compounds, then red leather dyes yielded mass-produced sulphonamide tablets</div>
+              <div class="ans-exp">Ehrlich's dye-inspired arsenic compound targeted syphilis, and Domagk's screening of industrial dyes led to sulphonamides against pneumonia and childbed fever.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did wartime state hospital coordination overcome the inequalities of Britain's 1911 insurance scheme?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Uniting voluntary and council wards without fees proved universal tax-funded care could work nationwide</div>
+              <div class="ans-exp">The Emergency Medical Service broke the patchwork of means-tested wards and uninsured families, laying the practical groundwork for the 1948 NHS.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the post-war health service's own clinical success create relentless financial strain by 2000?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Free vaccinations and high-tech operations extended lifespans, swelling costly care demand among ageing citizens</div>
+              <div class="ans-exp">Keeping people alive into their eighties through universal free care and expensive new technology steadily increased chronic treatment costs.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">In which scientific journal did Watson and Crick publish their DNA discovery in April 1953? <span class="tb-from">(KT 4.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Nature</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Whose 1553 English translation allowed vernacular English barber-surgeons to study Vesalian anatomy? <span class="tb-from">(KT 2.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Nicholas Udall</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-19">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 4.4</span>
+            <span class="sec-pg">Booklet p.21</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Case Study 1: The Antibiotic Revolution: Fleming, Florey &amp; Chain and Penicillin (1928–1945)</h2>
+              <p class="sec-enq">How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 4.4</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where and in what year did Alexander Fleming accidentally discover penicillin?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">St Mary's Hospital, London, in September 1928</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">From his First World War experience, why did Fleming know chemical antiseptics failed in deep wounds?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">They damaged white blood cells without reaching deep bacterial infections</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which two scientists at Oxford University revived Fleming's penicillin research in 1938?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Howard Florey and Ernst Chain</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What major practical problem did Florey and Chain have to overcome at Oxford to make penicillin usable?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Purifying active penicillin in usable therapeutic quantities</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">In May 1940, how did the Oxford team test whether purified penicillin worked in living animals?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Eight mice were injected with bacteria and four were treated with penicillin</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What happened in the May 1940 Oxford mouse trial within twenty-four hours?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The four penicillin-treated mice recovered while the four untreated mice died</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did Florey and Heatley travel to the United States in July 1941 to mass-produce penicillin?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">British chemical plants were making explosives and faced Luftwaffe bombing</div>
+              <div class="ans-exp">Wartime explosives production and German air raids meant British chemical factories could not scale up penicillin manufacture.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did ten years pass before mould broth became a usable clinical injection?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Crude broth stayed unstable until Oxford chemists purified and freeze-dried it into stable powder</div>
+              <div class="ans-exp">Fleming lacked the chemical expertise to extract stable active antibiotic, so penicillin stayed a lab curiosity until Florey, Chain, and Heatley purified it.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did saving patients after 1941 require relocating mould production across the Atlantic?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Scarce Oxford doses ran out while Illinois corn-steep liquor boosted mould yields two hundredfold</div>
+              <div class="ans-exp">Losing Albert Alexander when scarce supplies ran out showed bedpan brewing was inadequate, while wartime Britain lacked capacity for industrial mass production.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did penicillin's triumph against battlefield sepsis still fail to end bacterial threats permanently?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Clinical over-prescription and agricultural misuse later exposed microbes to non-lethal doses, breeding resistant superbugs</div>
+              <div class="ans-exp">Just as Fleming warned in his 1945 Nobel lecture, misusing antibiotics allowed surviving bacteria to evolve genetic defences like MRSA.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How many mobile X-ray vans did the British Army operate on the Western Front to help surgeons locate bullets and shrapnel? <span class="tb-from">(KT 4.2)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Six mobile X-ray vans</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Whose Renaissance art studio produced the woodcut anatomical plates for Vesalius's Fabrica? <span class="tb-from">(KT 2.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Titian's studio</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-20">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 4.5</span>
+            <span class="sec-pg">Booklet p.22</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Case Study 2: Public Health &amp; The Fight Against Lung Cancer (c.1950–present)</h2>
+              <p class="sec-enq">How have modern science and government action combined to fight lung cancer?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 4.5</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What mass twentieth-century habit made lung cancer Britain's deadliest cancer epidemic?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cigarette smoking</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What modern surgical method removes early lung tumours through tiny cuts using miniature cameras?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Keyhole surgery</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What 21st-century scientific breakthrough allowed doctors to develop personalised genetic treatments for lung cancer?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Decoding the human genome</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why do patients rarely feel early lung cancer tumours growing inside their chests?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Human lungs possess few pain receptors</div>
+              <div class="ans-exp">Because human lungs have very few pain receptors, early tumours expand silently for months without causing pain.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did standard flat 2D chest X-rays often miss early lung cancer?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Small tumours remained hidden behind the heart and ribcage shadows</div>
+              <div class="ans-exp">On flat 2D chest X-rays, tiny early lung tumours were easily hidden behind dense shadows of the heart and ribs.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How do modern CT scans spot tiny lung tumours much earlier than old chest X-rays?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Assembling hundreds of digital cross-sections</div>
+              <div class="ans-exp">CT scanners rotate around the chest to assemble hundreds of detailed 3D cross-section images that reveal tiny tumours early.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did the British government pass anti-smoking laws alongside funding high-tech hospital treatments?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Prevention was vastly more effective than attempting to cure advanced disease</div>
+              <div class="ans-exp">Because advanced lung cancer remains very hard to cure, preventing people from smoking saves far more lives.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why do patients often miss curable early lung tumours until scans detect silent nodules?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Lungs lack pain receptors so mild coughing mimics smoking until cancer reaches lymph nodes</div>
+              <div class="ans-exp">Symptom-free growth inside pain-insensitive lung tissue delays GP visits until spread makes curative surgery impossible, making CT screening vital.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How do modern hospitals diagnose and treat frail lung patients without painful open-chest surgery?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Flexible airway cameras sample tumours while keyhole tools and robotic radiation spare healthy tissue</div>
+              <div class="ans-exp">Combining bronchoscopy biopsies with VATS keyhole operations and breathing-tracked radiotherapy avoids traumatic rib spreading and speeds recovery.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why has Parliament reinforced high-tech genetic oncology with strict bans on public smoking and packaging?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Preventing young people starting smoking proved far more effective than curing spread tumours later</div>
+              <div class="ans-exp">Even with precision genetic drugs and immunotherapy extending survival, preventing smoking uptake remains Britain's most effective defence against lung cancer mortality.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">What active chemical group inside Prontosil slashed maternal puerperal fever mortality? <span class="tb-from">(KT 4.3)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Sulphonamide</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">In Harvey's ligature experiment, what happened to the hand when a tight cord cut off arterial blood flow? <span class="tb-from">(KT 2.4)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">The hand became cold and pulse-less</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · Medicine Through Time · Independent resource authored by The History Revision Hub. Not produced or endorsed by Pearson Edexcel.</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

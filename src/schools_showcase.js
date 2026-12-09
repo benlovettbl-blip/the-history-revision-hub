@@ -1,6 +1,6 @@
 /**
  * For Schools & History Departments Showcase View (/schools/)
- * Zero-PII commercial overview of the 41-course digital & reprographic curriculum,
+ * Zero-PII commercial overview of the complete digital & reprographic curriculum,
  * 2-Page Grab-and-Go Lesson Sheets, 4-Tier Print Suite, and transparent school licensing.
  */
 
@@ -264,13 +264,13 @@ export function renderSchoolsShowcase() {
               <div style="font-size: 0.74rem; font-weight: 800; color: #7c3aed; text-transform: uppercase; margin-bottom: 4px;">3. Retrieval Companion</div>
               <h3 style="font-size: 1rem; font-weight: 800; margin: 0 0 6px; color: var(--text-main, #0c2340);">Spaced Recall Quiz Booklets</h3>
               <p style="font-size: 0.85rem; line-height: 1.55; margin: 0; color: var(--text-muted, #475569);">
-                8-to-12-page (KS2), 12-to-16-page (KS3), and 20-to-32-page (GCSE) recall booklets with 3-tier difficulty pips, spaced throwbacks, and full, uncut Answer Banks.
+                4-to-8-page (KS2), 8-to-12-page (KS3), and 16-to-24-page (GCSE) slim recall booklets with 3-tier difficulty pips, spaced throwbacks, per-lesson QR Web Answer Keys, and separate printable Answer Key PDFs.
               </p>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.8rem; font-weight: 700;">
-              <a href="/pdfs/eee_retrieval_companion.pdf" target="_blank" rel="noopener" style="color: #7c3aed; text-decoration: underline;">GCSE 20p (PDF)</a>
+              <a href="/pdfs/eee_retrieval_companion.pdf" target="_blank" rel="noopener" style="color: #7c3aed; text-decoration: underline;">GCSE 16p (PDF)</a>
               <span style="opacity: 0.45;">&bull;</span>
-              <a href="/pdfs/ks2_ww2_retrieval_companion.pdf" target="_blank" rel="noopener" style="color: #7c3aed; text-decoration: underline;">KS2 12p (PDF)</a>
+              <a href="/pdfs/ks2_ww2_retrieval_companion.pdf" target="_blank" rel="noopener" style="color: #7c3aed; text-decoration: underline;">KS2 8p (PDF)</a>
             </div>
           </div>
 
@@ -367,7 +367,7 @@ export function renderSchoolsShowcase() {
         </div>
       </section>
 
-      <!-- Complete 41-Course Directory -->
+      <!-- Complete Course Directory -->
       <section style="display: flex; flex-direction: column; gap: 20px;">
         <div>
           <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 800; margin: 0 0 10px; color: var(--text-main, #0c2340);">

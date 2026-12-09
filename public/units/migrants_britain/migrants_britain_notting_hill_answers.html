@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notting Hill, c1948–c1970 — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="The History Revision Hub · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: #0b5650; --accent-soft: #e7eeee; --accent-mid: #91b3b0; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">Historic Environment · Pearson Edexcel 1HI0/13 · Interactive Answer Key</div>
+    <h1>Notting Hill, c1948–c1970</h1>
+    
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="/pdfs/migrants_britain_notting_hill_retrieval_answer_key.pdf" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=migrants_britain">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> Core recall</span>
+    <span><span class="pip pip-1">▸▸</span> Cause & consequence</span>
+    <span><span class="pip pip-2">▸▸▸</span> Schema link</span>
+    <span><span class="pip pip-tb">↺</span> Spaced throwback</span>
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson"><a class="pill" href="#lesson-17">KT 5.1</a><a class="pill" href="#lesson-18">KT 5.1</a><a class="pill" href="#lesson-19">KT 5.1</a><a class="pill" href="#lesson-20">KT 5.1–5.2</a></nav>
+  
+      <section class="lesson-sec" id="lesson-17">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 5.1</span>
+            <span class="sec-pg">Booklet p.3</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick &amp; Portobello Road</h2>
+              <p class="sec-enq">Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 5.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which part of the Royal Borough of Kensington did Notting Hill (W11/W10) occupy, and how did its social character compare with South Kensington?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Working-class North Kensington contrasted sharply with rich South Kensington</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What does the housing abbreviation ‘HMO’ stand for in Notting Hill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">House in Multiple Occupation (or house of multiple occupation)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who founded the charitable ‘Notting Hill Housing Trust (NHHT)’ in late 1963 to buy and renovate multi-occupied slum houses?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Reverend Bruce Kenrick</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did nearby transport and hospital hubs make Notting Hill an attractive base for newly arrived Caribbean workers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Paddington Station, St Mary’s Hospital, and London Transport</div>
+              <div class="ans-exp">Early-morning shift workers on trains, buses, and hospital wards needed rooms within walking or short Tube distance.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why could newly arrived Caribbean British citizens NOT simply rent a Kensington Borough Council flat in the 1950s?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Council required five years’ local residency to join its waiting list</div>
+              <div class="ans-exp">Strict residency points rules locked recent arrivals out of municipal housing throughout the 1950s.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did the Conservative government’s ‘Rent Act (1957)’ unintentionally reward ruthless slum landlords?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">It lifted rent caps whenever controlled sitting tenants left</div>
+              <div class="ans-exp">‘Creeping decontrol’ meant emptying a £1-a-week controlled flat let a landlord split it into four £5-a-week rooms.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did Caribbean shoppers and traders change the central food section of ‘Portobello Road market’ in the 1950s–60s?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Green bananas, yams, sweet potatoes, dasheen, okra, and salted cod</div>
+              <div class="ans-exp">Caribbean ingredients made Portobello Road and Golborne Road culinary anchors for West London’s Black community.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the 1957 Rent Act combine with racial exclusion to trap Caribbean tenants in W11?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Landlords harassed protected tenants out and charged excluded Caribbean workers £4 to £6 weekly</div>
+              <div class="ans-exp">Creeping decontrol incentivised ruthless winkling while colour-bar exclusions forced newcomers to pay inflated rents.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did community action in Notting Hill tackle slum housing before Westminster intervened?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The Housing Trust rehoused nearly 1,000 residents while 1967 volunteers surveyed 5,000 homes</div>
+              <div class="ans-exp">Grassroots charities bought and repaired slum houses, documented overcrowding, and launched national charity Shelter.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did the 1963 exposure of slum harassment force national housing law reform?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Rachmanism scandals forced criminal bans on harassment in the 1964–65 Rent Acts</div>
+              <div class="ans-exp">National exposure of W11 slum intimidation forced Parliament to criminalise tenant harassment and regulate rents.</div>
+            </div>
+          </div></div>
+        
+      </section>
+      <section class="lesson-sec" id="lesson-18">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 5.1</span>
+            <span class="sec-pg">Booklet p.4</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music &amp; ‘Pardner’ Schemes</h2>
+              <p class="sec-enq">How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 5.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which popular coffee bar did Trinidadian veteran Frank Crichlow open at 127 Westbourne Park Road in 1959?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">El Rio</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">At what address did Frank Crichlow open the famous ‘Mangrove Restaurant’ in March 1968?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">8 All Saints Road, Notting Hill (W11)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Alongside local bus conductors, nurses, and activists, which international figures dined at the Mangrove Restaurant?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What were ‘shebeens’ and Saturday ‘blues parties’ in 1950s–60s Notting Hill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Unlicensed basement dances selling rum punch, Red Stripe, and curried goat</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which Trinidadian calypso star arrived on ‘Empire Windrush’ in 1948 singing ‘London Is the Place for Me’ and chronicled Notting Hill life in 1950s records?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Lord Kitchener (Aldwyn Roberts)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why were Caribbean-owned cafes and barbershops far more than just commercial shops in 1950s–60s Notting Hill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Warm cafes and barbershops became community living rooms for shift workers</div>
+              <div class="ans-exp">Cafes gave shift workers affordable island food, newspapers from home, and informal housing/legal support.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why did Caribbean families in 1950s–60s Notting Hill rely on ‘pardner’ (or ‘sou-sou’) schemes rather than high-street bank loans?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">High-street banks routinely refused loans to Black workers</div>
+              <div class="ans-exp">Before the 1968 Race Relations Act, banks could lawfully refuse mortgages or business loans on racial grounds.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did cafes and the Mangrove Restaurant become vital community hubs across 1950s–60s W11?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Exclusion from pubs and cramped rooms turned cafes into living rooms and welfare desks</div>
+              <div class="ans-exp">Cramped single rooms and pub colour bars made cafes and the Mangrove essential social and practical lifelines.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did Notting Hill basement shebeens flourish despite heavy police raids?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">West End colour bars and 11 p.m. pub closing shut out late-shift workers</div>
+              <div class="ans-exp">Exclusion from mainstream clubs and late work hours drove residents to build independent sound-system nightlife.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Caribbean ‘pardner’ savings schemes help families escape slum landlords in W11?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Interest-free lump-sum draws funded freehold house deposits, boat fares, and All Saints Road shops</div>
+              <div class="ans-exp">Pooling weekly wages on trust enabled Black families excluded by banks to buy freehold homes and launch businesses.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which famous national homelessness charity was co-founded in 1966 building on the Notting Hill Housing Trust? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Shelter</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which notorious Notting Hill slum landlord gave his name to the dictionary term ‘Rachmanism’? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Peter Rachman</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-19">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 5.1</span>
+            <span class="sec-pg">Booklet p.5</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane &amp; Mosley’s 1959 Campaign</h2>
+              <p class="sec-enq">Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 5.1</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What was the ‘‘sus’ law’ used heavily by London police officers against Black men in 1950s–70s Notting Hill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The 1824 law used to arrest men merely on ‘suspicion’</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which neo-fascist ‘anti-immigrant group’ opened headquarters right inside Notting Hill at 74 Princedale Road under Colin Jordan?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The White Defence League</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which couple’s harassment outside Latimer Road Station on 29–30 August 1958 sparked the week-long ‘Notting Hill Riots’?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Swedish woman Majbritt Morrison and her Jamaican husband Raymond Morrison</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Roughly how large were the white mobs that marched through Bramley Road and toward Blenheim Crescent during the peak of the August–September 1958 riots?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">300 to 400 strong</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What exemplary sentence did Mr Justice Cyril Salmon pass at the Old Bailey on 15 September 1958 on nine white teenage attackers?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Four years’ imprisonment each</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who was ‘Kelso Cochrane’, and what happened to him shortly after midnight on 17 May 1959?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">A thirty-two-year-old Antiguan carpenter fatally stabbed by six white youths</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Who led the ‘Union Movement’ and stood as parliamentary candidate in North Kensington in the October 1959 General Election?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Sir Oswald Mosley (former 1930s leader of the British Union of Fascists)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did police responses during the 1958 riots deepen distrust among Black W11 residents?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Officers ignored earlier assaults, denied racial motives, and arrested home defenders alongside attackers</div>
+              <div class="ans-exp">Dismissing racist attacks as ordinary rows and arresting Black residents defending their homes fractured community trust.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did Notting Hill residents respond collectively after the unsolved May 1959 murder?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Activists formed the Interracial Committee and 1,200 Black and white mourners marched silently</div>
+              <div class="ans-exp">Refusing revenge, Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt led dignified interracial unity at the funeral.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the Union Movement suffer a crushing defeat in North Kensington in October 1959?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Caribbean citizens held voting rights and united with anti-fascist Irish and English neighbours</div>
+              <div class="ans-exp">Registered under the 1948 Act, Black voters combined with anti-fascist neighbours to reject repatriation overwhelmingly.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which influential Jamaican-founded record label set up major studios on Basing Street just off Ladbroke Grove in Notting Hill? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Island Records</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">How severely did infant mortality in North Kensington’s overcrowded HMOs compare with wealthy South Kensington? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Infant mortality ran five times South Kensington’s rate</div>
+                </div>
+              </div>
+          </div>
+      </section>
+      <section class="lesson-sec" id="lesson-20">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">KT 5.1–5.2</span>
+            <span class="sec-pg">Booklet p.6</span>
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>Black Activism &amp; Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine &amp; Sources</h2>
+              <p class="sec-enq">How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?</p>
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in KT 5.1–5.2</button>
+          </div>
+        </header>
+        <div class="q-list">
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">1</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which groundbreaking monthly newspaper did Trinidad-born activist ‘Claudia Jones’ launch in March 1958?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">The West Indian Gazette (and Afro-Asian Caribbean News)</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">2</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Where and when did Claudia Jones stage the first ‘1959 Caribbean Carnival’, broadcast partly on BBC Television?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Indoors at St Pancras Town Hall on 30 January 1959</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">3</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">What famous sentence did Claudia Jones write in the 1959 Carnival souvenir brochure explaining cultural resistance?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">“A people’s art is the genesis of their freedom.”</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">4</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">How many times did PC Frank Pulley and local officers raid Frank Crichlow’s ‘Mangrove Restaurant’ between January 1969 and July 1970—and what drugs were found?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Twelve raids in eighteen months—finding zero illegal drugs every single time</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b0">
+            <div class="q-head">
+              <span class="q-num">5</span>
+              <span class="pip pip-0" aria-label="1 tier">▸</span>
+              <div class="q-txt">Which two Mangrove Nine defendants famously chose to act as their own barristers (litigants-in-person) during the 55-day Old Bailey trial?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Darcus Howe and Altheia Jones-LeCointe</div>
+              
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">6</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">Why had Claudia Jones arrived in London in 1955 before launching her journalism and activism in Britain?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Deported to London from McCarthy-era America in 1955</div>
+              <div class="ans-exp">Denied return to colonial Trinidad, Jones channelled her formidable organising brilliance into Black Britain.</div>
+            </div>
+          </div>
+          <div class="q-card q-b1">
+            <div class="q-head">
+              <span class="q-num">7</span>
+              <span class="pip pip-1" aria-label="2 tier">▸▸</span>
+              <div class="q-txt">How did the Mangrove Nine defence team secure two Black Londoners on their twelve-person Old Bailey jury?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Defendants challenged sixty-three jurors to seat two Black Londoners</div>
+              <div class="ans-exp">Having two Black Londoners in the jury box ensured lived understanding of street policing entered deliberations.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">8</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why did the August 1970 Hands Off the Mangrove march end in riot charges?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Twelve fruitless police raids and licence loss sparked a march surrounded by 500 officers</div>
+              <div class="ans-exp">Repeated drug raids finding nothing and the loss of a night licence provoked the protest that 500 police confronted.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">9</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">How did self-representation during the 1971 Old Bailey trial turn police raids against prosecutors?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cross-examining PC Pulley exposed witness collusion and twelve fruitless raids, winning nine acquittals</div>
+              <div class="ans-exp">Acting as their own barristers let Howe and Jones-LeCointe dismantle police evidence and secure Britain’s first judicial admission of police racism.</div>
+            </div>
+          </div>
+          <div class="q-card q-b2">
+            <div class="q-head">
+              <span class="q-num">10</span>
+              <span class="pip pip-2" aria-label="3 tier">▸▸▸</span>
+              <div class="q-txt">Why must historians combine local Caribbean newspapers with national records when investigating Notting Hill?</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">Cross-checking local memoirs, council records, and national polls counters police bias and undercounting</div>
+              <div class="ans-exp">Testing varied local and national sources against their limitations produces balanced follow-up historical enquiries.</div>
+            </div>
+          </div></div>
+        <div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T1</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">From what everyday industrial object had Trinidadian musicians originally crafted ‘steel pans’ before bringing them to Notting Hill? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Tuned oil-drum steelpans</div>
+                </div>
+              </div>
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T2</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">Which other migrant communities already lived in working-class North Kensington when Caribbean arrivals increased after 1948? <span class="tb-from">(KT 5.1)</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">Irish and Gypsy neighbours</div>
+                </div>
+              </div>
+          </div>
+      </section>
+</main>
+<footer class="site-foot">
+  <div>The History Revision Hub · Notting Hill, c1948–c1970 · Independent resource authored by The History Revision Hub. Not produced or endorsed by Pearson Edexcel.</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>

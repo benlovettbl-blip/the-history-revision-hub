@@ -102,6 +102,7 @@ if (typeof window !== 'undefined') {
     const readBtn = card.querySelector('.urb-btn-read');
     const flipBtn = card.querySelector('.urb-btn-flipbook');
     const pdfLink = card.querySelector('.urb-btn-pdf');
+    const answersLink = card.querySelector('.urb-btn-answers');
     const msBtn = card.querySelector('.urb-btn-ms');
 
     if (pagesEl && ed.pages) pagesEl.textContent = ed.pages;
@@ -142,8 +143,19 @@ if (typeof window !== 'undefined') {
       }
     }
 
+    if (answersLink) {
+      if (ed.msHtmlUrl) {
+        answersLink.href = ed.msHtmlUrl;
+        answersLink.style.display = 'inline-flex';
+      } else {
+        answersLink.style.display = 'none';
+      }
+    }
+
     if (msBtn) {
-      if (ed.msHtmlUrl || ed.msPdfUrl) {
+      const staffNow = isStaffModeActive();
+      const canShowMs = staffNow && (bucketKey === 'retrieval' ? Boolean(ed.msPdfUrl) : Boolean(ed.msHtmlUrl || ed.msPdfUrl));
+      if (canShowMs) {
         msBtn.style.display = 'inline-flex';
         msBtn.onclick = () => {
           if (ed.msPdfUrl && isVerifiedPdf(ed.msPdfUrl)) {
@@ -216,7 +228,8 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
 
   const msHtml = defaultItem.msHtmlUrl || bucket.markSchemeHtmlUrl || '';
   const msPdf = defaultItem.msPdfUrl || bucket.markSchemePdfUrl || '';
-  const showMs = staffActive && Boolean(msHtml || msPdf);
+  const isRetrieval = bucketKey === 'retrieval';
+  const showMs = staffActive && (isRetrieval ? Boolean(msPdf) : Boolean(msHtml || msPdf));
 
   const selectHtml = hasEditions
     ? `
@@ -230,9 +243,13 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
     ? `<a href="${pdfUrl}" download="${dlName}" target="_blank" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Download PDF (${dlName})"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>PDF ↓</span></a>`
     : `<a href="#" onclick="event.preventDefault(); window.openCurricularPillar('${htmlUrl}', '${safeTitle}', null, '${bucket.label.toUpperCase()}');" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Open printable booklet"><i class="fa-solid fa-print" style="color: #2563eb;"></i> <span>Print</span></a>`;
 
+  const answersActionHtml = isRetrieval && msHtml
+    ? `<a href="${msHtml}" target="_blank" rel="noopener" class="urb-btn-answers" style="padding: 7px 9px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px;" title="Open Interactive Tap-to-Reveal Answer Key"><i class="fa-solid fa-check-double"></i> <span>Answers</span></a>`
+    : '';
+
   const msActionHtml = `
-    <button type="button" class="urb-btn-ms" onclick="${msPdf && isVerifiedPdf(msPdf) ? `window.open('${msPdf}', '_blank')` : `window.openCurricularPillar('${msHtml}', '${safeTitle} — Mark Scheme', '${msPdf}', 'MARK_SCHEME')`}" style="display: ${showMs ? 'inline-flex' : 'none'}; padding: 7px 9px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; cursor: pointer; align-items: center; justify-content: center; gap: 4px;" title="Staff Only: Open Workbook Mark Scheme & WAGOLLs">
-      <i class="fa-solid fa-key"></i> <span>Key</span>
+    <button type="button" class="urb-btn-ms" onclick="${msPdf && isVerifiedPdf(msPdf) ? `window.open('${msPdf}', '_blank')` : `window.openCurricularPillar('${msHtml}', '${safeTitle} — Mark Scheme', '${msPdf}', 'MARK_SCHEME')`}" style="display: ${showMs ? 'inline-flex' : 'none'}; padding: 7px 9px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; background: ${isRetrieval ? '#f1f5f9' : '#ecfdf5'}; color: ${isRetrieval ? '#1e293b' : '#065f46'}; border: 1px solid ${isRetrieval ? '#cbd5e1' : '#6ee7b7'}; cursor: pointer; align-items: center; justify-content: center; gap: 4px;" title="${isRetrieval ? 'Staff Only: Open Printable Answer Key PDF' : 'Staff Only: Open Workbook Mark Scheme & WAGOLLs'}">
+      <i class="fa-solid fa-key"></i> <span>${isRetrieval ? 'Key PDF' : 'Key'}</span>
     </button>
   `;
 
@@ -267,6 +284,7 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
           <i class="fa-solid fa-book-open-reader"></i> <span>Read</span>
         </button>
         ${pdfActionHtml}
+        ${answersActionHtml}
         ${msActionHtml}
       </div>
     </div>

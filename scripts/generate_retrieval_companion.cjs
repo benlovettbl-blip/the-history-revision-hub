@@ -13,8 +13,10 @@
  *   node scripts/generate_retrieval_companion.cjs aqa_germany --dry       # compile + gate, write nothing
  *
  * Outputs (per unit):
- *   public/pdfs/<unit>_retrieval_companion.pdf      (+ legacy alias copies)
+ *   public/pdfs/<unit>_retrieval_companion.pdf      (Slim Pupil Booklet + legacy aliases)
+ *   public/pdfs/<unit>_retrieval_answer_key.pdf     (Separate Printable Answer Key)
  *   public/units/<unit>/quiz_pack.html               (+ catalog htmlUrl path, + /units mirror)
+ *   public/units/<unit>/retrieval_answers.html       (QR-linked Interactive Web Answer Key)
  *   scripts/retrieval_companion_manifest.json        (expected page counts for the audit gate)
  */
 
@@ -27,7 +29,9 @@ const puppeteer = require('puppeteer');
 const {
   ROOT,
   buildCompanion,
+  buildWebAnswerKeyHtml,
   compileCompanion,
+  compileAnswerKey,
   resolveChromePath,
   listCompanionUnits,
   HISTORIC_ENVIRONMENT_PACKS,
@@ -92,23 +96,41 @@ function readManifest() {
   }
 }
 
+function webAnswerTargets(unitId, answerWebRel) {
+  const pubPath = path.join(ROOT, 'public', answerWebRel.replace(/^\//, ''));
+  const targets = [pubPath];
+  const mirrorDir = path.join(ROOT, 'units', unitId);
+  if (fs.existsSync(mirrorDir)) {
+    const file = path.basename(pubPath);
+    if (fs.existsSync(path.join(mirrorDir, file))) targets.push(path.join(mirrorDir, file));
+  }
+  return targets;
+}
+
 async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
-  let built = await buildCompanion(unitId, { kind: variantKind });
+  const built = await buildCompanion(unitId, { kind: variantKind });
   const outPdf = path.join(ROOT, 'public', 'pdfs', `${built.outName}_retrieval_companion.pdf`);
+  const akPdf = path.join(ROOT, 'public', 'pdfs', `${built.outName}_retrieval_answer_key.pdf`);
   const htmlPaths = htmlTargets(unitId, built.outName, variantKind, catalogUrls);
+  const webAnsPaths = webAnswerTargets(unitId, built.meta.answerWebRel);
   const write = !opts.dry;
   const previewDir = opts.preview || null;
   const previewPages = opts.allPages ? Array.from({ length: built.plan.total }, (_, i) => i + 1) : null;
-  let result = await compileCompanion(browser, built, { outPdf: write ? outPdf : null, outHtmlPaths: htmlPaths, previewDir, previewPages });
 
-  // Fallback: if a 3-per-page Answer Bank cannot hold the 8pt floor, re-plan at 2 per page.
-  if (!result.ok && built.plan.mbPer === 3 && result.problems.some((p) => /\(mb\)|answer bank type/.test(p))) {
-    console.log(`   ↻ ${built.outName}: re-planning Answer Bank at 2 lessons per page (${result.problems.join('; ')})`);
-    built = await buildCompanion(unitId, { kind: variantKind }, { forceMbPer: 2 });
-    result = await compileCompanion(browser, built, { outPdf: write ? outPdf : null, outHtmlPaths: htmlPaths, previewDir, previewPages });
-  }
+  const result = await compileCompanion(browser, built, { outPdf: write ? outPdf : null, outHtmlPaths: htmlPaths, previewDir, previewPages });
+  const akResult = await compileAnswerKey(browser, built, { outPdf: write ? akPdf : null, previewDir });
+  const ok = result.ok && akResult.ok;
+  const combined = {
+    ...result,
+    ok,
+    problems: [...result.problems, ...akResult.problems],
+    akPages: akResult.pages,
+    akBytes: akResult.bytes,
+    akPerPage: akResult.perPage,
+    minAnswerPt: akResult.minAnswerPt,
+  };
 
-  if (result.ok && write) {
+  if (ok && write) {
     const aliases = new Set(PDF_ALIASES[built.outName] || []);
     // Per-unit folder copies used by older links (e.g. /pdfs/ks2_romans/ks2_romans_quiz_pack.pdf).
     for (const rel of [`${built.outName}/${built.outName}_quiz_pack.pdf`, `${built.outName}/${built.outName}_retrieval_companion.pdf`]) {
@@ -118,9 +140,14 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
       const dest = path.join(ROOT, 'public', 'pdfs', alias);
       if (fs.existsSync(path.dirname(dest))) fs.copyFileSync(outPdf, dest);
     }
-    result.aliases = [...aliases];
+    combined.aliases = [...aliases];
+    const webHtml = buildWebAnswerKeyHtml(built);
+    for (const wp of webAnsPaths) {
+      fs.mkdirSync(path.dirname(wp), { recursive: true });
+      fs.writeFileSync(wp, webHtml, 'utf8');
+    }
   }
-  return { built, result, outPdf, htmlPaths };
+  return { built, result: combined, outPdf, akPdf, htmlPaths, webAnsPaths };
 }
 
 (async () => {
@@ -150,11 +177,11 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
       for (const v of variants) {
         const t0 = Date.now();
         try {
-          const { built, result, outPdf, htmlPaths } = await compileOne(browser, unitId, v, opts, catalogUrls);
+          const { built, result, outPdf, akPdf, htmlPaths, webAnsPaths } = await compileOne(browser, unitId, v, opts, catalogUrls);
           const label = `${built.outName}`.padEnd(40);
           if (result.ok) {
             console.log(
-              `✅ ${label} ${String(result.pages).padStart(2)}p · ${String(built.totalQuestions).padStart(3)} Qs · ${built.sets.length} lessons · AB ${built.plan.mbPer || built.plan.ansPer}/pg · min Q ${result.minQuestionPt}pt · min A ${result.minAnswerPt}pt · fit L${result.maxLevel} · ${(result.bytes / 1024 / 1024).toFixed(2)} MB · ${((Date.now() - t0) / 1000).toFixed(1)}s`,
+              `✅ ${label} ${String(result.pages).padStart(2)}p + AK ${String(result.akPages).padStart(2)}p · ${String(built.totalQuestions).padStart(3)} Qs · ${built.sets.length}L · min Q ${result.minQuestionPt}pt · min A ${result.minAnswerPt}pt · fit L${result.maxLevel} · ${(result.bytes / 1024 / 1024).toFixed(2)} MB · ${((Date.now() - t0) / 1000).toFixed(1)}s`,
             );
             if (!opts.dry) {
               manifest.companions[built.outName] = {
@@ -163,13 +190,16 @@ async function compileOne(browser, unitId, variantKind, opts, catalogUrls) {
                 stage: built.meta.stage,
                 title: built.meta.title,
                 pdf: path.relative(path.join(ROOT, 'public'), outPdf).replace(/\\/g, '/'),
+                answerKeyPdf: path.relative(path.join(ROOT, 'public'), akPdf).replace(/\\/g, '/'),
                 html: htmlPaths.map((p) => path.relative(ROOT, p).replace(/\\/g, '/')),
+                answerKeyWebHtml: path.relative(ROOT, webAnsPaths[0]).replace(/\\/g, '/'),
                 pages: result.pages,
+                answerKeyPages: result.akPages,
                 lessons: built.sets.length,
                 questions: built.totalQuestions,
                 throwbacks: built.sets.reduce((a, s) => a + s.throwbacks.length, 0),
                 schemaQuestions: built.sets.reduce((a, s) => a + s.items.filter((i) => i.band === 2).length, 0),
-                answerBankLessonsPerPage: built.plan.mbPer || built.plan.ansPer,
+                answerBankLessonsPerPage: result.akPerPage,
                 minQuestionPt: result.minQuestionPt,
                 minAnswerPt: result.minAnswerPt,
               };

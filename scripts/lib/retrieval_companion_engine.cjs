@@ -321,8 +321,14 @@ function resolveUnitMeta(unitId, data, variant) {
     ? `Independent resource authored by ${BRAND}. Not produced or endorsed by ${board.short}.`
     : '';
 
+  const outName = variant.kind === 'he' ? variant.outName : unitId;
+  const answerWebRel = variant.kind === 'he' ? `/units/${unitId}/${outName}_answers.html` : `/units/${unitId}/retrieval_answers.html`;
+  const answerWebUrl = `${SITE}${answerWebRel}`;
+  const answerPdfRel = `/pdfs/${outName}_retrieval_answer_key.pdf`;
+
   return {
     unitId,
+    outName,
     stage,
     board,
     ktLabelWord,
@@ -339,6 +345,9 @@ function resolveUnitMeta(unitId, data, variant) {
     coverCaption,
     nonEndorsement,
     unitUrl: `${SITE}/?view=lessons&unit=${encodeURIComponent(unitId)}`,
+    answerWebRel,
+    answerWebUrl,
+    answerPdfRel,
   };
 }
 
@@ -416,42 +425,32 @@ function buildLessonSets(meta, lessons, globalIndexOffset = 0) {
 // ---------------------------------------------------------------------------
 // Page planning (saddle-stitch multiples of 4)
 // ---------------------------------------------------------------------------
-function planSecondary(n, { forceMbPer = null } = {}) {
+function planSecondary(n) {
   let best = null;
   for (const inside of [true, false]) {
-    // Answer Bank is fixed at 2 lessons per page: 3-per-page cannot hold the 8pt floor
-    // once full schema explanations are printed (measured on the Gen-2 prototypes).
-    for (const mbPer of forceMbPer ? [forceMbPer] : [2]) {
-      const mb = Math.ceil(n / mbPer);
-      const base = 1 + (inside ? 1 : 0) + n + mb + 1;
-      const total = Math.ceil(base / 4) * 4;
-      const fillers = total - base;
-      if (fillers > 3) continue;
-      const cand = { inside, mbPer, mb, total, fillers };
-      const better =
-        !best ||
-        cand.total < best.total ||
-        (cand.total === best.total &&
-          (cand.inside && !best.inside
-            ? true
-            : cand.inside === best.inside &&
-              (cand.mbPer < best.mbPer || (cand.mbPer === best.mbPer && cand.fillers < best.fillers))));
-      if (better) best = cand;
-    }
+    const base = 1 + (inside ? 1 : 0) + n + 1;
+    const total = Math.ceil(base / 4) * 4;
+    const fillers = total - base;
+    if (fillers > 3) continue;
+    const cand = { inside, total, fillers };
+    const better =
+      !best ||
+      cand.total < best.total ||
+      (cand.total === best.total &&
+        (cand.inside && !best.inside ? true : cand.inside === best.inside && cand.fillers < best.fillers));
+    if (better) best = cand;
   }
   return best;
 }
 
 function planKs2(n) {
   const qPer = 2;
-  const ansPer = 3;
   const q = Math.ceil(n / qPer);
-  const ans = Math.ceil(n / ansPer);
-  let base = 1 + q + ans;
+  let base = 1 + q;
   const back = base % 4 !== 0;
   if (back) base += 1;
   const total = Math.ceil(base / 4) * 4;
-  return { qPer, ansPer, q, ans, back, fillers: total - base, total };
+  return { qPer, q, back, fillers: total - base, total };
 }
 
 function chunk(arr, size) {
@@ -548,7 +547,7 @@ function renderCover(meta, ctx) {
       </div>`
     : '';
   return `
-  <section class="page cover recto${isKs2 ? ' cover-ks2' : ''}" data-kind="cover" data-ar="${cover.ar.toFixed(4)}" data-plate-max="${ks2Tracker ? 84 : isKs2 ? 120 : 128}">
+  <section class="page cover recto${isKs2 ? ' cover-ks2' : ''}" data-kind="cover" data-ar="${cover.ar.toFixed(4)}" data-plate-max="${ks2Tracker ? 76 : isKs2 ? 120 : 128}">
     <header class="cv-mast">
       <div class="cv-mast-in">
         <span class="cv-brand">${BRAND.toUpperCase()}</span>
@@ -571,7 +570,7 @@ function renderCover(meta, ctx) {
         <div class="cv-stat"><b>${lessonCount}</b><span>${statLessons}</span></div>
         <div class="cv-stat"><b>${totalQuestions}</b><span>Retrieval questions</span></div>
         <div class="cv-stat cv-stat-tiers"><span class="cv-tier">${pipHtml(0)} ${tiers[0]}</span><span class="cv-tier">${pipHtml(1)} ${tiers[1]}</span><span class="cv-tier">${pipHtml(2)} ${tiers[2]}</span></div>
-        <div class="cv-stat"><b>${plan.total}</b><span>Pages · full answer bank</span></div>
+        <div class="cv-stat"><b>${plan.total}</b><span>Pages · QR answer key</span></div>
       </div>
       ${trackerHtml}
       <div class="cv-name">
@@ -596,14 +595,14 @@ function howToSteps(meta) {
     return [
       ['Read or listen', 'Read the enquiry in your book or scan the QR code to listen to it.'],
       ['Answer from memory', 'Close your book. Write your answers in pencil or black pen.'],
-      ['Check together', 'A grown-up reads the Answer Key. Tick what you got right.'],
+      ['Check together', 'A grown-up scans the QR code to check the Answer Key. Tick what you got right.'],
       ['Try again later', 'Two days later, try the questions you missed. Can you beat your score?'],
     ];
   }
   return [
-    ['Learn the lesson', 'Read the lesson or scan its QR code for the audio read-aloud.'],
+    ['Learn the lesson', 'Read the lesson or scan the cover QR for the audio read-aloud.'],
     ['Retrieve, don’t look', 'Close every book. Answer in blue or black pen from memory only. Leave gaps blank.'],
-    ['Mark in green', 'Use the Answer Bank. Tick, correct and fill every gap in green pen.'],
+    ['Mark in green', 'Scan the lesson QR (or use your teacher’s Answer Key). Tick, correct and fill every gap in green pen.'],
     ['Re-test & space it', 'Re-try missed questions after 2 days, then 7 days. Log both scores in the ledger.'],
   ];
 }
@@ -661,7 +660,7 @@ function renderInsideCover(meta, ctx, pageNo) {
   const nQs = ctx.sets.reduce((a, s) => a + s.items.length + s.throwbacks.length, 0);
   const unitWord = meta.stage === 'gcse' ? 'lesson' : 'enquiry';
   const showEnq = nLessons <= 9;
-  const about = `<p class="in-about">This companion turns <b>${nLessons} ${unitWord === 'lesson' ? 'lessons' : 'enquiries'}</b> into <b>${nQs} retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole ${unitWord}, then throws back to earlier ${unitWord === 'lesson' ? 'lessons' : 'enquiries'} so knowledge is revisited, not crammed. Full, uncut answers sit at the back for honest green-pen marking.</p>`;
+  const about = `<p class="in-about">This companion turns <b>${nLessons} ${unitWord === 'lesson' ? 'lessons' : 'enquiries'}</b> into <b>${nQs} retrieval questions</b>. Every page climbs from core recall to cause and consequence to schema links that connect the whole ${unitWord}, then throws back to earlier ${unitWord === 'lesson' ? 'lessons' : 'enquiries'} so knowledge is revisited, not crammed. Scan any lesson QR code to check answers in green pen.</p>`;
   const bridge =
     meta.stage === 'gcse'
       ? `<div class="bk-bridge in-bridge"><b>From recall to exam answers.</b> Secure facts free your working memory for argument. When your scores are strong, take the same knowledge into your <b>Mastery Exam Pack</b> and timed practice questions.</div>`
@@ -697,7 +696,7 @@ function renderInsideCover(meta, ctx, pageNo) {
   </section>`;
 }
 
-function renderLessonPage(meta, set, total, pageNo, answerPage, side) {
+function renderLessonPage(meta, set, total, pageNo, side) {
   const items = set.items;
   const qHtml = items
     .map((it, i) => {
@@ -719,7 +718,7 @@ function renderLessonPage(meta, set, total, pageNo, answerPage, side) {
     : '';
   const kt = set.ktNum ? ktLabel(meta, set.ktNum) : meta.title;
   const max = items.length + set.throwbacks.length;
-  const tiers = TIER_NAME[meta.stage];
+  const lessonAnsUrl = `${meta.answerWebUrl}#lesson-${set.number}`;
   return `
   <section class="page lesson ${side}" data-kind="lesson" data-fit="lesson" data-level="0">
     <div class="pg-head">
@@ -731,17 +730,17 @@ function renderLessonPage(meta, set, total, pageNo, answerPage, side) {
           ${set.enquiry ? `<div class="lh-enq">${esc(set.enquiry)}</div>` : ''}
         </div>
         <div class="lh-side">
-          <div class="lh-qr">${qrSvg(set.url)}<span>Lesson &amp; audio</span></div>
+          <div class="lh-qr">${qrSvg(lessonAnsUrl)}<span>Scan for answers</span></div>
           <div class="lh-score"><span>Score</span><b>/ ${max}</b></div>
         </div>
       </div>
     </div>
     <div class="pg-body q-body">${qHtml}${tbHtml}</div>
-    ${foot(pageNo, `Answers on page ${answerPage}`, 'Answer from memory · mark in green')}
+    ${foot(pageNo, 'Scan QR for answers · historyrevisionhub.co.uk', 'Answer from memory · mark in green')}
   </section>`;
 }
 
-function renderKs2QuestionPage(meta, group, pageNo, answerPage, side) {
+function renderKs2QuestionPage(meta, group, pageNo, side, { hasBack = false, isLastQPage = false } = {}) {
   const blocks = group
     .map((set) => {
       const qs = set.items
@@ -759,13 +758,22 @@ function renderKs2QuestionPage(meta, group, pageNo, answerPage, side) {
   const first = group[0].number;
   const last = group[group.length - 1].number;
   const tiers = TIER_NAME.ks2;
+  const showQrStrip = !hasBack && isLastQPage;
+  const qrStripHtml = showQrStrip
+    ? `<div class="k2-qr-strip"><div class="k2-qr-box">${qrSvg(meta.answerWebUrl)}</div><div class="k2-qr-txt"><b>Grown-ups:</b> scan with a phone for the interactive Answer Key (tap each question to reveal) · historyrevisionhub.co.uk</div></div>`
+    : '';
+  const footLeft = hasBack
+    ? 'Scan QR on back cover for answers'
+    : isLastQPage
+      ? 'Interactive Answer Key online'
+      : 'Scan QR on page 4 for answers';
   return `
   <section class="page ks2q ${side}" data-kind="ks2q" data-fit="ks2q" data-level="0">
     <div class="pg-head"><div class="rh"><span class="rh-long">${esc(meta.title)}</span><span>Enquiries ${first}–${last}</span></div>
       <div class="legend">${pipHtml(0)} ${tiers[0]} <i>·</i> ${pipHtml(1)} ${tiers[1]} <i>·</i> ${pipHtml(2)} ${tiers[2]} <i>·</i> Answer from memory first!</div>
     </div>
-    <div class="pg-body k2-body">${blocks}</div>
-    ${foot(pageNo, `Answer Key on page ${answerPage}`)}
+    <div class="pg-body k2-body">${blocks}${qrStripHtml}</div>
+    ${foot(pageNo, footLeft)}
   </section>`;
 }
 
@@ -784,13 +792,13 @@ function mbItemsHtml(set, ks2 = false) {
   return items + tbs;
 }
 
-function renderMarkingBankPage(meta, group, pageNo, side, questionPages) {
+function renderMarkingBankPage(meta, group, pageNo, totalAkPages, side, questionPages) {
   const first = group[0].number;
   const last = group[group.length - 1].number;
   const cards = group
     .map(
       (set) => `<article class="mb-card">
-        <header class="mb-ch"><span class="mb-code">${esc(set.code)}</span><span class="mb-title">${esc(set.title)}</span><span class="mb-qp">Questions p.${questionPages.get(set.number)}</span></header>
+        <header class="mb-ch"><span class="mb-code">${esc(set.code)}</span><span class="mb-title">${esc(set.title)}</span><span class="mb-qp">Booklet p.${questionPages.get(set.number)}</span></header>
         <div class="mb-items">${mbItemsHtml(set)}</div>
       </article>`,
     )
@@ -798,19 +806,19 @@ function renderMarkingBankPage(meta, group, pageNo, side, questionPages) {
   return `
   <section class="page mb ${side}" data-kind="mb" data-fit="mb" data-level="0">
     <div class="pg-head">
-      <div class="rh"><span>Answer Bank</span><span>${meta.stage === 'gcse' ? 'Lessons' : 'Enquiries'} ${first === last ? first : `${first}–${last}`}</span></div>
-      <div class="mb-banner"><span class="mb-cut">✂</span><span><b>Parents &amp; carers:</b> fold this page back while your child answers from memory. Mark together afterwards in <b class="g">green pen</b>.</span></div>
+      <div class="rh"><span class="rh-long">Printable Answer Key · ${esc(meta.title)}</span><span>${meta.stage === 'gcse' ? 'Lessons' : 'Enquiries'} ${first === last ? first : `${first}–${last}`}</span></div>
+      <div class="mb-banner ak-banner"><span><b>Printable Answer Key:</b> laminate for reusable class sets or issue to families without a device &bull; scan the QR for tap-to-reveal Board Mode.</span><div class="ak-qr">${qrSvg(meta.answerWebUrl)}</div></div>
     </div>
     <div class="pg-body mb-body">${cards}</div>
-    ${foot(pageNo, 'Full answers · nothing cut short')}
+    ${foot(pageNo, `Page ${pageNo} of ${totalAkPages} · Full uncut answers`, BRAND)}
   </section>`;
 }
 
-function renderKs2AnswerPage(meta, group, pageNo, side, questionPages, isLast) {
+function renderKs2AnswerPage(meta, group, pageNo, totalAkPages, side, questionPages, isLast) {
   const cards = group
     .map(
       (set) => `<article class="mb-card">
-        <header class="mb-ch"><span class="mb-code">${esc(set.code)}</span><span class="mb-title">${esc(set.title)}</span><span class="mb-qp">p.${questionPages.get(set.number)}</span></header>
+        <header class="mb-ch"><span class="mb-code">${esc(set.code)}</span><span class="mb-title">${esc(set.title)}</span><span class="mb-qp">Booklet p.${questionPages.get(set.number)}</span></header>
         <div class="mb-items">${mbItemsHtml(set, true)}</div>
       </article>`,
     )
@@ -818,11 +826,11 @@ function renderKs2AnswerPage(meta, group, pageNo, side, questionPages, isLast) {
   return `
   <section class="page mb ks2a ${side}" data-kind="ks2a" data-fit="ks2a" data-level="0">
     <div class="pg-head">
-      <div class="rh"><span>Answer Key</span><span>For grown-ups at home</span></div>
-      <div class="mb-banner"><span class="mb-cut">✂</span><span><b>Grown-ups:</b> cover this page while your child answers. Then read the answers aloud together and praise every good try!</span></div>
+      <div class="rh"><span class="rh-long">Printable Answer Key · ${esc(meta.title)}</span><span>For grown-ups &amp; classrooms</span></div>
+      <div class="mb-banner ak-banner"><span><b>Printable Answer Key:</b> laminate for classroom sets or issue to families without a device &bull; scan QR for mobile tap-to-reveal.</span><div class="ak-qr">${qrSvg(meta.answerWebUrl)}</div></div>
     </div>
     <div class="pg-body mb-body">${cards}${isLast ? `<div class="k2-tip"><b>Tip for parents &amp; carers:</b> ask the questions your child missed again two days later. Remembering after a little forgetting builds strong, long-lasting memory.</div>` : ''}</div>
-    ${foot(pageNo, 'Answer Key')}
+    ${foot(pageNo, `Page ${pageNo} of ${totalAkPages} · Answer Key`, BRAND)}
   </section>`;
 }
 
@@ -887,11 +895,11 @@ function renderBackCover(meta, ctx, pageNo, withLedger) {
       ${body}
     </div>
     <footer class="bk-foot">
-      <div class="bk-qr">${qrSvg(meta.unitUrl)}</div>
+      <div class="bk-qr">${qrSvg(meta.answerWebUrl)}</div>
       <div class="bk-txt">
         <div class="bk-brand">${BRAND}</div>
         <div class="bk-meta">${esc(meta.title)}${meta.board && meta.board.code ? ` · ${esc(meta.board.short)} ${esc(meta.board.code)}` : ''}</div>
-        <div class="bk-meta">Issued by ${brandSpan()} · historyrevisionhub.co.uk</div>
+        <div class="bk-meta">Issued by ${brandSpan()} · Scan for the interactive Answer Key (tap-to-reveal &amp; board mode) · Printable Answer Key PDF on historyrevisionhub.co.uk</div>
         ${meta.nonEndorsement ? `<div class="bk-fine">${esc(meta.nonEndorsement)}</div>` : ''}
       </div>
     </footer>
@@ -1113,9 +1121,9 @@ function styles(meta) {
   .lh-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 17pt; line-height: 1.12; color: #0b0f19; text-wrap: balance; }
   .lh-enq { font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 9.6pt; line-height: 1.32; color: #374151; margin-top: 1.2mm; }
   .lh-side { display: flex; gap: 3mm; align-items: flex-start; flex-shrink: 0; }
-  .lh-qr { width: 17mm; display: flex; flex-direction: column; align-items: center; }
+  .lh-qr { width: 19mm; display: flex; flex-direction: column; align-items: center; }
   .lh-qr svg { width: 15mm; height: 15mm; }
-  .lh-qr span { font-size: 5.8pt; font-weight: 700; color: #4b5563; text-transform: uppercase; letter-spacing: 0.4px; margin-top: 0.8mm; white-space: nowrap; }
+  .lh-qr span { font-size: 5.2pt; font-weight: 700; color: #4b5563; text-transform: uppercase; letter-spacing: 0.3px; margin-top: 0.8mm; white-space: nowrap; }
   .lh-score { width: 17mm; height: 17mm; border: 0.9pt solid var(--accent); border-radius: 1.4mm; display: flex; flex-direction: column; align-items: center; justify-content: center; }
   .lh-score span { font-size: 6.6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
   .lh-score b { font-family: 'Playfair Display', serif; font-size: 13pt; color: #111827; margin-top: 0.6mm; }
@@ -1148,9 +1156,17 @@ function styles(meta) {
   .k2-title { flex: 1; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 12pt; color: #0b0f19; line-height: 1.15; text-wrap: balance; }
   .k2-score { flex-shrink: 0; font-size: 8pt; font-weight: 700; color: #4b5563; }
   .ks2q .q + .q { margin-top: 0.6mm; }
+  .k2-qr-strip { flex-shrink: 0; display: flex; align-items: center; gap: 3mm; border: 0.7pt solid var(--accent-mid); background: var(--accent-soft); border-radius: 1.4mm; padding: 1.6mm 2.8mm; }
+  .k2-qr-box { width: 13mm; height: 13mm; flex-shrink: 0; background: #fff; padding: 0.5mm; border-radius: 0.6mm; }
+  .k2-qr-box svg { width: 100%; height: 100%; display: block; }
+  .k2-qr-txt { font-size: 8.2pt; line-height: 1.32; color: #1f2937; }
+  .k2-qr-txt b { color: var(--accent); }
 
   /* ---------- Answer bank ---------- */
   .mb-banner { display: flex; align-items: center; gap: 3mm; border: 0.9pt dashed #6b7280; border-radius: 1.4mm; padding: 1.8mm 3.2mm; font-size: 8.4pt; line-height: 1.35; color: #1f2937; margin-bottom: 3mm; }
+  .ak-banner { justify-content: space-between; border-style: solid; border-color: var(--accent-mid); background: var(--accent-soft); padding: 1.6mm 2.8mm; }
+  .ak-qr { width: 13mm; height: 13mm; flex-shrink: 0; background: #fff; padding: 0.5mm; border-radius: 0.6mm; }
+  .ak-qr svg { width: 100%; height: 100%; display: block; }
   .mb-cut { font-size: 14pt; color: #374151; }
   .g { color: #15803d; }
   .mb-body { gap: 3.2mm; }
@@ -1242,55 +1258,49 @@ async function buildCompanion(unitId, variant = { kind: 'main' }, options = {}) 
   const pages = [];
   const sideOf = (n) => (n % 2 === 1 ? 'recto' : 'verso');
   let plan;
+  let questionPages;
 
   if (meta.stage === 'ks2') {
     plan = planKs2(sets.length);
     const qGroups = chunk(sets, plan.qPer);
-    const aGroups = chunk(sets, plan.ansPer);
     const qStart = 2;
-    const aStart = qStart + qGroups.length + plan.fillers;
-    const questionPages = new Map();
+    questionPages = new Map();
     qGroups.forEach((g, gi) => g.forEach((s) => questionPages.set(s.number, qStart + gi)));
-    const answerPageOf = (num) => aStart + aGroups.findIndex((g) => g.some((s) => s.number === num));
     pages.push(renderCover(meta, { cover, ktList, totalQuestions, lessonCount: sets.length, plan, ks2Tracker: !plan.back, sets }));
-    qGroups.forEach((g, gi) => pages.push(renderKs2QuestionPage(meta, g, qStart + gi, answerPageOf(g[0].number), sideOf(qStart + gi))));
+    qGroups.forEach((g, gi) =>
+      pages.push(
+        renderKs2QuestionPage(meta, g, qStart + gi, sideOf(qStart + gi), {
+          hasBack: plan.back,
+          isLastQPage: gi === qGroups.length - 1,
+        }),
+      ),
+    );
     brainDumpGroups(meta, sets, plan.fillers).forEach((g, i) => {
       const n = qStart + qGroups.length + i;
       pages.push(renderBrainDump(meta, g, n, sideOf(n)));
     });
-    aGroups.forEach((g, gi) => {
-      const n = aStart + gi;
-      pages.push(renderKs2AnswerPage(meta, g, n, sideOf(n), questionPages, gi === aGroups.length - 1));
-    });
     if (plan.back) pages.push(renderBackCover(meta, { sets, questionPages }, plan.total, true));
   } else {
-    plan = planSecondary(sets.length, { forceMbPer: options.forceMbPer || null });
+    plan = planSecondary(sets.length);
     if (!plan) throw new Error(`${unitId}: no valid page plan for ${sets.length} lessons`);
     const firstLessonPage = plan.inside ? 3 : 2;
-    const mbStart = firstLessonPage + sets.length + plan.fillers;
-    const mbGroups = chunk(sets, plan.mbPer);
-    const questionPages = new Map(sets.map((s, i) => [s.number, firstLessonPage + i]));
-    const answerPageOf = (num) => mbStart + mbGroups.findIndex((g) => g.some((s) => s.number === num));
+    questionPages = new Map(sets.map((s, i) => [s.number, firstLessonPage + i]));
     pages.push(renderCover(meta, { cover, ktList, totalQuestions, lessonCount: sets.length, plan, sets }));
     if (plan.inside) pages.push(renderInsideCover(meta, { sets, questionPages }, 2));
     sets.forEach((s, i) => {
       const n = firstLessonPage + i;
-      pages.push(renderLessonPage(meta, s, sets.length, n, answerPageOf(s.number), sideOf(n)));
+      pages.push(renderLessonPage(meta, s, sets.length, n, sideOf(n)));
     });
     brainDumpGroups(meta, sets, plan.fillers).forEach((g, i) => {
       const n = firstLessonPage + sets.length + i;
       pages.push(renderBrainDump(meta, g, n, sideOf(n)));
-    });
-    mbGroups.forEach((g, gi) => {
-      const n = mbStart + gi;
-      pages.push(renderMarkingBankPage(meta, g, n, sideOf(n), questionPages));
     });
     pages.push(renderBackCover(meta, { sets, questionPages }, plan.total, true));
   }
 
   if (pages.length !== plan.total) throw new Error(`${unitId}: rendered ${pages.length} pages but plan expects ${plan.total}`);
 
-  const outName = variant.kind === 'he' ? variant.outName : unitId;
+  const outName = meta.outName;
   const docTitle = `${meta.title} — Master Knowledge Retrieval Companion`;
   const html = `<!DOCTYPE html>
 <html lang="en-GB">
@@ -1304,12 +1314,265 @@ async function buildCompanion(unitId, variant = { kind: 'main' }, options = {}) 
 <style>${styles(meta)}</style>
 </head>
 <body>
-<div class="toolbar"><span>${esc(meta.title)} · Retrieval Companion (${plan.total} pages)</span><span><a href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to unit</a><a href="/pdfs/${esc(outName)}_retrieval_companion.pdf" download>Download PDF</a><button onclick="window.print()">Print booklet</button></span></div>
+<div class="toolbar"><span>${esc(meta.title)} · Retrieval Companion (${plan.total} pages)</span><span><a href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to unit</a><a href="${esc(meta.answerWebRel)}" target="_blank">Web Answer Key</a><a href="/pdfs/${esc(outName)}_retrieval_companion.pdf" download>Download PDF</a><button onclick="window.print()">Print booklet</button></span></div>
 ${pages.join('\n')}
 </body>
 </html>`;
 
-  return { unitId, outName, variant: variant.kind, meta, sets, plan, html, totalQuestions };
+  return { unitId, outName, variant: variant.kind, meta, sets, plan, questionPages, html, totalQuestions };
+}
+
+function buildAnswerKeyDoc(built) {
+  const { unitId, outName, meta, sets, questionPages } = built;
+  const perPage = meta.stage === 'ks2' ? 3 : 2;
+  const groups = chunk(sets, perPage);
+  const totalPages = groups.length;
+  const sideOf = (n) => (n % 2 === 1 ? 'recto' : 'verso');
+  const pages = groups.map((g, gi) => {
+    const n = gi + 1;
+    return meta.stage === 'ks2'
+      ? renderKs2AnswerPage(meta, g, n, totalPages, sideOf(n), questionPages, gi === groups.length - 1)
+      : renderMarkingBankPage(meta, g, n, totalPages, sideOf(n), questionPages);
+  });
+  const docTitle = `${meta.title} — Printable Retrieval Answer Key`;
+  const html = `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(docTitle)}</title>
+<meta name="generator" content="${BRAND} · Gen-2 Retrieval Companion Engine">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600;1,700&display=swap" rel="stylesheet">
+<style>${styles(meta)}</style>
+</head>
+<body>
+<div class="toolbar"><span>${esc(meta.title)} · Printable Answer Key (${totalPages} pages)</span><span><a href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to unit</a><a href="${esc(meta.answerWebRel)}">Interactive Key</a><a href="/pdfs/${esc(outName)}_retrieval_answer_key.pdf" download>Download PDF</a><button onclick="window.print()">Print key</button></span></div>
+${pages.join('\n')}
+</body>
+</html>`;
+  return { perPage, totalPages, html };
+}
+
+function buildWebAnswerKeyHtml(built) {
+  const { unitId, meta, sets, questionPages } = built;
+  const A = meta.accent;
+  const tiers = TIER_NAME[meta.stage];
+  const jumpPills = sets
+    .map((s) => `<a class="pill" href="#lesson-${s.number}">${esc(s.code)}</a>`)
+    .join('');
+
+  const cardsHtml = sets
+    .map((s) => {
+      const itemsHtml = s.items
+        .map((it, idx) => {
+          const showExp = it.band >= 1 && it.explanation;
+          return `
+          <div class="q-card q-b${it.band}">
+            <div class="q-head">
+              <span class="q-num">${idx + 1}</span>
+              ${pipHtml(it.band)}
+              <div class="q-txt">${esc(it.question)}</div>
+            </div>
+            <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+            <div class="ans-box" hidden>
+              <div class="ans-main">${esc(it.answer)}</div>
+              ${showExp ? `<div class="ans-exp">${esc(it.explanation)}</div>` : ''}
+            </div>
+          </div>`;
+        })
+        .join('');
+
+      const tbHtml = s.throwbacks.length
+        ? `<div class="tb-wrap">
+            <div class="tb-title"><span class="pip pip-tb">↺</span> Spaced throwbacks from earlier lessons</div>
+            ${s.throwbacks
+              .map(
+                (it, idx) => `
+              <div class="q-card q-tb">
+                <div class="q-head">
+                  <span class="q-num">T${idx + 1}</span>
+                  <span class="pip pip-tb">↺</span>
+                  <div class="q-txt">${esc(it.question)} <span class="tb-from">(${esc(it.fromCode)})</span></div>
+                </div>
+                <button type="button" class="rev-btn" aria-expanded="false">Tap to reveal answer</button>
+                <div class="ans-box" hidden>
+                  <div class="ans-main">${esc(it.answer)}</div>
+                </div>
+              </div>`,
+              )
+              .join('')}
+          </div>`
+        : '';
+
+      const bPg = questionPages.get(s.number);
+      return `
+      <section class="lesson-sec" id="lesson-${s.number}">
+        <header class="sec-head">
+          <div class="sec-meta">
+            <span class="sec-code">${esc(s.code)}</span>
+            ${bPg ? `<span class="sec-pg">Booklet p.${bPg}</span>` : ''}
+          </div>
+          <div class="sec-row">
+            <div>
+              <h2>${esc(s.title)}</h2>
+              ${s.enquiry ? `<p class="sec-enq">${esc(s.enquiry)}</p>` : ''}
+            </div>
+            <button type="button" class="lesson-toggle" data-state="closed">Reveal all in ${esc(s.code)}</button>
+          </div>
+        </header>
+        <div class="q-list">${itemsHtml}</div>
+        ${tbHtml}
+      </section>`;
+    })
+    .join('');
+
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(meta.title)} — Interactive Retrieval Answer Key</title>
+<meta name="generator" content="${BRAND} · Gen-2 Interactive Answer Key">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --accent: ${A}; --accent-soft: ${meta.accentSoft}; --accent-mid: ${meta.accentMid}; --gold: #b08d3c; --bg: #fbf9f4; --card: #ffffff; --text: #111827; --muted: #4b5563; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; padding-bottom: 56px; }
+  body.large-text { font-size: 19px; }
+  .mast { background: var(--accent); color: #fff; border-bottom: 4px solid var(--gold); padding: 18px 16px; }
+  .mast-in, .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; color: #f3e6c4; margin-bottom: 4px; }
+  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(1.5rem, 3.2vw, 2.2rem); font-weight: 800; line-height: 1.15; }
+  .bigq { margin-top: 6px; font-size: 0.96em; color: #f3f4f6; max-width: 680px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .ctl { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 8px; font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; text-decoration: none; border: 1px solid rgba(255,255,255,0.35); background: rgba(255,255,255,0.12); color: #fff; }
+  .ctl-primary { background: #fff; color: var(--accent); border-color: #fff; }
+  .ctl:hover, .ctl:focus-visible { outline: 2px solid #f3e6c4; outline-offset: 2px; }
+  .wrap { padding: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; padding: 10px 14px; font-size: 0.88em; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+  .pip { display: inline-block; font-weight: 900; letter-spacing: -1px; margin-right: 3px; }
+  .pip-0 { color: #047857; } .pip-1 { color: #b45309; } .pip-2 { color: #b91c1c; } .pip-tb { color: var(--accent); letter-spacing: 0; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: var(--accent); font-size: 0.85em; font-weight: 800; text-decoration: none; }
+  .pill:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .lesson-sec { background: var(--card); border: 1px solid #d1d5db; border-top: 4px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 18px; scroll-margin-top: 14px; }
+  .lesson-sec.is-target { box-shadow: 0 0 0 3px var(--gold); }
+  .sec-head { border-bottom: 1px solid #e5e7eb; padding-bottom: 12px; margin-bottom: 12px; }
+  .sec-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .sec-code { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; padding: 3px 9px; border-radius: 5px; }
+  .sec-pg { font-size: 13px; font-weight: 700; color: var(--muted); }
+  .sec-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25em; font-weight: 800; color: #0b0f19; line-height: 1.2; }
+  .sec-enq { font-style: italic; color: var(--muted); font-size: 0.92em; margin-top: 4px; }
+  .lesson-toggle { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); font: inherit; font-size: 0.85em; font-weight: 800; cursor: pointer; flex-shrink: 0; }
+  .q-list { display: flex; flex-direction: column; gap: 10px; }
+  .q-card { border: 1px solid #e5e7eb; border-radius: 9px; padding: 12px 14px; background: #fff; }
+  .q-head { display: flex; align-items: baseline; gap: 8px; font-weight: 600; }
+  .q-num { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; color: var(--accent); min-width: 24px; }
+  .q-txt { flex: 1; }
+  .tb-from { color: var(--muted); font-size: 0.88em; font-weight: 500; }
+  .rev-btn { margin-top: 10px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: var(--accent); font: inherit; font-size: 0.88em; font-weight: 700; cursor: pointer; width: 100%; text-align: left; }
+  .rev-btn[aria-expanded="true"] { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+  .ans-box { margin-top: 10px; border-left: 4px solid #15803d; background: #f0fdf4; border-radius: 0 8px 8px 0; padding: 10px 14px; }
+  .ans-main { font-weight: 800; color: #052e16; }
+  .ans-exp { margin-top: 4px; color: #1f2937; font-size: 0.94em; }
+  .tb-wrap { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #cbd5e1; display: flex; flex-direction: column; gap: 10px; }
+  .tb-title { font-size: 0.82em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); }
+  body.board-mode .rev-btn { display: none; }
+  body.board-mode .ans-box { margin-top: 8px; }
+  .site-foot { max-width: 920px; margin: 20px auto 0; padding: 0 16px; font-size: 0.82em; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <div class="eyebrow">${esc(meta.eyebrow)} · Interactive Answer Key</div>
+    <h1>${esc(meta.title)}</h1>
+    ${meta.enquiry ? `<p class="bigq">${esc(meta.enquiry)}</p>` : ''}
+    <div class="controls">
+      <button type="button" class="ctl ctl-primary" id="btn-board">Reveal All (Board Mode)</button>
+      <button type="button" class="ctl" id="btn-text-size">A+ Larger Text</button>
+      <a class="ctl" href="${esc(meta.answerPdfRel)}" target="_blank">Printable Answer Key (PDF)</a>
+      <a class="ctl" href="/?view=lessons&amp;unit=${esc(unitId)}">← Back to Unit</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span><span class="pip pip-0">▸</span> ${tiers[0]}</span>
+    <span><span class="pip pip-1">▸▸</span> ${tiers[1]}</span>
+    <span><span class="pip pip-2">▸▸▸</span> ${tiers[2]}</span>
+    ${meta.stage !== 'ks2' ? '<span><span class="pip pip-tb">↺</span> Spaced throwback</span>' : ''}
+    <span>Tap any question to reveal its answer in green pen.</span>
+  </div>
+  <nav class="pills" aria-label="Jump to lesson">${jumpPills}</nav>
+  ${cardsHtml}
+</main>
+<footer class="site-foot">
+  <div>${BRAND} · ${esc(meta.title)}${meta.nonEndorsement ? ' · ' + esc(meta.nonEndorsement) : ''}</div>
+</footer>
+<script>
+(function () {
+  function setCard(card, open) {
+    var btn = card.querySelector('.rev-btn');
+    var box = card.querySelector('.ans-box');
+    if (!btn || !box) return;
+    box.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Hide answer' : 'Tap to reveal answer';
+  }
+  document.addEventListener('click', function (ev) {
+    var rev = ev.target.closest('.rev-btn');
+    if (rev) {
+      var card = rev.closest('.q-card');
+      var open = rev.getAttribute('aria-expanded') !== 'true';
+      setCard(card, open);
+      return;
+    }
+    var lt = ev.target.closest('.lesson-toggle');
+    if (lt) {
+      var sec = lt.closest('.lesson-sec');
+      var open = lt.dataset.state !== 'open';
+      sec.querySelectorAll('.q-card').forEach(function (c) { setCard(c, open); });
+      lt.dataset.state = open ? 'open' : 'closed';
+      lt.textContent = (open ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    }
+  });
+  var boardBtn = document.getElementById('btn-board');
+  var boardOn = false;
+  boardBtn.addEventListener('click', function () {
+    boardOn = !boardOn;
+    document.body.classList.toggle('board-mode', boardOn);
+    document.querySelectorAll('.q-card').forEach(function (c) { setCard(c, boardOn); });
+    document.querySelectorAll('.lesson-toggle').forEach(function (b) {
+      var sec = b.closest('.lesson-sec');
+      b.dataset.state = boardOn ? 'open' : 'closed';
+      b.textContent = (boardOn ? 'Hide all in ' : 'Reveal all in ') + sec.querySelector('.sec-code').textContent;
+    });
+    boardBtn.textContent = boardOn ? 'Hide All Answers' : 'Reveal All (Board Mode)';
+  });
+  var sizeBtn = document.getElementById('btn-text-size');
+  sizeBtn.addEventListener('click', function () {
+    var big = document.body.classList.toggle('large-text');
+    sizeBtn.textContent = big ? 'A- Standard Text' : 'A+ Larger Text';
+  });
+  function focusTarget() {
+    if (!/^#lesson-\\d+$/.test(location.hash)) return;
+    var el = document.querySelector(location.hash);
+    if (!el) return;
+    document.querySelectorAll('.lesson-sec.is-target').forEach(function (x) { x.classList.remove('is-target'); });
+    el.classList.add('is-target');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  window.addEventListener('hashchange', focusTarget);
+  focusTarget();
+})();
+</script>
+</body>
+</html>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -1513,6 +1776,58 @@ async function compileCompanion(browser, built, { outPdf, outHtmlPaths = [], pre
   }
 }
 
+async function compileAnswerKey(browser, built, { outPdf = null, previewDir = null, previewPages = null } = {}) {
+  const ak = buildAnswerKeyDoc(built);
+  const page = await browser.newPage();
+  try {
+    await page.setViewport({ width: 1240, height: 1754, deviceScaleFactor: 1 });
+    await page.setContent(ak.html, { waitUntil: 'networkidle0', timeout: 120000 });
+    await page.evaluateHandle('document.fonts.ready');
+    await page.emulateMediaType('print');
+    const fit = await fitInBrowser(page);
+    const problems = [];
+    for (const r of fit.report) {
+      if (r.pageOver > 1) problems.push(`ak p${r.page} (${r.kind}) page overflow ${r.pageOver}px`);
+      if (r.bodyOver > 1) problems.push(`ak p${r.page} (${r.kind}) content overflow ${r.bodyOver}px at level ${r.level}/${r.maxLevel}`);
+    }
+    if (fit.minAnswerPt !== null && fit.minAnswerPt < 7.95) problems.push(`answer bank type ${fit.minAnswerPt}pt < 8pt floor`);
+
+    if (previewDir) {
+      fs.mkdirSync(previewDir, { recursive: true });
+      const handles = await page.$$('.page');
+      const wanted = previewPages || [1, handles.length];
+      for (const n of [...new Set(wanted)].filter((n) => n >= 1 && n <= handles.length)) {
+        await handles[n - 1].screenshot({ path: path.join(previewDir, `${built.outName}_ak_p${String(n).padStart(2, '0')}.png`) });
+      }
+    }
+
+    const pdfBuffer = await page.pdf({ preferCSSPageSize: true, printBackground: true, timeout: 180000 });
+    const parsed = await pdfParse(pdfBuffer);
+    if (parsed.numpages !== ak.totalPages) problems.push(`AK PDF has ${parsed.numpages} pages, expected ${ak.totalPages} (Skia spillover)`);
+    const text = parsed.text || '';
+    if (text.includes('…')) problems.push('truncation ellipsis "…" found in AK PDF');
+    if (/netlify\.app/i.test(text)) problems.push('legacy netlify domain present in AK PDF text');
+    if (/meon\s*cross/i.test(text)) problems.push('school name present in AK PDF text');
+
+    if (outPdf && problems.length === 0) {
+      fs.mkdirSync(path.dirname(outPdf), { recursive: true });
+      fs.writeFileSync(outPdf, pdfBuffer);
+    }
+    const levelsUsed = fit.report.filter((r) => r.maxLevel > 0).map((r) => r.level);
+    return {
+      ok: problems.length === 0,
+      problems,
+      pages: parsed.numpages,
+      perPage: ak.perPage,
+      bytes: pdfBuffer.length,
+      minAnswerPt: fit.minAnswerPt,
+      maxLevel: levelsUsed.length ? Math.max(...levelsUsed) : 0,
+    };
+  } finally {
+    await page.close();
+  }
+}
+
 function resolveChromePath() {
   return (
     process.env.PUPPETEER_EXECUTABLE_PATH ||
@@ -1544,7 +1859,10 @@ function listCompanionUnits() {
 module.exports = {
   ROOT,
   buildCompanion,
+  buildAnswerKeyDoc,
+  buildWebAnswerKeyHtml,
   compileCompanion,
+  compileAnswerKey,
   resolveChromePath,
   listCompanionUnits,
   planSecondary,
