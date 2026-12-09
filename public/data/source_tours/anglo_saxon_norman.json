@@ -181,7 +181,7 @@
     "asn_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the low thatch roof hiding a damp weaving pit — and why did humble villages like this make England so rich?",
+      "watchQuestion": "This Suffolk village looks simple with its reed thatch and damp weaving pits, yet England was hugely wealthy. What does that suggest about how ordinary villagers were organised?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_1_banner"
@@ -270,7 +270,7 @@
     "asn_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice who stands beside Harold beneath his crown — and how could that one figure weaken his claim from day one?",
+      "watchQuestion": "English nobles rush to crown Harold while Rome’s condemned Archbishop Stigand stands beside him. What can we infer about Harold’s power — and why might his rivals seize on this scene?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_2_banner"
@@ -359,7 +359,7 @@
     "asn_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture Norman warhorses crossing an empty sea to Pevensey — and why had Harold left England’s southern coast unguarded?",
+      "watchQuestion": "Norman warhorses cross an empty Channel without a single English ship in sight. Why might Harold have left the southern coast unguarded in late September?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_3_banner"
@@ -448,7 +448,7 @@
     "asn_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: find the English scout shading his eyes on the ridge — and what problem forced Harold’s army onto steep Senlac Hill?",
+      "watchQuestion": "An English scout shades his eyes as riders warn of William’s approach before Harold’s full army arrives. What tactical dilemma might force Harold onto steep Senlac Hill?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_4_banner"
@@ -537,7 +537,7 @@
     "asn_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the two exhausted English labourers behind the supervisor’s back — and why did Norman rule depend so quickly on earthen mottes?",
+      "watchQuestion": "Forced English villagers raise a layered earthwork motte in weeks while a Norman officer watches over them. What does this fast-built mound suggest about how William planned to hold England?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_5_banner"
@@ -626,7 +626,7 @@
     "asn_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: imagine armoured warhorses sinking into Ely’s reed swamps — and what drastic measures did William need to break Hereward’s stand?",
+      "watchQuestion": "Before drainage, this flat fenland was a maze of reed swamps where heavy Norman warhorses sank. Why might natural landscapes like Ely prolong rebellion, yet still fail to unseat William?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_6_banner"
@@ -715,7 +715,7 @@
     "asn_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look for the scarlet line crossing out Yorkshire names — and what did that ink finish after the Harrying’s scorched earth?",
+      "watchQuestion": "Sixteen years after the Harrying, scarlet ink crosses out Yorkshire estates and squeezes Norman names above them. What suggests this parchment finished what William’s soldiers began?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_7_banner"
@@ -801,7 +801,7 @@
     "asn_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture Countess Emma holding Norwich’s steep mound for three months — and who crushed the 1075 revolt while William stayed abroad?",
+      "watchQuestion": "When Norman earls rebelled at Norwich in 1075, English shire levies helped Lanfranc crush them while William stayed abroad. What does that reveal about how secure William’s rule had become?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_8_banner"
@@ -887,7 +887,7 @@
     "asn_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the pale cream limestone shipped from Caen — and what message did this ninety-foot tower send to Londoners and barons alike?",
+      "watchQuestion": "Shipped from Caen, William’s ninety-foot White Tower dwarfed London’s timber halls. What message did this royal fortress send to English citizens and Norman barons about who truly owned the land?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_9_banner"
@@ -976,7 +976,7 @@
     "asn_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture giant stone piers carved with bold zigzags — and why did Lanfranc rebuild English cathedrals on such an overwhelming scale?",
+      "watchQuestion": "Only one English bishop survived by 1080 as towering zigzag-carved cathedrals replaced Saxon churches. Why might reshaping England’s Church matter just as much as building castles?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_10_banner"
@@ -1065,7 +1065,7 @@
     "asn_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: catch how even two hundred woodland pigs were counted — and what happened to Croydon’s royal taxes when its value doubled?",
+      "watchQuestion": "Domesday clerks counted even two hundred woodland pigs and noted Croydon’s value more than doubled after 1066. Why might King William demand such minute detail across England in 1086?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_11_banner"
@@ -1154,7 +1154,7 @@
     "asn_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: hear why a local knight halted William’s burial at the sanctuary — and what crisis followed his deathbed division of lands?",
+      "watchQuestion": "A knight halted William’s burial over stolen land, while his dying wish split England and Normandy. What does this suggest about the Conqueror’s character — and the crisis awaiting 1088?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "anglo_saxon_norman_lesson_12_banner"

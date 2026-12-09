@@ -5,7 +5,7 @@
     "cw_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look for the 'East Meets West' sign and Sylvashko's bandaged finger — and why did these smiling allies soon become bitter enemies?",
+      "watchQuestion": "These American and Soviet officers are grinning like old friends in April 1945. Why might their wartime handshake fall apart the moment Nazi Germany surrenders?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cold_war_lesson_1_banner"
@@ -137,7 +137,7 @@
     "cw_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture three small desk flags between Stalin's white tunic and American envoys — and what hidden secret reshaped their balance of power?",
+      "watchQuestion": "Three small flags still share one table at Potsdam, yet the Americans hold an atomic secret while Stalin’s army holds half of Europe. What could break this alliance next?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cold_war_lesson_2_banner"
@@ -269,7 +269,7 @@
     "cw_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the Caterpillar grader levelling bombed rubble beneath an approaching C-54 Skymaster — and how did airpower answer Stalin's blockade?",
+      "watchQuestion": "Why are Western pilots landing coal and flour over bombed rubble instead of sending supply trains into West Berlin, and what kind of standoff has Stalin created?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cold_war_lesson_3_banner"
@@ -401,7 +401,7 @@
     "cw_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot Robert Kennedy in the shadows beside the map easels — and what secret pledge helped pull the world back from nuclear war?",
+      "watchQuestion": "Inside this tense Cabinet Room, advisers lean over maps while Robert Kennedy watches from the shadows. What kind of crisis forces leaders to negotiate in secret at DEFCON 2?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cold_war_lesson_4_banner"
@@ -533,7 +533,7 @@
     "cw_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: track five Huey helicopters banking above sandbags on a red-earth airstrip — and why did Cold War rivalry turn violent in Asia?",
+      "watchQuestion": "If the Cold War kept Europe peaceful, why are five American helicopters banking over tropical jungle above a sandbagged airstrip in Vietnam?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "cold_war_lesson_5_banner"
@@ -665,7 +665,7 @@
     "cw_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: find Berliners balancing on grey rubbish bins beside an East German guard — and how did peaceful crowds end twenty-eight years of division?",
+      "watchQuestion": "Why is an armed East German border guard standing calmly inside a smashed gap in the wall while Berliners balance on rubbish bins to look across?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "cold_war_lesson_6_banner"
@@ -797,7 +797,7 @@
     "cw_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: compare the tiny black battleship specks against that mile-wide seawater column — and how did atomic terror change conflicts across the globe?",
+      "watchQuestion": "Tiny battleships sit like specks beneath a mile-wide atomic blast in the Pacific — so why do historians question calling this era a peaceful ‘Cold’ War?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cold_war_lesson_7_banner"

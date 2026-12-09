@@ -5,7 +5,7 @@
     "maya_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot stepped stone crests bursting above green treetops — and how did builders raise them without carts or metal?",
+      "watchQuestion": "Stepped limestone temples tower above thick Guatemalan jungle where builders had no metal tools or wheeled carts. What kind of teamwork and surroundings made cities like this possible?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_1_banner"
@@ -94,7 +94,7 @@
     "maya_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the four-storey stone tower above the plaza — and how did Maya kings rule great cities from here?",
+      "watchQuestion": "A four-storey stone tower rises above steep temple steps and an open city plaza. How might high platforms and grand ceremonies help Maya rulers keep control?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_2_banner"
@@ -226,7 +226,7 @@
     "maya_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look for top windows aligned with bright Venus — and how did Maya sky-watchers track centuries without glass telescopes?",
+      "watchQuestion": "Without glass telescopes, Maya sky-watchers built round stone windows lined up perfectly with the planet Venus. What kind of maths and writing skills did tracking the sky take?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_3_banner"
@@ -358,7 +358,7 @@
     "maya_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture players bouncing a heavy rubber ball off padded hips — and why did this game matter to kings?",
+      "watchQuestion": "Crowds packed these stone walls to watch players bounce a heavy rubber ball beneath a royal box. Why might this game matter to Maya kings?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_4_banner"
@@ -490,7 +490,7 @@
     "maya_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the stone serpent head beside rows of square pillars — and how did beliefs shape Maya temples?",
+      "watchQuestion": "Carved serpent heads and smoking incense filled steep temple stairs above rows of stone pillars. What hopes or fears about rain and harvests might drive worship like this?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_5_banner"
@@ -622,7 +622,7 @@
     "maya_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: gaze across blue Lake Atitlán toward that volcano — and what really happened when southern jungle cities fell quiet?",
+      "watchQuestion": "Southern jungle cities fell silent around AD 900, yet millions of Maya people still thrive today. What could push families to abandon whole stone cities?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "ks2_maya_civilisation_lesson_6_banner"

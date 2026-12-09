@@ -5,7 +5,7 @@
     "ks2_lhd_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the 1897 letters beside a 1768 sandstone arch — and what secret does Chester’s ancient name hold?",
+      "watchQuestion": "One Chester corner packs an 1897 clock, a 1768 arch, and a Roman fort name together. What hidden clues could our own map and street names hold?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_1_banner"
@@ -138,7 +138,7 @@
     "ks2_lhd_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look above modern shop signs for leaning timber gables — and how do upper windows tell a street’s story?",
+      "watchQuestion": "Modern shop signs sit below old red brick and leaning black-and-white timber gables. Why would looking above eye level help us guess when a street was built?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_2_banner"
@@ -271,7 +271,7 @@
     "ks2_lhd_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice weathered headstones beside old flint walls — and what can parish books from 1538 tell us about families?",
+      "watchQuestion": "Before computers existed, vicars wrote every local baptism, wedding, and burial into parchment books. What could old lists like those tell us about ordinary families’ lives?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_3_banner"
@@ -404,7 +404,7 @@
     "ks2_lhd_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch a narrowboat gliding high on bolted iron plates — and how did canals transform work in local towns?",
+      "watchQuestion": "Engineers lifted iron water troughs thirty-eight metres high so one horse could pull thirty tonnes of coal. Why was easier travel worth all that effort?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_4_banner"
@@ -537,7 +537,7 @@
     "ks2_lhd_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look closely at the bronze families beneath that granite cross — and why did towns raise memorials after 1918?",
+      "watchQuestion": "Because so many soldiers lay buried far overseas, towns carved their neighbours’ names onto stone crosses at home. What might one carved name help a researcher uncover?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_5_banner"
@@ -670,7 +670,7 @@
     "ks2_lhd_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: count the tall daylight windows and brick chimney — and why do people work hard to save old mills?",
+      "watchQuestion": "Charities fought to rescue this 1784 cotton mill from bulldozers. Why do communities work so hard to save old buildings and people’s spoken memories?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_local_history_detective_lesson_6_banner"

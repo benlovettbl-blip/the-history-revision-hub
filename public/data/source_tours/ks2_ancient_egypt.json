@@ -5,7 +5,7 @@
     "ks2_egypt_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the green farmland triangle beside dry Sahara sand — and how did one river build a kingdom?",
+      "watchQuestion": "Almost all of Egypt is empty desert except one thin green ribbon. What do you guess life was like there — and what might happen if the river ever failed to flood?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_1_banner"
@@ -137,7 +137,7 @@
     "ks2_egypt_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the striped headdress and carved stone slab — and how did workers shape such giants without machines?",
+      "watchQuestion": "The Sphinx was carved straight out of solid cliff rock with no modern machines. What does a monument this huge tell us about a pharaoh’s power?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_2_banner"
@@ -226,7 +226,7 @@
     "ks2_egypt_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture twelve children around one sandstone pillar — and how did people finally crack Egypt’s sacred picture signs?",
+      "watchQuestion": "Only sacred royal names sat inside carved oval rings at Karnak Temple. Why might ordinary farmers and royal scribes have lived completely different lives in Egypt?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_3_banner"
@@ -358,7 +358,7 @@
     "ks2_egypt_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the tiny ostrich feather on Anubis’s scales — and why did this test matter so much?",
+      "watchQuestion": "Hunefer’s heart had to balance a tiny ostrich feather before Anubis and Ammit. What does this scene suggest Egyptians believed happened after death?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_4_banner"
@@ -490,7 +490,7 @@
     "ks2_egypt_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look for the fallen stone head in the sand — and why did pharaohs build statues taller than houses?",
+      "watchQuestion": "These statues of Ramesses II tower taller than three houses, with Queen Nefertari carved smaller beside his knees. Why might a pharaoh want to look this giant?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_5_banner"
@@ -622,7 +622,7 @@
     "ks2_egypt_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the desert peak above hidden cliff doorways — and why did pharaohs stop building stone pyramids?",
+      "watchQuestion": "Later pharaohs abandoned giant pyramids and hid their tombs deep inside silent desert cliffs. What problem were they trying to solve, and why might one doorway stay hidden?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_ancient_egypt_lesson_6_banner"

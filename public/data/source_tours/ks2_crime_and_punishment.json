@@ -5,7 +5,7 @@
     "ks2_cp_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look up at that huge brick arch — and how did Romans catch thieves without any police officers?",
+      "watchQuestion": "Roman towns built huge stone court halls for judges, yet had no police force patrolling the streets. If someone robbed your home, how might you get justice?",
       "ctaLabel": "Enter the Scene (0:26)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_1_banner"
@@ -138,7 +138,7 @@
     "ks2_cp_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture small wooden workshops where everyone knew each other — and how did villagers keep peace without Roman courts?",
+      "watchQuestion": "In a small village where everyone knew each other’s faces and tools, what might happen if neighbours were forced to guard each other’s behaviour?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_2_banner"
@@ -271,7 +271,7 @@
     "ks2_cp_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot carved oak angels holding a royal shield — and why did medieval kings send judges to every county?",
+      "watchQuestion": "Carved angels holding a royal shield looked down on England’s main law court. Why might a medieval king want his own rules and judges reaching every county?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_3_banner"
@@ -404,7 +404,7 @@
     "ks2_cp_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow boats rowing beneath low Traitors’ Gate — and why did Tudor rulers fear secret plotters so much?",
+      "watchQuestion": "Boats rowed royal prisoners straight under Traitors’ Gate into this stone fortress. Why might Tudor rulers react so harshly when they felt unsafe on the throne?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_4_banner"
@@ -537,7 +537,7 @@
     "ks2_cp_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: gaze through that empty stone archway in Tasmania — and why were convicts sent across Earth for tiny thefts?",
+      "watchQuestion": "Stealing a handkerchief could send someone across the ocean to Tasmania. Why did rulers pass harsh laws like that — and why might juries hesitate?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_5_banner"
@@ -670,7 +670,7 @@
     "ks2_cp_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace that pointed stone arch and tall spire — and how did new ideas transform modern British justice?",
+      "watchQuestion": "Victorian builders designed towering stone courts to make trials look calm and fair. What big changes after 1829 might have replaced guesswork and harsh punishments with evidence?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_lesson_6_banner"

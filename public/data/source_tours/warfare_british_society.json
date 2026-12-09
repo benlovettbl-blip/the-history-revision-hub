@@ -189,7 +189,7 @@
     "wb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: compare the unarmoured foot archers with mounted French knights — and why did kings start trusting village bowmen over nobles?",
+      "watchQuestion": "Bare-headed foot archers stand shoulder to shoulder against armoured knights under royal banners. What does this contrast suggest about how warfare was shifting power away from medieval nobles?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_1_banner"
@@ -278,7 +278,7 @@
     "wb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look up at Rochester’s stone keep beside the Medway — and how did long royal sieges burden nearby Kentish villagers?",
+      "watchQuestion": "Raising and feeding a garrison inside Rochester’s keep stripped nearby farms of wheat, meat, and timber. Why might feudal kings struggle to keep such armies in the field beyond forty days?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_2_banner"
@@ -367,7 +367,7 @@
     "wb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the English horsemen charging beside royal banners — and what trap waited on the slopes below Falkirk ridge?",
+      "watchQuestion": "English horsemen charge toward boggy ground while Scottish spearmen wait uphill — what kind of trap could break a cavalry attack before a single sword is drawn?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "warfare_british_society_lesson_3_banner"
@@ -456,7 +456,7 @@
     "wb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the dismounted men-at-arms wedged in wet autumn mud — and how did outnumbered archers overcome the French cavalry?",
+      "watchQuestion": "Wet autumn mud clogs the field where dismounted knights clash beside unarmoured English archers. Why might an exhausted, outnumbered army stand a chance against France’s heavy cavalry here?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "warfare_british_society_lesson_4_banner"
@@ -545,7 +545,7 @@
     "wb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: focus on the glowing hempen cord and wooden powder cylinders — and what dangerous weakness kept musketeers bound to pikemen?",
+      "watchQuestion": "A musketeer needed a glowing cord and forty careful steps just to fire once. Why would commanders abandon the rapid longbow for a weapon so slow and fragile in rain?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "warfare_british_society_lesson_5_banner"
@@ -634,7 +634,7 @@
     "wb_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the sixteen-foot pikes rising behind dirty black-powder smoke — and how did Parliament build an army that outlasted war?",
+      "watchQuestion": "Sixteen-foot pikes tower behind thick black-powder smoke as redcoats fire together in volley. What kind of training and organisation could turn reluctant county militias into a force like this?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_6_banner"
@@ -723,7 +723,7 @@
     "wb_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the inked trench ring tightening around Colchester — and why did ordinary townspeople and Clubmen turn against both armies?",
+      "watchQuestion": "An inked ring of forts and trenches seals Colchester completely off from the countryside. What does a map like this suggest about how civil war reached inside ordinary family homes?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_7_banner"
@@ -812,7 +812,7 @@
     "wb_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: scan the slight fold across this open Northamptonshire ridge — and how did discipline decide the clash at Naseby?",
+      "watchQuestion": "Rolling Northamptonshire slopes hid Fairfax’s reserve redcoats just out of royalist cannon sight. Why might discipline and terrain decide a battle before numbers even settle it?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_8_banner"
@@ -901,7 +901,7 @@
     "wb_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look along the steam lathes and rifled steel barrels — and how did factory-built weapons end traditional battlefield tactics?",
+      "watchQuestion": "Rows of steam lathes bore identical rifled steel barrels inside this Victorian factory. Once workshops could mass-produce weapons like this, why would traditional cavalry tactics become obsolete?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_9_banner"
@@ -990,7 +990,7 @@
     "wb_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: inspect Fenton’s chemical wagon on the dusty Crimean track — and what did his carefully framed photographs leave unseen?",
+      "watchQuestion": "Roger Fenton hauled a darkroom wagon across Crimean dust in 1855 — yet why might early war photography both inform and carefully shield the British public?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_10_banner"
@@ -1079,7 +1079,7 @@
     "wb_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the burning walls of Hougoumont and hollow bayonet squares — and how did Wellington’s line hold until Prussian guns arrived?",
+      "watchQuestion": "Redcoats lock into hollow bayonet squares as French cavalry swirl past burning farm walls. What does this desperate formation tell us about Wellington’s plan to outlast Napoleon?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_11_banner"
@@ -1168,7 +1168,7 @@
     "wb_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow the horsemen riding down that three-sided valley of cannon — and what fatal mistake sent the Light Brigade there?",
+      "watchQuestion": "Cavalrymen spur straight down a narrow valley ringed on three sides by Russian cannon. How could a commander’s view from the high ground lead to such a catastrophic order?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "warfare_british_society_lesson_12_banner"
@@ -1257,7 +1257,7 @@
     "wb_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the heavy steel tail fixed behind this 1917 tank — and how did industrial science keep rewriting the rules of war?",
+      "watchQuestion": "Engineers bolted a steel tail onto this riveted tank just to cross twelve-foot trenches. What problem on the Western Front drove inventors to build machines nobody had seen before?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "warfare_british_society_lesson_13_banner"
@@ -1346,7 +1346,7 @@
     "wb_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: scan the sea of flat caps and summer boaters in 1914 — and what drove Britain from eager crowds to conscription?",
+      "watchQuestion": "Young Londoners in flat caps and boaters packed recruiting offices in August 1914 — what turned that early enthusiasm into compulsory conscription by 1916?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "warfare_british_society_lesson_14_banner"
@@ -1435,7 +1435,7 @@
     "wb_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the soldiers trudging single-file along greasy plank duckboards — and why did fifty-seven thousand men fall on one July day?",
+      "watchQuestion": "Weighed down by eighty-pound packs, soldiers file across shattered trees and cratered Somme mud. What does this landscape reveal about why trench warfare became so relentlessly deadly by 1916?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:34)",
       "matchSourceIds": [
@@ -1526,7 +1526,7 @@
     "wb_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: examine the shattered tank beside empty desert asphalt — and why couldn’t high-tech firepower prevent years of bitter street insurgency?",
+      "watchQuestion": "Precision air power left this tank shattered on an empty desert highway within weeks. If modern technology won the invasion so fast, why might peace prove far harder to secure?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_16_banner"
@@ -1615,7 +1615,7 @@
     "wb_l17_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the string-tied cardboard boxes and lapel tags from 1939 — and why did half these evacuated children return home early?",
+      "watchQuestion": "Carrying cardboard gas-mask boxes and pinned luggage tags, London schoolchildren prepared to leave home in 1939. What made the capital such an urgent target before a single bomb fell?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "warfare_british_society_lesson_17_banner"
@@ -1704,7 +1704,7 @@
     "wb_l18_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: take in the ripped brick walls and soaked fire hoses — and how did London endure from 1940 fires to V2 rockets?",
+      "watchQuestion": "Shattered brick walls and blackened fire hoses line a street beside the East End docks in 1940. Why did German raids open here, and how would those attacks change over four years?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
       "matchSourceIds": [
@@ -1795,7 +1795,7 @@
     "wb_l19_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look down the crowded corridor of blankets on tiled platforms — and how did ordinary Londoners force changes in shelter safety?",
+      "watchQuestion": "Families sleep tightly wrapped in blankets along Aldwych station platform despite official bans. What moved ordinary Londoners to defy Whitehall here, and what risks still waited underground?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:35)",
       "matchSourceIds": [
@@ -1886,7 +1886,7 @@
     "wb_l20_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: stare at the Number 88 bus tilted inside Balham’s crater — and what did that tragedy reveal about wartime London’s morale?",
+      "watchQuestion": "A red Number 88 bus sits tilted inside a flooded Balham crater — what does London carrying on around such wreckage suggest about wartime morale?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "warfare_british_society_lesson_20_banner"
@@ -1975,7 +1975,7 @@
     "wb_l21_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the king and queen walking across shattered palace glass — and how did wartime solidarity reshape daily life across London?",
+      "watchQuestion": "King George VI and Queen Elizabeth walk across shattered palace glass rather than leaving London. Why might their decision to stay behind matter so much to bombed-out East Enders?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "warfare_british_society_lesson_21_banner"
@@ -2064,7 +2064,7 @@
     "wb_l22_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: focus on the metal BBC microphones carrying Churchill’s voice — and how can historians separate official Blitz spin from harsher reality?",
+      "watchQuestion": "Churchill’s broadcasts rallied British kitchens, even while official notices hid tragic shelter death tolls. Why must historians weigh uplifting propaganda against private diaries?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "warfare_british_society_lesson_22_banner"

@@ -5,7 +5,7 @@
     "rom_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace deep grassy ditches dug with deer-antler picks — and how did Celtic tribes live before Roman ships arrived?",
+      "watchQuestion": "Iron Age villagers dug giant banks around this hilltop with deer antlers and bone shovels. What does all that work suggest life was like before Rome?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_romans_lesson_1_banner"
@@ -137,7 +137,7 @@
     "rom_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture British fighters high on chalk cliffs above approaching ships — and why did Rome want Britain so badly?",
+      "watchQuestion": "Forty thousand Roman soldiers sailed toward steep chalk cliffs lined with waiting British defenders. Why would a Roman emperor risk an invasion across choppy water like this?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_romans_lesson_2_banner"
@@ -269,7 +269,7 @@
     "rom_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look along Colchester’s stone wall built after AD 60 — and what drove Queen Boudicca to burn Rome’s capital?",
+      "watchQuestion": "Rome’s first British capital lacked walls until Queen Boudicca burned it to ash in AD 60. What could drive a local ruler to fight an empire?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_romans_lesson_3_banner"
@@ -401,7 +401,7 @@
     "rom_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: follow that stone wall climbing steep volcanic crags — and who guarded this windy edge of the Roman Empire?",
+      "watchQuestion": "Soldiers hauled millions of stones across seventy-three windswept miles of northern crags. Why build a wall this long — and what might its chilly guards miss most?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_romans_lesson_4_banner"
@@ -490,7 +490,7 @@
     "rom_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot round stone pillars beside a paved main street — and how deeply did Roman towns change everyday Britain?",
+      "watchQuestion": "Granaries, paved highways, and shops replaced scattered hill villages in Roman Corbridge. Who gained most from towns like this — and who might miss old ways?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_romans_lesson_5_banner"
@@ -622,7 +622,7 @@
     "rom_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice thick rounded towers bulging out from stone walls — and what happened when Roman soldiers sailed home?",
+      "watchQuestion": "Stone towers once held catapults on this Norfolk coast, yet in AD 410 the Roman legions sailed away. What dangers might force an empire to leave Britain?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_romans_lesson_6_banner"

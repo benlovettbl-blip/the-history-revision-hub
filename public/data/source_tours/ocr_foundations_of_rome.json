@@ -5,7 +5,7 @@
     "ocr_rome_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the Iron Age post-holes atop the Palatine ridge — and why did Romans fuse Trojan legend with shepherd myths?",
+      "watchQuestion": "Why might later Romans trace their origins to both Trojan princes and humble Palatine shepherds when archaeology shows Iron Age huts above a marshy river crossing?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_1_banner"
@@ -92,7 +92,7 @@
     "ocr_rome_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look up at the Capitoline Asylum slope above the Forum — and how did a violent kidnap forge a shared state?",
+      "watchQuestion": "Opening a hilltop Asylum for runaways and debtors solved Rome’s manpower shortage quickly — so what kind of political and social problems might Romulus have needed new institutions to fix?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_2_banner"
@@ -179,7 +179,7 @@
     "ocr_rome_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice Ostia’s coastal salt-pans beside the Tiber mouth — and are Rome’s early kings real history, or neat folklore?",
+      "watchQuestion": "Salt-pans at Ostia and bridges across the Tiber point to growing trade and defence, yet early kings appear neatly split into priest, warrior, and builder. What might that pattern suggest?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_1_3_banner"
@@ -266,7 +266,7 @@
     "ocr_rome_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow the six-hundred-metre bowl of the Circus Maximus — and did Etruscans conquer Rome, or migrate into a booming town?",
+      "watchQuestion": "Draining a marsh for a six-hundred-metre racetrack took vast ambition. How might an outsider from Etruscan Tarquinia have won Rome’s crown and reshaped its muddy valley into a city?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_1_banner"
@@ -353,7 +353,7 @@
     "ocr_rome_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: examine the twin volcanic tufa temple podiums at Sant’Omobono — and who was the real outsider behind Servius Tullius?",
+      "watchQuestion": "Twin temples dedicated to Fortuna stand right by Rome’s river harbour. Why might a king of uncertain birth lean so heavily on divine favour, property classes, and military reform?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_2_banner"
@@ -440,7 +440,7 @@
     "ocr_rome_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: inspect the terracotta robe and braided hair of Veii’s Apollo — and was 509 BC tyranny overthrown, or an aristocratic coup?",
+      "watchQuestion": "Hiring Veii’s master sculptor for the Capitoline temple suggests royal splendour, yet Roman writers remembered Tarquin the Proud as a bloody tyrant. Why could both verdicts survive side by side?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_2_3_banner"
@@ -527,7 +527,7 @@
     "ocr_rome_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the archaic letters spelling RECEI on that volcanic tufa stone — and how messy was Rome’s leap from kings to consuls?",
+      "watchQuestion": "Volcanic stone beneath the Forum still preserves the word RECEI — “to the king”. How could one royal crime push Romans to abolish monarchy and split power between two consuls?",
       "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_1_banner"
@@ -614,7 +614,7 @@
     "ocr_rome_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture defenders chopping the wooden Pons Sublicius over the Tiber — and did heroic legends hide a real Etruscan capture?",
+      "watchQuestion": "Why would Roman historians celebrate lone heroes chopping down a wooden Tiber bridge while other writers quietly admit Lars Porsenna actually took the city?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_2_banner"
@@ -701,7 +701,7 @@
     "ocr_rome_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch indebted soldiers marching quietly out to Mons Sacer — and what new plebeian office forced patricians to compromise?",
+      "watchQuestion": "Instead of rioting, indebted soldiers marched quietly across the Anio and camped on Mons Sacer. Why did that walkout expose such a bitter divide between patricians and plebeians?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_3_3_banner"
@@ -788,7 +788,7 @@
     "ocr_rome_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the pine-crowned Aventine plebeian stronghold — and how did summer border raids sharpen fights over written law?",
+      "watchQuestion": "Plebeians built their own archive outside Rome’s sacred boundary on the Aventine. Why might constant border wars have given ordinary citizen-soldiers leverage to win new rights?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_1_banner"
@@ -875,7 +875,7 @@
     "ocr_rome_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: imagine twelve law tablets posted outside the Senate House — and why did the Decemvirs’ power abuse trigger another walkout?",
+      "watchQuestion": "Posting written laws outside the Senate House was meant to curb patrician power — yet why did the Appius Claudius family still spark fierce battles over plebeian elections and land?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_2_banner"
@@ -962,7 +962,7 @@
     "ocr_rome_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: gaze over the Forum from the Capitol’s tufa archive slope — and did new plebeian laws end strife, or build a new elite?",
+      "watchQuestion": "Looking down from the Forum’s archive slope, written laws and tribunes reshaped public life. Who actually gained most by 440 BC — poor debtors, or wealthy plebeians?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_foundations_of_rome_lesson_4_3_banner"

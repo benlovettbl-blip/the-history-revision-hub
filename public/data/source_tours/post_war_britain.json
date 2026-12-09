@@ -191,7 +191,7 @@
     "pwb_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: read the towering silk banner declaring 690 imprisonments — and what divided campaigners over peaceful marches versus militant action?",
+      "watchQuestion": "Forty thousand women march calmly past mounted police under a silk banner boasting of 690 prison sentences. Why might campaigners turn jail records into public pride before 1914?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "post_war_britain_lesson_1_banner"
@@ -323,7 +323,7 @@
     "pwb_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the boy in a V-for-Victory cap perched above cheering Whitehall crowds — and what kind of fairer Britain did these citizens demand?",
+      "watchQuestion": "After six years of rationing and bombing, cheering crowds pack Whitehall in May 1945. Why might winning the war make ordinary Britons demand a completely different country at home?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "post_war_britain_lesson_2_banner"
@@ -455,7 +455,7 @@
     "pwb_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the carved stone name of Tate Central Library in Windrush Square — and how did Caribbean newcomers build community despite racist signs?",
+      "watchQuestion": "Caribbean newcomers found jobs near this Brixton library, yet built their own churches and savings clubs. What barriers in post-war Britain made community self-help essential?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "post_war_britain_lesson_3_banner"
@@ -587,7 +587,7 @@
     "pwb_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: check the route blind and open doorway on Bristol bus 2934 — and how did one man's rejection spark a city-wide boycott?",
+      "watchQuestion": "Bristol buses faced severe staff shortages in 1963, yet managers still turned qualified Black applicants away. How could an ordinary city bus route ignite a nationwide battle over the law?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "post_war_britain_lesson_4_banner"
@@ -719,7 +719,7 @@
     "pwb_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: compare the tiny airmen on the tarmac against Vulcan XL426's four jet exhausts — and why did nuclear defence divide British citizens?",
+      "watchQuestion": "Tiny airmen walk beneath a triangle-winged jet built to scramble with nuclear bombs in four minutes. Why would a weapon meant to keep Britain safe divide millions of citizens at home?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "post_war_britain_lesson_5_banner"

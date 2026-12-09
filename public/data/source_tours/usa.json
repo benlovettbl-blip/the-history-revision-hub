@@ -5,7 +5,7 @@
     "usa_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the painted arrow pointing Black filmgoers up outside concrete stairs — and how could activists challenge segregation woven into daily life?",
+      "watchQuestion": "One cinema door reads 'White Men Only' while a painted arrow sends Black neighbours up steep outside stairs. What made everyday Jim Crow laws so hard to overturn in court?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "usa_lesson_1_1_banner"
@@ -137,7 +137,7 @@
     "usa_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look up at the four carved virtues above Central High’s oak doors — and why did barring nine teenagers trigger a federal showdown?",
+      "watchQuestion": "Four carved statues of Opportunity and Ambition guard Central High's doors, yet soldiers stood outside to bar nine teenagers — why did one court ruling spark such fierce resistance?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "usa_lesson_1_2_banner"
@@ -269,7 +269,7 @@
     "usa_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture domestic workers and porters crowding this red-carpeted church aisle — and what kept Montgomery’s bus boycott unbroken for 381 days?",
+      "watchQuestion": "Domestic workers and porters filled these pews to organise carpools after Rosa Parks's arrest. What can we infer about why church networks mattered so much in beating segregated buses?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "usa_lesson_1_3_banner"
@@ -401,7 +401,7 @@
     "usa_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: pause beside the quiet brick ruins and Freedom Trail marker — and what did Emmett Till’s sixty-seven-minute trial reveal about Southern justice?",
+      "watchQuestion": "Silent brick ruins mark where fourteen-year-old Emmett Till stopped for sweets before his murder. What does a swift all-white jury acquittal reveal about Southern defiance?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:40)",
       "matchSourceIds": [
@@ -534,7 +534,7 @@
     "usa_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the archival photo in Woolworth’s display window — and why did simply sitting at a lunch counter spark protests across America?",
+      "watchQuestion": "Woolworth happily took Black shoppers' cash for stationery yet barred them from its lunch counter. Why might four neat students simply taking a seat rattle Southern segregation so badly?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "usa_lesson_2_1_banner"
@@ -668,7 +668,7 @@
     "usa_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace how steeply the bridge roadway climbs above the riverfront — and how did television footage of that crossing change voting rights forever?",
+      "watchQuestion": "The Edmund Pettus Bridge climbs steeply above the river, hiding armed troopers waiting beyond its crest. Why did television pictures of peaceful marchers beaten here shift laws across America?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
       "matchSourceIds": [
@@ -801,7 +801,7 @@
     "usa_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: see the Capitol police officer watching that brief handshake — and why did growing numbers of young Black Americans question King’s non-violent path?",
+      "watchQuestion": "Two rival leaders met for barely one minute in a Capitol corridor while senators debated civil rights inside. Why might Malcolm X's message appeal where King's patience felt too slow?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "usa_lesson_2_3_banner"
@@ -933,7 +933,7 @@
     "usa_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: observe the paratrooper standing watch beside smoking Washington storefronts — and what did the 1968 unrest expose about life beyond legal rights?",
+      "watchQuestion": "An armed paratrooper stands watch beside smoking Washington storefronts four days after Dr King's murder. What did unrest across northern cities reveal about the limits of legal equality?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:39)",
       "matchSourceIds": [
@@ -1066,7 +1066,7 @@
     "usa_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch lawmakers applaud Ngo Dinh Diem beneath a forty-eight-star flag — and why did Washington back an ally hated by many South Vietnamese?",
+      "watchQuestion": "American lawmakers cheered Ngo Dinh Diem under a forty-eight-star flag, even as his rule alienated South Vietnam's Buddhist majority. Why might Cold War fears bind Washington to such a leader?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "usa_lesson_3_1_banner"
@@ -1198,7 +1198,7 @@
     "usa_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture those helmeted officers aboard USS Maddox in August 1964 — and how did an unverified night sonar report hand Johnson war powers?",
+      "watchQuestion": "Even USS Maddox's own commander warned that a second night attack in rough seas might never have happened. Why might Washington seize on that shaky report to escalate the war?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "usa_lesson_3_2_banner"
@@ -1330,7 +1330,7 @@
     "usa_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: follow infantrymen sprinting from spinning Huey rotors onto red scrubland — and why could rapid helicopter raids never hold South Vietnam’s countryside?",
+      "watchQuestion": "Huey helicopters could drop American riflemen into any clearing within minutes. What disadvantages might rapid air raids still face against local fighters who knew every village and tunnel?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "usa_lesson_3_3_banner"
@@ -1462,7 +1462,7 @@
     "usa_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace Nixon’s finger onto the shaded border map of Cambodia — and why did widening the war there ignite furious protests at home?",
+      "watchQuestion": "Elected promising troop withdrawals, Nixon instead pointed his finger at neutral Cambodia on live television. How might widening the war after Tet shock a public expecting peace?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "usa_lesson_3_4_banner"
@@ -1594,7 +1594,7 @@
     "usa_l13_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: read the hand-lettered placards along the White House fence — and what turned small sidewalk pickets into America’s largest anti-war movement?",
+      "watchQuestion": "Hand-lettered signs demanding 'End the Draft!' lined the White House fence in early 1968. How might uncensored nightly television news soon turn small protests like this into mass anger?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "usa_lesson_4_1_banner"
@@ -1728,7 +1728,7 @@
     "usa_l14_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: scan that sea of miniature flags beneath hangar floodlights — and why did millions of voters back Nixon despite nightly anti-war protests?",
+      "watchQuestion": "Thousands wave miniature flags for Nixon just days before he won forty-nine states. What hopes or worries kept so many 'Silent Majority' voters loyal while marches dominated the news?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "usa_lesson_4_2_banner"
@@ -1860,7 +1860,7 @@
     "usa_l15_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch twelve sailors heave that Huey over the deck netting — and why did America’s Vietnamisation strategy collapse barely two years after withdrawal?",
+      "watchQuestion": "Twelve sailors heave a million-dollar helicopter into the sea just to make deck space for refugees — what does that scramble suggest about the weakness of America's 1973 exit?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "usa_lesson_4_3_banner"
@@ -1992,7 +1992,7 @@
     "usa_l16_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the elder and child waiting beside clay cooking pots — and why could American firepower never win Vietnam’s rural villages?",
+      "watchQuestion": "An elderly villager and small child watch beside clay cooking pots as armed soldiers search their home. What does this quiet doorway reveal about why superior firepower never won rural loyalty?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "usa_lesson_4_4_banner"

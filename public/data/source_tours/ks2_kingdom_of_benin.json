@@ -5,7 +5,7 @@
     "benin_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch white mist drifting over green rainforest hills — and why did early villages dig huge red-earth walls here?",
+      "watchQuestion": "Over a thousand years ago, Edo farmers cleared thick rainforest and dug giant red-earth walls by hand. Why would communities put that much work into joining together?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_1_banner"
@@ -137,7 +137,7 @@
     "benin_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot brass birds on palace roofs and tame leopards below — and how did Benin City grow so mighty?",
+      "watchQuestion": "Gleaming brass birds perched atop tall palace roofs while handlers led tame leopards beside the Oba. What message was a display like this meant to send to visitors?",
       "ctaLabel": "Enter the Scene (0:26)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_2_banner"
@@ -269,7 +269,7 @@
     "benin_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: find tiny corner nail holes on brass plaques — and how did craftspeople turn soft wax into solid metal?",
+      "watchQuestion": "Royal artists nailed gleaming brass plaques to palace pillars instead of writing history on paper. What clues about a king’s reign could metal scenes preserve?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_3_banner"
@@ -401,7 +401,7 @@
     "benin_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: count tiny double circles on this brass leopard — and why did Benin’s rulers choose it as their emblem?",
+      "watchQuestion": "A craftsperson covered this fierce brass leopard in hundreds of tiny circles for palace festivals. Why might a ruler choose a forest predator as his royal symbol?",
       "ctaLabel": "Enter the Scene (0:26)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_4_banner"
@@ -533,7 +533,7 @@
     "benin_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch tall three-masted ships setting sail from Lisbon — and what made European visitors marvel at Benin’s trade?",
+      "watchQuestion": "Portuguese ships sailed south to Benin while Benin’s own envoy sailed north to meet Portugal’s king. Why was the Oba careful to control every trade deal himself?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_5_banner"
@@ -666,7 +666,7 @@
     "benin_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look at the white columns and royal crest today — and why do people still debate Benin’s looted bronzes?",
+      "watchQuestion": "British soldiers burned the old palace in 1897, yet Edo kingship still stands today. What sparked that clash, and why do the stolen artworks still matter?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_kingdom_of_benin_lesson_6_banner"

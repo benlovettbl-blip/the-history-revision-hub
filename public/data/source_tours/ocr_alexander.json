@@ -5,7 +5,7 @@
     "ocr_alex_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the pale limestone columns of Pella’s dining halls — and which parent’s fierce influence truly shaped young Alexander’s destiny?",
+      "watchQuestion": "What can we infer about court life at Pella from Greek scholars mingling with battle-scarred Macedonian Companions, and what tensions might that create for young Alexander?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_1_banner"
@@ -92,7 +92,7 @@
     "ocr_alex_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace the painted lions and boars above Aegae’s sealed stone doors — and who truly stood to gain from Philip’s murder?",
+      "watchQuestion": "Why would Macedonian kings crown a royal tomb with youths spearing lions, and what might tempt a royal bodyguard to strike Philip down at a public wedding?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_2_banner"
@@ -179,7 +179,7 @@
     "ocr_alex_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the veteran commanders gathered on Dion’s spring-fed lawns — and how ruthlessly would young Alexander crush Theban rebellion?",
+      "watchQuestion": "Kings sacrificed beneath Mount Olympus before marching out, yet veteran generals doubted a twenty-year-old heir. Why might Alexander treat religious ritual and ruthless war as inseparable?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_3_banner"
@@ -266,7 +266,7 @@
     "ocr_alex_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look up at Priene’s five honey-coloured Ionic columns — and what hidden strings came attached to Alexander’s liberation?",
+      "watchQuestion": "Priene’s marble columns celebrate an Ionian city freed from Persian satraps — yet what kind of military risk or political bargain might lie behind Alexander’s sudden victory at the Granicus?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_1_banner"
@@ -353,7 +353,7 @@
     "ocr_alex_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch Alexander’s engineers dumping timber and stone into the sea off Tyre — and why couldn’t he leave this island unconquered?",
+      "watchQuestion": "Dumping timber and stone into the open sea just to reach one island fortress looks extreme. What does Tyre’s defiance suggest about the strategic target Alexander could not leave behind?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_2_banner"
@@ -440,7 +440,7 @@
     "ocr_alex_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: scan Susa’s limestone column bases where treasure lay piled — and why did Alexander spare Susa yet burn Persepolis?",
+      "watchQuestion": "If Susa’s palaces and fifty thousand talents of treasure were spared after Gaugamela, what might have driven Alexander to torch Persepolis instead?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_alexander_lesson_2_3_banner"
@@ -527,7 +527,7 @@
     "ocr_alex_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: gauge Herat’s mud-and-brick towers above the eastern plain — and how did Persian royal robes spark conspiracy inside Alexander’s tent?",
+      "watchQuestion": "Out past Herat’s mud-brick towers, Alexander put on Persian royal robes to win over local nobles. What kind of rift could that spark inside his own Macedonian camp?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_1_banner"
@@ -614,7 +614,7 @@
     "ocr_alex_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow the fast-flowing River Oxus past Bactrian ramparts — and why did Callisthenes defy Alexander over Persian court bowing?",
+      "watchQuestion": "Four thousand kilometres from Pella, Alexander married a Bactrian noblewoman and tested Persian court bowing at dinner. What might explain why Greeks and Macedonians reacted so bitterly?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_2_banner"
@@ -701,7 +701,7 @@
     "ocr_alex_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: track the dry gullies cutting past Maracanda’s ochre ramparts — and how did steppe archers force Alexander to transform his army?",
+      "watchQuestion": "Long pikes built for Greek plains struggled in Maracanda’s dry gullies — so what might push Alexander to risk icy cliffs and an invasion of India next?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_alexander_lesson_3_3_banner"
@@ -788,7 +788,7 @@
     "ocr_alex_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: hear the monsoon rain rotting Macedonian leather near Taxila — and why did veterans finally balk beyond the Hydaspes?",
+      "watchQuestion": "After seventy days of monsoon rain rotted their gear in the Punjab, what strains on loyalty can we infer were building between Alexander and his exhausted veterans?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_1_banner"
@@ -875,7 +875,7 @@
     "ocr_alex_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: study Ecbatana’s frost-eroded stone lion of mourning — and by 324 BC, was Alexander’s vast empire stabilising or unravelling?",
+      "watchQuestion": "Ecbatana’s massive stone lion marks Alexander’s grief for his lifelong companion Hephaestion. What might such extravagant mourning suggest about their bond and the king’s frame of mind?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_2_banner"
@@ -962,7 +962,7 @@
     "ocr_alex_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture envoys crowding Babylon’s palm-fringed brick halls — and when fever silenced Alexander, who could possibly inherit his empire?",
+      "watchQuestion": "Chaldean priests warned Alexander against entering Babylon facing west, yet soon the young king lay dying. Why might ancient writers split so sharply over what killed him?",
       "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_3_banner"

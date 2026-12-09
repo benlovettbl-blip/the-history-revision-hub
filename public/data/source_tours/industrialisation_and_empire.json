@@ -191,7 +191,7 @@
     "iae_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: zoom in on the iron ribs slotted together like wooden carpentry — and what coal-fired transformation did this bridge announce across Britain?",
+      "watchQuestion": "Pack-horses still plod beside the river while founders join thirty metres of cast iron like giant timber beams. What breakthrough allowed Britain to build on this scale for the first time?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_1_banner"
@@ -323,7 +323,7 @@
     "iae_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot both the river arches below and the brick chimney rising above — and what waited behind the stone bridge for young parish orphans?",
+      "watchQuestion": "A river waterwheel and a tall coal chimney power the same four-storey brick mill. Why might a building like this pull children as young as nine away from cottage work forever?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_2_banner"
@@ -455,7 +455,7 @@
     "iae_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: compare the couples on the grassy hillside with the smoky horizon of chimneys — and what deadly living conditions lay beneath that haze?",
+      "watchQuestion": "Couples stroll on a green hillside while dozens of mill chimneys blacken Manchester’s skyline below — so what hidden dangers might be building inside those crowded streets?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_3_banner"
@@ -587,7 +587,7 @@
     "iae_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: contrast the crowd in Sunday best around peaceful banners with charging cavalry — and why did St Peter's Field become known as Peterloo?",
+      "watchQuestion": "Sixty thousand people dressed in their Sunday best carry banners for the vote, yet armed cavalry charge straight into the crowd. Why would magistrates fear a peaceful gathering this much?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_4_banner"
@@ -719,7 +719,7 @@
     "iae_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: scan the crowded benches beneath Westminster's brass chandeliers — and who remained locked outside even after the 1832 Great Reform Act?",
+      "watchQuestion": "Nearly four hundred MPs pack this ‘reformed’ 1833 Parliament, yet every face belongs to a wealthy gentleman. What does that reveal about who still held power — and who was left out?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "industrialisation_and_empire_lesson_5_banner"

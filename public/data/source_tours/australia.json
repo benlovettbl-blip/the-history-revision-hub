@@ -191,7 +191,7 @@
     "aus_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the kneeling redcoat aiming his musket beside Cook's raised hand — and what do the warriors on the ridge show?",
+      "watchQuestion": "Cook raises one hand as if for calm while a redcoat kneels aiming his musket at Gweagal warriors. What does that tension suggest about Britain’s claim to an ‘empty’ land?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "australia_lesson_1_banner"
@@ -322,7 +322,7 @@
     "aus_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture the eleven wooden ships filing past towering sandstone cliffs — and how did their arrival change the Gadigal people's homeland?",
+      "watchQuestion": "Eleven convict ships are filing into Gadigal waters after an eight-month voyage. Why might Britain send prisoners so far across the world, and whose story gets told here?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "australia_lesson_2_banner"
@@ -453,7 +453,7 @@
     "aus_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the open grassy woodland and the armed colonist beside the campfire — and what conflict grew along these fertile riverbanks?",
+      "watchQuestion": "Why would a British settler on this peaceful, carefully tended riverbank still keep a loaded musket close beside his campfire?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:35)",
       "matchSourceIds": [
@@ -585,7 +585,7 @@
     "aus_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: observe the Palawa people beside the campfire smoke beneath eucalyptus trees — and why was this peaceful 1837 scene painted from memory?",
+      "watchQuestion": "Why might an English sheep farmer paint Palawa families beside this river in 1837 from memory, years after they had been forced away?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:33)",
       "matchSourceIds": [
@@ -721,7 +721,7 @@
     "aus_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: hear the redcoats charging over the timber palisade against miners in slouch hats — and how did a twenty-minute defeat change Victoria?",
+      "watchQuestion": "What could push gold miners in everyday work shirts to build a wooden stockade and trade gunfire with British redcoats at dawn?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "australia_lesson_5_banner"

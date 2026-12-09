@@ -5,7 +5,7 @@
     "cme_l0_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture the townspeople beside Damascus Gate’s stone arch — and why did Britain’s wartime promises spark competing hopes for Palestine?",
+      "watchQuestion": "Ottoman stone, Arab street life, and British Mandate rule all meet at this Jerusalem gate — what suggests a clash was already building here?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cme_new_lesson_0_banner"
@@ -137,7 +137,7 @@
     "cme_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look down at the King David Hotel headquarters — and why could a hundred thousand British troops no longer keep peace in 1945?",
+      "watchQuestion": "What does turning a luxury Jerusalem hotel into a British military headquarters suggest about post-1945 pressures, and why might even 100,000 troops struggle to satisfy both sides?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_1_banner"
@@ -269,7 +269,7 @@
     "cme_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the hilltop church towers overlooking Jerusalem — and why did five neighbouring armies cross Palestine’s borders in May 1948?",
+      "watchQuestion": "High limestone ridges and church towers command every road into Jerusalem. What can we infer about why hilltops mattered so fiercely once British rule ended in May 1948?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "cme_new_lesson_2_banner"
@@ -403,7 +403,7 @@
     "cme_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch the small white pilot boat guiding that freighter — and why did foreign control of the canal spark crisis in 1956?",
+      "watchQuestion": "Huge oil tankers rely on a canal dug across Egyptian soil yet owned in Paris and London. What competing fears and ambitions made this narrow waterway a flashpoint after 1955?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "cme_new_lesson_3_banner"
@@ -535,7 +535,7 @@
     "cme_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: stand above the rocky ridge overlooking the Sea of Galilee — and how did water and border raids ignite conflict here?",
+      "watchQuestion": "Syria held these steep rocky heights overlooking Israel's main freshwater lake and valley farms. Why might sharing water and living beneath artillery slopes push rival leaders toward war by 1967?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "cme_new_lesson_4_banner"
@@ -667,7 +667,7 @@
     "cme_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the blue Gulf of Aqaba beyond Sinai’s granite peaks — and how did false warnings trigger May 1967’s blockade?",
+      "watchQuestion": "Beyond Sinai's barren granite peaks lies Israel's narrow sea lifeline through the Straits of Tiran. Why might false warnings and closing that waterway convince both sides war was imminent?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "cme_new_lesson_5_banner"
@@ -799,7 +799,7 @@
     "cme_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the golden Dome of the Rock above Jerusalem’s walls — and what dilemma did holding captured territory create after 1967?",
+      "watchQuestion": "Both faiths revere this hilltop above East Jerusalem's stone walls — once Israeli troops captured it in 1967, why might trading land for lasting peace prove so hard?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "cme_new_lesson_6_banner"
@@ -931,7 +931,7 @@
     "cme_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: see the translucent canopies and light security at Munich’s Olympic Park — and why did Black September target the 1972 Games?",
+      "watchQuestion": "Munich's 1972 Olympic village was built with light, unarmed security to showcase peace. Why might militants seize that global stage, and how could terror reshape world reaction?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cme_new_lesson_7_banner"
@@ -1063,7 +1063,7 @@
     "cme_l8_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: hear the battle tank rumble onto that floating steel bridge — and how did the 1973 canal crossings risk a superpower clash?",
+      "watchQuestion": "A heavy tank crosses a narrow floating bridge over a canal that divided two armies for six years. Why might sudden crossings here risk pulling both superpowers into crisis?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_8_banner"
@@ -1195,7 +1195,7 @@
     "cme_l9_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch Begin turning halfway while Sadat beams beside Carter — and what led sworn enemies to shake hands at Camp David?",
+      "watchQuestion": "Sadat beams beside Carter while Begin turns halfway from the cameras. What does that split body language suggest about how fragile Camp David's historic handshake really was?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "cme_new_lesson_9_banner"
@@ -1327,7 +1327,7 @@
     "cme_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: pause beside the four children framed by that shattered concrete wall — and how did the 1982 invasion deepen suffering and division?",
+      "watchQuestion": "Four children stand inside a shattered home as a bulldozer clears camp rubble beyond them. What does this scene suggest about the human cost of Israel's 1982 invasion?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (1:01)",
       "matchSourceIds": [
@@ -1569,7 +1569,7 @@
     "cme_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the shuttered shops and rising smoke in Gaza — and why did this 1987 grassroots uprising force diplomacy to shift?",
+      "watchQuestion": "Bolted shop shutters, a child gripping a stone, and smoke drifting past military jeeps fill this Gaza street. Why might everyday anger here soon reshape wider peace talks?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:47)",
       "matchSourceIds": [
@@ -1756,7 +1756,7 @@
     "cme_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look over the leaders’ shoulders towards three thousand South Lawn guests — and why did Oslo bring both hope and deep fear?",
+      "watchQuestion": "Three thousand guests and a wall of cameras watch Israeli and Palestinian leaders share one podium. What hopes and unspoken doubts can you read into this historic moment?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "cme_new_lesson_12_banner"

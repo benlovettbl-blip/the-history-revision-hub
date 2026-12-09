@@ -191,7 +191,7 @@
     "med_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the red-crossed black hats and four-whip orange banner — and why did two hundred men think penance could stop plague?",
+      "watchQuestion": "Two hundred men whipped themselves through Flanders streets in 1349 beneath a four-whip banner. What does their penance reveal about how medieval Christians explained plague?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_1_1_banner"
@@ -323,7 +323,7 @@
     "med_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice Galen’s golden throne and raised teaching finger — and why did medieval universities still treat his ideas as nearly untouchable?",
+      "watchQuestion": "Why would printers in 1500 still depict an ancient Roman physician enthroned like a king more than thirteen hundred years after his death?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_1_2_banner"
@@ -455,7 +455,7 @@
     "med_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the knotted red ribbon and three bowls catching blood — and what made medieval patients submit so calmly to bleeding?",
+      "watchQuestion": "A patient sits calmly while dark blood arcs into three bowls — what medieval belief made losing blood seem safer than leaving it inside?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_1_3_banner"
@@ -587,7 +587,7 @@
     "med_l1_4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: find the physician’s glass urine flask and the friar beside the bed — and how did care here balance body and soul?",
+      "watchQuestion": "In one medieval hospital ward we see a urine flask, warm food, and a priest hearing confession: why was care here split across such different people?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_1_4_banner"
@@ -719,7 +719,7 @@
     "med_l1_5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look for the skull-and-crossbones banner above crowded mass graves — and why did every medieval remedy fail when plague reached Dorset?",
+      "watchQuestion": "Priests march beside mass graves while horrified citizens recoil beneath the city gate. Why could neither prayers nor Galenic treatments slow the 1348 pestilence?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_1_5_banner"
@@ -851,7 +851,7 @@
     "med_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the proofreader checking type and sheets hanging from rafters — and how did workshops like this transform university medicine?",
+      "watchQuestion": "Rows of freshly printed pages dry high above a busy screw press — how might identical books arriving in weeks weaken the Church’s grip on medicine?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_2_1_banner"
@@ -983,7 +983,7 @@
     "med_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look for the brass mortar and the jar labelled Triacha — and what shows old and new remedies colliding in one shop?",
+      "watchQuestion": "Why do New World barks sitting beside an ancient jar marked Triacha suggest seventeenth-century medicine was caught between two worlds?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_2_2_banner"
@@ -1115,7 +1115,7 @@
     "med_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the empty high chair behind Vesalius and the barred window — and what did his own scalpel reveal about Galen?",
+      "watchQuestion": "A professor has stepped down from that empty high chair to hold the scalpel himself. Why was checking bodies first-hand so dangerous to Galen’s reputation?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_2_3_banner"
@@ -1247,7 +1247,7 @@
     "med_l2_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look up at the octagonal dome built to light London’s anatomy theatre — and why did fellow physicians resist Harvey’s 1628 discovery?",
+      "watchQuestion": "Behind the wrought-iron gates of London’s Royal College of Physicians, why would respected doctors fight so fiercely against Harvey’s new idea of blood circulation?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_2_4_banner"
@@ -1379,7 +1379,7 @@
     "med_l2_5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the horse-drawn dead-cart rolling past shuttered houses — and why did Vesalius and Harvey’s breakthroughs still leave Londoners helpless?",
+      "watchQuestion": "A century after Vesalius redrew anatomy, dead-carts still rolled past shuttered London houses — why had better knowledge of the body not produced a cure?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_2_5_banner"
@@ -1511,7 +1511,7 @@
     "med_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the curved-neck flask beside Pasteur’s brass microscope — and how did trapped broth overturn centuries of belief about disease?",
+      "watchQuestion": "What could clean broth inside one curved-neck glass flask tell scientists in 1861 about where rot and contagious disease really came from?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_3_1_banner"
@@ -1643,7 +1643,7 @@
     "med_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the glass phial and lancet beside young James Phipps — and why could Jenner prove vaccination worked without explaining how?",
+      "watchQuestion": "Country doctor Edward Jenner scratched cowpox onto a boy’s arm sixty-five years before Germ Theory. Why might London doctors and worried parents fiercely distrust his experiment?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_3_2_banner"
@@ -1775,7 +1775,7 @@
     "med_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look beyond the wounded redcoats to the arch and stone floor — and what inside Scutari killed more soldiers than battle?",
+      "watchQuestion": "If wounded soldiers reached Scutari alive, what does this crowded stone barrack suggest was killing them faster than Russian gunfire?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_3_3_banner"
@@ -1907,7 +1907,7 @@
     "med_l3_4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot Liston’s blade, the ether flask, and the onlookers’ unwashed coats — and what hidden danger still shadowed painless surgery?",
+      "watchQuestion": "A rubber ether tube keeps the patient utterly still beneath Liston’s blade — yet what hidden danger can you infer from those surgeons’ unwashed street coats?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_3_4_banner"
@@ -2039,7 +2039,7 @@
     "med_l3_5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the sewer tunnel running beneath service pipes and a steam train — and what 1858 crisis finally forced London underground?",
+      "watchQuestion": "What must have happened in London by 1858 to persuade a hands-off Victorian government to tunnel giant brick sewers beneath the Thames?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_3_5_banner"
@@ -2171,7 +2171,7 @@
     "med_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow the marker pen across dark bands on the glowing lightbox — and what causes of illness could Germ Theory never explain?",
+      "watchQuestion": "Two researchers trace dark chemical bands across a backlit DNA film. What hidden causes of illness could reading this code explain that Germ Theory never touched?",
       "ctaLabel": "Enter the Scene (0:40)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_4_1_banner"
@@ -2303,7 +2303,7 @@
     "med_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the four glowing brain scans behind the shielded observation glass — and how did modern physics transform internal diagnosis?",
+      "watchQuestion": "What changes in hospital treatment when doctors can examine four sharp cross-sections of a living brain without lifting a single scalpel?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_4_2_banner"
@@ -2435,7 +2435,7 @@
     "med_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the polished beds and glowing cast-iron stove in 1908 — and who still struggled to afford care before 1948?",
+      "watchQuestion": "These Edwardian hospital wards look spotless after Nightingale’s reforms — so who outside this charity hospital still risked going without a doctor before 1948?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_4_3_banner"
@@ -2567,7 +2567,7 @@
     "med_l4_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the chemist turning a glass tap beside distillation columns — and how did fragile mould become millions of D-Day doses?",
+      "watchQuestion": "Why did turning one accidental patch of mould into millions of D-Day doses require giant chemical factories and war funding rather than a single brilliant scientist?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_4_4_banner"
@@ -2699,7 +2699,7 @@
     "med_l4_5_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look at the doctors gripping printed reports before twin microphones — and why did turning proof into law take forty years?",
+      "watchQuestion": "Doctors held up printed proof linking cigarettes to fatal lung cancer before television cameras in 1964. Why would turning that warning into smoke-free laws take forty years?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_4_5_banner"
@@ -2831,7 +2831,7 @@
     "med_l5_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the sunken lorry wheel and exposed stretchers along the road — and why did Flanders geography trap every rescue mission?",
+      "watchQuestion": "With supply lorries mired in mud and German guns overlooking the plain, what made rescuing wounded men around Ypres harder than treating them?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_1_banner"
@@ -2964,7 +2964,7 @@
     "med_l5_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look at the horse trapped belly-deep beside broken timber tracks — and what hidden dangers bred inside Passchendaele’s manured mud?",
+      "watchQuestion": "A horse sinks belly-deep off the wooden duckboards in churned farmland — what illnesses could waterlogged, manured trenches inflict even when no shells were falling?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_2_banner"
@@ -3096,7 +3096,7 @@
     "med_l5_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice how each blinded soldier grips the shoulder ahead onto duckboards — and why did gas still overwhelm forward dressing stations?",
+      "watchQuestion": "Looking at blinded men clinging to one another outside an overflowing dressing tent, how did modern industrial weapons change the scale of battlefield medicine?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_3_banner"
@@ -3231,7 +3231,7 @@
     "med_l5_4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the two-tier racks inside the van and the white jacket tag — and how did motor ambulances reshape casualty evacuation?",
+      "watchQuestion": "Orderlies slide a tagged casualty straight into a two-tier motor ambulance in 1918. Why would written tags and quick transport matter when thousands arrived from the trenches?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_4_banner"
@@ -3365,7 +3365,7 @@
     "med_l5_5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the overhead electric lamp and rows of antiseptic bottles — and why did surgeons here race against gas gangrene?",
+      "watchQuestion": "Surgeons operate under bright electric bulbs just miles behind the lines — why had ordinary antiseptic washes failed against deep mud-filled wounds?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_5_banner"
@@ -3497,7 +3497,7 @@
     "med_l5_6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the jaw bandages alongside accounting sheets and rulers — and why did Sidcup’s doctors ban mirrors from these wards?",
+      "watchQuestion": "Why would a specialist hospital for shattered faces pair staged reconstructive surgery with commercial lessons and ban mirrors from its wards?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "edexcel_medicine_lesson_5_6_banner"

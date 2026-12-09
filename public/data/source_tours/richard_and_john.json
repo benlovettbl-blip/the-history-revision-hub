@@ -182,7 +182,7 @@
     "rj_l01_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look into Canterbury’s vaulted stone ribs — and how did earthly feudal oaths and fear of Purgatory bind medieval England together?",
+      "watchQuestion": "Bishops sat beside earls as tenants-in-chief while the Church held a fifth of England’s farmland. What does Canterbury’s quire suggest about the twin powers shaping medieval life?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_1_banner"
@@ -235,7 +235,7 @@
     "rj_l02_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: walk down Winchester’s limestone nave — and why did Richard command fierce loyalty abroad while John’s 1199 accession poisoned baronial trust?",
+      "watchQuestion": "Crown-wearings in Winchester’s nave linked medieval kingship to sacred oaths and chivalry. Why might bypassing his young nephew haunt John far more than Richard’s long absences?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_2_banner"
@@ -288,7 +288,7 @@
     "rj_l03_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture Dover’s stone keep guarding royal writs and silver — and why did John’s hands-on rule spark far more anger than Richard’s absence?",
+      "watchQuestion": "Dover’s keep guarded royal writs and silver under both kings. Why could trusted clerks govern smoothly for an absent Richard, yet John’s personal tours across the shires spark fury?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_3_banner"
@@ -341,7 +341,7 @@
     "rj_l04_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: pause beside York’s castle mound from March 1190 — and why did royal protection fail England’s Jewish communities while other towns gained freedom?",
+      "watchQuestion": "In March 1190, around one hundred and fifty Jewish men, women, and children died seeking royal shelter on York’s castle mound. What forces turned crusading zeal and debt into such tragedy?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_4_banner"
@@ -394,7 +394,7 @@
     "rj_l05_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace the circular stone nave echoing Jerusalem — and what drew faith, chivalry, and the Saladin Tithe into Richard’s crusade?",
+      "watchQuestion": "Temple Church’s circular nave deliberately mirrored Jerusalem’s Holy Sepulchre right in the heart of London. What mixture of faith, knightly honour, and heavy taxation launched Richard’s crusade?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_5_banner"
@@ -447,7 +447,7 @@
     "rj_l06_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: hear Mediterranean waves hit Acre’s stone walls — and why could Richard win every open battle yet still turn back from Jerusalem?",
+      "watchQuestion": "Richard broke Acre’s sea walls and beat Saladin in open battle, yet turned back short of Jerusalem. What obstacles beyond battlefield victories could defeat even the Lionheart in the Holy Land?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_6_banner"
@@ -500,7 +500,7 @@
     "rj_l07_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture a kidnapped king high on Trifels’s red sandstone peak — and how did England survive paying his staggering silver ransom?",
+      "watchQuestion": "Christian rivals locked a returning crusader king inside Trifels Castle for a staggering silver ransom. Why was Richard seized, and how could England afford to buy him free?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "richard_and_john_lesson_7_banner"
@@ -553,7 +553,7 @@
     "rj_l08_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: inspect Château Gaillard’s scalloped chalk walls with zero flat corners — and why could Europe’s finest fortress not save Normandy for John?",
+      "watchQuestion": "Richard spent two years’ royal income carving Château Gaillard’s curved chalk walls above the Seine. If the fortress had no blind spots for attackers, why did John still lose Normandy in 1204?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_8_banner"
@@ -606,7 +606,7 @@
     "rj_l09_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look up at Canterbury’s soaring Corona turrets — and why did bowing to Rome in 1213 unexpectedly strengthen John’s hand?",
+      "watchQuestion": "A Canterbury election row triggered a five-year Interdict, yet John ended up surrendering England as a papal fief in 1213. How could bowing to Rome actually rescue his position?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_9_banner"
@@ -659,7 +659,7 @@
     "rj_l10_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch French royal banners shatter John’s costly coalition at Bouvines — and why did defeat abroad ignite rebellion back in England?",
+      "watchQuestion": "Years of heavy scutages and fines paid for the foreign alliance shattered at Bouvines in July 1214. Why might a battlefield defeat in Flanders spark open rebellion among barons back in England?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "richard_and_john_lesson_10_banner"
@@ -712,7 +712,7 @@
     "rj_l11_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: step beneath Lincoln’s vaulted Chapter House — and why did Magna Carta collapse into siege and civil war within ten weeks of Runnymede?",
+      "watchQuestion": "Lincoln still keeps one of the original 1215 Magna Cartas, yet civil war erupted within ten weeks of Runnymede. Why might Clause 61 convince neither king nor barons that peace could last?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "richard_and_john_lesson_11_banner"
@@ -765,7 +765,7 @@
     "rj_l12_banner_intro": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture a nine-year-old crowned with a gold circlet before Gloucester’s pillars — and how did John’s death reverse a losing royalist war?",
+      "watchQuestion": "With London held by rebels and a French prince, nine-year-old Henry III was crowned in Gloucester with a simple circlet. What might change in baronial loyalties once King John died?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "richard_and_john_lesson_12_banner"

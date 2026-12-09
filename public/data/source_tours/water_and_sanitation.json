@@ -5,7 +5,7 @@
     "was_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: compare the lower Roman stonework with the steaming green pool lined in lead — and who truly benefited from Roman water engineering?",
+      "watchQuestion": "Roman engineers lined this steaming Somerset spring with heavy lead sheets. Why would an empire invest so much skill in public baths — and who actually got to use them?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_1_banner"
@@ -137,7 +137,7 @@
     "was_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the white-robed monks stepping from their clean stone monastery — and why did disease strike medieval towns so much harder?",
+      "watchQuestion": "Monks step out from behind clean stone monastery walls into a street devastated by plague. What made medieval towns so much harder to keep healthy than a self-contained abbey?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_2_banner"
@@ -269,7 +269,7 @@
     "was_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: gaze across the Thames from the Globe Theatre toward Blackfriars' crammed houses — and what hidden hazards primed London for the 1665 plague?",
+      "watchQuestion": "Tall timber houses jam right up to the riverfront as London’s population surges past four hundred thousand. What problems would all those crowded cellars and alleys create for clean water?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_3_banner"
@@ -401,7 +401,7 @@
     "was_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the underground railway running beside circular brick tunnel number two — and what sudden crisis finally forced Parliament to back Bazalgette's plan?",
+      "watchQuestion": "Engineers hid a giant brick sewer and an underground railway inside London’s granite riverbank. Why did it take a summer stink right beneath Parliament’s windows before action finally began?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_4_banner"
@@ -533,7 +533,7 @@
     "was_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: watch the horrified London lady drop her teacup over that brass microscope — and why did doctors still doubt water carried deadly diseases?",
+      "watchQuestion": "This 1828 cartoon shows a horrified Londoner dropping her teacup after magnifying Thames drinking water. Why would most doctors still cling to ‘bad air’ theories for decades longer?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_5_banner"
@@ -665,7 +665,7 @@
     "was_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice Victorian families strolling past Lambeth Palace where foul mudflats once lay — and what drove this transformation most: engineering, science, or law?",
+      "watchQuestion": "Families now stroll past Lambeth Palace where foul sewage mudflats lay just eleven years earlier. What had to change in Victorian Britain to make clean streets and piped water normal?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "water_and_sanitation_lesson_6_banner"

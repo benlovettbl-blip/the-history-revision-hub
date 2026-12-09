@@ -201,7 +201,7 @@
     "fbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the thick stone bastions of Fort William behind those merchant ships — and how did a trading company conquer an entire Mughal province?",
+      "watchQuestion": "Merchant ships fly company flags on the river, yet thick stone bastions and heavy cannon loom behind them. What suggests this trading post was built for far more than buying silk?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "first_british_empire_lesson_1_banner"
@@ -332,7 +332,7 @@
     "fbe_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the buyer reclining beside an open account book on the beach — and what does this reveal about the trade's cold logic?",
+      "watchQuestion": "Beside chains and a branding iron on this shore, a buyer rests next to an open account book. What does that quiet ledger reveal about how traders viewed human lives?",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:33)",
       "matchSourceIds": [
@@ -466,7 +466,7 @@
     "fbe_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: compare the quiet cattle at the ford with the dense mountain forests beyond — and what realities did this planter's engraving hide?",
+      "watchQuestion": "Why might an absentee sugar planter commission such a calm, sunlit view of his estate — and what could be happening inside those steep mountain forests behind it?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "first_british_empire_lesson_3_banner"
@@ -597,7 +597,7 @@
     "fbe_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot Paul Revere's outraged exclamation mark above eight anchored warships — and why did landing redcoats in Boston push colonists toward rebellion?",
+      "watchQuestion": "Eight Royal Navy warships are landing redcoats in a British colonial port, not a foreign enemy harbour. What does Paul Revere’s outraged engraving suggest was breaking down?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "first_british_empire_lesson_4_banner"
@@ -728,7 +728,7 @@
     "fbe_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: catch the anachronistic flag flying above Washington's ice-bound boat — and what starker choice did enslaved Africans face during this winter crisis?",
+      "watchQuestion": "Even the famous flag in this winter crossing is an artist’s later myth. What deeper contradictions might be hidden inside a revolution fought in the name of liberty?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "first_british_empire_lesson_5_banner"
@@ -859,7 +859,7 @@
     "fbe_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: find the shadowed fighter watching from the dark reeds on the far left — and how did enslaved revolutionaries defeat Napoleon's expedition?",
+      "watchQuestion": "Weary European soldiers lean on their muskets while a fighter watches unseen from the reeds. What can we infer about who held the real power in Saint-Domingue by 1802?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "first_british_empire_lesson_6_banner"
@@ -992,7 +992,7 @@
     "fbe_l7_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the women in bonnets seated on the left beside freed deacon Henry Beckford — and whose forgotten struggles drove emancipation forward?",
+      "watchQuestion": "At this 1840 celebration, a freed Jamaican deacon takes centre stage while women sit silenced at the edge. Whose voices does this gathering honour, and whose struggle gets sidelined?",
       "ctaLabel": "Enter the Scene (0:32)",
       "matchSourceIds": [
         "first_british_empire_lesson_7_banner"

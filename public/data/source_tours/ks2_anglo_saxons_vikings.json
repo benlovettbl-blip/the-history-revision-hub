@@ -5,7 +5,7 @@
     "asv_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot steep roofs of bundled river reeds — and why did families cross stormy seas to settle here?",
+      "watchQuestion": "Families crossed a stormy sea to build timber halls and reed roofs in Britain. What might have pushed them to leave — or pulled them here?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_1_banner"
@@ -94,7 +94,7 @@
     "asv_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: trace wriggling snakes and a hidden gold hinge — and what does this burial reveal about Saxon kings?",
+      "watchQuestion": "A maker shaped over four hundred grams of gold with tangled snakes and a hidden hinge. What does burying this inside a ship suggest about Saxon kings?",
       "ctaLabel": "Enter the Scene (0:28)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_2_banner"
@@ -226,7 +226,7 @@
     "asv_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: picture fast ships beside locked painted shields — and how could coastal kingdoms defend themselves against sudden raids?",
+      "watchQuestion": "Shallow wooden ships could land straight onto a quiet beach and vanish before a royal army arrived. Which places along the coast might look most tempting to raiders?",
       "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_3_banner"
@@ -315,7 +315,7 @@
     "asv_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look for pointed tree trunks forming a fort — and how did walled towns help Alfred defend Wessex?",
+      "watchQuestion": "Nearly every Saxon kingdom had fallen except Wessex, where defenders stood behind pointed timber walls. What clever plan might help one small kingdom fight back?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_4_banner"
@@ -447,7 +447,7 @@
     "asv_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: follow wide oak planks above sticky mud — and what does peaceful Jorvik reveal about everyday Viking settlers?",
+      "watchQuestion": "Oak walkways, busy workshops, and carved bone combs survived deep in the mud beneath York. Do these finds fit the picture of Vikings as only fierce raiders?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_5_banner"
@@ -579,7 +579,7 @@
     "asv_l6_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the painted dragon shield on that ridge — and why did Anglo-Saxon rule end by sunset here?",
+      "watchQuestion": "Tired English soldiers locked shields atop a Sussex ridge in 1066 — yet before that final battle, how had rival Saxon and Viking lands ever become one kingdom?",
       "ctaLabel": "Enter the Scene (0:27)",
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_lesson_6_banner"

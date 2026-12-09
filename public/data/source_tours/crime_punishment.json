@@ -191,7 +191,7 @@
     "cp_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the sunken weaving huts and woven wattle fences — and how did kings keep peace here without a police force?",
+      "watchQuestion": "What does a tight village of eighty neighbours suggest about how an Anglo-Saxon king could keep order without any police force?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "crime_punishment_lesson_1_1_banner"
@@ -323,7 +323,7 @@
     "cp_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look for the horn-blower in red hose and two hounds — and what changed alongside village policing after 1066?",
+      "watchQuestion": "Norman lords kept English villagers blowing the hue and cry horn after 1066. Why might conquering rulers also need harsher collective punishments from above?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "crime_punishment_lesson_1_2_banner"
@@ -455,7 +455,7 @@
     "cp_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the five scarlet judges and six chained prisoners below — and what does this scene reveal about royal control?",
+      "watchQuestion": "Scarlet royal judges sit high above chained prisoners and busy court clerks — what suggests the king is pulling justice out of local hands?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "crime_punishment_lesson_1_3_banner"
@@ -544,7 +544,7 @@
     "cp_l1_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: find the arched porch doorway and narrow altar window — and why did Church mercy clash with royal justice here?",
+      "watchQuestion": "A fugitive touching that stone church porch gained forty days of royal-free Sanctuary. Why might a medieval king resent the Church holding such power?",
       "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "crime_punishment_lesson_1_4_banner"
@@ -676,7 +676,7 @@
     "cp_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look for the fortress water-gates along the tidal Thames — and why could yesterday’s loyal believer suddenly face interrogation here?",
+      "watchQuestion": "Why would a monarch’s sudden change of church turn yesterday’s loyal subject into a suspect rowed quietly through these Tower water-gates?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "crime_punishment_lesson_2_1_banner"
@@ -805,7 +805,7 @@
     "cp_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the brick quadrangle and clock turret above — and why did Tudor magistrates turn a royal palace into a prison?",
+      "watchQuestion": "Tudor London turned a former royal palace into a hard-labour prison for wandering families. What kind of social panic could drive magistrates to do that?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "crime_punishment_lesson_2_2_banner"
@@ -891,7 +891,7 @@
     "cp_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice how river water floods beneath those oak cross-timbers — and why did oarsmen bring Guy Fawkes in out of sight?",
+      "watchQuestion": "Armed oarsmen rowed Guy Fawkes straight off the Thames behind oak bars — why did rulers hide treason suspects here while making their executions so public?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "crime_punishment_lesson_2_3_banner"
@@ -1023,7 +1023,7 @@
     "cp_l2_4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look closely at the two exhausted suspects beneath leaded windows — and what turned village distrust into a deadly regional panic?",
+      "watchQuestion": "What does this cramped 1645 Manningtree room suggest about how Civil War fear and village distrust could turn elderly neighbours into accused witches?",
       "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "crime_punishment_lesson_2_4_banner"
@@ -1152,7 +1152,7 @@
     "cp_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the solitary guard standing behind the maroon mail coach — and what turned improved Georgian highways into ambush zones?",
+      "watchQuestion": "One lone guard rides behind a Royal Mail coach carrying coin across unlit Georgian roads. What made faster travel such a gift to eighteenth-century highwaymen?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "crime_punishment_lesson_3_1_banner"
@@ -1284,7 +1284,7 @@
     "cp_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace the carved oval showing George and Elizabeth Loveless — and how did authorities use an old naval law against labourers?",
+      "watchQuestion": "A Dorset farm labourer’s headstone stands thousands of miles away in Canada — why might landowners treat union-forming workers as dangerous criminals in 1834?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_3_2_banner"
@@ -1373,7 +1373,7 @@
     "cp_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look behind the curved iron railing beneath the ceiling cupola — and why did crowded Bow Street soon outgrow the Runners?",
+      "watchQuestion": "Look at the crowds cramming Bow Street’s floorboards in 1808: what suggests a handful of hired Runners could no longer cope with industrial London?",
       "ctaLabel": "Enter the Scene (0:31)",
       "matchSourceIds": [
         "crime_punishment_lesson_3_3_banner"
@@ -1505,7 +1505,7 @@
     "cp_l3_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: follow the windowless walls stretching past Pentonville’s stone gatehouse — and what human experiment waited inside those isolated cells?",
+      "watchQuestion": "Windowless stone walls replaced rowdy public gallows and rotting prison hulks in 1842. Why did Victorian reformers believe locking men alone in cells could change them?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_3_4_banner"
@@ -1637,7 +1637,7 @@
     "cp_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: follow the narrow crease cutting across that central ridge whorl — and what besides science reshaped British crime after 1900?",
+      "watchQuestion": "If microscopic fingerprints show how catching criminals changed after 1900, what new technologies do you think changed the crimes people committed?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "crime_punishment_lesson_4_1_banner"
@@ -1766,7 +1766,7 @@
     "cp_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the lantern perched atop the blue police box — and how did changing communications transform beat policing before radios arrived?",
+      "watchQuestion": "Sergeants once flashed that roof lantern just to reach a beat officer — how might radios, patrol cars, and DNA later alter policing’s link with streets?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "crime_punishment_lesson_4_2_banner"
@@ -1898,7 +1898,7 @@
     "cp_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: look up at the carved rose window and limestone turrets — and how did twentieth-century reformers challenge harsh Victorian custody?",
+      "watchQuestion": "Why might two world wars push British courts away from Victorian hard labour towards judging an offender’s age, conscience, and chance of reform?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "crime_punishment_lesson_4_3_banner"
@@ -2027,7 +2027,7 @@
     "cp_l4_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: locate the upright sword above the judges and the lone prisoner opposite — and what events finally pushed Parliament to end hanging?",
+      "watchQuestion": "Twelve ordinary jurors decide life or death beneath the Old Bailey’s upright sword. What kind of courtroom mistake could turn the British public against hanging?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "crime_punishment_lesson_4_4_banner"
@@ -2116,7 +2116,7 @@
     "cp_l5_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: contrast the five-storey Peabody flats with the carters outside — and why did clean model housing worsen crowding in nearby alleys?",
+      "watchQuestion": "Those five-storey Peabody flats offered clean water and light, yet carters stayed outside — how could model housing actually worsen overcrowding nearby?",
       "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "crime_punishment_lesson_5_1_banner"
@@ -2248,7 +2248,7 @@
     "cp_l5_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: notice the two labourers pausing beside a basket under tall sash windows — and who competed daily for Whitechapel work and beds?",
+      "watchQuestion": "When daily wages were scarce and lodging beds filled quickly, why might sudden 1880s migration sharpen suspicion across Whitechapel’s crowded workshops?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_5_2_banner"
@@ -2377,7 +2377,7 @@
     "cp_l5_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: spot the blindfolded constable’s lantern and the curling Murder handbill — and why did Tenniel mock H Division’s search in 1888?",
+      "watchQuestion": "A blindfolded constable reaches blindly past jeering locals while a Murder poster curls behind him. What does this 1888 cartoon suggest about police standing in Whitechapel?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "crime_punishment_lesson_5_3_banner"
@@ -2463,7 +2463,7 @@
     "cp_l5_4_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: read the urgent black headline pleading with local lodgers — and how did detectives hunt suspects before modern forensic science existed?",
+      "watchQuestion": "What does printing 80,000 door-to-door handbills reveal about the limits facing detectives when neither fingerprints nor DNA existed in 1888?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "crime_punishment_lesson_5_4_banner"

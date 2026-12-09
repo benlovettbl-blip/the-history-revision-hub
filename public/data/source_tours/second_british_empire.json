@@ -191,7 +191,7 @@
     "sbe_l1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: count the triple rows of gunports beside Portsmouth's stone storehouses — and how did naval dockyards sustain Britain's global trade empire?",
+      "watchQuestion": "A three-decked warship bristles with cannon right beside Portsmouth’s stone storehouses and roperies. How might a dockyard like this keep an entire global trade empire running?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "second_british_empire_lesson_1_banner"
@@ -323,7 +323,7 @@
     "sbe_l2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: contrast the white columned mansions with the barefoot palanquin bearers below — and how did Company rule reshape India's textile economy?",
+      "watchQuestion": "White columned mansions rise behind armed merchant ships while barefoot bearers carry officials in the shade. What suggests Britain’s presence in Bengal was already tilting wealth one way?",
       "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "second_british_empire_lesson_2_banner"
@@ -455,7 +455,7 @@
     "sbe_l3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the Indian orderlies standing beside the three handshaking British commanders — and what changed in India's government after 1857?",
+      "watchQuestion": "British generals shake hands amid Lucknow’s shattered domes while brutal reprisals stay off-canvas. Why might 1857 force London to end private Company rule in India?",
       "ctaLabel": "Enter the Scene (0:39)",
       "matchSourceIds": [
         "second_british_empire_lesson_3_banner"
@@ -587,7 +587,7 @@
     "sbe_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: spot the crates stamped Navy Biscuit beneath the burning hospital roof — and how did African resistance collide with industrial firepower?",
+      "watchQuestion": "Outnumbered troops stack biscuit crates beside a burning roof hours after defeat at Isandlwana. If African armies could win battles, how did European powers still partition the continent?",
       "ctaLabel": "Enter the Scene (0:33)",
       "matchSourceIds": [
         "second_british_empire_lesson_4_banner"
@@ -719,7 +719,7 @@
     "sbe_l5_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: notice the two colourful pavilions overlooking Egyptian labourers on the sand — and how did Britain soon gain control of this canal?",
+      "watchQuestion": "Egyptian labourers dug this desert canal, yet Britain soon bought control of it to speed voyages to India. Why does one shared shortcut spark such fierce disagreement over empire’s legacy?",
       "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "second_british_empire_lesson_5_banner"

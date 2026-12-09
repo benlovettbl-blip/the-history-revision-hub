@@ -5,7 +5,7 @@
     "ocr_cleo_l1_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: look down the curved marble seating of Kom el-Dikka — and how could Alexandria’s monarchs survive amidst riots and Roman debt?",
+      "watchQuestion": "Alexandria’s marble theatres show a Greek royal court ruling an Egyptian kingdom — yet what pressures from family feuds and Roman debt can we infer surrounded young Cleopatra?",
       "ctaLabel": "Enter the Scene (0:46)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_1_banner"
@@ -92,7 +92,7 @@
     "ocr_cleo_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: watch the Nile’s black silt nourishing palm-lined banks — and how did Rome’s crushing debts trigger rebellion against Ptolemy XII?",
+      "watchQuestion": "Egypt’s Nile harvests were immensely rich, yet Ptolemy XII still had to borrow huge Roman sums to keep his throne. What explosive legacy would that leave his children in 51 BC?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_2_banner"
@@ -179,7 +179,7 @@
     "ocr_cleo_l1_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: note the horn of plenty on that dark basalt queen — and why did famine and court regents drive Cleopatra into exile?",
+      "watchQuestion": "Dressed in sacred Isis robes with a horn of plenty, this queen projects divine strength. Why might an exiled young Cleopatra urgently seek Julius Caesar’s backing in 48 BC?",
       "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_1_3_banner"
@@ -266,7 +266,7 @@
     "ocr_cleo_l2_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: imagine warships passing the Pharos limestone headland — and how did young Cleopatra slip past her brother’s sentries to reach Caesar?",
+      "watchQuestion": "Outside Alexandria’s harbour sat Roman warships, while inside lay a divided Graeco-Egyptian city. Why might holding that throne demand two very different royal images?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_1_banner"
@@ -353,7 +353,7 @@
     "ocr_cleo_l2_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: picture Cleopatra’s gilded statue standing beside Venus Genetrix — and what formal recognition was she seeking in Rome?",
+      "watchQuestion": "Caesar shocked Roman senators by placing Cleopatra’s gilded statue inside his Forum temple. What does that bold gesture suggest about her standing — both in Rome and back along the Nile?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_2_banner"
@@ -440,7 +440,7 @@
     "ocr_cleo_l2_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: trace the grey volcanic tufa blocks of Pompey’s Curia — and once Caesar fell there, how could Cleopatra secure Caesarion’s throne?",
+      "watchQuestion": "Inside Pompey’s Curia, sixty senators stabbed Julius Caesar dead. Before that ambush, why might Cleopatra’s stay in Rome have won Senate recognition yet enraged Republican rivals?",
       "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_2_3_banner"
@@ -527,7 +527,7 @@
     "ocr_cleo_l3_1_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: hear silver oars keeping time with flutes on the River Cydnus — and was Tarsus seduction, or calculated diplomatic theatre?",
+      "watchQuestion": "Summoned up the River Cydnus to answer for Egypt’s neutrality, Cleopatra arrived with purple sails and silver oars. What kind of political message was she sending Mark Antony?",
       "ctaLabel": "Enter the Scene (0:48)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_1_banner"
@@ -614,7 +614,7 @@
     "ocr_cleo_l3_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: view the Corinthian marble honouring Antony’s Roman wife Octavia — and why did Antony later summon Cleopatra to Antioch?",
+      "watchQuestion": "Octavia’s marble portico in Rome stood for a fragile peace between Antony and her brother Octavian. Why would Antony risk breaking that bond to reunite with Cleopatra at Antioch?",
       "ctaLabel": "Enter the Scene (0:44)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_2_banner"
@@ -701,7 +701,7 @@
     "ocr_cleo_l3_3_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: consider the vast brick drum of Augustus’s Mausoleum — and how did seizing Antony’s will let Octavian avoid civil-war blame?",
+      "watchQuestion": "Octavian raised this vast tomb by the Tiber after exposing Antony’s wish for burial in Alexandria. How might eastern royal titles have handed Octavian that propaganda weapon?",
       "ctaLabel": "Enter the Scene (0:49)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_3_3_banner"
@@ -788,7 +788,7 @@
     "ocr_cleo_l4_1_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: scan the narrow mouth and marshes of the Ambracian Gulf — and why were Cleopatra’s warships carrying heavy sails at Actium?",
+      "watchQuestion": "Inside Actium’s narrow gulf, stagnant marshes bred disease and weekly desertions. What does a trapped, starving fleet suggest about Antony and Cleopatra’s chances before battle even began?",
       "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_1_banner"
@@ -875,7 +875,7 @@
     "ocr_cleo_l4_2_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "watchQuestion": "As you listen: count the sockets for thirty-six bronze warship rams — and locked inside her mausoleum, how could Cleopatra escape Roman chains?",
+      "watchQuestion": "Thirty-six bronze rams once studded Octavian’s victory podium above Actium — yet why might loading heavy sails onto warships divide historians over whether Cleopatra fled or broke out?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_2_banner"
@@ -962,7 +962,7 @@
     "ocr_cleo_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "As you listen: read Augustus’s proud boast carved onto that red granite obelisk — and why did Augustan poets grant Cleopatra grandeur in death?",
+      "watchQuestion": "Shipping an ancient Egyptian obelisk to power a Roman sundial sent a clear political signal. What can we infer about how Egypt’s fall transformed Octavian’s wealth and authority in Rome?",
       "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "ocr_cleopatra_lesson_4_3_banner"
