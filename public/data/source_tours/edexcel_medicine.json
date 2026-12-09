@@ -318,7 +318,11 @@
           "originY": 56,
           "subtitle": "In the margins, poet-scribe Gutun Owain penned red-and-black Welsh rules warning physicians never to cut a limb while the moon stood in its ruling sign."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the tiny zodiac creatures mapped directly onto each human body part.",
+        "question": "Why would an educated barber-surgeon or physician trust planetary tables rather than testing what actually healed a cut?"
+      }
     },
     "med_l1_2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 84,
           "subtitle": "Now drop to the tiled floor, where three waiting callers bring cylindrical wicker matula baskets protecting glass urine flasks for humoral colour-and-scent diagnosis."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the scholar’s towering bookshelf with the three visitors waiting below his lectern.",
+        "question": "What does this Venetian print reveal about why university doctors valued ancient texts over hands-on patient examination?"
+      }
     },
     "med_l1_3_banner": {
       "mode": "banner_intro",
@@ -582,7 +590,11 @@
           "originY": 88,
           "subtitle": "At bottom right, the perforated cap labelled four unscrews from tube five, giving mechanical proof of how earnestly doctors purged corrupt bile to rebalance humours."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the curved metal pipes beside the heavy ribbed syringe barrel.",
+        "question": "Why did painful purging equipment remain trusted for centuries even when patients rarely recovered from serious infections?"
+      }
     },
     "med_l1_4_banner": {
       "mode": "banner_intro",
@@ -714,7 +726,11 @@
           "originY": 76,
           "subtitle": "Across the bottom row he washes and dresses the head wound, showing skilled practical craftsmanship even without effective pain relief or knowledge of germs."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the sacred gospel arches at the top with the surgical scenes underneath.",
+        "question": "Why did medieval scribes frame practical skull surgery beneath biblical scenes rather than presenting medicine on its own?"
+      }
     },
     "med_l1_5_banner": {
       "mode": "banner_intro",
@@ -846,7 +862,11 @@
           "originY": 82,
           "subtitle": "Spot the wicker urine basket above the little cat on the tiles: nobody suspected that rat fleas, not foul air, carried lethal plague bacteria."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the physician’s posture, outstretched arm, and the sponge near his face.",
+        "question": "What does the contrast between taking a pulse and shielding his nose reveal about doctors’ fears during plague outbreaks?"
+      }
     },
     "med_l2_1_banner": {
       "mode": "banner_intro",
@@ -978,7 +998,11 @@
           "originY": 66,
           "subtitle": "Study the jointed jumping legs labelled with tiny reference letters: though nobody yet linked microbes to disease, precision lenses proved whole hidden worlds existed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Take in the sheer scale and metallic detail across this giant fold-out engraving.",
+        "question": "Why did Hooke’s stunning engraving excite Royal Society gentleman-scholars long before it changed how ordinary apothecaries treated disease?"
+      }
     },
     "med_l2_2_banner": {
       "mode": "banner_intro",
@@ -1110,7 +1134,11 @@
           "originY": 74,
           "subtitle": "As another groaning victim arrives in a wheelbarrow, Jan Steen shows why Sydenham urged doctors to abandon theatrical cure-alls for honest bedside records."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the waving quack to the watching villagers and the perched monkey.",
+        "question": "In this satirical painting, who is Steen mocking more harshly, and how should historians weigh that artistic bias?"
+      }
     },
     "med_l2_3_banner": {
       "mode": "banner_intro",
@@ -1242,7 +1270,11 @@
           "originY": 72,
           "subtitle": "Now spot the chained monkey on the left, paired with a dog opposite, cleverly pushed to the margins because Galen had dissected animals instead of humans."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice who holds the scalpel at the centre and which animals sit near the edges.",
+        "question": "How did Vesalius use this crowded frontispiece to challenge traditional Galenic professors before readers even turned page one?"
+      }
     },
     "med_l2_4_banner": {
       "mode": "banner_intro",
@@ -1374,7 +1406,11 @@
           "originY": 72,
           "subtitle": "Notice the emptied vein between O and H stays completely flat: valve O blocks backflow, proving veins carry blood solely back toward the heart."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the swollen vein knots above with the flattened vessel beneath the fingertip below.",
+        "question": "Why could any reader test Harvey’s diagram on their own arm, yet many doctors still rejected his circulation theory?"
+      }
     },
     "med_l2_5_banner": {
       "mode": "banner_intro",
@@ -1506,7 +1542,11 @@
           "originY": 82,
           "subtitle": "Drop to bottom-left panel seven, where gravediggers tip shrouded bodies into wide open pits: tighter civic policing than in 1348, yet still helpless to cure."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan across the crowded panels from fleeing river barges down to the open burial pits.",
+        "question": "How differently did the 1665 plague rules shown here affect wealthy Londoners able to flee compared with poorer families locked indoors?"
+      }
     },
     "med_l3_1_banner": {
       "mode": "banner_intro",
@@ -1638,7 +1678,11 @@
           "originY": 86,
           "subtitle": "Drop to Figure 4 below, where chemical aniline dyes and high-powered lenses reveal twisted chains of tuberculosis rods, linking one specific germ to one disease."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the glass culture tubes at the top with the dyed rod clusters underneath.",
+        "question": "How did publishing precise laboratory plates like these help Koch prove germ theory against sceptics who still blamed miasma?"
+      }
     },
     "med_l3_2_banner": {
       "mode": "banner_intro",
@@ -1770,7 +1814,11 @@
           "originY": 10,
           "subtitle": "Spot the Golden Calf painting high on the wall: Gillray mocked religious fears of mixing human and animal matter alongside Inoculation doctors losing lucrative fees."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Jenner’s calm expression with the panic and tiny cattle erupting around the clinic.",
+        "question": "How useful is an exaggerated 1802 cartoon like Gillray’s for explaining why ordinary Londoners feared Jenner’s new smallpox vaccine?"
+      }
     },
     "med_l3_3_banner": {
       "mode": "banner_intro",
@@ -1902,7 +1950,11 @@
           "originY": 76,
           "subtitle": "Read Nightingale’s italic key below: she invented this polar area chart so busy Cabinet ministers could not ignore preventable army hospital deaths."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the huge pale-blue wedges on the right with the shrinking wedges on the left.",
+        "question": "Why was Nightingale’s visual design more persuasive to politicians than standard mortality tables, and what hospital details does it leave out?"
+      }
     },
     "med_l3_4_banner": {
       "mode": "banner_intro",
@@ -2034,7 +2086,11 @@
           "originY": 36,
           "subtitle": "Yet notice every doctor still wears a woollen frock coat without gloves or masks, showing why steam-sterilised aseptic theatres replaced chemical sprays by 1900."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the steaming brass sprayer at what the surgeons are wearing and touching.",
+        "question": "What contradiction in this 1882 engraving explains why death rates fell slowly until aseptic theatres replaced chemical sprays?"
+      }
     },
     "med_l3_5_banner": {
       "mode": "banner_intro",
@@ -2166,7 +2222,11 @@
           "originY": 45,
           "subtitle": "Look just east of the pump at the Lion Brewery: zero black bars appear there because brewery workers drank daily beer rations instead of pump water."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the dense black bars around Broad Street with the quieter workhouse and brewery blocks.",
+        "question": "Why were the missing black bars at the workhouse and brewery just as vital to Snow’s argument as the deaths around the pump?"
+      }
     },
     "med_l4_1_banner": {
       "mode": "banner_intro",
@@ -2298,7 +2358,11 @@
           "originY": 20,
           "subtitle": "Like Harvey’s circulation proof in 1628, unlocking DNA’s structure revolutionised genetic screening long before doctors could repair faulty genes directly."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the rigid metal base plates clamped inside the twisting brass frame.",
+        "question": "How does focusing solely on this polished 1953 metal model hide the rival teams and X-ray evidence that made it possible?"
+      }
     },
     "med_l4_2_banner": {
       "mode": "banner_intro",
@@ -2430,7 +2494,11 @@
           "originY": 62,
           "subtitle": "Notice the patient still wears ordinary shoes and a wristwatch. Beginning in 1971 at Wimbledon’s Atkinson Morley Hospital, CT scans spared patients exploratory skull surgery."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the small manufacturer’s nameplate beside the patient’s everyday clothes and wristwatch.",
+        "question": "What does seeing an electronics company’s scanner in an NHS hospital suggest about how medical diagnosis changed after 1945?"
+      }
     },
     "med_l4_3_banner": {
       "mode": "banner_intro",
@@ -2562,7 +2630,11 @@
           "originY": 36,
           "subtitle": "Beneath Labour posters along the hall wall, Bevan won consultants over by protecting private fee-paying beds, whereupon eight million Britons claimed free spectacles and dental care."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe Bevan’s forceful gesture beside the Labour campaign banners inside the crowded hall.",
+        "question": "Why did Bevan still need to win over public and political audiences in 1949 when the NHS was already treating millions?"
+      }
     },
     "med_l4_4_banner": {
       "mode": "banner_intro",
@@ -2694,7 +2766,11 @@
           "originY": 46,
           "subtitle": "Look right between them at the empty translucent halo: diffusing mould juice killed nearby bacteria, though Fleming lacked chemists to purify unstable penicillin for patients."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the clear gap separating the fuzzy mould from the golden bacterial colonies.",
+        "question": "Why can celebrating Fleming’s 1928 petri dish give a misleading impression of how penicillin actually became a life-saving wartime drug?"
+      }
     },
     "med_l4_5_banner": {
       "mode": "banner_intro",
@@ -2826,7 +2902,11 @@
           "originY": 72,
           "subtitle": "Notice the sensitive smoke-detector warning and one-hundred-pound fine, joined later by 2015 car bans with children and 2016 plain packaging to prevent lung cancer."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice both the modern vaping symbol and the fixed cash penalty printed beneath the warning.",
+        "question": "How does updating a 2007 smoking ban to cover vapes and fines reflect changing attitudes toward state intervention in personal lifestyle?"
+      }
     },
     "med_l5_1_banner": {
       "mode": "banner_intro",
@@ -2959,7 +3039,12 @@
           "originY": 85,
           "subtitle": "Yet from 1,500 metres up, you cannot see the waist-deep mud inside. How typical was Ypres of drier ground like Arras?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Trace the sharp zig-zag trench lines cutting through the dark, waterlogged craters.",
+        "question": "How useful is this 1,500-metre reconnaissance photograph for an historian investigating the everyday difficulties of evacuating wounded soldiers at Ypres?"
+      }
     },
     "med_l5_2_banner": {
       "mode": "banner_intro",
@@ -3091,7 +3176,11 @@
           "originY": 94,
           "subtitle": "Read the handwritten mount dated 29 November 1916: military hospitals systematically photographed cases like Private Waldron’s to improve army prevention and surgical care."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the stark contrast between healthy skin and the blackened tissue along the toes.",
+        "question": "Why is a dated hospital case photograph reliable evidence of severe injury, yet insufficient on its own to judge how well army prevention worked?"
+      }
     },
     "med_l5_3_banner": {
       "mode": "banner_intro",
@@ -3226,7 +3315,12 @@
           "originY": 56,
           "subtitle": "A staged shot hides misted eyepieces and frontline panic—so what can we still trust here, and what does it leave out?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Compare the masked machine-gunners in front with the bareheaded soldier standing behind them.",
+        "question": "Even though this staged War Office photo hides battle panic, what reliable facts about July 1916 gas equipment can historians still verify?"
+      }
     },
     "med_l5_4_banner": {
       "mode": "banner_intro",
@@ -3360,7 +3454,12 @@
           "originY": 54,
           "subtitle": "This freezes one brutal moment in August 1917. What detail would you chase further, and which RAMC record would prove how long carries took?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Notice the bearers’ sinking boots and strained shoulders beneath the heavy stretcher poles.",
+        "question": "Why might official War Office photographers allow images of Passchendaele mud by 1917, and how typical were six-man carries across drier sectors?"
+      }
     },
     "med_l5_5_banner": {
       "mode": "banner_intro",
@@ -3492,7 +3591,11 @@
           "originY": 16,
           "subtitle": "With folding tent poles strapped to the roof rack, mobile X-ray units located buried bullets and cloth-wrapped shrapnel before surgeons made a single cut."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the open front engine cab and the folded equipment strapped along the roof.",
+        "question": "Why could mobile X-ray vans transform individual operations at quiet sectors yet still leave thousands waiting during major battles?"
+      }
     },
     "med_l5_6_banner": {
       "mode": "banner_intro",
@@ -3624,7 +3727,11 @@
           "originY": 62,
           "subtitle": "Below that, Captain Wade’s anaesthesia chapter records another breakthrough: passing breathing tubes safely into the windpipe so surgeons could operate freely across the face."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Read down the list of specialist surgical names printed beneath the main title.",
+        "question": "What does an academic 1920 textbook title page celebrate about wartime innovation, and whose post-war experiences does it leave untold?"
+      }
     },
     "med_l5_1_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3648,7 +3755,8 @@
           "originY": 50,
           "subtitle": "Listen to that opening line: the state of the ground defies description. An RAMC officer logged this in an October 1917 war diary for military headquarters—not public sympathy. Six bearers taking six hours to carry one casualty two miles proves why Ypres mud crippled evacuation. Still, it is just one muddy sector—so how far can one war diary speak for the whole Western Front?"
         }
-      ]
+      ],
+      "hidden": true
     },
     "med_l5_2_wb_src_a": {
       "mode": "source_tour",
@@ -3694,7 +3802,12 @@
           "originY": 58,
           "subtitle": "One afternoon photo cannot show how many fell sick. Which detail here would you follow up, and what army medical log would prove it?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Contrast the single standing sentry with the slumped soldiers sleeping along the narrow duckboards.",
+        "question": "Why did army censors allow this candid Somme photograph into British newspapers, and how does that purpose shape its value for studying trench illness?"
+      }
     },
     "med_l5_3_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3719,7 +3832,8 @@
           "originY": 50,
           "subtitle": "22 April 1915—Germany’s first chlorine attack at Second Ypres. Because an eyewitness RAMC doctor wrote this for a medical journal, those details—slate-blue faces and desperate urine-soaked cloths—are clinically reliable. Yet check the date: April 1915. It captures the first shock, before phosgene or 1917 mustard gas even existed. How does that exact date shape its usefulness?"
         }
-      ]
+      ],
+      "hidden": true
     },
     "med_l5_5_wb_src_a": {
       "mode": "source_tour",
@@ -3765,7 +3879,12 @@
           "originY": 52,
           "subtitle": "Yet look at that spotless bed and calm orderly. What does this clean manual leave out about fitting a splint in a muddy aid post?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Look closely at the spotless bedsheet and the orderly’s relaxed grip on the injured leg.",
+        "question": "Why was a simplified textbook diagram like this vital for training frontline stretcher-bearers even though real aid posts were chaotic and dark?"
+      }
     },
     "med_l5_5_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3790,7 +3909,8 @@
           "originY": 50,
           "subtitle": "From an 80% death rate down to under 20%. As Inspector of Military Orthopaedics in 1917, Sir Robert Jones held army-wide casualty returns, giving that statistic real authority. Still, remember who he was: Hugh Owen Thomas’s nephew, championing his uncle’s splint and looking only at leg fractures. How does knowing who wrote this shape your judgement?"
         }
-      ]
+      ],
+      "hidden": true
     },
     "med_l5_6_wb_src_a": {
       "mode": "source_tour",
@@ -3836,7 +3956,12 @@
           "originY": 58,
           "subtitle": "A kit proves the equipment existed, not how many survived. Which detail inside this box would you follow up, and what hospital log would test it?"
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Examine how tightly the glass bottle, tubing, and needles pack inside the lid.",
+        "question": "What does this standardised 1917 wooden box show about army logistics by Cambrai, and which medical dangers of transfusion remain invisible inside it?"
+      }
     }
   }
 }

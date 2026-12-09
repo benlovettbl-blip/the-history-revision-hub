@@ -123,6 +123,7 @@ export function preloadUnitSourceTours(unitId) {
       loadedUnits.add(key);
       if (data && data.tours && typeof data.tours === 'object') {
         Object.entries(data.tours).forEach(([id, tour]) => {
+          if (tour && tour.hidden === true) return;
           SOURCE_TOUR_REGISTRY[id] = { id, unitId: key, ...tour };
         });
         return true;
@@ -520,6 +521,18 @@ function ensureTourStyles() {
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+    .hrh-tour-canvas {
+      position: relative;
+      flex: 1 1 auto;
+      min-width: 0;
+      min-height: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
     .hrh-tour-dialog.is-visual-only .hrh-tour-stage {
       cursor: pointer;
@@ -1095,8 +1108,40 @@ function ensureTourStyles() {
     .hrh-tour-dialog.is-visual-only.is-solemn.is-chrome-idle .hrh-tour-watch-strip {
       border-color: rgba(148, 163, 184, 0.24);
     }
-    .hrh-tour-dialog.is-question-hidden .hrh-tour-watch-strip {
+    .hrh-tour-dialog.is-question-hidden .hrh-tour-watch-strip,
+    .hrh-tour-watch-strip.is-cue-empty {
       display: none;
+    }
+    .hrh-tour-watch-reopen-btn {
+      flex-shrink: 0;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fde68a;
+      border: 1px solid rgba(251, 191, 36, 0.44);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .hrh-tour-watch-reopen-btn:hover {
+      background: rgba(245, 158, 11, 0.3);
+      border-color: rgba(251, 191, 36, 0.8);
+      color: #ffffff;
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-watch-reopen-btn {
+      background: rgba(148, 163, 184, 0.22);
+      color: #e2e8f0;
+      border-color: rgba(203, 213, 225, 0.44);
+    }
+    .hrh-tour-dialog.is-solemn .hrh-tour-watch-reopen-btn:hover {
+      background: rgba(148, 163, 184, 0.34);
+      border-color: rgba(241, 245, 249, 0.75);
+      color: #ffffff;
     }
     .hrh-tour-dialog.is-watch-hold-open .hrh-tour-watch-strip {
       opacity: 0;
@@ -1192,6 +1237,96 @@ function ensureTourStyles() {
       background: rgba(148, 163, 184, 0.18);
       border-color: rgba(203, 213, 225, 0.36);
     }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-stage {
+      flex-direction: row;
+      align-items: stretch;
+      justify-content: center;
+      padding: 14px 28px;
+      gap: 32px;
+      box-sizing: border-box;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-canvas {
+      flex: 1 1 48%;
+      width: auto;
+      height: 100%;
+      justify-content: flex-end;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-overlay {
+      position: static;
+      inset: auto;
+      flex: 1 1 52%;
+      max-width: none;
+      min-width: 360px;
+      background: none;
+      padding: 0;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-card {
+      text-align: left;
+      padding: 28px 32px;
+      width: 100%;
+      max-width: 580px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-eyebrow {
+      font-size: 0.78rem;
+      padding: 4px 13px;
+      margin-bottom: 12px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-q {
+      font-size: clamp(1.38rem, 2.35vw, 1.82rem);
+      line-height: 1.28;
+      margin-bottom: 12px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-tip {
+      font-size: 0.96rem;
+      line-height: 1.48;
+      margin: 0 0 18px 0;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-side .hrh-tour-hold-actions {
+      justify-content: flex-start;
+      gap: 10px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-stage {
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      padding: 10px 20px 14px;
+      gap: 12px;
+      box-sizing: border-box;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-canvas {
+      flex: 1 1 auto;
+      min-height: 180px;
+      width: 100%;
+      height: auto;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-hold-overlay {
+      position: static;
+      inset: auto;
+      flex: 0 0 auto;
+      width: 100%;
+      background: none;
+      padding: 0;
+      align-items: center;
+      justify-content: center;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-hold-card {
+      max-width: 1020px;
+      padding: 16px 26px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-hold-q {
+      font-size: clamp(1.15rem, 1.9vw, 1.45rem);
+      line-height: 1.3;
+      margin-bottom: 7px;
+    }
+    .hrh-tour-dialog.is-source-tour.is-watch-hold-open.is-hold-dock-bottom .hrh-tour-hold-tip {
+      font-size: 0.88rem;
+      margin-bottom: 12px;
+    }
+    .hrh-tour-dialog.is-visual-only.is-source-tour.is-watch-hold-open .hrh-tour-stage {
+      padding-top: 58px;
+    }
     .hrh-mobile-cameo-pill {
       display: none !important;
     }
@@ -1256,6 +1391,14 @@ function ensureTourStyles() {
       .hrh-tour-transport { flex-wrap: wrap; gap: 8px; }
       .hrh-tour-progress { order: 10; flex: 1 1 100%; }
       .hrh-tour-credit { font-size: 0.68rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hrh-tour-hold-overlay,
+      .hrh-tour-hold-card,
+      .hrh-tour-watch-strip {
+        transition-duration: 0.1s;
+        transform: none;
+      }
     }
   `;
   document.head.appendChild(style);
@@ -1325,8 +1468,37 @@ export function openSourceTour(tourId) {
   const isOverture = Boolean(
     tour.isOverture || tour.scoreAudio || (tour.beats || []).some((b) => b.image),
   );
+  const isSourceTour = tour.mode === 'source_tour';
+  const isKs2 = String(tour.unitId || '').toLowerCase().startsWith('ks2_');
   const hasScore = Boolean(tour.scoreAudio);
   let viewMode = getSavedTourViewMode(); // 'full' (Words & Controls) | 'visual' (Visual Only)
+
+  const findSourceDrawer = () => {
+    if (!isSourceTour) return null;
+    try {
+      const escId =
+        typeof CSS !== 'undefined' && typeof CSS.escape === 'function'
+          ? CSS.escape(tourId)
+          : String(tourId).replace(/"/g, '\\"');
+      const direct = document.querySelector(`[data-tour-id="${escId}"]`)?.closest('details');
+      if (direct) return direct;
+    } catch (_) {}
+    const matchIds = (tour.matchSourceIds || []).map((id) => String(id).toLowerCase());
+    const matchSubs = (tour.matchImageSubstrings || []).map((sub) => String(sub).toLowerCase());
+    const detailsList = Array.from(document.querySelectorAll('details'));
+    return (
+      detailsList.find((det) => {
+        const detId = String(det.id || det.dataset?.sourceId || '').toLowerCase();
+        if (detId && matchIds.some((id) => detId === id || detId.includes(id))) return true;
+        const imgs = Array.from(det.querySelectorAll('img'));
+        return imgs.some((img) => {
+          const src = String(img.getAttribute('src') || '').toLowerCase();
+          return src && matchSubs.some((sub) => sub && src.includes(sub));
+        });
+      }) || null
+    );
+  };
+  const hasSourceDrawer = Boolean(isSourceTour && findSourceDrawer());
 
   let watchPrompt = null;
   if (!isOverture && tour.watchQuestion) {
@@ -1335,22 +1507,54 @@ export function openSourceTour(tourId) {
         ? { question: tour.watchQuestion }
         : tour.watchQuestion;
     const qText = String(rawQ?.question || '').trim();
+    const watchCueText =
+      rawQ && typeof rawQ === 'object' && Object.prototype.hasOwnProperty.call(rawQ, 'watchCue')
+        ? String(rawQ.watchCue || '').trim()
+        : qText;
     if (qText) {
       watchPrompt = {
         eyebrow:
           String(rawQ.eyebrow || '').trim() ||
-          (solemn ? 'LISTEN & REFLECT' : 'WATCH & LISTEN'),
+          (solemn
+            ? 'LISTEN & REFLECT'
+            : isSourceTour
+              ? isKs2
+                ? 'LOOK LIKE A DETECTIVE'
+                : 'LOOK CLOSELY'
+              : 'WATCH & LISTEN'),
+        watchCue: watchCueText,
         question: qText,
         holdEyebrow:
           String(rawQ.holdEyebrow || '').trim() ||
           (solemn
-            ? 'QUIET REFLECTION • BEFORE WE READ'
-            : '60-SECOND TURN & TALK • BEFORE WE READ'),
+            ? isSourceTour
+              ? 'ARCHIVAL REFLECTION • LOOK CLOSER'
+              : 'QUIET REFLECTION • BEFORE WE READ'
+            : isSourceTour
+              ? isKs2
+                ? 'WHAT CAN WE WORK OUT? • CLASS DISCUSSION'
+                : 'LAYERS OF INFERENCE • CLASS DISCUSSION'
+              : '60-SECOND TURN & TALK • BEFORE WE READ'),
         holdTip:
           String(rawQ.holdTip || '').trim() ||
           (solemn
-            ? 'Take a quiet moment to hold this question in mind before we begin reading.'
-            : 'Share one clue you heard and your best theory with your partner — or jot a quick note on your whiteboard.'),
+            ? isSourceTour
+              ? hasSourceDrawer
+                ? 'Hold the whole archival record in view. Take a quiet moment to reflect before returning to the source task.'
+                : 'Hold the whole archival record in view. Take a quiet moment to reflect before returning to the lesson.'
+              : 'Take a quiet moment to hold this question in mind before we begin reading.'
+            : isSourceTour
+              ? isKs2
+                ? 'Tell your partner one clue you spotted and what you think it tells us about people in the past.'
+                : 'Share one detail you can prove from the source and one inference about why it was made this way — or click View Full Image to inspect it together.'
+              : 'Share one clue you heard and your best theory with your partner — or jot a quick note on your whiteboard.'),
+        primaryBtnLabel: isSourceTour
+          ? hasSourceDrawer
+            ? 'Open Source Task'
+            : 'Return to Lesson'
+          : 'Start Reading Lesson',
+        replayBtnLabel: isSourceTour ? 'Replay Tour' : 'Replay Scene',
+        dismissBtnLabel: isSourceTour ? 'View Full Image' : 'View Image',
       };
     }
   }
@@ -1471,9 +1675,10 @@ export function openSourceTour(tourId) {
 
   const watchStripHtml = watchPrompt
     ? `
-      <div class="hrh-tour-watch-strip" data-tour-watch-strip role="region" aria-label="Watch and listen question">
-        <span class="hrh-tour-watch-badge"><i class="fa-solid fa-ear-listen" aria-hidden="true"></i> ${escTourHtml(watchPrompt.eyebrow)}</span>
-        <p class="hrh-tour-watch-text">${escTourHtml(watchPrompt.question)}</p>
+      <div class="hrh-tour-watch-strip ${watchPrompt.watchCue ? '' : 'is-cue-empty'}" data-tour-watch-strip role="region" aria-label="Watch and listen question">
+        <span class="hrh-tour-watch-badge" data-tour-watch-badge><i class="fa-solid fa-ear-listen" aria-hidden="true"></i> <span>${escTourHtml(watchPrompt.eyebrow)}</span></span>
+        <p class="hrh-tour-watch-text" data-tour-watch-text>${escTourHtml(watchPrompt.watchCue || '')}</p>
+        <button type="button" class="hrh-tour-watch-reopen-btn" data-tour-watch-reopen style="display: none;"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Show Card</span></button>
       </div>`
     : '';
 
@@ -1486,16 +1691,16 @@ export function openSourceTour(tourId) {
           <p class="hrh-tour-hold-tip">${escTourHtml(watchPrompt.holdTip)}</p>
           <div class="hrh-tour-hold-actions">
             <button type="button" class="hrh-overture-start-btn" data-tour-hold-close>
-              <span>Start Reading Lesson</span>
+              <span>${escTourHtml(watchPrompt.primaryBtnLabel)}</span>
               <i class="fa-solid fa-arrow-right"></i>
             </button>
             <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-hold-replay>
               <i class="fa-solid fa-rotate-left"></i>
-              <span>Replay Scene</span>
+              <span>${escTourHtml(watchPrompt.replayBtnLabel)}</span>
             </button>
             <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-hold-dismiss title="Hide card and view full image">
               <i class="fa-solid fa-image"></i>
-              <span>View Image</span>
+              <span>${escTourHtml(watchPrompt.dismissBtnLabel)}</span>
             </button>
           </div>
         </div>
@@ -1505,7 +1710,7 @@ export function openSourceTour(tourId) {
   const pupilEyebrow = formatPupilEyebrow(tour.eyebrow);
 
   modal.innerHTML = `
-    <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
+    <div class="hrh-tour-dialog ${isOverture ? 'is-overture' : ''} ${isSourceTour ? 'is-source-tour' : ''} ${viewMode === 'visual' ? 'is-visual-only' : ''} ${solemn ? 'is-solemn' : ''}">
       <div class="hrh-tour-header">
         <div class="hrh-tour-header-title-wrap">
           ${pupilEyebrow ? `<div class="hrh-tour-eyebrow">${escTourHtml(pupilEyebrow)}</div>` : ''}
@@ -1544,13 +1749,15 @@ export function openSourceTour(tourId) {
       </div>
       ${watchStripHtml}
       <div class="hrh-tour-stage">
-        ${
-          isOverture
-            ? `<img class="hrh-tour-img hrh-tour-img-layer is-active" data-layer="a" src="${imgUrl}" alt="${tour.title}" style="object-position: ${tour.beats[0]?.objectPosition || '50% 50%'};" />
-               <img class="hrh-tour-img hrh-tour-img-layer is-standby" data-layer="b" src="${imgUrl}" alt="${tour.title}" />`
-            : `<img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />`
-        }
-        <div class="hrh-tour-vignette"></div>
+        <div class="hrh-tour-canvas">
+          ${
+            isOverture
+              ? `<img class="hrh-tour-img hrh-tour-img-layer is-active" data-layer="a" src="${imgUrl}" alt="${tour.title}" style="object-position: ${tour.beats[0]?.objectPosition || '50% 50%'};" />
+                 <img class="hrh-tour-img hrh-tour-img-layer is-standby" data-layer="b" src="${imgUrl}" alt="${tour.title}" />`
+              : `<img class="hrh-tour-img" src="${imgUrl}" alt="${tour.title}" />`
+          }
+          <div class="hrh-tour-vignette"></div>
+        </div>
         ${openingTitleHtml}
         ${closingTitleHtml}
         ${dilemmaHtml}
@@ -1607,6 +1814,10 @@ export function openSourceTour(tourId) {
   const closingTitleEl = modal.querySelector('[data-overture-closing-title]');
   const dilemmaEl = modal.querySelector('[data-overture-dilemma]');
   const watchHoldEl = modal.querySelector('[data-tour-watch-hold]');
+  const watchStripEl = modal.querySelector('[data-tour-watch-strip]');
+  const watchBadgeEl = modal.querySelector('[data-tour-watch-badge]');
+  const watchTextEl = modal.querySelector('[data-tour-watch-text]');
+  const watchReopenBtn = modal.querySelector('[data-tour-watch-reopen]');
   const questionToggleBtn = modal.querySelector('[data-tour-question-toggle]');
   const musicToggleBtn = modal.querySelector('[data-tour-music-toggle]');
   const subtitleEl = modal.querySelector('.hrh-tour-subtitle-bar');
@@ -1796,6 +2007,7 @@ export function openSourceTour(tourId) {
 
   let watchHoldTimer = null;
   let showWatchQuestion = true;
+  let holdDismissedToFullImage = false;
   const cancelWatchHoldTimer = () => {
     if (watchHoldTimer) {
       clearTimeout(watchHoldTimer);
@@ -1803,12 +2015,57 @@ export function openSourceTour(tourId) {
     }
   };
 
+  const updateSourceDockOrientation = () => {
+    if (!dialogEl || !isSourceTour) return;
+    const natW = primaryImgEl?.naturalWidth || 0;
+    const natH = primaryImgEl?.naturalHeight || 0;
+    const stageW = stageEl?.clientWidth || window.innerWidth || 0;
+    const useSideDock =
+      stageW >= 860 && natW > 0 && natH > 0 && natW / natH <= 1.25;
+    dialogEl.classList.toggle('is-hold-dock-side', useSideDock);
+    dialogEl.classList.toggle('is-hold-dock-bottom', !useSideDock);
+  };
+
+  const syncWatchStripContent = () => {
+    if (!watchStripEl || !watchPrompt) return;
+    const pinnedQuestion = holdDismissedToFullImage && audio.ended;
+    const badgeLabel = pinnedQuestion
+      ? solemn
+        ? 'ARCHIVAL REFLECTION'
+        : isKs2
+          ? 'WHAT CAN WE WORK OUT?'
+          : 'CLASS DISCUSSION'
+      : watchPrompt.eyebrow;
+    const textVal = pinnedQuestion ? watchPrompt.question : watchPrompt.watchCue || '';
+    if (watchBadgeEl) {
+      const spanEl = watchBadgeEl.querySelector('span');
+      if (spanEl) {
+        spanEl.textContent = badgeLabel;
+      } else {
+        watchBadgeEl.innerHTML = `<i class="fa-solid fa-ear-listen" aria-hidden="true"></i> <span>${escTourHtml(badgeLabel)}</span>`;
+      }
+    }
+    if (watchTextEl) {
+      watchTextEl.textContent = textVal;
+    }
+    watchStripEl.classList.toggle('is-cue-empty', !textVal);
+    if (watchReopenBtn) {
+      watchReopenBtn.style.display = pinnedQuestion ? 'inline-flex' : 'none';
+    }
+  };
+
   const setWatchHoldVisible = (show) => {
     if (!watchHoldEl) return;
     const vis = Boolean(show);
+    if (vis && isSourceTour) {
+      updateSourceDockOrientation();
+    } else if (!vis && dialogEl) {
+      dialogEl.classList.remove('is-hold-dock-side', 'is-hold-dock-bottom');
+    }
     watchHoldEl.classList.toggle('is-visible', vis);
     watchHoldEl.setAttribute('aria-hidden', String(!vis));
     if (dialogEl) dialogEl.classList.toggle('is-watch-hold-open', vis);
+    syncWatchStripContent();
   };
 
   const toggleWatchQuestion = () => {
@@ -1823,9 +2080,21 @@ export function openSourceTour(tourId) {
       cancelWatchHoldTimer();
       setWatchHoldVisible(false);
     } else if (audio.ended && watchHoldEl) {
-      setWatchHoldVisible(true);
+      if (!holdDismissedToFullImage) {
+        setWatchHoldVisible(true);
+      } else {
+        syncWatchStripContent();
+      }
     }
   };
+
+  if (watchReopenBtn) {
+    watchReopenBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      holdDismissedToFullImage = false;
+      setWatchHoldVisible(true);
+    });
+  }
 
   if (questionToggleBtn) {
     questionToggleBtn.addEventListener('click', (e) => {
@@ -1840,7 +2109,31 @@ export function openSourceTour(tourId) {
     if (holdCloseBtn) {
       holdCloseBtn.addEventListener('click', (e) => {
         e.stopPropagation();
+        const targetDrawer = findSourceDrawer();
         closeSourceTour();
+        if (targetDrawer) {
+          targetDrawer.open = true;
+          const prefersReduced =
+            typeof window.matchMedia === 'function' &&
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          targetDrawer.scrollIntoView({
+            behavior: prefersReduced ? 'instant' : 'smooth',
+            block: 'center',
+          });
+          const focusTarget =
+            targetDrawer.querySelector('.source-enquiry-question, .eee-source-content h4, summary') ||
+            targetDrawer;
+          if (focusTarget && typeof focusTarget.focus === 'function') {
+            if (!focusTarget.hasAttribute('tabindex') && focusTarget.tagName !== 'SUMMARY') {
+              focusTarget.setAttribute('tabindex', '-1');
+            }
+            try {
+              focusTarget.focus({ preventScroll: true });
+            } catch (_) {
+              focusTarget.focus();
+            }
+          }
+        }
       });
     }
     const holdReplayBtn = watchHoldEl.querySelector('[data-tour-hold-replay]');
@@ -1854,6 +2147,7 @@ export function openSourceTour(tourId) {
     if (holdDismissBtn) {
       holdDismissBtn.addEventListener('click', (e) => {
         e.stopPropagation();
+        holdDismissedToFullImage = true;
         setWatchHoldVisible(false);
       });
     }
@@ -2305,6 +2599,7 @@ export function openSourceTour(tourId) {
     if (!beat) return;
     cancelIntroHold();
     cancelWatchHoldTimer();
+    holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
     const pullingBack = Boolean(beat.isPullBack) || (currentBeatIdx > 0 && (Number(beat.scale) || 1) <= 1.04);
@@ -2331,6 +2626,7 @@ export function openSourceTour(tourId) {
     cancelIntroHold();
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
     currentBeatIdx = 0;
@@ -2408,7 +2704,10 @@ export function openSourceTour(tourId) {
       if (Math.abs(nextW - lastStageW) < 2 && Math.abs(nextH - lastStageH) < 2) return;
       lastStageW = nextW;
       lastStageH = nextH;
-      if (hasStartedPlayback && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
+      if (isSourceTour && dialogEl?.classList.contains('is-watch-hold-open')) {
+        updateSourceDockOrientation();
+      }
+      if (hasStartedPlayback && !audio.ended && currentBeatIdx >= 0 && !introHoldActive && !activeCamAnim && tour.beats[currentBeatIdx]) {
         glideCameraTo(computeCameraState(tour.beats[currentBeatIdx], activeImgEl), {
           instant: true,
           targetImg: activeImgEl,
@@ -2480,6 +2779,7 @@ export function openSourceTour(tourId) {
     const myToken = ++playAttemptToken;
     pauseAllOtherPageAudio(audio, scoreAudio);
     cancelWatchHoldTimer();
+    holdDismissedToFullImage = false;
     setDilemmaVisible(false);
     setWatchHoldVisible(false);
     if (scoreAudio && musicEnabled) {
@@ -2539,6 +2839,7 @@ export function openSourceTour(tourId) {
     if (!beat) return;
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    holdDismissedToFullImage = false;
     setWatchHoldVisible(false);
     revealTourNarration();
     const targetTime =
@@ -2654,6 +2955,7 @@ export function openSourceTour(tourId) {
   progressEl.addEventListener('input', () => {
     cancelEndDilemmaTimer();
     cancelWatchHoldTimer();
+    holdDismissedToFullImage = false;
     setWatchHoldVisible(false);
     const t = Number(progressEl.value);
     audio.currentTime = t;

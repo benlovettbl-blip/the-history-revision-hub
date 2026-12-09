@@ -132,7 +132,11 @@
           "originY": 66,
           "subtitle": "Now look beneath the bathers in that round tub: fierce hypocaust fires burn under the hollow floor, tended non-stop by enslaved workers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look beneath the marble bath floor toward the roaring furnace and copper tanks.",
+        "question": "Roman writers praised public baths as proof of civilised luxury. What hidden human reality does this cutaway reveal below the warm floor?"
+      }
     },
     "was_l2_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 41,
           "subtitle": "Now spot the building labelled Necessarium in the centre: waste water flushed a fifty-five-seat toilet block, proving wealthy monks never lacked engineering skill."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the bold red pipe lines winding from outside the wall into the monastery buildings.",
+        "question": "If medieval monks at Canterbury could engineer piped water and flushing toilets in 1165, why did ordinary English towns wait centuries for similar systems?"
+      }
     },
     "was_l3_banner": {
       "mode": "banner_intro",
@@ -396,7 +404,11 @@
           "originY": 62,
           "subtitle": "Pulling the brass handle opened a valve below to flush the bowl — yet without water mains or sewers, Londoners ignored Harington’s gadget for centuries."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look inside the upper tank for the swimming fish above the numbered brass pipes.",
+        "question": "Why could one clever Elizabethan invention not improve London’s public health without wider changes in housing, pipes, and town planning?"
+      }
     },
     "was_l4_banner": {
       "mode": "banner_intro",
@@ -528,7 +540,11 @@
           "originY": 34,
           "subtitle": "Now scan up to the right: beneath mocking signs advertising lodging for travellers, a workman carries a tiny child’s coffin on his head."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the playful boy on the left toward the dark doorway on the right.",
+        "question": "Middle-class Punch readers rarely walked down slum alleys themselves. Why did John Leech pack so many grim details into one crowded street?"
+      }
     },
     "was_l5_banner": {
       "mode": "banner_intro",
@@ -660,7 +676,11 @@
           "originY": 45,
           "subtitle": "Now slide slightly right to the Lion Brewery: zero black bars appear there, because seventy brewery workers drank weak beer instead of pump water."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the thick black bars around Broad Street with the empty brewery block nearby.",
+        "question": "Most doctors in 1854 blamed bad smells in the air for cholera. Why was Snow’s door-to-door map so persuasive even before germs were seen?"
+      }
     },
     "was_l6_banner": {
       "mode": "banner_intro",
@@ -792,7 +812,11 @@
           "originY": 46,
           "subtitle": "The secret lies in this deep U-shaped bend: gravity trapped dust and living microbes inside the curve, proving invisible germs cause decay and disease."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the curved glass neck down to its low bend before the open tip.",
+        "question": "Why did leaving the flask’s tip open to ordinary air make Pasteur’s experiment far harder for defenders of miasma theory to dismiss?"
+      }
     },
     "was_cf_lieferinxe_1497": {
       "mode": "source_tour",
@@ -839,7 +863,11 @@
           "originY": 74,
           "subtitle": "Down in the muddy foreground, a collapsing gravedigger drops beside a white-shrouded body—showing townspeople buried victims fast without knowing what spread plague."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the praying crowd beside the stone gate with the frantic burial foreground.",
+        "question": "How does this 1497 altarpiece show medieval Europeans trying to make sense of deadly plague without knowing anything about bacteria or fleas?"
+      }
     },
     "was_cf_pasteur_1885": {
       "mode": "source_tour",
@@ -886,7 +914,11 @@
           "originY": 50,
           "subtitle": "Four centuries after Lieferinxe’s frantic burial pit, Germ Theory convinced British parliaments and councils that piped clean water and covered sewers saved lives."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the sunlit glassware, neat notebooks, and Pasteur’s quiet focus on the sealed bottle.",
+        "question": "Painted to honour Pasteur’s triumph in 1885, how does this calm laboratory portrait build public trust in science differently from earlier medical debates?"
+      }
     }
   }
 }

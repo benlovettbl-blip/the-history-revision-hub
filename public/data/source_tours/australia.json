@@ -317,7 +317,11 @@
           "originY": 41,
           "subtitle": "Drawn aboard Endeavour without European clocks or compasses, Tupaia’s chart proves Pacific peoples possessed deep geographical science long before British arrival."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow how the islands fan outward from Tahiti around the tiny European ships.",
+        "question": "British officers relied on Cook’s European maps afterwards. Why might later imperial histories have overlooked Tupaia’s knowledge when claiming Pacific discovery?"
+      }
     },
     "aus_l2_banner": {
       "mode": "banner_intro",
@@ -448,7 +452,11 @@
           "originY": 74,
           "subtitle": "Down by the bay, neat striped fields labelled Farm cut straight into ancestral Gadigal hunting and fishing grounds without treaty or consent."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the tidy red rectangles and neat striped fields laid across the curving shoreline.",
+        "question": "Fowkes was a transported convict drawing for British readers. What do those neat survey lines conceal about who already belonged to this creek?"
+      }
     },
     "aus_l3_banner": {
       "mode": "banner_intro",
@@ -580,7 +588,11 @@
           "originY": 50,
           "subtitle": "Though British writers claimed European dress had assimilated him, Bennelong used diplomacy to navigate empire before returning home to lead his clan on Country."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Bennelong’s formal London coat inside the oval with the weapons framing its edge.",
+        "question": "Why would a British engraver surround an Eora diplomat in English tailoring with spears and shields like museum trophies?"
+      }
     },
     "aus_l4_banner": {
       "mode": "banner_intro",
@@ -716,7 +728,11 @@
           "originY": 80,
           "subtitle": "Below it, a white gunman is also hanged for shooting an Aboriginal man — yet in reality martial law shielded armed roving parties across Tasmania."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the matching hangings in the lower two strips with the peaceful top scene.",
+        "question": "Governor Arthur ordered these boards nailed to trees across Tasmania. Who was this promise of equal justice truly meant to persuade, and why?"
+      }
     },
     "aus_l5_banner": {
       "mode": "banner_intro",
@@ -849,7 +865,11 @@
           "originY": 52,
           "subtitle": "Shut out of colonial democracy and facing forced child removals, First Nations leaders launched Australia’s modern campaign for equal citizenship and land justice."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the dark suits, neat placards, and solemn expressions outside the hall.",
+        "question": "Why did First Nations organisers choose formal suits, printed petitions, and the date 26 January itself to confront white Australia in 1938?"
+      }
     }
   }
 }

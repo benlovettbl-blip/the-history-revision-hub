@@ -705,7 +705,11 @@
           "subtitle": "Now look to the right: Harold Godwinson stretches both hands across two chests of saints’ relics, framing his later coronation as a broken holy vow."
         }
       ],
-      "voice": "British Male Historian"
+      "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Watch Duke William’s posture beside Harold’s outstretched hands — who looks in charge?",
+        "question": "Norman patrons paid for this tapestry after 1066. How does this scene make Harold look guilty while leaving out his side of the story?"
+      }
     },
     "med_l2_domesday_src_d": {
       "mode": "source_tour",
@@ -750,7 +754,11 @@
           "originY": 58,
           "subtitle": "Then find the word Modo, meaning Now: the manor’s value had more than doubled from twelve pounds to twenty-seven — turning every pig, plough, and shilling into Norman tax power."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at how every pig, manor, and pound is compressed into tight Latin shorthand.",
+        "question": "Why would an ordinary Anglo-Saxon villager in 1086 feel uneasy watching royal clerks record every pig and plough like this?"
+      }
     },
     "med_l3_becket_murder_src_e": {
       "mode": "source_tour",
@@ -795,7 +803,11 @@
           "originY": 52,
           "subtitle": "Across the altar stands loyal clerk Edward Grim, clutching his tall cross while the blade gashes his outstretched arm — an eyewitness wound Grim later wrote down for all of Europe to read."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the gold-leaf figure at the altar with the men carrying steel behind him.",
+        "question": "Monks painted this 80 years after the murder. What details did the artist exaggerate or leave out to turn a brutal clash into holy martyrdom?"
+      }
     },
     "med_l4_magna_carta_src_d": {
       "mode": "source_tour",
@@ -840,7 +852,11 @@
           "originY": 91,
           "subtitle": "And look right along the bottom edge: King John never signed his name. Medieval kings authenticated charters not with ink signatures, but by pressing their heavy Great Seal into beeswax."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare this crammed, rushed sheepskin with the famous image of a neat royal poster.",
+        "question": "Why did scribes cram 3,500 words onto one rushed sheepskin with no numbered clauses, and what does that reveal about June 1215?"
+      }
     },
     "med_l5_wat_tyler_src_e": {
       "mode": "source_tour",
@@ -885,7 +901,11 @@
           "originY": 38,
           "subtitle": "Yet look just behind him on the right — there is Richard a second time! Like a comic strip, the artist painted two moments side-by-side as the boy-king rode straight up to the rebel archers shouting: I will be your captain!"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the calm boy king in blue velvet against the rebel falling to the left.",
+        "question": "Painted nearly a century later for wealthy nobles, how does this scene glorify a 14-year-old king while silencing the rebels’ own story?"
+      }
     }
   }
 }

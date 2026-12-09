@@ -132,7 +132,11 @@
           "originY": 86,
           "subtitle": "Below, a lone Berliner crosses severed tram cables. Splitting this ruined capital into four Allied zones deep inside Soviet territory planted a Cold War flashpoint."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the shattered bronze chariot on top with the lone figure crossing below.",
+        "question": "Why did leaving Berlin’s four-power ruins deep inside Soviet-occupied eastern Germany guarantee future confrontation once Nazi defeat no longer united the Allies?"
+      }
     },
     "gcw_l2_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 52,
           "subtitle": "Standing alone on the American side is a single neighbour unable to cross. Within three years of Fulton, Churchill’s Iron Curtain sliced straight through ordinary daily life."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look across the narrow grassy stream between the barefoot children and lone neighbour.",
+        "question": "Why do ordinary village photographs like Mödlareuth reveal the human impact of the Cold War more sharply than diplomatic maps drawn in London or Moscow?"
+      }
     },
     "gcw_l3_banner": {
       "mode": "banner_intro",
@@ -396,7 +404,11 @@
           "originY": 76,
           "subtitle": "Beneath it, towering storm clouds look tiny. Unexpected lithium fusion nearly tripled the predicted blast, driving both superpowers deeper into a terrifying thermonuclear arms race."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the dark tiny storm clouds below with the white condensation rings above.",
+        "question": "Why did Washington keep the worst civilian fallout details secret while releasing dramatic test photographs like this to project deterrence strength?"
+      }
     },
     "gcw_l4_banner": {
       "mode": "banner_intro",
@@ -528,7 +540,11 @@
           "originY": 32,
           "subtitle": "Above it, tank shells have ripped clean through two residential floors. Distracted by the Suez Crisis and fearing nuclear war, Eisenhower sent sympathy, not troops."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look up past the open tank hatches toward the torn apartment walls behind.",
+        "question": "What does a disabled tank trapped on a residential street prove about both Hungarian resistance and the cruel emptiness of Western liberation promises?"
+      }
     },
     "gcw_l5_banner": {
       "mode": "banner_intro",
@@ -660,7 +676,11 @@
           "originY": 31,
           "subtitle": "Just down the misty street sit rival Soviet T-55 tanks. Only secret Kennedy and Khrushchev back-channel diplomacy pulled both columns back yard by yard without war."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the narrow gap down the misty street between opposing tank columns.",
+        "question": "Why were both superpowers willing to bring loaded tanks bumper to bumper in public while cutting quiet compromise deals out of camera range?"
+      }
     },
     "gcw_l6_banner": {
       "mode": "banner_intro",
@@ -792,7 +812,11 @@
           "originY": 58,
           "subtitle": "To the right, neat rows of military tents exposed Soviet crews building launch pads capable of striking Washington and New York within minutes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the sharp white analyst arrows pointing directly into the dense Cuban woodland.",
+        "question": "Why did Washington declassify and display annotated spy-plane plates like this to allies and the UN before negotiating with Moscow?"
+      }
     },
     "gcw_l7_banner": {
       "mode": "banner_intro",
@@ -924,7 +948,11 @@
           "originY": 34,
           "subtitle": "Up the wooded hillside press tens of thousands of Czechs and Slovaks, some in folk headscarves. To Kremlin hardliners, unpoliced popular enthusiasm looked dangerously contagious."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the empty space between Dubček’s front-row chair and the crowd pressing behind.",
+        "question": "Why could Moscow’s leaders tolerate economic adjustments in Czechoslovakia yet fear an unpoliced crowd cheering Communist reformers like Dubček?"
+      }
     },
     "gcw_l8_banner": {
       "mode": "banner_intro",
@@ -1056,7 +1084,11 @@
           "originY": 62,
           "subtitle": "While onlookers gather beside a pale saloon car, smuggled photographs reached Western presses via the Swiss embassy, outraging Yugoslav, Chinese, and Eurocommunist parties."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look along the dark rear-view mirror and windscreen wipers framing the street.",
+        "question": "Why did a hurried secret photograph taken from inside a parked car damage Moscow’s international reputation more than official Soviet statements could repair?"
+      }
     },
     "gcw_l9_banner": {
       "mode": "banner_intro",
@@ -1188,7 +1220,11 @@
           "originY": 42,
           "subtitle": "Designed so either superpower could rescue stranded crews in space, Apollo–Soyuz beamed Détente onto global television even while proxy conflicts simmered below."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the circular steel hatch framing the American flag sleeve and clasped hands.",
+        "question": "How does staging an orbital handshake for world television mask the distrust and proxy rivalry still dividing Washington and Moscow during 1975 Détente?"
+      }
     },
     "gcw_l10_banner": {
       "mode": "banner_intro",
@@ -1320,7 +1356,11 @@
           "originY": 52,
           "subtitle": "Critics mocked it as Star Wars, yet Kremlin leaders knew their stagnant computer industry could never afford a trillion-dollar arms race in space."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look beside Reagan’s right shoulder at the enlarged spy-plane photograph on the easel.",
+        "question": "Why did pairing urgent Cold War intelligence boards with futuristic space-defence promises put Soviet planners under sharper pressure than ordinary missile counts?"
+      }
     },
     "gcw_l11_banner": {
       "mode": "banner_intro",
@@ -1452,7 +1492,11 @@
           "originY": 68,
           "subtitle": "Seated to Reagan’s left listens West German Chancellor Helmut Kohl. Despite public confrontation, Reagan and Gorbachev signed the landmark INF nuclear treaty just six months later."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the thick glass shields standing between Reagan’s lectern and the sealed gate.",
+        "question": "Why could Reagan deliver defiant public rhetoric at the Wall in June 1987 while quietly advancing nuclear arms cuts with Gorbachev later that year?"
+      }
     },
     "gcw_l12_banner": {
       "mode": "banner_intro",
@@ -1584,7 +1628,11 @@
           "originY": 19,
           "subtitle": "Finally scan the vast crimson expanse of the Soviet Union itself. After a failed hardline coup in August 1991, Gorbachev resigned on Christmas Day, ending the USSR."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the solid block of Eastern Europe with distant proxy crosses across three continents.",
+        "question": "How does viewing Europe’s borders alongside distant proxy wars on one global map explain why Soviet power unravelled from within between 1989 and 1991?"
+      }
     }
   }
 }

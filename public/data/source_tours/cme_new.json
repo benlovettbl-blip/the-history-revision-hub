@@ -132,7 +132,11 @@
           "originY": 96,
           "subtitle": "Spot the handwritten ink signatures of François Georges-Picot and Mark Sykes in the bottom-right corner. Exposed in 1917, their secret deal fuelled lasting Arab anger."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the straight ink ruler lines and stamped letters drawn across desert borders.",
+        "question": "Why would British and French diplomats treat imperial zones on paper as settled, while Arab leaders saw the exposed map as a betrayal of wartime promises?"
+      }
     },
     "cme_l1_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 52,
           "subtitle": "Royal Navy warships rammed this iron hull, then deported the passengers back to Germany—shattering Britain’s moral case before United Nations investigators."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the splintered wooden midships deck beside the dark iron hull in port.",
+        "question": "Why could Britain view stopping the ship as enforcing Mandate immigration quotas, while Zionist and international observers saw the deportation as morally indefensible?"
+      }
     },
     "cme_l2_banner": {
       "mode": "banner_intro",
@@ -398,7 +406,11 @@
           "originY": 48,
           "subtitle": "Behind them stretches a pitched relief tent among rows of canvas shelters. Over seven hundred thousand Palestinian refugees were barred from returning after the armistice."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the mother’s hand shielding her eyes before the rows of canvas tents.",
+        "question": "Why does this relief photograph communicate the human permanence of displacement in ways official armistice maps and casualty tables leave unseen?"
+      }
     },
     "cme_l3_banner": {
       "mode": "banner_intro",
@@ -530,7 +542,11 @@
           "originY": 46,
           "subtitle": "The looped arrows strike the Egyptian camp gates and waterworks beside the Gaza railway, killing thirty-eight Egyptian soldiers and driving Nasser to buy Soviet-bloc arms."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the thick black arrows curving around orchard symbols toward the railway line.",
+        "question": "How does a classified operational diagram explain Israel’s deterrence aim without revealing why Cairo and border communities experienced the raid as an escalation?"
+      }
     },
     "cme_l4_banner": {
       "mode": "banner_intro",
@@ -662,7 +678,11 @@
           "originY": 36,
           "subtitle": "Black smoke rises over the ridge. Condemned by the United Nations under Resolution 228, this raid destabilised King Hussein and pushed Jordan toward alliance with Egypt."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the cramped half-track armour with the quiet stone courtyard walls beside it.",
+        "question": "Why did the same raid satisfy Israeli demands for retaliation yet leave Jordan’s King Hussein squeezed between Palestinian anger and Arab pressure?"
+      }
     },
     "cme_l5_banner": {
       "mode": "banner_intro",
@@ -794,7 +814,11 @@
           "originY": 38,
           "subtitle": "On the right strides Egyptian commander Abdel Hakim Amer in medal ribbons. Watching Egypt, Syria, and Jordan unite convinced Israel’s cabinet to strike first on 5 June."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare King Hussein’s combat fatigues beside President Nasser’s dark diplomatic business suit.",
+        "question": "Why could Cairo present this corridor photograph as Arab solidarity, while Israeli ministers read the identical image as proof of imminent encirclement?"
+      }
     },
     "cme_l6_banner": {
       "mode": "banner_intro",
@@ -926,7 +950,11 @@
           "originY": 57,
           "subtitle": "Spot the yellow circles around Gush Etzion and Kiryat Arba near Hebron. King Hussein rejected losing East Jerusalem and the valley, while Israeli settlements steadily expanded."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace how the shaded blue frontier wraps completely around the pale green hills.",
+        "question": "Why did Israeli planners see this partition as protecting security without annexing Arab cities, while Palestinian and Jordanian leaders rejected it as losing sovereignty?"
+      }
     },
     "cme_l7_banner": {
       "mode": "banner_intro",
@@ -1058,7 +1086,11 @@
           "originY": 28,
           "subtitle": "This warm welcome reveals the Cold War cost of Dawson’s Field: defying Jordanian rule provoked the bloody Black September crackdown and pushed Amman closer to America."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe how both leaders lean inward across the low table in conversation.",
+        "question": "What does this staged White House meeting leave unspoken about the civil conflict inside Jordan and the competing superpower interests behind US support?"
+      }
     },
     "cme_l8_banner": {
       "mode": "banner_intro",
@@ -1190,7 +1222,11 @@
           "originY": 76,
           "subtitle": "Watching in the right foreground sits Secretary of State Henry Kissinger. Eager to end the oil embargo and win Egypt from Moscow, he pressed Israel for concessions."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice Golda Meir’s tightly braced posture opposite Nixon and Kissinger’s relaxed lean.",
+        "question": "How does the body language inside this room hint at conflicting priorities between Israel’s survival needs and Washington’s wider Cold War oil diplomacy?"
+      }
     },
     "cme_l9_banner": {
       "mode": "banner_intro",
@@ -1322,7 +1358,11 @@
           "originY": 76,
           "subtitle": "Behind two glowing dinner candles, Sadat’s bold visit shattered psychological barriers. Yet in the Knesset he demanded full Israeli withdrawal and Palestinian rights that Begin resisted."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the tiny gap between both leaders’ faces across the candlelit tablecloth.",
+        "question": "Why did this cordial Jerusalem banquet photograph inspire Western hopes for peace while triggering fierce anger across Arab capitals and scepticism over Palestinian self-rule?"
+      }
     },
     "cme_l10_banner": {
       "mode": "banner_intro",
@@ -1474,7 +1514,11 @@
           "originY": 52,
           "subtitle": "Twenty-six thousand Israeli troops pushed PLO fighters north of the Litani River before UNIFIL peacekeepers arrived, yet long-range rockets still kept northern Israel in reach."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the height of the steel armoured carrier with the crouching villagers below.",
+        "question": "How might Israeli and Lebanese viewers draw opposite conclusions from this single street frame about security, civilian vulnerability, and the limits of military force?"
+      }
     },
     "cme_l10_src_c": {
       "mode": "source_tour",
@@ -1519,7 +1563,11 @@
           "originY": 14,
           "subtitle": "Scan the crowded apartment blocks stretching across the skyline. Bombarding a packed Arab capital for ten weeks expelled Arafat to Tunis, yet cost Israel dearly in world opinion."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past Sharon’s plain white shirt toward the dense apartment skyline behind him.",
+        "question": "What tension does framing Sharon as a calm civilian strategist above a crowded capital reveal about how the 1982 siege was justified versus judged abroad?"
+      }
     },
     "cme_l10_src_e": {
       "mode": "source_tour",
@@ -1564,7 +1612,11 @@
           "originY": 36,
           "subtitle": "Multinational troops had arrived to oversee the PLO’s exit, yet Lebanon’s civil war soon drove Western forces out and saw Hezbollah rise against Israel’s southern buffer zone."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the coils of razor wire separating the Marine outpost from the distant hills.",
+        "question": "Why does this fortified airport perimeter reveal how easily an international peacekeeping deployment became drawn into Lebanon’s wider civil and regional conflicts?"
+      }
     },
     "cme_l11_banner": {
       "mode": "banner_intro",
@@ -1706,7 +1758,11 @@
           "originY": 43,
           "subtitle": "Look where the dashed 1949 armistice line loops tightly around Jerusalem: expanding subsidised Jewish settlements and daily army checkpoints convinced Palestinians occupation was becoming permanent."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the compact coastal strip of Gaza with the jagged hills around Jerusalem.",
+        "question": "What does an official intelligence map show clearly about land and borders, yet fail to capture about daily life for both Israelis and Palestinians by 1987?"
+      }
     },
     "cme_l11_src_c": {
       "mode": "source_tour",
@@ -1751,7 +1807,11 @@
           "originY": 26,
           "subtitle": "Above the crowd flies a banned Palestinian flag beside raised fingers making victory signs. Televised images like this shifted global opinion and sharpened debate inside Israel."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the coiled wire dividing uniformed soldiers from youths raising victory signs.",
+        "question": "Why did street-level camera footage like this challenge Israeli security narratives abroad while encouraging Palestinians that unarmed civil defiance could gain diplomatic attention?"
+      }
     },
     "cme_l12_banner": {
       "mode": "banner_intro",
@@ -1883,7 +1943,11 @@
           "originY": 63,
           "subtitle": "Notice the unshaded gap around Jerusalem splitting north from south. Deferring borders, settlements, refugees, and Jerusalem left critics like Edward Said warning statehood was fragmented."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice how the brown and yellow patches form disconnected islands inside pale terrain.",
+        "question": "Why could Israeli and American negotiators celebrate these zones as staged progress in 1995, while Palestinian critics argued the map entrenched division instead of statehood?"
+      }
     }
   }
 }

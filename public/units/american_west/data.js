@@ -803,9 +803,30 @@ export default {
           "studio_voice_label": "Francis Parkman Observing a Lako…"
         },
         {
+          "id": "aw_l1_source_e",
+          "letter": "E",
+          "title": "Source D: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
+          "text": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
+          "content": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
+          "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek, Kansas, 20 October 1867 (US Senate Executive Documents).",
+          "citation": "Official Transcript, Medicine Lodge Treaty Council, 20 October 1867 (NARA / Public Domain).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did Chief Ten Bears deliver this speech to US Peace Commissioners in 1867?",
+          "model_answer": "Ten Bears sought to persuade US commissioners that Comanche identity, health, and freedom were inseparable from open unfenced prairies and buffalo hunting, resisting government pressure to confine his people inside walled reservation houses.",
+          "context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council.",
+          "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council.",
+          "teacher_notes": {
+            "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council. **Class Discussion:** What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?",
+            "hinge_question": "What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_1_sE.mp3",
+          "studio_voice_label": "Chief Ten Bears (Comanche) at th…"
+        },
+        {
           "id": "aw_l1_source_d",
           "letter": "D",
-          "title": "Source D: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
+          "title": "Source E: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
           "image": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
           "src": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
           "source": "/images/american_west/l01_sD_ledger_art_warfare.jpg",
@@ -823,27 +844,6 @@ export default {
             "source_context": "Plains artists recorded real battlefield deeds first on buffalo robes and later in bound paper ledger books. **Class Discussion:** Why had every act of counting coup painted in ledger art or worn as an eagle feather first to be verified publicly before the band council?",
             "hinge_question": "Why had every act of counting coup painted in ledger art or worn as an eagle feather first to be verified publicly before the band council?"
           }
-        },
-        {
-          "id": "aw_l1_source_e",
-          "letter": "E",
-          "title": "Source E: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
-          "text": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
-          "content": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave the rivers, and the sun, and the wind, and live in houses? Do not ask us to give up the buffalo for the sheep.",
-          "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek, Kansas, 20 October 1867 (US Senate Executive Documents).",
-          "citation": "Official Transcript, Medicine Lodge Treaty Council, 20 October 1867 (NARA / Public Domain).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did Chief Ten Bears deliver this speech to US Peace Commissioners in 1867?",
-          "model_answer": "Ten Bears sought to persuade US commissioners that Comanche identity, health, and freedom were inseparable from open unfenced prairies and buffalo hunting, resisting government pressure to confine his people inside walled reservation houses.",
-          "context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council.",
-          "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council.",
-          "teacher_notes": {
-            "source_context": "Recorded verbatim by official shorthand reporters at the October 1867 Medicine Lodge Council. **Class Discussion:** What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?",
-            "hinge_question": "What tension arises when Indigenous oral speeches survive mainly through English translations written down by US government interpreters?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_1_sE.mp3",
-          "studio_voice_label": "Chief Ten Bears (Comanche) at th…"
         }
       ],
       "vocab": [
@@ -1404,8 +1404,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Indigenous Voices B, D & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Voices",
-                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source D), and Ten Bears (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source D), and Ten Bears (Source E)."
+                "activity": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source E), and Ten Bears (Source D).",
+                "instruction": "Read Stages 4–5 and interrogate Luther Standing Bear (Source B), Kiowa Ledger Art (Source E), and Ten Bears (Source D)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q3 8-Mark Importance Practice (20 mins)",
@@ -2059,26 +2059,25 @@ export default {
           "studio_voice_label": "John L. O’Sullivan Coining \"Mani…"
         },
         {
-          "id": "aw_l2_source_b",
-          "letter": "B",
-          "title": "Source B: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
-          "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "source": "/images/american_west/l02_sB_california_forty_niners.jpg",
-          "image_alt": "Colour lithographed 1850s sailing card for the clipper ship California advertising fast passage from New York to San Francisco during the Gold Rush",
-          "caption": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain).",
-          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public Domain).",
-          "citation": "Bancroft Library, University of California, Berkeley.",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did shipping merchants print colourful broadsides like Source B during the California Gold Rush?",
-          "model_answer": "Shipping firms used vivid illustrations of miners and promises of record speed around Cape Horn to persuade eager Forty-Niners to buy expensive sea tickets to San Francisco ahead of rival prospectors.",
-          "context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
-          "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
+          "id": "aw_l2_source_d",
+          "letter": "D",
+          "title": "Source B: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
+          "text": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
+          "content": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
+          "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa to Oregon (Transactions of the Oregon Pioneer Association, Public Domain).",
+          "citation": "Oregon Pioneer Association Archives (1853 Diary / Public Domain).",
+          "question_badge": "Women’s Experience",
+          "question_type": "Women’s Experience",
+          "question": "What does Amelia Stewart Knight’s diary reveal about the everyday hardships faced by women on the Oregon Trail?",
+          "model_answer": "Knight’s diary highlights relentless physical endurance—childbirth on the trail, constant cholera deaths, choking alkaline dust, scarce firewood, and unceasing daily race for grass and water before autumn.",
+          "context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
+          "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
           "teacher_notes": {
-            "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China. **Class Discussion:** How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?",
-            "hinge_question": "How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?"
-          }
+            "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory. **Class Discussion:** Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?",
+            "hinge_question": "Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_2_sD.mp3",
+          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…"
         },
         {
           "id": "aw_l2_source_c",
@@ -2102,25 +2101,26 @@ export default {
           "studio_voice_label": "Thirteen-Year-Old Virginia Reed’…"
         },
         {
-          "id": "aw_l2_source_d",
-          "letter": "D",
-          "title": "Source D: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
-          "text": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
-          "content": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet sagebrush and buffalo chips.",
-          "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa to Oregon (Transactions of the Oregon Pioneer Association, Public Domain).",
-          "citation": "Oregon Pioneer Association Archives (1853 Diary / Public Domain).",
-          "question_badge": "Women’s Experience",
-          "question_type": "Women’s Experience",
-          "question": "What does Amelia Stewart Knight’s diary reveal about the everyday hardships faced by women on the Oregon Trail?",
-          "model_answer": "Knight’s diary highlights relentless physical endurance—childbirth on the trail, constant cholera deaths, choking alkaline dust, scarce firewood, and unceasing daily race for grass and water before autumn.",
-          "context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
-          "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory.",
+          "id": "aw_l2_source_b",
+          "letter": "B",
+          "title": "Source D: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
+          "image": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "src": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "source": "/images/american_west/l02_sB_california_forty_niners.jpg",
+          "image_alt": "Colour lithographed 1850s sailing card for the clipper ship California advertising fast passage from New York to San Francisco during the Gold Rush",
+          "caption": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain).",
+          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public Domain).",
+          "citation": "Bancroft Library, University of California, Berkeley.",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did shipping merchants print colourful broadsides like Source B during the California Gold Rush?",
+          "model_answer": "Shipping firms used vivid illustrations of miners and promises of record speed around Cape Horn to persuade eager Forty-Niners to buy expensive sea tickets to San Francisco ahead of rival prospectors.",
+          "context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
+          "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China.",
           "teacher_notes": {
-            "source_context": "Kept daily by Amelia Stewart Knight across her five-month 1853 wagon journey from Iowa to Oregon Territory. **Class Discussion:** Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?",
-            "hinge_question": "Why have women’s trail diaries transformed historians’ understanding of overland migration beyond heroic male frontier myths?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_2_sD.mp3",
-          "studio_voice_label": "Amelia Stewart Knight’s Oregon T…"
+            "source_context": "Alongside overland wagon trains, tens of thousands of Forty-Niners sailed from eastern ports, Europe, Latin America, and China. **Class Discussion:** How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?",
+            "hinge_question": "How did commercial hype from newspapers, guidebook writers, and shipping lines amplify the 1849 Gold Rush?"
+          }
         },
         {
           "id": "aw_l2_source_e",
@@ -2691,8 +2691,8 @@ export default {
                 "phase": "Phase 4: Class Discussion on Primary Voices (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source D).",
-                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source D)."
+                "activity": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source B).",
+                "instruction": "Compare O’Sullivan (Source A) with Virginia Reed’s 1847 letter (Source C) and Amelia Knight’s diary (Source B)."
               }
             ]
           },
@@ -2711,8 +2711,8 @@ export default {
                 "phase": "Phase 2: Stages 4–5 & Sources B & E (17 mins)",
                 "time": "17m",
                 "label": "Narrative & Sources",
-                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source B) and Salt Lake City (Source E).",
-                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source B) and Salt Lake City (Source E)."
+                "activity": "Read Stages 4–5 and interrogate the California Clipper card (Source D) and Salt Lake City (Source E).",
+                "instruction": "Read Stages 4–5 and interrogate the California Clipper card (Source D) and Salt Lake City (Source E)."
               },
               {
                 "phase": "Phase 3: Paper 2 Q2 8-Mark Analytical Narrative (20 mins)",
@@ -7472,26 +7472,25 @@ export default {
           "studio_voice_label": "Joseph G. McCoy on Transforming…"
         },
         {
-          "id": "aw_l6_source_b",
-          "letter": "B",
-          "title": "Source B: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
-          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
-          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
-          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
-          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
-          "citation": "UC San Diego Special Collections (Public Domain).",
-          "question_badge": "Multi-Perspective Evidence",
-          "question_type": "Multi-Perspective Evidence",
-          "question": "How does Source B challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
-          "model_answer": "Source B provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
-          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
-          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "id": "aw_l6_source_d",
+          "letter": "D",
+          "title": "Source B: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
+          "text": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
+          "content": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
+          "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public Domain).",
+          "citation": "Colorado Historical Press Archive (1878).",
+          "question_badge": "Economic Mechanism",
+          "question_type": "Economic Mechanism",
+          "question": "How did John Iliff control over 600,000 acres of Colorado grazing while legally owning only ~15,000 acres?",
+          "model_answer": "By buying narrow private land plots along every stream and waterhole, Iliff prevented homesteaders’ livestock drinking there—giving him de facto monopoly over hundreds of thousands of acres of surrounding dry public grassland.",
+          "context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune.",
+          "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune.",
           "teacher_notes": {
-            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
-            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
-          }
+            "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune. **Class Discussion:** Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?",
+            "hinge_question": "Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?"
+          },
+          "studio_audio": "/audio/sources/american_west/lesson_6_sD.mp3",
+          "studio_voice_label": "Colorado Newspaper Tribute to Jo…"
         },
         {
           "id": "aw_l6_source_c",
@@ -7515,25 +7514,26 @@ export default {
           "studio_voice_label": "Nat Love’s Memoir of a Midnight…"
         },
         {
-          "id": "aw_l6_source_d",
-          "letter": "D",
-          "title": "Source D: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
-          "text": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
-          "content": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley, fattening thirty-five thousand head where cattle wintered outdoors on cured buffalo grass and walked plump onto Union Pacific cars.",
-          "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public Domain).",
-          "citation": "Colorado Historical Press Archive (1878).",
-          "question_badge": "Economic Mechanism",
-          "question_type": "Economic Mechanism",
-          "question": "How did John Iliff control over 600,000 acres of Colorado grazing while legally owning only ~15,000 acres?",
-          "model_answer": "By buying narrow private land plots along every stream and waterhole, Iliff prevented homesteaders’ livestock drinking there—giving him de facto monopoly over hundreds of thousands of acres of surrounding dry public grassland.",
-          "context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune.",
-          "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune.",
+          "id": "aw_l6_source_b",
+          "letter": "B",
+          "title": "Source D: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
+          "image": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "src": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "source": "/images/american_west/l06_sB_black_cowboys_west.jpg",
+          "image_alt": "Full-length archival studio portrait of African American cowboy Nat Love holding a Winchester rifle, coiled lariat rope, revolver belt, and leather chaps",
+          "caption": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain).",
+          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
+          "citation": "UC San Diego Special Collections (Public Domain).",
+          "question_badge": "Multi-Perspective Evidence",
+          "question_type": "Multi-Perspective Evidence",
+          "question": "How does Source B challenge later 20th-century Hollywood films about who worked as cowboys in the American West?",
+          "model_answer": "Source B provides authentic photographic proof that formerly enslaved African Americans like Nat Love—who made up roughly one in four trail cowboys alongside Mexican vaqueros—were skilled ropers and riders at the heart of the cattle industry.",
+          "context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
+          "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota.",
           "teacher_notes": {
-            "source_context": "John Iliff died aged forty-six in 1878 having built Colorado’s largest open-range ranching fortune. **Class Discussion:** Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?",
-            "hinge_question": "Why did Iliff’s stream-frontage tactic infuriate incoming homesteaders looking for watered 160-acre farms?"
-          },
-          "studio_audio": "/audio/sources/american_west/lesson_6_sD.mp3",
-          "studio_voice_label": "Colorado Newspaper Tribute to Jo…"
+            "source_context": "Born enslaved in Tennessee in 1854, Nat Love headed west at fifteen and worked twenty years driving cattle from Texas to Montana and Dakota. **Class Discussion:** Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?",
+            "hinge_question": "Why were Black and Mexican cowboys largely erased from mid-20th-century Western films despite forming ~25% of real trail crews?"
+          }
         },
         {
           "id": "aw_l6_source_e",
@@ -8145,8 +8145,8 @@ export default {
                 "phase": "Phase 4: Source Check A & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source D).",
-                "instruction": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source D)."
+                "activity": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source B).",
+                "instruction": "Cross-reference McCoy on Abilene (Source A) with Iliff’s South Platte monopoly (Source B)."
               }
             ]
           },
@@ -11684,25 +11684,25 @@ export default {
       },
       "sources": [
         {
-          "id": "aw_l9_source_a",
-          "letter": "A",
-          "title": "Source A: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
-          "image": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
-          "src": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
-          "source": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
-          "image_alt": "Printed April 1878 handbill titled Ho for Kansas inviting Southern Black families to join the Real Estate and Homestead Association in Topeka",
-          "caption": "Original printed Exoduster handbill (\"Ho for Kansas!\", March–April 1878) organised by Benjamin \"Pap\" Singleton’s Real Estate and Homestead Association (Library of Congress, HABS KS-49-14).",
-          "provenance": "Historic American Buildings Survey / Prints and Photographs Division, Library of Congress (Public Domain).",
-          "citation": "Library of Congress (HABS KS-49-14).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "How did printed handbills like Source A encourage Black families in the American South to migrate west in 1878–79?",
-          "model_answer": "Circulated along Mississippi steamboats and Black churches by Benjamin \"Pap\" Singleton, Source A offered organised travel rates and Homestead Colony support in free-soil Kansas so families could escape Southern sharecropping and Klan terror together.",
-          "context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
-          "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
+          "id": "aw_l9_source_d",
+          "letter": "D",
+          "title": "Source A: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
+          "image": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
+          "src": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
+          "source": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
+          "image_alt": "Close-up photograph of rusted double-strand twisted steel barbed wire stretched taut across prairie pastureland",
+          "caption": "Close-up of twisted double-strand steel barbed wire (CC BY-SA 3.0); after 1887 even cattle ranchers adopted barbed wire to fence winter hay meadows and pedigree bulls.",
+          "provenance": "Close-up material photograph by Fir0002 (Wikimedia Commons, CC BY-SA 3.0).",
+          "citation": "Wikimedia Commons (CC BY-SA 3.0).",
+          "question_badge": "Change Over Time",
+          "question_type": "Change Over Time",
+          "question": "Why did cattle ranchers—who hated homesteaders’ barbed wire in 1874—embrace barbed wire themselves after 1887?",
+          "model_answer": "After the 1886–87 Great Die-Up, ranchers needed barbed wire to protect hay meadows for winter feed and keep scrub bulls away from expensive pedigree Hereford and Aberdeen Angus cows.",
+          "context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze.",
+          "source_context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze.",
           "teacher_notes": {
-            "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus. **Class Discussion:** Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?",
-            "hinge_question": "Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?"
+            "source_context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze. **Class Discussion:** How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?",
+            "hinge_question": "How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?"
           }
         },
         {
@@ -11748,25 +11748,25 @@ export default {
           "studio_voice_label": "Montana Rancher Granville Stuart…"
         },
         {
-          "id": "aw_l9_source_d",
-          "letter": "D",
-          "title": "Source D: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
-          "image": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
-          "src": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
-          "source": "/images/american_west/l09_sD_barbed_wire_close_up.jpg",
-          "image_alt": "Close-up photograph of rusted double-strand twisted steel barbed wire stretched taut across prairie pastureland",
-          "caption": "Close-up of twisted double-strand steel barbed wire (CC BY-SA 3.0); after 1887 even cattle ranchers adopted barbed wire to fence winter hay meadows and pedigree bulls.",
-          "provenance": "Close-up material photograph by Fir0002 (Wikimedia Commons, CC BY-SA 3.0).",
-          "citation": "Wikimedia Commons (CC BY-SA 3.0).",
-          "question_badge": "Change Over Time",
-          "question_type": "Change Over Time",
-          "question": "Why did cattle ranchers—who hated homesteaders’ barbed wire in 1874—embrace barbed wire themselves after 1887?",
-          "model_answer": "After the 1886–87 Great Die-Up, ranchers needed barbed wire to protect hay meadows for winter feed and keep scrub bulls away from expensive pedigree Hereford and Aberdeen Angus cows.",
-          "context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze.",
-          "source_context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze.",
+          "id": "aw_l9_source_a",
+          "letter": "A",
+          "title": "Source D: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
+          "image": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
+          "src": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
+          "source": "/images/american_west/l09_sA_pap_singleton_ho_for_kansas_1878.jpg",
+          "image_alt": "Printed April 1878 handbill titled Ho for Kansas inviting Southern Black families to join the Real Estate and Homestead Association in Topeka",
+          "caption": "Original printed Exoduster handbill (\"Ho for Kansas!\", March–April 1878) organised by Benjamin \"Pap\" Singleton’s Real Estate and Homestead Association (Library of Congress, HABS KS-49-14).",
+          "provenance": "Historic American Buildings Survey / Prints and Photographs Division, Library of Congress (Public Domain).",
+          "citation": "Library of Congress (HABS KS-49-14).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "How did printed handbills like Source A encourage Black families in the American South to migrate west in 1878–79?",
+          "model_answer": "Circulated along Mississippi steamboats and Black churches by Benjamin \"Pap\" Singleton, Source A offered organised travel rates and Homestead Colony support in free-soil Kansas so families could escape Southern sharecropping and Klan terror together.",
+          "context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
+          "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus.",
           "teacher_notes": {
-            "source_context": "During the 1886–87 blizzards, however, illegal drift fences strung across public domain had trapped migrating cattle to freeze. **Class Discussion:** How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?",
-            "hinge_question": "How did President Cleveland’s 1885 order tearing down illegal cattle-baron fences combine with 1886–87 snow to doom the open range?"
+            "source_context": "Printed in Nashville and Topeka in spring 1878 ahead of the massive 1879 Kansas Exodus. **Class Discussion:** Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?",
+            "hinge_question": "Why did Southern planters try to block steamboat captains from carrying passengers holding handbills like Source A?"
           }
         },
         {
@@ -12333,8 +12333,8 @@ export default {
                 "phase": "Phase 4: Source Check C & D (10 mins)",
                 "time": "10m",
                 "label": "Class Discussion",
-                "activity": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source D).",
-                "instruction": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source D)."
+                "activity": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source A).",
+                "instruction": "Examine Granville Stuart’s 1886–87 account (Source C) and barbed-wire adoption (Source A)."
               }
             ]
           },

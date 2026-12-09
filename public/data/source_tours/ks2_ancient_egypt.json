@@ -92,6 +92,10 @@
     "ks2_egypt_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the gardener’s bare feet, his water lever, and his collared dog.",
+        "question": "Why would a rich tomb owner want paintings of hard garden work and ordinary pets inside his burial chamber?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l1_src_b"
       ],
@@ -181,6 +185,10 @@
     "ks2_egypt_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look behind the king’s head and down along the throne’s side.",
+        "question": "What message did placing a protective sky-god right behind the pharaoh’s head send to anyone entering his Giza temple?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l2_src_c"
       ],
@@ -313,6 +321,10 @@
     "ks2_egypt_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the blue squares toward the carved cross and sliding drawer.",
+        "question": "Boards like this were buried inside Egyptian tombs as well as played in homes. Why might families pack a game for eternity?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l3_src_c"
       ],
@@ -445,6 +457,10 @@
     "ks2_egypt_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Examine the painted tools in its hands and the writing down its legs.",
+        "question": "Why would wealthy Egyptians fill tombs with dozens of tiny farming statues instead of expecting to dig canals themselves?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l4_src_c"
       ],
@@ -577,6 +593,10 @@
     "ks2_egypt_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the face with the headdress and the clothes carved below.",
+        "question": "Why might a female ruler choose to be carved wearing a king’s striped headdress and short kilt rather than queenly robes?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l5_src_a"
       ],
@@ -709,6 +729,10 @@
     "ks2_egypt_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how close the queen stands and what reaches down from above.",
+        "question": "Most pharaoh carvings look stiff and distant. Why might the young royal couple have wanted themselves shown looking so gentle together?"
+      },
       "matchSourceIds": [
         "ks2_ancient_egypt_l6_src_b"
       ],

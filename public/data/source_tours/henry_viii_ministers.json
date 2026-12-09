@@ -89,7 +89,11 @@
           "originY": 64,
           "subtitle": "Opposite him sits his dead brother Arthur’s widow, Catherine of Aragon, sealing a Habsburg-Spanish alliance everyone expected to produce a healthy Tudor son."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the two giant floral badges pressed side by side above the thrones.",
+        "question": "Why would a cheap London coronation print advertise dynastic unity through roses and pomegranates while ignoring earlier doubts about Henry marrying his brother’s widow?"
+      }
     },
     "h8_l2_banner": {
       "mode": "banner_intro",
@@ -178,7 +182,11 @@
           "originY": 78,
           "subtitle": "Carved along the stone sill below runs his Latin motto, Dominus Mihi Adiutor, ‘The Lord is my helper’ — hubris that infuriated England’s ancient nobility."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the cardinal’s tasselled hat and royal Tudor rose sharing one sculpted plaque.",
+        "question": "Why did blending royal and papal badges on his own palace masonry strengthen Wolsey’s authority with subjects yet deepen hatred among ancient English nobles?"
+      }
     },
     "h8_l3_banner": {
       "mode": "banner_intro",
@@ -267,7 +275,11 @@
           "originY": 74,
           "subtitle": "When Henry begged Charles V to partition France together, the triumphant Emperor ignored his bankrupt English ally, wrecking Wolsey’s entire foreign policy overnight."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the Imperial black eagle banner down into the crowded pike crush.",
+        "question": "Why did an Emperor’s total victory over France leave England’s king sidelined and Wolsey’s expensive European peacemaking in ruins?"
+      }
     },
     "h8_l4_banner": {
       "mode": "banner_intro",
@@ -356,7 +368,11 @@
           "originY": 84,
           "subtitle": "Look down at her right hand clasping green sprigs of rosemary for marital loyalty: she insisted to her dying breath that she was Henry’s true lawful wife."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Drop your gaze from the jewelled gold cross down to the green sprig.",
+        "question": "How do the deliberate religious and marital symbols in Catherine’s portrait help explain why Henry could not quietly bully her out of court?"
+      }
     },
     "h8_l5_banner": {
       "mode": "banner_intro",
@@ -445,7 +461,11 @@
           "originY": 86,
           "subtitle": "His hand rests on his weapon hilt: proud peers like Suffolk and Norfolk rejoiced when Wolsey fell, yet soon watched a Putney blacksmith’s son outshine them all."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the heavy golden Garter collar and his hand resting near his hilt.",
+        "question": "Why did aristocratic portraits emphasise royal collars and martial rank at a Tudor court increasingly dominated by low-born administrators?"
+      }
     },
     "h8_l6_banner": {
       "mode": "banner_intro",
@@ -534,7 +554,11 @@
           "originY": 58,
           "subtitle": "From her pearl choker hangs the famous gold initial B with three teardrop pearls: bold family pride that turned fatal after her 1536 miscarriage."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from her curved French hood down to the letter pendant at her neck.",
+        "question": "Why does a portrait copied secretly decades after Anne’s execution complicate historians’ attempts to judge what contemporaries saw in her during the 1530s?"
+      }
     },
     "h8_l7_banner": {
       "mode": "banner_intro",
@@ -623,7 +647,11 @@
           "originY": 76,
           "subtitle": "Measured against the centimetre scale at the corner, coins like this poured into Cromwell’s new Court of Augmentations and Court of First Fruits and Tenths."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace how the long forked cross slices straight through the outer Latin lettering.",
+        "question": "Why did maintaining trustworthy silver coinage matter desperately to Cromwell’s new financial courts before Henry’s later wars forced currency debasement?"
+      }
     },
     "h8_l8_banner": {
       "mode": "banner_intro",
@@ -712,7 +740,11 @@
           "originY": 65,
           "subtitle": "Beheaded near Tower Hill on 28 July 1540 as Henry married Catherine Howard, Cromwell was soon mourned by the King as his ‘most faithful servant’."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the heavily barred water gate cut straight beneath the cannon-lined stone wharf.",
+        "question": "Why was Parliament’s willingness to pass an Act of Attainder against Cromwell himself proof that royal survival counted for more than legal precedent?"
+      }
     },
     "h8_l9_banner": {
       "mode": "banner_intro",
@@ -801,7 +833,11 @@
           "originY": 24,
           "subtitle": "Now spot the dark-haired cardinal standing behind Leo’s right shoulder: Giulio de’ Medici became Pope Clement VII, whose refusal to annul Henry’s marriage triggered the Break with Rome."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past Pope Leo’s magnifying glass toward the dark-haired cardinal standing quietly behind.",
+        "question": "How does a Renaissance papal portrait full of luxury and family dynastic power help explain why Clement VII later resisted Henry’s annulment?"
+      }
     },
     "h8_l10_banner": {
       "mode": "banner_intro",
@@ -890,7 +926,11 @@
           "originY": 84,
           "subtitle": "Look at her ringed fingers holding open a green-bound volume: praised by Erasmus and questioned by Cromwell’s council, Margaret preserved her father’s prison letters for history."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down at her jewelled fingers holding open the small green-bound pocket book.",
+        "question": "Why was a tiny private miniature of a scholar’s daughter preserved carefully by Catholic descendants long after Thomas More’s execution?"
+      }
     },
     "h8_l11_banner": {
       "mode": "banner_intro",
@@ -979,7 +1019,11 @@
           "originY": 52,
           "subtitle": "Local chronicler Michael Sherbrook recalled his own devout father buying timber from this church: even villagers who mourned the monks rushed to grab cheap oak and iron."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the towering pale transept walls with the empty mown grass beside them.",
+        "question": "Why did even devout local Catholics rush to strip abbey stone and timber in 1538 rather than defending monastic ruins for the Church?"
+      }
     },
     "h8_l12_banner": {
       "mode": "banner_intro",
@@ -1068,7 +1112,11 @@
           "originY": 54,
           "subtitle": "Follow the dashed blue line up to Pin 3 at Doncaster: there the outnumbered Duke of Norfolk stalled Aske with false promises, saving Henry’s throne without a battle."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace how the two separate red rebellion zones converge toward the river crossing.",
+        "question": "If rebel numbers easily outnumbered royal troops in late 1536, why does this map help explain how Norfolk defeated the Pilgrimage through negotiation?"
+      }
     },
     "h8_l1_cameo": {
       "mode": "cameo_intro",

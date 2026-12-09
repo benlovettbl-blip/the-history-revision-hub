@@ -132,7 +132,11 @@
           "originY": 78,
           "subtitle": "Packed soldiers and workers listen across the square. By replacing multi-party democracy with iron one-party rule, Lenin forged the system Western capitalism feared."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Watch the wooden steps just beside Lenin’s podium as the camera moves closer.",
+        "question": "Stalin later erased Trotsky from copies of this famous photograph. What does altering an archival image reveal about how Soviet rulers protected their authority?"
+      }
     },
     "cw_l2_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 52,
           "subtitle": "On the right, Stalin smiles calmly in his greatcoat and boots. With Red Army tanks already standing across Poland, promises made at Yalta soon unravelled."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the contrast between Roosevelt’s sunken face, Churchill’s grip, and Stalin’s calm posture.",
+        "question": "All three leaders posed together as victorious allies in February 1945. Why did outward unity in this photograph hide deep mistrust over post-war Europe?"
+      }
     },
     "cw_l3_banner": {
       "mode": "banner_intro",
@@ -396,7 +404,11 @@
           "originY": 20,
           "subtitle": "Spare parachute silk hangs from the ceiling rafters above. Dropping twenty-three tons of sweets over blockaded Berlin turned former wartime foes into lifelong Western allies."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the humble barracks cot, knotted handkerchiefs, and ration box beside the pilot.",
+        "question": "American press photographers widely published images of pilots tying sweets to handkerchiefs. Why were stories like this so valuable to the United States in 1948?"
+      }
     },
     "cw_l4_banner": {
       "mode": "banner_intro",
@@ -528,7 +540,11 @@
           "originY": 56,
           "subtitle": "On the right, tidy rows labelled 'TENT AREAS' betray secret Red Army crews. Shown to Kennedy two mornings later, this photograph ignited the Cuban Missile Crisis."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the white analyst lines and typed labels stamped over the grey aerial clearing.",
+        "question": "Without those intelligence labels, this clearing looks almost ordinary. Why did Kennedy later release declassified U-2 photographs publicly at the United Nations?"
+      }
     },
     "cw_l5_banner": {
       "mode": "banner_intro",
@@ -660,7 +676,11 @@
           "originY": 48,
           "subtitle": "Beside the scrub, another soldier readies spare charges. Stretching over a hundred miles underground with hospitals and kitchens, Viet Cong tunnels blunted American airpower."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the cramped dark earth opening with the heavy explosives hauled by hand.",
+        "question": "What does an American engineer climbing into narrow hand-dug tunnels reveal about the limits of superpower bombers and modern military technology?"
+      }
     },
     "cw_l6_banner": {
       "mode": "banner_intro",
@@ -792,7 +812,11 @@
           "originY": 31,
           "subtitle": "Peer a hundred yards up the misty street: Soviet tanks wait with live shells loaded—showing how close divided Berlin came to World War Three."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the multilingual border sign toward the two rows of parked tanks.",
+        "question": "Neither side fired a shot during this sixteen-hour standoff. Why did both superpowers risk bringing heavy tanks to the border while stopping short of war?"
+      }
     },
     "cw_l7_banner": {
       "mode": "banner_intro",
@@ -924,7 +948,11 @@
           "originY": 70,
           "subtitle": "Below, earth bags barricade the under-stairs cupboard. Against multi-megaton hydrogen bombs, such fragile household shelters brought Cold War dread straight indoors."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the ordinary tables, suitcases, and wooden doors used in these diagrams.",
+        "question": "Why would the British government instruct families to build shelters from kitchen tables and books, even when officials knew hydrogen bombs could flatten whole cities?"
+      }
     }
   }
 }

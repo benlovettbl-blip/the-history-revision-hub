@@ -318,7 +318,11 @@
           "originY": 76,
           "subtitle": "On the lower left, bent Indian porters haul heavy bales past an armed British soldier — quietly asking whose sweat truly sustained this empire."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look beneath Britannia’s bright globe toward the strained figure carrying the world on his shoulders.",
+        "question": "Published in a mainstream illustrated newspaper, how did socialist artist Walter Crane slip a sharp critique of empire into a map celebrating British power?"
+      }
     },
     "sbe_l2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 54,
           "subtitle": "Indian historian Ghulam Husain Khan recorded the truth: defeated in war, the Emperor was forced to sign inside Clive’s canvas army tent."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the grand stone palace pillars with the peaceful expressions around the rolled treaty.",
+        "question": "Why is reading Indian historian Ghulam Husain Khan’s account beside Benjamin West’s painting essential before judging how East India Company rule began?"
+      }
     },
     "sbe_l3_banner": {
       "mode": "banner_intro",
@@ -582,7 +590,11 @@
           "originY": 63,
           "subtitle": "Near Calcutta, short hatched lines show how little railway existed in 1857, prompting the Raj to expand rail tracks to rush troops inland."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the top corner title and the underlined towns along one main road.",
+        "question": "Why does calling 1857 ‘The Mutiny’ on a British military map guide readers to view the uprising differently than Indian descriptions of a wider war?"
+      }
     },
     "sbe_l4_banner": {
       "mode": "banner_intro",
@@ -714,7 +726,11 @@
           "originY": 54,
           "subtitle": "Scan every seat around that table: not a single African ruler or envoy was invited while strangers drew borders across their continent."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the giant wall map behind the table and every face seated beneath it.",
+        "question": "Why did European powers gather in Berlin to agree formal rules for claiming territory, rather than negotiating with the African states shown on that map?"
+      }
     },
     "sbe_l5_banner": {
       "mode": "banner_intro",
@@ -846,7 +862,11 @@
           "originY": 70,
           "subtitle": "On the lower left, a stout guard sits on sacks marked Gold behind a padlocked door, locking winged Hope away from Britain’s own workers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the sunlit upper parlour with the dark cramped tunnels directly beneath its floorboards.",
+        "question": "How does splitting one Victorian scene into upper comfort and hidden underground toil challenge proud claims about Britain’s industrial wealth in 1843?"
+      }
     },
     "sbe_cf_east_riches_1778": {
       "mode": "source_tour",
@@ -893,7 +913,11 @@
           "originY": 50,
           "subtitle": "On the right, Mercury directs porters carrying corded bales past an East Indiaman ship. Painted for Company directors, it hides tax force behind a myth of willing gifts."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice Britannia’s height on the stone rock compared with the kneeling figures below her.",
+        "question": "East India Company directors saw this ceiling painting every day in their London headquarters. Why was a myth of willing gifts so comforting to them?"
+      }
     },
     "sbe_cf_bellary_famine_1877": {
       "mode": "source_tour",
@@ -941,7 +965,11 @@
           "originY": 62,
           "subtitle": "Scan right beneath the thatched huts. Hungry mothers, infants, and slumped villagers wait in the dust—engraved in 1877 while Indian wheat sailed for Britain."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the distance between the officials on the raised step and the waiting families below.",
+        "question": "Published in London during the 1877 famine, why might British officials point to the open grain sacks here while critics pointed to the queues?"
+      }
     }
   }
 }

@@ -92,6 +92,10 @@
     "rom_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the stamped gold shapes beside the ruler underneath.",
+        "question": "Roman writers often called Iron Age Britons wild barbarians. How does a gold coin copied from Mediterranean designs challenge that view?"
+      },
       "matchSourceIds": [
         "ks2_romans_l1_src_c"
       ],
@@ -224,6 +228,10 @@
     "rom_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the chest strips overlap and the shoulder plates curve.",
+        "question": "Why was flexible, overlapping iron strip armour better for a Roman soldier fighting in close battle than one solid metal breastplate?"
+      },
       "matchSourceIds": [
         "ks2_romans_l2_src_b"
       ],
@@ -356,6 +364,10 @@
     "rom_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the red clay bands running between the grey blocks.",
+        "question": "Why did Roman governors rebuild Londinium with a huge stone wall when earlier Roman towns in Britain had only earthen banks?"
+      },
       "matchSourceIds": [
         "ks2_romans_l3_src_c"
       ],
@@ -445,6 +457,10 @@
     "rom_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the neat main ink lines with the corner writing below.",
+        "question": "Most Roman evidence describes battles and emperors. What unexpected side of life near Hadrian’s Wall does a personal party invitation reveal?"
+      },
       "matchSourceIds": [
         "ks2_romans_l4_src_b"
       ],
@@ -577,6 +593,10 @@
     "rom_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the neat spacing between all the short stone stacks.",
+        "question": "Keeping a hypocaust warm needed servants chopping firewood day and night. What does that tell us about who owned villas like Chedworth?"
+      },
       "matchSourceIds": [
         "ks2_romans_l5_src_b"
       ],
@@ -709,6 +729,10 @@
     "rom_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the golden details on this tiny silver statue’s clothes and hair.",
+        "question": "Why did a wealthy family in Suffolk bury Indian spice tableware underground around AD 407 and never return to dig it up?"
+      },
       "matchSourceIds": [
         "ks2_romans_l6_src_b"
       ],

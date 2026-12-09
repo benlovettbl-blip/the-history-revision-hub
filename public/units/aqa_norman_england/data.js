@@ -750,21 +750,6 @@ const unitData = {
           "id": "aqa_norman_england_l01_source_a"
         },
         {
-          "letter": "B",
-          "title": "Bayeux Tapestry Scene 23: Harold’s Oath to William (1064)",
-          "type": "image",
-          "image": "/images/aqa_norman_england/l01_bayeux_harold_oath.jpg",
-          "image_alt": "Bayeux Tapestry Scene 23 showing Harold Godwinson touching two reliquaries while enthroned Duke William watches",
-          "caption": "Bayeux Tapestry Scene 23: Harold placing both hands on two sacred reliquaries before Duke William in Normandy (Public Domain).",
-          "provenance": "11th-century embroidered linen tapestry commissioned by Norman patron Bishop Odo of Bayeux.",
-          "question_badge": "Norman Justification",
-          "question": "What does Source B reveal about how Duke William justified invading England in 1066?",
-          "model_answer": "Source B presents Harold touching sacred Church relics before William, framing Harold as a perjured oath-breaker and justifying William’s invasion as lawful enforcement of a broken vow.",
-          "context": "Commissioned after 1066 under Bishop Odo, the tapestry reflects the Norman story of events rather than Harold’s view.",
-          "discussion_prompt": "Why did religious oaths over saintly relics carry such serious political weight across eleventh-century Europe?",
-          "id": "aqa_norman_england_l01_source_b"
-        },
-        {
           "letter": "C",
           "title": "Old English Manuscript of the Anglo-Saxon Chronicle",
           "type": "image",
@@ -778,6 +763,21 @@ const unitData = {
           "context": "Different versions of the Chronicle at Worcester, Peterborough, and Abingdon show regional English loyalties.",
           "discussion_prompt": "How do historians balance native Old English chronicles against triumphant post-1066 Norman histories?",
           "id": "aqa_norman_england_l01_source_c"
+        },
+        {
+          "letter": "B",
+          "title": "Bayeux Tapestry Scene 23: Harold’s Oath to William (1064)",
+          "type": "image",
+          "image": "/images/aqa_norman_england/l01_bayeux_harold_oath.jpg",
+          "image_alt": "Bayeux Tapestry Scene 23 showing Harold Godwinson touching two reliquaries while enthroned Duke William watches",
+          "caption": "Bayeux Tapestry Scene 23: Harold placing both hands on two sacred reliquaries before Duke William in Normandy (Public Domain).",
+          "provenance": "11th-century embroidered linen tapestry commissioned by Norman patron Bishop Odo of Bayeux.",
+          "question_badge": "Norman Justification",
+          "question": "What does Source B reveal about how Duke William justified invading England in 1066?",
+          "model_answer": "Source B presents Harold touching sacred Church relics before William, framing Harold as a perjured oath-breaker and justifying William’s invasion as lawful enforcement of a broken vow.",
+          "context": "Commissioned after 1066 under Bishop Odo, the tapestry reflects the Norman story of events rather than Harold’s view.",
+          "discussion_prompt": "Why did religious oaths over saintly relics carry such serious political weight across eleventh-century Europe?",
+          "id": "aqa_norman_england_l01_source_b"
         },
         {
           "letter": "D",
@@ -6780,19 +6780,19 @@ const unitData = {
       },
       "sources": [
         {
-          "letter": "A",
-          "title": "Ancient Pollarded Beech Woodland in the New Forest",
+          "letter": "C",
+          "title": "The Bound Volumes of Great and Little Domesday Book",
           "type": "image",
-          "image": "/images/aqa_norman_england/l06_new_forest_beech.jpg",
-          "image_alt": "Dense ancient beech woodland floor inside Hampshire’s New Forest",
-          "caption": "Ancient beech woodland in Hampshire’s New Forest, illustrating the protected deer habitat regulated by strict Norman Forest laws (CC BY-SA 2.0).",
-          "provenance": "Surviving royal hunting landscape designated under William I around 1079.",
-          "question_badge": "Environmental Power",
-          "question": "How does Source A illustrate why Norman Forest laws angered ordinary English peasants?",
-          "model_answer": "Source A shows dense woodland packed with fallen timber and grazing cover that villagers desperately needed for winter fuel and pigs, yet Forest laws barred locals from touching wood or hunting game on pain of mutilation.",
-          "context": "Special royal foresters patrolled woodland zones, arresting anyone carrying bows or axes inside royal bounds.",
-          "discussion_prompt": "Why were Norman kings willing to provoke bitter hatred across nearly a third of England just to protect deer?",
-          "id": "aqa_norman_england_l06_source_a"
+          "image": "/images/aqa_norman_england/l06_domesday_volumes.jpg",
+          "image_alt": "Victorian engraving showing the thick bound Great Domesday and Little Domesday volumes side by side",
+          "caption": "Engraving of the two Domesday volumes: Great Domesday covering most English shires and Little Domesday holding detailed East Anglian returns (Public Domain).",
+          "provenance": "Historical illustration of the two surviving 1086 Domesday Book manuscripts.",
+          "question_badge": "Administrative Feat",
+          "question": "Why was producing Source C inside eight months such a remarkable display of Norman government?",
+          "model_answer": "Source C demonstrates how Norman kings fused French drive with Anglo-Saxon shire courts and sworn village juries to compile a detailed national land register faster than any medieval European rival.",
+          "context": "East Anglia’s returns (Norfolk, Suffolk, Essex) were so packed with tiny freemen that scribes bound them separately in Little Domesday.",
+          "discussion_prompt": "Why were northernmost areas like Durham and Cumbria omitted from Domesday Book in 1086?",
+          "id": "aqa_norman_england_l06_source_c"
         },
         {
           "letter": "B",
@@ -6810,19 +6810,19 @@ const unitData = {
           "id": "aqa_norman_england_l06_source_b"
         },
         {
-          "letter": "C",
-          "title": "The Bound Volumes of Great and Little Domesday Book",
+          "letter": "A",
+          "title": "Ancient Pollarded Beech Woodland in the New Forest",
           "type": "image",
-          "image": "/images/aqa_norman_england/l06_domesday_volumes.jpg",
-          "image_alt": "Victorian engraving showing the thick bound Great Domesday and Little Domesday volumes side by side",
-          "caption": "Engraving of the two Domesday volumes: Great Domesday covering most English shires and Little Domesday holding detailed East Anglian returns (Public Domain).",
-          "provenance": "Historical illustration of the two surviving 1086 Domesday Book manuscripts.",
-          "question_badge": "Administrative Feat",
-          "question": "Why was producing Source C inside eight months such a remarkable display of Norman government?",
-          "model_answer": "Source C demonstrates how Norman kings fused French drive with Anglo-Saxon shire courts and sworn village juries to compile a detailed national land register faster than any medieval European rival.",
-          "context": "East Anglia’s returns (Norfolk, Suffolk, Essex) were so packed with tiny freemen that scribes bound them separately in Little Domesday.",
-          "discussion_prompt": "Why were northernmost areas like Durham and Cumbria omitted from Domesday Book in 1086?",
-          "id": "aqa_norman_england_l06_source_c"
+          "image": "/images/aqa_norman_england/l06_new_forest_beech.jpg",
+          "image_alt": "Dense ancient beech woodland floor inside Hampshire’s New Forest",
+          "caption": "Ancient beech woodland in Hampshire’s New Forest, illustrating the protected deer habitat regulated by strict Norman Forest laws (CC BY-SA 2.0).",
+          "provenance": "Surviving royal hunting landscape designated under William I around 1079.",
+          "question_badge": "Environmental Power",
+          "question": "How does Source A illustrate why Norman Forest laws angered ordinary English peasants?",
+          "model_answer": "Source A shows dense woodland packed with fallen timber and grazing cover that villagers desperately needed for winter fuel and pigs, yet Forest laws barred locals from touching wood or hunting game on pain of mutilation.",
+          "context": "Special royal foresters patrolled woodland zones, arresting anyone carrying bows or axes inside royal bounds.",
+          "discussion_prompt": "Why were Norman kings willing to provoke bitter hatred across nearly a third of England just to protect deer?",
+          "id": "aqa_norman_england_l06_source_a"
         },
         {
           "letter": "D",
@@ -11590,19 +11590,17 @@ const unitData = {
       },
       "sources": [
         {
-          "letter": "A",
-          "title": "St John’s Romanesque Chapel Inside the White Tower (c1080s)",
-          "type": "image",
-          "image": "/images/aqa_norman_england/he_2028_st_johns_chapel.jpg",
-          "image_alt": "Interior of St John’s Chapel in the White Tower showing smooth pale Caen limestone cylindrical piers and rounded arches",
-          "caption": "St John’s Chapel inside London’s White Tower, displaying classic Romanesque round arches, barrel vaulting, and massive stone piers inside a royal fortress (CC BY-SA 4.0).",
-          "provenance": "Royal chapel inside the White Tower, London, begun around 1078.",
-          "question_badge": "Royal Romanesque",
-          "question": "How does Source A reflect the political as well as religious role of Romanesque architecture?",
-          "model_answer": "Source A proves Norman Romanesque architecture was embedded straight inside royal fortresses like the White Tower, visibly uniting divine blessing with Norman military kingship.",
-          "context": "Carved from pale imported Caen limestone, St John’s Chapel hosted royal prayers right beside the Council Chamber.",
-          "discussion_prompt": "Why did William I put an immaculate stone chapel inside his toughest London fortress?",
-          "id": "aqa_norman_england_l10_source_a"
+          "letter": "C",
+          "title": "William of Malmesbury Describes the Cathedral Building Boom (c1125)",
+          "type": "text",
+          "quote": "After the Normans came, the standard of religion revived everywhere; you might see churches rise in every village, and monasteries and great cathedrals soar up in towns in a new style of building—so that the whole realm seemed clad in a white garment of new churches.",
+          "provenance": "Adapted from Gesta Regum Anglorum by Anglo-Norman monk William of Malmesbury (c1125).",
+          "question_badge": "Chronicler Assessment",
+          "question": "Why does Source C praise Norman cathedral and village church rebuilding so warmly?",
+          "model_answer": "Source C reflects Anglo-Norman monastic pride in the sheer speed and gleaming Caen-stone scale of post-1070 rebuilding, seeing soaring Romanesque churches as visible proof of religious revival.",
+          "context": "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints.",
+          "discussion_prompt": "How might an ordinary taxed English villager contributing tithes and cart-work view that \"white garment of new churches\"?",
+          "id": "aqa_norman_england_l10_source_c"
         },
         {
           "letter": "B",
@@ -11620,17 +11618,19 @@ const unitData = {
           "id": "aqa_norman_england_l10_source_b"
         },
         {
-          "letter": "C",
-          "title": "William of Malmesbury Describes the Cathedral Building Boom (c1125)",
-          "type": "text",
-          "quote": "After the Normans came, the standard of religion revived everywhere; you might see churches rise in every village, and monasteries and great cathedrals soar up in towns in a new style of building—so that the whole realm seemed clad in a white garment of new churches.",
-          "provenance": "Adapted from Gesta Regum Anglorum by Anglo-Norman monk William of Malmesbury (c1125).",
-          "question_badge": "Chronicler Assessment",
-          "question": "Why does Source C praise Norman cathedral and village church rebuilding so warmly?",
-          "model_answer": "Source C reflects Anglo-Norman monastic pride in the sheer speed and gleaming Caen-stone scale of post-1070 rebuilding, seeing soaring Romanesque churches as visible proof of religious revival.",
-          "context": "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints.",
-          "discussion_prompt": "How might an ordinary taxed English villager contributing tithes and cart-work view that \"white garment of new churches\"?",
-          "id": "aqa_norman_england_l10_source_c"
+          "letter": "A",
+          "title": "St John’s Romanesque Chapel Inside the White Tower (c1080s)",
+          "type": "image",
+          "image": "/images/aqa_norman_england/he_2028_st_johns_chapel.jpg",
+          "image_alt": "Interior of St John’s Chapel in the White Tower showing smooth pale Caen limestone cylindrical piers and rounded arches",
+          "caption": "St John’s Chapel inside London’s White Tower, displaying classic Romanesque round arches, barrel vaulting, and massive stone piers inside a royal fortress (CC BY-SA 4.0).",
+          "provenance": "Royal chapel inside the White Tower, London, begun around 1078.",
+          "question_badge": "Royal Romanesque",
+          "question": "How does Source A reflect the political as well as religious role of Romanesque architecture?",
+          "model_answer": "Source A proves Norman Romanesque architecture was embedded straight inside royal fortresses like the White Tower, visibly uniting divine blessing with Norman military kingship.",
+          "context": "Carved from pale imported Caen limestone, St John’s Chapel hosted royal prayers right beside the Council Chamber.",
+          "discussion_prompt": "Why did William I put an immaculate stone chapel inside his toughest London fortress?",
+          "id": "aqa_norman_england_l10_source_a"
         },
         {
           "letter": "D",

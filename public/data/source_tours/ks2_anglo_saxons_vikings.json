@@ -49,6 +49,10 @@
     "asv_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the hanging glass claws and the narrow rounded foot.",
+        "question": "Why would an Anglo-Saxon lord serve drinks in fragile, costly glass cups instead of ordinary wooden mugs?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l1_src_c"
       ],
@@ -181,6 +185,10 @@
     "asv_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the bright cross and the swirling patterns filling every corner.",
+        "question": "Making one book took hundreds of calfskins and years of silent work. What does that show about how monks valued God’s words?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l2_src_b"
       ],
@@ -270,6 +278,10 @@
     "asv_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how every raised weapon and marching leg points one way.",
+        "question": "Carving stone takes days of patient chipping. Why did Lindisfarne’s monks want future visitors to keep seeing these armed raiders?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l3_src_b"
       ],
@@ -402,6 +414,10 @@
     "asv_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Check the bold letters across the middle and the dotted rim.",
+        "question": "Why did King Alfred put his own name and title onto silver coins that ordinary farmers and traders spent every day?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l4_src_b"
       ],
@@ -534,6 +550,10 @@
     "asv_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the small raised bump and the ruler lying underneath.",
+        "question": "Why might raiders and traders carry pocket-sized war games like this all the way across icy seas to England?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l5_src_b"
       ],
@@ -666,6 +686,10 @@
     "asv_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the crowned king in the centre with the crowd on the right.",
+        "question": "Norman winners paid for this embroidery years later. Why did they stitch a fiery comet appearing right beside Harold’s coronation?"
+      },
       "matchSourceIds": [
         "ks2_anglo_saxons_vikings_l6_src_c"
       ],

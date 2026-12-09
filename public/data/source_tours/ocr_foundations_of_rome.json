@@ -1090,7 +1090,11 @@
           "originY": 72,
           "subtitle": "Now look beneath her belly at chubby Romulus and Remus reaching upward: Renaissance sculptors added both babies around 1471 to complete Rome’s favourite foundation legend."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the wolf’s rigid bronze stance with the softer Renaissance infants placed beneath her belly.",
+        "question": "Why should historians hesitate before using this famous bronze statue as sixth-century BC evidence for Rome’s foundation?"
+      }
     },
     "ocr_rome_l1_2_sabine_denarius": {
       "mode": "source_tour",
@@ -1136,7 +1140,11 @@
           "originY": 56,
           "subtitle": "Before his chin sit the letters A PV above a victory palm, marking treasury silver minted during Italy’s Social War to remind rebels how shared citizenship united foes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the bold tribal name behind the bearded king’s neck opposite the small victory palm.",
+        "question": "Why would a Roman politician in 89 BC mint coins celebrating an ancient Sabine enemy turned joint king?"
+      }
     },
     "ocr_rome_l1_3_alba_longa": {
       "mode": "source_tour",
@@ -1182,7 +1190,11 @@
           "originY": 64,
           "subtitle": "Yet archaeology finds scattered Iron Age villages rather than one great capital, suggesting Tullus Hostilius’ destruction story dramatised Rome absorbing fertile Latin hills and manpower."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the steep, narrow ridge rising high above the sunken volcanic rim of Lake Albano.",
+        "question": "How does landscape archaeology around Lake Albano challenge Livy’s dramatic tale of Rome destroying a mighty mother-city?"
+      }
     },
     "ocr_rome_l2_1_capitoline_podium": {
       "mode": "source_tour",
@@ -1228,7 +1240,11 @@
           "originY": 28,
           "subtitle": "Vowed by Tarquinius Priscus and raised under Superbus, stonework on this scale proves sixth-century kings commanded organised taxes, skilled Etruscan craftsmen, and mass citizen labour."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the visitors beside the railing with the stacked rows of mortarless grey tufa blocks.",
+        "question": "If Roman historians branded the Tarquins corrupt tyrants, what story do these surviving temple foundations tell instead?"
+      }
     },
     "ocr_rome_l2_2_francois_tomb": {
       "mode": "source_tour",
@@ -1274,7 +1290,11 @@
           "originY": 48,
           "subtitle": "Further right, Aulus Vibenna strikes down an armoured warrior, elsewhere paired with Gnaeus Tarquinius of Rome—preserving a rival Etruscan memory of warlord coups behind palace omens."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look above the fighting warriors for the faint painted labels preserved along the upper border.",
+        "question": "Why did Roman tradition remember Servius Tullius as a miracle-born reformer when Etruscan art portrayed armed warlord coups?"
+      }
     },
     "ocr_rome_l2_3_pyrgi_kingship": {
       "mode": "source_tour",
@@ -1317,7 +1337,11 @@
           "originY": 48,
           "subtitle": "Notice the tiny nail-holes pierced round each edge to pin the gold onto timber doors, confirming powerful one-man rulers governed cities beside Rome around 500 BC."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the tiny pin-holes pierced around the edges of these thin inscribed gold sheets.",
+        "question": "Why are contemporary inscriptions from neighbouring Etruscan ports so valuable when testing Livy’s stories about Tarquinius Superbus?"
+      }
     },
     "ocr_rome_l3_1_capitoline_brutus": {
       "mode": "source_tour",
@@ -1360,7 +1384,11 @@
           "originY": 66,
           "subtitle": "Cast around 300 BC and later mounted onto a bronze toga bust, portraits like this show how noble clans used 509 BC liberation memory to justify senatorial leadership."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the inlaid ivory eyes, furrowed brow, and tightly set jaw of this bronze portrait.",
+        "question": "How could portraits celebrating the overthrow of kings serve the political ambitions of later Republican noble families?"
+      }
     },
     "ocr_rome_l3_2_pyrgi_treaty": {
       "mode": "source_tour",
@@ -1403,7 +1431,11 @@
           "originY": 84,
           "subtitle": "Pinned with gold-headed nails around 500 BC, these bilingual plaques strongly support Polybius’ claim that Rome’s infant Republic signed a real trading treaty with Carthage in 509 BC."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the angular Phoenician script on the left sheet with the Etruscan script beside it.",
+        "question": "Why did finding Carthaginian diplomacy right beside Rome’s coast rescue Polybius’ early treaty date from modern doubt?"
+      }
     },
     "ocr_rome_l3_3_satricum_publicola": {
       "mode": "source_tour",
@@ -1446,7 +1478,11 @@
           "originY": 64,
           "subtitle": "Finding that exact aristocratic name in Latium right at the birth of the Republic proves Livy’s early consular Fasti preserved real sixth-century leaders alongside later legend."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the deeply chiselled archaic letters running across the upper face of this yellow stone.",
+        "question": "How does an inscription reused inside a later temple foundation confirm real figures behind Rome’s early Republican legends?"
+      }
     },
     "ocr_rome_l4_1_temple_saturn": {
       "mode": "source_tour",
@@ -1492,7 +1528,11 @@
           "originY": 54,
           "subtitle": "Across this open Forum valley in 491 BC, patricians like Coriolanus tried to trade famine grain for plebeian surrender—testing the brand-new Tribunes won on Mons Sacer."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Drop your gaze from the tall granite columns to the heavy stone treasury podium underneath.",
+        "question": "Why did patrician control over the state treasury turn famine relief into a political weapon against plebeians?"
+      }
     },
     "ocr_rome_l4_2_satricum_suodales": {
       "mode": "source_tour",
@@ -1535,7 +1575,11 @@
           "originY": 58,
           "subtitle": "Inside Rome, clans like the Claudii packed early assemblies with those same dependent clients—explaining why Volero Publilius shifted tribunician elections to independent land-based tribes in 471 BC."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the lower line of carved letters cut beneath Publius Valerius’ family name above.",
+        "question": "Why would private patrician warbands threaten plebeian liberty inside Rome’s early voting assemblies as much as on frontiers?"
+      }
     },
     "ocr_rome_l4_3_brutus_memory": {
       "mode": "source_tour",
@@ -1578,7 +1622,11 @@
           "originY": 65,
           "subtitle": "Even if Roman storytellers polished those dramatic parallels, the Second Secession left hard institutional bedrock: the published Twelve Tables and Valerio-Horatian laws protecting every citizen."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the severe, timeless expression that later Romans read as ancestral hatred of royal tyranny.",
+        "question": "If Roman families reshaped 449 BC to mirror 509 BC, why can historians still trust the Second Secession’s laws?"
+      }
     }
   }
 }

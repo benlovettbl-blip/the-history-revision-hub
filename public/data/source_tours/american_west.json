@@ -89,7 +89,11 @@
           "originY": 52,
           "subtitle": "In the centre, three blue-coated soldiers crouch inside a shallow buffalo wallow firing smoking rifles, preserving an Indigenous eyewitness memory of 1874 Plains combat."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the charging horses to the faint blue ruled lines across the paper.",
+        "question": "Why does drawing traditional Plains warfare inside an American merchant’s ledger book tell historians as much about reservation pressure as combat courage?"
+      }
     },
     "aw_l2_banner": {
       "mode": "banner_intro",
@@ -178,7 +182,11 @@
           "originY": 86,
           "subtitle": "Check the bottom booking address at Pier 13 and Wall Street: eastern shipping merchants made sure profits long before passengers ever panned a stream."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at how easily the miners dig right beside the waiting three-masted ship.",
+        "question": "Why did eastern shipping firms advertise California gold as effortless shore wealth, and who actually made guaranteed profits from cards like this?"
+      }
     },
     "aw_l3_banner": {
       "mode": "banner_intro",
@@ -310,7 +318,11 @@
           "originY": 69,
           "subtitle": "Formed on the ninth of June 1851 blaming weak courts, wealthy merchants printed grand certificates to legitimise lynchings completely outside official US law."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the unblinking eye, balanced scales, and blank member number printed on the certificate.",
+        "question": "Why did San Francisco merchants wrap extrajudicial executions in Latin slogans and numbered certificates instead of admitting they were breaking the law?"
+      }
     },
     "aw_l4_banner": {
       "mode": "banner_intro",
@@ -399,7 +411,11 @@
           "originY": 56,
           "subtitle": "On the far left, a father holds a young child on a crate, showing who suffered whenever corrupt contractors delivered spoiled or late rations."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the standing agency officials near the buildings with the families gathered around the sacks.",
+        "question": "How did turning treaty annuities into weekly flour handouts allow federal agents to control Plains families far more tightly than military forts?"
+      }
     },
     "aw_l5_banner": {
       "mode": "banner_intro",
@@ -488,7 +504,11 @@
           "originY": 33,
           "subtitle": "Notice the winged hand crank at the upper post twisting both strands taut, creating cheap steel fencing that shut roaming cattle off homestead fields."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at Figure Three where one twisted strand locks the sharp wire points.",
+        "question": "Why did a cheap iron invention patented in Illinois destroy open-range ranching faster than state laws or sheriffs ever had?"
+      }
     },
     "aw_l6_banner": {
       "mode": "banner_intro",
@@ -577,7 +597,11 @@
           "originY": 88,
           "subtitle": "At his boots rest the stock saddle and lariat that won Deadwood’s 1876 roping prize, representing the many Black cowboys erased from later myths."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at Nat Love’s worn trail gear, rifle, and leather chaps in the studio.",
+        "question": "Why did nineteenth-century dime novels and later films write Black cowboys out of Western history despite photographs like Nat Love’s?"
+      }
     },
     "aw_l7_banner": {
       "mode": "banner_intro",
@@ -709,7 +733,11 @@
           "originY": 77,
           "subtitle": "Notice his crisp plaid bow tie and round lapel badge: across thirty-two years of federal duty, Reeves arrested over three thousand felons."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the small round federal badge pinned neatly beside Bass Reeves’s plaid bow tie.",
+        "question": "What does Bass Reeves’s thirty-two-year career reveal about how federal courts actually kept order across Indian Territory compared with frontier gunfighter myths?"
+      }
     },
     "aw_l8_banner": {
       "mode": "banner_intro",
@@ -842,7 +870,11 @@
           "originY": 38,
           "subtitle": "Mounted scouts pause in front as this column marches straight into Pahá Sápa, the sacred Black Hills promised forever to the Lakota in 1868."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Count the parallel rows of white army wagons winding deep into the valley grass.",
+        "question": "Why does seeing civilian geologists guarded by artillery inside treaty-protected hills reveal the US government’s real intentions six years after Fort Laramie?"
+      }
     },
     "aw_l9_banner": {
       "mode": "banner_intro",
@@ -931,7 +963,11 @@
           "originY": 80,
           "subtitle": "At the foot, seventy-year-old Nashville carpenter Benjamin Pap Singleton warns migrants against greedy land speculators, guiding thousands of Exodusters toward Kansas."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the bold headline down to the travel dates and small warning print below.",
+        "question": "What does the mix of hopeful headlines and sharp financial warnings on this 1878 handbill reveal about the real risks facing Exodusters?"
+      }
     },
     "aw_l10_banner": {
       "mode": "banner_intro",
@@ -1020,7 +1056,11 @@
           "originY": 68,
           "subtitle": "Look at the central timber balcony and twin stairs: in April 1881, Billy slipped his irons, shot two guards inside, and rode away."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the thick adobe store walls up toward the barred upper-left window.",
+        "question": "How does knowing this courthouse started as a rival cattle firm’s monopoly store reshape our view of law and order in 1878 New Mexico?"
+      }
     },
     "aw_l11_banner": {
       "mode": "banner_intro",
@@ -1154,7 +1194,11 @@
           "originY": 95,
           "subtitle": "Sensationalised prints inflamed panic over the peaceful Ghost Dance, just fourteen days before the 7th Cavalry massacred Lakota families at Wounded Knee Creek."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the dramatic mounted battle scene with the quiet log cabin history actually records.",
+        "question": "Why did commercial printmakers invent a dramatic cavalry charge around Sitting Bull’s killing, and how could distorted imagery deepen panic before Wounded Knee?"
+      }
     },
     "aw_l12_banner": {
       "mode": "banner_intro",
@@ -1246,7 +1290,11 @@
           "originY": 40,
           "subtitle": "Notice how photographer John Choate flooded the second portrait with harsh lamp light so Torlino’s skin looked paler, staging assimilation propaganda for Congress."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare both Tom Torlino’s clothing and the stark lighting difference across the two portraits.",
+        "question": "How did photographer John Choate’s lighting and costume changes seek to persuade Congress that boarding schools succeeded, while concealing the cost to Indigenous children?"
+      }
     },
     "aw_l1_cameo": {
       "mode": "cameo_intro",

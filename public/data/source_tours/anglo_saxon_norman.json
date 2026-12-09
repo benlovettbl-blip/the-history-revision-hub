@@ -265,7 +265,11 @@
           "originY": 72,
           "subtitle": "Every few years the crown recalled old coins and melted foreign silver down at royal mints like York, proving fierce central control over trade."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the tiny helmeted portrait and raised sceptre stamped into rough silver.",
+        "question": "Why was regular nationwide recoinage a clearer proof of Edward the Confessor’s real authority than royal ceremonies at Westminster alone?"
+      }
     },
     "asn_l2_banner": {
       "mode": "banner_intro",
@@ -354,7 +358,11 @@
           "originY": 24,
           "subtitle": "Commissioned by William’s half-brother Odo, the Latin heading proclaims Harold swore an oath, giving William papal backing to brand King Harold a perjurer."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Duke William’s enthroned posture and unsheathed sword with Harold’s stretched arms.",
+        "question": "What does the Bayeux Embroidery leave out about Harold’s own likely version of events in Normandy, and why did Odo’s designers stage it this way?"
+      }
     },
     "asn_l3_banner": {
       "mode": "banner_intro",
@@ -443,7 +451,11 @@
           "originY": 56,
           "subtitle": "At the far right, bearded shipwrights rivet overlapping planks into shallow Viking-style hulls light enough to beach straight onto Sussex shingle with armoured horses."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the action left to right from seated commanders to shipwrights riveting hulls.",
+        "question": "Why would Norman patrons devote an entire crowded embroidery sequence to tree-felling and shipbuilding rather than only showing the battlefield victory?"
+      }
     },
     "asn_l4_banner": {
       "mode": "banner_intro",
@@ -532,7 +544,11 @@
           "originY": 88,
           "subtitle": "Whether those two figures show two moments or two men, look along the bottom border: looters are already stripping priceless chainmail from England’s dead."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down beneath the two standing figures toward the lower margin of soldiers.",
+        "question": "Why do historians hesitate to treat either dying figure as simple photographic proof of how Harold fell at Hastings?"
+      }
     },
     "asn_l5_banner": {
       "mode": "banner_intro",
@@ -621,7 +637,11 @@
           "originY": 28,
           "subtitle": "Now glance to the upper left: inside the outer rampart lie the cross-shaped foundations of a Norman cathedral, pairing military terror with church authority."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the cramped inner earthen circle with the wide outer rampart enclosing it.",
+        "question": "What does planting both a royal castle and a cathedral inside an ancient English town tell us about how Normans reshaped local loyalty?"
+      }
     },
     "asn_l6_banner": {
       "mode": "banner_intro",
@@ -710,7 +730,11 @@
           "originY": 54,
           "subtitle": "William also punished Ely’s treasury with a heavy quota of forty knights, turning a defiant English shrine into a loyal pillar of Norman rule."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Count the stacked rows of round Romanesque arches rising up the tall stone tower.",
+        "question": "Why was tearing down an ancient English abbey and rebuilding it in Norman stone as politically effective as hanging rebels?"
+      }
     },
     "asn_l7_banner": {
       "mode": "banner_intro",
@@ -796,7 +820,11 @@
           "originY": 74,
           "subtitle": "William rewarded him with seven hundred and ninety-three forfeited English manors, yet deliberately scattered them across twenty shires so even a brother could never rival the crown."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down at Robert’s hands resting by his scabbard beside the seated ruler.",
+        "question": "Why did William scatter his own half-brother’s huge landed reward across twenty separate shires instead of granting him one solid earldom?"
+      }
     },
     "asn_l8_banner": {
       "mode": "banner_intro",
@@ -882,7 +910,11 @@
           "originY": 50,
           "subtitle": "Clamped onto royal writs in beeswax, this double seal projected William’s authority across England even when he spent three quarters of his late reign in Normandy."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the seated robed figure on the left with the charging rider opposite.",
+        "question": "Why did King William need two contradictory royal images stamped back-to-back on every official English writ after 1069?"
+      }
     },
     "asn_l9_banner": {
       "mode": "banner_intro",
@@ -971,7 +1003,11 @@
           "originY": 82,
           "subtitle": "Yet read the rim and you meet an English moneyer named Wihtric at Lincoln: William replaced the earls, but kept Anglo-Saxon tax and mint machinery intact."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the front-facing royal crown beside the Latin letters divided across the cross.",
+        "question": "What does finding an Anglo-Saxon craftsman’s name on William’s late coinage reveal about the practical limits of the Norman replacement of elites?"
+      }
     },
     "asn_l10_banner": {
       "mode": "banner_intro",
@@ -1060,7 +1096,11 @@
           "originY": 68,
           "subtitle": "Down in front, a kneeling page offers a washing bowl and fringed linen towel, advertising refined chivalric manners even inside an invasion camp."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down in front of the curved banquet table at the kneeling servant’s hands.",
+        "question": "Why did Norman elites care so deeply about displaying shaved-nape hairstyles and courtly table manners in an invasion tapestry?"
+      }
     },
     "asn_l11_banner": {
       "mode": "banner_intro",
@@ -1149,7 +1189,11 @@
           "originY": 66,
           "subtitle": "Locked inside the royal treasury at Winchester, its rulings on thirteen thousand settlements were unappealable, prompting English people to nickname it the Book of Judgement."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the tall trimmed binding in the back with the thicker unedited volume.",
+        "question": "Why does leaving Little Domesday unedited reveal the frantic administrative urgency behind William’s 1086 survey?"
+      }
     },
     "asn_l12_banner": {
       "mode": "banner_intro",
@@ -1238,7 +1282,11 @@
           "originY": 54,
           "subtitle": "By promising lower taxes, fairer forest rules, and Bishop Odo’s exile, Rufus turned conquered English churchmen and soldiers into defenders of the Norman throne."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look beside the king’s right cheek at the upright blade stamped into silver.",
+        "question": "Why was winning ordinary English taxpayers and fyrd soldiers essential for William Rufus to survive the 1088 rebellion by his own Norman barons?"
+      }
     },
     "asn_l1_cameo": {
       "mode": "cameo_intro",

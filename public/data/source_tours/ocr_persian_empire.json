@@ -47,7 +47,11 @@
           "originY": 32,
           "subtitle": "And look at that triangular shard slotted into the broken gap — kept at Yale for decades before rejoining the cylinder, restoring Cyrus’ boast of returning exiled peoples home."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look for the pale triangular fragment slotted cleanly back into the broken right-hand clay surface.",
+        "question": "Why did Cyrus bury a Babylonian-language boast praising Marduk inside city walls rather than writing in Old Persian?"
+      }
     },
     "ocr_persia_l1_1_croesus_pyre": {
       "mode": "source_tour",
@@ -93,7 +97,11 @@
           "originY": 70,
           "subtitle": "On the right, his servant Euthymos thrusts burning torches into the wood, preserving a Greek tradition where Croesus chose pious death rather than Persian execution."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare King Croesus’ calm wine offering above with his servant lighting the wooden pyre below.",
+        "question": "Why might Athenian vase-painters around 500 BC portray a defeated Lydian king choosing dignified death over Persian captivity?"
+      }
     },
     "ocr_persia_l1_3_pasargadae_guardian": {
       "mode": "source_tour",
@@ -139,7 +147,11 @@
           "originY": 47,
           "subtitle": "Four sweeping Mesopotamian protective wings frame a fringed Elamite robe, showing how Cyrus blended conquered Near Eastern kingdoms into one unmistakable imperial art."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the tall Egyptian crown above down across the four sweeping Mesopotamian stone wings.",
+        "question": "What political message did borrowing Egyptian, Mesopotamian, and Elamite symbols send to visitors entering Cyrus’ Persian capital?"
+      }
     },
     "ocr_persia_l2_1_phoenician_warship": {
       "mode": "source_tour",
@@ -185,7 +197,11 @@
           "originY": 34,
           "subtitle": "Ahead in the carved sea a crab grips a fish, recalling how Phoenician and Ionian fleets gave landlocked Cambyses naval mastery over Egypt in 525 BC."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the double banks of oarsmen beneath the row of shields and sharp bronze ram.",
+        "question": "What strengths and hidden vulnerabilities did relying on conquered Phoenician and Ionian fleets create for Persian kings?"
+      }
     },
     "ocr_persia_l2_2_udjahorresnet": {
       "mode": "source_tour",
@@ -231,7 +247,11 @@
           "originY": 56,
           "subtitle": "Incised hieroglyphs across his long robe record how he composed Cambyses’ Pharaonic titles and honoured Neith’s temple, directly challenging Herodotus’ hostile tales of madness."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the lion-headed Persian bracelet clasped around this Egyptian priest’s left wrist.",
+        "question": "Why should historians weigh an Egyptian collaborator’s self-praise carefully alongside Herodotus’ hostile tales of Cambyses?"
+      }
     },
     "ocr_persia_l2_3_bisitun_relief": {
       "mode": "source_tour",
@@ -277,7 +297,11 @@
           "originY": 56,
           "subtitle": "Ahead stand nine smaller rebel rulers roped neck-to-neck between trilingual cuneiform columns, locking Darius’ disputed coup story into living limestone above every passing caravan."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Darius’ towering upright figure above fallen Gaumata with the row of smaller roped prisoners.",
+        "question": "Why did Darius carve his version of 522 BC high up an unreachable cliff rather than inside a palace?"
+      }
     },
     "ocr_persia_l3_1_gold_daric": {
       "mode": "source_tour",
@@ -323,7 +347,11 @@
           "originY": 68,
           "subtitle": "Dropped onto one knee in the archaic running pose, Darius’ royal archer united tax payments and mercenary wages across twenty satrapies from Lydia to India."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the crowned king kneeling in rapid motion while gripping both a bow and spear.",
+        "question": "Why was striking a uniform gold coin across Lydia and Asia vital for Persian diplomacy as well as taxation?"
+      }
     },
     "ocr_persia_l3_2_hoplite_kylix": {
       "mode": "source_tour",
@@ -369,7 +397,11 @@
           "originY": 24,
           "subtitle": "Overhead their curved blades cross, revealing both the real armour mismatch between heavy hoplites and lighter archers, and triumphant Athenian framing after the Ionian Revolt."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the hoplite’s heavy round shield and bronze helmet with the Persian’s patterned cloth sleeve.",
+        "question": "How does knowing this scene decorated an Athenian drinking cup affect how historians use it as battlefield evidence?"
+      }
     },
     "ocr_persia_l3_3_corinthian_helmet": {
       "mode": "source_tour",
@@ -415,7 +447,11 @@
           "originY": 72,
           "subtitle": "Sweeping cheek-plates and a flared neck rim explain why charging Athenian citizen spears overwhelmed Persian wicker shields once both lines collided on Marathon’s beach."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the narrow eye slits and heavy nose-guard hammered from a single bronze sheet.",
+        "question": "What does this helmet’s restricted vision and hearing reveal about the discipline a Greek phalanx needed at Marathon?"
+      }
     },
     "ocr_persia_l4_1_xerxes_relief": {
       "mode": "source_tour",
@@ -461,7 +497,11 @@
           "originY": 68,
           "subtitle": "Deeply cut robe pleats project calm dynastic authority after Xerxes succeeded Darius in 486 BC, preparing Persia’s vast multi-ethnic army to march west."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Xerxes’ towering height and calm stride with the two smaller parasol bearers behind him.",
+        "question": "How does Xerxes’ own serene palace image challenge the arrogant tyrant portrayed by Greek writers after Salamis?"
+      }
     },
     "ocr_persia_l4_2_thermopylae_weapons": {
       "mode": "source_tour",
@@ -507,7 +547,11 @@
           "originY": 56,
           "subtitle": "To the right cluster tanged iron points from massed Persian volleys, offering hard archaeological proof behind Dienekes’ famous remark that arrows would hide the sun."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the heavy central spearheads with the dozens of small three-bladed arrowheads grouped above them.",
+        "question": "What can excavated weapon shapes confirm about Thermopylae, and what questions must archaeology leave unanswered?"
+      }
     },
     "ocr_persia_l4_3_lenormant_trireme": {
       "mode": "source_tour",
@@ -553,7 +597,11 @@
           "originY": 25,
           "subtitle": "Above on the deck reclines an officer timing their stroke, explaining how nimble Greek squadrons outmanoeuvred Xerxes’ crowded ships inside Salamis’ narrow straits."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the three stacked tiers of oar-shafts slicing downward beneath the synchronised upper rowers.",
+        "question": "What does a marble monument glorifying Athenian citizen rowers suggest about how Salamis reshaped democracy inside Athens itself?"
+      }
     },
     "ocr_persia_l1_1_banner": {
       "mode": "banner_intro",

@@ -92,6 +92,10 @@
     "benin_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the calm eyes, tall crown, and ringed neck.",
+        "question": "Why did Benin’s craftworkers shape commemorative heads with peaceful, timeless faces rather than showing wrinkles or battle wounds?"
+      },
       "matchSourceIds": [
         "ks2_kingdom_of_benin_l1_src_a"
       ],
@@ -224,6 +228,10 @@
     "benin_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the size of the middle figure with the figures beside him.",
+        "question": "Instead of drawing everyone the same real-life height, why did Edo brass-casters change each person’s size on royal plaques?"
+      },
       "matchSourceIds": [
         "ks2_kingdom_of_benin_l2_src_a"
       ],
@@ -356,6 +364,10 @@
     "benin_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the fine carved feathers and the patterned square stand.",
+        "question": "Why would Benin’s royal court reserve precious bronze cockerels for Queen Mothers’ altars instead of ordinary palace rooms?"
+      },
       "matchSourceIds": [
         "ks2_kingdom_of_benin_l3_src_b"
       ],
@@ -488,6 +500,10 @@
     "benin_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look along the top edge of the white crown and the eyes.",
+        "question": "Why might Oba Esigie place both sacred river mudfish and foreign Portuguese traders together on his mother’s royal crown?"
+      },
       "matchSourceIds": [
         "ks2_kingdom_of_benin_l4_src_a"
       ],
@@ -621,6 +637,10 @@
     "benin_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the visitors’ unusual clothes and the metal rings below them.",
+        "question": "Most books show how Europeans saw Africa. Why is a brass plaque cast by Edo artists so valuable to historians?"
+      },
       "matchSourceIds": [
         "ks2_kingdom_of_benin_l5_src_a"
       ],
@@ -753,6 +773,10 @@
     "benin_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the burned roof timbers above and the sacred artworks below.",
+        "question": "British officers posed for this photograph to record their victory. Why does the same picture still raise difficult questions for museums today?"
+      },
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:28)",
       "matchSourceIds": [

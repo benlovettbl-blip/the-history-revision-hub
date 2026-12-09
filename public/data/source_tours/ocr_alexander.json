@@ -1090,7 +1090,11 @@
           "originY": 57,
           "subtitle": "Behind his neck streams the knotted headband of Macedonian kingship, showing how successor generals minted dead Alexander’s godlike face to legitimise their own rival kingdoms."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the curved ram’s horn curling past Alexander’s ear beneath the knotted royal headband.",
+        "question": "How reliable is a coin minted decades after Alexander’s death as evidence for how he saw himself in life?"
+      }
     },
     "ocr_alex_l1_2_vergina_larnax": {
       "mode": "source_tour",
@@ -1136,7 +1140,11 @@
           "originY": 46,
           "subtitle": "Above shines a fragile wreath of hammered gold oak leaves and acorns, buried when twenty-year-old Alexander staged pious funeral rites before marching against Persia."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the embossed sunburst across the casket lid beneath the delicate golden oak wreath.",
+        "question": "Why was staging an extravagant royal burial at Aegae politically essential for twenty-year-old Alexander in 336 BC?"
+      }
     },
     "ocr_alex_l1_3_aristotle_bust": {
       "mode": "source_tour",
@@ -1182,7 +1190,11 @@
           "originY": 78,
           "subtitle": "Aristotle personally annotated the treasured Iliad scroll that Alexander kept beside a dagger under his pillow, fuelling his lifelong rivalry with Homeric Achilles."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the philosopher’s carefully trimmed beard and calm, weathered brow sculpted in white marble.",
+        "question": "How far can surviving Greek traditions about Aristotle’s teaching explain Alexander’s later willingness to adopt Persian customs?"
+      }
     },
     "ocr_alex_l2_1_gordium_citadel": {
       "mode": "source_tour",
@@ -1228,7 +1240,11 @@
           "originY": 46,
           "subtitle": "Royal burial mounds line the distant plain around this highway junction, where slicing or unhooking that knot publicly proclaimed Alexander destined ruler of Asia."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the monumental stone gatehouse looking out toward distant burial mounds across the flat plain.",
+        "question": "Why do Greek sources disagree over whether Alexander untied or sliced the Gordian Knot, and why did that act matter?"
+      }
     },
     "ocr_alex_l2_2_pompeii_mosaic": {
       "mode": "source_tour",
@@ -1274,7 +1290,11 @@
           "originY": 36,
           "subtitle": "High in his war-chariot beneath bristling Macedonian pikes, Darius stretches a hand toward the fallen horseman as his driver whips black horses into retreat."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow Alexander’s outstretched lance from the left straight toward Darius’ retreating chariot on the right.",
+        "question": "Why would an earlier Greek painter and a later Roman homeowner both celebrate Darius’ nobility alongside Alexander’s charge?"
+      }
     },
     "ocr_alex_l2_3_babylon_diary": {
       "mode": "source_tour",
@@ -1320,7 +1340,11 @@
           "originY": 68,
           "subtitle": "Lower lines record Alexander’s negotiated entry into Babylon weeks later, giving historians an independent check against Arrian’s and Plutarch’s much later Greek accounts."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the dense, straight rows of wedge-shaped cuneiform pressed neatly across the fractured clay surface.",
+        "question": "How does a contemporary Babylonian priestly diary force historians to question later Greek accounts of Gaugamela?"
+      }
     },
     "ocr_alex_l3_1_ai_khanoum": {
       "mode": "source_tour",
@@ -1366,7 +1390,11 @@
           "originY": 72,
           "subtitle": "These fractured stones reveal why planting permanent military colonies across harsh Bactria and Sogdiana bred deep veteran resentment that exploded in Cleitus’ murder."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the Greek-style woollen cloak and draped folds carved far away in northern Afghanistan.",
+        "question": "What can the survival of Greek civic art on the Oxus reveal that hostile accounts of Bactrian mutiny leave out?"
+      }
     },
     "ocr_alex_l3_2_achaemenid_seal": {
       "mode": "source_tour",
@@ -1412,7 +1440,11 @@
           "originY": 48,
           "subtitle": "Trilingual cuneiform on the left proclaims royal rank, explaining why Persian court bowing meant respectful etiquette to Iranians yet intolerable worship to Callisthenes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the winged divine symbol hovering above with the mortal king drawing his bow below.",
+        "question": "How does Persian royal imagery show that Macedonians and Persians fundamentally misunderstood what proskynesis meant?"
+      }
     },
     "ocr_alex_l3_3_ptolemy_elephant": {
       "mode": "source_tour",
@@ -1458,7 +1490,11 @@
           "originY": 75,
           "subtitle": "Knotted under his chin glints Zeus’ scaly protective cloak tied with snakes, turning a monsoon campaign halted by mutiny into undefeated world conquest."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the elephant’s trunk and tusks rising directly above Zeus Ammon’s ram’s horn.",
+        "question": "Why would Ptolemy I turn a campaign cut short by mutiny at the Hyphasis into an image of cosmic victory?"
+      }
     },
     "ocr_alex_l4_1_susa_guard": {
       "mode": "source_tour",
@@ -1504,7 +1540,11 @@
           "originY": 54,
           "subtitle": "Both hands grip an upright spear, symbolising the thirty thousand Asian youths Alexander armed in Macedonian style, provoking open mutiny among scarred veterans at Opis."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note the vivid rosette patterns on the guard’s robe beside the upright ceremonial spear.",
+        "question": "Why did Alexander’s attempt to fuse Persian court grandeur with Macedonian command divide his own veteran army?"
+      }
     },
     "ocr_alex_l4_2_pella_mosaic": {
       "mode": "source_tour",
@@ -1550,7 +1590,11 @@
           "originY": 36,
           "subtitle": "Swinging his sword high with billowing cloak, that right-hand figure evokes loyal Hephaestion, whose sudden death at Ecbatana plunged Alexander into inconsolable grief."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the two hunters’ weapons and clothing as the roaring lion twists toward the right.",
+        "question": "How can Macedonian noble mosaics illuminate the code of Companion loyalty that shaped Alexander’s response to Hephaestion’s death?"
+      }
     },
     "ocr_alex_l4_3_dying_alexander": {
       "mode": "source_tour",
@@ -1596,7 +1640,11 @@
           "originY": 46,
           "subtitle": "Twisted neck tendons tilt his head sideways: speechless at thirty-two in June 323 BC, Alexander could only raise his eyes as veterans filed silently past."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the upward-sweeping curls and strained neck muscles beneath the sculpture’s parted, tilted head.",
+        "question": "Why did Alexander’s sudden death without a clear heir leave ancient writers divided between illness and poison?"
+      }
     }
   }
 }

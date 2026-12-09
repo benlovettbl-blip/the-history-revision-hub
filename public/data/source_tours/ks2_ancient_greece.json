@@ -49,6 +49,10 @@
     "ks2_greece_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Measure the doorway stones beside the towering lions poised above it.",
+        "question": "Why would Mycenae’s rulers spend huge effort hoisting giant boulders and fierce stone lions right above their city’s front gate?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l1_src_a"
       ],
@@ -181,6 +185,10 @@
     "ks2_greece_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the crack above the brow and the tiny cheek pinholes.",
+        "question": "This helmet covered almost the whole head in solid bronze. What did a Greek soldier gain, and what did he risk losing?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l2_src_c"
       ],
@@ -270,6 +278,10 @@
     "ks2_greece_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the hero’s lion hood toward the curling monster’s many heads.",
+        "question": "Greek families poured wine and olive oil from jars like this at feasts. How did painted pots keep myths alive?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l3_src_c"
       ],
@@ -402,6 +414,10 @@
     "ks2_greece_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the matching weapons, patterned robes, and bright glazed palace bricks.",
+        "question": "Why would King Darius line his own palace walls with rows of identical, colourful guards instead of a messy battle scene?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l4_src_b"
       ],
@@ -534,6 +550,10 @@
     "ks2_greece_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Focus on the open mouth, hollow eyes, and carved curls.",
+        "question": "If actors wore fixed clay faces that never blinked or smiled, how else did they make a whole stadium feel their story?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l5_src_a"
       ],
@@ -666,6 +686,10 @@
     "ks2_greece_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the boy’s bare feet with the horse’s straining muscles.",
+        "question": "Rich owners paid for expensive bronze statues of winning horses, yet who took the real physical danger on the racetrack?"
+      },
       "matchSourceIds": [
         "ks2_ancient_greece_l6_src_c"
       ],

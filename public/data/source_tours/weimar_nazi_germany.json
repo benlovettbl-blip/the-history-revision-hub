@@ -132,7 +132,11 @@
           "originY": 56,
           "subtitle": "Beside him crouch armed civilians in felt hats and flat caps. Street gunfire like this forced Germany's elected National Assembly to meet in quiet Weimar instead."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the soldier’s steel trench helmet on the left with civilian flat caps beside him.",
+        "question": "What does a street barricade photo reveal about Weimar’s early fragility that election tallies cannot show?"
+      }
     },
     "wng_l02_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 73,
           "subtitle": "Below, the reverse carries the same billion-mark surcharge. By November 1923, one loaf of bread cost two hundred billion marks, destroying middle-class life savings overnight."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the original engraved lettering with the bold red surcharge stamped diagonally across the face.",
+        "question": "Why did seeing everyday banknotes lose value faster than printers could re-ink them leave lasting political bitterness?"
+      }
     },
     "wng_l03_banner": {
       "mode": "banner_intro",
@@ -396,7 +404,11 @@
           "originY": 85,
           "subtitle": "At the foot, New York's Bankers Trust countersigns beside the red Reich eagle seal. Eight hundred million gold marks rebuilt German factories—until Wall Street crashed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at twin English and German columns linking New York bankers to the Reich seal.",
+        "question": "How does this handsome gold certificate expose the hidden vulnerability beneath Stresemann’s mid-1920s recovery?"
+      }
     },
     "wng_l04_banner": {
       "mode": "banner_intro",
@@ -528,7 +540,11 @@
           "originY": 14,
           "subtitle": "Spot the human skull glowing inside the yellow lamp beside hanging Dresden newspapers. Weimar's 'New Objectivity' painters refused to glorify war—infuriating Nazi nationalists."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the patched metal jaws, mechanical claw, and wooden limbs crowded around the card table.",
+        "question": "Why did modernist art like Dix’s provoke both Weimar conservatives and later Nazi cultural censors?"
+      }
     },
     "wng_l05_banner": {
       "mode": "banner_intro",
@@ -660,7 +676,11 @@
           "originY": 28,
           "subtitle": "Behind the table stand uniformed SA stormtroopers wearing war medals beside a party standard. Founded in August 1921, these 'Brownshirts' beat up rival speakers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the casual beer steins in front contrasted with stiff uniformed stormtroopers behind the table.",
+        "question": "Why was this early tavern photograph preserved carefully by Hitler’s personal photographer before the 1923 putsch?"
+      }
     },
     "wng_l06_banner": {
       "mode": "banner_intro",
@@ -792,7 +812,11 @@
           "originY": 82,
           "subtitle": "Notice the halted Route 6 tram and trilby-hatted bystanders merely watching. Minutes later, state police bullets killed sixteen Nazis, teaching Hitler to seek power through elections."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the armed lorry on the right with the ordinary tram and bystanders calmly watching.",
+        "question": "What does the quiet reaction of Munich’s street crowd suggest about Nazi support in November 1923?"
+      }
     },
     "wng_l07_banner": {
       "mode": "banner_intro",
@@ -924,7 +948,11 @@
           "originY": 84,
           "subtitle": "Across the bottom stands a single giant word: 'HITLER'. By leaving promises deliberately vague, propaganda turned millions of desperate voters toward one strongman saviour."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the hollow-eyed charcoal faces crowded tightly beneath the stark white headline above.",
+        "question": "Why did leaving out concrete economic policies make this emotional poster appeal to conflicting groups of voters?"
+      }
     },
     "wng_l08_banner": {
       "mode": "banner_intro",
@@ -1056,7 +1084,11 @@
           "originY": 88,
           "subtitle": "Below, both elites sing 'For he's a jolly good fellow' while muttering 'Confound him!'—spotting immediately that Papen's 'temporary' puppet could not be tamed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at Hitler’s hands pressing downward on the heads of Hindenburg and Papen below.",
+        "question": "How far does a British magazine cartoon capture the fatal miscalculation made by Germany’s conservative elites?"
+      }
     },
     "wng_l09_banner": {
       "mode": "banner_intro",
@@ -1188,7 +1220,11 @@
           "originY": 66,
           "subtitle": "With Communist deputies barred and stormtroopers chanting outside, the Centre Party yielded. Only ninety-four Social Democrats voted no against 444, ending Weimar democracy."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the enormous swastika banner looming behind Hitler in SA uniform at the parliamentary rostrum.",
+        "question": "Why did Hitler stage a formal vote in an opera house instead of ruling by decree alone?"
+      }
     },
     "wng_l10_banner": {
       "mode": "banner_intro",
@@ -1321,7 +1357,11 @@
           "originY": 22,
           "subtitle": "Beneath Nuremberg's Gothic church spire, crowds raise the Nazi salute. Yet six thousand Protestant pastors rejected Müller's interference, founding the rival Confessing Church."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the Christian cross on Müller’s black cassock with the party flags and salutes below.",
+        "question": "What limits to Nazi control over German churches does this carefully staged public handshake disguise?"
+      }
     },
     "wng_l11_banner": {
       "mode": "banner_intro",
@@ -1454,7 +1494,11 @@
           "originY": 71,
           "subtitle": "Read the city names printed across the tuning scale—Berlin, Munich, Cologne, Königsberg. Deliberately weak circuitry blocked distant foreign broadcasts like the BBC."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the embossed eagle roundels flanking the compact tuning dial on the Bakelite front.",
+        "question": "Why must historians treat household radio ownership figures carefully when judging genuine popular belief in Nazism?"
+      }
     },
     "wng_l12_banner": {
       "mode": "banner_intro",
@@ -1586,7 +1630,11 @@
           "originY": 76,
           "subtitle": "Look closely at the round monogram and toothed border: only tiny type shifts betray the forgery. Being caught smuggling one meant prison or a concentration camp."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the twin orange paperback covers side by side, looking for tiny differences in lettering.",
+        "question": "What does the extreme disguise of this pamphlet reveal about the real reach of Gestapo surveillance?"
+      }
     },
     "wng_l13_banner": {
       "mode": "banner_intro",
@@ -1718,7 +1766,11 @@
           "originY": 48,
           "subtitle": "Beside the blue case rests a miniature everyday pin bar. Uniformed Hitler Youth members were ordered to salute any mother wearing it—even as rearmament pulled women back into factories."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the blue-enamelled medal resting beside its miniature pin bar inside the velvet case.",
+        "question": "How did turning motherhood into a military-style honour clash with the regime’s need for female factory labour?"
+      }
     },
     "wng_l14_banner": {
       "mode": "banner_intro",
@@ -1850,7 +1902,11 @@
           "originY": 38,
           "subtitle": "While boys atop the podium trained for combat, BDM gymnastics, cooking, and racial hygiene lessons prepared girls aged fourteen to eighteen to bear healthy Aryan children."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the uniform white shirts and outstretched arms aligned cleanly along the chalked athletics track.",
+        "question": "What hidden boredom or private resentment among German teenagers might a disciplined festival photograph leave out?"
+      }
     },
     "wng_l15_banner": {
       "mode": "banner_intro",
@@ -1982,7 +2038,11 @@
           "originY": 68,
           "subtitle": "Hundreds of thousands paid five marks weekly under this emblem toward a 'People's Car'—yet factories switched to military vehicles in 1939 without delivering a single civilian car."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the central swastika locked inside a black cogwheel ringed by crimson rays.",
+        "question": "Why was the illusion of worker leisure and fairness just as valuable to the regime as actual holidays?"
+      }
     },
     "wng_l16_banner": {
       "mode": "banner_intro",
@@ -2118,7 +2178,11 @@
           "originY": 66,
           "subtitle": "Their printed placards claim Germans are merely 'defending themselves'. From this 1933 boycott, state persecution escalated step by step to the 1935 Nuremberg Laws and 'Aryanisation' seizures."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the uniformed stormtroopers standing shoulder to shoulder across the carved stone entrance pillar.",
+        "question": "Why did the regime stage this boycott publicly in broad daylight rather than closing shops quietly by decree?"
+      }
     },
     "wng_kt1_wb_src_b": {
       "mode": "source_tour",
@@ -2164,7 +2228,12 @@
           "originY": 50,
           "subtitle": "Anchor your Own Knowledge. This putsch nearly toppled Weimar because army chief General von Seeckt refused to fire on fellow soldiers—proving only Berlin workers’ four-day general strike saved the Republic."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Look at the large Imperial war flag raised boldly above steel-helmeted troops in the street.",
+        "question": "How useful is one street photograph for explaining why the Kapp Putsch collapsed within four days?"
+      }
     },
     "wng_kt1_wb_src_c": {
       "mode": "source_tour",
@@ -2210,7 +2279,12 @@
           "originY": 74,
           "subtitle": "Bring in Own Knowledge. Behind the younger child and dog lies the Ruhr invasion and money printing that pushed bread to 200 billion marks—wiping out middle-class savings while big industrialists cleared debts cheaply."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Compare the children’s calm faces with the tall tower built from bundles of paper marks.",
+        "question": "Why would a posed newspaper photograph exaggerate everyday chaos while hiding who gained from hyperinflation?"
+      }
     },
     "wng_kt2_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -2234,7 +2308,8 @@
           "originY": 50,
           "subtitle": "Look closely at Source B's legal authority: this is Hindenburg and Brüning's official Fourth Emergency Decree published in the Reichsgesetzblatt in December 1931. Cutting public salaries by 9 percent and unemployment relief by 12 percent proves both democratic breakdown under Article 48 and why desperate voters hated the 'Hunger Chancellor'. Its limit is that a legal decree reveals economic misery pushing voters away from Weimar—you need own knowledge of Goebbels' rallies and rural promises to explain why those voters chose the Nazis."
         }
-      ]
+      ],
+      "hidden": true
     },
     "wng_kt2_wb_src_c": {
       "mode": "source_tour",
@@ -2280,7 +2355,12 @@
           "originY": 52,
           "subtitle": "Connect Own Knowledge. Look at the ordinary families watching on the pavement: amid 6 million unemployed and street clashes with Communist fighters, these parades reassured middle-class voters while Hitler flew city to city in 1932."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Compare the tight marching column of brownshirts with the calm police officers and pavement onlookers.",
+        "question": "What limits the usefulness of one Berlin campaign parade when explaining why millions voted Nazi in 1932?"
+      }
     },
     "wng_kt3_wb_src_b": {
       "mode": "source_tour",
@@ -2326,7 +2406,12 @@
           "originY": 76,
           "subtitle": "Check Provenance and Context. Stamped VE 301 to celebrate 30 January 1933 with the Reich eagle, this surviving museum object proves Goebbels’ broadcasting reach—yet remember owning a radio does not automatically prove listeners believed every speech."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Examine the compact dark Bakelite speaker beside the short, numbered tuning window at its base.",
+        "question": "How useful is a surviving radio receiver for judging how effectively Goebbels shaped private German opinion?"
+      }
     },
     "wng_kt3_wb_src_c_note": {
       "mode": "written_utility_note",
@@ -2350,7 +2435,8 @@
           "originY": 50,
           "subtitle": "Notice why Source C is gold-standard evidence for Nazi control: it is an internal May 1936 Gestapo case file from Düsseldorf written for state eyes only, not public propaganda. Grocer Friedrich K.’s arrest shows how ordinary neighbour denunciations—reporting an unhung swastika flag and a quiet complaint about food prices—triggered indefinite protective custody at Esterwegen camp. Just balance that strength: one harsh dossier shows how terror silenced dissent, not how widespread genuine enthusiasm was."
         }
-      ]
+      ],
+      "hidden": true
     },
     "wng_kt4_wb_src_b": {
       "mode": "source_tour",
@@ -2396,7 +2482,12 @@
           "originY": 28,
           "subtitle": "Interrogate Provenance closely. Four red sunburst wings radiate energetic optimism because this was state propaganda printed in the Völkischer Beobachter—hiding frozen hourly wages and the con behind the People’s Car savings stamps."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Trace how the swastika sits locked inside the cogwheel beneath four bright crimson wings.",
+        "question": "Why must an examiner weigh official DAF propaganda emblems against workers’ actual wages and lost union rights?"
+      }
     },
     "wng_kt4_wb_src_c_note": {
       "mode": "written_utility_note",
@@ -2420,7 +2511,8 @@
           "originY": 50,
           "subtitle": "Compare Source C carefully against Nazi claims. These July 1937 details—frozen hourly pay, 20 to 30 percent compulsory deductions, 48-to-54 hour metalworks shifts, and the Work Book tie—came from smuggled shop-floor informants inside central Germany. Even better, Sopade published them confidentially to brief anti-Nazi analysts rather than persuade crowds. Still test Provenance: as outlawed Social Democrats in Prague, writers wanted to spotlight worker resentment over KdF rewards."
         }
-      ]
+      ],
+      "hidden": true
     }
   }
 }

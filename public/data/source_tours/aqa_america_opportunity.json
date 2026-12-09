@@ -330,7 +330,11 @@
           "originY": 88,
           "subtitle": "Look below at the Chicago and Philadelphia imprint beside Sears’s medallion seal. Easy monthly instalments powered record retail profits, yet tied millions of households to fragile personal debt."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the idyllic garden cottage with the bold brand seal printed underneath.",
+        "question": "Why would a 1922 mail-order catalogue emphasise suburban comfort while keeping hire-purchase risks off the cover?"
+      }
     },
     "aqa_ao_l02_banner": {
       "mode": "banner_intro",
@@ -420,7 +424,11 @@
           "originY": 64,
           "subtitle": "Notice every operator seated in uniform sequence before a supervisor’s bench. New office wages gave young single women modest independence—yet pay stayed far below men’s, and marriage bars ended careers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the women’s uniform seating beside the supervisor’s desk at the far left.",
+        "question": "How does this carefully posed company photograph conceal the limits placed on women’s careers in the 1920s?"
+      }
     },
     "aqa_ao_l03_banner": {
       "mode": "banner_intro",
@@ -510,7 +518,11 @@
           "originY": 50,
           "subtitle": "Notice the white-coated bartender hoisting the barrel himself. By nineteen thirty-three, the Depression made lost beer taxes too valuable to ignore, and the Twenty-First Amendment abolished Prohibition forever."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the formal bow-tie guest with the crowded barroom revellers behind the piano.",
+        "question": "Does a staged celebration photo like this prove Prohibition had lost all public support by 1933?"
+      }
     },
     "aqa_ao_l04_banner": {
       "mode": "banner_intro",
@@ -601,7 +613,11 @@
           "originY": 84,
           "subtitle": "Check the tiny handful stepping onto the letters U-S below. Three years later, the nineteen twenty-four Johnson-Reed Act tightened quotas further to two percent based on eighteen-ninety census figures."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the overflowing tin funnel on the left with Uncle Sam’s narrow metal gate.",
+        "question": "How does drawing migrants as an undifferentiated flood reveal American fears about who deserved entry in 1921?"
+      }
     },
     "aqa_ao_l05_banner": {
       "mode": "banner_intro",
@@ -693,7 +709,11 @@
           "originY": 58,
           "subtitle": "Notice the doorway beside the painted bailiff’s sign. This very Chicago kitchen was funded by gangster Al Capone—exposing how President Hoover’s rugged individualism failed starving families."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the smart hats, collars, and quiet queue beneath the handwritten shopfront banner.",
+        "question": "What does the contrast between respectable working dress and private charity reveal about federal inaction in 1931?"
+      }
     },
     "aqa_ao_l06_banner": {
       "mode": "banner_intro",
@@ -783,7 +803,11 @@
           "originY": 90,
           "subtitle": "Read the bottom stamp: Works Progress Administration, Federal Art Project. The WPA employed eight and a half million people, constructing hospitals, bridges, murals, and posters like this one."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the clasped hands meeting across the glowing wheat stalk stamped Prosperity.",
+        "question": "Why was it politically vital for Roosevelt’s New Deal posters to link urban builders with rural labourers?"
+      }
     },
     "aqa_ao_l07_banner": {
       "mode": "banner_intro",
@@ -875,7 +899,11 @@
           "originY": 50,
           "subtitle": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note the mother’s braced posture in the rough doorway beside her barefoot children.",
+        "question": "Why would a government photography agency publish harsh images of poverty alongside New Deal success posters?"
+      }
     },
     "aqa_ao_l08_banner": {
       "mode": "banner_intro",
@@ -965,7 +993,11 @@
           "originY": 52,
           "subtitle": "Look at the machinists bending inside half-built hulls. Vast wartime spending slashed unemployment from over fourteen percent in nineteen forty to barely over one percent by nineteen forty-four—completing what the New Deal began."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the receding assembly rows beneath the overhead steel crane and bright glass roof.",
+        "question": "What does this industrial scale suggest about why war orders ended unemployment faster than New Deal relief?"
+      }
     },
     "aqa_ao_l09_banner": {
       "mode": "banner_intro",
@@ -1055,7 +1087,11 @@
           "originY": 48,
           "subtitle": "Read the harsh contrast behind those horn-rimmed glasses. Even before Senator Joseph McCarthy waved his famous list in nineteen fifty, fear of Soviet espionage was silencing dissent across American workplaces."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the cluster of newsreel microphones angled toward Reagan’s face at the witness table.",
+        "question": "How did the presence of press microphones turn Congressional loyalty hearings into a weapon against political dissent?"
+      }
     },
     "aqa_ao_l10_banner": {
       "mode": "banner_intro",
@@ -1145,7 +1181,11 @@
           "originY": 48,
           "subtitle": "Look at the steel-helmeted soldier guiding the student inside. Nightly news cameras brought Arkansas mobs and armed escorts into suburban living rooms—shaming Washington into acting."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the schoolgirl’s clutched books with the paratrooper’s helmet and stencilled army jeep beside her.",
+        "question": "Why did it take armed federal paratroopers to enforce a Supreme Court ruling already made three years earlier?"
+      }
     },
     "aqa_ao_l11_banner": {
       "mode": "banner_intro",
@@ -1236,7 +1276,11 @@
           "originY": 56,
           "subtitle": "President Johnson’s Kerner Report investigated the explosions from Watts to Newark and Detroit. Its plain warning in nineteen sixty-eight declared America was moving toward two societies—one Black, one white—separate and unequal."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the burned-out brick chimneys in the foreground with the untouched house standing next door.",
+        "question": "Why might images of urban destruction harden white backlash even while the Kerner Report blamed systemic inequality?"
+      }
     },
     "aqa_ao_l12_banner": {
       "mode": "banner_intro",
@@ -1326,7 +1370,11 @@
           "originY": 78,
           "subtitle": "Step back down the sunlit marble steps. While feminism and Great Society laws expanded legal rights by nineteen seventy-three, Stop ERA campaigns and deep social divisions showed that America’s battle over equality was far from finished."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the carved motto above the pillars down toward the tall bronze courtroom doors.",
+        "question": "Why could Supreme Court rulings like Roe v. Wade accelerate equality yet deepen America’s culture wars?"
+      }
     }
   }
 }

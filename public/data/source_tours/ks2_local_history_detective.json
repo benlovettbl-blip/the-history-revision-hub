@@ -92,6 +92,10 @@
     "ks2_lhd_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the tiny street labels and shaded outlines across the block.",
+        "question": "If all those Victorian buildings were knocked down later, how could an old town plan help uncover what stood beneath modern shops?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_local_history_detective_l1_src_a"
@@ -225,6 +229,10 @@
     "ks2_lhd_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the six-sided roof and the raised metal letters.",
+        "question": "Why can royal letters stamped onto an everyday street object tell us its rough age without needing any paper label?"
+      },
       "ctaLabel": "Audio Tour (0:31)",
       "matchSourceIds": [
         "ks2_local_history_detective_l2_src_a"
@@ -358,6 +366,10 @@
     "ks2_lhd_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Scan down the neat handwritten columns for ages, jobs, and birthplaces.",
+        "question": "A census only records who slept in a house on one single night. What everyday details about a family’s life does it leave out?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_local_history_detective_l3_src_a"
@@ -491,6 +503,10 @@
     "ks2_lhd_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the tall carved stone beside the low water trough.",
+        "question": "Why would road builders go to the trouble of installing both stone distance pillars and fresh water troughs along busy routes?"
+      },
       "ctaLabel": "Audio Tour (0:31)",
       "matchSourceIds": [
         "ks2_local_history_detective_l4_src_a"
@@ -624,6 +640,10 @@
     "ks2_lhd_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Read the raised name panel and look around the outer edge.",
+        "question": "Why did Britain’s government leave soldiers’ army ranks off these bronze plaques when sending them to grieving families after 1918?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_local_history_detective_l5_src_b"
@@ -757,6 +777,10 @@
     "ks2_lhd_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the busy street road surface with the distant skyline tower.",
+        "question": "Why do local historians look for steady background landmarks like church spires or clock towers when matching old street photographs?"
+      },
       "ctaLabel": "Audio Tour (0:28)",
       "matchSourceIds": [
         "ks2_local_history_detective_l6_src_b"

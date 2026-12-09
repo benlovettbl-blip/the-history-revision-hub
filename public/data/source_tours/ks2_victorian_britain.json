@@ -92,6 +92,10 @@
     "vb_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the side paper instructions and the tiny bottom corner letters.",
+        "question": "Before 1840, the person receiving a letter paid high delivery fees. How might a cheap penny stamp change ordinary families’ lives?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l1_src_b"
       ],
@@ -224,6 +228,10 @@
     "vb_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the tunnel roof height and the iron chain at her waist.",
+        "question": "Mine owners could afford grown men, so why did they hire tiny children to crawl through narrow dark tunnels pulling heavy coal?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l2_src_b"
       ],
@@ -356,6 +364,10 @@
     "vb_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare thin Oliver in the centre with the large master beside him.",
+        "question": "Victorian officials claimed workhouses taught poor people hard work. Why did Dickens’s illustrator draw the master looking so plump and shocked?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l3_src_a"
       ],
@@ -488,6 +500,10 @@
     "vb_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the front chalk slate, the boots, and everyone’s still poses.",
+        "question": "Why might parents have dressed their children in spotless pinafores and sturdy boots on the day a photographer visited Southwark?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l4_src_b"
       ],
@@ -620,6 +636,10 @@
     "vb_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the pointed letter dial above the wooden handles.",
+        "question": "Trains ran fast on single tracks, and news used to travel by horse. Why did railways need electric telegraphs straight away?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l5_src_c"
       ],
@@ -752,6 +772,10 @@
     "vb_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the thick jumpers, knitted caps, and heavy lace-up boots.",
+        "question": "Why did organised football clubs suddenly spread across British towns in the 1870s when earlier factory workers barely had time to rest?"
+      },
       "matchSourceIds": [
         "ks2_victorian_britain_l6_src_b"
       ],

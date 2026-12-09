@@ -92,6 +92,10 @@
     "stone_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the wide rounded base with the pointed chipped tip.",
+        "question": "Shaping flint takes practice and careful planning. Why couldn’t early Stone Age hunters simply pick up any sharp river stone?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l1_src_a"
       ],
@@ -181,6 +185,10 @@
     "stone_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the curved inside edge and the rough pale stone back.",
+        "question": "Why did people start spending hours shaping curved harvest blades once families settled down to farm wheat instead of only hunting?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l2_src_c"
       ],
@@ -270,6 +278,10 @@
     "stone_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the faint outer circle compared with the parked cars.",
+        "question": "Before any giant standing stones were lifted, why would hundreds of Neolithic people gather to dig a huge circular chalk ditch together?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l3_src_a"
       ],
@@ -402,6 +414,10 @@
     "stone_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the patterned clay pots with the green metal blade.",
+        "question": "Copper and tin ores come from distant regions. What does finding bronze swords and European-style cups together tell us about Bronze Age Britain?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l4_src_a"
       ],
@@ -491,6 +507,10 @@
     "stone_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the small side loop and the hollow spearhead opening.",
+        "question": "If someone dropped precious bronze weapons into watery marshes at Flag Fen on purpose, why might they never pull them back out?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l5_src_a"
       ],
@@ -623,6 +643,10 @@
     "stone_l6_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Zoom in on the twisted gold ropes and the decorated ring ends.",
+        "question": "Why would an Iron Age tribe bury a priceless, heavy gold neck ring underground instead of melting it down for everyday use?"
+      },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l6_src_c"
       ],

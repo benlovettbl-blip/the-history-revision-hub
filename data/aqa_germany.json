@@ -777,28 +777,6 @@
           "studio_voice_label": "August Bebel Addresses the Reich…"
         },
         {
-          "id": "aqa_germany_l1_source_d",
-          "letter": "D",
-          "title": "Satirical Cartoon: \"No Limit\" Naval Arms Race (1909)",
-          "type": "image",
-          "provenance": "Political cartoon published in the American satirical weekly Puck, 1909.",
-          "citation": "Political cartoon published in the American satirical weekly Puck, 1909.",
-          "question_badge": "Satirical Interpretation",
-          "question_type": "Satirical Interpretation",
-          "question": "What message does the cartoonist convey in Source D about the Navy Laws and international tensions?",
-          "model_answer": "Source D portrays the naval race sparked by Germany’s Navy Laws as a dangerous, unlimited poker gamble where rival great powers keep raising their dreadnought stakes at ruinous cost.",
-          "context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
-          "source_context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
-          "teacher_notes": {
-            "source_context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. **Class Discussion:** What clues in Source D show that international observers blamed more than one country for the naval arms race?",
-            "class_discussion": "What clues in Source D show that international observers blamed more than one country for the naval arms race?"
-          },
-          "image": "/images/aqa_germany/l01_src_d_naval_race_cartoon_1909.jpg",
-          "src": "/images/aqa_germany/l01_src_d_naval_race_cartoon_1909.jpg",
-          "image_alt": "1909 Puck magazine political cartoon titled No Limit showing Germany, Britain, the USA, France, and Japan gambling dreadnought battleships at a poker table",
-          "caption": "Louis M. Glackens, \"No Limit\" (Puck magazine, 1909), depicting Kaiser Wilhelm II and rival powers staking dreadnought battleships in a reckless high-stakes poker game (Public Domain)."
-        },
-        {
           "id": "aqa_germany_l1_source_e",
           "letter": "E",
           "title": "A Berliner Recalls the 1913 Zabern Affair",
@@ -820,6 +798,28 @@
           "content": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed.",
           "studio_audio": "/audio/sources/aqa_germany/lesson_1_sE.mp3",
           "studio_voice_label": "A Berliner Recalls the 1913 Zabe…"
+        },
+        {
+          "id": "aqa_germany_l1_source_d",
+          "letter": "D",
+          "title": "Satirical Cartoon: \"No Limit\" Naval Arms Race (1909)",
+          "type": "image",
+          "provenance": "Political cartoon published in the American satirical weekly Puck, 1909.",
+          "citation": "Political cartoon published in the American satirical weekly Puck, 1909.",
+          "question_badge": "Satirical Interpretation",
+          "question_type": "Satirical Interpretation",
+          "question": "What message does the cartoonist convey in Source D about the Navy Laws and international tensions?",
+          "model_answer": "Source D portrays the naval race sparked by Germany’s Navy Laws as a dangerous, unlimited poker gamble where rival great powers keep raising their dreadnought stakes at ruinous cost.",
+          "context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
+          "source_context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe.",
+          "teacher_notes": {
+            "source_context": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. **Class Discussion:** What clues in Source D show that international observers blamed more than one country for the naval arms race?",
+            "class_discussion": "What clues in Source D show that international observers blamed more than one country for the naval arms race?"
+          },
+          "image": "/images/aqa_germany/l01_src_d_naval_race_cartoon_1909.jpg",
+          "src": "/images/aqa_germany/l01_src_d_naval_race_cartoon_1909.jpg",
+          "image_alt": "1909 Puck magazine political cartoon titled No Limit showing Germany, Britain, the USA, France, and Japan gambling dreadnought battleships at a poker table",
+          "caption": "Louis M. Glackens, \"No Limit\" (Puck magazine, 1909), depicting Kaiser Wilhelm II and rival powers staking dreadnought battleships in a reckless high-stakes poker game (Public Domain)."
         }
       ],
       "vocab": [
@@ -1599,7 +1599,7 @@
           "Source A": "Wilhelm II delivered frequent public speeches celebrating Germany’s High Seas Fleet to rally nationalist support in port cities like Hamburg and Kiel. Class Discussion: Why did British ministers read Wilhelm’s claim that \"our future lies upon the water\" as a threat rather than a \"pledge of peace\"?",
           "Source B": "By 1914, the Krupp works in Essen employed over 80,000 workers producing armour plate, artillery, and naval guns for the Imperial German armed forces. Class Discussion: How did industrialists’ interests in the Ruhr differ from those of the factory workers who voted SPD?",
           "Source C": "Before 1913, the imperial government relied heavily on indirect tariffs and sales taxes that hit working-class household budgets far harder than wealthy landowners. Class Discussion: Why was the 1912 election result a turning point for Imperial German politics even though the Kaiser still chose the Chancellor?",
-          "Source D": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. Class Discussion: What clues in Source D show that international observers blamed more than one country for the naval arms race?",
+          "Source D": "Between 1906 and 1914, Britain launched 29 dreadnoughts and Germany launched 17, driving defence spending upward across Europe. Class Discussion: What clues in Source E show that international observers blamed more than one country for the naval arms race?",
           "Source E": "In December 1913, the Reichstag voted 293 to 54 against Chancellor Bethmann-Hollweg over military misconduct in Zabern, yet the Chancellor stayed in office because he answered only to the Kaiser. Class Discussion: How does the Zabern Affair demonstrate both the growing confidence AND the constitutional limits of the Reichstag before 1914?"
         }
       },
@@ -1820,7 +1820,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Anton von Werner’s 1885 Friedrichsruh painting of the Proclamation of the German Empire (1871), revealing why Werner painted Bismarck in gleaming white inside Louis XIV’s French palace.",
           "viewing_task": "Why did Anton von Werner repaint Bismarck in a white uniform in 1885, and what does the Versailles setting reveal about Franco-German rivalry?",
           "model_answer": "Dressing Bismarck in white made him the visual architect of German unification rather than the Kaiser, while staging the proclamation inside Versailles deliberately humiliated France and fuelled revanchist tension before 1914.",
-          "publish_at": "2026-12-31T18:00:00Z"
+          "publish_at": "2026-12-31T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -2135,28 +2136,6 @@
       },
       "sources": [
         {
-          "id": "aqa_germany_l2_source_a",
-          "letter": "A",
-          "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
-          "type": "image",
-          "provenance": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
-          "citation": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
-          "question_badge": "Constitutional Turning Point",
-          "question_type": "Constitutional Turning Point",
-          "question": "Why did Prince Max von Baden publish Source A before Wilhelm II had formally signed his abdication?",
-          "model_answer": "With hundreds of thousands of striking workers and mutinous soldiers filling Berlin, Prince Max issued Source A urgently to calm the revolution and hand power to moderate SPD leader Ebert rather than radical communists.",
-          "context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
-          "source_context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
-          "teacher_notes": {
-            "source_context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. **Class Discussion:** Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
-            "class_discussion": "Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?"
-          },
-          "image": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
-          "src": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
-          "image_alt": "Original printed 9 November 1918 Berlin proclamation announcing the abdication of Kaiser Wilhelm II and Crown Prince Wilhelm signed by Chancellor Prince Max von Baden",
-          "caption": "Official Berlin proclamation of 9 November 1918 issued by Chancellor Prince Max von Baden announcing Kaiser Wilhelm II’s abdication (Public Domain)."
-        },
-        {
           "id": "aqa_germany_l2_source_b",
           "letter": "B",
           "title": "A Berlin Mother’s Diary During the Turnip Winter (1917)",
@@ -2178,6 +2157,50 @@
           "content": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve.",
           "studio_audio": "/audio/sources/aqa_germany/lesson_2_sB.mp3",
           "studio_voice_label": "A Berlin Mother’s Diary During t…"
+        },
+        {
+          "id": "aqa_germany_l2_source_e",
+          "letter": "E",
+          "title": "Nationalist \"Stab in the Back\" Postcard (1919)",
+          "type": "image",
+          "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
+          "citation": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
+          "question_badge": "Propaganda Critique",
+          "question_type": "Propaganda Critique",
+          "question": "How does Source E distort historical reality to attack the new Weimar Republic?",
+          "model_answer": "Source E falsely portrays a heroic frontline German soldier being stabbed from behind by home-front traitors, concealing the real military defeat of the German army on the Western Front in autumn 1918.",
+          "context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
+          "source_context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
+          "teacher_notes": {
+            "source_context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda. **Class Discussion:** Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?",
+            "class_discussion": "Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
+          },
+          "image": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
+          "src": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
+          "image_alt": "1919 Austrian-German nationalist propaganda postcard depicting a stereotyped caricature figure stabbing a heroic German trench soldier in the back with a dagger",
+          "caption": "1919 nationalist propaganda postcard illustrating the false \"stab in the back\" (Dolchstoss) myth used to blame socialists and Jews for Germany’s 1918 defeat (Public Domain)."
+        },
+        {
+          "id": "aqa_germany_l2_source_a",
+          "letter": "A",
+          "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
+          "type": "image",
+          "provenance": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
+          "citation": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
+          "question_badge": "Constitutional Turning Point",
+          "question_type": "Constitutional Turning Point",
+          "question": "Why did Prince Max von Baden publish Source A before Wilhelm II had formally signed his abdication?",
+          "model_answer": "With hundreds of thousands of striking workers and mutinous soldiers filling Berlin, Prince Max issued Source A urgently to calm the revolution and hand power to moderate SPD leader Ebert rather than radical communists.",
+          "context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
+          "source_context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony.",
+          "teacher_notes": {
+            "source_context": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. **Class Discussion:** Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
+            "class_discussion": "Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?"
+          },
+          "image": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
+          "src": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
+          "image_alt": "Original printed 9 November 1918 Berlin proclamation announcing the abdication of Kaiser Wilhelm II and Crown Prince Wilhelm signed by Chancellor Prince Max von Baden",
+          "caption": "Official Berlin proclamation of 9 November 1918 issued by Chancellor Prince Max von Baden announcing Kaiser Wilhelm II’s abdication (Public Domain)."
         },
         {
           "id": "aqa_germany_l2_source_c",
@@ -2223,28 +2246,6 @@
           "content": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice.",
           "studio_audio": "/audio/sources/aqa_germany/lesson_2_sD.mp3",
           "studio_voice_label": "Marie Juchacz’s Historic Speech…"
-        },
-        {
-          "id": "aqa_germany_l2_source_e",
-          "letter": "E",
-          "title": "Nationalist \"Stab in the Back\" Postcard (1919)",
-          "type": "image",
-          "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
-          "citation": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
-          "question_badge": "Propaganda Critique",
-          "question_type": "Propaganda Critique",
-          "question": "How does Source E distort historical reality to attack the new Weimar Republic?",
-          "model_answer": "Source E falsely portrays a heroic frontline German soldier being stabbed from behind by home-front traitors, concealing the real military defeat of the German army on the Western Front in autumn 1918.",
-          "context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
-          "source_context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda.",
-          "teacher_notes": {
-            "source_context": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda. **Class Discussion:** Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?",
-            "class_discussion": "Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
-          },
-          "image": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
-          "src": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
-          "image_alt": "1919 Austrian-German nationalist propaganda postcard depicting a stereotyped caricature figure stabbing a heroic German trench soldier in the back with a dagger",
-          "caption": "1919 nationalist propaganda postcard illustrating the false \"stab in the back\" (Dolchstoss) myth used to blame socialists and Jews for Germany’s 1918 defeat (Public Domain)."
         }
       ],
       "vocab": [
@@ -3200,11 +3201,11 @@
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate the interplay of economic pressures, political choices, and ideology in: How did the First World War destroy the Kaiser’s empire and give birth to the Weimar Republic?",
         "source_context": {
-          "Source A": "Minutes after Source A was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. Class Discussion: Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
+          "Source A": "Minutes after Source C was released, Philipp Scheidemann proclaimed the German Republic from a Reichstag balcony. Class Discussion: Why did moderate socialists fear a Russian-style Bolshevik revolution in Berlin in November 1918?",
           "Source B": "By 1918, daily German civilian rations had fallen below 1,000 calories per day, less than half an adult’s basic nutritional need. Class Discussion: How did the British naval blockade affect both civilian morale at home and soldiers’ willingness to keep fighting?",
           "Source C": "Far-right assassins later murdered Matthias Erzberger in August 1921 specifically for signing the 1918 armistice. Class Discussion: Should German generals Hindenburg and Ludendorff have been forced to sign the armistice themselves?",
-          "Source D": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time. Class Discussion: How does Source D challenge the stereotype that the Weimar Republic began solely in failure and chaos?",
-          "Source E": "Antisemitic and right-wing groups distributed postcards like Source E across veteran clubs throughout the 1920s, feeding Nazi propaganda. Class Discussion: Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
+          "Source D": "Thirty-seven women were elected to the 1919 Weimar National Assembly—one of the highest proportions of female legislators anywhere in Europe at the time. Class Discussion: How does Source E challenge the stereotype that the Weimar Republic began solely in failure and chaos?",
+          "Source E": "Antisemitic and right-wing groups distributed postcards like Source B across veteran clubs throughout the 1920s, feeding Nazi propaganda. Class Discussion: Why do myths like the Dolchstoss often prove more politically powerful than verified facts during a national crisis?"
         }
       },
       "visual_story_sheet": {
@@ -4796,7 +4797,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Sir William Orpen’s The Signing of Peace in the Hall of Mirrors (1919, IWM ART 2856), analysing why Orpen dwarfed the Big Three beneath Louis XIV’s gilded motto.",
           "viewing_task": "What message was Sir William Orpen sending by painting the Big Three and German delegates so small at the bottom of the Hall of Mirrors?",
           "model_answer": "Dwarfing the politicians beneath Louis XIV’s grand mirrors expressed Orpen’s cynicism that self-important diplomats were far smaller than the vast sacrifice of ordinary soldiers in the First World War.",
-          "publish_at": "2026-12-27T18:00:00Z"
+          "publish_at": "2026-12-27T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },

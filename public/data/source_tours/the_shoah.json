@@ -312,7 +312,11 @@
           "originY": 50,
           "subtitle": "Twelve thousand fell for Germany, exposing the falsehood of later Nazi claims that Jewish citizens had betrayed the nation during the First World War."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the Jewish chaplain, the Hebrew snow carving, and the German uniforms standing together.",
+        "question": "Why did Jewish veterans treasure photographs like this during the 1930s, even as Nazi propaganda tried to erase their military service?"
+      }
     },
     "shoah_l2_banner": {
       "mode": "banner_intro",
@@ -445,7 +449,11 @@
           "originY": 82,
           "subtitle": "Down in the lower-right corner appeared the two statutes that revoked German Jews' full Reich citizenship and criminalised marriage with non-Jewish Germans."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the shaded circles, neat columns, and official legal paragraphs printed across this chart.",
+        "question": "Why did Nazi lawmakers present antisemitic persecution as an orderly legal diagram rather than relying only on street violence?"
+      }
     },
     "shoah_l3_banner": {
       "mode": "banner_intro",
@@ -578,7 +586,11 @@
           "originY": 32,
           "subtitle": "Buried beneath cellar rubble on Nowolipki Street and excavated after the war, this clandestine archive ensured Jewish witnesses wrote their own history."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the rusted metal seams and humble everyday containers preserved here.",
+        "question": "Why did people starving inside the Warsaw Ghetto risk their lives gathering diaries and ration cards to bury beneath rubble for future readers?"
+      }
     },
     "shoah_l4_banner": {
       "mode": "banner_intro",
@@ -711,7 +723,11 @@
           "originY": 18,
           "subtitle": "Further north, Estonia bore the cold bureaucratic word Judenfrei, exposing how methodically mobile killing squads and local collaborators tracked total annihilation."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the small printed coffin symbols and typed totals arranged neatly across each territory.",
+        "question": "Why does reading a perpetrator document stamped Top Secret matter alongside survivor testimony when historians establish the scale of Nazi mass murder?"
+      }
     },
     "shoah_l5_banner": {
       "mode": "banner_intro",
@@ -844,7 +860,11 @@
           "originY": 80,
           "subtitle": "On 7 October 1944, Jewish Sonderkommando prisoners blew up this gas chamber and crematorium, proving that courageous resistance endured even inside Auschwitz."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the quiet birch trees toward the shattered red brick ruins on the ground.",
+        "question": "Even when escape seemed almost impossible, why did prisoners risk everything to smuggle gunpowder and destroy Crematorium IV from within?"
+      }
     },
     "shoah_l6_banner": {
       "mode": "banner_intro",
@@ -977,7 +997,11 @@
           "originY": 62,
           "subtitle": "Across the opposite page, a Soviet Vladivostok exit visa and April 1941 Japanese port stamps confirmed the holder escaped safely across Siberia."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the handwritten Japanese brush script beside the purple consulate seal and border stamps.",
+        "question": "What does a single stamped transit visa reveal about how individual moral courage inside a government office could still save human lives?"
+      }
     },
     "shoah_l7_banner": {
       "mode": "banner_intro",
@@ -1110,7 +1134,11 @@
           "originY": 50,
           "subtitle": "When Britain sent the survivors back to camps in Germany, their plight showed that liberation in 1945 had not ended Jewish homelessness."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look along the splintered wooden railings and crowded upper deck in Haifa harbour.",
+        "question": "Why did images of Holocaust survivors aboard a damaged ship being turned back toward Germany shock international opinion in July 1947?"
+      }
     }
   }
 }

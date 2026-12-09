@@ -714,9 +714,23 @@ window.UNIT_DATA = {
       },
       "sources": [
         {
+          "id": "aqa_america_opportunity_l1_src_b",
+          "letter": "B",
+          "title": "Source A: Henry Ford Explains the Moving Assembly Line (1922)",
+          "type": "text",
+          "provenance": "Adapted from Henry Ford’s industrial memoir \"My Life and Work\", published in 1922.",
+          "question_badge": "Causal Mechanism",
+          "enquiry_question": "According to Source B, why did mass production make the Model T affordable for millions of families?",
+          "question": "According to Source B, why did mass production make the Model T affordable for millions of families?",
+          "model_answer": "Source B explains that splitting assembly into fast, repetitive single-step tasks boosted output massively, allowing Ford to slash unit prices while still paying his five-dollar daily wage.",
+          "context": "Ford’s Highland Park and River Rouge plants employed over 100,000 workers and spurred demand for 20% of US steel and 80% of rubber by 1929.",
+          "discussion_prompt": "What hidden human cost for factory workers does Ford’s boast about \"repeating a single bolted turn\" leave unmentioned?",
+          "quote": "Today every operation is timed to the second. A worker who moves only one step and repeats a single bolted turn produces far more than a skilled mechanic walking across the shop floor—and high volume lets us cut our price again."
+        },
+        {
           "id": "aqa_america_opportunity_l1_src_a",
           "letter": "A",
-          "title": "Source A: Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922)",
+          "title": "Source B: Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922)",
           "type": "image",
           "provenance": "Front cover of Sears, Roebuck and Co. \"Honor Bilt Modern Homes\" catalogue, Chicago, 1922.",
           "question_badge": "Source Inference",
@@ -728,20 +742,6 @@ window.UNIT_DATA = {
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
           "image_alt": "1922 colour mail-order catalogue cover advertising Sears Roebuck Honor Bilt Modern Homes with landscaped gardens",
           "caption": "Sears, Roebuck and Co. mail-order catalogue cover (1922), selling kit homes and consumer appliances nationwide via instalment credit (Public Domain)."
-        },
-        {
-          "id": "aqa_america_opportunity_l1_src_b",
-          "letter": "B",
-          "title": "Source B: Henry Ford Explains the Moving Assembly Line (1922)",
-          "type": "text",
-          "provenance": "Adapted from Henry Ford’s industrial memoir \"My Life and Work\", published in 1922.",
-          "question_badge": "Causal Mechanism",
-          "enquiry_question": "According to Source B, why did mass production make the Model T affordable for millions of families?",
-          "question": "According to Source B, why did mass production make the Model T affordable for millions of families?",
-          "model_answer": "Source B explains that splitting assembly into fast, repetitive single-step tasks boosted output massively, allowing Ford to slash unit prices while still paying his five-dollar daily wage.",
-          "context": "Ford’s Highland Park and River Rouge plants employed over 100,000 workers and spurred demand for 20% of US steel and 80% of rubber by 1929.",
-          "discussion_prompt": "What hidden human cost for factory workers does Ford’s boast about \"repeating a single bolted turn\" leave unmentioned?",
-          "quote": "Today every operation is timed to the second. A worker who moves only one step and repeats a single bolted turn produces far more than a skilled mechanic walking across the shop floor—and high volume lets us cut our price again."
         },
         {
           "id": "aqa_america_opportunity_l1_src_c",
@@ -1418,7 +1418,7 @@ window.UNIT_DATA = {
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922): By 1928, roughly 75% of household appliances and 60% of motor cars were purchased using hire purchase monthly instalments rather than upfront cash. Class Discussion: Why did colourful catalogues and easy credit tempt families into spending future wages before they had even earned them? (Additional source prompts: A: Why did colourful catalogues and easy credit tempt families into spending future wages before they had even earned them? | B: What hidden human cost for factory workers does Ford’s boast about \"repeating a single bolted turn\" leave unmentioned? | C: Why did Republican laissez-faire policies make it harder for miners like these to win safer conditions or higher pay? | D: Why could families in mill cottages rarely take part in the consumer boom advertised in Source A? | E: Why did Republican leaders veto federal farm aid even while protecting factory owners with high tariffs?)"
+        "source_context": "Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922): By 1928, roughly 75% of household appliances and 60% of motor cars were purchased using hire purchase monthly instalments rather than upfront cash. Class Discussion: Why did colourful catalogues and easy credit tempt families into spending future wages before they had even earned them? (Additional source prompts: A: Why did colourful catalogues and easy credit tempt families into spending future wages before they had even earned them? | B: What hidden human cost for factory workers does Ford’s boast about \"repeating a single bolted turn\" leave unmentioned? | C: Why did Republican laissez-faire policies make it harder for miners like these to win safer conditions or higher pay? | D: Why could families in mill cottages rarely take part in the consumer boom advertised in Source B? | E: Why did Republican leaders veto federal farm aid even while protecting factory owners with high tariffs?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_01",
@@ -4445,9 +4445,23 @@ window.UNIT_DATA = {
       },
       "sources": [
         {
+          "id": "aqa_america_opportunity_l4_src_b",
+          "letter": "B",
+          "title": "Source A: Bartolomeo Vanzetti Addresses the Court Before Sentencing (1927)",
+          "type": "text",
+          "provenance": "Adapted from Bartolomeo Vanzetti’s statement in Dedham Superior Court, Massachusetts, April 1927.",
+          "question_badge": "Eyewitness Voice",
+          "enquiry_question": "According to Source B, why does Vanzetti believe he was condemned to death?",
+          "question": "According to Source B, why does Vanzetti believe he was condemned to death?",
+          "model_answer": "Vanzetti maintains his complete innocence of the robbery-murder and insists he was condemned solely because of anti-radical Red Scare fear and anti-Italian ethnic prejudice in court.",
+          "context": "Judge Webster Thayer privately called Sacco and Vanzetti \"those anarchist bastards\" during the case, fuelling worldwide protests before their 1927 execution.",
+          "discussion_prompt": "How does Vanzetti’s voice in Source B expose the gap between America’s constitutional promise of fair trials and 1920s reality?",
+          "quote": "I have never committed a crime in my life, though I have struggled to bring freedom to the poor. I am suffering because I am a radical and indeed I am a radical; I have suffered because I was an Italian, and indeed I am an Italian."
+        },
+        {
           "id": "aqa_america_opportunity_l4_src_a",
           "letter": "A",
-          "title": "Source A: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
+          "title": "Source B: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
           "type": "image",
           "provenance": "Cartoon by Hallhan in the Providence Evening Bulletin, reprinted in The Literary Digest, 7 May 1921.",
           "question_badge": "Cartoon Message",
@@ -4459,20 +4473,6 @@ window.UNIT_DATA = {
           "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
           "image_alt": "1921 Literary Digest political cartoon showing Uncle Sam placing a narrow 3% gate across a giant funnel pouring European crowds into the USA",
           "caption": "1921 cartoon showing Uncle Sam sliding a narrow \"3%\" quota gate across a giant funnel bridging Europe and America (LOC, Public Domain)."
-        },
-        {
-          "id": "aqa_america_opportunity_l4_src_b",
-          "letter": "B",
-          "title": "Source B: Bartolomeo Vanzetti Addresses the Court Before Sentencing (1927)",
-          "type": "text",
-          "provenance": "Adapted from Bartolomeo Vanzetti’s statement in Dedham Superior Court, Massachusetts, April 1927.",
-          "question_badge": "Eyewitness Voice",
-          "enquiry_question": "According to Source B, why does Vanzetti believe he was condemned to death?",
-          "question": "According to Source B, why does Vanzetti believe he was condemned to death?",
-          "model_answer": "Vanzetti maintains his complete innocence of the robbery-murder and insists he was condemned solely because of anti-radical Red Scare fear and anti-Italian ethnic prejudice in court.",
-          "context": "Judge Webster Thayer privately called Sacco and Vanzetti \"those anarchist bastards\" during the case, fuelling worldwide protests before their 1927 execution.",
-          "discussion_prompt": "How does Vanzetti’s voice in Source B expose the gap between America’s constitutional promise of fair trials and 1920s reality?",
-          "quote": "I have never committed a crime in my life, though I have struggled to bring freedom to the poor. I am suffering because I am a radical and indeed I am a radical; I have suffered because I was an Italian, and indeed I am an Italian."
         },
         {
           "id": "aqa_america_opportunity_l4_src_c",
@@ -5270,7 +5270,7 @@ window.UNIT_DATA = {
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "\"The Only Way to Handle It\" Immigration Quota Cartoon (1921): Congress passed the May 1921 Emergency Quota Act and tightened it further in 1924, cutting annual southern and eastern European visas by more than 80%. Class Discussion: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? (Additional source prompts: A: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? | B: How does Vanzetti’s voice in Source B expose the gap between America’s constitutional promise of fair trials and 1920s reality? | C: Why did Black newspapers like The Chicago Defender play such a vital role in encouraging migration despite southern white threats? | D: Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow? | E: Why did the NAACP choose silent, dignified marching rather than angry slogans for this Fifth Avenue protest?)"
+        "source_context": "\"The Only Way to Handle It\" Immigration Quota Cartoon (1921): Congress passed the May 1921 Emergency Quota Act and tightened it further in 1924, cutting annual southern and eastern European visas by more than 80%. Class Discussion: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? (Additional source prompts: A: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? | B: How does Vanzetti’s voice in Source A expose the gap between America’s constitutional promise of fair trials and 1920s reality? | C: Why did Black newspapers like The Chicago Defender play such a vital role in encouraging migration despite southern white threats? | D: Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow? | E: Why did the NAACP choose silent, dignified marching rather than angry slogans for this Fifth Avenue protest?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_04",
@@ -13381,25 +13381,9 @@ window.UNIT_DATA = {
           "quote": "It is criminal to teach a man not to defend himself when he is the constant victim of brutal attacks. We are non-violent with people who are non-violent with us. If the government cannot enforce the law to protect our homes and churches in Alabama or Harlem, we have the natural right to defend ourselves."
         },
         {
-          "id": "aqa_america_opportunity_l11_src_b",
-          "letter": "B",
-          "title": "Source B: Black Panther Party Rally at Hunter College, New York (1970)",
-          "type": "image",
-          "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
-          "question_badge": "Source Inference",
-          "enquiry_question": "What does Source B suggest about the Black Panthers’ appeal and relationship with the authorities by 1970?",
-          "question": "What does Source B suggest about the Black Panthers’ appeal and relationship with the authorities by 1970?",
-          "model_answer": "Source B shows strong disciplined urban backing for the Panthers alongside raised clenched fists, yet its context—protesting mass arrests—also reveals how fiercely police and the FBI targeted party members.",
-          "context": "The \"Panther 21\" arrested in New York in 1969 spent two years awaiting trial before a jury acquitted every defendant of all 156 charges in under two hours.",
-          "discussion_prompt": "Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens?",
-          "image": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg",
-          "image_alt": "Large indoor rally at Hunter College in New York showing Black Panther members raising clenched fists beneath banners in 1970",
-          "caption": "Supporters raising Black Power salutes at a 1970 Panther 21 defence rally in New York during intense police and FBI crackdowns (Public Domain)."
-        },
-        {
           "id": "aqa_america_opportunity_l11_src_c",
           "letter": "C",
-          "title": "Source C: Aftermath of the Detroit Urban Riot on Twelfth Street (July 1967)",
+          "title": "Source B: Aftermath of the Detroit Urban Riot on Twelfth Street (July 1967)",
           "type": "image",
           "provenance": "Press photograph showing commercial damage in Detroit, Michigan following July 1967 unrest.",
           "question_badge": "Urban Crisis",
@@ -13411,6 +13395,22 @@ window.UNIT_DATA = {
           "image": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
           "image_alt": "Street in Detroit after July 1967 rioting lined with gutted brick buildings, shattered shop windows, and collapsed rubble",
           "caption": "Burned-out commercial blocks on Twelfth Street in Detroit after five days of July 1967 urban riots left forty-three dead and thousands arrested (Public Domain)."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_src_b",
+          "letter": "B",
+          "title": "Source C: Black Panther Party Rally at Hunter College, New York (1970)",
+          "type": "image",
+          "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
+          "question_badge": "Source Inference",
+          "enquiry_question": "What does Source B suggest about the Black Panthers’ appeal and relationship with the authorities by 1970?",
+          "question": "What does Source B suggest about the Black Panthers’ appeal and relationship with the authorities by 1970?",
+          "model_answer": "Source B shows strong disciplined urban backing for the Panthers alongside raised clenched fists, yet its context—protesting mass arrests—also reveals how fiercely police and the FBI targeted party members.",
+          "context": "The \"Panther 21\" arrested in New York in 1969 spent two years awaiting trial before a jury acquitted every defendant of all 156 charges in under two hours.",
+          "discussion_prompt": "Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens?",
+          "image": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg",
+          "image_alt": "Large indoor rally at Hunter College in New York showing Black Panther members raising clenched fists beneath banners in 1970",
+          "caption": "Supporters raising Black Power salutes at a 1970 Panther 21 defence rally in New York during intense police and FBI crackdowns (Public Domain)."
         },
         {
           "id": "aqa_america_opportunity_l11_src_d",
@@ -14060,7 +14060,7 @@ window.UNIT_DATA = {
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "Malcolm X Speaks on \"The Ballot or the Bullet\" (April 1964): Shortly after making this speech in 1964, Malcolm X broke from Elijah Muhammad’s Nation of Islam, undertook his pilgrimage to Mecca, and began seeking united civil rights action. Class Discussion: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? (Additional source prompts: A: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? | B: Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens? | C: Why did devastating images like Source C cause many white suburban voters to demand \"law and order\" rather than higher anti-poverty spending? | D: Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968? | E: Why do you think school textbooks often mention Panther shotguns first while leaving their breakfast and health clinics in smaller print?)"
+        "source_context": "Malcolm X Speaks on \"The Ballot or the Bullet\" (April 1964): Shortly after making this speech in 1964, Malcolm X broke from Elijah Muhammad’s Nation of Islam, undertook his pilgrimage to Mecca, and began seeking united civil rights action. Class Discussion: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? (Additional source prompts: A: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? | B: Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens? | C: Why did devastating images like Source B cause many white suburban voters to demand \"law and order\" rather than higher anti-poverty spending? | D: Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968? | E: Why do you think school textbooks often mention Panther shotguns first while leaving their breakfast and health clinics in smaller print?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_11",

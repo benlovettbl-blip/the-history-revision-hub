@@ -323,7 +323,11 @@
           "originY": 36,
           "subtitle": "Spot the rack of training rifles behind the desks. Artist Albert Bettannier, himself from lost Metz, showed France raising a generation to reclaim that border."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the map pointer to the boys’ uniforms and the rack behind them.",
+        "question": "Sixteen years after losing Alsace-Lorraine, why would a French painter place military uniforms and rifles inside an ordinary primary schoolroom?"
+      }
     },
     "gw1_l2_banner": {
       "mode": "banner_intro",
@@ -455,7 +459,11 @@
           "originY": 24,
           "subtitle": "Spot the tiny Union Jack stuck atop the steaming pudding. British cartoonist John Tenniel mocked German greed, yet assumed overseas lands belonged to Britain first."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the tiny flag on the pudding with John Bull’s empty plate and face.",
+        "question": "Punch readers laughed at Bismarck’s greed in 1885. What double standard does this cartoon reveal about how Victorian Britons viewed their own empire?"
+      }
     },
     "gw1_l3_banner": {
       "mode": "banner_intro",
@@ -587,7 +595,11 @@
           "originY": 66,
           "subtitle": "Across the baize, cigar-smoking Uncle Sam guards white battleships, a balloon, and an early biplane — warning that no great power dared fold first."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Count the weapons stacked like poker chips in front of each national leader.",
+        "question": "Drawn in New York rather than London or Berlin, how does this outsider view treat Britain’s naval build-up differently from British newspapers?"
+      }
     },
     "gw1_l4_banner": {
       "mode": "banner_intro",
@@ -719,7 +731,11 @@
           "originY": 52,
           "subtitle": "Look at the white steam already hissing beneath the tilted rim. Raven-Hill warned that rival alliances might soon fail to hold Balkan nationalism down."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Watch the leaders’ uneasy faces perched atop the rattling iron lid above the flames.",
+        "question": "In 1912, Punch showed Europe’s Great Powers struggling to hold the lid down together. Why did that fragile cooperation collapse completely by August 1914?"
+      }
     },
     "gw1_l5_banner": {
       "mode": "banner_intro",
@@ -851,7 +867,11 @@
           "originY": 72,
           "subtitle": "As recorded in the police key below, dot 7 marks where Gavrilo Princip stood just paces away — turning a driver’s mistake into global catastrophe."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the dotted route from the riverside arrow into the narrow side street.",
+        "question": "Austro-Hungarian detectives drew this map to prosecute the assassins. Why might a historian argue the events shown here were partly sheer accident, not just conspiracy?"
+      }
     },
     "gw1_l6_banner": {
       "mode": "banner_intro",
@@ -983,7 +1003,11 @@
           "originY": 85,
           "subtitle": "At the bottom, Schlieffen’s timetable forced Germany against Russia, France, and Belgium between 1 and 4 August — pulling Britain into continental war."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice how the arrows speed up from weeks of delay into days of mobilisation.",
+        "question": "A timeline like this makes August 1914 look almost automatic. Which human choices or moments of hesitation does a simple flowchart leave out?"
+      }
     }
   }
 }

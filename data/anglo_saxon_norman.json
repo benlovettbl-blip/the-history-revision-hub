@@ -1987,26 +1987,27 @@
       },
       "sources": [
         {
-          "id": "asn_l2_source_a",
-          "letter": "A",
-          "title": "Source A: Bayeux Tapestry Scene 23 — Harold’s Oath on the Relics (c1070s)",
-          "type": "visual",
-          "provenance": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
-          "citation": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "How does Source A visually emphasise the religious seriousness of Harold’s 1064 oath to Duke William?",
-          "model_answer": "Source A places Harold standing bareheaded between two sacred reliquary chests with both hands touching holy relics while an enthroned William points directly at him, visually framing any later breach as mortal sin against God and the saints.",
-          "context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
-          "source_context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
+          "id": "asn_l2_source_c",
+          "letter": "C",
+          "title": "Source A: Vita Ædwardi Regis on Edward’s Deathbed Bequest (c1065–67)",
+          "type": "text",
+          "provenance": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
+          "citation": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
+          "question_badge": "Source Provenance",
+          "question_type": "Source Provenance",
+          "question": "Why is Source C particularly valuable—yet still open to interpretation—regarding what happened on 5 January 1066?",
+          "model_answer": "Source C was written contemporaneously for Queen Edith, an eyewitness beside Edward’s bed, confirming Edward entrusted the realm to Harold, yet its cautious phrasing (\"to your protection\") could mean either full kingship or temporary regency.",
+          "context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
+          "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
           "teacher_notes": {
-            "source_context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike. **Class Discussion:** Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?",
-            "class_discussion": "Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?"
+            "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. **Class Discussion:** Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
+            "class_discussion": "Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?"
           },
-          "image": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
-          "src": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
-          "image_alt": "Bayeux Tapestry Scene 23 showing Harold Godwinson standing between two ornate reliquary altars touching both with outstretched hands while Duke William sits enthroned holding a sword",
-          "caption": "Bayeux Tapestry Scene 23: ‘Where Harold made an oath to Duke William’ (UBI HAROLD SACRAMENTUM FECIT WILLELMO DUCI, Public Domain)."
+          "quote": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "text": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
+          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sC.mp3",
+          "studio_voice_label": "Vita Ædwardi Regis on Edward’s D…"
         },
         {
           "id": "asn_l2_source_b",
@@ -2031,27 +2032,26 @@
           "caption": "Bayeux Tapestry Scene 26 showing Edward the Confessor’s body carried into Westminster Abbey on 6 January 1066 while a workman fits the weathercock above (Public Domain)."
         },
         {
-          "id": "asn_l2_source_c",
-          "letter": "C",
-          "title": "Source C: Vita Ædwardi Regis on Edward’s Deathbed Bequest (c1065–67)",
-          "type": "text",
-          "provenance": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
-          "citation": "Translated from the Vita Ædwardi Regis (The Life of King Edward who Rests at Westminster), commissioned by Queen Edith around 1065–67.",
-          "question_badge": "Source Provenance",
-          "question_type": "Source Provenance",
-          "question": "Why is Source C particularly valuable—yet still open to interpretation—regarding what happened on 5 January 1066?",
-          "model_answer": "Source C was written contemporaneously for Queen Edith, an eyewitness beside Edward’s bed, confirming Edward entrusted the realm to Harold, yet its cautious phrasing (\"to your protection\") could mean either full kingship or temporary regency.",
-          "context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
-          "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises.",
+          "id": "asn_l2_source_a",
+          "letter": "A",
+          "title": "Source C: Bayeux Tapestry Scene 23 — Harold’s Oath on the Relics (c1070s)",
+          "type": "visual",
+          "provenance": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
+          "citation": "Embroidered linen frieze commissioned by Bishop Odo of Bayeux and stitched by Anglo-Saxon needleworkers in Kent, c1070s.",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "How does Source A visually emphasise the religious seriousness of Harold’s 1064 oath to Duke William?",
+          "model_answer": "Source A places Harold standing bareheaded between two sacred reliquary chests with both hands touching holy relics while an enthroned William points directly at him, visually framing any later breach as mortal sin against God and the saints.",
+          "context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
+          "source_context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike.",
           "teacher_notes": {
-            "source_context": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. **Class Discussion:** Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
-            "class_discussion": "Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?"
+            "source_context": "Commissioned by William’s half-brother Bishop Odo for Bayeux Cathedral, the tapestry justified the Conquest to Norman and English viewers alike. **Class Discussion:** Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?",
+            "class_discussion": "Why did Bishop Odo’s designers show Harold touching TWO reliquaries at the same time?"
           },
-          "quote": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "text": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "content": "Then the dying King turned to Harold and took his hand, saying: \"I commend this woman [Queen Edith] with all the kingdom to your protection. Serve and honour her faithfully as your lady and sister, that she may not lose the rank due to her so long as she lives.\"",
-          "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sC.mp3",
-          "studio_voice_label": "Vita Ædwardi Regis on Edward’s D…"
+          "image": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
+          "src": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
+          "image_alt": "Bayeux Tapestry Scene 23 showing Harold Godwinson standing between two ornate reliquary altars touching both with outstretched hands while Duke William sits enthroned holding a sword",
+          "caption": "Bayeux Tapestry Scene 23: ‘Where Harold made an oath to Duke William’ (UBI HAROLD SACRAMENTUM FECIT WILLELMO DUCI, Public Domain)."
         },
         {
           "id": "asn_l2_source_d",
@@ -2723,7 +2723,7 @@
           "Source B": "Westminster Abbey had been consecrated on 28 December 1065—still signified on the tapestry by the workman mounting the rooftop weathervane. Class Discussion: What does the Hand of God reaching down from the clouds above Westminster Abbey suggest about Edward’s holiness?",
           "Source C": "In Anglo-Saxon custom, novissima verba (a dying person’s final witnessed bequest) overrode earlier promises. Class Discussion: Why might Queen Edith’s biographer have used careful wording if finishing the text after Hastings in 1066–67?",
           "Source D": "Northern England guarded its lower geld assessments and Danelaw legal customs fiercely against interference from southern earls. Class Discussion: Could Harold have kept Northumbria loyal in 1065 if he had marched north to restore Tostig by sword?",
-          "Source E": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. Class Discussion: Compare Source C and Source E: why could both English and Norman followers genuinely believe God backed their leader?"
+          "Source E": "William of Poitiers sent copies of similar arguments to Pope Alexander II in 1066 to secure the papal banner. Class Discussion: Compare Source A and Source E: why could both English and Norman followers genuinely believe God backed their leader?"
         }
       },
       "pair_share": {
@@ -4615,26 +4615,26 @@
       },
       "sources": [
         {
-          "id": "asn_l4_source_a",
-          "letter": "A",
-          "title": "Source A: Bayeux Tapestry Scene 57 — The Death of King Harold (c1070s)",
+          "id": "asn_l4_source_d",
+          "letter": "D",
+          "title": "Source A: Battle Abbey Gatehouse on the Ridge of Senlac Hill, Sussex",
           "type": "visual",
-          "provenance": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
-          "citation": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
-          "question_badge": "Source Ambiguity",
-          "question_type": "Source Ambiguity",
-          "question": "Why do historians debate which figure in Source A represents King Harold at the moment of his death?",
-          "model_answer": "Source A shows two figures beneath the words HAROLD REX INTERFECTUS EST—one gripping an arrow near his eye and another being struck on the thigh by a mounted knight’s sword—representing either two stages of Harold’s death or a bodyguard beside him.",
-          "context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
-          "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
+          "provenance": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
+          "citation": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
+          "question_badge": "Material Culture",
+          "question_type": "Material Culture",
+          "question": "What does William’s foundation of Battle Abbey on Senlac Hill reveal about Norman attitudes to warfare and religion?",
+          "model_answer": "Founding Battle Abbey directly over the spot where Harold fell proclaimed permanent Norman victory across Sussex while fulfilling papal penance so Benedictine monks prayed perpetually for souls slain in Christian battle.",
+          "context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance.",
+          "source_context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance.",
           "teacher_notes": {
-            "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. **Class Discussion:** Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
-            "class_discussion": "Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?"
+            "source_context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance. **Class Discussion:** Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?",
+            "class_discussion": "Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?"
           },
-          "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
-          "src": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
-          "image_alt": "Bayeux Tapestry Scene 57 showing a mail-clad warrior gripping an arrow shaft at his face beside a mounted Norman knight hacking down a falling axe-bearer beneath the words HIC HAROLD REX INTERFECTUS EST",
-          "caption": "Bayeux Tapestry Scene 57: ‘Here King Harold is slain’ (HIC HAROLD REX INTERFECTUS EST, Public Domain)."
+          "image": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
+          "src": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
+          "image_alt": "Medieval stone abbey gatehouse of Battle Abbey standing at the crest of the town of Battle on Senlac Hill in East Sussex",
+          "caption": "Gatehouse of Battle Abbey in East Sussex, founded by King William on Senlac Hill with its high altar placed on the exact spot where King Harold fell (CC BY-SA 4.0)."
         },
         {
           "id": "asn_l4_source_b",
@@ -4683,26 +4683,26 @@
           "studio_voice_label": "Anglo-Saxon Chronicle (D-Text) o…"
         },
         {
-          "id": "asn_l4_source_d",
-          "letter": "D",
-          "title": "Source D: Battle Abbey Gatehouse on the Ridge of Senlac Hill, Sussex",
+          "id": "asn_l4_source_a",
+          "letter": "A",
+          "title": "Source D: Bayeux Tapestry Scene 57 — The Death of King Harold (c1070s)",
           "type": "visual",
-          "provenance": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
-          "citation": "Benedictine abbey of St Martin of Battle, vowed by William in 1066–70 as public penance for the Christian bloodshed of Hastings.",
-          "question_badge": "Material Culture",
-          "question_type": "Material Culture",
-          "question": "What does William’s foundation of Battle Abbey on Senlac Hill reveal about Norman attitudes to warfare and religion?",
-          "model_answer": "Founding Battle Abbey directly over the spot where Harold fell proclaimed permanent Norman victory across Sussex while fulfilling papal penance so Benedictine monks prayed perpetually for souls slain in Christian battle.",
-          "context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance.",
-          "source_context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance.",
+          "provenance": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
+          "citation": "Bayeux Tapestry Scene 57, embroidered linen frieze commissioned by Bishop Odo of Bayeux, c1070s.",
+          "question_badge": "Source Ambiguity",
+          "question_type": "Source Ambiguity",
+          "question": "Why do historians debate which figure in Source A represents King Harold at the moment of his death?",
+          "model_answer": "Source A shows two figures beneath the words HAROLD REX INTERFECTUS EST—one gripping an arrow near his eye and another being struck on the thigh by a mounted knight’s sword—representing either two stages of Harold’s death or a bodyguard beside him.",
+          "context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
+          "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio.",
           "teacher_notes": {
-            "source_context": "In 1070 papal legates issued penitential rules requiring every Norman warrior who killed or wounded an Englishman at Hastings to perform formal penance. **Class Discussion:** Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?",
-            "class_discussion": "Why did William insist the abbey’s high altar sit on the exact slope where Harold died despite lack of water on the ridge?"
+            "source_context": "Nineteenth-century restoration stitches lengthened the arrow shaft, adding to scholarly debate alongside the Carmen de Hastingae Proelio. **Class Discussion:** Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?",
+            "class_discussion": "Why might Norman moralists have loved the story of an arrow striking the eye of an alleged oath-breaker?"
           },
-          "image": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
-          "src": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
-          "image_alt": "Medieval stone abbey gatehouse of Battle Abbey standing at the crest of the town of Battle on Senlac Hill in East Sussex",
-          "caption": "Gatehouse of Battle Abbey in East Sussex, founded by King William on Senlac Hill with its high altar placed on the exact spot where King Harold fell (CC BY-SA 4.0)."
+          "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
+          "src": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
+          "image_alt": "Bayeux Tapestry Scene 57 showing a mail-clad warrior gripping an arrow shaft at his face beside a mounted Norman knight hacking down a falling axe-bearer beneath the words HIC HAROLD REX INTERFECTUS EST",
+          "caption": "Bayeux Tapestry Scene 57: ‘Here King Harold is slain’ (HIC HAROLD REX INTERFECTUS EST, Public Domain)."
         },
         {
           "id": "asn_l4_source_e",
@@ -5765,7 +5765,8 @@
           "teacher_guidance": "Two-voice Hub Original visual tour of Bayeux Tapestry Scene 55 (HIC EST WILLELM), showing how William halted a Norman rout at Hastings and why Bishop Odo commissioned the scene.",
           "viewing_task": "Why was lifting his helmet a turning point at the Battle of Hastings, and why did Bishop Odo ensure this moment was stitched into the tapestry?",
           "model_answer": "Lifting his helmet proved to panicking Norman troops that William was still alive and rallied their counter-attack; Odo included it to glorify William’s leadership and his own role beside the Duke.",
-          "publish_at": "2026-12-17T18:00:00Z"
+          "publish_at": "2026-12-17T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },

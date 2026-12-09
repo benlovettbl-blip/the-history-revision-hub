@@ -855,7 +855,11 @@
           "originY": 50,
           "subtitle": "The double voided cross on the right served a practical purpose, guiding traders to snip coins cleanly into halfpennies."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the unchanging royal face on the left with the cross-cut reverse.",
+        "question": "Why was keeping Henry II’s name on silver coinage smarter politics for an absent king than stamping his own unfamiliar title?"
+      }
     },
     "rj_src_l1_chapter": {
       "mode": "source_tour",
@@ -897,7 +901,11 @@
           "originY": 50,
           "subtitle": "Because Church courts answered to Rome while bishops owed homage to the king, friction over authority could erupt quickly."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the worn stone curves climbing steadily upward toward the shadowed doorway.",
+        "question": "What does the sheer permanence of cathedral stonework suggest about why English kings struggled to bend senior clergy to royal will?"
+      }
     },
     "rj_src_l2_richard_bl": {
       "mode": "source_tour",
@@ -939,7 +947,11 @@
           "originY": 48,
           "subtitle": "Notice how the monk-artist casts Richard calm, poised, and regal—shaping generations of admiration despite his long absences."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the upright sword blade and calm expression framed inside the gilded arch.",
+        "question": "Why might thirteenth-century monastic chroniclers idealise Richard’s distant kingship long after his death, leaving out the heavy taxes England paid for him?"
+      }
     },
     "rj_src_l2_john_effigy": {
       "mode": "source_tour",
@@ -981,7 +993,11 @@
           "originY": 50,
           "subtitle": "Treat this monument with care: Worcester monks and his son wanted a pious king remembered rather than an excommunicate."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely beside the carved crown where two miniature bishops flank the pillow.",
+        "question": "How does commissioning this pious marble tomb reveal Henry III’s political need to rehabilitate his father’s stained reputation after 1216?"
+      }
     },
     "rj_src_l3_john_seal": {
       "mode": "source_tour",
@@ -1023,7 +1039,11 @@
           "originY": 50,
           "subtitle": "Even while John alienated earls, his permanent royal Chancery revolutionised written English government forever."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the heavy wax disc hanging from woven cords beneath the cramped Latin script.",
+        "question": "Why did expanding written Chancery rolls strengthen royal control over nobles even as those same records armed barons with proof of abuses?"
+      }
     },
     "rj_src_l3_corfe": {
       "mode": "source_tour",
@@ -1065,7 +1085,11 @@
           "originY": 50,
           "subtitle": "Corfe shows the twin faces of John’s personal kingship: tighter treasury security paired with ruthless fear."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Measure the sheer limestone keep rising above the steep Dorset hillside beneath it.",
+        "question": "What does John’s reliance on remote royal castles like Corfe reveal about how far trust had broken down between king and barons?"
+      }
     },
     "rj_src_l4_shambles": {
       "mode": "source_tour",
@@ -1107,7 +1131,11 @@
           "originY": 50,
           "subtitle": "Whereas rural villeins owed unpaid boon-work on manors, living unclaimed here for a year and a day made an unfree peasant free."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look up at the timber upper storeys leaning closer across the narrow cobbles.",
+        "question": "Why were kings eager to sell royal charters to crowded merchant streets like this despite weakening traditional feudal lords’ control over peasants?"
+      }
     },
     "rj_src_l4_jew_house": {
       "mode": "source_tour",
@@ -1149,7 +1177,11 @@
           "originY": 50,
           "subtitle": "Though wealthy financiers funded cathedrals and castles, Crown status left families exposed to royal seizure and Bristol’s 1210 tallage."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the carved stone arch and raised upper windows with ordinary timber houses.",
+        "question": "How did living under the king’s direct protection both enable Jewish families to build grand stone houses and leave them uniquely defenceless against John?"
+      }
     },
     "rj_src_l5_marshal_temple": {
       "mode": "source_tour",
@@ -1191,7 +1223,11 @@
           "originY": 50,
           "subtitle": "Purbeck tombs show how deeply armed knighthood and pilgrimage vows fused across England’s crusading nobility."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down at the crossed stone legs and draped surcoat over carved chainmail.",
+        "question": "Why was dying as a sworn Templar so prestigious for England’s greatest knight that his family carved his crusade loyalty permanently in stone?"
+      }
     },
     "rj_src_l6_jerusalem_walls": {
       "mode": "source_tour",
@@ -1233,7 +1269,11 @@
           "originY": 50,
           "subtitle": "Richard judged that even if his troops stormed the city, an exhausted rump garrison could never hold it once he sailed west."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the steep rocky slope rising beneath the massive stone ramparts and citadel.",
+        "question": "Why do these rugged inland fortifications help explain the bitter divide between ordinary crusaders demanding an assault and Richard’s cautious strategic retreat?"
+      }
     },
     "rj_src_l6_saladin": {
       "mode": "source_tour",
@@ -1275,7 +1315,11 @@
           "originY": 50,
           "subtitle": "Even hostile Latin chroniclers admired Saladin’s restraint at Jerusalem’s surrender and his truce welcoming unarmed pilgrims."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the calm seated posture and rich royal robes painted by a Christian scribe.",
+        "question": "Why might medieval European chroniclers depict Saladin as a chivalrous ruler rather than a villain when writing about Richard’s Third Crusade?"
+      }
     },
     "rj_src_l7_richard_effigy": {
       "mode": "source_tour",
@@ -1317,7 +1361,11 @@
           "originY": 50,
           "subtitle": "Burying his body at Fontevraud while sending only his lion heart to Rouen reflects how central France remained to his empire."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the gilded crown and crimson robes resting calmly beside his parents’ tombs.",
+        "question": "What does Richard’s choice of burial deep inside Anjou reveal about where his real political priorities lay compared with England?"
+      }
     },
     "rj_src_l7_cistercian": {
       "mode": "source_tour",
@@ -1359,7 +1407,11 @@
           "originY": 50,
           "subtitle": "Yet England bore this crushing bill without revolt because Hubert Walter rallied loyalty to save an admired king."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look through the towering roofless stone arches framing empty hillside pastures beyond.",
+        "question": "Why does taxing isolated monastic wool wealth show both the ruthless reach of Angevin finance and the limits of England’s cash reserves?"
+      }
     },
     "rj_src_l8_caen": {
       "mode": "source_tour",
@@ -1401,7 +1453,11 @@
           "originY": 50,
           "subtitle": "Because John stayed idle in England and alienated lords over Arthur’s murder, stone walls crumbled when morale died."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the unbroken limestone curtain wall stretching across the high Norman plateau.",
+        "question": "If stone fortresses like Caen remained intact in 1204, why does their peaceful surrender prove Normandy’s collapse was political before it was military?"
+      }
     },
     "rj_src_l9_langton": {
       "mode": "source_tour",
@@ -1443,7 +1499,11 @@
           "originY": 50,
           "subtitle": "Langton soon unearthed Henry I’s coronation charter—handing frustrated barons a written blueprint for Magna Carta."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down into the quiet enclosed stone courtyard beside the ten-sided chapter house.",
+        "question": "Why did driving senior churchmen out of cathedral cloisters like Lincoln turn religious protest into an organised constitutional challenge against John?"
+      }
     },
     "rj_src_l10_john_penny": {
       "mode": "source_tour",
@@ -1485,7 +1545,11 @@
           "originY": 50,
           "subtitle": "Every penny sharpened baronial fury once Bouvines proved John’s vast war chest had bought total defeat."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the sharp crisp crown pearls and clean circular rim around John’s portrait.",
+        "question": "Why would a high-quality silver coinage drive resentments higher among barons once foreign defeat proved the taxes had achieved nothing?"
+      }
     },
     "rj_src_l11_dover_siege": {
       "mode": "source_tour",
@@ -1527,7 +1591,11 @@
           "originY": 50,
           "subtitle": "Holding Dover denied Louis a safe Channel port, giving William Marshal vital breathing space after John’s death."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the narrow, heavily fortified gateway towers overlooking the steep Chalk cliffs.",
+        "question": "Why could holding a single coastal fortress like Dover outweigh rebel control of London and eastern England during the 1216 invasion?"
+      }
     },
     "rj_src_l12_lincoln_fair": {
       "mode": "source_tour",
@@ -1569,7 +1637,11 @@
           "originY": 50,
           "subtitle": "Capturing scores of barons in the ‘Lincoln Fair’ broke rebel power and led directly to Prince Louis’s withdrawal."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the siege catapult outside the gate with the crowded cavalry clashing inside.",
+        "question": "Why might monk-chronicler Matthew Paris celebrate royalist victory inside tight town lanes while saying less about the destruction inflicted on Lincoln’s citizens?"
+      }
     },
     "rj_l01_cameo_intro": {
       "mode": "cameo_intro",

@@ -1606,7 +1606,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–01:16 | Lesson Phase: Lesson Hook | Tone Alert: Fast animated breakdown of the pivotal turning points on Senlac Hill.",
           "viewing_task": "[00:30] Quick Check: What tactical feint did Norman cavalry execute to lure Anglo-Saxon shield walls down Senlac Hill?\n[01:00] Hinge Question: Was William's victory primarily due to Norman tactical genius or Anglo-Saxon physical exhaustion after Stamford Bridge?",
-          "model_answer": "Quick Check: A feigned retreat, pretending to panic and flee so Saxons broke their defensive wall in pursuit.\nHinge Question: While the feigned retreat was decisive, Harold's army was critically depleted and exhausted after marching 250 miles south immediately following the brutal Battle of Stamford Bridge."
+          "model_answer": "Quick Check: A feigned retreat, pretending to panic and flee so Saxons broke their defensive wall in pursuit.\nHinge Question: While the feigned retreat was decisive, Harold's army was critically depleted and exhausted after marching 250 miles south immediately following the brutal Battle of Stamford Bridge.",
+          "channel": "English Heritage"
         },
         {
           "id": "zigjVCFzZ38",
@@ -1617,7 +1618,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–05:45 | Lesson Phase: Tactical Analysis | Tone Alert: Rigorous analysis of weaponry, terrain, cavalry, and Harold Godwinson's death.",
           "viewing_task": "[01:15] Recall: What defensive advantages did Harold Godwinson's Saxon shield wall hold at the crest of Senlac Hill?\n[03:20] Explain: How did Norman combined-arms tactics (archers, heavy infantry, armored cavalry) systematically dismantle the Saxon formation?\n[05:10] Challenge: In what ways does the Bayeux Tapestry serve as both valuable primary visual evidence and Norman political propaganda?",
-          "model_answer": "Recall: The tight interlocking wall of ash-wood shields on higher ground effectively deflected Norman cavalry charges and arrow volleys.\nExplain: William ordered high-angle arrow fire over the shield wall while cavalry repeatedly assaulted disordered groups, breaking Saxon cohesion.\nChallenge: Commissioned by William's half-brother Bishop Odo, it portrays William as God's righteous instrument reclaiming a sworn oath, justifying the conquest to the Christian world."
+          "model_answer": "Recall: The tight interlocking wall of ash-wood shields on higher ground effectively deflected Norman cavalry charges and arrow volleys.\nExplain: William ordered high-angle arrow fire over the shield wall while cavalry repeatedly assaulted disordered groups, breaking Saxon cohesion.\nChallenge: Commissioned by William's half-brother Bishop Odo, it portrays William as God's righteous instrument reclaiming a sworn oath, justifying the conquest to the Christian world.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "1sK4JX0co8I",
@@ -1628,7 +1630,8 @@ export default {
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:15–05:00 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Dramatic representations of Harold Godwinson, William of Normandy, Harald Hardrada, and Edgar the Aetheling.",
           "viewing_task": "[01:40] Cinematic Discussion Focus: How does the dramatisation contrast the claims and personal motivations of Harold Godwinson, William of Normandy, and the Viking king Harald Hardrada?",
-          "model_answer": "Cinematic Discussion Focus: The dramatisation visually contrasts Godwinson's popular Saxon coronation with William's legalistic invocation of a holy relic oath and Hardrada's warrior ambition, showing how conflicting medieval succession customs produced unavoidable total war."
+          "model_answer": "Cinematic Discussion Focus: The dramatisation visually contrasts Godwinson's popular Saxon coronation with William's legalistic invocation of a holy relic oath and Hardrada's warrior ambition, showing how conflicting medieval succession customs produced unavoidable total war.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "m9NdbxQWdJ8",
@@ -1639,7 +1642,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:30–05:40 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Explores the Northern invasion by Harald Hardrada and Tostig Godwinson.",
           "viewing_task": "[01:20] Recall: What occurred when northern Earls Edwin and Morcar confronted the Viking invaders at Fulford Gate?\n[03:15] Explain: How did Harold Godwinson achieve total surprise against Hardrada's army at Stamford Bridge on 25 September 1066?\n[05:00] Challenge: How did the double invasion in the North and South within three weeks make the defence of Anglo-Saxon England strategically impossible?",
-          "model_answer": "Recall: The Viking army outflanked the northern earls, driving them into the marshland and capturing York.\nExplain: Harold marched his elite housecarls 190 miles in just four days, catching the Vikings resting in warm weather without their mail hauberks.\nChallenge: Harold could not be in two places at once: defeating the Viking invasion in Yorkshire cost him elite veteran troops and left southern England completely undefended when William's fleet landed at Pevensey."
+          "model_answer": "Recall: The Viking army outflanked the northern earls, driving them into the marshland and capturing York.\nExplain: Harold marched his elite housecarls 190 miles in just four days, catching the Vikings resting in warm weather without their mail hauberks.\nChallenge: Harold could not be in two places at once: defeating the Viking invasion in Yorkshire cost him elite veteran troops and left southern England completely undefended when William's fleet landed at Pevensey.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "era",
@@ -1649,7 +1653,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 00:25–04:30 & 10:30–14:30 (or full feature for enrichment) | Lesson Phase: Tactical & Terrain Analysis | Tone Alert: BBC Two Battlefield Britain investigation with Peter and Dan Snow testing the Anglo-Saxon interlocking shield wall, Harold’s broken oath, and William’s combined-arms victory on Senlac Hill.",
           "viewing_task": "[00:35] Quick Check: Roughly how many soldiers clashed on Senlac Hill in October 1066 for the English crown?\n[11:02] Explain: Why was the Anglo-Saxon interlocking shield wall at the top of the ridge so difficult for Norman attackers to break head-on?\n[23:40] Hinge Question: Was Duke William’s victory decided more by Norman combined-arms tactics (archers, cavalry, and the feigned retreat) or by Anglo-Saxon exhaustion after Stamford Bridge?",
-          "model_answer": "Quick Check: Over 15,000 soldiers from England and across France/Europe.\nExplain: Overlapping long shields formed an almost impenetrable uphill barrier against cavalry charges and arrows as long as Saxon housecarls and fyrdmen held formation.\nHinge Question: Both interacted decisively: Harold’s elite troops were depleted and exhausted from marching south immediately after Stamford Bridge, which left less disciplined troops vulnerable to breaking ranks during the Normans’ feigned retreats."
+          "model_answer": "Quick Check: Over 15,000 soldiers from England and across France/Europe.\nExplain: Overlapping long shields formed an almost impenetrable uphill barrier against cavalry charges and arrows as long as Saxon housecarls and fyrdmen held formation.\nHinge Question: Both interacted decisively: Harold’s elite troops were depleted and exhausted from marching south immediately after Stamford Bridge, which left less disciplined troops vulnerable to breaking ranks during the Normans’ feigned retreats.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [
@@ -2450,7 +2455,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original visual tour of Bayeux Tapestry Scene 55 (HIC EST WILLELM), showing how William halted a Norman rout at Hastings and why Bishop Odo commissioned the scene.",
           "viewing_task": "Why was lifting his helmet a turning point at the Battle of Hastings, and why did Bishop Odo ensure this moment was stitched into the tapestry?",
           "model_answer": "Lifting his helmet proved to panicking Norman troops that William was still alive and rallied their counter-attack; Odo included it to glorify William’s leadership and his own role beside the Duke.",
-          "publish_at": "2026-12-17T18:00:00Z"
+          "publish_at": "2026-12-17T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -2678,23 +2684,22 @@ export default {
             {
               "id": "medieval_england_l2_src_a",
               "letter": "A",
-              "type": "written",
-              "title": "Source A (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
-              "caption": "Entry in the 1086 Yorkshire Domesday Book recording how Anglo-Saxon landholder Asa kept independent ownership of her estate from her husband—before Norman lord William Malet seized it.",
-              "author": "Domesday Book Jurors (Yorkshire Folios)",
-              "date": "1086",
-              "question_badge": "Source Inference",
-              "question": "What does Asa’s Domesday entry reveal about both Anglo-Saxon women’s rights and how the Norman Conquest changed land ownership?",
-              "model_answer": "It shows that before 1066 an Anglo-Saxon woman like Asa could hold and keep her own land completely free from her husband’s control. Yet despite her strong legal claim, a powerful Norman lord seized all of her land after the Conquest.",
-              "context": "Before 1066, Anglo-Saxon women could own, manage, and keep land independently of their husbands. After the Norman Conquest, new Norman lords took over almost every English estate, leaving local jurors to record what had been seized in Domesday Book.",
+              "type": "visual",
+              "src": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
+              "image": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
+              "title": "Source A: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
+              "caption": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London.",
+              "author": "Norman military engineers under Robert, Count of Mortain",
+              "date": "c. 1066–1070",
+              "question_badge": "MILITARY ARCHITECTURE & CONTROL",
+              "question": "How did the design of motte-and-bailey castles like Berkhamsted enable small Norman garrisons to dominate hostile populations?",
+              "model_answer": "The elevated earthen motte provided an unassailable defensive strongpoint with 360-degree surveillance over surrounding river valleys and roads. Its concentric ditch and palisaded bailey could shelter mounted cavalry, allowing a tiny force of 30 knights to strike against local rebellions.",
+              "context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
               "teacher_notes": {
-                "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
-                "hinge_question": "How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
+                "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
+                "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
               },
-              "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft.",
-              "content": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-              "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-              "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain)."
+              "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowned on Christmas Day 1066, **William the Conqueror** faced grave danger across England. He needed strongholds to let fewer than **10,000 soldiers** control two million hostile Anglo-Saxons. Using forced Saxon labour, Norman builders raised over 500 timber **Motte and Bailey** castles in eight to fourteen days each.</p><p class=\"prose-p\">Each steep earth mound, called a **motte**, rose up to ten metres high beneath a wooden watchtower overlooking roads and rivers. Below the mound, a ditched and fenced courtyard called a **bailey** sheltered horsemen ready to crush local unrest.</p>"
@@ -2709,12 +2714,12 @@ export default {
           "theme_heading": "The Scorched-Earth Harrying of the North (1069–1070)",
           "sources": [
             {
-              "id": "medieval_england_l2_src_c",
-              "letter": "C",
+              "id": "medieval_england_l2_src_b",
+              "letter": "B",
               "type": "written",
               "src": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
               "image": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-              "title": "Source C: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
+              "title": "Source B: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
               "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
               "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
               "caption": "Folio from the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636, f. 60r), chronicling the starvation and total devastation of Yorkshire in the winter of 1069–1070.",
@@ -2887,6 +2892,39 @@ export default {
           "theme_heading": "Stone Keeps and Portchester Castle (1070–1100)",
           "sources": [
             {
+              "id": "medieval_england_l2_src_c",
+              "letter": "C",
+              "type": "written",
+              "title": "Source C (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
+              "caption": "Anglo-Norman monk Orderic Vitalis imagining King William’s deathbed confession over the scorched-earth Harrying of the North (1069–1070).",
+              "author": "Orderic Vitalis (Anglo-Norman Chronicler)",
+              "date": "c. 1115–1141",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did William the Conqueror destroy farm tools, grain, and cattle in northern England, and why must historians read Orderic’s \"confession\" carefully?",
+              "model_answer": "William burned crops, tools, and livestock to cause winter famine and permanently crush northern rebellion. However, because Orderic Vitalis wrote decades later and hated the cruelty of the Harrying, he likely invented the exact deathbed speech to express moral shock rather than quoting William word for word.",
+              "context": "Orderic Vitalis was born in Shropshire to a Norman father and an English mother. Writing a generation after the Harrying of the North, he put this dramatic deathbed confession into William the Conqueror’s mouth to condemn the deliberate starvation of northern families; \"chattels\" meant personal tools, stores, and livestock.",
+              "teacher_notes": {
+                "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
+                "hinge_question": "Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
+              },
+              "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing.",
+              "content": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
+              "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
+              "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain)."
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>"
+        },
+        {
+          "id": "block_4",
+          "decimal": "[2.4]",
+          "title": "The Great Domesday Book Audit (1085–1086)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
+          "image_alt": "Historical engraving of the heavy iron-strapped, triple-locked medieval oak Domesday Chest with raised lid preserved at The National Archives",
+          "caption": "The iron-bound, triple-locked royal Domesday Chest (preserved at The National Archives, Kew): Built to guard the Crown treasury records and William the Conqueror’s 1086 Great Domesday Book tax and land survey.",
+          "theme_heading": "The Great Domesday Book Audit (1085–1086)",
+          "sources": [
+            {
               "id": "medieval_england_l2_src_d",
               "letter": "D",
               "type": "visual",
@@ -2907,38 +2945,6 @@ export default {
               "source_context": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square **stone keeps** that withstood fire and projected permanent imperial dominance.</p><p class=\"prose-p\">At **Portchester Castle** on the south coast, masons reused third-century Roman walls to raise a limestone keep **four storeys** high. Towering over **Portsmouth Harbour**, Portchester guarded William’s warship supply lines to Normandy and warned every town that Norman rule was here to stay.</p>"
-        },
-        {
-          "id": "block_4",
-          "decimal": "[2.4]",
-          "title": "The Great Domesday Book Audit (1085–1086)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
-          "image_alt": "Historical engraving of the heavy iron-strapped, triple-locked medieval oak Domesday Chest with raised lid preserved at The National Archives",
-          "caption": "The iron-bound, triple-locked royal Domesday Chest (preserved at The National Archives, Kew): Built to guard the Crown treasury records and William the Conqueror’s 1086 Great Domesday Book tax and land survey.",
-          "theme_heading": "The Great Domesday Book Audit (1085–1086)",
-          "sources": [
-            {
-              "id": "medieval_england_l2_src_b",
-              "letter": "B",
-              "type": "visual",
-              "src": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
-              "image": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
-              "title": "Source B: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
-              "caption": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London.",
-              "author": "Norman military engineers under Robert, Count of Mortain",
-              "date": "c. 1066–1070",
-              "question_badge": "MILITARY ARCHITECTURE & CONTROL",
-              "question": "How did the design of motte-and-bailey castles like Berkhamsted enable small Norman garrisons to dominate hostile populations?",
-              "model_answer": "The elevated earthen motte provided an unassailable defensive strongpoint with 360-degree surveillance over surrounding river valleys and roads. Its concentric ditch and palisaded bailey could shelter mounted cavalry, allowing a tiny force of 30 knights to strike against local rebellions.",
-              "context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
-              "teacher_notes": {
-                "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
-                "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
-              },
-              "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
-            }
-          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
           "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg"
         },
@@ -2953,22 +2959,22 @@ export default {
               "id": "medieval_england_l2_src_e",
               "letter": "E",
               "type": "written",
-              "title": "Source E (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
-              "caption": "Anglo-Norman monk Orderic Vitalis imagining King William’s deathbed confession over the scorched-earth Harrying of the North (1069–1070).",
-              "author": "Orderic Vitalis (Anglo-Norman Chronicler)",
-              "date": "c. 1115–1141",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why did William the Conqueror destroy farm tools, grain, and cattle in northern England, and why must historians read Orderic’s \"confession\" carefully?",
-              "model_answer": "William burned crops, tools, and livestock to cause winter famine and permanently crush northern rebellion. However, because Orderic Vitalis wrote decades later and hated the cruelty of the Harrying, he likely invented the exact deathbed speech to express moral shock rather than quoting William word for word.",
-              "context": "Orderic Vitalis was born in Shropshire to a Norman father and an English mother. Writing a generation after the Harrying of the North, he put this dramatic deathbed confession into William the Conqueror’s mouth to condemn the deliberate starvation of northern families; \"chattels\" meant personal tools, stores, and livestock.",
+              "title": "Source E (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
+              "caption": "Entry in the 1086 Yorkshire Domesday Book recording how Anglo-Saxon landholder Asa kept independent ownership of her estate from her husband—before Norman lord William Malet seized it.",
+              "author": "Domesday Book Jurors (Yorkshire Folios)",
+              "date": "1086",
+              "question_badge": "Source Inference",
+              "question": "What does Asa’s Domesday entry reveal about both Anglo-Saxon women’s rights and how the Norman Conquest changed land ownership?",
+              "model_answer": "It shows that before 1066 an Anglo-Saxon woman like Asa could hold and keep her own land completely free from her husband’s control. Yet despite her strong legal claim, a powerful Norman lord seized all of her land after the Conquest.",
+              "context": "Before 1066, Anglo-Saxon women could own, manage, and keep land independently of their husbands. After the Norman Conquest, new Norman lords took over almost every English estate, leaving local jurors to record what had been seized in Domesday Book.",
               "teacher_notes": {
-                "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
-                "hinge_question": "Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
+                "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
+                "hinge_question": "How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
               },
-              "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing.",
-              "content": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-              "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-              "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain)."
+              "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft.",
+              "content": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
+              "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
+              "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Beyond taxes, the 1086 **Domesday Book** revealed a sweeping transfer of English landownership. Native **Anglo-Saxon thegns** lost their estates as over eighty percent of farmland passed to roughly **200 tenants-in-chief** loyal to William.</p><p class=\"prose-p\">Entries for **Fareham** along the River Meon recorded two watermills and tied villagers serving newly installed Norman lords. Under this strict **feudal system**, William legally owned all of England and leased manors to barons in return for military knights. Twenty years after Hastings, sword, stone, and parchment had remade the kingdom forever.</p>",
@@ -3135,11 +3141,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
-          "Source B": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?",
-          "Source C": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees. **Hinge Question:** Did William view the Harrying of the North as military necessity or personal vengeance?",
-          "Source D": "At Christmas 1085, William commissioned a complete survey of his kingdom. By August 1086, royal clerks compiled data from every shire, producing an unparalleled administrative record. **Hinge Question:** Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
-          "Source E": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
+          "Source A": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?",
+          "Source B": "In the winter of 1069–1070, William ravaged Yorkshire, causing over 100,000 starvation deaths. **Hinge Question:** Did William view the Harrying of the North as military necessity or personal vengeance?",
+          "Source C": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
+          "Source D": "Compiled in 1086, Domesday gave William complete administrative control over English wealth. **Hinge Question:** Why did Anglo-Saxon chroniclers describe the survey with dread as the 'Day of Judgement'?",
+          "Source E": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -3159,7 +3165,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (The Great Seal of William the Conqueror: Dual…) and Source B (Motte-and-Bailey Earthwork Plan: Berkhamsted Castle…), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Motte-and-Bailey Earthwork Plan: Berkhamsted Castle…) and Source B (The Peterborough Chronicle on the Harrying of the North…), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -3179,7 +3185,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Great Domesday Book Audit\" and \"Feudal Hierarchy & Land Dispossession\") to complete the Verso spine, then interrogate Source C (The Peterborough Chronicle on the Harrying of the…), Source D (Great Domesday Book Folio: Survey of the King's…), Source E (St Mary's Norman Church & Roman Outer Bailey:…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Great Domesday Book Audit\" and \"Feudal Hierarchy & Land Dispossession\") to complete the Verso spine, then interrogate Source C (Orderic Vitalis on the Harrying of the North…), Source D (Great Domesday Book Folio: Survey of the King's…), Source E (The Land Rights of Asa of Yorkshire…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -3200,7 +3206,7 @@ export default {
         "misconceptions": [
           {
             "misconception": "William the Conqueror immediately built giant stone castles with turrets across England in 1066.",
-            "correction": "Stone keeps like Portchester Castle (Source E) took years to quarry and build; in 1066–1068 Normans threw up over 500 earth-and-timber motte-and-bailey forts like Hastings and Berkhamsted (Source B) in under two weeks."
+            "correction": "Stone keeps like Portchester Castle (Source E) took years to quarry and build; in 1066–1068 Normans threw up over 500 earth-and-timber motte-and-bailey forts like Hastings and Berkhamsted (Source A) in under two weeks."
           },
           {
             "misconception": "The 1086 Domesday Book was a population census counting every man, woman, and child in England.",
@@ -3208,7 +3214,7 @@ export default {
           },
           {
             "misconception": "After winning the Battle of Hastings in October 1066, Anglo-Saxon resistance ended immediately.",
-            "correction": "Major rebellions erupted for five years, peaking in 1069 when northern rebels and Danes wiped out the Norman garrison at York—provoking William's scorched-earth Harrying of the North (Source C)."
+            "correction": "Major rebellions erupted for five years, peaking in 1069 when northern rebels and Danes wiped out the Norman garrison at York—provoking William's scorched-earth Harrying of the North (Source B)."
           }
         ],
         "send_adaptation": "Pre-teach motte-and-bailey (raised earth mound and timber courtyard fort) and Harrying (scorched-earth destruction of crops and villages). Chunk the Verso 5-Stage Spine into three concrete symbols—'Sword/Castle' (Stages 1 & 3), 'Fire' (Stage 2), and 'Book/Tax' (Stages 4 & 5)—before pupils complete the Two Key Features task.",
@@ -3502,7 +3508,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–01:55 | Lesson Phase: Lesson Hook | Tone Alert: Visual breakdown of motte-and-bailey fortifications and stone keeps.",
           "viewing_task": "[00:45] Quick Check: Why could a wooden motte-and-bailey castle be constructed by Norman troops in just a few days?\n[01:30] Hinge Question: Were Norman castles built primarily to defend England from foreign invaders or to terrorise and control the hostile English population?",
-          "model_answer": "Quick Check: They utilized local earthworks (ditches and mounds) and prefabricated timber palisades that required no stone quarrying.\nHinge Question: Their primary purpose was internal colonial control: small Norman garrisons controlled hostile towns and countryside, crushing local English rebellions."
+          "model_answer": "Quick Check: They utilized local earthworks (ditches and mounds) and prefabricated timber palisades that required no stone quarrying.\nHinge Question: Their primary purpose was internal colonial control: small Norman garrisons controlled hostile towns and countryside, crushing local English rebellions.",
+          "channel": "English Heritage"
         },
         {
           "id": "KGDu-_vi8sg",
@@ -3513,7 +3520,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:40 | Lesson Phase: Mechanisms of Control | Tone Alert: Explores the Feudal System, the Harrying of the North, and castle building.",
           "viewing_task": "[01:10] Recall: What was the Feudal System, and how did William redistribute land to his Norman barons (tenants-in-chief)?\n[02:45] Explain: What occurred during the brutal 'Harrying of the North' in the winter of 1069–1070?\n[04:15] Challenge: How did William use the Domesday survey of 1086 to secure total financial and military control over England?",
-          "model_answer": "Recall: All land belonged to the King, who leased parcels to barons in return for military knight service, oaths of loyalty, and taxes.\nExplain: Following Saxon uprisings in York, William salted fields, burned crops, slaughtered livestock, and destroyed farm tools, starving over 100,000 people to prevent further rebellion.\nChallenge: Domesday recorded every hide of land, mill, pig, and fishpond in the kingdom, eliminating tax evasion and providing William with an exact inventory for extracting maximum feudal dues."
+          "model_answer": "Recall: All land belonged to the King, who leased parcels to barons in return for military knight service, oaths of loyalty, and taxes.\nExplain: Following Saxon uprisings in York, William salted fields, burned crops, slaughtered livestock, and destroyed farm tools, starving over 100,000 people to prevent further rebellion.\nChallenge: Domesday recorded every hide of land, mill, pig, and fishpond in the kingdom, eliminating tax evasion and providing William with an exact inventory for extracting maximum feudal dues.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "kNWoXlAZdkM",
@@ -3524,7 +3532,8 @@ export default {
           "pathway": "Cinematic",
           "teacher_guidance": "Recommended Watch Window: 00:30–05:30 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Dramatic storytelling exploring Hereward the Wake and the fenland guerrilla resistance at Ely.",
           "viewing_task": "[01:30] Cinematic Discussion Focus: How does the dramatisation depict Hereward the Wake's fenland resistance? Why did the Normans view fenland guerrilla tactics with superstition and fear?",
-          "model_answer": "Cinematic Discussion Focus: The film portrays Hereward's use of misty fenland waterways, reed camouflage, and sudden ambushes against heavy Norman cavalry, illustrating how local English rebels exploited terrain that European knights could not navigate."
+          "model_answer": "Cinematic Discussion Focus: The film portrays Hereward's use of misty fenland waterways, reed camouflage, and sudden ambushes against heavy Norman cavalry, illustrating how local English rebels exploited terrain that European knights could not navigate.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "om_BIzXaVwU",
@@ -3535,7 +3544,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:30–06:15 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Examines the original parchment manuscript at The National Archives.",
           "viewing_task": "[01:45] Recall: Why did the English people compare the 1086 survey to the Day of Judgement ('Domesday')?\n[03:30] Explain: How did Norman royal commissioners cross-examine sworn local juries in every shire to uncover hidden wealth?\n[05:45] Challenge: What does the Domesday Book reveal about the almost total destruction of the Anglo-Saxon ruling aristocracy by 1086?",
-          "model_answer": "Recall: Because its royal tax decisions were absolute and unappealable, just like God's final judgement at the end of the world.\nExplain: Commissioners summoned the Norman lord, the Saxon bailiff, the priest, and six villagers under oath to testify on the land's value in 1066 versus 1086.\nChallenge: It revealed that fewer than 5% of English land remained in the hands of native Anglo-Saxon landowners; an entire ruling class of 4,000 thegns had been dispossessed and replaced by roughly 200 Norman barons."
+          "model_answer": "Recall: Because its royal tax decisions were absolute and unappealable, just like God's final judgement at the end of the world.\nExplain: Commissioners summoned the Norman lord, the Saxon bailiff, the priest, and six villagers under oath to testify on the land's value in 1066 versus 1086.\nChallenge: It revealed that fewer than 5% of English land remained in the hands of native Anglo-Saxon landowners; an entire ruling class of 4,000 thegns had been dispossessed and replaced by roughly 200 Norman barons.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "era",
@@ -3545,38 +3555,18 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:00 | Lesson Phase: Castles, Feudal Land Transfer & Domesday | Tone Alert: BBC Two History File tracing Norman lord Alan the Red (Richmond Castle) to show how William rewarded loyal barons with Saxon land, built stone castles, and compiled the 1086 Domesday Book.",
           "viewing_task": "[02:30] Quick Check: How did King William reward loyal followers like Alan the Red after 1066, and what did he demand from them in return?\n[11:00] Hinge Question: Which instrument of Norman control secured England more permanently: motte-and-bailey castles or the feudal redistribution of land recorded in the Domesday Book?",
-          "model_answer": "Quick Check: William confiscated Anglo-Saxon estates and granted vast lands across England to Norman barons in exchange for feudal oaths of loyalty and knight-service.\nHinge Question: Castles crushed immediate rebellions physically, while the feudal system and Domesday Book (1086) locked in permanent legal and economic control over every village and taxpayer."
+          "model_answer": "Quick Check: William confiscated Anglo-Saxon estates and granted vast lands across England to Norman barons in exchange for feudal oaths of loyalty and knight-service.\nHinge Question: Castles crushed immediate rebellions physically, while the feudal system and Domesday Book (1086) locked in permanent legal and economic control over every village and taxpayer.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [
         {
           "id": "medieval_england_l2_src_a",
           "letter": "A",
-          "type": "written",
-          "title": "Source A (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
-          "caption": "Entry in the 1086 Yorkshire Domesday Book recording how Anglo-Saxon landholder Asa kept independent ownership of her estate from her husband—before Norman lord William Malet seized it.",
-          "author": "Domesday Book Jurors (Yorkshire Folios)",
-          "date": "1086",
-          "question_badge": "Source Inference",
-          "question": "What does Asa’s Domesday entry reveal about both Anglo-Saxon women’s rights and how the Norman Conquest changed land ownership?",
-          "model_answer": "It shows that before 1066 an Anglo-Saxon woman like Asa could hold and keep her own land completely free from her husband’s control. Yet despite her strong legal claim, a powerful Norman lord seized all of her land after the Conquest.",
-          "context": "Before 1066, Anglo-Saxon women could own, manage, and keep land independently of their husbands. After the Norman Conquest, new Norman lords took over almost every English estate, leaving local jurors to record what had been seized in Domesday Book.",
-          "teacher_notes": {
-            "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
-            "hinge_question": "How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
-          },
-          "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft.",
-          "content": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-          "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
-          "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain)."
-        },
-        {
-          "id": "medieval_england_l2_src_b",
-          "letter": "B",
           "type": "visual",
           "src": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
           "image": "/images/ks3_med7/med7_l2_s1_berkhamsted_motte_bailey_plan.jpg",
-          "title": "Source B: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
+          "title": "Source A: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
           "caption": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London.",
           "author": "Norman military engineers under Robert, Count of Mortain",
           "date": "c. 1066–1070",
@@ -3591,12 +3581,12 @@ export default {
           "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance."
         },
         {
-          "id": "medieval_england_l2_src_c",
-          "letter": "C",
+          "id": "medieval_england_l2_src_b",
+          "letter": "B",
           "type": "written",
           "src": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
           "image": "/images/medieval_england/source_c_peterborough_chronicle.jpg",
-          "title": "Source C: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
+          "title": "Source B: The Peterborough Chronicle on the Harrying of the North and William's Reign (c. 1121)",
           "text": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
           "content": "He caused castles to be built and poor men to be sorely oppressed. The King was so very stern and took from his subjects many marks of gold and many hundred pounds of silver... He let his lands to farm on the hardest terms... and cared not how shamefully the reeves obtained money from poor men, nor how many illegal things they did. The rich complained and the poor murmured, but he was so sturdy that he took no notice of them; they had to follow the King's will entirely if they wished to live or keep their lands or goods.",
           "caption": "Folio from the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636, f. 60r), chronicling the starvation and total devastation of Yorkshire in the winter of 1069–1070.",
@@ -3613,6 +3603,27 @@ export default {
           "source_context": "In the winter of 1069–1070, following northern English revolts allied with the Danes, William marched north, systematically depopulating the countryside between the Humber and the Tees.",
           "studio_audio": "/audio/sources/medieval_england/lesson_2_sC.mp3",
           "studio_voice_label": "The Peterborough Chronicle on th…"
+        },
+        {
+          "id": "medieval_england_l2_src_c",
+          "letter": "C",
+          "type": "written",
+          "title": "Source C (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
+          "caption": "Anglo-Norman monk Orderic Vitalis imagining King William’s deathbed confession over the scorched-earth Harrying of the North (1069–1070).",
+          "author": "Orderic Vitalis (Anglo-Norman Chronicler)",
+          "date": "c. 1115–1141",
+          "question_badge": "Reliability & Provenance",
+          "question": "Why did William the Conqueror destroy farm tools, grain, and cattle in northern England, and why must historians read Orderic’s \"confession\" carefully?",
+          "model_answer": "William burned crops, tools, and livestock to cause winter famine and permanently crush northern rebellion. However, because Orderic Vitalis wrote decades later and hated the cruelty of the Harrying, he likely invented the exact deathbed speech to express moral shock rather than quoting William word for word.",
+          "context": "Orderic Vitalis was born in Shropshire to a Norman father and an English mother. Writing a generation after the Harrying of the North, he put this dramatic deathbed confession into William the Conqueror’s mouth to condemn the deliberate starvation of northern families; \"chattels\" meant personal tools, stores, and livestock.",
+          "teacher_notes": {
+            "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
+            "hinge_question": "Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
+          },
+          "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing.",
+          "content": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
+          "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
+          "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain)."
         },
         {
           "id": "medieval_england_l2_src_d",
@@ -3638,22 +3649,22 @@ export default {
           "id": "medieval_england_l2_src_e",
           "letter": "E",
           "type": "written",
-          "title": "Source E (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
-          "caption": "Anglo-Norman monk Orderic Vitalis imagining King William’s deathbed confession over the scorched-earth Harrying of the North (1069–1070).",
-          "author": "Orderic Vitalis (Anglo-Norman Chronicler)",
-          "date": "c. 1115–1141",
-          "question_badge": "Reliability & Provenance",
-          "question": "Why did William the Conqueror destroy farm tools, grain, and cattle in northern England, and why must historians read Orderic’s \"confession\" carefully?",
-          "model_answer": "William burned crops, tools, and livestock to cause winter famine and permanently crush northern rebellion. However, because Orderic Vitalis wrote decades later and hated the cruelty of the Harrying, he likely invented the exact deathbed speech to express moral shock rather than quoting William word for word.",
-          "context": "Orderic Vitalis was born in Shropshire to a Norman father and an English mother. Writing a generation after the Harrying of the North, he put this dramatic deathbed confession into William the Conqueror’s mouth to condemn the deliberate starvation of northern families; \"chattels\" meant personal tools, stores, and livestock.",
+          "title": "Source E (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
+          "caption": "Entry in the 1086 Yorkshire Domesday Book recording how Anglo-Saxon landholder Asa kept independent ownership of her estate from her husband—before Norman lord William Malet seized it.",
+          "author": "Domesday Book Jurors (Yorkshire Folios)",
+          "date": "1086",
+          "question_badge": "Source Inference",
+          "question": "What does Asa’s Domesday entry reveal about both Anglo-Saxon women’s rights and how the Norman Conquest changed land ownership?",
+          "model_answer": "It shows that before 1066 an Anglo-Saxon woman like Asa could hold and keep her own land completely free from her husband’s control. Yet despite her strong legal claim, a powerful Norman lord seized all of her land after the Conquest.",
+          "context": "Before 1066, Anglo-Saxon women could own, manage, and keep land independently of their husbands. After the Norman Conquest, new Norman lords took over almost every English estate, leaving local jurors to record what had been seized in Domesday Book.",
           "teacher_notes": {
-            "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
-            "hinge_question": "Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?"
+            "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft. **Class Discussion:** How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?",
+            "hinge_question": "How did Norman rule weaken the legal independence that Anglo-Saxon women like Asa had enjoyed before 1066?"
           },
-          "source_context": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing.",
-          "content": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-          "text": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were found. It was thus that I took revenge on the multitudes of both sexes by subjecting them to the calamity of a cruel famine; and by so doing – alas! – became the barbarous murderer of many thousands, both young and old, of that fine race of people.”",
-          "citation": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853), p. 412; Internet Archive (Public Domain)."
+          "source_context": "Using Asa’s Yorkshire folio brings a named Anglo-Saxon woman into Lesson 2 and shows pupils that Domesday Book was not just a tax list—it was a record of massive land theft.",
+          "content": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
+          "text": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it. But after their separation, she retired with all her land, and kept possession of it as owner. But the County (Jurors) have seen or recollected William Malet siezed, as well of that land, as of all her land, until the castle was besieged.”",
+          "citation": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet Archive (Public Domain)."
         }
       ],
       "quiz": [
@@ -5271,7 +5282,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:15–04:00 | Lesson Phase: Lesson Hook | Tone Alert: Gripping chronicle of the fateful confrontation in Canterbury Cathedral on 29 December 1170.",
           "viewing_task": "[01:00] Quick Check: What fateful outburst by King Henry II prompted four Norman knights to ride to Canterbury?\n[03:15] Hinge Question: Was Becket's murder the result of a deliberate royal assassination order or hot-headed knights misinterpreting an angry king?",
-          "model_answer": "Quick Check: 'Will no one rid me of this turbulent priest?' (or 'What miserable drones have I nourished in my court...').\nHinge Question: While Henry was notoriously prone to volcanic rages, his words were likely an expression of extreme frustration rather than an explicit order for murder, which brought international outrage and papal condemnation upon him."
+          "model_answer": "Quick Check: 'Will no one rid me of this turbulent priest?' (or 'What miserable drones have I nourished in my court...').\nHinge Question: While Henry was notoriously prone to volcanic rages, his words were likely an expression of extreme frustration rather than an explicit order for murder, which brought international outrage and papal condemnation upon him.",
+          "channel": "History Hub"
         },
         {
           "id": "GtYb038Q7DY",
@@ -5282,7 +5294,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–03:50 | Lesson Phase: Constitutional Clash | Tone Alert: Explores the Constitutions of Clarendon and the 'Benefit of Clergy'.",
           "viewing_task": "[01:10] Recall: What was the 'Benefit of Clergy', and why did Henry II believe it created a two-tier justice system?\n[02:30] Explain: Why did Henry II appoint his loyal chancellor Thomas Becket as Archbishop of Canterbury in 1162?\n[03:40] Challenge: Why did Becket undergo a dramatic transformation from worldly royal chancellor to ascetic defender of papal supremacy?",
-          "model_answer": "Recall: Anyone in holy orders accused of serious crimes (including murder and rape) was tried in lenient Church courts that could not impose the death penalty.\nExplain: Henry believed his closest drinking companion and royal administrator would easily subordinate the English Church to the Crown's royal law.\nChallenge: Upon consecrated ordination, Becket took his religious oath with absolute seriousness, believing his higher loyalty was to Jesus Christ and the Pope in Rome rather than an earthly monarch."
+          "model_answer": "Recall: Anyone in holy orders accused of serious crimes (including murder and rape) was tried in lenient Church courts that could not impose the death penalty.\nExplain: Henry believed his closest drinking companion and royal administrator would easily subordinate the English Church to the Crown's royal law.\nChallenge: Upon consecrated ordination, Becket took his religious oath with absolute seriousness, believing his higher loyalty was to Jesus Christ and the Pope in Rome rather than an earthly monarch.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "type": "era",
@@ -5292,7 +5305,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:30 | Lesson Phase: Church Courts vs Royal Justice & Murder in the Cathedral | Tone Alert: BBC Two History File using the 1170 murder of Archbishop Thomas Becket to explore the clash between Crown and Catholic Church in 12th-century England.",
           "viewing_task": "[02:30] Quick Check: Why did King Henry II appoint his close friend and Chancellor Thomas Becket as Archbishop of Canterbury in 1162?\n[11:30] Hinge Question: Why did the murder of Becket in Canterbury Cathedral in December 1170 turn into a humiliating political defeat for Henry II?",
-          "model_answer": "Quick Check: Henry assumed Becket would help him bring \"criminous clerks\" (clergy accused of serious crimes) under royal courts via the Constitutions of Clarendon.\nHinge Question: Christendom was horrified by the murder of an archbishop at the altar; Becket was canonised as a martyr, forcing Henry II to walk barefoot through Canterbury and be whipped by monks in penance while dropping key restrictions on Church courts."
+          "model_answer": "Quick Check: Henry assumed Becket would help him bring \"criminous clerks\" (clergy accused of serious crimes) under royal courts via the Constitutions of Clarendon.\nHinge Question: Christendom was horrified by the murder of an archbishop at the altar; Becket was canonised as a martyr, forcing Henry II to walk barefoot through Canterbury and be whipped by monks in penance while dropping key restrictions on Church courts.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [
@@ -7030,7 +7044,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:33 | Lesson Phase: Lesson Hook | Tone Alert: Narrated by Terry Jones; engaging animated overview of the 1215 charter.",
           "viewing_task": "[01:00] Quick Check: Where did King John meet the rebellious barons in June 1215 to seal Magna Carta?\n[02:30] Hinge Question: Was Magna Carta a noble declaration of universal human freedom or a selfish protection pact for wealthy feudal barons?",
-          "model_answer": "Quick Check: Runnymede on the River Thames near Windsor.\nHinge Question: Originally, it was primarily a baronial peace treaty protecting aristocratic land, inheritances, and feudal privileges; however, Clauses 39 and 40 established the universal principle that no free man could be imprisoned without lawful trial."
+          "model_answer": "Quick Check: Runnymede on the River Thames near Windsor.\nHinge Question: Originally, it was primarily a baronial peace treaty protecting aristocratic land, inheritances, and feudal privileges; however, Clauses 39 and 40 established the universal principle that no free man could be imprisoned without lawful trial.",
+          "channel": "British Library"
         },
         {
           "id": "wWKTy1NlxZE",
@@ -7041,7 +7056,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–07:00 | Lesson Phase: Causal Breakdown | Tone Alert: Rigorous historical investigation into King John's failures in Normandy and tax extortion.",
           "viewing_task": "[01:30] Recall: Why did King John lose Normandy ('John Lackland' / 'Softsword') to King Philip Augustus of France in 1204?\n[03:45] Explain: How did John's extortionate 'scutage' taxes and mistreatment of baronial hostages provoke armed rebellion?\n[06:00] Challenge: What is the enduring constitutional significance of Clause 39 ('No free man shall be seized or imprisoned... except by the lawful judgement of his equals')?",
-          "model_answer": "Recall: Military miscalculations, financial weakness, and the capture of Château Gaillard led to the loss of ancestral Norman lands.\nExplain: John demanded exorbitant scutage (shield money) to fund failed French campaigns, seized estates, and imprisoned relatives of barons who failed to pay.\nChallenge: Clause 39 established the bedrock of constitutional democracy: the monarch is subject to the rule of law, and the state cannot arbitrarily detain citizens without due process."
+          "model_answer": "Recall: Military miscalculations, financial weakness, and the capture of Château Gaillard led to the loss of ancestral Norman lands.\nExplain: John demanded exorbitant scutage (shield money) to fund failed French campaigns, seized estates, and imprisoned relatives of barons who failed to pay.\nChallenge: Clause 39 established the bedrock of constitutional democracy: the monarch is subject to the rule of law, and the state cannot arbitrarily detain citizens without due process.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "js_Kab5C2xI",
@@ -7052,7 +7068,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:53 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Traces the influence of Magna Carta on the English Civil War, the US Constitution, and the Universal Declaration of Human Rights.",
           "viewing_task": "[00:58] Recall: What happened within months of Runnymede when Pope Innocent III annulled Magna Carta at King John's request?\n[01:56] Explain: How did the regency of the child king Henry III re-issue Magna Carta to save the Plantagenet dynasty?\n[02:54] Challenge: How did 17th-century parliamentarians like Sir Edward Coke transform a medieval feudal charter into the foundation of parliamentary sovereignty?",
-          "model_answer": "Recall: The First Barons' War erupted; barons invited Prince Louis of France to invade England and claim the throne.\nExplain: William Marshal reissued a modified charter in Henry III's name, reconciling the rebel barons and preserving the Crown.\nChallenge: Coke used Magna Carta to challenge King Charles I's divine right in the 1628 Petition of Right, establishing that Parliament and the law were superior to the King's personal will."
+          "model_answer": "Recall: The First Barons' War erupted; barons invited Prince Louis of France to invade England and claim the throne.\nExplain: William Marshal reissued a modified charter in Henry III's name, reconciling the rebel barons and preserving the Crown.\nChallenge: Coke used Magna Carta to challenge King Charles I's divine right in the 1628 Petition of Right, establishing that Parliament and the law were superior to the King's personal will.",
+          "channel": "History Hub"
         },
         {
           "type": "era",
@@ -7062,7 +7079,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:30 | Lesson Phase: Baronial Rebellion & Runnymede | Tone Alert: BBC Two History File reconstructing why rebel barons forced King John to seal Magna Carta in 1215 and evaluating what the charter really meant for ordinary villeins.",
           "viewing_task": "[03:00] Quick Check: Name two grievances—financial, military, or religious—that united the English barons in armed rebellion against King John by 1215.\n[12:00] Hinge Question: Since most clauses of Magna Carta applied only to \"free men\" rather than unfree peasants (villeins), why is 1215 still remembered as a landmark in constitutional history?",
-          "model_answer": "Quick Check: Loss of Normandy in 1204, repeated heavy scutage taxes, arbitrary seizure of castles/hostages without trial, and the Papal Interdict closing English churches.\nHinge Question: Even though villeins were excluded at the time, Magna Carta established the revolutionary constitutional principle that the King himself was bound by the law and could not rule by whim alone."
+          "model_answer": "Quick Check: Loss of Normandy in 1204, repeated heavy scutage taxes, arbitrary seizure of castles/hostages without trial, and the Papal Interdict closing English churches.\nHinge Question: Even though villeins were excluded at the time, Magna Carta established the revolutionary constitutional principle that the King himself was bound by the law and could not rule by whim alone.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [
@@ -7848,7 +7866,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original tour of the 1215 Magna Carta parchment, inspecting its cramped Latin block, marginal correction, Great Seal fold, and why Henry III’s reissue turned an annulled truce into lasting law.",
           "viewing_task": "What physical clues on the 1215 parchment show that Magna Carta was drafted in haste, and who did its \"free man\" clause originally protect?",
           "model_answer": "The cramped, gapless Latin text and a forgotten clause squeezed beneath the bottom margin reveal a rushed emergency deal, originally written to protect rebel barons rather than unfree English villeins.",
-          "publish_at": "2027-01-14T18:00:00Z"
+          "publish_at": "2027-01-14T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -8251,6 +8270,40 @@ export default {
           "theme_heading": "Labour Shortage and the Economic Revolution (1349–1351)",
           "sources": [
             {
+              "id": "medieval_england_l5_src_b",
+              "letter": "B",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
+              "caption": "Statute enacted by the English Parliament attempting to freeze agricultural and artisan wages at pre-plague 1346 levels and punishing runaway serfs with branding and imprisonment.",
+              "author": "King Edward III and the English Parliament",
+              "date": "February 1351",
+              "content": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters, and great scarcity of servants, will not serve unless they may receive excessive wages... It is ordained, that every man and woman... shall be bounden to serve him which so shall him require, upon the wages accustomed... and if any workman or servant flee into another shire, he shall be taken and committed to gaol, and burned in the forehead with an iron formed to the letter F, in token of his falsity.",
+              "question_badge": "FEUDAL REPRESSION & HARSH LAWS",
+              "question": "Why did the 1351 Statute of Labourers create immense class bitterness that eventually exploded into the 1381 Peasants' Revolt?",
+              "model_answer": "Parliament was composed entirely of aristocratic and gentry landlords who used state legislation to artificially suppress wages and reassert serfdom. By criminalising peasants who sought fair market pay and branding runaway workers, the statute created three decades of seething resentment that boiled over in 1381.",
+              "context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
+              "teacher_notes": {
+                "hinge_question": "Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
+                "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
+              },
+              "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
+              "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
+              "studio_voice_label": "The Statute of Labourers"
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Wiping out **between 35% and 50%** of England’s population transformed daily village life for survivors across every shire. Golden wheat rotted unharvested in manor fields because a **severe labour shortage** meant landlords were desperate for workers to harvest crops.</p><p class=\"prose-p\">Rival lords quietly offered higher pay to attract scarce farmhands, giving ordinary peasants real bargaining power. Unfree tied peasants, called **villeins**, demanded **double pay** and walked off harsh estates. Their defiance weakened **serfdom**, the old feudal law tying farm families to their lord’s land.</p>",
+          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg"
+        },
+        {
+          "id": "block_3",
+          "decimal": "[5.3]",
+          "title": "The Statute of Labourers and Sumptuary Resistance (1351–1363)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Alarmed by rising wage bills, wealthy lords in Parliament struck back with the **1351 Statute of Labourers**. That strict royal law froze peasant wages strictly at **pre-plague levels** and banned farmhands from leaving their home villages.</p><p class=\"prose-p\">Defiant workers risked the stocks or being branded on the forehead with a hot iron letter **\"F\"** (for Falsity). Worse still, the **1363 Sumptuary Laws** set strict clothing rules. They banned commoners from wearing fur, silk, or fine dyed cloth above their rank, deepening rural anger.</p>",
+          "theme_heading": "The Statute of Labourers and Sumptuary Resistance (1351–1363)",
+          "sources": [
+            {
               "id": "medieval_england_l5_src_c",
               "letter": "C",
               "type": "visual",
@@ -8269,38 +8322,6 @@ export default {
                 "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
               },
               "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King."
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Wiping out **between 35% and 50%** of England’s population transformed daily village life for survivors across every shire. Golden wheat rotted unharvested in manor fields because a **severe labour shortage** meant landlords were desperate for workers to harvest crops.</p><p class=\"prose-p\">Rival lords quietly offered higher pay to attract scarce farmhands, giving ordinary peasants real bargaining power. Unfree tied peasants, called **villeins**, demanded **double pay** and walked off harsh estates. Their defiance weakened **serfdom**, the old feudal law tying farm families to their lord’s land.</p>",
-          "image": "/images/ks3_med7/med7_l5_b1_tournai_black_death_coffins_1349.jpg"
-        },
-        {
-          "id": "block_3",
-          "decimal": "[5.3]",
-          "title": "The Statute of Labourers and Sumptuary Resistance (1351–1363)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Alarmed by rising wage bills, wealthy lords in Parliament struck back with the **1351 Statute of Labourers**. That strict royal law froze peasant wages strictly at **pre-plague levels** and banned farmhands from leaving their home villages.</p><p class=\"prose-p\">Defiant workers risked the stocks or being branded on the forehead with a hot iron letter **\"F\"** (for Falsity). Worse still, the **1363 Sumptuary Laws** set strict clothing rules. They banned commoners from wearing fur, silk, or fine dyed cloth above their rank, deepening rural anger.</p>",
-          "theme_heading": "The Statute of Labourers and Sumptuary Resistance (1351–1363)",
-          "sources": [
-            {
-              "id": "medieval_england_l5_src_d",
-              "letter": "D",
-              "type": "written",
-              "title": "Source D (Rebel Sermon): John Ball at Blackheath via Thomas Walsingham (June 1381)",
-              "caption": "Radical priest John Ball’s famous Blackheath sermon during the June 1381 Peasants’ Revolt, recorded by hostile St Albans chronicler Thomas Walsingham (\"delved\" = dug; \"span\" = spun wool).",
-              "author": "John Ball (recorded by Thomas Walsingham)",
-              "date": "June 1381",
-              "question_badge": "Reliability & Provenance",
-              "question": "How did John Ball use the Bible story of Adam and Eve to challenge the feudal system, and why should we remember who wrote his words down?",
-              "model_answer": "Ball argued that in Eden both Adam and Eve worked and there were no idle lords, so serfdom was an unjust human invention rather than God’s will. Because monastic chronicler Thomas Walsingham hated the rebels, he may have sharpened Ball’s words to make them sound even more dangerous, yet the rhyme still proves radical ideas of equality existed in 1381.",
-              "context": "Freed from Maidstone prison by Kentish rebels in June 1381, radical preacher John Ball addressed thousands of peasants at Blackheath outside London. Using the Bible story of Adam and Eve, he attacked serfdom and argued that God had created all people equal.",
-              "teacher_notes": {
-                "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5. **Class Discussion:** Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?",
-                "hinge_question": "Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?"
-              },
-              "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5.",
-              "content": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
-              "text": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
-              "citation": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice (1875) (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Alarmed by rising wage bills, wealthy lords in Parliament struck back with the **1351 Statute of Labourers**. That strict royal law froze peasant wages strictly at **pre-plague levels** and banned farmhands from leaving their home villages.</p><p class=\"prose-p\">Defiant workers risked the stocks or being branded on the forehead with a hot iron letter **\"F\"** (for Falsity). Worse still, the **1363 Sumptuary Laws** set strict clothing rules. They banned commoners from wearing fur, silk, or fine dyed cloth above their rank, deepening rural anger.</p>",
@@ -8349,27 +8370,25 @@ export default {
           "theme_heading": "The Regressive Poll Taxes and Brentwood Spark (1377–1381)",
           "sources": [
             {
-              "id": "medieval_england_l5_src_b",
-              "letter": "B",
+              "id": "medieval_england_l5_src_d",
+              "letter": "D",
               "type": "written",
-              "src": "",
-              "image": "",
-              "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
-              "caption": "Statute enacted by the English Parliament attempting to freeze agricultural and artisan wages at pre-plague 1346 levels and punishing runaway serfs with branding and imprisonment.",
-              "author": "King Edward III and the English Parliament",
-              "date": "February 1351",
-              "content": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters, and great scarcity of servants, will not serve unless they may receive excessive wages... It is ordained, that every man and woman... shall be bounden to serve him which so shall him require, upon the wages accustomed... and if any workman or servant flee into another shire, he shall be taken and committed to gaol, and burned in the forehead with an iron formed to the letter F, in token of his falsity.",
-              "question_badge": "FEUDAL REPRESSION & HARSH LAWS",
-              "question": "Why did the 1351 Statute of Labourers create immense class bitterness that eventually exploded into the 1381 Peasants' Revolt?",
-              "model_answer": "Parliament was composed entirely of aristocratic and gentry landlords who used state legislation to artificially suppress wages and reassert serfdom. By criminalising peasants who sought fair market pay and branding runaway workers, the statute created three decades of seething resentment that boiled over in 1381.",
-              "context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
+              "title": "Source D (Rebel Sermon): John Ball at Blackheath via Thomas Walsingham (June 1381)",
+              "caption": "Radical priest John Ball’s famous Blackheath sermon during the June 1381 Peasants’ Revolt, recorded by hostile St Albans chronicler Thomas Walsingham (\"delved\" = dug; \"span\" = spun wool).",
+              "author": "John Ball (recorded by Thomas Walsingham)",
+              "date": "June 1381",
+              "question_badge": "Reliability & Provenance",
+              "question": "How did John Ball use the Bible story of Adam and Eve to challenge the feudal system, and why should we remember who wrote his words down?",
+              "model_answer": "Ball argued that in Eden both Adam and Eve worked and there were no idle lords, so serfdom was an unjust human invention rather than God’s will. Because monastic chronicler Thomas Walsingham hated the rebels, he may have sharpened Ball’s words to make them sound even more dangerous, yet the rhyme still proves radical ideas of equality existed in 1381.",
+              "context": "Freed from Maidstone prison by Kentish rebels in June 1381, radical preacher John Ball addressed thousands of peasants at Blackheath outside London. Using the Bible story of Adam and Eve, he attacked serfdom and argued that God had created all people equal.",
               "teacher_notes": {
-                "hinge_question": "Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-                "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
+                "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5. **Class Discussion:** Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?",
+                "hinge_question": "Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?"
               },
-              "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
-              "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
-              "studio_voice_label": "The Statute of Labourers"
+              "source_context": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5.",
+              "content": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
+              "text": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he would have appointed who should be bond, and who free. And therefore I exhort you to consider that now the time is come, appointed to us by God, in which ye may (if ye will) cast off the yoke of bondage, and recover liberty.”",
+              "citation": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice (1875) (Public Domain)."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Thirty years of resentment boiled over when the costly **Hundred Years’ War** in France emptied the royal treasury. Between 1377 and 1381, the government collected three unfair **Poll Taxes**. Each flat head-tax charged every adult over fifteen **twelve pence (one shilling)**, whether rich duke or poor farmhand.</p><p class=\"prose-p\">Thousands of poor families hid from royal tax collectors across southern England. On 30 May 1381, official John Bampton rode into **Brentwood** in Essex to arrest evaders. Angry villagers chased him out with bows and pitchforks, sparking open revolt.</p>"
@@ -8544,7 +8563,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"The Regressive Poll Taxes & Brentwood Spark\" and \"Showdown at Smithfield & The End of Serfdom\") to complete the Verso spine, then interrogate Source C (John Ball Preaching to Peasant Rebels at Blackheath…), Source D (King Richard II Meeting the Armed Peasant Crowds at…), Source E (The Murder of Wat Tyler at Smithfield (Froissart’s…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"The Regressive Poll Taxes & Brentwood Spark\" and \"Showdown at Smithfield & The End of Serfdom\") to complete the Verso spine, then interrogate Source C (John Ball Preaching to Peasant Rebels at Blackheath…), Source D (John Ball at Blackheath via Thomas Walsingham…), Source E (The Murder of Wat Tyler at Smithfield (Froissart’s…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -8866,7 +8885,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:02 | Lesson Phase: Lesson Hook | Tone Alert: Fast-paced explainer covering symptoms (buboes), arrival via fleas on rats, and mortality.",
           "viewing_task": "[01:00] Quick Check: What percentage of the English population died during the 1348–1349 Black Death?\n[02:15] Hinge Question: Why did the Black Death inadvertently give surviving medieval peasants unprecedented economic bargaining power?",
-          "model_answer": "Quick Check: Between 30% and 50% of the entire population (an estimated 1.5 to 2 million people).\nHinge Question: The massive shortage of labour meant crops were rotting in fields; surviving serfs could demand higher cash wages and threaten to move to rival lords' estates if refused."
+          "model_answer": "Quick Check: Between 30% and 50% of the entire population (an estimated 1.5 to 2 million people).\nHinge Question: The massive shortage of labour meant crops were rotting in fields; surviving serfs could demand higher cash wages and threaten to move to rival lords' estates if refused.",
+          "channel": "The Home Ed Portal"
         },
         {
           "id": "WsML7hiTnsY",
@@ -8877,7 +8897,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–05:00 | Lesson Phase: Causal Breakdown | Tone Alert: Rigorous analysis of the Poll Tax, John Ball's sermons, and Wat Tyler.",
           "viewing_task": "[01:15] Recall: What was the 1351 Statute of Labourers, and why did it infuriate English peasants?\n[02:40] Explain: What was John Ball's radical message: 'When Adam delved and Eve span, who was then the gentleman?'\n[04:20] Challenge: How did the 14-year-old King Richard II trick and betray the rebels at Smithfield after Wat Tyler was murdered?",
-          "model_answer": "Recall: A royal law capping wages at pre-plague levels and ordering serfs who demanded higher pay to be branded with the letter 'F' for falseness.\nExplain: Ball preached that God created all humans equal; hereditary aristocracy and serfdom were artificial human oppressions that should be abolished.\nChallenge: Richard promised to be their leader and grant their charters of freedom; once the rebels dispersed, he rescinded all promises, hung over 1,500 leaders, and declared: 'Serfs you were, and serfs you shall remain.'"
+          "model_answer": "Recall: A royal law capping wages at pre-plague levels and ordering serfs who demanded higher pay to be branded with the letter 'F' for falseness.\nExplain: Ball preached that God created all humans equal; hereditary aristocracy and serfdom were artificial human oppressions that should be abolished.\nChallenge: Richard promised to be their leader and grant their charters of freedom; once the rebels dispersed, he rescinded all promises, hung over 1,500 leaders, and declared: 'Serfs you were, and serfs you shall remain.'",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "YhsPPBGtquo",
@@ -8888,7 +8909,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–06:33 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Detailed forensic documentary examining medieval medical manuscripts, mass graves, and economic transformation.",
           "viewing_task": "[01:38] Recall: What medieval beliefs (astrological alignment, divine wrath, corrupt air / miasma) attempted to explain the pestilence?\n[03:16] Explain: How did the plague permanently shatter the rigid structure of feudalism across England?\n[04:54] Challenge: How did the third Poll Tax of 1381 serve as the immediate catalyst that ignited long-simmering post-plague grievances into open uprising?",
-          "model_answer": "Recall: Doctors blamed conjunctions of Saturn and Mars, God's punishment for human wickedness, and foul vaporous air emitted by earthquakes.\nExplain: With labour scarce, lords were forced to rent out land to tenant farmers and pay cash wages; serfdom became economically obsolete within two generations.\nChallenge: The Poll Tax was a flat tax demanding 12 groats from every adult regardless of wealth, shifting the tax burden of the Hundred Years' War onto impoverished peasants who erupted in violent tax resistance."
+          "model_answer": "Recall: Doctors blamed conjunctions of Saturn and Mars, God's punishment for human wickedness, and foul vaporous air emitted by earthquakes.\nExplain: With labour scarce, lords were forced to rent out land to tenant farmers and pay cash wages; serfdom became economically obsolete within two generations.\nChallenge: The Poll Tax was a flat tax demanding 12 groats from every adult regardless of wealth, shifting the tax burden of the Hundred Years' War onto impoverished peasants who erupted in violent tax resistance.",
+          "channel": "timelinesTV"
         },
         {
           "type": "era",
@@ -8898,7 +8920,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:00 | Lesson Phase: Archaeological Evidence of Demographic Collapse & Rural Change | Tone Alert: BBC Two History File investigating Wharram Percy in East Yorkshire—one of 3,000 deserted medieval villages—showing how the Black Death and sheep farming reshaped peasant life.",
           "viewing_task": "[02:45] Quick Check: What archaeological clues at Wharram Percy reveal how medieval peasants lived before the village was abandoned?\n[11:00] Hinge Question: How did the catastrophic population drop after the Black Death (1348–49) weaken feudal serfdom and tempt landlords to replace arable peasant strips with sheep pastures?",
-          "model_answer": "Quick Check: Sunken house platforms (longhouses shared with livestock), ridge-and-furrow strip fields, manor house foundations, and skeletons in the churchyard.\nHinge Question: With up to half the workforce dead, surviving peasants demanded higher cash wages and freedom from unpaid labour; landlords who could not afford high wages evicted remaining tenants and enclosed fields for profitable wool grazing."
+          "model_answer": "Quick Check: Sunken house platforms (longhouses shared with livestock), ridge-and-furrow strip fields, manor house foundations, and skeletons in the churchyard.\nHinge Question: With up to half the workforce dead, surviving peasants demanded higher cash wages and freedom from unpaid labour; landlords who could not afford high wages evicted remaining tenants and enclosed fields for profitable wool grazing.",
+          "channel": "BBC / ERA"
         }
       ],
       "sources": [
@@ -8998,7 +9021,7 @@ export default {
           "src": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
           "image": "/images/ks3_med7/med7_l5_s4_death_wat_tyler_smithfield_froissart.jpg",
           "title": "Source E: The Murder of Wat Tyler at Smithfield (Froissart’s Chroniques, c. 1470–1475)",
-          "caption": "The Death of Wat Tyler at Smithfield (Jean Froissart, Chroniques, c. 1470–1475, British Library Royal MS 18 E I, f. 175v): Dual narrative scene depicting Mayor William Walworth striking down Wat Tyler (left) as fourteen-year-old King Richard II rides out alone (right) to calm the rebel longbowmen.",
+          "caption": "The Death of Wat Tyler at Smithfield (Jean Froissart, Chroniques, c. 1475–1483, British Library Royal MS 18 E I, f. 175v): Dual narrative scene depicting Mayor William Walworth striking down Wat Tyler (left) as fourteen-year-old King Richard II rides out alone (right) to calm the rebel longbowmen.",
           "author": "Flemish Illuminator for Froissart’s Chroniques",
           "date": "c. 1470–1475",
           "question_badge": "STATE REACTION & FEUDAL SURVIVAL",

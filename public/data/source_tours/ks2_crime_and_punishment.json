@@ -92,6 +92,10 @@
     "ks2_cp_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the marked bronze bar from the hooks to the end.",
+        "question": "Why did Roman town officials care so much about checking a single baker’s or grain seller’s scales in a busy market?"
+      },
       "ctaLabel": "Audio Tour (0:26)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l1_src_b"
@@ -225,6 +229,10 @@
     "ks2_cp_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the decorated Old English page with the alphabet table opposite.",
+        "question": "Instead of locking people in prison for years, Anglo-Saxon laws listed cash fines for every injury. What problem did that solve?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l2_src_a"
@@ -358,6 +366,10 @@
     "ks2_cp_l3_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the lion’s fierce face beside the heavy iron ring.",
+        "question": "Why would medieval kings allow a church door to protect an accused person for thirty-seven days instead of arresting them straight away?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l3_src_a"
@@ -491,6 +503,10 @@
     "ks2_cp_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Read the proud title above the man and look below the chair.",
+        "question": "Why might cheap printed pictures like this have made ordinary villagers panic and accuse frightened neighbours during the 1640s?"
+      },
       "ctaLabel": "Audio Tour (0:29)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l4_src_c"
@@ -624,6 +640,10 @@
     "ks2_cp_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the top hammer jaws and the silver handle.",
+        "question": "With only one unreliable shot in the rain, why could a masked highwayman still terrify an entire stagecoach of travellers?"
+      },
       "ctaLabel": "Audio Tour (0:24)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l5_src_a"
@@ -757,6 +777,10 @@
     "ks2_cp_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the sweating climbers on the right with the tower on the left.",
+        "question": "Why did Victorian prison builders make prisoners climb endless wooden steps that produced almost nothing while guards watched from above?"
+      },
       "ctaLabel": "Audio Tour (0:26)",
       "matchSourceIds": [
         "ks2_crime_and_punishment_l6_src_b"

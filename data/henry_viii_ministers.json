@@ -4646,27 +4646,26 @@
       },
       "sources": [
         {
-          "id": "h8m_l4_source_a",
-          "letter": "A",
-          "title": "Source A: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529)",
-          "type": "text",
-          "provenance": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
-          "citation": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
-          "question_badge": "Female Royal Testimony",
-          "question_type": "Female Royal Testimony",
-          "question": "Why was Catherine of Aragon’s courtroom speech in Source A so damaging to Henry’s annulment case?",
-          "model_answer": "Source A shows Catherine demolishing Henry’s Leviticus claim publicly by swearing before God—and reminding Henry personally—that she had been a virgin when they married, winning deep public sympathy while appealing the case legally to Rome.",
-          "context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
-          "source_context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
+          "id": "h8m_l4_source_d",
+          "letter": "D",
+          "title": "Source A: Anglo-Flemish Portrait of Queen Catherine of Aragon (c1525)",
+          "type": "visual",
+          "provenance": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London, NPG 163).",
+          "citation": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London, NPG 163).",
+          "question_badge": "Historical Significance",
+          "question_type": "Historical Significance",
+          "question": "Why did Catherine’s royal Spanish Habsburg bloodline make her impossible for Wolsey to brush aside quietly?",
+          "model_answer": "As daughter of Ferdinand and Isabella of Spain and aunt to Holy Roman Emperor Charles V, Catherine possessed fearless royal pride, deep theological training, and Europe’s mightiest ruler backing her appeal in Rome.",
+          "context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm.",
+          "source_context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm.",
           "teacher_notes": {
-            "source_context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled. **Class Discussion:** Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?",
-            "class_discussion": "Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?"
+            "source_context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm. **Class Discussion:** Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?",
+            "class_discussion": "Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?"
           },
-          "quote": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
-          "text": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
-          "content": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
-          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sA.mp3",
-          "studio_voice_label": "Queen Catherine of Aragon’s Spee…"
+          "image": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
+          "src": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
+          "image_alt": "Circa 1525 oil panel portrait of Queen Catherine of Aragon wearing an English gable hood, pearl cross necklace, and gold-trimmed gown",
+          "caption": "Portrait of Queen Catherine of Aragon (c1525, National Portrait Gallery NPG 163, Public Domain), painted around age forty as Henry began doubting the succession."
         },
         {
           "id": "h8m_l4_source_b",
@@ -4714,26 +4713,27 @@
           "studio_voice_label": "Ordinary London Women Cheer Quee…"
         },
         {
-          "id": "h8m_l4_source_d",
-          "letter": "D",
-          "title": "Source D: Anglo-Flemish Portrait of Queen Catherine of Aragon (c1525)",
-          "type": "visual",
-          "provenance": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London, NPG 163).",
-          "citation": "Unknown Anglo-Flemish court painter, Queen Catherine of Aragon, oil on panel, c1525 (National Portrait Gallery, London, NPG 163).",
-          "question_badge": "Historical Significance",
-          "question_type": "Historical Significance",
-          "question": "Why did Catherine’s royal Spanish Habsburg bloodline make her impossible for Wolsey to brush aside quietly?",
-          "model_answer": "As daughter of Ferdinand and Isabella of Spain and aunt to Holy Roman Emperor Charles V, Catherine possessed fearless royal pride, deep theological training, and Europe’s mightiest ruler backing her appeal in Rome.",
-          "context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm.",
-          "source_context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm.",
+          "id": "h8m_l4_source_a",
+          "letter": "A",
+          "title": "Source D: Queen Catherine of Aragon’s Speech Kneeling Before Henry at Blackfriars (21 June 1529)",
+          "type": "text",
+          "provenance": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
+          "citation": "Recorded by eyewitness George Cavendish (gentleman usher to Cardinal Wolsey) in The Life and Death of Cardinal Wolsey (describing 21 June 1529 at Blackfriars).",
+          "question_badge": "Female Royal Testimony",
+          "question_type": "Female Royal Testimony",
+          "question": "Why was Catherine of Aragon’s courtroom speech in Source A so damaging to Henry’s annulment case?",
+          "model_answer": "Source A shows Catherine demolishing Henry’s Leviticus claim publicly by swearing before God—and reminding Henry personally—that she had been a virgin when they married, winning deep public sympathy while appealing the case legally to Rome.",
+          "context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
+          "source_context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled.",
           "teacher_notes": {
-            "source_context": "Catherine kept sending coded letters via Spanish servants and ambassador Chapuys urging Charles V to hold Pope Clement VII firm. **Class Discussion:** Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?",
-            "class_discussion": "Was Catherine’s stubbornness driven mainly by personal pride, Catholic faith, or protecting Princess Mary’s right to the throne?"
+            "source_context": "Unable to call devout Catherine a liar to her face, Henry praised her virtues once she walked out yet insisted his conscience remained troubled. **Class Discussion:** Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?",
+            "class_discussion": "Why did Catherine refuse Wolsey’s quiet plea to enter a comfortable nunnery even though it would have spared her years of isolation?"
           },
-          "image": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
-          "src": "/images/henry_viii_ministers/ki_catherine_of_aragon_portrait.jpg",
-          "image_alt": "Circa 1525 oil panel portrait of Queen Catherine of Aragon wearing an English gable hood, pearl cross necklace, and gold-trimmed gown",
-          "caption": "Portrait of Queen Catherine of Aragon (c1525, National Portrait Gallery NPG 163, Public Domain), painted around age forty as Henry began doubting the succession."
+          "quote": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
+          "text": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
+          "content": "Sir, I beseech you for all the loves that hath been between us, and for the love of God, let me have justice and right; take of me some pity and compassion, for I am a poor woman and a stranger born out of your dominion... This twenty years I have been your true wife, and when ye had me at the first, I take God to be my judge, I was a true maid without touch of man.",
+          "studio_audio": "/audio/sources/henry_viii_ministers/lesson_4_sA.mp3",
+          "studio_voice_label": "Queen Catherine of Aragon’s Spee…"
         },
         {
           "id": "h8m_l4_source_e",
@@ -8464,7 +8464,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of The Family of Henry VIII (c. 1545), revealing why Jane Seymour was resurrected eight years after her death while Mary and Elizabeth were positioned outside the central canopy.",
           "viewing_task": "Why did Henry VIII’s workshop paint the long-dead Jane Seymour beside him in 1545 instead of his living wife Catherine Parr?",
           "model_answer": "Jane Seymour was the mother of Henry’s only legitimate son, Prince Edward, so placing her at the centre reinforced Edward’s undisputed right to inherit the Tudor throne.",
-          "publish_at": "2027-01-28T18:00:00Z"
+          "publish_at": "2027-01-28T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -12653,7 +12654,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.",
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
-          "publish_at": "2027-02-14T18:00:00Z"
+          "publish_at": "2027-02-14T18:00:00Z",
+          "channel": "The History Revision Hub"
         },
         {
           "id": "hub_gallery_holbein_ambassadors",
@@ -12665,7 +12667,8 @@
           "pathway": "Source Analysis",
           "teacher_guidance": "Two-voice Hub Original painting tour of Hans Holbein the Younger’s The Ambassadors (1533), unpacking the snapped lute string, half-hidden crucifix, and anamorphic skull during Henry VIII’s Break with Rome.",
           "viewing_task": "Identify two hidden objects in Holbein’s portrait and explain how each reflects the religious tension of 1533 Tudor England.",
-          "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome."
+          "model_answer": "The snapped lute string symbolises discord between Catholics and Protestants, while the half-hidden silver crucifix behind the curtain hints at the fragile place of the old faith as Henry VIII broke with Rome.",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -13998,7 +14001,8 @@
           "teacher_guidance": "Two-voice Hub Original tour of Lucas Cranach the Elder’s 1529 portrait of Martin Luther, exploring how plain academic dress, loss of the monk’s tonsure, and Cranach’s workshop turned Luther into a visual Reformation brand.",
           "viewing_task": "How does Cranach use Luther’s clothing, hair, and plain turquoise background to communicate Protestant ideas in 1529?",
           "model_answer": "Replacing monastic robes and papal gold with a black university doctor’s gown and full hair rejects Catholic hierarchy, while the flat turquoise backdrop let Cranach’s workshop mass-produce recognisable portraits fast.",
-          "publish_at": "2027-02-14T18:00:00Z"
+          "publish_at": "2027-02-14T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },

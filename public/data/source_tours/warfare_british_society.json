@@ -273,7 +273,11 @@
           "originY": 44,
           "subtitle": "Once heavy forged iron bombards began hammering stone masonry after 1320, no nobleman’s tall keep could ignore royal artillery for long."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the kneeling townsfolk at the gate with the king’s pavilion rising above the walls.",
+        "question": "Why might a royal court chronicle present surrender outside town walls as orderly rather than brutal?"
+      }
     },
     "wb_l2_banner": {
       "mode": "banner_intro",
@@ -362,7 +366,11 @@
           "originY": 46,
           "subtitle": "Stone circuits like this prove medieval war reshaped town planning, taxation, and everyday civilian labour long after armies marched onward."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow how the stone wall circuit links the castle towers directly to the waterfront town.",
+        "question": "How would living inside a fortified English garrison town feel different for Welsh neighbours beyond the walls?"
+      }
     },
     "wb_l3_banner": {
       "mode": "banner_intro",
@@ -451,7 +459,11 @@
           "originY": 50,
           "subtitle": "When historians study Falkirk, monuments reveal far more about later nineteenth-century pride than how fourteen-foot spears met Welsh arrows in 1298."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the raised sword and dramatic upward pose above the carved stone plinth.",
+        "question": "Why do Victorian bronze statues often tell us more about 1800s politics than medieval battlefield tactics?"
+      }
     },
     "wb_l4_banner": {
       "mode": "banner_intro",
@@ -540,7 +552,11 @@
           "originY": 34,
           "subtitle": "Look for Henry V’s shining golden crown in the press: wearing royal insignia openly rallied outnumbered troops when all seemed lost."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the lightly clad bowmen on the left with the densely armoured knights opposite them.",
+        "question": "How might an English monastery chronicler’s loyalty shape what he emphasised or omitted about Agincourt?"
+      }
     },
     "wb_l5_banner": {
       "mode": "banner_intro",
@@ -629,7 +645,11 @@
           "originY": 50,
           "subtitle": "Improved gun carriages let field commanders roll cannon right beside pike-and-shot blocks, blasting enemy ranks before cavalry ever closed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the iron-tyred spoked wheels and angled wooden trail supporting the solid bronze barrel.",
+        "question": "What limits of weather, muddy roads, and gunpowder supply does a clean technical engraving leave out?"
+      }
     },
     "wb_l6_banner": {
       "mode": "banner_intro",
@@ -718,7 +738,11 @@
           "originY": 50,
           "subtitle": "Questioning who earned voting rights in 1647 showed how salaried merit armies briefly turned English social hierarchies completely upside down."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the bold printed title announcing soldiers’ demands in plain, public English prose.",
+        "question": "Why did printing this tract threaten senior commanders even more than losing a skirmish in the field?"
+      }
     },
     "wb_l7_banner": {
       "mode": "banner_intro",
@@ -807,7 +831,11 @@
           "originY": 50,
           "subtitle": "Holding London’s ports, taxes, and print houses gave Parliament steady weekly funds—deciding victory even as taxes squeezed every street."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the packed river wharves and church spires stretching across the wide Thames waterfront.",
+        "question": "What hidden human costs of Civil War taxation and conscription vanish inside a peaceful panoramic engraving?"
+      }
     },
     "wb_l8_banner": {
       "mode": "banner_intro",
@@ -896,7 +924,11 @@
           "originY": 50,
           "subtitle": "Publishing Charles’s secret papers in London shattered royal credibility overnight—turning a military defeat on grass into total political ruin."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the rapid, closely packed handwritten ink lines covering every margin of the page.",
+        "question": "Why can captured private letters reveal far more reliable motives than public royal declarations?"
+      }
     },
     "wb_l9_banner": {
       "mode": "banner_intro",
@@ -985,7 +1017,11 @@
           "originY": 52,
           "subtitle": "A single weapon firing five to six hundred brass-cartridge rounds per minute turned dense open infantry assaults into lethal industrial slaughter."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the cutaway springs inside the breech and the wide cylinder enclosing the barrel.",
+        "question": "Why did nineteenth-century generals take decades to grasp how this diagram made traditional tactics obsolete?"
+      }
     },
     "wb_l10_banner": {
       "mode": "banner_intro",
@@ -1074,7 +1110,11 @@
           "originY": 48,
           "subtitle": "Compact hand-held cameras freed war photographers from Fenton’s clunky van, letting unposed gritty reality enter twentieth-century illustrated magazines."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice how low the soldiers crouch behind sandbags in drab uniforms matching the earth.",
+        "question": "How did mobile press cameras start changing what British voters expected to see from distant wars?"
+      }
     },
     "wb_l11_banner": {
       "mode": "banner_intro",
@@ -1163,7 +1203,11 @@
           "originY": 50,
           "subtitle": "Painted by Elizabeth Butler in 1875, the canvas celebrates heroic Victorian discipline—reminding historians to weigh post-war romantic honour carefully against bloodied realism."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the tight wall of angled bayonets and calm officers inside the swirling dust.",
+        "question": "How far does a Victorian battle painting polish away the terror, noise, and confusion of Waterloo?"
+      }
     },
     "wb_l12_banner": {
       "mode": "banner_intro",
@@ -1252,7 +1296,11 @@
           "originY": 50,
           "subtitle": "Published directly in London beside W.H. Russell’s biting Times dispatches, dockside scenes like this convinced voters that aristocratic military muddle had to end."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the stacked supply crates along the narrow quay with the slumped figures nearby.",
+        "question": "Why did eyewitness dockside sketches provoke fiercer public outrage in London than official casualty lists?"
+      }
     },
     "wb_l13_banner": {
       "mode": "banner_intro",
@@ -1341,7 +1389,11 @@
           "originY": 50,
           "subtitle": "Because nuclear war threatened instant urban annihilation, superpowers avoided direct tank clashes in Europe—yet millions lived daily under silent fallout terror."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the vast glowing dome rising above the empty desert floor at dawn.",
+        "question": "Why did a secret test photograph soon become a psychological warning aimed far beyond Japan?"
+      }
     },
     "wb_l14_banner": {
       "mode": "banner_intro",
@@ -1430,7 +1482,11 @@
           "originY": 54,
           "subtitle": "Contrast harsh wartime anger in 1916 with 1939, when calmer civilian courts let almost sixty thousand objectors serve cleanly as medics, farmers, or rescuers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the plain civilian coats and steady faces lined up beside rough split granite.",
+        "question": "What does an official camp photograph hide about the social stigma and prison treatment objectors faced?"
+      }
     },
     "wb_l15_banner": {
       "mode": "banner_intro",
@@ -1521,7 +1577,11 @@
           "originY": 46,
           "subtitle": "Even so, Somme attrition forced Haig’s commanders toward creeping barrages, wireless spotting, and 1918 combined-arms doctrine that finally broke deadlock."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down at the narrow wooden track laid across deep waterlogged craters and splintered earth.",
+        "question": "Why might official Western Front photographs showing sheer endurance still obscure the true scale of losses?"
+      }
     },
     "wb_l16_banner": {
       "mode": "banner_intro",
@@ -1610,7 +1670,11 @@
           "originY": 56,
           "subtitle": "Staging Britain’s largest public demonstration proved modern democratic wars were fought fiercely on living-room screens as well as distant deserts."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look across the unbroken tide of placards and winter coats filling the entire city avenue.",
+        "question": "What does the size of a peaceful protest tell us about the limits of public pressure on wartime governments?"
+      }
     },
     "wb_l17_banner": {
       "mode": "banner_intro",
@@ -1699,7 +1763,11 @@
           "originY": 52,
           "subtitle": "Though nerve-wracking drills worked well, why did flimsy street shelters and flooded East End clay gardens leave dockland neighbourhoods dangerously exposed once bombing came?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the rows of identical rubber masks and string-tied cardboard boxes across wooden classroom desks.",
+        "question": "How did rehearsing gas drills in school try to build civilian discipline against an unseen threat?"
+      }
     },
     "wb_l18_banner": {
       "mode": "banner_intro",
@@ -1790,7 +1858,11 @@
           "originY": 56,
           "subtitle": "For blocks outward every roof slate lifted clean off wooden rafters—explaining how rocket terror kept London traumatised right up to March 1945."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the pale pulverised circle punching cleanly through neat rows of brick terraced streets.",
+        "question": "Why did wartime censors keep aerial damage photographs restricted while civilians lived amidst unannounced rocket strikes?"
+      }
     },
     "wb_l19_banner": {
       "mode": "banner_intro",
@@ -1881,7 +1953,11 @@
           "originY": 62,
           "subtitle": "Trace the gleaming central steel crush rails dividing stair lanes: officials bolted those sturdy handrails straight after an inquiry forced safety reform."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look down the narrow stone steps divided by central metal rails descending from the pavement.",
+        "question": "Why did officials suppress full public details of the Bethnal Green tragedy until after the war?"
+      }
     },
     "wb_l20_banner": {
       "mode": "banner_intro",
@@ -1970,7 +2046,11 @@
           "originY": 48,
           "subtitle": "Though staged softly for calm newsreels, the real bombed ruin behind those calm browsers reveals devastating danger beside genuine daily resolve."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the upright shelves of intact books standing beneath shattered ceiling rafters and open sky.",
+        "question": "How can a staged morale photograph still provide genuine evidence about Londoners’ wartime values?"
+      }
     },
     "wb_l21_banner": {
       "mode": "banner_intro",
@@ -2059,7 +2139,11 @@
           "originY": 68,
           "subtitle": "From Kensington lawns to Tower of London’s dry moat and bombed Bethnal Green terraces, urban allotments turned scarce home soil into a lifeline."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the heavy steel-tipped boot pressing a bright spade firmly into dark green turf.",
+        "question": "Why did turning private lawns into vegetable plots help the government rally morale beyond calories alone?"
+      }
     },
     "wb_l22_banner": {
       "mode": "banner_intro",
@@ -2148,7 +2232,11 @@
           "originY": 50,
           "subtitle": "Spotting exactly what official print promotes—and cross-checking council shelter minutes to recover what it hides—unlocks top marks in source utility."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the bold reassuring headlines arranged cleanly beside practical household tips on the front sheet.",
+        "question": "Why must historians cross-check cheerful Ministry broadsheets against private diaries or Mass Observation reports?"
+      }
     }
   }
 }

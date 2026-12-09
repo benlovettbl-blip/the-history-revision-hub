@@ -315,7 +315,11 @@
           "originY": 84,
           "subtitle": "Down at the foot, government printers turned his insult into moral outrage, urging British men to enlist and defend their country’s honour."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the wax seals and formal signatures before reading the bold bottom headline.",
+        "question": "Britain actually had wider strategic fears about German naval power in 1914. Why did recruiters focus so heavily on broken promises to small Belgium instead?"
+      }
     },
     "gw2_l2_banner": {
       "mode": "banner_intro",
@@ -444,7 +448,11 @@
           "originY": 88,
           "subtitle": "Compare this tidy textbook drawing with reality: relentless shellfire and winter rain soon turned clean geometric trenches into waist-deep, rat-infested mud."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the clean straight edges, dry drain, and calm soldier in this official diagram.",
+        "question": "Why would using only an official army training manual give a misleading picture of daily life on the Western Front?"
+      }
     },
     "gw2_l3_banner": {
       "mode": "banner_intro",
@@ -573,7 +581,11 @@
           "originY": 39,
           "subtitle": "On the right, a British corporal supervises. Nearly 140,000 Chinese labourers kept Allied guns supplied, yet almost none appeared in post-war victory parades."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the size of those stacked shells beside the men and supervising corporal.",
+        "question": "Official war photographers carefully recorded Chinese labourers at Boulogne in 1917. Why were their contributions largely left out of post-war British memorials and parades?"
+      }
     },
     "gw2_l4_banner": {
       "mode": "banner_intro",
@@ -702,7 +714,11 @@
           "originY": 75,
           "subtitle": "Clause three below tied her parents to single local shops for meat, butter, and sugar, stopping wealthy households buying up Britain’s blockaded food."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the child’s name, village address, and printed rules on the cover.",
+        "question": "Why did Britain’s government extend strict food rationing even to rural villages and small children just weeks before the war ended?"
+      }
     },
     "gw2_l5_banner": {
       "mode": "banner_intro",
@@ -831,7 +847,11 @@
           "originY": 91,
           "subtitle": "At the child’s feet lies the Peace Treaty scroll, warning with eerie accuracy that today’s toddlers would fight another war by 1940."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow Clemenceau’s backward glance toward the weeping child hidden behind the heavy stone pillar.",
+        "question": "Most British newspapers cheered harsh punishment for Germany in May 1919. Why did socialist cartoonist Will Dyson publish such a bleak warning instead?"
+      }
     }
   }
 }

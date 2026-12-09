@@ -132,7 +132,11 @@
           "originY": 83,
           "subtitle": "Compare the four-colour key on the lower left. Because segregation rested on state statutes, one Supreme Court ruling could strike down classroom barriers nationwide."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the solid crimson Southern states with the patchier shaded states further north and west.",
+        "question": "Why does a legal map of state statutes conceal the informal housing and school segregation found outside the South?"
+      }
     },
     "usa_l02_banner": {
       "mode": "banner_intro",
@@ -264,7 +268,11 @@
           "originY": 54,
           "subtitle": "On the right, an armed paratrooper marches guard beside the car. President Eisenhower sent federal troops because Governor Faubus and white mobs defied Brown v. Board."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the student holding schoolbooks beside the car with the armed soldier and military jeep.",
+        "question": "What does needing paratroopers for nine teenagers reveal about the limits of a single Supreme Court ruling?"
+      }
     },
     "usa_l03_banner": {
       "mode": "banner_intro",
@@ -396,7 +404,11 @@
           "originY": 86,
           "subtitle": "Down at the foot comes Dr King’s discipline: 'Be calm, be quiet, be friendly, be prayerful—but be FREE!' preventing segregationists from provoking riots."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the formal legal extracts printed alongside bold instructions for passenger behaviour below.",
+        "question": "Why did boycott leaders urge calm dignity in print even after winning full legal victory in court?"
+      }
     },
     "usa_l04_banner": {
       "mode": "banner_intro",
@@ -529,7 +541,11 @@
           "originY": 68,
           "subtitle": "Notice the speaker at the chrome microphone flanked by families in summer shirts. White Citizens’ Councils mobilised respectable townsfolk openly in broad daylight."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the giant national flags raised beside handwritten anti-integration banners on the marble steps.",
+        "question": "Why did segregationist speakers link integration to communism and patriotism when appealing to respectable white families?"
+      }
     },
     "usa_l05_banner": {
       "mode": "banner_intro",
@@ -663,7 +679,11 @@
           "originY": 82,
           "subtitle": "Compare the bottom-right column: Police Commissioner Bull Connor blames 'out-of-towners' and Mother’s Day leave, forcing Attorney General Robert Kennedy to intervene."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the burnt bus photograph in the centre with the sharp headline above the masthead.",
+        "question": "Why does a local white newspaper openly questioning police conduct expose a turning point in federal intervention?"
+      }
     },
     "usa_l06_banner": {
       "mode": "banner_intro",
@@ -796,7 +816,11 @@
           "originY": 54,
           "subtitle": "Spot the volunteer marshals in white hats below a peaceful multiracial crowd of two hundred and fifty thousand, pressuring Congress over Kennedy’s civil rights bill."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past Dr King’s raised hand toward the packed crowd and white-hatted marshals below.",
+        "question": "How could peaceful television pictures of this rally help build support yet still mask deep divisions inside the movement?"
+      }
     },
     "usa_l07_banner": {
       "mode": "banner_intro",
@@ -928,7 +952,11 @@
           "originY": 66,
           "subtitle": "Olympic officials expelled both athletes within forty-eight hours and critics condemned them at home. Decades later, this commemorative laurel plaque honours their stand for human rights."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the carved ideals beneath the raised fists and laurel wreath on this bronze plaque.",
+        "question": "Why do memorials erected decades later often smooth away the fierce hostility protesters faced at the time?"
+      }
     },
     "usa_l08_banner": {
       "mode": "banner_intro",
@@ -1061,7 +1089,11 @@
           "originY": 33,
           "subtitle": "Peer just above the trees to spot the white Capitol dome, placing American poverty directly beneath the lawmakers funding war in Vietnam."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the muddy plywood huts in front with the pale Capitol dome beyond the trees.",
+        "question": "Why did civil rights leaders shift toward staging poverty right outside Congress after winning voting laws?"
+      }
     },
     "usa_l09_banner": {
       "mode": "banner_intro",
@@ -1193,7 +1225,11 @@
           "originY": 74,
           "subtitle": "Trace the lowest arrow curving past Tay Ninh toward Saigon: thousands of jungle tracks supplied Vietcong guerrillas along a thousand-kilometre border South Vietnam could not seal."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow how the thick arrows swing wide around the guarded border through neighbouring neutral countries.",
+        "question": "How does an American military map explain why bombing North Vietnam alone could not stop guerrilla supply lines?"
+      }
     },
     "usa_l10_banner": {
       "mode": "banner_intro",
@@ -1325,7 +1361,11 @@
           "originY": 18,
           "subtitle": "Although Rolling Thunder dropped more explosive tonnage than the Allied air war in Europe, agricultural North Vietnam lacked giant factory cities to knock out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Watch the strings of dark bombs dropping silently beneath the huge silver eight-engine bomber.",
+        "question": "What fatal mismatch between American industrial firepower and Vietnamese guerrilla warfare does this photograph expose?"
+      }
     },
     "usa_l11_banner": {
       "mode": "banner_intro",
@@ -1457,7 +1497,11 @@
           "originY": 48,
           "subtitle": "Around Cu Chi alone, Vietcong fighters dug over two hundred kilometres of multi-level tunnels with trapdoors, hospitals, and kitchens impervious to B-52 raids."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the narrow earthen shaft beneath the soldier with the explosive satchels beside him.",
+        "question": "What does relying on lone volunteers to crawl underground reveal about the limits of American technology in Vietnam?"
+      }
     },
     "usa_l12_banner": {
       "mode": "banner_intro",
@@ -1589,7 +1633,11 @@
           "originY": 44,
           "subtitle": "Returning from Tet, Cronkite told millions on 27 February 1968 the war was mired in stalemate—prompting Lyndon Johnson to sigh that he had lost Middle America."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the television crew’s portable camera and helmeted presenter standing amid Hue’s shattered stone walls.",
+        "question": "Why could one respected broadcast journalist reporting from Hue shake public trust in official Pentagon optimism?"
+      }
     },
     "usa_l13_banner": {
       "mode": "banner_intro",
@@ -1723,7 +1771,11 @@
           "originY": 96,
           "subtitle": "Read 'Haeberle' along the bottom margin: Army photographer Ronald Haeberle kept extra rolls in his personal camera, exposing the twenty-month cover-up in November 1969."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look quietly from the armed soldier lighting the thatch down toward the woven bamboo basket.",
+        "question": "Why did publishing personal combat photographs in 1969 force Americans to confront what official reports had concealed?"
+      }
     },
     "usa_l14_banner": {
       "mode": "banner_intro",
@@ -1855,7 +1907,11 @@
           "originY": 28,
           "subtitle": "Weeks earlier, two hundred New York hard-hats had attacked anti-war students on Wall Street; welcoming union bosses here helped Nixon win working-class Democrats."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the bright union helmets resting directly on the polished mahogany White House table.",
+        "question": "How did staging this photograph help Nixon turn domestic protest into a political weapon against anti-war critics?"
+      }
     },
     "usa_l15_banner": {
       "mode": "banner_intro",
@@ -1987,7 +2043,11 @@
           "originY": 72,
           "subtitle": "Crucially, the treaty brought American troops and prisoners home, yet allowed over a hundred and fifty thousand North Vietnamese soldiers to remain inside South Vietnam."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the rack of signing pens before Rogers and the plain wall without national flags.",
+        "question": "Why did this carefully staged ceasefire still fail to guarantee long-term survival for South Vietnam?"
+      }
     },
     "usa_l16_banner": {
       "mode": "banner_intro",
@@ -2119,7 +2179,11 @@
           "originY": 22,
           "subtitle": "Now inspect the circular Federal Register stamp on the right dated 'Nov 8 1973', proving Congress overrode Nixon’s veto and barred future presidents from re-entering Vietnam."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the White House receipt stamp on the left with the Federal Register stamp opposite.",
+        "question": "How did two marginal stamps on one parchment mark a lasting shift in power between Congress and the President?"
+      }
     }
   }
 }

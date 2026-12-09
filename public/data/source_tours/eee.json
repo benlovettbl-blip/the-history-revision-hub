@@ -308,7 +308,11 @@
           "originY": 62,
           "subtitle": "Clutching a red Tudor rose, Mary died four years later leaving Elizabeth humbling defeat at Calais and three hundred thousand pounds of debt."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the huge black diamond and hanging pearl pinned across her bodice.",
+        "question": "What does a Habsburg court portrait featuring Philip’s Spanish jewels suggest about why Mary’s foreign marriage alarmed ordinary English subjects before Elizabeth’s accession?"
+      }
     },
     "eee_l2_banner": {
       "mode": "banner_intro",
@@ -440,7 +444,11 @@
           "originY": 84,
           "subtitle": "Crowded behind the wooden bar at the bottom stand elected Protestant MPs, whose firm backing helped push Elizabeth’s compromise Church settlement into law."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the seated white-sleeved bishops on the left with the crowded gallery below.",
+        "question": "If Elizabeth sat high above Parliament as God’s anointed queen, why did passing her 1559 Religious Settlement still depend on a narrow three-vote margin?"
+      }
     },
     "eee_l3_banner": {
       "mode": "banner_intro",
@@ -572,7 +580,11 @@
           "originY": 82,
           "subtitle": "Along the southern coast at Dover, Portsmouth, and Plymouth, sea lanes connected England to Catholic France and Spanish-ruled Flanders, keeping royal officials vigilant."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the shaded counties around London with the distant upland borders and southern ports.",
+        "question": "How does mapping England’s trade routes and uplands explain why Elizabeth treated northern noble rebellions and Channel ports as linked Catholic threats?"
+      }
     },
     "eee_l4_banner": {
       "mode": "banner_intro",
@@ -704,7 +716,11 @@
           "originY": 78,
           "subtitle": "Because Elizabeth refused to execute an anointed monarch without undeniable proof, men like Walsingham kept Mary under strict manor-house surveillance."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past his plain black cloak down to the folded paper in his hand.",
+        "question": "Why might a devout Puritan spymaster choose dark plain dress for his court portrait while privately pushing harder than Elizabeth for Mary Stuart’s execution?"
+      }
     },
     "eee_l5_banner": {
       "mode": "banner_intro",
@@ -836,7 +852,11 @@
           "originY": 90,
           "subtitle": "At the very bottom stands Anthony Babington’s own signature, acknowledging the cipher under interrogation on 1 September 1586 and sealing Mary Stuart’s execution."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the neat forged cipher line at the top with the signature below.",
+        "question": "Why did Walsingham’s team risk forging an extra postscript onto an intercepted cipher letter instead of arresting Mary on her earlier words alone?"
+      }
     },
     "eee_l6_banner": {
       "mode": "banner_intro",
@@ -968,7 +988,11 @@
           "originY": 84,
           "subtitle": "Down at bottom centre sails the Golden Hind: when Elizabeth knighted Drake aboard her deck in 1581, Philip II saw an open royal insult."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the royal coat of arms placed squarely between the two global hemispheres.",
+        "question": "Why did publishing a celebratory map of Drake’s route fifteen years after his voyage serve English national pride as much as geographical accuracy?"
+      }
     },
     "eee_l7_banner": {
       "mode": "banner_intro",
@@ -1100,7 +1124,11 @@
           "originY": 76,
           "subtitle": "Hand resting on his plumed steel helmet, in April 1587 Drake raided Cadiz, burning warships and seasoned barrel staves and delaying the Armada for a year."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past Drake’s plumed steel helmet toward the fortified port in the arched window.",
+        "question": "Why would an English print celebrate Drake’s maritime daring with royal heraldry when Spanish merchants viewed the exact same captain as an unlicensed pirate?"
+      }
     },
     "eee_l8_banner": {
       "mode": "banner_intro",
@@ -1232,7 +1260,11 @@
           "originY": 78,
           "subtitle": "Beside a carved golden mermaid luring sailors to destruction, ropes of pearls proclaim that God’s Protestant wind defended England’s unconquered Virgin Queen."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the calm sunlit scene on the left window with the storm opposite.",
+        "question": "Why does placing Elizabeth’s palm across the Americas overstate England’s real naval power in 1588 while revealing how the regime used art as propaganda?"
+      }
     },
     "eee_l9_banner": {
       "mode": "banner_intro",
@@ -1364,7 +1396,11 @@
           "originY": 15,
           "subtitle": "High beneath the Swan flag stands a trumpeter announcing the play in the only surviving eyewitness interior drawing of an Elizabethan London theatre."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the open standing yard in front with the three tiered roofed galleries.",
+        "question": "Why did bringing all social ranks together in open-air Bankside theatres excite ordinary Londoners yet worry magistrates and Puritan preachers?"
+      }
     },
     "eee_l10_banner": {
       "mode": "banner_intro",
@@ -1496,7 +1532,11 @@
           "originY": 58,
           "subtitle": "As two parish women recoil on the right, Parliament paired harsh 1572 punishments for vagabonds with compulsory poor rates and 1576 raw-material work schemes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the tall wooden staff and bulging pouch as two town women turn away.",
+        "question": "Why might cheap London pamphlets exaggerate wandering beggars as organised criminals, and how could that panic shape MPs’ laws in 1572?"
+      }
     },
     "eee_l11_banner": {
       "mode": "banner_intro",
@@ -1628,7 +1668,11 @@
           "originY": 72,
           "subtitle": "Four wide cut-out spokes let fierce Atlantic winds blow straight through the weighted brass frame, giving sailors reliable latitude far out of sight of land."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the wide triangular cut-outs carved straight through the heavy brass disc.",
+        "question": "Why does an instrument engineered purely for open-ocean latitude show both England’s sudden leap in Atlantic ambition and its limits without reliable longitude?"
+      }
     },
     "eee_l12_banner": {
       "mode": "banner_intro",
@@ -1760,7 +1804,11 @@
           "originY": 33,
           "subtitle": "Out in the Atlantic sail English ships: when the 1588 Armada requisitioned every vessel, John White’s 1587 Roanoke settlers were stranded and vanished."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look beneath the pale rectangular paper patch placed beside Raleigh’s painted coat of arms.",
+        "question": "Why did English mapmakers erase a planned fort under a paper patch while stamping Raleigh’s heraldry squarely over thriving Algonquian towns?"
+      }
     }
   }
 }

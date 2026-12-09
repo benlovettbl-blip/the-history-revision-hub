@@ -318,7 +318,11 @@
           "originY": 73,
           "subtitle": "Down in the lower plan, exhausted workers called puddlers stirred the glowing pool through a narrow doorway until brittle pig iron turned into tough wrought iron."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow how heat rises over the brick barrier without letting coal touch the metal.",
+        "question": "Technical diagrams celebrate the inventor’s clever design. What human costs of working beside white-hot furnaces does a neat engineering drawing leave invisible?"
+      }
     },
     "iae_l2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 45,
           "subtitle": "Behind them watches the top-hatted mill owner. Novelist Frances Trollope published this 1839 engraving to shock middle-class readers into demanding tougher factory laws."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the crawling children under the spinning machine with the watching man in top hat.",
+        "question": "Novelist Frances Trollope published this dramatic engraving to campaign for factory reform. How might a mill owner have challenged its accuracy in 1839?"
+      }
     },
     "iae_l3_banner": {
       "mode": "banner_intro",
@@ -582,7 +590,11 @@
           "originY": 54,
           "subtitle": "Crowned Lady London recoils in horror. Because the stench filled Westminster’s brand-new riverside Parliament, MPs rushed through funding for Joseph Bazalgette’s giant sewers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the crowned woman’s horrified posture to the three thin figures beside the river.",
+        "question": "London’s poor had suffered filthy water for decades without action. Why did the Great Stink of 1858 finally force MPs to fund Bazalgette’s sewers?"
+      }
     },
     "iae_l4_banner": {
       "mode": "banner_intro",
@@ -714,7 +726,11 @@
           "originY": 74,
           "subtitle": "At the bottom sits the signature Swing, Head Quarters, beside a government archive stamp. Captain Swing never existed, hiding every villager behind one name."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the uneven handwriting, phonetic spelling, and bold signature at the bottom.",
+        "question": "Why did farmworkers invent a mythical leader named Captain Swing instead of signing their real names when protesting threshing machines?"
+      }
     },
     "iae_l5_banner": {
       "mode": "banner_intro",
@@ -846,7 +862,11 @@
           "originY": 46,
           "subtitle": "Once that brass lock clicked shut, no landlord or factory boss could see how a worker voted — fulfilling a key Chartist demand."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the heavy brass keyhole, narrow top slot, and red wax seals on the lid.",
+        "question": "Before 1872, voters shouted their choices aloud in public. How did a locked wooden box change the balance of power between landlords and working voters?"
+      }
     }
   }
 }

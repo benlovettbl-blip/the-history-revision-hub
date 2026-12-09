@@ -92,6 +92,10 @@
     "baghdad_l1_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the curved brick tower, the bridge, and the top notches.",
+        "question": "What does building a huge fortified gate across a moat tell us about why medieval Baghdad needed careful protection?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l1_src_b"
       ],
@@ -181,6 +185,10 @@
     "baghdad_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the figure’s outline and notice the red dots and Arabic notes.",
+        "question": "Why did Baghdad’s astronomers mix imaginative drawings with exact red star dots instead of writing dry number lists alone?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l2_src_c"
       ],
@@ -313,6 +321,10 @@
     "baghdad_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Watch the bowls, the hanging strainer, and the writing underneath.",
+        "question": "Why was it so important for Baghdad’s hospitals to write down exact medicine measurements instead of letting sellers guess?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l3_src_c"
       ],
@@ -445,6 +457,10 @@
     "baghdad_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the faces inside the cabin and the dark hull lines.",
+        "question": "What does a Baghdad painting of ocean merchants and stitched wooden ships reveal about where the city’s riches came from?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l4_src_a"
       ],
@@ -577,6 +593,10 @@
     "baghdad_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how the carved clay pieces avoid showing real human faces.",
+        "question": "Why might Muslim craftworkers shape chess rulers and soldiers as smooth geometric blocks rather than lifelike human statues?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l5_src_c"
       ],
@@ -666,6 +686,10 @@
     "baghdad_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the circles on the left toward the curving nerve lines.",
+        "question": "Before cameras or microscopes existed, how did careful drawings like this change the way doctors treated eye illnesses?"
+      },
       "matchSourceIds": [
         "ks2_early_islamic_baghdad_l6_src_c"
       ],

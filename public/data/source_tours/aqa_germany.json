@@ -89,7 +89,11 @@
           "originY": 91,
           "subtitle": "Read cartoonist Louis Glackens’s 1909 punchline, No Limit: Admiral Tirpitz’s Navy Laws had turned global sea power into a reckless gamble paid through rising taxes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the Kaiser’s confident grin beside his Zeppelin with the anxious faces across the table.",
+        "question": "Why did an American satirical magazine view Germany’s naval build-up as dangerous to global stability by 1909?"
+      }
     },
     "aqag_l2_banner": {
       "mode": "banner_intro",
@@ -178,7 +182,11 @@
           "originY": 56,
           "subtitle": "Notice the glass inkwells awaiting signatures: because army chiefs dodged signing their own defeat, nationalists falsely branded Weimar’s civilian leaders November Criminals."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast Marshal Foch’s standing military posture with civilian delegate Matthias Erzberger holding his hat.",
+        "question": "How did the absence of Germany’s top generals from this carriage shape politics inside the Weimar Republic?"
+      }
     },
     "aqag_l3_banner": {
       "mode": "banner_intro",
@@ -267,7 +275,11 @@
           "originY": 73,
           "subtitle": "Stamped again across the reverse below, a millionfold jump in value turned middle-class pensions and life savings into worthless paper within weeks."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the original black Gothic numeral with the bold crimson sum stamped diagonally over it.",
+        "question": "Why would an overprinted banknote destroy middle-class trust in Weimar democracy even after currency stabilisation?"
+      }
     },
     "aqag_l4_banner": {
       "mode": "banner_intro",
@@ -356,7 +368,11 @@
           "originY": 95,
           "subtitle": "Spot the tiny Parufamet logo in the bottom-right corner: huge costs forced UFA into an American rescue deal with Paramount and MGM, mirroring Germany’s Dawes Plan loans."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the glowing robotic face towering above the jagged skyline and tiny studio imprint below.",
+        "question": "Why could dazzling cultural achievements like Metropolis sharpen hostility toward the Weimar Republic among traditional Germans?"
+      }
     },
     "aqag_l5_banner": {
       "mode": "banner_intro",
@@ -445,7 +461,11 @@
           "originY": 68,
           "subtitle": "Photographed on 14 September 1932 striding across the cobbles after another Reichstag dissolution, Schleicher’s presidential rule by Article 48 hollowed democracy from within."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past Schleicher’s civilian coat and hat to the military flag mounted on his car.",
+        "question": "What does a general operating behind closed doors suggest about who truly held power before Hitler’s appointment?"
+      }
     },
     "aqag_l6_banner": {
       "mode": "banner_intro",
@@ -534,7 +554,11 @@
           "originY": 85,
           "subtitle": "Anchored at the foot stands one giant name, Hitler — promising zero specific laws, only personal salvation to six million unemployed Germans and fearful middle-class voters."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the varied ages and occupations packed tightly behind the stark white slogan above them.",
+        "question": "Why was promising vague emotional salvation more effective in 1932 than publishing detailed Nazi economic policies?"
+      }
     },
     "aqag_l7_banner": {
       "mode": "banner_intro",
@@ -623,7 +647,11 @@
           "originY": 92,
           "subtitle": "Read Bernard Partridge’s caption underneath: singing that Hitler is a jolly good fellow, both mutter Confound him! — exposing Papen’s fatal delusion of taming Hitler."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Hitler’s elevated grip on their heads with Hindenburg and Papen’s strained expressions below.",
+        "question": "How accurately did British cartoonists judge the balance of power inside Germany’s coalition cabinet in February 1933?"
+      }
     },
     "aqag_l8_banner": {
       "mode": "banner_intro",
@@ -712,7 +740,11 @@
           "originY": 72,
           "subtitle": "Yet when Leipzig judges convicted van der Lubbe alone and acquitted four Communist co-defendants, furious Hitler stripped treason trials away to ruthless Nazi People’s Courts."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the metal head-clamp behind van der Lubbe’s neck beside his numbered police custody card.",
+        "question": "Why was proving a wider Communist plot more useful to Nazi leaders than blaming one lone arsonist?"
+      }
     },
     "aqag_l9_banner": {
       "mode": "banner_intro",
@@ -801,7 +833,11 @@
           "originY": 89,
           "subtitle": "Read the stern warning along the bottom edge: detaching a coupon yourself was a criminal offence, showing how wartime shortages squeezed every German kitchen."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the tiny perforated fifty-gram squares beside the official municipal seal and bottom warning text.",
+        "question": "What does turning a torn paper coupon into a crime reveal about civilian morale and state control by 1942?"
+      }
     },
     "aqag_l10_banner": {
       "mode": "banner_intro",
@@ -890,7 +926,11 @@
           "originY": 90,
           "subtitle": "Red script across the grass urges donations for Mother and Child, showing how Nazi family grants rewarded large Aryan families to breed future soldiers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the kneeling mother’s plain dress with the flags held aloft by the young boy.",
+        "question": "Why did Nazi welfare propaganda link family charity directly to military strength rather than individual wellbeing?"
+      }
     },
     "aqag_l11_banner": {
       "mode": "banner_intro",
@@ -982,7 +1022,11 @@
           "originY": 80,
           "subtitle": "Printed in the lower-right box, the Reich Citizenship Law stripped German Jews of citizenship and banned intermarriage, embedding racial persecution in everyday administration."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the ordered columns of black and white grandparent circles beneath the red official heading.",
+        "question": "How did presenting racial persecution as a neat legal diagram help ordinary officials enforce antisemitic exclusion?"
+      }
     },
     "aqag_l12_banner": {
       "mode": "banner_intro",
@@ -1071,7 +1115,11 @@
           "originY": 83,
           "subtitle": "Even its model code, VE 301, honoured 30 January 1933 — and during the war, secretly turning these knobs to the BBC risked execution."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the narrow tuning dial framed between two embossed eagles above the control knobs.",
+        "question": "Why could an affordable household object like a radio prove more effective for control than open street terror?"
+      }
     },
     "aqag_l1_cameo": {
       "mode": "cameo_intro",

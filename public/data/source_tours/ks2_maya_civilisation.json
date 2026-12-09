@@ -49,6 +49,10 @@
     "maya_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the steep leafy roof and the gaps between wall poles.",
+        "question": "Why would building with woven palms and open wooden poles work far better in hot rainforest weather than thick stone walls?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l1_src_c"
       ],
@@ -181,6 +185,10 @@
     "maya_l2_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Follow the carved ruler’s tall headdress and the bright paint traces.",
+        "question": "Quetzal birds lived far away in misty mountain forests. Why did Maya kings wear their long green feathers on stone carvings?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l2_src_b"
       ],
@@ -313,6 +321,10 @@
     "maya_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at how each carved square packs faces, dots, and bars together.",
+        "question": "If Maya writing mixed pictures, whole words, and sound signs, why was reading and carving stone blocks mostly taught to royal scribes?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l3_src_b"
       ],
@@ -445,6 +457,10 @@
     "maya_l4_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the explorer’s shoulders with the carved snakes wrapping the ring.",
+        "question": "Why did Maya cities place ballcourts right beside sacred temples instead of treating pok-ta-pok as an ordinary weekend playground game?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l4_src_c"
       ],
@@ -577,6 +593,10 @@
     "maya_l5_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the big seated king beside the tiny lower figure.",
+        "question": "Jade took months of patient grinding without metal tools. Why would kings treasure shiny green stone even more than gold?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l5_src_c"
       ],
@@ -666,6 +686,10 @@
     "maya_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Trace the bright threads from the tree trunk to her waist belt.",
+        "question": "Why do Maya patterns carved in ancient stone still appear in hand-woven cloth today, even centuries after old cities were abandoned?"
+      },
       "matchSourceIds": [
         "ks2_maya_civilisation_l6_src_c"
       ],

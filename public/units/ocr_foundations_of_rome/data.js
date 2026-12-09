@@ -9780,39 +9780,21 @@ export default {
       },
       "sources": [
         {
-          "id": "src_rome_3_3_a",
-          "letter": "A",
-          "badge": "CONTEMPORARY EPIGRAPHIC BREAKTHROUGH",
-          "title": "Source A: The Lapis Satricanus / Stone of Satricum (c. 500 BC, Villa Giulia Museum)",
-          "provenance": "Inscribed yellowish tufa stone block reused in the foundations of the second Temple of Mater Matuta at Satricum (Latium), discovered by Dutch archaeologists in 1977.",
-          "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
-          "caption": "The Lapis Satricanus (end of the 6th century BC, Satricum acropolis): archaic Latin inscription reading ‘...IEI STETERAI POPLIOSIO VALESIOSIO SUODALES MAMARTEI’.",
-          "extract": "Archaic Latin Inscription (c. 500 BC): \"[---]iei steterai Popliosio Valesiosio suodales Mamartei\" — Translation: \"The [...] set this up, as the sworn companions (suodales) of Publius Valerius (Poplios Valesios), to Mamars (Mars).\"",
-          "hotspots": [
-            {
-              "x": 56,
-              "y": 52,
-              "label": "POPLIOSIO VALESIOSIO (Top Line)",
-              "detail": "Archaic sixth-century Latin genitive case for classical 'Publii Valerii' ('of Publius Valerius')—almost certainly Rome’s famous early consul Publius Valerius Publicola!"
-            },
-            {
-              "x": 34,
-              "y": 63,
-              "label": "SUODALES (Bottom Left)",
-              "detail": "Sworn aristocratic warrior-companions bound to a charismatic nobleman, showing early Italian armies often operated as private clan retinues rather than tidy state legions."
-            },
-            {
-              "x": 59,
-              "y": 64,
-              "label": "MAMARTEI (Bottom Right)",
-              "detail": "Central-Italian / Oscan-Latin form of the war-god Mars, confirming shared martial cult traditions across Rome and southern Latium around 500 BC."
-            }
+          "id": "src_rome_3_3_e",
+          "letter": "E",
+          "badge": "HISTORIOGRAPHICAL SELF-AWARENESS",
+          "title": "Source A: Livy, The History of Rome 2.21 & 6.1 (Chronological Confusion and the 390 BC Gallic Fire)",
+          "provenance": "Livy pauses his narrative to warn readers directly about the fragile state of fifth-century BC Roman records.",
+          "extract": "Livy 2.21: \"There are so many chronological uncertainties across these years—with different authorities arranging the magistrate lists differently—that the extreme antiquity both of the events and of the writers makes it impossible to untangle which consuls followed which, or in what exact year each deed occurred.\" — Livy 6.1: \"Up to the capture of Rome by the Gauls [c. 390 BC], matters remain obscure both through excessive age, like objects barely visible from afar, and because written records—the sole trustworthy guardian of historical memory—were sparse in those times, and even what existed in the pontiffs’ commentaries and other public and private monuments mostly perished when the city burned.\"",
+          "golden_quotes": [
+            "different authorities arranging the magistrate lists differently",
+            "written records—the sole trustworthy guardian of historical memory—were sparse in those times"
           ],
-          "question": "Why was the 1977 discovery of the *Lapis Satricanus* a landmark moment for historians studying the origins of the Roman Republic?",
-          "model_answer": "Carved right around 500 BC, the *Lapis Satricanus* refutes extreme sceptics who dismissed early consuls like Publius Valerius Publicola as pure invention, while simultaneously revealing an aristocratic warband (*suodales*) society quite different from Livy’s neat constitutional speeches.",
-          "source_context": "Found 35 miles southeast of Rome at Satricum, this single stone bridges archaeology and Livy! Notice the museum label above the stone dating it to the ‘end of the 6th century BC’—the exact lifetime of Publicola. Class Discussion: Does finding Publius Valerius leading armed *suodales* at Satricum make him look more like a constitutional magistrate—or a private aristocratic warlord?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sA.mp3",
-          "studio_voice_label": "The Lapis Satricanus / Stone of…"
+          "question": "How does Source E help you evaluate the reliability of Roman literary narratives for the period 509–440 BC?",
+          "model_answer": "Livy’s own candid admission proves he was no naive copyist: he warns that pre-390 BC written archives were scarce, partially destroyed by fire, and contradicted across rival magistrate lists, meaning speeches and precise dates before 390 BC are literary reconstructions built around surviving temple dedications and *Fasti*.",
+          "source_context": "Quoting Livy 2.21 and 6.1 in a 20-mark Q5* essay on separating myth from reality is a Grade 9 masterstroke—showing that even Rome’s greatest historian acknowledged the evidential gap! Class Discussion: Since modern excavations find heavy fire damage in Rome around 500 BC rather than 390 BC, why might early historians like Fabius Pictor have exaggerated the Gallic fire’s destruction of archives?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sE.mp3",
+          "studio_voice_label": "Livy"
         },
         {
           "id": "src_rome_3_3_b",
@@ -9866,21 +9848,39 @@ export default {
           "studio_voice_label": "Dionysius of Halicarnassus 6.17…"
         },
         {
-          "id": "src_rome_3_3_e",
-          "letter": "E",
-          "badge": "HISTORIOGRAPHICAL SELF-AWARENESS",
-          "title": "Source E: Livy, The History of Rome 2.21 & 6.1 (Chronological Confusion and the 390 BC Gallic Fire)",
-          "provenance": "Livy pauses his narrative to warn readers directly about the fragile state of fifth-century BC Roman records.",
-          "extract": "Livy 2.21: \"There are so many chronological uncertainties across these years—with different authorities arranging the magistrate lists differently—that the extreme antiquity both of the events and of the writers makes it impossible to untangle which consuls followed which, or in what exact year each deed occurred.\" — Livy 6.1: \"Up to the capture of Rome by the Gauls [c. 390 BC], matters remain obscure both through excessive age, like objects barely visible from afar, and because written records—the sole trustworthy guardian of historical memory—were sparse in those times, and even what existed in the pontiffs’ commentaries and other public and private monuments mostly perished when the city burned.\"",
-          "golden_quotes": [
-            "different authorities arranging the magistrate lists differently",
-            "written records—the sole trustworthy guardian of historical memory—were sparse in those times"
+          "id": "src_rome_3_3_a",
+          "letter": "A",
+          "badge": "CONTEMPORARY EPIGRAPHIC BREAKTHROUGH",
+          "title": "Source E: The Lapis Satricanus / Stone of Satricum (c. 500 BC, Villa Giulia Museum)",
+          "provenance": "Inscribed yellowish tufa stone block reused in the foundations of the second Temple of Mater Matuta at Satricum (Latium), discovered by Dutch archaeologists in 1977.",
+          "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+          "caption": "The Lapis Satricanus (end of the 6th century BC, Satricum acropolis): archaic Latin inscription reading ‘...IEI STETERAI POPLIOSIO VALESIOSIO SUODALES MAMARTEI’.",
+          "extract": "Archaic Latin Inscription (c. 500 BC): \"[---]iei steterai Popliosio Valesiosio suodales Mamartei\" — Translation: \"The [...] set this up, as the sworn companions (suodales) of Publius Valerius (Poplios Valesios), to Mamars (Mars).\"",
+          "hotspots": [
+            {
+              "x": 56,
+              "y": 52,
+              "label": "POPLIOSIO VALESIOSIO (Top Line)",
+              "detail": "Archaic sixth-century Latin genitive case for classical 'Publii Valerii' ('of Publius Valerius')—almost certainly Rome’s famous early consul Publius Valerius Publicola!"
+            },
+            {
+              "x": 34,
+              "y": 63,
+              "label": "SUODALES (Bottom Left)",
+              "detail": "Sworn aristocratic warrior-companions bound to a charismatic nobleman, showing early Italian armies often operated as private clan retinues rather than tidy state legions."
+            },
+            {
+              "x": 59,
+              "y": 64,
+              "label": "MAMARTEI (Bottom Right)",
+              "detail": "Central-Italian / Oscan-Latin form of the war-god Mars, confirming shared martial cult traditions across Rome and southern Latium around 500 BC."
+            }
           ],
-          "question": "How does Source E help you evaluate the reliability of Roman literary narratives for the period 509–440 BC?",
-          "model_answer": "Livy’s own candid admission proves he was no naive copyist: he warns that pre-390 BC written archives were scarce, partially destroyed by fire, and contradicted across rival magistrate lists, meaning speeches and precise dates before 390 BC are literary reconstructions built around surviving temple dedications and *Fasti*.",
-          "source_context": "Quoting Livy 2.21 and 6.1 in a 20-mark Q5* essay on separating myth from reality is a Grade 9 masterstroke—showing that even Rome’s greatest historian acknowledged the evidential gap! Class Discussion: Since modern excavations find heavy fire damage in Rome around 500 BC rather than 390 BC, why might early historians like Fabius Pictor have exaggerated the Gallic fire’s destruction of archives?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sE.mp3",
-          "studio_voice_label": "Livy"
+          "question": "Why was the 1977 discovery of the *Lapis Satricanus* a landmark moment for historians studying the origins of the Roman Republic?",
+          "model_answer": "Carved right around 500 BC, the *Lapis Satricanus* refutes extreme sceptics who dismissed early consuls like Publius Valerius Publicola as pure invention, while simultaneously revealing an aristocratic warband (*suodales*) society quite different from Livy’s neat constitutional speeches.",
+          "source_context": "Found 35 miles southeast of Rome at Satricum, this single stone bridges archaeology and Livy! Notice the museum label above the stone dating it to the ‘end of the 6th century BC’—the exact lifetime of Publicola. Class Discussion: Does finding Publius Valerius leading armed *suodales* at Satricum make him look more like a constitutional magistrate—or a private aristocratic warlord?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sA.mp3",
+          "studio_voice_label": "The Lapis Satricanus / Stone of…"
         }
       ],
       "visual_story_sheet": {
@@ -10513,7 +10513,7 @@ export default {
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
               "focus": "Facets 4–5 Evidential Audit: Annalists & Gracchi vs Fasti, Ceres Temple & Lapis Satricanus",
-              "activity": "Inspect the *Lapis Satricanus* (`POPLIOSIO VALESIOSIO SUODALES MAMARTEI`) alongside Livy 2.21 & 6.1 (Source E)."
+              "activity": "Inspect the *Lapis Satricanus* (`POPLIOSIO VALESIOSIO SUODALES MAMARTEI`) alongside Livy 2.21 & 6.1 (Source A)."
             },
             {
               "phase": "Lesson 2, Part 2 (30 mins)",

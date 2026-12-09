@@ -318,7 +318,11 @@
           "originY": 17,
           "subtitle": "Above, gold lettering on cream silk praises endurance to the last extremity of hunger, turning painful prison punishment into proud political defiance."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Read the top silver bar and reverse engraving alongside the ribbon’s three colours.",
+        "question": "Why did the Women’s Social and Political Union copy the layout of a soldier’s bravery medal for women imprisoned and force-fed by the state?"
+      }
     },
     "pwb_l2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 55,
           "subtitle": "Before 1948, millions squinted or bought cheap store lenses without sight tests. Overnight, over five million free pairs were ordered in year one."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the simple pink plastic frame and coiled wire ear-hooks built for daily wear.",
+        "question": "Why can an ordinary pair of free NHS glasses show the real-world impact of the welfare state better than an Act of Parliament alone?"
+      }
     },
     "pwb_l3_banner": {
       "mode": "banner_intro",
@@ -582,7 +590,11 @@
           "originY": 93,
           "subtitle": "Down at the bottom right, clerks pencilled tallies of skilled mechanics, nurses, and ex-servicemen arriving to rebuild shattered post-war Britain."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the printed column title crossed by the dated Immigration Officer stamp.",
+        "question": "Why did official Tilbury documents record these arrivals as ‘British Passengers’ in 1948, even though many later faced hostility and legal challenges?"
+      }
     },
     "pwb_l4_banner": {
       "mode": "banner_intro",
@@ -714,7 +726,11 @@
           "originY": 68,
           "subtitle": "Spot the double-decker bus lurking on the far left behind smartly dressed marchers — empty seats finally forced managers to drop the ban."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the smart suits, shared placards, and the nearly empty bus passing behind them.",
+        "question": "Why did combining a passenger boycott with visible street marches succeed in ending Bristol’s bus colour bar before national race laws existed?"
+      }
     },
     "pwb_l5_banner": {
       "mode": "banner_intro",
@@ -846,7 +862,11 @@
           "originY": 50,
           "subtitle": "Beneath that grass mound and steel radio mast lay three underground floors, where sixty volunteers trained to track deadly nuclear fallout across Britain."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the steel blast door and concrete turret with the brick houses right beside them.",
+        "question": "What does placing a secret nuclear monitoring bunker inside an ordinary suburban street reveal about Cold War expectations in 1960s Britain?"
+      }
     }
   }
 }

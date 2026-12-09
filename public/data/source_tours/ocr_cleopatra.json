@@ -1090,7 +1090,11 @@
           "originY": 51,
           "subtitle": "Yet metallurgical tests reveal Auletes watered down Alexandria’s silver purity to pay Julius Caesar six thousand talents for Roman recognition—leaving young Cleopatra a bankrupt throne."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the ivy-woven royal headband and Zeus’s scaled cloak around Ptolemy XII’s throat.",
+        "question": "What gap does testing this coin’s metal purity expose between Auletes’ royal image and Egypt’s real finances?"
+      }
     },
     "ocr_cleo_l1_2_nile_mosaic": {
       "mode": "source_tour",
@@ -1136,7 +1140,11 @@
           "originY": 60,
           "subtitle": "Above them rise towering Egyptian temple pylons beside floodwaters—showing why losing Nile harvests in 50 and 49 BC plunged Cleopatra and young Ptolemy XIII into civil war."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the Greek garrison soldiers beneath the colonnade with the flooded Egyptian landscape behind them.",
+        "question": "Why was controlling both Alexandria’s Greek garrison and Egypt’s Nile harvests essential for surviving civil war in 49 BC?"
+      }
     },
     "ocr_cleo_l1_3_pharos_coin": {
       "mode": "source_tour",
@@ -1182,7 +1190,11 @@
           "originY": 72,
           "subtitle": "Besieged beside these docks in winter 48 BC, Julius Caesar burned Egypt’s moored fleet and stormed Pharos Island so relief ships could rescue his alliance with Cleopatra."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on the towering lighthouse doorway and twin sea-gods flanking its summit above the harbour.",
+        "question": "Why did Caesar risk burning Egypt’s fleet beside the Pharos rather than marching his small army inland?"
+      }
     },
     "ocr_cleo_l2_1_ascalon_coin": {
       "mode": "source_tour",
@@ -1228,7 +1240,11 @@
           "originY": 50,
           "subtitle": "Notice her strong hooked nose and firm chin: Cleopatra chose dynastic realism echoing her father Ptolemy XII, backing Plutarch’s claim that wit and voice—not beauty—won allies."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Cleopatra’s hooked profile and firm chin with the Greek royal diadem binding her hair.",
+        "question": "Why would Cleopatra choose sharp, uncompromising realism on her coins when Roman enemies mocked her as a seductress?"
+      }
     },
     "ocr_cleo_l2_2_dendera_relief": {
       "mode": "source_tour",
@@ -1274,7 +1290,11 @@
           "originY": 54,
           "subtitle": "Facing them on the right, goddess Hathor receives their gifts: honouring traditional Egyptian priesthoods kept southern Egypt peaceful throughout Cleopatra’s reign despite earlier Ptolemaic revolts."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the height and Double Crown of young Caesarion stepping directly ahead of his mother.",
+        "question": "How does Cleopatra’s Egyptian temple image contrast with the Roman propaganda that later portrayed her as an alien threat?"
+      }
     },
     "ocr_cleo_l2_3_eid_mar_coin": {
       "mode": "source_tour",
@@ -1320,7 +1340,11 @@
           "originY": 16,
           "subtitle": "Look at the hole punched near the top rim so an officer could wear it: Caesar’s murder shattered Cleopatra’s Roman treaty and forced her swift flight home."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the punched suspension hole above the two daggers and freedman’s cap on the reverse.",
+        "question": "Why did Brutus mint an assassin’s coin in gold, and how did Caesar’s murder reshape Cleopatra’s survival strategy?"
+      }
     },
     "ocr_cleo_l3_1_tarsus_gate": {
       "mode": "source_tour",
@@ -1366,7 +1390,11 @@
           "originY": 48,
           "subtitle": "Instead of arriving as a frightened suspect, Cleopatra sailed upriver beneath purple sails dressed as Aphrodite, drawing Tarsus’ crowds from the marketplace and winning Antony as partner."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look through the heavy stone arch linking the old river harbour toward the city centre.",
+        "question": "Why did Cleopatra stage a lavish theatrical arrival at Tarsus instead of pleading quietly as a Roman client queen?"
+      }
     },
     "ocr_cleo_l3_2_antioch_coin": {
       "mode": "source_tour",
@@ -1412,7 +1440,11 @@
           "originY": 62,
           "subtitle": "Paired with Queen Cleopatra on the opposite face, heavy Syrian silver coins like this funded Antony’s eastern campaigns while treating Egypt’s queen as co-ruler of the East."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note Antony’s bare head without a royal diadem alongside the Greek titles circling the rim.",
+        "question": "What can a coin pairing a Roman magistrate with an Egyptian queen tell us about their balanced partnership?"
+      }
     },
     "ocr_cleo_l3_3_armenia_denarius": {
       "mode": "source_tour",
@@ -1458,7 +1490,11 @@
           "originY": 55,
           "subtitle": "Placing foreign Cleopatra on the reverse of a Roman denarius as ‘Queen of Kings’ handed Octavian explosive proof that Antony was giving Roman provinces to Alexandria."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Search behind Antony’s neck for the faint pointed Armenian crown stamped beside the Latin legend.",
+        "question": "Why could a silver coin meant to pay Antony’s own Roman soldiers end up helping Octavian’s propaganda war?"
+      }
     },
     "ocr_cleo_l4_1_prima_porta": {
       "mode": "source_tour",
@@ -1504,7 +1540,11 @@
           "originY": 80,
           "subtitle": "Beside his bare right leg rides tiny winged Cupid on a dolphin, reminding every Roman soldier that Caesar’s adopted son—not Caesarion—carried Venus’ true bloodline."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Octavian’s raised commanding arm with the winged Cupid riding a dolphin beside his leg.",
+        "question": "Why was it politically crucial for Octavian to present a Roman civil war as a crusade against Cleopatra?"
+      }
     },
     "ocr_cleo_l4_2_praeneste_bireme": {
       "mode": "source_tour",
@@ -1550,7 +1590,11 @@
           "originY": 48,
           "subtitle": "Packed helmeted marines stand above double banks of oars—showing why Antony’s disease-weakened, heavy warships stalled against Agrippa’s nimble encirclement until Cleopatra’s sails broke through."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look near the curving prow for the sculpted crocodile beneath the tall wooden fighting tower.",
+        "question": "How does a Roman victory monument from Italy help test conflicting ancient claims about Cleopatra’s escape at Actium?"
+      }
     },
     "ocr_cleo_l4_3_chained_crocodile": {
       "mode": "source_tour",
@@ -1596,7 +1640,11 @@
           "originY": 34,
           "subtitle": "Minted for veterans settled in Gaul, this coin celebrates how Cleopatra’s suicide handed Octavian Alexandria’s royal treasury, Rome’s grain supply, and undisputed one-man rule."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the twin portraits on the left with the crocodile chained to a palm branch.",
+        "question": "Why did Augustus’ regime continue broadcasting the conquest of Egypt to Roman veterans in Gaul years after Actium?"
+      }
     }
   }
 }

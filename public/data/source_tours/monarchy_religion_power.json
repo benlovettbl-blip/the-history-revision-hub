@@ -318,7 +318,11 @@
           "originY": 81,
           "subtitle": "Look closely at the bottom: villagers shout God save the King instead of Amen, while rebels sit locked behind prison bars."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the flow of authority downward from the sky, through the King, to the crowd.",
+        "question": "Placed inside every English parish church by royal order, what warning did the prisoners at the bottom send to ordinary worshippers?"
+      }
     },
     "mrp_l2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 86,
           "subtitle": "Below, Dutch lettering rushes news of an anointed queen’s execution across Europe, giving Spain’s King Philip the excuse to launch his Armada."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the raised axe toward the doorway fire on the left edge.",
+        "question": "This print was engraved for Dutch Protestants soon after 1587. Why did Elizabeth’s officials dread Mary’s memory becoming more dangerous in death than in life?"
+      }
     },
     "mrp_l3_banner": {
       "mode": "banner_intro",
@@ -582,7 +590,11 @@
           "originY": 21,
           "subtitle": "And notice the pale yellow sandbanks mapped beside Elizabeth’s royal coat of arms: trapped between shallow Flanders shoals and English cannon, invasion died here."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the tiny orange flames near Calais and the pale sandbanks beside England’s royal crest.",
+        "question": "Published two years after 1588 with Elizabeth’s royal coat of arms, how does this chart credit both English tactics and the sea itself?"
+      }
     },
     "mrp_l4_banner": {
       "mode": "banner_intro",
@@ -714,7 +726,11 @@
           "originY": 68,
           "subtitle": "Across seven columns, fifty-nine commissioners signed their king’s death sentence, gambling their own lives if the Stuart monarchy ever returned."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look near the scratched parchment lines at the top before scanning the dark wax seals.",
+        "question": "Why do those scraped alterations and uneven signatures tell us more about January 1649 than a neat printed copy of the verdict ever could?"
+      }
     },
     "mrp_l5_banner": {
       "mode": "banner_intro",
@@ -846,7 +862,11 @@
           "originY": 72,
           "subtitle": "Down below, five military panels on the left mirror five church panels on the right, capturing Britain’s century-long struggle over supreme power."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the giant ruler’s arms and the tiny upturned faces forming his body.",
+        "question": "Published just two years after Charles I’s execution, why did Thomas Hobbes argue that ordinary citizens must surrender freedom to one all-powerful sovereign?"
+      }
     }
   }
 }

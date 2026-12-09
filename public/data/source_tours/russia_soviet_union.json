@@ -314,7 +314,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the handwritten 1906 date, numbered pass, and stamped imperial seal along the border.",
+        "question": "If entry required strict official passes like this, whose voices were kept outside the Duma when wartime shortages hit?"
+      }
     },
     "rsu_l01_src_c": {
       "mode": "source_tour",
@@ -359,7 +363,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Rasputin’s towering shadowed figure with the miniature, toy-like scale of Nicholas and Alexandra.",
+        "question": "Why might an underground satirical postcard damage autocracy more deeply than opposition speeches inside the Duma?"
+      }
     },
     "rsu_l02_banner": {
       "mode": "banner_intro",
@@ -491,7 +499,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the soldiers packed around the open motorcar beneath the grand pillared facade.",
+        "question": "What does armed troops posing calmly beside civilians reveal about where real authority lay once discipline broke?"
+      }
     },
     "rsu_l03_banner": {
       "mode": "banner_intro",
@@ -623,7 +635,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the hand-painted revolutionary banners with the bowler hats and smart coats in the crowd.",
+        "question": "Why would an archive photograph of one crowded boulevard exaggerate or distort support across rural Russia?"
+      }
     },
     "rsu_l04_banner": {
       "mode": "banner_intro",
@@ -755,7 +771,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice Trotsky’s crisp salute facing an uneven line of soldiers wearing mixed winter caps.",
+        "question": "How far does a staged military inspection conceal the fragile, improvised reality of early Red Guard discipline?"
+      }
     },
     "rsu_l04_src_d": {
       "mode": "source_tour",
@@ -800,7 +820,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the bold newspaper headline above dense numbered clauses and the fifteen-kopek street price.",
+        "question": "Why did printing land reform immediately on a cheap daily front page matter more than parliamentary debate?"
+      }
     },
     "rsu_l05_banner": {
       "mode": "banner_intro",
@@ -932,7 +956,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the shaded borderlands in red and green against the reduced territory around Moscow.",
+        "question": "How does a clean cartographic map disguise the political humiliation and hunger this treaty caused inside Russia?"
+      }
     },
     "rsu_l05_src_b": {
       "mode": "source_tour",
@@ -977,7 +1005,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the tall banner rising above dark winter coats on a quiet snowy street.",
+        "question": "Why could an unarmed street march in defence of election results fail so quickly against Bolshevik force?"
+      }
     },
     "rsu_l06_banner": {
       "mode": "banner_intro",
@@ -1110,7 +1142,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the Red soldier’s pointing finger straight toward the viewer against smoking factory chimneys.",
+        "question": "What realities of conscription, desertion, and food shortages does this bold personal appeal deliberately leave out?"
+      }
     },
     "rsu_l06_src_b": {
       "mode": "source_tour",
@@ -1155,7 +1191,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the demonised caricature crouching atop Kremlin walls above piles of skulls and executions.",
+        "question": "Why might crude fear and prejudice in White propaganda fail to win lasting loyalty from war-weary peasants?"
+      }
     },
     "rsu_l07_banner": {
       "mode": "banner_intro",
@@ -1287,7 +1327,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the former imperial family seated quietly against a bare brick wall and roof.",
+        "question": "How does an intimate family photograph complicate Bolshevik claims that the Romanovs remained an active threat?"
+      }
     },
     "rsu_l07_src_b": {
       "mode": "source_tour",
@@ -1332,7 +1376,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus gently on the stark hospital room and the frail frame resting on bare linen.",
+        "question": "Why would foreign charity cameras record this suffering when Soviet press accounts preferred to blame drought alone?"
+      }
     },
     "rsu_l08_banner": {
       "mode": "banner_intro",
@@ -1464,7 +1512,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the rows of uniformed youths flanked by a drum, bugle, and factory banner.",
+        "question": "What pressures or exclusions behind the scenes could an orderly group portrait like this conceal?"
+      }
     },
     "rsu_l09_banner": {
       "mode": "banner_intro",
@@ -1596,7 +1648,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Lenin’s weary posture in the wicker chair with Stalin’s composed stance beside him.",
+        "question": "Why was this single informal photograph far more useful to Stalin after 1924 than written party minutes?"
+      }
     },
     "rsu_l09_src_b": {
       "mode": "source_tour",
@@ -1641,7 +1697,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look across the book-piled wooden table toward the wall map of Mexico behind his desk.",
+        "question": "What does preserving this quiet study reveal about the power of ideas against a distant dictatorship?"
+      }
     },
     "rsu_l10_banner": {
       "mode": "banner_intro",
@@ -1773,7 +1833,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice Yezhov walking calmly at Stalin’s left shoulder along the sunlit concrete canal lock.",
+        "question": "What does the later airbrushing of this exact frame reveal about how Soviet memory was manufactured?"
+      }
     },
     "rsu_l10_src_b": {
       "mode": "source_tour",
@@ -1819,7 +1883,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the brief typed column beside the bold execution command and handwritten secretary signature.",
+        "question": "How does a cold bureaucratic extract expose the reality behind public claims of Soviet legality?"
+      }
     },
     "rsu_l11_banner": {
       "mode": "banner_intro",
@@ -1951,7 +2019,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the strings linking the golden top-hatted figure to chained workers beneath the giant cross.",
+        "question": "How might rural believers have reacted differently to this poster than young urban factory activists?"
+      }
     },
     "rsu_l11_src_b": {
       "mode": "source_tour",
@@ -1996,7 +2068,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the colossal dark shadow cast across Moscow’s streets by the planned central tower.",
+        "question": "Why can an unbuilt architectural model still tell historians a great deal about Stalinist priorities?"
+      }
     },
     "rsu_l12_banner": {
       "mode": "banner_intro",
@@ -2128,7 +2204,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on Stalin’s military cap and warm embrace while lifting his smiling daughter outdoors.",
+        "question": "How did carefully staged domestic photographs help disguise state terror inside ordinary Soviet homes?"
+      }
     },
     "rsu_l12_src_b": {
       "mode": "source_tour",
@@ -2173,7 +2253,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the woman’s urgent pointing gesture with the tiny inset of peasants learning beside Lenin.",
+        "question": "Why did a dictatorship pour huge resources into literacy if educated citizens might start questioning propaganda?"
+      }
     },
     "rsu_l13_banner": {
       "mode": "banner_intro",
@@ -2305,7 +2389,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the lower Ukrainian bars across 1930 to 1933 against the total Soviet procurement columns.",
+        "question": "What human devastation inside collective villages does a dry statistical bar chart inevitably leave invisible?"
+      }
     },
     "rsu_l13_src_b": {
       "mode": "source_tour",
@@ -2350,7 +2438,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the towering red peasant woman holding a rake with the shrinking figures clutching crosses.",
+        "question": "Why did Moscow frame village resistance as moral greed rather than anger over forced grain seizures?"
+      }
     },
     "rsu_l14_banner": {
       "mode": "banner_intro",
@@ -2482,7 +2574,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the tiny figures perched atop the steel spiral casing with the rough wooden scaffolding.",
+        "question": "What does this monumental engineering photograph hide about who supplied the labour and at what cost?"
+      }
     },
     "rsu_l14_src_b": {
       "mode": "source_tour",
@@ -2527,7 +2623,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the bright daylight windows, spotless blouses, and relaxed smiles around the workshop tables.",
+        "question": "Why would an official oil painting portray factory labour as calm and sociable during relentless Five-Year quotas?"
+      }
     },
     "rsu_l15_banner": {
       "mode": "banner_intro",
@@ -2659,7 +2759,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the typed personal lines, pasted portrait, and double ink stamps certifying identity and residence.",
+        "question": "How did an everyday administrative document quietly create two unequal classes of Soviet citizen?"
+      }
     },
     "rsu_l15_src_b": {
       "mode": "source_tour",
@@ -2704,7 +2808,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the sweeping concrete staircase rising toward the modernist glass windows of the factory club.",
+        "question": "Why would state planners invest in showcase leisure halls while overcrowded workers shared single communal kitchens?"
+      }
     },
     "rsu_l15_src_c": {
       "mode": "source_tour",
@@ -2749,7 +2857,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the bundled children standing on frozen snow beneath the rough log gable.",
+        "question": "Why must historians read official exile photographs cautiously when judging living conditions inside special settlements?"
+      }
     },
     "rsu_l16_banner": {
       "mode": "banner_intro",
@@ -2881,7 +2993,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the neat rows of white-sheeted beds beneath Stalin’s framed portrait and hand-lettered wall slogan.",
+        "question": "What pressures on working women’s family lives and privacy are missing from this tidy dormitory scene?"
+      }
     },
     "rsu_l16_src_b": {
       "mode": "source_tour",
@@ -2926,7 +3042,11 @@
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the crowded ring of male spectators watching veils burn between two wooden poles.",
+        "question": "Who appears to dominate this public ritual, and whose real fears might the camera fail to capture?"
+      }
     }
   }
 }

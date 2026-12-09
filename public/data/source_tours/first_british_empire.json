@@ -327,7 +327,11 @@
           "originY": 64,
           "subtitle": "Paid by Clive’s family, West staged British military coercion after battle to look like a calm, voluntary gift from grateful eastern nobles."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the sunlit stone arches, silk canopies, and calm faces around the paper scroll.",
+        "question": "Why would Robert Clive’s family commission a grand palace painting fifty years later, instead of showing a defeated ruler signing inside a field tent?"
+      }
     },
     "fbe_l2_banner": {
       "mode": "banner_intro",
@@ -461,7 +465,11 @@
           "originY": 62,
           "subtitle": "Follow the heavy chain links on the right: manufactured in British metalworking towns like Birmingham, these irons tied British industry directly to human captivity."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the thick hammered ankle bolts above with the smaller iron cuffs below.",
+        "question": "Surviving artefacts like these carry no written signatures. What do mass-produced Birmingham iron chains reveal about how widely British industry profited from enslavement?"
+      }
     },
     "fbe_l3_banner": {
       "mode": "banner_intro",
@@ -592,7 +600,11 @@
           "originY": 52,
           "subtitle": "Look right at the tall Maroon sentry holding the high ground: in truth, Maroon victories forced Britain to recognise their freedom by treaty."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Colonel Guthrie’s tall upright posture with how Captain Cudjoe is drawn beside him.",
+        "question": "Why might a British publisher in 1803 shrink a victorious Maroon commander’s height while placing a white officer at the centre of the treaty?"
+      }
     },
     "fbe_l4_banner": {
       "mode": "banner_intro",
@@ -723,7 +735,11 @@
           "originY": 32,
           "subtitle": "Past warships shelling Boston lies a sharp irony: white settlers used an Indigenous woman to symbolise American liberty while coveting Indigenous western lands."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the weeping figure behind the men and how America is portrayed.",
+        "question": "British sympathisers printed this cartoon to attack Lord North’s harshness. Why is using an Indigenous woman to represent colonial settlers historically misleading?"
+      }
     },
     "fbe_l5_banner": {
       "mode": "banner_intro",
@@ -854,7 +870,11 @@
           "originY": 58,
           "subtitle": "Now scan the forty-seven wealthy white delegates: Jefferson proclaimed all men equal while enslaving hundreds, prompting thousands of Black Loyalists to join British lines."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the crowd of seated gentlemen in wigs while noting the captured flags behind.",
+        "question": "Trumbull painted this decades after 1776 to celebrate American unity. Whose voices and struggles are missing from this sunlit hall, and why?"
+      }
     },
     "fbe_l6_banner": {
       "mode": "banner_intro",
@@ -987,7 +1007,11 @@
           "originY": 66,
           "subtitle": "Below in Figure 3, wooden side shelves labelled Women, Boys, and Men left barely two feet seven inches of headroom — even under legal regulation."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at how human beings are drawn like measured cargo rows across the decks.",
+        "question": "Why did British abolitionists publish a cold technical ship blueprint rather than an emotional painting when campaigning to end the slave trade?"
+      }
     },
     "fbe_l7_banner": {
       "mode": "banner_intro",
@@ -1120,7 +1144,11 @@
           "originY": 68,
           "subtitle": "Below, prisoners shear a woman’s hair on the stone floor. Williams’s brave eyewitness testimony shocked Britain and forced full freedom two years early in 1838."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the straining figures suspended above the wheel with the two calm gentlemen watching.",
+        "question": "Britain had officially abolished slavery in 1834. Why did combining an engraving with James Williams’s first-hand testimony prove so damaging to defenders of Apprenticeship?"
+      }
     },
     "fbe_cf_roaring_river_1778": {
       "mode": "source_tour",
@@ -1163,7 +1191,11 @@
           "originY": 38,
           "subtitle": "Scan left into the shaded trees. No boiling house, no overseer’s whip, and no Maroon ridge appear here—propaganda built to reassure London society."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look across the sunlit river and shaded trees for any sign of hard labour.",
+        "question": "Absentee planters hung prints like this in English drawing rooms. Why was it so important for William Beckford to make a slave plantation look idyllic?"
+      }
     },
     "fbe_cf_roehampton_1832": {
       "mode": "source_tour",
@@ -1207,7 +1239,11 @@
           "originY": 74,
           "subtitle": "Scan right across the hillside. People sound conch horns beside the estate huts while colonial troops march down from the distant ridge to crush resistance."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the burning sugar works below with the disciplined column descending the distant hill.",
+        "question": "Artist Adolphe Duperly drew this scene for colonial readers after the uprising was crushed. How might enslaved rebels themselves have described what happened at Roehampton?"
+      }
     }
   }
 }

@@ -782,26 +782,27 @@ export default {
           "studio_voice_label": "Chronicler Jocelin of Brakelond…"
         },
         {
-          "id": "rj_l1_source_c",
-          "letter": "C",
-          "title": "Source C: Stone Steps Leading to Wells Cathedral Chapter House (Late Medieval Church Architecture)",
-          "type": "visual",
-          "provenance": "Stone staircase ascending to the Chapter House of Wells Cathedral, meeting hall of the Bishop and Cathedral Canons who governed Somerset parishes and Church courts (CC BY-SA 4.0).",
-          "citation": "Stone staircase ascending to the Chapter House of Wells Cathedral, meeting hall of the Bishop and Cathedral Canons who governed Somerset parishes and Church courts (CC BY-SA 4.0).",
-          "question_badge": "Material Culture",
-          "question_type": "Material Culture",
-          "question": "Why does monumental stone architecture like Source C help explain the Church’s influence in medieval England?",
-          "model_answer": "Source C highlights the vast wealth and permanence of English cathedrals, whose bishops sat on royal councils while presiding over independent Church courts and rich diocese estates.",
-          "context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III.",
-          "source_context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III.",
+          "id": "rj_l1_source_e",
+          "letter": "E",
+          "title": "Source C: Chronicle Account of Abbot Samson Standing Up to Royal Forfeiture Threats (1193)",
+          "type": "text",
+          "provenance": "Adapted from Jocelin of Brakelond’s Chronicle (1193), showing how senior clergy operated directly as military barons in national crises.",
+          "citation": "Adapted from Jocelin of Brakelond’s Chronicle (1193), showing how senior clergy operated directly as military barons in national crises.",
+          "question_badge": "Provenance & Utility",
+          "question_type": "Provenance & Utility",
+          "question": "How does Source E illustrate the overlap between the Church and knight service in Richard I’s reign?",
+          "model_answer": "Source E reveals that abbots personally raised and commanded knights under royal knight service to protect English castles during John’s 1193 revolt, proving senior clergy acted as both spiritual leaders and feudal magnates.",
+          "context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises.",
+          "source_context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises.",
           "teacher_notes": {
-            "source_context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III. Class Discussion: How did cathedral clergy exercise daily authority over ordinary laypeople as well as over nobles?",
-            "class_discussion": "How did cathedral clergy exercise daily authority over ordinary laypeople as well as over nobles?"
+            "source_context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises. Class Discussion: What dilemma would face a loyal abbot if the Pope ever ordered English bishops to defy their own anointed king?",
+            "class_discussion": "What dilemma would face a loyal abbot if the Pope ever ordered English bishops to defy their own anointed king?"
           },
-          "image": "/images/richard_and_john/l01_src_c_salisbury_chapter_house.jpg",
-          "src": "/images/richard_and_john/l01_src_c_salisbury_chapter_house.jpg",
-          "image_alt": "Steep stone staircase worn down by centuries of clerical footsteps climbing to the medieval Chapter House of Wells Cathedral",
-          "caption": "Worn stone steps climbing to the Chapter House of Wells Cathedral in Somerset, where diocesan bishops and canons governed Church affairs (CC BY-SA 4.0)."
+          "quote": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
+          "text": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
+          "content": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
+          "studio_audio": "/audio/sources/richard_and_john/lesson_1_sE.mp3",
+          "studio_voice_label": "Chronicle Account of Abbot Samso…"
         },
         {
           "id": "rj_l1_source_d",
@@ -827,27 +828,26 @@ export default {
           "studio_voice_label": "Glanvill’s Treatise on the Cerem…"
         },
         {
-          "id": "rj_l1_source_e",
-          "letter": "E",
-          "title": "Source E: Chronicle Account of Abbot Samson Standing Up to Royal Forfeiture Threats (1193)",
-          "type": "text",
-          "provenance": "Adapted from Jocelin of Brakelond’s Chronicle (1193), showing how senior clergy operated directly as military barons in national crises.",
-          "citation": "Adapted from Jocelin of Brakelond’s Chronicle (1193), showing how senior clergy operated directly as military barons in national crises.",
-          "question_badge": "Provenance & Utility",
-          "question_type": "Provenance & Utility",
-          "question": "How does Source E illustrate the overlap between the Church and knight service in Richard I’s reign?",
-          "model_answer": "Source E reveals that abbots personally raised and commanded knights under royal knight service to protect English castles during John’s 1193 revolt, proving senior clergy acted as both spiritual leaders and feudal magnates.",
-          "context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises.",
-          "source_context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises.",
+          "id": "rj_l1_source_c",
+          "letter": "C",
+          "title": "Source E: Stone Steps Leading to Wells Cathedral Chapter House (Late Medieval Church Architecture)",
+          "type": "visual",
+          "provenance": "Stone staircase ascending to the Chapter House of Wells Cathedral, meeting hall of the Bishop and Cathedral Canons who governed Somerset parishes and Church courts (CC BY-SA 4.0).",
+          "citation": "Stone staircase ascending to the Chapter House of Wells Cathedral, meeting hall of the Bishop and Cathedral Canons who governed Somerset parishes and Church courts (CC BY-SA 4.0).",
+          "question_badge": "Material Culture",
+          "question_type": "Material Culture",
+          "question": "Why does monumental stone architecture like Source C help explain the Church’s influence in medieval England?",
+          "model_answer": "Source C highlights the vast wealth and permanence of English cathedrals, whose bishops sat on royal councils while presiding over independent Church courts and rich diocese estates.",
+          "context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III.",
+          "source_context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III.",
           "teacher_notes": {
-            "source_context": "Church tenants-in-chief owed roughly a seventh of all English knight service to the king, making loyal bishops vital during crises. Class Discussion: What dilemma would face a loyal abbot if the Pope ever ordered English bishops to defy their own anointed king?",
-            "class_discussion": "What dilemma would face a loyal abbot if the Pope ever ordered English bishops to defy their own anointed king?"
+            "source_context": "Cathedral chapters held huge endowments of parish tithes and land while electing new bishops—a right that later ignited King John’s quarrel with Pope Innocent III. Class Discussion: How did cathedral clergy exercise daily authority over ordinary laypeople as well as over nobles?",
+            "class_discussion": "How did cathedral clergy exercise daily authority over ordinary laypeople as well as over nobles?"
           },
-          "quote": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
-          "text": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
-          "content": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice.",
-          "studio_audio": "/audio/sources/richard_and_john/lesson_1_sE.mp3",
-          "studio_voice_label": "Chronicle Account of Abbot Samso…"
+          "image": "/images/richard_and_john/l01_src_c_salisbury_chapter_house.jpg",
+          "src": "/images/richard_and_john/l01_src_c_salisbury_chapter_house.jpg",
+          "image_alt": "Steep stone staircase worn down by centuries of clerical footsteps climbing to the medieval Chapter House of Wells Cathedral",
+          "caption": "Worn stone steps climbing to the Chapter House of Wells Cathedral in Somerset, where diocesan bishops and canons governed Church affairs (CC BY-SA 4.0)."
         }
       ],
       "vocab": [
@@ -7423,31 +7423,9 @@ export default {
       },
       "sources": [
         {
-          "id": "rj_l6_source_a",
-          "letter": "A",
-          "title": "Source A: Medieval Fortifications of Jerusalem Surrounding the Tower of David Citadel",
-          "type": "visual",
-          "provenance": "Jerusalem’s medieval western fortress walls (Tower of David citadel), repaired and deepened with ditches by Sultan Saladin throughout 1191–92 (CC BY 4.0).",
-          "citation": "Jerusalem’s medieval western fortress walls (Tower of David citadel), repaired and deepened with ditches by Sultan Saladin throughout 1191–92 (CC BY 4.0).",
-          "question_badge": "Strategic Inference",
-          "question_type": "Strategic Inference",
-          "question": "How does Source A help explain why Templars advised Richard I against besieging Jerusalem in 1192?",
-          "model_answer": "Facing colossal dressed-stone walls perched high on arid Judean hills far from coastal ship supplies, English sappers and starving horses lacked timber for siege towers and risked being trapped outside an intact fortress by Saladin’s relief army.",
-          "context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland.",
-          "source_context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland.",
-          "teacher_notes": {
-            "source_context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland. Class Discussion: Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?",
-            "class_discussion": "Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?"
-          },
-          "image": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
-          "src": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
-          "image_alt": "Massive dressed limestone square tower and battered talus masonry of Jerusalem’s medieval citadel known as the Tower of David",
-          "caption": "Massive stone masonry of Jerusalem’s medieval citadel (Tower of David), heavily strengthened by Saladin before Richard I’s 1192 approach (CC BY 4.0)."
-        },
-        {
           "id": "rj_l6_source_b",
           "letter": "B",
-          "title": "Source B: Medieval European Manuscript Illumination of Sultan Saladin (Early 13th Century)",
+          "title": "Source A: Medieval European Manuscript Illumination of Sultan Saladin (Early 13th Century)",
           "type": "visual",
           "provenance": "Illuminated English manuscript scene c1200 showing Sultan Saladin crowned in royal purple and blue beside captured Franks after Hattin (Bibliothèque / Wikimedia Commons, Public Domain).",
           "citation": "Illuminated English manuscript scene c1200 showing Sultan Saladin crowned in royal purple and blue beside captured Franks after Hattin (Bibliothèque / Wikimedia Commons, Public Domain).",
@@ -7465,6 +7443,29 @@ export default {
           "src": "/images/richard_and_john/ki_saladin_portrait.jpg",
           "image_alt": "Early thirteenth-century gold-ground illuminated manuscript miniature portraying Sultan Saladin crowned on the left overseeing Christian captives in chains",
           "caption": "Early thirteenth-century illuminated manuscript miniature depicting Sultan Saladin (left) after his 1187 Hattin triumph—revealing medieval European awe and fear (Public Domain)."
+        },
+        {
+          "id": "rj_l6_source_d",
+          "letter": "D",
+          "title": "Source B: Crusader Witness on the Quarrel Between Richard I and Philip II at Acre (1191)",
+          "type": "text",
+          "provenance": "Adapted from the Itinerarium Peregrinorum et Gesta Regis Ricardi (composed c1220 from Richard de Templo & Ambroise’s 1190s eyewitness notes).",
+          "citation": "Adapted from the Itinerarium Peregrinorum et Gesta Regis Ricardi (composed c1220 from Richard de Templo & Ambroise’s 1190s eyewitness notes).",
+          "question_badge": "Source Analysis",
+          "question_type": "Source Analysis",
+          "question": "According to Source D, how did the personal quarrel between Richard and Philip harm the crusade?",
+          "model_answer": "Jealous rivalry undermined shared command at Acre and drove Philip II straight back to France within weeks of victory, stripping Richard of French knights while threatening Richard’s unprotected castles in Normandy.",
+          "context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France.",
+          "source_context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France.",
+          "teacher_notes": {
+            "source_context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France. Class Discussion: Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?",
+            "class_discussion": "Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?"
+          },
+          "quote": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
+          "text": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
+          "content": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
+          "studio_audio": "/audio/sources/richard_and_john/lesson_6_sD.mp3",
+          "studio_voice_label": "Crusader Witness on the Quarrel…"
         },
         {
           "id": "rj_l6_source_c",
@@ -7490,27 +7491,26 @@ export default {
           "studio_voice_label": "Arab Historian Baha ad-Din ibn S…"
         },
         {
-          "id": "rj_l6_source_d",
-          "letter": "D",
-          "title": "Source D: Crusader Witness on the Quarrel Between Richard I and Philip II at Acre (1191)",
-          "type": "text",
-          "provenance": "Adapted from the Itinerarium Peregrinorum et Gesta Regis Ricardi (composed c1220 from Richard de Templo & Ambroise’s 1190s eyewitness notes).",
-          "citation": "Adapted from the Itinerarium Peregrinorum et Gesta Regis Ricardi (composed c1220 from Richard de Templo & Ambroise’s 1190s eyewitness notes).",
-          "question_badge": "Source Analysis",
-          "question_type": "Source Analysis",
-          "question": "According to Source D, how did the personal quarrel between Richard and Philip harm the crusade?",
-          "model_answer": "Jealous rivalry undermined shared command at Acre and drove Philip II straight back to France within weeks of victory, stripping Richard of French knights while threatening Richard’s unprotected castles in Normandy.",
-          "context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France.",
-          "source_context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France.",
+          "id": "rj_l6_source_a",
+          "letter": "A",
+          "title": "Source D: Medieval Fortifications of Jerusalem Surrounding the Tower of David Citadel",
+          "type": "visual",
+          "provenance": "Jerusalem’s medieval western fortress walls (Tower of David citadel), repaired and deepened with ditches by Sultan Saladin throughout 1191–92 (CC BY 4.0).",
+          "citation": "Jerusalem’s medieval western fortress walls (Tower of David citadel), repaired and deepened with ditches by Sultan Saladin throughout 1191–92 (CC BY 4.0).",
+          "question_badge": "Strategic Inference",
+          "question_type": "Strategic Inference",
+          "question": "How does Source A help explain why Templars advised Richard I against besieging Jerusalem in 1192?",
+          "model_answer": "Facing colossal dressed-stone walls perched high on arid Judean hills far from coastal ship supplies, English sappers and starving horses lacked timber for siege towers and risked being trapped outside an intact fortress by Saladin’s relief army.",
+          "context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland.",
+          "source_context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland.",
           "teacher_notes": {
-            "source_context": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France. Class Discussion: Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?",
-            "class_discussion": "Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?"
+            "source_context": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland. Class Discussion: Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?",
+            "class_discussion": "Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?"
           },
-          "quote": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
-          "text": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
-          "content": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy before sailing home to plot with John.",
-          "studio_audio": "/audio/sources/richard_and_john/lesson_6_sD.mp3",
-          "studio_voice_label": "Crusader Witness on the Quarrel…"
+          "image": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
+          "src": "/images/richard_and_john/l06_src_a_jerusalem_medieval_walls.jpg",
+          "image_alt": "Massive dressed limestone square tower and battered talus masonry of Jerusalem’s medieval citadel known as the Tower of David",
+          "caption": "Massive stone masonry of Jerusalem’s medieval citadel (Tower of David), heavily strengthened by Saladin before Richard I’s 1192 approach (CC BY 4.0)."
         },
         {
           "id": "rj_l6_source_e",
@@ -8219,7 +8219,7 @@ export default {
         "send_adaptation": "Project the 6-card Visual Story Sheet alongside the Single-Card Concept Widget Stepper. Have learners complete the Workbook Verso 5-Stage Spine using Classroom Spotlight cues before extended writing.",
         "stretch_challenge": "Evaluate whether Richard I’s absence, King John’s personal character, or wider feudal/economic pressures mattered most in: Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
         "source_context": {
-          "Source A": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland. Class Discussion: Does turning back outside walls like Source A prove Richard I was a cautious realist rather than a failed general?",
+          "Source A": "Saladin mobilised thousands of stonemasons during winter 1191–92 specifically to repair towers and empty surrounding wells before crusaders marched inland. Class Discussion: Does turning back outside walls like Source D prove Richard I was a cautious realist rather than a failed general?",
           "Source B": "During negotiations in 1191–92, Richard sent Saladin falcons and physicians while Saladin sent feverish Richard cool Damascus fruit and fresh snow. Class Discussion: How did mutual chivalric gifts between Saladin and Richard compare with the grim realities of battles like Arsuf and the Acre prisoner killings?",
           "Source C": "Ibn Shaddad also recorded how Saladin’s troops stayed remarkably intact on the ridge afterwards, proving Arsuf broke Saladin’s myth of invincibility without annihilating his army. Class Discussion: Why do Arab chronicles like Baha ad-Din confirm how tough both sides found the campaign by summer 1192?",
           "Source D": "Though Philip swore on the Gospels not to attack Richard’s French provinces while Richard stayed on crusade, he broke his oath swiftly upon landing in France. Class Discussion: Could any European coalition featuring two proud rival kings have stayed united for two years in Syria?",
@@ -14233,26 +14233,27 @@ export default {
           "caption": "Wax Great Seal of King John; royal Chancery clerks stamped this wax emblem onto Magna Carta charters at Runnymede in June 1215 before John ordered copies ignored two months later (Public Domain)."
         },
         {
-          "id": "rj_l11_source_c",
-          "letter": "C",
-          "title": "Source C: Dover Castle Curtain Walls & Gateways Held Against Prince Louis (1216)",
-          "type": "visual",
-          "provenance": "Dover Castle northern defences (expanded under Henry II and John), besieged unsuccessfully by Prince Louis in 1216 (CC BY-SA 4.0).",
-          "citation": "Dover Castle northern defences (expanded under Henry II and John), besieged unsuccessfully by Prince Louis in 1216 (CC BY-SA 4.0).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "Why was Hubert de Burgh’s defence of Dover Castle in Source C vital to King John’s survival in 1216?",
-          "model_answer": "Holding Dover Castle denied Prince Louis safe supply lines across the short Strait of Dover and tied down his best French siege army while loyalist commanders regrouped.",
-          "context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back.",
-          "source_context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back.",
+          "id": "rj_l11_source_e",
+          "letter": "E",
+          "title": "Source C: Ralph of Coggeshall on the Siege of Rochester (October–November 1215)",
+          "type": "text",
+          "provenance": "Adapted from Abbot Ralph of Coggeshall’s Chronicon Anglicanum (written by an Essex contemporary c1215–20).",
+          "citation": "Adapted from Abbot Ralph of Coggeshall’s Chronicon Anglicanum (written by an Essex contemporary c1215–20).",
+          "question_badge": "Military Tactics",
+          "question_type": "Military Tactics",
+          "question": "What does Source E reveal about King John’s military ability during the outbreak of the Barons’ War?",
+          "model_answer": "Despite losing Normandy earlier, Source E reveals John remained a sharp, ruthless siege commander who patiently undermined England’s strongest stone keep inside seven weeks using clever engineering.",
+          "context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next.",
+          "source_context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next.",
           "teacher_notes": {
-            "source_context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back. Class Discussion: Why did holding a single fortress like Dover matter more strategically than occupying London when winter approached?",
-            "class_discussion": "Why did holding a single fortress like Dover matter more strategically than occupying London when winter approached?"
+            "source_context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next. Class Discussion: Why could King John execute complex siege warfare at Rochester so ruthlessly yet lose the loyalty of most English earls?",
+            "class_discussion": "Why could King John execute complex siege warfare at Rochester so ruthlessly yet lose the loyalty of most English earls?"
           },
-          "image": "/images/richard_and_john/l11_src_c_dover_castle_siege_tunnels.jpg",
-          "src": "/images/richard_and_john/l11_src_c_dover_castle_siege_tunnels.jpg",
-          "image_alt": "Stone northern gatehouse and outer curtain wall fortifications of Dover Castle overlooking the Chalk downs",
-          "caption": "Outer stone gateways and defences of Dover Castle in Kent; Constable Hubert de Burgh brilliantly defended this vital Channel fortress against Prince Louis’s French siege engines throughout summer 1216 (CC BY-SA 4.0)."
+          "quote": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
+          "text": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
+          "content": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
+          "studio_audio": "/audio/sources/richard_and_john/lesson_11_sE.mp3",
+          "studio_voice_label": "Ralph of Coggeshall on the Siege…"
         },
         {
           "id": "rj_l11_source_d",
@@ -14278,27 +14279,26 @@ export default {
           "studio_voice_label": "Pope Innocent III’s Bull Etsi Ka…"
         },
         {
-          "id": "rj_l11_source_e",
-          "letter": "E",
-          "title": "Source E: Ralph of Coggeshall on the Siege of Rochester (October–November 1215)",
-          "type": "text",
-          "provenance": "Adapted from Abbot Ralph of Coggeshall’s Chronicon Anglicanum (written by an Essex contemporary c1215–20).",
-          "citation": "Adapted from Abbot Ralph of Coggeshall’s Chronicon Anglicanum (written by an Essex contemporary c1215–20).",
-          "question_badge": "Military Tactics",
-          "question_type": "Military Tactics",
-          "question": "What does Source E reveal about King John’s military ability during the outbreak of the Barons’ War?",
-          "model_answer": "Despite losing Normandy earlier, Source E reveals John remained a sharp, ruthless siege commander who patiently undermined England’s strongest stone keep inside seven weeks using clever engineering.",
-          "context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next.",
-          "source_context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next.",
+          "id": "rj_l11_source_c",
+          "letter": "C",
+          "title": "Source E: Dover Castle Curtain Walls & Gateways Held Against Prince Louis (1216)",
+          "type": "visual",
+          "provenance": "Dover Castle northern defences (expanded under Henry II and John), besieged unsuccessfully by Prince Louis in 1216 (CC BY-SA 4.0).",
+          "citation": "Dover Castle northern defences (expanded under Henry II and John), besieged unsuccessfully by Prince Louis in 1216 (CC BY-SA 4.0).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "Why was Hubert de Burgh’s defence of Dover Castle in Source C vital to King John’s survival in 1216?",
+          "model_answer": "Holding Dover Castle denied Prince Louis safe supply lines across the short Strait of Dover and tied down his best French siege army while loyalist commanders regrouped.",
+          "context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back.",
+          "source_context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back.",
           "teacher_notes": {
-            "source_context": "John initially wanted to hang every captive rebel knight at Rochester, only relenting when mercenary captain Savaric de Mauléon warned French enemies might hang John’s knights next. Class Discussion: Why could King John execute complex siege warfare at Rochester so ruthlessly yet lose the loyalty of most English earls?",
-            "class_discussion": "Why could King John execute complex siege warfare at Rochester so ruthlessly yet lose the loyalty of most English earls?"
+            "source_context": "Even after French miners collapsed part of Dover’s northern gateway, Hubert de Burgh plugged the breach with heavy oak beams and drove French knights back. Class Discussion: Why did holding a single fortress like Dover matter more strategically than occupying London when winter approached?",
+            "class_discussion": "Why did holding a single fortress like Dover matter more strategically than occupying London when winter approached?"
           },
-          "quote": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
-          "text": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
-          "content": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders inside the keep to yield.",
-          "studio_audio": "/audio/sources/richard_and_john/lesson_11_sE.mp3",
-          "studio_voice_label": "Ralph of Coggeshall on the Siege…"
+          "image": "/images/richard_and_john/l11_src_c_dover_castle_siege_tunnels.jpg",
+          "src": "/images/richard_and_john/l11_src_c_dover_castle_siege_tunnels.jpg",
+          "image_alt": "Stone northern gatehouse and outer curtain wall fortifications of Dover Castle overlooking the Chalk downs",
+          "caption": "Outer stone gateways and defences of Dover Castle in Kent; Constable Hubert de Burgh brilliantly defended this vital Channel fortress against Prince Louis’s French siege engines throughout summer 1216 (CC BY-SA 4.0)."
         }
       ],
       "vocab": [
@@ -15494,9 +15494,31 @@ export default {
       },
       "sources": [
         {
+          "id": "rj_l12_source_e",
+          "letter": "E",
+          "title": "Source A: Worcester Cathedral Tomb Effigy Showing King John Alongside Local Saints (c1230s)",
+          "type": "visual",
+          "provenance": "Sculpted marble tomb of King John placed before Worcester Cathedral high altar (c1230s, CC BY 2.0).",
+          "citation": "Sculpted marble tomb of King John placed before Worcester Cathedral high altar (c1230s, CC BY 2.0).",
+          "question_badge": "Cross-Referencing",
+          "question_type": "Cross-Referencing",
+          "question": "How do Sources A, C, and E show the rapid reversal in royal fortunes between October and November 1216?",
+          "model_answer": "Source E marks John’s quiet emergency burial in western England while London sat occupied, yet within weeks Source C shows Marshal turning defeat around by crowning Henry III and co-opting Magna Carta.",
+          "context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover.",
+          "source_context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover.",
+          "teacher_notes": {
+            "source_context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover. Class Discussion: Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?",
+            "class_discussion": "Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?"
+          },
+          "image": "/images/richard_and_john/ki_king_john_effigy.jpg",
+          "src": "/images/richard_and_john/ki_king_john_effigy.jpg",
+          "image_alt": "Close view of King John’s carved Purbeck marble tomb effigy lying in state inside Worcester Cathedral",
+          "caption": "Worcester Cathedral tomb effigy of King John; Henry III’s loyalists buried John rapidly at Worcester rather than occupied London before hurrying westward to crown the nine-year-old boy-king at Gloucester (CC BY 2.0)."
+        },
+        {
           "id": "rj_l12_source_a",
           "letter": "A",
-          "title": "Source A: Chronicler Roger of Wendover on John’s Wash Crossing & Death (October 1216)",
+          "title": "Source B: Chronicler Roger of Wendover on John’s Wash Crossing & Death (October 1216)",
           "type": "text",
           "provenance": "Adapted from St Albans chronicler Roger of Wendover, Flowers of History (c1230s).",
           "citation": "Adapted from St Albans chronicler Roger of Wendover, Flowers of History (c1230s).",
@@ -15517,54 +15539,9 @@ export default {
           "studio_voice_label": "Chronicler Roger of Wendover on…"
         },
         {
-          "id": "rj_l12_source_b",
-          "letter": "B",
-          "title": "Source B: Matthew Paris Illumination of Baronial Siege Combat at Lincoln Castle (c1250)",
-          "type": "visual",
-          "provenance": "Illuminated margin illustration from Matthew Paris, Chronica Majora (St Albans, c1240–53, Corpus Christi College Cambridge MS 16, Public Domain).",
-          "citation": "Illuminated margin illustration from Matthew Paris, Chronica Majora (St Albans, c1240–53, Corpus Christi College Cambridge MS 16, Public Domain).",
-          "question_badge": "Source Inference",
-          "question_type": "Source Inference",
-          "question": "What does Source B tell historians about why castles like Lincoln decided the survival of Henry III’s throne?",
-          "model_answer": "Source B shows cramped street fighting and fierce crossbow fire around fortified stone city towers, explaining how staunch defenders inside stone castles could tie down huge rebel armies until Marshal’s relief arrived.",
-          "context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds.",
-          "source_context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds.",
-          "teacher_notes": {
-            "source_context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds. Class Discussion: Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?",
-            "class_discussion": "Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?"
-          },
-          "image": "/images/richard_and_john/l12_src_b_battle_of_lincoln_matthew_paris.jpg",
-          "src": "/images/richard_and_john/l12_src_b_battle_of_lincoln_matthew_paris.jpg",
-          "image_alt": "Thirteenth-century coloured manuscript drawing by Matthew Paris depicting knights and crossbowmen clashing beside medieval city towers at Lincoln",
-          "caption": "Contemporary thirteenth-century drawing by chronicler Matthew Paris depicting armoured knights, crossbowmen, and steep city walls during the Barons’ War fighting at Lincoln (Public Domain)."
-        },
-        {
-          "id": "rj_l12_source_c",
-          "letter": "C",
-          "title": "Source C: William Marshal’s Bristol Reissue of Magna Carta (12 November 1216)",
-          "type": "text",
-          "provenance": "Opening preamble from the November 1216 Bristol Reissue of Magna Carta (sealed under William Marshal and Legate Guala).",
-          "citation": "Opening preamble from the November 1216 Bristol Reissue of Magna Carta (sealed under William Marshal and Legate Guala).",
-          "question_badge": "Author’s Purpose",
-          "question_type": "Author’s Purpose",
-          "question": "Why did William Marshal immediately drop John’s resistance and confirm Magna Carta in Source C?",
-          "model_answer": "Opening Henry III’s reign by voluntarily granting Magna Carta’s core legal safeguards under papal blessing destroyed the barons’ main grievance and encouraged English rebels to abandon French Prince Louis.",
-          "context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern.",
-          "source_context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern.",
-          "teacher_notes": {
-            "source_context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern. Class Discussion: Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?",
-            "class_discussion": "Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?"
-          },
-          "quote": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
-          "text": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
-          "content": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
-          "studio_audio": "/audio/sources/richard_and_john/lesson_12_sC.mp3",
-          "studio_voice_label": "William Marshal’s Bristol Reissu…"
-        },
-        {
           "id": "rj_l12_source_d",
           "letter": "D",
-          "title": "Source D: Contemporary Verse History of William Marshal on Accepting the Regency (1216)",
+          "title": "Source C: Contemporary Verse History of William Marshal on Accepting the Regency (1216)",
           "type": "text",
           "provenance": "Adapted from L’Histoire de Guillaume le Maréchal (Norman-French biography commissioned by Marshal’s own son c1226).",
           "citation": "Adapted from L’Histoire de Guillaume le Maréchal (Norman-French biography commissioned by Marshal’s own son c1226).",
@@ -15585,26 +15562,49 @@ export default {
           "studio_voice_label": "Contemporary Verse History of Wi…"
         },
         {
-          "id": "rj_l12_source_e",
-          "letter": "E",
-          "title": "Source E: Worcester Cathedral Tomb Effigy Showing King John Alongside Local Saints (c1230s)",
-          "type": "visual",
-          "provenance": "Sculpted marble tomb of King John placed before Worcester Cathedral high altar (c1230s, CC BY 2.0).",
-          "citation": "Sculpted marble tomb of King John placed before Worcester Cathedral high altar (c1230s, CC BY 2.0).",
-          "question_badge": "Cross-Referencing",
-          "question_type": "Cross-Referencing",
-          "question": "How do Sources A, C, and E show the rapid reversal in royal fortunes between October and November 1216?",
-          "model_answer": "Source E marks John’s quiet emergency burial in western England while London sat occupied, yet within weeks Source C shows Marshal turning defeat around by crowning Henry III and co-opting Magna Carta.",
-          "context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover.",
-          "source_context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover.",
+          "id": "rj_l12_source_c",
+          "letter": "C",
+          "title": "Source D: William Marshal’s Bristol Reissue of Magna Carta (12 November 1216)",
+          "type": "text",
+          "provenance": "Opening preamble from the November 1216 Bristol Reissue of Magna Carta (sealed under William Marshal and Legate Guala).",
+          "citation": "Opening preamble from the November 1216 Bristol Reissue of Magna Carta (sealed under William Marshal and Legate Guala).",
+          "question_badge": "Author’s Purpose",
+          "question_type": "Author’s Purpose",
+          "question": "Why did William Marshal immediately drop John’s resistance and confirm Magna Carta in Source C?",
+          "model_answer": "Opening Henry III’s reign by voluntarily granting Magna Carta’s core legal safeguards under papal blessing destroyed the barons’ main grievance and encouraged English rebels to abandon French Prince Louis.",
+          "context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern.",
+          "source_context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern.",
           "teacher_notes": {
-            "source_context": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover. Class Discussion: Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?",
-            "class_discussion": "Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?"
+            "source_context": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern. Class Discussion: Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?",
+            "class_discussion": "Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?"
           },
-          "image": "/images/richard_and_john/ki_king_john_effigy.jpg",
-          "src": "/images/richard_and_john/ki_king_john_effigy.jpg",
-          "image_alt": "Close view of King John’s carved Purbeck marble tomb effigy lying in state inside Worcester Cathedral",
-          "caption": "Worcester Cathedral tomb effigy of King John; Henry III’s loyalists buried John rapidly at Worcester rather than occupied London before hurrying westward to crown the nine-year-old boy-king at Gloucester (CC BY 2.0)."
+          "quote": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
+          "text": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
+          "content": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God and all free men these liberties forever.",
+          "studio_audio": "/audio/sources/richard_and_john/lesson_12_sC.mp3",
+          "studio_voice_label": "William Marshal’s Bristol Reissu…"
+        },
+        {
+          "id": "rj_l12_source_b",
+          "letter": "B",
+          "title": "Source E: Matthew Paris Illumination of Baronial Siege Combat at Lincoln Castle (c1250)",
+          "type": "visual",
+          "provenance": "Illuminated margin illustration from Matthew Paris, Chronica Majora (St Albans, c1240–53, Corpus Christi College Cambridge MS 16, Public Domain).",
+          "citation": "Illuminated margin illustration from Matthew Paris, Chronica Majora (St Albans, c1240–53, Corpus Christi College Cambridge MS 16, Public Domain).",
+          "question_badge": "Source Inference",
+          "question_type": "Source Inference",
+          "question": "What does Source B tell historians about why castles like Lincoln decided the survival of Henry III’s throne?",
+          "model_answer": "Source B shows cramped street fighting and fierce crossbow fire around fortified stone city towers, explaining how staunch defenders inside stone castles could tie down huge rebel armies until Marshal’s relief arrived.",
+          "context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds.",
+          "source_context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds.",
+          "teacher_notes": {
+            "source_context": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds. Class Discussion: Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?",
+            "class_discussion": "Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?"
+          },
+          "image": "/images/richard_and_john/l12_src_b_battle_of_lincoln_matthew_paris.jpg",
+          "src": "/images/richard_and_john/l12_src_b_battle_of_lincoln_matthew_paris.jpg",
+          "image_alt": "Thirteenth-century coloured manuscript drawing by Matthew Paris depicting knights and crossbowmen clashing beside medieval city towers at Lincoln",
+          "caption": "Contemporary thirteenth-century drawing by chronicler Matthew Paris depicting armoured knights, crossbowmen, and steep city walls during the Barons’ War fighting at Lincoln (Public Domain)."
         }
       ],
       "vocab": [
@@ -16419,7 +16419,7 @@ export default {
           "Source A": "John’s actual deathbed will appointed thirteen trusted executors—including William Marshal, Papal Legate Guala, and Peter des Roches—to protect nine-year-old Henry. Class Discussion: Why do later legends about “losing the Crown Jewels in the Wash” linger around King John’s death even though England still crowned Henry III days later?",
           "Source B": "Fought uphill through Lincoln’s narrow streets, Marshal’s victory captured key rebel commanders—yet Marshal wisely treated English prisoners generously to heal civil war wounds. Class Discussion: Why did William Marshal’s gentle treatment of captured English nobles at Lincoln prove just as important as winning the battle itself?",
           "Source C": "Notice Clause 61 (giving 25 barons war-making power) and restrictions on royal taxation were sensibly paused in 1216 so Marshal’s regency could actually govern. Class Discussion: Why was it politically clever for William Marshal to reissue Magna Carta in 1216 without John’s hated Clause 61?",
-          "Source D": "Marshal’s French estates in Normandy were also respected by Philip II, proving Marshal genuinely acted from loyal English statesmanship rather than desperate greed. Class Discussion: How should historians handle a biography paid for by a famous leader’s proud son like Source D?",
+          "Source D": "Marshal’s French estates in Normandy were also respected by Philip II, proving Marshal genuinely acted from loyal English statesmanship rather than desperate greed. Class Discussion: How should historians handle a biography paid for by a famous leader’s proud son like Source C?",
           "Source E": "Worcester Cathedral’s monks remembered John warmly for protecting them, contrasting sharply with St Albans chroniclers like Roger of Wendover. Class Discussion: Looking back across 1189–1216, did England suffer more from Richard I’s absence or King John’s presence?"
         }
       },

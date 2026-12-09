@@ -318,7 +318,11 @@
           "originY": 82,
           "subtitle": "Barely nineteen millimetres across against the millimetre scale below, silver coins and cattle measured Anglo-Saxon wergild compensation to prevent kinship blood feuds."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the cross lines stamped across the coin’s face next to the scale bar.",
+        "question": "Why did Anglo-Saxon kings care so deeply about standard silver pennies when most crimes were settled locally through wergild?"
+      }
     },
     "cp_l1_2_banner": {
       "mode": "banner_intro",
@@ -450,7 +454,11 @@
           "originY": 42,
           "subtitle": "Overnight, hunting wild meat for a hungry cottage became poaching — a despised crime against royal authority punished by blinding or hanging."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the deer standing freely among dense oak trunks and thick undergrowth.",
+        "question": "How does a quiet modern woodland photograph help explain why Norman Forest Laws felt so oppressive, and what human conflict can it not show?"
+      }
     },
     "cp_l1_3_banner": {
       "mode": "banner_intro",
@@ -539,7 +547,11 @@
           "originY": 67,
           "subtitle": "Out on the right end hangs the wooden chair where local courts plunged dishonest ale-wives, short-weight bakers, and women accused of scolding neighbours."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the long wooden seesaw beam from the heavy wheeled axle out to the chair.",
+        "question": "Why did towns invest in building heavy wheeled machines like this rather than quietly fining dishonest traders and accused scolds?"
+      }
     },
     "cp_l1_4_banner": {
       "mode": "banner_intro",
@@ -671,7 +683,11 @@
           "originY": 62,
           "subtitle": "Yet look below as Londoners raise tankards and scatter flower garlands — proving public shaming failed whenever ordinary onlookers backed the prisoner."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the armed soldiers around the timber platform with the cheering crowd below.",
+        "question": "What did scenes like this warn rulers about the risk of relying on angry or sympathetic street crowds to deliver punishment?"
+      }
     },
     "cp_l2_1_banner": {
       "mode": "banner_intro",
@@ -800,7 +816,11 @@
           "originY": 56,
           "subtitle": "Edward places the sealed royal charter into the Lord Mayor’s hands, turning Bridewell Palace into England’s first House of Correction to reform vagrants through hard labour."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at who kneels beside the throne as the sealed royal charter changes hands.",
+        "question": "Why did Tudor rulers want Londoners to see Church bishops, City merchants, and the King uniting behind Bridewell’s new workhouse regime?"
+      }
     },
     "cp_l2_2_banner": {
       "mode": "banner_intro",
@@ -886,7 +906,11 @@
           "originY": 53,
           "subtitle": "Wedged between rough granite posts, village stocks enforced the 1495 Vagabonds Act before Elizabethan Poor Laws split deserving paupers from sturdy beggars."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the iron padlock staple between the twin ankle notches and granite posts.",
+        "question": "Why did humble stone-and-timber village stocks outlast so many changing Tudor vagrancy laws without needing paid prison staff?"
+      }
     },
     "cp_l2_3_banner": {
       "mode": "banner_intro",
@@ -1018,7 +1042,11 @@
           "originY": 78,
           "subtitle": "Beside it rest the detached iron dome and candle socket — ingenious hardware that let Fawkes check thirty-six gunpowder barrels without stray sparks or light."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the tarnished brass band wrapped around the blackened iron cylinder.",
+        "question": "Why did keepers engrave a Latin inscription onto Fawkes’s lantern thirty-six years later in 1641 rather than leaving the plain object unmarked?"
+      }
     },
     "cp_l2_4_banner": {
       "mode": "banner_intro",
@@ -1147,7 +1175,11 @@
           "originY": 56,
           "subtitle": "Unlike this traditional parish shaming chair, Matthew Hopkins bound suspected witches’ thumbs to toes and dragged them across ponds in an illegal swimming test before assize hangings."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the sturdy iron straps and wooden seat designed to hold a seated townswoman.",
+        "question": "Why did wartime panic in the 1640s allow Matthew Hopkins to turn familiar river ducking traditions into fatal illegal witchcraft trials?"
+      }
     },
     "cp_l3_1_banner": {
       "mode": "banner_intro",
@@ -1279,7 +1311,11 @@
           "originY": 95,
           "subtitle": "Stamped Dick Turpin below, cheap prints hid the truth: the real Turpin tortured Essex farmfolk with the Gregory Gang before hanging for horse-theft in 1739."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Turpin’s gentlemanly scarlet coat and relaxed pose with his woodland hideout.",
+        "question": "Why did Georgian printmakers sell romantic images of gentleman highwaymen when the real gangs terrified rural travellers and farmworkers?"
+      }
     },
     "cp_l3_2_banner": {
       "mode": "banner_intro",
@@ -1368,7 +1404,11 @@
           "originY": 68,
           "subtitle": "Before sailing south for New South Wales and Van Diemen’s Land in 1834, the six Tolpuddle Martyrs endured weeks chained aboard Portsmouth and Woolwich hulks."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look along the dark hull where rows of tiny barred openings replace tall sails.",
+        "question": "Why did Britain keep crowded prison hulks moored in busy harbours for decades even after inspectors condemned their lethal filth?"
+      }
     },
     "cp_l3_3_banner": {
       "mode": "banner_intro",
@@ -1500,7 +1540,11 @@
           "originY": 76,
           "subtitle": "Once jeered in 1829 as Blue Devils and raw lobsters, uniformed Bobbies — backed from 1878 by plain-clothes CID detectives — had become Victorian icons."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the officer’s towering, still silhouette and empty hands against the sunlit columns.",
+        "question": "Whose view of late-Victorian policing does Nicholson’s calm, unarmed 1898 portrait represent, and which Londoners might have remembered the police very differently?"
+      }
     },
     "cp_l3_4_banner": {
       "mode": "banner_intro",
@@ -1632,7 +1676,11 @@
           "originY": 56,
           "subtitle": "Praised in the left column as a terror to evil-doers, pointless exhaustion like treadwheels and cranks dominated harsh deterrence under the 1865 Prisons Act."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the tiny numbered prisoners clinging to the rail above the revolving wheel.",
+        "question": "Why would working-class Londoners buy a penny street sheet praising the treadwheel as a terror to evil-doers in 1822?"
+      }
     },
     "cp_l4_1_banner": {
       "mode": "banner_intro",
@@ -1761,7 +1809,11 @@
           "originY": 56,
           "subtitle": "Looking down an empty country road beside fenced fields, the sign pairs digital technology with community reporting to deter vehicle and farm theft."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice how the modern camera sign sits directly above the yellow community watch emblem.",
+        "question": "What does pairing automated camera warnings with a local Neighbourhood Watch badge suggest about continuity in British crime prevention?"
+      }
     },
     "cp_l4_2_banner": {
       "mode": "banner_intro",
@@ -1893,7 +1945,11 @@
           "originY": 18,
           "subtitle": "In Leicestershire’s 1986–88 Narborough inquiry, Jeffreys’s DNA test cleared an innocent youth who had confessed before mass screening caught killer Colin Pitchfork."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the scientist’s casual shirt to the striped genetic film hanging behind him.",
+        "question": "How did DNA profiling change police investigations for both catching violent offenders and protecting innocent suspects from false confessions?"
+      }
     },
     "cp_l4_3_banner": {
       "mode": "banner_intro",
@@ -2022,7 +2078,11 @@
           "originY": 50,
           "subtitle": "Twentieth-century Commissioner Alexander Paterson carried that humanitarian baton forward—rejecting Victorian hard labour to open unlocked farm prisons like New Hall in 1933."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Study the calm eighteenth-century portrait of a county sheriff who inspected Britain’s darkest gaols.",
+        "question": "Why did reforming prisons from places of punishment into places of rehabilitation meet such fierce political resistance for over 150 years?"
+      }
     },
     "cp_l4_4_banner": {
       "mode": "banner_intro",
@@ -2111,7 +2171,11 @@
           "originY": 78,
           "subtitle": "Below this copper dome, innocent Timothy Evans, nineteen-year-old Derek Bentley, and Ruth Ellis were condemned — driving MPs to abolish murder hangings in 1965 and quash Bentley’s conviction in 1998."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the bronze statue’s uncovered eyes above the scales and upright sword.",
+        "question": "Why did individual miscarriages of justice in the 1950s persuade MPs to abolish capital punishment when moral debates alone had failed?"
+      }
     },
     "cp_l5_1_banner": {
       "mode": "banner_intro",
@@ -2243,7 +2307,11 @@
           "originY": 94,
           "subtitle": "At his feet lie a cracked plate, cast-off boot, and rotting street filth — warning West End readers that ignoring East End poverty bred deadly violence."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the ghostly figure’s path out of the dark brick steps toward the foreground.",
+        "question": "Why did Punch frame Whitechapel’s poverty as a terrifying threat to wealthy West End readers rather than focusing on slum residents’ suffering?"
+      }
     },
     "cp_l5_2_banner": {
       "mode": "banner_intro",
@@ -2372,7 +2440,11 @@
           "originY": 66,
           "subtitle": "South-east at Berner Street met Jewish and international socialist clubs, where language barriers, press stereotyping, and economic strain sparked ugly 1888 street tensions."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow how closely dockyards, garment streets, and socialist meeting halls pack into one district.",
+        "question": "How could fierce competition for casual work and rising anti-immigrant prejudice obstruct H Division detectives hunting a killer in 1888?"
+      }
     },
     "cp_l5_3_banner": {
       "mode": "banner_intro",
@@ -2458,7 +2530,11 @@
           "originY": 11,
           "subtitle": "High at the brick casement leans a watcher overhead — ready to whistle warnings down the lane whenever heavy police boots approached from Leman Street."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look past the packed street crowd into the shadowy doorway and the upper window.",
+        "question": "Doré engraved this dramatic street scene sixteen years before 1888; how reliable is his artistic vision as evidence for Whitechapel policing?"
+      }
     },
     "cp_l5_4_banner": {
       "mode": "banner_intro",
@@ -2547,7 +2623,11 @@
           "originY": 72,
           "subtitle": "Along the left margin runs a vertical postscript mocking rumours of a doctor: reproducing this facsimile buried Scotland Yard beneath hundreds of journalist and crank hoaxes."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at the slanted red signature and the sideways handwriting squeezed along the margin.",
+        "question": "Why did printing facsimiles of the ‘Dear Boss’ letter create more obstacles than breakthroughs for Scotland Yard detectives in 1888?"
+      }
     },
     "cp_l1_3_cameo": {
       "mode": "cameo_intro",
@@ -2852,7 +2932,12 @@
           "originY": 32,
           "subtitle": "Anchor your Own Knowledge. Even after the 1875 Artisans’ Dwellings Act cleared land nearby, the 1881 Peabody Estate charged 3 to 6 shillings a week—pricing out casual hawkers and forcing families back into these black-shaded rookeries."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Contrast the solid black streets right behind the red-shaded main roads on Booth’s map.",
+        "question": "How can a historian still use Booth’s street-by-street map reliably once they strip away his middle-class judgement linking poverty to crime?"
+      }
     },
     "cp_l5_1_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -2877,7 +2962,8 @@
           "originY": 50,
           "subtitle": "Look closely at who wrote Source B: Dr John Liddle was Whitechapel’s official Medical Officer of Health inspecting these courts in 1881. Specific measurements like ten-foot rooms for eight people and twenty minutes of daily stand-pipe water make his report highly reliable on physical squalor. Yet remember his purpose—he was urging reluctant vestrymen to fund slum clearance, so he spotlighted the worst condemned courts rather than typical artisan streets."
         }
-      ]
+      ],
+      "hidden": true
     },
     "cp_l5_2_wb_src_a": {
       "mode": "source_tour",
@@ -2924,7 +3010,12 @@
           "originY": 46,
           "subtitle": "Bring in Own Knowledge. Whitechapel held over two hundred common lodging houses sleeping around eight thousand five hundred transient lodgers nightly, so police struggled to trace suspects or witnesses who moved on before dawn."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Notice the barefoot mother on the cobbles beneath tall doorways packed side by side.",
+        "question": "Why would an outsider’s daytime camera photograph Dorset Street’s pavement while missing the unstable nightly turnover inside the lodging houses?"
+      }
     },
     "cp_l5_2_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -2949,7 +3040,8 @@
           "originY": 50,
           "subtitle": "Notice the exact date of Source B: 14 September 1888, printed right in the middle of the Whitechapel murder panic. Hugh Edward Hoare gives priceless eyewitness detail on the deputy’s window, the fourpenny nightly fee, and strangers never asking real names—explaining why H Division could not trace suspects. Still, he visited as a middle-class outsider writing for shocked newspaper readers, so we must cross-check his impressions against Leman Street police records."
         }
-      ]
+      ],
+      "hidden": true
     },
     "cp_l5_3_wb_src_a": {
       "mode": "source_tour",
@@ -2996,7 +3088,12 @@
           "originY": 28,
           "subtitle": "Apply Own Knowledge. In reality, H Division had roughly 575 officers policing 176,000 residents on fixed, predictable night beats without radios or forensic science, while hostility after 1887’s Bloody Sunday made crowds reluctant to help police."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Compare the stumbling blindfolded officer with the grinning figures slipping past behind him.",
+        "question": "Why was it easier for middle-class newspapers to mock Commissioner Warren’s blindfolded constables than to confront Whitechapel’s understaffing and bitter crowd hostility?"
+      }
     },
     "cp_l5_3_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3021,7 +3118,8 @@
           "originY": 50,
           "subtitle": "Unlike Punch’s outsider satire in Source A, Source B is an internal operational account from an H Division night sergeant who actually walked Flower and Dean Street. His details on regulation boots alerting lookouts, escape through back courts, and flying brickbats show why beat policing broke down in dark alleys. Just remember a sergeant reporting to superiors had every reason to blame hostile crowds when explaining why arrests failed."
         }
-      ]
+      ],
+      "hidden": true
     },
     "cp_l5_4_wb_src_a": {
       "mode": "source_tour",
@@ -3068,7 +3166,12 @@
           "originY": 66,
           "subtitle": "Weigh Own Knowledge. Without fingerprints or blood-typing, Abberline’s team relied on public tip-offs and 2,000 interviews—while Sir Charles Warren’s fear of antisemitic riots and rivalry with City of London Police slowed the hunt."
         }
-      ]
+      ],
+      "hidden": true,
+      "watchQuestion": {
+        "watchCue": "Look at the urgent capitalised headline addressed directly to every local Whitechapel householder.",
+        "question": "Why might distributing eighty thousand printed English handbills bring far fewer useful leads in 1888 Whitechapel than detectives hoped?"
+      }
     },
     "cp_l5_4_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -3092,7 +3195,8 @@
           "originY": 50,
           "subtitle": "Here is a classic Edexcel Provenance trap. The \"Dear Boss\" letter coined the name \"Jack the Ripper\" and taunted police in red ink—so it is genuinely useful for showing how sensational newspapers sparked a flood of copycat hoax mail that wasted hundreds of hours of CID time. However, detectives themselves quickly suspected a journalist or prankster wrote it, meaning it cannot be trusted as real evidence of the killer’s identity or motives."
         }
-      ]
+      ],
+      "hidden": true
     }
   }
 }

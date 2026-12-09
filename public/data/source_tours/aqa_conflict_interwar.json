@@ -89,7 +89,11 @@
           "originY": 50,
           "subtitle": "On the stone plinth, a tiny peace dove gapes upwards in alarm. British magazine Punch doubted a fragile peace could carry such weight."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Wilson’s confident smile with the tiny alarmed dove perched beneath the heavy wooden bough.",
+        "question": "What does a British satirical magazine’s scepticism in March 1919 reveal about Allied doubts over Wilson’s idealism?"
+      }
     },
     "aqaci_l02_banner": {
       "mode": "banner_intro",
@@ -178,7 +182,11 @@
           "originY": 94,
           "subtitle": "Spot Wyllie’s pencilled label, U 131, in the bottom corner. Versailles banned Germany from owning a single submarine, tank, or military aircraft."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the rusted beached U-boat in the foreground with the warships looming through the mist.",
+        "question": "Why would a British naval painter depict surrendered U-131 stranded like this for an audience at home?"
+      }
     },
     "aqaci_l03_banner": {
       "mode": "banner_intro",
@@ -267,7 +275,11 @@
           "originY": 56,
           "subtitle": "Beside them, German workers in flat caps walk past without cooperating. Weimar’s strike pay for passive resistance soon plunged the mark into hyperinflation."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the helmeted French patrol beside the tram tracks with the passing German civilians.",
+        "question": "How could occupying an industrial city backfire on France even when its soldiers held total military control?"
+      }
     },
     "aqaci_l04_banner": {
       "mode": "banner_intro",
@@ -356,7 +368,11 @@
           "originY": 91,
           "subtitle": "At the child’s feet lies the discarded Peace Treaty scroll. Published six weeks before Versailles was signed, Dyson warned that a harsh peace bred future war."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the leaders striding past the stone pillar toward the weeping child left behind.",
+        "question": "Why was a socialist British newspaper warning about a future 1940 war before Versailles was even signed?"
+      }
     },
     "aqaci_l05_banner": {
       "mode": "banner_intro",
@@ -445,7 +461,11 @@
           "originY": 28,
           "subtitle": "On the right bank, Uncle Sam puffs a cigar against the missing USA keystone. Without Senate ratification, the League lost its richest superpower."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the wooden noticeboard on the left to Uncle Sam beside the missing keystone.",
+        "question": "How does portraying Uncle Sam lounging casually beside the gap blame American politics for Europe’s post-war weakness?"
+      }
     },
     "aqaci_l06_banner": {
       "mode": "banner_intro",
@@ -534,7 +554,11 @@
           "originY": 36,
           "subtitle": "Behind his back, clouds labelled League of Nations and Peace Treaty leak into the air—capturing America’s retreat into domestic life during the 1920s."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Uncle Sam’s eyes fixed on his baseball scorecard with the bursting bag beneath him.",
+        "question": "What does an American cartoonist’s use of baseball suggest about why ordinary US voters rejected global commitments?"
+      }
     },
     "aqaci_l07_banner": {
       "mode": "banner_intro",
@@ -623,7 +647,11 @@
           "originY": 64,
           "subtitle": "Along the paper-strewn benches on the left, sixty nations deadlocked: France feared disarming without guarantees, giving Hitler his excuse to walk out in 1933."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the packed floor of sixty delegations with the small rostrum at the upper right.",
+        "question": "Why could formal diplomatic gatherings like this actually expose the League’s weakness rather than build collective security?"
+      }
     },
     "aqaci_l08_banner": {
       "mode": "banner_intro",
@@ -712,7 +740,11 @@
           "originY": 46,
           "subtitle": "Beside him, League officials listen in silence. Having spared Mussolini an oil ban and left Suez open, Britain and France heard his warning: It will be you tomorrow."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe Haile Selassie standing upright beneath the bright desk lamp before the seated Assembly.",
+        "question": "Why was Haile Selassie’s speech remembered as a moral turning point even though the League failed to save Ethiopia?"
+      }
     },
     "aqaci_l09_banner": {
       "mode": "banner_intro",
@@ -801,7 +833,11 @@
           "originY": 48,
           "subtitle": "Behind him wait foreign envoys in gold-braided coats. By preaching peaceful equality abroad while rearming in secret, Hitler lulled Britain and France until Rhineland remilitarisation."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note Hitler’s civilian evening tailcoat and clasped hands as he greets the diplomats before him.",
+        "question": "How might formal diplomatic scenes like this help Hitler persuade foreign governments that Germany posed no threat?"
+      }
     },
     "aqaci_l10_banner": {
       "mode": "banner_intro",
@@ -890,7 +926,11 @@
           "originY": 80,
           "subtitle": "Shoved into the right corner shrinks a tiny Nein circle. Unsurprisingly, Nazi officials announced a 99.7 per cent Yes vote across Austria."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the size and central placement of the Ja circle against the tiny Nein circle.",
+        "question": "If Austria was already occupied by German troops, why did Nazi officials still stage a rigged ballot?"
+      }
     },
     "aqaci_l11_banner": {
       "mode": "banner_intro",
@@ -979,7 +1019,11 @@
           "originY": 56,
           "subtitle": "Past the teacups on the left, German officials lean in. Did Appeasement buy Britain vital rearmament time, or convince Hitler the democracies would never fight?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Chamberlain’s weary posture with Hitler’s rigid stare across the flower-decked table.",
+        "question": "Why did Chamberlain’s willingness to fly directly to Germany carry both diplomatic promise and fatal strategic risk?"
+      }
     },
     "aqaci_l12_banner": {
       "mode": "banner_intro",
@@ -1068,7 +1112,11 @@
           "originY": 94,
           "subtitle": "Read Berryman’s prophetic question below: Wonder how long the honeymoon will last? Twenty-two months later, Hitler tore up the pact and invaded Russia."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from Stalin’s bridal veil down to the competing symbols iced onto their wedding cake.",
+        "question": "Why would an American cartoonist treat the Nazi-Soviet Pact as a cynical marriage doomed to collapse?"
+      }
     },
     "aqaci_l01_cameo": {
       "mode": "cameo_intro",

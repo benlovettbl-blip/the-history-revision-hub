@@ -1310,7 +1310,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:15–03:45 | Lesson Phase: Lesson Hook | Tone Alert: Fast-paced animated overview of the transition from trade to military conquest.",
           "viewing_task": "[01:10] Quick Check: What monopoly goods (calico, silk, spices, saltpetre) brought the East India Company to India in 1600?\n[03:30] Hinge Question: Did the British conquer India primarily through superior military technology or by exploiting internal rivalries among Mughal princes?",
-          "model_answer": "Quick Check: The Company sought valuable Asian commodities, particularly woven calico, raw silk, spices, and saltpetre for gunpowder.\nHinge Question: While British weaponry and naval power were significant, the primary driver was political opportunism: Company factors exploited the decline of the Mughal Empire by forging mercenary alliances and bribing regional princes (nawabs) against one another."
+          "model_answer": "Quick Check: The Company sought valuable Asian commodities, particularly woven calico, raw silk, spices, and saltpetre for gunpowder.\nHinge Question: While British weaponry and naval power were significant, the primary driver was political opportunism: Company factors exploited the decline of the Mughal Empire by forging mercenary alliances and bribing regional princes (nawabs) against one another.",
+          "channel": "BBC Bitesize for Teachers"
         },
         {
           "id": "OxeTFB84e2k",
@@ -1321,7 +1322,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–04:45 | Lesson Phase: Corporate Imperialism | Tone Alert: Explores commercial exploitation, armed trade, and the transformation of a corporation into an empire.",
           "viewing_task": "[01:15] Recall: What royal charter did Queen Elizabeth I grant the East India Company on 31 December 1600?\n[02:45] Explain: How did the East India Company maintain a private mercenary army of sepoys larger than the British Army itself?\n[04:15] Challenge: How did the Battle of Plassey (1757) and the Treaty of Allahabad (1765) transfer sovereign power from the Mughal Emperor to a private board of corporate directors?",
-          "model_answer": "Recall: Elizabeth I granted a monopoly charter giving 218 merchants exclusive rights to trade east of the Cape of Good Hope.\nExplain: Trade profits financed the recruitment, European drill training, and modern arming of native Indian sepoys led by British officers, creating an army of over 200,000 troops to secure corporate interests.\nChallenge: Following Robert Clive's victory at Plassey through bribing Mir Jafar, the 1765 Treaty of Allahabad granted the Diwani—tax collection rights over 20 million Bengalis. The Company shifted from purchasing goods with silver treasure to extracting local taxes to fund its own commercial exports."
+          "model_answer": "Recall: Elizabeth I granted a monopoly charter giving 218 merchants exclusive rights to trade east of the Cape of Good Hope.\nExplain: Trade profits financed the recruitment, European drill training, and modern arming of native Indian sepoys led by British officers, creating an army of over 200,000 troops to secure corporate interests.\nChallenge: Following Robert Clive's victory at Plassey through bribing Mir Jafar, the 1765 Treaty of Allahabad granted the Diwani—tax collection rights over 20 million Bengalis. The Company shifted from purchasing goods with silver treasure to extracting local taxes to fund its own commercial exports.",
+          "channel": "TED-Ed"
         },
         {
           "id": "1VIe42pAhuA",
@@ -1332,7 +1334,8 @@ export default {
           "pathway": "Documentary Depth",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:38 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Dan Snow explores the archives, fortresses, and corporate papers of the world's first multinational megacorporation.",
           "viewing_task": "[00:39] Recall: What constitutional status did 'coastal factories' hold in 17th-century India?\n[01:19] Explain: How did Robert Clive amass his personal fortune of £300,000 following the capture of Murshidabad in 1757?\n[01:58] Challenge: To what extent was the catastrophic Bengal Famine of 1770 a direct byproduct of Company tax extraction policies?",
-          "model_answer": "Recall: Factories were fortified coastal trading posts with warehouse vaults, private armed guards, and royal charters exempting them from local municipal taxes.\nExplain: Clive took massive cash kickbacks, gems, and annual land revenues ('jagirs') from the puppet Nawab Mir Jafar as personal reward for orchestrating the coup at Plassey.\nChallenge: While triggered by monsoon drought, the famine was catastrophic because Company collectors rigidly maintained and even increased land taxes, hoarded grain, and prohibited relief exports, prioritising corporate shareholder dividends over humanitarian survival."
+          "model_answer": "Recall: Factories were fortified coastal trading posts with warehouse vaults, private armed guards, and royal charters exempting them from local municipal taxes.\nExplain: Clive took massive cash kickbacks, gems, and annual land revenues ('jagirs') from the puppet Nawab Mir Jafar as personal reward for orchestrating the coup at Plassey.\nChallenge: While triggered by monsoon drought, the famine was catastrophic because Company collectors rigidly maintained and even increased land taxes, hoarded grain, and prohibited relief exports, prioritising corporate shareholder dividends over humanitarian survival.",
+          "channel": "BBC Select"
         }
       ],
       "tasks": [
@@ -2399,7 +2402,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original tour of Benjamin West’s Shah Alam II Conveying the Grant of the Diwani to Lord Clive (1795), contrasting West’s imagined palace theatre with the real 1765 military tent handover.",
           "viewing_task": "How does Benjamin West’s 1795 painting disguise the true power balance behind the 1765 Grant of the Diwani in Bengal?",
           "model_answer": "By staging the handover inside an imaginary grand Mughal palace rather than Clive’s military tent, West made the East India Company’s forced tax takeover look like a peaceful, voluntary gift.",
-          "publish_at": "2027-01-07T18:00:00Z"
+          "publish_at": "2027-01-07T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -3368,7 +3372,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:20–04:30 | Lesson Phase: Forensic Evidence | Tone Alert: Sensitive content; forensic examination of the physical conditions and shackles of the Middle Passage.",
           "viewing_task": "[01:30] Quick Check: How were enslaved men, women, and children segregated and physically confined below decks?\n[04:00] Hinge Question: Why did slave ship captains maintain such brutal physical confinement despite knowing it drastically increased disease and mortality rates?",
-          "model_answer": "Quick Check: Men were chained together in pairs by iron leg-irons in cramped lower decks with barely 2 feet of headroom, while women and children were kept unchained in separate quarters.\nHinge Question: Captains lived in perpetual terror of violent revolt and rebellion; they prioritized total physical control over captive health, calculating that financial losses from mortality were cheaper than losing the ship to an uprising."
+          "model_answer": "Quick Check: Men were chained together in pairs by iron leg-irons in cramped lower decks with barely 2 feet of headroom, while women and children were kept unchained in separate quarters.\nHinge Question: Captains lived in perpetual terror of violent revolt and rebellion; they prioritized total physical control over captive health, calculating that financial losses from mortality were cheaper than losing the ship to an uprising.",
+          "channel": "HISTORY"
         },
         {
           "id": "3NXC4Q_4JVg",
@@ -3379,7 +3384,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–05:15 | Lesson Phase: Economic Mechanics | Tone Alert: Scholarly animation breaking down the triangular trade routes and enduring global legacies.",
           "viewing_task": "[01:10] Recall: What three legs made up the Triangular Trade connecting Europe, Africa, and the Americas?\n[02:50] Explain: How did British industrial manufacturing (guns, brass, textiles) directly fuel the capture of human beings along the West African coast?\n[04:40] Challenge: How did legal systems like chattel slavery define human beings as property to justify lifelong exploitation?",
-          "model_answer": "Recall: Outward leg (manufactured goods from Britain to Africa); Middle Passage (captive Africans transported to the Americas); Homeward leg (raw sugar, tobacco, and rum shipped back to Britain).\nExplain: European merchants traded firearms and luxury manufactured goods with coastal African leaders in exchange for war captives, creating an escalating cycle where inland states required firearms to defend themselves from slaving raids.\nChallenge: Chattel slavery legally stripped humans of personhood, declaring them commercial commodities ('goods and chattels') who could be bought, mortgaged, insured, and inherited across generations."
+          "model_answer": "Recall: Outward leg (manufactured goods from Britain to Africa); Middle Passage (captive Africans transported to the Americas); Homeward leg (raw sugar, tobacco, and rum shipped back to Britain).\nExplain: European merchants traded firearms and luxury manufactured goods with coastal African leaders in exchange for war captives, creating an escalating cycle where inland states required firearms to defend themselves from slaving raids.\nChallenge: Chattel slavery legally stripped humans of personhood, declaring them commercial commodities ('goods and chattels') who could be bought, mortgaged, insured, and inherited across generations.",
+          "channel": "TED-Ed"
         },
         {
           "type": "era",
@@ -3389,7 +3395,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:30 | Lesson Phase: Triangular Trade & Middle Passage | Tone Alert: Sensitive BBC Two History File documentary examining West African kingdoms, European coastal forts, British slaving ports, and primary evidence of the Middle Passage.",
           "viewing_task": "[02:45] Quick Check: What three legs made up the \"Triangular Trade\" linking British ports, West Africa, and the Caribbean/Americas?\n[10:30] Hinge Question: How do primary sources like Olaudah Equiano’s memoir and slave-ship cargo ledgers expose how British merchants treated human beings as commercial property?",
-          "model_answer": "Quick Check: Manufactured goods (guns, cloth, metalware) shipped from Britain to West Africa; enslaved Africans transported across the Middle Passage to the Americas; sugar, tobacco, and cotton shipped back to Britain.\nHinge Question: Ship ledgers and the Brookes diagram recorded enslaved Africans purely by measurements, tonnage, and insurance value, whereas Equiano’s eyewitness narrative restores the human terror, suffocation, and resistance below decks."
+          "model_answer": "Quick Check: Manufactured goods (guns, cloth, metalware) shipped from Britain to West Africa; enslaved Africans transported across the Middle Passage to the Americas; sugar, tobacco, and cotton shipped back to Britain.\nHinge Question: Ship ledgers and the Brookes diagram recorded enslaved Africans purely by measurements, tonnage, and insurance value, whereas Equiano’s eyewitness narrative restores the human terror, suffocation, and resistance below decks.",
+          "channel": "BBC / ERA"
         }
       ],
       "tasks": [
@@ -4422,7 +4429,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
           "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
           "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
-          "publish_at": "2027-01-31T18:00:00Z"
+          "publish_at": "2027-01-31T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -5344,7 +5352,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:11 | Lesson Phase: Lesson Hook | Tone Alert: Official Jamaican cultural heritage overview of Queen Nanny's leadership.",
           "viewing_task": "[00:50] Quick Check: In what rugged mountain range did Queen Nanny and the Windward Maroons establish their independent stronghold?\n[01:50] Hinge Question: Why did the British colonial military find it impossible to crush the Maroons despite vast superiority in soldiers and heavy artillery?",
-          "model_answer": "Quick Check: The Blue Mountains of eastern Jamaica.\nHinge Question: The Maroons mastered guerrilla warfare, camouflage, mountain topography, and long-range acoustic signaling using the abeng cow horn, turning the mountainous terrain into a deadly trap for heavily burdened British infantry."
+          "model_answer": "Quick Check: The Blue Mountains of eastern Jamaica.\nHinge Question: The Maroons mastered guerrilla warfare, camouflage, mountain topography, and long-range acoustic signaling using the abeng cow horn, turning the mountainous terrain into a deadly trap for heavily burdened British infantry.",
+          "channel": "Jamaica Information Service"
         },
         {
           "id": "UKfVuyFYQ6M",
@@ -5355,18 +5364,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:30–06:45 | Lesson Phase: Resistance & Sovereignty | Tone Alert: Comprehensive documentary analysis of Maroon military strategy and the 1739 treaty.",
           "viewing_task": "[01:30] Recall: What was Nanny Town, and how was it fortified against British incursions?\n[03:45] Explain: How did Maroon communities maintain African cultural traditions, governance systems, and agricultural autonomy?\n[05:50] Challenge: What were the ethical compromises of the 1739 Peace Treaty between the British Crown and the Maroons?",
-          "model_answer": "Recall: Nanny Town was a fortified village 2,000 feet up in the Blue Mountains, accessible only by a razor-thin mountain ridge that Maroons defended with boulders and snipers.\nExplain: Maroons retained West African Akan spiritual practices (Obeah), herbal medicine, communal land farming, and decentralized council governance, resisting colonial assimilation.\nChallenge: In exchange for full sovereign autonomy and 1,500 acres of land, the treaty required Maroons to capture and return newly escaped runaway enslaved people to colonial authorities and help put down internal slave rebellions, dividing Black resistance across Jamaica."
-        },
-        {
-          "id": "5Cc4LaSRiSc",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=5Cc4LaSRiSc",
-          "title": "Empire: A Taste for Power (Episode 1) | BBC / Jeremy Paxman",
-          "duration": "59 mins 17 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 08:30–28:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Jeremy Paxman traces how British commercial appetite for sugar, tobacco, and spices drove imperial conquest.",
-          "viewing_task": "[12:00] Recall: Why was Jamaican sugar referred to as 'White Gold' in 18th-century London?\n[18:30] Explain: How did British sugar consumption change from a luxury for monarchs into an everyday staple for industrial working families?\n[24:10] Challenge: How did the immense wealth generated by Caribbean sugar plantations directly finance the growth of British banks, stately homes, and the Industrial Revolution?",
-          "model_answer": "Recall: Sugar cane was the most profitable agricultural commodity in the world, generating vast fortunes for absentee British plantation owners.\nExplain: As imports surged and prices fell, sweetened tea became an indispensable, cheap energy source that fuelled long factory shifts for British industrial labourers.\nChallenge: Profits from slavery were funneled into London financial houses (e.g. Barclays, Bank of England), railway networks, and civic infrastructure, cementing the direct causal link between colonial exploitation and Britain's domestic modernisation."
+          "model_answer": "Recall: Nanny Town was a fortified village 2,000 feet up in the Blue Mountains, accessible only by a razor-thin mountain ridge that Maroons defended with boulders and snipers.\nExplain: Maroons retained West African Akan spiritual practices (Obeah), herbal medicine, communal land farming, and decentralized council governance, resisting colonial assimilation.\nChallenge: In exchange for full sovereign autonomy and 1,500 acres of land, the treaty required Maroons to capture and return newly escaped runaway enslaved people to colonial authorities and help put down internal slave rebellions, dividing Black resistance across Jamaica.",
+          "channel": "Jamaica History"
         },
         {
           "type": "era",
@@ -5376,7 +5375,8 @@ export default {
           "pathway": "Archival Documentary",
           "teacher_guidance": "Recommended Watch Window: 01:00–14:30 | Lesson Phase: Sugar Plantation Labour & Cultural Survival | Tone Alert: BBC Two History File reconstructing daily plantation life in the British Caribbean through historical records, examining field gangs, boiling houses, and cultural resilience.",
           "viewing_task": "[03:00] Quick Check: Why was working in a Caribbean sugar mill and boiling house so physically dangerous and exhausting?\n[11:30] Hinge Question: Beyond armed rebellion, how did enslaved people preserve African identity, family bonds, music, and language to resist dehumanisation on plantations?",
-          "model_answer": "Quick Check: Enslaved workers laboured up to 18 hours a day during harvest feeding heavy iron rollers and ladling boiling sugar syrup in extreme heat under threat of the whip.\nHinge Question: Planters tried to erase African names and languages, so keeping West African storytelling (Anansi), drumming, spirituals, foodways, and kinship networks alive was a daily act of cultural resistance."
+          "model_answer": "Quick Check: Enslaved workers laboured up to 18 hours a day during harvest feeding heavy iron rollers and ladling boiling sugar syrup in extreme heat under threat of the whip.\nHinge Question: Planters tried to erase African names and languages, so keeping West African storytelling (Anansi), drumming, spirituals, foodways, and kinship networks alive was a daily act of cultural resistance.",
+          "channel": "BBC / ERA"
         }
       ],
       "quiz": [
@@ -7306,7 +7306,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–01:28 | Lesson Phase: Lesson Hook | Tone Alert: Concise animated breakdown of the Sons of Liberty and the dumping of tea.",
           "viewing_task": "[00:40] Quick Check: How many chests of British East India Company tea were destroyed in Boston Harbour on 16 December 1773?\n[01:15] Hinge Question: Why were American colonists so furious about a law that actually lowered the price of imported tea?",
-          "model_answer": "Quick Check: 342 chests.\nHinge Question: The Tea Act preserved Parliament's right to tax the colonies without their consent ('No taxation without representation') and granted the East India Company a corporate monopoly that undercut local American merchants."
+          "model_answer": "Quick Check: 342 chests.\nHinge Question: The Tea Act preserved Parliament's right to tax the colonies without their consent ('No taxation without representation') and granted the East India Company a corporate monopoly that undercut local American merchants.",
+          "channel": "Simple History"
         },
         {
           "id": "1cT_Z0KGhP8",
@@ -7317,18 +7318,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:15–03:30 | Lesson Phase: Causal Escalation | Tone Alert: Engaging historical analysis of British imperial taxation and colonial resistance.",
           "viewing_task": "[00:50] Recall: What was the Proclamation Line of 1763, and why did it infuriate American colonists?\n[02:00] Explain: How did the Stamp Act (1765) and Townshend Acts unite disparate American colonies against London?\n[03:10] Challenge: In what ways was the Boston Tea Party a carefully orchestrated act of political civil disobedience rather than a drunken riot?",
-          "model_answer": "Recall: King George III banned colonial settlement west of the Appalachian Mountains to prevent costly frontier wars with Native American nations.\nExplain: By levying direct duties on everyday paper items, glass, and tea without colonial parliamentary representation, London created a shared constitutional grievance that bridged rivalries between northern merchants and southern planters.\nChallenge: The Sons of Liberty operated with military precision: they damaged no property other than the tea, harmed no crew members, swept the decks clean afterward, and even replaced a broken padlock on one of the ships."
-        },
-        {
-          "id": "CHRPY1aBPug",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=CHRPY1aBPug",
-          "title": "Liberty! Episode 1: The Reluctant Revolutionaries (1763–1774) | PBS",
-          "duration": "56 mins 47 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 10:00–35:00 | Lesson Phase: Flipped Learning / Extension | Tone Alert: Acclaimed landmark PBS documentary using dramatic readings of original letters and diaries.",
-          "viewing_task": "[14:20] Recall: What financial debt did the British government carry following the Seven Years' War (French and Indian War)?\n[22:45] Explain: How did the Boston Massacre of March 1770 become an explosive propaganda victory for Paul Revere and Samuel Adams?\n[33:15] Challenge: Why did British ministers in London view colonial resistance as dangerous lawlessness that threatened the entire British constitution?",
-          "model_answer": "Recall: Britain's national debt had doubled to over £130 million, convincing Parliament that American colonists should help pay for their own military defence.\nExplain: Revere's sensationalised engraving depicted British soldiers firing an unprovoked volley into a peaceful crowd of unarmed citizens, turning a chaotic street clash into an enduring symbol of imperial tyranny.\nChallenge: London believed in absolute parliamentary sovereignty: if the American colonies were exempt from parliamentary taxation, the authority of the British Crown and the rule of law across the entire empire would collapse."
+          "model_answer": "Recall: King George III banned colonial settlement west of the Appalachian Mountains to prevent costly frontier wars with Native American nations.\nExplain: By levying direct duties on everyday paper items, glass, and tea without colonial parliamentary representation, London created a shared constitutional grievance that bridged rivalries between northern merchants and southern planters.\nChallenge: The Sons of Liberty operated with military precision: they damaged no property other than the tea, harmed no crew members, swept the decks clean afterward, and even replaced a broken padlock on one of the ships.",
+          "channel": "TED-Ed"
         }
       ],
       "tasks": [
@@ -8394,7 +8385,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original tour of Paul Revere’s 1770 engraving of the Boston Massacre, exposing five deliberate propaganda distortions including \"Butcher’s Hall\" and the erasure of Crispus Attucks.",
           "viewing_task": "Identify two deliberate inaccuracies in Paul Revere’s 1770 print and explain how each served Patriot propaganda against British rule.",
           "model_answer": "Revere turned a chaotic snowball-and-club riot into an orderly British firing squad under a fake \"Butcher’s Hall\" sign to inflame colonial outrage and unite the Thirteen Colonies against Westminster.",
-          "publish_at": "2027-01-03T18:00:00Z"
+          "publish_at": "2027-01-03T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -9010,10 +9002,31 @@ export default {
           "image_alt": "Original printed broadside of Lord Dunmore’s Proclamation dated 7 November 1775 aboard the ship William off Norfolk, Virginia declaring all indentured servants and enslaved Black people belonging to American rebels free if willing to bear arms for King George III"
         },
         {
+          "id": "fbe_l5_src_c",
+          "letter": "C",
+          "type": "visual",
+          "src": "/images/declaration_of_independence.jpg",
+          "image": "/images/declaration_of_independence.jpg",
+          "title": "Source B (Enlightenment Ideology): Declaration of Independence (John Trumbull, 4 July 1776)",
+          "caption": "Monumental oil painting by John Trumbull depicting the Committee of Five (John Adams, Roger Sherman, Robert Livingston, Thomas Jefferson, and Benjamin Franklin) presenting the draft Declaration of Independence to John Hancock.",
+          "citation": "United States Capitol Rotunda, Washington, D.C. Oil on canvas by John Trumbull, 1818.",
+          "provenance": "Commissioned by the United States Congress in 1817 to commemorate the founding constitutional act of the republic.",
+          "context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness.",
+          "question": "How does John Trumbull's painting celebrate the Committee of Five presenting the Declaration of Independence to the Continental Congress?",
+          "disciplinary_focus": "ENLIGHTENMENT IDEOLOGY",
+          "question_badge": "ENLIGHTENMENT IDEOLOGY",
+          "model_answer": "It frames the moment as an orderly, dignified gathering of rational republican statesmen, emphasising moral courage and philosophical resolve over revolutionary violence.",
+          "source_context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness.",
+          "teacher_notes": {
+            "source_context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness. **Class Discussion:** How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?",
+            "hinge_question": "How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?"
+          }
+        },
+        {
           "id": "fbe_l5_src_b",
           "letter": "B",
           "type": "written",
-          "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+          "title": "Source C (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
           "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
           "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
           "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
@@ -9031,27 +9044,6 @@ export default {
           "text_type": "verbatim",
           "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
           "studio_voice_label": "Speech of Thayendanegea (Joseph…"
-        },
-        {
-          "id": "fbe_l5_src_c",
-          "letter": "C",
-          "type": "visual",
-          "src": "/images/declaration_of_independence.jpg",
-          "image": "/images/declaration_of_independence.jpg",
-          "title": "Source C (Enlightenment Ideology): Declaration of Independence (John Trumbull, 4 July 1776)",
-          "caption": "Monumental oil painting by John Trumbull depicting the Committee of Five (John Adams, Roger Sherman, Robert Livingston, Thomas Jefferson, and Benjamin Franklin) presenting the draft Declaration of Independence to John Hancock.",
-          "citation": "United States Capitol Rotunda, Washington, D.C. Oil on canvas by John Trumbull, 1818.",
-          "provenance": "Commissioned by the United States Congress in 1817 to commemorate the founding constitutional act of the republic.",
-          "context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness.",
-          "question": "How does John Trumbull's painting celebrate the Committee of Five presenting the Declaration of Independence to the Continental Congress?",
-          "disciplinary_focus": "ENLIGHTENMENT IDEOLOGY",
-          "question_badge": "ENLIGHTENMENT IDEOLOGY",
-          "model_answer": "It frames the moment as an orderly, dignified gathering of rational republican statesmen, emphasising moral courage and philosophical resolve over revolutionary violence.",
-          "source_context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness.",
-          "teacher_notes": {
-            "source_context": "On 4 July 1776, the Continental Congress voted to approve the Declaration of Independence. Jefferson's preamble asserted that all men possess unalienable rights to life, liberty, and the pursuit of happiness. **Class Discussion:** How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?",
-            "hinge_question": "How did Thomas Jefferson reconcile writing that 'all men are created equal' while personally enslaving over 600 human beings?"
-          }
         },
         {
           "id": "fbe_l5_src_d",
@@ -9142,7 +9134,7 @@ export default {
               {
                 "time": "28–44m",
                 "label": "Primary Source Investigation (Sources A–B)",
-                "instruction": "Unpack Source A (Lord Dunmore's Proclamation of Freedom to Enslaved…) and Source B (Speech of Thayendanegea / Joseph Brant to Lord George Germain, 1776), cross-referencing contemporary details and provenance against Stages 1–3."
+                "instruction": "Unpack Source A (Lord Dunmore's Proclamation of Freedom to Enslaved…) and Source C (Speech of Thayendanegea / Joseph Brant to Lord George Germain, 1776), cross-referencing contemporary details and provenance against Stages 1–3."
               },
               {
                 "time": "44–50m",
@@ -9162,7 +9154,7 @@ export default {
               {
                 "time": "08–24m",
                 "label": "Stages 4–5 & Sources C–E Cross-Referencing",
-                "instruction": "Read Stages 4–5 (\"Siege of Yorktown & British Surrender\" and \"The Treaty of Paris & The Black Loyalists\") to complete the Verso spine, then interrogate Source C (Declaration of Independence (John Trumbull, 4 July 1776)), Source D (The Book of Negroes: Inspection Certificate Signed by…), Source E (The Treaty of Paris: Signatures and Wax Seals Page (3…) to weigh competing perspectives."
+                "instruction": "Read Stages 4–5 (\"Siege of Yorktown & British Surrender\" and \"The Treaty of Paris & The Black Loyalists\") to complete the Verso spine, then interrogate Source B (Declaration of Independence (John Trumbull, 4 July 1776)), Source D (The Book of Negroes: Inspection Certificate Signed by…), Source E (The Treaty of Paris: Signatures and Wax Seals Page (3…) to weigh competing perspectives."
               },
               {
                 "time": "24–44m",
@@ -9210,7 +9202,8 @@ export default {
           "pathway": "Starter Hook",
           "teacher_guidance": "Recommended Watch Window: 00:00–03:38 | Lesson Phase: Lesson Hook | Tone Alert: Analytical breakdown of the philosophical contradictions at the heart of the 1776 Declaration.",
           "viewing_task": "[01:10] Quick Check: Who drafted the American Declaration of Independence in Philadelphia in July 1776?\n[02:40] Hinge Question: How could the Declaration assert that 'all men are created equal' when its authors held hundreds of human beings in chattel slavery?",
-          "model_answer": "Quick Check: Thomas Jefferson.\nHinge Question: The founders viewed 'equality' as applying exclusively to propertied white men; a drafted paragraph condemning King George III for the slave trade was deliberately deleted to maintain political unity with wealthy southern slaveholders."
+          "model_answer": "Quick Check: Thomas Jefferson.\nHinge Question: The founders viewed 'equality' as applying exclusively to propertied white men; a drafted paragraph condemning King George III for the slave trade was deliberately deleted to maintain political unity with wealthy southern slaveholders.",
+          "channel": "TED-Ed"
         },
         {
           "id": "E7yNN_g0Blo",
@@ -9221,18 +9214,8 @@ export default {
           "pathway": "Core Enquiry",
           "teacher_guidance": "Recommended Watch Window: 00:20–05:10 | Lesson Phase: Deep Forensic Enquiry | Tone Alert: Rigorous historical investigation into Lord Dunmore's Proclamation and the Book of Negroes.",
           "viewing_task": "[01:15] Recall: What offer did Lord Dunmore make to enslaved people in November 1775?\n[02:50] Explain: How did Black Loyalist regiments like the Ethiopian Regiment fight for the British Crown in exchange for liberty?\n[04:30] Challenge: What was the 'Book of Negroes', and how did it protect 3,000 Black Loyalists during the British evacuation of New York in 1783?",
-          "model_answer": "Recall: Dunmore promised immediate freedom to any enslaved person owned by rebel colonists who escaped and joined the King's armed forces.\nExplain: Wearing uniforms emblazoned with 'Liberty to Slaves', hundreds of escapees served as scouts, infantrymen, and river pilots, fighting not out of loyalty to Britain, but for their own liberation.\nChallenge: General Guy Carleton refused George Washington's demands to return escaped enslaved people as property; British naval officers recorded names, physical descriptions, and escape details in a ledger called the Book of Negroes, granting them certificates of freedom to evacuate to Nova Scotia."
-        },
-        {
-          "type": "youtube",
-          "id": "ZFkq9oXcX48",
-          "url": "https://www.youtube.com/watch?v=ZFkq9oXcX48",
-          "title": "Liberty! Episode 2: Blows Must Decide (1774–1776) | PBS Documentary",
-          "duration": "58 mins 32 secs",
-          "pathway": "Documentary Depth",
-          "teacher_guidance": "Recommended Watch Window: 03:00–14:00 | Lesson Phase: Road to Independence | Tone Alert: Definitive PBS documentary dramatising the First Continental Congress, Lexington and Concord, and the drafting of the 1776 Declaration.",
-          "viewing_task": "[08:15] Escalation to War: Why did King George III declare that the American colonies were in 'open rebellion' following the Olive Branch Petition?",
-          "model_answer": "King George III rejected any compromise with the colonists after Bunker Hill, declaring all colonial leaders traitors and ordering full military force to crush resistance, making full independence inevitable."
+          "model_answer": "Recall: Dunmore promised immediate freedom to any enslaved person owned by rebel colonists who escaped and joined the King's armed forces.\nExplain: Wearing uniforms emblazoned with 'Liberty to Slaves', hundreds of escapees served as scouts, infantrymen, and river pilots, fighting not out of loyalty to Britain, but for their own liberation.\nChallenge: General Guy Carleton refused George Washington's demands to return escaped enslaved people as property; British naval officers recorded names, physical descriptions, and escape details in a ledger called the Book of Negroes, granting them certificates of freedom to evacuate to Nova Scotia.",
+          "channel": "Black Loyalist Heritage Centre"
         }
       ],
       "tasks": [
@@ -10317,7 +10300,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original tour of John Trumbull’s 1819 Capitol Rotunda painting, separating the 28 June draft presentation from 4 July myths and examining whose voices were excluded from Independence Hall.",
           "viewing_task": "Identify two historical myths exposed in Trumbull’s 1819 painting and explain whose voices are missing from the room.",
           "model_answer": "The painting shows the 28 June draft handover rather than a single 4 July signing and invents captured British flags on the wall, while excluding women, Indigenous nations, and enslaved African Americans.",
-          "publish_at": "2027-02-07T18:00:00Z"
+          "publish_at": "2027-02-07T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },
@@ -11750,7 +11734,8 @@ export default {
           "teacher_guidance": "Two-voice Hub Original solemn tour of the 1788 Brookes slave ship broadside, examining how cold Royal Navy measurements exposed the reality of the Middle Passage and strengthened the abolitionist campaign.",
           "viewing_task": "Why was a plain technical diagram of the Brookes more persuasive to British MPs and the public than a dramatic painting?",
           "model_answer": "Its exact Royal Navy measurements — showing 16 inches per adult man and revealing 609 people had been crammed aboard before the 1788 cap of 454 — stripped away slave-traders’ excuses with undeniable proof.",
-          "publish_at": "2027-01-31T18:00:00Z"
+          "publish_at": "2027-01-31T18:00:00Z",
+          "channel": "The History Revision Hub"
         }
       ]
     },

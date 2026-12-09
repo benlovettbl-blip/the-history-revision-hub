@@ -49,6 +49,10 @@
     "ww2_l1_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the clear stitched window, rubber hood, and metal tin.",
+        "question": "Even though poison gas bombs were never dropped on British towns, why did the government make every child practise wearing masks?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l1_src_b"
       ],
@@ -138,6 +142,10 @@
     "ww2_l2_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the small suitcases, paper coat labels, and waiting guard.",
+        "question": "City children arrived in quiet countryside villages carrying tiny bags and name tags. How might both evacuees and country families have felt?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l2_src_b"
       ],
@@ -227,6 +235,10 @@
     "ww2_l3_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the captains shaking hands in front of packed stands.",
+        "question": "Why is it important to remember successful, everyday teams like Hakoah Vienna before learning about Nazi laws that targeted Jewish people?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l3_src_a"
       ],
@@ -316,6 +328,10 @@
     "ww2_l4_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the sleeping girl’s suitcase and the white coat tags.",
+        "question": "These children reached safety in England, yet why was stepping off that train also one of the hardest moments of their lives?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l4_src_b"
       ],
@@ -448,6 +464,10 @@
     "ww2_l5_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the two children’s faces beside the single suitcase.",
+        "question": "Why did the sculptor carve both German and Czech words onto this London station statue instead of using English alone?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l5_src_c"
       ],
@@ -583,6 +603,10 @@
     "ww2_l6_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Notice how close the bunks stand beside the tiled wall.",
+        "question": "Why did thousands of Londoners choose to sleep on noisy underground train platforms every night instead of staying in their own warm beds?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l6_src_c"
       ],
@@ -672,6 +696,10 @@
     "ww2_l7_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the child’s bright smile, garden tools, and bold lettering.",
+        "question": "Why did wartime posters paint gardening as a cheerful march for children instead of simply printing a boring government food notice?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l7_src_c"
       ],
@@ -761,6 +789,10 @@
     "ww2_l8_src": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the pilot inside the cockpit beside the huge engine.",
+        "question": "Before the war, women were rarely allowed to fly military planes. How did wartime shortages change what people believed women could do?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l8_src_c"
       ],
@@ -893,6 +925,10 @@
     "ww2_l9_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Look at the glass valve racks beside the spinning paper tape.",
+        "question": "Everything inside Bletchley Park stayed strictly secret for thirty years. Why couldn’t the operators tell even their families what they built?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l9_src_c"
       ],
@@ -982,6 +1018,10 @@
     "ww2_l10_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Compare the cheerful waving flags above with the ground beneath their shoes.",
+        "question": "On VE Day people danced in the streets, yet what difficult problems did this Battersea photograph show Britain still faced in peace?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l10_src_b"
       ],
@@ -1071,6 +1111,10 @@
     "ww2_l11_src": {
       "mode": "source_tour",
       "voice": "British Male Historian",
+      "watchQuestion": {
+        "watchCue": "Notice the RAF plane markings beside the children climbing down.",
+        "question": "After six years of war, why does seeing military bombers carry young survivors to safety feel like a turning point in 1945?"
+      },
       "matchSourceIds": [
         "ks2_ww2_l11_src_a"
       ],

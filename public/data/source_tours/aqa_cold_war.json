@@ -123,7 +123,11 @@
           "originY": 55,
           "subtitle": "Stalin nodded calmly without asking what it was—already briefed by Soviet spies inside the atomic project while planning his own nuclear race."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the polite posed distance between Truman and Stalin on the palace steps.",
+        "question": "Why does an official military photograph of courteous smiles disguise how thoroughly distrust and atomic secrecy had already fractured the Grand Alliance?"
+      }
     },
     "aqacw_l01_src_e": {
       "mode": "source_tour",
@@ -170,7 +174,11 @@
           "originY": 50,
           "subtitle": "Japan surrendered days later, yet the weapon also convinced Joseph Stalin that Moscow had to break America’s atomic monopoly immediately."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look from the dark ground smoke up toward the high flattened cloud above.",
+        "question": "Why can an aerial military photograph document the scale of destruction over Nagasaki while remaining silent about both civilian suffering below and Soviet fears?"
+      }
     },
     "aqacw_l02_banner": {
       "mode": "banner_intro",
@@ -293,7 +301,11 @@
           "originY": 52,
           "subtitle": "Pull back across this quiet valley. One lone figure stands on the western bank while families wait opposite—proving how swiftly rival superpowers split Germany in half."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look along the narrow stream separating the armed border guard from the western bank.",
+        "question": "Why did Western press photographers turn small rural border villages like Mödlareuth into enduring symbols of Cold War division?"
+      }
     },
     "aqacw_l03_banner": {
       "mode": "banner_intro",
@@ -416,7 +428,11 @@
           "originY": 50,
           "subtitle": "Berryman ridicules soft US critics while showing how Republican and Democratic leaders united behind active containment in Europe."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the shared grip on the money sack with the lone figure entering.",
+        "question": "How does Berryman’s caricature persuade American newspaper readers that opposing Soviet aid is naive rather than a legitimate foreign-policy debate?"
+      }
     },
     "aqacw_l04_banner": {
       "mode": "banner_intro",
@@ -539,7 +555,11 @@
           "originY": 44,
           "subtitle": "Beyond coal and flour, Operation Little Vittles turned former Second World War enemies into loyal Western friends—humiliating Soviet siege propaganda across the world."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the rows of tiny white cloth parachutes knotted across the metal bunk.",
+        "question": "Why were personal human-interest photographs like Halvorsen’s sweet parcels just as valuable to Western governments in 1948 as tonnage records of coal and flour?"
+      }
     },
     "aqacw_l05_banner": {
       "mode": "banner_intro",
@@ -662,7 +682,11 @@
           "originY": 50,
           "subtitle": "Yet marching onward toward China’s Yalu River soon brought three hundred thousand Chinese troops pouring across the frozen border."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look at MacArthur’s solitary silhouette framed upfront ahead of his shipboard staff.",
+        "question": "Why would heroic command-deck photographs like this raise MacArthur’s prestige in Washington before his push toward China triggered a wider war?"
+      }
     },
     "aqacw_l06_banner": {
       "mode": "banner_intro",
@@ -785,7 +809,11 @@
           "originY": 50,
           "subtitle": "Every guerrilla fighter could vanish beneath American helicopter sweeps—explaining why rising US troop numbers brought stalemate rather than victory."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the two standing soldiers above with the narrow earthen hole beneath them.",
+        "question": "Why does a single soldier crawling into clay with a torch expose why America’s massive technological superiority failed to crush Vietcong guerrilla networks?"
+      }
     },
     "aqacw_l07_banner": {
       "mode": "banner_intro",
@@ -908,7 +936,11 @@
           "originY": 75,
           "subtitle": "At the bottom edge, ordinary desert Joshua trees frame the inferno. Releasing photographs like this advertised American atomic reach while Moscow raced to explode its own hydrogen bomb."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look against the bright right edge of the fireball for the dark steel tower.",
+        "question": "Why did US military authorities publicise controlled Nevada test images like this to reassure citizens while intensifying Moscow’s urgency to catch up?"
+      }
     },
     "aqacw_l07_src_c": {
       "mode": "source_tour",
@@ -953,7 +985,11 @@
           "originY": 50,
           "subtitle": "Hidden inside countryside fields alongside Polaris submarines, missiles like Titan locked both superpowers inside Mutually Assured Destruction."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the deep steel ring walls plunging down around the pointed missile cone.",
+        "question": "How does photographing an intact missile buried inside reinforced concrete communicate deterrence strength while masking how close hair-trigger readiness brought humanity to disaster?"
+      }
     },
     "aqacw_l08_banner": {
       "mode": "banner_intro",
@@ -1079,7 +1115,11 @@
           "originY": 82,
           "subtitle": "Below on the damp cobblestones, citizens pause beside a small pre-war saloon car—ten days before Soviet tanks returned to crush the uprising."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look up toward the iron balconies where the torn tricolour hangs above the street.",
+        "question": "Why did removing the state crest rather than raising a different flag communicate the Hungarians’ exact political demand in October 1956?"
+      }
     },
     "aqacw_l08_src_e": {
       "mode": "source_tour",
@@ -1124,7 +1164,11 @@
           "originY": 50,
           "subtitle": "Because President Eisenhower refused to apologise for the secret spy flights, Khrushchev tore up the May 1960 Paris Peace Summit before talks even began."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Read the neat printed Russian label card resting beside the English survival pouch.",
+        "question": "Why was placing captured pilot gear inside a public Moscow exhibition far more damaging to Eisenhower than denying the flight in private diplomacy?"
+      }
     },
     "aqacw_l09_banner": {
       "mode": "banner_intro",
@@ -1247,7 +1291,11 @@
           "originY": 50,
           "subtitle": "Rather than risk Allied retaliation with Soviet tanks, East German authorities sent German workers themselves to lock down the city’s last open escape route."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Notice the factory militia standing forward in front of the armoured water-cannon trucks.",
+        "question": "Why did Walter Ulbricht’s government put armed German factory militias in front of the cameras on 13 August 1961 while keeping Soviet armour out of sight?"
+      }
     },
     "aqacw_l10_banner": {
       "mode": "banner_intro",
@@ -1370,7 +1418,11 @@
           "originY": 84,
           "subtitle": "Across the white wake, American destroyer USS Barry tracks parallel with silent guns. Public photos showed Soviet withdrawal—while America’s secret Turkish missile pledge stayed hidden."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the long canvas-wrapped shapes on the freighter deck with the warship alongside.",
+        "question": "Why did Washington release dramatic open-sea inspection photographs showing Soviet retreat while keeping the matching US missile concession in Turkey strictly confidential?"
+      }
     },
     "aqacw_l11_banner": {
       "mode": "banner_intro",
@@ -1496,7 +1548,11 @@
           "originY": 50,
           "subtitle": "Ordered by Dubček not to shoot, citizens resisted with graffiti, altered road signs, and street courage—forever dividing world communism even as Soviet force prevailed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the upright figure raising the national flag with the burning tank beside them.",
+        "question": "Why did scenes of unarmed defiance in Prague shock foreign Communist parties across Europe even though Warsaw Pact troops held military control?"
+      }
     },
     "aqacw_l12_banner": {
       "mode": "banner_intro",
@@ -1619,7 +1675,11 @@
           "originY": 50,
           "subtitle": "With zero visible borders across Earth’s atmosphere, images like Earthrise reinforced public pressure on Washington and Moscow to limit nuclear arms under SALT I."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Contrast the barren grey lunar horizon below with the fragile blue globe above.",
+        "question": "Why could a non-military space photograph captured during 1968 shift public attitudes toward superpower arms talks in ways diplomatic speeches could not?"
+      }
     },
     "aqacw_unit_cover": {
       "mode": "unit_cover_intro",

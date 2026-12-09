@@ -368,7 +368,11 @@
           "originY": 50,
           "subtitle": "Stitched under Bishop Odo’s supervision after Hastings, this linen panel branded Harold an oath-breaker before Christendom. Yet how freely was any vow sworn?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare William’s upright sword on the left with Harold’s outstretched hands touching both chests.",
+        "question": "Because Norman patrons commissioned this embroidery after 1066, how should historians weigh its version of Harold’s oath?"
+      }
     },
     "aqanorm_l02_banner": {
       "mode": "banner_intro",
@@ -491,7 +495,11 @@
           "originY": 50,
           "subtitle": "Notice the broken spears and fallen horses strewn along the lower margin: late afternoon attrition finally cracked England’s resistance."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the warrior clutching an arrow with the axeman falling beneath the Latin caption.",
+        "question": "Why does this crowded death scene make it difficult to reconstruct the exact moment Harold fell at Hastings?"
+      }
     },
     "aqanorm_l03_banner": {
       "mode": "banner_intro",
@@ -614,7 +622,11 @@
           "originY": 50,
           "subtitle": "Along the Welsh frontier, William handed compact blocks of territory to fitzOsbern, Roger of Montgomery, and Hugh of Avranches to pacify border raids."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the red Roman tile bands built into the pale limestone keep above the river.",
+        "question": "Why would a Norman Marcher baron deliberately build salvaged Roman masonry into a frontier fortress in 1067?"
+      }
     },
     "aqanorm_l04_banner": {
       "mode": "banner_intro",
@@ -737,7 +749,11 @@
           "originY": 50,
           "subtitle": "Struck on 2 August 1100, Rufus died instantly before Henry I seized Winchester’s treasury—leaving chroniclers torn between accident and divine judgement."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Observe the Victorian iron casing enclosing the older stone inside the quiet New Forest glade.",
+        "question": "Why might medieval monastic chroniclers prefer to frame Rufus’ sudden death as divine judgement rather than political murder?"
+      }
     },
     "aqanorm_l05_banner": {
       "mode": "banner_intro",
@@ -860,7 +876,11 @@
           "originY": 50,
           "subtitle": "Subinfeudation let barons like the Lacys carve out smaller knight’s fees around castles in return for forty days’ armed garrison duty each year."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the stone gatehouse and outer curtain wall crowning the steep ridge above the valley.",
+        "question": "How did stone marcher castles help Norman lords enforce feudal service from their own knights as well as English neighbours?"
+      }
     },
     "aqanorm_l06_banner": {
       "mode": "banner_intro",
@@ -983,7 +1003,11 @@
           "originY": 50,
           "subtitle": "Under Forest law outside ordinary shire justice, killing a royal hart or hind carried blinding—deepening peasant bitterness toward Norman rule."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note how the ancient trunks branch unusually high above the bare woodland floor below.",
+        "question": "What can surviving woodland management tell historians about peasant survival that hostile royal chroniclers rarely recorded?"
+      }
     },
     "aqanorm_l07_banner": {
       "mode": "banner_intro",
@@ -1106,7 +1130,11 @@
           "originY": 50,
           "subtitle": "While southern villages suffered rising rents without war, Domesday’s Yorkshire pages preserve physical proof of how brutally northern rural life collapsed."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Scan the narrow Latin column for the repeated abbreviated word marking empty northern estates.",
+        "question": "Why did King William’s clerks record wasted northern manors so precisely sixteen years after the Harrying?"
+      }
     },
     "aqanorm_l08_banner": {
       "mode": "banner_intro",
@@ -1229,7 +1257,11 @@
           "originY": 50,
           "subtitle": "Though 166 houses fell to clear Lincoln Castle, steady coinage and river-borne wool commerce restored thriving town markets before 1100."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Examine the four letters stamped inside small circles between the arms of the cross.",
+        "question": "Why was preserving Anglo-Saxon coin quality and Latin peace slogans vital for William’s control of English towns?"
+      }
     },
     "aqanorm_l09_banner": {
       "mode": "banner_intro",
@@ -1352,7 +1384,11 @@
           "originY": 50,
           "subtitle": "Inside Winchester’s precinct sat Lanfranc’s 1070–76 reform councils while King William wore his crown at Easter, fusing royal and ecclesiastical majesty."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Follow the three stacked tiers of rounded arches rising cleanly up the massive limestone piers.",
+        "question": "What message did tearing down Anglo-Saxon minsters for giant Norman stone cathedrals send to conquered English congregations?"
+      }
     },
     "aqanorm_l10_banner": {
       "mode": "banner_intro",
@@ -1441,7 +1477,11 @@
           "originY": 50,
           "subtitle": "Placing a cathedral-grade stone chapel inside London’s greatest fortress showed how tightly Norman kingship fused military force with divine sanction."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Note the heavy round piers and unadorned stone capitals curving cleanly around the eastern altar.",
+        "question": "How does placing a quiet Caen-stone chapel inside the Tower’s thick walls complicate views of Norman rule as purely brutal?"
+      }
     },
     "aqanorm_l11_banner": {
       "mode": "banner_intro",
@@ -1564,7 +1604,11 @@
           "originY": 50,
           "subtitle": "Because Rufus viewed bishops like feudal barons owing cash and knights, Pope Urban II’s ban on lay investiture sparked irreconcilable deadlock."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Look closely at the bare upright sword beside the crowned portrait and Latin royal title.",
+        "question": "Why would a king fighting the Church over bishoprics still rely on traditional royal imagery on his coins?"
+      }
     },
     "aqanorm_l12_banner": {
       "mode": "banner_intro",
@@ -1687,7 +1731,11 @@
           "originY": 50,
           "subtitle": "Seven times daily, Cluniac monks processed silently out of this cloister to chant Latin offices—trading manual farm labour for constant intercession."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Trace the neat pale stone corners framing the dark flint walls around the open courtyard.",
+        "question": "Why would violent Norman barons spend vast fortunes building enclosed stone priories for Cluniac monks across England?"
+      }
     },
     "aqanorm_l13_banner": {
       "mode": "banner_intro",
@@ -1810,7 +1858,11 @@
           "originY": 50,
           "subtitle": "Linking basement wells to battlements ran tight spiral staircases—letting armed garrisons hold the tower while royal ministers worked in upper chambers."
         }
-      ]
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare the thick outer defensive walls with the curved chapel projection on the eastern side.",
+        "question": "How does an architectural floorplan help historians prove the White Tower served as a royal palace as well as a fortress?"
+      }
     }
   }
 }
