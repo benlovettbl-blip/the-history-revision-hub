@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_early_islamic_baghdad",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "caliph": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caliph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caliph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caliph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caliph_def.mp3"
+    },
+    "abbasid": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/abbasid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/abbasid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/abbasid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/abbasid_def.mp3"
+    },
+    "canals": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/canals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/canals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/canals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/canals_def.mp3"
+    },
+    "madinat al-salam": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_al_salam_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_al_salam_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_al_salam_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_al_salam_def.mp3"
+    },
+    "anglo-saxon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/anglo_saxon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/anglo_saxon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/anglo_saxon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/anglo_saxon_def.mp3"
+    },
+    "house of wisdom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/house_of_wisdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/house_of_wisdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/house_of_wisdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/house_of_wisdom_def.mp3"
+    },
+    "parchment": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/parchment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/parchment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/parchment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/parchment_def.mp3"
+    },
+    "samarkand": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/samarkand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/samarkand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/samarkand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/samarkand_def.mp3"
+    },
+    "translation movement": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_movement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_movement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_movement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_movement_def.mp3"
+    },
+    "patrons": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/patrons_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/patrons_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/patrons_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/patrons_def.mp3"
+    },
+    "algebra": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algebra_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algebra_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algebra_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algebra_def.mp3"
+    },
+    "algorithm": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algorithm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algorithm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algorithm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/algorithm_def.mp3"
+    },
+    "astrolabe": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/astrolabe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/astrolabe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/astrolabe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/astrolabe_def.mp3"
+    },
+    "camera obscura": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/camera_obscura_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/camera_obscura_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/camera_obscura_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/camera_obscura_def.mp3"
+    },
+    "bimaristan": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bimaristan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bimaristan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bimaristan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bimaristan_def.mp3"
+    },
+    "bazaar": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bazaar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bazaar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bazaar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/bazaar_def.mp3"
+    },
+    "caravanserai": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caravanserai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caravanserai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caravanserai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caravanserai_def.mp3"
+    },
+    "dhow": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dhow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dhow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dhow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dhow_def.mp3"
+    },
+    "sakk": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/sakk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/sakk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/sakk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/sakk_def.mp3"
+    },
+    "dirham": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dirham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dirham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dirham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/dirham_def.mp3"
+    },
+    "windcatcher": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/windcatcher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/windcatcher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/windcatcher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/windcatcher_def.mp3"
+    },
+    "hammam": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/hammam_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/hammam_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/hammam_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/hammam_def.mp3"
+    },
+    "geometric": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/geometric_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/geometric_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/geometric_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/geometric_def.mp3"
+    },
+    "arabesque": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/arabesque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/arabesque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/arabesque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/arabesque_def.mp3"
+    },
+    "calligraphy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/calligraphy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/calligraphy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/calligraphy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/calligraphy_def.mp3"
+    },
+    "siege": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/siege_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/siege_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/siege_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/siege_def.mp3"
+    },
+    "trebuchet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/trebuchet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/trebuchet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/trebuchet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/trebuchet_def.mp3"
+    },
+    "al-andalus": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/al_andalus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/al_andalus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/al_andalus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/al_andalus_def.mp3"
+    },
+    "renaissance": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/renaissance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/renaissance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/renaissance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/renaissance_def.mp3"
+    },
+    "legacy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_def.mp3"
+    }
+  }
+}

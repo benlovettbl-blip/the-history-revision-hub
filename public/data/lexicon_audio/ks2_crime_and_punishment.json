@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_crime_and_punishment",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "twelve tables": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_tables_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_tables_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_tables_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_tables_def.mp3"
+    },
+    "magistrate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magistrate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magistrate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magistrate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magistrate_def.mp3"
+    },
+    "vigiles": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vigiles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vigiles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vigiles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vigiles_def.mp3"
+    },
+    "aquae sulis": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/aquae_sulis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/aquae_sulis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/aquae_sulis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/aquae_sulis_def.mp3"
+    },
+    "curse tablet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/curse_tablet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/curse_tablet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/curse_tablet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/curse_tablet_def.mp3"
+    },
+    "tithing": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tithing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tithing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tithing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tithing_def.mp3"
+    },
+    "hue and cry": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hue_and_cry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hue_and_cry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hue_and_cry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hue_and_cry_def.mp3"
+    },
+    "wergild": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/wergild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/wergild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/wergild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/wergild_def.mp3"
+    },
+    "hundred court": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_court_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_court_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_court_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_court_def.mp3"
+    },
+    "trial by ordeal": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/trial_by_ordeal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/trial_by_ordeal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/trial_by_ordeal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/trial_by_ordeal_def.mp3"
+    },
+    "forest laws": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_laws_def.mp3"
+    },
+    "poaching": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poaching_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poaching_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poaching_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poaching_def.mp3"
+    },
+    "common law": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/common_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/common_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/common_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/common_law_def.mp3"
+    },
+    "magna carta": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_carta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_carta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_carta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_carta_def.mp3"
+    },
+    "sanctuary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/sanctuary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/sanctuary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/sanctuary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/sanctuary_def.mp3"
+    },
+    "vagrant": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vagrant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vagrant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vagrant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/vagrant_def.mp3"
+    },
+    "poor law": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poor_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poor_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poor_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/poor_law_def.mp3"
+    },
+    "high treason": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/high_treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/high_treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/high_treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/high_treason_def.mp3"
+    },
+    "ducking stool": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_stool_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_stool_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_stool_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_stool_def.mp3"
+    },
+    "superstition": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/superstition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/superstition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/superstition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/superstition_def.mp3"
+    },
+    "smuggling": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/smuggling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/smuggling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/smuggling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/smuggling_def.mp3"
+    },
+    "highwayman": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/highwayman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/highwayman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/highwayman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/highwayman_def.mp3"
+    },
+    "bloody code": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/bloody_code_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/bloody_code_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/bloody_code_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/bloody_code_def.mp3"
+    },
+    "transportation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/transportation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/transportation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/transportation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/transportation_def.mp3"
+    },
+    "rehabilitation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/rehabilitation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/rehabilitation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/rehabilitation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/rehabilitation_def.mp3"
+    },
+    "peelers": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/peelers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/peelers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/peelers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/peelers_def.mp3"
+    },
+    "policing by consent": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/policing_by_consent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/policing_by_consent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/policing_by_consent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/policing_by_consent_def.mp3"
+    },
+    "separate system": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_system_def.mp3"
+    },
+    "forensics": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forensics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forensics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forensics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forensics_def.mp3"
+    },
+    "dna profiling": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_def.mp3"
+    }
+  }
+}

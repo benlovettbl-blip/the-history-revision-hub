@@ -1,0 +1,1153 @@
+{
+  "unitId": "migrants_britain",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 148,
+  "terms": {
+    "great heathen army": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/great_heathen_army_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/great_heathen_army_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/great_heathen_army_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/great_heathen_army_def.mp3"
+    },
+    "danelaw": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/danelaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/danelaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/danelaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/danelaw_def.mp3"
+    },
+    "five boroughs": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/five_boroughs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/five_boroughs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/five_boroughs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/five_boroughs_def.mp3"
+    },
+    "christendom": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/christendom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/christendom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/christendom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/christendom_def.mp3"
+    },
+    "tenants-in-chief": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/tenants_in_chief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/tenants_in_chief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/tenants_in_chief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/tenants_in_chief_def.mp3"
+    },
+    "landownership": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/landownership_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/landownership_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/landownership_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/landownership_def.mp3"
+    },
+    "domesday book": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/domesday_book_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/domesday_book_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/domesday_book_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/domesday_book_def.mp3"
+    },
+    "assimilation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/assimilation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/assimilation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/assimilation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/assimilation_def.mp3"
+    },
+    "usury": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/usury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/usury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/usury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/usury_def.mp3"
+    },
+    "royal finance": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_finance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_finance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_finance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_finance_def.mp3"
+    },
+    "tallage": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/tallage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/tallage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/tallage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/tallage_def.mp3"
+    },
+    "wool industry": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/wool_industry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/wool_industry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/wool_industry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/wool_industry_def.mp3"
+    },
+    "flemish weavers": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/flemish_weavers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/flemish_weavers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/flemish_weavers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/flemish_weavers_def.mp3"
+    },
+    "lombard bankers": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/lombard_bankers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/lombard_bankers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/lombard_bankers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/lombard_bankers_def.mp3"
+    },
+    "hanseatic league": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/hanseatic_league_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/hanseatic_league_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/hanseatic_league_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/hanseatic_league_def.mp3"
+    },
+    "carta mercatoria": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/carta_mercatoria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/carta_mercatoria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/carta_mercatoria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/carta_mercatoria_def.mp3"
+    },
+    "blood libel": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/blood_libel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/blood_libel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/blood_libel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/blood_libel_def.mp3"
+    },
+    "statute of jewry (1275)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_def.mp3"
+    },
+    "statute of jewry": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/statute_of_jewry_1275_def.mp3"
+    },
+    "edict of expulsion (1290)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_def.mp3"
+    },
+    "edict of expulsion": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/edict_of_expulsion_1290_def.mp3"
+    },
+    "black death": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/black_death_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/black_death_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/black_death_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/black_death_def.mp3"
+    },
+    "peasants’ revolt (1381)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_def.mp3"
+    },
+    "peasants’ revolt": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/peasants_revolt_1381_def.mp3"
+    },
+    "alien": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_def.mp3"
+    },
+    "letters of denization": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_of_denization_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_of_denization_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_of_denization_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_of_denization_def.mp3"
+    },
+    "alien subsidy (1440)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_def.mp3"
+    },
+    "alien subsidy": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/alien_subsidy_1440_def.mp3"
+    },
+    "eoforwic": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/eoforwic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/eoforwic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/eoforwic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/eoforwic_def.mp3"
+    },
+    "jorvik": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/jorvik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/jorvik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/jorvik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/jorvik_def.mp3"
+    },
+    "coppergate": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/coppergate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/coppergate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/coppergate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/coppergate_def.mp3"
+    },
+    "king guthfrith": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/king_guthfrith_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/king_guthfrith_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/king_guthfrith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/king_guthfrith_def.mp3"
+    },
+    "eric bloodaxe": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/eric_bloodaxe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/eric_bloodaxe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/eric_bloodaxe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/eric_bloodaxe_def.mp3"
+    },
+    "samarkand dirham": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/samarkand_dirham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/samarkand_dirham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/samarkand_dirham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/samarkand_dirham_def.mp3"
+    },
+    "hogback tombstones": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/hogback_tombstones_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/hogback_tombstones_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/hogback_tombstones_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/hogback_tombstones_def.mp3"
+    },
+    "anglo-scandinavian": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/anglo_scandinavian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/anglo_scandinavian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/anglo_scandinavian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/anglo_scandinavian_def.mp3"
+    },
+    "protestant reformation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/protestant_reformation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/protestant_reformation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/protestant_reformation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/protestant_reformation_def.mp3"
+    },
+    "st bartholomew’s day massacre (1572)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_def.mp3"
+    },
+    "st bartholomew’s day massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/st_bartholomew_s_day_massacre_1572_def.mp3"
+    },
+    "black tudors": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/black_tudors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/black_tudors_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/black_tudors_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/black_tudors_def.mp3"
+    },
+    "east india company (1600)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_def.mp3"
+    },
+    "east india company": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/east_india_company_1600_def.mp3"
+    },
+    "royal african company (1672)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_def.mp3"
+    },
+    "royal african company": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_african_company_1672_def.mp3"
+    },
+    "ayahs and lascars": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_and_lascars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_and_lascars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_and_lascars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_and_lascars_def.mp3"
+    },
+    "egyptians act (1530)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_def.mp3"
+    },
+    "egyptians act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/egyptians_act_1530_def.mp3"
+    },
+    "whitehall conference (1655)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_def.mp3"
+    },
+    "whitehall conference": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/whitehall_conference_1655_def.mp3"
+    },
+    "evil may day (1517)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_def.mp3"
+    },
+    "evil may day": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/evil_may_day_1517_def.mp3"
+    },
+    "stranger churches": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/stranger_churches_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/stranger_churches_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/stranger_churches_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/stranger_churches_def.mp3"
+    },
+    "new draperies": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/new_draperies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/new_draperies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/new_draperies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/new_draperies_def.mp3"
+    },
+    "cornelius vermuyden": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/cornelius_vermuyden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/cornelius_vermuyden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/cornelius_vermuyden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/cornelius_vermuyden_def.mp3"
+    },
+    "fen tigers": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/fen_tigers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/fen_tigers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/fen_tigers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/fen_tigers_def.mp3"
+    },
+    "wynkyn de worde": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/wynkyn_de_worde_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/wynkyn_de_worde_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/wynkyn_de_worde_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/wynkyn_de_worde_def.mp3"
+    },
+    "keswick german miners": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/keswick_german_miners_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/keswick_german_miners_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/keswick_german_miners_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/keswick_german_miners_def.mp3"
+    },
+    "bank of england (1694)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_def.mp3"
+    },
+    "bank of england": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bank_of_england_1694_def.mp3"
+    },
+    "strangers": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/strangers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/strangers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/strangers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/strangers_def.mp3"
+    },
+    "walloons": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/walloons_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/walloons_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/walloons_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/walloons_def.mp3"
+    },
+    "letters patent (1561)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_def.mp3"
+    },
+    "letters patent": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/letters_patent_1561_def.mp3"
+    },
+    "bays and says": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bays_and_says_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bays_and_says_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bays_and_says_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bays_and_says_def.mp3"
+    },
+    "teasels": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/teasels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/teasels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/teasels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/teasels_def.mp3"
+    },
+    "canterbury cathedral crypt": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/canterbury_cathedral_crypt_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/canterbury_cathedral_crypt_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/canterbury_cathedral_crypt_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/canterbury_cathedral_crypt_def.mp3"
+    },
+    "bombazine": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bombazine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bombazine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bombazine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bombazine_def.mp3"
+    },
+    "chain migration": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/chain_migration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/chain_migration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/chain_migration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/chain_migration_def.mp3"
+    },
+    "huguenots": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/huguenots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/huguenots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/huguenots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/huguenots_def.mp3"
+    },
+    "dragonnades": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/dragonnades_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/dragonnades_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/dragonnades_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/dragonnades_def.mp3"
+    },
+    "revocation of the edict of nantes (1685)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_def.mp3"
+    },
+    "revocation of the edict of nantes": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/revocation_of_the_edict_of_nantes_1685_def.mp3"
+    },
+    "refugee": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/refugee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/refugee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/refugee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/refugee_def.mp3"
+    },
+    "royal bounty": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_bounty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_bounty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_bounty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_bounty_def.mp3"
+    },
+    "spitalfields": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/spitalfields_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/spitalfields_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/spitalfields_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/spitalfields_def.mp3"
+    },
+    "royal lustring company (1692)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_def.mp3"
+    },
+    "royal lustring company": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/royal_lustring_company_1692_def.mp3"
+    },
+    "la providence (1718)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_def.mp3"
+    },
+    "la providence": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/la_providence_1718_def.mp3"
+    },
+    "industrial revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/industrial_revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/industrial_revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/industrial_revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/industrial_revolution_def.mp3"
+    },
+    "urbanisation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/urbanisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/urbanisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/urbanisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/urbanisation_def.mp3"
+    },
+    "transatlantic slavery": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/transatlantic_slavery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/transatlantic_slavery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/transatlantic_slavery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/transatlantic_slavery_def.mp3"
+    },
+    "somerset case (1772)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_def.mp3"
+    },
+    "somerset case": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/somerset_case_1772_def.mp3"
+    },
+    "lascars": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/lascars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/lascars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/lascars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/lascars_def.mp3"
+    },
+    "ayahs": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/ayahs_def.mp3"
+    },
+    "civil liberties": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/civil_liberties_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/civil_liberties_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/civil_liberties_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/civil_liberties_def.mp3"
+    },
+    "orientalism": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/orientalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/orientalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/orientalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/orientalism_def.mp3"
+    },
+    "irish navvies": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/irish_navvies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/irish_navvies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/irish_navvies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/irish_navvies_def.mp3"
+    },
+    "chartists": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/chartists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/chartists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/chartists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/chartists_def.mp3"
+    },
+    "stockport riots (1852)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_def.mp3"
+    },
+    "stockport riots": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/stockport_riots_1852_def.mp3"
+    },
+    "little italy (clerkenwell)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_def.mp3"
+    },
+    "little italy": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/little_italy_clerkenwell_def.mp3"
+    },
+    "little germany (bradford)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_def.mp3"
+    },
+    "little germany": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/little_germany_bradford_def.mp3"
+    },
+    "merchant shipping act (1823)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_def.mp3"
+    },
+    "merchant shipping act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/merchant_shipping_act_1823_def.mp3"
+    },
+    "an gorta mór": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/an_gorta_m_r_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/an_gorta_m_r_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/an_gorta_m_r_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/an_gorta_m_r_def.mp3"
+    },
+    "transshipment port": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/transshipment_port_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/transshipment_port_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/transshipment_port_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/transshipment_port_def.mp3"
+    },
+    "dr william henry duncan": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/dr_william_henry_duncan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/dr_william_henry_duncan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/dr_william_henry_duncan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/dr_william_henry_duncan_def.mp3"
+    },
+    "kitty wilkinson": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/kitty_wilkinson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/kitty_wilkinson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/kitty_wilkinson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/kitty_wilkinson_def.mp3"
+    },
+    "t.p. o’connor": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/t_p_o_connor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/t_p_o_connor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/t_p_o_connor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/t_p_o_connor_def.mp3"
+    },
+    "kru sailors": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/kru_sailors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/kru_sailors_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/kru_sailors_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/kru_sailors_def.mp3"
+    },
+    "pitt street chinatown": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/pitt_street_chinatown_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/pitt_street_chinatown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/pitt_street_chinatown_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/pitt_street_chinatown_def.mp3"
+    },
+    "pogroms": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/pogroms_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/pogroms_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/pogroms_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/pogroms_def.mp3"
+    },
+    "pale of settlement": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/pale_of_settlement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/pale_of_settlement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/pale_of_settlement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/pale_of_settlement_def.mp3"
+    },
+    "jewish board of guardians": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/jewish_board_of_guardians_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/jewish_board_of_guardians_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/jewish_board_of_guardians_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/jewish_board_of_guardians_def.mp3"
+    },
+    "jews’ free school (jfs)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_def.mp3"
+    },
+    "jews’ free school": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/jews_free_school_jfs_def.mp3"
+    },
+    "sweating system": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/sweating_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/sweating_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/sweating_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/sweating_system_def.mp3"
+    },
+    "israel zangwill": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/israel_zangwill_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/israel_zangwill_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/israel_zangwill_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/israel_zangwill_def.mp3"
+    },
+    "british brothers’ league": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/british_brothers_league_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/british_brothers_league_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/british_brothers_league_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/british_brothers_league_def.mp3"
+    },
+    "aliens act (1905)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_def.mp3"
+    },
+    "aliens act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/aliens_act_1905_def.mp3"
+    },
+    "kindertransport": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/kindertransport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/kindertransport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/kindertransport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/kindertransport_def.mp3"
+    },
+    "polish resettlement act (1947)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_def.mp3"
+    },
+    "polish resettlement act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/polish_resettlement_act_1947_def.mp3"
+    },
+    "british nationality act (1948)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_def.mp3"
+    },
+    "british nationality act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/british_nationality_act_1948_def.mp3"
+    },
+    "windrush generation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_generation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_generation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_generation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_generation_def.mp3"
+    },
+    "commonwealth immigrants acts (1962 & 1968)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_def.mp3"
+    },
+    "commonwealth immigrants acts": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/commonwealth_immigrants_acts_1962_1968_def.mp3"
+    },
+    "decolonisation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/decolonisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/decolonisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/decolonisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/decolonisation_def.mp3"
+    },
+    "race relations act (1965)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_def.mp3"
+    },
+    "race relations act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_act_1965_def.mp3"
+    },
+    "race relations acts (1968 & 1976)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_def.mp3"
+    },
+    "race relations acts": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/race_relations_acts_1968_1976_def.mp3"
+    },
+    "colour bar": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/colour_bar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/colour_bar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/colour_bar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/colour_bar_def.mp3"
+    },
+    "grunwick strike (1976–78)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_def.mp3"
+    },
+    "grunwick strike": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/grunwick_strike_1976_78_def.mp3"
+    },
+    "rock against racism": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/rock_against_racism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/rock_against_racism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/rock_against_racism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/rock_against_racism_def.mp3"
+    },
+    "institutional racism": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/institutional_racism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/institutional_racism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/institutional_racism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/institutional_racism_def.mp3"
+    },
+    "windrush scandal (2018)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_def.mp3"
+    },
+    "windrush scandal": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/windrush_scandal_2018_def.mp3"
+    },
+    "st paul’s (bristol)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_def.mp3"
+    },
+    "st paul’s": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_bristol_def.mp3"
+    },
+    "bristol bus boycott (1963)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_def.mp3"
+    },
+    "bristol bus boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bristol_bus_boycott_1963_def.mp3"
+    },
+    "west indian development council": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_development_council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_development_council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_development_council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_development_council_def.mp3"
+    },
+    "paul stephenson": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/paul_stephenson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/paul_stephenson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/paul_stephenson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/paul_stephenson_def.mp3"
+    },
+    "guy bailey": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/guy_bailey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/guy_bailey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/guy_bailey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/guy_bailey_def.mp3"
+    },
+    "raghbir singh": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/raghbir_singh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/raghbir_singh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/raghbir_singh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/raghbir_singh_def.mp3"
+    },
+    "st paul’s carnival": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_carnival_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_carnival_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_carnival_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/st_paul_s_carnival_def.mp3"
+    },
+    "highfields": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/highfields_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/highfields_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/highfields_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/highfields_def.mp3"
+    },
+    "ugandan asians (1972)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_def.mp3"
+    },
+    "ugandan asians": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/ugandan_asians_1972_def.mp3"
+    },
+    "uganda argus advert (1972)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_def.mp3"
+    },
+    "uganda argus advert": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/uganda_argus_advert_1972_def.mp3"
+    },
+    "imperial typewriters strike (1974)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_def.mp3"
+    },
+    "imperial typewriters strike": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/imperial_typewriters_strike_1974_def.mp3"
+    },
+    "belgrave road (‘golden mile’)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_def.mp3"
+    },
+    "belgrave road": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/belgrave_road_golden_mile_def.mp3"
+    },
+    "national front": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/national_front_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/national_front_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/national_front_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/national_front_def.mp3"
+    },
+    "diwali (leicester)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_def.mp3"
+    },
+    "diwali": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/diwali_leicester_def.mp3"
+    },
+    "houses in multiple occupation (hmos)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_def.mp3"
+    },
+    "houses in multiple occupation": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/houses_in_multiple_occupation_hmos_def.mp3"
+    },
+    "rent act (1957)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_def.mp3"
+    },
+    "rent act": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/rent_act_1957_def.mp3"
+    },
+    "peter rachman": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/peter_rachman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/peter_rachman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/peter_rachman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/peter_rachman_def.mp3"
+    },
+    "bruce kenrick": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/bruce_kenrick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/bruce_kenrick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/bruce_kenrick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/bruce_kenrick_def.mp3"
+    },
+    "notting hill housing trust (nhht)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_def.mp3"
+    },
+    "notting hill housing trust": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_housing_trust_nhht_def.mp3"
+    },
+    "portobello road market": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/portobello_road_market_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/portobello_road_market_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/portobello_road_market_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/portobello_road_market_def.mp3"
+    },
+    "colville & golborne": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/colville_golborne_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/colville_golborne_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/colville_golborne_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/colville_golborne_def.mp3"
+    },
+    "all saints road": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/all_saints_road_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/all_saints_road_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/all_saints_road_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/all_saints_road_def.mp3"
+    },
+    "shebeens": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/shebeens_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/shebeens_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/shebeens_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/shebeens_def.mp3"
+    },
+    "pardner schemes": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/pardner_schemes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/pardner_schemes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/pardner_schemes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/pardner_schemes_def.mp3"
+    },
+    "lord kitchener (aldwyn roberts)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_def.mp3"
+    },
+    "lord kitchener": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/lord_kitchener_aldwyn_roberts_def.mp3"
+    },
+    "russ henderson": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/russ_henderson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/russ_henderson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/russ_henderson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/russ_henderson_def.mp3"
+    },
+    "count suckle (wilbert campbell)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_def.mp3"
+    },
+    "count suckle": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/count_suckle_wilbert_campbell_def.mp3"
+    },
+    "el rio & mangrove": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/el_rio_mangrove_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/el_rio_mangrove_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/el_rio_mangrove_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/el_rio_mangrove_def.mp3"
+    },
+    "‘sus’ law (1824 vagrancy act)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_def.mp3"
+    },
+    "‘sus’ law": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/sus_law_1824_vagrancy_act_def.mp3"
+    },
+    "teddy boys": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/teddy_boys_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/teddy_boys_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/teddy_boys_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/teddy_boys_def.mp3"
+    },
+    "notting hill riots (1958)": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_def.mp3"
+    },
+    "notting hill riots": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_riots_1958_def.mp3"
+    },
+    "mr justice cyril salmon": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/mr_justice_cyril_salmon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/mr_justice_cyril_salmon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/mr_justice_cyril_salmon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/mr_justice_cyril_salmon_def.mp3"
+    },
+    "kelso cochrane": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/kelso_cochrane_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/kelso_cochrane_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/kelso_cochrane_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/kelso_cochrane_def.mp3"
+    },
+    "white defence league": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/white_defence_league_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/white_defence_league_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/white_defence_league_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/white_defence_league_def.mp3"
+    },
+    "oswald mosley’s union movement": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/oswald_mosley_s_union_movement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/oswald_mosley_s_union_movement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/oswald_mosley_s_union_movement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/oswald_mosley_s_union_movement_def.mp3"
+    },
+    "claudia jones": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/claudia_jones_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/claudia_jones_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/claudia_jones_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/claudia_jones_def.mp3"
+    },
+    "west indian gazette": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_gazette_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_gazette_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_gazette_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/west_indian_gazette_def.mp3"
+    },
+    "notting hill carnival": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_carnival_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_carnival_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_carnival_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/notting_hill_carnival_def.mp3"
+    },
+    "british black panthers": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/british_black_panthers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/british_black_panthers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/british_black_panthers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/british_black_panthers_def.mp3"
+    },
+    "mangrove nine": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/mangrove_nine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/mangrove_nine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/mangrove_nine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/mangrove_nine_def.mp3"
+    },
+    "altheia jones-lecointe & darcus howe": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/altheia_jones_lecointe_darcus_howe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/altheia_jones_lecointe_darcus_howe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/altheia_jones_lecointe_darcus_howe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/altheia_jones_lecointe_darcus_howe_def.mp3"
+    },
+    "local and national source types": {
+      "word_url": "/audio/arcade/lexicon_forge/migrants_britain/local_and_national_source_types_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/migrants_britain/local_and_national_source_types_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/migrants_britain/local_and_national_source_types_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/migrants_britain/local_and_national_source_types_def.mp3"
+    }
+  }
+}

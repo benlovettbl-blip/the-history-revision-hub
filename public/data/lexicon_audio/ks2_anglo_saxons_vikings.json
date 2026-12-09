@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_anglo_saxons_vikings",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "migration": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/migration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/migration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/migration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/migration_def.mp3"
+    },
+    "cyning": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/cyning_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/cyning_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/cyning_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/cyning_def.mp3"
+    },
+    "ceorl": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/ceorl_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/ceorl_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/ceorl_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/ceorl_def.mp3"
+    },
+    "mead hall": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/mead_hall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/mead_hall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/mead_hall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/mead_hall_def.mp3"
+    },
+    "heptarchy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heptarchy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heptarchy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heptarchy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heptarchy_def.mp3"
+    },
+    "excavation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/excavation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/excavation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/excavation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/excavation_def.mp3"
+    },
+    "grave goods": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/grave_goods_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/grave_goods_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/grave_goods_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/grave_goods_def.mp3"
+    },
+    "missionary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/missionary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/missionary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/missionary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/missionary_def.mp3"
+    },
+    "monastery": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_def.mp3"
+    },
+    "vellum": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/vellum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/vellum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/vellum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/vellum_def.mp3"
+    },
+    "scandinavia": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/scandinavia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/scandinavia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/scandinavia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/scandinavia_def.mp3"
+    },
+    "clinker-built": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/clinker_built_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/clinker_built_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/clinker_built_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/clinker_built_def.mp3"
+    },
+    "shallow draught": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_draught_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_draught_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_draught_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_draught_def.mp3"
+    },
+    "monastery reliquary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_reliquary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_reliquary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_reliquary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/monastery_reliquary_def.mp3"
+    },
+    "great heathen army": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/great_heathen_army_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/great_heathen_army_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/great_heathen_army_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/great_heathen_army_def.mp3"
+    },
+    "fyrd": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/fyrd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/fyrd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/fyrd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/fyrd_def.mp3"
+    },
+    "shield wall": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_wall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_wall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_wall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_wall_def.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/treaty_def.mp3"
+    },
+    "danelaw": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danelaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danelaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danelaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danelaw_def.mp3"
+    },
+    "burh": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/burh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/burh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/burh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/burh_def.mp3"
+    },
+    "jorvik": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/jorvik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/jorvik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/jorvik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/jorvik_def.mp3"
+    },
+    "dirham": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/dirham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/dirham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/dirham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/dirham_def.mp3"
+    },
+    "knarr": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/knarr_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/knarr_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/knarr_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/knarr_def.mp3"
+    },
+    "thrall": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thrall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thrall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thrall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thrall_def.mp3"
+    },
+    "thing": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/thing_def.mp3"
+    },
+    "danegeld": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danegeld_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danegeld_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danegeld_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/danegeld_def.mp3"
+    },
+    "empire": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/empire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/empire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/empire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/empire_def.mp3"
+    },
+    "witan": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/witan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/witan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/witan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/witan_def.mp3"
+    },
+    "heir": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heir_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heir_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heir_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/heir_def.mp3"
+    },
+    "conquest": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_def.mp3"
+    }
+  }
+}

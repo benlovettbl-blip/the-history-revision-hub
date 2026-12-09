@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_romans",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "roundhouse": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/roundhouse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/roundhouse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/roundhouse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/roundhouse_def.mp3"
+    },
+    "hillfort": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/hillfort_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/hillfort_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/hillfort_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/hillfort_def.mp3"
+    },
+    "wattle and daub": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/wattle_and_daub_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/wattle_and_daub_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/wattle_and_daub_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/wattle_and_daub_def.mp3"
+    },
+    "torc": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/torc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/torc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/torc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/torc_def.mp3"
+    },
+    "druids": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/druids_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/druids_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/druids_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/druids_def.mp3"
+    },
+    "emperor": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/emperor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/emperor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/emperor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/emperor_def.mp3"
+    },
+    "legionary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/legionary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/legionary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/legionary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/legionary_def.mp3"
+    },
+    "testudo": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/testudo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/testudo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/testudo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/testudo_def.mp3"
+    },
+    "scutum": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/scutum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/scutum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/scutum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/scutum_def.mp3"
+    },
+    "province": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/province_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/province_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/province_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/province_def.mp3"
+    },
+    "rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/rebellion_def.mp3"
+    },
+    "ally": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/ally_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/ally_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/ally_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/ally_def.mp3"
+    },
+    "chariot": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/chariot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/chariot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/chariot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/chariot_def.mp3"
+    },
+    "destruction layer": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_layer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_layer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_layer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_layer_def.mp3"
+    },
+    "archaeologist": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/archaeologist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/archaeologist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/archaeologist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/archaeologist_def.mp3"
+    },
+    "frontier": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/frontier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/frontier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/frontier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/frontier_def.mp3"
+    },
+    "milecastle": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/milecastle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/milecastle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/milecastle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/milecastle_def.mp3"
+    },
+    "latrine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/latrine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/latrine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/latrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/latrine_def.mp3"
+    },
+    "preserved": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/preserved_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/preserved_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/preserved_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/preserved_def.mp3"
+    },
+    "auxiliary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/auxiliary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/auxiliary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/auxiliary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/auxiliary_def.mp3"
+    },
+    "forum": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/forum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/forum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/forum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/forum_def.mp3"
+    },
+    "aqueduct": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/aqueduct_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/aqueduct_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/aqueduct_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/aqueduct_def.mp3"
+    },
+    "hypocaust": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/hypocaust_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/hypocaust_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/hypocaust_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/hypocaust_def.mp3"
+    },
+    "strigil": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/strigil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/strigil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/strigil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/strigil_def.mp3"
+    },
+    "mosaic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/mosaic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/mosaic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/mosaic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/mosaic_def.mp3"
+    },
+    "hoard": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/hoard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/hoard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/hoard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/hoard_def.mp3"
+    },
+    "legacy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/legacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/legacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/legacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/legacy_def.mp3"
+    },
+    "castra": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/castra_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/castra_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/castra_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/castra_def.mp3"
+    },
+    "latin": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/latin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/latin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/latin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/latin_def.mp3"
+    },
+    "roman numerals": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_def.mp3"
+    }
+  }
+}

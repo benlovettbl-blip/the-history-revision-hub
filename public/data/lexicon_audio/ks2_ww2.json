@@ -1,0 +1,271 @@
+{
+  "unitId": "ks2_ww2",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 44,
+  "terms": {
+    "air raid siren": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/air_raid_siren_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/air_raid_siren_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/air_raid_siren_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/air_raid_siren_def.mp3"
+    },
+    "gas mask": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/gas_mask_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/gas_mask_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/gas_mask_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/gas_mask_def.mp3"
+    },
+    "blackout": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/blackout_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/blackout_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/blackout_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/blackout_def.mp3"
+    },
+    "arp warden": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/arp_warden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/arp_warden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/arp_warden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/arp_warden_def.mp3"
+    },
+    "evacuee": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/evacuee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/evacuee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/evacuee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/evacuee_def.mp3"
+    },
+    "operation pied piper": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/operation_pied_piper_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/operation_pied_piper_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/operation_pied_piper_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/operation_pied_piper_def.mp3"
+    },
+    "billeting officer": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_officer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_officer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_officer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_officer_def.mp3"
+    },
+    "host family": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/host_family_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/host_family_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/host_family_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/host_family_def.mp3"
+    },
+    "schultüte": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/schult_te_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/schult_te_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/schult_te_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/schult_te_def.mp3"
+    },
+    "civil rights": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/civil_rights_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/civil_rights_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/civil_rights_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/civil_rights_def.mp3"
+    },
+    "discrimination": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/discrimination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/discrimination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/discrimination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/discrimination_def.mp3"
+    },
+    "persecution": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/persecution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/persecution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/persecution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/persecution_def.mp3"
+    },
+    "kindertransport": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/kindertransport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/kindertransport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/kindertransport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/kindertransport_def.mp3"
+    },
+    "refugee": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/refugee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/refugee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/refugee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/refugee_def.mp3"
+    },
+    "november pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/november_pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/november_pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/november_pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/november_pogrom_def.mp3"
+    },
+    "sponsor": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/sponsor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/sponsor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/sponsor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/sponsor_def.mp3"
+    },
+    "upstander": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/upstander_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/upstander_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/upstander_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/upstander_def.mp3"
+    },
+    "bystander": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/bystander_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/bystander_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/bystander_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/bystander_def.mp3"
+    },
+    "rescue chain": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_chain_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_chain_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_chain_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_chain_def.mp3"
+    },
+    "visa": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/visa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/visa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/visa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/visa_def.mp3"
+    },
+    "the blitz": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_blitz_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_blitz_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_blitz_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_blitz_def.mp3"
+    },
+    "anderson shelter": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_shelter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_shelter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_shelter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_shelter_def.mp3"
+    },
+    "morrison shelter": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_shelter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_shelter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_shelter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_shelter_def.mp3"
+    },
+    "incendiary bomb": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_bomb_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_bomb_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_bomb_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_bomb_def.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/rationing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/rationing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/rationing_def.mp3"
+    },
+    "ration coupon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_coupon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_coupon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_coupon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_coupon_def.mp3"
+    },
+    "dig for victory": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/dig_for_victory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/dig_for_victory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/dig_for_victory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/dig_for_victory_def.mp3"
+    },
+    "black market": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/black_market_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/black_market_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/black_market_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/black_market_def.mp3"
+    },
+    "conscription": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/conscription_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/conscription_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/conscription_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/conscription_def.mp3"
+    },
+    "women's land army": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/women_s_land_army_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/women_s_land_army_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/women_s_land_army_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/women_s_land_army_def.mp3"
+    },
+    "lumberjills": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/lumberjills_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/lumberjills_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/lumberjills_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/lumberjills_def.mp3"
+    },
+    "munitions": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/munitions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/munitions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/munitions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/munitions_def.mp3"
+    },
+    "enigma machine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/enigma_machine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/enigma_machine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/enigma_machine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/enigma_machine_def.mp3"
+    },
+    "cipher": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/cipher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/cipher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/cipher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/cipher_def.mp3"
+    },
+    "bletchley park": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_park_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_park_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_park_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_park_def.mp3"
+    },
+    "bombe machine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/bombe_machine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/bombe_machine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/bombe_machine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/bombe_machine_def.mp3"
+    },
+    "ve day": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/ve_day_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/ve_day_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/ve_day_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/ve_day_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/commonwealth_def.mp3"
+    },
+    "the cenotaph": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_cenotaph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_cenotaph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_cenotaph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/the_cenotaph_def.mp3"
+    },
+    "remembrance": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/remembrance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/remembrance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/remembrance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/remembrance_def.mp3"
+    },
+    "windermere children": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_children_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_children_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_children_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_children_def.mp3"
+    },
+    "calgarth estate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_estate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_estate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_estate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_estate_def.mp3"
+    },
+    "oral history": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/oral_history_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/oral_history_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/oral_history_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/oral_history_def.mp3"
+    },
+    "'45 aid society": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_def.mp3"
+    }
+  }
+}

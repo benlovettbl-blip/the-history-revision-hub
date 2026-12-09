@@ -1,0 +1,649 @@
+{
+  "unitId": "aqa_elizabethan_england",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 104,
+  "terms": {
+    "patronage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patronage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patronage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patronage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patronage_def.mp3"
+    },
+    "royal progress": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_progress_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_progress_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_progress_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_progress_def.mp3"
+    },
+    "privy council": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privy_council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privy_council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privy_council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privy_council_def.mp3"
+    },
+    "courtier": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/courtier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/courtier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/courtier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/courtier_def.mp3"
+    },
+    "william cecil": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_cecil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_cecil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_cecil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_cecil_def.mp3"
+    },
+    "francis walsingham": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/francis_walsingham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/francis_walsingham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/francis_walsingham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/francis_walsingham_def.mp3"
+    },
+    "robert dudley": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_dudley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_dudley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_dudley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_dudley_def.mp3"
+    },
+    "christopher hatton": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/christopher_hatton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/christopher_hatton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/christopher_hatton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/christopher_hatton_def.mp3"
+    },
+    "royal prerogative": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_prerogative_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_prerogative_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_prerogative_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_prerogative_def.mp3"
+    },
+    "subsidies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/subsidies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/subsidies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/subsidies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/subsidies_def.mp3"
+    },
+    "freedom of speech": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/freedom_of_speech_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/freedom_of_speech_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/freedom_of_speech_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/freedom_of_speech_def.mp3"
+    },
+    "monopolies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/monopolies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/monopolies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/monopolies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/monopolies_def.mp3"
+    },
+    "peter wentworth": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/peter_wentworth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/peter_wentworth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/peter_wentworth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/peter_wentworth_def.mp3"
+    },
+    "lord lieutenant": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_lieutenant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_lieutenant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_lieutenant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_lieutenant_def.mp3"
+    },
+    "justice of the peace": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/justice_of_the_peace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/justice_of_the_peace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/justice_of_the_peace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/justice_of_the_peace_def.mp3"
+    },
+    "quarter sessions": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/quarter_sessions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/quarter_sessions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/quarter_sessions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/quarter_sessions_def.mp3"
+    },
+    "female ruler": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/female_ruler_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/female_ruler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/female_ruler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/female_ruler_def.mp3"
+    },
+    "succession crisis": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/succession_crisis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/succession_crisis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/succession_crisis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/succession_crisis_def.mp3"
+    },
+    "suitors": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/suitors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/suitors_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/suitors_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/suitors_def.mp3"
+    },
+    "duke of anjou": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/duke_of_anjou_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/duke_of_anjou_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/duke_of_anjou_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/duke_of_anjou_def.mp3"
+    },
+    "virgin queen": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/virgin_queen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/virgin_queen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/virgin_queen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/virgin_queen_def.mp3"
+    },
+    "royal propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_propaganda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_propaganda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/royal_propaganda_def.mp3"
+    },
+    "accession day": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/accession_day_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/accession_day_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/accession_day_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/accession_day_def.mp3"
+    },
+    "john stubbs": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_stubbs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_stubbs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_stubbs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_stubbs_def.mp3"
+    },
+    "factional rivalry": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/factional_rivalry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/factional_rivalry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/factional_rivalry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/factional_rivalry_def.mp3"
+    },
+    "robert cecil": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_cecil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_cecil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_cecil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_cecil_def.mp3"
+    },
+    "earl of essex": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/earl_of_essex_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/earl_of_essex_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/earl_of_essex_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/earl_of_essex_def.mp3"
+    },
+    "declining prestige": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/declining_prestige_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/declining_prestige_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/declining_prestige_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/declining_prestige_def.mp3"
+    },
+    "tyrone’s rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tyrone_s_rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tyrone_s_rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tyrone_s_rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tyrone_s_rebellion_def.mp3"
+    },
+    "essex’s rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/essex_s_rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/essex_s_rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/essex_s_rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/essex_s_rebellion_def.mp3"
+    },
+    "golden speech": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_speech_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_speech_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_speech_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_speech_def.mp3"
+    },
+    "richard ii": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/richard_ii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/richard_ii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/richard_ii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/richard_ii_def.mp3"
+    },
+    "great chain of being": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_chain_of_being_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_chain_of_being_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_chain_of_being_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_chain_of_being_def.mp3"
+    },
+    "gentry": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/gentry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/gentry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/gentry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/gentry_def.mp3"
+    },
+    "sumptuary laws": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/sumptuary_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/sumptuary_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/sumptuary_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/sumptuary_laws_def.mp3"
+    },
+    "great rebuilding": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_rebuilding_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_rebuilding_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_rebuilding_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/great_rebuilding_def.mp3"
+    },
+    "hardwick hall": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/hardwick_hall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/hardwick_hall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/hardwick_hall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/hardwick_hall_def.mp3"
+    },
+    "bess of hardwick": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bess_of_hardwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bess_of_hardwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bess_of_hardwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bess_of_hardwick_def.mp3"
+    },
+    "robert smythson": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_smythson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_smythson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_smythson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/robert_smythson_def.mp3"
+    },
+    "grammar school": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/grammar_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/grammar_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/grammar_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/grammar_school_def.mp3"
+    },
+    "blood sports": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/blood_sports_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/blood_sports_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/blood_sports_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/blood_sports_def.mp3"
+    },
+    "the globe": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/the_globe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/the_globe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/the_globe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/the_globe_def.mp3"
+    },
+    "groundlings": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/groundlings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/groundlings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/groundlings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/groundlings_def.mp3"
+    },
+    "acting companies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/acting_companies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/acting_companies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/acting_companies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/acting_companies_def.mp3"
+    },
+    "patron": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patron_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patron_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patron_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/patron_def.mp3"
+    },
+    "william shakespeare": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_shakespeare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_shakespeare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_shakespeare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_shakespeare_def.mp3"
+    },
+    "puritan opposition": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritan_opposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritan_opposition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritan_opposition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritan_opposition_def.mp3"
+    },
+    "master of the revels": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/master_of_the_revels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/master_of_the_revels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/master_of_the_revels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/master_of_the_revels_def.mp3"
+    },
+    "inflation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/inflation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/inflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/inflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/inflation_def.mp3"
+    },
+    "enclosure": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/enclosure_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/enclosure_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/enclosure_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/enclosure_def.mp3"
+    },
+    "vagabondage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vagabondage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vagabondage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vagabondage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vagabondage_def.mp3"
+    },
+    "deserving poor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/deserving_poor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/deserving_poor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/deserving_poor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/deserving_poor_def.mp3"
+    },
+    "idle poor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/idle_poor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/idle_poor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/idle_poor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/idle_poor_def.mp3"
+    },
+    "norwich census": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/norwich_census_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/norwich_census_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/norwich_census_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/norwich_census_def.mp3"
+    },
+    "overseers of the poor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/overseers_of_the_poor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/overseers_of_the_poor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/overseers_of_the_poor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/overseers_of_the_poor_def.mp3"
+    },
+    "1601 poor law": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/1601_poor_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/1601_poor_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/1601_poor_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/1601_poor_law_def.mp3"
+    },
+    "race-built galleon": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/race_built_galleon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/race_built_galleon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/race_built_galleon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/race_built_galleon_def.mp3"
+    },
+    "transatlantic slave trade": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/transatlantic_slave_trade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/transatlantic_slave_trade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/transatlantic_slave_trade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/transatlantic_slave_trade_def.mp3"
+    },
+    "privateering": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privateering_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privateering_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privateering_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/privateering_def.mp3"
+    },
+    "circumnavigation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/circumnavigation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/circumnavigation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/circumnavigation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/circumnavigation_def.mp3"
+    },
+    "golden hind": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_hind_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_hind_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_hind_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/golden_hind_def.mp3"
+    },
+    "walter raleigh": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/walter_raleigh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/walter_raleigh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/walter_raleigh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/walter_raleigh_def.mp3"
+    },
+    "roanoke": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/roanoke_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/roanoke_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/roanoke_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/roanoke_def.mp3"
+    },
+    "east india company": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/east_india_company_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/east_india_company_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/east_india_company_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/east_india_company_def.mp3"
+    },
+    "middle way": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/middle_way_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/middle_way_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/middle_way_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/middle_way_def.mp3"
+    },
+    "northern rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/northern_rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/northern_rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/northern_rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/northern_rebellion_def.mp3"
+    },
+    "excommunication": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/excommunication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/excommunication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/excommunication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/excommunication_def.mp3"
+    },
+    "douai seminary": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/douai_seminary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/douai_seminary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/douai_seminary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/douai_seminary_def.mp3"
+    },
+    "jesuits": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/jesuits_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/jesuits_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/jesuits_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/jesuits_def.mp3"
+    },
+    "edmund campion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_campion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_campion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_campion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_campion_def.mp3"
+    },
+    "recusancy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/recusancy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/recusancy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/recusancy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/recusancy_def.mp3"
+    },
+    "priest hole": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/priest_hole_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/priest_hole_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/priest_hole_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/priest_hole_def.mp3"
+    },
+    "puritans": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritans_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritans_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritans_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/puritans_def.mp3"
+    },
+    "presbyterians": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/presbyterians_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/presbyterians_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/presbyterians_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/presbyterians_def.mp3"
+    },
+    "vestments": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vestments_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vestments_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vestments_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/vestments_def.mp3"
+    },
+    "matthew parker": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/matthew_parker_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/matthew_parker_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/matthew_parker_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/matthew_parker_def.mp3"
+    },
+    "prophesyings": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/prophesyings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/prophesyings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/prophesyings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/prophesyings_def.mp3"
+    },
+    "edmund grindal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_grindal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_grindal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_grindal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/edmund_grindal_def.mp3"
+    },
+    "john whitgift": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_whitgift_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_whitgift_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_whitgift_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/john_whitgift_def.mp3"
+    },
+    "separatists": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/separatists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/separatists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/separatists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/separatists_def.mp3"
+    },
+    "mary, queen of scots": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/mary_queen_of_scots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/mary_queen_of_scots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/mary_queen_of_scots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/mary_queen_of_scots_def.mp3"
+    },
+    "ridolfi plot": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/ridolfi_plot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/ridolfi_plot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/ridolfi_plot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/ridolfi_plot_def.mp3"
+    },
+    "throckmorton plot": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/throckmorton_plot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/throckmorton_plot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/throckmorton_plot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/throckmorton_plot_def.mp3"
+    },
+    "bond of association": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bond_of_association_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bond_of_association_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bond_of_association_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bond_of_association_def.mp3"
+    },
+    "babington plot": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/babington_plot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/babington_plot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/babington_plot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/babington_plot_def.mp3"
+    },
+    "thomas phelippes": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/thomas_phelippes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/thomas_phelippes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/thomas_phelippes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/thomas_phelippes_def.mp3"
+    },
+    "fotheringhay castle": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/fotheringhay_castle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/fotheringhay_castle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/fotheringhay_castle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/fotheringhay_castle_def.mp3"
+    },
+    "william davison": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_davison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_davison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_davison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_davison_def.mp3"
+    },
+    "treaty of nonsuch": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/treaty_of_nonsuch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/treaty_of_nonsuch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/treaty_of_nonsuch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/treaty_of_nonsuch_def.mp3"
+    },
+    "cadiz raid": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/cadiz_raid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/cadiz_raid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/cadiz_raid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/cadiz_raid_def.mp3"
+    },
+    "medina sidonia": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/medina_sidonia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/medina_sidonia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/medina_sidonia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/medina_sidonia_def.mp3"
+    },
+    "channel crescent": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/channel_crescent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/channel_crescent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/channel_crescent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/channel_crescent_def.mp3"
+    },
+    "calais fireships": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/calais_fireships_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/calais_fireships_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/calais_fireships_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/calais_fireships_def.mp3"
+    },
+    "battle of gravelines": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/battle_of_gravelines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/battle_of_gravelines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/battle_of_gravelines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/battle_of_gravelines_def.mp3"
+    },
+    "tilbury speech": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tilbury_speech_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tilbury_speech_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tilbury_speech_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/tilbury_speech_def.mp3"
+    },
+    "lord charles howard": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_charles_howard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_charles_howard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_charles_howard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/lord_charles_howard_def.mp3"
+    },
+    "historic environment": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/historic_environment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/historic_environment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/historic_environment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/historic_environment_def.mp3"
+    },
+    "spanish armada (2027)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_def.mp3"
+    },
+    "spanish armada": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/spanish_armada_2027_def.mp3"
+    },
+    "kenilworth castle (2028)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_def.mp3"
+    },
+    "kenilworth castle": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/kenilworth_castle_2028_def.mp3"
+    },
+    "leicester’s building": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/leicester_s_building_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/leicester_s_building_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/leicester_s_building_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/leicester_s_building_def.mp3"
+    },
+    "william spicer": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_spicer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_spicer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_spicer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/william_spicer_def.mp3"
+    },
+    "burghley’s almshouses (2029)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_def.mp3"
+    },
+    "burghley’s almshouses": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/burghley_s_almshouses_2029_def.mp3"
+    },
+    "bedesmen": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bedesmen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bedesmen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bedesmen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/bedesmen_def.mp3"
+    },
+    "paper 2b question 4": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/paper_2b_question_4_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/paper_2b_question_4_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/paper_2b_question_4_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_elizabethan_england/paper_2b_question_4_def.mp3"
+    }
+  }
+}

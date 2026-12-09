@@ -1,0 +1,541 @@
+{
+  "unitId": "ocr_cleopatra",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 84,
+  "terms": {
+    "ptolemaic dynasty": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemaic_dynasty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemaic_dynasty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemaic_dynasty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemaic_dynasty_def.mp3"
+    },
+    "diadem": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/diadem_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/diadem_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/diadem_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/diadem_def.mp3"
+    },
+    "mouseion": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mouseion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mouseion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mouseion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mouseion_def.mp3"
+    },
+    "client state": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/client_state_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/client_state_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/client_state_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/client_state_def.mp3"
+    },
+    "ptolemy xii auletes": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xii_auletes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xii_auletes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xii_auletes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xii_auletes_def.mp3"
+    },
+    "aulus gabinius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aulus_gabinius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aulus_gabinius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aulus_gabinius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aulus_gabinius_def.mp3"
+    },
+    "gabinians": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gabinians_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gabinians_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gabinians_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gabinians_def.mp3"
+    },
+    "thea philopator": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thea_philopator_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thea_philopator_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thea_philopator_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thea_philopator_def.mp3"
+    },
+    "ptolemy xiii": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiii_def.mp3"
+    },
+    "pothinus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pothinus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pothinus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pothinus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pothinus_def.mp3"
+    },
+    "achillas": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/achillas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/achillas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/achillas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/achillas_def.mp3"
+    },
+    "pelusium": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pelusium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pelusium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pelusium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pelusium_def.mp3"
+    },
+    "pompey the great": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pompey_the_great_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pompey_the_great_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pompey_the_great_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pompey_the_great_def.mp3"
+    },
+    "arsinoe iv": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/arsinoe_iv_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/arsinoe_iv_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/arsinoe_iv_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/arsinoe_iv_def.mp3"
+    },
+    "apollodorus of sicily": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/apollodorus_of_sicily_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/apollodorus_of_sicily_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/apollodorus_of_sicily_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/apollodorus_of_sicily_def.mp3"
+    },
+    "alexandrian war": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexandrian_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexandrian_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexandrian_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexandrian_war_def.mp3"
+    },
+    "battle of the nile": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_the_nile_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_the_nile_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_the_nile_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_the_nile_def.mp3"
+    },
+    "cyprus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cyprus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cyprus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cyprus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cyprus_def.mp3"
+    },
+    "thalamegos": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thalamegos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thalamegos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thalamegos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/thalamegos_def.mp3"
+    },
+    "ptolemy xv caesarion": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xv_caesarion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xv_caesarion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xv_caesarion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xv_caesarion_def.mp3"
+    },
+    "gaius oppius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_oppius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_oppius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_oppius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_oppius_def.mp3"
+    },
+    "graeco-egyptian persona": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/graeco_egyptian_persona_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/graeco_egyptian_persona_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/graeco_egyptian_persona_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/graeco_egyptian_persona_def.mp3"
+    },
+    "isis": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/isis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/isis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/isis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/isis_def.mp3"
+    },
+    "nea isis": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/nea_isis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/nea_isis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/nea_isis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/nea_isis_def.mp3"
+    },
+    "uraeus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/uraeus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/uraeus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/uraeus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/uraeus_def.mp3"
+    },
+    "cornucopia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornucopia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornucopia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornucopia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornucopia_def.mp3"
+    },
+    "sistrum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sistrum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sistrum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sistrum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sistrum_def.mp3"
+    },
+    "dendera": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dendera_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dendera_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dendera_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dendera_def.mp3"
+    },
+    "chora": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/chora_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/chora_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/chora_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/chora_def.mp3"
+    },
+    "hermonthis": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/hermonthis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/hermonthis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/hermonthis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/hermonthis_def.mp3"
+    },
+    "royal granaries": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/royal_granaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/royal_granaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/royal_granaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/royal_granaries_def.mp3"
+    },
+    "coele-syria": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/coele_syria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/coele_syria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/coele_syria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/coele_syria_def.mp3"
+    },
+    "rough cilicia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/rough_cilicia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/rough_cilicia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/rough_cilicia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/rough_cilicia_def.mp3"
+    },
+    "jericho balsam": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/jericho_balsam_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/jericho_balsam_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/jericho_balsam_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/jericho_balsam_def.mp3"
+    },
+    "ptolemy xiv": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiv_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiv_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiv_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ptolemy_xiv_def.mp3"
+    },
+    "quadruple triumph": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quadruple_triumph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quadruple_triumph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quadruple_triumph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quadruple_triumph_def.mp3"
+    },
+    "horti caesaris": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/horti_caesaris_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/horti_caesaris_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/horti_caesaris_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/horti_caesaris_def.mp3"
+    },
+    "temple of venus genetrix": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/temple_of_venus_genetrix_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/temple_of_venus_genetrix_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/temple_of_venus_genetrix_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/temple_of_venus_genetrix_def.mp3"
+    },
+    "cicero": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cicero_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cicero_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cicero_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cicero_def.mp3"
+    },
+    "ammonius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ammonius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ammonius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ammonius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ammonius_def.mp3"
+    },
+    "dictator perpetuo": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dictator_perpetuo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dictator_perpetuo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dictator_perpetuo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dictator_perpetuo_def.mp3"
+    },
+    "ides of march": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ides_of_march_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ides_of_march_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ides_of_march_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ides_of_march_def.mp3"
+    },
+    "consul": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/consul_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/consul_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/consul_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/consul_def.mp3"
+    },
+    "second triumvirate": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/second_triumvirate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/second_triumvirate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/second_triumvirate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/second_triumvirate_def.mp3"
+    },
+    "battle of philippi": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_philippi_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_philippi_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_philippi_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/battle_of_philippi_def.mp3"
+    },
+    "quintus dellius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quintus_dellius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quintus_dellius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quintus_dellius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/quintus_dellius_def.mp3"
+    },
+    "tarsus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/tarsus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/tarsus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/tarsus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/tarsus_def.mp3"
+    },
+    "dionysus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dionysus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dionysus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dionysus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/dionysus_def.mp3"
+    },
+    "inimitable livers": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/inimitable_livers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/inimitable_livers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/inimitable_livers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/inimitable_livers_def.mp3"
+    },
+    "pact of brundisium": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pact_of_brundisium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pact_of_brundisium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pact_of_brundisium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/pact_of_brundisium_def.mp3"
+    },
+    "octavia minor": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/octavia_minor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/octavia_minor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/octavia_minor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/octavia_minor_def.mp3"
+    },
+    "treaty of tarentum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/treaty_of_tarentum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/treaty_of_tarentum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/treaty_of_tarentum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/treaty_of_tarentum_def.mp3"
+    },
+    "alexander helios & cleopatra selene": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexander_helios_cleopatra_selene_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexander_helios_cleopatra_selene_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexander_helios_cleopatra_selene_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/alexander_helios_cleopatra_selene_def.mp3"
+    },
+    "parthian campaign (36 bc)": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_def.mp3"
+    },
+    "parthian campaign": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/parthian_campaign_36_bc_def.mp3"
+    },
+    "leucocome": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/leucocome_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/leucocome_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/leucocome_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/leucocome_def.mp3"
+    },
+    "sextus pompeius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sextus_pompeius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sextus_pompeius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sextus_pompeius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/sextus_pompeius_def.mp3"
+    },
+    "armenian triumph (34 bc)": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_def.mp3"
+    },
+    "armenian triumph": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/armenian_triumph_34_bc_def.mp3"
+    },
+    "donations of alexandria": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/donations_of_alexandria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/donations_of_alexandria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/donations_of_alexandria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/donations_of_alexandria_def.mp3"
+    },
+    "regina regum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/regina_regum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/regina_regum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/regina_regum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/regina_regum_def.mp3"
+    },
+    "divorce of octavia (32 bc)": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_def.mp3"
+    },
+    "divorce of octavia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/divorce_of_octavia_32_bc_def.mp3"
+    },
+    "munatius plancus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/munatius_plancus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/munatius_plancus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/munatius_plancus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/munatius_plancus_def.mp3"
+    },
+    "vestal virgins": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/vestal_virgins_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/vestal_virgins_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/vestal_virgins_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/vestal_virgins_def.mp3"
+    },
+    "calvisius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/calvisius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/calvisius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/calvisius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/calvisius_def.mp3"
+    },
+    "oath of italy": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/oath_of_italy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/oath_of_italy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/oath_of_italy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/oath_of_italy_def.mp3"
+    },
+    "marcus agrippa": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/marcus_agrippa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/marcus_agrippa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/marcus_agrippa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/marcus_agrippa_def.mp3"
+    },
+    "methone": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/methone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/methone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/methone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/methone_def.mp3"
+    },
+    "ambracian gulf": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ambracian_gulf_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ambracian_gulf_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ambracian_gulf_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/ambracian_gulf_def.mp3"
+    },
+    "domitius ahenobarbus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/domitius_ahenobarbus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/domitius_ahenobarbus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/domitius_ahenobarbus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/domitius_ahenobarbus_def.mp3"
+    },
+    "canidius crassus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/canidius_crassus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/canidius_crassus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/canidius_crassus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/canidius_crassus_def.mp3"
+    },
+    "liburnians": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/liburnians_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/liburnians_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/liburnians_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/liburnians_def.mp3"
+    },
+    "2 september 31 bc": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/2_september_31_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/2_september_31_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/2_september_31_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/2_september_31_bc_def.mp3"
+    },
+    "publicola": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/publicola_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/publicola_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/publicola_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/publicola_def.mp3"
+    },
+    "breakout hypothesis": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/breakout_hypothesis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/breakout_hypothesis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/breakout_hypothesis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/breakout_hypothesis_def.mp3"
+    },
+    "shield of aeneas": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/shield_of_aeneas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/shield_of_aeneas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/shield_of_aeneas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/shield_of_aeneas_def.mp3"
+    },
+    "actian apollo": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/actian_apollo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/actian_apollo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/actian_apollo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/actian_apollo_def.mp3"
+    },
+    "anubis": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/anubis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/anubis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/anubis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/anubis_def.mp3"
+    },
+    "triple triumph (29 bc)": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_def.mp3"
+    },
+    "triple triumph": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/triple_triumph_29_bc_def.mp3"
+    },
+    "companions in death": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/companions_in_death_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/companions_in_death_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/companions_in_death_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/companions_in_death_def.mp3"
+    },
+    "mausoleum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mausoleum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mausoleum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mausoleum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/mausoleum_def.mp3"
+    },
+    "gaius proculeius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_proculeius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_proculeius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_proculeius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/gaius_proculeius_def.mp3"
+    },
+    "cornelius dolabella": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornelius_dolabella_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornelius_dolabella_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornelius_dolabella_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/cornelius_dolabella_def.mp3"
+    },
+    "asp (uraeus cobra)": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_def.mp3"
+    },
+    "asp": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/asp_uraeus_cobra_def.mp3"
+    },
+    "areius of alexandria": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/areius_of_alexandria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/areius_of_alexandria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/areius_of_alexandria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/areius_of_alexandria_def.mp3"
+    },
+    "aegypto capta": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aegypto_capta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aegypto_capta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aegypto_capta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_cleopatra/aegypto_capta_def.mp3"
+    }
+  }
+}

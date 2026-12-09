@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_stone_to_iron_age",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "prehistory": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/prehistory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/prehistory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/prehistory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/prehistory_def.mp3"
+    },
+    "palaeolithic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/palaeolithic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/palaeolithic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/palaeolithic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/palaeolithic_def.mp3"
+    },
+    "knapping": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/knapping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/knapping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/knapping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/knapping_def.mp3"
+    },
+    "mesolithic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mesolithic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mesolithic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mesolithic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mesolithic_def.mp3"
+    },
+    "doggerland": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/doggerland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/doggerland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/doggerland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/doggerland_def.mp3"
+    },
+    "neolithic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/neolithic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/neolithic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/neolithic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/neolithic_def.mp3"
+    },
+    "agriculture": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/agriculture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/agriculture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/agriculture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/agriculture_def.mp3"
+    },
+    "sickle": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sickle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sickle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sickle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sickle_def.mp3"
+    },
+    "skara brae": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/skara_brae_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/skara_brae_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/skara_brae_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/skara_brae_def.mp3"
+    },
+    "long barrow": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/long_barrow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/long_barrow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/long_barrow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/long_barrow_def.mp3"
+    },
+    "henge": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/henge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/henge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/henge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/henge_def.mp3"
+    },
+    "bluestones": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bluestones_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bluestones_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bluestones_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bluestones_def.mp3"
+    },
+    "sarsen": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sarsen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sarsen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sarsen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sarsen_def.mp3"
+    },
+    "trilithon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/trilithon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/trilithon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/trilithon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/trilithon_def.mp3"
+    },
+    "solstice": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/solstice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/solstice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/solstice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/solstice_def.mp3"
+    },
+    "beaker": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/beaker_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/beaker_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/beaker_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/beaker_def.mp3"
+    },
+    "smelting": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/smelting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/smelting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/smelting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/smelting_def.mp3"
+    },
+    "bronze": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bronze_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bronze_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bronze_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/bronze_def.mp3"
+    },
+    "mould": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mould_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mould_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mould_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/mould_def.mp3"
+    },
+    "lunula": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/lunula_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/lunula_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/lunula_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/lunula_def.mp3"
+    },
+    "stilts": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/stilts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/stilts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/stilts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/stilts_def.mp3"
+    },
+    "causeway": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/causeway_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/causeway_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/causeway_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/causeway_def.mp3"
+    },
+    "waterlogged": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/waterlogged_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/waterlogged_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/waterlogged_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/waterlogged_def.mp3"
+    },
+    "wicker": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/wicker_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/wicker_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/wicker_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/wicker_def.mp3"
+    },
+    "sewn-plank boat": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_boat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_boat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_boat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_boat_def.mp3"
+    },
+    "iron ore": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/iron_ore_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/iron_ore_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/iron_ore_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/iron_ore_def.mp3"
+    },
+    "rotary quern": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_quern_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_quern_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_quern_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_quern_def.mp3"
+    },
+    "roundhouse": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/roundhouse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/roundhouse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/roundhouse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/roundhouse_def.mp3"
+    },
+    "hillfort": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/hillfort_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/hillfort_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/hillfort_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/hillfort_def.mp3"
+    },
+    "torc": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_def.mp3"
+    }
+  }
+}

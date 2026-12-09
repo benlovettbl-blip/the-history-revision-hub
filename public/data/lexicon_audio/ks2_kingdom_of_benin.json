@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_kingdom_of_benin",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "edo": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/edo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/edo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/edo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/edo_def.mp3"
+    },
+    "ogiso": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ogiso_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ogiso_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ogiso_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ogiso_def.mp3"
+    },
+    "iya": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iya_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iya_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iya_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iya_def.mp3"
+    },
+    "laterite": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/laterite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/laterite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/laterite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/laterite_def.mp3"
+    },
+    "palm oil": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/palm_oil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/palm_oil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/palm_oil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/palm_oil_def.mp3"
+    },
+    "oba": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_def.mp3"
+    },
+    "ife": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ife_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ife_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ife_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ife_def.mp3"
+    },
+    "dynasty": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/dynasty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/dynasty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/dynasty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/dynasty_def.mp3"
+    },
+    "coral beads": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/coral_beads_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/coral_beads_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/coral_beads_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/coral_beads_def.mp3"
+    },
+    "guild": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/guild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/guild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/guild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/guild_def.mp3"
+    },
+    "benin bronzes": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/benin_bronzes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/benin_bronzes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/benin_bronzes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/benin_bronzes_def.mp3"
+    },
+    "brass": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/brass_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/brass_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/brass_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/brass_def.mp3"
+    },
+    "igun street": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igun_street_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igun_street_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igun_street_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igun_street_def.mp3"
+    },
+    "lost-wax casting": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/lost_wax_casting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/lost_wax_casting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/lost_wax_casting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/lost_wax_casting_def.mp3"
+    },
+    "crucible": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/crucible_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/crucible_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/crucible_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/crucible_def.mp3"
+    },
+    "iyoba": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iyoba_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iyoba_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iyoba_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/iyoba_def.mp3"
+    },
+    "olokun": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olokun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olokun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olokun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olokun_def.mp3"
+    },
+    "mudfish": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/mudfish_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/mudfish_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/mudfish_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/mudfish_def.mp3"
+    },
+    "igue festival": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igue_festival_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igue_festival_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igue_festival_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/igue_festival_def.mp3"
+    },
+    "ancestral altar": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ancestral_altar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ancestral_altar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ancestral_altar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ancestral_altar_def.mp3"
+    },
+    "gwato port": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/gwato_port_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/gwato_port_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/gwato_port_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/gwato_port_def.mp3"
+    },
+    "ambassador": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ambassador_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ambassador_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ambassador_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/ambassador_def.mp3"
+    },
+    "manillas": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/manillas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/manillas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/manillas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/manillas_def.mp3"
+    },
+    "cowrie shells": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/cowrie_shells_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/cowrie_shells_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/cowrie_shells_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/cowrie_shells_def.mp3"
+    },
+    "olfert dapper": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olfert_dapper_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olfert_dapper_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olfert_dapper_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/olfert_dapper_def.mp3"
+    },
+    "oba ovonramwen": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ovonramwen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ovonramwen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ovonramwen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ovonramwen_def.mp3"
+    },
+    "british invasion": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/british_invasion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/british_invasion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/british_invasion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/british_invasion_def.mp3"
+    },
+    "looting": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/looting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/looting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/looting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/looting_def.mp3"
+    },
+    "restitution": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/restitution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/restitution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/restitution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/restitution_def.mp3"
+    },
+    "oba ewuare ii": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ewuare_ii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ewuare_ii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ewuare_ii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_kingdom_of_benin/oba_ewuare_ii_def.mp3"
+    }
+  }
+}

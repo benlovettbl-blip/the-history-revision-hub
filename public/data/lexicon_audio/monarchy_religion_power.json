@@ -1,0 +1,295 @@
+{
+  "unitId": "monarchy_religion_power",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 48,
+  "terms": {
+    "reformation": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/reformation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/reformation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/reformation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/reformation_def.mp3"
+    },
+    "indulgence": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/indulgence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/indulgence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/indulgence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/indulgence_def.mp3"
+    },
+    "purgatory": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/purgatory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/purgatory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/purgatory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/purgatory_def.mp3"
+    },
+    "heresy": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/heresy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/heresy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/heresy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/heresy_def.mp3"
+    },
+    "dynastic": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dynastic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dynastic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dynastic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dynastic_def.mp3"
+    },
+    "annulment": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/annulment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/annulment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/annulment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/annulment_def.mp3"
+    },
+    "papacy": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papacy_def.mp3"
+    },
+    "sovereignty": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/sovereignty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/sovereignty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/sovereignty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/sovereignty_def.mp3"
+    },
+    "statute": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_def.mp3"
+    },
+    "supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supremacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supremacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supremacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supremacy_def.mp3"
+    },
+    "treason": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/treason_def.mp3"
+    },
+    "dissolution": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dissolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dissolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dissolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/dissolution_def.mp3"
+    },
+    "persecution": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/persecution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/persecution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/persecution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/persecution_def.mp3"
+    },
+    "martyr": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/martyr_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/martyr_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/martyr_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/martyr_def.mp3"
+    },
+    "supreme governor": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supreme_governor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supreme_governor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supreme_governor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/supreme_governor_def.mp3"
+    },
+    "compromise": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/compromise_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/compromise_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/compromise_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/compromise_def.mp3"
+    },
+    "via media": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/via_media_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/via_media_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/via_media_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/via_media_def.mp3"
+    },
+    "uniformity": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/uniformity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/uniformity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/uniformity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/uniformity_def.mp3"
+    },
+    "recusant": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/recusant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/recusant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/recusant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/recusant_def.mp3"
+    },
+    "excommunication": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/excommunication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/excommunication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/excommunication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/excommunication_def.mp3"
+    },
+    "papal bull": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papal_bull_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papal_bull_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papal_bull_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/papal_bull_def.mp3"
+    },
+    "espionage": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/espionage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/espionage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/espionage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/espionage_def.mp3"
+    },
+    "cipher": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/cipher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/cipher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/cipher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/cipher_def.mp3"
+    },
+    "crusade": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/crusade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/crusade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/crusade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/crusade_def.mp3"
+    },
+    "privateer": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/privateer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/privateer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/privateer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/privateer_def.mp3"
+    },
+    "galleon": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/galleon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/galleon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/galleon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/galleon_def.mp3"
+    },
+    "logistics": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/logistics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/logistics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/logistics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/logistics_def.mp3"
+    },
+    "culverin": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/culverin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/culverin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/culverin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/culverin_def.mp3"
+    },
+    "broadside": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/broadside_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/broadside_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/broadside_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/broadside_def.mp3"
+    },
+    "fireship": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/fireship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/fireship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/fireship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/fireship_def.mp3"
+    },
+    "anchorage": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/anchorage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/anchorage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/anchorage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/anchorage_def.mp3"
+    },
+    "providence": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/providence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/providence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/providence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/providence_def.mp3"
+    },
+    "divine right": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_right_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_right_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_right_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_right_def.mp3"
+    },
+    "personal rule": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_rule_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_rule_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_rule_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_rule_def.mp3"
+    },
+    "ship money": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/ship_money_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/ship_money_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/ship_money_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/ship_money_def.mp3"
+    },
+    "impeachment": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/impeachment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/impeachment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/impeachment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/impeachment_def.mp3"
+    },
+    "new model army": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/new_model_army_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/new_model_army_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/new_model_army_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/new_model_army_def.mp3"
+    },
+    "regicide": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/regicide_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/regicide_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/regicide_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/regicide_def.mp3"
+    },
+    "high treason": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/high_treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/high_treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/high_treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/high_treason_def.mp3"
+    },
+    "restoration": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/restoration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/restoration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/restoration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/restoration_def.mp3"
+    },
+    "bill of rights": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/bill_of_rights_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/bill_of_rights_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/bill_of_rights_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/bill_of_rights_def.mp3"
+    },
+    "statute law": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/statute_law_def.mp3"
+    },
+    "conformity": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/conformity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/conformity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/conformity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/conformity_def.mp3"
+    },
+    "absolutism": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/absolutism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/absolutism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/absolutism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/absolutism_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/commonwealth_def.mp3"
+    },
+    "precedent": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/precedent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/precedent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/precedent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/precedent_def.mp3"
+    },
+    "constitutional monarchy": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_monarchy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_monarchy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_monarchy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_monarchy_def.mp3"
+    },
+    "veto": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_def.mp3"
+    }
+  }
+}

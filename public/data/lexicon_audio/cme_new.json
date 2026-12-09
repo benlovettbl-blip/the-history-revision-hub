@@ -1,0 +1,487 @@
+{
+  "unitId": "cme_new",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 73,
+  "terms": {
+    "sykes-picot agreement": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/sykes_picot_agreement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/sykes_picot_agreement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/sykes_picot_agreement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/sykes_picot_agreement_def.mp3"
+    },
+    "mandate": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/mandate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/mandate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/mandate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/mandate_def.mp3"
+    },
+    "balfour declaration": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/balfour_declaration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/balfour_declaration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/balfour_declaration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/balfour_declaration_def.mp3"
+    },
+    "zionism": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/zionism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/zionism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/zionism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/zionism_def.mp3"
+    },
+    "arab nationalism": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/arab_nationalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/arab_nationalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/arab_nationalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/arab_nationalism_def.mp3"
+    },
+    "chokepoint": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/chokepoint_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/chokepoint_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/chokepoint_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/chokepoint_def.mp3"
+    },
+    "1939 white paper": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/1939_white_paper_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/1939_white_paper_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/1939_white_paper_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/1939_white_paper_def.mp3"
+    },
+    "jewish agency": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/jewish_agency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/jewish_agency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/jewish_agency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/jewish_agency_def.mp3"
+    },
+    "irgun": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/irgun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/irgun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/irgun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/irgun_def.mp3"
+    },
+    "king david hotel": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/king_david_hotel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/king_david_hotel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/king_david_hotel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/king_david_hotel_def.mp3"
+    },
+    "un resolution 181": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_181_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_181_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_181_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_181_def.mp3"
+    },
+    "declaration of the state of israel": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/declaration_of_the_state_of_israel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/declaration_of_the_state_of_israel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/declaration_of_the_state_of_israel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/declaration_of_the_state_of_israel_def.mp3"
+    },
+    "first truce": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/first_truce_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/first_truce_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/first_truce_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/first_truce_def.mp3"
+    },
+    "al-nakba": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/al_nakba_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/al_nakba_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/al_nakba_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/al_nakba_def.mp3"
+    },
+    "green line": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/green_line_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/green_line_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/green_line_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/green_line_def.mp3"
+    },
+    "unrwa": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/unrwa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/unrwa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/unrwa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/unrwa_def.mp3"
+    },
+    "law of return": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/law_of_return_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/law_of_return_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/law_of_return_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/law_of_return_def.mp3"
+    },
+    "pan-arabism": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/pan_arabism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/pan_arabism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/pan_arabism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/pan_arabism_def.mp3"
+    },
+    "czech arms deal": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/czech_arms_deal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/czech_arms_deal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/czech_arms_deal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/czech_arms_deal_def.mp3"
+    },
+    "nationalisation": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/nationalisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/nationalisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/nationalisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/nationalisation_def.mp3"
+    },
+    "secret sèvres agreement": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/secret_s_vres_agreement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/secret_s_vres_agreement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/secret_s_vres_agreement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/secret_s_vres_agreement_def.mp3"
+    },
+    "unef": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/unef_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/unef_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/unef_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/unef_def.mp3"
+    },
+    "straits of tiran": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/straits_of_tiran_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/straits_of_tiran_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/straits_of_tiran_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/straits_of_tiran_def.mp3"
+    },
+    "cairo conference (1964)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_def.mp3"
+    },
+    "cairo conference": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/cairo_conference_1964_def.mp3"
+    },
+    "plo (palestine liberation organisation)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_def.mp3"
+    },
+    "plo": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/plo_palestine_liberation_organisation_def.mp3"
+    },
+    "fatah": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/fatah_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/fatah_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/fatah_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/fatah_def.mp3"
+    },
+    "national water carrier": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/national_water_carrier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/national_water_carrier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/national_water_carrier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/national_water_carrier_def.mp3"
+    },
+    "samu raid (1966)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_def.mp3"
+    },
+    "samu raid": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/samu_raid_1966_def.mp3"
+    },
+    "7 april 1967 dogfight": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/7_april_1967_dogfight_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/7_april_1967_dogfight_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/7_april_1967_dogfight_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/7_april_1967_dogfight_def.mp3"
+    },
+    "unef (un emergency force)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/unef_un_emergency_force_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/unef_un_emergency_force_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/unef_un_emergency_force_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/unef_un_emergency_force_def.mp3"
+    },
+    "pre-emptive strike": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_strike_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_strike_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_strike_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_strike_def.mp3"
+    },
+    "air supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/air_supremacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/air_supremacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/air_supremacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/air_supremacy_def.mp3"
+    },
+    "west bank": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/west_bank_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/west_bank_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/west_bank_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/west_bank_def.mp3"
+    },
+    "western wall": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/western_wall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/western_wall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/western_wall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/western_wall_def.mp3"
+    },
+    "occupied territories": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/occupied_territories_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/occupied_territories_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/occupied_territories_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/occupied_territories_def.mp3"
+    },
+    "khartoum conference": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/khartoum_conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/khartoum_conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/khartoum_conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/khartoum_conference_def.mp3"
+    },
+    "the three noes": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/the_three_noes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/the_three_noes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/the_three_noes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/the_three_noes_def.mp3"
+    },
+    "un resolution 242": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_242_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_242_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_242_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/un_resolution_242_def.mp3"
+    },
+    "land for peace": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/land_for_peace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/land_for_peace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/land_for_peace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/land_for_peace_def.mp3"
+    },
+    "israeli settlements": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/israeli_settlements_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/israeli_settlements_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/israeli_settlements_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/israeli_settlements_def.mp3"
+    },
+    "fedayeen": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/fedayeen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/fedayeen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/fedayeen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/fedayeen_def.mp3"
+    },
+    "battle of karameh (1968)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_def.mp3"
+    },
+    "battle of karameh": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/battle_of_karameh_1968_def.mp3"
+    },
+    "pflp": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/pflp_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/pflp_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/pflp_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/pflp_def.mp3"
+    },
+    "dawson's field (1970)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_def.mp3"
+    },
+    "dawson's field": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/dawson_s_field_1970_def.mp3"
+    },
+    "black september (1970)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_def.mp3"
+    },
+    "black september": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/black_september_1970_def.mp3"
+    },
+    "munich olympics (1972)": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_def.mp3"
+    },
+    "munich olympics": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/munich_olympics_1972_def.mp3"
+    },
+    "war of attrition": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/war_of_attrition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/war_of_attrition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/war_of_attrition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/war_of_attrition_def.mp3"
+    },
+    "bar-lev line": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_line_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_line_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_line_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_line_def.mp3"
+    },
+    "anwar sadat": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/anwar_sadat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/anwar_sadat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/anwar_sadat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/anwar_sadat_def.mp3"
+    },
+    "yom kippur": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/yom_kippur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/yom_kippur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/yom_kippur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/yom_kippur_def.mp3"
+    },
+    "opec oil embargo": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/opec_oil_embargo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/opec_oil_embargo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/opec_oil_embargo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/opec_oil_embargo_def.mp3"
+    },
+    "shuttle diplomacy": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_diplomacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_diplomacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_diplomacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_diplomacy_def.mp3"
+    },
+    "stagflation": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/stagflation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/stagflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/stagflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/stagflation_def.mp3"
+    },
+    "sinai ii agreement": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/sinai_ii_agreement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/sinai_ii_agreement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/sinai_ii_agreement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/sinai_ii_agreement_def.mp3"
+    },
+    "likud": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/likud_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/likud_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/likud_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/likud_def.mp3"
+    },
+    "camp david accords": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/camp_david_accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/camp_david_accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/camp_david_accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/camp_david_accords_def.mp3"
+    },
+    "treaty of washington": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/treaty_of_washington_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/treaty_of_washington_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/treaty_of_washington_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/treaty_of_washington_def.mp3"
+    },
+    "un observer status": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/un_observer_status_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/un_observer_status_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/un_observer_status_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/un_observer_status_def.mp3"
+    },
+    "fatahland": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/fatahland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/fatahland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/fatahland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/fatahland_def.mp3"
+    },
+    "operation litani": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/operation_litani_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/operation_litani_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/operation_litani_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/operation_litani_def.mp3"
+    },
+    "operation peace for galilee": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/operation_peace_for_galilee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/operation_peace_for_galilee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/operation_peace_for_galilee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/operation_peace_for_galilee_def.mp3"
+    },
+    "sabra and shatila": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/sabra_and_shatila_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/sabra_and_shatila_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/sabra_and_shatila_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/sabra_and_shatila_def.mp3"
+    },
+    "hezbollah": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/hezbollah_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/hezbollah_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/hezbollah_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/hezbollah_def.mp3"
+    },
+    "jewish settlements": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/jewish_settlements_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/jewish_settlements_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/jewish_settlements_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/jewish_settlements_def.mp3"
+    },
+    "first palestinian intifada": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/first_palestinian_intifada_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/first_palestinian_intifada_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/first_palestinian_intifada_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/first_palestinian_intifada_def.mp3"
+    },
+    "unlu": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/unlu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/unlu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/unlu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/unlu_def.mp3"
+    },
+    "hamas": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/hamas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/hamas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/hamas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/hamas_def.mp3"
+    },
+    "two-state solution": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/two_state_solution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/two_state_solution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/two_state_solution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/two_state_solution_def.mp3"
+    },
+    "madrid conference": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/madrid_conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/madrid_conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/madrid_conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/madrid_conference_def.mp3"
+    },
+    "oslo i accords": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/oslo_i_accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/oslo_i_accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/oslo_i_accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/oslo_i_accords_def.mp3"
+    },
+    "oslo ii accords": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/oslo_ii_accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/oslo_ii_accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/oslo_ii_accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/oslo_ii_accords_def.mp3"
+    },
+    "area a, b, c": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/area_a_b_c_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/area_a_b_c_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/area_a_b_c_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/area_a_b_c_def.mp3"
+    },
+    "yigal amir": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_def.mp3"
+    }
+  }
+}

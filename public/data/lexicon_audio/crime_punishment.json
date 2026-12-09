@@ -1,0 +1,835 @@
+{
+  "unitId": "crime_punishment",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 138,
+  "terms": {
+    "tithing": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/tithing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/tithing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/tithing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/tithing_def.mp3"
+    },
+    "hue and cry": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/hue_and_cry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/hue_and_cry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/hue_and_cry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/hue_and_cry_def.mp3"
+    },
+    "shire reeve": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/shire_reeve_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/shire_reeve_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/shire_reeve_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/shire_reeve_def.mp3"
+    },
+    "saxon wergild": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/saxon_wergild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/saxon_wergild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/saxon_wergild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/saxon_wergild_def.mp3"
+    },
+    "blood feud": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/blood_feud_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/blood_feud_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/blood_feud_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/blood_feud_def.mp3"
+    },
+    "oath-helpers": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/oath_helpers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/oath_helpers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/oath_helpers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/oath_helpers_def.mp3"
+    },
+    "trial by ordeal": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_ordeal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_ordeal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_ordeal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_ordeal_def.mp3"
+    },
+    "forest laws": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/forest_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/forest_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/forest_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/forest_laws_def.mp3"
+    },
+    "social crime": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/social_crime_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/social_crime_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/social_crime_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/social_crime_def.mp3"
+    },
+    "murdrum fine": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/murdrum_fine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/murdrum_fine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/murdrum_fine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/murdrum_fine_def.mp3"
+    },
+    "trial by combat": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_combat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_combat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_combat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/trial_by_combat_def.mp3"
+    },
+    "frankpledge": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/frankpledge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/frankpledge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/frankpledge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/frankpledge_def.mp3"
+    },
+    "outlaw": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/outlaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/outlaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/outlaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/outlaw_def.mp3"
+    },
+    "poaching": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/poaching_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/poaching_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/poaching_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/poaching_def.mp3"
+    },
+    "assize of clarendon": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/assize_of_clarendon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/assize_of_clarendon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/assize_of_clarendon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/assize_of_clarendon_def.mp3"
+    },
+    "common law": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/common_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/common_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/common_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/common_law_def.mp3"
+    },
+    "parish constable": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/parish_constable_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/parish_constable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/parish_constable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/parish_constable_def.mp3"
+    },
+    "coroner": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/coroner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/coroner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/coroner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/coroner_def.mp3"
+    },
+    "justices of the peace": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/justices_of_the_peace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/justices_of_the_peace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/justices_of_the_peace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/justices_of_the_peace_def.mp3"
+    },
+    "statute of labourers": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/statute_of_labourers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/statute_of_labourers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/statute_of_labourers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/statute_of_labourers_def.mp3"
+    },
+    "high treason": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/high_treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/high_treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/high_treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/high_treason_def.mp3"
+    },
+    "church courts": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/church_courts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/church_courts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/church_courts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/church_courts_def.mp3"
+    },
+    "sanctuary": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sanctuary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sanctuary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sanctuary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sanctuary_def.mp3"
+    },
+    "abjure the realm": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/abjure_the_realm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/abjure_the_realm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/abjure_the_realm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/abjure_the_realm_def.mp3"
+    },
+    "benefit of clergy": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/benefit_of_clergy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/benefit_of_clergy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/benefit_of_clergy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/benefit_of_clergy_def.mp3"
+    },
+    "neck verse": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/neck_verse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/neck_verse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/neck_verse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/neck_verse_def.mp3"
+    },
+    "fourth lateran council": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/fourth_lateran_council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/fourth_lateran_council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/fourth_lateran_council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/fourth_lateran_council_def.mp3"
+    },
+    "petty jury": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/petty_jury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/petty_jury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/petty_jury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/petty_jury_def.mp3"
+    },
+    "heresy": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/heresy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/heresy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/heresy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/heresy_def.mp3"
+    },
+    "treason": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/treason_def.mp3"
+    },
+    "royal supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_supremacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_supremacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_supremacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_supremacy_def.mp3"
+    },
+    "recusancy": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/recusancy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/recusancy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/recusancy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/recusancy_def.mp3"
+    },
+    "book of martyrs": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/book_of_martyrs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/book_of_martyrs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/book_of_martyrs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/book_of_martyrs_def.mp3"
+    },
+    "enclosure": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/enclosure_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/enclosure_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/enclosure_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/enclosure_def.mp3"
+    },
+    "smuggling": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/smuggling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/smuggling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/smuggling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/smuggling_def.mp3"
+    },
+    "vagabondage": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/vagabondage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/vagabondage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/vagabondage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/vagabondage_def.mp3"
+    },
+    "sturdy beggars": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sturdy_beggars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sturdy_beggars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sturdy_beggars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sturdy_beggars_def.mp3"
+    },
+    "deserving poor": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/deserving_poor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/deserving_poor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/deserving_poor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/deserving_poor_def.mp3"
+    },
+    "houses of correction": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/houses_of_correction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/houses_of_correction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/houses_of_correction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/houses_of_correction_def.mp3"
+    },
+    "1601 poor law": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1601_poor_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1601_poor_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1601_poor_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1601_poor_law_def.mp3"
+    },
+    "town watchmen": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/town_watchmen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/town_watchmen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/town_watchmen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/town_watchmen_def.mp3"
+    },
+    "thief-takers": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/thief_takers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/thief_takers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/thief_takers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/thief_takers_def.mp3"
+    },
+    "gunpowder plotters": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/gunpowder_plotters_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/gunpowder_plotters_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/gunpowder_plotters_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/gunpowder_plotters_def.mp3"
+    },
+    "monteagle letter": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/monteagle_letter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/monteagle_letter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/monteagle_letter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/monteagle_letter_def.mp3"
+    },
+    "popish recusants act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/popish_recusants_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/popish_recusants_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/popish_recusants_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/popish_recusants_act_def.mp3"
+    },
+    "transportation": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/transportation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/transportation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/transportation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/transportation_def.mp3"
+    },
+    "bloody code": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_code_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_code_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_code_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_code_def.mp3"
+    },
+    "hanged, drawn, and quartered": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/hanged_drawn_and_quartered_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/hanged_drawn_and_quartered_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/hanged_drawn_and_quartered_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/hanged_drawn_and_quartered_def.mp3"
+    },
+    "indentured labour": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/indentured_labour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/indentured_labour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/indentured_labour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/indentured_labour_def.mp3"
+    },
+    "daemonologie": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/daemonologie_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/daemonologie_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/daemonologie_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/daemonologie_def.mp3"
+    },
+    "1604 witchcraft act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1604_witchcraft_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1604_witchcraft_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1604_witchcraft_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1604_witchcraft_act_def.mp3"
+    },
+    "matthew hopkins": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/matthew_hopkins_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/matthew_hopkins_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/matthew_hopkins_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/matthew_hopkins_def.mp3"
+    },
+    "familiars": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/familiars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/familiars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/familiars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/familiars_def.mp3"
+    },
+    "sleep deprivation": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sleep_deprivation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sleep_deprivation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sleep_deprivation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sleep_deprivation_def.mp3"
+    },
+    "devil’s mark": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/devil_s_mark_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/devil_s_mark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/devil_s_mark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/devil_s_mark_def.mp3"
+    },
+    "royal society": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_society_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_society_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_society_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/royal_society_def.mp3"
+    },
+    "highway robbery": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/highway_robbery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/highway_robbery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/highway_robbery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/highway_robbery_def.mp3"
+    },
+    "turnpikes": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/turnpikes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/turnpikes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/turnpikes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/turnpikes_def.mp3"
+    },
+    "dick turpin": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/dick_turpin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/dick_turpin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/dick_turpin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/dick_turpin_def.mp3"
+    },
+    "bow street horse patrol": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_horse_patrol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_horse_patrol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_horse_patrol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_horse_patrol_def.mp3"
+    },
+    "hawkhurst gang": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/hawkhurst_gang_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/hawkhurst_gang_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/hawkhurst_gang_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/hawkhurst_gang_def.mp3"
+    },
+    "waltham black act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/waltham_black_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/waltham_black_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/waltham_black_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/waltham_black_act_def.mp3"
+    },
+    "import duties": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/import_duties_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/import_duties_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/import_duties_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/import_duties_def.mp3"
+    },
+    "1736 witchcraft act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1736_witchcraft_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1736_witchcraft_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1736_witchcraft_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1736_witchcraft_act_def.mp3"
+    },
+    "enlightenment": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/enlightenment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/enlightenment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/enlightenment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/enlightenment_def.mp3"
+    },
+    "tolpuddle martyrs": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/tolpuddle_martyrs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/tolpuddle_martyrs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/tolpuddle_martyrs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/tolpuddle_martyrs_def.mp3"
+    },
+    "george loveless": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/george_loveless_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/george_loveless_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/george_loveless_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/george_loveless_def.mp3"
+    },
+    "1797 unlawful oaths act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1797_unlawful_oaths_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1797_unlawful_oaths_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1797_unlawful_oaths_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1797_unlawful_oaths_act_def.mp3"
+    },
+    "copenhagen fields": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/copenhagen_fields_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/copenhagen_fields_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/copenhagen_fields_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/copenhagen_fields_def.mp3"
+    },
+    "prison hulks": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/prison_hulks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/prison_hulks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/prison_hulks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/prison_hulks_def.mp3"
+    },
+    "bow street runners": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_runners_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_runners_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_runners_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/bow_street_runners_def.mp3"
+    },
+    "the hue and cry": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/the_hue_and_cry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/the_hue_and_cry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/the_hue_and_cry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/the_hue_and_cry_def.mp3"
+    },
+    "1823 gaols act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1823_gaols_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1823_gaols_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1823_gaols_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1823_gaols_act_def.mp3"
+    },
+    "metropolitan police act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/metropolitan_police_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/metropolitan_police_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/metropolitan_police_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/metropolitan_police_act_def.mp3"
+    },
+    "policing by consent": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/policing_by_consent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/policing_by_consent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/policing_by_consent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/policing_by_consent_def.mp3"
+    },
+    "1856 police act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1856_police_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1856_police_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1856_police_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1856_police_act_def.mp3"
+    },
+    "cid": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/cid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/cid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/cid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/cid_def.mp3"
+    },
+    "john howard": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/john_howard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/john_howard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/john_howard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/john_howard_def.mp3"
+    },
+    "elizabeth fry": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/elizabeth_fry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/elizabeth_fry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/elizabeth_fry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/elizabeth_fry_def.mp3"
+    },
+    "pentonville prison": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/pentonville_prison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/pentonville_prison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/pentonville_prison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/pentonville_prison_def.mp3"
+    },
+    "separate system": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/separate_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/separate_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/separate_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/separate_system_def.mp3"
+    },
+    "silent system": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/silent_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/silent_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/silent_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/silent_system_def.mp3"
+    },
+    "1868 capital punishment act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/1868_capital_punishment_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/1868_capital_punishment_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/1868_capital_punishment_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/1868_capital_punishment_act_def.mp3"
+    },
+    "cybercrime": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/cybercrime_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/cybercrime_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/cybercrime_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/cybercrime_def.mp3"
+    },
+    "phishing": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/phishing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/phishing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/phishing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/phishing_def.mp3"
+    },
+    "people-trafficking": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/people_trafficking_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/people_trafficking_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/people_trafficking_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/people_trafficking_def.mp3"
+    },
+    "driving offences": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/driving_offences_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/driving_offences_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/driving_offences_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/driving_offences_def.mp3"
+    },
+    "race crimes": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/race_crimes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/race_crimes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/race_crimes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/race_crimes_def.mp3"
+    },
+    "misuse of drugs act 1971": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/misuse_of_drugs_act_1971_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/misuse_of_drugs_act_1971_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/misuse_of_drugs_act_1971_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/misuse_of_drugs_act_1971_def.mp3"
+    },
+    "decriminalisation": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/decriminalisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/decriminalisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/decriminalisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/decriminalisation_def.mp3"
+    },
+    "neighbourhood watch": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/neighbourhood_watch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/neighbourhood_watch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/neighbourhood_watch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/neighbourhood_watch_def.mp3"
+    },
+    "pcsos": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/pcsos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/pcsos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/pcsos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/pcsos_def.mp3"
+    },
+    "specialisation": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/specialisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/specialisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/specialisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/specialisation_def.mp3"
+    },
+    "police national computer": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/police_national_computer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/police_national_computer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/police_national_computer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/police_national_computer_def.mp3"
+    },
+    "anpr": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/anpr_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/anpr_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/anpr_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/anpr_def.mp3"
+    },
+    "dna profiling": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/dna_profiling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/dna_profiling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/dna_profiling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/dna_profiling_def.mp3"
+    },
+    "prevent programme": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/prevent_programme_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/prevent_programme_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/prevent_programme_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/prevent_programme_def.mp3"
+    },
+    "conscientious objectors": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/conscientious_objectors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/conscientious_objectors_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/conscientious_objectors_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/conscientious_objectors_def.mp3"
+    },
+    "absolutists": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/absolutists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/absolutists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/absolutists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/absolutists_def.mp3"
+    },
+    "alternativists": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/alternativists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/alternativists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/alternativists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/alternativists_def.mp3"
+    },
+    "open prisons": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/open_prisons_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/open_prisons_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/open_prisons_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/open_prisons_def.mp3"
+    },
+    "borstals": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/borstals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/borstals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/borstals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/borstals_def.mp3"
+    },
+    "probation": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/probation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/probation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/probation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/probation_def.mp3"
+    },
+    "non-custodial alternatives": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/non_custodial_alternatives_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/non_custodial_alternatives_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/non_custodial_alternatives_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/non_custodial_alternatives_def.mp3"
+    },
+    "timothy evans": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/timothy_evans_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/timothy_evans_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/timothy_evans_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/timothy_evans_def.mp3"
+    },
+    "derek bentley": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/derek_bentley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/derek_bentley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/derek_bentley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/derek_bentley_def.mp3"
+    },
+    "joint enterprise": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/joint_enterprise_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/joint_enterprise_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/joint_enterprise_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/joint_enterprise_def.mp3"
+    },
+    "ruth ellis": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/ruth_ellis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/ruth_ellis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/ruth_ellis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/ruth_ellis_def.mp3"
+    },
+    "homicide act 1957": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/homicide_act_1957_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/homicide_act_1957_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/homicide_act_1957_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/homicide_act_1957_def.mp3"
+    },
+    "sydney silverman": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sydney_silverman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sydney_silverman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sydney_silverman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sydney_silverman_def.mp3"
+    },
+    "abolition of the death penalty": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/abolition_of_the_death_penalty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/abolition_of_the_death_penalty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/abolition_of_the_death_penalty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/abolition_of_the_death_penalty_def.mp3"
+    },
+    "rookeries": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/rookeries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/rookeries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/rookeries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/rookeries_def.mp3"
+    },
+    "peabody estate": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/peabody_estate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/peabody_estate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/peabody_estate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/peabody_estate_def.mp3"
+    },
+    "artisans’ dwellings act": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/artisans_dwellings_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/artisans_dwellings_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/artisans_dwellings_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/artisans_dwellings_act_def.mp3"
+    },
+    "casual wards": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/casual_wards_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/casual_wards_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/casual_wards_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/casual_wards_def.mp3"
+    },
+    "oakum-picking": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/oakum_picking_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/oakum_picking_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/oakum_picking_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/oakum_picking_def.mp3"
+    },
+    "sweated trades": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sweated_trades_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sweated_trades_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sweated_trades_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sweated_trades_def.mp3"
+    },
+    "charles booth’s survey": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/charles_booth_s_survey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/charles_booth_s_survey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/charles_booth_s_survey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/charles_booth_s_survey_def.mp3"
+    },
+    "common lodging houses": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/common_lodging_houses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/common_lodging_houses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/common_lodging_houses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/common_lodging_houses_def.mp3"
+    },
+    "fluctuating population": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/fluctuating_population_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/fluctuating_population_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/fluctuating_population_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/fluctuating_population_def.mp3"
+    },
+    "call-on": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/call_on_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/call_on_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/call_on_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/call_on_def.mp3"
+    },
+    "fenians": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/fenians_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/fenians_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/fenians_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/fenians_def.mp3"
+    },
+    "pogroms": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/pogroms_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/pogroms_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/pogroms_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/pogroms_def.mp3"
+    },
+    "arbeter fraint": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/arbeter_fraint_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/arbeter_fraint_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/arbeter_fraint_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/arbeter_fraint_def.mp3"
+    },
+    "anarchism": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/anarchism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/anarchism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/anarchism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/anarchism_def.mp3"
+    },
+    "h division": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/h_division_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/h_division_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/h_division_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/h_division_def.mp3"
+    },
+    "beat constable": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/beat_constable_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/beat_constable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/beat_constable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/beat_constable_def.mp3"
+    },
+    "sir charles warren": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/sir_charles_warren_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/sir_charles_warren_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/sir_charles_warren_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/sir_charles_warren_def.mp3"
+    },
+    "bloody sunday": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_sunday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_sunday_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_sunday_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/bloody_sunday_def.mp3"
+    },
+    "protection rackets": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/protection_rackets_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/protection_rackets_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/protection_rackets_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/protection_rackets_def.mp3"
+    },
+    "home secretary": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/home_secretary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/home_secretary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/home_secretary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/home_secretary_def.mp3"
+    },
+    "frederick abberline": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/frederick_abberline_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/frederick_abberline_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/frederick_abberline_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/frederick_abberline_def.mp3"
+    },
+    "city of london police": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/city_of_london_police_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/city_of_london_police_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/city_of_london_police_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/city_of_london_police_def.mp3"
+    },
+    "goulston street": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/goulston_street_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/goulston_street_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/goulston_street_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/goulston_street_def.mp3"
+    },
+    "whitechapel vigilance committee": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/whitechapel_vigilance_committee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/whitechapel_vigilance_committee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/whitechapel_vigilance_committee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/whitechapel_vigilance_committee_def.mp3"
+    },
+    "coroners’ reports": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/coroners_reports_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/coroners_reports_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/coroners_reports_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/coroners_reports_def.mp3"
+    },
+    "old bailey records": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/old_bailey_records_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/old_bailey_records_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/old_bailey_records_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/old_bailey_records_def.mp3"
+    },
+    "bertillon system": {
+      "word_url": "/audio/arcade/lexicon_forge/crime_punishment/bertillon_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/crime_punishment/bertillon_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/crime_punishment/bertillon_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/crime_punishment/bertillon_system_def.mp3"
+    }
+  }
+}

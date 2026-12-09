@@ -1,0 +1,193 @@
+{
+  "unitId": "second_british_empire",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "mercantilism": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/mercantilism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/mercantilism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/mercantilism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/mercantilism_def.mp3"
+    },
+    "navigation acts": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/navigation_acts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/navigation_acts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/navigation_acts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/navigation_acts_def.mp3"
+    },
+    "cape trafalgar": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/cape_trafalgar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/cape_trafalgar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/cape_trafalgar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/cape_trafalgar_def.mp3"
+    },
+    "portsmouth royal dockyard": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/portsmouth_royal_dockyard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/portsmouth_royal_dockyard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/portsmouth_royal_dockyard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/portsmouth_royal_dockyard_def.mp3"
+    },
+    "hms warrior": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/hms_warrior_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/hms_warrior_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/hms_warrior_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/hms_warrior_def.mp3"
+    },
+    "two-power standard": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/two_power_standard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/two_power_standard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/two_power_standard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/two_power_standard_def.mp3"
+    },
+    "calico acts": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/calico_acts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/calico_acts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/calico_acts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/calico_acts_def.mp3"
+    },
+    "treaty of allahabad": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/treaty_of_allahabad_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/treaty_of_allahabad_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/treaty_of_allahabad_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/treaty_of_allahabad_def.mp3"
+    },
+    "diwani": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/diwani_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/diwani_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/diwani_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/diwani_def.mp3"
+    },
+    "lancashire": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/lancashire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/lancashire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/lancashire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/lancashire_def.mp3"
+    },
+    "de-industrialisation": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/de_industrialisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/de_industrialisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/de_industrialisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/de_industrialisation_def.mp3"
+    },
+    "handloom weavers": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/handloom_weavers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/handloom_weavers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/handloom_weavers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/handloom_weavers_def.mp3"
+    },
+    "doctrine of lapse": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/doctrine_of_lapse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/doctrine_of_lapse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/doctrine_of_lapse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/doctrine_of_lapse_def.mp3"
+    },
+    "awadh": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/awadh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/awadh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/awadh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/awadh_def.mp3"
+    },
+    "enfield rifle": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/enfield_rifle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/enfield_rifle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/enfield_rifle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/enfield_rifle_def.mp3"
+    },
+    "sepoys": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/sepoys_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/sepoys_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/sepoys_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/sepoys_def.mp3"
+    },
+    "rani lakshmibai": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/rani_lakshmibai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/rani_lakshmibai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/rani_lakshmibai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/rani_lakshmibai_def.mp3"
+    },
+    "british raj": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/british_raj_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/british_raj_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/british_raj_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/british_raj_def.mp3"
+    },
+    "scramble for africa": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/scramble_for_africa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/scramble_for_africa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/scramble_for_africa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/scramble_for_africa_def.mp3"
+    },
+    "berlin conference (1884–85)": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_def.mp3"
+    },
+    "berlin conference": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/berlin_conference_1884_85_def.mp3"
+    },
+    "maxim gun": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/maxim_gun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/maxim_gun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/maxim_gun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/maxim_gun_def.mp3"
+    },
+    "effective occupation": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/effective_occupation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/effective_occupation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/effective_occupation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/effective_occupation_def.mp3"
+    },
+    "paternalism": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/paternalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/paternalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/paternalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/paternalism_def.mp3"
+    },
+    "chartered company": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/chartered_company_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/chartered_company_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/chartered_company_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/chartered_company_def.mp3"
+    },
+    "historical interpretations": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/historical_interpretations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/historical_interpretations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/historical_interpretations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/historical_interpretations_def.mp3"
+    },
+    "optimist school": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/optimist_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/optimist_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/optimist_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/optimist_school_def.mp3"
+    },
+    "pessimist school": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/pessimist_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/pessimist_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/pessimist_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/pessimist_school_def.mp3"
+    },
+    "drain theory": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/drain_theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/drain_theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/drain_theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/drain_theory_def.mp3"
+    },
+    "synthesis": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/synthesis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/synthesis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/synthesis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/synthesis_def.mp3"
+    },
+    "history from below": {
+      "word_url": "/audio/arcade/lexicon_forge/second_british_empire/history_from_below_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/second_british_empire/history_from_below_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/second_british_empire/history_from_below_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/second_british_empire/history_from_below_def.mp3"
+    }
+  }
+}

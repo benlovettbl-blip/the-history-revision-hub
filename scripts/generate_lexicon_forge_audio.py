@@ -76,6 +76,129 @@ PRONUNCIATION_MAP = {
     "Saint-Étienne": "San Eh-tyenn",
     "Subinfeudation": "Sub-in-fyoo-day-shun",
     "Primogeniture": "Prime-oh-jen-ih-chur",
+    # Weimar & Nazi Germany / Shoah
+    "Reichstag": "Rikes-tahg",
+    "Putsch": "Pooch",
+    "Kapp Putsch": "Kap Pooch",
+    "Freikorps": "Fry-kor",
+    "Diktat": "Dik-taht",
+    "Gleichschaltung": "Glikes-shahl-tung",
+    "Kristallnacht": "Kris-tahl-nakht",
+    "Lebensraum": "Lay-bens-rowm",
+    "Führer": "Fyoor-er",
+    "Anschluss": "Ahn-shluss",
+    "Volksgemeinschaft": "Folks-ge-mine-shaft",
+    "Einsatzgruppen": "Ine-sahts-groopen",
+    "Shoah": "Shoh-ah",
+    "Reichswehr": "Rikes-vair",
+    "Wehrmacht": "Vair-makht",
+    "Gestapo": "Ge-stah-poh",
+    "Luftwaffe": "Looft-vah-fuh",
+    "Sonderweg": "Zon-der-vayg",
+    # Russia & Soviet Union
+    "Tsar": "Zar",
+    "Duma": "Doo-mah",
+    "Kulaks": "Koo-laks",
+    "Cheka": "Chek-ah",
+    "Bolsheviks": "Bol-shuh-viks",
+    "Mensheviks": "Men-shuh-viks",
+    "Kolkhoz": "Kol-khoz",
+    "Sovkhoz": "Sov-khoz",
+    "Gulag": "Goo-lag",
+    "Gosplan": "Goss-plan",
+    "Glasnost": "Glaz-nost",
+    "Perestroika": "Per-eh-stroy-kah",
+    "Proletariat": "Proh-leh-tair-ee-at",
+    "Bourgeoisie": "Boor-zhwah-zee",
+    # Medicine & Health Through Time
+    "Miasma": "My-az-mah",
+    "Phlebotomy": "Fleh-bot-uh-mee",
+    "Apothecary": "Uh-poth-uh-kuh-ree",
+    "Variolation": "Vair-ee-oh-lay-shun",
+    "Aseptic": "Ay-sep-tik",
+    "Salvarsan": "Sal-var-san",
+    "Prontosil": "Pron-toh-sil",
+    "Trephining": "Treh-fy-ning",
+    "Theriac": "Theer-ee-ak",
+    "Galen": "Gay-len",
+    "Hippocrates": "Hih-pok-ruh-teez",
+    "Vesalius": "Veh-say-lee-us",
+    "Paré": "Pah-ray",
+    "Pasteur": "Pass-tur",
+    "Koch": "Kokh",
+    "Lister": "Liss-ter",
+    "Ehrlich": "Air-likh",
+    # Conflict in the Middle East
+    "Nakba": "Nak-bah",
+    "Intifada": "In-tih-fah-dah",
+    "Fedayeen": "Fed-ah-yeen",
+    "Kibbutz": "Kih-boots",
+    "Haganah": "Hah-gah-nah",
+    "Irgun": "Eer-goon",
+    "Yom Kippur": "Yom Kip-oor",
+    "Fatah": "Fah-tah",
+    "Hamas": "Hah-mahs",
+    "Oslo Accords": "Oz-loh Accords",
+    "Balfour": "Bal-for",
+    "Suez": "Soo-ez",
+    # Classical, Ancient & KS2
+    "Pharaoh": "Fair-oh",
+    "Hieroglyphs": "Hy-ruh-glifs",
+    "Hoplites": "Hop-lites",
+    "Phalanx": "Fay-lanks",
+    "Satrapy": "Say-trap-ee",
+    "Satrap": "Say-trap",
+    "Darius": "Duh-ry-us",
+    "Xerxes": "Zerk-seez",
+    "Cyrus": "Sy-rus",
+    "Persepolis": "Per-sep-oh-liss",
+    "Ptolemy": "Tol-uh-mee",
+    "Cleopatra": "Klee-oh-pat-rah",
+    "Octavian": "Ok-tay-vee-un",
+    "Cicero": "Siss-uh-roh",
+    "Patrician": "Puh-trish-un",
+    "Plebeian": "Pleh-bee-un",
+    "Tribune": "Trib-yoon",
+    "Quaestor": "Kwee-stor",
+    "Aedile": "Ee-dile",
+    "Consul": "Kon-sul",
+    "Etruscan": "Eh-truss-kan",
+    "Ziggurat": "Zig-oo-rat",
+    "Caliphate": "Kal-ih-fate",
+    "Caliph": "Kal-if",
+    "Oba": "Oh-bah",
+    "Benin": "Beh-neen",
+    "Chichen Itza": "Chee-chen Eet-sah",
+    "Cacao": "Kah-kow",
+    "Boudicca": "Boo-dik-ah",
+    "Hadrian": "Hay-dree-un",
+    "Danelaw": "Dane-law",
+    "Sutton Hoo": "Sut-ton Hoo",
+    # Medieval, Tudor, Empire & American West
+    "Excommunication": "Ex-com-yoo-nih-kay-shun",
+    "Interdict": "In-ter-dikt",
+    "Scutage": "Skyoo-tij",
+    "Taille": "Tie-yuh",
+    "Praemunire": "Preh-myoo-ny-ree",
+    "Recusants": "Rek-yoo-zants",
+    "Puritans": "Pyoor-ih-tans",
+    "Armada": "Ar-mah-dah",
+    "Habsburg": "Haps-burg",
+    "Valois": "Val-wah",
+    "Huguenots": "Hyoo-guh-nots",
+    "Sepoy": "See-poy",
+    "Nawab": "Nah-wahb",
+    "Zamindar": "Zah-min-dar",
+    "Mughal": "Moo-gal",
+    "Satyagraha": "Sut-yah-grah-hah",
+    "Swaraj": "Swah-rahj",
+    "Apartheid": "Uh-part-hite",
+    "Lakota": "Lah-koh-tah",
+    "Sioux": "Soo",
+    "Cheyenne": "Shy-ann",
+    "Tipi": "Tee-pee",
+    "Paha Sapa": "Pah-hah Sah-pah",
+    "Wounded Knee": "Woon-ded Knee",
 }
 
 # Sort longest keys first so multi-word phrases replace before single words
@@ -166,19 +289,20 @@ async def synth_one(
     if not spoken:
         return False
 
-    for attempt in range(3):
+    backoff = [0.8, 1.8, 3.2, 5.0]
+    for attempt in range(4):
         async with sem:
             try:
                 tmp_path = out_path.with_suffix(".tmp.mp3")
                 communicate = edge_tts.Communicate(spoken, voice=voice, rate=rate)
-                await communicate.save(str(tmp_path))
+                await asyncio.wait_for(communicate.save(str(tmp_path)), timeout=45.0)
                 if tmp_path.exists() and tmp_path.stat().st_size > 400:
                     tmp_path.replace(out_path)
                     return True
             except Exception as exc:
-                if attempt == 2:
+                if attempt == 3:
                     print(f"  [WARN] Failed {out_path.name}: {exc}", file=sys.stderr)
-                await asyncio.sleep(0.8 * (attempt + 1))
+        await asyncio.sleep(backoff[attempt])
     return False
 
 
@@ -272,14 +396,22 @@ async def generate_unit(unit_id: str, voice: str, concurrency: int, force: bool)
     )
 
 
+async def run_units(unit_ids: list[str], voice: str, concurrency: int, force: bool) -> None:
+    for uid in unit_ids:
+        try:
+            await generate_unit(uid, voice, concurrency, force)
+        except Exception as exc:
+            print(f"[Lexicon Forge Audio] ERROR on {uid}: {exc}", file=sys.stderr)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("unit_id", help="Canonical unit id (e.g. anglo_saxon_norman)")
+    parser.add_argument("unit_ids", nargs="+", help="One or more canonical unit ids")
     parser.add_argument("--voice", default=DEFAULT_VOICE)
-    parser.add_argument("--concurrency", type=int, default=8)
+    parser.add_argument("--concurrency", type=int, default=12)
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
-    asyncio.run(generate_unit(args.unit_id, args.voice, args.concurrency, args.force))
+    asyncio.run(run_units(args.unit_ids, args.voice, args.concurrency, args.force))
 
 
 if __name__ == "__main__":

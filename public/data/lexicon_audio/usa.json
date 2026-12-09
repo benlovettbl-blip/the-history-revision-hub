@@ -1,0 +1,547 @@
+{
+  "unitId": "usa",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 90,
+  "terms": {
+    "jim crow laws": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/jim_crow_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/jim_crow_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/jim_crow_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/jim_crow_laws_def.mp3"
+    },
+    "plessy v. ferguson": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/plessy_v_ferguson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/plessy_v_ferguson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/plessy_v_ferguson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/plessy_v_ferguson_def.mp3"
+    },
+    "naacp": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/naacp_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/naacp_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/naacp_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/naacp_def.mp3"
+    },
+    "core": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/core_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/core_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/core_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/core_def.mp3"
+    },
+    "disenfranchisement": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/disenfranchisement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/disenfranchisement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/disenfranchisement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/disenfranchisement_def.mp3"
+    },
+    "brown v. board of education": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/brown_v_board_of_education_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/brown_v_board_of_education_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/brown_v_board_of_education_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/brown_v_board_of_education_def.mp3"
+    },
+    "earl warren": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/earl_warren_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/earl_warren_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/earl_warren_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/earl_warren_def.mp3"
+    },
+    "orval faubus": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/orval_faubus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/orval_faubus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/orval_faubus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/orval_faubus_def.mp3"
+    },
+    "101st airborne division": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/101st_airborne_division_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/101st_airborne_division_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/101st_airborne_division_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/101st_airborne_division_def.mp3"
+    },
+    "the lost year": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/the_lost_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/the_lost_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/the_lost_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/the_lost_year_def.mp3"
+    },
+    "rosa parks": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/rosa_parks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/rosa_parks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/rosa_parks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/rosa_parks_def.mp3"
+    },
+    "montgomery improvement association": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/montgomery_improvement_association_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/montgomery_improvement_association_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/montgomery_improvement_association_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/montgomery_improvement_association_def.mp3"
+    },
+    "martin luther king jr.": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/martin_luther_king_jr_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/martin_luther_king_jr_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/martin_luther_king_jr_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/martin_luther_king_jr_def.mp3"
+    },
+    "381 days": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/381_days_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/381_days_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/381_days_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/381_days_def.mp3"
+    },
+    "browder v. gayle": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/browder_v_gayle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/browder_v_gayle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/browder_v_gayle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/browder_v_gayle_def.mp3"
+    },
+    "the southern manifesto": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/the_southern_manifesto_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/the_southern_manifesto_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/the_southern_manifesto_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/the_southern_manifesto_def.mp3"
+    },
+    "white citizens' councils": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/white_citizens_councils_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/white_citizens_councils_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/white_citizens_councils_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/white_citizens_councils_def.mp3"
+    },
+    "ku klux klan": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/ku_klux_klan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/ku_klux_klan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/ku_klux_klan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/ku_klux_klan_def.mp3"
+    },
+    "dixiecrats": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/dixiecrats_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/dixiecrats_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/dixiecrats_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/dixiecrats_def.mp3"
+    },
+    "civil rights act of 1957": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/civil_rights_act_of_1957_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/civil_rights_act_of_1957_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/civil_rights_act_of_1957_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/civil_rights_act_of_1957_def.mp3"
+    },
+    "greensboro sit-ins": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/greensboro_sit_ins_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/greensboro_sit_ins_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/greensboro_sit_ins_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/greensboro_sit_ins_def.mp3"
+    },
+    "sncc": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/sncc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/sncc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/sncc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/sncc_def.mp3"
+    },
+    "freedom rides": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/freedom_rides_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/freedom_rides_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/freedom_rides_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/freedom_rides_def.mp3"
+    },
+    "anniston bus bombing": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/anniston_bus_bombing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/anniston_bus_bombing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/anniston_bus_bombing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/anniston_bus_bombing_def.mp3"
+    },
+    "james meredith": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/james_meredith_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/james_meredith_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/james_meredith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/james_meredith_def.mp3"
+    },
+    "eugene 'bull' connor": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/eugene_bull_connor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/eugene_bull_connor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/eugene_bull_connor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/eugene_bull_connor_def.mp3"
+    },
+    "children's crusade": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/children_s_crusade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/children_s_crusade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/children_s_crusade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/children_s_crusade_def.mp3"
+    },
+    "march on washington": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/march_on_washington_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/march_on_washington_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/march_on_washington_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/march_on_washington_def.mp3"
+    },
+    "16th street baptist church": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/16th_street_baptist_church_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/16th_street_baptist_church_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/16th_street_baptist_church_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/16th_street_baptist_church_def.mp3"
+    },
+    "letter from birmingham jail": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/letter_from_birmingham_jail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/letter_from_birmingham_jail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/letter_from_birmingham_jail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/letter_from_birmingham_jail_def.mp3"
+    },
+    "malcolm x": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/malcolm_x_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/malcolm_x_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/malcolm_x_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/malcolm_x_def.mp3"
+    },
+    "the ballot or the bullet": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/the_ballot_or_the_bullet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/the_ballot_or_the_bullet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/the_ballot_or_the_bullet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/the_ballot_or_the_bullet_def.mp3"
+    },
+    "stokely carmichael": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/stokely_carmichael_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/stokely_carmichael_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/stokely_carmichael_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/stokely_carmichael_def.mp3"
+    },
+    "black power": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/black_power_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/black_power_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/black_power_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/black_power_def.mp3"
+    },
+    "black panther party": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/black_panther_party_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/black_panther_party_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/black_panther_party_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/black_panther_party_def.mp3"
+    },
+    "1968 mexico olympics": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/1968_mexico_olympics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/1968_mexico_olympics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/1968_mexico_olympics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/1968_mexico_olympics_def.mp3"
+    },
+    "watts riots": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/watts_riots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/watts_riots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/watts_riots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/watts_riots_def.mp3"
+    },
+    "long, hot summers": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/long_hot_summers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/long_hot_summers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/long_hot_summers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/long_hot_summers_def.mp3"
+    },
+    "kerner commission": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/kerner_commission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/kerner_commission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/kerner_commission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/kerner_commission_def.mp3"
+    },
+    "de facto segregation": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/de_facto_segregation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/de_facto_segregation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/de_facto_segregation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/de_facto_segregation_def.mp3"
+    },
+    "white backlash": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/white_backlash_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/white_backlash_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/white_backlash_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/white_backlash_def.mp3"
+    },
+    "geneva accords": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/geneva_accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/geneva_accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/geneva_accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/geneva_accords_def.mp3"
+    },
+    "17th parallel": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/17th_parallel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/17th_parallel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/17th_parallel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/17th_parallel_def.mp3"
+    },
+    "domino theory": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/domino_theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/domino_theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/domino_theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/domino_theory_def.mp3"
+    },
+    "ngo dinh diem": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/ngo_dinh_diem_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/ngo_dinh_diem_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/ngo_dinh_diem_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/ngo_dinh_diem_def.mp3"
+    },
+    "strategic hamlets": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/strategic_hamlets_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/strategic_hamlets_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/strategic_hamlets_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/strategic_hamlets_def.mp3"
+    },
+    "buddhist crisis": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/buddhist_crisis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/buddhist_crisis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/buddhist_crisis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/buddhist_crisis_def.mp3"
+    },
+    "diem coup": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/diem_coup_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/diem_coup_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/diem_coup_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/diem_coup_def.mp3"
+    },
+    "gulf of tonkin incident": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_incident_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_incident_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_incident_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_incident_def.mp3"
+    },
+    "gulf of tonkin resolution": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_resolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_resolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_resolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/gulf_of_tonkin_resolution_def.mp3"
+    },
+    "pleiku": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/pleiku_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/pleiku_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/pleiku_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/pleiku_def.mp3"
+    },
+    "operation rolling thunder": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/operation_rolling_thunder_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/operation_rolling_thunder_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/operation_rolling_thunder_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/operation_rolling_thunder_def.mp3"
+    },
+    "da nang landing": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/da_nang_landing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/da_nang_landing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/da_nang_landing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/da_nang_landing_def.mp3"
+    },
+    "general william westmoreland": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/general_william_westmoreland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/general_william_westmoreland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/general_william_westmoreland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/general_william_westmoreland_def.mp3"
+    },
+    "guerrilla warfare": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/guerrilla_warfare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/guerrilla_warfare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/guerrilla_warfare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/guerrilla_warfare_def.mp3"
+    },
+    "cu chi tunnels": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/cu_chi_tunnels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/cu_chi_tunnels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/cu_chi_tunnels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/cu_chi_tunnels_def.mp3"
+    },
+    "ho chi minh trail": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_trail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_trail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_trail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_trail_def.mp3"
+    },
+    "search and destroy": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/search_and_destroy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/search_and_destroy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/search_and_destroy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/search_and_destroy_def.mp3"
+    },
+    "agent orange": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/agent_orange_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/agent_orange_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/agent_orange_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/agent_orange_def.mp3"
+    },
+    "napalm": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/napalm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/napalm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/napalm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/napalm_def.mp3"
+    },
+    "tet offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/tet_offensive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/tet_offensive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/tet_offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/tet_offensive_def.mp3"
+    },
+    "credibility gap": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/credibility_gap_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/credibility_gap_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/credibility_gap_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/credibility_gap_def.mp3"
+    },
+    "walter cronkite": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/walter_cronkite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/walter_cronkite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/walter_cronkite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/walter_cronkite_def.mp3"
+    },
+    "nixon doctrine": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/nixon_doctrine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/nixon_doctrine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/nixon_doctrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/nixon_doctrine_def.mp3"
+    },
+    "vietnamisation": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/vietnamisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/vietnamisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/vietnamisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/vietnamisation_def.mp3"
+    },
+    "cambodian incursion": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/cambodian_incursion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/cambodian_incursion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/cambodian_incursion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/cambodian_incursion_def.mp3"
+    },
+    "living room war": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/living_room_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/living_room_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/living_room_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/living_room_war_def.mp3"
+    },
+    "military draft": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/military_draft_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/military_draft_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/military_draft_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/military_draft_def.mp3"
+    },
+    "my lai massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/my_lai_massacre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/my_lai_massacre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/my_lai_massacre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/my_lai_massacre_def.mp3"
+    },
+    "kent state university": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/kent_state_university_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/kent_state_university_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/kent_state_university_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/kent_state_university_def.mp3"
+    },
+    "pentagon papers": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/pentagon_papers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/pentagon_papers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/pentagon_papers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/pentagon_papers_def.mp3"
+    },
+    "vietnam veterans against the war": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/vietnam_veterans_against_the_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/vietnam_veterans_against_the_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/vietnam_veterans_against_the_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/vietnam_veterans_against_the_war_def.mp3"
+    },
+    "cold war patriotism": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/cold_war_patriotism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/cold_war_patriotism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/cold_war_patriotism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/cold_war_patriotism_def.mp3"
+    },
+    "silent majority": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/silent_majority_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/silent_majority_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/silent_majority_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/silent_majority_def.mp3"
+    },
+    "hard hat riots": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/hard_hat_riots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/hard_hat_riots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/hard_hat_riots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/hard_hat_riots_def.mp3"
+    },
+    "congressional hawks": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/congressional_hawks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/congressional_hawks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/congressional_hawks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/congressional_hawks_def.mp3"
+    },
+    "honour and national credibility": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/honour_and_national_credibility_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/honour_and_national_credibility_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/honour_and_national_credibility_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/honour_and_national_credibility_def.mp3"
+    },
+    "1972 presidential landslide": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/1972_presidential_landslide_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/1972_presidential_landslide_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/1972_presidential_landslide_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/1972_presidential_landslide_def.mp3"
+    },
+    "henry kissinger": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/henry_kissinger_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/henry_kissinger_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/henry_kissinger_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/henry_kissinger_def.mp3"
+    },
+    "1972 christmas bombings": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/1972_christmas_bombings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/1972_christmas_bombings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/1972_christmas_bombings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/1972_christmas_bombings_def.mp3"
+    },
+    "paris peace accords": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/paris_peace_accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/paris_peace_accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/paris_peace_accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/paris_peace_accords_def.mp3"
+    },
+    "case-church amendment": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/case_church_amendment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/case_church_amendment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/case_church_amendment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/case_church_amendment_def.mp3"
+    },
+    "ho chi minh campaign": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_campaign_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_campaign_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_campaign_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/ho_chi_minh_campaign_def.mp3"
+    },
+    "fall of saigon": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/fall_of_saigon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/fall_of_saigon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/fall_of_saigon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/fall_of_saigon_def.mp3"
+    },
+    "guerrilla tactics": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/guerrilla_tactics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/guerrilla_tactics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/guerrilla_tactics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/guerrilla_tactics_def.mp3"
+    },
+    "hearts and minds": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/hearts_and_minds_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/hearts_and_minds_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/hearts_and_minds_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/hearts_and_minds_def.mp3"
+    },
+    "saigon regime corruption": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/saigon_regime_corruption_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/saigon_regime_corruption_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/saigon_regime_corruption_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/saigon_regime_corruption_def.mp3"
+    },
+    "domestic anti-war opposition": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/domestic_anti_war_opposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/domestic_anti_war_opposition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/domestic_anti_war_opposition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/domestic_anti_war_opposition_def.mp3"
+    },
+    "soviet and chinese aid": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/soviet_and_chinese_aid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/soviet_and_chinese_aid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/soviet_and_chinese_aid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/soviet_and_chinese_aid_def.mp3"
+    },
+    "war powers act of 1973": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_def.mp3"
+    }
+  }
+}

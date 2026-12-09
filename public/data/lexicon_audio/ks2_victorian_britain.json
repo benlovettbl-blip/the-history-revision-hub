@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_victorian_britain",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "locomotive": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/locomotive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/locomotive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/locomotive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/locomotive_def.mp3"
+    },
+    "railway mania": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_mania_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_mania_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_mania_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_mania_def.mp3"
+    },
+    "railway time": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_time_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_time_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_time_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_time_def.mp3"
+    },
+    "penny black": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_black_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_black_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_black_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_black_def.mp3"
+    },
+    "constitutional monarch": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_monarch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_monarch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_monarch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_monarch_def.mp3"
+    },
+    "cottonopolis": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/cottonopolis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/cottonopolis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/cottonopolis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/cottonopolis_def.mp3"
+    },
+    "piecer": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/piecer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/piecer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/piecer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/piecer_def.mp3"
+    },
+    "scavenger": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/scavenger_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/scavenger_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/scavenger_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/scavenger_def.mp3"
+    },
+    "trapper": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/trapper_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/trapper_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/trapper_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/trapper_def.mp3"
+    },
+    "hurrier": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/hurrier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/hurrier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/hurrier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/hurrier_def.mp3"
+    },
+    "workhouse": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workhouse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workhouse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workhouse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workhouse_def.mp3"
+    },
+    "gruel": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/gruel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/gruel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/gruel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/gruel_def.mp3"
+    },
+    "oakum": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/oakum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/oakum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/oakum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/oakum_def.mp3"
+    },
+    "factory inspector": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/factory_inspector_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/factory_inspector_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/factory_inspector_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/factory_inspector_def.mp3"
+    },
+    "ragged school": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_school_def.mp3"
+    },
+    "board school": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/board_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/board_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/board_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/board_school_def.mp3"
+    },
+    "three rs": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/three_rs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/three_rs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/three_rs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/three_rs_def.mp3"
+    },
+    "copperplate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/copperplate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/copperplate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/copperplate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/copperplate_def.mp3"
+    },
+    "dunce’s cap": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/dunce_s_cap_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/dunce_s_cap_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/dunce_s_cap_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/dunce_s_cap_def.mp3"
+    },
+    "drill": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/drill_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/drill_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/drill_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/drill_def.mp3"
+    },
+    "crystal palace": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_palace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_palace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_palace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_palace_def.mp3"
+    },
+    "workshop of the world": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workshop_of_the_world_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workshop_of_the_world_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workshop_of_the_world_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/workshop_of_the_world_def.mp3"
+    },
+    "electric telegraph": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/electric_telegraph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/electric_telegraph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/electric_telegraph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/electric_telegraph_def.mp3"
+    },
+    "incandescent bulb": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_bulb_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_bulb_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_bulb_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_bulb_def.mp3"
+    },
+    "algorithm": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/algorithm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/algorithm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/algorithm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/algorithm_def.mp3"
+    },
+    "back-to-back houses": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_houses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_houses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_houses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_houses_def.mp3"
+    },
+    "bank holidays": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bank_holidays_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bank_holidays_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bank_holidays_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bank_holidays_def.mp3"
+    },
+    "bathing machine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_machine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_machine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_machine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_machine_def.mp3"
+    },
+    "penny-farthing": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_farthing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_farthing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_farthing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/penny_farthing_def.mp3"
+    },
+    "diamond jubilee": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_def.mp3"
+    }
+  }
+}

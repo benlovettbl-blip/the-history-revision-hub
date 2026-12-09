@@ -54,3 +54,4 @@ data/source_tours_hashes/overture_scores/
 data/quick_story_cinema_hashes/beat_wavs/
 scripts/.cross_archive_embeddings_cache.json
 .venv/
+public/audio/arcade/lexicon_forge/

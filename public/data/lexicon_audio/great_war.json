@@ -1,0 +1,193 @@
+{
+  "unitId": "great_war",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 29,
+  "terms": {
+    "realpolitik": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/realpolitik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/realpolitik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/realpolitik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/realpolitik_def.mp3"
+    },
+    "revanche": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/revanche_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/revanche_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/revanche_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/revanche_def.mp3"
+    },
+    "zollverein": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/zollverein_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/zollverein_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/zollverein_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/zollverein_def.mp3"
+    },
+    "alsace-lorraine": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/alsace_lorraine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/alsace_lorraine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/alsace_lorraine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/alsace_lorraine_def.mp3"
+    },
+    "reinsurance treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/reinsurance_treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/reinsurance_treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/reinsurance_treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/reinsurance_treaty_def.mp3"
+    },
+    "weltpolitik": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/weltpolitik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/weltpolitik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/weltpolitik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/weltpolitik_def.mp3"
+    },
+    "gunboat diplomacy": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/gunboat_diplomacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/gunboat_diplomacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/gunboat_diplomacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/gunboat_diplomacy_def.mp3"
+    },
+    "entente cordiale": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/entente_cordiale_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/entente_cordiale_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/entente_cordiale_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/entente_cordiale_def.mp3"
+    },
+    "algeciras conference": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/algeciras_conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/algeciras_conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/algeciras_conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/algeciras_conference_def.mp3"
+    },
+    "mansion house speech": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/mansion_house_speech_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/mansion_house_speech_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/mansion_house_speech_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/mansion_house_speech_def.mp3"
+    },
+    "two-power standard": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/two_power_standard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/two_power_standard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/two_power_standard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/two_power_standard_def.mp3"
+    },
+    "risk theory (risikotheorie)": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_def.mp3"
+    },
+    "risk theory": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/risk_theory_risikotheorie_def.mp3"
+    },
+    "dreadnought": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/dreadnought_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/dreadnought_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/dreadnought_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/dreadnought_def.mp3"
+    },
+    "naval laws": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/naval_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/naval_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/naval_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/naval_laws_def.mp3"
+    },
+    "haldane mission": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/haldane_mission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/haldane_mission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/haldane_mission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/haldane_mission_def.mp3"
+    },
+    "triple alliance": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/triple_alliance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/triple_alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/triple_alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/triple_alliance_def.mp3"
+    },
+    "triple entente": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/triple_entente_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/triple_entente_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/triple_entente_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/triple_entente_def.mp3"
+    },
+    "balkan powder keg": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/balkan_powder_keg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/balkan_powder_keg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/balkan_powder_keg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/balkan_powder_keg_def.mp3"
+    },
+    "pan-slavism": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/pan_slavism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/pan_slavism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/pan_slavism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/pan_slavism_def.mp3"
+    },
+    "annexation": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/annexation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/annexation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/annexation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/annexation_def.mp3"
+    },
+    "black hand (crna ruka)": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_def.mp3"
+    },
+    "black hand": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/black_hand_crna_ruka_def.mp3"
+    },
+    "blank cheque (blankovollmacht)": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_blankovollmacht_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_blankovollmacht_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_blankovollmacht_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_blankovollmacht_def.mp3"
+    },
+    "blank cheque": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/blank_cheque_def.mp3"
+    },
+    "ultimatum": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/ultimatum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/ultimatum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/ultimatum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/ultimatum_def.mp3"
+    },
+    "mobilisation": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/mobilisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/mobilisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/mobilisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/mobilisation_def.mp3"
+    },
+    "schlieffen plan": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_plan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_plan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_plan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_plan_def.mp3"
+    },
+    "peel technique": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/peel_technique_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/peel_technique_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/peel_technique_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/peel_technique_def.mp3"
+    },
+    "m-a-i-n causes": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_causes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_causes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_causes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_causes_def.mp3"
+    },
+    "hms dreadnought": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_def.mp3"
+    }
+  }
+}

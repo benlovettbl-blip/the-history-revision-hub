@@ -1,0 +1,655 @@
+{
+  "unitId": "henry_viii_ministers",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 96,
+  "terms": {
+    "great chain of being": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_chain_of_being_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_chain_of_being_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_chain_of_being_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_chain_of_being_def.mp3"
+    },
+    "accession": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/accession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/accession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/accession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/accession_def.mp3"
+    },
+    "renaissance prince": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/renaissance_prince_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/renaissance_prince_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/renaissance_prince_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/renaissance_prince_def.mp3"
+    },
+    "sovereignty": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sovereignty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sovereignty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sovereignty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sovereignty_def.mp3"
+    },
+    "divine right": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/divine_right_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/divine_right_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/divine_right_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/divine_right_def.mp3"
+    },
+    "royal council": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_council_def.mp3"
+    },
+    "privy chamber": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_def.mp3"
+    },
+    "justices of the peace": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/justices_of_the_peace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/justices_of_the_peace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/justices_of_the_peace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/justices_of_the_peace_def.mp3"
+    },
+    "alter rex": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alter_rex_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alter_rex_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alter_rex_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alter_rex_def.mp3"
+    },
+    "lord chancellor": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lord_chancellor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lord_chancellor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lord_chancellor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lord_chancellor_def.mp3"
+    },
+    "papal legate": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/papal_legate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/papal_legate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/papal_legate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/papal_legate_def.mp3"
+    },
+    "tudor subsidy": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/tudor_subsidy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/tudor_subsidy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/tudor_subsidy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/tudor_subsidy_def.mp3"
+    },
+    "court of star chamber": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_star_chamber_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_star_chamber_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_star_chamber_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_star_chamber_def.mp3"
+    },
+    "enclosures": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/enclosures_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/enclosures_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/enclosures_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/enclosures_def.mp3"
+    },
+    "eltham ordinances": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/eltham_ordinances_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/eltham_ordinances_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/eltham_ordinances_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/eltham_ordinances_def.mp3"
+    },
+    "amicable grant": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/amicable_grant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/amicable_grant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/amicable_grant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/amicable_grant_def.mp3"
+    },
+    "battle of the spurs": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_the_spurs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_the_spurs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_the_spurs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_the_spurs_def.mp3"
+    },
+    "treaty of london": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_london_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_london_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_london_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_london_def.mp3"
+    },
+    "field of the cloth of gold": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/field_of_the_cloth_of_gold_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/field_of_the_cloth_of_gold_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/field_of_the_cloth_of_gold_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/field_of_the_cloth_of_gold_def.mp3"
+    },
+    "holy roman empire": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/holy_roman_empire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/holy_roman_empire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/holy_roman_empire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/holy_roman_empire_def.mp3"
+    },
+    "battle of pavia": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_pavia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_pavia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_pavia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/battle_of_pavia_def.mp3"
+    },
+    "treaty of the more": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_the_more_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_the_more_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_the_more_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_the_more_def.mp3"
+    },
+    "sack of rome": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sack_of_rome_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sack_of_rome_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sack_of_rome_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sack_of_rome_def.mp3"
+    },
+    "treaty of cambrai": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_cambrai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_cambrai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_cambrai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treaty_of_cambrai_def.mp3"
+    },
+    "succession": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/succession_def.mp3"
+    },
+    "annulment": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annulment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annulment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annulment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annulment_def.mp3"
+    },
+    "king’s great matter": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/king_s_great_matter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/king_s_great_matter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/king_s_great_matter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/king_s_great_matter_def.mp3"
+    },
+    "leviticus 20:21": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/leviticus_20_21_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/leviticus_20_21_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/leviticus_20_21_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/leviticus_20_21_def.mp3"
+    },
+    "dispensation": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/dispensation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/dispensation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/dispensation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/dispensation_def.mp3"
+    },
+    "legatine court at blackfriars": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/legatine_court_at_blackfriars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/legatine_court_at_blackfriars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/legatine_court_at_blackfriars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/legatine_court_at_blackfriars_def.mp3"
+    },
+    "praemunire": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/praemunire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/praemunire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/praemunire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/praemunire_def.mp3"
+    },
+    "boleyn faction": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/boleyn_faction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/boleyn_faction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/boleyn_faction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/boleyn_faction_def.mp3"
+    },
+    "reformation parliament": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/reformation_parliament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/reformation_parliament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/reformation_parliament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/reformation_parliament_def.mp3"
+    },
+    "supplication against the ordinaries": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/supplication_against_the_ordinaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/supplication_against_the_ordinaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/supplication_against_the_ordinaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/supplication_against_the_ordinaries_def.mp3"
+    },
+    "submission of the clergy": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/submission_of_the_clergy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/submission_of_the_clergy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/submission_of_the_clergy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/submission_of_the_clergy_def.mp3"
+    },
+    "act in restraint of appeals": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_in_restraint_of_appeals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_in_restraint_of_appeals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_in_restraint_of_appeals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_in_restraint_of_appeals_def.mp3"
+    },
+    "empire (imperial kingship)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_def.mp3"
+    },
+    "empire": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/empire_imperial_kingship_def.mp3"
+    },
+    "principal secretary": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/principal_secretary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/principal_secretary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/principal_secretary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/principal_secretary_def.mp3"
+    },
+    "master of the rolls": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/master_of_the_rolls_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/master_of_the_rolls_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/master_of_the_rolls_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/master_of_the_rolls_def.mp3"
+    },
+    "vicegerent in spirituals": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vicegerent_in_spirituals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vicegerent_in_spirituals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vicegerent_in_spirituals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vicegerent_in_spirituals_def.mp3"
+    },
+    "miscarriage of jan 1536": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/miscarriage_of_jan_1536_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/miscarriage_of_jan_1536_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/miscarriage_of_jan_1536_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/miscarriage_of_jan_1536_def.mp3"
+    },
+    "mark smeaton": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/mark_smeaton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/mark_smeaton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/mark_smeaton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/mark_smeaton_def.mp3"
+    },
+    "privy chamber purge (1536)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_def.mp3"
+    },
+    "privy chamber purge": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_chamber_purge_1536_def.mp3"
+    },
+    "jane seymour": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/jane_seymour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/jane_seymour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/jane_seymour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/jane_seymour_def.mp3"
+    },
+    "second act of succession": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_act_of_succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_act_of_succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_act_of_succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_act_of_succession_def.mp3"
+    },
+    "prince edward": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/prince_edward_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/prince_edward_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/prince_edward_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/prince_edward_def.mp3"
+    },
+    "edward seymour": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/edward_seymour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/edward_seymour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/edward_seymour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/edward_seymour_def.mp3"
+    },
+    "whitehall mural": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/whitehall_mural_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/whitehall_mural_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/whitehall_mural_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/whitehall_mural_def.mp3"
+    },
+    "first fruits and tenths": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_fruits_and_tenths_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_fruits_and_tenths_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_fruits_and_tenths_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_fruits_and_tenths_def.mp3"
+    },
+    "valor ecclesiasticus": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/valor_ecclesiasticus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/valor_ecclesiasticus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/valor_ecclesiasticus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/valor_ecclesiasticus_def.mp3"
+    },
+    "court of augmentations": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_augmentations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_augmentations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_augmentations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_augmentations_def.mp3"
+    },
+    "court of wards": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_wards_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_wards_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_wards_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/court_of_wards_def.mp3"
+    },
+    "privy council": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/privy_council_def.mp3"
+    },
+    "act resuming liberties to the crown": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_resuming_liberties_to_the_crown_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_resuming_liberties_to_the_crown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_resuming_liberties_to_the_crown_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_resuming_liberties_to_the_crown_def.mp3"
+    },
+    "council of the north": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/council_of_the_north_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/council_of_the_north_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/council_of_the_north_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/council_of_the_north_def.mp3"
+    },
+    "statute law (king-in-parliament)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_def.mp3"
+    },
+    "statute law": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/statute_law_king_in_parliament_def.mp3"
+    },
+    "truce of nice": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/truce_of_nice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/truce_of_nice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/truce_of_nice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/truce_of_nice_def.mp3"
+    },
+    "act of six articles": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_six_articles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_six_articles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_six_articles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_six_articles_def.mp3"
+    },
+    "transubstantiation": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/transubstantiation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/transubstantiation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/transubstantiation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/transubstantiation_def.mp3"
+    },
+    "anne of cleves": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anne_of_cleves_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anne_of_cleves_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anne_of_cleves_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anne_of_cleves_def.mp3"
+    },
+    "duke of norfolk": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/duke_of_norfolk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/duke_of_norfolk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/duke_of_norfolk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/duke_of_norfolk_def.mp3"
+    },
+    "stephen gardiner": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/stephen_gardiner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/stephen_gardiner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/stephen_gardiner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/stephen_gardiner_def.mp3"
+    },
+    "calais heresy accusation": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/calais_heresy_accusation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/calais_heresy_accusation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/calais_heresy_accusation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/calais_heresy_accusation_def.mp3"
+    },
+    "act of attainder": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_attainder_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_attainder_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_attainder_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_attainder_def.mp3"
+    },
+    "defender of the faith": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/defender_of_the_faith_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/defender_of_the_faith_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/defender_of_the_faith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/defender_of_the_faith_def.mp3"
+    },
+    "anticlericalism": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anticlericalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anticlericalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anticlericalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/anticlericalism_def.mp3"
+    },
+    "collectanea satis copiosa": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/collectanea_satis_copiosa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/collectanea_satis_copiosa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/collectanea_satis_copiosa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/collectanea_satis_copiosa_def.mp3"
+    },
+    "annates": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annates_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annates_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annates_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/annates_def.mp3"
+    },
+    "act of succession (1534)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_def.mp3"
+    },
+    "act of succession": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_succession_1534_def.mp3"
+    },
+    "act of supremacy (1534)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_def.mp3"
+    },
+    "act of supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_supremacy_1534_def.mp3"
+    },
+    "oath of succession": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/oath_of_succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/oath_of_succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/oath_of_succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/oath_of_succession_def.mp3"
+    },
+    "treason act (1534)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_def.mp3"
+    },
+    "treason act": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/treason_act_1534_def.mp3"
+    },
+    "elizabeth barton (nun of kent)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_def.mp3"
+    },
+    "elizabeth barton": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/elizabeth_barton_nun_of_kent_def.mp3"
+    },
+    "bishop john fisher": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/bishop_john_fisher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/bishop_john_fisher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/bishop_john_fisher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/bishop_john_fisher_def.mp3"
+    },
+    "sir thomas more": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_thomas_more_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_thomas_more_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_thomas_more_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_thomas_more_def.mp3"
+    },
+    "carthusian monks": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/carthusian_monks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/carthusian_monks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/carthusian_monks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/carthusian_monks_def.mp3"
+    },
+    "thomas cranmer": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/thomas_cranmer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/thomas_cranmer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/thomas_cranmer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/thomas_cranmer_def.mp3"
+    },
+    "act of ten articles": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_ten_articles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_ten_articles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_ten_articles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/act_of_ten_articles_def.mp3"
+    },
+    "royal injunctions (1536 & 1538)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_def.mp3"
+    },
+    "royal injunctions": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/royal_injunctions_1536_1538_def.mp3"
+    },
+    "great bible (1539)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_def.mp3"
+    },
+    "great bible": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/great_bible_1539_def.mp3"
+    },
+    "purgatory": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/purgatory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/purgatory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/purgatory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/purgatory_def.mp3"
+    },
+    "alms and hospitality": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alms_and_hospitality_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alms_and_hospitality_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alms_and_hospitality_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/alms_and_hospitality_def.mp3"
+    },
+    "sanctuary": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sanctuary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sanctuary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sanctuary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sanctuary_def.mp3"
+    },
+    "visitations of 1535": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/visitations_of_1535_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/visitations_of_1535_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/visitations_of_1535_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/visitations_of_1535_def.mp3"
+    },
+    "compendium compertorum": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/compendium_compertorum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/compendium_compertorum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/compendium_compertorum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/compendium_compertorum_def.mp3"
+    },
+    "first dissolution act (1536)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_def.mp3"
+    },
+    "first dissolution act": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/first_dissolution_act_1536_def.mp3"
+    },
+    "second dissolution act (1539)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_def.mp3"
+    },
+    "second dissolution act": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/second_dissolution_act_1539_def.mp3"
+    },
+    "vagabondage": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vagabondage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vagabondage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vagabondage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/vagabondage_def.mp3"
+    },
+    "lincolnshire rising": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lincolnshire_rising_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lincolnshire_rising_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lincolnshire_rising_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/lincolnshire_rising_def.mp3"
+    },
+    "pilgrimage of grace": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pilgrimage_of_grace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pilgrimage_of_grace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pilgrimage_of_grace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pilgrimage_of_grace_def.mp3"
+    },
+    "robert aske": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/robert_aske_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/robert_aske_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/robert_aske_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/robert_aske_def.mp3"
+    },
+    "five wounds of christ": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/five_wounds_of_christ_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/five_wounds_of_christ_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/five_wounds_of_christ_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/five_wounds_of_christ_def.mp3"
+    },
+    "gressums (entry fines)": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_def.mp3"
+    },
+    "gressums": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/gressums_entry_fines_def.mp3"
+    },
+    "pontefract articles": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pontefract_articles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pontefract_articles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pontefract_articles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/pontefract_articles_def.mp3"
+    },
+    "doncaster truce": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/doncaster_truce_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/doncaster_truce_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/doncaster_truce_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/doncaster_truce_def.mp3"
+    },
+    "sir francis bigod": {
+      "word_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_francis_bigod_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_francis_bigod_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_francis_bigod_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/henry_viii_ministers/sir_francis_bigod_def.mp3"
+    }
+  }
+}

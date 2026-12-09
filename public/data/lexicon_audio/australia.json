@@ -1,0 +1,181 @@
+{
+  "unitId": "australia",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 29,
+  "terms": {
+    "terra nullius": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/terra_nullius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/terra_nullius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/terra_nullius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/terra_nullius_def.mp3"
+    },
+    "sovereignty": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/sovereignty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/sovereignty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/sovereignty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/sovereignty_def.mp3"
+    },
+    "custodianship": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/custodianship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/custodianship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/custodianship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/custodianship_def.mp3"
+    },
+    "navigation": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/navigation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/navigation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/navigation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/navigation_def.mp3"
+    },
+    "admiralty": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/admiralty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/admiralty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/admiralty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/admiralty_def.mp3"
+    },
+    "dispossession": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/dispossession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/dispossession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/dispossession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/dispossession_def.mp3"
+    },
+    "tupaia": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/tupaia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/tupaia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/tupaia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/tupaia_def.mp3"
+    },
+    "transportation": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/transportation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/transportation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/transportation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/transportation_def.mp3"
+    },
+    "prison hulk": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/prison_hulk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/prison_hulk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/prison_hulk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/prison_hulk_def.mp3"
+    },
+    "emancipist": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/emancipist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/emancipist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/emancipist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/emancipist_def.mp3"
+    },
+    "bloody code": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/bloody_code_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/bloody_code_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/bloody_code_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/bloody_code_def.mp3"
+    },
+    "rations": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/rations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/rations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/rations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/rations_def.mp3"
+    },
+    "cat-o'-nine-tails": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/cat_o_nine_tails_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/cat_o_nine_tails_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/cat_o_nine_tails_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/cat_o_nine_tails_def.mp3"
+    },
+    "songlines": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/songlines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/songlines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/songlines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/songlines_def.mp3"
+    },
+    "guerrilla warfare": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/guerrilla_warfare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/guerrilla_warfare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/guerrilla_warfare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/guerrilla_warfare_def.mp3"
+    },
+    "epidemic": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/epidemic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/epidemic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/epidemic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/epidemic_def.mp3"
+    },
+    "intermediary": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/intermediary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/intermediary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/intermediary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/intermediary_def.mp3"
+    },
+    "martial law": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/martial_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/martial_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/martial_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/martial_law_def.mp3"
+    },
+    "squatter": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/squatter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/squatter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/squatter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/squatter_def.mp3"
+    },
+    "exile": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/exile_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/exile_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/exile_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/exile_def.mp3"
+    },
+    "pastoralism": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/pastoralism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/pastoralism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/pastoralism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/pastoralism_def.mp3"
+    },
+    "massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/massacre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/massacre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/massacre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/massacre_def.mp3"
+    },
+    "frontier war": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/frontier_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/frontier_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/frontier_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/frontier_war_def.mp3"
+    },
+    "gold rush": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/gold_rush_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/gold_rush_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/gold_rush_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/gold_rush_def.mp3"
+    },
+    "eureka stockade": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/eureka_stockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/eureka_stockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/eureka_stockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/eureka_stockade_def.mp3"
+    },
+    "suffrage": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/suffrage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/suffrage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/suffrage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/suffrage_def.mp3"
+    },
+    "white australia policy": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/white_australia_policy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/white_australia_policy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/white_australia_policy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/white_australia_policy_def.mp3"
+    },
+    "native title": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/native_title_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/native_title_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/native_title_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/native_title_def.mp3"
+    },
+    "stolen generations": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_def.mp3"
+    }
+  }
+}

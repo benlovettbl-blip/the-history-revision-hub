@@ -1,0 +1,721 @@
+{
+  "unitId": "richard_and_john",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 119,
+  "terms": {
+    "feudal hierarchy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_hierarchy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_hierarchy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_hierarchy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_hierarchy_def.mp3"
+    },
+    "homage": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/homage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/homage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/homage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/homage_def.mp3"
+    },
+    "tenants-in-chief": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/tenants_in_chief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/tenants_in_chief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/tenants_in_chief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/tenants_in_chief_def.mp3"
+    },
+    "knight service": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/knight_service_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/knight_service_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/knight_service_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/knight_service_def.mp3"
+    },
+    "labour service": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/labour_service_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/labour_service_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/labour_service_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/labour_service_def.mp3"
+    },
+    "villein": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/villein_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/villein_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/villein_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/villein_def.mp3"
+    },
+    "forfeiture": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/forfeiture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/forfeiture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/forfeiture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/forfeiture_def.mp3"
+    },
+    "wardship": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/wardship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/wardship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/wardship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/wardship_def.mp3"
+    },
+    "clergy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/clergy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/clergy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/clergy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/clergy_def.mp3"
+    },
+    "church courts": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/church_courts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/church_courts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/church_courts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/church_courts_def.mp3"
+    },
+    "anointing": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/anointing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/anointing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/anointing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/anointing_def.mp3"
+    },
+    "coronation oath": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/coronation_oath_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/coronation_oath_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/coronation_oath_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/coronation_oath_def.mp3"
+    },
+    "primogeniture": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/primogeniture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/primogeniture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/primogeniture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/primogeniture_def.mp3"
+    },
+    "aquitaine": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/aquitaine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/aquitaine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/aquitaine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/aquitaine_def.mp3"
+    },
+    "prince arthur": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_arthur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_arthur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_arthur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_arthur_def.mp3"
+    },
+    "chivalry": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/chivalry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/chivalry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/chivalry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/chivalry_def.mp3"
+    },
+    "mercenaries": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/mercenaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/mercenaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/mercenaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/mercenaries_def.mp3"
+    },
+    "legitimacy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/legitimacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/legitimacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/legitimacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/legitimacy_def.mp3"
+    },
+    "châlus": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/ch_lus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/ch_lus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/ch_lus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/ch_lus_def.mp3"
+    },
+    "rouen": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_def.mp3"
+    },
+    "chief justiciar": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/chief_justiciar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/chief_justiciar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/chief_justiciar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/chief_justiciar_def.mp3"
+    },
+    "hubert walter": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_walter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_walter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_walter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_walter_def.mp3"
+    },
+    "royal demesne": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/royal_demesne_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/royal_demesne_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/royal_demesne_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/royal_demesne_def.mp3"
+    },
+    "exchequer": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/exchequer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/exchequer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/exchequer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/exchequer_def.mp3"
+    },
+    "sheriff": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/sheriff_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/sheriff_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/sheriff_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/sheriff_def.mp3"
+    },
+    "tally stick": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/tally_stick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/tally_stick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/tally_stick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/tally_stick_def.mp3"
+    },
+    "feudal incidents": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_incidents_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_incidents_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_incidents_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_incidents_def.mp3"
+    },
+    "relief": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/relief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/relief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/relief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/relief_def.mp3"
+    },
+    "scutage": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/scutage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/scutage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/scutage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/scutage_def.mp3"
+    },
+    "taxes on moveables": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/taxes_on_moveables_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/taxes_on_moveables_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/taxes_on_moveables_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/taxes_on_moveables_def.mp3"
+    },
+    "open-field system": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/open_field_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/open_field_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/open_field_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/open_field_system_def.mp3"
+    },
+    "fallow": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/fallow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/fallow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/fallow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/fallow_def.mp3"
+    },
+    "charter": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/charter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/charter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/charter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/charter_def.mp3"
+    },
+    "guild": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/guild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/guild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/guild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/guild_def.mp3"
+    },
+    "usury": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/usury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/usury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/usury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/usury_def.mp3"
+    },
+    "antisemitism": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/antisemitism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/antisemitism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/antisemitism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/antisemitism_def.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/pogrom_def.mp3"
+    },
+    "benedict of york": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/benedict_of_york_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/benedict_of_york_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/benedict_of_york_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/benedict_of_york_def.mp3"
+    },
+    "archa": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/archa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/archa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/archa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/archa_def.mp3"
+    },
+    "tallage": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/tallage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/tallage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/tallage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/tallage_def.mp3"
+    },
+    "pilgrimage": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/pilgrimage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/pilgrimage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/pilgrimage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/pilgrimage_def.mp3"
+    },
+    "indulgence": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/indulgence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/indulgence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/indulgence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/indulgence_def.mp3"
+    },
+    "outremer": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/outremer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/outremer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/outremer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/outremer_def.mp3"
+    },
+    "saladin tithe": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_tithe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_tithe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_tithe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_tithe_def.mp3"
+    },
+    "baldwin of canterbury": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/baldwin_of_canterbury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/baldwin_of_canterbury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/baldwin_of_canterbury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/baldwin_of_canterbury_def.mp3"
+    },
+    "knights templar": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_templar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_templar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_templar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_templar_def.mp3"
+    },
+    "knights hospitaller": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_hospitaller_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_hospitaller_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_hospitaller_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/knights_hospitaller_def.mp3"
+    },
+    "sappers": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/sappers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/sappers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/sappers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/sappers_def.mp3"
+    },
+    "debt moratorium": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/debt_moratorium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/debt_moratorium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/debt_moratorium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/debt_moratorium_def.mp3"
+    },
+    "true cross": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/true_cross_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/true_cross_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/true_cross_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/true_cross_def.mp3"
+    },
+    "saladin": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/saladin_def.mp3"
+    },
+    "horns of hattin": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/horns_of_hattin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/horns_of_hattin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/horns_of_hattin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/horns_of_hattin_def.mp3"
+    },
+    "berengaria of navarre": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/berengaria_of_navarre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/berengaria_of_navarre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/berengaria_of_navarre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/berengaria_of_navarre_def.mp3"
+    },
+    "leopold of austria": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/leopold_of_austria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/leopold_of_austria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/leopold_of_austria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/leopold_of_austria_def.mp3"
+    },
+    "siege of acre": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/siege_of_acre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/siege_of_acre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/siege_of_acre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/siege_of_acre_def.mp3"
+    },
+    "battle of arsuf": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_arsuf_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_arsuf_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_arsuf_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_arsuf_def.mp3"
+    },
+    "felt armour": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/felt_armour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/felt_armour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/felt_armour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/felt_armour_def.mp3"
+    },
+    "beit nuba": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/beit_nuba_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/beit_nuba_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/beit_nuba_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/beit_nuba_def.mp3"
+    },
+    "duke of burgundy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/duke_of_burgundy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/duke_of_burgundy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/duke_of_burgundy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/duke_of_burgundy_def.mp3"
+    },
+    "treaty of jaffa": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_jaffa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_jaffa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_jaffa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_jaffa_def.mp3"
+    },
+    "aquileia": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/aquileia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/aquileia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/aquileia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/aquileia_def.mp3"
+    },
+    "erdberg": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/erdberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/erdberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/erdberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/erdberg_def.mp3"
+    },
+    "dürnstein": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/d_rnstein_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/d_rnstein_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/d_rnstein_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/d_rnstein_def.mp3"
+    },
+    "henry vi": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_vi_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_vi_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_vi_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_vi_def.mp3"
+    },
+    "trifels": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/trifels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/trifels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/trifels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/trifels_def.mp3"
+    },
+    "ransom": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/ransom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/ransom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/ransom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/ransom_def.mp3"
+    },
+    "mark": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/mark_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/mark_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/mark_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/mark_def.mp3"
+    },
+    "church plate": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/church_plate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/church_plate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/church_plate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/church_plate_def.mp3"
+    },
+    "cistercian wool": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/cistercian_wool_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/cistercian_wool_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/cistercian_wool_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/cistercian_wool_def.mp3"
+    },
+    "carucage": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/carucage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/carucage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/carucage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/carucage_def.mp3"
+    },
+    "treaty of le goulet": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_le_goulet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_le_goulet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_le_goulet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/treaty_of_le_goulet_def.mp3"
+    },
+    "isabella of angoulême": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/isabella_of_angoul_me_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/isabella_of_angoul_me_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/isabella_of_angoul_me_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/isabella_of_angoul_me_def.mp3"
+    },
+    "chateau gaillard": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/chateau_gaillard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/chateau_gaillard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/chateau_gaillard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/chateau_gaillard_def.mp3"
+    },
+    "concentric castle": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/concentric_castle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/concentric_castle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/concentric_castle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/concentric_castle_def.mp3"
+    },
+    "machicolation": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/machicolation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/machicolation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/machicolation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/machicolation_def.mp3"
+    },
+    "roger de lacy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/roger_de_lacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/roger_de_lacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/roger_de_lacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/roger_de_lacy_def.mp3"
+    },
+    "river blockade": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/river_blockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/river_blockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/river_blockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/river_blockade_def.mp3"
+    },
+    "rouen surrender": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_surrender_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_surrender_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_surrender_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/rouen_surrender_def.mp3"
+    },
+    "capetian dynasty": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/capetian_dynasty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/capetian_dynasty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/capetian_dynasty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/capetian_dynasty_def.mp3"
+    },
+    "john softsword": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/john_softsword_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/john_softsword_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/john_softsword_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/john_softsword_def.mp3"
+    },
+    "papacy": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/papacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/papacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/papacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/papacy_def.mp3"
+    },
+    "pope innocent iii": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/pope_innocent_iii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/pope_innocent_iii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/pope_innocent_iii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/pope_innocent_iii_def.mp3"
+    },
+    "stephen langton": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/stephen_langton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/stephen_langton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/stephen_langton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/stephen_langton_def.mp3"
+    },
+    "interdict": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/interdict_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/interdict_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/interdict_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/interdict_def.mp3"
+    },
+    "excommunication": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/excommunication_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/excommunication_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/excommunication_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/excommunication_def.mp3"
+    },
+    "pandulf": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/pandulf_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/pandulf_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/pandulf_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/pandulf_def.mp3"
+    },
+    "papal fief": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/papal_fief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/papal_fief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/papal_fief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/papal_fief_def.mp3"
+    },
+    "deposition": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/deposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/deposition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/deposition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/deposition_def.mp3"
+    },
+    "peter des roches": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/peter_des_roches_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/peter_des_roches_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/peter_des_roches_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/peter_des_roches_def.mp3"
+    },
+    "reconciliation": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/reconciliation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/reconciliation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/reconciliation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/reconciliation_def.mp3"
+    },
+    "feudal relief": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_relief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_relief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_relief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/feudal_relief_def.mp3"
+    },
+    "arbitrary power": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/arbitrary_power_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/arbitrary_power_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/arbitrary_power_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/arbitrary_power_def.mp3"
+    },
+    "poitevin favourites": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/poitevin_favourites_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/poitevin_favourites_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/poitevin_favourites_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/poitevin_favourites_def.mp3"
+    },
+    "william de braose": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/william_de_braose_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/william_de_braose_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/william_de_braose_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/william_de_braose_def.mp3"
+    },
+    "plot of 1212": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/plot_of_1212_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/plot_of_1212_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/plot_of_1212_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/plot_of_1212_def.mp3"
+    },
+    "robert fitzwalter": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/robert_fitzwalter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/robert_fitzwalter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/robert_fitzwalter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/robert_fitzwalter_def.mp3"
+    },
+    "battle of bouvines": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_bouvines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_bouvines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_bouvines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/battle_of_bouvines_def.mp3"
+    },
+    "la roche-aux-moines": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/la_roche_aux_moines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/la_roche_aux_moines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/la_roche_aux_moines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/la_roche_aux_moines_def.mp3"
+    },
+    "army of god": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/army_of_god_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/army_of_god_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/army_of_god_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/army_of_god_def.mp3"
+    },
+    "northampton": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/northampton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/northampton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/northampton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/northampton_def.mp3"
+    },
+    "march on london": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/march_on_london_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/march_on_london_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/march_on_london_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/march_on_london_def.mp3"
+    },
+    "runnymede": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/runnymede_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/runnymede_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/runnymede_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/runnymede_def.mp3"
+    },
+    "magna carta": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/magna_carta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/magna_carta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/magna_carta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/magna_carta_def.mp3"
+    },
+    "clause 39": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_39_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_39_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_39_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_39_def.mp3"
+    },
+    "clause 61": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_61_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_61_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_61_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/clause_61_def.mp3"
+    },
+    "first baron’s war": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/first_baron_s_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/first_baron_s_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/first_baron_s_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/first_baron_s_war_def.mp3"
+    },
+    "rochester": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/rochester_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/rochester_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/rochester_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/rochester_def.mp3"
+    },
+    "prince louis": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_louis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_louis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_louis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/prince_louis_def.mp3"
+    },
+    "hubert de burgh": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_de_burgh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_de_burgh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_de_burgh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/hubert_de_burgh_def.mp3"
+    },
+    "the wash": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/the_wash_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/the_wash_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/the_wash_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/the_wash_def.mp3"
+    },
+    "dysentery": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/dysentery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/dysentery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/dysentery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/dysentery_def.mp3"
+    },
+    "newark castle": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/newark_castle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/newark_castle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/newark_castle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/newark_castle_def.mp3"
+    },
+    "succession": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/succession_def.mp3"
+    },
+    "henry iii": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_iii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_iii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_iii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/henry_iii_def.mp3"
+    },
+    "gloucester abbey": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/gloucester_abbey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/gloucester_abbey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/gloucester_abbey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/gloucester_abbey_def.mp3"
+    },
+    "william marshal": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/william_marshal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/william_marshal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/william_marshal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/william_marshal_def.mp3"
+    },
+    "protector": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/protector_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/protector_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/protector_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/protector_def.mp3"
+    },
+    "legate guala": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/legate_guala_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/legate_guala_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/legate_guala_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/legate_guala_def.mp3"
+    },
+    "nicola de la haye": {
+      "word_url": "/audio/arcade/lexicon_forge/richard_and_john/nicola_de_la_haye_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/richard_and_john/nicola_de_la_haye_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/richard_and_john/nicola_de_la_haye_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/richard_and_john/nicola_de_la_haye_def.mp3"
+    }
+  }
+}

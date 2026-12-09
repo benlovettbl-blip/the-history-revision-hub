@@ -1,0 +1,175 @@
+{
+  "unitId": "ks2_maya_civilisation",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 28,
+  "terms": {
+    "mesoamerica": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/mesoamerica_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/mesoamerica_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/mesoamerica_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/mesoamerica_def.mp3"
+    },
+    "obsidian": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/obsidian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/obsidian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/obsidian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/obsidian_def.mp3"
+    },
+    "cenote": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cenote_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cenote_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cenote_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cenote_def.mp3"
+    },
+    "chultun": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chultun_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chultun_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chultun_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chultun_def.mp3"
+    },
+    "maize": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/maize_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/maize_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/maize_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/maize_def.mp3"
+    },
+    "city-state": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/city_state_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/city_state_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/city_state_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/city_state_def.mp3"
+    },
+    "ajaw": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/ajaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/ajaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/ajaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/ajaw_def.mp3"
+    },
+    "corbelled vault": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_vault_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_vault_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_vault_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_vault_def.mp3"
+    },
+    "jade": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/jade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/jade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/jade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/jade_def.mp3"
+    },
+    "stelae": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/stelae_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/stelae_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/stelae_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/stelae_def.mp3"
+    },
+    "glyphs": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/glyphs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/glyphs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/glyphs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/glyphs_def.mp3"
+    },
+    "codices": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/codices_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/codices_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/codices_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/codices_def.mp3"
+    },
+    "base-20": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/base_20_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/base_20_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/base_20_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/base_20_def.mp3"
+    },
+    "el caracol": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/el_caracol_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/el_caracol_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/el_caracol_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/el_caracol_def.mp3"
+    },
+    "tzolk'in": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/tzolk_in_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/tzolk_in_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/tzolk_in_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/tzolk_in_def.mp3"
+    },
+    "metate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/metate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/metate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/metate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/metate_def.mp3"
+    },
+    "cacao": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cacao_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cacao_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cacao_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/cacao_def.mp3"
+    },
+    "pok-ta-pok": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/pok_ta_pok_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/pok_ta_pok_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/pok_ta_pok_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/pok_ta_pok_def.mp3"
+    },
+    "popol vuh": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/popol_vuh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/popol_vuh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/popol_vuh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/popol_vuh_def.mp3"
+    },
+    "xibalba": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/xibalba_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/xibalba_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/xibalba_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/xibalba_def.mp3"
+    },
+    "chaac": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chaac_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chaac_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chaac_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/chaac_def.mp3"
+    },
+    "kukulkan": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/kukulkan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/kukulkan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/kukulkan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/kukulkan_def.mp3"
+    },
+    "equinox": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/equinox_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/equinox_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/equinox_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/equinox_def.mp3"
+    },
+    "drought": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/drought_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/drought_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/drought_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/drought_def.mp3"
+    },
+    "deforestation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/deforestation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/deforestation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/deforestation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/deforestation_def.mp3"
+    },
+    "multi-causal": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/multi_causal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/multi_causal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/multi_causal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/multi_causal_def.mp3"
+    },
+    "postclassic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/postclassic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/postclassic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/postclassic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/postclassic_def.mp3"
+    },
+    "huipil": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_def.mp3"
+    }
+  }
+}

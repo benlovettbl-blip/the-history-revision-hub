@@ -1,0 +1,589 @@
+{
+  "unitId": "american_west",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 75,
+  "terms": {
+    "indigenous peoples of the plains": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/indigenous_peoples_of_the_plains_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/indigenous_peoples_of_the_plains_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/indigenous_peoples_of_the_plains_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/indigenous_peoples_of_the_plains_def.mp3"
+    },
+    "band": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/band_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/band_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/band_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/band_def.mp3"
+    },
+    "tipi": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/tipi_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/tipi_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/tipi_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/tipi_def.mp3"
+    },
+    "travois": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/travois_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/travois_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/travois_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/travois_def.mp3"
+    },
+    "wakan tanka": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/wakan_tanka_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/wakan_tanka_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/wakan_tanka_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/wakan_tanka_def.mp3"
+    },
+    "pahá sápa": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/pah_s_pa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/pah_s_pa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/pah_s_pa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/pah_s_pa_def.mp3"
+    },
+    "counting coup": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/counting_coup_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/counting_coup_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/counting_coup_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/counting_coup_def.mp3"
+    },
+    "manifest destiny": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/manifest_destiny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/manifest_destiny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/manifest_destiny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/manifest_destiny_def.mp3"
+    },
+    "oregon trail": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/oregon_trail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/oregon_trail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/oregon_trail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/oregon_trail_def.mp3"
+    },
+    "donner party": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/donner_party_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/donner_party_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/donner_party_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/donner_party_def.mp3"
+    },
+    "brigham young": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/brigham_young_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/brigham_young_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/brigham_young_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/brigham_young_def.mp3"
+    },
+    "perpetual emigrating fund": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/perpetual_emigrating_fund_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/perpetual_emigrating_fund_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/perpetual_emigrating_fund_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/perpetual_emigrating_fund_def.mp3"
+    },
+    "forty-niners": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/forty_niners_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/forty_niners_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/forty_niners_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/forty_niners_def.mp3"
+    },
+    "claim jumping": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/claim_jumping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/claim_jumping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/claim_jumping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/claim_jumping_def.mp3"
+    },
+    "road agents": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/road_agents_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/road_agents_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/road_agents_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/road_agents_def.mp3"
+    },
+    "us marshal": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/us_marshal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/us_marshal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/us_marshal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/us_marshal_def.mp3"
+    },
+    "miners’ courts": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/miners_courts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/miners_courts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/miners_courts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/miners_courts_def.mp3"
+    },
+    "vigilance committee": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/vigilance_committee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/vigilance_committee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/vigilance_committee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/vigilance_committee_def.mp3"
+    },
+    "sydney ducks": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/sydney_ducks_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/sydney_ducks_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/sydney_ducks_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/sydney_ducks_def.mp3"
+    },
+    "permanent indian frontier": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/permanent_indian_frontier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/permanent_indian_frontier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/permanent_indian_frontier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/permanent_indian_frontier_def.mp3"
+    },
+    "indian appropriations act (1851)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_def.mp3"
+    },
+    "indian appropriations act": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/indian_appropriations_act_1851_def.mp3"
+    },
+    "reservation": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/reservation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/reservation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/reservation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/reservation_def.mp3"
+    },
+    "first fort laramie treaty (1851)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_def.mp3"
+    },
+    "first fort laramie treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/first_fort_laramie_treaty_1851_def.mp3"
+    },
+    "annuities": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/annuities_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/annuities_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/annuities_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/annuities_def.mp3"
+    },
+    "assimilation": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/assimilation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/assimilation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/assimilation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/assimilation_def.mp3"
+    },
+    "pacific railroad act (1862)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_def.mp3"
+    },
+    "pacific railroad act": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/pacific_railroad_act_1862_def.mp3"
+    },
+    "homestead act (1862)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_def.mp3"
+    },
+    "homestead act": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/homestead_act_1862_def.mp3"
+    },
+    "timber culture act (1873)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_def.mp3"
+    },
+    "timber culture act": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/timber_culture_act_1873_def.mp3"
+    },
+    "sod house": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/sod_house_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/sod_house_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/sod_house_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/sod_house_def.mp3"
+    },
+    "barbed wire": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/barbed_wire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/barbed_wire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/barbed_wire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/barbed_wire_def.mp3"
+    },
+    "dry farming": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/dry_farming_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/dry_farming_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/dry_farming_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/dry_farming_def.mp3"
+    },
+    "texas longhorn": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/texas_longhorn_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/texas_longhorn_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/texas_longhorn_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/texas_longhorn_def.mp3"
+    },
+    "texas fever": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/texas_fever_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/texas_fever_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/texas_fever_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/texas_fever_def.mp3"
+    },
+    "goodnight-loving trail": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_trail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_trail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_trail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_trail_def.mp3"
+    },
+    "chisholm trail": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/chisholm_trail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/chisholm_trail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/chisholm_trail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/chisholm_trail_def.mp3"
+    },
+    "chuckwagon": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/chuckwagon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/chuckwagon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/chuckwagon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/chuckwagon_def.mp3"
+    },
+    "open range": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/open_range_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/open_range_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/open_range_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/open_range_def.mp3"
+    },
+    "cattle barons": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/cattle_barons_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/cattle_barons_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/cattle_barons_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/cattle_barons_def.mp3"
+    },
+    "hell on wheels": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/hell_on_wheels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/hell_on_wheels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/hell_on_wheels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/hell_on_wheels_def.mp3"
+    },
+    "cow towns": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/cow_towns_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/cow_towns_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/cow_towns_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/cow_towns_def.mp3"
+    },
+    "gun-control ordinances": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/gun_control_ordinances_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/gun_control_ordinances_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/gun_control_ordinances_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/gun_control_ordinances_def.mp3"
+    },
+    "thomas \"bear river\" smith": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/thomas_bear_river_smith_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/thomas_bear_river_smith_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/thomas_bear_river_smith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/thomas_bear_river_smith_def.mp3"
+    },
+    "wild bill hickok": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/wild_bill_hickok_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/wild_bill_hickok_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/wild_bill_hickok_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/wild_bill_hickok_def.mp3"
+    },
+    "pinkerton detective agency": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/pinkerton_detective_agency_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/pinkerton_detective_agency_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/pinkerton_detective_agency_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/pinkerton_detective_agency_def.mp3"
+    },
+    "bass reeves": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/bass_reeves_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/bass_reeves_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/bass_reeves_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/bass_reeves_def.mp3"
+    },
+    "little crow’s war (1862)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_def.mp3"
+    },
+    "little crow’s war": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/little_crow_s_war_1862_def.mp3"
+    },
+    "sand creek massacre (1864)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_def.mp3"
+    },
+    "sand creek massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/sand_creek_massacre_1864_def.mp3"
+    },
+    "bozeman trail": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/bozeman_trail_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/bozeman_trail_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/bozeman_trail_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/bozeman_trail_def.mp3"
+    },
+    "red cloud’s war (1866–68)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_def.mp3"
+    },
+    "red cloud’s war": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/red_cloud_s_war_1866_68_def.mp3"
+    },
+    "second fort laramie treaty (1868)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_def.mp3"
+    },
+    "second fort laramie treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/second_fort_laramie_treaty_1868_def.mp3"
+    },
+    "grant’s peace policy (1869)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_def.mp3"
+    },
+    "grant’s peace policy": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/grant_s_peace_policy_1869_def.mp3"
+    },
+    "all-metal wind pump": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/all_metal_wind_pump_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/all_metal_wind_pump_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/all_metal_wind_pump_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/all_metal_wind_pump_def.mp3"
+    },
+    "winter of 1886–87 (\"great die-up\")": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_def.mp3"
+    },
+    "winter of 1886–87": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/winter_of_1886_87_great_die_up_def.mp3"
+    },
+    "end of the open range": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/end_of_the_open_range_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/end_of_the_open_range_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/end_of_the_open_range_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/end_of_the_open_range_def.mp3"
+    },
+    "exoduster movement (1879)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_def.mp3"
+    },
+    "exoduster movement": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/exoduster_movement_1879_def.mp3"
+    },
+    "benjamin \"pap\" singleton": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/benjamin_pap_singleton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/benjamin_pap_singleton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/benjamin_pap_singleton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/benjamin_pap_singleton_def.mp3"
+    },
+    "oklahoma land rush (1893)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_def.mp3"
+    },
+    "oklahoma land rush": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/oklahoma_land_rush_1893_def.mp3"
+    },
+    "billy the kid": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/billy_the_kid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/billy_the_kid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/billy_the_kid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/billy_the_kid_def.mp3"
+    },
+    "ok corral (1881)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_def.mp3"
+    },
+    "ok corral": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ok_corral_1881_def.mp3"
+    },
+    "vendetta ride": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/vendetta_ride_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/vendetta_ride_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/vendetta_ride_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/vendetta_ride_def.mp3"
+    },
+    "wyoming stock growers association (wsga)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_def.mp3"
+    },
+    "wyoming stock growers association": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/wyoming_stock_growers_association_wsga_def.mp3"
+    },
+    "ella \"cattle kate\" watson": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ella_cattle_kate_watson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ella_cattle_kate_watson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ella_cattle_kate_watson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ella_cattle_kate_watson_def.mp3"
+    },
+    "johnson county war (1892)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_def.mp3"
+    },
+    "johnson county war": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/johnson_county_war_1892_def.mp3"
+    },
+    "greasy grass / battle of the little bighorn (1876)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_def.mp3"
+    },
+    "greasy grass / battle of the little bighorn": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/greasy_grass_battle_of_the_little_b_250963_def.mp3"
+    },
+    "battle of the rosebud (1876)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_def.mp3"
+    },
+    "battle of the rosebud": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/battle_of_the_rosebud_1876_def.mp3"
+    },
+    "manypenny agreement (\"sell or starve\", 1877)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_def.mp3"
+    },
+    "manypenny agreement": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/manypenny_agreement_sell_or_starve_1877_def.mp3"
+    },
+    "ghost dance": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ghost_dance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ghost_dance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ghost_dance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ghost_dance_def.mp3"
+    },
+    "spotted elk (big foot)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_def.mp3"
+    },
+    "spotted elk": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/spotted_elk_big_foot_def.mp3"
+    },
+    "čhaŋkpé ópi / wounded knee massacre (1890)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_def.mp3"
+    },
+    "čhaŋkpé ópi / wounded knee massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/ha_kp_pi_wounded_knee_massacre_1890_def.mp3"
+    },
+    "extermination of the buffalo": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/extermination_of_the_buffalo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/extermination_of_the_buffalo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/extermination_of_the_buffalo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/extermination_of_the_buffalo_def.mp3"
+    },
+    "indian agency police": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/indian_agency_police_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/indian_agency_police_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/indian_agency_police_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/indian_agency_police_def.mp3"
+    },
+    "courts of indian offences": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/courts_of_indian_offences_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/courts_of_indian_offences_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/courts_of_indian_offences_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/courts_of_indian_offences_def.mp3"
+    },
+    "carlisle indian industrial school": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/carlisle_indian_industrial_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/carlisle_indian_industrial_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/carlisle_indian_industrial_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/carlisle_indian_industrial_school_def.mp3"
+    },
+    "dawes act (1887)": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_def.mp3"
+    },
+    "dawes act": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/dawes_act_1887_def.mp3"
+    },
+    "surplus land": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_def.mp3"
+    }
+  }
+}

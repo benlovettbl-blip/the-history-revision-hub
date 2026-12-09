@@ -1,0 +1,187 @@
+{
+  "unitId": "post_war_britain",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "suffrage": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/suffrage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/suffrage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/suffrage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/suffrage_def.mp3"
+    },
+    "militancy": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/militancy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/militancy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/militancy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/militancy_def.mp3"
+    },
+    "civil disobedience": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_disobedience_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_disobedience_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_disobedience_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_disobedience_def.mp3"
+    },
+    "franchise": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/franchise_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/franchise_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/franchise_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/franchise_def.mp3"
+    },
+    "disenfranchisement": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/disenfranchisement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/disenfranchisement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/disenfranchisement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/disenfranchisement_def.mp3"
+    },
+    "martyrdom": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/martyrdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/martyrdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/martyrdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/martyrdom_def.mp3"
+    },
+    "welfare state": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_state_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_state_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_state_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_state_def.mp3"
+    },
+    "beveridge report": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_report_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_report_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_report_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_report_def.mp3"
+    },
+    "nationalisation": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/nationalisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/nationalisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/nationalisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/nationalisation_def.mp3"
+    },
+    "universal healthcare": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/universal_healthcare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/universal_healthcare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/universal_healthcare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/universal_healthcare_def.mp3"
+    },
+    "social security": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/social_security_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/social_security_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/social_security_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/social_security_def.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/rationing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/rationing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/rationing_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/commonwealth_def.mp3"
+    },
+    "british nationality act": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/british_nationality_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/british_nationality_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/british_nationality_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/british_nationality_act_def.mp3"
+    },
+    "colour bar": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/colour_bar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/colour_bar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/colour_bar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/colour_bar_def.mp3"
+    },
+    "migration": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/migration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/migration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/migration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/migration_def.mp3"
+    },
+    "assimilation": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/assimilation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/assimilation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/assimilation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/assimilation_def.mp3"
+    },
+    "repatriation": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/repatriation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/repatriation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/repatriation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/repatriation_def.mp3"
+    },
+    "boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/boycott_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/boycott_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/boycott_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/boycott_def.mp3"
+    },
+    "direct action": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/direct_action_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/direct_action_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/direct_action_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/direct_action_def.mp3"
+    },
+    "race relations act": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/race_relations_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/race_relations_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/race_relations_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/race_relations_act_def.mp3"
+    },
+    "discrimination": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/discrimination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/discrimination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/discrimination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/discrimination_def.mp3"
+    },
+    "segregation": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/segregation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/segregation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/segregation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/segregation_def.mp3"
+    },
+    "prejudice": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/prejudice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/prejudice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/prejudice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/prejudice_def.mp3"
+    },
+    "paranoia": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/paranoia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/paranoia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/paranoia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/paranoia_def.mp3"
+    },
+    "civil defence": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_defence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_defence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_defence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/civil_defence_def.mp3"
+    },
+    "fallout shelter": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_shelter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_shelter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_shelter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_shelter_def.mp3"
+    },
+    "disarmament": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/disarmament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/disarmament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/disarmament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/disarmament_def.mp3"
+    },
+    "subversion": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/subversion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/subversion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/subversion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/subversion_def.mp3"
+    },
+    "espionage": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_def.mp3"
+    }
+  }
+}

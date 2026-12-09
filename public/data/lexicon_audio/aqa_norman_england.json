@@ -1,0 +1,637 @@
+{
+  "unitId": "aqa_norman_england",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 102,
+  "terms": {
+    "succession crisis": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/succession_crisis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/succession_crisis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/succession_crisis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/succession_crisis_def.mp3"
+    },
+    "edward the confessor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edward_the_confessor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edward_the_confessor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edward_the_confessor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edward_the_confessor_def.mp3"
+    },
+    "witan": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/witan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/witan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/witan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/witan_def.mp3"
+    },
+    "harold godwinson": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harold_godwinson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harold_godwinson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harold_godwinson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harold_godwinson_def.mp3"
+    },
+    "edgar ætheling": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edgar_theling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edgar_theling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edgar_theling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edgar_theling_def.mp3"
+    },
+    "harald hardrada": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harald_hardrada_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harald_hardrada_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harald_hardrada_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harald_hardrada_def.mp3"
+    },
+    "william of normandy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_of_normandy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_of_normandy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_of_normandy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_of_normandy_def.mp3"
+    },
+    "papal banner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/papal_banner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/papal_banner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/papal_banner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/papal_banner_def.mp3"
+    },
+    "stamford bridge": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stamford_bridge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stamford_bridge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stamford_bridge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stamford_bridge_def.mp3"
+    },
+    "housecarls": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/housecarls_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/housecarls_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/housecarls_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/housecarls_def.mp3"
+    },
+    "the fyrd": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_fyrd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_fyrd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_fyrd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_fyrd_def.mp3"
+    },
+    "shieldwall": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/shieldwall_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/shieldwall_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/shieldwall_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/shieldwall_def.mp3"
+    },
+    "cavalry": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cavalry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cavalry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cavalry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cavalry_def.mp3"
+    },
+    "archers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archers_def.mp3"
+    },
+    "feigned retreat": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feigned_retreat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feigned_retreat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feigned_retreat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feigned_retreat_def.mp3"
+    },
+    "motte-and-bailey": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/motte_and_bailey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/motte_and_bailey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/motte_and_bailey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/motte_and_bailey_def.mp3"
+    },
+    "harrying of the north": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harrying_of_the_north_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harrying_of_the_north_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harrying_of_the_north_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/harrying_of_the_north_def.mp3"
+    },
+    "marcher earldoms": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/marcher_earldoms_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/marcher_earldoms_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/marcher_earldoms_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/marcher_earldoms_def.mp3"
+    },
+    "exeter": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/exeter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/exeter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/exeter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/exeter_def.mp3"
+    },
+    "edwin and morcar": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edwin_and_morcar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edwin_and_morcar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edwin_and_morcar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/edwin_and_morcar_def.mp3"
+    },
+    "hereward the wake": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/hereward_the_wake_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/hereward_the_wake_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/hereward_the_wake_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/hereward_the_wake_def.mp3"
+    },
+    "ely": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ely_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ely_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ely_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ely_def.mp3"
+    },
+    "revolt of the earls": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/revolt_of_the_earls_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/revolt_of_the_earls_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/revolt_of_the_earls_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/revolt_of_the_earls_def.mp3"
+    },
+    "earl waltheof": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/earl_waltheof_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/earl_waltheof_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/earl_waltheof_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/earl_waltheof_def.mp3"
+    },
+    "royal writs": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_writs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_writs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_writs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_writs_def.mp3"
+    },
+    "royal treasury": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_treasury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_treasury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_treasury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/royal_treasury_def.mp3"
+    },
+    "patronage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/patronage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/patronage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/patronage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/patronage_def.mp3"
+    },
+    "william ii rufus": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_ii_rufus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_ii_rufus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_ii_rufus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/william_ii_rufus_def.mp3"
+    },
+    "robert curthose": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/robert_curthose_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/robert_curthose_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/robert_curthose_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/robert_curthose_def.mp3"
+    },
+    "odo’s 1088 rebellion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/odo_s_1088_rebellion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/odo_s_1088_rebellion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/odo_s_1088_rebellion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/odo_s_1088_rebellion_def.mp3"
+    },
+    "ranulf flambard": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ranulf_flambard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ranulf_flambard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ranulf_flambard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/ranulf_flambard_def.mp3"
+    },
+    "new forest": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/new_forest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/new_forest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/new_forest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/new_forest_def.mp3"
+    },
+    "feudal system": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_system_def.mp3"
+    },
+    "tenants-in-chief": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tenants_in_chief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tenants_in_chief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tenants_in_chief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tenants_in_chief_def.mp3"
+    },
+    "knight service": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/knight_service_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/knight_service_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/knight_service_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/knight_service_def.mp3"
+    },
+    "homage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/homage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/homage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/homage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/homage_def.mp3"
+    },
+    "villeins": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/villeins_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/villeins_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/villeins_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/villeins_def.mp3"
+    },
+    "primogeniture": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/primogeniture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/primogeniture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/primogeniture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/primogeniture_def.mp3"
+    },
+    "feudal relief": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_relief_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_relief_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_relief_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/feudal_relief_def.mp3"
+    },
+    "forfeiture": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forfeiture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forfeiture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forfeiture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forfeiture_def.mp3"
+    },
+    "trial by ordeal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_ordeal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_ordeal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_ordeal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_ordeal_def.mp3"
+    },
+    "trial by battle": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_battle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_battle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_battle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/trial_by_battle_def.mp3"
+    },
+    "murdrum fine": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/murdrum_fine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/murdrum_fine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/murdrum_fine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/murdrum_fine_def.mp3"
+    },
+    "forest laws": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forest_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forest_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forest_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/forest_laws_def.mp3"
+    },
+    "domesday book": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_book_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_book_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_book_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_book_def.mp3"
+    },
+    "oath of salisbury": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/oath_of_salisbury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/oath_of_salisbury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/oath_of_salisbury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/oath_of_salisbury_def.mp3"
+    },
+    "tithing": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithing_def.mp3"
+    },
+    "open-field system": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/open_field_system_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/open_field_system_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/open_field_system_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/open_field_system_def.mp3"
+    },
+    "reeve": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/reeve_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/reeve_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/reeve_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/reeve_def.mp3"
+    },
+    "pottage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pottage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pottage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pottage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pottage_def.mp3"
+    },
+    "wattle and daub": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wattle_and_daub_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wattle_and_daub_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wattle_and_daub_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wattle_and_daub_def.mp3"
+    },
+    "cottars and bordars": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cottars_and_bordars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cottars_and_bordars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cottars_and_bordars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cottars_and_bordars_def.mp3"
+    },
+    "regional devastation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/regional_devastation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/regional_devastation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/regional_devastation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/regional_devastation_def.mp3"
+    },
+    "domesday waste": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_waste_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_waste_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_waste_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/domesday_waste_def.mp3"
+    },
+    "mill monopoly": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/mill_monopoly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/mill_monopoly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/mill_monopoly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/mill_monopoly_def.mp3"
+    },
+    "burgess": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgess_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgess_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgess_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgess_def.mp3"
+    },
+    "burgage tenure": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgage_tenure_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgage_tenure_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgage_tenure_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/burgage_tenure_def.mp3"
+    },
+    "guild": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/guild_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/guild_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/guild_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/guild_def.mp3"
+    },
+    "french borough": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/french_borough_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/french_borough_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/french_borough_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/french_borough_def.mp3"
+    },
+    "stone buildings": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stone_buildings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stone_buildings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stone_buildings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/stone_buildings_def.mp3"
+    },
+    "jewish financiers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/jewish_financiers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/jewish_financiers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/jewish_financiers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/jewish_financiers_def.mp3"
+    },
+    "anglo-norman french": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/anglo_norman_french_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/anglo_norman_french_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/anglo_norman_french_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/anglo_norman_french_def.mp3"
+    },
+    "wool trade": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wool_trade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wool_trade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wool_trade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/wool_trade_def.mp3"
+    },
+    "archbishop stigand": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_stigand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_stigand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_stigand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_stigand_def.mp3"
+    },
+    "normanisation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/normanisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/normanisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/normanisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/normanisation_def.mp3"
+    },
+    "archbishop lanfranc": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_lanfranc_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_lanfranc_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_lanfranc_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_lanfranc_def.mp3"
+    },
+    "simony": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/simony_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/simony_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/simony_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/simony_def.mp3"
+    },
+    "pluralism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pluralism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pluralism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pluralism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pluralism_def.mp3"
+    },
+    "nepotism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/nepotism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/nepotism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/nepotism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/nepotism_def.mp3"
+    },
+    "clerical celibacy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/clerical_celibacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/clerical_celibacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/clerical_celibacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/clerical_celibacy_def.mp3"
+    },
+    "church courts": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_courts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_courts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_courts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_courts_def.mp3"
+    },
+    "tithes": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tithes_def.mp3"
+    },
+    "romanesque architecture": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/romanesque_architecture_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/romanesque_architecture_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/romanesque_architecture_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/romanesque_architecture_def.mp3"
+    },
+    "chevron carving": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chevron_carving_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chevron_carving_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chevron_carving_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chevron_carving_def.mp3"
+    },
+    "archdeacon": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archdeacon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archdeacon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archdeacon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archdeacon_def.mp3"
+    },
+    "parish priest": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/parish_priest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/parish_priest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/parish_priest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/parish_priest_def.mp3"
+    },
+    "cathedral school": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cathedral_school_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cathedral_school_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cathedral_school_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cathedral_school_def.mp3"
+    },
+    "rib vault": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/rib_vault_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/rib_vault_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/rib_vault_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/rib_vault_def.mp3"
+    },
+    "diocese": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/diocese_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/diocese_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/diocese_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/diocese_def.mp3"
+    },
+    "pope gregory vii": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pope_gregory_vii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pope_gregory_vii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pope_gregory_vii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pope_gregory_vii_def.mp3"
+    },
+    "peter’s pence": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/peter_s_pence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/peter_s_pence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/peter_s_pence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/peter_s_pence_def.mp3"
+    },
+    "church vacancies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_vacancies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_vacancies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_vacancies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/church_vacancies_def.mp3"
+    },
+    "archbishop anselm": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_anselm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_anselm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_anselm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/archbishop_anselm_def.mp3"
+    },
+    "pallium": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pallium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pallium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pallium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/pallium_def.mp3"
+    },
+    "council of rockingham": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/council_of_rockingham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/council_of_rockingham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/council_of_rockingham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/council_of_rockingham_def.mp3"
+    },
+    "investiture controversy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/investiture_controversy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/investiture_controversy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/investiture_controversy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/investiture_controversy_def.mp3"
+    },
+    "monasticism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monasticism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monasticism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monasticism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monasticism_def.mp3"
+    },
+    "benedictine houses": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/benedictine_houses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/benedictine_houses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/benedictine_houses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/benedictine_houses_def.mp3"
+    },
+    "cluniac orders": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cluniac_orders_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cluniac_orders_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cluniac_orders_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/cluniac_orders_def.mp3"
+    },
+    "monastic constitutions": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monastic_constitutions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monastic_constitutions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monastic_constitutions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/monastic_constitutions_def.mp3"
+    },
+    "chapter house": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chapter_house_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chapter_house_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chapter_house_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/chapter_house_def.mp3"
+    },
+    "scriptorium": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/scriptorium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/scriptorium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/scriptorium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/scriptorium_def.mp3"
+    },
+    "almoner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/almoner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/almoner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/almoner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/almoner_def.mp3"
+    },
+    "latin usage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/latin_usage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/latin_usage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/latin_usage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/latin_usage_def.mp3"
+    },
+    "historic environment": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/historic_environment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/historic_environment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/historic_environment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/historic_environment_def.mp3"
+    },
+    "paper 2b question 4": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/paper_2b_question_4_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/paper_2b_question_4_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/paper_2b_question_4_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/paper_2b_question_4_def.mp3"
+    },
+    "battle of hastings (2027)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_def.mp3"
+    },
+    "battle of hastings": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/battle_of_hastings_2027_def.mp3"
+    },
+    "the white tower (2028)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_def.mp3"
+    },
+    "the white tower": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/the_white_tower_2028_def.mp3"
+    },
+    "castle acre priory (2029)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_def.mp3"
+    },
+    "castle acre priory": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/castle_acre_priory_2029_def.mp3"
+    },
+    "bishop gundulf": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/bishop_gundulf_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/bishop_gundulf_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/bishop_gundulf_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/bishop_gundulf_def.mp3"
+    },
+    "caen limestone": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/caen_limestone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/caen_limestone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/caen_limestone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/caen_limestone_def.mp3"
+    },
+    "tour-guide trap": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tour_guide_trap_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tour_guide_trap_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tour_guide_trap_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_norman_england/tour_guide_trap_def.mp3"
+    }
+  }
+}

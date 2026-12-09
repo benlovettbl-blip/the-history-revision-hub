@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_ancient_egypt",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "civilisation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/civilisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/civilisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/civilisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/civilisation_def.mp3"
+    },
+    "inundation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/inundation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/inundation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/inundation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/inundation_def.mp3"
+    },
+    "kemet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kemet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kemet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kemet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kemet_def.mp3"
+    },
+    "shaduf": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shaduf_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shaduf_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shaduf_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shaduf_def.mp3"
+    },
+    "papyrus": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/papyrus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/papyrus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/papyrus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/papyrus_def.mp3"
+    },
+    "pharaoh": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pharaoh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pharaoh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pharaoh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pharaoh_def.mp3"
+    },
+    "pyramid": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pyramid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pyramid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pyramid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/pyramid_def.mp3"
+    },
+    "quarry": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/quarry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/quarry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/quarry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/quarry_def.mp3"
+    },
+    "limestone": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/limestone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/limestone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/limestone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/limestone_def.mp3"
+    },
+    "sphinx": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sphinx_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sphinx_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sphinx_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sphinx_def.mp3"
+    },
+    "vizier": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/vizier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/vizier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/vizier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/vizier_def.mp3"
+    },
+    "scribe": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/scribe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/scribe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/scribe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/scribe_def.mp3"
+    },
+    "hieroglyphs": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/hieroglyphs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/hieroglyphs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/hieroglyphs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/hieroglyphs_def.mp3"
+    },
+    "senet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/senet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/senet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/senet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/senet_def.mp3"
+    },
+    "cartouche": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/cartouche_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/cartouche_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/cartouche_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/cartouche_def.mp3"
+    },
+    "polytheistic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/polytheistic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/polytheistic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/polytheistic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/polytheistic_def.mp3"
+    },
+    "mummification": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/mummification_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/mummification_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/mummification_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/mummification_def.mp3"
+    },
+    "natron": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/natron_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/natron_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/natron_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/natron_def.mp3"
+    },
+    "canopic jars": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_jars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_jars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_jars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_jars_def.mp3"
+    },
+    "shabti": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shabti_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shabti_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shabti_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/shabti_def.mp3"
+    },
+    "new kingdom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/new_kingdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/new_kingdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/new_kingdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/new_kingdom_def.mp3"
+    },
+    "expedition": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/expedition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/expedition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/expedition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/expedition_def.mp3"
+    },
+    "frankincense": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/frankincense_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/frankincense_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/frankincense_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/frankincense_def.mp3"
+    },
+    "chariot": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/chariot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/chariot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/chariot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/chariot_def.mp3"
+    },
+    "peace treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/peace_treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/peace_treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/peace_treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/peace_treaty_def.mp3"
+    },
+    "valley of the kings": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/valley_of_the_kings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/valley_of_the_kings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/valley_of_the_kings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/valley_of_the_kings_def.mp3"
+    },
+    "excavation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/excavation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/excavation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/excavation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/excavation_def.mp3"
+    },
+    "sarcophagus": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sarcophagus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sarcophagus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sarcophagus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/sarcophagus_def.mp3"
+    },
+    "ptolemaic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/ptolemaic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/ptolemaic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/ptolemaic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/ptolemaic_def.mp3"
+    },
+    "dynasty": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_def.mp3"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "unitId": "medieval_england",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 25,
+  "terms": {
+    "succession": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/succession_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/succession_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/succession_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/succession_def.mp3"
+    },
+    "witan": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/witan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/witan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/witan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/witan_def.mp3"
+    },
+    "housecarl": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/housecarl_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/housecarl_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/housecarl_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/housecarl_def.mp3"
+    },
+    "fyrd": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/fyrd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/fyrd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/fyrd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/fyrd_def.mp3"
+    },
+    "feigned retreat": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_retreat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_retreat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_retreat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_retreat_def.mp3"
+    },
+    "total control": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/total_control_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/total_control_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/total_control_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/total_control_def.mp3"
+    },
+    "motte-and-bailey": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/motte_and_bailey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/motte_and_bailey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/motte_and_bailey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/motte_and_bailey_def.mp3"
+    },
+    "castellan": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/castellan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/castellan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/castellan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/castellan_def.mp3"
+    },
+    "harrying": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/harrying_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/harrying_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/harrying_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/harrying_def.mp3"
+    },
+    "domesday book": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_book_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_book_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_book_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_book_def.mp3"
+    },
+    "canon law": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/canon_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/canon_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/canon_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/canon_law_def.mp3"
+    },
+    "criminous clerk": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_clerk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_clerk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_clerk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_clerk_def.mp3"
+    },
+    "benefit of clergy": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/benefit_of_clergy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/benefit_of_clergy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/benefit_of_clergy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/benefit_of_clergy_def.mp3"
+    },
+    "constitutions of clarendon": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/constitutions_of_clarendon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/constitutions_of_clarendon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/constitutions_of_clarendon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/constitutions_of_clarendon_def.mp3"
+    },
+    "martyrdom": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/martyrdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/martyrdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/martyrdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/martyrdom_def.mp3"
+    },
+    "magna carta": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/magna_carta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/magna_carta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/magna_carta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/magna_carta_def.mp3"
+    },
+    "scutage": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/scutage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/scutage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/scutage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/scutage_def.mp3"
+    },
+    "interdict": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/interdict_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/interdict_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/interdict_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/interdict_def.mp3"
+    },
+    "habeas corpus": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_corpus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_corpus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_corpus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_corpus_def.mp3"
+    },
+    "rule of law": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/rule_of_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/rule_of_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/rule_of_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/rule_of_law_def.mp3"
+    },
+    "demography": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/demography_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/demography_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/demography_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/demography_def.mp3"
+    },
+    "statute of labourers": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/statute_of_labourers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/statute_of_labourers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/statute_of_labourers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/statute_of_labourers_def.mp3"
+    },
+    "serfdom": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/serfdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/serfdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/serfdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/serfdom_def.mp3"
+    },
+    "poll tax": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/poll_tax_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/poll_tax_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/poll_tax_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/poll_tax_def.mp3"
+    },
+    "uprising": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_def.mp3"
+    }
+  }
+}

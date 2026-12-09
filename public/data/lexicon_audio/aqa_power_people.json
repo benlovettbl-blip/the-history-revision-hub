@@ -1,0 +1,829 @@
+{
+  "unitId": "aqa_power_people",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 128,
+  "terms": {
+    "feudalism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/feudalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/feudalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/feudalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/feudalism_def.mp3"
+    },
+    "serfdom": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/serfdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/serfdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/serfdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/serfdom_def.mp3"
+    },
+    "scutage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/scutage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/scutage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/scutage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/scutage_def.mp3"
+    },
+    "interdict": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/interdict_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/interdict_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/interdict_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/interdict_def.mp3"
+    },
+    "stephen langton": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/stephen_langton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/stephen_langton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/stephen_langton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/stephen_langton_def.mp3"
+    },
+    "battle of bouvines": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_bouvines_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_bouvines_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_bouvines_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_bouvines_def.mp3"
+    },
+    "army of god": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/army_of_god_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/army_of_god_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/army_of_god_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/army_of_god_def.mp3"
+    },
+    "runnymede": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/runnymede_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/runnymede_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/runnymede_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/runnymede_def.mp3"
+    },
+    "clause 39": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_39_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_39_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_39_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_39_def.mp3"
+    },
+    "clause 61": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_61_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_61_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_61_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/clause_61_def.mp3"
+    },
+    "common counsel": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/common_counsel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/common_counsel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/common_counsel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/common_counsel_def.mp3"
+    },
+    "papal bull": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/papal_bull_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/papal_bull_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/papal_bull_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/papal_bull_def.mp3"
+    },
+    "first barons’ war": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/first_barons_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/first_barons_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/first_barons_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/first_barons_war_def.mp3"
+    },
+    "william marshal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_marshal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_marshal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_marshal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_marshal_def.mp3"
+    },
+    "charter of the forest": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/charter_of_the_forest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/charter_of_the_forest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/charter_of_the_forest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/charter_of_the_forest_def.mp3"
+    },
+    "rule of law": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/rule_of_law_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/rule_of_law_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/rule_of_law_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/rule_of_law_def.mp3"
+    },
+    "henry iii": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/henry_iii_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/henry_iii_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/henry_iii_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/henry_iii_def.mp3"
+    },
+    "simon de montfort": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/simon_de_montfort_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/simon_de_montfort_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/simon_de_montfort_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/simon_de_montfort_def.mp3"
+    },
+    "provisions of oxford": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/provisions_of_oxford_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/provisions_of_oxford_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/provisions_of_oxford_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/provisions_of_oxford_def.mp3"
+    },
+    "battle of lewes": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_lewes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_lewes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_lewes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_lewes_def.mp3"
+    },
+    "knights of the shire": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/knights_of_the_shire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/knights_of_the_shire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/knights_of_the_shire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/knights_of_the_shire_def.mp3"
+    },
+    "burgesses": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/burgesses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/burgesses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/burgesses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/burgesses_def.mp3"
+    },
+    "battle of evesham": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_evesham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_evesham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_evesham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_evesham_def.mp3"
+    },
+    "model parliament": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/model_parliament_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/model_parliament_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/model_parliament_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/model_parliament_def.mp3"
+    },
+    "statute of labourers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_labourers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_labourers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_labourers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_labourers_def.mp3"
+    },
+    "poll tax": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/poll_tax_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/poll_tax_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/poll_tax_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/poll_tax_def.mp3"
+    },
+    "john ball": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_ball_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_ball_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_ball_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_ball_def.mp3"
+    },
+    "wat tyler": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/wat_tyler_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/wat_tyler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/wat_tyler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/wat_tyler_def.mp3"
+    },
+    "mile end": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/mile_end_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/mile_end_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/mile_end_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/mile_end_def.mp3"
+    },
+    "smithfield": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/smithfield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/smithfield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/smithfield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/smithfield_def.mp3"
+    },
+    "william walworth": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_walworth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_walworth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_walworth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_walworth_def.mp3"
+    },
+    "manorial court rolls": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/manorial_court_rolls_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/manorial_court_rolls_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/manorial_court_rolls_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/manorial_court_rolls_def.mp3"
+    },
+    "dissolution of the monasteries": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/dissolution_of_the_monasteries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/dissolution_of_the_monasteries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/dissolution_of_the_monasteries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/dissolution_of_the_monasteries_def.mp3"
+    },
+    "pilgrimage of grace": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/pilgrimage_of_grace_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/pilgrimage_of_grace_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/pilgrimage_of_grace_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/pilgrimage_of_grace_def.mp3"
+    },
+    "robert aske": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/robert_aske_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/robert_aske_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/robert_aske_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/robert_aske_def.mp3"
+    },
+    "thomas cromwell": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_cromwell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_cromwell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_cromwell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_cromwell_def.mp3"
+    },
+    "five wounds of christ": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_wounds_of_christ_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_wounds_of_christ_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_wounds_of_christ_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_wounds_of_christ_def.mp3"
+    },
+    "statute of uses": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_uses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_uses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_uses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/statute_of_uses_def.mp3"
+    },
+    "pontefract articles": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/pontefract_articles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/pontefract_articles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/pontefract_articles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/pontefract_articles_def.mp3"
+    },
+    "council of the north": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/council_of_the_north_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/council_of_the_north_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/council_of_the_north_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/council_of_the_north_def.mp3"
+    },
+    "divine right of kings": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/divine_right_of_kings_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/divine_right_of_kings_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/divine_right_of_kings_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/divine_right_of_kings_def.mp3"
+    },
+    "ship money": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/ship_money_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/ship_money_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/ship_money_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/ship_money_def.mp3"
+    },
+    "john hampden": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_hampden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_hampden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_hampden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/john_hampden_def.mp3"
+    },
+    "william laud": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_laud_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_laud_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_laud_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_laud_def.mp3"
+    },
+    "grand remonstrance": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_remonstrance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_remonstrance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_remonstrance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_remonstrance_def.mp3"
+    },
+    "five members": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_members_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_members_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_members_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/five_members_def.mp3"
+    },
+    "new model army": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_army_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_army_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_army_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_army_def.mp3"
+    },
+    "battle of naseby": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_naseby_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_naseby_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_naseby_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/battle_of_naseby_def.mp3"
+    },
+    "levellers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/levellers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/levellers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/levellers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/levellers_def.mp3"
+    },
+    "putney debates": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/putney_debates_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/putney_debates_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/putney_debates_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/putney_debates_def.mp3"
+    },
+    "diggers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/diggers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/diggers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/diggers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/diggers_def.mp3"
+    },
+    "pride’s purge": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/pride_s_purge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/pride_s_purge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/pride_s_purge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/pride_s_purge_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/commonwealth_def.mp3"
+    },
+    "lord protector": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_protector_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_protector_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_protector_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_protector_def.mp3"
+    },
+    "restoration": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/restoration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/restoration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/restoration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/restoration_def.mp3"
+    },
+    "bill of rights": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/bill_of_rights_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/bill_of_rights_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/bill_of_rights_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/bill_of_rights_def.mp3"
+    },
+    "stamp act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/stamp_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/stamp_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/stamp_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/stamp_act_def.mp3"
+    },
+    "representation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/representation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/representation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/representation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/representation_def.mp3"
+    },
+    "boston massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_massacre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_massacre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_massacre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_massacre_def.mp3"
+    },
+    "boston tea party": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_tea_party_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_tea_party_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_tea_party_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/boston_tea_party_def.mp3"
+    },
+    "thomas paine": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_paine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_paine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_paine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/thomas_paine_def.mp3"
+    },
+    "declaration of independence": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/declaration_of_independence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/declaration_of_independence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/declaration_of_independence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/declaration_of_independence_def.mp3"
+    },
+    "yorktown": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/yorktown_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/yorktown_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/yorktown_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/yorktown_def.mp3"
+    },
+    "treaty of paris": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/treaty_of_paris_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/treaty_of_paris_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/treaty_of_paris_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/treaty_of_paris_def.mp3"
+    },
+    "rotten boroughs": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/rotten_boroughs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/rotten_boroughs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/rotten_boroughs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/rotten_boroughs_def.mp3"
+    },
+    "corn laws": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/corn_laws_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/corn_laws_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/corn_laws_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/corn_laws_def.mp3"
+    },
+    "peterloo massacre": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/peterloo_massacre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/peterloo_massacre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/peterloo_massacre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/peterloo_massacre_def.mp3"
+    },
+    "william cobbett": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cobbett_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cobbett_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cobbett_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cobbett_def.mp3"
+    },
+    "six acts": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/six_acts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/six_acts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/six_acts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/six_acts_def.mp3"
+    },
+    "birmingham political union": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/birmingham_political_union_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/birmingham_political_union_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/birmingham_political_union_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/birmingham_political_union_def.mp3"
+    },
+    "great reform act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/great_reform_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/great_reform_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/great_reform_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/great_reform_act_def.mp3"
+    },
+    "second reform act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/second_reform_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/second_reform_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/second_reform_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/second_reform_act_def.mp3"
+    },
+    "poor law amendment act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/poor_law_amendment_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/poor_law_amendment_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/poor_law_amendment_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/poor_law_amendment_act_def.mp3"
+    },
+    "people’s charter": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/people_s_charter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/people_s_charter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/people_s_charter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/people_s_charter_def.mp3"
+    },
+    "moral force": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/moral_force_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/moral_force_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/moral_force_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/moral_force_def.mp3"
+    },
+    "physical force": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/physical_force_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/physical_force_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/physical_force_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/physical_force_def.mp3"
+    },
+    "newport rising": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/newport_rising_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/newport_rising_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/newport_rising_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/newport_rising_def.mp3"
+    },
+    "kennington common": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/kennington_common_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/kennington_common_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/kennington_common_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/kennington_common_def.mp3"
+    },
+    "william cuffay": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cuffay_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cuffay_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cuffay_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/william_cuffay_def.mp3"
+    },
+    "secret ballot": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/secret_ballot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/secret_ballot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/secret_ballot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/secret_ballot_def.mp3"
+    },
+    "olaudah equiano": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/olaudah_equiano_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/olaudah_equiano_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/olaudah_equiano_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/olaudah_equiano_def.mp3"
+    },
+    "mary prince": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/mary_prince_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/mary_prince_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/mary_prince_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/mary_prince_def.mp3"
+    },
+    "elizabeth heyrick": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_heyrick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_heyrick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_heyrick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_heyrick_def.mp3"
+    },
+    "anti-corn law league": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/anti_corn_law_league_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/anti_corn_law_league_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/anti_corn_law_league_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/anti_corn_law_league_def.mp3"
+    },
+    "lord shaftesbury": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_shaftesbury_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_shaftesbury_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_shaftesbury_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/lord_shaftesbury_def.mp3"
+    },
+    "1833 factory act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/1833_factory_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/1833_factory_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/1833_factory_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/1833_factory_act_def.mp3"
+    },
+    "elizabeth fry": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_fry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_fry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_fry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/elizabeth_fry_def.mp3"
+    },
+    "edwin chadwick": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/edwin_chadwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/edwin_chadwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/edwin_chadwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/edwin_chadwick_def.mp3"
+    },
+    "combination acts": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/combination_acts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/combination_acts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/combination_acts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/combination_acts_def.mp3"
+    },
+    "grand national consolidation trades union (gnctu)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_def.mp3"
+    },
+    "grand national consolidation trades union": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/grand_national_consolidation_trades_763270_def.mp3"
+    },
+    "tolpuddle martyrs": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/tolpuddle_martyrs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/tolpuddle_martyrs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/tolpuddle_martyrs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/tolpuddle_martyrs_def.mp3"
+    },
+    "new model unions": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_unions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_unions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_unions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_model_unions_def.mp3"
+    },
+    "1871 trade union act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/1871_trade_union_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/1871_trade_union_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/1871_trade_union_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/1871_trade_union_act_def.mp3"
+    },
+    "new unionism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_unionism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_unionism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_unionism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/new_unionism_def.mp3"
+    },
+    "dockers’ tanner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/dockers_tanner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/dockers_tanner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/dockers_tanner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/dockers_tanner_def.mp3"
+    },
+    "labour representation committee": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/labour_representation_committee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/labour_representation_committee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/labour_representation_committee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/labour_representation_committee_def.mp3"
+    },
+    "nuwss (suffragists)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_def.mp3"
+    },
+    "nuwss": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/nuwss_suffragists_def.mp3"
+    },
+    "wspu (suffragettes)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_def.mp3"
+    },
+    "wspu": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/wspu_suffragettes_def.mp3"
+    },
+    "millicent garrett fawcett": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/millicent_garrett_fawcett_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/millicent_garrett_fawcett_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/millicent_garrett_fawcett_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/millicent_garrett_fawcett_def.mp3"
+    },
+    "emmeline pankhurst": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/emmeline_pankhurst_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/emmeline_pankhurst_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/emmeline_pankhurst_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/emmeline_pankhurst_def.mp3"
+    },
+    "cat and mouse act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/cat_and_mouse_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/cat_and_mouse_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/cat_and_mouse_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/cat_and_mouse_act_def.mp3"
+    },
+    "emily wilding davison": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/emily_wilding_davison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/emily_wilding_davison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/emily_wilding_davison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/emily_wilding_davison_def.mp3"
+    },
+    "1918 representation of the people act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/1918_representation_of_the_people_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/1918_representation_of_the_people_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/1918_representation_of_the_people_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/1918_representation_of_the_people_act_def.mp3"
+    },
+    "1928 equal franchise act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/1928_equal_franchise_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/1928_equal_franchise_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/1928_equal_franchise_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/1928_equal_franchise_act_def.mp3"
+    },
+    "ford dagenham strike": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/ford_dagenham_strike_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/ford_dagenham_strike_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/ford_dagenham_strike_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/ford_dagenham_strike_def.mp3"
+    },
+    "barbara castle": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/barbara_castle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/barbara_castle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/barbara_castle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/barbara_castle_def.mp3"
+    },
+    "equal pay act (1970)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_def.mp3"
+    },
+    "equal pay act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/equal_pay_act_1970_def.mp3"
+    },
+    "sex discrimination act (1975)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_def.mp3"
+    },
+    "sex discrimination act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/sex_discrimination_act_1975_def.mp3"
+    },
+    "women’s liberation movement": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/women_s_liberation_movement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/women_s_liberation_movement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/women_s_liberation_movement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/women_s_liberation_movement_def.mp3"
+    },
+    "erin pizzey": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/erin_pizzey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/erin_pizzey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/erin_pizzey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/erin_pizzey_def.mp3"
+    },
+    "greenham common": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/greenham_common_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/greenham_common_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/greenham_common_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/greenham_common_def.mp3"
+    },
+    "betty boothroyd": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/betty_boothroyd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/betty_boothroyd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/betty_boothroyd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/betty_boothroyd_def.mp3"
+    },
+    "red friday (1925)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_def.mp3"
+    },
+    "red friday": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/red_friday_1925_def.mp3"
+    },
+    "general strike (1926)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_def.mp3"
+    },
+    "general strike": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/general_strike_1926_def.mp3"
+    },
+    "organisation for the maintenance of supplies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/organisation_for_the_maintenance_of_0370d3_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/organisation_for_the_maintenance_of_0370d3_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/organisation_for_the_maintenance_of_0370d3_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/organisation_for_the_maintenance_of_0370d3_def.mp3"
+    },
+    "1927 trade disputes act": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/1927_trade_disputes_act_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/1927_trade_disputes_act_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/1927_trade_disputes_act_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/1927_trade_disputes_act_def.mp3"
+    },
+    "jayaben desai (grunwick)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_def.mp3"
+    },
+    "jayaben desai": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/jayaben_desai_grunwick_def.mp3"
+    },
+    "winter of discontent": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/winter_of_discontent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/winter_of_discontent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/winter_of_discontent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/winter_of_discontent_def.mp3"
+    },
+    "employment acts (1980–1984)": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_def.mp3"
+    },
+    "employment acts": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/employment_acts_1980_1984_def.mp3"
+    },
+    "arthur scargill": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/arthur_scargill_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/arthur_scargill_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/arthur_scargill_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/arthur_scargill_def.mp3"
+    },
+    "empire windrush": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/empire_windrush_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/empire_windrush_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/empire_windrush_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/empire_windrush_def.mp3"
+    },
+    "claudia jones": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/claudia_jones_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/claudia_jones_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/claudia_jones_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/claudia_jones_def.mp3"
+    },
+    "bristol bus boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/bristol_bus_boycott_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/bristol_bus_boycott_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/bristol_bus_boycott_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/bristol_bus_boycott_def.mp3"
+    },
+    "race relations acts": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/race_relations_acts_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/race_relations_acts_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/race_relations_acts_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/race_relations_acts_def.mp3"
+    },
+    "mangrove nine": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/mangrove_nine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/mangrove_nine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/mangrove_nine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/mangrove_nine_def.mp3"
+    },
+    "operation swamp ’81": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/operation_swamp_81_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/operation_swamp_81_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/operation_swamp_81_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/operation_swamp_81_def.mp3"
+    },
+    "brixton riots": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/brixton_riots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/brixton_riots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/brixton_riots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/brixton_riots_def.mp3"
+    },
+    "scarman report": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_power_people/scarman_report_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_power_people/scarman_report_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_power_people/scarman_report_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_power_people/scarman_report_def.mp3"
+    }
+  }
+}

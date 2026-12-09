@@ -1,0 +1,187 @@
+{
+  "unitId": "ks2_ancient_greece",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "polis": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/polis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/polis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/polis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/polis_def.mp3"
+    },
+    "acropolis": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/acropolis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/acropolis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/acropolis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/acropolis_def.mp3"
+    },
+    "agora": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agora_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agora_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agora_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agora_def.mp3"
+    },
+    "alphabet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alphabet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alphabet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alphabet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alphabet_def.mp3"
+    },
+    "hellenes": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenes_def.mp3"
+    },
+    "democracy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/democracy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/democracy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/democracy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/democracy_def.mp3"
+    },
+    "ostrakon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/ostrakon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/ostrakon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/ostrakon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/ostrakon_def.mp3"
+    },
+    "kleroterion": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kleroterion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kleroterion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kleroterion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kleroterion_def.mp3"
+    },
+    "metics": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/metics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/metics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/metics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/metics_def.mp3"
+    },
+    "agoge": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agoge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agoge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agoge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/agoge_def.mp3"
+    },
+    "mount olympus": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/mount_olympus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/mount_olympus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/mount_olympus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/mount_olympus_def.mp3"
+    },
+    "parthenon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/parthenon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/parthenon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/parthenon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/parthenon_def.mp3"
+    },
+    "oracle": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/oracle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/oracle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/oracle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/oracle_def.mp3"
+    },
+    "sacred truce": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_truce_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_truce_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_truce_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_truce_def.mp3"
+    },
+    "kotinos": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kotinos_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kotinos_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kotinos_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/kotinos_def.mp3"
+    },
+    "empire": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/empire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/empire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/empire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/empire_def.mp3"
+    },
+    "hoplite": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hoplite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hoplite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hoplite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hoplite_def.mp3"
+    },
+    "phalanx": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/phalanx_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/phalanx_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/phalanx_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/phalanx_def.mp3"
+    },
+    "trireme": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/trireme_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/trireme_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/trireme_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/trireme_def.mp3"
+    },
+    "strait": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/strait_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/strait_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/strait_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/strait_def.mp3"
+    },
+    "amphitheatre": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/amphitheatre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/amphitheatre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/amphitheatre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/amphitheatre_def.mp3"
+    },
+    "tragedy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/tragedy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/tragedy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/tragedy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/tragedy_def.mp3"
+    },
+    "comedy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/comedy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/comedy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/comedy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/comedy_def.mp3"
+    },
+    "philosopher": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/philosopher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/philosopher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/philosopher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/philosopher_def.mp3"
+    },
+    "geometry": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/geometry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/geometry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/geometry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/geometry_def.mp3"
+    },
+    "macedon": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/macedon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/macedon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/macedon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/macedon_def.mp3"
+    },
+    "hellenistic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenistic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenistic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenistic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/hellenistic_def.mp3"
+    },
+    "alexandria": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alexandria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alexandria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alexandria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/alexandria_def.mp3"
+    },
+    "column": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/column_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/column_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/column_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/column_def.mp3"
+    },
+    "legacy": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_def.mp3"
+    }
+  }
+}

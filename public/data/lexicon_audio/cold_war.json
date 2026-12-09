@@ -1,0 +1,259 @@
+{
+  "unitId": "cold_war",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 42,
+  "terms": {
+    "capitalism": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/capitalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/capitalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/capitalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/capitalism_def.mp3"
+    },
+    "communism": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/communism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/communism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/communism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/communism_def.mp3"
+    },
+    "ideology": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/ideology_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/ideology_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/ideology_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/ideology_def.mp3"
+    },
+    "containment": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/containment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/containment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/containment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/containment_def.mp3"
+    },
+    "proletariat": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/proletariat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/proletariat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/proletariat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/proletariat_def.mp3"
+    },
+    "coexistence": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/coexistence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/coexistence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/coexistence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/coexistence_def.mp3"
+    },
+    "reparations": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/reparations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/reparations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/reparations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/reparations_def.mp3"
+    },
+    "buffer zone": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/buffer_zone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/buffer_zone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/buffer_zone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/buffer_zone_def.mp3"
+    },
+    "spheres of influence": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/spheres_of_influence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/spheres_of_influence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/spheres_of_influence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/spheres_of_influence_def.mp3"
+    },
+    "self-determination": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/self_determination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/self_determination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/self_determination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/self_determination_def.mp3"
+    },
+    "grand alliance": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/grand_alliance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/grand_alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/grand_alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/grand_alliance_def.mp3"
+    },
+    "atomic monopoly": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/atomic_monopoly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/atomic_monopoly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/atomic_monopoly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/atomic_monopoly_def.mp3"
+    },
+    "iron curtain": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/iron_curtain_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/iron_curtain_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/iron_curtain_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/iron_curtain_def.mp3"
+    },
+    "truman doctrine": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/truman_doctrine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/truman_doctrine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/truman_doctrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/truman_doctrine_def.mp3"
+    },
+    "marshall plan": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/marshall_plan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/marshall_plan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/marshall_plan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/marshall_plan_def.mp3"
+    },
+    "berlin airlift": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/berlin_airlift_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/berlin_airlift_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/berlin_airlift_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/berlin_airlift_def.mp3"
+    },
+    "blockade": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/blockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/blockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/blockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/blockade_def.mp3"
+    },
+    "nato": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/nato_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/nato_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/nato_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/nato_def.mp3"
+    },
+    "brinkmanship": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/brinkmanship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/brinkmanship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/brinkmanship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/brinkmanship_def.mp3"
+    },
+    "mutually assured destruction": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/mutually_assured_destruction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/mutually_assured_destruction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/mutually_assured_destruction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/mutually_assured_destruction_def.mp3"
+    },
+    "naval quarantine": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/naval_quarantine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/naval_quarantine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/naval_quarantine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/naval_quarantine_def.mp3"
+    },
+    "icbm": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/icbm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/icbm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/icbm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/icbm_def.mp3"
+    },
+    "deterrence": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/deterrence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/deterrence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/deterrence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/deterrence_def.mp3"
+    },
+    "defcon": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/defcon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/defcon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/defcon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/defcon_def.mp3"
+    },
+    "proxy war": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/proxy_war_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/proxy_war_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/proxy_war_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/proxy_war_def.mp3"
+    },
+    "domino theory": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/domino_theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/domino_theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/domino_theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/domino_theory_def.mp3"
+    },
+    "guerrilla warfare": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/guerrilla_warfare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/guerrilla_warfare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/guerrilla_warfare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/guerrilla_warfare_def.mp3"
+    },
+    "demilitarised zone": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/demilitarised_zone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/demilitarised_zone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/demilitarised_zone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/demilitarised_zone_def.mp3"
+    },
+    "vietcong": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/vietcong_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/vietcong_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/vietcong_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/vietcong_def.mp3"
+    },
+    "war of attrition": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/war_of_attrition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/war_of_attrition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/war_of_attrition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/war_of_attrition_def.mp3"
+    },
+    "glasnost": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/glasnost_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/glasnost_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/glasnost_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/glasnost_def.mp3"
+    },
+    "perestroika": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/perestroika_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/perestroika_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/perestroika_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/perestroika_def.mp3"
+    },
+    "satellite state": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/satellite_state_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/satellite_state_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/satellite_state_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/satellite_state_def.mp3"
+    },
+    "solidarity": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/solidarity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/solidarity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/solidarity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/solidarity_def.mp3"
+    },
+    "reunification": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/reunification_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/reunification_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/reunification_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/reunification_def.mp3"
+    },
+    "coup d’état": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/coup_d_tat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/coup_d_tat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/coup_d_tat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/coup_d_tat_def.mp3"
+    },
+    "superpower": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/superpower_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/superpower_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/superpower_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/superpower_def.mp3"
+    },
+    "bipolar world": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/bipolar_world_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/bipolar_world_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/bipolar_world_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/bipolar_world_def.mp3"
+    },
+    "détente": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/d_tente_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/d_tente_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/d_tente_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/d_tente_def.mp3"
+    },
+    "space race": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/space_race_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/space_race_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/space_race_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/space_race_def.mp3"
+    },
+    "espionage": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/espionage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/espionage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/espionage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/espionage_def.mp3"
+    },
+    "arms race": {
+      "word_url": "/audio/arcade/lexicon_forge/cold_war/arms_race_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cold_war/arms_race_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cold_war/arms_race_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cold_war/arms_race_def.mp3"
+    }
+  }
+}
