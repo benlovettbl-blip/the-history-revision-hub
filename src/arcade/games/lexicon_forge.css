@@ -1,7 +1,7 @@
 /* ==========================================================================
    Lexicon Forge — BDA (2023) Accessible Speech-to-Print Orthographic Builder
-   Single-column 390px-first layout, soft cream #FBF9F4 surface, charcoal ink
-   #2D2924, CVD-safe blue/amber/slate states, zero timers, zero italics.
+   Zero-jump fixed geometry across every step: top bar, audio bar, context
+   box, and interaction stage stay rock-solid while only the letters change.
    ========================================================================== */
 
 .lf-shell {
@@ -21,7 +21,7 @@
   --lf-amber-ink: #92400e;
   --lf-sapphire: #1e3a8a;
   --lf-sapphire-soft: #dbeafe;
-  --lf-tracking: 0.12em;
+  --lf-tracking: 0.13em;
   --lf-hit-min: 44px;
 
   background: var(--lf-bg);
@@ -31,7 +31,7 @@
   padding: 18px 18px 24px;
   max-width: 780px;
   margin: 0 auto;
-  font-family: Verdana, 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Atkinson Hyperlegible', Verdana, 'Segoe UI', system-ui, -apple-system, sans-serif;
   font-size: 18px;
   line-height: 1.55;
   text-align: left;
@@ -52,36 +52,6 @@
   --lf-hit-min: 48px;
 }
 
-.lf-shell.lf-extra-support {
-  --lf-bg: #fdf6e3;
-  --lf-card: #fffdf7;
-  --lf-card-alt: #f5ebd6;
-  --lf-tracking: 0.18em;
-  --lf-hit-min: 52px;
-  font-size: 20px;
-  line-height: 1.7;
-}
-
-.lf-shell.lf-spacing-wide {
-  --lf-tracking: 0.15em;
-}
-
-.lf-shell.lf-spacing-extra {
-  --lf-tracking: 0.20em;
-}
-
-.lf-shell.lf-font-sans {
-  font-family: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, -apple-system, sans-serif;
-}
-
-.lf-shell.lf-font-verdana {
-  font-family: Verdana, Geneva, sans-serif;
-}
-
-.lf-shell.lf-font-lexend {
-  font-family: 'Lexend', Verdana, system-ui, sans-serif;
-}
-
 .lf-shell :where(button, input, a):focus-visible {
   outline: 3px solid var(--lf-primary);
   outline-offset: 3px;
@@ -99,16 +69,17 @@
   white-space: nowrap !important;
 }
 
-/* Top Control & Progress Bar */
+/* Top Control Bar (Zero-Jump Fixed Row & Fixed Button Widths) */
 .lf-topbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding-bottom: 14px;
+  min-height: 52px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--lf-border);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .lf-burst-meta {
@@ -121,8 +92,10 @@
 .lf-pill {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 6px 12px;
+  min-height: 36px;
+  padding: 5px 12px;
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 700;
@@ -130,6 +103,7 @@
   background: var(--lf-card);
   border: 1px solid var(--lf-border-strong);
   color: var(--lf-ink);
+  white-space: nowrap;
 }
 
 .lf-pill--stage {
@@ -166,6 +140,15 @@
   font-size: 0.85rem;
   font-weight: 700;
   cursor: pointer;
+  white-space: nowrap;
+}
+
+#lf-silent-btn {
+  min-width: 142px;
+}
+
+#lf-wall-btn {
+  min-width: 148px;
 }
 
 .lf-ctrl-btn:hover {
@@ -184,7 +167,7 @@
   grid-template-columns: 1fr auto;
   align-items: center;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .lf-progress-track {
@@ -220,7 +203,7 @@
   background: var(--lf-card);
   border: 1.5px solid var(--lf-border);
   border-radius: 14px;
-  padding: 20px;
+  padding: 18px 20px;
   box-shadow: 0 2px 8px rgba(45, 41, 36, 0.04);
 }
 
@@ -230,6 +213,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-height: 30px;
   margin-bottom: 12px;
 }
 
@@ -251,11 +235,14 @@
   border: 1px solid var(--lf-border);
 }
 
+/* Fixed Audio Bar (Zero-Jump Widths) */
 .lf-audio-bar {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 10px;
-  margin-bottom: 16px;
+  min-height: 46px;
+  margin-bottom: 14px;
 }
 
 .lf-audio-btn {
@@ -264,14 +251,27 @@
   justify-content: center;
   gap: 8px;
   min-height: var(--lf-hit-min);
-  padding: 10px 16px;
+  padding: 10px 14px;
   border-radius: 11px;
   border: 1.5px solid var(--lf-primary);
   background: var(--lf-primary-soft);
   color: var(--lf-primary-dark);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   cursor: pointer;
+  white-space: nowrap;
+}
+
+#lf-play-word-btn {
+  min-width: 138px;
+}
+
+#lf-play-sentence-btn {
+  min-width: 178px;
+}
+
+#lf-sound-out-btn {
+  min-width: 184px;
 }
 
 .lf-audio-btn:hover {
@@ -282,6 +282,16 @@
   background: var(--lf-primary);
   color: #ffffff;
   border-color: var(--lf-primary-dark);
+}
+
+.lf-audio-btn--secondary {
+  border-color: var(--lf-border-strong);
+  background: var(--lf-card-alt);
+  color: var(--lf-ink);
+}
+
+.lf-audio-btn--secondary:hover {
+  background: #ebe4d3;
 }
 
 .lf-audio-btn--soundout {
@@ -300,114 +310,38 @@
   border-color: #b45309;
 }
 
-.lf-support-banner {
-  background: var(--lf-primary-soft);
-  border: 1.5px solid var(--lf-primary-border);
-  color: var(--lf-sapphire);
-  border-radius: 10px;
-  padding: 10px 14px;
-  font-size: 0.86rem;
-  font-weight: 700;
-  line-height: 1.45;
-  margin-bottom: 14px;
-}
-
-.lf-def-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.lf-hear-def-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 6px 12px;
-  border-radius: 9px;
-  border: 1.5px solid var(--lf-primary-border);
-  background: var(--lf-primary-soft);
-  color: var(--lf-primary-dark);
-  font-size: 0.84rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.lf-hear-def-btn.is-speaking {
-  background: var(--lf-primary);
-  color: #ffffff;
-}
-
-.lf-audio-hint {
-  width: 100%;
-  margin: 0;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--lf-muted);
-}
-
-.lf-display-drawer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 10px 12px;
-  margin-bottom: 12px;
-  border-radius: 11px;
-  background: var(--lf-card-alt);
-  border: 1px solid var(--lf-border-strong);
-}
-
-.lf-phonetic-badge {
-  display: inline-block;
-  padding: 2px 9px;
-  border-radius: 7px;
-  background: var(--lf-card);
-  border: 1px solid var(--lf-border-strong);
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: var(--lf-muted);
-  margin-left: 6px;
-}
-
-.lf-audio-btn--secondary {
-  border-color: var(--lf-border-strong);
-  background: var(--lf-card-alt);
-  color: var(--lf-ink);
-}
-
-.lf-audio-btn--secondary:hover {
-  background: #ebe4d3;
-}
-
+/* Fixed Context Box (Zero-Jump Min-Height) */
 .lf-context-box {
   background: var(--lf-bg);
   border: 1px solid var(--lf-border);
   border-radius: 12px;
   padding: 14px 16px;
+  min-height: 174px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
   margin-bottom: 14px;
 }
 
 .lf-context-sentence {
   margin: 0;
-  font-size: 1.05rem;
-  line-height: 1.6;
+  font-size: 1.03rem;
+  line-height: 1.55;
   color: var(--lf-ink);
-  max-width: 62ch;
+  max-width: 64ch;
 }
 
 .lf-blank-slot {
   display: inline-block;
-  min-width: 82px;
+  min-width: 96px;
   padding: 0 8px;
   margin: 0 2px;
   border-bottom: 2.5px solid var(--lf-primary);
   color: var(--lf-primary-dark);
   font-weight: 800;
   text-align: center;
-  letter-spacing: var(--lf-tracking);
+  letter-spacing: 0.04em;
 }
 
 .lf-blank-slot.is-filled {
@@ -416,58 +350,133 @@
   border-radius: 6px;
 }
 
-.lf-def-toggle-wrap {
-  margin-top: 10px;
-}
-
-.lf-def-btn {
-  display: inline-flex;
+.lf-def-row {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
-  min-height: 44px;
-  padding: 6px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--lf-border-strong);
-  background: var(--lf-card);
-  color: var(--lf-muted);
-  font-size: 0.86rem;
-  font-weight: 700;
-  cursor: pointer;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e9e2d3;
 }
 
 .lf-definition-text {
-  margin: 8px 0 0;
-  font-size: 0.94rem;
-  line-height: 1.5;
+  margin: 0;
+  flex: 1 1 240px;
+  font-size: 0.9rem;
+  line-height: 1.45;
   color: var(--lf-muted);
 }
 
+.lf-hear-def-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 94px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1.5px solid var(--lf-border-strong);
+  background: var(--lf-card);
+  color: var(--lf-ink);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lf-hear-def-btn.is-speaking {
+  background: var(--lf-primary);
+  border-color: var(--lf-primary-dark);
+  color: #ffffff;
+}
+
 .lf-confusable-note {
-  margin: 10px 0 0;
+  margin: 4px 0 0;
   padding: 8px 12px;
   border-radius: 9px;
   background: var(--lf-amber-bg);
   color: var(--lf-amber-ink);
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 700;
   border: 1px solid #fcd34d;
 }
 
-/* Stage 1: Study / Anchor Card */
-.lf-study-card {
+/* Rock-Solid Interaction Stage (Fixed Geometry Across All States) */
+.lf-interaction-stage {
+  min-height: 276px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  border-radius: 12px;
   background: var(--lf-card-alt);
   border: 1.5px solid var(--lf-border-strong);
-  border-radius: 12px;
-  padding: 18px 16px;
-  margin-bottom: 16px;
 }
 
+.lf-interaction-stage.is-repair {
+  background: var(--lf-bg);
+  border: 2px solid var(--lf-amber);
+}
+
+.lf-interaction-stage.is-success {
+  background: var(--lf-sapphire-soft);
+  border: 1.5px solid var(--lf-primary-border);
+}
+
+.lf-stage-eyebrow {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--lf-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 10px;
+}
+
+.lf-interaction-stage.is-repair .lf-stage-eyebrow {
+  color: var(--lf-amber-ink);
+}
+
+.lf-interaction-stage.is-success .lf-stage-eyebrow {
+  color: var(--lf-sapphire);
+}
+
+.lf-stage-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.lf-stage-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.lf-phonetic-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 7px;
+  background: var(--lf-card);
+  border: 1px solid var(--lf-border-strong);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--lf-muted);
+  margin-left: 8px;
+}
+
+/* Word Segments & Tricky-Spot Highlight */
 .lf-word-segments {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 12px;
 }
 
 .lf-segment-chip {
@@ -511,7 +520,7 @@
 }
 
 .lf-cue-line {
-  margin: 0 0 14px;
+  margin: 0;
   font-size: 0.94rem;
   font-weight: 600;
   color: var(--lf-ink);
@@ -523,16 +532,15 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  min-height: 60px;
+  min-height: 68px;
   padding: 10px 14px;
   border-radius: 12px;
   border: 2px dashed var(--lf-border-strong);
   background: var(--lf-bg);
-  margin-bottom: 14px;
 }
 
 .lf-assembled-placeholder {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   color: var(--lf-muted);
 }
 
@@ -545,7 +553,7 @@
   background: var(--lf-primary-soft);
   border: 1.5px solid var(--lf-primary);
   color: var(--lf-primary-dark);
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 800;
   letter-spacing: var(--lf-tracking);
   cursor: pointer;
@@ -555,7 +563,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 16px;
 }
 
 .lf-tile-btn {
@@ -570,7 +577,7 @@
   border: 2px solid var(--lf-border-strong);
   background: var(--lf-card);
   color: var(--lf-ink);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: var(--lf-tracking);
   cursor: pointer;
@@ -602,15 +609,18 @@
 
 /* Stage 3 & 4: Input Forms */
 .lf-form {
+  flex: 1 1 auto;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  justify-content: space-between;
 }
 
 .lf-label {
-  font-size: 0.94rem;
+  display: block;
+  font-size: 0.88rem;
   font-weight: 700;
   color: var(--lf-ink);
+  margin-bottom: 10px;
 }
 
 .lf-tricky-frame {
@@ -633,14 +643,14 @@
 
 .lf-input {
   width: 100%;
-  min-height: 50px;
+  min-height: 52px;
   padding: 10px 14px;
   border-radius: 11px;
   border: 2px solid var(--lf-border-strong);
   background: #ffffff;
   color: var(--lf-ink);
   font-family: inherit;
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: var(--lf-tracking);
 }
@@ -672,13 +682,6 @@
   0%, 100% { transform: translateX(0); }
   25% { transform: translateX(-4px); }
   75% { transform: translateX(4px); }
-}
-
-.lf-actions-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: center;
 }
 
 .lf-btn-primary {
@@ -716,37 +719,19 @@
   padding: 10px 16px;
   border-radius: 11px;
   border: 1.5px solid var(--lf-border-strong);
-  background: var(--lf-card-alt);
+  background: var(--lf-card);
   color: var(--lf-ink);
   font-size: 0.94rem;
   font-weight: 700;
   cursor: pointer;
 }
 
-/* Surgical Error-Correction Card (§3.3) */
-.lf-repair-card {
-  background: var(--lf-bg);
-  border: 2px solid var(--lf-amber);
-  border-radius: 12px;
-  padding: 16px;
-  margin-bottom: 14px;
-}
-
-.lf-repair-eyebrow {
-  font-size: 0.82rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--lf-amber-ink);
-  margin-bottom: 10px;
-}
-
+/* Repair Model Typography */
 .lf-repair-model {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 10px;
   font-size: clamp(24px, 4vw, 30px);
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -766,33 +751,17 @@
   font-weight: 800;
 }
 
-.lf-repair-cue {
-  margin: 0 0 12px;
-  font-size: 0.94rem;
-  color: var(--lf-ink);
-  font-weight: 600;
-}
-
-/* Clean Success Feedback */
-.lf-success-banner {
-  background: var(--lf-sapphire-soft);
-  border: 1.5px solid var(--lf-primary-border);
-  border-radius: 12px;
-  padding: 14px 16px;
-  margin-top: 12px;
+.lf-success-word {
+  font-size: clamp(24px, 4vw, 30px);
+  font-weight: 800;
+  letter-spacing: var(--lf-tracking);
   color: var(--lf-sapphire);
 }
 
-.lf-success-head {
-  font-weight: 800;
-  font-size: 1rem;
-  margin-bottom: 6px;
-}
-
 .lf-success-detail {
-  font-size: 0.9rem;
+  font-size: 0.94rem;
+  font-weight: 600;
   color: var(--lf-ink);
-  margin-bottom: 12px;
 }
 
 /* Summary & Word Wall */
@@ -922,6 +891,14 @@
   }
   .lf-card {
     padding: 14px 12px;
+  }
+  #lf-silent-btn,
+  #lf-wall-btn,
+  #lf-play-word-btn,
+  #lf-play-sentence-btn,
+  #lf-sound-out-btn {
+    min-width: 0;
+    flex: 1 1 auto;
   }
   .lf-progress-wrap {
     grid-template-columns: 1fr;

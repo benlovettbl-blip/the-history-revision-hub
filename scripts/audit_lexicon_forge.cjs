@@ -107,20 +107,22 @@ async function main() {
   const clozePct = Math.round((authenticClozeCount / medForge.length) * 100);
   assert(clozePct >= 70, `Expected >= 70% authentic context clozes in medieval_england, got ${clozePct}%`);
 
-  // 3. Spaced-Mastery Scheduler Tests
-  const gcseCfg = getCohortConfig('weimar_nazi_germany', false);
+  // 3. Spaced-Mastery Scheduler Tests (KS2 / KS3 / GCSE)
+  const gcseCfg = getCohortConfig('weimar_nazi_germany');
   assert.strictEqual(gcseCfg.defaultStartStage, 4, 'GCSE starts at Diagnostic Pre-Check Stage 4');
   assert.strictEqual(gcseCfg.strictCaps, true, 'GCSE enforces strict proper-noun capitalisation');
 
-  const extraCfg = getCohortConfig('monarchy_religion_power', true);
-  assert.strictEqual(extraCfg.defaultStartStage, 1, 'Extra Support forces Stage 1');
-  assert.strictEqual(extraCfg.allowFoils, false, 'Extra Support disables decoy foils');
-  assert.strictEqual(extraCfg.autoReadSentence, true, 'Extra Support auto-reads sentence');
-  assert.strictEqual(extraCfg.defaultTracking, '0.15em', 'Extra Support widens letter tracking');
+  const ks2Cfg = getCohortConfig('ks2_ancient_egypt');
+  assert.strictEqual(ks2Cfg.defaultStartStage, 1, 'KS2 starts at Stage 1');
+  assert.strictEqual(ks2Cfg.allowFoils, false, 'KS2 disables decoy foils');
+  assert.strictEqual(ks2Cfg.autoReadSentence, true, 'KS2 auto-reads sentence');
+  assert.strictEqual(ks2Cfg.defaultTracking, '0.15em', 'KS2 widens letter tracking');
 
   const DAY = 24 * 60 * 60 * 1000;
   let now = 1_700_000_000_000;
-  const ks3Cfg = getCohortConfig('monarchy_religion_power', false);
+  const ks3Cfg = getCohortConfig('monarchy_religion_power');
+  assert.strictEqual(ks3Cfg.defaultStartStage, 1, 'KS3 starts at Stage 1');
+  assert.strictEqual(ks3Cfg.maxFoils, 1, 'KS3 allows at most 1 affix foil');
 
   // Progress S1 -> S2 -> S3 -> S4 -> S5 (tempered) -> Day 2 pass -> Day 9 pass (mastered)
   let rec = null;

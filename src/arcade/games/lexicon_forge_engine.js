@@ -2062,7 +2062,7 @@ export function validateSpellingWord(wordObj) {
 }
 
 // =========================================================================
-// COHORT CALIBRATION & EXTRA SUPPORT MODE
+// COHORT CALIBRATION (KS2 / KS3 / GCSE)
 // =========================================================================
 
 export function detectCohortKeyStage(unitId = '') {
@@ -2086,13 +2086,12 @@ export function detectCohortKeyStage(unitId = '') {
   return 'GCSE';
 }
 
-export function getCohortConfig(unitId = '', extraSupportEnabled = false) {
+export function getCohortConfig(unitId = '') {
   const keyStage = detectCohortKeyStage(unitId);
-  if (keyStage === 'KS2' || extraSupportEnabled) {
+  if (keyStage === 'KS2') {
     return {
-      keyStage,
-      isKs2: keyStage === 'KS2',
-      extraSupport: Boolean(extraSupportEnabled),
+      keyStage: 'KS2',
+      isKs2: true,
       burstSize: 5,
       defaultStartStage: 1,
       diagnosticPreCheck: false,
@@ -2111,7 +2110,6 @@ export function getCohortConfig(unitId = '', extraSupportEnabled = false) {
     return {
       keyStage: 'KS3',
       isKs2: false,
-      extraSupport: false,
       burstSize: 6,
       defaultStartStage: 1,
       diagnosticPreCheck: false,
@@ -2120,16 +2118,15 @@ export function getCohortConfig(unitId = '', extraSupportEnabled = false) {
       showStage3CharSlots: false,
       allowSyllableHint: false,
       strictCaps: false,
-      showDefinitionByDefault: false,
+      showDefinitionByDefault: true,
       autoReadSentence: false,
-      defaultTracking: '0.12em',
+      defaultTracking: '0.13em',
       tileMinHeight: 44,
     };
   }
   return {
     keyStage: 'GCSE',
     isKs2: false,
-    extraSupport: false,
     burstSize: 6,
     defaultStartStage: 4,
     diagnosticPreCheck: true,
@@ -2138,9 +2135,9 @@ export function getCohortConfig(unitId = '', extraSupportEnabled = false) {
     showStage3CharSlots: false,
     allowSyllableHint: false,
     strictCaps: true,
-    showDefinitionByDefault: false,
+    showDefinitionByDefault: true,
     autoReadSentence: false,
-    defaultTracking: '0.12em',
+    defaultTracking: '0.13em',
     tileMinHeight: 44,
   };
 }
@@ -2176,7 +2173,6 @@ export function saveForgeProgress(map, storage = typeof localStorage !== 'undefi
 
 export function loadForgePrefs(storage = typeof localStorage !== 'undefined' ? localStorage : null) {
   const defaults = {
-    extraSupport: false,
     spacing: 'default', // 'default' | 'wide' | 'extra'
     fontChoice: 'sans', // 'sans' | 'verdana' | 'lexend'
     silentRoom: false,
@@ -2202,9 +2198,6 @@ export function saveForgePrefs(prefs, storage = typeof localStorage !== 'undefin
 export function getEffectiveWordStage(record, cohortCfg) {
   if (!record || !record.stage) {
     return cohortCfg?.defaultStartStage || 1;
-  }
-  if (cohortCfg?.extraSupport && record.stage === 4 && !record.attempts) {
-    return 1;
   }
   return Math.max(1, Math.min(5, record.stage));
 }
