@@ -4,10 +4,10 @@
   "courseTitle": "Medieval England: 1066–1485",
   "eyebrow": "KEY STAGE 3 HISTORY • YEAR 7 ENQUIRY CHRONOLOGY • 15 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -62,10 +62,10 @@
       "imageCaption": "Bayeux Tapestry Scene 1 (c. 1070s, Musée de la Tapisserie de Bayeux): King Edward the Confessor enthroned in council with Harold Godwinson before the January 1066 succession crisis.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
       "mapCaption": "Reference Map: Rival Invasions of 1066, Stamford Bridge & The Battle of Hastings (Sept–Oct 1066).",
-      "catalyst": "On **5 January 1066**, **King Edward the Confessor** died childless after twenty-four years on the throne, ending the direct Wessex line and creating an immediate royal power vacuum.",
-      "turningPoint": "Within twenty-four hours, the Anglo-Saxon **Witan** elected England’s wealthiest nobleman, **Harold Godwinson**, as King Harold II, despite rival claims from **Duke William of Normandy** and Viking King **Harald Hardrada**.",
-      "impact": "William secured **Pope Alexander II’s** papal banner by claiming Harold had broken a **1064 sacred oath** on relics, forcing England to prepare for a deadly two-front invasion.",
-      "bridgeToNext": "With Viking longships gathering in Norway and Norman boats massing across the Channel, the first invasion struck Yorkshire in September 1066.",
+      "catalyst": "On **5 January 1066**, **King Edward the Confessor** died childless, ending the Wessex line and creating a power vacuum.",
+      "turningPoint": "Within a day, the **Witan** elected **Harold Godwinson** as King Harold II, despite rival claims from **Duke William of Normandy** and **Harald Hardrada**.",
+      "impact": "William won **Pope Alexander II’s** banner by citing Harold’s broken **1064 oath**, forcing England to face a two-front invasion.",
+      "bridgeToNext": "With Viking ships massing in Norway and Normans across the Channel, the first attack struck Yorkshire.",
       "keyAgents": [
         "King Edward the Confessor",
         "King Harold II (Harold Godwinson)",
@@ -98,10 +98,10 @@
       "imageCaption": "Silver penny of King Harold II minted in London (1066, Yorkshire Museum), proclaiming his sovereign authority as King of the English during the invasion crisis.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
       "mapCaption": "Reference Map: Hardrada’s 300-ship landing in Yorkshire, Harold’s 190-mile forced march north, and his 250-mile return march south.",
-      "catalyst": "In September 1066, Norwegian King **Harald Hardrada** landed **300 Viking longships** along the Yorkshire coast, threatening to tear northern England away from King Harold’s rule.",
-      "turningPoint": "Marching his army **190 miles north** from London in just four days, Harold caught the Vikings completely unawares at **Stamford Bridge** on 25 September and killed Hardrada.",
-      "impact": "Only **24 longships** were needed to carry the surviving Vikings home, yet the victory battered Harold’s elite **housecarls** just two days before Duke William landed unopposed at **Pevensey Bay**.",
-      "bridgeToNext": "Refusing to rest his exhausted warriors, Harold immediately force-marched 250 miles back south to confront William on Senlac Hill.",
+      "catalyst": "In September 1066, Norwegian King **Harald Hardrada** landed **300 Viking longships** in Yorkshire to seize northern England.",
+      "turningPoint": "Marching **190 miles north** in four days, Harold surprised the Vikings at **Stamford Bridge** (25 September) and killed Hardrada.",
+      "impact": "Survivors needed only **24 longships** to retreat, yet the battle battered Harold’s **housecarls** two days before William landed at **Pevensey Bay**.",
+      "bridgeToNext": "Without resting his exhausted army, Harold force-marched 250 miles south to confront William on Senlac Hill.",
       "keyAgents": [
         "King Harold II (Harold Godwinson)",
         "King Harald Hardrada"
@@ -133,10 +133,10 @@
       "imageCaption": "Bayeux Tapestry Scene 52 (c. 1070s): Mail-clad Norman cavalry knights charge uphill into King Harold’s tightly locked Anglo-Saxon shield wall on Senlac Hill.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
       "mapCaption": "Reference Map: Duke William’s landing at Pevensey Bay and triumph over Harold’s shield wall on Senlac Hill near Hastings (14 October 1066).",
-      "catalyst": "On the morning of **14 October 1066**, Harold locked his housecarls and peasant **fyrd** into a dense **shield wall** atop Senlac Hill, repelling Norman cavalry charges for over five hours.",
-      "turningPoint": "Turning panic on his Breton flank into a trap, **Duke William** ordered repeated **feigned retreats** that lured undisciplined Saxon fyrdmen downhill onto open ground where cavalry cut them down.",
-      "impact": "With the shield wall broken and Norman archers shooting high into the ranks, **King Harold was killed** and Anglo-Saxon rule ended when William was crowned on **Christmas Day 1066**.",
-      "bridgeToNext": "Winning one battle did not secure the kingdom: fewer than 10,000 Normans now had to control two million hostile Anglo-Saxons.",
+      "catalyst": "On **14 October 1066**, Harold’s housecarls and **fyrd** locked into a **shield wall** on Senlac Hill, repelling Norman cavalry for hours.",
+      "turningPoint": "**Duke William** used **feigned retreats** to lure Saxon fyrdmen downhill into open ground where cavalry cut them down.",
+      "impact": "With Norman archers shooting high, **King Harold died** and William took the crown on **Christmas Day 1066**.",
+      "bridgeToNext": "One victory did not secure England: 10,000 Normans now had to control two million hostile Anglo-Saxons.",
       "keyAgents": [
         "William the Conqueror (Duke William of Normandy)",
         "King Harold II (Harold Godwinson)"
@@ -168,10 +168,10 @@
       "imageCaption": "Bayeux Tapestry Scene 45 (c. 1070s): Forced Anglo-Saxon labourers dig the steep earth motte and timber palisade of William’s castle at Hastings.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l2_norman_conquest_harrying_domesday_1066_86.svg",
       "mapCaption": "Reference Map: Norman Conquest, Castles, The Harrying of the North & The Domesday Book (1066–1086).",
-      "catalyst": "Crowned King William I in December 1066, William led an invading elite of just **10,000 Normans** surrounded by roughly **two million** angry conquered Anglo-Saxons.",
-      "turningPoint": "Using forced English labour, the Normans threw up over **500 motte-and-bailey castles** in just eight to fourteen days each, later replacing timber towers with giant **stone keeps** like Portchester.",
-      "impact": "High earthen mottes and armoured garrisons let tiny groups of Norman knights guard river crossings, crush local revolts rapidly, and dominate English towns.",
-      "bridgeToNext": "When wooden forts failed to stop a major rebellion at York in 1069, William unleashed merciless state terror across the North.",
+      "catalyst": "Crowned William I in 1066, the king led just **10,000 Normans** surrounded by **two million** conquered Anglo-Saxons.",
+      "turningPoint": "Using forced English labour, Normans built **500+ motte-and-bailey castles** in days, later replacing timber towers with **stone keeps** like Portchester.",
+      "impact": "High mottes and armoured knights guarded river crossings, crushed revolts rapidly, and dominated English towns.",
+      "bridgeToNext": "When castles failed to stop York’s 1069 rebellion, William unleashed merciless terror across the North.",
       "keyAgents": [
         "William the Conqueror (Duke William of Normandy)"
       ],
@@ -202,10 +202,10 @@
       "imageCaption": "Folio from the Peterborough Chronicle (Bodleian Library MS Laud Misc. 636), recording the starvation and devastation inflicted on northern England in 1069–1070.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l2_norman_conquest_harrying_domesday_1066_86.svg",
       "mapCaption": "Reference Map: Scorched-earth devastation across Yorkshire and the northern shires during the winter of 1069–1070.",
-      "catalyst": "In winter **1069**, northern English rebels joined Danish allies to storm **York** and slaughter the Norman castle garrison, challenging William’s grip on the kingdom.",
-      "turningPoint": "Marching north in fury, **William I** ordered the **Harrying of the North**: cavalry burned crops, slaughtered livestock, smashed ploughs, and salted farmland across Yorkshire.",
-      "impact": "Chronicler **Orderic Vitalis** recorded that over **100,000 people** starved to death in the man-made famine, permanently breaking northern England’s ability to rebel.",
-      "bridgeToNext": "Having crushed armed resistance by sword and castle, William next sought complete financial and legal control over every English manor.",
+      "catalyst": "In winter **1069**, northern rebels joined Danish allies to storm **York** and kill its Norman garrison.",
+      "turningPoint": "Furious, **William I** ordered the **Harrying of the North**: cavalry burned crops, slaughtered livestock, smashed ploughs, and salted Yorkshire fields.",
+      "impact": "Chronicler **Orderic Vitalis** recorded **100,000+ people** starved in the man-made famine, breaking northern resistance permanently.",
+      "bridgeToNext": "Having crushed rebellion by sword and castle, William sought complete financial control over every English manor.",
       "keyAgents": [
         "William the Conqueror (Duke William of Normandy)"
       ],
@@ -236,10 +236,10 @@
       "imageCaption": "Folio from Great Domesday (1086, The National Archives E 31/2/2), recording landholders, plough teams, mills, and tax values across every English shire.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l2_norman_conquest_harrying_domesday_1066_86.svg",
       "mapCaption": "Reference Map: Nationwide shire circuits of the 1085–1086 Domesday Book tax and feudal land survey.",
-      "catalyst": "Fearing a Danish Viking invasion at **Midwinter 1085**, King William met his council at Gloucester and ordered an exhaustive survey of England’s taxable wealth.",
-      "turningPoint": "Royal commissioners rode into every shire to compile the **1086 Domesday Book**, counting every manor, mill, ox, and pig under strict sworn oaths.",
-      "impact": "Domesday proved Anglo-Saxon thegns had been stripped of land and replaced by roughly **200 Norman barons**, locking England into a strict **feudal pyramid** under the Crown.",
-      "bridgeToNext": "Although Norman kings mastered the barons, one mighty rival institution still stood beyond royal law: the Catholic Church.",
+      "catalyst": "Fearing a Danish invasion at **Midwinter 1085**, King William ordered an exhaustive audit of England’s taxable wealth.",
+      "turningPoint": "Royal commissioners rode into every shire to compile the **1086 Domesday Book**, counting every manor, ox, and pig under oath.",
+      "impact": "Domesday showed Anglo-Saxon thegns were replaced by **200 Norman barons**, locking England into a strict **feudal pyramid**.",
+      "bridgeToNext": "Though Norman kings mastered the barons, one mighty institution still resisted royal law: the Catholic Church.",
       "keyAgents": [
         "William the Conqueror (Duke William of Normandy)"
       ],
@@ -268,10 +268,10 @@
       "stageNum": 2,
       "imageUrl": "/images/ks3_med7/med7_l3_b0_henry_ii_and_becket_leaves.jpg",
       "imageCaption": "The Becket Leaves (c. 1220–1240, British Library Loan MS 88): King Henry II confronts his former friend and Chancellor, Archbishop Thomas Becket.",
-      "catalyst": "Energetic Plantagenet ruler **King Henry II** wanted to bring England’s wealthy Church under royal authority by appointing his loyal friend and Chancellor, **Thomas Becket**, as Archbishop.",
-      "turningPoint": "Consecrated **Archbishop of Canterbury** in **June 1162**, Becket shocked the king by resigning as Chancellor, casting off silk robes, wearing a lice-ridden **goat hairshirt**, and serving Pope Alexander III.",
-      "impact": "Henry’s plan for an obedient royal puppet collapsed overnight, turning his closest hunting companion into an unbending defender of Church independence.",
-      "bridgeToNext": "Within two years, King and Archbishop collided head-on over whether criminal priests should face royal gallows or lenient Church courts.",
+      "catalyst": "**King Henry II** sought to control England’s Church by appointing his loyal Chancellor, **Thomas Becket**, as Archbishop.",
+      "turningPoint": "Consecrated **Archbishop of Canterbury** in **June 1162**, Becket resigned as Chancellor, wore a **goat hairshirt**, and backed Pope Alexander III.",
+      "impact": "Henry’s plan for an obedient puppet collapsed as his closest friend became a fierce defender of Church rights.",
+      "bridgeToNext": "Within two years, King and Archbishop clashed over whether criminal priests faced royal gallows or Church courts.",
       "keyAgents": [
         "King Henry II",
         "Archbishop Thomas Becket"
@@ -301,10 +301,10 @@
       "stageNum": 3,
       "imageUrl": "/images/medieval_england/source_a_henry_exiles_becket_kin.jpg",
       "imageCaption": "The Becket Leaves (c. 1220–1240, British Library): King Henry II banishing Thomas Becket’s relatives into exile as the Clarendon legal crisis deepened.",
-      "catalyst": "Anyone able to read a Latin psalm could claim **benefit of clergy**, allowing **criminous clerks** accused of murder or robbery to escape royal hanging in lenient Church courts.",
-      "turningPoint": "In **January 1164**, Henry II issued the **Constitutions of Clarendon**, demanding that guilty clergymen be stripped of holy orders and punished by the King’s secular judges.",
-      "impact": "Becket furiously refused to seal the document and fled into a bitter **six-year French exile**, while Henry confiscated Canterbury revenues and banished Becket’s kin.",
-      "bridgeToNext": "When Becket returned in December 1170 and excommunicated royalist bishops, Henry’s furious outburst sparked bloodshed in Canterbury.",
+      "catalyst": "Anyone reading a Latin psalm could claim **benefit of clergy**, letting **criminous clerks** escape royal hanging in lenient Church courts.",
+      "turningPoint": "In **January 1164**, Henry II’s **Constitutions of Clarendon** demanded guilty clergy be stripped of orders and punished by royal judges.",
+      "impact": "Becket refused to seal the rules and fled into **six-year French exile**, while Henry banished Becket’s kin.",
+      "bridgeToNext": "When Becket returned in 1170 and excommunicated royalist bishops, Henry’s fury sparked bloodshed in Canterbury.",
       "keyAgents": [
         "King Henry II",
         "Archbishop Thomas Becket"
@@ -334,10 +334,10 @@
       "stageNum": 4,
       "imageUrl": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg",
       "imageCaption": "Limoges enamel reliquary châsse of St Thomas Becket (c. 1190–1200): Four Norman knights strike down Becket before the altar of Canterbury Cathedral on 29 December 1170.",
-      "catalyst": "Hearing that Becket had excommunicated bishops loyal to the Crown, **Henry II** raged at his court in Normandy against the turbulent priest defying his rule.",
-      "turningPoint": "Four knights rode to **Canterbury Cathedral** on **29 December 1170** and hacked **Thomas Becket** to death at the altar, horrifying Christian Europe and making Becket a canonised saint.",
-      "impact": "Facing rebellion and papal anger, Henry walked **barefoot through Canterbury in July 1174** to be whipped by **eighty monks**, leaving Church courts protected for centuries.",
-      "bridgeToNext": "Under Henry’s youngest son King John, disastrous foreign wars and crushing taxes provoked a wider revolt from England’s barons.",
+      "catalyst": "Hearing Becket excommunicated loyal bishops, **Henry II** raged in Normandy against the priest defying his rule.",
+      "turningPoint": "Four knights stormed **Canterbury Cathedral** (**29 December 1170**) and hacked **Thomas Becket** down at the altar, making him a canonised saint.",
+      "impact": "Facing papal anger, Henry walked **barefoot to Canterbury (July 1174)** to be whipped by **eighty monks**, leaving Church courts protected.",
+      "bridgeToNext": "Under Henry’s son King John, foreign defeats and heavy taxes provoked baronial rebellion.",
       "keyAgents": [
         "Archbishop Thomas Becket",
         "King Henry II"
@@ -367,10 +367,10 @@
       "stageNum": 2,
       "imageUrl": "/images/ks3_med7/med7_l4_b1_king_john_crown_pandulf_1213.jpg",
       "imageCaption": "King John Offering His Crown to Papal Legate Pandulf (1563 woodcut): In May 1213, John surrendered England as a papal fief to end Pope Innocent III’s 1208 Interdict.",
-      "catalyst": "Mocked as **‘John Softsword’** after losing **Normandy** to France in **1204**, **King John** squeezed English barons with harsh taxes and feuded with **Pope Innocent III** over Stephen Langton.",
-      "turningPoint": "In **1208**, Innocent III placed England under a five-year **Papal Interdict**—locking churches and silencing bells—and excommunicated John in 1209 while John seized **£100,000** in Church wealth.",
-      "impact": "Fearing a French invasion, John knelt in **1213** to surrender England as a **papal fiefdom** paying 1,000 marks yearly, alienating both clergy and heavily taxed barons.",
-      "bridgeToNext": "John poured his extorted treasure into one huge continental gamble to win back Normandy in the summer of 1214.",
+      "catalyst": "Mocked as **‘John Softsword’** after losing **Normandy (1204)**, **King John** taxed barons heavily and feuded with **Pope Innocent III**.",
+      "turningPoint": "Innocent III imposed a **1208 Papal Interdict** closing churches and excommunicated John (1209), while John seized **£100,000** in Church wealth.",
+      "impact": "Fearing French invasion, John surrendered England as a **papal fiefdom** in **1213**, alienating both clergy and barons.",
+      "bridgeToNext": "John poured his extorted treasure into a huge 1214 campaign to reconquer Normandy.",
       "keyAgents": [
         "King John",
         "Pope Innocent III"
@@ -400,10 +400,10 @@
       "stageNum": 3,
       "imageUrl": "/images/ks3_med7/med7_l4_b2_battle_of_bouvines_1214.jpg",
       "imageCaption": "Horace Vernet, The Battle of Bouvines, 27 July 1214: French King Philip II crushes King John’s allied army in Flanders, triggering baronial rebellion in England.",
-      "catalyst": "In **July 1214**, French forces smashed King John’s expensive mercenary coalition at the **Battle of Bouvines** in Flanders, ending all hope of reconquering Normandy.",
-      "turningPoint": "When a bankrupt John demanded yet another **scutage** tax from nobles who had refused to fight, rebel barons under **Robert Fitzwalter** renounced homage and seized **London** in May 1215.",
-      "impact": "Deprived of his capital city, military prestige, and treasury, King John was cornered and forced to negotiate terms with his armed barons.",
-      "bridgeToNext": "On 15 June 1215, King John rode out to the Thames water-meadow of Runnymede to seal the rebels’ sixty-three demands.",
+      "catalyst": "In **July 1214**, France crushed King John’s mercenary army at the **Battle of Bouvines**, ending hopes of retaking Normandy.",
+      "turningPoint": "When bankrupt John demanded another **scutage** tax, rebel barons under **Robert Fitzwalter** renounced homage and seized **London** (May 1215).",
+      "impact": "Stripped of his capital and treasury, King John was cornered and forced to negotiate with armed barons.",
+      "bridgeToNext": "On 15 June 1215, John rode to Runnymede to seal the rebels’ sixty-three demands.",
       "keyAgents": [
         "King John",
         "Robert Fitzwalter"
@@ -433,10 +433,10 @@
       "stageNum": 4,
       "imageUrl": "/images/ks3_med7/med7_l4_s3_magna_carta_1215_cotton_augustus.jpg",
       "imageCaption": "Original 15 June 1215 parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106), recording Clause 39 placing the King beneath the law.",
-      "catalyst": "Confronted by armed barons and Archbishop Stephen Langton at **Runnymede** on **15 June 1215**, King John affixed the Great Seal to the 63 clauses of **Magna Carta**.",
-      "turningPoint": "**Clause 39** ruled that no **free man** could be seized or imprisoned without lawful judgment, though **Pope Innocent III** soon annulled the charter and sparked the **First Barons’ War**.",
-      "impact": "After French Prince Louis invaded and John died in **October 1216**, regent **William Marshal** reissued Magna Carta for young Henry III, cementing the **rule of law** over English monarchs.",
-      "bridgeToNext": "Magna Carta protected only free men, not unfree serfs—until a catastrophic plague in 1348 transformed peasant power across England.",
+      "catalyst": "Confronted by barons and Archbishop Langton at **Runnymede** (**15 June 1215**), King John sealed the 63 clauses of **Magna Carta**.",
+      "turningPoint": "**Clause 39** guaranteed **free men** lawful judgment before imprisonment, though **Pope Innocent III** soon annulled it, sparking the **First Barons’ War**.",
+      "impact": "After John died (**October 1216**), regent **William Marshal** reissued Magna Carta for Henry III, anchoring the **rule of law**.",
+      "bridgeToNext": "Magna Carta shielded only free men, not serfs—until the 1348 plague transformed peasant bargaining power.",
       "keyAgents": [
         "King John",
         "Pope Innocent III"
@@ -468,10 +468,10 @@
       "imageCaption": "Citizens of Tournai Burying Victims of the Black Death (1349, Bibliothèque royale de Belgique): Mass plague mortality emptied English manors and created a severe labour shortage.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l5_black_death_peasants_revolt_1348_81.svg",
       "mapCaption": "Reference Map: Arrival of the Black Death at Melcombe Regis (1348) & The Peasants’ Revolt marches on London (1381).",
-      "catalyst": "In **June 1348**, merchant ships from Gascony brought plague-infected fleas into **Melcombe Regis** (Weymouth), unleashing the **Black Death** across England.",
-      "turningPoint": "Within two years, bubonic plague killed **35% to 50%** of England’s population, leaving silent villages, mass burial trenches, and unharvested wheat rotting in manor fields.",
-      "impact": "Desperate landowners had to compete for scarce farm workers, giving surviving **peasants and serfs** the power to demand **double wages** or leave harsh feudal estates.",
-      "bridgeToNext": "Alarmed by rising peasant wages and lost control, England’s noble-dominated Parliament passed harsh laws to force workers back down.",
+      "catalyst": "In **June 1348**, ships from Gascony brought plague fleas into **Melcombe Regis**, unleashing the **Black Death**.",
+      "turningPoint": "Within two years, plague killed **35% to 50%** of England’s population, leaving empty villages and unharvested fields.",
+      "impact": "Competing for scarce farm labour, landlords had to grant **peasants and serfs** **double wages** or lose workers.",
+      "bridgeToNext": "Alarmed by rising peasant wages, Parliament passed harsh laws to force labourers back down.",
       "keyAgents": [
         "King Richard II",
         "John Ball & Wat Tyler"
@@ -503,10 +503,10 @@
       "imageCaption": "Froissart’s Chroniques (c. 1470): Radical priest John Ball preaching equality to rebel crowds at Blackheath during the 1381 uprising.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l5_black_death_peasants_revolt_1348_81.svg",
       "mapCaption": "Reference Map: Essex and Kent Poll Tax marches from Brentwood, Maidstone, and Blackheath into London (May–June 1381).",
-      "catalyst": "Parliament passed the **1351 Statute of Labourers** freezing wages at pre-plague levels and **1363 Sumptuary Laws** banning commoners from wearing fine cloth or fur.",
-      "turningPoint": "To fund the costly **Hundred Years’ War**, the Crown levied a third flat **Poll Tax of 12 pence** per adult in 1381; on **30 May**, Essex villagers chased tax collector **John Bampton** out of Brentwood.",
-      "impact": "Thirty years of anger boiled over as thousands of Essex and Kent rebels marched on London behind **Wat Tyler** and radical preacher **John Ball**.",
-      "bridgeToNext": "Storming London and burning hated tax rolls, 30,000 rebels came face to face with fourteen-year-old King Richard II at Smithfield.",
+      "catalyst": "Parliament passed the **1351 Statute of Labourers** freezing wages and **1363 Sumptuary Laws** restricting commoners’ clothing.",
+      "turningPoint": "To fund the **Hundred Years’ War**, the Crown levied a **12-pence Poll Tax** in 1381; on **30 May**, Essex villagers drove **John Bampton** from Brentwood.",
+      "impact": "Thousands of Essex and Kent rebels marched on London behind **Wat Tyler** and preacher **John Ball**.",
+      "bridgeToNext": "Storming London, 30,000 rebels confronted fourteen-year-old King Richard II at Smithfield.",
       "keyAgents": [
         "John Ball & Wat Tyler",
         "King Richard II"
@@ -538,10 +538,10 @@
       "imageCaption": "Jean Froissart, Chroniques (British Library Royal MS 18 E I): Mayor William Walworth strikes down Wat Tyler at Smithfield while young King Richard II rides out to calm the rebels.",
       "mapUrl": "/images/medieval_england/maps/med7_map_l5_black_death_peasants_revolt_1348_81.svg",
       "mapCaption": "Reference Map: Rebel convergence on Mile End, the Tower of London, and Smithfield (13–15 June 1381).",
-      "catalyst": "By mid-June 1381, over **30,000 armed rebels** held London, storming the Tower and demanding an end to **serfdom** and unfair feudal taxes.",
-      "turningPoint": "At **Smithfield** on **15 June 1381**, London Mayor William Walworth fatally stabbed **Wat Tyler**, while fourteen-year-old **King Richard II** rode forward promising freedom charters to disperse the bowmen.",
-      "impact": "Although Richard broke his promises and executed John Ball, Parliament abandoned Poll Taxes and **feudal serfdom** steadily withered away across fifteenth-century England.",
-      "bridgeToNext": "Lasting Legacy: Between 1066 and 1381, Magna Carta limited royal tyranny from above while peasant resistance eroded feudal serfdom from below.",
+      "catalyst": "By June 1381, **30,000+ armed rebels** held London, storming the Tower and demanding an end to **serfdom** and unfair taxes.",
+      "turningPoint": "At **Smithfield** (**15 June 1381**), Mayor William Walworth stabbed **Wat Tyler**, while **King Richard II** rode forward promising charters to disperse rebels.",
+      "impact": "Though Richard broke his promises and hanged John Ball, Poll Taxes ended and **feudal serfdom** steadily faded.",
+      "bridgeToNext": "Between 1066 and 1381, Magna Carta curbed kings from above while peasant resistance eroded serfdom below.",
       "keyAgents": [
         "King Richard II",
         "John Ball & Wat Tyler"

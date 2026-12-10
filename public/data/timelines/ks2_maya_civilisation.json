@@ -10,10 +10,10 @@
   "textbookLabel": "12-Page Classroom Textbook",
   "eyebrow": "Key Stage 2 Living Chronology",
   "beatLabels": {
-    "catalyst": "Story & Discovery",
+    "catalyst": "What Happened",
     "turningPoint": "Life for Children",
     "impact": "Why It Mattered",
-    "bridgeBadge": "Next Step →"
+    "bridgeBadge": "Next in Story →"
   },
   "eras": [
     {
@@ -195,14 +195,14 @@
       "worksheetUrl": "/units/ks2_maya_civilisation/worksheets/lesson_02_step_pyramids_pakal_palenque_worksheet.html",
       "mapUrl": "",
       "mapCaption": "",
-      "catalyst": "Taking the throne of Palenque aged just twelve in AD 615 alongside his mother Lady Sak K’uk’, Pakal the Great ruled for 68 years—raising palaces and the Temple of the Inscriptions, where his secret stone crypt and green jade mask were uncovered in 1952!",
-      "turningPoint": "Crowned at twelve, young Pakal watched masons carve corbelled stone arches and paint bright red stucco across Palenque’s temples!",
-      "impact": "Shows that Classic Maya lands were NOT one single empire, but dozens of rival city-states ruled by holy lords (k’uhul ajaw) and powerful queens like Lady Six Sky.",
+      "catalyst": "Crowned king of Palenque aged twelve in AD 615 alongside his mother Lady Sak K’uk’, Pakal the Great ruled for 68 years—raising palaces and the Temple of the Inscriptions, where his secret crypt and jade mask lay until 1952!",
+      "turningPoint": "Young Pakal watched masons build corbelled stone arches and paint bright red stucco across Palenque’s temples.",
+      "impact": "Proves Classic Maya lands were dozens of rival city-states ruled by holy kings and powerful queens like Lady Six Sky.",
       "bridgeToNext": "Next turning point (c. AD 700–740): 70-Metre Step-Pyramids & White Sacbe Roads at Tikal.",
       "ks2": {
-        "story": "Taking the throne of Palenque aged just twelve in AD 615 alongside his mother Lady Sak K’uk’, Pakal the Great ruled for 68 years—raising palaces and the Temple of the Inscriptions, where his secret stone crypt and green jade mask were uncovered in 1952!",
-        "significance": "Shows that Classic Maya lands were NOT one single empire, but dozens of rival city-states ruled by holy lords (k’uhul ajaw) and powerful queens like Lady Six Sky.",
-        "childrenLife": "Crowned at twelve, young Pakal watched masons carve corbelled stone arches and paint bright red stucco across Palenque’s temples!",
+        "story": "Crowned king of Palenque aged twelve in AD 615 alongside his mother Lady Sak K’uk’, Pakal the Great ruled for 68 years—raising palaces and the Temple of the Inscriptions, where his secret crypt and jade mask lay until 1952!",
+        "significance": "Proves Classic Maya lands were dozens of rival city-states ruled by holy kings and powerful queens like Lady Six Sky.",
+        "childrenLife": "Young Pakal watched masons build corbelled stone arches and paint bright red stucco across Palenque’s temples.",
         "quote": "“More precious to the Maya than gold, shimmering green jade symbolised maize shoots, life-breath, and eternity!”",
         "detectiveQuestion": "How old was K’inich Janaab’ Pakal when he became ruler of Palenque, and how long did he reign?",
         "detectiveAnswer": "He became king aged just 12 in AD 615 and ruled for 68 years until AD 683!"
@@ -380,14 +380,14 @@
       "worksheetUrl": "/units/ks2_maya_civilisation/worksheets/lesson_05_maize_gods_chichen_itza_worksheet.html",
       "mapUrl": "",
       "mapCaption": "",
-      "catalyst": "Northern cities like Chichén Itzá, Uxmal, Mayapán, and cliffside sea-trading Tulum thrived for centuries! Builders designed El Castillo with exactly 365 steps casting Kukulcán’s equinox serpent shadow beside El Caracol observatory, while scribes painted the surviving Dresden Codex.",
-      "turningPoint": "At spring and autumn equinox sunsets, crowds watched seven triangles of sunlight slither down El Castillo’s staircase like a living snake!",
-      "impact": "Even though Spanish Bishop Diego de Landa burned Maya bark books in AD 1562, four precious codices survived—and Landa’s own notes later helped Yuri Knorozov decode Maya glyphs!",
+      "catalyst": "Northern cities like Chichén Itzá, Uxmal, and coastal Tulum thrived for centuries! Builders designed El Castillo with 365 steps casting Kukulcán’s equinox serpent shadow beside El Caracol observatory, while scribes painted the Dresden Codex.",
+      "turningPoint": "At equinox sunsets, crowds watched seven sunlit triangles glide down El Castillo’s staircase like a living serpent!",
+      "impact": "Though Spanish Bishop Diego de Landa burned Maya bark books in AD 1562, four codices survived—and his notes helped Yuri Knorozov decode Maya glyphs!",
       "bridgeToNext": "Next turning point (Today (21st Century)): Over 7 Million Living Maya People Today & Airborne LiDAR Discoveries.",
       "ks2": {
-        "story": "Northern cities like Chichén Itzá, Uxmal, Mayapán, and cliffside sea-trading Tulum thrived for centuries! Builders designed El Castillo with exactly 365 steps casting Kukulcán’s equinox serpent shadow beside El Caracol observatory, while scribes painted the surviving Dresden Codex.",
-        "significance": "Even though Spanish Bishop Diego de Landa burned Maya bark books in AD 1562, four precious codices survived—and Landa’s own notes later helped Yuri Knorozov decode Maya glyphs!",
-        "childrenLife": "At spring and autumn equinox sunsets, crowds watched seven triangles of sunlight slither down El Castillo’s staircase like a living snake!",
+        "story": "Northern cities like Chichén Itzá, Uxmal, and coastal Tulum thrived for centuries! Builders designed El Castillo with 365 steps casting Kukulcán’s equinox serpent shadow beside El Caracol observatory, while scribes painted the Dresden Codex.",
+        "significance": "Though Spanish Bishop Diego de Landa burned Maya bark books in AD 1562, four codices survived—and his notes helped Yuri Knorozov decode Maya glyphs!",
+        "childrenLife": "At equinox sunsets, crowds watched seven sunlit triangles glide down El Castillo’s staircase like a living serpent!",
         "quote": "“Four staircases of 91 steps (364) plus the top temple platform (1) equalled the 365 days of the Haab’ solar year!”",
         "detectiveQuestion": "How many surviving ancient Maya bark-paper books (codices) escaped destruction in the 16th century?",
         "detectiveAnswer": "Only four authentic Maya codices survive today (the Dresden, Madrid, Paris, and Maya of Mexico/Grolier codices)!"

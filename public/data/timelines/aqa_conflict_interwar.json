@@ -4,10 +4,10 @@
   "courseTitle": "Conflict and Tension: The Inter-War Years, 1918–1939",
   "eyebrow": "AQA GCSE 8145/1B/B (PAPER 1B) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Trigger / Cause",
-    "turningPoint": "2. Key Crisis / Turning Point",
-    "impact": "3. International Consequence (Q3/Q4)",
-    "bridgeBadge": "🔗 Chronological Bridge"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [
     {
@@ -680,9 +680,9 @@
       "lessonId": "lesson_7",
       "lessonIndex": 6,
       "stageNum": 1,
-      "imageUrl": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
-      "image": "/images/aqa_conflict_interwar/l07_b1_stresemann_league_1926.jpg",
-      "caption": "Gustav Stresemann addressing the League Assembly in September 1926 after the Locarno Treaties welcomed Germany back into European diplomacy (Public Domain).",
+      "imageUrl": "/images/aqa_conflict_interwar/cinema/l07_locarno_big_three_1925.jpg",
+      "image": "/images/aqa_conflict_interwar/cinema/l07_locarno_big_three_1925.jpg",
+      "caption": "Gustav Stresemann, Austen Chamberlain, and Aristide Briand meeting at the Locarno Conference in October 1925 to guarantee Germany's western frontiers (Public Domain).",
       "mapUrl": "/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_2_league_crises_1920_1936.svg",
       "mapCaption": "Reference Map: Geneva HQ, Aaland Islands, Vilna, Corfu, Bulgaria, Suez Canal, Abyssinia & Manchuria (1920–1936).",
       "catalyst": "Stresemann, Briand, and Austen Chamberlain sought direct reconciliation outside Geneva.",

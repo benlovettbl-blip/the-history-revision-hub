@@ -4,10 +4,10 @@
   "courseTitle": "Water and Sanitation Through Time",
   "eyebrow": "KEY STAGE 3 HISTORY • YEAR 7 THEMATIC CHRONOLOGY • 18 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -247,10 +247,10 @@
       "stageNum": 4,
       "imageUrl": "/images/ks3_was/was_l2_b3_lieferinxe_plague_burial_1497.jpg",
       "imageCaption": "Josse Lieferinxe, Saint Sebastian Interceding for the Plague-Stricken (1497–1499, Walters Art Museum): Mass plague burials outside medieval city walls.",
-      "catalyst": "In summer **1348**, the **Black Death** (*Yersinia pestis* spread by fleas on black rats) entered English ports and killed **30% to 50%** of Britain’s people in eighteen months.",
-      "turningPoint": "Ignorant of bacteria, doctors blamed planetary alignments, God’s wrath, and foul-smelling **miasma** air, while councils imposed **40-day ship quarantines** and dug mass burial trenches.",
-      "impact": "Although miasma theory missed rat fleas completely, fear of bad smells spurred towns and Parliament to pass tougher laws against street filth.",
-      "bridgeToNext": "Convinced foul river smells bred plague, Parliament passed England’s first national clean-water law in 1388.",
+      "catalyst": "In summer **1348**, the **Black Death** (*Yersinia pestis* on rat fleas) entered English ports, killing **30% to 50%** of Britain’s people.",
+      "turningPoint": "Ignorant of bacteria, doctors blamed planets, God’s wrath, and foul **miasma** air; councils imposed **40-day quarantines** and dug mass graves.",
+      "impact": "Although miasma missed rat fleas, fear of foul smells spurred tougher laws against street filth.",
+      "bridgeToNext": "Convinced river smells bred plague, Parliament passed England’s first clean-water law in 1388.",
       "keyAgents": [
         "Medieval Physicians & Town Councils"
       ],
@@ -279,10 +279,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_was/was_l2_b1_medieval_court_roll_manuscript.jpg",
       "imageCaption": "Medieval parchment court roll recording municipal fines against householders and traders who polluted lanes and ditches.",
-      "catalyst": "Repeated waves of fourteenth-century plague convinced royal officials and borough leaders like Coventry’s council that rotting offal and river dung endangered public health.",
-      "turningPoint": "In **1388**, King Richard II’s Parliament passed the **Statute of Cambridge**, threatening heavy **£20 fines** for dumping animal guts, dung, or rubbish into rivers and ditches.",
-      "impact": "Coventry’s council likewise hired scavengers and banned tipping into the River Sherbourne, though small boroughs lacked tax revenues, mechanical pumps, and full-time inspectors.",
-      "bridgeToNext": "Between 1500 and 1665, London’s population exploded past 500,000—pushing old Tudor wells and cesspits past breaking point.",
+      "catalyst": "Repeated plague outbreaks convinced royal officials and borough leaders like Coventry’s council that rotting offal endangered public health.",
+      "turningPoint": "In **1388**, Richard II’s Parliament passed the **Statute of Cambridge**, imposing **£20 fines** for dumping dung or guts into rivers and ditches.",
+      "impact": "Coventry hired scavengers and protected the River Sherbourne, though small boroughs lacked funds, pumps, and full-time inspectors.",
+      "bridgeToNext": "Between 1500 and 1665, London passed 500,000 people—straining Tudor wells and cesspits past breaking point.",
       "keyAgents": [
         "Parliament of King Richard II"
       ],
@@ -510,10 +510,10 @@
       "imageCaption": "Dr John Snow’s 1854 Soho cholera spot map (Wellcome Collection), plotting 616 local cholera deaths clustered around the Broad Street pump.",
       "mapUrl": "/images/water_and_sanitation/maps/was7_map_l5_victorian_london_soho_cholera_bazalgette_1854_75.svg",
       "mapCaption": "Reference Map: Dr John Snow’s 1854 Soho Broad Street investigation alongside Sir Joseph Bazalgette’s London intercepting sewers.",
-      "catalyst": "In late August **1854**, a fierce cholera outbreak killed **616 people** around **Broad Street, Soho**, while health boards still blamed poisonous cesspool air.",
-      "turningPoint": "**Dr John Snow** mapped every death on a **spot map**, noted beer-drinking **Lion Brewery** workers stayed healthy, and persuaded officials on **8 September** to remove the **Broad Street pump handle**.",
-      "impact": "Reverend **Henry Whitehead** traced the leak to a cracked cesspool at **40 Broad Street** three feet away, proving cholera spread through **dirty water**, though miasma believers still doubted Snow.",
-      "bridgeToNext": "Four summers later, a baking heatwave turned the sewage-choked River Thames into an unbearable crisis right outside Parliament.",
+      "catalyst": "In August **1854**, cholera killed **616 people** near **Broad Street, Soho**, while health boards blamed cesspool air.",
+      "turningPoint": "**Dr John Snow** plotted deaths on a **spot map**, saw **Lion Brewery** workers stayed healthy, and had the **Broad Street pump handle** removed (**8 September**).",
+      "impact": "Reverend **Henry Whitehead** traced the leak to **40 Broad Street’s** cesspool, proving cholera was **waterborne**, though doubters persisted.",
+      "bridgeToNext": "Four summers later, baking heat turned the sewage-choked Thames into a crisis outside Parliament.",
       "keyAgents": [
         "Dr John Snow",
         "Reverend Henry Whitehead"
@@ -545,10 +545,10 @@
       "imageCaption": "John Leech, ‘Father Thames Introducing His Offspring to the Fair City of London’ (Punch, July 1858), published during the Great Stink.",
       "mapUrl": "/images/water_and_sanitation/maps/was7_map_l5_victorian_london_soho_cholera_bazalgette_1854_75.svg",
       "mapCaption": "Reference Map: The tidal River Thames at Westminster during the June 1858 Great Stink.",
-      "catalyst": "By 1855, **200,000 flushing water closets** emptied raw waste straight into the River Thames, which scientist **Michael Faraday** warned had become an opaque sewer.",
-      "turningPoint": "In **June 1858**, **35°C summer heat** baked the Thames mud into **The Great Stink**; lime-soaked curtains failed to protect Westminster, and panicked MPs voted **£3 million** in eighteen days.",
-      "impact": "Direct misery in Parliament finally broke **laissez-faire** delay and funded Chief Engineer **Joseph Bazalgette** to rebuild London’s entire drainage network.",
-      "bridgeToNext": "While Bazalgette’s navvies tunnelled beneath London, French chemist Louis Pasteur uncovered the true microscopic cause of disease.",
+      "catalyst": "By 1855, **200,000 water closets** emptied raw waste into the Thames, which **Michael Faraday** called an opaque sewer.",
+      "turningPoint": "In **June 1858**, **35°C heat** baked Thames mud into **The Great Stink**; lime-soaked curtains failed Westminster, and MPs voted **£3 million** in eighteen days.",
+      "impact": "Personal misery broke **laissez-faire** delay and funded **Joseph Bazalgette** to rebuild London’s drainage network.",
+      "bridgeToNext": "While navvies tunnelled beneath London, chemist Louis Pasteur uncovered the microscopic cause of disease.",
       "keyAgents": [
         "Michael Faraday",
         "Sir Joseph Bazalgette"
@@ -612,10 +612,10 @@
       "imageCaption": "Sir Joseph Bazalgette’s Abbey Mills Pumping Station (1865–1868), nicknamed the ‘Cathedral of Sewage’, lifting London’s waste toward the tidal Thames.",
       "mapUrl": "/images/water_and_sanitation/maps/was7_map_l5_victorian_london_soho_cholera_bazalgette_1854_75.svg",
       "mapCaption": "Reference Map: Bazalgette’s 82 miles of Northern and Southern Intercepting Sewers and steam pumping stations at Abbey Mills and Crossness.",
-      "catalyst": "Armed with Parliament’s £3 million grant after the Great Stink, Chief Engineer **Sir Joseph Bazalgette** designed a monumental gravity drainage system for London.",
-      "turningPoint": "Using **318 million bricks** and waterproof **Portland cement**, navvies built **82 miles of intercepting sewers** and giant steam pumping stations at **Crossness (opened April 1865)** and **Abbey Mills**.",
-      "impact": "Carrying **420 million gallons** of waste eastward daily away from drinking intakes, Bazalgette’s sewers permanently ended cholera in connected areas of London.",
-      "bridgeToNext": "Clean sewers saved London, yet only a compulsory national law could force every town council across Britain to follow suit.",
+      "catalyst": "Armed with Parliament’s £3 million grant after 1858, **Sir Joseph Bazalgette** designed a monumental gravity drainage system.",
+      "turningPoint": "Using **318 million bricks** and **Portland cement**, navvies built **82 miles of intercepting sewers** and steam pumps at **Crossness (April 1865)** and **Abbey Mills**.",
+      "impact": "Pumping **420 million gallons** daily away from drinking intakes, Bazalgette’s sewers permanently ended cholera in connected London.",
+      "bridgeToNext": "Sewers saved London, yet only national law could force every British town council to act.",
       "keyAgents": [
         "Sir Joseph Bazalgette"
       ],
@@ -644,10 +644,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_was/was_l5_b4_eastney_beam_engine_house_portsmouth.jpg",
       "imageCaption": "Eastney Beam Engine House, Portsmouth (1887): Municipal steam sewage pumping station built as British councils enforced the compulsory 1875 Public Health Act.",
-      "catalyst": "After **working-class town men won the vote in 1867**, politicians could no longer ignore slum deaths or let local ratepayers dodge clean-water taxes.",
-      "turningPoint": "Prime Minister **Benjamin Disraeli** passed the **compulsory 1875 Public Health Act** mandating clean water, covered sewers, and **Medical Officers of Health**, before **Robert Koch** isolated the cholera **bacterium** in **1884**.",
-      "impact": "Combining epidemiology, civil engineering, germ science, and compulsory state law conquered waterborne cholera and raised British urban life expectancy by 1900.",
-      "bridgeToNext": "Lasting Legacy: Clean piped water and municipal sewerage shifted from imperial Roman luxury into a universal legal right across modern Britain.",
+      "catalyst": "After **working-class town men won votes in 1867**, politicians could no longer ignore slum deaths or ratepayer resistance.",
+      "turningPoint": "Prime Minister **Benjamin Disraeli** passed the **compulsory 1875 Public Health Act** mandating sewers, clean water, and **Medical Officers of Health**; **Robert Koch** isolated cholera’s **bacterium** (**1884**).",
+      "impact": "Combining epidemiology, engineering, germ science, and compulsory law conquered cholera and raised urban life expectancy by 1900.",
+      "bridgeToNext": "Clean piped water and sewerage shifted from Roman luxury into a universal right across modern Britain.",
       "keyAgents": [
         "Benjamin Disraeli",
         "Robert Koch",

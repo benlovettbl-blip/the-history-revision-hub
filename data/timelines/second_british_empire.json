@@ -4,10 +4,10 @@
   "courseTitle": "The Second British Empire: Commerce, Conquest & Critique (1765–1914)",
   "eyebrow": "Key Stage 3 History • Global Empire Enquiry",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -62,10 +62,10 @@
       "imageCaption": "Benjamin West, Shah ’Alam Conveying the Grant of the Diwani to Lord Clive, August 1765 (British Library Foster 29): Transferring Bengal tax-collection rights to the East India Company.",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
       "mapCaption": "Reference Map: East India Company Rule in Bengal, Textile De-industrialisation, Annexations & The 1857 Indian Rebellion (1765–1858).",
-      "catalyst": "Mughal India produced **over a quarter of world textiles**, prompting Britain to shield domestic wool behind the **1700 and 1721 Calico Acts** banning printed Indian cotton imports.",
-      "turningPoint": "Under the **August 1765 Treaty of Allahabad**, defeated Emperor **Shah Alam II** granted the **East India Company** the **Diwani**—sovereign power to collect taxes from **20 million people** across Bengal.",
-      "impact": "Halted British silver treasure shipments overnight: Company merchants bought Indian silk and muslin using **extracted Bengali peasant taxes**, initiating a vast drain of wealth to London.",
-      "bridgeToNext": "Protecting global Company trade and closed **Navigation Act** sea lanes required unchallenged Royal Navy ocean mastery—tested off **Cape Trafalgar in 1805**.",
+      "catalyst": "Mughal India produced **over a quarter of world textiles**, prompting Britain’s **1700 and 1721 Calico Acts** banning printed Indian cottons.",
+      "turningPoint": "Under the **August 1765 Treaty of Allahabad**, Emperor **Shah Alam II** granted the **East India Company** the **Diwani**—tax powers over **20 million Bengalis**.",
+      "impact": "Ending British silver shipments, the Company bought Indian silk using **Bengali peasant taxes**, draining wealth to London.",
+      "bridgeToNext": "Guarding global Company trade and **Navigation Act** lanes required Royal Navy mastery—tested off **Trafalgar in 1805**.",
       "keyAgents": [
         "East India Company"
       ],
@@ -100,10 +100,10 @@
       "imageCaption": "J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (National Maritime Museum BHC0565): HMS Victory pierces the Franco-Spanish line, securing a century of Royal Navy ocean mastery.",
       "mapUrl": "/images/portsmouth_map.jpg",
       "mapCaption": "Admiralty Survey Plan of His Majesty’s Dock Yard at Portsmouth (British Library Maps K.Top.14.42), where Marc Brunel installed steam block mills in 1803.",
-      "catalyst": "British **Mercantilism** and the **Navigation Acts** forced colonial sugar and cotton onto British ships, sustained by **10,000 workers** and Marc Brunel’s **1803 steam block mills** at **Portsmouth Royal Dockyard**.",
-      "turningPoint": "On **21 October 1805**, **Admiral Lord Nelson** led 27 warships in two attacking columns to shatter 33 French and Spanish battleships off **Cape Trafalgar** without losing a single British ship.",
-      "impact": "Secured over a century of **Pax Britannica** across global oceans, enabling Britain to police merchant shipping routes and project imperial gunboat power unhindered.",
-      "bridgeToNext": "Protected by Royal Navy sea control, steam-powered **Lancashire cotton mills** flooded Company-ruled India with duty-free factory cloth after **1813**.",
+      "catalyst": "**Mercantilism** and the **Navigation Acts** relied on **10,000 workers** and Marc Brunel’s **1803 steam block mills** at **Portsmouth Royal Dockyard**.",
+      "turningPoint": "On **21 October 1805**, **Admiral Lord Nelson’s** 27 ships pierced 33 Franco-Spanish ships off **Cape Trafalgar** without losing one British vessel.",
+      "impact": "Secured a century of **Pax Britannica**, letting Britain police sea lanes and project gunboat power.",
+      "bridgeToNext": "Protected by naval dominance, **Lancashire cotton mills** flooded India with duty-free factory cloth after **1813**.",
       "keyAgents": [
         "Admiral Lord Nelson"
       ],
@@ -138,10 +138,10 @@
       "imageCaption": "Thomas Allom, Power-Loom Weaving in a Lancashire Steam Mill (1835): Protected by steep British import duties against Indian cloth, steam-spun Manchester cotton flooded Indian bazaars.",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
       "mapCaption": "Reference Map: Reversal of textile trade between industrial Lancashire and colonial Bengal (1813–1850).",
-      "catalyst": "High-speed spinning mules and steam powerlooms in **Lancashire** mass-produced millions of yards of cheap cotton yarn, seeking captive overseas colonial markets.",
-      "turningPoint": "Parliament imposed **70% to 80% border tariffs** blocking finished Indian textiles from Britain while forcing Company ports in India to admit **British factory cotton** at nominal 2% duties.",
-      "impact": "Inverted centuries of global commerce, systematically pricing skilled **Indian spinners and village handloom weavers** out of both European and domestic Indian markets.",
-      "bridgeToNext": "Within twenty years, unequal tariffs triggered catastrophic urban collapse across historic Indian weaving capitals such as **Dhaka**.",
+      "catalyst": "High-speed spinning mules and powerlooms in **Lancashire** mass-produced cheap cotton yarn seeking overseas colonial markets.",
+      "turningPoint": "Parliament levied **70%–80% tariffs** blocking Indian textiles from Britain while forcing Company ports to admit **British cotton** at 2% duty.",
+      "impact": "Reversed world trade, pricing skilled **Indian spinners and handloom weavers** out of foreign and domestic markets.",
+      "bridgeToNext": "Within twenty years, unequal tariffs devastated historic Indian weaving centres such as **Dhaka**.",
       "keyAgents": [
         "East India Company"
       ],
@@ -170,10 +170,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_sbe/sbe_l2_b4_dacca_muslin_manufacture.jpg",
       "imageCaption": "Processes in the Manufacture of Dacca Muslins (John Forbes Watson, 1866): Recording the intricate Bengali handloom craft devastated by unequal colonial tariffs.",
-      "catalyst": "Starved of royal Mughal patronage and undercut by duty-free Manchester cloth, export workshops across **Bengal and Gujarat** shuttered their looms.",
-      "turningPoint": "**Dhaka’s** population plunged from 150,000 toward 30,000, prompting Governor-General **Lord William Bentinck** to write in **1834** that **\"the bones of the cotton-weavers are bleaching the plains of India\"**.",
-      "impact": "Transformed India from the world’s premier exporter of luxury finished textiles into an impoverished colonial supplier of **raw cotton, indigo, and jute** for British mills.",
-      "bridgeToNext": "Swollen by colonial raw materials and captive markets, mid-Victorian Britain celebrated its industrial zenith at the **May 1851 Great Exhibition**.",
+      "catalyst": "Without Mughal patronage and undercut by Manchester cloth, weaving workshops across **Bengal and Gujarat** shut down.",
+      "turningPoint": "**Dhaka’s** population fell from 150,000 toward 30,000, leading **Lord William Bentinck** to write in **1834** that weavers’ bones were **\"bleaching the plains of India\"**.",
+      "impact": "Turned India from a premier textile exporter into a supplier of **raw cotton, indigo, and jute**.",
+      "bridgeToNext": "Enriched by colonial resources, Victorian Britain showcased its industrial supremacy at the **May 1851 Great Exhibition**.",
       "keyAgents": [
         "East India Company"
       ],
@@ -202,10 +202,10 @@
       "stageNum": 1,
       "imageUrl": "/images/great_exhibition_1851.jpg",
       "imageCaption": "The Crystal Palace in Hyde Park for Grand International Exhibition of 1851 (Read & Co., London): Six million visitors viewed British steam machinery alongside colonial treasures.",
-      "catalyst": "Backed by Prince Albert and Joseph Paxton’s monumental glass-and-iron **Crystal Palace** in Hyde Park, **Queen Victoria** opened the **Great Exhibition** in May 1851.",
-      "turningPoint": "Over **six million visitors** marvelled at 100,000 exhibits—from British steam locomotives and telegraphs to the **Koh-i-Noor diamond** confiscated from child Maharaja Duleep Singh.",
-      "impact": "Broadcast Britain’s self-confident claim as the triumphant **\"Workshop of the World\"**, framing global colonial extraction as providential Victorian progress.",
-      "bridgeToNext": "Yet in India, **Lord Dalhousie’s** aggressive annexations of princely kingdoms between **1848 and 1856** were pushing colonial rule toward armed explosion.",
+      "catalyst": "Supported by Prince Albert inside Paxton’s glass **Crystal Palace**, **Queen Victoria** opened the **Great Exhibition** in May 1851.",
+      "turningPoint": "**Six million+ visitors** viewed 100,000 exhibits—from locomotives and telegraphs to the **Koh-i-Noor diamond** seized from Maharaja Duleep Singh.",
+      "impact": "Proclaimed Britain the **\"Workshop of the World\"**, framing global colonial extraction as providential Victorian progress.",
+      "bridgeToNext": "Yet in India, **Lord Dalhousie’s** 1848–1856 annexations were pushing Company rule toward explosive rebellion.",
       "keyAgents": [
         "Queen Victoria"
       ],
@@ -236,10 +236,10 @@
       "imageCaption": "James Andrew Broun-Ramsay, 1st Marquess of Dalhousie (Sir John Watson-Gordon, National Portrait Gallery NPG 188): Governor-General whose Doctrine of Lapse and 1856 seizure of Awadh inflamed rebellion.",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
       "mapCaption": "Reference Map: Dalhousie’s annexations of Satara, Nagpur, Jhansi (1854), and Awadh (1856) across India.",
-      "catalyst": "Determined to expand Company tax revenues and territory, Governor-General **Lord Dalhousie** enforced the **Doctrine of Lapse** (1848–1856), overriding Hindu adoption law.",
-      "turningPoint": "Whenever a Hindu ruler died without a biological male heir, the Company annexed his state—seizing **Satara, Nagpur, and Jhansi**—before deposing the Nawab of wealthy **Awadh in February 1856**.",
-      "impact": "Outraged disinherited royal courts, heavily taxed landowners, and **75,000 Bengal Army sepoys** recruited directly from Awadh’s villages.",
-      "bridgeToNext": "Simmering anger over Awadh ignited in **spring 1857** when sepoys were ordered to bite greased cartridges for the new **Pattern 1853 Enfield rifle**.",
+      "catalyst": "Seeking greater tax territory, Governor-General **Lord Dalhousie** enforced the **Doctrine of Lapse** (1848–1856), overriding Hindu adoption law.",
+      "turningPoint": "Lacking biological male heirs, **Satara, Nagpur, and Jhansi** were seized, before Britain deposed the Nawab of **Awadh (February 1856)**.",
+      "impact": "Outraged royal courts, landowners, and **75,000 Bengal Army sepoys** recruited from Awadh’s villages.",
+      "bridgeToNext": "Simmering anger ignited in **spring 1857** over greased cartridges for the **Pattern 1853 Enfield rifle**.",
       "keyAgents": [
         "Lord Dalhousie",
         "Rani Lakshmibai of Jhansi"
@@ -275,10 +275,10 @@
       "imageCaption": "Rani Lakshmibai Leading Her Troops Against British Forces (19th-Century Indian Gouache, Wellcome Collection): Depicting the warrior queen of Jhansi riding into battle wielding a curved talwar sword.",
       "mapUrl": "/images/ks3_sbe/sbe_l3_s3_indian_rebellion_1857_map.jpg",
       "mapCaption": "Reference Map: Northern India — The Mutiny 1857–59 (Cambridge Modern History Atlas), marking Meerut, Delhi, Lucknow, Cawnpore, Jhansi, and Gwalior.",
-      "catalyst": "Rumours that **Pattern 1853 Enfield rifle** cartridges had to be bitten open through **cow and pig fat** violated sacred Hindu and Muslim law, sparking fear of forced Christian conversion.",
-      "turningPoint": "On **10 May 1857** sepoys mutinied at **Meerut** and proclaimed **Bahadur Shah II** in Delhi, while **Rani Lakshmibai of Jhansi** led fierce cavalry resistance until falling in battle at **Gwalior in June 1858**.",
-      "impact": "Forged remarkable Hindu-Muslim rebel unity across northern India before British forces suppressed the uprising through ruthless artillery reprisals.",
-      "bridgeToNext": "Shocked by the near-loss of India, Westminster moved immediately in **August 1858** to abolish the East India Company forever.",
+      "catalyst": "Rumours that **Pattern 1853 Enfield rifle** cartridges used **cow and pig fat** outraged Hindu and Muslim sepoys.",
+      "turningPoint": "On **10 May 1857** sepoys rose at **Meerut** and backed **Bahadur Shah II** in Delhi, while **Rani Lakshmibai of Jhansi** fought until falling at **Gwalior (June 1858)**.",
+      "impact": "Forged Hindu-Muslim unity across northern India before British troops crushed the uprising with fierce reprisals.",
+      "bridgeToNext": "Shocked by the near-loss of India, Westminster moved in **August 1858** to abolish the East India Company.",
       "keyAgents": [
         "Rani Lakshmibai of Jhansi",
         "Lord Dalhousie"
@@ -308,10 +308,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_sbe/sbe_l3_b4_queen_victoria_empress_bassano.jpg",
       "imageCaption": "Queen Victoria, Proclaimed Empress of India (Kaisar-i-Hind) (1882 portrait by Alexander Bassano): Following the 1858 dissolution of the East India Company, India was governed directly under the Crown Raj.",
-      "catalyst": "Fourteen months of fierce war convinced Parliament that a private trading corporation could no longer be trusted to govern **250 million people** across the subcontinent.",
-      "turningPoint": "Parliament passed the **Government of India Act (August 1858)** dissolving the East India Company and transferring direct sovereignty to **Queen Victoria** through a royal **Viceroy**.",
-      "impact": "Although Victoria’s **November 1858 Proclamation** promised religious non-interference and halted princely annexations, the new **British Raj** entrenched British troop ratios and racial segregation.",
-      "bridgeToNext": "Two years later, Britain reinforced its global imperial grip at sea by launching the world’s most powerful ironclad warship: **HMS Warrior (1860)**.",
+      "catalyst": "Fourteen months of war convinced Parliament a private company could no longer govern **250 million people** in India.",
+      "turningPoint": "The **Government of India Act (August 1858)** abolished the East India Company and transferred rule to **Queen Victoria** via a **Viceroy**.",
+      "impact": "While Victoria’s **November 1858 Proclamation** ended princely annexations, the new **British Raj** entrenched British troops and racial hierarchy.",
+      "bridgeToNext": "Two years later, Britain boosted naval power by launching the revolutionary ironclad **HMS Warrior (1860)**.",
       "keyAgents": [
         "Queen Victoria"
       ],
@@ -340,10 +340,10 @@
       "stageNum": 4,
       "imageUrl": "/images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg",
       "imageCaption": "Archival Broadside Photograph of Ironclad Warship HMS Warrior (c. 1861–1867, Royal Navy): Built with 4.5-inch wrought-iron armour backed by eighteen inches of solid teak.",
-      "catalyst": "French naval experiments with armoured hulls threatened to erode the sailing-fleet dominance Britain had enjoyed since Nelson’s triumph at Trafalgar.",
-      "turningPoint": "In **1860** Britain launched **HMS Warrior**, sheathing an iron hull in **4.5-inch wrought-iron armour** backed by **18 inches of teak**, propelled by twin steam engines and rifled guns.",
-      "impact": "Bouncing enemy shells off its sides in live trials, *Warrior* rendered **every wooden battleship on Earth obsolete overnight** and locked in British maritime technological supremacy.",
-      "bridgeToNext": "Industrial engineering also transformed colonial interiors through **railways and submarine cables**, yet collided fatally with **1876–1878 famine policy** in India.",
+      "catalyst": "French ironclad experiments threatened the wooden fleet dominance Britain had held since Trafalgar.",
+      "turningPoint": "In **1860** Britain launched **HMS Warrior**, sheathed in **4.5-inch iron armour** over **18 inches of teak**, driven by steam engines and rifled guns.",
+      "impact": "Deflecting enemy shells in trials, *Warrior* made **every wooden battleship obsolete overnight** and locked in naval supremacy.",
+      "bridgeToNext": "Imperial **railways and cables** tied India to London, yet collided fatally with **1876–1878 famine policy**.",
       "keyAgents": [
         "Queen Victoria"
       ],
@@ -372,10 +372,10 @@
       "stageNum": 3,
       "imageUrl": "/images/madras_famine_1877.jpg",
       "imageCaption": "The Famine in India — Distribution of Relief to the Sufferers at Bellary, Madras Presidency (1877): Viceroy Lord Lytton refused to halt grain exports while millions perished.",
-      "catalyst": "Colonial engineers built **25,000 miles of Indian railways** and laid submarine telegraph cables (`SS Great Eastern`, 1866) designed to rush **cash crops** to ports and troops to unrest.",
-      "turningPoint": "When monsoon rains failed across southern India (**1876–1878**), **Viceroy Lord Lytton** enforced rigid **laissez-faire** market dogma, refusing to cap grain prices or halt **record wheat exports** to Britain.",
-      "impact": "Starving peasants were forced into harsh hard-labour camps on minimal rations as **millions perished** across late-Victorian famines, exposing the lethal cost of colonial economic policy.",
-      "bridgeToNext": "Even as famine devastated India, European industrial powers turned in **1879–1885** to partitioning the **African continent**.",
+      "catalyst": "Engineers laid **25,000 miles of Indian railways** and telegraph cables (`SS Great Eastern`, 1866) to move **cash crops** and troops.",
+      "turningPoint": "When monsoons failed (**1876–1878**), **Viceroy Lord Lytton** followed **laissez-faire** dogma, refusing to cap grain prices or halt **record wheat exports**.",
+      "impact": "Starving peasants entered hard-labour camps as **millions perished**, exposing the lethal cost of colonial economic policy.",
+      "bridgeToNext": "While famine scarred India, European powers turned in **1879–1885** to partitioning **Africa**.",
       "keyAgents": [
         "Queen Victoria",
         "Dadabhai Naoroji"
@@ -407,10 +407,10 @@
       "imageCaption": "Satirical Cartoon on the Berlin Conference: King Leopold II Carving the \"Congo\" Above a Map of \"Afrique\" (Le Frondeur, 20 December 1884).",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
       "mapCaption": "Reference Map: The Scramble for Africa, Imperial Partition & African Resistance (1879–1914)—marking Zululand, Berlin’s geometric borders, Suez-to-Cape, and the Congo.",
-      "catalyst": "After **King Cetshwayo’s** Zulu regiments stunned British invaders at **Isandlwana (1879)** before being overwhelmed, rival European powers raced for African rubber, copper, palm oil, and diamonds.",
-      "turningPoint": "Hosted by **Otto von Bismarck** in **1884–1885**, **fourteen Western powers** met in Berlin with **zero African leaders invited**, decreeing **\"Effective Occupation\"** as the rule for claiming territory.",
-      "impact": "Forced empires to march garrisons inland to plant flags, slicing ancient African kingdoms with geometric borders and colonising **90% of Africa by 1914**.",
-      "bridgeToNext": "Escalating imperial rivalry with France, Russia, and Germany pushed Westminster in **March 1889** to lock naval supremacy into statute law.",
+      "catalyst": "After **King Cetshwayo’s** Zulu army stunned Britain at **Isandlwana (1879)**, European powers raced for African rubber, copper, and diamonds.",
+      "turningPoint": "Hosted by **Otto von Bismarck** (**1884–1885**), **fourteen Western powers** met in Berlin with **zero African leaders**, decreeing **\"Effective Occupation\"** for land claims.",
+      "impact": "Powers marched garrisons inland to plant flags, drawing geometric borders and colonising **90% of Africa by 1914**.",
+      "bridgeToNext": "Rivalry with France, Russia, and Germany pushed Westminster in **March 1889** to pass the Two-Power Standard.",
       "keyAgents": [
         "King Cetshwayo kaMpande",
         "Cecil Rhodes"
@@ -446,10 +446,10 @@
       "imageCaption": "Steam Tactics of the Reserve Squadron — HMS Thunderer, HMS Warspite, and HMS Galatea (Illustrated London News, July 1897): Expanded under the £21.5 million Naval Defence Act of 1889.",
       "mapUrl": "/images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg",
       "mapCaption": "Walter Crane, Imperial Federation Map of the World Showing the Extent of the British Empire in 1886 (The Graphic, 24 July 1886).",
-      "catalyst": "Rapid naval expansion by **France, Russia, and newly unified Germany** threatened the scattered sea lanes binding Britain’s global empire together.",
-      "turningPoint": "In **March 1889**, Parliament passed the **£21.5 million Naval Defence Act**, legally establishing the **Two-Power Standard**: the Royal Navy had to match the **next two strongest fleets combined**.",
-      "impact": "Triggered a massive battleship construction boom at **Portsmouth** and royal dockyards, cementing maritime deterrence across every ocean.",
-      "bridgeToNext": "While armoured fleets guarded the seas, **quinine medicine** and the **Maxim machine gun** unleashed devastating battlefield asymmetry inland at **Omdurman (1898)**.",
+      "catalyst": "Naval growth by **France, Russia, and Germany** threatened the sea lanes linking Britain’s global empire.",
+      "turningPoint": "In **March 1889**, the **£21.5 million Naval Defence Act** created the **Two-Power Standard**, requiring Britain to match the **next two navies combined**.",
+      "impact": "Sparked a battleship boom at **Portsmouth** and royal dockyards, cementing maritime deterrence.",
+      "bridgeToNext": "At sea fleets guarded lanes, while inland **quinine** and **Maxim guns** enabled conquest at **Omdurman (1898)**.",
       "keyAgents": [
         "Queen Victoria"
       ],
@@ -480,10 +480,10 @@
       "imageCaption": "Omdurman — The First Battle, 2 September 1898 (A. Sutherland chromolithograph, Wellcome Collection V0041182): Marking General Kitchener’s belt-fed Maxim machine-gun batteries.",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
       "mapCaption": "Reference Map: Britain’s Suez-to-Cape imperial axis, Omdurman in Sudan (1898), and Matabeleland.",
-      "catalyst": "Anti-malarial **quinine** extracted from cinchona bark enabled European columns to survive equatorial fevers, while **Hiram Maxim’s** automatic gun fired **600 rounds per minute**.",
-      "turningPoint": "On **2 September 1898** at **Omdurman** in Sudan, General Kitchener’s Maxim batteries and artillery slaughtered **over 10,000 Mahdist fighters** for the loss of fewer than fifty Anglo-Egyptian troops.",
-      "impact": "Demonstrated the lethal technological gulf of late-Victorian conquest as chartered companies like **Cecil Rhodes’s** seized gold and diamond lands across southern Africa.",
-      "bridgeToNext": "Five months after Omdurman, poet **Rudyard Kipling** published **\"The White Man’s Burden\"** to cloak violent conquest in moral language—challenged by Congo atrocity investigations.",
+      "catalyst": "**Quinine** let European troops survive malaria, while **Hiram Maxim’s** gun fired **600 rounds per minute**.",
+      "turningPoint": "At **Omdurman** (**2 September 1898**), Kitchener’s Maxim batteries killed **10,000+ Mahdist fighters** for fewer than fifty Anglo-Egyptian losses.",
+      "impact": "Proved the lethal technology gap as **Cecil Rhodes’s** chartered company seized gold and diamond lands across southern Africa.",
+      "bridgeToNext": "Five months later, **Rudyard Kipling’s** **\"The White Man’s Burden\"** cloaked conquest in moral duty—challenged by Congo exposes.",
       "keyAgents": [
         "Cecil Rhodes",
         "King Cetshwayo kaMpande"
@@ -515,10 +515,10 @@
       "imageCaption": "Rudyard Kipling (Elliott & Fry, June 1895): Author of February 1899’s \"The White Man’s Burden\", whose \"civilising mission\" myth was shattered by E. D. Morel’s Congo rubber expose.",
       "mapUrl": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
       "mapCaption": "Reference Map: King Leopold II’s Congo Free State rubber regime at the heart of partitioned Africa.",
-      "catalyst": "In **February 1899**, **Rudyard Kipling** published *\"The White Man’s Burden\"*, dehumanising colonised peoples as *\"half-devil and half-child\"* to portray conquest as selfless Christian duty.",
-      "turningPoint": "Investigative journalist **E. D. Morel** exposed the reality behind imperial rhetoric in **King Leopold II’s Congo Free State**: hostage-taking, burned villages, and **severed hands** for missed rubber quotas.",
-      "impact": "With **millions of Congolese** perishing before international outrage forced Leopold to surrender personal rule in **1908**, Morel shattered the moral facade of European imperialism.",
-      "bridgeToNext": "Simultaneously in Westminster and Bombay, economist **Dadabhai Naoroji** marshalled official British tax ledgers to indict imperial rule in India.",
+      "catalyst": "In **February 1899**, **Rudyard Kipling’s** *\"The White Man’s Burden\"* called colonised peoples *\"half-devil and half-child\"* to justify empire as duty.",
+      "turningPoint": "Journalist **E. D. Morel** exposed atrocities in **King Leopold II’s Congo Free State**: hostages, burned villages, and **severed hands** for rubber quotas.",
+      "impact": "As **millions of Congolese** died before Leopold lost personal control (**1908**), Morel shattered empire’s moral facade.",
+      "bridgeToNext": "Meanwhile in Westminster and Bombay, economist **Dadabhai Naoroji** used British tax records to indict imperial rule in India.",
       "keyAgents": [
         "Rudyard Kipling",
         "E. D. Morel"
@@ -548,10 +548,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
       "imageCaption": "Dadabhai Naoroji Upon Election as MP for Finsbury Central (The Strand Magazine, December 1892): Britain’s first Indian MP published Poverty and Un-British Rule in India in 1901.",
-      "catalyst": "Elected in **1892** as Westminster’s **first Indian MP**, economist **Dadabhai Naoroji** proved in **1901** that Britain siphoned millions in Indian taxes annually to pay London pensions and imperial wars.",
-      "turningPoint": "Following the **1905 partition of Bengal**, the **Swadeshi** movement urged millions to burn imported Lancashire cloth and wear homespun **khadi**, even as **King George V** staged the lavish **1911 Delhi Durbar**.",
-      "impact": "By **1914**, **Bal Gangadhar Tilak** and the **Indian National Congress** were demanding **Swaraj** (self-rule), turning economic critique into organised nationalist resistance.",
-      "bridgeToNext": "Completes the chronological arc of the Second British Empire from the 1765 Bengal Diwani to organised nationalist resistance by 1914.",
+      "catalyst": "Elected in **1892** as Britain’s **first Indian MP**, **Dadabhai Naoroji** proved (**1901**) Britain drained millions in Indian taxes annually.",
+      "turningPoint": "After Bengal’s **1905 partition**, **Swadeshi** crowds burned Lancashire cloth to wear homespun **khadi**, even as **King George V** held the **1911 Delhi Durbar**.",
+      "impact": "By **1914**, **Bal Gangadhar Tilak** and Congress demanded **Swaraj** (self-rule), turning critique into nationalist action.",
+      "bridgeToNext": "Completes the Second British Empire arc from the 1765 Bengal Diwani to nationalist resistance by 1914.",
       "keyAgents": [
         "Dadabhai Naoroji",
         "Bal Gangadhar Tilak"

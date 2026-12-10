@@ -4,10 +4,10 @@
   "courseTitle": "Britain: Power and the people: c1170 to the present day",
   "eyebrow": "AQA GCSE 8145/2A/B (PAPER 2A) • 850-YEAR THEMATIC & 7-FACTOR TIMELINE • 26 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context / Factor Catalyst",
-    "turningPoint": "2. Breakthrough / Turning Point",
-    "impact": "3. Short & Long-Term Impact (Q2/Q3/Q4)",
-    "bridgeBadge": "🔗 850-Year Change Bridge"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [
     {
@@ -1279,8 +1279,9 @@
       "lessonId": "lesson_16",
       "lessonIndex": 15,
       "stageNum": 3,
-      "imageUrl": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
-      "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "imageUrl": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
+      "image": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
+      "caption": "Protest march in support of the Mangrove Nine outside Lansdowne Lodge carrying a Black Panther banner (1970).",
       "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
       "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
       "catalyst": "While Race Relations Acts (1968, 1976) outlawed housing/job discrimination, Black Londoners endured arbitrary \"sus law\" stops and Notting Hill raids.",
@@ -1430,6 +1431,7 @@
       "stageNum": 5,
       "imageUrl": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
       "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+      "caption": "Windrush Square in Brixton, named to commemorate Caribbean Britons whose civil rights struggles reshaped modern British equality law.",
       "mapUrl": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg",
       "mapCaption": "Part 4 Atlas (c1900–Present): Whitehall WSPU rallies, 1926 General Strike, Dagenham, Bristol, and Brixton.",
       "catalyst": "After teenager Stephen Lawrence’s racist murder in 1993, Doreen and Neville Lawrence’s tireless campaign exposed systemic police failures.",

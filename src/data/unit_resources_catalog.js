@@ -122,7 +122,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_stone_to_iron_age/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Ice Age Hunters & Sunken Doggerland', htmlUrl: '/units/ks2_stone_to_iron_age/worksheets/lesson_01_ice_age_doggerland_worksheet.html', pdfUrl: '/pdfs/ks2_stone_to_iron_age/lesson_01_ice_age_doggerland_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: First Farmers & Skara Brae', htmlUrl: '/units/ks2_stone_to_iron_age/worksheets/lesson_02_neolithic_skara_brae_worksheet.html', pdfUrl: '/pdfs/ks2_stone_to_iron_age/lesson_02_neolithic_skara_brae_worksheet.pdf' },
@@ -213,7 +212,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_ancient_egypt/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Four River Cradles & Gift of the Nile', htmlUrl: '/units/ks2_ancient_egypt/worksheets/lesson_01_nile_cradles_worksheet.html', pdfUrl: '/pdfs/ks2_ancient_egypt/lesson_01_nile_cradles_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Pyramids of Giza & The Great Sphinx', htmlUrl: '/units/ks2_ancient_egypt/worksheets/lesson_02_giza_pyramids_sphinx_worksheet.html', pdfUrl: '/pdfs/ks2_ancient_egypt/lesson_02_giza_pyramids_sphinx_worksheet.pdf' },
@@ -304,7 +302,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_ancient_greece/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Mountains, Islands & Rival Poleis', htmlUrl: '/units/ks2_ancient_greece/worksheets/lesson_01_mountains_city_states_worksheet.html', pdfUrl: '/pdfs/ks2_ancient_greece/lesson_01_mountains_city_states_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Athens vs Sparta', htmlUrl: '/units/ks2_ancient_greece/worksheets/lesson_02_athens_vs_sparta_worksheet.html', pdfUrl: '/pdfs/ks2_ancient_greece/lesson_02_athens_vs_sparta_worksheet.pdf' },
@@ -395,7 +392,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_early_islamic_baghdad/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Building the Round City of Baghdad', htmlUrl: '/units/ks2_early_islamic_baghdad/worksheets/lesson_01_round_city_baghdad_worksheet.html', pdfUrl: '/pdfs/ks2_early_islamic_baghdad/lesson_01_round_city_baghdad_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Inside the House of Wisdom & Paper', htmlUrl: '/units/ks2_early_islamic_baghdad/worksheets/lesson_02_house_of_wisdom_paper_worksheet.html', pdfUrl: '/pdfs/ks2_early_islamic_baghdad/lesson_02_house_of_wisdom_paper_worksheet.pdf' },
@@ -486,7 +482,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_maya_civilisation/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Rainforest Cities, Cenotes & Three Sisters', htmlUrl: '/units/ks2_maya_civilisation/worksheets/lesson_01_rainforest_cenotes_maize_worksheet.html', pdfUrl: '/pdfs/ks2_maya_civilisation/lesson_01_rainforest_cenotes_maize_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Step Pyramids & Jade Kings at Palenque', htmlUrl: '/units/ks2_maya_civilisation/worksheets/lesson_02_step_pyramids_pakal_palenque_worksheet.html', pdfUrl: '/pdfs/ks2_maya_civilisation/lesson_02_step_pyramids_pakal_palenque_worksheet.pdf' },
@@ -577,7 +572,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_crime_and_punishment/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Roman Law, Twelve Tables & Bath Curses', htmlUrl: '/units/ks2_crime_and_punishment/worksheets/lesson_01_roman_law_curse_tablets_worksheet.html', pdfUrl: '/pdfs/ks2_crime_and_punishment/lesson_01_roman_law_curse_tablets_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Anglo-Saxon Tithings, Wergild & Ordeals', htmlUrl: '/units/ks2_crime_and_punishment/worksheets/lesson_02_anglo_saxon_wergild_ordeal_worksheet.html', pdfUrl: '/pdfs/ks2_crime_and_punishment/lesson_02_anglo_saxon_wergild_ordeal_worksheet.pdf' },
@@ -668,7 +662,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_kingdom_of_benin/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: "Lesson 1: Rainforest Kingdom — Ogiso Rulers, Red-Earth Walls and Anglo-Saxon Contrast", htmlUrl: '/units/ks2_kingdom_of_benin/worksheets/lesson_01_ogiso_earthworks_rainforest_worksheet.html', pdfUrl: '/pdfs/ks2_kingdom_of_benin/lesson_01_ogiso_earthworks_rainforest_worksheet.pdf' },
       { id: 'L02', label: "Lesson 2: From Ogiso to Oba — Ewuare the Great and Golden Benin City", htmlUrl: '/units/ks2_kingdom_of_benin/worksheets/lesson_02_oba_ewuare_golden_city_worksheet.html', pdfUrl: '/pdfs/ks2_kingdom_of_benin/lesson_02_oba_ewuare_golden_city_worksheet.pdf' },
@@ -759,7 +752,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_victorian_britain/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: "Lesson 1: Young Queen Victoria, Steam Railways and Shrinking Britain", htmlUrl: '/units/ks2_victorian_britain/worksheets/lesson_01_victoria_railways_penny_post_worksheet.html', pdfUrl: '/pdfs/ks2_victorian_britain/lesson_01_victoria_railways_penny_post_worksheet.pdf' },
       { id: 'L02', label: "Lesson 2: Chimneys, Cotton Mills and Children Underground", htmlUrl: '/units/ks2_victorian_britain/worksheets/lesson_02_chimneys_cotton_mills_coal_mines_worksheet.html', pdfUrl: '/pdfs/ks2_victorian_britain/lesson_02_chimneys_cotton_mills_coal_mines_worksheet.pdf' },
@@ -850,7 +842,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_local_history_detective/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: "Lesson 1: Secret Code in Place-Names and Old Ordnance Survey Maps", htmlUrl: '/units/ks2_local_history_detective/worksheets/lesson_01_place_names_os_maps_worksheet.html', pdfUrl: '/pdfs/ks2_local_history_detective/lesson_01_place_names_os_maps_worksheet.pdf' },
       { id: 'L02', label: "Lesson 2: Reading Buildings on the High Street — Timber, Brick and Royal Cyphers", htmlUrl: '/units/ks2_local_history_detective/worksheets/lesson_02_high_street_buildings_cyphers_worksheet.html', pdfUrl: '/pdfs/ks2_local_history_detective/lesson_02_high_street_buildings_cyphers_worksheet.pdf' },
@@ -941,7 +932,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_romans/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Celtic Britain Before the Romans', htmlUrl: '/units/ks2_romans/worksheets/lesson_01_celtic_britain_worksheet.html', pdfUrl: '/pdfs/ks2_romans/lesson_01_celtic_britain_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Claudius & The AD 43 Invasion', htmlUrl: '/units/ks2_romans/worksheets/lesson_02_claudius_invasion_worksheet.html', pdfUrl: '/pdfs/ks2_romans/lesson_02_claudius_invasion_worksheet.pdf' },
@@ -1032,7 +1022,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_anglo_saxons_vikings/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Angles, Saxons & Jutes Settle', htmlUrl: '/units/ks2_anglo_saxons_vikings/worksheets/lesson_01_anglo_saxon_settlement_worksheet.html', pdfUrl: '/pdfs/ks2_anglo_saxons_vikings/lesson_01_anglo_saxon_settlement_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Sutton Hoo & Christian Monasteries', htmlUrl: '/units/ks2_anglo_saxons_vikings/worksheets/lesson_02_sutton_hoo_monasteries_worksheet.html', pdfUrl: '/pdfs/ks2_anglo_saxons_vikings/lesson_02_sutton_hoo_monasteries_worksheet.pdf' },
@@ -1123,7 +1112,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    timelineUrl: '/units/ks2_ww2/timeline_slider.html',
     worksheets: [
       { id: 'L01', label: 'Lesson 1: Outbreak 1939 & Gas Masks', htmlUrl: '/units/ks2_ww2/worksheets/lesson_01_outbreak_gasmasks_worksheet.html', pdfUrl: '/pdfs/ks2_ww2/lesson_01_outbreak_gasmasks_worksheet.pdf' },
       { id: 'L02', label: 'Lesson 2: Operation Pied Piper & Evacuation', htmlUrl: '/units/ks2_ww2/worksheets/lesson_02_evacuation_worksheet.html', pdfUrl: '/pdfs/ks2_ww2/lesson_02_evacuation_worksheet.pdf' },

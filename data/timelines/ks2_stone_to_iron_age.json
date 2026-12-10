@@ -10,10 +10,10 @@
   "textbookLabel": "12-Page Classroom Textbook",
   "eyebrow": "Key Stage 2 Living Chronology",
   "beatLabels": {
-    "catalyst": "Story & Discovery",
+    "catalyst": "What Happened",
     "turningPoint": "Life for Children",
     "impact": "Why It Mattered",
-    "bridgeBadge": "Next Step →"
+    "bridgeBadge": "Next in Story →"
   },
   "eras": [
     {
@@ -306,14 +306,14 @@
       "worksheetUrl": "/units/ks2_stone_to_iron_age/worksheets/lesson_04_bronze_age_amesbury_archer_worksheet.html",
       "mapUrl": "",
       "mapCaption": "",
-      "catalyst": "Three miles from Stonehenge, archaeologists in 2002 uncovered Britain’s richest Early Bronze Age grave: a limping traveller buried with 5 Bell Beaker pots, 3 copper knives, gold hair rings, and a metalworker’s cushion stone—whose tooth enamel proved he grew up near the Alps!",
-      "turningPoint": "At Great Orme in North Wales, nimble Bronze Age children squeezed into narrow rock tunnels just 30cm wide to chip green copper ore with bone picks!",
-      "impact": "Marks the dawn of metalworking in Britain, soon followed by smelting Welsh copper (90%) with Cornish tin (10%) to cast tough, recyclable bronze tools.",
+      "catalyst": "Near Stonehenge, archaeologists in 2002 found Britain’s richest Early Bronze Age grave: a traveller buried with 5 Bell Beaker pots, 3 copper knives, gold hair rings, and a metalworker’s stone—whose teeth proved he grew up near the Alps!",
+      "turningPoint": "At Great Orme in North Wales, nimble children crawled into 30cm rock tunnels to chip copper ore with bone picks!",
+      "impact": "Marks the dawn of metalworking in Britain, soon smelting Welsh copper (90%) with Cornish tin (10%) to cast tough bronze tools.",
       "bridgeToNext": "Next turning point (c. 1900–1550 BC): The Mold Gold Cape & Dover Bronze Age Sea Boat.",
       "ks2": {
-        "story": "Three miles from Stonehenge, archaeologists in 2002 uncovered Britain’s richest Early Bronze Age grave: a limping traveller buried with 5 Bell Beaker pots, 3 copper knives, gold hair rings, and a metalworker’s cushion stone—whose tooth enamel proved he grew up near the Alps!",
-        "significance": "Marks the dawn of metalworking in Britain, soon followed by smelting Welsh copper (90%) with Cornish tin (10%) to cast tough, recyclable bronze tools.",
-        "childrenLife": "At Great Orme in North Wales, nimble Bronze Age children squeezed into narrow rock tunnels just 30cm wide to chip green copper ore with bone picks!",
+        "story": "Near Stonehenge, archaeologists in 2002 found Britain’s richest Early Bronze Age grave: a traveller buried with 5 Bell Beaker pots, 3 copper knives, gold hair rings, and a metalworker’s stone—whose teeth proved he grew up near the Alps!",
+        "significance": "Marks the dawn of metalworking in Britain, soon smelting Welsh copper (90%) with Cornish tin (10%) to cast tough bronze tools.",
+        "childrenLife": "At Great Orme in North Wales, nimble children crawled into 30cm rock tunnels to chip copper ore with bone picks!",
         "quote": "“Chemical clues from childhood drinking water stay locked inside tooth enamel—proving the Amesbury Archer grew up near the Alps!”",
         "detectiveQuestion": "Which TWO metals did Bronze Age smiths melt together at 1,000°C to cast bronze?",
         "detectiveAnswer": "Copper (such as from Great Orme in Wales) and Tin (from Cornwall and Devon)!"
@@ -380,14 +380,14 @@
       "worksheetUrl": "/units/ks2_stone_to_iron_age/worksheets/lesson_05_must_farm_bronze_age_worksheet.html",
       "mapUrl": "",
       "mapCaption": "",
-      "catalyst": "Near Peterborough, five wooden roundhouses stood on oak stilts above a Fenland river. When fire swept the roofs around 850 BC, every villager escaped safely—while their homes splashed into wet, oxygen-free mud that preserved Britain’s oldest wheel, fine cloth, eel traps, and bowls of porridge!",
-      "turningPoint": "Children wore soft woven plant-fibre tunics, checked wicker eel traps in the river below their floor, and ate warm wheat porridge with wooden spoons.",
-      "impact": "Nicknamed \"Britain’s Pompeii\", Must Farm reveals furniture, woven flax clothes, meals, and Mediterranean glass beads that rot away on dry land.",
+      "catalyst": "Near Peterborough, five wooden roundhouses stood on oak stilts above a Fenland river. When fire struck around 850 BC, everyone escaped safely—while their homes sank into oxygen-free mud that preserved Britain’s oldest wheel, fine cloth, and bowls of porridge!",
+      "turningPoint": "Children wore woven plant-fibre tunics, checked wicker eel traps beneath their floor, and ate warm porridge with wooden spoons.",
+      "impact": "Nicknamed \"Britain’s Pompeii\", Must Farm preserves clothes, meals, and Mediterranean glass beads that rot away on dry land.",
       "bridgeToNext": "Next turning point (c. 800 BC – AD 43): Red-Hot Iron, Maiden Castle Hillfort & Eve of Rome.",
       "ks2": {
-        "story": "Near Peterborough, five wooden roundhouses stood on oak stilts above a Fenland river. When fire swept the roofs around 850 BC, every villager escaped safely—while their homes splashed into wet, oxygen-free mud that preserved Britain’s oldest wheel, fine cloth, eel traps, and bowls of porridge!",
-        "significance": "Nicknamed \"Britain’s Pompeii\", Must Farm reveals furniture, woven flax clothes, meals, and Mediterranean glass beads that rot away on dry land.",
-        "childrenLife": "Children wore soft woven plant-fibre tunics, checked wicker eel traps in the river below their floor, and ate warm wheat porridge with wooden spoons.",
+        "story": "Near Peterborough, five wooden roundhouses stood on oak stilts above a Fenland river. When fire struck around 850 BC, everyone escaped safely—while their homes sank into oxygen-free mud that preserved Britain’s oldest wheel, fine cloth, and bowls of porridge!",
+        "significance": "Nicknamed \"Britain’s Pompeii\", Must Farm preserves clothes, meals, and Mediterranean glass beads that rot away on dry land.",
+        "childrenLife": "Children wore woven plant-fibre tunics, checked wicker eel traps beneath their floor, and ate warm porridge with wooden spoons.",
         "quote": "“Wet, airless river silt stopped rot bacteria in their tracks—even saving wooden spoon marks inside 3,000-year-old porridge!”",
         "detectiveQuestion": "Why didn’t the wooden wheel, woven cloth, and porridge rot away beneath Must Farm?",
         "detectiveAnswer": "They were charred by fire and sank immediately into wet, oxygen-free river mud where rot bacteria could not survive!"

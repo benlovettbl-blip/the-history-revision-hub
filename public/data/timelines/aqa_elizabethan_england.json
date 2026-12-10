@@ -4,10 +4,10 @@
   "courseTitle": "Elizabethan England, c1568–1603",
   "eyebrow": "AQA GCSE 8145/2B/C (PAPER 2B) • BRITISH DEPTH STUDY TIMELINE & 2027–2029 SITES • 24 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context / Historical Catalyst",
-    "turningPoint": "2. Crucial Turning Point / Action",
-    "impact": "3. Political, Social & Religious Impact",
-    "bridgeBadge": "🔗 Causal Chain Bridge"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [
     {
@@ -384,9 +384,9 @@
       "lessonId": "lesson_2",
       "lessonIndex": 1,
       "stageNum": 4,
-      "imageUrl": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
-      "image": "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
-      "caption": "Contemporary engraving showing Queen Elizabeth I enthroned before the House of Lords and Commons at Westminster (Public Domain).",
+      "imageUrl": "/images/aqa_elizabethan_england/cinema/c11_golden_speech_1601_print.jpg",
+      "image": "/images/aqa_elizabethan_england/cinema/c11_golden_speech_1601_print.jpg",
+      "caption": "Printed title page of Queen Elizabeth I's Golden Speech to Parliament on 30 November 1601, settling the Monopolies Crisis with MPs (Public Domain).",
       "mapUrl": "/images/aqa_elizabethan_england/atlas/aqa_elizabethan_england_era_1_court_parliament.svg",
       "mapCaption": "Reference Map: Elizabeth’s Court & Governance — Whitehall, Hampton Court, Nonsuch, Kenilworth & Tilbury (c1568–1603).",
       "catalyst": "Short of cash during Irish and Spanish wars, Elizabeth rewarded courtiers with sole licences over everyday salt, starch, and vinegar.",

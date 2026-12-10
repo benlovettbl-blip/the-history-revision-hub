@@ -4,10 +4,10 @@
   "courseTitle": "The First British Empire (1600–1838)",
   "eyebrow": "KEY STAGE 3 HISTORY • YEAR 8 ENQUIRY CHRONOLOGY • 15 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -274,10 +274,10 @@
       "imageCaption": "Tactical survey plan of the Battle of Plassey (23 June 1757), showing Robert Clive’s troops facing Nawab Siraj ud-Daulah’s army along the Bhagirathi River.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
       "mapCaption": "Reference Map: Fort William (Calcutta) and Robert Clive’s campaign culminating at the Battle of Plassey (June 1757).",
-      "catalyst": "When Company officials mounted unauthorised cannons on Calcutta’s **Fort William** in **1756**, young **Nawab Siraj ud-Daulah** stormed the fort, followed by deaths in the **Black Hole** dungeon.",
-      "turningPoint": "**Robert Clive** secretly bribed Bengal army commander **Mir Jafar** with promises of the throne and kept British gunpowder dry under tarpaulins to win the **Battle of Plassey** on **23 June 1757**.",
-      "impact": "Installing Mir Jafar as a **puppet ruler** turned a London merchant company into the military kingmaker of rich Mughal Bengal.",
-      "bridgeToNext": "Winning global battles against France in India and North America left Britain triumphant in 1763—but buried under £133 million of war debt.",
+      "catalyst": "When Company officials armed Calcutta’s **Fort William** in **1756**, young **Nawab Siraj ud-Daulah** stormed the fort, followed by **Black Hole** dungeon deaths.",
+      "turningPoint": "**Robert Clive** bribed Bengal commander **Mir Jafar** and kept gunpowder dry under tarpaulins to win the **Battle of Plassey** on **23 June 1757**.",
+      "impact": "Installing Mir Jafar as a **puppet ruler** made a London merchant company kingmaker of Bengal.",
+      "bridgeToNext": "Global victory over France left Britain triumphant in 1763—but buried under £133 million of war debt.",
       "keyAgents": [
         "Robert Clive (1st Baron Clive)",
         "Nawab Siraj ud-Daulah",
@@ -310,10 +310,10 @@
       "imageCaption": "Official broadside of King George III’s Royal Proclamation of 7 October 1763 banning colonial settlement west of the Appalachian Mountains.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: The Thirteen Colonies and King George III’s 1763 Royal Proclamation Line along the Appalachian Mountains.",
-      "catalyst": "Victory in the **Seven Years’ War** handed Britain vast North American territory from France, but burdened London with a crushing **£133 million war debt**.",
-      "turningPoint": "To prevent costly frontier wars with Native American nations, **King George III** issued the **Proclamation of 1763** barring white settlement west of the **Appalachians** alongside **Quartering Acts**.",
-      "impact": "American colonists felt cheated out of western lands they had fought for and resented housing **10,000 British redcoats** in peacetime.",
-      "bridgeToNext": "To make colonists help pay for imperial defence, Parliament introduced a direct tax on paper across America in March 1765.",
+      "catalyst": "Victory in the **Seven Years’ War** handed Britain vast North American lands, plus a crushing **£133 million war debt**.",
+      "turningPoint": "To prevent Native American frontier wars, **King George III** issued the **Proclamation of 1763** barring settlement west of the **Appalachians** alongside **Quartering Acts**.",
+      "impact": "Colonists felt cheated of western lands and resented housing **10,000 British redcoats** in peacetime.",
+      "bridgeToNext": "To fund imperial defence, Parliament introduced a direct colonial paper tax in March 1765.",
       "keyAgents": [
         "King George III"
       ],
@@ -383,10 +383,10 @@
       "imageCaption": "Benjamin West, Shah ‘Alam Conveying the Grant of the Diwani to Lord Clive, August 1765: Handing Bengal’s land-tax revenues to the East India Company.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
       "mapCaption": "Reference Map: Buxar and the August 1765 Diwani grant across Bengal, Bihar, and Orissa.",
-      "catalyst": "Following further Company battlefield victories at Buxar, Robert Clive cornered Mughal **Emperor Shah Alam II** into signing the **Treaty of Allahabad** in **August 1765**.",
-      "turningPoint": "The treaty granted the Company the **Diwani**—the sovereign legal right to collect land taxes across **Bengal, Bihar, and Orissa**.",
-      "impact": "Relentless Company tax extraction during severe drought worsened the **1770 Bengal Famine**, in which roughly **ten million people** died while Company debts mounted in London.",
-      "bridgeToNext": "To bail out the debt-ridden East India Company’s 18 million pounds of unsold tea, Parliament passed the 1773 Tea Act—igniting Boston.",
+      "catalyst": "After victory at Buxar, Robert Clive cornered Mughal **Emperor Shah Alam II** into signing the **Treaty of Allahabad** in **August 1765**.",
+      "turningPoint": "The treaty granted the Company the **Diwani**—sovereign power to collect land taxes across **Bengal, Bihar, and Orissa**.",
+      "impact": "Harsh Company tax extraction during drought worsened the **1770 Bengal Famine**, killing **ten million people** while London debts mounted.",
+      "bridgeToNext": "To bail out the Company’s unsold tea, Parliament passed the 1773 Tea Act—igniting Boston.",
       "keyAgents": [
         "Robert Clive (1st Baron Clive)",
         "The East India Company (EIC)"
@@ -418,10 +418,10 @@
       "imageCaption": "W. D. Cooper, Americans Throwing the Cargoes of the Tea Ships into the River, at Boston (1789, Library of Congress): Dumping 342 chests of tea on 16 December 1773.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: Boston Harbour, Griffin’s Wharf, and the 1774 Coercive Acts clampdown on Massachusetts.",
-      "catalyst": "Anger after the **March 1770 Boston Massacre**—where five died including **Crispus Attucks**—boiled over when the **May 1773 Tea Act** gave the East India Company a colonial tea monopoly.",
-      "turningPoint": "On **16 December 1773**, **Sons of Liberty** disguised as Mohawks boarded three ships in Boston Harbour and dumped **342 chests** (£10,000) of tea into the sea.",
-      "impact": "King George III retaliated with the **1774 Coercive Acts**, closing Boston port, suspending Massachusetts self-government, and pushing the colonies to armed revolt.",
-      "bridgeToNext": "Sixteen months later, musket fire on Lexington Green turned tax protests into an all-out Revolutionary War.",
+      "catalyst": "Fury after the **March 1770 Boston Massacre** (five killed, including **Crispus Attucks**) boiled over when the **May 1773 Tea Act** granted a Company monopoly.",
+      "turningPoint": "On **16 December 1773**, **Sons of Liberty** disguised as Mohawks dumped **342 chests** (£10,000) of tea into Boston Harbour.",
+      "impact": "King George III retaliated with the **1774 Coercive Acts**, closing Boston port and pushing colonies toward revolt.",
+      "bridgeToNext": "Sixteen months later, gunfire at Lexington turned tax protests into Revolutionary War.",
       "keyAgents": [
         "Sons of Liberty",
         "King George III",
@@ -454,10 +454,10 @@
       "imageCaption": "John Trumbull, Declaration of Independence (US Capitol): Thomas Jefferson and the Committee of Five present the draft Declaration in July 1776.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: Lexington and Concord (April 1775), Virginia’s Dunmore Proclamation, and Philadelphia’s 1776 Continental Congress.",
-      "catalyst": "Fighting erupted at **Lexington and Concord in April 1775**, while Virginia Governor **Lord Dunmore** promised freedom to enslaved people who fled rebel masters to join British lines.",
-      "turningPoint": "Inspired by Thomas Paine’s *Common Sense*, **Thomas Jefferson** drafted the **4 July 1776 Declaration of Independence** proclaiming that **‘all men are created equal’**.",
-      "impact": "Yet **41 of the 56 signatories** owned enslaved people, exposing a stark paradox that left half a million African Americans in bondage inside the new republic.",
-      "bridgeToNext": "To defeat Britain’s powerful army and navy, George Washington’s Patriots needed European superpower allies.",
+      "catalyst": "Fighting began at **Lexington and Concord (April 1775)** as Virginia Governor **Lord Dunmore** offered freedom to enslaved people joining British lines.",
+      "turningPoint": "Guided by Thomas Paine’s *Common Sense*, **Thomas Jefferson** drafted the **4 July 1776 Declaration of Independence** proclaiming **‘all men are created equal’**.",
+      "impact": "Yet **41 of 56 signatories** owned enslaved people, leaving half a million African Americans in bondage.",
+      "bridgeToNext": "To defeat Britain’s forces, George Washington’s Patriots needed European superpower allies.",
       "keyAgents": [
         "Thomas Jefferson & George Washington",
         "Lord Dunmore’s Ethiopian Regiment & The Black Loyalists"
@@ -489,10 +489,10 @@
       "imageCaption": "John Trumbull, Surrender of Lord Cornwallis at Yorktown, Virginia (19 October 1781): 8,000 besieged British troops lay down their arms.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: American victory at Saratoga (1777) and the Franco-American trap at Yorktown on Chesapeake Bay (October 1781).",
-      "catalyst": "General Burgoyne’s surrender at **Saratoga in October 1777** persuaded **King Louis XVI’s France** to enter the war, forcing Britain to divert warships to guard rich Caribbean sugar islands.",
-      "turningPoint": "In **October 1781**, **George Washington’s** army by land and **Admiral de Grasse’s** French fleet in Chesapeake Bay trapped **Lord Cornwallis** into surrendering **8,000 redcoats** at **Yorktown**.",
-      "impact": "Yorktown shattered Parliament’s political will to fight on in North America and forced London to open peace talks.",
-      "bridgeToNext": "As British diplomats signed peace in Paris in 1783, 3,000 Black Loyalists in New York demanded the freedom Britain had promised them.",
+      "catalyst": "Burgoyne’s surrender at **Saratoga (October 1777)** brought **King Louis XVI’s France** into the war, forcing Britain to guard Caribbean sugar islands.",
+      "turningPoint": "In **October 1781**, **George Washington’s** army and **Admiral de Grasse’s** French fleet trapped **Lord Cornwallis**, forcing **8,000 redcoats** to surrender at **Yorktown**.",
+      "impact": "Yorktown shattered Parliament’s will to fight in North America and opened peace talks.",
+      "bridgeToNext": "At peace talks in 1783, 3,000 Black Loyalists in New York demanded their promised freedom.",
       "keyAgents": [
         "Thomas Jefferson & George Washington",
         "Lord Cornwallis"
@@ -524,10 +524,10 @@
       "imageCaption": "Inspection pass from The Book of Negroes (1783), certifying an emancipated Black Loyalist to board British evacuation ships in New York Harbour.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
       "mapCaption": "Reference Map: 1783 evacuation of 3,000 Black Loyalists from New York Harbour to Birchtown and Shelburne in Nova Scotia.",
-      "catalyst": "Signed on **3 September 1783**, the **Treaty of Paris** formally recognised the United States of America and ended the First British Empire in the Thirteen Colonies.",
-      "turningPoint": "Refusing George Washington’s demand to return formerly enslaved soldiers, British commander **Sir Guy Carleton** registered **3,000 Black Loyalists** in the **Book of Negroes** and evacuated them to **Nova Scotia**.",
-      "impact": "Black Loyalists forged free communities in Canada and later **Freetown, Sierra Leone**, while Britain pivoted its imperial ambitions eastward toward India.",
-      "bridgeToNext": "Shocked by the 1781 Zong atrocity and American hypocrisy, British and African campaigners now mobilised to outlaw the slave trade itself.",
+      "catalyst": "Signed on **3 September 1783**, the **Treaty of Paris** recognised the United States, ending Britain’s First Empire in America.",
+      "turningPoint": "Refusing Washington’s demand to return enslaved soldiers, **Sir Guy Carleton** listed **3,000 Black Loyalists** in the **Book of Negroes** for evacuation to **Nova Scotia**.",
+      "impact": "Black Loyalists built free communities in Canada and **Freetown, Sierra Leone**, while Britain pivoted east toward India.",
+      "bridgeToNext": "Shocked by the 1781 Zong atrocity, campaigners now mobilised to outlaw the slave trade.",
       "keyAgents": [
         "Lord Dunmore’s Ethiopian Regiment & The Black Loyalists",
         "Sir Guy Carleton"
@@ -559,10 +559,10 @@
       "imageCaption": "Frontispiece portrait from The Interesting Narrative of the Life of Olaudah Equiano (1789), whose testimony galvanised British abolitionism.",
       "mapUrl": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
       "mapCaption": "Reference Map: Transatlantic slave-trading routes outlawed for British vessels under Parliament’s 1807 Abolition Act.",
-      "catalyst": "Public outrage erupted after Captain Luke Collingwood threw **133 sick captives** off the slave ship **Zong in November 1781** so the owners could claim cargo insurance.",
-      "turningPoint": "Freed African author **Olaudah Equiano** published his **1789 autobiography** alongside **Thomas Clarkson’s** tours, Wedgwood’s medallion, and the **1788 *Brookes* ship diagram**.",
-      "impact": "Mass petitions and testimony forced Parliament to pass the **Abolition of the Slave Trade Act in 1807**, outlawing human trafficking on British ships.",
-      "bridgeToNext": "Lasting Legacy: Losing the Thirteen Colonies ended the First British Empire in 1783, yet Company rule in India and Caribbean slavery persisted past 1807.",
+      "catalyst": "Outrage erupted after Captain Luke Collingwood threw **133 sick captives** off the **Zong (November 1781)** to claim cargo insurance.",
+      "turningPoint": "Freed African author **Olaudah Equiano** published his **1789 autobiography** alongside **Thomas Clarkson’s** tours, Wedgwood’s medallion, and the **1788 *Brookes* diagram**.",
+      "impact": "Mass petitions pushed Parliament to pass the **1807 Abolition of the Slave Trade Act**, banning trafficking on British ships.",
+      "bridgeToNext": "Losing America ended the First Empire in 1783, yet Company India and Caribbean slavery persisted past 1807.",
       "keyAgents": [
         "Olaudah Equiano",
         "Thomas Clarkson"
@@ -663,10 +663,10 @@
       "imageCaption": "Adolphe Duperly’s 1833 lithograph of the burning of Roehampton Estate during the Jamaican Baptist War.",
       "mapUrl": "/images/ks3_fbe/fbe_l7_s1_demerara_rebellion_1823.jpg",
       "mapCaption": "Joshua Bryant’s 1823 survey map of East Coast Demerara estates where 10,000 enslaved workers had struck eight years earlier.",
-      "catalyst": "After the **1823 Demerara** crackdown proved planters would never reform slavery, Montego Bay Baptist deacon **Samuel Sharpe** organised a post-Christmas general strike for wages.",
-      "turningPoint": "**60,000** enslaved Jamaicans rose across **200 plantations**; colonial militias killed over 200 and hanged **344** prisoners including Sharpe in May 1832.",
-      "impact": "Combined with the **1832 Great Reform Act** and **1.3 million** British petition signatures, Sharpe’s uprising convinced MPs slavery could no longer be held by force.",
-      "bridgeToNext": "In August 1833 Parliament passed the Slavery Abolition Act—but attached £20 million for slaveholders and unpaid Apprenticeship.",
+      "catalyst": "After **1823 Demerara** proved planters rejected reform, Montego Bay Baptist deacon **Samuel Sharpe** organised a post-Christmas wages strike.",
+      "turningPoint": "**60,000** enslaved Jamaicans rose across **200 plantations**; militias killed over 200 and hanged **344** prisoners including Sharpe in May 1832.",
+      "impact": "Alongside the **1832 Great Reform Act** and **1.3 million** petition signatures, Sharpe’s revolt proved slavery could not survive.",
+      "bridgeToNext": "In August 1833 Parliament passed Abolition—attaching £20 million for slaveholders and unpaid Apprenticeship.",
       "keyAgents": [
         "Deacon Samuel Sharpe"
       ],

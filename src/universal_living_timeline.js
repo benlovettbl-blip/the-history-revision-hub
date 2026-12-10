@@ -88,7 +88,8 @@ function stripToPlain(raw) {
   return String(raw)
     .replace(/<span[^>]*class=["'][^"']*para-ref[^"']*["'][^>]*>[\s\S]*?<\/span>/gi, ' ')
     .replace(/\[\d+\.\d+(?:\s*[–-]\s*\d+(?:\.\d+)?)?\]/g, ' ')
-    .replace(/<[^>]+>/g, ' ')
+    .replace(/<(?:br\b[^>]*|\/(?:p|div|li|h\d))>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
     .replace(/\*\*\*([^*\n]+)\*\*\*/g, '$1')
     .replace(/\*\*((?:(?!\*\*).)+?)\*\*/g, '$1')
     .replace(/\*\*/g, '')
@@ -99,6 +100,7 @@ function stripToPlain(raw) {
     .replace(/&quot;/gi, '"')
     .replace(/&#39;/gi, "'")
     .replace(/\s+/g, ' ')
+    .replace(/\s+([,;:.!?])/g, '$1')
     .trim();
 }
 
@@ -788,6 +790,8 @@ function synthesizeUnitMilestones(unitId, unitData, eras, lessonEraByIdx, isGcse
     });
   });
 
+  const canonicalLabels = getCanonicalBeatLabels(String(unitId || '').startsWith('ks2_'), isGcse);
+
   // Finalize global indices & search haystacks
   return selectedRaw.map((item, idx) => {
     const searchHaystack = [
@@ -810,6 +814,10 @@ function synthesizeUnitMilestones(unitId, unitData, eras, lessonEraByIdx, isGcse
 
     return {
       ...item,
+      beatCatalystLabel: canonicalLabels.catalyst,
+      beatTurningLabel: canonicalLabels.turningPoint,
+      beatImpactLabel: canonicalLabels.impact,
+      bridgeBadgeLabel: canonicalLabels.bridgeBadge,
       globalIdx: idx,
       num: idx + 1,
       id: `${unitId}_ms_${idx + 1}`,
@@ -922,12 +930,38 @@ export function universalTimelineJumpToAgent(unitId, agentName, milestoneIdx) {
   }
 }
 
+function getCanonicalBeatLabels(isKs2, isGcse) {
+  if (isKs2) {
+    return {
+      catalyst: 'What Happened',
+      turningPoint: 'Life for Children',
+      impact: 'Why It Mattered',
+      bridgeBadge: 'Next in Story →',
+    };
+  }
+  if (isGcse) {
+    return {
+      catalyst: 'Context',
+      turningPoint: 'Turning Point',
+      impact: 'Impact & Significance',
+      bridgeBadge: 'Leads To →',
+    };
+  }
+  return {
+    catalyst: 'Context',
+    turningPoint: 'Turning Point',
+    impact: 'Consequence',
+    bridgeBadge: 'Leads To →',
+  };
+}
+
 function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse) {
   const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
   const individualsCatalog = Array.isArray(unitData?.key_individuals) ? unitData.key_individuals : [];
   const eraById = new Map((curatedSidecar.eras || []).map((e) => [e.id, e]));
   const beatCfg = curatedSidecar.beatLabels || {};
   const isKs2 = curatedSidecar.cardProfile === 'ks2';
+  const canonicalLabels = getCanonicalBeatLabels(isKs2, isGcse);
   const mapTabLabel = beatCfg.mapTabLabel || '🗺️ Reference Map';
 
   return (curatedSidecar.milestones || []).map((m, idx) => {
@@ -1061,10 +1095,10 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse) {
       impactHtml,
       bridgeTag: '',
       bridgeSummaryHtml,
-      beatCatalystLabel: beatCfg.catalyst || 'Context & Catalyst',
-      beatTurningLabel: beatCfg.turningPoint || 'Key Turning Point',
-      beatImpactLabel: beatCfg.impact || 'Historical Significance',
-      bridgeBadgeLabel: beatCfg.bridgeBadge || 'Leads To →',
+      beatCatalystLabel: canonicalLabels.catalyst,
+      beatTurningLabel: canonicalLabels.turningPoint,
+      beatImpactLabel: canonicalLabels.impact,
+      bridgeBadgeLabel: canonicalLabels.bridgeBadge,
       ks2Block,
       q3Comp,
       vocabItems,
@@ -1194,6 +1228,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   );
 
   let selectedGlobalIdx = 0;
+  let hasExplicitFocus = false;
   if (typeof window !== 'undefined') {
     const restoreIdx =
       typeof window._ultRestoreMilestoneIdx === 'number'
@@ -1202,10 +1237,12 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           ? window._cmeRestoreMilestoneIdx
           : null;
     if (typeof restoreIdx === 'number') {
+      hasExplicitFocus = true;
       selectedGlobalIdx = Math.max(0, Math.min(allMilestones.length - 1, restoreIdx));
       window._ultRestoreMilestoneIdx = null;
       window._cmeRestoreMilestoneIdx = null;
     } else if (typeof window._ultFocusLessonIdx === 'number') {
+      hasExplicitFocus = true;
       const targetLesson = window._ultFocusLessonIdx;
       window._ultFocusLessonIdx = null;
       let hitIdx = allMilestones.findIndex((m) => m.lessonIndex === targetLesson);
@@ -1218,7 +1255,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     window._ultActiveMilestoneIdx = selectedGlobalIdx;
   }
 
-  let viewMode = 'explorer'; // 'explorer' | 'grid'
+  const isNarrowMobileInit = typeof window !== 'undefined' && window.innerWidth <= 768;
+  let viewMode = isNarrowMobileInit && !hasExplicitFocus ? 'spine' : 'explorer'; // 'spine' | 'explorer' | 'grid'
+  let expandedSpineGlobalIdx = null;
   let visualMode = 'source'; // 'source' | 'map'
   let currentEraFilter = 'all';
   let currentStreamFilter = 'all';
@@ -1362,11 +1401,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
         <div class="ult-header-controls">
           <div class="ult-mode-seg" role="tablist" aria-label="Timeline view mode">
-            <button type="button" class="ult-mode-btn active" data-view-mode="explorer" id="ult-mode-explorer-btn">
-              🧭 <span class="ult-desk-lbl">Explorer View</span>
+            <button type="button" class="ult-mode-btn ${viewMode === 'spine' ? 'active' : ''}" data-view-mode="spine" id="ult-mode-spine-btn">
+              📜 <span>Spine</span>
             </button>
-            <button type="button" class="ult-mode-btn" data-view-mode="grid" id="ult-mode-grid-btn">
-              🗂️ <span class="ult-desk-lbl">Grid View </span><span id="ult-grid-count-lbl">(${allMilestones.length})</span>
+            <button type="button" class="ult-mode-btn ${viewMode === 'explorer' ? 'active' : ''}" data-view-mode="explorer" id="ult-mode-explorer-btn">
+              🧭 <span>Card<span class="ult-desk-lbl"> View</span></span>
+            </button>
+            <button type="button" class="ult-mode-btn ${viewMode === 'grid' ? 'active' : ''}" data-view-mode="grid" id="ult-mode-grid-btn">
+              🗂️ <span>Grid</span> <span class="ult-desk-lbl" id="ult-grid-count-lbl">(${allMilestones.length})</span>
             </button>
           </div>
 
@@ -2071,8 +2113,20 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
   function renderShowcaseCardHTML(filtered, activePos) {
     const m = filtered[activePos];
-    const totalCount = allMilestones.length;
-    const nextMilestone = m.globalIdx < totalCount - 1 ? allMilestones[m.globalIdx + 1] : null;
+    const nextMilestone = activePos < filtered.length - 1 ? filtered[activePos + 1] : null;
+    const isCrossStream = Boolean(
+      nextMilestone && m.stream && nextMilestone.stream && m.stream !== nextMilestone.stream,
+    );
+    const isFilteredJump = Boolean(
+      nextMilestone && nextMilestone.globalIdx !== m.globalIdx + 1,
+    );
+    const effectiveBridgeBadge = !nextMilestone
+      ? m.bridgeBadgeLabel || 'Leads To →'
+      : isCrossStream
+        ? 'Meanwhile →'
+        : m.bridgeBadgeLabel || 'Leads To →';
+    const restartTargetIdx = filtered[0]?.globalIdx ?? 0;
+    const restartLabel = filtered[0]?.shortDate || 'Milestone 1';
     const effectiveVisMode = m.hasMap && visualMode === 'map' ? 'map' : 'source';
     const isMap = effectiveVisMode === 'map';
     const activeImgSrc = isMap ? m.mapUrl : m.imageUrl;
@@ -2272,7 +2326,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 <div class="ult-leads-bridge">
                   <div class="ult-bridge-copy">
                     <div class="ult-bridge-heading">
-                      <span class="ult-bridge-pill">${escapeHtml(m.bridgeBadgeLabel || 'Leads To →')}</span>
+                      <span class="ult-bridge-pill">${escapeHtml(effectiveBridgeBadge)}</span>
                       <span>
                         ${
                           nextMilestone
@@ -2283,10 +2337,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                     </div>
                     <div class="ult-bridge-text ${recallMode && !revealedConseqIdx.has(m.globalIdx) ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">
                       ${
-                        m.bridgeTag && nextMilestone
-                          ? `<strong>${escapeHtml(m.bridgeTag)}:</strong> `
-                          : ''
-                      }${m.bridgeSummaryHtml || escapeHtml(nextMilestone ? `Advances the chronological spine into ${nextMilestone.cleanTitlePlain}.` : 'Completes the chronological spine across all enquiries in this unit.')}
+                        !nextMilestone
+                          ? 'Completes this chronological thread.'
+                          : isCrossStream
+                            ? `Parallel thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
+                            : isFilteredJump
+                              ? `Continues this thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
+                              : `${m.bridgeTag ? `<strong>${escapeHtml(m.bridgeTag)}:</strong> ` : ''}${m.bridgeSummaryHtml || escapeHtml(`Advances into ${nextMilestone.cleanTitlePlain}.`)}`
+                      }
                     </div>
                   </div>
 
@@ -2299,7 +2357,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         data-action="leads-to-next"
                         data-global-idx="${nextMilestone.globalIdx}"
                       >
-                        <span>Leads To: ${escapeHtml(nextMilestone.shortTitle)} &rarr;</span>
+                        <span>${isCrossStream ? 'Next Event' : 'Leads To'}: ${escapeHtml(nextMilestone.shortTitle)} &rarr;</span>
                       </button>
                     `
                       : `
@@ -2307,9 +2365,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         type="button"
                         class="ult-leads-btn"
                         data-action="leads-to-next"
-                        data-global-idx="0"
+                        data-global-idx="${restartTargetIdx}"
                       >
-                        <span>&circlearrowleft; Restart at ${escapeHtml(allMilestones[0]?.shortDate || 'Milestone 1')}</span>
+                        <span>&circlearrowleft; Restart at ${escapeHtml(restartLabel)}</span>
                       </button>
                     `
                   }
@@ -2357,6 +2415,146 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           </div>
         </div>
       </article>
+    `;
+  }
+
+  function renderSpineHTML(filtered) {
+    const hasFilter =
+      currentEraFilter !== 'all' ||
+      currentStreamFilter !== 'all' ||
+      currentFactorFilter !== 'all' ||
+      Boolean(searchQuery.trim());
+
+    return `
+      ${renderFactorEssayBannerHTML()}
+      <div class="ult-spine-summary-bar">
+        <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} Milestones &bull; Tap any event to expand</span>
+        ${
+          hasFilter
+            ? `<button type="button" class="ult-grid-inspect-btn" data-action="reset-filters">Reset Filters</button>`
+            : ''
+        }
+      </div>
+
+      <div class="ult-spine-list" role="list">
+        ${filtered
+          .map((m) => {
+            const isOpen = expandedSpineGlobalIdx === m.globalIdx;
+            const takeawayPlain = stripToPlain(
+              m.ks2Block ? m.ks2Block.storyHtml : m.turningPointHtml || m.catalystHtml,
+            );
+            const showCat = Boolean(m.catalystHtml && m.catalystHtml !== m.turningPointHtml);
+            const showImp = Boolean(
+              m.impactHtml && m.impactHtml !== m.turningPointHtml && m.impactHtml !== m.catalystHtml,
+            );
+            const isImpBlurred = recallMode && !revealedConseqIdx.has(m.globalIdx);
+
+            return `
+              <article
+                class="ult-spine-item ${isOpen ? 'is-open' : ''}"
+                data-milestone-id="${escapeAttr(m.id)}"
+                style="--era-color: ${m.eraColor}; --era-soft: ${m.eraSoftBg}; --era-border: ${m.eraSoftBorder};"
+                role="listitem"
+              >
+                <span class="ult-spine-rail-dot" aria-hidden="true"></span>
+                <button
+                  type="button"
+                  class="ult-spine-row"
+                  data-action="toggle-spine-item"
+                  data-global-idx="${m.globalIdx}"
+                  aria-expanded="${isOpen ? 'true' : 'false'}"
+                >
+                  <div class="ult-spine-row-main">
+                    <div class="ult-spine-meta">
+                      <span class="ult-spine-date">${escapeHtml(m.shortDate)}</span>
+                      <span class="ult-spine-era">${escapeHtml(m.eraBadge)}</span>
+                    </div>
+                    <div class="ult-spine-title">${escapeHtml(m.shortTitle)}</div>
+                    ${
+                      !isOpen && takeawayPlain
+                        ? `<div class="ult-spine-takeaway">${escapeHtml(takeawayPlain)}</div>`
+                        : ''
+                    }
+                  </div>
+                  <div class="ult-spine-row-aside">
+                    ${
+                      m.imageUrl
+                        ? `<img class="ult-spine-thumb" src="${escapeAttr(m.imageUrl)}" alt="" loading="lazy" onerror="this.style.display='none';" />`
+                        : ''
+                    }
+                    <span class="ult-spine-chev" aria-hidden="true">${isOpen ? '▴' : '▾'}</span>
+                  </div>
+                </button>
+
+                ${
+                  isOpen
+                    ? `
+                    <div class="ult-spine-detail">
+                      <div class="ult-spine-full-title">${escapeHtml(m.cleanTitlePlain)} <span class="ult-spine-full-date">(${escapeHtml(m.date)})</span></div>
+                      ${
+                        m.ks2Block
+                          ? `
+                          <div class="ult-spine-beats">
+                            <div class="ult-spine-beat">
+                              <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
+                              <div class="ult-spine-beat-copy">${m.ks2Block.storyHtml}</div>
+                            </div>
+                            <div class="ult-spine-beat">
+                              <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
+                              <div class="ult-spine-beat-copy">${m.ks2Block.childrenLifeHtml}</div>
+                            </div>
+                            <div class="ult-spine-beat">
+                              <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
+                              <div class="ult-spine-beat-copy ${isImpBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.ks2Block.significanceHtml}</div>
+                            </div>
+                          </div>
+                        `
+                          : `
+                          <div class="ult-spine-beats">
+                            ${
+                              showCat
+                                ? `
+                                <div class="ult-spine-beat">
+                                  <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
+                                  <div class="ult-spine-beat-copy">${m.catalystHtml}</div>
+                                </div>
+                              `
+                                : ''
+                            }
+                            <div class="ult-spine-beat">
+                              <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
+                              <div class="ult-spine-beat-copy">${m.turningPointHtml || m.catalystHtml}</div>
+                            </div>
+                            ${
+                              showImp
+                                ? `
+                                <div class="ult-spine-beat">
+                                  <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
+                                  <div class="ult-spine-beat-copy ${isImpBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.impactHtml}</div>
+                                </div>
+                              `
+                                : ''
+                            }
+                          </div>
+                        `
+                      }
+                      <div class="ult-spine-actions">
+                        <button type="button" class="ult-spine-action-btn primary" data-action="inspect-on-timeline" data-global-idx="${m.globalIdx}">
+                          🧭 Open Full Card &rarr;
+                        </button>
+                        <button type="button" class="ult-spine-action-btn" data-action="study-lesson" data-lesson-idx="${m.lessonIndex}" data-global-idx="${m.globalIdx}">
+                          📖 ${escapeHtml(m.lessonShort)}
+                        </button>
+                      </div>
+                    </div>
+                  `
+                    : ''
+                }
+              </article>
+            `;
+          })
+          .join('')}
+      </div>
     `;
   }
 
@@ -2449,21 +2647,21 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       m.catalystHtml && m.catalystHtml !== m.turningPointHtml
                         ? `
                         <div class="ult-grid-beat-row">
-                          <span class="ult-grid-beat-tag t">Context</span>
+                          <span class="ult-grid-beat-tag t">${escapeHtml(m.beatCatalystLabel || 'Context')}</span>
                           <span>${m.catalystHtml}</span>
                         </div>
                       `
                         : ''
                     }
                     <div class="ult-grid-beat-row">
-                      <span class="ult-grid-beat-tag a">Turning Point</span>
+                      <span class="ult-grid-beat-tag a">${escapeHtml(m.beatTurningLabel || 'Turning Point')}</span>
                       <span>${m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)}</span>
                     </div>
                     ${
                       m.impactHtml && m.impactHtml !== m.turningPointHtml
                         ? `
                         <div class="ult-grid-beat-row">
-                          <span class="ult-grid-beat-tag c">${m.isKs2 ? 'Why It Mattered' : 'Impact'}</span>
+                          <span class="ult-grid-beat-tag c">${escapeHtml(m.beatImpactLabel || 'Impact')}</span>
                           <span class="${recallMode && !revealedConseqIdx.has(m.globalIdx) ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.impactHtml}</span>
                         </div>
                       `
@@ -2576,6 +2774,11 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     }
 
     const activePos = ensureValidSelection(filtered);
+    if (viewMode === 'spine') {
+      renderedHighwayKey = '';
+      stageContainer.innerHTML = renderSpineHTML(filtered);
+      return;
+    }
     if (viewMode === 'grid') {
       renderedHighwayKey = '';
       stageContainer.innerHTML = renderGridHTML(filtered);
@@ -2673,7 +2876,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     if (modeBtn) {
       const nextMode = modeBtn.dataset.viewMode;
       if (nextMode && nextMode !== viewMode) {
-        if (nextMode === 'grid') stopTour();
+        if (nextMode !== 'explorer') stopTour();
         viewMode = nextMode;
         renderStageArea(false);
       }
@@ -2794,7 +2997,21 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     if (!actionEl) return;
     const action = actionEl.dataset.action;
 
-    if (action === 'select-milestone') {
+    if (action === 'toggle-spine-item') {
+      const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
+      if (!Number.isNaN(gIdx) && allMilestones[gIdx]) {
+        const anchors = getScrollAnchors();
+        expandedSpineGlobalIdx = expandedSpineGlobalIdx === gIdx ? null : gIdx;
+        selectedGlobalIdx = gIdx;
+        activeVocabTerm = null;
+        if (typeof window !== 'undefined') {
+          window._cmeActiveMilestoneIdx = gIdx;
+          window._ultActiveMilestoneIdx = gIdx;
+        }
+        renderStageArea(false);
+        restoreScrollAnchors(anchors);
+      }
+    } else if (action === 'select-milestone') {
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
       if (!Number.isNaN(gIdx) && allMilestones[gIdx]) {
         selectedGlobalIdx = gIdx;
@@ -2855,15 +3072,21 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
       const target = !Number.isNaN(gIdx) ? allMilestones[gIdx] : null;
       if (target) {
-        if (currentEraFilter !== 'all' && target.era !== currentEraFilter) {
-          currentEraFilter = 'all';
-        }
-        if (
-          searchQuery.trim() &&
-          !target.searchHaystack.includes(searchQuery.trim().toLowerCase())
-        ) {
-          searchQuery = '';
-          if (searchInput) searchInput.value = '';
+        const inCurrentFilter = getFilteredList().some((x) => x.globalIdx === gIdx);
+        if (!inCurrentFilter) {
+          if (currentEraFilter !== 'all' && target.era !== currentEraFilter) {
+            currentEraFilter = 'all';
+          }
+          if (currentStreamFilter !== 'all' && target.stream && target.stream !== currentStreamFilter) {
+            currentStreamFilter = 'all';
+          }
+          if (
+            searchQuery.trim() &&
+            !target.searchHaystack.includes(searchQuery.trim().toLowerCase())
+          ) {
+            searchQuery = '';
+            if (searchInput) searchInput.value = '';
+          }
         }
         selectedGlobalIdx = gIdx;
         activeVocabTerm = null;

@@ -4,10 +4,10 @@
   "courseTitle": "Alexander the Great, 356–323 BC",
   "eyebrow": "OCR GCSE ANCIENT HISTORY (J198/01 SEC D) • GREEK DEPTH STUDY • 24 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Trigger / Campaign Context",
-    "turningPoint": "2. Decisive Action & Prescribed Evidence",
-    "impact": "3. Consequence & Significance (Q17–Q20*)",
-    "bridgeBadge": "🔗 Chronological Domino Bridge"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -377,10 +377,10 @@
       "stageNum": 3,
       "imageUrl": "/images/ocr_ancient/alex_tyre_al_mina.jpg",
       "imageCaption": "Coastal ruins at Al-Mina in Tyre near the breached southern island wall.",
-      "catalyst": "After routing **Darius III** at **Issus** (celebrated on the **Pompeii Mosaic** and **Abdalonymus’ Sidon Sarcophagus**), island **Tyre** barred Alexander from **Melqart-Heracles’** shrine.",
-      "turningPoint": "Building a 1km stone **mole** with 50m towers and bringing defecting Phoenician-Cypriot ram-ships (**Arrian 2.24**), furious Macedonians killed 8,000 and enslaved 30,000 while sparing **Azemilcus** in Heracles’ temple.",
+      "catalyst": "Routing **Darius III** at **Issus** (**Pompeii Mosaic**; **Abdalonymus’ Sidon Sarcophagus**), Alexander saw island **Tyre** bar him from **Melqart-Heracles’** shrine.",
+      "turningPoint": "With a 1km stone **mole**, 50m towers, and Cypriot-Phoenician ram-ships (**Arrian 2.24**), Macedonians killed 8,000 and enslaved 30,000, sparing **Azemilcus** inside Heracles’ temple.",
       "impact": "Stripping Persia of its last Mediterranean naval base secured Greece’s rear before marching into Egypt.",
-      "bridgeToNext": "Welcomed into Egypt in late 332 BC, Alexander trekked across the desert to Siwah and laid out a new coastal city.",
+      "bridgeToNext": "Welcomed into Egypt in late 332 BC, Alexander trekked to Siwah and planned a coastal city.",
       "keyAgents": [
         "Alexander III",
         "Darius III",
@@ -918,10 +918,10 @@
       "stageNum": 2,
       "imageUrl": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
       "imageCaption": "Glazed-brick dragon of Marduk from Babylon’s Ishtar Gate.",
-      "catalyst": "Spooked by **Chaldean** warnings and a prisoner sitting on his empty throne (**Plutarch 73–74**; **Arrian 7.24**), Alexander slammed **Cassander’s** head against a wall over *proskynesis*.",
-      "turningPoint": "While assembling ships to invade **Arabia**, Alexander drank late with **Medius of Larissa** and fell into an escalating twelve-day fever logged in the **Royal Journals**.",
-      "impact": "Losing his speech completely, dying Alexander lifted his head painfully to greet weeping Macedonian soldiers with his eyes.",
-      "bridgeToNext": "As Companions consulted Serapis on a stifling June evening in 323 BC, the empire’s future hung on a single whisper.",
+      "catalyst": "Spooked by **Chaldean** warnings and a throne-sitting prisoner (**Plutarch 73–74**; **Arrian 7.24**), Alexander slammed **Cassander’s** head against a wall over *proskynesis*.",
+      "turningPoint": "Preparing ships for **Arabia**, Alexander drank late with **Medius of Larissa** and contracted a twelve-day fever logged in the **Royal Journals**.",
+      "impact": "Speechless, dying Alexander raised his head to greet weeping Macedonian soldiers silently with his eyes.",
+      "bridgeToNext": "As Companions consulted Serapis in June 323 BC, the empire’s future hung on one whisper.",
       "keyAgents": [
         "Alexander III",
         "Cassander",

@@ -4,10 +4,10 @@
   "courseTitle": "The Industrial Revolution: Steam, Protest & Reform (1750–1872)",
   "eyebrow": "Key Stage 3 History • Industrial Britain Enquiry",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -101,10 +101,10 @@
       "imageCaption": "Technical Cross-Section of James Watt’s Double-Acting Rotative Steam Engine (1782, Soho / Birmingham): Combining the separate condenser with sun-and-planet gearing freed British factories from rural river valleys.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l1_britain_coalfields_steam_iron_1750_1830.svg",
       "mapCaption": "Reference Map: Major British coalfields and Boulton & Watt rotary steam engine centres (1750–1830).",
-      "catalyst": "Waterwheels froze in winter frosts and stalled in summer droughts, while Thomas Newcomen’s early atmospheric steam engines wasted vast amounts of coal.",
-      "turningPoint": "In 1769 **James Watt** patented his fuel-saving **separate condenser**, then partnered with **Matthew Boulton** in Birmingham to engineer smooth **rotary shaft motion** by 1781.",
-      "impact": "Liberated heavy manufacturing from remote river valleys so giant mills and ironworks could operate continuously wherever **pit coal** could be delivered.",
-      "bridgeToNext": "Steam-powered factories and warships demanded tough domestic wrought iron, driving **Henry Cort** at Funtley to solve Britain’s metallurgical crisis.",
+      "catalyst": "Waterwheels froze in winter and stalled in drought, while Thomas Newcomen’s early engines wasted vast amounts of coal.",
+      "turningPoint": "In 1769 **James Watt** patented his fuel-saving **separate condenser**, partnering with **Matthew Boulton** in Birmingham to build **rotary shaft engines** by 1781.",
+      "impact": "Freed factories from remote river valleys so giant mills operated anywhere **pit coal** reached.",
+      "bridgeToNext": "Steam factories and warships needed tough domestic iron, driving **Henry Cort** at Funtley to act.",
       "keyAgents": [
         "James Watt",
         "Matthew Boulton"
@@ -136,10 +136,10 @@
       "imageCaption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (1826, Wellcome Collection V0024519): Collared and grooved cylinders of the type patented by Henry Cort at Funtley in 1783–1784.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l1_britain_coalfields_steam_iron_1750_1830.svg",
       "mapCaption": "Reference Map: Hampshire inset showing Henry Cort’s Funtley Ironworks on the River Meon and Portsmouth Royal Dockyard.",
-      "catalyst": "Leasing **Funtley Ironworks** in Hampshire in 1775, Fareham naval agent **Henry Cort** sought to refine cheap British pig iron using abundant pit coal without sulphur contamination.",
-      "turningPoint": "Cort patented his **reverberatory puddling furnace** and **grooved rolling mill** (1783–1784)—shaping wrought-iron bars **fifteen times faster** than hammers—before passing gruelling **March 1787 Portsmouth Dockyard** forge trials.",
-      "impact": "Ended dependence on Swedish imports, boosted British wrought-iron output **400%**, and forged shatter-resistant anchors and machinery for the Victorian Empire.",
-      "bridgeToNext": "Cheap wrought iron and rotary steam engines concentrated spinning mules and powerlooms inside **centralised textile mills**, transforming daily working life.",
+      "catalyst": "Leasing Hampshire’s **Funtley Ironworks** in 1775, **Henry Cort** sought to refine cheap British pig iron using pit coal without sulphur damage.",
+      "turningPoint": "Cort patented his **puddling furnace** and **grooved rolling mill** (1783–1784)—shaping bars **fifteen times faster**—before passing **March 1787 Portsmouth Dockyard** trials.",
+      "impact": "Ended Swedish import reliance, lifted wrought-iron output **400%**, and forged tough Royal Navy anchors.",
+      "bridgeToNext": "Cheap iron and rotary steam gathered machines inside **textile mills**, transforming working life.",
       "keyAgents": [
         "Henry Cort",
         "Isambard Kingdom Brunel"
@@ -173,10 +173,10 @@
       "stageNum": 2,
       "imageUrl": "/images/ks3_ind/ind_l2_b1_crompton_spinning_mule_mill.jpg",
       "imageCaption": "Thomas Allom, Mule Spinning (1834, Wellcome Collection V0024077): Overhead belt line-shafting drove hundreds of spinning-mule spindles in sweltering, dust-filled rooms governed by the factory clock.",
-      "catalyst": "Rural families who once wove cloth on **domestic handlooms** at their own pace could no longer compete with the output and low prices of steam-driven textile machinery.",
-      "turningPoint": "Multi-storey **textile mills** enforced rigid **fourteen-hour shifts** in temperatures above **80°F**, using locked doors and **pence-deduction fines** for arriving minutes late or opening a window.",
-      "impact": "Destroyed artisan independence, trapping thousands of mill hands—and **pauper child scavengers** crawling beneath moving mules—in choking cotton dust and unguarded gears.",
-      "bridgeToNext": "As steam powerlooms slashed artisan cloth wages toward starvation, skilled northern weavers turned to nocturnal machine-breaking under **General Ned Ludd**.",
+      "catalyst": "Rural weavers using **domestic handlooms** at their own pace could not match the prices of steam-powered textile machines.",
+      "turningPoint": "Multi-storey **textile mills** enforced **fourteen-hour shifts** above **80°F** with locked doors and **pence-deduction fines** for lateness or open windows.",
+      "impact": "Destroyed artisan independence, trapping workers—and **pauper child scavengers** under moving mules—in choking dust and unguarded gears.",
+      "bridgeToNext": "As powerlooms crushed cloth wages, northern weavers launched nocturnal machine-breaking under **General Ned Ludd**.",
       "keyAgents": [
         "Lord Shaftesbury"
       ],
@@ -209,10 +209,10 @@
       "stageNum": 1,
       "imageUrl": "/images/leader_of_the_luddites.jpg",
       "imageCaption": "The Leader of the Luddites (May 1812, British Museum 1873,0712.809): Hand-coloured etching of a follower of mythical \"General Ned Ludd\" leading nocturnal machine-breaking raids across northern textile districts.",
-      "catalyst": "Rapid introduction of wide knitting frames and steam powerlooms triggered catastrophic **wage collapses** and winter hunger among skilled textile artisans across Nottinghamshire, Yorkshire, and Lancashire.",
-      "turningPoint": "Organising secretly under mythical **\"General Ned Ludd\"**, masked craftsmen launched disciplined midnight **sledgehammer raids** to smash wage-cutting frames; Parliament answered with the **1812 Frame-Breaking Act**.",
-      "impact": "Machine-breaking became a **capital hanging offence** as Westminster stationed **12,000 soldiers** across the industrial north—more troops than Wellington commanded in Spain.",
-      "bridgeToNext": "With workplace sabotage crushed by troops and gallows, northern workers turned to mass peaceful rallies for **parliamentary reform**, culminating at St Peter’s Field in 1819.",
+      "catalyst": "Wide knitting frames and powerlooms caused **wage collapses** and winter hunger for artisans across Nottinghamshire, Yorkshire, and Lancashire.",
+      "turningPoint": "Under mythical **\"General Ned Ludd\"**, masked craftsmen launched midnight **sledgehammer raids** on frames; Parliament passed the **1812 Frame-Breaking Act**.",
+      "impact": "Machine-breaking became a **hanging offence** as **12,000 troops** occupied the north—more than Wellington led in Spain.",
+      "bridgeToNext": "With sabotage crushed, northern workers turned to peaceful rallies for **parliamentary reform**, peaking in 1819.",
       "keyAgents": [
         "Earl Grey",
         "William Lovett"
@@ -244,10 +244,10 @@
       "imageCaption": "A Meeting of the Radical Reformers on St Peter’s Place, Manchester (27 August 1819): Unarmed families in Sunday best carrying \"Universal Suffrage\" banners cut down by the Manchester Yeomanry.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
       "mapCaption": "Reference Map: Protest, Rotten Boroughs & Parliamentary Reform in Great Britain (1819–1872)—marking Peterloo in unrepresented Manchester.",
-      "catalyst": "Excluded from voting despite booming populations, **60,000 unarmed men, women, and children** dressed in their Sunday best gathered peacefully at **St Peter’s Field, Manchester**, demanding suffrage and cheaper bread.",
-      "turningPoint": "Panicked local magistrates ordered the mounted **Manchester Yeomanry** to charge the packed crowd with drawn sabres, **killing eighteen** citizens and injuring over **six hundred**.",
-      "impact": "Instead of punishing the magistrates, Lord Liverpool’s government passed the repressive **Tory Six Acts**, outlawing large reform meetings and taxing radical newspapers.",
-      "bridgeToNext": "Eleven years later, mechanisation and starvation wages ignited southern England’s countryside in the **1830 Captain Swing harvest riots**.",
+      "catalyst": "Denied votes despite booming growth, **60,000 unarmed men, women, and children** gathered peacefully at **St Peter’s Field, Manchester**, demanding suffrage.",
+      "turningPoint": "Panicked magistrates ordered mounted **Manchester Yeomanry** to charge with drawn sabres, **killing eighteen** and wounding **over six hundred**.",
+      "impact": "Instead of punishing magistrates, Lord Liverpool’s government passed the repressive **Tory Six Acts**, curbing meetings and radical papers.",
+      "bridgeToNext": "Eleven years later, mechanisation and starvation wages sparked southern England’s **1830 Captain Swing riots**.",
       "keyAgents": [
         "William Lovett",
         "Earl Grey"
@@ -279,10 +279,10 @@
       "imageCaption": "An Original Portrait of Captain Swing (December 1830, British Museum 1948,0214.941): Satirical print personifying the mythical leader of the southern harvest riots out of burning straw ricks.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
       "mapCaption": "Reference Map: Southern England rural unrest, Winchester, and Tolpuddle alongside Britain’s parliamentary reform flashpoints (1819–1872).",
-      "catalyst": "Enclosure of common land and newly introduced **mechanical threshing machines** wiped out winter farm wages across Hampshire and southern England, leaving rural families facing starvation.",
-      "turningPoint": "Sending letters signed **\"Captain Swing\"** demanding two shillings a day, labourers smashed threshers and burned hayricks—until **December 1830 Winchester Special Assizes** tried 300 Hampshire workers.",
-      "impact": "Judges publicly hanged nineteen-year-old **Henry Cook** of Micheldever and sentenced over **400 farmhands** nationwide to **Australian penal transportation**, crushing open rural revolt.",
-      "bridgeToNext": "While countryside protests were crushed, overcrowded northern factory boomtowns collided in **October 1831** with a terrifying waterborne pandemic: **Asiatic cholera**.",
+      "catalyst": "Enclosure and **mechanical threshing machines** wiped out winter farm wages across Hampshire and southern England, threatening starvation.",
+      "turningPoint": "Sending letters signed **\"Captain Swing\"**, labourers smashed threshers and burned ricks—until **December 1830 Winchester Special Assizes** tried 300 Hampshire workers.",
+      "impact": "Judges hanged nineteen-year-old **Henry Cook** and sentenced **400+ farmhands** to **Australian transportation**, crushing rural revolt.",
+      "bridgeToNext": "In **October 1831**, overcrowded northern factory towns faced a deadly waterborne pandemic: **Asiatic cholera**.",
       "keyAgents": [
         "Earl Grey"
       ],
@@ -311,10 +311,10 @@
       "stageNum": 3,
       "imageUrl": "/images/ks3_ind/ind_l3_b0_industrial_slum_court_annan.jpg",
       "imageCaption": "Thomas Annan, Broad Close, No. 167 High Street (1868): Narrow, sunless urban tenement closes and back-to-back courts where families shared overflowing privies and contaminated street pumps.",
-      "catalyst": "Unregulated speculative landlords packed migrant mill families into airless **back-to-back courts** and flooded cellars where overflowing privies seeped into shallow drinking wells.",
-      "turningPoint": "In **October 1831**, waterborne **Asiatic cholera** (\"the Blue Terror\") struck Britain, killing victims within **twelve hours** through violent dehydration as doctors mistakenly blamed **miasma**.",
-      "impact": "Because cholera killed wealthy ratepayers as well as slum dwellers, epidemic terror began shattering **laissez-faire** complacency toward municipal filth.",
-      "bridgeToNext": "During the same autumn of **October 1831**, House of Lords resistance to voting reform sparked fiery riots in Bristol and a constitutional crisis.",
+      "catalyst": "Speculative landlords packed mill families into **back-to-back courts** and flooded cellars where privies leaked into drinking wells.",
+      "turningPoint": "In **October 1831**, **Asiatic cholera** struck Britain, killing victims within **twelve hours** while doctors wrongly blamed **miasma**.",
+      "impact": "Because cholera also killed wealthy ratepayers, panic began breaking **laissez-faire** indifference toward urban filth.",
+      "bridgeToNext": "That same **October 1831**, Lords rejection of voting reform sparked Bristol riots and crisis.",
       "keyAgents": [
         "Edwin Chadwick"
       ],
@@ -349,10 +349,10 @@
       "imageCaption": "Charles Grey, 2nd Earl Grey (after Sir Thomas Lawrence, National Portrait Gallery NPG 51): Whig Prime Minister whose June 1832 Great Reform Act abolished 56 rotten boroughs while keeping a £10 voter threshold.",
       "mapUrl": "/images/ks3_ind/ind_l5_s0_map_rotten_boroughs_1832.jpg",
       "mapCaption": "W. & A. K. Johnston, Parliamentary Representation Down to the Reform Bill of 1832 (1902): Highlighting decayed southern rotten boroughs like Old Sarum stripped of its MPs in 1832.",
-      "catalyst": "Under **5% of adult men** could vote: deserted **Old Sarum** returned two MPs while **Manchester, Birmingham, and Leeds** had zero—and Lords rejection sparked the **October 1831 Bristol Riots**.",
-      "turningPoint": "After the May 1832 **\"Stop the Duke, go for gold\"** bank run forced the Lords to yield, **Earl Grey’s June 1832 Great Reform Act** abolished **56 rotten boroughs** and enfranchised industrial cities.",
-      "impact": "By restricting borough votes to **£10 male householders**, the Act enfranchised middle-class factory owners while shutting out working-class labourers in a **\"Great Betrayal\"**.",
-      "bridgeToNext": "That same reformed Parliament immediately confronted shocking **1832 Sadler Committee** evidence exposing the mutilation and beating of mill children.",
+      "catalyst": "Under **5% of men** voted: deserted **Old Sarum** had two MPs while **Manchester, Birmingham, and Leeds** had none, sparking **1831 Bristol Riots**.",
+      "turningPoint": "After May 1832 **\"Stop the Duke, go for gold\"** pressure, **Earl Grey’s June 1832 Great Reform Act** scrapped **56 rotten boroughs** and enfranchised industrial cities.",
+      "impact": "Restricting votes to **£10 male householders** empowered factory owners while shutting out labourers in a **\"Great Betrayal\"**.",
+      "bridgeToNext": "Reformed Parliament soon heard **1832 Sadler Committee** testimony exposing crippled textile mill children.",
       "keyAgents": [
         "Earl Grey",
         "William Lovett"
@@ -382,10 +382,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_ind/ind_l2_b4_lord_shaftesbury_watts_npg.jpg",
       "imageCaption": "Anthony Ashley-Cooper, 7th Earl of Shaftesbury (G. F. Watts, National Portrait Gallery NPG 1012): Parliamentary champion of the landmark 1833 Factory Act and statutory factory inspection.",
-      "catalyst": "In March 1832 former child worker **Matthew Crabtree** testified to **Michael Sadler’s Committee** about starting mill work at age eight, enduring **14–16 hour shifts**, leather-strap beatings, and bowed legs.",
-      "turningPoint": "Championed by **Lord Shaftesbury**, Parliament passed the **August 1833 Factory Act**, banning textile work under age **nine**, capping hours for ages 9–13 at eight hours, and mandating two hours’ schooling.",
-      "impact": "Crucially appointed Britain’s **first four statutory factory inspectors**, establishing the principle that state law could regulate private industrial capitalism.",
-      "bridgeToNext": "While Parliament cautiously regulated child mill hours, rural magistrates in Dorset moved in **1834** to crush peaceful farmworker trade unions at **Tolpuddle**.",
+      "catalyst": "In 1832 **Matthew Crabtree** told **Michael Sadler’s Committee** of starting mill work at eight, enduring **14–16 hour shifts** and strap beatings.",
+      "turningPoint": "Led by **Lord Shaftesbury**, the **August 1833 Factory Act** banned textile work under **nine**, capped shifts for ages 9–13, and mandated schooling.",
+      "impact": "Appointing Britain’s **first four factory inspectors**, the Act proved law could regulate industrial capitalism.",
+      "bridgeToNext": "Yet in **1834**, Dorset magistrates moved to crush peaceful farmworker unions at **Tolpuddle**.",
       "keyAgents": [
         "Lord Shaftesbury"
       ],
@@ -416,10 +416,10 @@
       "imageCaption": "The Copenhagen Fields Trade Union Procession of 21 April 1834 (Islington Mural): Over 100,000 unionists marched peacefully to Whitehall demanding freedom for the six Dorset farm labourers.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
       "mapCaption": "Reference Map: Tolpuddle in Dorset and London’s mass protest centres (1819–1872).",
-      "catalyst": "Remembering the 1830 Swing hangings, six Dorset farmworkers led by Methodist preacher **George Loveless** peacefully formed a **Friendly Society** in Tolpuddle when wages were cut toward six shillings a week.",
-      "turningPoint": "In March 1834 magistrates weaponised an obscure **1797 naval mutiny secret-oaths law** to sentence all six men to **seven years’ penal transportation** in Australia.",
-      "impact": "Over **100,000 trade unionists** marched from Copenhagen Fields with an 800,000-signature petition, forcing the Crown to grant **full pardons in 1836** and defending union rights.",
-      "bridgeToNext": "Convinced that workers would never be safe without political power and clean towns, reformers launched **Chartism (1838)** and **Chadwick’s Sanitary Inquiry (1842)**.",
+      "catalyst": "Six Dorset farmworkers led by **George Loveless** formed a peaceful **Friendly Society** in Tolpuddle when wages fell toward six shillings weekly.",
+      "turningPoint": "In March 1834, magistrates used an obscure **1797 naval secret-oaths law** to sentence all six to **seven years’ Australian transportation**.",
+      "impact": "**100,000+ unionists** marched with an 800,000-signature petition, winning **full pardons in 1836** and protecting union rights.",
+      "bridgeToNext": "Reformers next launched **Chartism (1838)** and **Chadwick’s Sanitary Inquiry (1842)** to win political voice and clean towns.",
       "keyAgents": [
         "William Lovett"
       ],
@@ -450,10 +450,10 @@
       "imageCaption": "Sir Edwin Chadwick (Wellcome Collection M0010963): Poor Law Secretary whose July 1842 Sanitary Report proved Manchester labourers lived an average of just nineteen years.",
       "mapUrl": "/images/snow_cholera_map.jpg",
       "mapCaption": "Dr John Snow’s Epidemiological Dot-Map of Soho (1854, Wellcome Collection L0063431): Proving cholera spread via the sewage-contaminated Broad Street water pump rather than miasma.",
-      "catalyst": "Repeated typhus and cholera outbreaks drained parish Poor Law budgets as breadwinners died young in unsewered northern industrial tenements.",
-      "turningPoint": "In **July 1842**, civil servant **Edwin Chadwick** published statistical surveys proving **Manchester labourers averaged 17–19 years of life** compared with **38 years in rural Rutland**.",
-      "impact": "Proving clean piped water cost less than supporting widows propelled the **1848 Public Health Act**, before Dr John Snow’s **1854 Soho pump map** confirmed cholera was waterborne.",
-      "bridgeToNext": "Alongside sanitary reform, millions of workers denied the vote rallied behind **Chartism**, culminating in the April 1848 Kennington Common demonstration.",
+      "catalyst": "Repeated typhus and cholera outbreaks drained Poor Law budgets as breadwinners died young in unsewered tenements.",
+      "turningPoint": "In **July 1842**, **Edwin Chadwick** published surveys proving **Manchester labourers averaged 17–19 years** of life versus **38 in rural Rutland**.",
+      "impact": "Showing clean water saved money spurred the **1848 Public Health Act**, before John Snow’s **1854 Soho map** proved cholera waterborne.",
+      "bridgeToNext": "Meanwhile, excluded workers rallied behind **Chartism**, peaking at the April 1848 Kennington Common rally.",
       "keyAgents": [
         "Edwin Chadwick"
       ],
@@ -484,10 +484,10 @@
       "imageCaption": "William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common (10 April 1848 daguerreotype, Royal Collection RCIN 2932484): Tens of thousands assembled behind the third People’s Charter petition.",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
       "mapCaption": "Reference Map: Chartist centres and parliamentary reform across Great Britain (1819–1872).",
-      "catalyst": "Shut out by the 1832 £10 property rule and angered by the harsh 1834 Poor Law, **William Lovett** drafted the **May 1838 People’s Charter** demanding **Six Points** for working-class democracy.",
-      "turningPoint": "Demanding **universal male suffrage, secret ballots, paid MPs, equal districts, no property rules, and annual parliaments**, Chartists delivered three giant petitions (1839, 1842, and **10 April 1848 at Kennington Common**).",
-      "impact": "Although MPs rejected all three petitions, Chartism forged Britain’s first nationwide working-class movement—and **five of its Six Points** later became British law.",
-      "bridgeToNext": "Ten summers after Kennington Common, a blistering **July 1858 heatwave** turned the sewage-choked River Thames into a parliamentary emergency.",
+      "catalyst": "Barred by the 1832 £10 rule and angry at the 1834 Poor Law, **William Lovett** drafted the **1838 People’s Charter** with **Six Points**.",
+      "turningPoint": "Demanding **male suffrage, secret ballots, paid MPs, equal seats, no property rules, and annual parliaments**, Chartists presented three huge petitions (**1848 Kennington Common**).",
+      "impact": "MPs rejected every petition, yet Chartism built Britain’s first mass workers’ movement—and **five of Six Points** became law.",
+      "bridgeToNext": "Ten summers later, a **July 1858 heatwave** turned the sewage-choked Thames into a Westminster crisis.",
       "keyAgents": [
         "William Lovett"
       ],
@@ -516,10 +516,10 @@
       "stageNum": 5,
       "imageUrl": "/images/ks3_ind/ind_l3_b4_thames_embankment_bazalgette_1867.jpg",
       "imageCaption": "Section of the Thames Embankment Showing Sir Joseph Bazalgette’s Low-Level Interceptor Sewer (Illustrated London News, 1867, Wellcome Collection M0010346).",
-      "catalyst": "Flushing toilets emptied untreated waste straight into the tidal **River Thames**, which fermented under a blistering **July 1858** heatwave into the suffocating **\"Great Stink\"**.",
-      "turningPoint": "With Commons curtains soaked in chloride of lime failing to block the stench, MPs rushed through **£3 million** in eighteen days for **Sir Joseph Bazalgette** to build **82 miles of brick interceptor sewers**.",
-      "impact": "Using **318 million bricks** and **1,100 miles** of street drains beneath the new Thames Embankment (opened 1865), Bazalgette diverted waste eastward and **banished cholera** from sewaged London.",
-      "bridgeToNext": "As municipal engineering transformed cities and the **1867 Reform Act** enfranchised urban working men, reformers moved in **1872** to abolish open-air voter intimidation.",
+      "catalyst": "Flushing toilets dumped untreated sewage into the **River Thames**, fermenting during a **July 1858** heatwave into the **\"Great Stink\"**.",
+      "turningPoint": "Lime-soaked Commons curtains failed; MPs voted **£3 million** in eighteen days for **Sir Joseph Bazalgette** to build **82 miles of interceptor sewers**.",
+      "impact": "Using **318 million bricks** and **1,100 miles** of drains beneath the Thames Embankment (1865), Bazalgette **banished cholera** from London.",
+      "bridgeToNext": "After the **1867 Reform Act** enfranchised urban working men, reformers moved in **1872** to end voter intimidation.",
       "keyAgents": [
         "Edwin Chadwick"
       ],
@@ -550,10 +550,10 @@
       "imageCaption": "The locked wooden ballot box sealed with red liquorice-stamp wax at the 15 August 1872 Pontefract by-election—Britain’s first parliamentary vote under the Secret Ballot Act (Pontefract Museum).",
       "mapUrl": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
       "mapCaption": "Reference Map: Pontefract (1872) and the geographic march of British parliamentary reform from 1819 to 1872.",
-      "catalyst": "Even after urban working men won votes in 1867, elections took place on open wooden **hustings** where landlords and mill bosses watched how tenants and employees voted.",
-      "turningPoint": "Prime Minister **William Gladstone’s Ballot Act 1872** abolished public hustings and introduced private booths and wax-sealed ballot boxes—first used at **Pontefract on 15 August 1872**.",
-      "impact": "Fulfilled a core **Chartist** demand by ending eviction threats and open bribery, securing independent voting rights on the road to universal suffrage.",
-      "bridgeToNext": "Completes the chronological journey from 1750s coal and Hampshire iron to Victorian public health and secret democratic ballots.",
+      "catalyst": "Even after 1867, open **hustings** let landlords and bosses watch how tenants and workers voted.",
+      "turningPoint": "**William Gladstone’s Ballot Act 1872** replaced public hustings with private booths and wax-sealed ballot boxes—first used at **Pontefract (15 August 1872)**.",
+      "impact": "Fulfilled a core **Chartist** demand by curbing eviction threats and bribery on the road to universal suffrage.",
+      "bridgeToNext": "Completes the journey from 1750s coal and Hampshire iron to Victorian public health and secret ballots.",
       "keyAgents": [
         "William Lovett",
         "Earl Grey"

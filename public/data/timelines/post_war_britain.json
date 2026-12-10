@@ -4,10 +4,10 @@
   "courseTitle": "Rights, Protest & Post-War Britain (1900–Present)",
   "eyebrow": "KEY STAGE 3 HISTORY • YEAR 9 ENQUIRY CHRONOLOGY • 15 MILESTONES",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -60,10 +60,10 @@
       "stageNum": 1,
       "imageUrl": "/images/post_war_britain/millicent_fawcett_portrait.jpg",
       "imageCaption": "Dame Millicent Garrett Fawcett (1847–1929), President of the NUWSS: Uniting 17 societies in 1897 into a 50,000-strong peaceful movement before Emmeline Pankhurst founded the militant WSPU in 1903.",
-      "catalyst": "Excluded from parliamentary elections throughout the nineteenth century, regional women’s suffrage groups united in **1897** under **Dame Millicent Garrett Fawcett** to form the **NUWSS**.",
-      "turningPoint": "While Fawcett’s **50,000 Suffragists** used peaceful petitions and lobbying, **Emmeline Pankhurst** founded the **WSPU** in Manchester in **October 1903** under the motto **'Deeds, not words'**.",
-      "impact": "The **Suffragettes** chained themselves to railings and disrupted rallies, putting female enfranchisement on every newspaper front page while dividing opinion over direct action.",
-      "bridgeToNext": "As arrests mounted in Holloway Prison after 1909, confrontation between Suffragettes and the Liberal government escalated into hunger strikes and street battles.",
+      "catalyst": "Excluded from nineteenth-century elections, suffrage societies united in **1897** under **Dame Millicent Garrett Fawcett** to form the **NUWSS**.",
+      "turningPoint": "Fawcett’s **50,000 Suffragists** used peaceful petitions, while **Emmeline Pankhurst** founded the **WSPU** in **October 1903** under **'Deeds, not words'**.",
+      "impact": "**Suffragettes** chained themselves to railings and disrupted rallies, putting votes for women on front pages while dividing opinion.",
+      "bridgeToNext": "As arrests mounted in Holloway Prison after 1909, protests escalated into hunger strikes and street battles.",
       "keyAgents": [
         "Dame Millicent Garrett Fawcett",
         "Emmeline Pankhurst"
@@ -93,10 +93,10 @@
       "stageNum": 3,
       "imageUrl": "/images/post_war_britain/pwb_l1_b2_cat_and_mouse_poster_1913.jpg",
       "imageCaption": "WSPU poster condemning the 1913 'Cat and Mouse Act' (LSE Women’s Library): Attacking the government’s temporary discharge and re-arrest of weakened suffragette hunger strikers.",
-      "catalyst": "Denied political-prisoner status in Holloway Jail, imprisoned Suffragettes launched **hunger strikes** in 1909, prompting brutal **forced tube-feeding** by prison doctors.",
-      "turningPoint": "Parliament passed the **1913 'Cat and Mouse Act'** to release and re-arrest weakened strikers, **Edith Garrud** trained a **jiu-jitsu Bodyguard**, and **Emily Wilding Davison** died after stepping before King George V’s horse at the **June 1913 Epsom Derby**.",
-      "impact": "Public revulsion at force-feeding and 5,000 mourners marching at Davison’s London funeral kept suffrage central, though militant arson also hardened parliamentary critics.",
-      "bridgeToNext": "When the First World War broke out in August 1914, both wings of the suffrage movement suspended protests to mobilise women for total war.",
+      "catalyst": "Denied political-prisoner status in Holloway Jail, Suffragettes launched **1909 hunger strikes**, met with brutal **forced tube-feeding**.",
+      "turningPoint": "The **1913 'Cat and Mouse Act'** re-arrested weakened strikers, **Edith Garrud** trained a **jiu-jitsu Bodyguard**, and **Emily Wilding Davison** died at the **June 1913 Epsom Derby**.",
+      "impact": "Revulsion at force-feeding and 5,000 mourners at Davison’s funeral kept suffrage urgent, though arson angered critics.",
+      "bridgeToNext": "When war broke out in August 1914, suffrage groups paused protests to support total war.",
       "keyAgents": [
         "Emmeline Pankhurst"
       ],
@@ -125,10 +125,10 @@
       "stageNum": 5,
       "imageUrl": "/images/post_war_britain/canary_girls_chilwell_1917.jpg",
       "imageCaption": "Female munitions workers ('Canary Girls') at Chilwell Shell Filling Factory (July 1917, IWM Q 30040): Wartime industrial service helped win the Representation of the People Act in February 1918.",
-      "catalyst": "Suspending suffrage militancy in August 1914, over **1.5 million women** entered factories, farms, transport, and hospitals while millions of men fought overseas.",
-      "turningPoint": "Risking toxic TNT poisoning and deadly blasts as **'Canary Girls'**, women proved indispensable, persuading Parliament to pass the **Representation of the People Act in February 1918**.",
-      "impact": "The Act enfranchised **8.4 million women aged over 30** who met a property qualification (alongside all men over 21), paving the way for equal votes at 21 in 1928.",
-      "bridgeToNext": "Two decades later, a second total war and mass civilian evacuation exposed deep urban poverty and sparked demands for a post-war Welfare State.",
+      "catalyst": "Pausing militancy in August 1914, **1.5 million+ women** entered factories, farms, transport, and hospitals while men fought abroad.",
+      "turningPoint": "Risking toxic TNT poisoning as **'Canary Girls'**, women proved indispensable, winning the **Representation of the People Act in February 1918**.",
+      "impact": "The Act enfranchised **8.4 million women over 30** meeting property rules (plus all men over 21), leading to equal votes in 1928.",
+      "bridgeToNext": "Two decades later, evacuation in a second total war exposed urban poverty and fuelled Welfare State demands.",
       "keyAgents": [
         "Dame Millicent Garrett Fawcett",
         "Emmeline Pankhurst"
@@ -158,10 +158,10 @@
       "stageNum": 2,
       "imageUrl": "/images/post_war_britain/beveridge_report_title_page_1942.jpg",
       "imageCaption": "Title page of Sir William Beveridge’s landmark report Social Insurance and Allied Services (November/December 1942, Cmd. 6404), selling over 630,000 copies.",
-      "catalyst": "**Operation Pied Piper** (September 1939) evacuated **1.5 million urban children and mothers** to rural homes, shocking host families with inner-city rickets, lice, and malnutrition while the Blitz forged cross-class solidarity.",
-      "turningPoint": "In **December 1942**, civil servant **Sir William Beveridge** published his bestselling report (*630,000+ copies sold*), proposing **'cradle to grave'** social insurance to slay **Five Giants**: Want, Disease, Ignorance, Squalor, and Idleness.",
-      "impact": "Queues formed outside bookshops as soldiers and civilians embraced Beveridge’s vision that post-war Britain must never return to 1930s poverty.",
-      "bridgeToNext": "When Nazi Germany surrendered in 1945, British voters went to the polls determined to turn Beveridge’s wartime blueprint into law.",
+      "catalyst": "**Operation Pied Piper** (1939) evacuated **1.5 million urban children and mothers**, shocking rural hosts with rickets, lice, and poverty.",
+      "turningPoint": "In **December 1942**, **Sir William Beveridge’s** report (*630,000+ copies*) proposed **'cradle to grave'** insurance to slay **Five Giants**: Want, Disease, Ignorance, Squalor, and Idleness.",
+      "impact": "Soldiers and civilians queued for the report, vowing never to return to 1930s poverty.",
+      "bridgeToNext": "When Nazi Germany fell in 1945, voters went to the polls to turn Beveridge’s plan into law.",
       "keyAgents": [
         "Sir William Beveridge"
       ],
@@ -190,10 +190,10 @@
       "stageNum": 3,
       "imageUrl": "/images/upgraded/ks3-modern/pwb_l2_src_c_clement_attlee_portrait.jpg",
       "imageCaption": "Prime Minister Clement Attlee (1883–1967): Winning a 146-seat Labour landslide in July 1945 on Let Us Face the Future to build the Welfare State and abolish Victorian workhouses.",
-      "catalyst": "Although voters admired Winston Churchill’s wartime leadership, millions associated the Conservatives with **1930s mass unemployment**, means-tested dole queues, and the **1936 Jarrow March**.",
-      "turningPoint": "Campaigning on *Let Us Face the Future*, **Clement Attlee’s Labour Party** won a **146-seat landslide in July 1945** and passed the **National Insurance Act (1946)** alongside nationalising key industries.",
-      "impact": "Coupled with the 1948 National Assistance Act, Labour permanently **abolished Victorian Poor Law workhouses**, replacing charity stigma with universal flat-rate pensions and benefits.",
-      "bridgeToNext": "Rebuilding Blitz-damaged cities and staffing new public services soon created an acute post-war labour shortage across Britain.",
+      "catalyst": "While admiring Churchill’s war leadership, millions linked Conservatives with **1930s unemployment**, dole queues, and the **1936 Jarrow March**.",
+      "turningPoint": "**Clement Attlee’s Labour Party** won a **146-seat landslide in July 1945**, passing the **National Insurance Act (1946)** and nationalising key industries.",
+      "impact": "With the 1948 National Assistance Act, Labour **abolished Victorian workhouses**, replacing stigma with universal pensions and benefits.",
+      "bridgeToNext": "Rebuilding bombed cities and staffing new public services soon created an acute post-war labour shortage.",
       "keyAgents": [
         "Sir William Beveridge",
         "Aneurin 'Nye' Bevan"
@@ -229,10 +229,10 @@
       "imageCaption": "Official passenger manifest for HMT Empire Windrush docking at Tilbury on 22 June 1948 (The National Archives BT 26/1237), listing mechanics, nurses, clerks, and RAF veterans.",
       "mapUrl": "/images/post_war_britain/maps/ks3_pwb_map_l3_empire_windrush_voyage_1948.svg",
       "mapCaption": "Reference Map: The 8,000-mile voyage of HMT Empire Windrush from Trinidad and Jamaica to Tilbury Docks (May–June 1948) and London settlement hubs.",
-      "catalyst": "Clearing Blitz ruins and running railways, buses, and hospitals demanded hundreds of thousands of workers, while the **British Nationality Act 1948** confirmed full **CUKC citizenship** for 800 million Empire subjects.",
-      "turningPoint": "On **22 June 1948**, **HMT Empire Windrush** docked at **Tilbury** carrying **492 Caribbean passengers**—including RAF veterans, nurses, and calypsonian **Lord Kitchener** singing *'London is the Place for Me'*.",
-      "impact": "Commonwealth citizens arrived legally with British passports and voting rights to help rebuild post-war Britain, laying the foundations of modern multicultural society.",
-      "bridgeToNext": "Thirteen days after the Windrush docked at Tilbury, Health Minister Aneurin Bevan opened the doors of the free National Health Service.",
+      "catalyst": "Rebuilding bombed cities demanded workers, while the **British Nationality Act 1948** confirmed **CUKC citizenship** for 800 million Empire subjects.",
+      "turningPoint": "On **22 June 1948**, **HMT Empire Windrush** docked at **Tilbury** with **492 Caribbean passengers**—including RAF veterans, nurses, and **Lord Kitchener**.",
+      "impact": "Commonwealth citizens arrived legally with British passports to rebuild Britain, shaping modern multicultural society.",
+      "bridgeToNext": "Thirteen days later, Health Minister Aneurin Bevan opened the doors of the free National Health Service.",
       "keyAgents": [
         "Claudia Jones"
       ],
@@ -261,10 +261,10 @@
       "stageNum": 5,
       "imageUrl": "/images/bevan_first_day_nhs_1948.jpg",
       "imageCaption": "Health Minister Aneurin Bevan visiting 13-year-old patient Sylvia Beckingham at Park Hospital, Manchester on 'The Appointed Day' (5 July 1948), launching free universal healthcare.",
-      "catalyst": "Private doctors in the **British Medical Association (BMA)** fiercely resisted becoming salaried state employees, threatening to boycott Labour’s planned health service.",
-      "turningPoint": "Health Minister **Aneurin 'Nye' Bevan** won consultants over (*'stuffed their mouths with gold'*) by allowing private pay-beds, opening the **National Health Service** on **5 July 1948**.",
-      "impact": "Funded through general taxation, hospital care, family doctors, dental work, and **NHS spectacles** became **free at the point of delivery** for every resident—staffed increasingly by Windrush nurses.",
-      "bridgeToNext": "Even as Caribbean nurses and rail staff sustained Britain’s new public services, they encountered a harsh informal 'colour bar' in 1950s housing.",
+      "catalyst": "Doctors in the **British Medical Association (BMA)** resisted state salaries, threatening to boycott Labour’s planned health service.",
+      "turningPoint": "Minister **Aneurin 'Nye' Bevan** won over consultants (*'stuffed their mouths with gold'*) with private beds, opening the **NHS** on **5 July 1948**.",
+      "impact": "Tax-funded hospitals, GPs, dentists, and **NHS spectacles** became **free at delivery**—staffed increasingly by Windrush nurses.",
+      "bridgeToNext": "Yet Caribbean nurses and rail workers soon encountered a harsh informal 'colour bar' in 1950s housing.",
       "keyAgents": [
         "Aneurin 'Nye' Bevan"
       ],
@@ -293,10 +293,10 @@
       "stageNum": 4,
       "imageUrl": "/images/post_war_britain/pwb_l3_b3_brixton_electric_avenue_market.jpg",
       "imageCaption": "Electric Avenue in Brixton Market: Shut out by private landlords’ 'colour bar' signs and bank mortgage refusals, Caribbean families pooled weekly 'pardner' savings to buy homes.",
-      "catalyst": "With no anti-discrimination laws on Britain’s statute books in the 1950s, landlords and employers could openly turn away Black and Irish citizens.",
-      "turningPoint": "Boarding-house windows displayed notorious **'No Blacks, No Dogs, No Irish'** signs and banks refused mortgages, prompting Caribbean families to form cooperative weekly **'pardner' savings clubs**.",
-      "impact": "Pooling community funds enabled Windrush families to buy freehold homes and build vibrant cultural and commercial hubs in **Brixton**, **Notting Hill**, and cities across Britain.",
-      "bridgeToNext": "Alongside domestic struggles over equality in the 1950s, Cold War Britain raced to build atomic and thermonuclear weapons.",
+      "catalyst": "Without anti-discrimination laws in 1950s Britain, landlords and employers openly turned away Black and Irish citizens.",
+      "turningPoint": "Windows showed **'No Blacks, No Dogs, No Irish'** signs and banks refused loans, so Caribbean families formed cooperative **'pardner' savings clubs**.",
+      "impact": "Pooled funds helped Windrush families buy homes and build thriving cultural hubs in **Brixton** and **Notting Hill**.",
+      "bridgeToNext": "Meanwhile in the 1950s Cold War, Britain raced to build atomic and thermonuclear weapons.",
       "keyAgents": [
         "Claudia Jones"
       ],
@@ -325,10 +325,10 @@
       "stageNum": 1,
       "imageUrl": "/images/post_war_britain/pwb_l5_b0_operation_grapple_hbomb_1957.jpg",
       "imageCaption": "Mushroom cloud of Britain’s Operation Grapple thermonuclear test off Malden Island in the Pacific (15 May 1957), five years after the 1952 Operation Hurricane atomic test.",
-      "catalyst": "Determined to preserve great-power prestige and not rely solely on Washington against Soviet aggression, both **Attlee** and **Churchill** backed an independent British nuclear deterrent.",
-      "turningPoint": "Britain became the **third nuclear power** with **Operation Hurricane** off Western Australia (**October 1952**) and detonated its first megaton hydrogen bomb in **Operation Grapple** (**May 1957**).",
-      "impact": "Thermonuclear blasts a thousand times stronger than Hiroshima—and growing scientific alarm over **radioactive fallout**—convinced critics that nuclear war meant national extinction.",
-      "bridgeToNext": "Horror at atmospheric H-bomb fallout galvanised philosophers, church leaders, and artists in London to launch a mass peace movement in February 1958.",
+      "catalyst": "To preserve global status without relying solely on Washington, **Attlee** and **Churchill** backed an independent British nuclear deterrent.",
+      "turningPoint": "Britain became the **third nuclear power** with **Operation Hurricane** (**October 1952**) and tested its first megaton hydrogen bomb in **Operation Grapple** (**May 1957**).",
+      "impact": "Blasts 1,000 times stronger than Hiroshima—plus **radioactive fallout**—convinced critics nuclear war meant extinction.",
+      "bridgeToNext": "Fallout fears spurred thinkers and campaigners in London to launch a mass peace movement in February 1958.",
       "keyAgents": [
         "Bertrand Russell"
       ],
@@ -359,10 +359,10 @@
       "imageCaption": "CND marchers carrying regional banners through Berkshire: Over Easter 1958, thousands walked 52 miles to the Atomic Weapons Research Establishment at Aldermaston.",
       "mapUrl": "/images/post_war_britain/maps/ks3_pwb_map_l5_protest_rights_nuclear_britain_1958_83.svg",
       "mapCaption": "Reference Map: Post-War Protest & Nuclear Britain (1958–1983)—plotting the 52-mile Aldermaston route, Bristol Bus Boycott, York ROC Bunker, and RAF Greenham Common.",
-      "catalyst": "Moral outrage over hydrogen-bomb testing united philosopher **Bertrand Russell**, St Paul’s **Canon John Collins**, students, and pacifists behind **unilateral nuclear disarmament**.",
-      "turningPoint": "Launching **CND** in **February 1958** with **Gerald Holtom’s** semaphore **'N' and 'D'** peace logo, tens of thousands marched **52 miles** over **Easter 1958** to the weapons laboratory at **Aldermaston**.",
-      "impact": "Holtom’s badge became the universal global symbol of peace, and the annual Aldermaston marches gave birth to a vibrant post-war youth protest culture.",
-      "bridgeToNext": "Later that same year, violent racist attacks in West London tested the resilience of Britain’s Caribbean community and sparked cultural resistance.",
+      "catalyst": "Outrage over H-bomb tests united philosopher **Bertrand Russell**, **Canon John Collins**, students, and pacifists behind **unilateral nuclear disarmament**.",
+      "turningPoint": "Launching **CND** (**February 1958**) with **Gerald Holtom’s** peace logo, thousands marched **52 miles** over **Easter 1958** to **Aldermaston**.",
+      "impact": "Holtom’s badge became the global peace symbol, while Aldermaston ignited vibrant post-war youth protest.",
+      "bridgeToNext": "Later in 1958, racist violence in West London tested Caribbean resilience and sparked cultural defiance.",
       "keyAgents": [
         "Bertrand Russell"
       ],
@@ -391,10 +391,10 @@
       "stageNum": 5,
       "imageUrl": "/images/post_war_britain/pwb_l3_b4_notting_hill_carnival_parade.jpg",
       "imageCaption": "Young masquerader at the Notting Hill Carnival: Founded indoors at St Pancras Town Hall by Trinidadian journalist Claudia Jones in January 1959 to heal trauma after the 1958 riots.",
-      "catalyst": "In late **August 1958**, white **'Teddy Boy'** mobs armed with iron bars and petrol bombs attacked Black residents in **Notting Hill** while police offered little protection.",
-      "turningPoint": "Answering fear with pride, Trinidadian activist **Claudia Jones** founded the **West Indian Gazette** in Brixton and staged the first indoor **Caribbean Carnival** at St Pancras Town Hall in **January 1959**.",
-      "impact": "Broadcast by the BBC with steel bands and calypso, Jones’s festival asserted *'a people’s art is the genesis of their freedom'* and grew into **Notting Hill Carnival**.",
-      "bridgeToNext": "Four years later in Bristol, Black activists moved from cultural resilience to an organised economic boycott against workplace segregation.",
+      "catalyst": "In **August 1958**, white **'Teddy Boy'** mobs attacked Black residents in **Notting Hill** with iron bars while police offered little protection.",
+      "turningPoint": "Trinidadian activist **Claudia Jones** founded the **West Indian Gazette** and staged the first **Caribbean Carnival** at St Pancras Town Hall (**January 1959**).",
+      "impact": "Televised by the BBC with steel bands and calypso, Jones’s festival grew into **Notting Hill Carnival**.",
+      "bridgeToNext": "Four years later in Bristol, activists launched an economic boycott against workplace segregation.",
       "keyAgents": [
         "Claudia Jones"
       ],
@@ -423,10 +423,10 @@
       "stageNum": 2,
       "imageUrl": "/images/post_war_britain/pwb_l4_b1_bristol_omnibus_bus_1257.jpg",
       "imageCaption": "Preserved Bristol Omnibus Company double-decker: When managers cancelled qualified 18-year-old applicant Guy Bailey’s interview on learning he was West Indian, activists launched a citywide boycott.",
-      "catalyst": "Despite a shortage of 200 crew members, the state-owned **Bristol Omnibus Company**—backed by a local **TGWU union** vote—refused to hire Black or Asian bus drivers and conductors.",
-      "turningPoint": "Youth worker **Paul Stephenson** arranged an interview for qualified 18-year-old **Guy Bailey**; when managers cancelled it on learning Bailey was West Indian, the **West Indian Development Council** launched a boycott on **30 April 1963**.",
-      "impact": "Inspired by the 1955 **Montgomery Bus Boycott**, Roy Hackett, Owen Henry, Audley Evans, and Stephenson rallied thousands of Bristolians to walk to work and starve the company of fares.",
-      "bridgeToNext": "As empty green-and-cream buses lost money through the summer of 1963, students and national politicians joined the Bristol campaign.",
+      "catalyst": "Despite crew shortages, the **Bristol Omnibus Company**—backed by a **TGWU union** vote—refused to hire Black or Asian crews.",
+      "turningPoint": "**Paul Stephenson** booked an interview for qualified 18-year-old **Guy Bailey**; when managers cancelled it, the **West Indian Development Council** launched a boycott (**30 April 1963**).",
+      "impact": "Inspired by Montgomery, Roy Hackett and Stephenson rallied thousands to walk and starve the company of fares.",
+      "bridgeToNext": "As empty buses lost money through summer 1963, students and national politicians backed Bristol’s protest.",
       "keyAgents": [
         "Paul Stephenson OBE"
       ],
@@ -455,10 +455,10 @@
       "stageNum": 4,
       "imageUrl": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
       "imageCaption": "University of Bristol students marching in May 1963 with 'No Colour Bar' placards alongside backing from local MP Tony Benn and Labour leader Harold Wilson.",
-      "catalyst": "Pickets by **University of Bristol students**, church groups, and the High Commissioner for Trinidad & Tobago turned a local dispute into a national scandal.",
-      "turningPoint": "Bristol South East MP **Tony Benn** and Labour leader **Harold Wilson** publicly backed the boycott, forcing the company and union to scrap the colour bar on **28 August 1963**—the very day of Martin Luther King’s *'I Have a Dream'* speech.",
-      "impact": "In September 1963, Sikh graduate **Raghbir Singh** became Bristol’s first non-white bus conductor, soon joined by **Norman Samuels** and fellow Black and Asian crews.",
-      "bridgeToNext": "Victory on Bristol’s buses gave Harold Wilson a clear mandate when Labour won office the following year to outlaw racial discrimination nationwide.",
+      "catalyst": "Pickets by **University of Bristol students** and churches turned a local dispute into a national scandal.",
+      "turningPoint": "Bristol MP **Tony Benn** and Labour leader **Harold Wilson** backed the boycott, forcing bosses and unions to end the colour bar on **28 August 1963**.",
+      "impact": "In September 1963, Sikh graduate **Raghbir Singh** became Bristol’s first non-white conductor, soon joined by **Norman Samuels**.",
+      "bridgeToNext": "Victory in Bristol gave Harold Wilson a clear mandate to outlaw racial discrimination nationwide.",
       "keyAgents": [
         "Paul Stephenson OBE"
       ],
@@ -487,10 +487,10 @@
       "stageNum": 5,
       "imageUrl": "/images/bristol_bus_boycott_mural.jpg",
       "imageCaption": "'Equality 63' mural in Bristol recording how the 1963 bus boycott victory paved the way for Britain’s landmark Race Relations Acts of 1965 and 1968.",
-      "catalyst": "The Bristol Bus Boycott proved that without parliamentary legislation, private landlords and employers across Britain could still practise open racial exclusion.",
-      "turningPoint": "Prime Minister **Harold Wilson’s** government passed the **Race Relations Act 1965** banning discrimination in public places, then extended legal protection to **housing and employment** in the **Race Relations Act 1968**.",
-      "impact": "These pioneering statutes laid the legal cornerstone for later British equality laws, culminating in the modern Equality Act framework.",
-      "bridgeToNext": "As civil-rights campaigns reshaped British law, renewed Cold War missile tensions in the early 1980s ignited a dramatic second wave of anti-nuclear protest.",
+      "catalyst": "Bristol proved that without legislation, private landlords and employers could still practise open racial exclusion.",
+      "turningPoint": "Prime Minister **Harold Wilson** passed the **Race Relations Act 1965** banning public discrimination, then covered **housing and jobs** in the **1968 Act**.",
+      "impact": "These pioneering statutes laid the legal foundation for modern British equality law.",
+      "bridgeToNext": "As civil-rights laws evolved, renewed Cold War missile tensions in the 1980s sparked new anti-nuclear protests.",
       "keyAgents": [
         "Paul Stephenson OBE"
       ],
@@ -521,10 +521,10 @@
       "imageCaption": "Women linking hands around the perimeter fence of RAF Greenham Common in Berkshire (12 December 1982), opposing the stationing of 96 US nuclear cruise missiles.",
       "mapUrl": "/images/post_war_britain/maps/ks3_pwb_map_l5_protest_rights_nuclear_britain_1958_83.svg",
       "mapCaption": "Reference Map: Whitehall’s Protect and Survive, the semi-subterranean York ROC Bunker, and the Women’s Peace Camp at RAF Greenham Common.",
-      "catalyst": "While officials manned reinforced **Royal Observer Corps bunkers** like York (1961), the Home Office’s **May 1980 *Protect and Survive* booklet** told families facing a four-minute warning to shelter behind indoor doors and sandbags.",
-      "turningPoint": "Historian **E. P. Thompson** countered with *Protest and Survive*, and in **December 1982** **30,000 women** linked hands to **'Embrace the Base'** around the nine-mile fence at **RAF Greenham Common** against US cruise missiles.",
-      "impact": "From Suffragettes and Windrush pioneers to Bristol boycotters and Greenham women, twentieth-century citizen protest repeatedly expanded democratic rights and public accountability across Britain.",
-      "bridgeToNext": "Peaceful civic direct action—from 1918 suffrage and the 1948 NHS to 1960s civil rights and 1980s peace camps—remains a defining force in modern British democracy.",
+      "catalyst": "Officials manned **Royal Observer Corps bunkers** like York (1961), while **1980’s *Protect and Survive*** told families to shelter behind doors.",
+      "turningPoint": "**E. P. Thompson** answered with *Protest and Survive*, and in **December 1982** **30,000 women** linked hands around **RAF Greenham Common** against US cruise missiles.",
+      "impact": "From Suffragettes and Windrush pioneers to Bristol and Greenham, citizen protest repeatedly expanded British rights and accountability.",
+      "bridgeToNext": "Civic direct action—from 1918 votes and the 1948 NHS to 1960s civil rights—remains vital to British democracy.",
       "keyAgents": [
         "Bertrand Russell"
       ],

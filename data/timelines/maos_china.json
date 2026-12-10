@@ -4,10 +4,10 @@
   "courseTitle": "Mao's China, 1945–76",
   "eyebrow": "Edexcel GCSE Paper 3 Option 32 • Living Chronology (1945–76)",
   "beatLabels": {
-    "catalyst": "1. Causes & Context (12m Why)",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Impact & Interpretation Lens (20m Q3d)",
-    "bridgeBadge": "🔗 Chronological Bridge"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -383,9 +383,9 @@
       "imageCaption": "Mass public rally in July 1967 condemning Head of State Liu Shaoqi prior to his 1968 expulsion (Public Domain).",
       "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
       "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
-      "catalyst": "Political effects saw over 60% of senior CCP cadres purged, Revolutionary Committees replace ministries, Liu Shaoqi die in isolation (1969), and Deng exiled to Jiangxi.",
-      "turningPoint": "Social effects poisoned family trust and crippled education: universities closed four years, 130 million missed normal schooling, and a Lost Generation lacked trained skills.",
-      "impact": "Moving 17 million urban youths to villages strained commune rations, though Zhou Enlai preserved basic production teams to prevent famine while peasant incomes stagnated.",
+      "catalyst": "Over 60% of senior CCP cadres were purged, Revolutionary Committees replaced ministries, Liu Shaoqi died in isolation (1969), and Deng was exiled to Jiangxi.",
+      "turningPoint": "Universities closed for four years, 130 million lost normal schooling, and a Lost Generation lacked trained skills as family trust collapsed.",
+      "impact": "Sending 17 million youths to villages strained rations, though Zhou Enlai preserved production teams while peasant incomes stagnated.",
       "bridgeToNext": "Leads into Enquiry 12: KT 3.4: The End of the Cultural Revolution, 1968–76.",
       "keyAgents": [
         "Liu Shaoqi, Deng & CCP Cadres",
@@ -414,9 +414,9 @@
       "imageCaption": "Founding of the Beijing Revolutionary Committee at Workers’ Stadium as military-backed committees replaced purged offices (Public Domain).",
       "mapUrl": "/images/maos_china/atlas/maos_china_era_3_cultural_rev_1966_76.svg",
       "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 3.",
-      "catalyst": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
-      "turningPoint": "Lin Biao’s fall increased Zhou Enlai’s influence—hosting Nixon in 1972—and enabled the return to power of Deng Xiaoping in 1973 behind the Four Modernisations.",
-      "impact": "In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four without bloodshed, sparking public celebration and paving Deng Xiaoping’s eventual rise.",
+      "catalyst": "Stalled railways, Soviet border fears, and smashed rivals pushed Mao to deploy the PLA to disband the Red Guards across campuses and factories.",
+      "turningPoint": "Lin Biao’s fall boosted Zhou Enlai—hosting Nixon in 1972—and enabled Deng Xiaoping’s 1973 return behind the Four Modernisations.",
+      "impact": "In October 1976, Hua Guofeng and veteran marshals arrested the Gang of Four bloodlessly, sparking celebration and Deng’s eventual rise.",
       "bridgeToNext": "Leads into Enquiry 13: KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76.",
       "keyAgents": [
         "Mao & the PLA",
@@ -445,9 +445,9 @@
       "imageCaption": "Cultural Revolution poster declaring that \"The Sunshine of Mao Zedong Thought Illuminates the Path\"—combining bright mass artwork with political devotion (CC BY 2.0).",
       "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
       "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
-      "catalyst": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
-      "turningPoint": "The ‘cult of Mao’ spread through a billion Little Red Books, enamel badges, and daily bowing rituals that equated personal loyalty to Mao with citizenship.",
-      "impact": "Under the 1954 regulations, over a thousand Reform Through Labour (Laogai) camps forced millions of political and class prisoners into harsh toil and weekly confessions.",
+      "catalyst": "CCP propaganda used posters, loudspeakers, and the People’s Daily to broadcast uniform slogans across cities and illiterate villages.",
+      "turningPoint": "The ‘cult of Mao’ spread through a billion Little Red Books, badges, and daily bowing rituals equating loyalty to Mao with citizenship.",
+      "impact": "Under 1954 regulations, over 1,000 Reform Through Labour (Laogai) camps forced millions of political prisoners into harsh toil and confessions.",
       "bridgeToNext": "Leads into Enquiry 14: KT 4.2: Family Life and the Role of Women, 1949–76.",
       "keyAgents": [
         "Central Propaganda Dept",
@@ -507,9 +507,9 @@
       "imageCaption": "Hanyu Pinyin phonetic chart adopted in 1958—giving peasant and worker learners a simple alphabet guide to pronouncing Chinese characters (Public Domain).",
       "mapUrl": "/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg",
       "mapCaption": "Natural Earth GIS Historical Atlas — Key Topic 4.",
-      "catalyst": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
-      "turningPoint": "The collapse of education after 1966 saw exams scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of trained specialists.",
-      "impact": "Healthcare reforms doubled life expectancy towards 65 and cut infant deaths, yet failed during the censored Great Famine and damaged specialist surgery after 1966.",
+      "catalyst": "With 80% peasant illiteracy blocking economic plans, the CCP tripled primary enrolments and ran winter literacy classes.",
+      "turningPoint": "After 1966, exams were scrapped, campuses shut, teachers attacked, and merit replaced by class labels, starving China of specialists.",
+      "impact": "Healthcare reforms doubled life expectancy towards 65 and cut infant deaths, though they failed during the Great Famine and hit specialist surgery after 1966.",
       "bridgeToNext": "Leads into Enquiry 16: KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76.",
       "keyAgents": [
         "Ministry of Education & Villages",

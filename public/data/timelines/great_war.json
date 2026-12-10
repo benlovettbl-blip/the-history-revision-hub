@@ -4,10 +4,10 @@
   "courseTitle": "Causes of the Great War: Unification to Sarajevo (1862–1914)",
   "eyebrow": "Key Stage 3 History • Year 9 Origins of WWI Enquiry",
   "beatLabels": {
-    "catalyst": "1. Context & Trigger",
-    "turningPoint": "2. Key Turning Point",
-    "impact": "3. Historical Consequence",
-    "bridgeBadge": "🔗 Leads To Next"
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
   },
   "streamFilters": [],
   "eras": [
@@ -62,10 +62,10 @@
       "imageCaption": "Wilhelm Camphausen, Napoleon III Captured After Sedan (2 September 1870, Deutsches Historisches Museum): Bismarck meets the defeated French Emperor after Prussian encirclement.",
       "mapUrl": "/images/great_war/maps/gw1_map_l1_german_unification_alsace_lorraine_1871.svg",
       "mapCaption": "Reference Map: Prussian expansion, the 1870–71 Franco-Prussian War, and German Unification in Central Europe.",
-      "catalyst": "With Central Europe split into **39 German states**, Prussian Minister-President **Otto von Bismarck** declared in **1862** that great questions are decided by **\"Blood and Iron\"**, defeating Denmark (1864) and Austria (1866).",
-      "turningPoint": "Armed with **Krupp breech-loading steel cannon** and rapid military railways, Prussian armies encircled France at **Sedan on 2 September 1870**, capturing **Emperor Napoleon III** and over 80,000 troops.",
-      "impact": "Toppled France’s Second Empire and rallied independent southern German kingdoms behind Prussian leadership.",
-      "bridgeToNext": "Four months later inside occupied France, German princes proclaimed a new **continental superpower** in the Palace of **Versailles**.",
+      "catalyst": "With Germany split into **39 states**, Prussian leader **Otto von Bismarck** declared in **1862** that crises are settled by **\"Blood and Iron\"**, defeating Denmark (1864) and Austria (1866).",
+      "turningPoint": "Using **Krupp steel cannon** and railways, Prussia encircled France at **Sedan (2 September 1870)**, capturing **Emperor Napoleon III** and 80,000 troops.",
+      "impact": "Toppled France’s Second Empire and rallied southern German states behind Prussian leadership.",
+      "bridgeToNext": "Four months later, German princes proclaimed a **continental superpower** inside **Versailles**.",
       "keyAgents": [
         "Otto von Bismarck"
       ],
@@ -96,10 +96,10 @@
       "imageCaption": "Anton von Werner, Proclamation of the German Empire at Versailles (18 January 1871): Wilhelm I is acclaimed Kaiser in the Hall of Mirrors with Bismarck in white uniform.",
       "mapUrl": "/images/great_war/maps/gw1_map_l1_german_unification_alsace_lorraine_1871.svg",
       "mapCaption": "Reference Map: The newly unified German Empire and the annexed coal-and-iron provinces of Alsace-Lorraine (May 1871).",
-      "catalyst": "On **18 January 1871**, German princes gathered inside Louis XIV’s **Hall of Mirrors at Versailles** to crown Prussian King Wilhelm I as **German Emperor (Kaiser)**.",
-      "turningPoint": "Under the **10 May 1871 Treaty of Frankfurt**, Bismarck imposed a **5 billion gold franc indemnity** and annexed France’s iron-and-coal borderlands of **Alsace-Lorraine**.",
-      "impact": "Overturned Europe’s balance of power overnight while inflicting a permanent territorial wound that made **France** an implacable enemy on Germany’s western border.",
-      "bridgeToNext": "Dreading a future **two-front war**, Bismarck moved between **1879 and 1882** to lock Central Europe into a defensive military bloc.",
+      "catalyst": "On **18 January 1871**, German princes gathered in **Versailles’ Hall of Mirrors** to crown Prussian King Wilhelm I as **Kaiser**.",
+      "turningPoint": "The **10 May 1871 Treaty of Frankfurt** imposed a **5 billion franc indemnity** and annexed France’s iron-and-coal provinces of **Alsace-Lorraine**.",
+      "impact": "Upended Europe’s balance of power and turned **France** into an implacable enemy on Germany’s western border.",
+      "bridgeToNext": "Dreading a **two-front war**, Bismarck built a defensive Central European bloc between **1879 and 1882**.",
       "keyAgents": [
         "Otto von Bismarck"
       ],
@@ -234,10 +234,10 @@
       "imageCaption": "HMS Majestic at the Spithead Fleet Review (Charles Dixon, 1897): Importing over 60% of its food by sea, island Britain enforced the 1889 Two-Power Standard.",
       "mapUrl": "/units/great_war/assets/map_lesson2_b.png",
       "mapCaption": "Walter Crane, Imperial Federation Map of the World (1886), illustrating the global sea lanes Britain’s Two-Power Standard guarded.",
-      "catalyst": "Importing **over 60% of its food by sea**, island Britain passed the **1889 Naval Defence Act**, requiring the Royal Navy to match the next two largest fleets combined.",
-      "turningPoint": "In **March 1890**, twenty-nine-year-old **Kaiser Wilhelm II** dismissed **Bismarck**, let the Russian **Reinsurance Treaty** lapse, and launched **Weltpolitik** demanding Germany’s **\"place in the sun\"**.",
-      "impact": "Shattered Bismarck’s cautious balance of power: isolated Russia looked westward to Paris while Wilhelm craved an ocean battlefleet.",
-      "bridgeToNext": "Within four years (**1894**), French gold sealed the **Franco-Russian Alliance**, while **Admiral von Tirpitz** launched Germany’s naval challenge (**1898–1900**).",
+      "catalyst": "Importing **60%+ of its food by sea**, Britain passed the **1889 Naval Defence Act**, matching the next two navies combined.",
+      "turningPoint": "In **March 1890**, **Kaiser Wilhelm II** sacked **Bismarck**, dropped the Russian **Reinsurance Treaty**, and launched **Weltpolitik** for a **\"place in the sun\"**.",
+      "impact": "Shattered Bismarck’s diplomatic balance: isolated Russia looked to France while Wilhelm sought an ocean battlefleet.",
+      "bridgeToNext": "By **1894**, Paris and Moscow allied, while **Admiral von Tirpitz** launched Germany’s naval challenge (**1898–1900**).",
       "keyAgents": [
         "Kaiser Wilhelm II",
         "Otto von Bismarck"
@@ -267,10 +267,10 @@
       "stageNum": 2,
       "imageUrl": "/images/great_war/gw1_l3_b1_sms_nassau_high_seas_fleet.jpg",
       "imageCaption": "German Battleship SMS Nassau of the High Seas Fleet (U.S. Naval History NH 46827): Built under Admiral von Tirpitz’s Naval Laws directly across the North Sea.",
-      "catalyst": "After Wilhelm dropped the Russian treaty, French loans financed Russian strategic railways, sealing the **1894 Franco-Russian Military Alliance** on both German borders.",
-      "turningPoint": "In **1898 and 1900**, Naval Secretary **Admiral Alfred von Tirpitz** steered **German Naval Laws** through the Reichstag to build a powerful North Sea fleet under **\"Risk Theory\"** (*Risikotheorie*).",
-      "impact": "Instead of scaring Britain into neutrality, concentrating German battleships hours from England convinced London that Germany threatened British survival.",
-      "bridgeToNext": "Naval alarm pushed Britain to end \"Splendid Isolation\" via the **1904 Entente Cordiale**—immediately tested by Wilhelm at **Tangier in March 1905**.",
+      "catalyst": "After Wilhelm dropped Russia, French loans backed Russian railways, sealing the **1894 Franco-Russian Military Alliance** on both German flanks.",
+      "turningPoint": "In **1898 and 1900**, **Admiral Alfred von Tirpitz** passed **German Naval Laws** to build a North Sea fleet under **\"Risk Theory\"** (*Risikotheorie*).",
+      "impact": "Concentrating German battleships hours from England convinced London that Germany threatened British survival.",
+      "bridgeToNext": "Naval alarm prompted Britain’s **1904 Entente Cordiale**—soon tested by Wilhelm at **Tangier (March 1905)**.",
       "keyAgents": [
         "Admiral Alfred von Tirpitz",
         "Kaiser Wilhelm II"
@@ -302,10 +302,10 @@
       "imageCaption": "Kaiser Wilhelm II Rides Through Tangier (31 March 1905): Publicly backing Moroccan independence on a white horse to split the new 1904 Anglo-French Entente Cordiale.",
       "mapUrl": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
       "mapCaption": "Reference Map: Tangier (March 1905) and Algeciras (1906) during the First Moroccan Crisis.",
-      "catalyst": "Alarmed by German naval growth, Britain and France settled colonial disputes in Egypt and Morocco under the **April 1904 Entente Cordiale**.",
-      "turningPoint": "On **31 March 1905**, **Kaiser Wilhelm II** landed dramatically at **Tangier**, rode a white horse to the German legation, and saluted the Sultan of **Morocco** as an independent sovereign.",
-      "impact": "Designed to humiliate France and expose Britain as an unreliable friend, Wilhelm’s provocation plunged Europe into the **First Moroccan Crisis**.",
-      "bridgeToNext": "Berlin demanded an international summit at **Algeciras in early 1906**, confident Britain would abandon France—a disastrous miscalculation.",
+      "catalyst": "Alarmed by German naval growth, Britain and France settled colonial disputes under the **April 1904 Entente Cordiale**.",
+      "turningPoint": "On **31 March 1905**, **Kaiser Wilhelm II** rode a white horse into **Tangier**, saluting **Morocco’s** independence to test Anglo-French unity.",
+      "impact": "Intended to humiliate France and split Britain away, Wilhelm’s stunt triggered the **First Moroccan Crisis**.",
+      "bridgeToNext": "Berlin demanded an international summit at **Algeciras (1906)**, wrongly expecting Britain to abandon France.",
       "keyAgents": [
         "Kaiser Wilhelm II",
         "The Triple Entente"
@@ -372,10 +372,10 @@
       "imageCaption": "HMS Dreadnought at Sea (1906): Armed with ten 12-inch guns and steam turbines, Jackie Fisher’s battleship rendered every older pre-dreadnought obsolete overnight.",
       "mapUrl": "/images/great_war/maps/gw1_map_l4_alliances_balkan_powder_keg_1914.svg",
       "mapCaption": "Reference Map: Completion of the Triple Entente (Britain, France, and Russia, 1907) facing the Central Triple Alliance.",
-      "catalyst": "Determined to outclass Tirpitz’s fleet, First Sea Lord **Admiral Sir John \"Jackie\" Fisher** launched **HMS Dreadnought** in **February 1906** with **ten 12-inch guns** and fast steam turbines.",
-      "turningPoint": "Because *Dreadnought* made all older battleships **instantly obsolete**, Britain’s huge lead in older warships vanished—letting Germany race almost from scratch—while the **August 1907 Anglo-Russian Entente** completed the **Triple Entente**.",
-      "impact": "Locked Europe into **two armed alliance blocs** while igniting a furious Anglo-German dreadnought construction race across the North Sea.",
-      "bridgeToNext": "With rival alliances hardened, attention swung in **October 1908** to Europe’s volatile **\"Balkan Powder Keg\"**.",
+      "catalyst": "To outclass Tirpitz, First Sea Lord **Admiral Sir John \"Jackie\" Fisher** launched **HMS Dreadnought** (**February 1906**) with **ten 12-inch guns** and turbines.",
+      "turningPoint": "*Dreadnought* rendered older battleships **obsolete**, wiping out Britain’s lead, while the **August 1907 Anglo-Russian Entente** completed the **Triple Entente**.",
+      "impact": "Locked Europe into **two rival blocs** and ignited a fierce Anglo-German dreadnought race.",
+      "bridgeToNext": "With alliances hardened, crisis erupted in **October 1908** inside Europe’s volatile **\"Balkan Powder Keg\"**.",
       "keyAgents": [
         "Admiral Sir John \"Jackie\" Fisher",
         "Admiral Alfred von Tirpitz",
@@ -480,10 +480,10 @@
       "imageCaption": "German Gunboat SMS Panther (July 1911): Sent to the Moroccan Atlantic port of Agadir, provoking David Lloyd George’s stern Mansion House warning.",
       "mapUrl": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
       "mapCaption": "Reference Map: Agadir on Morocco’s Atlantic coast (July 1911), directly threatening British sea routes.",
-      "catalyst": "When French troops entered Fez in **1911**, Berlin dispatched the gunboat **SMS Panther** to the Atlantic port of **Agadir** to demand the French Congo as compensation.",
-      "turningPoint": "Fearing a German Atlantic naval base, British Chancellor **David Lloyd George** warned in his **21 July 1911 Mansion House speech** that Britain would fight rather than see peace preserved by humiliation.",
-      "impact": "Forced Germany to back down for minor Congo strips, deepening Berlin’s paranoia of \"encirclement\" while Britain and France coordinated naval war zones.",
-      "bridgeToNext": "In **1912–1913**, Berlin naval talks collapsed just as **two Balkan Wars** doubled **Serbia’s** size on Austria-Hungary’s doorstep.",
+      "catalyst": "When French troops entered Fez (**1911**), Berlin sent the gunboat **SMS Panther** to **Agadir** demanding the French Congo.",
+      "turningPoint": "Fearing a German Atlantic naval base, Chancellor **David Lloyd George** warned in his **21 July 1911 Mansion House speech** Britain would fight rather than accept humiliation.",
+      "impact": "Germany backed down for minor Congo land, deepening German paranoia of encirclement while Britain and France coordinated navies.",
+      "bridgeToNext": "In **1912–1913**, naval talks failed just as **two Balkan Wars** doubled **Serbia’s** strength.",
       "keyAgents": [
         "Kaiser Wilhelm II",
         "The Triple Entente"
@@ -515,10 +515,10 @@
       "imageCaption": "Serbian Infantry in Action During the First Balkan War (1912): Victory in 1912–1913 doubled Serbia’s territory and army strength.",
       "mapUrl": "/images/great_war/maps/gw1_map_l4_alliances_balkan_powder_keg_1914.svg",
       "mapCaption": "Reference Map: Expanded post-1913 Serbia and the volatile Balkan frontier with Austria-Hungary.",
-      "catalyst": "Lord Haldane’s **February 1912** Berlin naval truce talks failed when Germany demanded unconditional British neutrality, prompting Britain to concentrate battleships in the **North Sea** and **Moltke** to call war \"inevitable\" (Dec 1912).",
-      "turningPoint": "Meanwhile in the **1912–1913 Balkan Wars**, the Balkan League drove Ottoman rule almost out of Europe and **Serbia doubled its land** and fielded **400,000 battle-hardened troops**.",
-      "impact": "Terrified that victorious Serbia would inspire Slavic breakaways inside Austria-Hungary, hawkish generals in **Vienna** resolved to **crush Serbia** at the next crisis.",
-      "bridgeToNext": "That fatal spark arrived on **28 June 1914** when **Archduke Franz Ferdinand** visited the Bosnian capital of **Sarajevo**.",
+      "catalyst": "Lord Haldane’s **February 1912** naval truce talks collapsed; Britain massed fleets in the **North Sea** and **Moltke** called war \"inevitable\" (Dec 1912).",
+      "turningPoint": "In the **1912–1913 Balkan Wars**, the Balkan League ousted Ottoman rule, **doubling Serbia’s territory** and giving it **400,000 veteran troops**.",
+      "impact": "Fearing Serbian Pan-Slavism would fracture Austria-Hungary, **Vienna’s** hawks resolved to **crush Serbia** next time.",
+      "bridgeToNext": "That spark struck on **28 June 1914** when **Archduke Franz Ferdinand** visited **Sarajevo**.",
       "keyAgents": [
         "The Triple Alliance (Central Powers)",
         "Tsar Nicholas II"
@@ -550,10 +550,10 @@
       "imageCaption": "Archduke Franz Ferdinand & Duchess Sophie Leaving Sarajevo Town Hall (28 June 1914, Walter Tausch): Minutes before their car turned in front of Gavrilo Princip.",
       "mapUrl": "/units/great_war/assets/map_sarajevo_route.jpg",
       "mapCaption": "Austro-Hungarian Police Map of the Appel Quay Motorcade Route and Fatal Wrong Turn at the Latin Bridge, Sarajevo (28 June 1914).",
-      "catalyst": "Heir to the Habsburg throne **Archduke Franz Ferdinand** toured annexed **Sarajevo** with his wife Sophie on **28 June 1914**, narrowly surviving a morning Black Hand grenade on the Appel Quay.",
-      "turningPoint": "Minutes later, the royal chauffeur took a **wrong turn** into Franz Josef Street and halted directly beside nineteen-year-old Bosnian-Serb nationalist **Gavrilo Princip**, who **fired two fatal shots**.",
-      "impact": "Handed Austro-Hungarian military hawks the exact pretext they wanted to destroy independent **Serbia**—provided Berlin guaranteed protection against Russia.",
-      "bridgeToNext": "Seven days later in Berlin (**5 July 1914**), **Kaiser Wilhelm II** handed Vienna an unconditional military guarantee.",
+      "catalyst": "Habsburg heir **Archduke Franz Ferdinand** toured **Sarajevo** with Sophie on **28 June 1914**, surviving a morning Black Hand grenade.",
+      "turningPoint": "Minutes later, his chauffeur made a **wrong turn**, halting beside nineteen-year-old Bosnian-Serb nationalist **Gavrilo Princip**, who **fired two fatal shots**.",
+      "impact": "Handed Austro-Hungarian hawks a pretext to attack **Serbia**—once Berlin guaranteed backing against Russia.",
+      "bridgeToNext": "Seven days later (**5 July 1914**), **Kaiser Wilhelm II** handed Vienna unconditional military support.",
       "keyAgents": [
         "Archduke Franz Ferdinand",
         "Gavrilo Princip"
@@ -585,10 +585,10 @@
       "imageCaption": "Emperor Franz Joseph I and Kaiser Wilhelm II: On 5 July 1914 Berlin issued its unconditional \"Blank Cheque\", emboldening Vienna to attack Serbia.",
       "mapUrl": "/units/great_war/assets/july_crisis.svg",
       "mapCaption": "Causal Flowchart of the July Crisis (28 June – 4 August 1914), from Sarajevo and the Blank Cheque to general war.",
-      "catalyst": "Fearing Russian intervention if Austria invaded Serbia, Vienna sent envoys to Berlin seeking Kaiser Wilhelm II’s backing.",
-      "turningPoint": "Armed with Germany’s unconditional **5 July \"Blank Cheque\"**, Austria issued a harsh **48-hour, ten-point ultimatum** (23 July)—demanding Austrian police operate inside Belgrade—and **declared war on 28 July** despite Serbia accepting nine terms.",
-      "impact": "Austrian gunboats shelled Belgrade across the Danube on **28 July 1914**, turning a diplomatic dispute into active Balkan warfare.",
-      "bridgeToNext": "Refusing a second 1908 humiliation, **Tsar Nicholas II** ordered **general Russian mobilisation**, triggering rigid railway timetables across Europe.",
+      "catalyst": "Fearing Russian intervention if Austria attacked Serbia, Vienna sought Kaiser Wilhelm II’s backing in Berlin.",
+      "turningPoint": "With Germany’s **5 July \"Blank Cheque\"**, Austria sent a **ten-point ultimatum** (23 July) and **declared war on 28 July** despite Serbia accepting nine terms.",
+      "impact": "Austrian gunboats shelled Belgrade on **28 July 1914**, turning a diplomatic crisis into Balkan war.",
+      "bridgeToNext": "Refusing another 1908 humiliation, **Tsar Nicholas II** ordered **general Russian mobilisation**, triggering railway timetables.",
       "keyAgents": [
         "Kaiser Wilhelm II",
         "The Triple Alliance (Central Powers)"
@@ -620,10 +620,10 @@
       "imageCaption": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914): Germany’s 4 August invasion of neutral Belgium brought Great Britain into the First World War by midnight.",
       "mapUrl": "/images/great_war/gw1_l4_s4_schlieffen_plan_west_point_map.jpg",
       "mapCaption": "West Point Strategic Map of the Schlieffen Plan: German 1st–5th Armies wheeling through neutral Belgium toward Paris (August 1914).",
-      "catalyst": "**Tsar Nicholas II’s 30 July** general mobilisation activated rigid **railway timetables**; Germany declared war on Russia (1 August) and France (3 August) to execute the **Schlieffen Plan**.",
-      "turningPoint": "Dismissing the **1839 Treaty of London** protecting **Belgian neutrality** as a mere **\"scrap of paper\"**, German armies invaded Belgium on **4 August 1914** to knock out France inside 42 days.",
-      "impact": "When Berlin ignored London’s ultimatum to withdraw, **Great Britain and its Empire entered the war at midnight on 4 August**—thirty-seven days after Sarajevo.",
-      "bridgeToNext": "Historians still fiercely debate whether Europe’s leaders **\"sleepwalked\"** into 1914 or whether Berlin deliberately engineered continental war.",
+      "catalyst": "**Tsar Nicholas II’s 30 July** mobilisation triggered **railway timetables**; Germany declared war on Russia (1 Aug) and France (3 Aug) under the **Schlieffen Plan**.",
+      "turningPoint": "Calling the **1839 Treaty of London** a **\"scrap of paper\"**, Germany invaded **neutral Belgium** on **4 August 1914** to crush France in 42 days.",
+      "impact": "When Berlin ignored London’s ultimatum, **Britain and its Empire entered the war at midnight on 4 August**.",
+      "bridgeToNext": "Historians still debate whether Europe’s leaders **\"sleepwalked\"** into 1914 or Berlin engineered war.",
       "keyAgents": [
         "Count Alfred von Schlieffen",
         "Tsar Nicholas II"
@@ -655,10 +655,10 @@
       "imageCaption": "Nelson Harding, \"The Chain of Friendship\" (Brooklyn Daily Eagle, July 1914): Illustrating how interlocking alliances turned a Balkan clash into continental war.",
       "mapUrl": "/units/great_war/assets/july_crisis.svg",
       "mapCaption": "Analytical Synthesis Diagram: How Militarism, Alliances, Imperialism, and Nationalism converged in July–August 1914.",
-      "catalyst": "Four decades of **Nationalism** (1871 Alsace-Lorraine & Balkan Pan-Slavism), **Imperialism** (Morocco), **Militarism** (Dreadnoughts & Schlieffen timetables), and **Alliances** piled dry fuel across Europe.",
-      "turningPoint": "**Fritz Fischer (1961)** argued Berlin deliberately engineered war—pointing to the **December 1912 War Council** and **Blank Cheque**—whereas **Christopher Clark (2012)** portrayed all Great Powers as **\"Sleepwalkers\"** blind to catastrophe.",
-      "impact": "Understanding **both long-term M-A-I-N structures and July 1914 agency** equips historians to explain why one shooting in Sarajevo unleashed a four-year global conflict.",
-      "bridgeToNext": "Completes Part 1’s chronological spine from 1862 Prussian steel to midnight on 4 August 1914—setting the stage for trench warfare in Part 2.",
+      "catalyst": "Decades of **Nationalism**, **Imperialism**, **Militarism** (Dreadnoughts & Schlieffen timetables), and **Alliances** piled dry fuel across Europe.",
+      "turningPoint": "**Fritz Fischer (1961)** argued Berlin planned war—citing the **1912 War Council** and **Blank Cheque**—while **Christopher Clark (2012)** portrayed leaders as **\"Sleepwalkers\"**.",
+      "impact": "Combining **M-A-I-N structures with July 1914 agency** explains how Sarajevo unleashed a global war.",
+      "bridgeToNext": "Completes Part 1’s spine from 1862 Prussian steel to 4 August 1914—leading into Part 2’s trenches.",
       "keyAgents": [
         "Kaiser Wilhelm II",
         "The Triple Alliance (Central Powers)",
