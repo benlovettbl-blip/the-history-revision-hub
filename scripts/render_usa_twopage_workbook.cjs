@@ -906,7 +906,7 @@ function buildUsaKeyTopicWorkbook(ktId) {
   // ====================================================================
   html += renderStandardFrontCover({
     unitId: 'usa',
-    paperTitle: 'EDEXCEL GCSE (9–1) HISTORY • PAPER 3: CONFLICT AT HOME AND ABROAD: THE USA, 1954–1975',
+    paperTitle: 'FOR EDEXCEL GCSE (9–1) HISTORY • PAPER 3: CONFLICT AT HOME AND ABROAD: THE USA, 1954–1975',
     specCode: 'SPECIFICATION 1HI0/33',
     keyTopicNum: ktNum,
     dateRange: ktMeta.dateRange,

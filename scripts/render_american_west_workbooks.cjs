@@ -317,7 +317,7 @@ const KT_METADATA = {
     dateRange: 'c1835–c1862',
     title: 'The Early Settlement of the West, c1835–c1862',
     subtitle: 'Indigenous Plains Life, Overland Trails, Mormons, 1849 Gold Rush, Lawlessness & 1851 Treaties',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
     runningFooterRight: 'Key Topic 1: The Early Settlement of the West, c1835–c1862',
     lessonIndices: [0, 1, 2, 3],
     cover: {
@@ -411,7 +411,7 @@ const KT_METADATA = {
     dateRange: 'c1862–c1876',
     title: 'Development of the Plains, c1862–c1876',
     subtitle: 'Railroads, Homesteading, Cattle Ranching, Cow-Town Law & Order & Plains Wars (1862–68)',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
     runningFooterRight: 'Key Topic 2: Development of the Plains, c1862–c1876',
     lessonIndices: [4, 5, 6, 7],
     cover: {
@@ -505,7 +505,7 @@ const KT_METADATA = {
     dateRange: 'c1876–c1895',
     title: 'Later Developments in the West, c1876–c1895',
     subtitle: 'End of Open Range, Exodusters, Range Wars, Little Bighorn, Wounded Knee, Buffalo & Dawes Act',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P3) • The American West, c1835–c1895',
     runningFooterRight: 'Key Topic 3: Later Developments in the West, c1876–c1895',
     lessonIndices: [8, 9, 10, 11],
     cover: {
@@ -600,13 +600,6 @@ if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_gol
 const GOLDEN_STYLE = styleBlockMatch[0];
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `

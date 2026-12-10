@@ -621,7 +621,7 @@ function buildBookletConfig() {
     title: 'Medicine in 18th & 19th Century Britain',
     subtitle: 'c1700–c1900: Ideas on Causes, Prevention, Hospital Care, Surgery & Public Health',
     totalPages: 20,
-    runningFooterLeft: 'Key Topic 3: Medicine in 18th & 19th Century Britain (c1700–c1900) • Edexcel GCSE (1HI0/11)',
+    runningFooterLeft: 'Key Topic 3: Medicine in 18th & 19th Century Britain (c1700–c1900) • For Edexcel GCSE (1HI0/11)',
     runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
     cover: {
       imgRel: 'units/edexcel_medicine/assets/authentic_18th_19th.jpg',

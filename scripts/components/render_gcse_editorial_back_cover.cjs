@@ -837,6 +837,15 @@ function getGcseBackCoverCss() {
       letter-spacing: -0.1px;
       white-space: nowrap;
     }
+    .gbc-trademark-notice {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      line-height: 1.15;
+      color: #475569;
+      text-align: center;
+      margin: 0 0 1.2mm 0;
+      flex-shrink: 0;
+    }
   `;
 }
 
@@ -922,6 +931,16 @@ function renderGcseEditorialBackCover(opts) {
   const resolvedDatesTitle =
     datesTitle || `Key Topic ${keyTopicNum} &bull; Six Anchor Dates to Know Cold`;
   const resolvedHubLabel = hubLabel || `Full KT${keyTopicNum} Hub`;
+  const boardOwner =
+    /aqa/i.test(examCode) || /^aqa_/i.test(examGuideKey)
+      ? 'AQA'
+      : /ocr/i.test(examCode) || /^ocr_/i.test(examGuideKey)
+        ? 'OCR (Oxford Cambridge and RSA)'
+        : 'Pearson Education Limited';
+  const examCodeDisplay =
+    /^(?:Pearson\s+)?(?:Edexcel|AQA|OCR)\b/i.test(examCode) && !/^For\s+/i.test(examCode)
+      ? `For ${examCode}`
+      : examCode;
 
   const rowsHtml = isDense
     ? lessons
@@ -1040,7 +1059,7 @@ function renderGcseEditorialBackCover(opts) {
             <img class="gbc-dept-logo" alt="School Crest" />
             <div>
               <div class="gbc-dept-name"><span class="school-brand-target">${schoolBrand}</span></div>
-              <div class="gbc-dept-sub">The History Revision Hub &bull; ${esc(examCode)}</div>
+              <div class="gbc-dept-sub">The History Revision Hub &bull; ${esc(examCodeDisplay)}</div>
             </div>
           </div>
         </div>
@@ -1126,6 +1145,7 @@ function renderGcseEditorialBackCover(opts) {
           </div>
         </div>
 
+        <footer class="gbc-trademark-notice">Independent educational resource by The History Revision Hub &mdash; not affiliated with, endorsed by, or approved by ${boardOwner}.</footer>
         ${footerHtml}
       </div>
 

@@ -141,7 +141,7 @@ const KT_METADATA = {
     dateRange: '1941–1958',
     title: 'The Origins of the Cold War, 1941–58',
     subtitle: 'Grand Alliance, Wartime Conferences, Containment, Berlin Crisis, NATO & Hungary 1956',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
     runningFooterRight: 'Key Topic 1: The Origins of the Cold War, 1941–58',
     lessonIndices: [0, 1, 2, 3],
     cover: {
@@ -326,7 +326,7 @@ const KT_METADATA = {
     dateRange: '1958–1970',
     title: 'Cold War Crises, 1958–70',
     subtitle: 'Berlin Ultimatum & Wall, Cuban Missile Crisis, Nuclear Treaties & Czechoslovakia 1968',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
     runningFooterRight: 'Key Topic 2: Cold War Crises, 1958–70',
     lessonIndices: [4, 5, 6, 7],
     cover: {
@@ -511,7 +511,7 @@ const KT_METADATA = {
     dateRange: '1970–1991',
     title: 'The End of the Cold War, 1970–91',
     subtitle: 'Détente, Afghanistan, Olympic Boycotts, Reagan’s SDI, Gorbachev & Collapse of the USSR',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P4) • Superpower Relations & the Cold War, 1941–91',
     runningFooterRight: 'Key Topic 3: The End of the Cold War, 1970–91',
     lessonIndices: [8, 9, 10, 11],
     cover: {
@@ -697,13 +697,6 @@ if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_gol
 const GOLDEN_STYLE = styleBlockMatch[0];
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `

@@ -113,7 +113,7 @@ module.exports = {
         heightMm: 112,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/30',
         subtopics: [
           {
             title: '1. Reasons for the February Revolution (1917)',
@@ -257,7 +257,7 @@ module.exports = {
         heightMm: 112,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/30',
         subtopics: [
           {
             title: '1. Early Rule & Treaty of Brest-Litovsk (1917–18)',
@@ -395,7 +395,7 @@ module.exports = {
         heightMm: 112,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/30',
         subtopics: [
           {
             title: '1. Leadership Struggle & Stalin’s Rise (1924–29)',
@@ -532,7 +532,7 @@ module.exports = {
         heightMm: 112,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/30',
         subtopics: [
           {
             title: '1. Collectivisation & Ukrainian Famine (1928–34)',

@@ -73,7 +73,7 @@ function getShuffledVocab10(lesson) {
 function buildB2SpecBox(ktNum) {
   const sec = B2_SPEC_JSON.sections[ktNum - 1];
   return {
-    title: `Edexcel 1HI0/B2 Personal Learning Checklist • Key Topic ${ktNum}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/B2 (Key Topic ${ktNum})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: String(t.title || ''),
       items: (t.points || []).map((p) => String(p || '')),
@@ -153,7 +153,7 @@ const KT_METADATA = {
     dateRange: '1189–1216',
     title: 'Life and Government in England, 1189–1216',
     subtitle: 'Feudal Hierarchy, Angevin Kingship, Sheriffs, Town Charters & Medieval Jewry',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
     runningFooterRight: 'Key Topic 1: Life and Government in England, 1189–1216',
     lessonIndices: [0, 1, 2, 3],
     cover: {
@@ -330,7 +330,7 @@ const KT_METADATA = {
     dateRange: '1189–1204',
     title: 'Involvements Overseas, 1189–1204',
     subtitle: 'Third Crusade, Acre & Arsuf, Richard’s Ransom, Chateau Gaillard & Loss of Normandy',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
     runningFooterRight: 'Key Topic 2: Involvements Overseas, 1189–1204',
     lessonIndices: [4, 5, 6, 7],
     cover: {
@@ -507,7 +507,7 @@ const KT_METADATA = {
     dateRange: '1205–16',
     title: 'King John’s Downfall, 1205–16',
     subtitle: 'Pope Innocent III & Interdict, Bouvines, Magna Carta, Barons’ War & 1216 Succession',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B2) • King Richard I & King John, 1189–1216',
     runningFooterRight: 'Key Topic 3: King John’s Downfall, 1205–16',
     lessonIndices: [8, 9, 10, 11],
     cover: {
@@ -726,7 +726,7 @@ function renderB2FrontCover(booklet, totalPages = 16) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #ffffff; background: #1b365d; padding: 1.5px 8px; border-radius: 2px;">
-          Edexcel GCSE (9&ndash;1) &bull; Paper 2 Option B2 (1HI0/B2)
+          For Edexcel GCSE (9&ndash;1) &bull; Paper 2 Option B2 (1HI0/B2)
         </span>
       </div>
 
@@ -832,13 +832,6 @@ function renderB2FrontCover(booklet, totalPages = 16) {
 }
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `
@@ -967,7 +960,7 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
   return `
   <div class="page page-container verso-page interior-monochrome" id="page-${leftPageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
@@ -977,10 +970,10 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
               Textbook ${cfg.textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${esc(cfg.inquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(cfg.subTitle)}
           </div>
         </div>
@@ -1009,11 +1002,11 @@ function renderLessonSpread(cfg, leftPageNum, rightPageNum, booklet, totalPages 
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>

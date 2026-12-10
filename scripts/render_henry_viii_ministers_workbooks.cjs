@@ -84,7 +84,7 @@ function getShuffledVocab10(lessonGlobalIdx) {
 function buildB3SpecBox(ktNum) {
   const sec = B3_SPEC_JSON.sections[ktNum - 1];
   return {
-    title: `Pearson Edexcel GCSE (1HI0/B3) Topic Checklist • Key Topic ${ktNum}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/B3 (Key Topic ${ktNum})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: String(t.title || '').replace(/\bt he\b/gi, (m) => (m[0] === 'T' ? 'The' : 'the')),
       items: (t.points || []).map((p) => String(p || '').replace(/\bt he\b/gi, (m) => (m[0] === 'T' ? 'The' : 'the'))),
@@ -177,7 +177,7 @@ const KT_METADATA = {
     dateRange: '1509–29',
     title: 'Henry VIII and Wolsey, 1509–29',
     subtitle: 'Renaissance Prince, Domestic Reforms, Amicable Grant, Cloth of Gold & the Annulment Crisis',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
     runningFooterRight: 'Key Topic 1: Henry VIII and Wolsey, 1509–29',
     lessonIndices: [0, 1, 2, 3],
     cover: {
@@ -269,7 +269,7 @@ const KT_METADATA = {
     dateRange: '1529–40',
     title: 'Henry VIII and Cromwell, 1529–40',
     subtitle: 'Cromwell’s Rise, Anne Boleyn’s Fall, Jane Seymour, Government Reform & Anne of Cleves',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
     runningFooterRight: 'Key Topic 2: Henry VIII and Cromwell, 1529–40',
     lessonIndices: [4, 5, 6, 7],
     cover: {
@@ -361,7 +361,7 @@ const KT_METADATA = {
     dateRange: '1529–40',
     title: 'The Reformation and its Impact, 1529–40',
     subtitle: 'Act of Supremacy, Oaths, Barton, More & Fisher, Dissolution of Monasteries & Pilgrimage of Grace',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B3) • Henry VIII & his Ministers, 1509–40',
     runningFooterRight: 'Key Topic 3: The Reformation and its Impact, 1529–40',
     lessonIndices: [8, 9, 10, 11],
     cover: {
@@ -453,13 +453,6 @@ if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_gol
 const GOLDEN_STYLE = styleBlockMatch[0];
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `

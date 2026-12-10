@@ -109,7 +109,7 @@ module.exports = {
         heightMm: 118,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/31',
         subtopics: [
           {
             title: '1. Origins of the Republic (1918–19)',
@@ -324,7 +324,7 @@ module.exports = {
         heightMm: 118,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/31',
         subtopics: [
           {
             title: '1. Early Party & Munich Putsch (1919–23)',
@@ -537,7 +537,7 @@ module.exports = {
         heightMm: 118,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/31',
         subtopics: [
           {
             title: '1. Creation of Dictatorship (1933–34)',
@@ -747,7 +747,7 @@ module.exports = {
         heightMm: 118,
       },
       specBox: {
-        title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+        title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/31',
         subtopics: [
           {
             title: '1. Women & Family (1933–39)',
@@ -957,7 +957,7 @@ module.exports = {
           'The Kiel mutiny and German Revolution',
           'The British naval blockade and military defeat',
         ],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. Kiel Mutiny & Revolution',
@@ -1045,7 +1045,7 @@ module.exports = {
         rectoScoreMax: '8',
         rectoStem:
           'How useful are Sources B and C for an enquiry into the economic recovery of the Weimar Republic in the years 1924–1929? [8 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Source B Content & Context',
@@ -1074,7 +1074,7 @@ module.exports = {
         rectoScoreMax: '16 (+4)',
         rectoStem:
           'How far do you agree with Interpretation 2 about the position of women in the Weimar Republic? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Support Interpretation 1',
@@ -1127,7 +1127,7 @@ module.exports = {
         rectoStem:
           'Explain why the Nazi Party gained support in Munich in the years 1919–1922. [12 marks]',
         rectoStimulus: ['The 25-Point Programme', 'The SA (Sturmabteilung)'],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. The 25-Point Programme',
@@ -1167,7 +1167,7 @@ module.exports = {
         rectoStem:
           "Explain why the Nazi Party experienced the 'Lean Years' between 1924 and 1928. [12 marks]",
         rectoStimulus: ["Stresemann's economic policies", "Hitler's reorganization of the party"],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: "1. Stresemann's Prosperity",
@@ -1216,7 +1216,7 @@ module.exports = {
         rectoScoreMax: '8',
         rectoStem:
           'How useful are Sources B and C for an enquiry into the reasons for the growth of Nazi support in the years 1929–1932? [8 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Source B Content & Context',
@@ -1245,7 +1245,7 @@ module.exports = {
         rectoScoreMax: '16 (+4)',
         rectoStem:
           'How far do you agree with Interpretation 2 about how Hitler became Chancellor in 1932–33? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Support Interpretation 1',
@@ -1297,7 +1297,7 @@ module.exports = {
         rectoStem:
           'Explain why Hitler was able to establish a dictatorship in Germany in the years 1933–1934. [12 marks]',
         rectoStimulus: ['The Reichstag Fire Decree', 'The Enabling Act'],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. Reichstag Fire Decree',
@@ -1337,7 +1337,7 @@ module.exports = {
         rectoStem:
           'Explain why the Nazi police state was able to maintain control in Germany between 1933 and 1939. [12 marks]',
         rectoStimulus: ['The Gestapo', 'Block Wardens'],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. The Gestapo & SS Terror',
@@ -1386,7 +1386,7 @@ module.exports = {
         rectoScoreMax: '8',
         rectoStem:
           'How useful are Sources B and C for an enquiry into Nazi methods of controlling and influencing attitudes in the years 1933–1939? [8 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Source B Content & Context',
@@ -1415,7 +1415,7 @@ module.exports = {
         rectoScoreMax: '16 (+4)',
         rectoStem:
           'How far do you agree with Interpretation 2 about religious opposition to the Nazi regime? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Support Interpretation 1',
@@ -1471,7 +1471,7 @@ module.exports = {
           'The Law for the Encouragement of Marriage',
           "The Mother's Cross (Mutterkreuz)",
         ],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. Marriage Loans & Domesticity',
@@ -1511,7 +1511,7 @@ module.exports = {
         rectoStem:
           'Explain why Nazi policies towards the young were implemented, 1933–1939. [12 marks]',
         rectoStimulus: ['The Hitler Youth', 'Nazi control of the school curriculum'],
-        rectoProvenance: 'Edexcel Paper 3 • Section A',
+        rectoProvenance: 'For Edexcel Paper 3 • Section A',
         rectoPlan: [
           {
             title: '1. Hitler Youth (HJ & BDM)',
@@ -1560,7 +1560,7 @@ module.exports = {
         rectoScoreMax: '8',
         rectoStem:
           'How useful are Sources B and C for an enquiry into employment and living standards in Nazi Germany between 1933 and 1939? [8 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Source B Content & Context',
@@ -1589,7 +1589,7 @@ module.exports = {
         rectoScoreMax: '16 (+4)',
         rectoStem:
           'How far do you agree with Interpretation 2 about the events of Kristallnacht? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks]',
-        rectoProvenance: 'Edexcel Paper 3 • Section B',
+        rectoProvenance: 'For Edexcel Paper 3 • Section B',
         rectoPlan: [
           {
             title: '1. Support Interpretation 1',

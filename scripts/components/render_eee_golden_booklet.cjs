@@ -75,7 +75,7 @@ function resolveBase64Asset(rootDir, relSrc) {
 }
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  const leftText = 'Pearson Edexcel GCSE History (1HI0/B4) • Early Elizabethan England, 1558–88';
+  const leftText = 'For Edexcel GCSE History (1HI0/B4) • Early Elizabethan England, 1558–88';
   const rightText = booklet.title;
   const isEven = pageNum % 2 === 0;
   if (isEven) {

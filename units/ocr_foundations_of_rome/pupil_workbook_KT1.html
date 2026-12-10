@@ -41,6 +41,12 @@
     .interior-monochrome, .interior-monochrome * {
       color: #000000;
     }
+    .interior-monochrome [style*="background: #000000"],
+    .interior-monochrome [style*="background: #000000"] *,
+    .interior-monochrome [style*="background:#000000"],
+    .interior-monochrome [style*="background:#000000"] * {
+      color: #ffffff !important;
+    }
     .chk-box {
       display: inline-block;
       width: 9.5px;
@@ -636,6 +642,15 @@
       letter-spacing: -0.1px;
       white-space: nowrap;
     }
+    .gbc-trademark-notice {
+      font-family: 'Inter', sans-serif;
+      font-size: 6.3pt;
+      line-height: 1.15;
+      color: #475569;
+      text-align: center;
+      margin: 0 0 1.2mm 0;
+      flex-shrink: 0;
+    }
   
   </style>
 </head>
@@ -649,7 +664,7 @@
           <span style="font-size: 7.6pt; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: #0f172a;">The History Revision Hub • GCSE Pupil Workbook</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 1px; border-top: 1px solid #000000; padding-top: 1.5px;">
-          <span style="font-size: 7.5pt; font-weight: 800; text-transform: uppercase; color: #1e293b;">Cambridge OCR GCSE (9–1) Ancient History • Component 2: Longer Period Study</span>
+          <span style="font-size: 7.5pt; font-weight: 800; text-transform: uppercase; color: #1e293b;">For Cambridge OCR GCSE (9–1) Ancient History • Component 2: Longer Period Study</span>
           <span style="font-size: 7.5pt; font-weight: 900; color: #000000;">J198/02 Section A (Rome, 753–440 BC)</span>
         </div>
       </div>
@@ -834,7 +849,7 @@
   
   <div class="page page-container verso-page interior-monochrome" id="page-2" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
@@ -842,10 +857,10 @@
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">Textbook pp. 4–5</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.0pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.15;">
             How do Aeneas and Romulus myths compare with Palatine archaeology and geography?
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">Aeneas, Romulus and Archaeological Origins, c. 1000–753 BC</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">Aeneas, Romulus and Archaeological Origins, c. 1000–753 BC</div>
         </div>
         
     <div class="verso-lesson-qr" style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 13mm; flex-shrink: 0; margin-left: 8px;">
@@ -860,8 +875,8 @@
 
       <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
         <div style="background: #000000; color: #ffffff; padding: 2px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
-          <span>Narrative Questions 1–5</span>
-          <span>Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
+          <span style="color: #ffffff;">Narrative Questions 1–5</span>
+          <span style="color: #ffffff;">Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
         </div>
         <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
           
@@ -899,64 +914,64 @@
 
       <div style="flex: 1; min-height: 0; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3.5px; position: relative;">
         <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
-        <div data-auto-lines="" data-line-height="8.5" data-worked-cue="Myth vs Archaeology" data-worked-note="Livy blends Trojan Aeneas + Romulus (753 BC) with Iron Age Palatine post-hole huts (9th–8th c. BC) beside the Tiber ford &amp; salt road." style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box; display: flex; align-items: flex-end; padding-bottom: 2px; font-family: Inter, sans-serif; font-style: italic; color: #334155;"><span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px 0 0; font-size: 6.0pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">Myth vs Archaeology</span><span style="flex: 1; padding: 0 6px; font-size: 6.8pt; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Livy blends Trojan Aeneas + Romulus (753 BC) with Iron Age Palatine post-hole huts (9th–8th c. BC) beside the Tiber ford &amp; salt road.</span></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
+        <div data-auto-lines="" data-line-height="8.5" data-worked-cue="Myth vs Archaeology" data-worked-note="Livy blends Trojan Aeneas + Romulus (753 BC) with Iron Age Palatine post-hole huts (9th–8th c. BC) beside the Tiber ford &amp; salt road." style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box; display: flex; align-items: flex-end; padding-bottom: 2px; font-family: Inter, sans-serif; font-style: italic; color: #334155;"><span style="width: 16mm; flex-shrink: 0; padding: 0 2.5px 0 0; font-size: 6.0pt; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden;">Myth vs Archaeology</span><span style="flex: 1; padding: 0 6px; font-size: 6.8pt; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Livy blends Trojan Aeneas + Romulus (753 BC) with Iron Age Palatine post-hole huts (9th–8th c. BC) beside the Tiber ford &amp; salt road.</span></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms • Tick Each Term Used in Your Notes</span>
-          <span>10 Core Terms</span>
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+          <span style="color: #ffffff;">Key Specification Terms • Tick Each Term Used in Your Notes</span>
+          <span style="color: #ffffff;">10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Aeneas</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Aeneas</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Fabius Pictor</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Fabius Pictor</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Lavinium</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Lavinium</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Tiber Island</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Tiber Island</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Troy</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Troy</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">King Latinus</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>King Latinus</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Latins</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Latins</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Via Salaria</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Via Salaria</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Augury</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Augury</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Alba Longa</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Alba Longa</span>
         </div>
         </div>
       </div>
@@ -1018,7 +1033,7 @@
   
   <div class="page page-container verso-page interior-monochrome" id="page-4" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
@@ -1026,10 +1041,10 @@
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">Textbook pp. 6–7</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.0pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.15;">
             How did Romulus shape Rome’s Senate, Sabine union, religion, and citizen army?
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">Romulus' Institutions, Sabines, Senate and Army, 753–716 BC</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">Romulus' Institutions, Sabines, Senate and Army, 753–716 BC</div>
         </div>
         
     <div class="verso-lesson-qr" style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 13mm; flex-shrink: 0; margin-left: 8px;">
@@ -1044,8 +1059,8 @@
 
       <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
         <div style="background: #000000; color: #ffffff; padding: 2px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
-          <span>Narrative Questions 1–5</span>
-          <span>Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
+          <span style="color: #ffffff;">Narrative Questions 1–5</span>
+          <span style="color: #ffffff;">Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
         </div>
         <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
           
@@ -1083,64 +1098,64 @@
 
       <div style="flex: 1; min-height: 0; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3.5px; position: relative;">
         <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
-        <div data-auto-lines="" data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
+        <div data-auto-lines="" data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms • Tick Each Term Used in Your Notes</span>
-          <span>10 Core Terms</span>
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+          <span style="color: #ffffff;">Key Specification Terms • Tick Each Term Used in Your Notes</span>
+          <span style="color: #ffffff;">10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Patres (Patricians)</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Patres (Patricians)</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Senate</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Senate</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Celeres</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Celeres</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Curiae</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Curiae</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">patrician</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>patrician</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Asylum</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Asylum</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Dionysius</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Dionysius</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Quirinus</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Quirinus</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Spolia Opima</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Spolia Opima</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Lictors</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Lictors</span>
         </div>
         </div>
       </div>
@@ -1359,7 +1374,7 @@
   
   <div class="page page-container verso-page interior-monochrome" id="page-8" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
@@ -1367,10 +1382,10 @@
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; color: #000000; border: 1.2px solid #000000; padding: 0.5px 5.5px; border-radius: 2px; background: #f4f4f5;">Textbook pp. 8–9</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.0pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.15;">
             How did Numa, Tullus Hostilius, and Ancus Marcius expand royal Rome?
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">Numa Pompilius, Tullus Hostilius and Ancus Marcius, 715–616 BC</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">Numa Pompilius, Tullus Hostilius and Ancus Marcius, 715–616 BC</div>
         </div>
         
     <div class="verso-lesson-qr" style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 13mm; flex-shrink: 0; margin-left: 8px;">
@@ -1385,8 +1400,8 @@
 
       <div style="border: 1.4px solid #000000; border-radius: 3px; margin-bottom: 3.5px; background: #ffffff; overflow: hidden; flex-shrink: 0;">
         <div style="background: #000000; color: #ffffff; padding: 2px 7px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.35px;">
-          <span>Narrative Questions 1–5</span>
-          <span>Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
+          <span style="color: #ffffff;">Narrative Questions 1–5</span>
+          <span style="color: #ffffff;">Jot Q1–Q5 &amp; Dates in Margin • Write Notes Below</span>
         </div>
         <div style="padding: 3.5px 7px; display: flex; flex-direction: column; gap: 2px;">
           
@@ -1424,64 +1439,64 @@
 
       <div style="flex: 1; min-height: 0; background: #ffffff; display: flex; flex-direction: column; overflow: hidden; margin-bottom: 3.5px; position: relative;">
         <div style="position: absolute; top: 0; bottom: 0; left: 16mm; width: 1.2px; background: #000000; pointer-events: none; z-index: 2;"></div>
-        <div data-auto-lines="" data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
+        <div data-auto-lines="" data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div><div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.0px solid #000000; box-sizing: border-box;"></div></div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
-          <span>Key Specification Terms • Tick Each Term Used in Your Notes</span>
-          <span>10 Core Terms</span>
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+          <span style="color: #ffffff;">Key Specification Terms • Tick Each Term Used in Your Notes</span>
+          <span style="color: #ffffff;">10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Numa Pompilius</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Numa Pompilius</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Temple of Janus</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Temple of Janus</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Pons Sublicius</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Pons Sublicius</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">augury</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>augury</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Tullus Hostilius</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Tullus Hostilius</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Pontifex Maximus</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Pontifex Maximus</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Egeria</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Egeria</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">farmland</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>farmland</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Fetiales (Fetial Priests)</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Fetiales (Fetial Priests)</span>
         </div>
 
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">Provocatio</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>Provocatio</span>
         </div>
         </div>
       </div>
@@ -1700,7 +1715,7 @@
             <img class="gbc-dept-logo" alt="School Crest">
             <div>
               <div class="gbc-dept-name"><span class="school-brand-target">The History Department</span></div>
-              <div class="gbc-dept-sub">The History Revision Hub • OCR J198/02</div>
+              <div class="gbc-dept-sub">The History Revision Hub • For OCR J198/02</div>
             </div>
           </div>
         </div>
@@ -1900,10 +1915,11 @@
           </div>
         </div>
 
+        <footer class="gbc-trademark-notice">Independent educational resource by The History Revision Hub — not affiliated with, endorsed by, or approved by OCR (Oxford Cambridge and RSA).</footer>
         
       <div class="page-footer-strip">
-        <span class="footer-quip">Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198) • Independent publication; not endorsed by OCR</span>
         <span class="footer-page-num">Page 12 of 12</span>
+        <span class="footer-quip">The Foundations of Rome, 753–440 BC • Key Topic 1 Pupil Workbook</span>
       </div>
       </div>
 

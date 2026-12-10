@@ -93,7 +93,7 @@ function renderFooterStrip(pageNum, _quipText, totalPages = 28) {
     return `
       <div class="page-footer-strip">
         <span class="footer-page-num" style="margin-right: 8px;">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1; font-style: normal;">Key Topic 5: The British Sector of the Western Front (1914&ndash;1918) &bull; Edexcel GCSE (1HI0/11)</span>
+        <span class="footer-quip" style="text-align: right; flex: 1; font-style: normal;">Key Topic 5: The British Sector of the Western Front (1914&ndash;1918) &bull; For Edexcel GCSE (1HI0/11)</span>
       </div>`;
   } else {
     return `
@@ -629,6 +629,17 @@ function hydrateWfExamFromCanonicalJson(configs) {
         .trim();
       q1Parts[letter] = { q: text };
     }
+    if (!q1Parts.c) {
+      const q1cObj = epQuestions.find((q) => /^feature_2m$/i.test(q.type || ''));
+      if (q1cObj && q1cObj.question) {
+        const cText = String(q1cObj.question)
+          .replace(/^(?:1\s*\([a-c]\)\s*)+/i, '')
+          .replace(/\s*[\[(]\s*\d+\s*marks?\s*[\])]\.?/gi, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        if (cText) q1Parts.c = { q: cText };
+      }
+    }
     if (!q1Parts.a || !q1Parts.b || !q1Parts.c) {
       throw new Error(
         `Missing 3-part Q1(a)–(c) stems in data/edexcel_medicine.json for ${cfg.id}: "${rawQ1}"`,
@@ -742,9 +753,9 @@ function renderWfSpinePage(cfg, pageNum) {
   const vocabItemsHtml = vocabTerms
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">${term}</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>${term}</span>
         </div>`,
     )
     .join('\n');
@@ -758,20 +769,20 @@ function renderWfSpinePage(cfg, pageNum) {
   <div class="page page-container verso-page" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <!-- Verso Header with Verified Lesson QR -->
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${keyTopicBadge} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              Edexcel GCSE (9&ndash;1) &bull; Paper 1 Section A
+              For Edexcel GCSE (9&ndash;1) &bull; Paper 1 Section A
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.15;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${enquiryQuestion}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #000000; line-height: 1.15;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${subTitleClean}
           </div>
         </div>
@@ -802,11 +813,11 @@ function renderWfSpinePage(cfg, pageNum) {
         vocabItemsHtml
           ? `
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span style="color: #ffffff;">${vocabTerms.length} Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 6px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>`
@@ -1682,7 +1693,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (9-1) History &bull; Paper 1 Section A
+          For Edexcel GCSE (9-1) History &bull; Paper 1 Section A
         </span>
       </div>
 
@@ -1757,7 +1768,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
             Paper 1 Section A Exam Guide &bull; 16 Marks &bull; 25 Mins
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/11
+            For Edexcel 1HI0/11
           </span>
         </div>
         <div style="padding: 6px 7px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; background: #f8fafc;">

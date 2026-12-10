@@ -30,7 +30,7 @@ const CME_BOOKLETS = {
     dateRange: '1945–1963',
     title: 'The Birth of the State of Israel, 1945–63',
     subtitle: 'End of the British Mandate, the 1948–49 War, Palestinian Refugees & the Suez Crisis',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P5) • Conflict in the Middle East, 1945–95',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P5) • Conflict in the Middle East, 1945–95',
     runningFooterRight: 'Key Topic 1: The Birth of the State of Israel, 1945–63',
     cover: {
       assetFile: 'kt1_cover.jpg',
@@ -479,7 +479,7 @@ const CME_BOOKLETS = {
     dateRange: '1964–1973',
     title: 'The Escalating Conflict, 1964–73',
     subtitle: 'Cairo Conference, the Six Day War, Occupied Territories, Black September & Yom Kippur',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/P5) • Conflict in the Middle East, 1945–95',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/P5) • Conflict in the Middle East, 1945–95',
     runningFooterRight: 'Key Topic 2: The Escalating Conflict, 1964–73',
     cover: {
       assetFile: 'kt2_cover.jpg',

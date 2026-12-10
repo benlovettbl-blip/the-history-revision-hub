@@ -81,7 +81,7 @@ function getShuffledVocab10(lessonGlobalIdx) {
 function buildB1SpecBox(ktNum) {
   const sec = B1_SPEC_JSON.sections.find((s) => Number(s.keyTopicNumber) === Number(ktNum));
   return {
-    title: `Pearson Edexcel GCSE (1HI0/B1) Topic Checklist • Key Topic ${ktNum}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/B1 (Key Topic ${ktNum})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: t.title,
       items: t.points,
@@ -172,7 +172,7 @@ const KT_METADATA = {
     dateRange: 'c1060–66',
     title: 'Anglo-Saxon England & the Norman Conquest, 1060–66',
     subtitle: 'Saxon Society, the House of Godwin, Gate Fulford, Stamford Bridge & the Battle of Hastings',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
     runningFooterRight: 'Key Topic 1: Anglo-Saxon England and the Norman Conquest, 1060–66',
     lessonIndices: [0, 1, 2, 3],
     cover: {
@@ -264,7 +264,7 @@ const KT_METADATA = {
     dateRange: '1066–87',
     title: 'William I in Power: Securing the Kingdom, 1066–87',
     subtitle: 'Submission, Marcher Earldoms, Castles, Rebellions (1068–71), Harrying of the North & 1075 Revolt',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
     runningFooterRight: 'Key Topic 2: William I in Power — Securing the Kingdom, 1066–87',
     lessonIndices: [4, 5, 6, 7],
     cover: {
@@ -356,7 +356,7 @@ const KT_METADATA = {
     dateRange: '1066–88',
     title: 'Norman England: Feudalism, Church, Government & Succession, 1066–88',
     subtitle: 'Feudal Hierarchy, Lanfranc’s Church, Sheriffs, Forest Laws, Domesday Book, Odo & 1088',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/B1) • Anglo-Saxon & Norman England, c1060–88',
     runningFooterRight: 'Key Topic 3: Norman England, 1066–88',
     lessonIndices: [8, 9, 10, 11],
     cover: {
@@ -448,13 +448,6 @@ if (!styleBlockMatch) throw new Error('Could not extract CSS from render_cme_gol
 const GOLDEN_STYLE = styleBlockMatch[0];
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `

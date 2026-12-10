@@ -324,7 +324,7 @@ function buildOption30SpecBox(ktNum) {
   const section = SPEC_JSON.sections.find((s) => s.keyTopicNumber === ktNum);
   if (!section) throw new Error(`Missing Option 30 spec section for KT ${ktNum}`);
   return {
-    title: `Pearson Edexcel Specification Topic Checklist (1HI0/30) &bull; Key Topic ${ktNum}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/30 (Key Topic ${ktNum})`,
     subtopics: (section.topics || []).map((t) => ({
       title: t.title.replace(/^\d+\.\s*/, ''),
       items: t.points || [],
@@ -393,7 +393,7 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (1HI0/30) &bull; Paper 3: Modern Depth Study
+          For Edexcel GCSE (1HI0/30) &bull; Paper 3: Modern Depth Study
         </span>
       </div>
 
@@ -468,7 +468,7 @@ function renderRussiaFrontCover(ktId, ktMeta, footerText, imgMap) {
             Paper 3 Modern Depth Study Exam Guide &bull; 52 Marks &bull; 1h 30m
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/30
+            For Edexcel 1HI0/30
           </span>
         </div>
         <div style="padding: 4px 5px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; background: #f8fafc;">
@@ -743,9 +743,9 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
   const vocabItemsHtml = vocabTerms
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>${esc(term)}</span>
         </div>`,
     )
     .join('\n');
@@ -753,20 +753,20 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
   return `
   <div class="page page-container ${parity} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               KT ${ktNum}.${cfg.lessonNum} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              Edexcel GCSE (1HI0/30) &bull; Paper 3 &bull; pp. ${startPage}&ndash;${endPage} &bull; Textbook ${textbookPages}
+              For Edexcel GCSE (1HI0/30) &bull; Paper 3 &bull; pp. ${startPage}&ndash;${endPage} &bull; Textbook ${textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${esc(lessonData.enquiry || lessonData.enquiry_question || cfg.enquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(subTitle)}
           </div>
         </div>
@@ -797,11 +797,11 @@ function renderEnquirySpinePage(cfg, lessonData, ktNum, pageNum, footerText) {
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>${vocabTerms.length} Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>

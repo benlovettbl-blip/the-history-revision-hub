@@ -124,7 +124,7 @@ const ERA_WORKBOOKS = [
       ['Communication', 'Runnymede copies read aloud in counties; John Ball’s rhyming couplets spread across Kent.'],
       ['Individuals', 'Henry II, King John, Stephen Langton, Henry III, Simon de Montfort, and Wat Tyler.'],
     ],
-    workbookQuip: 'AQA 8145/2A/B • Part 1 Pupil Workbook (c1170–1381)',
+    workbookQuip: 'For AQA 8145/2A/B • Part 1 Pupil Workbook (c1170–1381)',
   },
   {
     partNum: 2,
@@ -167,7 +167,7 @@ const ERA_WORKBOOKS = [
       ['Communication', 'Thomason newsbooks, Leveller agreements, and Thomas Paine’s 150,000-copy Common Sense.'],
       ['Individuals', 'Henry VIII, Robert Aske, Charles I, Oliver Cromwell, Thomas Rainborough & George Washington.'],
     ],
-    workbookQuip: 'AQA 8145/2A/B • Part 2 Pupil Workbook (c1500–c1800)',
+    workbookQuip: 'For AQA 8145/2A/B • Part 2 Pupil Workbook (c1500–c1800)',
   },
   {
     partNum: 3,
@@ -210,7 +210,7 @@ const ERA_WORKBOOKS = [
       ['War & Peace', 'Napoleonic demobilisation unemployment ignited post-1815 radical crowds at Spa Fields & Peterloo.'],
       ['Individuals', 'Wilberforce, Equiano, Lord Shaftesbury, Elizabeth Fry, William Lovett, O’Connor & Sarah Chapman.'],
     ],
-    workbookQuip: 'AQA 8145/2A/B • Part 3 Pupil Workbook (1789–1900)',
+    workbookQuip: 'For AQA 8145/2A/B • Part 3 Pupil Workbook (1789–1900)',
   },
   {
     partNum: 4,
@@ -253,7 +253,7 @@ const ERA_WORKBOOKS = [
       ['Chance', 'Emily Davison’s 1913 Derby death; cold winter electricity reserves shaping 1979 vs 1984 outcomes.'],
       ['Individuals', 'Fawcett, Pankhursts, Rose Boland, Barbara Castle, Thatcher, Scargill, Stephenson & Scarman.'],
     ],
-    workbookQuip: 'AQA 8145/2A/B • Part 4 Pupil Workbook (c1900–Present)',
+    workbookQuip: 'For AQA 8145/2A/B • Part 4 Pupil Workbook (c1900–Present)',
   },
 ];
 
@@ -277,6 +277,12 @@ const CSS = `
     .verso-page { padding: 7mm 9mm 7mm 6mm; }
     .interior-monochrome { color: #000000 !important; }
     .interior-monochrome * { color: #000000; border-color: #000000; }
+    .interior-monochrome [style*="background: #000000"],
+    .interior-monochrome [style*="background: #000000"] *,
+    .interior-monochrome [style*="background:#000000"],
+    .interior-monochrome [style*="background:#000000"] * {
+      color: #ffffff !important;
+    }
     .wb-footer {
       border-top: 0.9px solid #000000; padding-top: 2.5px; margin-top: 3px;
       display: flex; justify-content: space-between; align-items: center;
@@ -305,7 +311,7 @@ function renderFooterStrip(pageNum, era, isColourCover = false) {
   const cls = isColourCover ? 'wb-footer-cover' : 'wb-footer';
   const even = pageNum % 2 === 0;
   return even
-    ? `<div class="${cls}"><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span><span>${esc(era.workbookQuip)} &bull; Independent Practice Resource &bull; Not endorsed by AQA</span></div>`
+    ? `<div class="${cls}"><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span><span>${esc(era.workbookQuip)} &bull; The History Revision Hub</span></div>`
     : `<div class="${cls}"><span>${esc(era.workbookQuip)} &bull; The History Revision Hub</span><span style="font-weight:900;">${pageNum} / ${TOTAL_PAGES}</span></div>`;
 }
 
@@ -337,7 +343,7 @@ function renderPage1Cover(era) {
             <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
           </span>
           <span style="background:#b91c1c;color:#ffffff;font-size:7.9pt;font-weight:900;padding:2px 8px;border-radius:3px;">
-            AQA GCSE 8145/2A/B &bull; PART ${era.partNum} OF 4
+            For AQA GCSE 8145/2A/B &bull; PART ${era.partNum} OF 4
           </span>
         </div>
 

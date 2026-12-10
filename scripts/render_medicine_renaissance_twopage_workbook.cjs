@@ -632,7 +632,7 @@ function buildBookletConfig() {
     title: 'The Medical Renaissance in Britain, c1500–c1700',
     subtitle: 'c1500–c1700: Humanism, Anatomy, Circulation, Scientific Observation & The Great Plague',
     totalPages: 20,
-    runningFooterLeft: 'Key Topic 2: The Medical Renaissance in Britain (c1500–c1700) • Edexcel GCSE (1HI0/11)',
+    runningFooterLeft: 'Key Topic 2: The Medical Renaissance in Britain (c1500–c1700) • For Edexcel GCSE (1HI0/11)',
     runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
     cover: {
       imgRel: 'public/images/vesalius_fabrica_frontispiece.jpg',

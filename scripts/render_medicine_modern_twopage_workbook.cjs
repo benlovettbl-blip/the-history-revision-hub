@@ -621,7 +621,7 @@ function buildBookletConfig() {
     title: 'Medicine in Modern Britain, c1900–present',
     subtitle: 'c1900–present: Ideas on Causes, Diagnostic Technology, The NHS, Penicillin & Lung Cancer',
     totalPages: 20,
-    runningFooterLeft: 'Key Topic 4: Medicine in Modern Britain (c1900–present) • Edexcel GCSE (1HI0/11)',
+    runningFooterLeft: 'Key Topic 4: Medicine in Modern Britain (c1900–present) • For Edexcel GCSE (1HI0/11)',
     runningFooterRight: 'The History Department • The History Revision Hub • Retain for GCSE Revision',
     cover: {
       imgRel: 'public/images/bevan_first_day_nhs_1948.jpg',

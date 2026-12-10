@@ -315,18 +315,11 @@ function buildLessonConfig(lesson, globalIdx) {
 }
 
 function renderClassicFooter(pageNum) {
-  if (pageNum === TOTAL_PAGES) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
-        <span class="footer-quip" style="text-align: right;">AQA is a registered trademark of AQA Education. The History Revision Hub is an independent publisher; not endorsed by AQA.</span>
-      </div>`;
-  }
   if (pageNum % 2 === 0) {
     return `
       <div class="page-footer-strip">
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
-        <span class="footer-quip" style="text-align: right;">AQA GCSE (9–1) History (8145/1A/D) &bull; America, 1920–1973: Opportunity and Inequality</span>
+        <span class="footer-quip" style="text-align: right;">For AQA GCSE (9–1) History (8145/1A/D) &bull; America, 1920–1973: Opportunity and Inequality</span>
       </div>`;
   }
   return `
@@ -411,7 +404,7 @@ function renderFrontCover() {
           <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
-          AQA GCSE (9–1) History &bull; Paper 1A (8145/1A/D)
+          For AQA GCSE (9–1) History &bull; Paper 1A (8145/1A/D)
         </div>
       </div>
 
@@ -474,7 +467,7 @@ function renderFrontCover() {
       <!-- 4. Personal Learning Checklist (3 Parts of AQA 8145/1A/D) -->
       <div style="border: 1.3px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="background: #1e3a5f; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
-          <span>AQA GCSE 8145/1A/D Personal Learning Checklist (1920–1973)</span>
+          <span>Hub GCSE Topic Checklist &bull; Aligned to AQA 8145/1A/D (1920–1973)</span>
           <span>Tick When Mastered</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">

@@ -57,22 +57,6 @@ const WB_EXTRA_STYLE = `
       margin: 0;
       box-sizing: border-box;
     }
-    .exam-provenance-pill {
-      font-family: 'Inter', sans-serif;
-      font-size: 5.9pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 1px 5px;
-      border-radius: 2px;
-      border: 1.2px solid #000000;
-      background: #ffffff;
-      color: #000000;
-      white-space: nowrap;
-      display: inline-block;
-    }
-    .exam-provenance-pill.forecast { background: #000000; color: #ffffff; }
-    .exam-provenance-pill.unexamined { background: #f4f4f5; color: #000000; }
     @media print {
       .page:last-of-type, .a4-page:last-of-type {
         page-break-after: avoid !important;
@@ -140,15 +124,6 @@ function getShuffledVocab10(globalIdx) {
   const raw = RAW_LESSON_VOCAB_10[globalIdx] || [];
   return SHUFFLE_ORDER.map((i) => raw[i]).filter(Boolean);
 }
-
-const PROVENANCE_PILL_ROTATION = [
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-];
 
 async function buildCompressedImageMap(relPaths) {
   const map = {};
@@ -320,7 +295,7 @@ function buildOption12SpecBox(ktNum) {
   const sec = SPEC_JSON.sections.find((s) => Number(s.eraNumber ?? s.keyTopicNumber) === Number(ktNum));
   const label = ktNum === 5 ? 'Section A: London & WWII (1939–45)' : `Key Topic ${ktNum}`;
   return {
-    title: `Pearson Edexcel GCSE (1HI0/12) Topic Checklist • ${label}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/12 (${label})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: String(t.title || '').replace(/^(?:\d+\.)?\d+\.?\s*/, '').trim(),
       items: (t.points || []).map((p) => String(p || '').trim()),
@@ -329,13 +304,6 @@ function buildOption12SpecBox(ktNum) {
 }
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `
@@ -360,7 +328,7 @@ const ERA_METADATA = {
     dateRange: 'c1250–c1500',
     title: 'Warfare in Medieval England, c1250–c1500',
     subtitle: 'Knights, Schiltrons, Longbows, Siege Cannon, Feudal Summons, Falkirk (1298) & Agincourt (1415)',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
     runningFooterRight: 'Key Topic 1: Medieval Warfare and English Society, c1250–c1500',
     lessonIndices: [0, 1, 2, 3],
     anchorDates: [
@@ -449,7 +417,7 @@ const ERA_METADATA = {
     dateRange: 'c1500–c1700',
     title: 'Early Modern Warfare & Society, c1500–c1700',
     subtitle: 'Pike-and-Shot, Matchlocks to Flintlocks, Trained Bands, New Model Army, Civilians & Naseby (1645)',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
     runningFooterRight: 'Key Topic 2: Early Modern Warfare in Britain, c1500–c1700',
     lessonIndices: [4, 5, 6, 7],
     anchorDates: [
@@ -538,7 +506,7 @@ const ERA_METADATA = {
     dateRange: 'c1700–c1900',
     title: '18th- & 19th-Century Warfare, c1700–c1900',
     subtitle: 'Industrial Weapons, Purchase & Cardwell Reforms, Fenton & Russell, Waterloo (1815) & Balaclava (1854)',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
     runningFooterRight: 'Key Topic 3: Industrial Warfare & Society, c1700–c1900',
     lessonIndices: [8, 9, 10, 11],
     anchorDates: [
@@ -627,7 +595,7 @@ const ERA_METADATA = {
     dateRange: 'c1900–present',
     title: 'Modern Warfare & British Society, c1900–present',
     subtitle: 'Tanks, Radar, Nuclear Weapons, Conscription, COs, Women, DORA, Somme (1916) & Iraq (2003)',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/12) • Warfare and British society, c1250–present',
     runningFooterRight: 'Key Topic 4: Modern Warfare and British Society, c1900–present',
     lessonIndices: [12, 13, 14, 15],
     anchorDates: [
@@ -716,7 +684,7 @@ const ERA_METADATA = {
     dateRange: '1939–1945',
     title: 'London and the Second World War, 1939–45',
     subtitle: 'East End Docks, Blitz & V2s, Tube Shelters, Bethnal Green, Daily Survival, Royals & Section A Sources',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/12) • Paper 1 Section A Historic Environment',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/12) • Paper 1 Section A Historic Environment',
     runningFooterRight: 'Key Topic 5: London and the Second World War, 1939–45',
     lessonIndices: [16, 17, 18, 19, 20, 21],
     anchorDates: [
@@ -763,7 +731,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+[a-b]?)?\s*:?\s*/i, '')
     .trim();
   const qs = (lesson.exam_practice && lesson.exam_practice.questions) || [];
-  const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
 
   const stages = (lesson.workbook_stages || []).map((st, sIdx) => ({
     step: sIdx + 1,
@@ -791,7 +758,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
       subTitle,
       textbookPages,
-      provPill,
       spineMode: lesson.spine_mode || 'chronological',
       stages,
       vocabBank: getShuffledVocab10(globalIdx),
@@ -858,7 +824,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
     subTitle,
     textbookPages,
-    provPill,
     spineMode: lesson.spine_mode || 'chronological',
     stages,
     vocabBank: getShuffledVocab10(globalIdx),
@@ -989,7 +954,7 @@ function renderFrontCover(booklet, imgMap) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (1HI0/12) &bull; ${paperSec}
+          For Edexcel GCSE (1HI0/12) &bull; ${paperSec}
         </span>
       </div>
 
@@ -1064,7 +1029,7 @@ function renderFrontCover(booklet, imgMap) {
             ${guideHeader}
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/12
+            For Edexcel 1HI0/12
           </span>
         </div>
         <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #f8fafc;">
@@ -1208,7 +1173,7 @@ function renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
           ${cfg.code} &bull; Exam Application
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000;">${esc(cfg.subTitle)}</span>
-        <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
       </div>
 
       <div style="display: flex; flex-direction: column; flex: 0.42; min-height: 0; border-bottom: 1.8px solid #000000; padding-bottom: 2px; margin-bottom: 4px;">
@@ -1343,7 +1308,7 @@ function renderLondonExamPages(cfg, page2Num, page3Num, page4Num, booklet, imgMa
           <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
             ${cfg.code} &bull; Paper 1 Section A Source Utility
           </span>
-          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
         </div>
 
         <div style="display: grid; grid-template-columns: ${b64A ? '1.10fr 0.90fr' : '1fr 1fr'}; gap: 6px; margin-bottom: 4px;">

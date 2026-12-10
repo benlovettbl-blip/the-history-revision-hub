@@ -64,28 +64,6 @@ const CP_EXTRA_STYLE = `
       margin: 0;
       box-sizing: border-box;
     }
-    .exam-provenance-pill {
-      font-family: 'Inter', sans-serif;
-      font-size: 5.9pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 1px 5px;
-      border-radius: 2px;
-      border: 1.2px solid #000000;
-      background: #ffffff;
-      color: #000000;
-      white-space: nowrap;
-      display: inline-block;
-    }
-    .exam-provenance-pill.forecast {
-      background: #000000;
-      color: #ffffff;
-    }
-    .exam-provenance-pill.unexamined {
-      background: #f4f4f5;
-      color: #000000;
-    }
     @media print {
       .page:last-of-type, .a4-page:last-of-type {
         page-break-after: avoid !important;
@@ -152,13 +130,6 @@ function getLessonVocab10(lesson, globalIdx) {
   return SHUFFLE_ORDER_10.map((i) => combined[i]).filter(Boolean);
 }
 
-const PROVENANCE_PILL_ROTATION = [
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-];
-
 async function buildCompressedImageMap(relPaths) {
   const map = {};
   for (const rel of relPaths) {
@@ -186,7 +157,7 @@ const KT_METADATA = {
     dateRange: 'c1000–c1500',
     title: 'Crime and Punishment in Medieval England, c1000–c1500',
     subtitle: 'Anglo-Saxon Tithings & Wergild • Norman Forest Laws & Murdrum • Henry II & JPs • Sanctuary, Clergy & Ending Ordeal',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
     runningFooterRight: 'Key Topic 1: Crime and Punishment in Medieval England, c1000–c1500',
     lessonIndices: [0, 1, 2, 3],
     anchorDates: [
@@ -245,7 +216,7 @@ const KT_METADATA = {
     dateRange: 'c1500–c1700',
     title: 'Crime and Punishment in Early Modern England, c1500–c1700',
     subtitle: 'Heresy & Treason • Vagabondage, Watchmen & Bridewells • Gunpowder Plot (1605), Transportation & Bloody Code • Hopkins Witch-Hunts',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
     runningFooterRight: 'Key Topic 2: Crime and Punishment in Early Modern England, c1500–c1700',
     lessonIndices: [4, 5, 6, 7],
     anchorDates: [
@@ -304,7 +275,7 @@ const KT_METADATA = {
     dateRange: 'c1700–c1900',
     title: 'Crime and Punishment in 18th- & 19th-Century Britain',
     subtitle: 'Highwaymen, Poachers & Smugglers • 1736 Witchcraft Act & Tolpuddle Martyrs • Fielding Brothers, Peel & CID • Prisons & Pentonville',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
     runningFooterRight: 'Key Topic 3: 18th- & 19th-Century Britain, c1700–c1900',
     lessonIndices: [8, 9, 10, 11],
     anchorDates: [
@@ -363,7 +334,7 @@ const KT_METADATA = {
     dateRange: 'c1900–present',
     title: 'Crime and Punishment in Modern Britain, c1900–present',
     subtitle: 'Cyber, Driving, Race & Drug Crimes • Neighbourhood Watch, Specialisation & DNA • COs, Open Prisons & Youth • Derek Bentley & Abolition',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/10) • Crime & Punishment in Britain, c1000–present',
     runningFooterRight: 'Key Topic 4: Crime and Punishment in Modern Britain, c1900–present',
     lessonIndices: [12, 13, 14, 15],
     anchorDates: [
@@ -422,7 +393,7 @@ const KT_METADATA = {
     dateRange: 'c1870–c1900',
     title: 'Whitechapel, c1870–c1900: Crime, Policing & the Inner City',
     subtitle: 'Rookeries, Peabody Estate & Workhouses • Lodging Houses, Irish & Jewish Migration • H Division & Warren • 1888 Murders & Sources',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/10) • Paper 1 Section A: Historic Environment',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/10) • Paper 1 Section A: Historic Environment',
     runningFooterRight: 'Whitechapel, c1870–c1900: Crime, Policing and the Inner City',
     lessonIndices: [16, 17, 18, 19],
     anchorDates: [
@@ -615,7 +586,7 @@ const WHITECHAPEL_4P_EXTRAS = {
 function buildCpSpecBox(ktNum) {
   const sec = CP_SPEC_JSON.sections[ktNum - 1];
   return {
-    title: `Pearson Edexcel GCSE (1HI0/10) Topic Checklist • Key Topic ${ktNum}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/10 (Key Topic ${ktNum})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: t.title,
       items: t.points,
@@ -624,13 +595,6 @@ function buildCpSpecBox(ktNum) {
 }
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `
@@ -662,7 +626,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
   const pages = `pp. ${startPage}–${endPage}`;
   const subTitle = lesson.title.replace(/^KT\s*\d+\.\d+:\s*/i, '').trim();
   const qs = (lesson.exam_practice && lesson.exam_practice.questions) || [];
-  const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
 
   if (isSecA) {
     const q1Obj = qs.find((q) => /features/i.test(q.type || '')) || qs[0];
@@ -689,7 +652,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
       lessonSlug: lesson.id,
       inquiryQuestion: lesson.enquiry || lesson.enquiryQuestion,
       subTitle,
-      provPill,
       stages: lesson.workbook_stages.map((st, sIdx) => ({
         step: sIdx + 1,
         date: st.date || st.dates || '',
@@ -766,7 +728,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum) {
     lessonSlug: lesson.id,
     inquiryQuestion: lesson.enquiry || lesson.enquiryQuestion,
     subTitle,
-    provPill,
     stages: lesson.workbook_stages.map((st, sIdx) => ({
       step: sIdx + 1,
       date: st.date || st.dates || '',
@@ -913,7 +874,7 @@ function renderCpFrontCover(booklet, imgMap) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (1HI0/10) &bull; ${paperSec}
+          For Edexcel GCSE (1HI0/10) &bull; ${paperSec}
         </span>
       </div>
 
@@ -992,7 +953,7 @@ function renderCpFrontCover(booklet, imgMap) {
             ${guideHeader}
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/10
+            For Edexcel 1HI0/10
           </span>
         </div>
         <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #f8fafc;">
@@ -1121,9 +1082,9 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
     .slice(0, 10)
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.15pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>${esc(term)}</span>
         </div>`,
     )
     .join('\n');
@@ -1131,20 +1092,20 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
   return `
   <div class="page page-container ${pageParityClass} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${cfg.code} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              Edexcel GCSE (9&ndash;1) &bull; ${booklet.isHistoricEnv ? 'Paper 1 Section A' : 'Paper 1 Section B'} &bull; ${cfg.pages}
+              For Edexcel GCSE (9&ndash;1) &bull; ${booklet.isHistoricEnv ? 'Paper 1 Section A' : 'Paper 1 Section B'} &bull; ${cfg.pages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.15;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${esc(cfg.inquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #000000; line-height: 1.15;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(cfg.subTitle)}
           </div>
         </div>
@@ -1178,11 +1139,11 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
 
       <!-- 2x5 Specification Vocabulary Checklist -->
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>
@@ -1233,9 +1194,9 @@ function renderThematicExamPages(cfg, page2Num, page3Num, booklet, totalPages = 
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 6px;">
         <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
-          ${cfg.code} &bull; Edexcel Paper 1 Section B (1HI0/10) Exam Practice
+          ${cfg.code} &bull; Paper 1 Section B (1HI0/10) Exam Practice
         </span>
-        <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
       </div>
 
       <!-- Prompt + Stimulus Card (Closed ABOVE open ruled lines) -->
@@ -1290,9 +1251,6 @@ function renderThematicExamPages(cfg, page2Num, page3Num, booklet, totalPages = 
               <strong style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase;">
                 ${st.qLabel}
               </strong>
-              <span class="exam-provenance-pill ${cfg.provPill.cls === 'forecast' ? 'unexamined' : 'forecast'}">
-                ${cfg.provPill.cls === 'forecast' ? 'Unexamined Spec Target' : '★ High-Yield Forecast'}
-              </span>
             </div>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; white-space: nowrap;">
               Mark: &nbsp;&nbsp;&nbsp;&nbsp; / ${st.marks}
@@ -1414,7 +1372,7 @@ function renderWhitechapelExamPages(cfg, page2Num, page3Num, page4Num, booklet, 
           <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
             ${cfg.code} &bull; Paper 1 Section A Source Utility
           </span>
-          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
         </div>
 
         <!-- Side-by-Side Source A (Visual) + Source B (Written) -->

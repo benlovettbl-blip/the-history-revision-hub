@@ -325,18 +325,11 @@ function buildLessonConfig(lesson, globalIdx) {
 }
 
 function renderClassicFooter(pageNum) {
-  if (pageNum === TOTAL_PAGES) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
-        <span class="footer-quip" style="text-align: right;">AQA is a registered trademark of AQA Education. The History Revision Hub is an independent publisher; not endorsed by AQA.</span>
-      </div>`;
-  }
   if (pageNum % 2 === 0) {
     return `
       <div class="page-footer-strip">
         <span class="footer-page-num">Page ${pageNum} of ${TOTAL_PAGES}</span>
-        <span class="footer-quip" style="text-align: right;">AQA GCSE (9–1) History (8145/1B/C) &bull; Conflict and tension between East and West, 1945–1972</span>
+        <span class="footer-quip" style="text-align: right;">For AQA GCSE (9–1) History (8145/1B/C) &bull; Conflict and tension between East and West, 1945–1972</span>
       </div>`;
   }
   return `
@@ -419,7 +412,7 @@ function renderFrontCover() {
           <span class="school-brand-target">The History Department</span> &bull; THE HISTORY REVISION HUB
         </div>
         <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; color: #ffffff; background: #1e3a5f; padding: 1.5px 8px; border-radius: 2px; text-transform: uppercase;">
-          AQA GCSE (9–1) History &bull; Paper 1B (8145/1B/C)
+          For AQA GCSE (9–1) History &bull; Paper 1B (8145/1B/C)
         </div>
       </div>
 
@@ -479,7 +472,7 @@ function renderFrontCover() {
 
       <div style="border: 1.3px solid #0f172a; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="background: #1e3a5f; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
-          <span>AQA GCSE 8145/1B/C Personal Learning Checklist (1945–1972)</span>
+          <span>Hub GCSE Topic Checklist &bull; Aligned to AQA 8145/1B/C (1945–1972)</span>
           <span>Tick as You Master Each Enquiry</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">

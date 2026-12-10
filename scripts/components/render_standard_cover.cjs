@@ -41,7 +41,7 @@ function generateQrSvg(url) {
  */
 function renderStandardFrontCover({
   unitId = 'cme_new',
-  paperTitle = 'EDEXCEL GCSE (9–1) HISTORY • PAPER 2: CONFLICT IN THE MIDDLE EAST, 1945–1995',
+  paperTitle = 'FOR EDEXCEL GCSE (9–1) HISTORY • PAPER 2: CONFLICT IN THE MIDDLE EAST, 1945–1995',
   specCode = 'SPECIFICATION 1HI0/2B',
   keyTopicNum = 1,
   dateRange = '1945–1963',
@@ -60,7 +60,7 @@ function renderStandardFrontCover({
     heightMm: 120,
   },
   specBox = {
-    title: 'Pearson Edexcel GCSE (9–1) History Specification Content',
+    title: 'Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0',
     subtopics: [],
   },
   footerQuip = '',
@@ -197,12 +197,12 @@ function renderStandardFrontCover({
       .join('');
 
     const paperHeaderLeft = isEee
-      ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Early Elizabethan England, 1558–88'
+      ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: Early Elizabethan England, 1558–88'
       : isGcseColdWar
-        ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Superpower Relations and the Cold War, 1941–91'
+        ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: Superpower Relations and the Cold War, 1941–91'
         : isAmericanWest
-          ? 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: The American West, c1835–c1895'
-          : 'Pearson Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
+          ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: The American West, c1835–c1895'
+          : 'For Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
     const paperHeaderRight = isEee
       ? 'Option B4 (1HI0/B4)'
       : isGcseColdWar
@@ -441,7 +441,7 @@ function renderStandardFrontCover({
           <thead>
             <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.5px solid #0f284e;">
               <th style="padding: 4px 9px; text-align: left; font-family: 'Inter', sans-serif; font-size: ${plcHeaderFont}; font-weight: 900; text-transform: uppercase; letter-spacing: 0.45px; border-right: 1px solid #334155;">
-                Pearson Edexcel (1HI0) Topic Checklist &bull; Key Topic ${keyTopicNum}
+                Hub GCSE Topic Checklist &bull; Aligned to Edexcel 1HI0 (Key Topic ${keyTopicNum})
               </th>
               <th style="width: 15mm; padding: 4px 2px; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid #334155;">
                 Learnt
@@ -657,7 +657,7 @@ function renderStandardFrontCover({
       <!-- Pearson Edexcel Specification (Modular Card Grid Architecture) -->
       <div style="border: 1.5px solid #000; border-radius: 4px; overflow: hidden; background: #fff; flex: 1; display: flex; flex-direction: column; margin-bottom: 3px;">
         <div style="background: #0f172a; color: #ffffff; padding: 4px 10px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 9.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; border-bottom: 1.5px solid #000; display: flex; justify-content: space-between; align-items: center; flex-shrink: 0;">
-          <span>Pearson Edexcel GCSE Specification Framework &bull; Key Topic ${keyTopicNum}</span>
+          <span>Hub GCSE Specification Framework &bull; Aligned to Edexcel (Key Topic ${keyTopicNum})</span>
           <span style="font-size: 7.2pt; background: #334155; padding: 2px 7px; border-radius: 2px; font-weight: 700; letter-spacing: 0.5px;">${count} Modular Enquiries</span>
         </div>
         <div style="padding: 5px; flex: 1; display: grid; ${gridStyle} gap: 5px; box-sizing: border-box;">
@@ -1220,7 +1220,7 @@ function renderHwPassportStrip() {
 
 function renderStandardBackCover({
   unitId = 'cme_new',
-  paperTitle = 'EDEXCEL GCSE (9–1) HISTORY • PAPER 2: CONFLICT IN THE MIDDLE EAST, 1945–1995',
+  paperTitle = 'FOR EDEXCEL GCSE (9–1) HISTORY • PAPER 2: CONFLICT IN THE MIDDLE EAST, 1945–1995',
   keyTopicNum = 1,
   trackerTitle = 'Student Assessment Record &bull; Key Topic Tracker',
   trackerSubtitle = 'Paper 2: Conflict in the Middle East, 1945–1995',

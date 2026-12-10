@@ -39,14 +39,6 @@ const SPEC_JSON = JSON.parse(
 
 const SHUFFLE_ORDER = [4, 1, 8, 2, 6, 0, 9, 3, 7, 5];
 
-const PROVENANCE_PILL_ROTATION = [
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-];
-
 const BASE_STYLE = `
   <style>
     *, *::before, *::after { box-sizing: border-box; }
@@ -122,28 +114,6 @@ const BASE_STYLE = `
       width: 100%;
       margin: 0;
       box-sizing: border-box;
-    }
-    .exam-provenance-pill {
-      font-family: 'Inter', sans-serif;
-      font-size: 6.1pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 1px 6px;
-      border-radius: 2px;
-      border: 1.2px solid #000000;
-      background: #ffffff;
-      color: #000000;
-      white-space: nowrap;
-      display: inline-block;
-    }
-    .exam-provenance-pill.forecast {
-      background: #000000;
-      color: #ffffff;
-    }
-    .exam-provenance-pill.unexamined {
-      background: #f4f4f5;
-      color: #000000;
     }
     .page-footer-strip {
       border-top: 1.2px solid #000000;
@@ -364,7 +334,7 @@ function renderFrontCover(booklet, coverB64) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (1HI0/11) &bull; Paper 1 Section B: Thematic Study
+          For Edexcel GCSE (1HI0/11) &bull; Paper 1 Section B: Thematic Study
         </span>
       </div>
 
@@ -443,7 +413,7 @@ function renderFrontCover(booklet, coverB64) {
             Paper 1 Section B Exam Guide &bull; 36 Marks &bull; 55 Mins
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/11
+            For Edexcel 1HI0/11
           </span>
         </div>
         <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #f8fafc;">
@@ -576,8 +546,8 @@ function renderEnquirySpinePage(cfg, idx, pageNum, booklet, totalPages = 20) {
   const vocabItemsHtml = vocabTerms
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.05pt; font-weight: 700; color: #000000; line-height: 1.16;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
           <span>${esc(term)}</span>
         </div>`,
     )
@@ -587,20 +557,20 @@ function renderEnquirySpinePage(cfg, idx, pageNum, booklet, totalPages = 20) {
   <!-- PAGE ${pageNum}: ${code} NARRATIVE ROADMAP & OPEN 8.5MM EXERCISE BOOK -->
   <div class="page page-container ${parity} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${code} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              Edexcel GCSE (9&ndash;1) &bull; Paper 1 Section B &bull; pp. ${pageNum}&ndash;${pEnd}
+              For Edexcel GCSE (9&ndash;1) &bull; Paper 1 Section B &bull; pp. ${pageNum}&ndash;${pEnd}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.15;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${esc(decodeBasicEntities(cfg.enquiryQuestion))}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #000000; line-height: 1.15;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(decodeBasicEntities(subTitleClean))}
           </div>
         </div>
@@ -634,11 +604,11 @@ function renderEnquirySpinePage(cfg, idx, pageNum, booklet, totalPages = 20) {
 
       <!-- 2x5 Specification Vocabulary Checklist -->
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>${vocabTerms.length} Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>
@@ -656,11 +626,6 @@ function renderThematicExamPages(cfg, idx, page2Num, page3Num, booklet, totalPag
   const p2Parity = page2Num % 2 === 0 ? 'verso-page' : 'recto-page';
   const p3Parity = page3Num % 2 === 0 ? 'verso-page' : 'recto-page';
   const code = `KT${booklet.keyTopicNum}.${cfg.lessonNum}`;
-  const provPill = PROVENANCE_PILL_ROTATION[idx % PROVENANCE_PILL_ROTATION.length];
-  const altPill =
-    provPill.cls === 'forecast'
-      ? { cls: 'unexamined', text: 'Unexamined Spec Target' }
-      : { cls: 'forecast', text: '★ High-Yield Forecast' };
 
   const rawTariff = decodeBasicEntities(cfg.tariff || '');
   const isEval = rawTariff.includes('16') || String(cfg.examStem || '').includes('16');
@@ -698,9 +663,9 @@ function renderThematicExamPages(cfg, idx, page2Num, page3Num, booklet, totalPag
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 6px;">
         <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
-          ${code} &bull; Edexcel Paper 1 Section B (1HI0/11) Exam Practice
+          ${code} &bull; Paper 1 Section B (1HI0/11) Exam Practice
         </span>
-        <span class="exam-provenance-pill ${provPill.cls}">${provPill.text}</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
       </div>
 
       <!-- Prompt + Stimulus Card (Closed ABOVE open ruled lines) -->
@@ -755,9 +720,6 @@ function renderThematicExamPages(cfg, idx, page2Num, page3Num, booklet, totalPag
               <strong style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase;">
                 Question 3 &bull; ${esc(fourMarkType)} Across Eras (5 mins)
               </strong>
-              <span class="exam-provenance-pill ${altPill.cls}">
-                ${altPill.text}
-              </span>
             </div>
             <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; color: #000000; white-space: nowrap;">
               Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 4

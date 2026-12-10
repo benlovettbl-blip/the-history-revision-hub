@@ -60,28 +60,6 @@ const MB_EXTRA_STYLE = `
       margin: 0;
       box-sizing: border-box;
     }
-    .exam-provenance-pill {
-      font-family: 'Inter', sans-serif;
-      font-size: 5.9pt;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 1px 5px;
-      border-radius: 2px;
-      border: 1.2px solid #000000;
-      background: #ffffff;
-      color: #000000;
-      white-space: nowrap;
-      display: inline-block;
-    }
-    .exam-provenance-pill.forecast {
-      background: #000000;
-      color: #ffffff;
-    }
-    .exam-provenance-pill.unexamined {
-      background: #f4f4f5;
-      color: #000000;
-    }
     @media print {
       .page:last-of-type, .a4-page:last-of-type {
         page-break-after: avoid !important;
@@ -151,13 +129,6 @@ function getShuffledVocab10(globalIdx) {
   const raw = RAW_LESSON_VOCAB_10[globalIdx] || [];
   return SHUFFLE_ORDER.map((i) => raw[i]).filter(Boolean);
 }
-
-const PROVENANCE_PILL_ROTATION = [
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-  { cls: 'forecast', text: '★ High-Yield Forecast' },
-  { cls: 'unexamined', text: 'Unexamined Spec Target' },
-];
 
 async function buildCompressedImageMap(relPaths) {
   const map = {};
@@ -317,7 +288,7 @@ function buildOption13SpecBox(ktNum) {
   const sec = SPEC_JSON.sections.find((s) => Number(s.keyTopicNumber) === Number(ktNum));
   const label = ktNum === 5 ? 'Section A: Notting Hill' : `Key Topic ${ktNum}`;
   return {
-    title: `Pearson Edexcel GCSE (1HI0/13) Topic Checklist • ${label}`,
+    title: `Hub GCSE Topic Checklist • Aligned to Edexcel 1HI0/13 (${label})`,
     subtopics: (sec ? sec.topics : []).map((t) => ({
       title: String(t.title || '').replace(/^(?:\d+\.)?\d+\.?\s*/, '').trim(),
       items: (t.points || []).map((p) => String(p || '').trim()),
@@ -326,13 +297,6 @@ function buildOption13SpecBox(ktNum) {
 }
 
 function renderClassicFooter(pageNum, booklet, totalPages = 16) {
-  if (pageNum === totalPages) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
-        <span class="footer-quip" style="text-align: right;">Edexcel &amp; Pearson Edexcel are registered trademarks of Pearson Education Ltd. Independent publication; not endorsed by Pearson.</span>
-      </div>`;
-  }
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `
@@ -357,7 +321,7 @@ const ERA_METADATA = {
     dateRange: 'c800–c1500',
     title: 'Migration in Medieval England, c800–c1500',
     subtitle: 'Vikings, Normans, Jewish Communities, Flemish Weavers, Lombards, Hanseatic Merchants & Viking York',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 1: Migration in Medieval England, c800–c1500',
     lessonIndices: [0, 1, 2, 3],
     anchorDates: [
@@ -453,7 +417,7 @@ const ERA_METADATA = {
     dateRange: 'c1500–c1700',
     title: 'Migration in Early Modern England, c1500–c1700',
     subtitle: 'Reformation Refugees, Free Black Tudors, Gypsies, 1656 Readmission, Sandwich, Canterbury & Huguenots',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 2: Migration in Early Modern England, c1500–c1700',
     lessonIndices: [4, 5, 6, 7],
     anchorDates: [
@@ -549,7 +513,7 @@ const ERA_METADATA = {
     dateRange: 'c1700–c1900',
     title: 'Migration in 18th- & 19th-Century Britain, c1700–c1900',
     subtitle: 'Industrialisation, Abolition, Lascars & Ayahs, Victorian Liverpool & the Jewish East End',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 3: Migration in 18th- & 19th-Century Britain, c1700–c1900',
     lessonIndices: [8, 9, 10, 11],
     anchorDates: [
@@ -645,7 +609,7 @@ const ERA_METADATA = {
     dateRange: 'c1900–present',
     title: 'Migration in Modern Britain, c1900–present',
     subtitle: '1905 Aliens Act, World Wars, Windrush & NHS, Race Relations Acts, 1963 Bristol & Leicester',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/13) • Migrants in Britain, c800–present',
     runningFooterRight: 'Key Topic 4: Migration in Modern Britain, c1900–present',
     lessonIndices: [12, 13, 14, 15],
     anchorDates: [
@@ -741,7 +705,7 @@ const ERA_METADATA = {
     dateRange: 'c1948–c1970',
     title: 'Notting Hill, c1948–c1970 (Historic Environment)',
     subtitle: 'HMOs & Rachman • Portobello & All Saints Rd • 1958 Riots & Kelso Cochrane • Carnival & Mangrove Nine',
-    runningFooterLeft: 'Pearson Edexcel GCSE History (1HI0/13) • Paper 1 Section A Historic Environment',
+    runningFooterLeft: 'For Edexcel GCSE History (1HI0/13) • Paper 1 Section A Historic Environment',
     runningFooterRight: 'Notting Hill, c1948–c1970 (4p-per-Enquiry Blueprint • Sources & Follow-Up)',
     lessonIndices: [16, 17, 18, 19],
     anchorDates: [
@@ -788,7 +752,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
     .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?\s*:?\s*/i, '')
     .trim();
   const qs = (lesson.exam_practice && lesson.exam_practice.questions) || [];
-  const provPill = PROVENANCE_PILL_ROTATION[idxInKt % PROVENANCE_PILL_ROTATION.length];
 
   const stages = (lesson.workbook_stages || []).map((st, sIdx) => ({
     step: sIdx + 1,
@@ -817,7 +780,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
       inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
       subTitle,
       textbookPages,
-      provPill,
       spineMode: lesson.spine_mode || 'chronological',
       stages,
       vocabBank: getShuffledVocab10(globalIdx),
@@ -878,7 +840,6 @@ function buildLessonConfig(lesson, globalIdx, idxInKt, ktNum, eraMeta) {
     inquiryQuestion: lesson.enquiry || lesson.enquiry_question,
     subTitle,
     textbookPages,
-    provPill,
     spineMode: lesson.spine_mode || 'chronological',
     stages,
     vocabBank: getShuffledVocab10(globalIdx),
@@ -1015,7 +976,7 @@ function renderMbFrontCover(booklet, imgMap) {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
-          Edexcel GCSE (1HI0/13) &bull; ${paperSec}
+          For Edexcel GCSE (1HI0/13) &bull; ${paperSec}
         </span>
       </div>
 
@@ -1090,7 +1051,7 @@ function renderMbFrontCover(booklet, imgMap) {
             ${guideHeader}
           </span>
           <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700; color: #cbd5e1; text-transform: uppercase;">
-            Edexcel 1HI0/13
+            For Edexcel 1HI0/13
           </span>
         </div>
         <div style="padding: 4px 6px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: #f8fafc;">
@@ -1219,9 +1180,9 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
     .slice(0, 10)
     .map(
       (term) => `
-        <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-          <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-          <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
+        <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+          <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+          <span>${esc(term)}</span>
         </div>`,
     )
     .join('\n');
@@ -1229,20 +1190,20 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
   return `
   <div class="page page-container ${pageParityClass} interior-monochrome" id="page-${pageNum}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${cfg.code} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              Edexcel GCSE (1HI0/13) &bull; ${booklet.isHistoricEnv ? 'Paper 1 Section A' : 'Paper 1 Section B'} &bull; ${cfg.pages} &bull; Textbook ${cfg.textbookPages}
+              For Edexcel GCSE (1HI0/13) &bull; ${booklet.isHistoricEnv ? 'Paper 1 Section A' : 'Paper 1 Section B'} &bull; ${cfg.pages} &bull; Textbook ${cfg.textbookPages}
             </span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16;">
             ${esc(cfg.inquiryQuestion)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 600; color: #000000; line-height: 1.14;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(cfg.subTitle)}
           </div>
         </div>
@@ -1273,11 +1234,11 @@ function renderEnquirySpinePage(cfg, pageNum, booklet, totalPages = 16) {
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 5px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>
@@ -1312,11 +1273,10 @@ function renderThematicRectoPage(cfg, rightPageNum, booklet, totalPages = 16) {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 6px;">
         <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
-          ${cfg.code} &bull; Edexcel Paper 1 Section B (1HI0/13) Exam Practice
+          ${cfg.code} &bull; Paper 1 Section B (1HI0/13) Exam Practice
         </span>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">${totalRectoMarks}m &bull; ${totalRectoMins}m</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1) &bull; ${totalRectoMarks}m &bull; ${totalRectoMins}m</span>
         </div>
       </div>
 
@@ -1450,7 +1410,7 @@ function renderNottingHillExamPages(cfg, page2Num, page3Num, page4Num, booklet, 
           <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
             ${cfg.code} &bull; Paper 1 Section A Source Utility
           </span>
-          <span class="exam-provenance-pill ${cfg.provPill.cls}">${cfg.provPill.text}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">For Edexcel GCSE (9&ndash;1)</span>
         </div>
 
         <div style="display: grid; grid-template-columns: 1.10fr 0.90fr; gap: 6px; margin-bottom: 4px;">

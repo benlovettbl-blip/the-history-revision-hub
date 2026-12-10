@@ -56,7 +56,7 @@ const OCR_WORKBOOK_UNITS = {
   ocr_persian_empire: {
     unitId: 'ocr_persian_empire',
     courseTitle: 'The Persian Empire, 559–465 BC',
-    paperHeaderLeft: 'Cambridge OCR GCSE (9–1) Ancient History • Component 1: Greece and Persia',
+    paperHeaderLeft: 'For Cambridge OCR GCSE (9–1) Ancient History • Component 1: Greece and Persia',
     paperHeaderRight: 'J198/01 Section A (Period Study)',
     studyType: 'period',
     isTwoEraEssay: false,
@@ -156,7 +156,7 @@ const OCR_WORKBOOK_UNITS = {
   ocr_alexander: {
     unitId: 'ocr_alexander',
     courseTitle: 'Alexander the Great, 356–323 BC',
-    paperHeaderLeft: 'Cambridge OCR GCSE (9–1) Ancient History • Component 1: Greek Depth Study',
+    paperHeaderLeft: 'For Cambridge OCR GCSE (9–1) Ancient History • Component 1: Greek Depth Study',
     paperHeaderRight: 'J198/01 Section D (Alexander, 356–323 BC)',
     studyType: 'depth',
     qPrefix: { discrete: 'Q16(a)–(c)', learn: 'Q17', accuracy: 'Q18', explain: 'Q19', essay: 'Q20*' },
@@ -256,7 +256,7 @@ const OCR_WORKBOOK_UNITS = {
   ocr_foundations_of_rome: {
     unitId: 'ocr_foundations_of_rome',
     courseTitle: 'The Foundations of Rome, 753–440 BC',
-    paperHeaderLeft: 'Cambridge OCR GCSE (9–1) Ancient History • Component 2: Longer Period Study',
+    paperHeaderLeft: 'For Cambridge OCR GCSE (9–1) Ancient History • Component 2: Longer Period Study',
     paperHeaderRight: 'J198/02 Section A (Rome, 753–440 BC)',
     studyType: 'period',
     isTwoEraEssay: true,
@@ -356,7 +356,7 @@ const OCR_WORKBOOK_UNITS = {
   ocr_cleopatra: {
     unitId: 'ocr_cleopatra',
     courseTitle: 'Cleopatra: Rome and Egypt, 69–30 BC',
-    paperHeaderLeft: 'Cambridge OCR GCSE (9–1) Ancient History • Component 2: Roman Depth Study',
+    paperHeaderLeft: 'For Cambridge OCR GCSE (9–1) Ancient History • Component 2: Roman Depth Study',
     paperHeaderRight: 'J198/02 Section C (Cleopatra, 69–30 BC)',
     studyType: 'depth',
     qPrefix: { discrete: 'Q11(a)–(c)', learn: 'Q12', accuracy: 'Q13', explain: 'Q14', essay: 'Q15*' },
@@ -677,7 +677,7 @@ function buildBookletConfig(unitId, ktId) {
 }
 
 function renderFooter(pageNum, booklet, totalPages = 12) {
-  if (pageNum === 1 || pageNum === totalPages) {
+  if (pageNum === 1) {
     return `
       <div class="page-footer-strip">
         <span class="footer-quip">Aligned to Cambridge OCR GCSE (9–1) Ancient History (J198) &bull; Independent publication; not endorsed by OCR</span>
@@ -1420,6 +1420,12 @@ function buildBookletHtml(unitId, ktId) {
     }
     .interior-monochrome, .interior-monochrome * {
       color: #000000;
+    }
+    .interior-monochrome [style*="background: #000000"],
+    .interior-monochrome [style*="background: #000000"] *,
+    .interior-monochrome [style*="background:#000000"],
+    .interior-monochrome [style*="background:#000000"] * {
+      color: #ffffff !important;
     }
     .chk-box {
       display: inline-block;

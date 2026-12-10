@@ -360,7 +360,7 @@ function renderFrontCover() {
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 800; text-transform: uppercase; color: #ffffff; background: #6b1d2f; padding: 1.5px 8px; border-radius: 2px;">
-          AQA GCSE (9&ndash;1) &bull; Paper 2B (8145/2B/C)
+          For AQA GCSE (9&ndash;1) &bull; Paper 2B (8145/2B/C)
         </span>
       </div>
 
@@ -427,7 +427,7 @@ function renderFrontCover() {
       <!-- 4. Personal Learning Checklist (12 Canonical Enquiries) -->
       <div data-cover-checklist-box style="border: 1.4px solid #6b1d2f; border-radius: 4px; overflow: hidden; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="background: #6b1d2f; color: #ffffff; padding: 2.5px 8px; font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 900; text-transform: uppercase; display: flex; justify-content: space-between; flex-shrink: 0;">
-          <span>AQA 8145/2B/C Personal Learning Checklist (c1568&ndash;1603)</span>
+          <span>Hub GCSE Topic Checklist &bull; Aligned to AQA 8145/2B/C (c1568&ndash;1603)</span>
           <span>Tick as Mastered</span>
         </div>
         <table style="width: 100%; border-collapse: collapse; flex: 1;">
@@ -498,9 +498,9 @@ function renderEnquiryVerso(cfg) {
   const vocabItemsHtml = cfg.vocabBank
     .map(
       (term) => `
-      <div style="display: flex; align-items: center; gap: 3.5px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 700; color: #000000; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-        <span style="display: inline-block; width: 8.5px; height: 8.5px; border: 1.2px solid #000000; border-radius: 1px; flex-shrink: 0; background: #ffffff;"></span>
-        <span style="overflow: hidden; text-overflow: ellipsis;">${esc(term)}</span>
+      <div style="display: flex; align-items: center; gap: 4px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 700; color: #000000; line-height: 1.22;">
+        <span style="display: inline-block; width: 10px; height: 10px; border: 1.2px solid #000000; border-radius: 1.2px; flex-shrink: 0; background: #ffffff;"></span>
+        <span>${esc(term)}</span>
       </div>`,
     )
     .join('\n');
@@ -508,20 +508,20 @@ function renderEnquiryVerso(cfg) {
   return `
   <div class="page page-container verso-page interior-monochrome" id="page-${cfg.leftPage}">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px; flex-wrap: wrap;">
             <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; letter-spacing: 0.45px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">
               ${esc(cfg.prefix)} &bull; Enquiry ${String(cfg.num).padStart(2, '0')} &bull; Start Here
             </span>
             <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              AQA GCSE (9&ndash;1) &bull; Paper 2 Section B &bull; Textbook ${cfg.textbookPages}
+              For AQA GCSE (9&ndash;1) &bull; Paper 2 Section B &bull; Textbook ${cfg.textbookPages}
             </span>
           </div>
-          <h2 class="stage-heading-left" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.0pt; color: #000000; margin: 0 0 1px 0; font-weight: 900; line-height: 1.14; text-align: left !important;">
+          <h2 class="stage-heading-left" style="font-family: 'Playfair Display', Georgia, serif; font-size: 12.2pt; color: #000000; margin: 0 0 2px 0; font-weight: 900; line-height: 1.16; text-align: left !important;">
             ${esc(cfg.enquiry)}
           </h2>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 600; color: #000000; line-height: 1.15;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 600; color: #000000; line-height: 1.16;">
             ${esc(cfg.cleanTitle)}
           </div>
         </div>
@@ -547,16 +547,16 @@ function renderEnquiryVerso(cfg) {
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 2.5px; background: #ffffff; overflow: hidden; flex-shrink: 0; margin-bottom: 2px;">
-        <div style="background: #000000; color: #ffffff; padding: 1.5px 6px; font-family: 'Inter', sans-serif; font-size: 6.1pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
+        <div style="background: #000000; color: #ffffff; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; display: flex; justify-content: space-between;">
           <span>Key Specification Terms &bull; Tick Each Term Used in Your Notes</span>
           <span>10 Core Terms</span>
         </div>
-        <div style="padding: 3px 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.5px 6px;">
+        <div style="padding: 4px 7px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px 8px;">
           ${vocabItemsHtml}
         </div>
       </div>
 
-      ${renderFooterStrip(cfg.leftPage, `${cfg.prefix} Structured Notes • Elizabeth, c1568–1603 (AQA 8145/2B/C)`)}
+      ${renderFooterStrip(cfg.leftPage, `${cfg.prefix} Structured Notes • Elizabeth, c1568–1603 (For AQA 8145/2B/C)`)}
     </div>
   </div>`;
 }
@@ -919,7 +919,7 @@ function renderBackCover() {
     anchorDates,
     examGuideKey: 'aqa_p2b',
     totalPages: TOTAL_PAGES,
-    footerHtml: renderFooterStrip(32, 'AQA is a registered trademark of AQA Education • Not endorsed by AQA', true),
+    footerHtml: renderFooterStrip(32, 'Elizabethan England, c1568–1603 • For AQA 8145/2B/C', true),
   });
 }
 
