@@ -546,12 +546,9 @@ export function renderQuestionShareBtnHTML() {
 }
 
 export function renderTeacherSchoolsBridgeFooterHTML() {
-  return `
-    <div class="lesson-schools-bridge no-print" style="margin-top: 28px; padding: 11px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; font-family: 'Inter', sans-serif; font-size: 0.83rem; color: #475569; text-align: center;">
-      <span><i class="fa-solid fa-chalkboard-user" style="color: #1e3a8a; margin-right: 5px;"></i><strong style="color: #0f172a;">History Teacher?</strong> Explore matching print-ready A3 saddle-stitch Pupil Workbooks, Textbooks &amp; Walk-In Schemes of Work.</span>
-      <a href="/schools/" onclick="if(window.switchView){event.preventDefault();window.switchView('schools');}" style="color: #1d4ed8; font-weight: 800; text-decoration: none; white-space: nowrap;">For Schools &rarr;</a>
-    </div>
-  `;
+  // Intentionally suppressed in pupil lesson views so students never see B2B sales banners;
+  // /schools/ remains live via direct URL and search indexing.
+  return '';
 }
 
 export function renderFurtherReadingShelfHTML(lesson, getAssetUrlFn) {
