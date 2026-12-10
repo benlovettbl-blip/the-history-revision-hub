@@ -579,20 +579,6 @@
       ],
       "video": [
         {
-          "id": "ks2_ww2_l1_vid_1",
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=t2qlZHW-fDI",
-          "title": "Neville Chamberlain: Declaration of War (3 September 1939)",
-          "duration": "50 secs",
-          "pathway": "Primary Archive",
-          "teacher_guidance": "Recommended Watch Window: 00:00–00:49 | Lesson Phase: Starter Hook & Primary Listening | Tone Alert: Historic radio broadcast; grave and solemn tone. Prepare pupils for the momentous silence of 11:15 am on Sunday 3 September 1939.",
-          "viewing_task": "[00:15] Quick Check: What country had German forces invaded, breaking Adolf Hitler's promises and forcing Britain to declare war?\n[00:35] Hinge Question: Listen to the tone of Prime Minister Chamberlain's voice. Does he sound excited, angry, or deeply sorrowful, and why?",
-          "model_answer": "Quick Check: Germany invaded Poland on 1 September 1939, breaking international treaties and ignoring Britain's ultimatum to withdraw.\nHinge Question: Chamberlain's voice sounds grave, quiet, and deeply sorrowful. Having worked tirelessly to avoid another world war through his policy of appeasement, he realised that all his peaceful efforts had failed and that Britain was now entering another catastrophic conflict.",
-          "channel": "worcesterjonny",
-          "block_index": 1,
-          "moment": "After Block 1"
-        },
-        {
           "id": "ks2_ww2_l1_vid_3",
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=i234eVT_P8Q",
@@ -3355,18 +3341,6 @@
           "viewing_task": "[01:15] Recall: How did Ruth's school life change once anti-Jewish laws were enforced by the Nazis in Germany?\n[03:00] Explain: What hurdles did Jewish refugee families face when trying to obtain British entry visas before September 1939?\n[04:30] Challenge: Why is Ruth's personal testimony such an invaluable primary source for understanding the lived reality of refugee children?",
           "model_answer": "Recall: Ruth was forced to sit at the back of the classroom, excluded from playground games, and eventually banned from attending regular school altogether.\nExplain: Families faced immense bureaucratic obstacles: they had to produce passports stamped with a red 'J', prove financial sponsorship in Britain, secure transit permits through Holland, and pay heavy exit taxes to Nazi authorities.\nChallenge: Ruth's firsthand oral testimony conveys the fear, confusion, and resilience of a child that textbook statistics cannot capture, showing how political persecution tore apart ordinary childhoods.",
           "channel": "BBC Bitesize for Teachers"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube.com/watch?v=b6Q7uHQTlmA",
-          "id": "ks2_ww2_l4_vid_4",
-          "title": "Goodnight Mister Tom (1998) | ITV Feature Drama Extract (John Thaw)",
-          "duration": "1 hr 41 mins",
-          "pathway": "Cinematic",
-          "teacher_guidance": "Recommended Watch Window: 00:00–03:15 | Lesson Phase: Visual & Cultural Impact | Tone Alert: Acclaimed drama depicting London evacuee William Beech arriving in the Dorset countryside.",
-          "viewing_task": "[01:10] Cinematic Discussion Focus: How does the film portray the cultural shock experienced by inner-city evacuee children sent to rural villages?",
-          "model_answer": "Cinematic Discussion Focus: The extract visualises the vast divide: poor city children with gas mask boxes and labels arriving in an alien countryside with fresh air, farm animals, and unfamiliar silence.",
-          "channel": "ITV Retro"
         }
       ],
       "causal_domino_spine": {
@@ -9839,7 +9813,7 @@
           "id": "ks2_ww2_l11_vid_4",
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=w5gC3ySGGTI",
-          "title": "The Windermere Children: Mayer Hersh's True Story | LDHP",
+          "title": "The Windermere Children: Mayer Hersh's True Story | Tom Palmer",
           "duration": "2 mins 01 sec",
           "pathway": "Primary Archive",
           "teacher_guidance": "Recommended Watch Window: 00:00–02:01 | Lesson Phase: Primary Eyewitness Testimony | Tone Alert: Authentic survivor testimony from Mayer Hersh MBE. Listen with deep respect.",
