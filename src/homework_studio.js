@@ -2434,15 +2434,11 @@ function renderDrawerBodyHtml() {
 
   if (drawerState.mode === 'lesson') {
     const allStageNums = model.stages.map((s) => s.num);
-    const finishNums = allStageNums.filter((n) => n >= Math.max(1, allStageNums.length - 2));
     const isAllStages =
       allStageNums.length > 0 &&
       allStageNums.every((n) => drawerState.selectedStages.includes(n));
-    const isFinishPreset =
-      finishNums.length > 0 &&
-      drawerState.selectedStages.length === finishNums.length &&
-      finishNums.every((n) => drawerState.selectedStages.includes(n));
     const isTaskOnly = drawerState.selectedStages.length === 0 && drawerState.selectedTasks.length > 0;
+    const isCleared = drawerState.selectedStages.length === 0 && drawerState.selectedTasks.length === 0;
 
     return `
       ${classSectionHtml}
@@ -2451,8 +2447,8 @@ function renderDrawerBodyHtml() {
         <div class="hh-hw-section-title"><span>Quick Presets</span></div>
         <div class="hh-hw-presets">
           <button type="button" class="hh-hw-chip ${isAllStages ? 'is-active' : ''}" onclick="window.__hhHwDrawerPreset('all')">All Stages (1–${allStageNums.length || 5})</button>
-          <button type="button" class="hh-hw-chip ${isFinishPreset ? 'is-active' : ''}" onclick="window.__hhHwDrawerPreset('finish')">Finish Lesson (${finishNums[0] || 3}–${allStageNums.length || 5})</button>
           <button type="button" class="hh-hw-chip ${isTaskOnly ? 'is-active' : ''}" onclick="window.__hhHwDrawerPreset('task')">Written Task Only</button>
+          <button type="button" class="hh-hw-chip ${isCleared ? 'is-active' : ''}" onclick="window.__hhHwDrawerPreset('clear')">Clear</button>
         </div>
       </div>
 
@@ -2741,14 +2737,13 @@ if (typeof window !== 'undefined') {
       drawerState.selectedStages = allNums;
       drawerState.selectedTasks = model.tasks.length > 0 ? [model.tasks[0].id] : [];
       drawerState.includeLockIn = true;
-    } else if (preset === 'finish') {
-      drawerState.selectedStages = allNums.filter((n) => n >= Math.max(1, allNums.length - 2));
-      drawerState.selectedTasks = model.tasks.length > 0 ? [model.tasks[0].id] : [];
-      drawerState.includeLockIn = true;
     } else if (preset === 'task') {
       drawerState.selectedStages = [];
       drawerState.selectedTasks = model.tasks.map((t) => t.id);
       drawerState.includeLockIn = true;
+    } else if (preset === 'clear') {
+      drawerState.selectedStages = [];
+      drawerState.selectedTasks = [];
     }
     updateDrawerDom();
   };
@@ -2924,8 +2919,8 @@ function renderStudioBuilderHtml() {
               ? `
                 <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
                   <button type="button" class="hh-hw-chip" onclick="window.__hhStudioPreset('all')">All Stages</button>
-                  <button type="button" class="hh-hw-chip" onclick="window.__hhStudioPreset('finish')">Finish (Last 3)</button>
-                  <button type="button" class="hh-hw-chip" onclick="window.__hhStudioPreset('task')">Task Only</button>
+                  <button type="button" class="hh-hw-chip" onclick="window.__hhStudioPreset('task')">Written Task Only</button>
+                  <button type="button" class="hh-hw-chip" onclick="window.__hhStudioPreset('clear')">Clear</button>
                 </div>
 
                 ${
@@ -3810,12 +3805,12 @@ if (typeof window !== 'undefined') {
     if (preset === 'all') {
       studioState.selectedStages = allNums;
       studioState.selectedTasks = model.tasks.length > 0 ? [model.tasks[0].id] : [];
-    } else if (preset === 'finish') {
-      studioState.selectedStages = allNums.filter((n) => n >= Math.max(1, allNums.length - 2));
-      studioState.selectedTasks = model.tasks.length > 0 ? [model.tasks[0].id] : [];
     } else if (preset === 'task') {
       studioState.selectedStages = [];
       studioState.selectedTasks = model.tasks.map((t) => t.id);
+    } else if (preset === 'clear') {
+      studioState.selectedStages = [];
+      studioState.selectedTasks = [];
     }
     studioState.customPlainOverride = null;
     updateStudioDom();
