@@ -1,0 +1,3 @@
+if [ -f ".env.r2" ]; then
+  node scripts/sync_pdfs_to_r2.mjs
+fi

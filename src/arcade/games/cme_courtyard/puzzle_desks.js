@@ -395,15 +395,14 @@ export const DESK_PUZZLE_CONFIGS = {
   },
 
   // =========================================================================
-  // CH. 12 SUB-DESK (epIdx 11): Oslo II West Bank Cartographer's Map Painter
+  // CH. 12 (epIdx 11): Oslo II West Bank Cartographer's Map Painter
   // =========================================================================
   11: {
     kind: 'oslo_painter',
-    isSubStep: true,
-    kicker: '🎨 Courtyard Table Cartography · Oslo II Interim Accord Map (28 Sept 1995)',
+    kicker: '🎨 Oslo II Cartography · West Bank Zones (28 Sept 1995)',
     title: 'Dip the Three Ink Brushes & Paint Areas A (3%), B (24%), and C (73%) Directly Onto the West Bank',
     instruction: '⚡ ① Pick Ink Brush A, B, or C · ② Click its matching 3%, 24%, or 73% West Bank zone!',
-    submitLabel: '✓ Confirm Painted Oslo II Map & Unite the Twin Keys',
+    submitLabel: '✓ Confirm Painted Oslo II Territorial Survey',
     brushes: [
       {
         id: 'br_a',

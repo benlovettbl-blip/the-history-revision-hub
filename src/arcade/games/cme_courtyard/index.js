@@ -13,11 +13,6 @@
  */
 
 import './cme_courtyard.css';
-import {
-  renderEscapeBrandBarHTML,
-  renderEscapeCoverSealHTML,
-  renderWorkbookCodeCardHTML,
-} from '../../../interactive_labs/escape_room_brand.js';
 import { KT1_EPISODES } from './episodes_kt1.js';
 import { KT2_EPISODES } from './episodes_kt2.js';
 import { KT3_EPISODES } from './episodes_kt3.js';
@@ -38,8 +33,10 @@ import {
   resolvePortraitAvatar as rawResolvePortraitAvatar,
   NON_SPOILER_OBJECTIVES,
   CHARACTER_DEBATES,
-  DEDUCTION_CLOZES,
+  COMPOSITE_PROP_IDS,
+  EPISTEMIC_BRIEFS,
 } from './directors_cut_data.js';
+import { PAPER2_CHAPTER_DEBRIEFS } from './paper2_debrief_data.js';
 import {
   DESK_PUZZLE_CONFIGS,
   renderDeskPuzzleModalHTML,
@@ -50,7 +47,6 @@ import {
   LENS_CROSSINGS,
   renderDeskFieldNotesHTML,
   CHARACTER_DIALOGUE_TREES,
-  SCRAPBOOK_BULLETS,
   buildChapterStepChips,
   resolveCleanCuratorNote,
   classifyArtefactStyle,
@@ -61,7 +57,6 @@ export const CME_COURTYARD_EPISODES = [...KT1_EPISODES, ...KT2_EPISODES, ...KT3_
 
 const STORAGE_KEY = 'hrh_cme_courtyard_v2_state';
 const STATION_FREQS = [648, 737, 872];
-const COMBINABLE_KEY_IDS = new Set(['iron_key_1995', 'brass_key_1995']);
 
 function formatCharacterAgeInYear(person, year) {
   if (!person || !person.birthYear) return '';
@@ -135,6 +130,45 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   saved.res242Verified = Boolean(saved.res242Verified);
   saved.osloVerified = Boolean(saved.osloVerified);
   saved.visualMode = saved.visualMode === 'archival' ? 'archival' : 'illustrated';
+  saved.a11y = {
+    easyRead: Boolean(saved.a11y?.easyRead),
+    calmFocus: Boolean(saved.a11y?.calmFocus),
+    showHotspots: Boolean(saved.a11y?.showHotspots),
+    linearView: Boolean(saved.a11y?.linearView),
+  };
+
+  let a11yLiveMsg = '';
+  function announceA11y(msg) {
+    a11yLiveMsg = String(msg || '').trim();
+    if (typeof document !== 'undefined') {
+      const liveEl = stageEl.querySelector('#ct-a11y-live');
+      if (liveEl) liveEl.textContent = a11yLiveMsg;
+    }
+  }
+
+  function toggleA11y(key) {
+    if (!['easyRead', 'calmFocus', 'showHotspots', 'linearView'].includes(key)) return;
+    saved.a11y[key] = !saved.a11y[key];
+    persistState(saved);
+    if (key === 'calmFocus') {
+      if (saved.a11y.calmFocus) {
+        clearTimeout(lensTransitionTimer);
+        lensTransitionData = null;
+        courtyardLivingFx.stop();
+        courtyardMusic.stopLoopOnly();
+      } else {
+        syncBackgroundMusic();
+      }
+    }
+    const labels = {
+      easyRead: 'Easy Read mode',
+      calmFocus: 'Calm Focus mode',
+      showHotspots: 'Show Hotspots labels',
+      linearView: 'Linear Transcript view',
+    };
+    announceA11y(`${labels[key]} ${saved.a11y[key] ? 'enabled' : 'disabled'}.`);
+    render();
+  }
 
   const getVisualMode = () => (saved.visualMode === 'archival' ? 'archival' : 'illustrated');
   const resolvePortraitAvatar = (role, speaker = '', year = 1948) =>
@@ -219,6 +253,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     explicitLessonJump !== null;
   let showCoverScreen = !jumpedDirectlyFromLessonBtn;
   let intertitleData = null;
+  let archiveZoomItem = null;
   let resetConfirmArmed = false;
   let resetArmTimer = null;
 
@@ -271,7 +306,6 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     }
     if (epIdx === 11) {
       saved.osloVerified = false;
-      saved.keysPlacedAtCandle = false;
     }
     persistState(saved);
     equippedItemId = null;
@@ -285,6 +319,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     debateTurn1Solved = false;
     debateFeedback = null;
     resetDeskState();
+    resetPaper2TaskState();
     delete introPlayedMap[`${epIdx}_haddad`];
     delete introPlayedMap[`${epIdx}_aloni`];
     activeLens = Object.keys(CME_COURTYARD_EPISODES[epIdx].scenes)[0] || 'haddad';
@@ -293,10 +328,23 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     render();
   }
 
-  // Deduction Cloze + Scrapbook Quiz + Conversation & Transition state
-  let clozeSlots = [null, null, null];
-  let scrapbookSolved = {};
-  let scrapbookWrongTries = {};
+  // Paper 2 Disciplinary Check + 4-Step Historian's Debrief + Conversation & Transition state
+  let paper2TaskState = {
+    selectedIds: [],
+    orderedIds: [],
+    selectedHingeIdx: null,
+    feedback: null,
+    copiedCard: false,
+  };
+  function resetPaper2TaskState() {
+    paper2TaskState = {
+      selectedIds: [],
+      orderedIds: [],
+      selectedHingeIdx: null,
+      feedback: null,
+      copiedCard: false,
+    };
+  }
   let introPlayedMap = {};
   let askedTopicMap = {};
   let lensTransitionData = null;
@@ -310,6 +358,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   ensureEpBuckets(epIdx);
 
   function syncBackgroundMusic() {
+    if (saved.a11y.calmFocus) {
+      courtyardMusic.stopLoopOnly();
+      return;
+    }
     const ep = CME_COURTYARD_EPISODES[epIdx];
     const sc = ep.scenes[activeLens] || Object.values(ep.scenes)[0];
     const mode = showCoverScreen || echoActive ? 'duet' : activeLens === 'haddad' ? 'haddad' : 'aloni';
@@ -321,6 +373,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
   }
 
   function wakeAudio() {
+    if (saved.a11y.calmFocus) return;
     const ep = CME_COURTYARD_EPISODES[epIdx];
     const sc = ep.scenes[activeLens] || Object.values(ep.scenes)[0];
     const mode = showCoverScreen || echoActive ? 'duet' : activeLens === 'haddad' ? 'haddad' : 'aloni';
@@ -335,6 +388,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     resetConfirmArmed = false;
     courtyardVoice.stop();
     courtyardFoley.pageTurn();
+    const preservedA11y = { ...saved.a11y };
     try {
       localStorage.removeItem(STORAGE_KEY);
     } catch (e) {}
@@ -347,8 +401,8 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     saved.res242Verified = false;
     saved.karimPhotoReturned = false;
     saved.osloVerified = false;
-    saved.keysPlacedAtCandle = false;
     saved.lastEpisode = 0;
+    saved.a11y = preservedA11y;
     epIdx = 0;
     ensureEpBuckets(0);
     activeLens = Object.keys(CME_COURTYARD_EPISODES[0].scenes)[0] || 'haddad';
@@ -364,9 +418,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     debateTurn1Solved = false;
     debateFeedback = null;
     resetDeskState();
-    clozeSlots = [null, null, null];
-    scrapbookSolved = {};
-    scrapbookWrongTries = {};
+    resetPaper2TaskState();
     introPlayedMap = {};
     askedTopicMap = {};
     showCoverScreen = true;
@@ -409,6 +461,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const sc = ep.scenes[lens];
     if (!sc) return;
     activeDialogue = {
+      isCompositeLens: true,
       speaker: sc.introSpeaker,
       body: sc.introText,
       fact:
@@ -550,7 +603,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     }
 
     if (e.key === 'Escape') {
-      if (intertitleData) {
+      if (archiveZoomItem) {
+        archiveZoomItem = null;
+        render();
+      } else if (intertitleData) {
         intertitleData = null;
         courtyardVoice.stop();
         showSceneGreetingIfFresh(epIdx, activeLens);
@@ -589,7 +645,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     window.jumpCmeCourtyardEpisode = (idx, grantPass = true) => switchChapter(idx, grantPass);
   }
 
-  // Click-to-Continue Chapter Intertitle Card (Stays until pupil clicks or presses Space/Enter!)
+  // Click-to-Continue Chapter Intertitle + Item-Specific Epistemic Brief (Marsh et al., 2012)
   function triggerChapterIntertitle(idx) {
     const metaObj = NON_SPOILER_OBJECTIVES[idx];
     if (!metaObj) return;
@@ -597,6 +653,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       chapLabel: `CHAPTER ${idx + 1} OF 12`,
       year: metaObj.intertitleYear,
       line: metaObj.intertitleLine,
+      epistemicBrief: EPISTEMIC_BRIEFS[idx] || null,
     };
     courtyardVoice.playIntertitle(idx);
   }
@@ -629,9 +686,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     debateTurn1Solved = false;
     debateFeedback = null;
     resetDeskState();
-    clozeSlots = saved.stamped[epIdx] ? [...(DEDUCTION_CLOZES[epIdx]?.answers || [null, null, null])] : [null, null, null];
-    scrapbookSolved = {};
-    scrapbookWrongTries = {};
+    resetPaper2TaskState();
     activeDialogue = null;
     syncBackgroundMusic();
     triggerChapterIntertitle(epIdx);
@@ -653,8 +708,8 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     activeModal = null;
     activeDialogue = null;
 
-    // Cinematic 0.76s "Crossing the Divide" border/distance wipe (non-blocking & click-skippable!)
-    if (!showCoverScreen && LENS_CROSSINGS[epIdx]) {
+    // Cinematic 0.76s "Crossing the Divide" border/distance wipe (disabled in ADHD Calm Focus mode!)
+    if (!showCoverScreen && !saved.a11y.calmFocus && LENS_CROSSINGS[epIdx]) {
       const cross = LENS_CROSSINGS[epIdx];
       clearTimeout(lensTransitionTimer);
       lensTransitionData = {
@@ -670,6 +725,8 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       }, 760);
     }
 
+    const nextTabLabel = CME_COURTYARD_EPISODES[epIdx]?.scenes?.[activeLens]?.tabLabel || activeLens;
+    announceA11y(`Switched perspective to ${nextTabLabel}.`);
     showSceneGreetingIfFresh(epIdx, activeLens);
     syncBackgroundMusic();
     render();
@@ -692,7 +749,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     activeDialogue = {
       speaker: ep.puzzle.solvedSpeaker,
       body: ep.puzzle.solvedText,
-      fact: '✓ Room Task Complete! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner.',
+      fact: '✓ Chapter Investigation Complete! Click “📖 Open Chapter Synthesis →” in the bottom-right corner.',
       voiceRole: ep.puzzle.solvedVoiceRole,
       voiceId: ep.puzzle.solvedVoiceId,
       portrait: resolvePortraitAvatar(ep.puzzle.solvedVoiceRole, ep.puzzle.solvedSpeaker, ep.yearFocus),
@@ -701,15 +758,33 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     return true;
   }
 
-  function checkStampSeal() {
-    const cloze = DEDUCTION_CLOZES[epIdx];
-    const clozeRight =
-      !cloze || cloze.answers.every((ans, idx) => clozeSlots[idx] === ans);
-    const coreQuizRight = Boolean(scrapbookSolved[0]);
-    if (clozeRight && coreQuizRight && !saved.stamped[epIdx]) {
-      saved.stamped[epIdx] = true;
+  function isPaper2TaskSolved(idx) {
+    if (saved.stamped[idx]) return true;
+    const data = PAPER2_CHAPTER_DEBRIEFS[idx];
+    if (!data?.task) return true;
+    const t = data.task;
+    if (t.kind === 'causal_linkage') {
+      const orderOk =
+        paper2TaskState.orderedIds.length === t.correctOrder.length &&
+        t.correctOrder.every((id, pos) => paper2TaskState.orderedIds[pos] === id);
+      const hIdx = paper2TaskState.selectedHingeIdx;
+      const hingeOk = hIdx !== null && Boolean(t.hingeOptions[hIdx]?.isCorrect);
+      return orderOk && hingeOk;
+    }
+    const correctIds = (t.options || []).filter((o) => o.isCorrect).map((o) => o.id);
+    const chosen = paper2TaskState.selectedIds || [];
+    return (
+      chosen.length === correctIds.length &&
+      correctIds.every((id) => chosen.includes(id))
+    );
+  }
+
+  function completeChapterSynthesis(idx) {
+    if (!saved.stamped[idx]) {
+      saved.stamped[idx] = true;
       persistState(saved);
       courtyardFoley.warmChord();
+      announceA11y(`Chapter ${idx + 1} disciplinary check verified. Historian's Debrief unlocked.`);
       return true;
     }
     return false;
@@ -757,14 +832,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       !saved.puzzleSolved[epIdx] &&
       !equippedItemId;
 
-    const isOsloSubDeskTarget =
-      epIdx === 11 &&
-      pz?.subDeskTargetId === h.id &&
-      !saved.osloVerified &&
-      !saved.puzzleSolved[epIdx] &&
-      !equippedItemId;
-
-    if (isMainDeskTarget || isRes242SubDeskTarget || isOsloSubDeskTarget) {
+    if (isMainDeskTarget || isRes242SubDeskTarget) {
       saved.visited[epIdx][h.id] = true;
       persistState(saved);
       deskState.feedback = null;
@@ -773,30 +841,18 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         courtyardVoice.playDialogueLine(h.voiceRole, h.voiceId);
       }
       activeModal = 'desk_puzzle';
+      announceA11y(`Opened tactile evidence activity: ${h.label}.`);
       render();
       return;
     }
 
-    // C. Player is holding a Satchel item ("Use X with Y") — Ch 3 Well Stone, Ch 7 Karim Photo, Ch 12 Twin Keys on Rabin's Candle!
+    // C. Player is holding a Satchel item ("Use X with Y") — Ch 3 Well Stone, Ch 7 Karim Photo
     if (equippedItemId) {
       const heldObj = saved.satchel[epIdx]?.[equippedItemId];
       const heldName = heldObj?.label || equippedItemId;
 
-      if (epIdx === 11 && h.id === 'rabin_candle_1995' && COMBINABLE_KEY_IDS.has(equippedItemId)) {
-        courtyardFoley.keyClink();
-        activeDialogue = {
-          speaker: '🔗 Unite Both Families’ Keys in Your Satchel First!',
-          body: 'You are holding only one family’s key! Collect both Ibrahim’s 1948 Iron Key (on the table) AND Savta Miriam’s 1995 Brass Key (talk to Miriam), then click the other key chip in your Satchel bar below to unite them onto one pomegranate ring!',
-          fact: 'Classic Adventure Tip: While holding one key in your Satchel, click the second key in your Satchel to combine them into “🔗 United Twin Courtyard Keys”.',
-          portrait: resolvePortraitAvatar('miriam', 'Grandmother Miriam Aloni', 1995),
-          isSolvedBanner: false,
-        };
-        render();
-        return;
-      }
-
       if (
-        (pz?.type === 'use_item' || pz?.type === 'oslo_vigil') &&
+        pz?.type === 'use_item' &&
         pz.targetId === h.id &&
         pz.requiredItem === equippedItemId
       ) {
@@ -816,32 +872,13 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               portrait: resolvePortraitAvatar('karim', 'Karim Haddad', 1967),
               isSolvedBanner: false,
             };
+            announceA11y(activeDialogue.speaker);
             render();
             return;
           }
         }
 
-        // Ch. 12 (epIdx 11): Allow placing United Keys AND painting Oslo II Map in EITHER order!
-        if (pz.type === 'oslo_vigil') {
-          saved.visited[11][h.id] = true;
-          saved.keysPlacedAtCandle = true;
-          equippedItemId = null;
-          if (!saved.osloVerified) {
-            persistState(saved);
-            courtyardFoley.warmChord();
-            activeDialogue = {
-              speaker: '✓ United Twin Keys Placed Beside Rabin’s Memorial Candle!',
-              body: 'Ibrahim’s 1948 forged iron key and Miriam’s 1995 brass latchkey gleam side-by-side in the candlelight. Now click the Oslo II Map on the table to paint Areas A (3%), B (24%), and C (73%)!',
-              fact: 'Click the Oslo II Cartographer’s Map on the right side of the table to complete the 1995 Finale.',
-              portrait: resolvePortraitAvatar('miriam', 'Grandmother Miriam Aloni', 1995),
-              isSolvedBanner: false,
-            };
-            render();
-            return;
-          }
-        }
-
-        // PUZZLE SOLVED!
+        // INVESTIGATION COMPLETE!
         saved.visited[epIdx][h.id] = true;
         saved.puzzleSolved[epIdx] = true;
         equippedItemId = null;
@@ -853,12 +890,13 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         activeDialogue = {
           speaker: pz.solvedSpeaker,
           body: pz.solvedText,
-          fact: '✓ Room Task Complete! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner to unlock the next chapter.',
+          fact: '✓ Chapter Investigation Complete! Click “📖 Open Chapter Synthesis →” in the bottom-right corner.',
           voiceRole: pz.solvedVoiceRole,
           voiceId: pz.solvedVoiceId,
           portrait: resolvePortraitAvatar(pz.solvedVoiceRole, pz.solvedSpeaker, ep.yearFocus),
           isSolvedBanner: true,
         };
+        announceA11y(pz.solvedSpeaker);
         render();
         return;
       }
@@ -866,11 +904,12 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       courtyardFoley.pageTurn();
       activeDialogue = {
         speaker: 'Hmm — That Doesn’t Fit Here',
-        body: `Using ${heldName} with “${h.label}” doesn’t solve this objective. Re-read the Chapter Objective above or click ✨ Hint!`,
+        body: `Using ${heldName} with “${h.label}” does not advance this step. Re-read the 3 Investigation Steps above or click ✨ Hint!`,
         fact: 'Click the green item in your Satchel again anytime to put it back in your bag.',
         portrait: null,
         isSolvedBanner: false,
       };
+      announceA11y(activeDialogue.speaker);
       render();
       return;
     }
@@ -897,9 +936,6 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     // E. Normal Examine / Talk / Take click!
     const keyAlreadyUnitedOrPlaced =
-      (epIdx === 11 &&
-        COMBINABLE_KEY_IDS.has(h.keepsake?.id) &&
-        (saved.satchel[11]?.twin_keys_1995 || saved.keysPlacedAtCandle || saved.puzzleSolved[11])) ||
       (epIdx === 6 && h.keepsake?.id === 'karim_photo_1967' && (saved.karimPhotoReturned || saved.puzzleSolved[6])) ||
       (epIdx === 2 && h.keepsake?.id === 'brass_tin_1948' && saved.puzzleSolved[2]);
 
@@ -935,10 +971,12 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
 
     const cleanNote = resolveCleanCuratorNote(h.id, h.specFact);
     const isTalk = h.verb === 'Talk to';
+    const scActive = ep.scenes[activeLens] || Object.values(ep.scenes)[0];
 
     if (isTalk) {
       activeDialogue = {
         isArtefact: false,
+        isCompositeLens: true,
         speaker: h.speaker,
         body: h.dialogue,
         fact: cleanNote,
@@ -954,8 +992,14 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         hotspotId: h.id,
       };
     } else {
+      const isCompositeProp = COMPOSITE_PROP_IDS.has(h.id);
       activeDialogue = {
         isArtefact: true,
+        isCompositeProp,
+        isVerifiedArchive: !isCompositeProp,
+        archivalImg: scActive?.archivalImg || null,
+        archivalCaption: scActive?.archivalCaption || scActive?.placeCaption || '',
+        eraLabel: ep.eraHeader,
         artStyle: classifyArtefactStyle(h),
         pocketedLabel: h.keepsake?.label || null,
         speaker: h.speaker,
@@ -969,6 +1013,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         hotspotId: h.id,
       };
     }
+    announceA11y(`Opened ${h.label}: ${h.speaker}`);
     render();
   }
 
@@ -1030,7 +1075,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         <div class="cme-ct-modal-box" style="max-width:780px;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;">
             <span style="font-size:0.72rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;color:#f5ca7b;">
-              ⚔️ Face-to-Face Historical Confrontation (${debateTurn1Solved ? 'Step 2 of 2: Present Satchel Proof' : 'Step 1 of 2: Counter His Claim'})
+              📜 Evidence-Anchored Historical Enquiry (${debateTurn1Solved ? 'Step 2 of 2: Cite Satchel Evidence' : 'Step 1 of 2: Address Claim'})
             </span>
             <button type="button" class="cme-ct-tool-btn" id="ct-close-modal-btn">✕ Step Back</button>
           </div>
@@ -1118,10 +1163,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;">
             <div>
               <span style="font-size:0.72rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;color:#f5ca7b;">
-                📖 12-Chapter Story Campaign (${totalStamped} / 12 Stamps Earned)
+                📖 12-Chapter Historical Chronicle (${totalStamped} / 12 Chapters Completed)
               </span>
               <h3 style="margin:2px 0 0 0;font-family:'Playfair Display',serif;font-size:1.2rem;">
-                Select an Unlocked Chapter (Stamp Each Era to Advance)
+                Select a Chapter (Complete Chapter Synthesis &amp; Debrief to Advance)
               </h3>
             </div>
             <div style="display:flex;gap:7px;flex-wrap:wrap;">
@@ -1148,11 +1193,11 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               const stamped = Boolean(saved.stamped[idx]);
               const isCurr = idx === epIdx && !showCoverScreen;
               const statusBadge = stamped
-                ? '🏵️ Stamped'
+                ? '✓ Completed'
                 : !unlocked
-                  ? `🔒 Beat Ch. ${idx} First`
+                  ? `Complete Ch. ${idx} First`
                   : saved.lessonUnlocked[idx] && idx > 0 && !saved.stamped[idx - 1]
-                    ? '🎓 Lesson Pass'
+                    ? '🎓 Lesson Link'
                     : '▶ Open';
               return `
                 <button
@@ -1565,179 +1610,292 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     `;
   }
 
-  // Case of the Golden Idol Deduction Cloze + Zero-Giveaway Scrapbook Synthesis
+  // Edexcel GCSE Paper 2 Disciplinary Check (Q1/Q2/Q3) + Solemn 90–120s 4-Step Historian's Debrief
   function renderClimaxModal(ep) {
     if (activeModal !== 'climax') return '';
     const sb = ep.scrapbook;
-    const h = ep.scenes.haddad;
-    const a = ep.scenes.aloni;
+    const p2 = PAPER2_CHAPTER_DEBRIEFS[epIdx];
+    const task = p2?.task;
+    const debrief = p2?.debrief;
     const isStamped = Boolean(saved.stamped[epIdx]);
-    const cloze = DEDUCTION_CLOZES[epIdx];
-    const clozeVerified =
-      isStamped ||
-      (cloze && cloze.answers.every((ans, idx) => clozeSlots[idx] === ans));
-    const clozeFullWrong =
-      !clozeVerified && clozeSlots.every((s) => s !== null);
+    const taskSolved = isStamped || isPaper2TaskSolved(epIdx);
 
-    let clozeHtml = '';
-    if (cloze) {
-      const sentenceHtml = escapeHtml(cloze.template).replace(/\[(\d)\]/g, (_, d) => {
-        const sIdx = Number(d);
-        const val = isStamped ? cloze.answers[sIdx] : clozeSlots[sIdx];
-        const cls = clozeVerified ? 'is-verified' : val ? 'is-filled' : '';
-        return `<button type="button" class="cme-ct-cloze-slot ${cls}" data-cslot="${sIdx}">${
-          val ? escapeHtml(val) : `Slot ${sIdx + 1} (Click tile)`
-        }</button>`;
-      });
+    let stage1Html = '';
+    if (task) {
+      if (task.kind === 'causal_linkage') {
+        const defaultOrder = task.correctOrder;
+        // Deterministic non-chronological presentation order [1, 2, 0]
+        const shuffledEvents =
+          task.events.length === 3
+            ? [task.events[1], task.events[2], task.events[0]]
+            : task.events;
+        const orderedIds = taskSolved ? defaultOrder : paper2TaskState.orderedIds;
+        const orderComplete =
+          orderedIds.length === defaultOrder.length &&
+          defaultOrder.every((id, idx) => orderedIds[idx] === id);
+        const orderWrongFull =
+          !orderComplete && orderedIds.length === defaultOrder.length;
 
-      clozeHtml = `
-        <div class="cme-ct-cloze-box">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;">
-            <span style="font-size:0.84rem;font-weight:900;text-transform:uppercase;letter-spacing:0.04em;color:#f5ca7b;">
-              🧩 Step 1 · Historian’s Chronicle Deduction (Snap the 3 Clues Into Order)
-            </span>
-            <span style="font-size:0.84rem;font-weight:800;color:${clozeVerified ? '#6ee7b7' : '#fde68a'};">
-              ${clozeVerified ? '✓ Chronicle Deduced!' : 'Tap tiles below to fill slots (tap a slot to clear)'}
-            </span>
-          </div>
-          <div class="cme-ct-cloze-sentence">${sentenceHtml}</div>
-          ${
-            !clozeVerified
-              ? `<div class="cme-ct-cloze-bank">
-                  ${cloze.bank
-                    .map((word) => {
-                      const used = clozeSlots.includes(word);
-                      return `<button type="button" class="cme-ct-cloze-chip ${used ? 'is-used' : ''}" data-cword="${escapeHtml(word)}" ${used ? 'disabled' : ''}>${escapeHtml(word)}</button>`;
+        stage1Html = `
+          <div class="cme-ct-p2-box">
+            <div class="cme-ct-p2-head">
+              <span class="cme-ct-p2-ao-pill">${escapeHtml(task.aoLabel)}</span>
+              <span class="cme-ct-p2-status ${taskSolved ? 'is-done' : ''}">
+                ${taskSolved ? '✓ Analytical Sequence & Linkage Verified' : 'Step A: Order 3 Events · Step B: Link Cause to Outcome'}
+              </span>
+            </div>
+            <p class="cme-ct-p2-prompt">${escapeHtml(task.prompt)}</p>
+
+            <div class="cme-ct-p2-slots" role="group" aria-label="Chronological causal sequence slots">
+              ${[0, 1, 2]
+                .map((slotIdx) => {
+                  const placedId = orderedIds[slotIdx];
+                  const evObj = placedId ? task.events.find((x) => x.id === placedId) : null;
+                  return `
+                    <button
+                      type="button"
+                      class="cme-ct-p2-slot ${orderComplete ? 'is-verified' : evObj ? 'is-filled' : ''}"
+                      data-p2-slot="${slotIdx}"
+                      ${orderComplete ? 'disabled' : ''}
+                    >
+                      <span class="cme-ct-p2-slot-num">Step ${slotIdx + 1}</span>
+                      <span class="cme-ct-p2-slot-txt">
+                        ${evObj ? escapeHtml(evObj.text) : 'Tap an event card below to place here'}
+                      </span>
+                    </button>
+                  `;
+                })
+                .join('')}
+            </div>
+
+            ${
+              !orderComplete
+                ? `
+                <div class="cme-ct-p2-event-bank">
+                  ${shuffledEvents
+                    .map((ev) => {
+                      const alreadyPlaced = orderedIds.includes(ev.id);
+                      return `
+                        <button
+                          type="button"
+                          class="cme-ct-p2-event ${alreadyPlaced ? 'is-used' : ''}"
+                          data-p2-event="${escapeHtml(ev.id)}"
+                          ${alreadyPlaced ? 'disabled' : ''}
+                        >
+                          ${escapeHtml(ev.text)}
+                        </button>
+                      `;
                     })
                     .join('')}
-                </div>`
-              : ''
-          }
-          ${
-            clozeFullWrong
-              ? `<div style="margin-top:8px;font-size:0.88rem;color:#fca5a5;">✗ One or more tiles are in the wrong slot — tap a slot above to swap it!</div>`
-              : ''
-          }
-        </div>
-      `;
+                </div>
+              `
+                : ''
+            }
+            ${
+              orderWrongFull
+                ? `<div class="cme-ct-p2-feedback is-caution">Order needs adjusting — tap any placed step above to move or swap it into chronological cause-to-effect sequence.</div>`
+                : ''
+            }
+
+            <div class="cme-ct-p2-hinge-block">
+              <div class="cme-ct-p2-hinge-title">${escapeHtml(task.hingePrompt)}</div>
+              <div class="cme-ct-p2-opts">
+                ${(task.hingeOptions || [])
+                  .map((hOpt, hIdx) => {
+                    const isPicked = paper2TaskState.selectedHingeIdx === hIdx;
+                    const showCorrect =
+                      (taskSolved && hOpt.isCorrect) || (isPicked && hOpt.isCorrect);
+                    const showCaution = isPicked && !hOpt.isCorrect;
+                    return `
+                      <button
+                        type="button"
+                        class="cme-ct-p2-opt ${showCorrect ? 'is-verified' : showCaution ? 'is-caution' : ''}"
+                        data-p2-hinge="${hIdx}"
+                      >
+                        <span class="cme-ct-p2-opt-mark">${showCorrect ? '✓' : showCaution ? '!' : '○'}</span>
+                        <span>${escapeHtml(hOpt.text)}</span>
+                      </button>
+                    `;
+                  })
+                  .join('')}
+              </div>
+            </div>
+            ${
+              paper2TaskState.feedback
+                ? `<div class="cme-ct-p2-feedback ${taskSolved ? 'is-verified' : 'is-caution'}">${escapeHtml(paper2TaskState.feedback)}</div>`
+                : taskSolved
+                  ? `<div class="cme-ct-p2-feedback is-verified"><strong>Verified Synthesis:</strong> ${escapeHtml(task.verifiedSummary)}</div>`
+                  : ''
+            }
+          </div>
+        `;
+      } else {
+        const chosen = taskSolved
+          ? (task.options || []).filter((o) => o.isCorrect).map((o) => o.id)
+          : paper2TaskState.selectedIds || [];
+        stage1Html = `
+          <div class="cme-ct-p2-box">
+            <div class="cme-ct-p2-head">
+              <span class="cme-ct-p2-ao-pill">${escapeHtml(task.aoLabel)}</span>
+              <span class="cme-ct-p2-status ${taskSolved ? 'is-done' : ''}">
+                ${taskSolved ? '✓ 2 Verified Statements Selected' : `Selected ${chosen.length} / 2 Statements`}
+              </span>
+            </div>
+            <p class="cme-ct-p2-prompt">${escapeHtml(task.prompt)}</p>
+            <div class="cme-ct-p2-opts">
+              ${(task.options || [])
+                .map((opt) => {
+                  const isPicked = chosen.includes(opt.id);
+                  const cls = isPicked
+                    ? opt.isCorrect
+                      ? 'is-verified'
+                      : 'is-caution'
+                    : '';
+                  return `
+                    <button
+                      type="button"
+                      class="cme-ct-p2-opt ${cls}"
+                      data-p2-opt="${escapeHtml(opt.id)}"
+                    >
+                      <span class="cme-ct-p2-opt-mark">${isPicked ? (opt.isCorrect ? '✓' : '!') : '□'}</span>
+                      <span>${escapeHtml(opt.text)}</span>
+                    </button>
+                  `;
+                })
+                .join('')}
+            </div>
+            ${
+              paper2TaskState.feedback
+                ? `<div class="cme-ct-p2-feedback ${taskSolved ? 'is-verified' : 'is-caution'}">${escapeHtml(paper2TaskState.feedback)}</div>`
+                : taskSolved
+                  ? `<div class="cme-ct-p2-feedback is-verified"><strong>Verified Synthesis:</strong> ${escapeHtml(task.verifiedSummary)}</div>`
+                  : ''
+            }
+          </div>
+        `;
+      }
     }
 
-    const coreQuizRight = Boolean(scrapbookSolved[0]) || isStamped;
+    const debriefHtml =
+      taskSolved && debrief
+        ? `
+        <div class="cme-ct-debrief-shell" role="region" aria-label="Solemn Historian's Debrief">
+          <div class="cme-ct-debrief-banner">
+            <div>
+              <div class="cme-ct-debrief-kicker">📜 STEP 2 · SOLEMN HISTORIAN’S DEBRIEF (90–120 SECONDS)</div>
+              <div class="cme-ct-debrief-sub">Separate composite storytelling from exam-ready Edexcel Option P5 evidence before moving on.</div>
+            </div>
+            <button type="button" class="cme-ct-tool-btn ${paper2TaskState.copiedCard ? 'is-active' : ''}" id="ct-copy-revision-btn">
+              ${paper2TaskState.copiedCard ? '✓ Copied to Clipboard' : '📋 Copy Revision Card'}
+            </button>
+          </div>
 
-    const renderQuestionCard = (qObj, qIdx) => {
-      const qSolved = Boolean(scrapbookSolved[qIdx]) || (qIdx === 0 && isStamped);
-      const wrongMap = scrapbookWrongTries[qIdx] || {};
-      const hasWrongTry = Object.keys(wrongMap).length > 0;
-      return `
-        <div style="background:#231d18;border:1.5px solid #4a3d31;border-radius:10px;padding:11px 15px;margin-bottom:9px;">
-          <div style="font-weight:800;font-size:1.02rem;line-height:1.38;color:#fff;margin-bottom:8px;">
-            ${escapeHtml(qObj.q)}
+          <!-- 1. Epistemic Boundary -->
+          <div class="cme-ct-debrief-grid2">
+            <div class="cme-ct-debrief-card is-donotcite">
+              <div class="cme-ct-debrief-card-head">🚫 1. Do Not Cite in GCSE Exams (Composite Fiction)</div>
+              <div class="cme-ct-pill-wrap">
+                ${debrief.doNotCite
+                  .map((item) => `<span class="cme-ct-donotcite-pill">${escapeHtml(item)}</span>`)
+                  .join('')}
+              </div>
+            </div>
+            <div class="cme-ct-debrief-card is-examsafe">
+              <div class="cme-ct-debrief-card-head">🏛️ 1. Exam-Safe AO1 Bank (Verified Specification Terms)</div>
+              <div class="cme-ct-pill-wrap">
+                ${debrief.examSafeAO1
+                  .map((item) => `<span class="cme-ct-examsafe-pill">${escapeHtml(item)}</span>`)
+                  .join('')}
+              </div>
+            </div>
           </div>
-          <div style="display:flex;flex-direction:column;gap:6px;">
-            ${qObj.options
-              .map((optText, oIdx) => {
-                let cls = '';
-                if (qSolved && oIdx === qObj.answer) {
-                  cls = 'is-correct';
-                } else if (wrongMap[oIdx]) {
-                  cls = 'is-wrong';
+
+          <!-- 2. Dual-Perspective Divergence -->
+          <div class="cme-ct-debrief-grid2">
+            <div class="cme-ct-debrief-card is-pal">
+              <div class="cme-ct-debrief-card-head">🌿 2. Palestinian Historical Perspective</div>
+              <p class="cme-ct-debrief-copy">${escapeHtml(debrief.divergence.palestinian)}</p>
+            </div>
+            <div class="cme-ct-debrief-card is-isr">
+              <div class="cme-ct-debrief-card-head">✡️ 2. Israeli Historical Perspective</div>
+              <p class="cme-ct-debrief-copy">${escapeHtml(debrief.divergence.israeli)}</p>
+            </div>
+          </div>
+
+          <!-- 3. 3-Node Causal Chain -->
+          <div class="cme-ct-debrief-card">
+            <div class="cme-ct-debrief-card-head">⛓️ 3. Three-Node Causal Chain (AO2 Cause → Mechanism → Consequence)</div>
+            <div class="cme-ct-causal-chain">
+              ${debrief.causalChain
+                .map(
+                  (node, nIdx) => `
+                  <div class="cme-ct-causal-node">
+                    <span class="cme-ct-causal-num">${nIdx + 1}</span>
+                    <span>${escapeHtml(node)}</span>
+                  </div>
+                  ${nIdx < debrief.causalChain.length - 1 ? '<span class="cme-ct-causal-arrow" aria-hidden="true">➔</span>' : ''}
+                `,
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <!-- 4. GCSE Paper 2 Writing Bridge -->
+          <div class="cme-ct-writing-bridge">
+            <div class="cme-ct-debrief-card-head">✍️ 4. GCSE Paper 2 Writing Bridge · ${escapeHtml(debrief.writingBridge.qType)}</div>
+            <p class="cme-ct-debrief-copy" style="margin-bottom:6px;"><strong>Exam Question:</strong> ${escapeHtml(debrief.writingBridge.prompt)}</p>
+            <div class="cme-ct-pill-wrap" style="margin-bottom:6px;">
+              ${(debrief.writingBridge.vocabBank || [])
+                .map((v) => `<span class="cme-ct-examsafe-pill">${escapeHtml(v)}</span>`)
+                .join('')}
+            </div>
+            <div class="cme-ct-starter-stem">
+              <strong>Starter Frame:</strong> “${escapeHtml(debrief.writingBridge.starterStem)}”
+            </div>
+          </div>
+
+          <div class="cme-ct-debrief-nextbar">
+            <div>
+              <strong style="color:#fde68a;font-size:0.96rem;">📖 Chapter ${ep.chapterNum} Synthesis &amp; Debrief Complete</strong>
+              <div style="font-size:0.84rem;color:#e2e8f0;margin-top:2px;">
+                ${
+                  epIdx < CME_COURTYARD_EPISODES.length - 1
+                    ? `Chapter ${ep.chapterNum + 1} (${escapeHtml(CME_COURTYARD_EPISODES[epIdx + 1].title)}) is unlocked.`
+                    : 'All 12 chapters (1914–1995) complete — open the 1914–1995 Historical Contingency Epilogue.'
                 }
-                return `
-                  <button type="button" class="cme-ct-choice-btn ct-scrap-opt ${cls}" data-qidx="${qIdx}" data-oidx="${oIdx}">
-                    ${escapeHtml(optText)}
-                  </button>
-                `;
-              })
-              .join('')}
+              </div>
+            </div>
+            ${
+              epIdx < CME_COURTYARD_EPISODES.length - 1
+                ? `<button type="button" class="cme-ct-climax-btn is-ready" id="ct-next-chap-btn" style="padding:9px 17px;font-size:0.9rem;">Continue Chronicle → Chapter ${ep.chapterNum + 1}</button>`
+                : `<button type="button" class="cme-ct-climax-btn is-ready" id="ct-open-epilogue-btn" style="padding:9px 17px;font-size:0.9rem;">🌅 Open 1914–1995 Epilogue →</button>`
+            }
           </div>
-          ${
-            qSolved
-              ? `<div style="margin-top:8px;font-size:0.91rem;line-height:1.42;color:#6ee7b7;"><strong>✓ Correct:</strong> ${escapeHtml(qObj.explanation)}</div>`
-              : hasWrongTry
-                ? `<div style="margin-top:8px;font-size:0.9rem;line-height:1.42;color:#fca5a5;">✗ Not quite — re-read the two family clippings above and select the historically accurate statement.</div>`
-                : ''
-          }
         </div>
-      `;
-    };
+      `
+        : '';
 
     return `
       <div class="cme-ct-modal-backdrop" id="ct-modal-backdrop">
         <div class="cme-ct-modal-box is-climax-modal">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:9px;">
             <div>
-              <span style="font-size:0.8rem;font-weight:900;text-transform:uppercase;letter-spacing:0.06em;color:#6ee7b7;">
-                🏵️ Chapter ${ep.chapterNum} Chronicle Synthesis · Dual Family Scrapbook
+              <span class="cme-ct-climax-kicker">
+                📖 Chapter ${ep.chapterNum} Synthesis &amp; Edexcel Paper 2 Debrief
               </span>
-              <h3 style="margin:2px 0 0 0;font-family:'Playfair Display',serif;font-size:1.34rem;">${escapeHtml(ep.title)}</h3>
+              <h3 style="margin:2px 0 0 0;font-family:'Playfair Display',serif;font-size:1.28rem;">${escapeHtml(ep.title)}</h3>
             </div>
-            <button type="button" class="cme-ct-tool-btn" id="ct-close-modal-btn" style="font-size:0.84rem;padding:7px 13px;">✕ Back to Room</button>
+            <button type="button" class="cme-ct-tool-btn" id="ct-close-modal-btn" style="font-size:0.84rem;padding:7px 13px;">✕ Back to Scene</button>
           </div>
 
-          <div class="cme-ct-scrapbook-spread">
-            <div class="cme-ct-scrap-page" style="border-top:4px solid #3f6232;">
-              <div style="font-size:0.79rem;font-weight:900;text-transform:uppercase;line-height:1.3;color:#3f6232;margin-bottom:6px;">
-                🌿 Palestinian Perspective · ${escapeHtml(h.clippingTitle)}
-              </div>
-              ${
-                SCRAPBOOK_BULLETS[epIdx]?.haddad
-                  ? `<ul class="cme-ct-scrap-bullets">${SCRAPBOOK_BULLETS[epIdx].haddad
-                      .map((b) => `<li>${formatInlineMarkdown(b)}</li>`)
-                      .join('')}</ul>`
-                  : `<p style="margin:0;font-size:0.94rem;line-height:1.48;color:#181411;">${formatInlineMarkdown(h.clippingBody)}</p>`
-              }
-            </div>
-            <div class="cme-ct-scrap-page" style="border-top:4px solid #2b5c84;">
-              <div style="font-size:0.79rem;font-weight:900;text-transform:uppercase;line-height:1.3;color:#2b5c84;margin-bottom:6px;">
-                ✡️ Israeli Perspective · ${escapeHtml(a.clippingTitle)}
-              </div>
-              ${
-                SCRAPBOOK_BULLETS[epIdx]?.aloni
-                  ? `<ul class="cme-ct-scrap-bullets">${SCRAPBOOK_BULLETS[epIdx].aloni
-                      .map((b) => `<li>${formatInlineMarkdown(b)}</li>`)
-                      .join('')}</ul>`
-                  : `<p style="margin:0;font-size:0.94rem;line-height:1.48;color:#181411;">${formatInlineMarkdown(a.clippingBody)}</p>`
-              }
-            </div>
-          </div>
+          ${stage1Html}
+          ${debriefHtml}
 
-          ${clozeHtml}
-
-          <div style="font-size:0.9rem;font-weight:900;color:#fde68a;margin-bottom:7px;">
-            🕯️ Step 2 · Answer Core Mastery Question to Seal Chapter ${ep.chapterNum}’s Wax Stamp:
-          </div>
-
-          ${sb.questions[0] ? renderQuestionCard(sb.questions[0], 0) : ''}
-
-          ${
-            (clozeVerified && coreQuizRight) || isStamped
-              ? `
-              <div style="padding:11px 15px;border-radius:10px;background:linear-gradient(135deg,#451a14 0%,#2b120e 100%);border:1.5px solid #f59e0b;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px;">
-                <div>
-                  <strong style="color:#fde68a;font-size:1rem;">🏵️ Chapter ${ep.chapterNum} Wax Chronicle Stamp Sealed!</strong>
-                  <div style="font-size:0.88rem;color:#fed7aa;margin-top:2px;">
-                    ${
-                      epIdx < CME_COURTYARD_EPISODES.length - 1
-                        ? `Chapter ${ep.chapterNum + 1} (${escapeHtml(CME_COURTYARD_EPISODES[epIdx + 1].title)}) is now unlocked!`
-                        : 'All 12 chapters (1914–1995) complete — open the Four-Generation Epilogue Tapestry!'
-                    }
-                  </div>
-                </div>
-                ${
-                  epIdx < CME_COURTYARD_EPISODES.length - 1
-                    ? `<button type="button" class="cme-ct-climax-btn is-ready" id="ct-next-chap-btn" style="padding:9px 17px;font-size:0.9rem;">Continue Story → Chapter ${ep.chapterNum + 1}</button>`
-                    : `<button type="button" class="cme-ct-climax-btn is-ready" id="ct-open-epilogue-btn" style="padding:9px 17px;font-size:0.9rem;">🌅 View 1914–1995 Epilogue Tapestry →</button>`
-                }
-              </div>
-            `
-              : ''
-          }
-
-          <details style="background:#14110e;border:1px solid #463a2f;border-radius:8px;padding:7px 12px;">
+          <details style="background:#14110e;border:1px solid #463a2f;border-radius:8px;padding:7px 12px;margin-top:8px;">
             <summary style="cursor:pointer;font-size:0.84rem;font-weight:800;color:#f5ca7b;">
               👩‍🏫 Teacher Classroom Debrief Prompt
             </summary>
-            <ul style="margin:6px 0 0 18px;padding:0;font-size:0.9rem;color:#dfd5c5;line-height:1.48;">
+            <ul style="margin:6px 0 0 18px;padding:0;font-size:0.88rem;color:#dfd5c5;line-height:1.48;">
               ${sb.teacherDebrief.map((d) => `<li>${escapeHtml(d)}</li>`).join('')}
             </ul>
           </details>
@@ -1773,11 +1931,11 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         caption: 'Nineteen winters later, Noa opens the oak door and places Karim’s childhood portrait back into his hands.',
       },
       {
-        year: '4 Nov 1995 · Generation III in Rain',
+        year: 'Nov 1995 · Unresolved Contingency',
         img: isArchival
           ? '/images/cme_plate_rabin_memorial_candles_1995.jpg'
           : '/images/arcade/cme/ep11_courtyard_1995.webp',
-        caption: 'After Rabin’s murder, Layla, Yonatan, and Savta Miriam unite both keys beside one candle.',
+        caption: 'After Rabin’s assassination, Layla and Yonatan hold sharply different views of Oslo II (Areas A 3%, B 24%, C 73%) while Jerusalem, settlements, borders, and refugees remain unresolved.',
       },
     ];
 
@@ -1787,10 +1945,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;">
             <div>
               <span style="font-size:0.68rem;font-weight:900;text-transform:uppercase;letter-spacing:0.08em;color:#fde68a;">
-                🌅 Complete 1914–1995 Epilogue · Eighty Years Under One Pomegranate Tree
+                🌅 Complete 1914–1995 Epilogue · Continuity, Contested Memory &amp; Unresolved Peace
               </span>
               <h3 style="margin:1px 0 0 0;font-family:'Playfair Display',serif;font-size:1.18rem;">
-                Two Families, Three Generations, One Shared Human Horizon
+                Two Households Across Three Generations (1914–1995)
               </h3>
             </div>
             <div style="display:flex;gap:8px;flex-shrink:0;">
@@ -1815,16 +1973,81 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               .join('')}
           </div>
 
-          <div style="padding:8px 12px;border-radius:8px;background:#241d17;border-left:4px solid #f5ca7b;font-family:Georgia,serif;font-style:italic;font-size:0.82rem;color:#fef3c7;margin-bottom:8px;">
-            “Fifty years under these arches have taught this old woman one truth: neither of our peoples is going anywhere. Either we learn to share light here, or we share only graves.” — Grandmother Miriam Aloni, 4 November 1995
+          <div style="padding:9px 13px;border-radius:8px;background:#1e293b;border-left:4px solid #38bdf8;font-size:0.82rem;color:#f8fafc;line-height:1.48;margin-bottom:8px;">
+            <strong>1995 Historical Synthesis (Edexcel Option P5):</strong> Unlike simplified fiction, November 1995 left core disputes unresolved. Oslo II divided the West Bank into Areas A (3%), B (24%), and C (73%), Hamas suicide bombings shook Israeli support, and Yitzhak Rabin’s assassination exposed deep Israeli divisions over territorial compromise.
           </div>
 
-          ${renderWorkbookCodeCardHTML({
-            slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • CONFLICT IN THE MIDDLE EAST (1914–1995)',
-            phrase: 'TWO PEOPLES CLAIMED ONE LAND FROM MANDATE TO OSLO',
-            instruction:
-              'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
-          })}
+          <div style="padding:9px 13px;border-radius:8px;background:#14110e;border:1px solid #463a2f;font-size:0.78rem;color:#e7dccb;line-height:1.45;">
+            <strong>GCSE Exam Reminder:</strong> Use the verified chronological milestones across all 12 chapters (1915 McMahon–Hussein, 1917 Balfour, 1948 Al-Nakba / Israeli Independence, 1967 Six-Day War / Res 242, 1978–79 Camp David, 1987–93 First Intifada, 1993–95 Oslo Accords) — never cite the fictional Haddad or Aloni families in Paper 2 answers.
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderLinearViewHTML(ep, sc, visitedMap, heldObj) {
+    const hotspots = sc.hotspots || [];
+    const scLabel = sc.tabLabel || activeLens;
+    const isHaddad = activeLens === 'haddad';
+    return `
+      <div class="cme-ct-linear-view" id="ct-linear-view" role="region" aria-label="Accessible Linear Transcript and Evidence Deck">
+        <div class="cme-ct-linear-header ${isHaddad ? 'is-haddad' : 'is-aloni'}">
+          <div>
+            <div class="cme-ct-linear-era">${escapeHtml(ep.eraHeader)} · ${escapeHtml(scLabel)}</div>
+            <h3 class="cme-ct-linear-place">${escapeHtml(sc.placeCaption)}</h3>
+          </div>
+          <span class="cme-ct-linear-pill">📄 Accessible Linear Transcript</span>
+        </div>
+
+        <div class="cme-ct-linear-intro">
+          <strong>Scene Setting (${escapeHtml(sc.introSpeaker || scLabel)}):</strong>
+          <span>${formatInlineMarkdown(sc.introText || '')}</span>
+        </div>
+
+        <div class="cme-ct-linear-cards">
+          ${hotspots
+            .map((h) => {
+              const isVis = Boolean(visitedMap[h.id]);
+              const isTalk = h.verb === 'Talk to';
+              const isComposite = isTalk || COMPOSITE_PROP_IDS.has(h.id);
+              const cleanNote = resolveCleanCuratorNote(h.id, h.specFact);
+              const actLabel = heldObj
+                ? `✨ Use ${heldObj.label} here`
+                : h.verb === 'Tune'
+                  ? '📻 Open Shortwave Radio'
+                  : h.verb === 'Talk to'
+                    ? '💬 Open Dialogue'
+                    : h.verb === 'Take'
+                      ? '✋ Inspect & Collect'
+                      : '🔎 Inspect Record';
+              return `
+                <article class="cme-ct-linear-card ${isVis ? 'is-visited' : ''} ${isComposite ? 'is-composite' : 'is-verified'}">
+                  <div class="cme-ct-linear-card-top">
+                    <span class="cme-ct-linear-epistemic ${isComposite ? 'is-composite' : 'is-verified'}">
+                      ${isComposite ? '🎭 Composite Lens (Do Not Cite)' : '🏛️ Verified Archive (Exam-Safe)'}
+                    </span>
+                    <span class="cme-ct-linear-visited">${isVis ? '✓ Inspected' : 'Uninspected'}</span>
+                  </div>
+                  <h4 class="cme-ct-linear-card-title">${escapeHtml(h.label)} · <span class="cme-ct-linear-spk">${escapeHtml(h.speaker)}</span></h4>
+                  <p class="cme-ct-linear-body">${formatInlineMarkdown(h.dialogue)}</p>
+                  ${
+                    cleanNote
+                      ? `<div class="cme-ct-linear-note"><strong>Exam-Safe Context:</strong> ${formatInlineMarkdown(cleanNote)}</div>`
+                      : ''
+                  }
+                  <div class="cme-ct-linear-card-foot">
+                    <button
+                      type="button"
+                      class="cme-ct-linear-item"
+                      data-hid="${escapeHtml(h.id)}"
+                    >
+                      ${escapeHtml(actLabel)}
+                    </button>
+                  </div>
+                </article>
+              `;
+            })
+            .join('')}
         </div>
       </div>
     `;
@@ -1851,7 +2074,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const defaultActionText = heldObj
       ? `✨ Holding ${heldObj.label} — click the matching person or object ${isArchivalMode ? 'in the Evidence Panel' : 'in the scene'} to USE it (or click item again to put away)`
       : isTaskSolved
-        ? `✓ Room Task Solved! Click “🏵️ Seal Chapter ${ep.chapterNum} Stamp →” in the bottom-right corner to unlock Chapter ${Math.min(12, ep.chapterNum + 1)}.`
+        ? `✓ Chapter Investigation Complete! Click “📖 Open Chapter Synthesis →” in the bottom-right corner to continue to Chapter ${Math.min(12, ep.chapterNum + 1)}.`
         : isArchivalMode
           ? '🏛️ Inspect the archival photograph on the left and click any Evidence & Voices card on the right (or a numbered Step chip above).'
           : '🔎 Hover & click people or objects across the illustrated scene — or click a numbered Step chip above (✨ Hint shimmers targets).';
@@ -1871,10 +2094,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         h.verb === 'Take' &&
           isVis &&
           !inSatchel &&
-          (saved.puzzleSolved[epIdx] ||
-            saved.karimPhotoReturned ||
-            saved.keysPlacedAtCandle ||
-            saved.satchel[epIdx]?.twin_keys_1995),
+          (saved.puzzleSolved[epIdx] || saved.karimPhotoReturned),
       );
       const effectiveVerb =
         (inSatchel || alreadyPlacedInWorld) && h.verb === 'Take' ? 'Examine' : h.verb || 'Examine';
@@ -1896,21 +2116,36 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       return { isVis, inSatchel, alreadyPlacedInWorld, effectiveVerb, verbIcon, verbLabel };
     };
 
+    const hasArchiveDrawer = Boolean(
+      !showCoverScreen && !intertitleData && activeDialogue?.isArtefact && activeDialogue?.isVerifiedArchive,
+    );
+
     stageEl.innerHTML = `
-      <div class="cme-ct-root ${showCoverScreen ? 'is-cover-screen' : ''} ${isArchivalMode ? 'is-archival-mode' : 'is-illustrated-mode'} ${isFullscreen ? 'is-fullscreen cc-mobile-fullscreen' : ''}">
+      <div class="cme-ct-root ${showCoverScreen ? 'is-cover-screen' : ''} ${isArchivalMode ? 'is-archival-mode' : 'is-illustrated-mode'} ${isFullscreen ? 'is-fullscreen cc-mobile-fullscreen' : ''} ${saved.a11y.easyRead ? 'is-easy-read' : ''} ${saved.a11y.calmFocus ? 'is-calm-focus' : ''} ${saved.a11y.showHotspots ? 'is-show-hotspots' : ''} ${saved.a11y.linearView ? 'is-linear-view' : ''}">
+        <div class="cme-ct-sr-only" aria-live="polite" id="ct-a11y-live">${escapeHtml(a11yLiveMsg)}</div>
         <div class="cme-ct-stage-frame">
-          ${renderEscapeBrandBarHTML({
-            eraTag: isArchivalMode
-              ? 'GCSE • MIDDLE EAST ARCHIVAL EVIDENCE DESK (1914–1995)'
-              : 'GCSE • MIDDLE EAST ILLUSTRATED STORY PROTOTYPE (1914–1995)',
-            locksCracked: totalStamped,
-            totalLocks: 12,
-          })}
+          <div class="cme-ct-chronicle-bar" role="banner">
+            <div class="cme-ct-chronicle-brand">
+              <span class="cme-ct-chronicle-emblem" aria-hidden="true">📖</span>
+              <div class="cme-ct-chronicle-titles">
+                <span class="cme-ct-chronicle-hub">The History Revision Hub</span>
+                <span class="cme-ct-chronicle-sub">Dual-Perspective Historical Chronicle</span>
+              </div>
+            </div>
+            <div class="cme-ct-chronicle-pills">
+              <span class="cme-ct-chronicle-syllabus">
+                EDEXCEL GCSE 1HI0/P5 · CONFLICT IN THE MIDDLE EAST (1914–1995)
+              </span>
+              <span class="cme-ct-chronicle-progress">
+                📖 ${totalStamped}/12 Chapters Completed
+              </span>
+            </div>
+          </div>
           <!-- ZONE 1: Clean Two-Row Top Command HUD (Zero Horizontal Overflow + Mode Switcher + Full Screen!) -->
           <div class="cme-ct-topbar cc-hud">
-            <button type="button" class="cme-ct-chapter-btn" id="ct-open-chapters-btn" title="Open 12-Chapter Story Campaign Map">
+            <button type="button" class="cme-ct-chapter-btn" id="ct-open-chapters-btn" title="Open 12-Chapter Chronicle Index">
               <span>📖 ${escapeHtml(ep.pillLabel)}: ${escapeHtml(ep.shortTag)} ▾</span>
-              <span class="cme-ct-stamp-pill">🏵️ ${totalStamped}/12</span>
+              <span class="cme-ct-stamp-pill">${totalStamped}/12</span>
             </button>
 
             <div class="cme-ct-tools">
@@ -1986,6 +2221,46 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             </div>
           </div>
 
+          <div class="cme-ct-a11y-bar" role="toolbar" aria-label="Accessibility and Focus Controls">
+            <span class="cme-ct-a11y-heading">Access &amp; Focus:</span>
+            <button
+              type="button"
+              class="cme-ct-a11y-btn ${saved.a11y.showHotspots ? 'is-active' : ''}"
+              data-a11y="showHotspots"
+              aria-pressed="${saved.a11y.showHotspots ? 'true' : 'false'}"
+              title="Reveal permanent clickable labels on all people and archival objects"
+            >
+              👁️ Show Hotspots
+            </button>
+            <button
+              type="button"
+              class="cme-ct-a11y-btn ${saved.a11y.easyRead ? 'is-active' : ''}"
+              data-a11y="easyRead"
+              aria-pressed="${saved.a11y.easyRead ? 'true' : 'false'}"
+              title="BDA Easy Read: warm cream card, >=15.5px sans-serif text, zero italics, colourblind-safe contrast"
+            >
+              📖 Easy Read
+            </button>
+            <button
+              type="button"
+              class="cme-ct-a11y-btn ${saved.a11y.calmFocus ? 'is-active' : ''}"
+              data-a11y="calmFocus"
+              aria-pressed="${saved.a11y.calmFocus ? 'true' : 'false'}"
+              title="ADHD Calm Focus: pauses visual particle FX, transitions, and looping background audio"
+            >
+              🧘 Calm Focus
+            </button>
+            <button
+              type="button"
+              class="cme-ct-a11y-btn ${saved.a11y.linearView ? 'is-active' : ''}"
+              data-a11y="linearView"
+              aria-pressed="${saved.a11y.linearView ? 'true' : 'false'}"
+              title="Accessible Linear View: read all scene voices and archival evidence in sequential cards"
+            >
+              📄 Linear View
+            </button>
+          </div>
+
           ${
             showCoverScreen
               ? ''
@@ -2019,19 +2294,19 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                   isTaskSolved
                     ? `
                     <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                      <span class="cme-ct-goal-tag">✓ Chapter ${ep.chapterNum} Solved!</span>
-                      <span>Seal your wax stamp to unlock the next era.</span>
+                      <span class="cme-ct-goal-tag">✓ Chapter ${ep.chapterNum} Investigation Complete</span>
+                      <span>Open Chapter Synthesis to review both perspectives and exam-safe AO1 facts.</span>
                     </div>
                     <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
                       <button type="button" class="cme-ct-goal-strip-cta" id="ct-open-climax-top">
-                        🏵️ ${isStamped ? 'Review Stamp / Next →' : `Stamp Chapter ${ep.chapterNum} & Continue →`}
+                        📖 ${isStamped ? 'Review Chapter Synthesis →' : `Open Chapter ${ep.chapterNum} Synthesis →`}
                       </button>
-                      <button type="button" class="cme-ct-subtle-pill" id="ct-replay-chapter-btn" title="Replay this chapter’s room task fresh">↺ Replay</button>
+                      <button type="button" class="cme-ct-subtle-pill" id="ct-replay-chapter-btn" title="Replay this chapter’s investigation fresh">↺ Replay</button>
                     </div>
                   `
                     : `
                     <div class="cme-ct-step-chips-row">
-                      <span class="cme-ct-goal-tag">🎯 Complete 3 Steps to Unlock Stamp:</span>
+                      <span class="cme-ct-goal-tag">🧭 3 Investigation Steps:</span>
                       ${buildChapterStepChips(epIdx, saved, equippedItemId)
                         .map((st, sIdx, arr) => {
                           const icon = st.done ? '✓' : st.isCurrent ? '👉' : '○';
@@ -2042,7 +2317,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                               class="cme-ct-step-chip ${cls}"
                               data-step-lens="${st.lens || ''}"
                               data-step-hid="${st.hid || ''}"
-                              title="Click to jump straight to this step’s room and shimmer its target!"
+                              title="Jump directly to this perspective and highlight its target"
                             >
                               <span>${icon}</span>
                               <span>${escapeHtml(st.label)}</span>
@@ -2059,9 +2334,11 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           }
 
           <!-- ZONE 2: Dual-Mode Stage — Illustrated Graphic Novel OR Clean Archival Sources Desk -->
-          <div class="cme-ct-viewport ${showCoverScreen ? 'is-cover-viewport' : ''} ${!showCoverScreen && isArchivalMode ? 'is-archival-stage' : ''} ${intertitleData ? 'has-intertitle' : ''} ${heldObj ? 'has-equipped-item' : ''} ${isHinting ? 'is-hinting' : ''}" id="ct-viewport-box" style="${showCoverScreen ? 'border-radius:10px;' : ''}">
+          <div class="cme-ct-viewport ${showCoverScreen ? 'is-cover-viewport' : ''} ${!showCoverScreen && isArchivalMode ? 'is-archival-stage' : ''} ${hasArchiveDrawer ? 'has-archive-drawer' : ''} ${intertitleData ? 'has-intertitle' : ''} ${heldObj ? 'has-equipped-item' : ''} ${isHinting ? 'is-hinting' : ''}" id="ct-viewport-box" style="${showCoverScreen ? 'border-radius:10px;' : ''}">
             ${
-              !showCoverScreen && isArchivalMode
+              !showCoverScreen && !intertitleData && saved.a11y.linearView
+                ? renderLinearViewHTML(ep, sc, visitedMap, heldObj)
+                : !showCoverScreen && isArchivalMode
                 ? `
                 <!-- ARCHIVAL SOURCES MODE: Clean 2-Column Split (Zero Floating Buttons or Overlapping Stamps Over Photos!) -->
                 <div class="cme-ct-archival-desk">
@@ -2174,7 +2451,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                                 data-hh="${h.h}"
                                 aria-label="${escapeHtml(m.verbLabel)}"
                                 style="left:${h.x}%;top:${h.y}%;width:${h.w}%;height:${h.h}%;"
-                              ></button>
+                              >
+                                <span class="cme-ct-hotspot-dot" aria-hidden="true"></span>
+                                <span class="cme-ct-hotspot-label">${escapeHtml(h.label)}</span>
+                              </button>
                             `;
                           })
                           .join('')
@@ -2188,16 +2468,16 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             ${
               showCoverScreen
                 ? `
-                <!-- Dual-Mode Research Lab Cover Screen -->
+                <!-- Dual-Mode Chronicle Cover Screen -->
                 <div class="cme-ct-cover-overlay cc-cover">
-                  ${renderEscapeCoverSealHTML('THE HISTORY REVISION HUB • RESEARCH LAB PROTOTYPE (UNDER REVIEW)')}
-                  <div class="cme-ct-cover-kicker">🗝️ Research Lab Prototype · Dual-Perspective Chronicle · 1914–1995</div>
+                  <div class="cme-ct-cover-seal">📖 THE HISTORY REVISION HUB • DUAL-PERSPECTIVE HISTORICAL CHRONICLE</div>
+                  <div class="cme-ct-cover-kicker">🕰️ 12 Post-Instruction Chapter Sprints · 10–15 Mins Each · 1914–1995</div>
                   <h2 class="cme-ct-cover-title">Courtyard of Two Keys:<br/>Two Families, One Land</h2>
                   <p class="cme-ct-cover-blurb">
-                    Eighty years, three generations, and two keys to the same Jaffa stone doorway. Explore 22 paired Palestinian &amp; Israeli scenes—switch anytime between <strong>🎨 Illustrated Graphic Novel</strong> and <strong>🏛️ Authentic Archival Sources</strong>.
+                    Eighty years, three generations, and two families across Mandate-era Jaffa, Haifa, and beyond. Switch anytime between <strong>🎨 Illustrated Graphic Novel</strong> and <strong>🏛️ Authentic Archival Sources</strong>—with clear boundaries separating composite storytelling from exam-safe primary evidence.
                   </p>
-                  <p style="margin:0 0 12px 0;padding:8px 11px;border-radius:8px;background:rgba(15,23,42,0.72);border:1px solid rgba(217,160,91,0.42);color:#fef3c7;font-size:0.77rem;line-height:1.45;max-width:58ch;">
-                    <strong>Prototype under educator review:</strong> Compare the illustrated story mode against authentic archival plates using the top toggle. Zero XP or points — use <em>Rate Prototype</em> in the top bar to share your verdict.
+                  <p style="margin:0 0 12px 0;padding:8px 11px;border-radius:8px;background:rgba(15,23,42,0.78);border:1px solid rgba(100,116,139,0.55);color:#e2e8f0;font-size:0.77rem;line-height:1.45;max-width:60ch;">
+                    <strong>Epistemic Boundary Note:</strong> The Haddad and Aloni households are <em>composite story lenses</em>—never cite fictional character names in GCSE exams. Every chapter separates story viewpoints from verified Pearson Edexcel Option P5 archival records.
                   </p>
                   <div class="cc-cover-actions" style="display:flex;gap:9px;flex-wrap:wrap;align-items:center;max-width:100%;">
                     ${
@@ -2239,26 +2519,41 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               intertitleData
                 ? `
                 <div class="cme-ct-intertitle-overlay" id="ct-intertitle-card">
-                  <div style="font-size:0.74rem;font-weight:900;letter-spacing:0.16em;color:#d9a05b;margin-bottom:8px;">
-                    ${escapeHtml(intertitleData.chapLabel)}
+                  <div class="cme-ct-intertitle-inner">
+                    <div class="cme-ct-intertitle-kicker">${escapeHtml(intertitleData.chapLabel)} · ${escapeHtml(intertitleData.year)}</div>
+                    <div class="cme-ct-intertitle-quote">“${escapeHtml(intertitleData.line)}”</div>
+                    ${
+                      intertitleData.epistemicBrief
+                        ? `
+                        <div class="cme-ct-epistemic-grid" role="region" aria-label="Chapter Epistemic Boundary Brief">
+                          <div class="cme-ct-epistemic-col is-composite">
+                            <div class="cme-ct-epistemic-head">🎭 COMPOSITE LENS (FICTIONAL — DO NOT CITE IN EXAMS)</div>
+                            <ul class="cme-ct-epistemic-list">
+                              ${intertitleData.epistemicBrief.compositeLens.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                            </ul>
+                          </div>
+                          <div class="cme-ct-epistemic-col is-verified">
+                            <div class="cme-ct-epistemic-head">🏛️ VERIFIED GCSE RECORD (EXAM-SAFE AO1)</div>
+                            <ul class="cme-ct-epistemic-list">
+                              ${intertitleData.epistemicBrief.verifiedRecord.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                            </ul>
+                          </div>
+                        </div>
+                      `
+                        : ''
+                    }
+                    <button type="button" class="cme-ct-climax-btn is-ready" id="ct-enter-scene-btn" style="padding:9px 22px;font-size:0.86rem;">
+                      ▶ Begin ${escapeHtml(intertitleData.chapLabel)} →
+                    </button>
+                    <div style="margin-top:6px;font-size:0.7rem;color:#cbd5e1;">Click the button or press Space / Enter when ready</div>
                   </div>
-                  <div style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.45rem,2.8vw,2.15rem);font-weight:800;color:#fffbeb;margin-bottom:12px;">
-                    ${escapeHtml(intertitleData.year)}
-                  </div>
-                  <div style="max-width:580px;font-family:Georgia,serif;font-style:italic;font-size:1rem;line-height:1.55;color:#e7dccb;margin-bottom:22px;">
-                    “${escapeHtml(intertitleData.line)}”
-                  </div>
-                  <button type="button" class="cme-ct-climax-btn is-ready" id="ct-enter-scene-btn" style="padding:9px 22px;font-size:0.86rem;">
-                    ▶ Step Into ${escapeHtml(intertitleData.year)} →
-                  </button>
-                  <div style="margin-top:8px;font-size:0.7rem;color:#9c8f7e;">Click anywhere or press Space / Enter when ready</div>
                 </div>
               `
                 : ''
             }
 
             ${
-              !showCoverScreen && !isArchivalMode && sc.echoScene
+              !showCoverScreen && !isArchivalMode && !saved.a11y.linearView && sc.echoScene
                 ? `
                 <div class="cme-ct-echo-layer ${echoActive ? 'is-visible' : ''}">
                   <img src="${getAssetUrl(resolveActiveEchoImg(sc.echoScene))}" alt="Memory Echo" class="cme-ct-echo-img" />
@@ -2271,7 +2566,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             }
 
             ${
-              !showCoverScreen && !isArchivalMode && !intertitleData
+              !showCoverScreen && !isArchivalMode && !intertitleData && !saved.a11y.linearView
                 ? `
                 <div class="cme-ct-place-stamp">
                   <span class="ct-stamp-era">${escapeHtml(ep.eraHeader)}</span>
@@ -2311,14 +2606,21 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
               !showCoverScreen && !intertitleData && activeDialogue
                 ? activeDialogue.isArtefact
                   ? `
-                  <div class="cme-ct-artefact-card is-stock-${escapeHtml(activeDialogue.artStyle?.stock || 'heirloom')}">
+                  <div class="cme-ct-artefact-card ${activeDialogue.isVerifiedArchive ? 'is-verified-archive' : 'is-composite-prop'} is-stock-${escapeHtml(activeDialogue.artStyle?.stock || 'heirloom')}" role="region" aria-label="${activeDialogue.isVerifiedArchive ? 'Verified Archive Evidence' : 'Symbolic Composite Prop'}">
+                    <div class="cme-ct-epistemic-ribbon ${activeDialogue.isVerifiedArchive ? 'is-verified' : 'is-composite'}">
+                      ${
+                        activeDialogue.isVerifiedArchive
+                          ? '🏛️ VERIFIED ARCHIVE · EXAM-SAFE EVIDENCE'
+                          : '🎭 SYMBOLIC COMPOSITE PROP (FICTIONAL LENS) · Illustrates lived experience — cite verified events below'
+                      }
+                    </div>
                     <div class="cme-ct-art-top">
                       <div class="cme-ct-art-kicker">
-                        <span>${escapeHtml(activeDialogue.artStyle?.badge || '🗝️ ARCHIVAL ARTEFACT')}</span>
+                        <span>${escapeHtml(activeDialogue.artStyle?.badge || '🏛️ ARCHIVAL RECORD')}</span>
                         <span class="cme-ct-art-stamp">${escapeHtml(activeDialogue.artStyle?.seal || 'ARCHIVE')}</span>
                         ${
                           activeDialogue.pocketedLabel
-                            ? `<span class="cme-ct-art-pocketed">🎒 In Satchel: ${escapeHtml(activeDialogue.pocketedLabel)}</span>`
+                            ? `<span class="cme-ct-art-pocketed">🎒 Collected: ${escapeHtml(activeDialogue.pocketedLabel)}</span>`
                             : ''
                         }
                         <span
@@ -2343,20 +2645,41 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                             ? `<button type="button" class="cme-ct-dlg-mini-btn is-gold" id="ct-inline-atlas-btn">🗺️ Open ${escapeHtml(ep.atlasEra)} Map</button>`
                             : ''
                         }
-                        <button type="button" class="cme-ct-dlg-mini-btn" id="ct-close-dlg-btn">✕ Put Down</button>
+                        <button type="button" class="cme-ct-dlg-mini-btn" id="ct-close-dlg-btn">✕ Close</button>
                       </div>
                     </div>
+                    ${
+                      activeDialogue.isVerifiedArchive && activeDialogue.archivalImg
+                        ? `
+                        <div class="cme-ct-archive-provenance-strip">
+                          <button type="button" class="cme-ct-archive-thumb-btn" id="ct-archive-zoom-btn" title="Inspect full-size archival plate">
+                            <img src="${getAssetUrl(activeDialogue.archivalImg)}" alt="${escapeHtml(activeDialogue.archivalCaption || 'Archival Plate')}" class="cme-ct-archive-thumb-img" />
+                            <span class="cme-ct-archive-zoom-pill">🔍 Zoom</span>
+                          </button>
+                          <div class="cme-ct-archive-prov-meta">
+                            <div><strong>Period:</strong> ${escapeHtml(activeDialogue.eraLabel || ep.eraHeader)}</div>
+                            <div><strong>Archival Source:</strong> ${escapeHtml(activeDialogue.archivalCaption || sc.placeCaption)}</div>
+                          </div>
+                        </div>
+                      `
+                        : ''
+                    }
                     <h4 class="cme-ct-art-title">${escapeHtml(activeDialogue.speaker)}</h4>
                     <p class="cme-ct-art-body">${formatInlineMarkdown(activeDialogue.body)}</p>
                     ${
                       activeDialogue.fact
-                        ? `<div class="cme-ct-art-note"><strong>📜 Historical Context:</strong> ${formatInlineMarkdown(activeDialogue.fact)}</div>`
+                        ? `<div class="cme-ct-art-note"><strong>${activeDialogue.isVerifiedArchive ? '📜 Exam-Safe AO1 Context:' : '📜 Historical Context (Exam-Safe):'}</strong> ${formatInlineMarkdown(activeDialogue.fact)}</div>`
                         : ''
                     }
                   </div>
                 `
                   : `
-                  <div class="cme-ct-dialogue-card ${activeDialogue.isSolvedBanner ? 'is-solved-banner' : ''}">
+                  <div class="cme-ct-dialogue-card ${activeDialogue.isSolvedBanner ? 'is-solved-banner' : 'is-composite-dialogue'}" role="region" aria-label="${activeDialogue.isSolvedBanner ? 'Chapter Investigation Complete' : 'Composite Lens Dialogue'}">
+                    ${
+                      !activeDialogue.isSolvedBanner
+                        ? `<div class="cme-ct-epistemic-ribbon is-composite">🎭 COMPOSITE LENS (FICTIONAL) · Story viewpoint only — do not cite character names in GCSE exams</div>`
+                        : ''
+                    }
                     <div class="cme-ct-dlg-layout">
                       ${
                         activeDialogue.portrait
@@ -2382,7 +2705,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                             }
                             ${
                               activeDialogue.isSolvedBanner
-                                ? `<button type="button" class="cme-ct-dlg-mini-btn is-gold" id="ct-open-climax-inline">🏵️ Stamp Chapter & Continue →</button>`
+                                ? `<button type="button" class="cme-ct-dlg-mini-btn is-gold" id="ct-open-climax-inline">📖 Open Chapter Synthesis →</button>`
                                 : ''
                             }
                             <button type="button" class="cme-ct-dlg-mini-btn" id="ct-close-dlg-btn">✕ Close</button>
@@ -2421,7 +2744,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                         }
                         ${
                           activeDialogue.fact
-                            ? `<div class="cme-ct-dlg-fact"><strong>${activeDialogue.isSolvedBanner ? '🏵️ Next:' : '📜 Historical Context:'}</strong> ${formatInlineMarkdown(activeDialogue.fact)}</div>`
+                            ? `<div class="cme-ct-dlg-fact"><strong>${activeDialogue.isSolvedBanner ? '📖 Next:' : '📜 Historical Context:'}</strong> ${formatInlineMarkdown(activeDialogue.fact)}</div>`
                             : ''
                         }
                       </div>
@@ -2470,24 +2793,14 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                           .map((item) => {
                             const isEq = equippedItemId === item.id;
                             const isJust = justAddedItemId === item.id;
-                            const canCombine =
-                              epIdx === 11 &&
-                              equippedItemId &&
-                              equippedItemId !== item.id &&
-                              COMBINABLE_KEY_IDS.has(equippedItemId) &&
-                              COMBINABLE_KEY_IDS.has(item.id);
                             return `
                               <button
                                 type="button"
-                                class="cme-ct-item-chip ${isEq ? 'is-equipped' : ''} ${isJust ? 'just-added' : ''} ${canCombine ? 'is-combinable' : ''}"
+                                class="cme-ct-item-chip ${isEq ? 'is-equipped' : ''} ${isJust ? 'just-added' : ''}"
                                 data-item-id="${escapeHtml(item.id)}"
-                                title="${
-                                  canCombine
-                                    ? 'Click to COMBINE both families’ keys onto the carved pomegranate ring!'
-                                    : 'Click to equip in hand and USE on an object or person in the scene'
-                                }"
+                                title="Click to equip in hand and USE on an object or person in the scene"
                               >
-                                ${isEq ? '✋ Using: ' : canCombine ? '🔗 Combine with: ' : ''}${escapeHtml(item.label)}
+                                ${isEq ? '✋ Using: ' : ''}${escapeHtml(item.label)}
                               </button>
                             `;
                           })
@@ -2503,10 +2816,10 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
                 >
                   ${
                     isStamped
-                      ? `🏵️ Ch. ${ep.chapterNum} Stamped (Review / Next →)`
+                      ? `📖 Ch. ${ep.chapterNum} Complete (Review / Next →)`
                       : isTaskSolved
-                        ? `🏵️ Seal Chapter ${ep.chapterNum} Stamp →`
-                        : `🔒 Solve Room Task First`
+                        ? `📖 Open Chapter ${ep.chapterNum} Synthesis →`
+                        : `🧭 Complete Chapter Investigation`
                   }
                 </button>
               </div>
@@ -2514,6 +2827,24 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           }
         </div>
 
+        ${
+          archiveZoomItem
+            ? `
+            <div class="cme-ct-modal-backdrop" id="ct-archive-zoom-backdrop">
+              <div class="cme-ct-modal-box cme-ct-archive-lightbox">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;">
+                  <span style="font-size:0.74rem;font-weight:900;letter-spacing:0.06em;color:#7dd3fc;">🏛️ VERIFIED ARCHIVE · FULL PLATE INSPECTION</span>
+                  <button type="button" class="cme-ct-tool-btn" id="ct-archive-zoom-close">✕ Close</button>
+                </div>
+                <img src="${getAssetUrl(archiveZoomItem.img)}" alt="${escapeHtml(archiveZoomItem.caption)}" class="cme-ct-archive-lightbox-img" />
+                <div style="margin-top:8px;font-size:0.8rem;color:#e2e8f0;line-height:1.4;">
+                  <strong>Source:</strong> ${escapeHtml(archiveZoomItem.caption)}
+                </div>
+              </div>
+            </div>
+          `
+            : ''
+        }
         ${renderChaptersModal()}
         ${renderRadioModal(ep)}
         ${renderFamilyTreeModal(ep)}
@@ -2538,7 +2869,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
     const fxCanvas = stageEl.querySelector('#ct-living-fx-canvas');
     const camRigEl = stageEl.querySelector('#ct-cam-rig');
     const viewportEl = stageEl.querySelector('#ct-viewport-box');
-    if (fxCanvas && !activeModal && (showCoverScreen || !isArchivalMode)) {
+    if (fxCanvas && !activeModal && !saved.a11y.calmFocus && !saved.a11y.linearView && (showCoverScreen || !isArchivalMode)) {
       courtyardLivingFx.attach(
         fxCanvas,
         showCoverScreen ? activeCoverImg : activeSceneImg,
@@ -2594,6 +2925,21 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       });
     });
 
+    // Accessibility & Focus Bar (Show Hotspots, BDA Easy Read, ADHD Calm Focus, Linear View)
+    stageEl.querySelectorAll('.cme-ct-a11y-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        toggleA11y(btn.dataset.a11y);
+      });
+    });
+
+    stageEl.querySelectorAll('.cme-ct-linear-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const rect = btn.getBoundingClientRect();
+        const found = (sc.hotspots || []).find((x) => x.id === btn.dataset.hid);
+        if (found) handleHitboxClick(ep, found, rect);
+      });
+    });
+
     // Cover Screen & Reset buttons
     stageEl.querySelector('#ct-home-cover-btn')?.addEventListener('click', () => {
       wakeAudio();
@@ -2635,11 +2981,34 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       render();
     });
 
-    stageEl.querySelector('#ct-intertitle-card')?.addEventListener('click', () => {
+    stageEl.querySelector('#ct-intertitle-card')?.addEventListener('click', (e) => {
+      if (e.target.closest('.cme-ct-epistemic-grid')) return;
       intertitleData = null;
       courtyardVoice.stop();
       showSceneGreetingIfFresh(epIdx, activeLens);
       render();
+    });
+
+    stageEl.querySelector('#ct-archive-zoom-btn')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!activeDialogue?.archivalImg) return;
+      archiveZoomItem = {
+        img: activeDialogue.archivalImg,
+        caption: activeDialogue.archivalCaption || activeDialogue.eraLabel || '',
+      };
+      render();
+    });
+
+    stageEl.querySelector('#ct-archive-zoom-close')?.addEventListener('click', () => {
+      archiveZoomItem = null;
+      render();
+    });
+
+    stageEl.querySelector('#ct-archive-zoom-backdrop')?.addEventListener('click', (e) => {
+      if (e.target.id === 'ct-archive-zoom-backdrop') {
+        archiveZoomItem = null;
+        render();
+      }
     });
 
     const readoutEl = stageEl.querySelector('#ct-action-readout');
@@ -2777,39 +3146,6 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       chip.addEventListener('click', () => {
         wakeAudio();
         const id = chip.dataset.itemId;
-
-        // Satchel Item-Combining in Ch. 12: Ibrahim's 1948 Iron Key + Miriam's 1995 Brass Key -> United Twin Keys!
-        if (
-          epIdx === 11 &&
-          equippedItemId &&
-          equippedItemId !== id &&
-          COMBINABLE_KEY_IDS.has(equippedItemId) &&
-          COMBINABLE_KEY_IDS.has(id)
-        ) {
-          delete saved.satchel[11].iron_key_1995;
-          delete saved.satchel[11].brass_key_1995;
-          saved.satchel[11].twin_keys_1995 = {
-            id: 'twin_keys_1995',
-            label: '🔗 United Twin Courtyard Keys',
-          };
-          persistState(saved);
-          equippedItemId = 'twin_keys_1995';
-          justAddedItemId = 'twin_keys_1995';
-          courtyardFoley.keyClink();
-          courtyardFoley.warmChord();
-          activeDialogue = {
-            speaker: '🔗 Keys United on the Carved Pomegranate Ring!',
-            body: 'Ibrahim’s heavy 1948 forged iron key and Miriam’s 1995 brass latchkey clink together onto one wooden pomegranate ring—held ready in your hand!',
-            fact: saved.osloVerified
-              ? 'Now click Prime Minister Yitzhak Rabin’s lit Memorial Candle in the courtyard to complete the 1914–1995 Finale!'
-              : 'Click the Oslo II Map on the right of the table to paint Areas A, B & C first, then place these United Keys beside Rabin’s Candle!',
-            portrait: resolvePortraitAvatar('miriam', 'Grandmother Miriam Aloni', 1995),
-            isSolvedBanner: false,
-          };
-          render();
-          return;
-        }
-
         equippedItemId = equippedItemId === id ? null : id;
         if (equippedItemId) {
           activeDialogue = null;
@@ -3265,7 +3601,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             render();
             return;
           }
-          // Debate won -> Chapter Task Solved!
+          // Historical Enquiry Verified -> Chapter Evidence Investigation Complete!
           saved.puzzleSolved[epIdx] = true;
           persistState(saved);
           activeModal = null;
@@ -3274,13 +3610,14 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           activeDialogue = {
             speaker: pz.solvedSpeaker,
             body: pz.solvedText,
-            fact: '✓ Confrontation Won! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner.',
+            fact: '✓ Historical Enquiry Verified! Click “📖 Open Chapter Synthesis →” in the bottom-right corner.',
             voiceRole: pz.solvedVoiceRole,
             voiceId: pz.solvedVoiceId,
             portrait: resolvePortraitAvatar(pz.solvedVoiceRole, pz.solvedSpeaker, ep.yearFocus),
             isSolvedBanner: true,
           };
           courtyardVoice.playDialogueLine(pz.solvedVoiceRole, pz.solvedVoiceId);
+          announceA11y(pz.solvedSpeaker);
           render();
         });
       });
@@ -3317,7 +3654,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
             activeDialogue = {
               speaker: pz.solvedSpeaker,
               body: pz.solvedText,
-              fact: '✓ Room Task Complete! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner to unlock the next chapter.',
+              fact: '✓ Chapter Investigation Complete! Click “📖 Open Chapter Synthesis →” in the bottom-right corner.',
               voiceRole: pz.solvedVoiceRole,
               voiceId: pz.solvedVoiceId,
               portrait: resolvePortraitAvatar(pz.solvedVoiceRole, pz.solvedSpeaker, ep.yearFocus),
@@ -3341,46 +3678,9 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
           return;
         }
 
-        if (dCfg.isSubStep && epIdx === 11) {
+        if (epIdx === 11) {
           saved.osloVerified = true;
-          if (saved.keysPlacedAtCandle) {
-            saved.puzzleSolved[11] = true;
-            persistState(saved);
-            activeModal = null;
-            courtyardFoley.warmChord();
-            const pz = ep.puzzle;
-            activeDialogue = {
-              speaker: pz.solvedSpeaker,
-              body: pz.solvedText,
-              fact: '✓ Room Task Complete! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner to complete all 12 chapters.',
-              voiceRole: pz.solvedVoiceRole,
-              voiceId: pz.solvedVoiceId,
-              portrait: resolvePortraitAvatar(pz.solvedVoiceRole, pz.solvedSpeaker, ep.yearFocus),
-              isSolvedBanner: true,
-            };
-            if (pz.solvedVoiceRole) courtyardVoice.playDialogueLine(pz.solvedVoiceRole, pz.solvedVoiceId);
-            render();
-            return;
-          }
-          persistState(saved);
-          activeModal = null;
-          courtyardFoley.warmChord();
-          const hasCombined = Boolean(saved.satchel[11]?.twin_keys_1995);
-          activeDialogue = {
-            speaker: '✓ Oslo II Map Painted (Area A: 3% · Area B: 24% · Area C: 73%)',
-            body: hasCombined
-              ? 'Seeing those tiny 3% islands inside 73% Area C reveals why Oslo II felt so fragile. Now equip “🔗 United Twin Courtyard Keys” in your Satchel and click Prime Minister Rabin’s Memorial Candle!'
-              : 'Seeing those tiny 3% islands inside 73% Area C reveals why Oslo II felt so fragile. Now collect Savta Miriam’s Brass Key + Ibrahim’s 1948 Iron Key, COMBINE them inside your Satchel, and place them beside Rabin’s Memorial Candle!',
-            fact: hasCombined
-              ? 'Equip “🔗 United Twin Courtyard Keys” and click the lit Memorial Candle!'
-              : 'Collect both keys, click one onto the other in your Satchel bar to unite them, then click Rabin’s Candle!',
-            portrait: null,
-            isSolvedBanner: false,
-          };
-          render();
-          return;
         }
-
         saved.puzzleSolved[epIdx] = true;
         persistState(saved);
         activeModal = null;
@@ -3389,7 +3689,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         activeDialogue = {
           speaker: pz.solvedSpeaker,
           body: pz.solvedText,
-          fact: '✓ Room Task Complete! Click “🏵️ Seal Chapter Stamp →” in the bottom-right corner to unlock the next chapter.',
+          fact: '✓ Chapter Investigation Complete! Click “📖 Open Chapter Synthesis →” in the bottom-right corner.',
           voiceRole: pz.solvedVoiceRole,
           voiceId: pz.solvedVoiceId,
           portrait: resolvePortraitAvatar(pz.solvedVoiceRole, pz.solvedSpeaker, ep.yearFocus),
@@ -3398,6 +3698,7 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
         if (pz.solvedVoiceRole) {
           courtyardVoice.playDialogueLine(pz.solvedVoiceRole, pz.solvedVoiceId);
         }
+        announceA11y(pz.solvedSpeaker);
         render();
       });
     }
@@ -3407,68 +3708,119 @@ export function mountCmeCourtyard(stageEl, pools = {}, meta = {}) {
       if (!saved.puzzleSolved[epIdx] && !saved.stamped[epIdx]) {
         courtyardFoley.pageTurn();
         activeDialogue = {
-          speaker: '🔒 Solve the Chapter Mystery First',
+          speaker: '🧭 Complete This Chapter’s Evidence Investigation First',
           body: NON_SPOILER_OBJECTIVES[epIdx]?.goal || ep.goalBanner,
           fact: 'Need a hand? Click “✨ Hint” (and “💡 Deeper Hint”) on the bottom bar!',
           portrait: null,
           isSolvedBanner: false,
         };
+        announceA11y(activeDialogue.speaker);
         render();
         return;
       }
       courtyardVoice.stop();
       activeModal = 'climax';
+      announceA11y(`Opened Chapter ${ep.chapterNum} Synthesis and Debrief.`);
       render();
     };
     stageEl.querySelector('#ct-open-climax-btn')?.addEventListener('click', openClimaxFn);
     stageEl.querySelector('#ct-open-climax-inline')?.addEventListener('click', openClimaxFn);
     stageEl.querySelector('#ct-open-climax-top')?.addEventListener('click', openClimaxFn);
 
-    // Case of the Golden Idol — Cloze Chip & Slot Clicks!
-    stageEl.querySelectorAll('[data-cword]').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const word = chip.getAttribute('data-cword');
-        const emptyIdx = clozeSlots.findIndex((s) => s === null);
-        if (emptyIdx >= 0) {
-          clozeSlots[emptyIdx] = word;
-          courtyardFoley.pageTurn();
-          checkStampSeal(ep);
-          render();
-        }
-      });
-    });
-
-    stageEl.querySelectorAll('[data-cslot]').forEach((slotBtn) => {
-      slotBtn.addEventListener('click', () => {
-        if (saved.stamped[epIdx]) return;
-        const sIdx = parseInt(slotBtn.getAttribute('data-cslot'), 10);
-        if (clozeSlots[sIdx] !== null) {
-          clozeSlots[sIdx] = null;
-          courtyardFoley.pageTurn();
-          render();
-        }
-      });
-    });
-
-    stageEl.querySelectorAll('.ct-scrap-opt').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const qIdx = parseInt(btn.dataset.qidx, 10);
-        const oIdx = parseInt(btn.dataset.oidx, 10);
-        const qObj = ep.scrapbook.questions[qIdx];
-        if (!qObj) return;
-
-        if (oIdx === qObj.answer) {
-          scrapbookSolved[qIdx] = true;
-          if (!checkStampSeal(ep)) {
-            courtyardFoley.teaGlassChime();
+    // Edexcel Paper 2 Disciplinary Check Handlers (Q1 Consequence, Q2 Causal Linkage, Q3 Significance)
+    const p2Task = PAPER2_CHAPTER_DEBRIEFS[epIdx]?.task;
+    if (activeModal === 'climax' && p2Task && !saved.stamped[epIdx]) {
+      stageEl.querySelectorAll('[data-p2-opt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const optId = btn.getAttribute('data-p2-opt');
+          const opt = (p2Task.options || []).find((o) => o.id === optId);
+          if (!opt) return;
+          const idx = paper2TaskState.selectedIds.indexOf(optId);
+          if (idx >= 0) {
+            paper2TaskState.selectedIds.splice(idx, 1);
+            paper2TaskState.feedback = null;
+          } else {
+            if (paper2TaskState.selectedIds.length >= 2) {
+              paper2TaskState.selectedIds.shift();
+            }
+            paper2TaskState.selectedIds.push(optId);
+            paper2TaskState.feedback = opt.feedback;
           }
-        } else {
-          if (!scrapbookWrongTries[qIdx]) scrapbookWrongTries[qIdx] = {};
-          scrapbookWrongTries[qIdx][oIdx] = true;
-          courtyardFoley.stoneScrape();
-        }
-        render();
+          if (isPaper2TaskSolved(epIdx)) {
+            completeChapterSynthesis(epIdx);
+          } else if (opt.isCorrect) {
+            courtyardFoley.teaGlassChime();
+          } else {
+            courtyardFoley.stoneScrape();
+          }
+          render();
+        });
       });
+
+      stageEl.querySelectorAll('[data-p2-event]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const evId = btn.getAttribute('data-p2-event');
+          if (!evId || paper2TaskState.orderedIds.includes(evId)) return;
+          if (paper2TaskState.orderedIds.length < 3) {
+            paper2TaskState.orderedIds.push(evId);
+            courtyardFoley.pageTurn();
+            if (isPaper2TaskSolved(epIdx)) {
+              completeChapterSynthesis(epIdx);
+            }
+            render();
+          }
+        });
+      });
+
+      stageEl.querySelectorAll('[data-p2-slot]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const sIdx = parseInt(btn.getAttribute('data-p2-slot'), 10);
+          if (!Number.isNaN(sIdx) && sIdx < paper2TaskState.orderedIds.length) {
+            paper2TaskState.orderedIds.splice(sIdx, 1);
+            courtyardFoley.pageTurn();
+            render();
+          }
+        });
+      });
+
+      stageEl.querySelectorAll('[data-p2-hinge]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const hIdx = parseInt(btn.getAttribute('data-p2-hinge'), 10);
+          const hOpt = p2Task.hingeOptions?.[hIdx];
+          if (!hOpt) return;
+          paper2TaskState.selectedHingeIdx = hIdx;
+          paper2TaskState.feedback = hOpt.feedback;
+          if (isPaper2TaskSolved(epIdx)) {
+            completeChapterSynthesis(epIdx);
+          } else if (hOpt.isCorrect) {
+            courtyardFoley.teaGlassChime();
+          } else {
+            courtyardFoley.stoneScrape();
+          }
+          render();
+        });
+      });
+    }
+
+    stageEl.querySelector('#ct-copy-revision-btn')?.addEventListener('click', () => {
+      const dbData = PAPER2_CHAPTER_DEBRIEFS[epIdx]?.debrief;
+      if (!dbData) return;
+      const summaryText = [
+        `The History Revision Hub · Chapter ${ep.chapterNum}: ${ep.title}`,
+        `Exam-Safe AO1: ${dbData.examSafeAO1.join(' · ')}`,
+        `Do Not Cite (Composite Fiction): ${dbData.doNotCite.join(' · ')}`,
+        `Palestinian Lens: ${dbData.divergence.palestinian}`,
+        `Israeli Lens: ${dbData.divergence.israeli}`,
+        `Causal Chain: ${dbData.causalChain.join(' -> ')}`,
+        `${dbData.writingBridge.qType}: ${dbData.writingBridge.prompt}`,
+        `Starter: "${dbData.writingBridge.starterStem}"`,
+      ].join('\n');
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(summaryText).catch(() => {});
+      }
+      paper2TaskState.copiedCard = true;
+      announceA11y('Revision card copied to clipboard.');
+      render();
     });
 
     stageEl.querySelector('#ct-next-chap-btn')?.addEventListener('click', () => {

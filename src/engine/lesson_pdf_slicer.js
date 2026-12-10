@@ -9,6 +9,7 @@ import { getWorkbookTaskAnchor } from './workbook_page_map.js';
 import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
 import { getActiveSchoolConfig } from './school_config.js';
+import { resolvePdfUrl } from './assets.js';
 
 const pdfBytesCache = new Map();
 const MAX_CACHED_PDFS = 8;
@@ -218,10 +219,11 @@ export async function sliceAndStampPdfBytes(sourceBytes, info, schoolName = '') 
 }
 
 async function fetchSourcePdfBytes(url) {
-  if (pdfBytesCache.has(url)) {
-    return pdfBytesCache.get(url);
+  const targetUrl = resolvePdfUrl(url);
+  if (pdfBytesCache.has(targetUrl)) {
+    return pdfBytesCache.get(targetUrl);
   }
-  const res = await fetch(url);
+  const res = await fetch(targetUrl);
   if (!res.ok) {
     throw new Error(`Could not load workbook PDF (${res.status})`);
   }
@@ -230,7 +232,7 @@ async function fetchSourcePdfBytes(url) {
     const oldestKey = pdfBytesCache.keys().next().value;
     if (oldestKey) pdfBytesCache.delete(oldestKey);
   }
-  pdfBytesCache.set(url, buf);
+  pdfBytesCache.set(targetUrl, buf);
   return buf;
 }
 
@@ -272,7 +274,7 @@ export async function openSlicedLessonPdf(unitId, lessonOrId, lessonIndex = 0, t
     return true;
   } catch (err) {
     console.warn('[LessonPdfSlicer] Falling back to full workbook URL:', err);
-    window.open(info.sourcePdfUrl, '_blank', 'noopener');
+    window.open(resolvePdfUrl(info.sourcePdfUrl), '_blank', 'noopener');
     return false;
   } finally {
     if (triggerBtn) {

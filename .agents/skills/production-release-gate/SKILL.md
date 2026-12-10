@@ -45,11 +45,13 @@ Before overwriting any `pupil_workbook.html` or `public/pdfs/*.pdf` on `main`:
 
 ## 4. Turnkey Pre-Push Verification Sequence
 ```bash
+npm run sync:pdfs:r2
 npm run audit:security
 node scripts/verify_sanitization.cjs
 node scripts/verify_images.cjs
 npm run audit:stages
 npm run audit:links
 npm run build
+npm run audit:seo
 ```
 

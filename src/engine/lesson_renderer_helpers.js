@@ -11,6 +11,7 @@ import {
   cleanVideoDisplayTitle,
   getSortedLessonVideos,
   formatInteractiveTimestamps,
+  formatShortChannelBadge,
 } from './video_utils.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
@@ -3043,6 +3044,14 @@ export function renderLessonVideos(videos, lesson, unitId) {
     const cleanTitle = (vid.title || 'Historical Documentary Resource').replace(/"/g, '&quot;');
     const rawCleanTitle = vid.title || 'Historical Documentary Resource';
     const displayTitle = cleanVideoDisplayTitle(rawCleanTitle);
+    const fullChannel = String(vid.channel || '').trim();
+    const shortChannel = formatShortChannelBadge(fullChannel, isEra);
+    const escChannel = (shortChannel || fullChannel)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+    const escFullChannel = (fullChannel || shortChannel).replace(/"/g, '&quot;');
     const videoKey = `${safeLessonId}_${idx}`;
 
     if (typeof window !== 'undefined') {
@@ -3136,7 +3145,9 @@ export function renderLessonVideos(videos, lesson, unitId) {
                 <i class="fa-solid fa-star" style="color:#d97706;"></i> Hub Original
               </span>
             `
-                : ''
+                : escChannel
+                  ? `<span class="video-shelf-channel-pill" style="background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 2px 7px; border-radius: 999px; font-size: 0.7rem; font-weight: 700; display: inline-flex; align-items: center; gap: 4px;" title="Verified Channel: ${escFullChannel}"><i class="fa-solid fa-circle-check" style="color: #059669; font-size: 0.66rem;"></i> ${escChannel}</span>`
+                  : ''
             }
             ${
               prominentDur

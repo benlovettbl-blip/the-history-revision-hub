@@ -240,6 +240,43 @@ export function extractYouTubeId(url) {
 }
 
 /**
+ * Maps verbose official channel names to compact pill labels (max ~20 chars).
+ * @param {string} channel
+ * @param {boolean} [isEra=false]
+ * @returns {string}
+ */
+export function formatShortChannelBadge(channel, isEra = false) {
+  const raw = String(channel || '').trim();
+  if (!raw) return isEra ? 'ERA' : '';
+  const SHORT_MAP = {
+    'Imperial War Museums': 'IWM',
+    'BBC Bitesize for Teachers': 'BBC Bitesize',
+    'BBC Bitesize - GCSE Revision Support': 'BBC Bitesize',
+    'United States Holocaust Memorial Museum': 'USHMM',
+    'The British Museum': 'British Museum',
+    'The National Archives UK': 'National Archives',
+    'American Experience | PBS': 'PBS',
+    'National Museum of Australia': 'NMA',
+    'OpenLearn from The Open University': 'Open University',
+    'Commonwealth War Graves Commission': 'CWGC',
+    'Historic Environment Scotland': 'HES',
+    'Holocaust Memorial Day Trust': 'HMDT',
+    'The History Revision Hub': 'Hub Original',
+    'BBC Two / ERA': 'ERA',
+    'BBC / ERA': 'ERA',
+    'Horniman Museum and Gardens': 'Horniman Museum',
+    'World History Encyclopedia': 'World History Enc.',
+    'The Sydney Morning Herald and The Age': 'SMH / The Age',
+    "I'm Stuck - GCSE and A-Level Revision": "I'm Stuck Revision",
+    'Radio Free Europe/Radio Liberty': 'RFE/RL',
+    'Council on Foreign Relations': 'CFR',
+    'Legacies of British Slavery, UCL': 'UCL Slavery',
+  };
+  if (SHORT_MAP[raw]) return SHORT_MAP[raw];
+  return raw.length > 20 ? raw.slice(0, 19).trimEnd() + '…' : raw;
+}
+
+/**
  * Renders a quiet, inline micro-pill on a narrative block header when a lesson video
  * has `block_index` matching the 1-based block number (e.g. Block 3 -> block_index: 3).
  * @param {object} lesson
@@ -261,7 +298,17 @@ export function renderBlockVideoMicroPillHTML(lesson, blockIndex1Based) {
       const shortDur = formatShortDuration(vid.duration);
       const prominentDur = formatProminentDuration(vid.duration);
       const cleanTitle = cleanVideoDisplayTitle(vid.title).replace(/"/g, '&quot;');
-      const label = shortDur ? `${shortDur} clip` : 'Watch clip';
+      const fullChannel = String(vid.channel || '').trim();
+      const shortCh = formatShortChannelBadge(fullChannel, isEra);
+      const safeShortCh = shortCh.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const safeFullCh = fullChannel.replace(/"/g, '&quot;');
+      const label =
+        shortDur && safeShortCh
+          ? `${shortDur} &middot; ${safeShortCh}`
+          : shortDur
+            ? `${shortDur} clip`
+            : safeShortCh || 'Watch clip';
+      const channelHint = safeFullCh ? ` (${safeFullCh})` : '';
       const videoKey = `blk_${safeLessonId}_${blockIndex1Based}_${mIdx}`;
 
       if (typeof window !== 'undefined' && ytId) {
@@ -275,10 +322,10 @@ export function renderBlockVideoMicroPillHTML(lesson, blockIndex1Based) {
       }
 
       if (ytId) {
-        return `<button type="button" class="block-video-micro-pill no-print" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" title="Watch clip: ${cleanTitle}" style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; border: 1px solid #fecaca; background: #fef2f2; color: #b91c1c; font-size: 0.72rem; font-weight: 700; cursor: pointer; vertical-align: middle; line-height: 1.4;"><i class="fa-solid fa-play" style="font-size: 0.62rem;"></i> ${label}</button>`;
+        return `<button type="button" class="block-video-micro-pill no-print" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" title="Watch clip${channelHint}: ${cleanTitle}" style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; border: 1px solid #fecaca; background: #fef2f2; color: #b91c1c; font-size: 0.72rem; font-weight: 700; cursor: pointer; vertical-align: middle; line-height: 1.4;"><i class="fa-solid fa-play" style="font-size: 0.62rem;"></i> ${label}</button>`;
       }
       if (vid.url) {
-        return `<a href="${vid.url}" target="_blank" rel="noopener noreferrer" class="block-video-micro-pill no-print" title="Open ${isEra ? 'ERA stream' : 'video'}: ${cleanTitle}" style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; font-size: 0.72rem; font-weight: 700; text-decoration: none; vertical-align: middle; line-height: 1.4;"><i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.62rem;"></i> ${label}</a>`;
+        return `<a href="${vid.url}" target="_blank" rel="noopener noreferrer" class="block-video-micro-pill no-print" title="Open ${isEra ? 'ERA stream' : 'video'}${channelHint}: ${cleanTitle}" style="margin-left: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155; font-size: 0.72rem; font-weight: 700; text-decoration: none; vertical-align: middle; line-height: 1.4;"><i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.62rem;"></i> ${label}</a>`;
       }
       return '';
     })

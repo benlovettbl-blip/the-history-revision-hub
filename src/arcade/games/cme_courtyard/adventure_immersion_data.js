@@ -88,10 +88,10 @@ export const LENS_CROSSINGS = [
     aloniPlace: '400,000 Rally, Tel Aviv',
   },
   {
-    distance: 'One Courtyard in November Rain',
-    barrier: '4 November 1995 · The Night PM Rabin Fell',
-    haddadPlace: 'Layla Visiting From Ramallah',
-    aloniPlace: 'Savta Miriam & Paramedic Yonatan',
+    distance: '58 km · Across Area B Checkpoints',
+    barrier: '4 November 1995 · Oslo II Fragmentation & Rabin’s Assassination',
+    haddadPlace: 'Ramallah Study (Area A/B)',
+    aloniPlace: 'Tel Aviv & Jaffa Vigil',
   },
 ];
 
@@ -213,10 +213,16 @@ export const DESK_CLUE_PINS = {
   ],
   11: [
     {
-      id: 'layla_yonatan_1995',
-      room: 'Jaffa Courtyard',
-      title: 'Oslo II Zones (Sept 1995)',
-      note: 'Area A = 3% (PA cities) · Area B = 24% (PA civil / IDF security) · Area C = 73% (full Israeli control)',
+      id: 'rabin_candle_1995',
+      room: 'Tel Aviv / Jaffa',
+      title: '4 Nov 1995 Vigil & Extremism',
+      note: 'Hamas bus bombings & Yigal Amir’s murder of PM Rabin undermined Oslo II (while 1994 Jordan treaty held)',
+    },
+    {
+      id: 'twin_keys_1995',
+      room: 'Ramallah Study',
+      title: 'Oslo Final-Status Ledger',
+      note: 'Area A = 3% (PNA cities) · Area B = 24% · Area C = 73% (IDF/settlements); refugees & Jerusalem deferred',
     },
   ],
 };
@@ -779,17 +785,17 @@ export function buildChapterStepChips(epIdx, saved, equippedItemId) {
     3: [
       { label: '1. Check Suez Map (Jericho)', done: Boolean(v.suez_school_map), lens: 'haddad', hid: 'suez_school_map' },
       { label: `2. Tune 3 Radio Stations (${tunedCount}/3)`, done: solved, lens: 'aloni', hid: 'hut_radio_1956' },
-      { label: '3. Seal Chapter Stamp', done: stamped, lens: null, hid: null },
+      { label: '3. Complete Chapter Synthesis', done: stamped, lens: null, hid: null },
     ],
     4: [
       { label: '1. Check Fatah Leaflets (Jericho)', done: Boolean(v.fatah_leaflets_1966), lens: 'haddad', hid: 'fatah_leaflets_1966' },
       { label: '2. Focus 3 Binocular Sights (Galilee)', done: solved, lens: 'aloni', hid: 'golan_binoculars_1967' },
-      { label: '3. Seal Chapter Stamp', done: stamped, lens: null, hid: null },
+      { label: '3. Complete Chapter Synthesis', done: stamped, lens: null, hid: null },
     ],
     5: [
       { label: '1. Check Deed Tube (Jordan Bridge)', done: Boolean(v.jordan_deed_tube), lens: 'haddad', hid: 'jordan_deed_tube' },
       { label: '2. Place 5 Counters on Sandtable', done: solved, lens: 'aloni', hid: 'shelter_map_1967' },
-      { label: '3. Seal Chapter Stamp', done: stamped, lens: null, hid: null },
+      { label: '3. Complete Chapter Synthesis', done: stamped, lens: null, hid: null },
     ],
     6: [
       { label: '1. Circle Missing “THE” (Res 242)', done: Boolean(saved.res242Verified || solved), lens: 'haddad', hid: 'mint_tea_242' },
@@ -804,7 +810,7 @@ export function buildChapterStepChips(epIdx, saved, equippedItemId) {
     8: [
       { label: '1. Take OAPEC Oil Wire (Amman)', done: Boolean(v.opec_oil_dispatch), lens: 'haddad', hid: 'opec_oil_dispatch' },
       { label: '2. Plug 3 Cords Into Switchboard', done: solved, lens: 'haddad', hid: 'amman_map_1973' },
-      { label: '3. Seal Chapter Stamp', done: stamped, lens: null, hid: null },
+      { label: '3. Complete Chapter Synthesis', done: stamped, lens: null, hid: null },
     ],
     9: [
       { label: '1. Check Knesset TV (Jerusalem)', done: Boolean(v.knesset_tv_1977), lens: 'aloni', hid: 'knesset_tv_1977' },
@@ -817,14 +823,9 @@ export function buildChapterStepChips(epIdx, saved, equippedItemId) {
       { label: '3. Snap 3 Torn Geneva Strips', done: solved, lens: 'haddad', hid: 'algiers_1988_doc' },
     ],
     11: [
-      { label: '1. Paint Oslo II Map (A/B/C)', done: Boolean(saved.osloVerified || solved), lens: 'haddad', hid: 'oslo_map_1995' },
-      {
-        label: '2. Unite Both Keys in Satchel',
-        done: Boolean(s.twin_keys_1995 || saved.keysPlacedAtCandle || solved),
-        lens: 'haddad',
-        hid: s.iron_key_1995 ? 'miriam_1995' : 'twin_keys_1995',
-      },
-      { label: '3. Place Keys on Rabin’s Candle', done: Boolean(saved.keysPlacedAtCandle || solved), lens: 'haddad', hid: 'rabin_candle_1995' },
+      { label: '1. Inspect 1995 Vigil & Opposition (Aloni)', done: Boolean(v.rabin_candle_1995), lens: 'aloni', hid: 'rabin_candle_1995' },
+      { label: '2. Inspect Final-Status Ledger (Ramallah)', done: Boolean(v.twin_keys_1995), lens: 'haddad', hid: 'twin_keys_1995' },
+      { label: '3. Map Oslo II Areas A, B & C', done: solved, lens: 'aloni', hid: 'oslo_map_1995' },
     ],
   }[epIdx] || [];
 
@@ -1098,36 +1099,6 @@ export function renderWorldStateOverlays(epIdx, activeLens, sc, saved) {
         </div>
       `);
     }
-  }
-
-  // 4. Ch. 12 (epIdx 11, Jaffa Courtyard 4 Nov 1995): United Iron + Brass Keys on Pomegranate Ring beside Rabin's Candle!
-  if (epIdx === 11 && (saved.keysPlacedAtCandle || saved.puzzleSolved?.[11])) {
-    pieces.push(`
-      <div class="cme-ct-world-prop" style="left:70.5%;top:80.5%;width:108px;height:68px;" aria-hidden="true">
-        <svg viewBox="0 0 130 80" width="100%" height="100%" style="overflow:visible;filter:drop-shadow(0 5px 12px rgba(0,0,0,0.88));">
-          <!-- Warm golden candlelight pool on wet courtyard flagstone -->
-          <ellipse cx="65" cy="44" rx="54" ry="22" fill="rgba(251,191,36,0.24)" />
-          <!-- Carved Crimson Pomegranate Ring -->
-          <circle cx="64" cy="36" r="11" fill="none" stroke="#d97706" stroke-width="3.2" />
-          <circle cx="64" cy="24" r="6.5" fill="#991b1b" stroke="#181411" stroke-width="1.8" />
-          <!-- Ibrahim's Heavy 1948 Forged Iron Key (Left) -->
-          <g transform="rotate(-18 54 42)">
-            <circle cx="52" cy="40" r="6.5" fill="none" stroke="#64748b" stroke-width="3" />
-            <line x1="46" y1="42" x2="16" y2="50" stroke="#475569" stroke-width="3.6" stroke-linecap="round" />
-            <line x1="20" y1="49" x2="22" y2="57" stroke="#475569" stroke-width="3" />
-            <line x1="26" y1="47" x2="28" y2="54" stroke="#475569" stroke-width="2.6" />
-          </g>
-          <!-- Miriam's 1995 Polished Brass Key (Right) -->
-          <g transform="rotate(16 74 42)">
-            <circle cx="76" cy="40" r="6" fill="#f59e0b" stroke="#181411" stroke-width="2" />
-            <circle cx="76" cy="40" r="2.2" fill="#181411" />
-            <line x1="82" y1="41" x2="110" y2="49" stroke="#fbbf24" stroke-width="3.4" stroke-linecap="round" />
-            <polyline points="98,46 100,52 104,47 107,53" fill="none" stroke="#fbbf24" stroke-width="2.4" />
-          </g>
-        </svg>
-        <span class="cme-ct-world-caption">✓ Twin Keys United</span>
-      </div>
-    `);
   }
 
   return pieces.join('');

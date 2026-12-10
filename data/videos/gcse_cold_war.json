@@ -73,8 +73,9 @@
         "channel": "TED-Ed",
         "duration": "4 mins 52 secs",
         "pathway": "Core Overview",
-        "moment": "Lesson Recap",
-        "teacher_guidance": "TED-Ed explainer analysing Castro's alignment with Moscow, the failed Bay of Pigs invasion, U-2 discovery of Soviet missiles in October 1962, Kennedy's naval quarantine, and subsequent nuclear treaties."
+        "moment": "After Block 4",
+        "teacher_guidance": "TED-Ed explainer analysing Castro's alignment with Moscow, the failed Bay of Pigs invasion, U-2 discovery of Soviet missiles in October 1962, Kennedy's naval quarantine, and subsequent nuclear treaties.",
+        "block_index": 4
       }
     ],
     "lesson_7": [
@@ -85,8 +86,9 @@
         "channel": "Radio Free Europe/Radio Liberty",
         "duration": "4 mins 39 secs",
         "pathway": "Documentary",
-        "moment": "Lesson Recap",
-        "teacher_guidance": "Archival documentary account of Alexander Dubček's 1968 'Socialism with a human face' reforms, lifting of censorship in Prague, and growing alarm among Warsaw Pact hardliners."
+        "moment": "After Block 2",
+        "teacher_guidance": "Archival documentary account of Alexander Dubček's 1968 'Socialism with a human face' reforms, lifting of censorship in Prague, and growing alarm among Warsaw Pact hardliners.",
+        "block_index": 2
       }
     ],
     "lesson_8": [
@@ -111,7 +113,8 @@
         "pathway": "Documentary",
         "moment": "After Block 3",
         "block_index": 3,
-        "teacher_guidance": "BBC Witness History feature on the July 1975 Apollo-Soyuz orbital docking and handshake, illustrating the symbolic peak of 1970s US–Soviet Détente."
+        "teacher_guidance": "BBC Witness History feature on the July 1975 Apollo-Soyuz orbital docking and handshake, illustrating the symbolic peak of 1970s US–Soviet Détente.",
+        "duration": "4 mins 13 secs"
       }
     ],
     "lesson_10": [

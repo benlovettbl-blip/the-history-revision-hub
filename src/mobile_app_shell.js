@@ -1054,6 +1054,34 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
   }
 
   // Right Rail Card 1 (Returning Only): Streak / Calm Progress Summary
+  let officialRankingsPts = null;
+  if (hasPassportClaimed) {
+    try {
+      const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
+      const entries = Array.isArray(board?.entries) ? board.entries : [];
+      const rawCs = String(savedPassport.callsign || '').trim().toLowerCase();
+      const match = entries.find((e) => e && e.callsign && e.callsign.toLowerCase() === rawCs);
+      if (match) {
+        officialRankingsPts = Math.max(
+          0,
+          Math.floor(
+            (Number(match.blitzPts) || 0) +
+              (Number(match.siegePts) || 0) +
+              (Number(match.quizPts) || 0) +
+              (Number(match.studyPts) || 0) +
+              (Number(match.readingPts) || 0),
+          ),
+        );
+      }
+    } catch (_) {}
+  }
+  const momentumPtsLabel =
+    officialRankingsPts !== null
+      ? `${officialRankingsPts.toLocaleString()} Rankings pts &bull; ${escapeHtml(gStats.rank)}`
+      : gStats.xp > 0
+        ? `${gStats.xp.toLocaleString()} Device XP &bull; ${escapeHtml(gStats.rank)}`
+        : 'Complete a quick quiz or lesson to build a streak.';
+
   const progressRailCardHtml = isReturning
     ? `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
@@ -1067,7 +1095,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
             <strong>${gStats.streak > 0 ? `${gStats.streak}-day streak` : 'Ready to start'}</strong>
-            <span>${gStats.xp > 0 ? `${gStats.xp.toLocaleString()} pts &bull; ${escapeHtml(gStats.rank)}` : 'Complete a quick quiz or lesson to build a streak.'}</span>
+            <span>${momentumPtsLabel}</span>
           </div>
           <div class="hh-util-streak-ks2">
             <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>

@@ -24,7 +24,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 4. **Unit Containment, Explicit Sign-Off & Auto-Syncs:**
    - **Always Ask Before Editing Units:** Never rewrite, TTS-synthesize, or recompile curriculum units unprompted—confirm target unit(s) first. Touch only the requested unit (`unitId` guards); back up to `temp_backups/` before destructive ops; validate JS/JSON before `node scripts/sync_unit.cjs <unit_id>` (never global `npm run sync`).
    - **SOW, Glossary & Desk-Copy Freeze:** Sync `src/scheme_of_work_data.js`, `data/teacher_guidance/<unit_id>.json`, and `data/glossary/<unit_id>.json` with every unit; freeze prose/PDFs during active desk-copy windows (`schedule` cron + `.agents/task.md`).
-   - **Auto Cloudflare R2 Audio Sync:** Whenever ANY `public/audio/` file (`.mp3`, `.ogg`, `timings.json`) is generated or modified, automatically run `npm run sync:audio:r2` (delta-uploads via gitignored `.env.r2` to `media.historyrevisionhub.co.uk`).
+   - **Auto Cloudflare R2 Audio & PDF Sync:** Whenever ANY `public/audio/` file (`.mp3`, `.ogg`, `timings.json`) or `public/pdfs/` file (`.pdf`) is generated or modified, automatically run `npm run sync:audio:r2` and/or `npm run sync:pdfs:r2` (delta-uploads via gitignored `.env.r2` to `media.historyrevisionhub.co.uk`).
    - **Auto Google Drive Deep Research Mirror:** Whenever ANY Deep Research report (`.agents/deep_research_*.md` or `audits/deep_research/*.md`) is created or updated, copy it to `G:\My Drive\Antigravity Projects\Deep Research\` (bulk sweeps in subfolders like `GCSE_Unit_Audits\`).
 
 ---

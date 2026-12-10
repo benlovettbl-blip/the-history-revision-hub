@@ -141,9 +141,29 @@
        SHARED GCSE EDITORIAL OUTSIDE BACK COVER (PUBLISHER STANDARD)
        ===================================================================== */
     .gbc-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      box-sizing: border-box;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       color: #0f172a;
       background: #ffffff;
+    }
+    .page.gbc-page.verso-page {
+      padding: 7mm 9mm 7mm 6mm !important;
+    }
+    .page.gbc-page.recto-page {
+      padding: 7mm 6mm 7mm 9mm !important;
+    }
+    .page.gbc-page.gbc-margin-box {
+      width: 100%;
+      height: 272mm;
+      max-height: 272mm;
+      padding: 4mm 6mm !important;
     }
     .gbc-inner {
       flex: 1;
@@ -410,6 +430,55 @@
     .gbc-page.gbc-compact .gbc-qr-box {
       width: 10.4mm;
       height: 10.4mm;
+    }
+
+    /* Dense modifier for 9-13 lesson single-volume booklets (e.g. AQA 32p) */
+    .gbc-page.gbc-dense .gbc-inner {
+      gap: 2.1mm;
+    }
+    .gbc-page.gbc-dense .gbc-masthead {
+      padding-bottom: 1.7mm;
+    }
+    .gbc-page.gbc-dense .gbc-identity-strip {
+      padding: 1.2mm 0 0.2mm 0;
+    }
+    .gbc-page.gbc-dense .gbc-sec-head {
+      margin-bottom: 0.9mm;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table thead th {
+      padding: 1.05mm 1.5mm;
+      font-size: 7.5pt;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table tbody td {
+      padding: 0.88mm 1.5mm;
+    }
+    .gbc-page.gbc-dense .gbc-tracker-table tbody td:first-child {
+      padding-left: 2.2mm;
+    }
+    .gbc-page.gbc-dense .gbc-dense-title {
+      font-size: 8.0pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.16;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 92mm;
+      display: block;
+    }
+    .gbc-page.gbc-dense .gbc-dense-pages {
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #334155;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .gbc-page.gbc-dense .gbc-score-cell {
+      font-size: 7.55pt;
+    }
+    .gbc-page.gbc-dense .gbc-score-line {
+      width: 6.5mm;
+      height: 2.4mm;
     }
 
     /* Band 3: Policy-Agnostic Teacher Feedback & Next Step Checkpoint */
@@ -2344,11 +2413,11 @@
           <div class="gbc-fb-cols">
             <div class="gbc-fb-col gbc-fb-col-left">
               <div class="gbc-fb-hdr">Strengths / What Went Well</div>
-              <div data-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+              <div data-gbc-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
             </div>
             <div class="gbc-fb-col">
               <div class="gbc-fb-hdr target">Priority Target / Next Step</div>
-              <div data-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
+              <div data-gbc-auto-lines data-line-height="8.5" data-line-color="#64748b" style="flex: 1; min-height: 0; display: flex; flex-direction: column;"></div>
             </div>
           </div>
 
@@ -2614,7 +2683,32 @@
     }
   
     
-    (function applyGcseCommercialCustomizers() {
+    (function applyGcseBackCoverRuntime() {
+      function fillGcseLines() {
+        document.querySelectorAll('[data-gbc-auto-lines]').forEach(function (el) {
+          el.innerHTML = '';
+          var availablePx = el.clientHeight;
+          var lineHMm = parseFloat(el.dataset.lineHeight || '8.5');
+          var lineHPx = lineHMm * (96 / 25.4);
+          var count = Math.max(2, Math.floor(availablePx / lineHPx));
+          var lineColor = el.dataset.lineColor || '#64748b';
+          var rows = [];
+          for (var i = 0; i < count; i++) {
+            rows.push(
+              '<div style="height: ' + lineHMm + 'mm; flex: none; border-bottom: 0.9px solid ' + lineColor + '; box-sizing: border-box;"></div>'
+            );
+          }
+          el.innerHTML = rows.join('');
+        });
+      }
+      window.fillGcseBackCoverLines = fillGcseLines;
+      fillGcseLines();
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fillGcseLines);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(fillGcseLines);
+      }
       try {
         var params = new URLSearchParams(window.location.search || '');
         var schoolName = params.get('school');

@@ -14,9 +14,22 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const DB_PATH = path.join(ROOT, 'public', 'database.json');
 const SCHEDULED_PATH = path.join(ROOT, 'src', 'data', 'scheduled_youtube_videos.json');
+const ALLOWLIST_PATH = path.join(ROOT, 'data', 'videos', 'approved_channels.json');
 const SCHEDULED_YT = fs.existsSync(SCHEDULED_PATH)
   ? JSON.parse(fs.readFileSync(SCHEDULED_PATH, 'utf8'))
   : {};
+const ALLOWLIST = fs.existsSync(ALLOWLIST_PATH)
+  ? JSON.parse(fs.readFileSync(ALLOWLIST_PATH, 'utf8'))
+  : { tier1_institutions_and_broadcasters: [], tier2_original_history_creators: [], blocked_channels: {} };
+const APPROVED_CHANNELS = new Set(
+  [
+    ...(ALLOWLIST.tier1_institutions_and_broadcasters || []),
+    ...(ALLOWLIST.tier2_original_history_creators || []),
+  ].map((s) => String(s).trim().toLowerCase()),
+);
+const BLOCKED_CHANNELS = new Map(
+  Object.entries(ALLOWLIST.blocked_channels || {}).map(([k, v]) => [String(k).trim().toLowerCase(), v]),
+);
 
 const TRAILER_RE = /\b(trailer|teaser)\b/i;
 const KEEP_ALLOWLIST_RE = /After the War:\s*Official Book Trailer/i;
@@ -117,6 +130,7 @@ async function main() {
   const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
   const safeguardingErrors = [];
   const schemaWarnings = [];
+  const channelViolations = [];
   const ytMap = new Map(); // ytId -> [{ unitId, location, title, url }]
   let totalVideos = 0;
 
@@ -131,10 +145,23 @@ async function main() {
       totalVideos++;
       const title = String(v.title || '');
       const url = String(v.url || '').trim();
+      const storedChannel = String(v.channel || '').trim();
       const ratingBlob = `${title} ${v.age_rating || ''} ${v.bbfc_rating || ''}`;
 
       if (!url) {
         schemaWarnings.push({ unitId, location, issue: 'Missing URL', title });
+      }
+      if (!storedChannel) {
+        schemaWarnings.push({ unitId, location, issue: 'Missing channel metadata', title });
+      } else if (BLOCKED_CHANNELS.has(storedChannel.toLowerCase())) {
+        channelViolations.push({
+          unitId,
+          location,
+          author: storedChannel,
+          title,
+          url,
+          reason: BLOCKED_CHANNELS.get(storedChannel.toLowerCase()),
+        });
       }
       if (TRAILER_RE.test(title) && !KEEP_ALLOWLIST_RE.test(title)) {
         safeguardingErrors.push({ unitId, ks, location, issue: 'Banned movie/TV trailer', title });
@@ -220,9 +247,34 @@ async function main() {
         console.log(`   💀 [${ref.unitId}/${ref.location}] (${d.reason}) ${ref.title} -> ${ref.url}`);
       });
     });
+
+    for (const r of results) {
+      if (!r.ok) continue;
+      const author = String(r.author_name || '').trim();
+      const authorLower = author.toLowerCase();
+      if (BLOCKED_CHANNELS.has(authorLower) || !APPROVED_CHANNELS.has(authorLower)) {
+        const reason = BLOCKED_CHANNELS.get(authorLower) || 'Channel not in approved_channels.json';
+        const refs = ytMap.get(r.ytId) || [];
+        refs.forEach((ref) => {
+          channelViolations.push({
+            unitId: ref.unitId,
+            location: ref.location,
+            author,
+            title: ref.title,
+            url: ref.url,
+            reason,
+          });
+        });
+      }
+    }
   }
 
-  const failed = safeguardingErrors.length > 0 || deadLinks.length > 0;
+  console.log(`🏛️  Unapproved / Pirated Channel Violations: ${channelViolations.length}`);
+  channelViolations.forEach((v) => {
+    console.log(`   🚫 [${v.unitId}/${v.location}] (${v.author || 'unknown'}) ${v.title} -> ${v.reason} (${v.url})`);
+  });
+
+  const failed = safeguardingErrors.length > 0 || deadLinks.length > 0 || channelViolations.length > 0;
   console.log(failed ? '\n❌ VIDEO GATE FAILED' : '\n🎉 VIDEO GATE PASSED (100% clean)');
   process.exit(failed ? 1 : 0);
 }

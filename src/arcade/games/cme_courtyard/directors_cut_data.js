@@ -128,80 +128,80 @@ export const NON_SPOILER_OBJECTIVES = [
     intertitleYear: '1982 – DECEMBER 1988',
     intertitleLine: 'Four hundred thousand candles in Tel Aviv, welded shop shutters in Ramallah, and a third generation stepping forward.',
   },
-  // Ch 12 — Oslo II Cartographer's Map Painter + Satchel Key-Combining + Candle Vigil
+  // Ch 12 — Oslo II Cartographer's Map Painter & Unresolved 1995 Contingency
   {
-    goal: 'On the rainy night of PM Rabin’s murder, paint Areas A (3%), B (24%) & C (73%) onto the Oslo II Map, combine both families’ keys inside your Satchel, and place them beside Rabin’s candle!',
-    hint: 'Click the Oslo II Map to paint Areas A/B/C; speak to Savta Miriam for her Brass Key AND take Ibrahim’s 1948 Iron Key from the table; click one key onto the other inside your Satchel to COMBINE them, then click Rabin’s lit candle!',
-    intertitleYear: '4 NOVEMBER 1995 — JAFFA IN THE RAIN',
-    intertitleLine: 'Seventy-three years after Ibrahim’s study, two young medics stand together beneath the ancient pomegranate tree.',
+    goal: 'Compare Israeli and Palestinian perspectives on Oslo II and Rabin’s assassination, then map Areas A (3%), B (24%) and C (73%) onto the Oslo II West Bank survey.',
+    hint: 'Inspect the 4 Nov 1995 Memorial Vigil (Aloni lens) and the Oslo Final-Status Ledger in Ramallah (Haddad lens), then click the Oslo II Cartographer’s Map to paint Areas A, B & C.',
+    intertitleYear: '1991 – 4 NOVEMBER 1995',
+    intertitleLine: 'Diplomatic recognition on paper meets fragmented West Bank zones, deferred final status, and extremist violence on both fringes.',
   },
 ];
 
-// Multi-Turn Interactive Character Confrontations (Ch 2, Ch 5, Ch 8 — Equal-Length Options & Rotated Answer Positions)
+// Evidence-Anchored Historical Enquiries on Sensitive Turning Points (Ch 2 & Ch 8 — 4-Part Protocol)
 export const CHARACTER_DEBATES = {
   // Ch 2: Cousin Eli (Haifa 1947) -> Correct = index 1
   1: {
     targetId: 'cousin_eli_1947',
-    opponentName: 'Cousin Eli (Irgun Militant)',
+    opponentName: 'Cousin Eli (Irgun Underground Viewpoint)',
     opponentPortrait: '/images/arcade/cme/portraits/eli_1947.webp',
     opponentMonogram: 'CE',
-    heroName: 'Miriam Aloni',
+    heroName: 'Miriam Aloni (Historical Enquiry)',
     heroPortrait: '/images/arcade/cme/portraits/miriam_1948.webp',
     heroMonogram: 'MA',
     openingClaim:
-      '“Polite speeches never opened Haifa’s gates, Miriam! Every Jewish fighter in Palestine stood behind our bombing of the King David Hotel—force is the only language Britain understands!”',
-    turn1Prompt: 'How does Miriam challenge Eli’s claim that “every Zionist faction” backed the bombing?',
+      '“Every Jewish group in Palestine backed our bombing of the King David Hotel—force was the only way to shift British policy!”',
+    turn1Prompt: 'Which evidence-based analysis explains the actual consequences of the July 1946 King David Hotel attack?',
     turn1Options: [
       {
-        text: '“Foreign Secretary Bevin had already repealed the 1939 White Paper in 1945 and granted 100,000 immediate entry certificates before that hotel was ever bombed!”',
+        text: 'Foreign Secretary Bevin had already repealed the 1939 White Paper in 1945 and granted 100,000 entry certificates before the bombing occurred.',
         isCorrect: false,
-        rebuttal: 'Eli scoffs: “Bevin rejected Truman’s 100,000 request and kept the 1939 cap locked tight, Miriam—get your facts straight!”',
+        rebuttal: 'Archival check: Bevin rejected Truman’s 100,000 request and kept the 1939 quota in force—test the verified 1946 consequences instead.',
       },
       {
-        text: '“That’s false, Eli—91 Britons, Arabs, and Jews died in that blast, and mainstream Haganah condemned it and broke off its pact with Irgun!”',
+        text: 'Ninety-one Britons, Arabs, and Jews were killed; Haganah condemned the bombing and ended its pact with Irgun, while rising British security costs pushed London toward handing Palestine to the UN.',
         isCorrect: true,
       },
       {
-        text: '“The King David Hotel wing was completely empty during the blast, and London responded by signing a twenty-year military defence pact with Irgun!”',
+        text: 'The hotel Secretariat wing was empty during the blast, and Britain responded by signing a twenty-year defence agreement with Irgun.',
         isCorrect: false,
-        rebuttal: 'Eli looks away: “Ninety-one people died in the Secretariat wing... try arguing with what really happened.”',
+        rebuttal: 'Archival check: 91 people died in the Secretariat wing, and Britain imposed harsh curfews and arrests while weighing Mandate withdrawal.',
       },
     ],
     turn2Challenge:
-      'Eli narrows his eyes: “Words are easy, cousin! Show me one piece of hard evidence in your Satchel proving Haganah split from us over the King David Hotel!”',
+      'Now present the documentary evidence in your Satchel proving Haganah broke away from Irgun over the King David Hotel attack:',
     requiredItem: 'haganah_telegram_1946',
   },
 
   // Ch 8: Brother Tariq (Amman Table 1972) -> Correct = index 0
   7: {
     targetId: 'tariq_table_1970',
-    opponentName: 'Brother Tariq (Age 24, Defending Splinter Militants)',
+    opponentName: 'Brother Tariq (Reflecting Radical Splinter Arguments, 1970–72)',
     opponentPortrait: '/images/arcade/cme/portraits/tariq_1970.webp',
     opponentMonogram: 'TH',
-    heroName: 'Karim Haddad (Age 30)',
+    heroName: 'Karim Haddad (Historical Enquiry)',
     heroPortrait: '/images/arcade/cme/portraits/karim_1967.webp',
     heroMonogram: 'KH',
     openingClaim:
-      '“For twenty years the world forgot us in ration queues, Karim! Blowing up jets at Dawson’s Field and seizing athletes at Munich finally forced western leaders to respect us!”',
-    turn1Prompt: 'Standing beside their dying father Ibrahim, how does Karim answer Tariq?',
+      '“Decades in UNRWA camps brought us nothing—hijacking planes at Dawson’s Field and seizing athletes at Munich forced world leaders to pay attention!”',
+    turn1Prompt: 'Which multi-directional consequence analysis accurately traces the effects of 1970 Dawson’s Field and 1972 Munich?',
     turn1Options: [
       {
-        text: '“Respect?! Dawson’s Field provoked King Hussein’s Black September crackdown that shelled the PLO out of Jordan into Lebanon—and Munich horrified the world!”',
+        text: 'While forcing global headlines onto Palestinian statelessness, Dawson’s Field provoked King Hussein’s Black September expulsion of the PLO to Lebanon, and Munich triggered international condemnation alongside Israeli raids in Lebanon and Operation Wrath of God.',
         isCorrect: true,
       },
       {
-        text: '“Dawson’s Field persuaded King Hussein to hand Amman’s cabinet peacefully over to the PFLP while keeping every PLO base open along the River Jordan!”',
+        text: 'Dawson’s Field persuaded King Hussein to invite the PFLP into Jordan’s cabinet while keeping every PLO military base open along the River Jordan.',
         isCorrect: false,
-        rebuttal: 'Tariq winces: “Hussein’s tanks shelled our camps for ten days in Black September—don’t invent fairy tales!”',
+        rebuttal: 'Archival check: King Hussein’s army shelled PLO positions for ten days in Black September (Sept 1970), expelling the PLO to Lebanon.',
       },
       {
-        text: '“West Germany blacked out all television cameras during the 1972 Munich Games, so audiences in Europe and America never heard a word about the hostage crisis!”',
+        text: 'West German television blacked out the 1972 Munich Olympics so completely that European and American audiences never heard about the hostage crisis.',
         isCorrect: false,
-        rebuttal: 'Tariq glares: “Nine hundred million viewers watched Munich live on global television!”',
+        rebuttal: 'Archival check: roughly 900 million viewers saw the Munich crisis live, intensifying global condemnation of PLO-linked terrorism and Israeli covert retaliation.',
       },
     ],
     turn2Challenge:
-      'Tariq clenches his jaw: “Show me proof in your Satchel from outside Amman that Munich backfired against our diplomatic standing across the world!”',
+      'Present the archival press record in your Satchel confirming how Munich provoked both international diplomatic backlash and covert retaliation:',
     requiredItem: 'munich_backlash_1972',
   },
 };
@@ -279,5 +279,171 @@ export const DEDUCTION_CLOZES = [
     template: 'After Soviet collapse and Gulf War PLO bankruptcy, [0] created the PNA and [1]—before Hamas bombs and [2] stalled peace.',
     answers: ['1993–95 Oslo Accords', 'Areas A (3%), B (24%) & C (73%)', 'Yitzhak Rabin’s assassination'],
     bank: ['Areas A (3%), B (24%) & C (73%)', 'Rhodes Armistices', 'Yitzhak Rabin’s assassination', '1993–95 Oslo Accords', 'Czech Arms Deal'],
+  },
+];
+
+// Epistemic Boundary Registry (Marsh et al., 2012):
+// Symbolic composite household props vs. Verifiable GCSE archival/historical records
+export const COMPOSITE_PROP_IDS = new Set([
+  'courtyard_well_1922',
+  'iron_key_jericho',
+  'brass_tin_1948',
+  'well_stone_1948',
+  'well_stone_1967',
+  'pomegranate_tree_1967',
+  'open_tin_table_1967',
+  'baby_layla_cradle',
+  'pomegranate_key_layla',
+  'twin_keys_1995',
+  'rabin_candle_1995',
+  'well_rain_1995',
+]);
+
+// Item-Specific Pre-Chapter Epistemic Briefs (Ch. 1–12):
+// Explicitly separates Composite Story Lens (Do Not Cite) from Exam-Safe Edexcel 1HI0/P5 anchors
+export const EPISTEMIC_BRIEFS = [
+  // Ch. 1 (1914–1939)
+  {
+    compositeLens: [
+      'Ibrahim Haddad’s Jaffa citrus study & limestone well',
+      'Dov Aloni & sister Rivka arriving at Haifa quayside',
+    ],
+    verifiedRecord: [
+      '1915 McMahon–Hussein letters, 1916 Sykes-Picot, 1917 Balfour Declaration',
+      '1922 League of Nations Mandate for Palestine (~88% Palestinian Arab majority)',
+      '1936–39 Arab Revolt & May 1939 White Paper (75,000 Jewish immigration cap)',
+    ],
+  },
+  // Ch. 2 (1945–1947)
+  {
+    compositeLens: [
+      'Haddad family veranda overlooking Jaffa & Miriam’s Haifa dockside room',
+      'Cousin Eli as a composite Irgun foil character in Haifa',
+    ],
+    verifiedRecord: [
+      '22 July 1946 King David Hotel bombing (91 killed; Haganah broke off pact)',
+      'July 1947 SS Exodus refugee ship interception & British Mandate handover to UN',
+      '29 Nov 1947 UN Resolution 181 Partition Plan (~55% Jewish / ~43% Arab / international Jerusalem)',
+    ],
+  },
+  // Ch. 3 (1948–1951)
+  {
+    compositeLens: [
+      'Haddad family tent in Jericho & Ibrahim’s iron courtyard key',
+      'Miriam & baby Noa in the Jaffa house hiding a symbolic brass biscuit tin',
+    ],
+    verifiedRecord: [
+      '1948–49 Arab-Israeli War, Czech arms deliveries & 1949 Rhodes Armistices (Green Line: Israel 78%)',
+      'Al-Nakba: >700,000 Palestinian Arabs displaced; UNRWA founded Dec 1949',
+      '1950 Absentee Property Law & 1950 Law of Return (~700,000 Jewish immigrants in early years)',
+    ],
+  },
+  // Ch. 4 (1956)
+  {
+    compositeLens: [
+      'Teenage Karim’s Jericho schoolroom & Dov’s Negev/Sinai radio hut',
+      'Young Noa listening beside Dov’s shortwave desk',
+    ],
+    verifiedRecord: [
+      '26 July 1956: Nasser nationalised the Suez Canal after US/UK withdrew Aswan Dam funding',
+      'Oct 1956 secret Protocol of Sèvres (Britain, France & Israel)',
+      'US/Eisenhower & UN pressure forcing withdrawal; UNEF stationed in Sinai & Tiran reopened',
+    ],
+  },
+  // Ch. 5 (1964–Apr 1967)
+  {
+    compositeLens: [
+      'Noa & Avi on a Galilee veranda; Karim & restless brother Tariq in Jericho',
+      'Family conversations around the Galilee horizon & Jericho table',
+    ],
+    verifiedRecord: [
+      '1964 Israeli National Water Carrier vs Syrian Jordan-headwater diversion clashes',
+      '1964 PLO founding (Ahmad Shukeiri) & 1965 Fatah raids; Nov 1966 IDF Samu raid',
+      '7 April 1967 air battle: 6 Syrian MiG-21s shot down toward Damascus',
+    ],
+  },
+  // Ch. 6 (5–10 June 1967)
+  {
+    compositeLens: [
+      'Noa inside a Tel Aviv reserve bunker; Karim guiding elderly parents across the Jordan',
+      'The composite Haddad brass deed tube on the bridge',
+    ],
+    verifiedRecord: [
+      'May 1967: Nasser expelled UNEF and closed the Straits of Tiran',
+      '5 June 1967 Operation Focus (~300+ Egyptian aircraft destroyed on the ground)',
+      'Six-Day War outcomes: Israel captured Sinai, Gaza, West Bank, East Jerusalem & Golan Heights (~300,000 new refugees)',
+    ],
+  },
+  // Ch. 7 (July 1967–1970)
+  {
+    compositeLens: [
+      'Karim (25) & Noa (19) meeting at the Jaffa courtyard door over mint tea',
+      'Retrieving the symbolic 1948 brass biscuit tin from behind the well stone',
+    ],
+    verifiedRecord: [
+      'Sept 1967 Khartoum Arab Summit (“Three Noes”: no peace, no recognition, no negotiation)',
+      'Nov 1967 UN Resolution 242 (“Land for Peace”; deliberate omission of “the” before territories)',
+      '1969–70 War of Attrition along the Suez Canal & Soviet SAM involvement',
+    ],
+  },
+  // Ch. 8 (1968–1972)
+  {
+    compositeLens: [
+      'Karim & Tariq debating beside dying father Ibrahim in Amman',
+      'Noa & Avi watching television news in their Jaffa living room',
+    ],
+    verifiedRecord: [
+      'March 1968 Battle of Karameh & Feb 1969 Arafat becomes PLO Chairman',
+      'Sept 1970 PFLP Dawson’s Field hijackings & King Hussein’s Black September expulsion of PLO to Lebanon',
+      'Sept 1972 Black September attack at Munich Olympics (11 Israelis killed; Israeli raids & Operation Wrath of God)',
+    ],
+  },
+  // Ch. 9 (1973–1974)
+  {
+    compositeLens: [
+      'Avi mobilised on Yom Kippur in Jaffa; Karim & newborn baby Layla in Amman',
+      'Baby Layla’s cradle & courtyard painting in Karim’s study',
+    ],
+    verifiedRecord: [
+      '6 Oct 1973 surprise Egyptian Suez crossing & Syrian Golan offensive (Yom Kippur War)',
+      'US Operation Nickel Grass airlift, DEFCON 3 nuclear alert & UN Resolution 338',
+      'Oct 1973–Mar 1974 OAPEC oil embargo ($3 to $12/bbl), Kissinger shuttle diplomacy & 1974 Rabat Summit',
+    ],
+  },
+  // Ch. 10 (1977–1981)
+  {
+    compositeLens: [
+      'Elderly Dov Aloni watching Jerusalem broadcasts; Karim & young Layla near Ramallah',
+      'Hilltop view overlooking settlement construction outside Ramallah',
+    ],
+    verifiedRecord: [
+      'Nov 1977 Sadat’s Knesset speech & Sept 1978 Camp David Accords (brokered by Jimmy Carter)',
+      'March 1979 Egypt–Israel Peace Treaty: full Sinai return + Egyptian recognition',
+      'Palestinian “autonomy” talks stalled; West Bank settlements expanded; Sadat assassinated (Oct 1981)',
+    ],
+  },
+  // Ch. 11 (1982–1988)
+  {
+    compositeLens: [
+      'Noa, Avi & young Yonatan at Tel Aviv’s peace march; teenage Layla in Ramallah',
+      'Carved pomegranate charm kept by Layla beside her Ramallah desk',
+    ],
+    verifiedRecord: [
+      'June 1982 Israel’s Operation Peace for Galilee (Lebanon) & Sabra/Shatila (Feb 1983 Kahan Commission)',
+      'Dec 1987 First Intifada (strikes, boycotts, stone-throwing; Hamas founded in Gaza)',
+      'Nov–Dec 1988 Algiers & Geneva: Arafat accepted Res 242/338, Israel’s right to exist, and renounced terrorism',
+    ],
+  },
+  // Ch. 12 (1991–1995)
+  {
+    compositeLens: [
+      'Grandmother Miriam & Yonatan in Tel Aviv/Jaffa; medical student Layla in Ramallah',
+      'Composite iron & brass keys kept separately across the Area A/B/C divide',
+    ],
+    verifiedRecord: [
+      '1991 Madrid Conference, 1993 Oslo I (White House handshake) & 1994 Israel–Jordan Peace Treaty',
+      'Sept 1995 Oslo II West Bank zones: Area A (3%), Area B (24%), Area C (73%); PNA created',
+      'Deferred final status (Jerusalem, refugees, settlements) + Hamas bombs & Nov 1995 murder of PM Rabin',
+    ],
   },
 ];

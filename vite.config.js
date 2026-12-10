@@ -694,6 +694,19 @@ function seoCoursePagesPlugin() {
           },
         ],
       };
+      const gcseRoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.includes('GCSE')).length;
+      const edexcelCount = SEO_UNIT_ROUTES.filter(
+        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('Edexcel'),
+      ).length;
+      const aqaCount = SEO_UNIT_ROUTES.filter(
+        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('AQA'),
+      ).length;
+      const ocrCount = SEO_UNIT_ROUTES.filter(
+        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('OCR'),
+      ).length;
+      const ks3RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage === 'Key Stage 3').length;
+      const ks2RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage === 'Key Stage 2').length;
+      const totalRoutesCount = SEO_UNIT_ROUTES.length;
       const schoolsBodyHtml = `
           <article class="seo-schools-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.8rem; margin-bottom: 12px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
@@ -702,7 +715,7 @@ function seoCoursePagesPlugin() {
             <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
               <li><strong>Zero Student Accounts or Personal Data:</strong> Share lesson, audio, and quiz links directly into Google Classroom or Microsoft Teams with zero GDPR Data Processing Agreement delays.</li>
               <li><strong>Four Classroom Publications Per Course:</strong> Master Classroom Textbooks, Double-Page Pupil Workbooks (with Teacher Mark Schemes &amp; WAGOLLs), Knowledge Retrieval Companions, and Mastery Exam Packs.</li>
-              <li><strong>26 Complete Courses:</strong> Pearson Edexcel GCSE (Medicine, Early Elizabethan England, Superpower Cold War 1941–91, Conflict in the Middle East, Weimar &amp; Nazi Germany, USA 1954–75), 12 Key Stage 3 National Curriculum units, and all 8 Key Stage 2 Primary History units.</li>
+              <li><strong>${totalRoutesCount} Complete Courses:</strong> ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198), ${ks3RoutesCount} Key Stage 3 National Curriculum units, and ${ks2RoutesCount} Key Stage 2 Primary History units.</li>
             </ul>
             <p style="margin-bottom: 20px;">Department enquiries: <a href="mailto:contact@historyrevisionhub.co.uk"><strong>contact@historyrevisionhub.co.uk</strong></a></p>
             <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
@@ -1298,7 +1311,7 @@ function cloudflarePagesAssetGuardPlugin() {
         );
       }
 
-      // 3. Exclude dist/audio/ from Cloudflare Pages output (served from Cloudflare R2 at media.historyrevisionhub.co.uk)
+      // 3. Exclude dist/audio/ and dist/pdfs/ from Cloudflare Pages output (served from Cloudflare R2 at media.historyrevisionhub.co.uk)
       const distAudioDir = path.join(distDir, 'audio');
       if (process.env.KEEP_DIST_AUDIO !== '1' && fs.existsSync(distAudioDir)) {
         let excludedFiles = 0;
@@ -1317,6 +1330,27 @@ function cloudflarePagesAssetGuardPlugin() {
         fs.rmSync(distAudioDir, { recursive: true, force: true });
         console.log(
           `[cloudflare-pages-guard] Excluded dist/audio/ (${excludedFiles.toLocaleString()} files, ${(excludedBytes / (1024 * 1024)).toFixed(1)} MB) — offloaded to Cloudflare R2 (${audioCdnOrigin}/audio/...).`,
+        );
+      }
+
+      const distPdfsDir = path.join(distDir, 'pdfs');
+      if (process.env.KEEP_DIST_PDFS !== '1' && fs.existsSync(distPdfsDir)) {
+        let excludedFiles = 0;
+        let excludedBytes = 0;
+        const countDir = (dir) => {
+          for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+            const full = path.join(dir, entry.name);
+            if (entry.isDirectory()) countDir(full);
+            else {
+              excludedFiles++;
+              excludedBytes += fs.statSync(full).size;
+            }
+          }
+        };
+        countDir(distPdfsDir);
+        fs.rmSync(distPdfsDir, { recursive: true, force: true });
+        console.log(
+          `[cloudflare-pages-guard] Excluded dist/pdfs/ (${excludedFiles.toLocaleString()} files, ${(excludedBytes / (1024 * 1024)).toFixed(1)} MB) — offloaded to Cloudflare R2 (${audioCdnOrigin}/pdfs/...).`,
         );
       }
 
@@ -1365,6 +1399,7 @@ function selectivePublicCopyPlugin() {
       const distDir = path.resolve(process.cwd(), 'dist');
       const keepAudio = process.env.KEEP_DIST_AUDIO === '1';
       const keepVideo = process.env.KEEP_DIST_VIDEO === '1';
+      const keepPdfs = process.env.KEEP_DIST_PDFS === '1';
       if (!fs.existsSync(pubDir)) return;
       let copiedFiles = 0;
       const copyFiltered = (src, dst, rel = '') => {
@@ -1372,6 +1407,7 @@ function selectivePublicCopyPlugin() {
           const childRel = rel ? `${rel}/${entry.name}` : entry.name;
           if (!keepAudio && childRel === 'audio') continue;
           if (!keepVideo && childRel === 'video') continue;
+          if (!keepPdfs && childRel === 'pdfs') continue;
           if (childRel === 'database.json') continue;
           if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
           const sPath = path.join(src, entry.name);
@@ -1388,7 +1424,7 @@ function selectivePublicCopyPlugin() {
       fs.mkdirSync(distDir, { recursive: true });
       copyFiltered(pubDir, distDir);
       console.log(
-        `[selective-public-copy] Copied ${copiedFiles.toLocaleString()} public asset(s) to dist/ (skipped public/audio/ & database.json upfront to save ~1.6 GB build disk).`,
+        `[selective-public-copy] Copied ${copiedFiles.toLocaleString()} public asset(s) to dist/ (skipped public/audio/, public/video/, public/pdfs/, & database.json upfront).`,
       );
     },
   };
@@ -1508,6 +1544,11 @@ export default defineConfig({
               priority: 100,
             },
             {
+              name: 'unit-resources-catalog',
+              test: /src[\\/]data[\\/]unit_resources_catalog\.js/,
+              priority: 99,
+            },
+            {
               name: 'core-boot-utils',
               test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
               priority: 98,
@@ -1519,12 +1560,12 @@ export default defineConfig({
             },
             {
               name: 'shared-runtime',
-              test: /(?:src[\\/]data[\\/](?:unit_resources_catalog|seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
+              test: /(?:src[\\/]data[\\/](?:seo_routes|iconic_lesson_visuals|unit_titles)|src[\\/]engine[\\/](?:workbook_page_map|speech|video_utils|store|assets|share_utils|hero_launchpad|home_renderer)|src[\\/](?:data_parser|verified_pdf_manifest))\.js/,
               priority: 95,
             },
             {
               name: 'infographic-viewer',
-              test: /(?:src[\\/]infographic_viewer\.js|infographics_manifest\.json)/,
+              test: /src[\\/]infographic_viewer\.js/,
               priority: 90,
             },
             {
@@ -1543,6 +1584,16 @@ export default defineConfig({
               priority: 82,
             },
             {
+              name: 'exam-bank-maos-china',
+              test: /src[\\/]engine[\\/]mock_exam_bank_maos_china\.js/,
+              priority: 81.5,
+            },
+            {
+              name: 'exam-bank-p1-p2-extras',
+              test: /src[\\/]engine[\\/](mock_exam_bank_migrants_britain|mock_exam_bank_warfare_british_society|mock_exam_bank_henry_viii_ministers|mock_exam_bank_richard_and_john)\.js/,
+              priority: 81.2,
+            },
+            {
               name: 'exam-bank-russia',
               test: /src[\\/]engine[\\/]mock_exam_bank_russia_soviet_union\.js/,
               priority: 81,
@@ -1558,8 +1609,13 @@ export default defineConfig({
               priority: 78,
             },
             {
+              name: 'ks2-guidance-core',
+              test: /src[\\/]engine[\\/]ks2_guidance\.js/,
+              priority: 77,
+            },
+            {
               name: 'exam-scaffolding',
-              test: /src[\\/]engine[\\/](lesson_exam_practice_panel|gcse_donow_engine|ks2_guidance)\.js/,
+              test: /src[\\/]engine[\\/](lesson_exam_practice_panel|gcse_donow_engine)\.js/,
               priority: 75,
             },
             {
@@ -1608,8 +1664,13 @@ export default defineConfig({
               priority: 65,
             },
             {
+              name: 'chess-play-data',
+              test: /src[\\/]chess_(?:play|data|bots_and_review)\.js/,
+              priority: 53,
+            },
+            {
               name: 'chess-club-modes',
-              test: /src[\\/]chess_(?:club_modes|data|bots_and_review|play|community|realtime)\.js/,
+              test: /src[\\/]chess_(?:club_modes|community|realtime)\.js/,
               priority: 52,
             },
             {
@@ -1641,6 +1702,11 @@ export default defineConfig({
               name: 'lesson-helpers',
               test: /src[\\/](engine[\\/](lesson_renderer_helpers|lesson_consolidate_station|disciplinary_glossary|narrative_annotator)|key_individuals)\.js/,
               priority: 40,
+            },
+            {
+              name: 'lesson-exam-section',
+              test: /src[\\/]engine[\\/]lesson_renderer_exam_section\.js/,
+              priority: 32,
             },
             {
               name: 'lesson-core',

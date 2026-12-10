@@ -83,6 +83,101 @@
   animation: hhErCamPush 16s ease-in-out infinite alternate;
 }
 
+/* Solemn Dual-Perspective Historical Chronicle Masthead (Replaces Escape-Room Lock Bar) */
+.cme-ct-chronicle-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 7px 12px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #161c24 0%, #1d1813 100%);
+  border: 1.5px solid #3c4654;
+}
+
+.cme-ct-chronicle-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cme-ct-chronicle-emblem {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(217, 160, 91, 0.16);
+  border: 1px solid rgba(217, 160, 91, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.cme-ct-chronicle-titles {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.cme-ct-chronicle-hub {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.cme-ct-chronicle-sub {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #f5ca7b;
+}
+
+.cme-ct-chronicle-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.cme-ct-chronicle-syllabus {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid #475569;
+  color: #cbd5e1;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.cme-ct-chronicle-progress {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(217, 160, 91, 0.16);
+  border: 1px solid rgba(217, 160, 91, 0.48);
+  color: #fef3c7;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.cme-ct-cover-seal {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  border: 1px solid #64748b;
+  color: #e2e8f0;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
 .cme-ct-topbar {
   display: flex;
   justify-content: space-between;
@@ -865,19 +960,68 @@
   position: absolute;
   transform: translate(-50%, -50%);
   z-index: 5;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: transparent;
   border: none !important;
   box-shadow: none !important;
   border-radius: 50%;
   padding: 0;
   cursor: pointer;
-  opacity: 0;
-  transition: opacity 0.22s ease, background 0.22s ease;
+  opacity: 1;
+  transition: background 0.22s ease;
+}
+
+.cme-ct-hotspot-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(251, 191, 36, 0.72);
+  border: 1.5px solid rgba(24, 20, 17, 0.85);
+  box-shadow: 0 0 0 2px rgba(245, 202, 123, 0.25);
+  pointer-events: none;
+  transition: transform 0.16s ease, background 0.16s ease;
+}
+
+.cme-ct-hitbox.is-visited .cme-ct-hotspot-dot {
+  background: rgba(45, 212, 191, 0.78);
+  box-shadow: 0 0 0 2px rgba(45, 212, 191, 0.22);
+}
+
+.cme-ct-hotspot-label {
+  display: none;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid #f5ca7b;
+  color: #fef3c7;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.75);
+  pointer-events: none;
+  z-index: 8;
+}
+
+.cme-ct-root.is-show-hotspots .cme-ct-hotspot-label,
+.cme-ct-hitbox:focus-visible .cme-ct-hotspot-label {
+  display: inline-block;
 }
 
 .cme-ct-hitbox:hover,
 .cme-ct-hitbox:focus-visible {
-  opacity: 1;
+  z-index: 7;
   outline: none;
   border: none !important;
   box-shadow: none !important;
@@ -887,6 +1031,11 @@
     rgba(245, 180, 62, 0.12) 52%,
     rgba(0, 0, 0, 0) 100%
   );
+}
+
+.cme-ct-hitbox:hover .cme-ct-hotspot-dot,
+.cme-ct-hitbox:focus-visible .cme-ct-hotspot-dot {
+  transform: scale(1.25);
 }
 
 .cme-ct-viewport.has-equipped-item .cme-ct-hitbox:hover {
@@ -1545,15 +1694,100 @@
   position: absolute;
   inset: 0;
   z-index: 14;
-  background: radial-gradient(circle at 50% 50%, rgba(28, 22, 17, 0.96) 0%, rgba(10, 8, 6, 0.99) 100%);
+  background: radial-gradient(circle at 50% 45%, rgba(22, 26, 33, 0.96) 0%, rgba(10, 12, 16, 0.99) 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 28px;
-  cursor: pointer;
-  animation: ctIntertitleAppear 0.36s ease-out forwards;
+  padding: 18px 22px;
+  overflow-y: auto;
+  animation: ctIntertitleAppear 0.3s ease-out forwards;
+}
+
+.cme-ct-intertitle-inner {
+  width: min(820px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cme-ct-intertitle-kicker {
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f5ca7b;
+  margin-bottom: 6px;
+}
+
+.cme-ct-intertitle-quote {
+  max-width: 640px;
+  font-family: Georgia, serif;
+  font-size: 0.94rem;
+  line-height: 1.48;
+  color: #f1f5f9;
+  margin-bottom: 14px;
+}
+
+/* Item-Specific Pre-Chapter Epistemic Boundary Card (Marsh et al., 2012) */
+.cme-ct-epistemic-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  text-align: left;
+  margin-bottom: 14px;
+}
+
+.cme-ct-epistemic-col {
+  border-radius: 9px;
+  padding: 10px 13px;
+}
+
+.cme-ct-epistemic-col.is-composite {
+  background: #fbf6ec;
+  border: 2px solid #d97706;
+  color: #1f1a16;
+}
+
+.cme-ct-epistemic-col.is-verified {
+  background: #f1f5f9;
+  border: 2px solid #0284c7;
+  color: #0f172a;
+}
+
+.cme-ct-epistemic-head {
+  font-size: 0.67rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.cme-ct-epistemic-col.is-composite .cme-ct-epistemic-head {
+  color: #92400e;
+}
+
+.cme-ct-epistemic-col.is-verified .cme-ct-epistemic-head {
+  color: #0369a1;
+}
+
+.cme-ct-epistemic-list {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 0.76rem;
+  line-height: 1.42;
+}
+
+.cme-ct-epistemic-list li + li {
+  margin-top: 3px;
+}
+
+@media (max-width: 720px) {
+  .cme-ct-epistemic-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ==========================================================================
@@ -2088,6 +2322,101 @@
   animation: hhErCamPush 16s ease-in-out infinite alternate;
 }
 
+/* Solemn Dual-Perspective Historical Chronicle Masthead (Replaces Escape-Room Lock Bar) */
+.cme-ct-chronicle-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 7px 12px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #161c24 0%, #1d1813 100%);
+  border: 1.5px solid #3c4654;
+}
+
+.cme-ct-chronicle-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cme-ct-chronicle-emblem {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(217, 160, 91, 0.16);
+  border: 1px solid rgba(217, 160, 91, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.cme-ct-chronicle-titles {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.cme-ct-chronicle-hub {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.cme-ct-chronicle-sub {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #f5ca7b;
+}
+
+.cme-ct-chronicle-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.cme-ct-chronicle-syllabus {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid #475569;
+  color: #cbd5e1;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.cme-ct-chronicle-progress {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(217, 160, 91, 0.16);
+  border: 1px solid rgba(217, 160, 91, 0.48);
+  color: #fef3c7;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.cme-ct-cover-seal {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  border: 1px solid #64748b;
+  color: #e2e8f0;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
 .cme-ct-topbar {
     padding: 3px 8px;
     margin-bottom: 3px;
@@ -2415,6 +2744,38 @@
   }
 }
 
+/* Dim Illustrated Canvas When Verified Archive Drawer Opens (Mayer Coherence Principle) */
+.cme-ct-viewport.has-archive-drawer .cme-ct-cam-rig {
+  filter: brightness(0.32) saturate(0.45);
+  transition: filter 0.25s ease;
+  pointer-events: none;
+}
+
+/* Stark Dual-Chrome Epistemic Ribbons (Warm Cream Composite Lens vs. Cool Slate Verified Archive) */
+.cme-ct-epistemic-ribbon {
+  display: block;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 0.64rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.cme-ct-epistemic-ribbon.is-composite {
+  background: #fef3c7;
+  border: 1px solid #d97706;
+  color: #78350f;
+}
+
+.cme-ct-epistemic-ribbon.is-verified {
+  background: #e0f2fe;
+  border: 1px solid #0284c7;
+  color: #0c4a6e;
+}
+
 .cme-ct-artefact-card {
   position: absolute;
   left: 50%;
@@ -2431,6 +2792,115 @@
   border: 2.5px solid #231c16;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.86), 4px 4px 0 #181411;
   animation: ctArtefactLift 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  max-height: calc(100% - 24px);
+  overflow-y: auto;
+}
+
+.cme-ct-artefact-card.is-composite-prop {
+  background: linear-gradient(180deg, #fdf8ef 0%, #f2e5cb 100%) !important;
+  border: 2.5px solid #92400e !important;
+  border-top: 5px solid #d97706 !important;
+}
+
+.cme-ct-artefact-card.is-verified-archive {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%) !important;
+  border: 2.5px solid #334155 !important;
+  border-top: 5px solid #0284c7 !important;
+  color: #0f172a !important;
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.9), 0 0 0 2px rgba(56, 189, 248, 0.28) !important;
+}
+
+.cme-ct-artefact-card.is-verified-archive .cme-ct-art-kicker {
+  color: #0f172a;
+}
+
+.cme-ct-artefact-card.is-verified-archive .cme-ct-art-stamp {
+  border-color: #0369a1;
+  color: #0369a1;
+  background: rgba(224, 242, 254, 0.7);
+}
+
+.cme-ct-artefact-card.is-verified-archive .cme-ct-art-title {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+}
+
+.cme-ct-artefact-card.is-verified-archive .cme-ct-art-body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1e293b;
+}
+
+.cme-ct-artefact-card.is-verified-archive .cme-ct-art-note {
+  border-top-color: #94a3b8;
+  color: #0f172a;
+}
+
+/* Wineburgian Sourcing Provenance Strip Inside Verified Archive Drawers */
+.cme-ct-archive-provenance-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 9px;
+  margin-bottom: 6px;
+  border-radius: 7px;
+  background: #e2e8f0;
+  border: 1px solid #94a3b8;
+}
+
+.cme-ct-archive-thumb-btn {
+  appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  padding: 0;
+  border-radius: 5px;
+  border: 1.5px solid #334155;
+  background: #0f172a;
+  overflow: hidden;
+  cursor: zoom-in;
+  width: 72px;
+  height: 48px;
+}
+
+.cme-ct-archive-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cme-ct-archive-zoom-pill {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #f8fafc;
+  font-size: 0.54rem;
+  font-weight: 800;
+}
+
+.cme-ct-archive-prov-meta {
+  min-width: 0;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #0f172a;
+}
+
+.cme-ct-archive-lightbox {
+  max-width: 820px;
+  background: #0f172a !important;
+  border: 1.5px solid #38bdf8 !important;
+  padding: 14px 16px;
+}
+
+.cme-ct-archive-lightbox-img {
+  width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+  background: #020617;
 }
 
 .cme-ct-artefact-card.is-stock-dispatch {
@@ -3055,6 +3525,848 @@
     height: 50px;
   }
 }
+
+/* ==========================================================================
+   PHASE 2: SEND ACCESSIBILITY (BDA 2023 EASY READ, CALM FOCUS, TOUCH & LINEAR)
+   PHASE 3: EDEXCEL PAPER 2 TASKS & SOLEMN 4-STEP HISTORIAN'S DEBRIEF
+   ========================================================================== */
+
+.cme-ct-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.cme-ct-a11y-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding: 5px 10px;
+  margin-bottom: 5px;
+  border-radius: 9px;
+  background: #14110e;
+  border: 1px solid #352c23;
+}
+
+.cme-ct-a11y-heading {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #cbd5e1;
+  margin-right: 2px;
+}
+
+.cme-ct-a11y-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid #463a2f;
+  background: #1f1914;
+  color: #f1f5f9;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cme-ct-a11y-btn:hover {
+  background: #2b231b;
+  border-color: #94a3b8;
+}
+
+.cme-ct-a11y-btn.is-active {
+  background: #0f766e;
+  border-color: #5eead4;
+  color: #f0fdfa;
+}
+
+@media (max-width: 1024px) {
+  .cme-ct-a11y-btn,
+  .cme-ct-p2-opt,
+  .cme-ct-p2-slot,
+  .cme-ct-p2-event,
+  .cme-ct-linear-item {
+    min-height: 44px;
+  }
+}
+
+/* Accessible Linear View inside .cme-ct-viewport */
+.cme-ct-root.is-linear-view:not(.is-cover-screen) .cme-ct-viewport {
+  aspect-ratio: auto !important;
+  height: auto !important;
+  min-height: 420px;
+  max-height: 68vh;
+  overflow-y: auto !important;
+  background: #14110e;
+}
+
+.cme-ct-linear-view {
+  padding: 14px 16px;
+  color: #f8fafc;
+}
+
+.cme-ct-linear-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #334155;
+  background: #1e293b;
+  margin-bottom: 10px;
+}
+
+.cme-ct-linear-header.is-haddad {
+  border-left: 5px solid #2dd4bf;
+}
+
+.cme-ct-linear-header.is-aloni {
+  border-left: 5px solid #38bdf8;
+}
+
+.cme-ct-linear-era {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.cme-ct-linear-place {
+  margin: 2px 0 0 0;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cme-ct-linear-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #0f172a;
+  border: 1px solid #475569;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.cme-ct-linear-intro {
+  padding: 10px 13px;
+  border-radius: 9px;
+  background: #1c1814;
+  border: 1px solid #3b322a;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #e7dccb;
+  margin-bottom: 12px;
+}
+
+.cme-ct-linear-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.cme-ct-linear-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #1b1713;
+  border: 1.5px solid #3b322a;
+}
+
+.cme-ct-linear-card.is-visited {
+  border-color: #0d9488;
+}
+
+.cme-ct-linear-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cme-ct-linear-epistemic {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.cme-ct-linear-epistemic.is-composite {
+  background: rgba(217, 119, 6, 0.22);
+  border: 1px solid #d97706;
+  color: #fde68a;
+}
+
+.cme-ct-linear-epistemic.is-verified {
+  background: rgba(13, 148, 136, 0.22);
+  border: 1px solid #14b8a6;
+  color: #99f6e4;
+}
+
+.cme-ct-linear-visited {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+.cme-ct-linear-card-title {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cme-ct-linear-spk {
+  font-weight: 600;
+  color: #cbd5e1;
+}
+
+.cme-ct-linear-body {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #e2e8f0;
+}
+
+.cme-ct-linear-note {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.65);
+  border-left: 3px solid #38bdf8;
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: #cbd5e1;
+}
+
+.cme-ct-linear-card-foot {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.cme-ct-linear-item {
+  appearance: none;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d9a05b;
+  background: #2b231b;
+  color: #fef3c7;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cme-ct-linear-item:hover {
+  background: #d9a05b;
+  color: #181411;
+}
+
+/* ADHD Calm Focus Mode: Stop FX Canvas, Pulse Shimmers, Camera Motion & CSS Animations */
+.cme-ct-root.is-calm-focus *,
+.cme-ct-root.is-calm-focus *::before,
+.cme-ct-root.is-calm-focus *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+.cme-ct-root.is-calm-focus .cme-ct-cam-rig {
+  transform: none !important;
+}
+
+.cme-ct-root.is-calm-focus .cme-ct-fx-canvas,
+.cme-ct-root.is-calm-focus .cme-ct-lens-wipe,
+.cme-ct-root.is-calm-focus .ct-radar-pulse {
+  display: none !important;
+}
+
+/* BDA (2023) Easy Read Mode: Warm Cream #fdfbf4, Dark Slate #1e293b, >=15.5px Sans-Serif,
+   Zero Italics, Zero ALL CAPS, Colourblind-Safe Teal/Amber/Slate */
+.cme-ct-root.is-easy-read,
+.cme-ct-root.is-easy-read * {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+  font-style: normal !important;
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-dialogue-card,
+.cme-ct-root.is-easy-read .cme-ct-artefact-card,
+.cme-ct-root.is-easy-read .cme-ct-linear-view,
+.cme-ct-root.is-easy-read .cme-ct-linear-card,
+.cme-ct-root.is-easy-read .cme-ct-linear-intro,
+.cme-ct-root.is-easy-read .cme-ct-linear-header,
+.cme-ct-root.is-easy-read .cme-ct-modal-box,
+.cme-ct-root.is-easy-read .cme-ct-epistemic-col,
+.cme-ct-root.is-easy-read .cme-ct-p2-box,
+.cme-ct-root.is-easy-read .cme-ct-debrief-card,
+.cme-ct-root.is-easy-read .cme-ct-writing-bridge {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #cbd5e1 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-dlg-body,
+.cme-ct-root.is-easy-read .cme-ct-art-body,
+.cme-ct-root.is-easy-read .cme-ct-dlg-fact,
+.cme-ct-root.is-easy-read .cme-ct-art-note,
+.cme-ct-root.is-easy-read .cme-ct-cover-blurb,
+.cme-ct-root.is-easy-read .cme-ct-linear-body,
+.cme-ct-root.is-easy-read .cme-ct-linear-note,
+.cme-ct-root.is-easy-read .cme-ct-p2-prompt,
+.cme-ct-root.is-easy-read .cme-ct-p2-opt,
+.cme-ct-root.is-easy-read .cme-ct-debrief-copy,
+.cme-ct-root.is-easy-read .cme-ct-starter-stem,
+.cme-ct-root.is-easy-read .cme-ct-epistemic-list li {
+  font-size: 16px !important;
+  line-height: 1.62 !important;
+  color: #1e293b !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-dlg-speaker,
+.cme-ct-root.is-easy-read .cme-ct-art-title,
+.cme-ct-root.is-easy-read .cme-ct-linear-card-title,
+.cme-ct-root.is-easy-read .cme-ct-linear-place,
+.cme-ct-root.is-easy-read .cme-ct-debrief-card-head,
+.cme-ct-root.is-easy-read .cme-ct-modal-box h3 {
+  color: #0f172a !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-note,
+.cme-ct-root.is-easy-read .cme-ct-dlg-fact,
+.cme-ct-root.is-easy-read .cme-ct-art-note {
+  background: #f1f5f9 !important;
+  border-color: #0f766e !important;
+  color: #0f172a !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-opt {
+  background: #ffffff !important;
+  border: 2px solid #94a3b8 !important;
+  color: #0f172a !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-opt.is-verified {
+  background: #ccfbf1 !important;
+  border-color: #0f766e !important;
+  color: #115e59 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-opt.is-caution {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #78350f !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-debrief-nextbar,
+.cme-ct-root.is-easy-read .cme-ct-debrief-banner {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #0f766e !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-debrief-banner strong,
+.cme-ct-root.is-easy-read .cme-ct-debrief-nextbar strong,
+.cme-ct-root.is-easy-read .cme-ct-debrief-sub,
+.cme-ct-root.is-easy-read .cme-ct-debrief-nextbar div {
+  color: #0f172a !important;
+}
+
+/* Phase 3: Edexcel Paper 2 Disciplinary Task & 4-Step Historian's Debrief */
+.cme-ct-p2-box {
+  background: #1b1713;
+  border: 1.5px solid #463a2f;
+  border-radius: 10px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+}
+
+.cme-ct-p2-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.cme-ct-p2-ao-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #0f766e;
+  color: #f0fdfa;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.cme-ct-p2-status {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.cme-ct-p2-status.is-done {
+  color: #5eead4;
+}
+
+.cme-ct-p2-prompt {
+  margin: 0 0 10px 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #ffffff;
+}
+
+.cme-ct-p2-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cme-ct-p2-opt {
+  appearance: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 13px;
+  border-radius: 8px;
+  border: 1.5px solid #4a3d31;
+  background: #241e18;
+  color: #f1f5f9;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.cme-ct-p2-opt:hover {
+  border-color: #d9a05b;
+  background: #2d251e;
+}
+
+.cme-ct-p2-opt.is-verified {
+  background: rgba(13, 148, 136, 0.22);
+  border-color: #2dd4bf;
+  color: #f0fdfa;
+}
+
+.cme-ct-p2-opt.is-caution {
+  background: rgba(217, 119, 6, 0.22);
+  border-color: #f59e0b;
+  color: #fef3c7;
+}
+
+.cme-ct-p2-opt-mark {
+  flex-shrink: 0;
+  font-weight: 900;
+  margin-top: 1px;
+}
+
+.cme-ct-p2-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cme-ct-p2-slot {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px dashed #8c6d46;
+  background: #14110e;
+  color: #cbd5e1;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+
+.cme-ct-p2-slot.is-filled {
+  border-style: solid;
+  border-color: #d9a05b;
+  color: #ffffff;
+  background: #29221b;
+}
+
+.cme-ct-p2-slot.is-verified {
+  border-style: solid;
+  border-color: #2dd4bf;
+  background: rgba(13, 148, 136, 0.22);
+  color: #f0fdfa;
+}
+
+.cme-ct-p2-slot-num {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #332920;
+  color: #fde68a;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.cme-ct-p2-event-bank {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cme-ct-p2-event {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #6b563e;
+  background: #2b231b;
+  color: #fef3c7;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.cme-ct-p2-event.is-used {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.cme-ct-p2-hinge-block {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #3b322a;
+}
+
+.cme-ct-p2-hinge-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: #fde68a;
+  margin-bottom: 7px;
+}
+
+.cme-ct-p2-feedback {
+  margin-top: 9px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.cme-ct-p2-feedback.is-verified {
+  background: rgba(13, 148, 136, 0.18);
+  border: 1px solid #2dd4bf;
+  color: #99f6e4;
+}
+
+.cme-ct-p2-feedback.is-caution {
+  background: rgba(217, 119, 6, 0.18);
+  border: 1px solid #f59e0b;
+  color: #fde68a;
+}
+
+/* 4-Step Solemn Historian's Debrief */
+.cme-ct-debrief-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cme-ct-debrief-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: #0f172a;
+  border: 1.5px solid #0d9488;
+}
+
+.cme-ct-debrief-kicker {
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: #5eead4;
+}
+
+.cme-ct-debrief-sub {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+.cme-ct-debrief-grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .cme-ct-debrief-grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cme-ct-debrief-card,
+.cme-ct-writing-bridge {
+  background: #1c1814;
+  border: 1px solid #3b322a;
+  border-radius: 9px;
+  padding: 10px 13px;
+}
+
+.cme-ct-debrief-card.is-donotcite {
+  border-top: 3px solid #d97706;
+}
+
+.cme-ct-debrief-card.is-examsafe {
+  border-top: 3px solid #0d9488;
+}
+
+.cme-ct-debrief-card.is-pal {
+  border-left: 4px solid #2dd4bf;
+}
+
+.cme-ct-debrief-card.is-isr {
+  border-left: 4px solid #38bdf8;
+}
+
+.cme-ct-debrief-card-head {
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: #fde68a;
+  margin-bottom: 6px;
+}
+
+.cme-ct-debrief-copy {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+.cme-ct-pill-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cme-ct-donotcite-pill {
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: rgba(217, 119, 6, 0.16);
+  border: 1px solid #d97706;
+  color: #fde68a;
+  font-size: 0.76rem;
+  text-decoration: line-through;
+}
+
+.cme-ct-examsafe-pill {
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: rgba(13, 148, 136, 0.18);
+  border: 1px solid #14b8a6;
+  color: #99f6e4;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.cme-ct-causal-chain {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cme-ct-causal-node {
+  flex: 1 1 180px;
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid #475569;
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: #f1f5f9;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-causal-node {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: #0f172a;
+}
+
+.cme-ct-causal-num {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #0f766e;
+  color: #f0fdfa;
+  font-size: 0.72rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cme-ct-causal-arrow {
+  color: #d9a05b;
+  font-weight: 900;
+}
+
+.cme-ct-starter-stem {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.55);
+  border-left: 3px solid #d9a05b;
+  font-size: 0.84rem;
+  color: #fef3c7;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-starter-stem {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.cme-ct-debrief-nextbar {
+  padding: 11px 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1.5px solid #0d9488;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-donotcite-pill {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #78350f !important;
+  font-size: 0.9rem !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-examsafe-pill {
+  background: #ccfbf1 !important;
+  border-color: #0f766e !important;
+  color: #115e59 !important;
+  font-size: 0.9rem !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-epistemic.is-composite {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #78350f !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-epistemic.is-verified {
+  background: #ccfbf1 !important;
+  border-color: #0f766e !important;
+  color: #115e59 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-status {
+  color: #78350f !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-status.is-done {
+  color: #0f766e !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-feedback.is-verified {
+  background: #ccfbf1 !important;
+  border-color: #0f766e !important;
+  color: #115e59 !important;
+  font-size: 15.5px !important;
+  line-height: 1.58 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-feedback.is-caution {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #78350f !important;
+  font-size: 15.5px !important;
+  line-height: 1.58 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-slot,
+.cme-ct-root.is-easy-read .cme-ct-p2-event {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+  font-size: 15.5px !important;
+  line-height: 1.58 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-p2-slot.is-verified {
+  background: #ccfbf1 !important;
+  border-color: #0f766e !important;
+  color: #115e59 !important;
+}
+
+.cme-ct-climax-kicker {
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #5eead4;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-climax-kicker,
+.cme-ct-root.is-easy-read .cme-ct-debrief-kicker,
+.cme-ct-root.is-easy-read .cme-ct-linear-visited {
+  color: #0f766e !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-era {
+  color: #78350f !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-spk {
+  color: #475569 !important;
+}
+
+.cme-ct-root.is-easy-read .cme-ct-linear-pill {
+  background: #f1f5f9 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+.cme-ct-root.is-show-hotspots .cme-ct-prop-taken-badge {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .cme-ct-hotspot-label {
+    font-size: 0.66rem;
+    padding: 2px 6px;
+    max-width: 128px;
+  }
+}
+
 
 
 

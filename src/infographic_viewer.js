@@ -7,12 +7,18 @@
  * Strictly adheres to Institutional Neutrality and Zero AI Educational Jargon.
  */
 
-import staticManifest from '../public/data/infographics_manifest.json';
 import { resolveAudioUrl } from './engine/assets.js';
 
-let manifestCache = staticManifest || null;
-if (typeof window !== 'undefined' && staticManifest) {
-  window.__INFOGRAPHICS_MANIFEST__ = staticManifest;
+let manifestCache = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || null;
+let manifestLoadPromise = null;
+
+export function isInfographicsManifestLoaded() {
+  if (manifestCache) return true;
+  if (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) {
+    manifestCache = window.__INFOGRAPHICS_MANIFEST__;
+    return true;
+  }
+  return false;
 }
 
 let currentItem = null;
@@ -727,16 +733,39 @@ function renderMobileStoryCarouselSlide() {
  */
 export async function getInfographicsManifest() {
   if (manifestCache) return manifestCache;
-  try {
-    const res = await fetch('/data/infographics_manifest.json');
-    if (res.ok) {
-      manifestCache = await res.json();
-      return manifestCache;
-    }
-  } catch (e) {
-    console.warn('[Infographics] Could not load manifest:', e);
+  if (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) {
+    manifestCache = window.__INFOGRAPHICS_MANIFEST__;
+    return manifestCache;
   }
-  return { cme_new: [], eee: [] };
+  if (manifestLoadPromise) return manifestLoadPromise;
+
+  manifestLoadPromise = (async () => {
+    try {
+      if (typeof window !== 'undefined' && window.__infographicsManifestPromise) {
+        const prefetched = await window.__infographicsManifestPromise;
+        if (prefetched) {
+          manifestCache = prefetched;
+          window.__INFOGRAPHICS_MANIFEST__ = prefetched;
+          return manifestCache;
+        }
+      }
+      const res = await fetch('/data/infographics_manifest.json');
+      if (res.ok) {
+        manifestCache = await res.json();
+        if (typeof window !== 'undefined') {
+          window.__INFOGRAPHICS_MANIFEST__ = manifestCache;
+        }
+        return manifestCache;
+      }
+    } catch (e) {
+      console.warn('[Infographics] Could not load manifest:', e);
+    } finally {
+      manifestLoadPromise = null;
+    }
+    return { cme_new: [], eee: [] };
+  })();
+
+  return manifestLoadPromise;
 }
 
 /**

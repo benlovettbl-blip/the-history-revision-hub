@@ -15,6 +15,7 @@
     "sync:lesson-worksheets": "node scripts/sync_all_lesson_worksheets.cjs",
     "sync:media": "node scripts/sync_unit_studio_media.mjs",
     "sync:audio:r2": "node scripts/sync_audio_to_r2.mjs",
+    "sync:pdfs:r2": "node scripts/sync_pdfs_to_r2.mjs",
     "build-unit": "node scripts/build_unit.cjs",
     "create-unit": "node scripts/create_unit.js",
     "test:content": "node scripts/test_content.mjs && node scripts/verify_vault_answers.cjs",

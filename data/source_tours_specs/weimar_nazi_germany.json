@@ -1971,36 +1971,42 @@
         "kapp_putsch_freikorps.jpg"
       ],
       "title": "Freikorps Paramilitaries Occupying Berlin During the Kapp Putsch (March 1920)",
-      "eyebrow": "EDEXCEL PAPER 3 Q3(a) UTILITY TOUR • KT1 SOURCE B",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • BERLIN PRESS PHOTOGRAPH (1920)",
       "image": "/images/kapp_putsch_freikorps.jpg",
       "credit": "German Press Photograph, Berlin (March 1920) • Bundesarchiv (Public Domain)",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. The Imperial War Ensign",
+          "label": "1. The Imperial War Flag",
           "scale": 2.1,
           "originX": 78,
           "originY": 32,
-          "text": "Start with Content. Look right at that huge black-and-white Imperial German war ensign flying proudly above the soldiers—openly rejecting the black, red, and gold flag of the new Weimar Republic."
+          "text": "Look straight at that huge black-and-white Imperial German war flag billowing over central Berlin—openly defying the black, red, and gold republic."
         },
         {
           "id": "b2",
-          "label": "2. Freikorps & Press Provenance",
+          "label": "2. Freikorps in the Capital",
           "scale": 2,
           "originX": 30,
           "originY": 42,
-          "text": "Now test Provenance. A Berlin press photographer captured rebel Marinebrigade Ehrhardt troops and mounted riders in steel helmets holding the capital in March 1920—reliable eyewitness proof of armed seizure, though it only freezes one street moment."
+          "text": "A German press photographer captured steel-helmeted Marinebrigade Ehrhardt troops and mounted riders holding the streets in March 1920—direct visual proof of armed right-wing takeover."
         },
         {
           "id": "b3",
-          "label": "3. Reichswehr Disloyalty Context",
+          "label": "3. Weighing Its Limits",
           "scale": 1.5,
           "originX": 50,
           "originY": 50,
-          "text": "Anchor your Own Knowledge. This putsch nearly toppled Weimar because army chief General von Seeckt refused to fire on fellow soldiers—proving only Berlin workers’ four-day general strike saved the Republic."
+          "text": "Yet one crowded street snapshot cannot tell you why the army refused to fire—or how Berlin workers broke the putsch days later. How far does this photo capture Weimar’s 1919–23 crisis?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does this March 1920 Berlin press photograph prove about the threat of the Kapp Putsch—and what wider reasons for Weimar’s survival does it miss?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt1_wb_src_c",
@@ -2014,36 +2020,42 @@
         "weimar_hyperinflation_children_cash_1923.jpg"
       ],
       "title": "Berlin Children Building Toy Pyramids With Worthless Banknotes (Autumn 1923)",
-      "eyebrow": "EDEXCEL PAPER 3 Q3(a) UTILITY TOUR • KT1 SOURCE C",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • BERLIN PRESS PHOTOGRAPH (1923)",
       "image": "/images/weimar_hyperinflation_children_cash_1923.jpg",
       "credit": "Contemporary Berlin Courtyard Photograph (Autumn 1923) • Bundesarchiv (Public Domain)",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Bricks of Worthless Cash",
+          "label": "1. Bricks of Paper Marks",
           "scale": 2,
           "originX": 54,
           "originY": 62,
-          "text": "Start with Content. Look at that chest-high pyramid stacked out of thick, string-tied bundles of Reichsbank paper marks—cash reduced to cheaper building blocks than wooden toys."
+          "text": "Look at that chest-high pyramid stacked from string-tied bundles of Reichsbank notes—currency so worthless by autumn 1923 that children built towers with it."
         },
         {
           "id": "b2",
-          "label": "2. Staged Everyday Provenance",
+          "label": "2. Posed for the Press",
           "scale": 1.95,
           "originX": 60,
           "originY": 28,
-          "text": "Test Provenance next. Two older children arrange the bundles calmly for a press camera in autumn 1923—dramatising hyperinflation memorably for newspapers, yet hiding who profited versus who lost everything."
+          "text": "Notice how calmly the two older children arrange their stacks for a press photographer. A striking human-interest shot dramatised the crisis powerfully for newspapers, even if it was posed."
         },
         {
           "id": "b3",
-          "label": "3. Savings & Ruhr Context",
+          "label": "3. Weighing Its Limits",
           "scale": 1.9,
           "originX": 25,
           "originY": 74,
-          "text": "Bring in Own Knowledge. Behind the younger child and dog lies the Ruhr invasion and money printing that pushed bread to 200 billion marks—wiping out middle-class savings while big industrialists cleared debts cheaply."
+          "text": "A playful courtyard scene hides both the Ruhr trigger and who actually won or lost—from ruined savers to debt-free industrialists. How useful is it alongside Source B?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why is this famous 1923 banknote-pyramid photograph vivid proof of hyperinflation—yet only part of the economic story for Germans?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt2_wb_src_b_note",
@@ -2054,7 +2066,7 @@
         "wng_l2_3_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Chancellor Brüning’s Article 48 Emergency Decree (Dec 1931)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • KT2 SOURCE B",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN SOURCE B",
       "credit": "Reichsgesetzblatt, Fourth Presidential Emergency Decree, Berlin (8 December 1931, Public Domain)",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
       "beats": [
@@ -2064,9 +2076,15 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Look closely at Source B's legal authority: this is Hindenburg and Brüning's official Fourth Emergency Decree published in the Reichsgesetzblatt in December 1931. Cutting public salaries by 9 percent and unemployment relief by 12 percent proves both democratic breakdown under Article 48 and why desperate voters hated the 'Hunger Chancellor'. Its limit is that a legal decree reveals economic misery pushing voters away from Weimar—you need own knowledge of Goebbels' rallies and rural promises to explain why those voters chose the Nazis."
+          "text": "Check Source B’s legal authority: an official Fourth Emergency Decree signed under Article 48 and printed in December 1931. Cutting civil salaries and unemployment relief proves democratic breakdown and why voters loathed the \"Hunger Chancellor.\" Yet a dry law only explains anger at Weimar. What own knowledge explains why desperate voters turned to the Nazis?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why does Chancellor Brüning’s official December 1931 Emergency Decree prove why voters abandoned Weimar—yet fail on its own to explain why they chose Hitler?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt2_wb_src_c",
@@ -2080,36 +2098,42 @@
         "weimar_sa_parade_berlin_1932.jpg"
       ],
       "title": "Nazi SA Stormtroopers Marching Through Berlin-Spandau (1932)",
-      "eyebrow": "EDEXCEL PAPER 3 Q3(a) UTILITY TOUR • KT2 SOURCE C",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • BERLIN PRESS PHOTOGRAPH (1932)",
       "image": "/images/weimar_sa_parade_berlin_1932.jpg",
       "credit": "German Election Campaign Photograph, Berlin-Spandau (1932) • Bundesarchiv (Public Domain)",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Military Ranks & Banner",
+          "label": "1. Disciplined Ranks",
           "scale": 2,
           "originX": 50,
           "originY": 56,
-          "text": "Start with Content. Follow the long cobbled column of brown-shirted SA stormtroopers marching in tight rows behind a swastika banner—carefully projecting youthful strength, hierarchy, and anti-communist order."
+          "text": "Follow that endless cobbled column of uniformed SA men marching behind their banner—a calculated display of discipline and anti-communist order during the 1932 elections."
         },
         {
           "id": "b2",
-          "label": "2. Police Escort & Provenance",
+          "label": "2. Police Escort Beside the Tram",
           "scale": 2,
           "originX": 80,
           "originY": 56,
-          "text": "Check Provenance. Notice the two uniformed Schutzpolizei officers walking calmly beside the streetcar on a 1932 campaign route—valuable contemporary proof of massive 400,000-man SA mobilisation, though one Berlin parade cannot measure rural peasant or industrialist motives."
+          "text": "Look right beside the tram: two uniformed Prussian police officers walk calmly alongside the column. Taken by a Berlin press photographer, it is authentic proof of mass street mobilisation."
         },
         {
           "id": "b3",
-          "label": "3. Crowd Appeal Context",
+          "label": "3. Weighing Its Limits",
           "scale": 1.9,
           "originX": 16,
           "originY": 52,
-          "text": "Connect Own Knowledge. Look at the ordinary families watching on the pavement: amid 6 million unemployed and street clashes with Communist fighters, these parades reassured middle-class voters while Hitler flew city to city in 1932."
+          "text": "Ordinary families watch from the pavement, yet faces alone never prove whether bystanders felt reassured or intimidated—nor why rural farmers backed Hitler. How useful is this alongside Source B?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "What does this 1932 Berlin SA parade show about how the Nazis projected strength—and what limits one city photograph in explaining their national vote?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt3_wb_src_b",
@@ -2123,36 +2147,42 @@
         "volksempfaenger_radio_1933.jpg"
       ],
       "title": "The Volksempfänger VE301 \"People’s Receiver\" Radio (1933)",
-      "eyebrow": "EDEXCEL PAPER 3 Q3(a) UTILITY TOUR • KT3 SOURCE B",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • VOLKSEMPFÄNGER VE301 (1933)",
       "image": "/images/volksempfaenger_radio_1933.jpg",
       "credit": "Volksempfänger VE301 Archival Photograph (1933) • Deutsches Historisches Museum, Berlin",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Cheap Domestic Design",
+          "label": "1. Mass-Produced Bakelite",
           "scale": 1.95,
           "originX": 52,
           "originY": 36,
-          "text": "Begin with Content. Look at that dark brown Bakelite casing and woven circular speaker—priced at just 76 marks under Goebbels’ orders so over 70 percent of German homes owned one by 1939."
+          "text": "Look at that cheap dark-brown Bakelite casing and simple speaker. Priced at just 76 marks on Goebbels’ orders, this set put Nazi broadcasts into over 70 per cent of German homes by 1939."
         },
         {
           "id": "b2",
-          "label": "2. Restricted Wavelength Dial",
+          "label": "2. Restricted Tuning Dial",
           "scale": 2.25,
           "originX": 54,
           "originY": 66,
-          "text": "Zoom onto the small arched tuning window marked 70 to 40. Built deliberately without long-range shortwave bands, the hardware itself physically prevented families from tuning easily into foreign news broadcasts."
+          "text": "Zoom onto the small arched dial marked 80 down to 40. Built deliberately without long-range shortwave bands, the hardware physically restricted families from tuning into foreign stations."
         },
         {
           "id": "b3",
-          "label": "3. VE 301 Badge & Limits",
+          "label": "3. Weighing Its Limits",
           "scale": 2.15,
           "originX": 54,
           "originY": 76,
-          "text": "Check Provenance and Context. Stamped VE 301 to celebrate 30 January 1933 with the Reich eagle, this surviving museum object proves Goebbels’ broadcasting reach—yet remember owning a radio does not automatically prove listeners believed every speech."
+          "text": "Stamped VE 301 for 30 January 1933 beneath the Reich eagle, this state artefact proves propaganda reach—yet owning a radio never proves listeners believed every speech. How does it balance Source C?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "How does the physical design of the 1933 People’s Receiver prove Goebbels’ grip on information—and what can a radio set never prove about German minds?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt3_wb_src_c_note",
@@ -2163,7 +2193,7 @@
         "wng_l3_3_wb_source_c"
       ],
       "title": "Examiner's Provenance Note: Düsseldorf Gestapo Denunciation Dossier (May 1936)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • KT3 SOURCE C",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN SOURCE C",
       "credit": "Gestapo Station Düsseldorf-South Investigation Dossier (14 May 1936) • Landesarchiv NRW",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
       "beats": [
@@ -2173,9 +2203,15 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Notice why Source C is gold-standard evidence for Nazi control: it is an internal May 1936 Gestapo case file from Düsseldorf written for state eyes only, not public propaganda. Grocer Friedrich K.’s arrest shows how ordinary neighbour denunciations—reporting an unhung swastika flag and a quiet complaint about food prices—triggered indefinite protective custody at Esterwegen camp. Just balance that strength: one harsh dossier shows how terror silenced dissent, not how widespread genuine enthusiasm was."
+          "text": "Notice why this May 1936 Düsseldorf Gestapo file carries rare weight: it was an internal police record written for state eyes only, not public propaganda. Grocer Friedrich K.’s arrest after a neighbour’s tip-off proves how denunciations fed terror and Esterwegen camp. Yet one harsh case file shows how fear silenced critics, not how many Germans genuinely supported the regime—how do you weigh that limit?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why is an internal May 1936 Gestapo dossier from Düsseldorf unusually trustworthy on terror—yet still limited if you want to measure genuine Nazi popularity?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt4_wb_src_b",
@@ -2189,36 +2225,42 @@
         "kdf_emblem_symbol_1938.png"
       ],
       "title": "Official Emblem of Strength Through Joy (Kraft durch Freude / KdF, 1937–38)",
-      "eyebrow": "EDEXCEL PAPER 3 Q3(a) UTILITY TOUR • KT4 SOURCE B",
+      "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • KDF EMBLEM & REPORT (1937–38)",
       "image": "/images/kdf_emblem_symbol_1938.png",
       "credit": "Official Emblem of Kraft durch Freude (KdF, c1937–38) • German Labour Front Propaganda Archive",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing with clear pauses",
       "beats": [
         {
           "id": "b1",
-          "label": "1. The Industrial Cogwheel",
+          "label": "1. Cogwheel & Swastika",
           "scale": 2,
           "originX": 50,
           "originY": 50,
-          "text": "Start with Content. Look at the heavy black industrial cogwheel framing the centre—symbolising manual factory and farm workers inside Dr Robert Ley’s compulsory German Labour Front after free unions were smashed in May 1933."
+          "text": "Look at the heavy black industrial cogwheel locking a swastika at its hub—symbolising German workers absorbed into Robert Ley’s compulsory Labour Front after free unions were smashed."
         },
         {
           "id": "b2",
-          "label": "2. Swastika at the Hub",
-          "scale": 2.4,
-          "originX": 50,
-          "originY": 50,
-          "text": "Zoom onto the black swastika locked inside the gear. Paired with the November 1937 DAF report boasting 9 million subsidised holidays and 25,000 Beauty of Labour canteens, it shows leisure harnessed directly to Party loyalty."
-        },
-        {
-          "id": "b3",
-          "label": "3. Sunbeams & Provenance Warning",
+          "label": "2. Red Sunburst Propaganda",
           "scale": 1.75,
           "originX": 25,
           "originY": 28,
-          "text": "Interrogate Provenance closely. Four red sunburst wings radiate energetic optimism because this was state propaganda printed in the Völkischer Beobachter—hiding frozen hourly wages and the con behind the People’s Car savings stamps."
+          "text": "Four sweeping red sunburst wings radiate energy and leisure. Printed alongside the 1937 DAF anniversary report in the Völkischer Beobachter, this was state propaganda designed to boast of subsidised holidays."
+        },
+        {
+          "id": "b3",
+          "label": "3. Weighing Its Limits",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 50,
+          "text": "Bold slogans and emblems reveal Nazi promises clearly, while hiding frozen hourly wages, longer shifts, and unbuilt People’s Cars. How far can you trust it beside Source C?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why is this official Strength Through Joy emblem useful for seeing what the Nazi state promised workers—yet unreliable on real wages and living standards?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     },
     {
       "id": "wng_kt4_wb_src_c_note",
@@ -2229,7 +2271,7 @@
         "wng_l4_3_wb_source_c"
       ],
       "title": "Examiner's Provenance Note: Underground Sopade Factory Report (July 1937)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • KT4 SOURCE C",
+      "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN SOURCE C",
       "credit": "Deutschland-Berichte der Sopade, Prague (July 1937) • Friedrich Ebert Foundation Archive",
       "styleSuffix": "speaking like a sharp, warm British history teacher sitting beside a student, natural conversational pacing",
       "beats": [
@@ -2239,9 +2281,15 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "text": "Compare Source C carefully against Nazi claims. These July 1937 details—frozen hourly pay, 20 to 30 percent compulsory deductions, 48-to-54 hour metalworks shifts, and the Work Book tie—came from smuggled shop-floor informants inside central Germany. Even better, Sopade published them confidentially to brief anti-Nazi analysts rather than persuade crowds. Still test Provenance: as outlawed Social Democrats in Prague, writers wanted to spotlight worker resentment over KdF rewards."
+          "text": "These July 1937 details—frozen hourly pay, heavy compulsory deductions, and 48-to-54-hour shifts—came from smuggled shop-floor informants across central Germany, compiled confidentially by Sopade to brief analysts rather than persuade crowds. Even so, outlawed Social Democrats in Prague wanted to highlight worker resentment over Nazi leisure schemes. How does testing that motive sharpen your Q3(a) judgement?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
+        "question": "Why do Sopade’s smuggled July 1937 factory reports offer vital counter-evidence to Nazi boasts—and what political motive must you still test?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
+        "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
+      }
     }
   ]
 }

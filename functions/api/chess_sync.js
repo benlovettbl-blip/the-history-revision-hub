@@ -292,6 +292,8 @@ const ALLOWED_WARROOM_SCENARIOS = new Set(['med7_l1', 'med7_l2']);
 const ALLOWED_WARROOM_PHASES = new Set([
   'lobby',
   'round',
+  'talk',
+  'revote_round',
   'reveal',
   'spectrum',
   'revote',
@@ -2171,7 +2173,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         ctrl = await readStoreOrMemory(kv, ctrlKey, null);
       }
       if (!ctrl) {
-        return new Response(JSON.stringify({ ok: false, error: 'War Room not found or expired' }), {
+        return new Response(JSON.stringify({ ok: false, error: 'Decision Room not found or expired' }), {
           status: 404,
           headers: secHeaders,
         });
@@ -2642,7 +2644,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         phase: 'lobby',
         roundIdx: 0,
         timerSecs: 30,
+        readLockSecs: 15,
+        readLockUntil: 0,
         roundStartedAt: 0,
+        talkStartedAt: 0,
         kickedIds: [],
         createdAt: now,
         updatedAt: now,
@@ -2661,7 +2666,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const ctrlKey = scopedKey(`warroom_ctrl_${wrCode}`, roomParam);
       const ctrl = wrCode ? await readStoreOrMemory(kv, ctrlKey, null) : null;
       if (!ctrl) {
-        return new Response(JSON.stringify({ ok: false, error: 'War Room not found' }), {
+        return new Response(JSON.stringify({ ok: false, error: 'Decision Room not found' }), {
           status: 404,
           headers: secHeaders,
         });
@@ -2678,11 +2683,26 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (parsedPayload.teamMode === 'houses' || parsedPayload.teamMode === 'realms') {
         ctrl.teamMode = parsedPayload.teamMode;
       }
+      if (typeof parsedPayload.readLockSecs === 'number' && !Number.isNaN(parsedPayload.readLockSecs)) {
+        ctrl.readLockSecs = Math.max(0, Math.min(30, Math.floor(parsedPayload.readLockSecs)));
+      }
       if (parsedPayload.phase && ALLOWED_WARROOM_PHASES.has(parsedPayload.phase)) {
         ctrl.phase = parsedPayload.phase;
         if (parsedPayload.phase === 'round') {
-          ctrl.roundStartedAt = Date.now();
+          const nowTs = Date.now();
+          const lockSecs =
+            typeof ctrl.readLockSecs === 'number' && !Number.isNaN(ctrl.readLockSecs)
+              ? ctrl.readLockSecs
+              : 15;
+          ctrl.roundStartedAt = nowTs;
+          ctrl.readLockUntil = lockSecs > 0 ? nowTs + lockSecs * 1000 : 0;
+        } else if (parsedPayload.phase === 'talk' || parsedPayload.phase === 'revote_round') {
+          ctrl.talkStartedAt = Date.now();
+          ctrl.readLockUntil = 0;
         }
+      }
+      if (parsedPayload.unlockVoting === true) {
+        ctrl.readLockUntil = 0;
       }
       if (typeof parsedPayload.roundIdx === 'number') {
         ctrl.roundIdx = Math.max(0, Math.min(3, Math.floor(parsedPayload.roundIdx)));
@@ -2779,6 +2799,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         : existing?.faction || defaultFaction;
 
       const answers = Array.isArray(existing?.answers) ? [...existing.answers] : [null, null, null, null];
+      const vote1 = Array.isArray(existing?.vote1) ? [...existing.vote1] : [null, null, null, null];
+      const reasons = Array.isArray(existing?.reasons) ? [...existing.reasons] : [null, null, null, null];
+      const certainty = Array.isArray(existing?.certainty)
+        ? [...existing.certainty]
+        : [null, null, null, null];
+
       if (Array.isArray(parsedPayload.answers)) {
         for (let i = 0; i < 4; i++) {
           if ([0, 1, 2, 3].includes(parsedPayload.answers[i])) {
@@ -2786,13 +2812,45 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           }
         }
       }
+      if (Array.isArray(parsedPayload.vote1)) {
+        for (let i = 0; i < 4; i++) {
+          if ([0, 1, 2, 3].includes(parsedPayload.vote1[i])) {
+            vote1[i] = parsedPayload.vote1[i];
+          }
+        }
+      }
+      if (Array.isArray(parsedPayload.reasons)) {
+        for (let i = 0; i < 4; i++) {
+          if ([0, 1, 2].includes(parsedPayload.reasons[i])) {
+            reasons[i] = parsedPayload.reasons[i];
+          }
+        }
+      }
+      if (Array.isArray(parsedPayload.certainty)) {
+        for (let i = 0; i < 4; i++) {
+          if ([1, 2, 3].includes(parsedPayload.certainty[i])) {
+            certainty[i] = parsedPayload.certainty[i];
+          }
+        }
+      }
       if (
         typeof parsedPayload.roundIdx === 'number' &&
         parsedPayload.roundIdx >= 0 &&
-        parsedPayload.roundIdx <= 3 &&
-        [0, 1, 2, 3].includes(parsedPayload.choiceIdx)
+        parsedPayload.roundIdx <= 3
       ) {
-        answers[parsedPayload.roundIdx] = parsedPayload.choiceIdx;
+        const rIdx = parsedPayload.roundIdx;
+        if ([0, 1, 2, 3].includes(parsedPayload.choiceIdx)) {
+          answers[rIdx] = parsedPayload.choiceIdx;
+          if (ctrl.phase === 'round') {
+            vote1[rIdx] = parsedPayload.choiceIdx;
+          }
+        }
+        if ([0, 1, 2].includes(parsedPayload.reasonIdx)) {
+          reasons[rIdx] = parsedPayload.reasonIdx;
+        }
+        if ([1, 2, 3].includes(parsedPayload.certaintyVal)) {
+          certainty[rIdx] = parsedPayload.certaintyVal;
+        }
       }
 
       const clampPct = (v, fb) =>
@@ -2815,6 +2873,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         callsign,
         faction,
         answers,
+        vote1,
+        reasons,
+        certainty,
         slider1,
         slider2,
         evidenceIdx,

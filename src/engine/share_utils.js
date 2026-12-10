@@ -445,7 +445,24 @@ export function runPendingQuestionDeepLink() {
 
     let handled = false;
 
-    if (sectionRaw === 'consolidate') {
+    if (sectionRaw === 'story' || tabRaw === 'story') {
+      const activeUnit =
+        state.selectedUnitId ||
+        (typeof window !== 'undefined' && window.currentUnitId) ||
+        '';
+      const activeLesson =
+        (typeof window !== 'undefined' && (window.currentLessonId ?? window.currentLessonIndex)) ?? 0;
+      setTimeout(() => {
+        if (typeof window.openLessonInfographicModal === 'function') {
+          window.openLessonInfographicModal(activeLesson, activeUnit);
+        } else {
+          import('../infographic_viewer.js')
+            .then((m) => m.openLessonInfographicModal?.(activeLesson, activeUnit))
+            .catch(() => {});
+        }
+      }, 220);
+      handled = true;
+    } else if (sectionRaw === 'consolidate') {
       const masthead =
         document.querySelector('[id^="station-masthead-"]') ||
         document.querySelector('.consolidate-station-card');

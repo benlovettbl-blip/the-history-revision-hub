@@ -716,37 +716,35 @@ export const KT3_EPISODES = [
   },
 
   // =========================================================================
-  // CHAPTER 12 (Lesson 11): 1991–4 Nov 1995 — Two Keys in November Rain (Finale!)
+  // CHAPTER 12 (Lesson 11): 1991–1995 — Oslo II, Fragmented Geography & Rabin’s Assassination
   // =========================================================================
   {
     index: 11,
     lessonId: 'lesson_11',
     chapterNum: 12,
     pillLabel: 'Ch. 12 · 1991–95',
-    shortTag: 'Oslo & Two Keys',
+    shortTag: 'Oslo & 1995 Contingency',
     yearFocus: 1995,
     eraHeader: 'CHAPTER 12 (KT 3.3) • 1991 – 4 NOVEMBER 1995',
-    title: 'Two Keys in November Rain — Oslo & Rabin’s Candle',
+    title: '1991–1995 — Oslo II, Fragmented Geography & Rabin’s Assassination',
     atlasEra: '1995',
     goalBanner:
-      'Grand Finale! Paint Areas A, B & C onto the Oslo II Map, collect Miriam’s Brass Key + Ibrahim’s 1948 Iron Key, COMBINE both keys inside your Satchel, and place them beside Rabin’s Candle!',
+      'Inspect both perspectives on Oslo II and Rabin’s assassination, then map Areas A (3%), B (24%) and C (73%) onto the Oslo II West Bank survey.',
     puzzle: {
-      type: 'oslo_vigil',
-      requiredItem: 'twin_keys_1995',
-      subDeskTargetId: 'oslo_map_1995',
-      extraRequiredVisited: ['miriam_1995'],
-      targetId: 'rabin_candle_1995',
+      type: 'desk_puzzle',
+      extraRequiredVisited: ['rabin_candle_1995', 'twin_keys_1995'],
+      targetId: 'oslo_map_1995',
       targetLens: 'aloni',
       solvedVoiceId: 'ep11_solved',
-      solvedVoiceRole: 'miriam',
-      solvedSpeaker: '4 November 1995 — Honest, Unfinished Human Hope Beneath the Pomegranate Tree',
+      solvedVoiceRole: 'narrator',
+      solvedSpeaker: 'November 1995 — Historic Breakthroughs, Unresolved Final Status',
       solvedText:
-        'As November rain patters on the courtyard flagstones, Layla’s 1948 iron key and Yonatan’s brass key rest side-by-side in the warm glow of Rabin’s candle. Grandmother Miriam places a gentle hand on both young shoulders: “Assassins and bombers want us to believe fear is all we have left. Remember tonight, children: neither of our peoples is going anywhere—and our shared humanity is stronger than their hate.”',
+        'By November 1995, Oslo I (1993) and the Israel–Jordan Peace Treaty (1994) had broken decades of mutual non-recognition and created the Palestinian National Authority. Yet Oslo II divided the West Bank into fragmented Areas A (3%), B (24%), and C (73%) while deferring Jerusalem, refugees, borders, and settlements—leaving the peace process fragile amid Hamas bombings and PM Yitzhak Rabin’s assassination.',
     },
     scenes: {
       aloni: {
-        tabLabel: '✡️ Yonatan & Savta Miriam (Jaffa Rain, 4 Nov 1995)',
-        placeCaption: 'Jaffa Pomegranate Courtyard — Paramedic Yonatan (21) & Grandmother Miriam (76)',
+        tabLabel: '✡️ Tel Aviv & Jaffa (Yonatan & Miriam, Nov 1995)',
+        placeCaption: 'Tel Aviv Rally Aftermath & Miriam’s Jaffa Threshold (4 Nov 1995)',
         sceneImg: '/images/arcade/cme/ep11_courtyard_1995.webp',
         archivalImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
         archivalCaption: 'Candlelight vigil following the assassination of PM Yitzhak Rabin (Nov 1995 · Israel GPO)',
@@ -756,13 +754,13 @@ export const KT3_EPISODES = [
           archivalImg: '/images/cme_new/kt2/cme_l6_banner_east_jerusalem_temple_mount.jpg',
           label: '1967 Memory Echo',
           caption:
-            'Twenty-eight years earlier at this exact table, Layla’s father Karim and Yonatan’s mother Noa shared mint tea across the 1967 divide.',
+            'Twenty-eight years earlier, the 1967 war erased the Green Line on maps while leaving political division unresolved.',
         },
         introVoiceId: 'ep11_intro_aloni',
         introVoiceRole: 'yonatan',
         introSpeaker: 'Yonatan Aloni-Mizrahi (age 21, Paramedic, returning from Tel Aviv’s Peace Rally)',
         introText:
-          '“Hours ago a hundred thousand of us sang Shir LaShalom with Prime Minister Yitzhak Rabin—and minutes later a Jewish extremist, Yigal Amir, shot him in the back to stop Oslo. Tonight Layla walked through the rain to Savta Miriam’s courtyard.”',
+          '“Hours ago a hundred thousand of us sang Shir LaShalom with Prime Minister Yitzhak Rabin—and minutes later a Jewish extremist, Yigal Amir, shot him in the back to halt Oslo II. Inside Israel, supporters of compromise and hardline opponents are fiercely divided.”',
         clippingTitle: 'End of Cold War, Oslo I (1993), Jordan Treaty (1994) & Rabin’s Murder (4 Nov 1995)',
         clippingBody:
           'After Soviet collapse and Arafat’s costly 1990–91 Gulf War support for Saddam Hussein bankrupted the PLO, the 1991 Madrid Conference and secret 1993 Norwegian talks led PM Yitzhak Rabin and Arafat to exchange mutual recognition and shake hands on the White House lawn (Oslo I, Sept 1993), followed by the 1994 Israel–Jordan Peace Treaty and Oslo II (Sept 1995)—before Hamas bus bombings and Yigal Amir’s assassination of Rabin on 4 November 1995.',
@@ -770,47 +768,23 @@ export const KT3_EPISODES = [
           {
             id: 'miriam_1995',
             verb: 'Talk to',
-            label: 'Grandmother Miriam Aloni (age 76, Holding Brass Key)',
+            label: 'Grandmother Miriam Aloni (age 76, Reflecting on 1948–1995)',
             x: 83,
             y: 53,
             w: 11,
             h: 34,
             voiceId: 'ep11_a_miriam',
             voiceRole: 'miriam',
-            speaker: 'Grandmother Miriam Aloni (age 76, standing in the doorway she entered in 1948)',
+            speaker: 'Grandmother Miriam Aloni (age 76, Jaffa)',
             dialogue:
-              '“At Friday dinner my settler nephew Gideon called Yitzhak Rabin a traitor for signing Oslo II. I showed him the faded Auschwitz number on my arm and told him: fifty years under these arches taught me one truth—either we share light here, or we share only graves.”',
+              '“At Friday dinner my settler nephew Gideon called Yitzhak Rabin a traitor for signing Oslo II. I showed him the faded Auschwitz number on my arm and told him peace treaties are fragile because extremists on the fringes fear compromise—yet without a political settlement, neither people has security.”',
             specFact:
-              'Miriam hands you her 1995 Brass Key! Collect Ibrahim’s 1948 Iron Key from the table too, click one key onto the other inside your Satchel to COMBINE them, paint the Oslo II Map, and click Rabin’s Candle!',
-            keepsake: {
-              id: 'brass_key_1995',
-              label: '🗝️ Miriam’s 1995 Brass Key',
-            },
-          },
-          {
-            id: 'twin_keys_1995',
-            verb: 'Take',
-            label: 'Ibrahim’s 1948 Iron Key & Carved Pomegranate Ring',
-            x: 61,
-            y: 84,
-            w: 13,
-            h: 12,
-            voiceId: 'ep11_h_keys',
-            voiceRole: 'narrator',
-            speaker: 'Twist #4 — Ibrahim’s 1948 Iron Key Meets Miriam’s 1995 Brass Key',
-            dialogue:
-              'Side-by-side on the wet cedar table lie old Ibrahim’s heavy forged iron key (carried through Jericho and Amman since 1948) and Miriam’s brass latchkey—united by one carved wooden pomegranate.',
-            specFact:
-              'Ibrahim’s 1948 Iron Key placed in Satchel! Speak to Savta Miriam for her 1995 Brass Key, click one key onto the other inside your Satchel to unite them, paint the Oslo II Map, and click Rabin’s Candle!',
-            keepsake: {
-              id: 'iron_key_1995',
-              label: '🗝️ Ibrahim’s 1948 Iron Key',
-            },
+              'In October 1994, Oslo I also enabled King Hussein and Yitzhak Rabin to sign the permanent Israel–Jordan Peace Treaty.',
           },
           {
             id: 'rabin_candle_1995',
             verb: 'Examine',
-            label: 'Lit Memorial Candle for PM Yitzhak Rabin (4 Nov 1995)',
+            label: '4 Nov 1995 Memorial Vigil & Spoiler Violence Ledger',
             x: 70,
             y: 75,
             w: 8,
@@ -819,11 +793,11 @@ export const KT3_EPISODES = [
             action: 'open_radio',
             voiceId: 'ep11_a_candle',
             voiceRole: 'narrator',
-            speaker: '4 November 1995 — Extremists on Both Fringes Attack the Middle Ground',
+            speaker: '4 November 1995 — Extremist Attacks on the Oslo Compromise',
             dialogue:
-              'Between Baruch Goldstein’s 1994 Hebron massacre, Hamas suicide bus bombings in Tel Aviv, and Yigal Amir’s assassination of Yitzhak Rabin tonight, violent extremists on both fringes tried to strangle compromise. Place the Twin Keys beside this candle to complete the 1914–1995 Chronicle!',
+              'Between Baruch Goldstein’s 1994 Hebron massacre, Hamas suicide bus bombings in Tel Aviv, and Yigal Amir’s assassination of PM Yitzhak Rabin tonight, armed extremists on both fringes acted to derail the Oslo process.',
             specFact:
-              'Finale Target: Paint the Oslo II Map first, combine Ibrahim’s 1948 Iron Key + Miriam’s 1995 Brass Key inside your Satchel into “🔗 United Twin Courtyard Keys”, then click this Candle!',
+              'Inspect the Oslo II Cartographer’s Map on this table to map Areas A (3%), B (24%), and C (73%) across the West Bank.',
           },
           {
             id: 'oslo_map_1995',
@@ -833,19 +807,20 @@ export const KT3_EPISODES = [
             y: 83,
             w: 22,
             h: 14,
+            isPuzzleTarget: true,
             voiceId: 'ep11_a_map',
             voiceRole: 'narrator',
             speaker: '28 September 1995 — Oslo II Divides the West Bank Into Areas A, B & C',
             dialogue:
-              'Oslo created the Palestinian National Authority (Gaza & Jericho, 1994) and divided the West Bank into Areas A, B, and C. Click to verify the exact territorial split on the table map!',
+              'Oslo created the Palestinian National Authority (Gaza & Jericho, 1994) and divided the West Bank into Areas A, B, and C. Inspect the exact territorial split on the map.',
             specFact:
-              'Step 1 of 2: Dip the 3 ink brushes to paint Areas A (3%), B (24%), and C (73%) onto the West Bank, then combine both keys in your Satchel and place them beside Rabin’s Candle!',
+              'Paint Areas A (3%), B (24%), and C (73%) onto the West Bank map to analyse why Oslo II remained contested.',
           },
         ],
       },
       haddad: {
-        tabLabel: '🌿 Layla’s Focus (In Jaffa Courtyard, 4 Nov 1995)',
-        placeCaption: 'Jaffa Courtyard — Medical Student Layla Haddad (22) Visiting From Ramallah',
+        tabLabel: '🌿 Ramallah & Area B Checkpoints (Layla, Nov 1995)',
+        placeCaption: 'Layla Haddad’s Ramallah Study Desk — Area A/B Divide (4 Nov 1995)',
         sceneImg: '/images/arcade/cme/ep11_courtyard_1995.webp',
         archivalImg: '/images/cme_plate_rabin_memorial_candles_1995.jpg',
         archivalCaption: 'Candlelight vigil following the assassination of PM Yitzhak Rabin (Nov 1995 · Israel GPO)',
@@ -855,13 +830,13 @@ export const KT3_EPISODES = [
           archivalImg: '/images/jerusalem_mandate_panorama_1920.jpg',
           label: '1922 Memory Echo',
           caption:
-            'Seventy-three years earlier beneath this exact pomegranate tree, Layla’s grandfather Ibrahim Haddad stood dreaming of peace in Jaffa.',
+            'Seventy-three years after Ibrahim’s Mandate-era study, his descendants remain in Ramallah and Jordan while final status on refugees and Jerusalem stays unresolved.',
         },
         introVoiceId: 'ep11_intro_haddad',
         introVoiceRole: 'layla',
         introSpeaker: 'Layla Haddad (age 22, Ramallah Medical Student)',
         introText:
-          '“Last week at an Area B roadblock, paramedic Yonatan and I worked side-by-side in the rain to save an elderly farmer’s heart—and he spotted the carved red pomegranate on my grandfather’s key! Neither Hamas bombers nor Rabin’s assassin speak for our generation.”',
+          '“Oslo I raised huge hopes in 1993 when Arafat returned to Gaza and Jericho. Yet across the West Bank today, Oslo II leaves Area A’s towns as tiny disconnected islands inside 73% Area C under Israeli military control—and tonight’s news of Rabin’s murder deepens our fear that final-status talks will stall.”',
         clippingTitle: 'Why Oslo Happened (1991–93) & Why Momentum Stalled by Late 1995',
         clippingBody:
           'Backing Saddam Hussein in the 1990–91 Gulf War cost Arafat’s PLO vital Gulf funding just as the USSR collapsed, pushing a weakened PLO into secret Norwegian talks with Rabin’s 1992 Labour government. While Arafat returned to head the PNA in 1994, deferred final-status issues, multiplying checkpoints, and settlements doubling in Area C eroded Palestinian faith just as Hamas bus bombings shook Israelis.',
@@ -869,76 +844,34 @@ export const KT3_EPISODES = [
           {
             id: 'layla_yonatan_1995',
             verb: 'Talk to',
-            label: 'Layla Haddad & Yonatan Aloni-Mizrahi',
+            label: 'Layla Haddad & Palestinian Internal Debate (Ramallah)',
             x: 64,
             y: 49,
             w: 18,
             h: 36,
             voiceId: 'ep11_h_pair',
             voiceRole: 'layla',
-            speaker: 'Layla Haddad (standing beside Yonatan in the rain)',
+            speaker: 'Layla Haddad (Ramallah, Nov 1995)',
             dialogue:
-              '“In Gaza my cousin Sami cheered Hamas bus bombs; I told him murdering commuters disgraces our struggle and locks us behind checkpoints! Your cousin Gideon and my cousin Sami are mirror images, Yoni—terrified that ordinary Palestinians and Israelis might share this land in dignity.”',
+              '“At university we argue daily: some support Arafat’s PNA step-by-step diplomacy as the only realistic path; critics warn Oslo II traps us in fragmented enclaves without East Jerusalem; while Hamas rejects recognition altogether through deadly bombings that invite harsh closures.”',
             specFact:
-              'In October 1994, Oslo’s breakthrough also enabled King Hussein and Yitzhak Rabin to sign the permanent Israel–Jordan Peace Treaty.',
-          },
-          {
-            id: 'miriam_1995',
-            verb: 'Talk to',
-            label: 'Grandmother Miriam Aloni (age 76, Holding Brass Key)',
-            x: 83,
-            y: 53,
-            w: 11,
-            h: 34,
-            voiceId: 'ep11_a_miriam',
-            voiceRole: 'miriam',
-            speaker: 'Grandmother Miriam Aloni (age 76, standing in the doorway she entered in 1948)',
-            dialogue:
-              '“At Friday dinner my settler nephew Gideon called Yitzhak Rabin a traitor for signing Oslo II. I showed him the faded Auschwitz number on my arm and told him: fifty years under these arches taught me one truth—either we share light here, or we share only graves.”',
-            specFact:
-              'Miriam hands you her 1995 Brass Key! Collect Ibrahim’s 1948 Iron Key from the table too, click one key onto the other inside your Satchel to COMBINE them, paint the Oslo II Map, and click Rabin’s Candle!',
-            keepsake: {
-              id: 'brass_key_1995',
-              label: '🗝️ Miriam’s 1995 Brass Key',
-            },
+              'Between 1993 and 1995, sharp political splits emerged among Palestinians over whether Oslo I/II would lead to genuine statehood or entrenched fragmentation.',
           },
           {
             id: 'twin_keys_1995',
-            verb: 'Take',
-            label: 'Ibrahim’s 1948 Iron Key & Carved Pomegranate Ring',
+            verb: 'Examine',
+            label: 'Ibrahim’s 1948 Iron Key & Oslo Final-Status Ledger',
             x: 61,
             y: 84,
             w: 13,
             h: 12,
             voiceId: 'ep11_h_keys',
             voiceRole: 'narrator',
-            speaker: 'Twist #4 — Ibrahim’s 1948 Iron Key Meets Miriam’s 1995 Brass Key',
+            speaker: 'Unresolved Final Status — Keys Still Separated Across the 1995 Divide',
             dialogue:
-              'Side-by-side on the wet cedar table lie old Ibrahim’s heavy forged iron key (carried through Jericho and Amman since 1948) and Miriam’s brass latchkey—united by one carved wooden pomegranate.',
+              'In Ramallah, Layla’s family still keeps grandfather Ibrahim’s 1948 forged iron key beside the 1993 Oslo I schedule. The core questions of Jerusalem, Palestinian refugees’ right of return, settlements, and permanent borders were all deferred for five-year "final status" talks—unsettled as 1995 closes.',
             specFact:
-              'Ibrahim’s 1948 Iron Key placed in Satchel! Speak to Savta Miriam for her 1995 Brass Key, click one key onto the other inside your Satchel to unite them, paint the Oslo II Map, and click Rabin’s Candle!',
-            keepsake: {
-              id: 'iron_key_1995',
-              label: '🗝️ Ibrahim’s 1948 Iron Key',
-            },
-          },
-          {
-            id: 'rabin_candle_1995',
-            verb: 'Examine',
-            label: 'Lit Memorial Candle for PM Yitzhak Rabin (4 Nov 1995)',
-            x: 70,
-            y: 75,
-            w: 8,
-            h: 14,
-            isPuzzleTarget: true,
-            action: 'open_radio',
-            voiceId: 'ep11_a_candle',
-            voiceRole: 'narrator',
-            speaker: '4 November 1995 — Extremists on Both Fringes Attack the Middle Ground',
-            dialogue:
-              'Between Baruch Goldstein’s 1994 Hebron massacre, Hamas suicide bus bombings in Tel Aviv, and Yigal Amir’s assassination of Yitzhak Rabin tonight, violent extremists on both fringes tried to strangle compromise. Place the Twin Keys beside this candle to complete the 1914–1995 Chronicle!',
-            specFact:
-              'Finale Target: Paint the Oslo II Map first, combine Ibrahim’s 1948 Iron Key + Miriam’s 1995 Brass Key inside your Satchel into “🔗 United Twin Courtyard Keys”, then click this Candle!',
+              'Oslo I (Sept 1993) deferred the four hardest final-status issues: Jerusalem, refugees, Israeli settlements, and permanent borders.',
           },
           {
             id: 'oslo_map_1995',
@@ -948,29 +881,30 @@ export const KT3_EPISODES = [
             y: 83,
             w: 22,
             h: 14,
+            isPuzzleTarget: true,
             voiceId: 'ep11_a_map',
             voiceRole: 'narrator',
             speaker: '28 September 1995 — Oslo II Divides the West Bank Into Areas A, B & C',
             dialogue:
-              'Oslo created the Palestinian National Authority (Gaza & Jericho, 1994) and divided the West Bank into Areas A, B, and C. Click to verify the exact territorial split on the table map!',
+              'Oslo created the Palestinian National Authority (Gaza & Jericho, 1994) and divided the West Bank into Areas A, B, and C. Click to map the exact territorial split.',
             specFact:
-              'Step 1 of 2: Dip the 3 ink brushes to paint Areas A (3%), B (24%), and C (73%) onto the West Bank, then combine both keys in your Satchel and place them beside Rabin’s Candle!',
+              'Dip the 3 ink brushes to paint Areas A (3%), B (24%), and C (73%) onto the West Bank map.',
           },
           {
             id: 'well_rain_1995',
             verb: 'Examine',
-            label: 'The Ancient Courtyard Well & Pomegranate Tree in November Rain',
+            label: '1914–1995 Structural Trajectory Summary',
             x: 24,
             y: 52,
             w: 26,
             h: 52,
             voiceId: 'ep11_h_well',
             voiceRole: 'narrator',
-            speaker: '1914–1995 — Eighty Years Across Three Generations',
+            speaker: '1914–1995 — Asymmetric Trajectories Across Three Generations',
             dialogue:
-              'Three generations have aged beside this limestone well: from Ottoman groves and British Mandate promises, through Holocaust and Nakba, Suez, June 1967, Black September, Yom Kippur, Camp David, Intifada, and Oslo.',
+              'Across eighty years—from Mandate-era Jaffa and Haifa through 1948 statehood and Al-Nakba, Suez, June 1967, Black September, Yom Kippur, Camp David, the First Intifada, and Oslo—the two trajectories diverged sharply into sovereign Israeli statehood on one side and stateless exile or occupation on the other.',
             specFact:
-              'Try clicking “🕰️ Memory Echo” below to look back across generations inside this exact courtyard.',
+              'Use “🕰️ Memory Echo” below to compare the 1922 Mandate baseline against late-1995 historical reality.',
           },
         ],
       },

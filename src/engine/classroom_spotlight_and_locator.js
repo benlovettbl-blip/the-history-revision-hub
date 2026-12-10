@@ -156,16 +156,17 @@ export function injectClassroomLocatorAndSpotlightStyles() {
   style.id = 'hh-classroom-locator-spotlight-styles';
   style.textContent = `
     body.hh-mobile-pupil-mode:not(.staff-mode-active) .classroom-desk-locator-strip,
-    body.hh-mobile-pupil-mode:not(.staff-mode-active) .stage-spotlight-btn,
-    body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn {
+    body.hh-mobile-pupil-mode:not(.staff-mode-active) .stage-spotlight-btn {
       display: none !important;
     }
     @media (max-width: 932px) {
       body:not(.staff-mode-active) .classroom-desk-locator-strip,
-      body:not(.staff-mode-active) .stage-spotlight-btn,
-      body:not(.staff-mode-active) .hh-hw-trigger-btn {
+      body:not(.staff-mode-active) .stage-spotlight-btn {
         display: none !important;
       }
+    }
+    body:not(.hh-staff-verified) .hh-hw-trigger-btn {
+      display: none !important;
     }
 
     .classroom-desk-locator-strip {

@@ -2459,44 +2459,42 @@
         "mb_l17_wb_source_a"
       ],
       "title": "Multi-Storey Victorian Stucco Terraces in Notting Hill (W11)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • NOTTING HILL TERRACES (W11)",
       "image": "/images/migrants_britain/l17_src_c_portobello_stalls_w11.jpg",
       "credit": "Multi-storey Victorian stucco terraces in North Kensington W11 • Wikimedia Commons (CC BY-SA 2.0)",
       "styleSuffix": "speaking like an incisive GCSE History examiner walking through Notting Hill street history",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Four-Storey Subdivisions (Content)",
+          "label": "1. Tall Multi-Storey Shell",
           "originX": 52,
           "originY": 22,
           "scale": 2,
-          "text": "Start with the sheer vertical height of these four- and five-storey mid-Victorian stucco terraces. Built for a single wealthy Victorian family with servants, after 1945 landlords split every upper floor into cramped single bedsits."
+          "text": "Look up at the sheer height of these four- and five-storey Victorian stucco terraces. Built for single wealthy families with servants, their many floors made them easy to divide into cramped single-room bedsits after 1945."
         },
         {
           "id": "b2",
-          "label": "2. Porticoes & Hidden Slum Rooms (Own Knowledge)",
-          "originX": 46,
-          "originY": 60,
-          "scale": 2.1,
-          "text": "Behind grand classical porch columns, Peter Rachman exploited the 1957 Rent Act’s furnished loophole—putting a worn bed and table in damp upper or basement rooms to charge Caribbean tenants four to six pounds a week."
-        },
-        {
-          "id": "b3",
-          "label": "3. Modern Street vs 1950s Interior (Provenance)",
+          "label": "2. Fresh Paint vs 1950s Decay",
           "originX": 60,
           "originY": 78,
           "scale": 1.9,
-          "text": "Now test the provenance carefully: those gleaming pastel facades and parked modern cars show later gentrification. A street photo alone cannot reveal the rotting floors, broken yard toilets, and single basement cold tap inside 1958 HMOs."
+          "text": "Now spot the provenance catch: gleaming pastel paint and modern parked cars reflect decades of later gentrification, hiding the damp plaster, shared yard toilets, and Rachman-era overcrowding inside 1950s HMOs."
         },
         {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "originX": 50,
-          "originY": 50,
-          "scale": 1.3,
-          "text": "For Question 2a, explain that Source A vividly illustrates why Notting Hill’s tall Victorian houses suited multi-occupation, while Pearl Jephcott’s interior survey in Source B supplies the hard living-conditions data."
+          "id": "b3",
+          "label": "3. Utility & Follow-Up",
+          "originX": 46,
+          "originY": 60,
+          "scale": 1.5,
+          "text": "A modern street exterior shows the building layout, never tenants’ rents or repairs. Which feature here would you follow up, and which 1950s council or housing record would prove interior conditions?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What can this modern photograph of Notting Hill’s tall Victorian terraces still show about 1950s multi-occupation—and what does its modern date hide?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l17_wb_src_b_note",
@@ -2507,16 +2505,25 @@
         "mb_l17_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Pearl Jephcott’s Field Study (1964)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "credit": "Pearl Jephcott, A Troubled Area: Notes on Notting Hill (1964) • LSE North Kensington Study",
       "styleSuffix": "speaking clearly and analytically as a supportive GCSE History examiner",
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
-          "text": "In Paper 1 Question 2a, evaluate Pearl Jephcott’s A Troubled Area (1964) by examining its Nature, Origin, and Purpose alongside Source A. Recorded during LSE North Kensington fieldwork across Colville and Golborne wards in 1962–63, its purpose was to persuade Parliament and reformers to tackle slum exploitation—explaining why her exact numbers of nineteen adults, eleven children, and four-pound-ten rents provide highly credible evidence."
+          "label": "Utility & Follow-Up",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pearl Jephcott gathered this evidence on the ground during LSE fieldwork across Colville and Golborne wards in 1962 and 1963. Exact counts—nineteen adults and eleven children sharing one cold tap—give her study hard sociological weight. Yet she aimed to spur housing reform by spotlighting severe overcrowding. Which detail here would you follow up, and which wider Kensington housing survey would test how typical it was?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why do Pearl Jephcott’s 1962–63 LSE fieldwork counts carry strong authority—and how might focusing on one extreme Colville house limit typicality?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l18_wb_src_a",
@@ -2527,44 +2534,42 @@
         "mb_l18_wb_source_a"
       ],
       "title": "All Saints Church & The All Saints Road Music Quarter (W11)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • ALL SAINTS & TALBOT ROAD (W11)",
       "image": "/images/migrants_britain/l18_src_b_all_saints_church_portobello.jpg",
       "credit": "All Saints Church and Talbot Road shopfronts near All Saints Road • Wikimedia Commons (CC BY-SA 2.0)",
       "styleSuffix": "speaking warmly with historical authority on Notting Hill’s cultural geography",
       "beats": [
         {
           "id": "b1",
-          "label": "1. All Saints Landmark (Content)",
+          "label": "1. Tight Neighbourhood Spine",
           "originX": 43,
           "originY": 32,
           "scale": 2,
-          "text": "Focus on the stone Gothic tower of All Saints Church rising directly above Talbot Road and All Saints Road—marking the tight neighbourhood landmarks that anchored post-war Caribbean community life in North Kensington."
+          "text": "Look past the brick terraces to All Saints Church tower rising over Talbot Road. Just yards from All Saints Road, this compact cluster of streets anchored Caribbean shops, cafés, and community life."
         },
         {
           "id": "b2",
-          "label": "2. Music Heritage & Self-Help (Own Knowledge)",
+          "label": "2. 2010 Street vs 1960s Nightlife",
           "originX": 16,
           "originY": 64,
-          "scale": 2.15,
-          "text": "At street level, independent record shops like Rough Trade reflect a music corridor shaped by Count Suckle’s sound systems, ska records, shebeens, and Frank Crichlow’s Mangrove Restaurant just round the corner at 8 All Saints Road."
+          "scale": 2.1,
+          "text": "Independent music shops like Rough Trade echo a long local musical corridor. Yet check the date: taken by day in 2010 with CCTV and modern vans, it cannot show 1960s sound systems or shebeens."
         },
         {
           "id": "b3",
-          "label": "3. 2010 Street vs 1960s Interiors (Provenance)",
+          "label": "3. Utility & Follow-Up",
           "originX": 48,
           "originY": 68,
-          "scale": 1.85,
-          "text": "Check the provenance: taken in November 2010 by day with modern CCTV and vans, this photograph proves enduring urban layout rather than showing night-time basement blues parties, pardner clubs, or police licensing tensions directly."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "originX": 50,
-          "originY": 50,
-          "scale": 1.3,
-          "text": "Pair this W11 streetscape with Source B’s 1961 police report: together they explain how Caribbean music and enterprise turned a handful of Notting Hill blocks into an enduring cultural powerhouse."
+          "scale": 1.5,
+          "text": "A modern daytime view maps the lasting streets, not lived Caribbean self-help. Which landmark here would you follow up, and which contemporary source would capture 1960s community life?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this 2010 photograph of Talbot Road and All Saints Church still reveal about Notting Hill’s music quarter—and what 1960s culture is invisible?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l18_wb_src_b_note",
@@ -2575,16 +2580,25 @@
         "mb_l18_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Met Police F Division Report (1961)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "credit": "Metropolitan Police F Division Observation Report (1961) • The National Archives, MEPO 2",
       "styleSuffix": "speaking clearly and analytically as a supportive GCSE History examiner",
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
-          "text": "Notice the provenance of Source B: an internal 1961 Metropolitan Police F Division file preserved in MEPO 2, never written for newspapers. That makes it reliable on Powis Terrace and Talbot Road addresses, custom-built sound systems, and young white Londoners joining ska nights—yet officers’ focus on unlicensed beer shows why police treated Black cultural venues primarily as targets for raids."
+          "label": "Utility & Follow-Up",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "This 1961 F Division report was written for internal police files, not newspapers. Its details—forty to eighty guests, custom-built gramophones, imported Jamaican records, and mixed crowds—are rich cultural evidence. Yet officers framed those nights around unlicensed drink and raids. Which detail would you follow up, and which community source would balance the police view?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why is a private 1961 Metropolitan Police report unusually revealing about blues parties—even though its officers viewed them with suspicion?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l19_wb_src_a",
@@ -2595,7 +2609,7 @@
         "mb_l19_wb_source_a"
       ],
       "title": "Kelso Cochrane Memorial Blue Plaque (Golborne Road W10)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • KELSO COCHRANE PLAQUE (W10)",
       "image": "/images/migrants_britain/q09_kelso_cochrane_plaque_w10.jpg",
       "credit": "Nubian Jak Community Trust Blue Plaque, 59 Golborne Road W10 • Wikimedia Commons (CC BY-SA 4.0)",
       "tone": "solemn",
@@ -2603,37 +2617,35 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Exact W10 Murder Site (Content)",
+          "label": "1. Marking the Site",
           "originX": 28,
           "originY": 50,
           "scale": 2,
-          "text": "Look beside the Golborne Road street sign at the circular Nubian Jak plaque marking where thirty-two-year-old Antiguan carpenter Kelso Cochrane was fatally stabbed walking home from hospital on 17 May 1959."
+          "text": "Beside the Golborne Road street sign sits the circular blue plaque marking where Antiguan carpenter Kelso Cochrane was fatally wounded in May 1959."
         },
         {
           "id": "b2",
-          "label": "2. Public Memory & Solidarity (Own Knowledge)",
+          "label": "2. Decades-Later Tribute",
           "originX": 52,
           "originY": 42,
           "scale": 2.25,
-          "text": "Read the inscription closely: his death “outraged and unified the community.” Twelve hundred Black and white mourners marched past Notting Hill Police Station to Kensal Green Cemetery, helping crush Oswald Mosley at the October 1959 poll."
+          "text": "Read the inscription: his death \"outraged and unified the community.\" Installed decades later by the Nubian Jak Community Trust, this celebratory plaque reflects modern civic memory rather than 1959 eyewitness evidence."
         },
         {
           "id": "b3",
-          "label": "3. Decades-Later Retrospective (Provenance)",
+          "label": "3. Utility & Follow-Up",
           "originX": 52,
           "originY": 28,
-          "scale": 2,
-          "text": "Test its provenance: installed decades later by the Nubian Jak Community Trust and Kensington Housing Trust, a celebratory blue plaque teaches us how North Kensington chose to remember Cochrane’s legacy rather than 1959 CID failings."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "originX": 50,
-          "originY": 45,
-          "scale": 1.35,
-          "text": "In Question 2a, balance Source A’s evidence of enduring cross-racial civic solidarity against Source B’s fiery June 1959 West Indian Gazette protest over unpunished racial violence."
+          "scale": 1.5,
+          "text": "It highlights lasting solidarity while leaving out unsolved CID enquiries and White Defence League tension. Which claim on the plaque would you follow up, and which 1959 record would test it?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "What does this modern Golborne Road blue plaque reliably tell us about community memory—and why can a retrospective memorial not prove what happened in 1959?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l19_wb_src_b_note",
@@ -2644,17 +2656,26 @@
         "mb_l19_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: West Indian Gazette Editorial (June 1959)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "credit": "West Indian Gazette Editorial, Claudia Jones (June 1959)",
       "tone": "solemn",
       "styleSuffix": "speaking clearly and thoughtfully with historical seriousness",
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
-          "text": "When evaluating Source B, examine Claudia Jones’s West Indian Gazette editorial from June 1959. Written within weeks of the killing for Britain’s Caribbean community, its purpose was openly to campaign against police claims of “attempted robbery.” That campaigning tone reveals genuine Black anger over untouched wallet evidence and local White Defence League slogans—even though it speaks for victims’ allies rather than CID detectives."
+          "label": "Utility & Follow-Up",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Claudia Jones published this West Indian Gazette editorial in June 1959 to challenge police claims of \"attempted robbery.\" That campaigning purpose makes it priceless evidence of Caribbean anger over Cochrane’s untouched wallet and nearby racist slogans. Still, it cannot give CID’s internal reasoning. Which detail would you follow up, and which 1959 police file would test it?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why does Claudia Jones’s campaigning June 1959 editorial matter for studying community anger—even though it speaks from one committed viewpoint?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l20_wb_src_a",
@@ -2665,44 +2686,42 @@
         "mb_l20_wb_source_a"
       ],
       "title": "9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261)",
-      "eyebrow": "TRIANGLE SOURCE TOUR • PAPER 1 SECTION A VISUAL SOURCE A (KT 5.1–5.2)",
+      "eyebrow": "PAPER 1 SOURCE TOUR • OLD BAILEY PROSECUTION EXHIBIT (1970)",
       "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
       "credit": "Central Criminal Court exhibit R v Boyce and Others (1970) • The National Archives, CRIM 1/5261",
       "styleSuffix": "speaking with sharp evidential clarity as a GCSE History examiner",
       "beats": [
         {
           "id": "b1",
-          "label": "1. British Black Panthers Marching (Content)",
+          "label": "1. Banner & Protest Symbols",
           "originX": 64,
           "originY": 62,
           "scale": 2.05,
-          "text": "Focus first on the demonstrator in the centre carrying the leaping-panther banner of the British Black Panther Movement, surrounded by calm local marchers protesting twelve police raids on Frank Crichlow’s Mangrove Restaurant."
+          "text": "In the centre, a demonstrator carries the Black Panther flag past Lansdowne Lodge, while behind him another marcher raises a pig’s head protesting twelve police raids on the Mangrove Restaurant."
         },
         {
           "id": "b2",
-          "label": "2. Tight Police Cordon (Own Knowledge)",
+          "label": "2. Tight Police Cordon",
           "originX": 28,
           "originY": 54,
           "scale": 2.05,
-          "text": "Notice uniformed Metropolitan Police officers hemmed tightly against the pavement line. On 9 August 1970, over five hundred officers—including Special Branch—policed roughly one hundred and fifty marchers past three local police stations."
+          "text": "Look at the uniformed Metropolitan officers marching shoulder-to-shoulder beside the demonstrators. Preserved in Old Bailey file CRIM 1/5261, the prosecution used march photos to allege riot—yet this frame shows calm, disciplined movement."
         },
         {
           "id": "b3",
-          "label": "3. Old Bailey Prosecution Exhibit (Provenance)",
+          "label": "3. Utility & Follow-Up",
           "originX": 58,
           "originY": 32,
-          "scale": 1.9,
-          "text": "Look at the Lansdowne Lodge flats and placard details, then apply provenance: preserved in Old Bailey prosecution file CRIM 1/5261, detectives photographed the march expecting proof of ‘riot’—yet this frame captures orderly protest before scuffles broke out."
-        },
-        {
-          "id": "b4",
-          "label": "4. Examiner Verdict (Judgement)",
-          "originX": 50,
-          "originY": 52,
-          "scale": 1.3,
-          "text": "For Question 2a, combine Source A’s street-level visual proof of heavy over-policing with Source B’s confidential Home Office memo recording the Mangrove Nine’s historic 55-day trial victory."
+          "scale": 1.5,
+          "text": "One frozen street frame cannot show how scuffles later erupted or how the jury ruled. Which detail here would you follow up, and which trial or police record would test it?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "How does knowing detectives submitted this 9 August 1970 photograph as prosecution evidence sharpen what it proves about the Mangrove march?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     },
     {
       "id": "mb_l20_wb_src_b_note",
@@ -2713,16 +2732,25 @@
         "mb_l20_wb_source_b"
       ],
       "title": "Examiner's Provenance Note: Confidential Home Office / Met Police Memo (1970)",
-      "eyebrow": "EDEXCEL PROVENANCE & UTILITY NOTE • WRITTEN SOURCE B (KT 5.1–5.2)",
+      "eyebrow": "PAPER 1 PROVENANCE NOTE • WRITTEN SOURCE B",
       "credit": "Whitehall & New Scotland Yard Correspondence (Dec 1970) • The National Archives, HO 325 / MEPO 31",
       "styleSuffix": "speaking clearly and analytically as a supportive GCSE History examiner",
       "beats": [
         {
           "id": "b1",
-          "label": "Provenance & Utility",
-          "text": "Source B is extraordinarily valuable because of its confidential provenance in TNA HO 325 and MEPO 31. Written privately between Whitehall and New Scotland Yard in December 1970, officials had zero public-relations reason to exaggerate defeat. Their “grave concern” over twelve fruitless Mangrove raids, nine riot acquittals, and Judge Clarke’s admission of police “racial hatred” makes Source B devastating insider proof."
+          "label": "Utility & Follow-Up",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at the provenance: a confidential December 1971 memorandum passed privately between the Home Office and New Scotland Yard right after the Mangrove Nine verdicts. Officials had zero publicity motive to exaggerate defeat, making their alarm over twelve fruitless raids, nine riot acquittals, and Judge Clarke’s warning on police racial hatred devastating insider proof. Which detail would you follow up, and which court record would test it?"
         }
-      ]
+      ],
+      "watchQuestion": {
+        "eyebrow": "EXAM SOURCE CHECK • Q2(a) & Q2(b)",
+        "question": "Why is a confidential December 1971 Whitehall and Scotland Yard memo such damaging insider evidence on police harassment in Notting Hill?",
+        "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
+        "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
+      }
     }
   ]
 }

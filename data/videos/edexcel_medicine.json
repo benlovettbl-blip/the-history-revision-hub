@@ -41,6 +41,17 @@
     ],
     "lesson_5_1": [
       {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9E7xYLv8N2E",
+        "title": "Life in the Trenches WW1 | Trench Warfare Explained",
+        "channel": "Imperial War Museums",
+        "duration": "8 mins 43 secs",
+        "pathway": "Core Overview",
+        "moment": "After Block 2",
+        "block_index": 2,
+        "teacher_guidance": "Imperial War Museums curatorial introduction to Western Front trench warfare. Official IWM chapters: [01:11] Why were trenches used?, [02:19] Trench layouts, [03:08] Life in a trench, [04:04] Food in the trenches, [04:50] Mental health, and [05:50] Breaking the deadlock. Ideal early orientation for KT5.1 trench design and layout."
+      },
+      {
         "type": "era",
         "url": "https://era.org.uk/streaming-service-resource/what-happened-at-the-somme-what-happened-at/",
         "title": "BBC / ERA: What Happened at the Somme (Jordan Dunbar)",
@@ -52,19 +63,6 @@
         "teacher_guidance": "BBC 29-minute documentary exploring the Battle of the Somme through archival records, personal stories, and battlefield footage in northern France — ideal background depth for KT5.1 British Sector battles."
       }
     ],
-    "lesson_5_2": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9E7xYLv8N2E",
-        "title": "Life in the Trenches WW1 | Trench Warfare Explained",
-        "channel": "Imperial War Museums",
-        "duration": "8 mins 43 secs",
-        "pathway": "Core Overview",
-        "moment": "After Block 1",
-        "block_index": 1,
-        "teacher_guidance": "Imperial War Museums curatorial guide detailing flooded Western Front trenches, sanitation hazards, body lice, trench fever, and preventative measures against trench foot."
-      }
-    ],
     "lesson_5_3": [
       {
         "type": "youtube",
@@ -73,7 +71,8 @@
         "channel": "MrClokeHistory",
         "pathway": "Core Overview",
         "moment": "Lesson Recap",
-        "teacher_guidance": "Edexcel Western Front historic environment revision overview covering high-explosive shrapnel wounds, soil-borne gas gangrene, Brodie steel helmets, and chlorine, phosgene, and mustard gas."
+        "teacher_guidance": "Edexcel Western Front historic environment revision overview covering high-explosive shrapnel wounds, soil-borne gas gangrene, Brodie steel helmets, and chlorine, phosgene, and mustard gas.",
+        "duration": "12 mins 30 secs"
       }
     ]
   }

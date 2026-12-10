@@ -7,6 +7,7 @@
  */
 
 import { state } from './state.js';
+import { resolvePdfUrl } from './engine/assets.js';
 
 function makeKs2TwelvePageBook(unitId, shortTitle, title, period, enquiryTitles) {
   return {
@@ -1926,8 +1927,9 @@ function openOrShareTextbookPdfFallback() {
   const ktData = unitConfig?.keyTopics?.[currentReader.ktId];
   const pdfUrl = ktData?.pdfUrl || document.getElementById('reader-btn-download')?.getAttribute('href');
   if (!pdfUrl || pdfUrl === '#') return;
+  const resolvedPdfUrl = resolvePdfUrl(pdfUrl);
 
-  const absUrl = new URL(pdfUrl, window.location.origin).href;
+  const absUrl = new URL(resolvedPdfUrl, window.location.origin).href;
   const sharePayload = {
     title: `${unitConfig?.unitTitle || 'History Textbook'} — ${ktData?.shortTitle || currentReader.ktId}`,
     url: absUrl,
@@ -1937,10 +1939,10 @@ function openOrShareTextbookPdfFallback() {
     Boolean(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
     window.navigator?.standalone === true;
 
-  const openedWin = window.open(pdfUrl, '_blank', 'noopener');
+  const openedWin = window.open(resolvedPdfUrl, '_blank', 'noopener');
   if (!openedWin && isStandalone && typeof navigator !== 'undefined' && navigator.share) {
     navigator.share(sharePayload).catch(() => {
-      window.location.href = pdfUrl;
+      window.location.href = resolvedPdfUrl;
     });
     return;
   }
@@ -2534,7 +2536,7 @@ async function loadAndDisplaySpread() {
 
     const btnDownload = document.getElementById('reader-btn-download');
     if (btnDownload) {
-      btnDownload.href = bundle.ktData.pdfUrl;
+      btnDownload.href = resolvePdfUrl(bundle.ktData.pdfUrl);
       const dlSuffix = currentReader.ktId === 'MAIN' ? '' : `_${currentReader.ktId}`;
       btnDownload.download = `${currentReader.unitId}_textbook${dlSuffix}.pdf`;
     }

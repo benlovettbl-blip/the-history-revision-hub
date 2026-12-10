@@ -1,4 +1,5 @@
 import { isVerifiedPdf } from '../verified_pdf_manifest.js';
+import { resolvePdfUrl } from './assets.js';
 import {
   UNIT_RESOURCES_CATALOG,
   getUnitCatalogEntry,
@@ -126,7 +127,7 @@ if (typeof window !== 'undefined') {
 
     if (pdfLink) {
       if (ed.pdfUrl && (isVerifiedPdf(ed.pdfUrl) || bucketKey === 'literaryAnthology')) {
-        pdfLink.href = ed.pdfUrl;
+        pdfLink.href = resolvePdfUrl(ed.pdfUrl);
         pdfLink.setAttribute('download', ed.downloadName || ed.pdfUrl.split('/').pop());
         pdfLink.target = '_blank';
         pdfLink.onclick = null;
@@ -159,7 +160,7 @@ if (typeof window !== 'undefined') {
         msBtn.style.display = 'inline-flex';
         msBtn.onclick = () => {
           if (ed.msPdfUrl && isVerifiedPdf(ed.msPdfUrl)) {
-            window.open(ed.msPdfUrl, '_blank');
+            window.open(resolvePdfUrl(ed.msPdfUrl), '_blank');
           } else if (ed.msHtmlUrl) {
             window.openCurricularPillar(ed.msHtmlUrl, `${ed.label} — Mark Scheme`, ed.msPdfUrl, 'MARK_SCHEME');
           }
@@ -182,7 +183,7 @@ if (typeof window !== 'undefined') {
       readBtn.onclick = () => window.openCurricularPillar(ws.htmlUrl, ws.label, ws.pdfUrl, 'WORKSHEET');
     }
     if (pdfLink && ws.pdfUrl) {
-      pdfLink.href = ws.pdfUrl;
+      pdfLink.href = resolvePdfUrl(ws.pdfUrl);
       pdfLink.setAttribute('download', ws.pdfUrl.split('/').pop());
     }
   };
@@ -240,7 +241,7 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
     : '';
 
   const pdfActionHtml = hasPdf
-    ? `<a href="${pdfUrl}" download="${dlName}" target="_blank" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Download PDF (${dlName})"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>PDF ↓</span></a>`
+    ? `<a href="${resolvePdfUrl(pdfUrl)}" download="${dlName}" target="_blank" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Download PDF (${dlName})"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>PDF ↓</span></a>`
     : `<a href="#" onclick="event.preventDefault(); window.openCurricularPillar('${htmlUrl}', '${safeTitle}', null, '${bucket.label.toUpperCase()}');" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Open printable booklet"><i class="fa-solid fa-print" style="color: #2563eb;"></i> <span>Print</span></a>`;
 
   const answersActionHtml = isRetrieval && msHtml
@@ -248,7 +249,7 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
     : '';
 
   const msActionHtml = `
-    <button type="button" class="urb-btn-ms" onclick="${msPdf && isVerifiedPdf(msPdf) ? `window.open('${msPdf}', '_blank')` : `window.openCurricularPillar('${msHtml}', '${safeTitle} — Mark Scheme', '${msPdf}', 'MARK_SCHEME')`}" style="display: ${showMs ? 'inline-flex' : 'none'}; padding: 7px 9px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; background: ${isRetrieval ? '#f1f5f9' : '#ecfdf5'}; color: ${isRetrieval ? '#1e293b' : '#065f46'}; border: 1px solid ${isRetrieval ? '#cbd5e1' : '#6ee7b7'}; cursor: pointer; align-items: center; justify-content: center; gap: 4px;" title="${isRetrieval ? 'Staff Only: Open Printable Answer Key PDF' : 'Staff Only: Open Workbook Mark Scheme & WAGOLLs'}">
+    <button type="button" class="urb-btn-ms" onclick="${msPdf && isVerifiedPdf(msPdf) ? `window.open('${resolvePdfUrl(msPdf)}', '_blank')` : `window.openCurricularPillar('${msHtml}', '${safeTitle} — Mark Scheme', '${msPdf}', 'MARK_SCHEME')`}" style="display: ${showMs ? 'inline-flex' : 'none'}; padding: 7px 9px; border-radius: 6px; font-size: 0.74rem; font-weight: 700; background: ${isRetrieval ? '#f1f5f9' : '#ecfdf5'}; color: ${isRetrieval ? '#1e293b' : '#065f46'}; border: 1px solid ${isRetrieval ? '#cbd5e1' : '#6ee7b7'}; cursor: pointer; align-items: center; justify-content: center; gap: 4px;" title="${isRetrieval ? 'Staff Only: Open Printable Answer Key PDF' : 'Staff Only: Open Workbook Mark Scheme & WAGOLLs'}">
       <i class="fa-solid fa-key"></i> <span>${isRetrieval ? 'Key PDF' : 'Key'}</span>
     </button>
   `;
@@ -312,7 +313,7 @@ function renderWorksheetsCard(unitId, worksheets) {
         <button type="button" class="urb-btn-read" onclick="window.openCurricularPillar('${first.htmlUrl}', '${safeTitle}', '${first.pdfUrl}', 'WORKSHEET')" style="flex: 1.15; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
           <i class="fa-solid fa-book-open-reader"></i> <span>Read</span>
         </button>
-        <a href="${first.pdfUrl}" download="${first.pdfUrl.split('/').pop()}" target="_blank" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
+        <a href="${resolvePdfUrl(first.pdfUrl)}" download="${first.pdfUrl.split('/').pop()}" target="_blank" class="urb-btn-pdf" style="flex: 1; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
           <i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>PDF ↓</span>
         </a>
       </div>
